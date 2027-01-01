@@ -1,10 +1,10 @@
 # ChanMeng666/archlang
 
-⭐ 493 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护 · 中文 README
+⭐ 493 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护
 
-**给建筑师/开发者的户型图 DSL：AI 写代码，编译器出图**
+**面向 AI agent 与开发者的户型图 DSL 编译器**
 
-ArchLang 是一个将 .arch 源文件编译为 SVG/DXF/PDF 户型平面图的开源 DSL（MIT），带 lint 与几何校验：面积与可达性由编译器计算，错误以错误码+修复建议返回，同源文本字节级可复现，支持 impact 分析改动影响范围。官方提供编译器 CLI、3D 预览包、MCP server、VS Code 扩展、Web 组件与 Markdown 构建插件；典型用法是通过编码 agent/MCP 由 AI 撰写源码，也可在 playground 中无安装试用。限制：仅平面图核心，无 BIM/IFFC、非许可图纸、不读取图像。
+ArchLang 是一个户型图 DSL（.arch 文本文件）及其编译器：将简短文本编译为带精确尺寸的户型平面图，并做规则检查（如房间无入口类问题），输出 SVG、DXF、PDF、PNG，同一源文件可挤出 3D 预览（archlang-3d 包）。定位为 coding agent 可写的图纸格式：提供 MCP 服务器、spec.llm.md 上下文命令、VS Code 扩展、浏览器 Playground 与 JavaScript 库。限制：非报批图纸，不支持 BIM/IFC，不读取图像，净距仅作建议。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ ArchLang 是一个将 .arch 源文件编译为 SVG/DXF/PDF 户型平面图的开
 
 ## 能力要点
 
-- .arch 源编译为 SVG/PNG/DXF/PDF，含 lint 与几何校验
-- MCP server 使 AI 客户端可写、编译、检查并修复户型图
-- 错误以错误码+可应用修复返回，expect 指令可记录有意保留的警告
-- 同一源文件支持 3D 预览（GLB）并经一致性校验
+- .arch 文本文件编译为带精确尺寸的户型图并自动检查问题（如无门房间）
+- 导出 SVG、DXF、PDF、PNG，同一源文件可生成 3D 预览
+- 提供 MCP 服务器、skills 安装命令与 spec.llm.md 供 AI agent 调用
+- JavaScript 库、VS Code 扩展、浏览器 Playground 与 Markdown 嵌入多种使用方式
 
 ## 适用场景
 
-- 从房间需求简述让编码 agent 生成带尺寸标注的户型图
-- 在 Markdown 文档站/GitHub 仓库中以代码形式维护并自动绘制平面图
-- 将现场卷尺测量直接写成墙体/门窗定位源码
+- 让 AI agent 根据文字需求生成并检查户型图
+- 房产管理中按房源文本文件批量导出 PDF/DXF 图纸
+- 装修改造时基于实测尺寸在同一图纸上表达拆改
+- 在文档或网站中从文本源重建一致的户型图
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:建筑/CAD 工具
 
 ## 证据(README 行号)
 
-> L5: ArchLang is an open-source (MIT) DSL for floor plans that compiles `.arch` source to SVG/DXF/PDF with linting and ge
-> L105: |@chanmeng666/archlang-mcp|An MCP server, so an AI client can write, compile, check and fix plans.|`claude mcp add
-> L68: Limits: plan drawings in the core; no BIM or IFC, not permit drawings; it does not read images; clearances are advi
+> L5: **Floor plans your AI can write, and you can check.** ArchLang turns a short text file into a floor plan with exact 
+> L103: Or add the MCP server: `claude mcp add --transport http archlang https://mcp.archlang.uk/mcp` (locally, `claude mc
+> L154: Plan drawings in the core, not permit drawings. It does not read images. Clearances are advisory.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3e538c06d922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `99aec1799b45` · [字段定义](../../DATASET.md)*

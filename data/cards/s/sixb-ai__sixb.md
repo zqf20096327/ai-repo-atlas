@@ -2,9 +2,9 @@
 
 ⭐ 145 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sixb-ai/sixb) · [官网](https://docs.sixb.ai) · 组织维护
 
-**TypeScript 本体驱动框架：为人和 AI agent 构建业务软件**
+**给开发者的 TypeScript 本体框架：统一数据模型驱动应用与 agent**
 
-Sixb 是一个 TypeScript 框架，围绕本体（ontology）建模业务数据：通过 connectors 接入 PandaDoc、Pipedrive、CompanyCam、Google Drive 等系统，经 sync 与 projection 将外部数据映射到 TypeScript 定义的对象类型；类型之上构建应用页面、带权限校验的 action（可写回源系统）与 workflow。内置 agent 读取同一模型，经 CLI 在沙箱中查询数据、请求操作，权限按对话或 workflow 配置，运行在用户配置的语言模型上。本地运行，无需数据库与 API key。项目处于 0.1.x 活跃开发期，升级可能含破坏性变更。
+基于 Bun 的 TypeScript 框架，按约定目录组织四层：connectors（接入 PandaDoc、Pipedrive 等系统）、datasets（版本化数据表）、ontology（用 TypeScript 定义业务对象类型与关联）、app/agent/workflow（查询与操作同一模型）。actions 带类型检查与调用者权限校验，可回写源系统；内置 agent 读取类型、查询实时数据、经 CLI 在沙箱内请求执行动作。本地运行无需数据库与 API key，自带 Agent/Console/Settings 页面，MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Sixb 是一个 TypeScript 框架，围绕本体（ontology）建模业务数据�
 
 ## 能力要点
 
-- 用 TypeScript 定义本体类型，projection 将外部系统数据映射到类型并跟随源变化
-- 类型化 action 按调用者权限校验并可写回源系统
-- 内置 agent 经 CLI 沙箱查询数据与请求操作，权限可按对话/workflow 配置
-- 应用自带 Agent/Console/Settings 页面，本地运行无需数据库与 API key
+- 四层约定目录：connectors/syncs、datasets、ontology、app/agent/workflow
+- TypeScript 定义本体对象类型，projection 将数据集行映射到类型并随源变更
+- 内置 agent 经 Sixb CLI 在沙箱中查询数据、请求动作，权限随上下文配置
+- 本地运行无需数据库与 API key，自带 Agent/Console/Settings 页面
 
 ## 适用场景
 
-- 把 CRM、文档系统等业务数据统一建模后构建内部应用
-- 在自有业务模型上搭建可执行操作的 AI agent
-- 为同一领域模型开发应用、agent 与 workflow
+- 把 CRM、文档系统等业务数据整合到统一本体模型上
+- 在同一数据模型上同时构建业务应用与 agent 工作流
+- 为业务系统构建带权限校验、可回写源系统的自动化动作
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f6f7f79b6c62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `113cc6069d9f` · [字段定义](../../DATASET.md)*

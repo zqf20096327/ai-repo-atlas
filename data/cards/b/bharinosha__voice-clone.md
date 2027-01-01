@@ -2,16 +2,16 @@
 
 ⭐ 331 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/bharinosha/voice-clone) · [官网](https://bharinosha.github.io/voice-clone/) · 个人维护
 
-**本地运行的开源声音克隆工作室：短样本克隆语音并合成多语种 TTS**
+**本地开源语音工作室：克隆/设计音色并合成语音**
 
-一个完全在本地运行的开源声音克隆工具，以 Python 包和 CLI 形式提供。核心流程是从一段短音频样本克隆声音，再进行多语言 TTS 合成，并支持批量导出。README 提供源码安装步骤（git clone 后以 python -m 方式运行）。项目声明自测发布、持续更新版本，并通过 Telegram 群提供免费内测渠道，许可证为 MIT。README 未给出模型架构、硬件要求与性能细节。
+本地优先的 AI 语音工作室，功能覆盖声音克隆（短样本克隆音色）、音色设计（按描述生成）、配音与有声书（长文本分段合成导出）、听写与转录（语音与文字互转），支持 646 种语言的多语言 TTS。架构为 Electron 桌面前端 + Python/FastAPI 后端 + 推理引擎 + CLI + MCP server，默认本机推理，可选 GPU 加速，可运行于桌面、服务器、手机和平板。通过 git clone 源码安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 从短音频样本克隆声音
-- 完全本地运行，无需云端服务
-- 多语言 TTS 合成与批量导出
-- CLI 直接调用（python -m voice_clone）
+- 短样本声音克隆与描述式音色设计
+- 长文本分段合成的配音/有声书导出
+- 646 种语言的多语言 TTS，语音↔文字听写与转录
+- Electron 桌面 + FastAPI 后端 + CLI + MCP server，本地优先推理
 
 ## 适用场景
 
-- 用一段录音样本在本地克隆自己的声音
-- 为克隆出的声音做多语言语音合成
-- 批量导出多段合成语音
+- 用自己录制的短样本克隆音色并合成语音
+- 把长文本批量合成配音或有声书导出
+- 在无网环境本机做语音识别与转写
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L18: Local open-source voice cloning studio — 声音克隆 工具。Clone a voice from a short sample；Runs fully local；Multi-language 
-> L30: python -m voice_clone clone sample.wav
+> L15: 一个本地优先的 AI 语音工作室：**克隆声音、设计音色、配音、听写、转录、有声书**，支持 646 种语言。
+> L16: Electron 桌面前端 + Python 后端（FastAPI）+ 推理引擎 + CLI + MCP server。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1083b6e1f7c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e7948d4e17f9` · [字段定义](../../DATASET.md)*

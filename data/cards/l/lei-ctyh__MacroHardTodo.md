@@ -2,9 +2,9 @@
 
 ⭐ 113 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lei-ctyh/MacroHardTodo) · [官网](https://lei-ctyh.github.io/MacroHardTodo/) · 个人维护 · 中文 README
 
-**本地优先的任务管理器，可从 Microsoft To Do 一键迁移**
+**从 Microsoft To Do 一键迁移数据的本地优先任务管理器**
 
-开源跨平台任务管理器，覆盖 Windows/macOS/Linux/Android/iOS。功能包括每日规划（My Day、任务滚动）、周视图时间线拖排、桌面与安卓小组件、Markdown 笔记、农历与法定工作日重复规则。数据本地存储并提供 21 天自动备份，跨设备同步走用户自选的 WebDAV 服务器（Nextcloud、坚果云、NAS 等）。内置 Microsoft To Do 只读授权导入向导，保留完成状态、步骤与重复规则。开启 WebDAV 后，可通过 MCP 与 CLI 让 AI 客户端读取和批量更新任务，删除任务或新建清单前需确认。
+面向 Microsoft To Do 用户的开源任务管理器，提供 My Day、周历时间轴、桌面/Android 小组件、Markdown 笔记、农历与法定工作日循环等日程功能；数据本地存储并支持任意 WebDAV 服务器（Nextcloud、坚果云、NAS 等）同步，含 21 天自动本地备份。桌面端基于 Tauri v2（Rust+React），移动端为 Expo/React Native。启用 WebDAV 后可通过 MCP/CLI 让 Claude、Cursor、Codex 读取并批量更新任务，删除前需确认。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Microsoft To Do 一键导入向导，含内置 client ID 免应用注册
-- 本地存储 + 自选 WebDAV 服务器同步，21 天自动本地备份
-- MCP/CLI 桥接，Claude、Cursor、Codex 可读写任务
-- 周视图拖排、桌面/安卓小组件、农历与法定工作日规则
+- 桌面端一键导入 Microsoft To Do 列表（保留完成状态、步骤、星标、循环规则）
+- 任意 WebDAV 服务器跨设备同步，21 天自动本地备份
+- MCP/CLI 桥接：Claude/Cursor/Codex 可读写任务，删除与建列表需确认
+- 覆盖 Windows/macOS/Linux/Android/iOS，含周历拖排与桌面小组件
 
 ## 适用场景
 
-- 微软宣布停用 To Do 应用后迁移既有清单
-- 跨手机与电脑同步任务且数据留在自己设备上
-- 让 AI 客户端通过 MCP 批量整理待办清单
+- 把多年积累的 Microsoft To Do 列表迁移到本地自主存储
+- 用自有 WebDAV（坚果云/NAS）在手机与电脑间同步任务
+- 让 AI 助手通过 MCP 批量整理和更新任务清单
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+ · 领域:效率/任务管理
 
 ## 证据(README 行号)
 
-> L5:  A free, open-source task manager for desktop and mobile. Bring your lists, plan your day as usual, and keep your da
+> L46: - **Daily planning.** Plan Today and Tomorrow, roll over unfinished tasks, mix folders and lists in the sidebar, an
+> L49: - **Local storage & WebDAV sync.** Saves data on your device with 21 days of automatic local backups, and syncs acr
 > L50: - **AI tools via MCP & CLI.** With WebDAV enabled, Claude, Cursor, or Codex can read and batch-update tasks. The br
-> L165: Desktop uses Tauri v2, React, and Rust. Mobile uses Expo / React Native. The AI bridge uses Node.js. All three sha
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4b2ba1e9afef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2904f29024b0` · [字段定义](../../DATASET.md)*

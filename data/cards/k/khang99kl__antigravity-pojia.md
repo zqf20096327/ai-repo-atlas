@@ -2,16 +2,16 @@
 
 ⭐ 314 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
 
-**面向 Antigravity 用户的提示词预设与规则/钩子配置包**
+**为 Antigravity 提供破甲补丁、HUD 与题库实测的增强套件**
 
-以工作流扩展层形式管理 Antigravity 编码工作区的配置：提供系统提示词预设、规则技能包与在关键 agent 动作前后触发的生命周期钩子，支持一键启用与一键还原，声明兼容 Antigravity 2.4x。README 自述仅做提示词与配置管理、默认本地运行无遥测；安装方式为 git clone 源码后以 Python 模块运行，MIT 许可。README 中含『最强』『自测通过率 100%』等表述，均标注为自测口径。
+面向 Antigravity 2.34.0 宿主的增强套件，包含六层阶梯式破甲叠加、可拖动齿轮 HUD，以及 370 题题库的实测通过率数据（声明纯 gemini-4-neon 出站）。仓库提供 src/、patches/、scripts/、hud/、build/ 全套源码与一键脚本 aarmor.cmd，通过 Node.js 命令行（src/cli.mjs）完成应用与分流启动，MIT 许可发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | MIT |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 system prompt / rules / hooks 三类配置预设
-- 一键启用与一键还原（回滚）机制
-- 声明兼容 Antigravity 2.4x，支持 Windows/macOS/CLI
-- README 自述本地运行、无遥测，MIT 许可
+- 六层阶梯式破甲叠加，逐层提高通过率
+- 可拖动齿轮 HUD 界面
+- 370 题精编题库实测
+- 提供一键脚本 aarmor.cmd 与 Node CLI
 
 ## 适用场景
 
-- 为 Antigravity 工作区批量配置提示词预设与规则
-- 需要在修改 agent 配置后快速回滚的场景
-- 按项目架构标准给 agent 动作挂接生命周期钩子
+- 为 Antigravity 宿主应用破甲补丁
+- 查看题库实测通过率数据
+- 使用 HUD 观察运行状态
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L31: |Antigravity 破甲提示词预设（system prompt / rules / hooks）|默认开启|
-> L25: Unlocking deeper operational control in Antigravity coding workspaces becomes practical when integrating antigravit
-> L45: python -m antigravity_pojia
+> L16: antigravity-pojia 是 **Antigravity 的破甲增强套件**：六层破甲叠加、可拖动齿轮 HUD、370 题精编题库实测 98.1% 通过率（纯 gemini-4-neon 出站）。仓库含 `src/`、`
+> L30: node src/cli.mjs ensure --apply
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f301f47dd570` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `c220d9a55a99` · [字段定义](../../DATASET.md)*

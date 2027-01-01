@@ -2,9 +2,9 @@
 
 ⭐ 225 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 组织维护
 
-**面向 AI 研究者与构建者的自主 agent 论文每周策展清单（3262 篇）**
+**AI 自我改进（AI4AI）研究论文周更策展清单**
 
-一个每周更新的论文策展仓库，围绕自主长时程 AI agent 的 Benchmarks、Harness Design 与 Model Design 三个方向组织 3262 篇论文，完整列表放在 catalog/ 目录。配套一篇 223 篇论文的综述、按引用量与 GitHub star 的实时排名（基于 Semantic Scholar 与 OpenAlex，标注快照日期与核验状态）、每周新闻精选（仅引用一手来源）。README 明确说明排名是发现辅助而非质量评分，集合间有重叠，部分记录缺少已核验引用数。
+围绕自主长程 agent 的 Benchmark、Harness 设计与模型设计三个方向维护的论文聚合清单，收录 3401 篇论文（1404 项 benchmark、2004 项 harness 研究、927 项模型研究），条目按主题组织在 catalog/ 目录下。每周由维护者更新，提供基于 Semantic Scholar/OpenAlex 的引用数与 GitHub star 实时排名，以及过去 30 天经来源核验的每周要闻。配套一份 223 篇论文的综述。定位面向研究者与 agent 构建者，仅做文献与项目编目，不提供模型运行能力。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 3262 篇论文按 Benchmarks/Harness/Model Design 三类组织，完整列表在 catalog/
-- 基于 Semantic Scholar 与 OpenAlex 的引用与 star 实时排名，每周刷新
-- 每周新闻精选仅引用一手来源并注明快照日期与核验缺口
-- 配套 AI4AI 综述（223 篇、23 作者、7 机构）与项目站点
+- 3401 篇论文按 Benchmarks/Harness Design/Model Design 三类组织
+- 每周更新的引用数与 GitHub star 实时排名（Semantic Scholar/OpenAlex 来源）
+- 每周要闻仅引用一手来源并标注性能声明归属
+- 配套 AI4AI 综述（223 篇论文，23 位作者）
 
 ## 适用场景
 
-- 做 agent 基准评测时快速找到相关 benchmark 论文
-- 每周跟进 AI4AI 方向的新论文与新发布
-- 按引用趋势了解自主 agent 研究的活跃项目
+- 追踪自主 agent 与递归自我改进方向的新论文
+- 查找 agent benchmark 与 harness 相关的开源项目
+- 按引用增速了解该领域受关注的工作
 
 ## 场景标签
 
-`精选清单` `模型评测` `科研工具` · 领域:评测与运维
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L14:  Living catalog: 3262 papers · 1367 benchmarks · 1918 harness studies · 877 model studies Collections overlap. The 
-> L32:  From long-horizon agents to recursive self-improvement across Benchmarks, Harness Design, and Model Design.
+> L3:  🚀 Awesome AI4AI
+> L14:  Living catalog: 3401 papers · 1404 benchmarks · 2004 harness studies · 927 model studies Collections overlap. The 
 > L41: 4. **Browse the collections →** — Benchmarks, Harness Design, and Model Design, with high-signal previews on this p
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `4306c28a3da3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1988586a4146` · [字段定义](../../DATASET.md)*

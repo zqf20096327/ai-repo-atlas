@@ -2,15 +2,15 @@
 
 ⭐ 124 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/EvannZhongg/Nosis) · 个人维护 · 中文 README
 
-**本地自主运行的长期个人 agent 运行时，支持记忆与自动化**
+**本地优先的个人 Agent 运行时：记忆、计划与自主执行任务**
 
-开源轻量级个人 agent 应用，提供本地工作区操作、人工审批、会话持久化、上下文管理、长期记忆、计划与子 agent、自动化任务，以及 Skill/Plugin/MCP 扩展机制。前端形态包括 TUI、GUI 和飞书消息接入，三者通过独立 Bridge 进程与 agent_runtime 通信，核心机制在 agent_core 中实现。会话事件写入 JSONL 日志支持恢复，权限分 ask/workspace/full 三档，Linux 沙箱依赖 bubblewrap，从源码安装需要 Python、Node.js、uv 与 Rust 工具链。
+开源轻量级个人 Agent 应用，核心为 agent_core（前端无关的 Agent 机制）与 agent_runtime（读取配置组装可运行实例），通过 Bridge 进程以换行分隔 JSON 协议连接 TUI、GUI 与飞书三种前端。提供三级权限预设的本地受控执行、桌面自动化、网页研究、JSONL 会话日志与可恢复会话、长期记忆、基于时间/MCP 事件/工作区探针的自动化，以及 Skill/Plugin/MCP 扩展系统。安装要求 Python>=3.11、Node.js>=22、uv，源码安装另需 Rust。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三档权限沙箱执行（Ask for approval / Workspace Access / Full Access）
-- 桌面自动化：截图、鼠标键盘控制、启动应用与打开 URL
-- 全局与工作区级长期记忆，支持时间/MCP 事件/工作区探测触发的自动化
-- TUI、GUI、飞书三种前端共享会话状态，通过 Bridge 协议接入
+- 三级权限预设（审批/工作区/完全访问）控制本地 Shell 执行
+- 桌面自动化：截图、鼠标键盘、启动应用与打开 URL
+- JSONL 追加式会话日志支持会话恢复，TUI 与 GUI 共享会话
+- 全局与工作区级长期记忆及多种触发方式的自动化
 
 ## 适用场景
 
-- 在个人电脑上运行一个能记住上下文并持续工作的 agent
-- 通过飞书远程指挥本机 agent 执行任务并审批操作
-- 构建第三方前端接入 nosis-bridge 的 stdio 协议或 TypeScript SDK
+- 在本地机器上运行一个长期在线、可自主执行任务的个人助手
+- 通过飞书远程下发任务并审批 Agent 操作
+- 让 Agent 观察并操作桌面完成自动化流程
+- 通过 Skill/Plugin/MCP 扩展 Agent 能力
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L7: Nosis is an open-source, lightweight personal agent application. It provides local workspace operations, human appro
-> L15: - `agent_core` provides frontend-agnostic agent mechanisms.
-> L17: - Bridge runs as a standalone process and is the only channel through which a frontend drives the Runtime.
+> L22: - **Controlled local execution**: A session supports three permission presets — `Ask for approval`, `Workspace Acce
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b48cfba268b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7e66150ad6b3` · [字段定义](../../DATASET.md)*

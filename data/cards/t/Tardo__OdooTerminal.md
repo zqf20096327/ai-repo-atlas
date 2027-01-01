@@ -2,9 +2,9 @@
 
 ⭐ 155 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Tardo/OdooTerminal) · 个人维护
 
-**给 Odoo 开发者的浏览器终端扩展，命令控制 Odoo**
+**面向 Odoo 开发者的浏览器终端扩展，含 AI agent 模式**
 
-面向 Odoo（11–20 版本）开发者的 WebExtension，在浏览器中提供类终端界面，通过 json-rpc 执行 create/search/read/write/install 等命令，且不修改 Odoo 类。支持别名、嵌套调用、recordset 赋值、for 循环批量操作、文件发送与 websocket 连接（Odoo 16+）。还包含一个自主 agent 形式的 AI 模式，运行期间锁定 Odoo 并可中途停止。加载开销约 24ms，屏幕缓冲上限 750 行。
+以 WebExtension 形式为 Odoo（11–20 版）提供类终端操作界面，通过 json-rpc 执行记录的创建/搜索/读取/写入、模块安装、别名定义等命令；支持 recordsets 赋值、嵌套调用、for 循环批量操作、文件发送与 websocket 连接。扩展声明不修改 Odoo 类，终端首次打开时初始化，开销约 24ms，屏幕缓冲上限 750 行。另含自主 agent 的 AI 模式，运行期间锁定 Odoo，可 Stop 取消或 Unlock 继续。提供 Mozilla/Chrome/Edge 商店安装。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 通过浏览器扩展在 Odoo 页面内提供 json-rpc 终端命令
-- 支持别名、嵌套调用、recordset 与 for 循环批量操作
-- 提供自主 agent 的 AI 模式，运行时可 Stop/Unlock
-- 支持 Mozilla、Chrome、Edge 三个应用商店安装
+- 在浏览器中通过命令行调用 Odoo json-rpc（支持 Odoo 11–20）
+- 支持 recordsets、嵌套调用、for 循环与 silent 关键字的批量操作
+- AI 模式提供自主 agent，可中途停止或解锁
+- 提供 $$RMOD/$$RID/$$UID 等活动记录 helper 与别名机制
 
 ## 适用场景
 
-- 在浏览器里直接执行 Odoo 记录的增删查改
-- 用 for 循环批量创建或取消 Odoo 记录
-- 让 AI agent 自主完成 Odoo 操作任务
+- 在 Odoo 页面上快速增删查改记录而无需进入开发者模式
+- 用循环脚本批量创建或取消数千条记录
+- 让 AI agent 代为执行 Odoo 管理任务
+- 安装/调试自定义模块时快速调用 ORM 命令
 
 ## 场景标签
 
- · 领域:开发工具/ERP
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L16: This web extension adds a terminal-like to control Odoo (11 to 20). All implemented commands use the tools provided
 > L32: The terminal also includes an **AI mode** (autonomous agent) accessible via the AI button in the terminal toolbar. 
+> L107: The AI agent can't use these defaults in `write`, `create`, `call` and `unlink`: it must set the arguments explici
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f4ca899eb22f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6c0c7b3a04ac` · [字段定义](../../DATASET.md)*

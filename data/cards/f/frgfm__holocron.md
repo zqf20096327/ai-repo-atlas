@@ -2,9 +2,9 @@
 
 ⭐ 327 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/frgfm/holocron) · [官网](https://frgfm.github.io/holocron) · 个人维护
 
-**面向 CV 研究者的 PyTorch 组件与紧凑视觉模型库**
+**给 CV 开发者提供 PyTorch 实现的视觉组件与紧凑模型库**
 
-以 PyTorch 类与模型构建器形式提供计算机视觉组件：层（激活/卷积/注意力/池化）、损失函数（Focal、DiceLoss、PolyLoss 等）、优化器（Muon、Lion、AdaBelief、AdEMAMix 等）及分类/检测/分割模型实现。图像分类提供已发布的 Imagenette/ImageNet-1K 检查点与延迟基准；目标检测标注为实验性且未发布预训练检查点。附 Gradio demo、Docker 部署的 FastAPI 分类服务、参考训练脚本与 Core ML 导出路径。用户为使用 PyTorch 的 CV 开发者与研究者。
+Holocron 是一个 PyTorch 库，提供来自近期论文的计算机视觉层、损失函数、优化器与紧凑模型（ResNet/ReXNet/RepVGG/Darknet 系列、YOLOv1-v4、U-Net 系列），可用于自建训练循环、微调小型分类器或训练可在 iPhone 上离线运行的 OCR 文本读取模型。提供分类预训练权重（多针对 Imagenette 10 类）、训练参考脚本、Gradio 演示应用、FastAPI REST 部署模板与延迟基准。定位与 timm/torchvision 并存使用，权重不互换；目标检测为实验性，无预训练检测权重发布。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 提供层/损失/优化器/模型四类可插入训练循环的 PyTorch 组件
-- 图像分类提供已发布检查点、指标与 CPU/MPS 延迟基准表
-- 支持 8-bit Core ML 导出以在 iPhone 离线运行紧凑 OCR 模型
-- 提供 Gradio demo、Docker 化 FastAPI 分类 API 与参考训练脚本
+- 提供层、损失、优化器与分类/检测/分割模型的 PyTorch 实现
+- Core ML 导出支持 8 位压缩权重用于 iPhone 离线 OCR
+- 支持 Muon/MuSGD/Schedule-free AdamW/Lion 等优化器选项
+- 提供 Gradio 演示、Hugging Face Spaces 在线演示与 FastAPI 部署模板
 
 ## 适用场景
 
-- 给自己的 PyTorch 训练循环换用新损失函数或优化器
-- 微调小型分类器并部署到移动端离线运行
-- 用参考脚本在公开数据集上训练分类/检测/分割模型
-- 通过 FastAPI 模板把模型包装成 REST 接口
+- 在我的训练循环中加入 Focal Loss、CIoU 等论文组件
+- 训练可在 iPhone 离线运行的紧凑 OCR 文本读取模型
+- 用参考脚本在公开数据集上训练分类、检测或分割模型
+- 通过 FastAPI 模板将图像分类模型部署为 REST API
 
 ## 场景标签
 
-`目标检测` `微调` `模型训练` · 领域:感知与多模态
+`目标检测` `OCR` `微调` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L39: Holocron is a PyTorch library of computer vision layers, losses, optimizers and compact models from recent papers.
-> L45: - **Alongside timm and torchvision:** use those for a wide choice of ImageNet-pretrained models. Holocron's layers,
+> L40: Use it to add one of these components to your own training loop, fine-tune a small classifier,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ec0000cf9baa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `580f6c0e9c40` · [字段定义](../../DATASET.md)*

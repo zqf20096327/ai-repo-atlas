@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
-**游戏开发与游戏解包重制领域的 AI 工具目录清单**
+**AI 游戏开发与游戏逆向改造工具的收录清单（143 条）**
 
-以 awesome 清单形式收录 AI 游戏开发工具，按两大板块组织：一是对用户已拥有游戏的反编译、改模（modding）与跨游戏混合，覆盖逆向工程 MCP 工具、经典 decomp/recomp 项目、agent 驱动改模与 AI 资产替换工具；二是编程 agent 与 MCP 服务器，包含接入 Unity、Godot、Unreal、Blender 的桥接工具。收录标准为 GitHub 100+ stars 且一年内有更新，星数取自 GitHub API 并每日刷新，数据存放于 data/tools.json，另提供带标签过滤的网站。
+一个 Awesome 形式的策展清单，按主题收录用于游戏制作以及反编译、混搭、重制自有游戏的 AI 工具仓库。收录标准为 100+ star 且近一年有提交，星数取自 GitHub API 并每日刷新。内容分为游戏反编译与混搭、AI 逆向工程、decomp/recomp 项目、Agent 驱动的 modding、AI 替换资产、Agents 与 MCP 服务器等类别，附教学视频与指南链接，数据存于 data/tools.json 并提供带标签过滤的网站浏览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 143 个活跃工具（含 59 个不活跃条目），星数取自 GitHub API 并每日刷新
-- 覆盖逆向工程 MCP 工具（Ghidra/IDA/radare2 等接入）与经典 N64 decomp/recomp 资源
-- 包含接入 Unity、Godot、Unreal、Blender 的 MCP 桥接与 agent 工具
-- 配套教程、指南与视频讲解，并另维护 decomp 游戏姊妹清单
+- 收录 143 个活跃工具与 59 个非活跃工具，星数来自 GitHub API 并每日刷新
+- 覆盖逆向工程 MCP（Ghidra/IDA/radare2 系）与 Agent 驱动的游戏 modding
+- 收录接入 Unity、Godot、Unreal、Blender 的 MCP 服务器条目
+- 附人工筛选的讲解视频与指南链接
 
 ## 适用场景
 
-- 为已有游戏寻找 AI 逆向工程或反编译工具
-- 为 Unity/Godot/Unreal 项目挑选 MCP 桥接与编程 agent
-- 查找将两款游戏混合重制的改模工具与教程
+- 想用 AI agent 反编译或混搭自己拥有的游戏时查找工具
+- 为 Unity/Godot/Unreal 工作流寻找 MCP 集成工具
+- 查找游戏纹理超分与重制类 AI 工具
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L1: Awesome AI Game Dev Tools
 > L5: > Open-source AI tools for making games, and for **decompiling, remixing and mashing up the games you already own**.
-> L7: **143 active tools** · 59 inactive · updated 2026-12-30 · browse with tag filters on the **website** · data in `data
+> L7: **143 active tools** · 59 inactive · updated 2026-12-31 · browse with tag filters on the **website** · data in `data
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dc3cd05f0687` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c9f3bd680da1` · [字段定义](../../DATASET.md)*

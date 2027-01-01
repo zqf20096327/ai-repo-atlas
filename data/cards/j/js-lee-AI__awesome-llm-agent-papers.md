@@ -2,9 +2,9 @@
 
 ⭐ 129 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护
 
-**LLM agent 论文阅读清单：228+ 篇按功能分类注释**
+**面向 LLM agents 研究者的精选论文阅读清单（228+ 篇）**
 
-作为配套综述《LLM Agents: A Survey》的论文清单，收录 228 篇以上参考文献，按 Surveys、Architectures、Planning、Memory、Tool Use、Multi-Agent、Environments、Applications、Evaluation、Safety 十个功能板块组织。每条条目附一行贡献说明、发表会议/年份，存在官方实现时给出 [code] 链接。另含 10 篇入门 Starter Kit、2026 年 10 篇关注列表，并提供 GitBook 在线书版本，持续更新，接受 PR。无代码、无安装，纯文献目录。
+配套综述《LLM Agents: A Survey》的论文清单仓库，收录 228 篇以上参考文献并持续补充新论文。按综述结构组织为 10 个功能板块：综述、架构、规划、记忆、工具使用、多智能体、环境、应用、评测与安全。每条条目附一行贡献说明、发表年份与会议，存在官方实现时附 [code] 链接。另提供 10 篇入门 Starter Kit、ICLR 收录论文汇总页与可折叠目录索引，支持六种语言的 README 版本。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 228+ 篇论文按 10 个功能板块组织，附一行注释与 venue 年份
-- 10 篇 Starter Kit 入门清单与逐篇阅读理由
-- 存在官方实现时附 [code] 链接
-- 配套 GitBook 在线书，支持 6 种语言切换
+- 228+ 篇论文，按综述分类组织为 10 个板块
+- 每条附一行注释、会议年份与官方实现链接
+- 10 篇入门 Starter Kit 与 ICLR 论文汇总页
+- 多语言 README（英/韩/中/日/葡/西）
 
 ## 适用场景
 
-- 入门 LLM agent 研究时按顺序阅读核心论文
-- 查找 planning/memory/tool use 等特定方向的代表工作
-- 为综述或课程准备参考文献列表
+- 入门 LLM agent 研究时按 Starter Kit 顺序读论文
+- 为规划/记忆/工具使用/安全等方向查找代表性文献
+- 查找某篇 agent 论文的官方代码实现
+- 跟进 2026 年新出现的 agent 研究工作
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L5:  200+ must-read papers, updated regularly : the annotated reading list for building
 > L28: |🧭 **Organized by function**|10 sections following the survey's structure: Surveys, Architectures, Planning, Memory
-> L39: This repository collects must-read papers on **LLM-based agents**: language models equipped with planning, memory, 
+> L40: This repository collects must-read papers on **LLM-based agents**: language models equipped with planning, memory, 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `edfd74f01d36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `523ed372524c` · [字段定义](../../DATASET.md)*

@@ -2,34 +2,34 @@
 
 ⭐ 171 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hiruhiru2005/sync-strata) · 个人维护
 
-**一键在家用 PC 上本地运行 Qwen 系大模型的聊天应用**
+**家庭单卡电脑本地运行大模型的一键式 Windows/Linux 应用**
 
-将 Qwen3.8-Flash-Next 的 Sync-XS/S/M/L 量化版与 Qwen4-35B-A3B 重新量化版（Melc-L）打包为 Windows/Linux 桌面应用，引擎为 Strata 的 fork。安装程序检测 GPU 并下载匹配引擎，按内存自动选模型，提供桌面端、手机扫码、命令行 dsh 及 OpenAI/Anthropic 兼容 API 四种使用方式。支持尾部专家跳过、上下文长度与 KV 量化等 auto 设置；与上游 Strata 及 llama.cpp 的格式不兼容。
+Sync-Strata 是 Strata 引擎的 fork，以 FITQ v2.0.0 量化格式在单台家用 PC 上运行 Balt v2、Sync v2、Melc v2 三族共 12 个模型。安装器探测 GPU 后下载匹配后端（CUDA 13/AMD HIP/Vulkan），首次启动按内存与显存推荐模型；附带 dsh 聊天应用，支持桌面、手机扫码、命令行与 OpenAI 兼容 API 访问。仅支持 AVX2 CPU 与列出的 GPU，Mac 不支持；旧版模型包与上游 Strata/llama.cpp 不兼容。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Windows/Linux 一键安装，按 GPU 自动下载匹配引擎
-- OpenAI 兼容 /v1/chat/completions、/v1/responses 与 Anthropic 兼容 /v1/messages API
-- 按已装 RAM 自动选择 Sync-XS/S/M/L 或 Melc-L 模型
-- 同 Wi-Fi 手机扫码连接（3 分钟一次性通行码），外部访问走 Tailscale
+- 提供 3 族 × 4 档共 12 个模型，按 RAM/VRAM/iGPU 自动推荐并显示适配徽章
+- 支持 NVIDIA CUDA 13、AMD HIP（含 Strix Halo UMA）与 Vulkan 三种后端
+- 附带 dsh 聊天应用，提供桌面、手机二维码、CLI 与 OpenAI/Anthropic 兼容 API
+- 支持版本回滚、模型 KV 缓存、联网搜索（经 RustXNG）等运行期机制
 
 ## 适用场景
 
-- 在单张消费级显卡的家用电脑上本地跑大模型聊天
-- 在手机上通过局域网访问家里 PC 的本地模型
-- 用 OpenAI 兼容 API 接入自己的本地推理端点
+- 在一块消费级 GPU 或 iGPU 的家用电脑上本地运行大模型聊天
+- 通过 OpenAI 兼容 API 让本机程序调用本地模型
+- 根据内存和显存配置挑选合适大小的模型档位
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Sync-Strata runs Qwen3.8-Flash-Next (a 125B MoE model) and Qwen4-35B-A3B on a single home PC.
-> L7: A chat app (dsh) comes with the engine, and you can use it from the desktop app, your phone, the command line or an 
-> L64: - **Desktop app**: from the desktop icon. When you close the window you can choose "close the app only", "close the
+> L8: The engine is a fork of Strata. In v0.3.0, the quantization format and engine have been upgraded to **FITQ v2.0.0**,
+> L9: A chat app (dsh) comes with the engine, and you can use it from the desktop app, your phone, the command line, or an
+> L72: - **API**: `http://127.0.0.1:8080/v1` (OpenAI-compatible `/v1/chat/completions`, `/v1/responses`, `/v1/models`; Ant
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `445987886f0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5b52a0d57dd0` · [字段定义](../../DATASET.md)*

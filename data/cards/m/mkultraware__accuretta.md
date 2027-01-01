@@ -1,45 +1,44 @@
 # mkultraware/accuretta
 
-⭐ 103 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mkultraware/accuretta) · [官网](https://www.sekura.se/accuretta) · 组织维护
+⭐ 103 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mkultraware/accuretta) · [官网](https://www.sekura.se/accuretta) · 个人维护
 
-**本地 GPU 上运行的零信任 AI agent 微型 IDE**
+**基于本地 GPU 模型的零信任 AI 代理工作台与微型 IDE**
 
-围绕本地 GGUF 模型构建的 agent 工作区：读取模型文件与 GPU 信息自动选择上下文大小、GPU offload 与 KV cache 配置；agent 可读写文件、跑测试、操作 Git、生成网页并实时预览，长任务通过历史压缩维持运行。通过 llama-server 启动 llama.cpp 推理，无托管模型账号，数据保留在本机。提供 Windows 安装包与源码运行方式，支持 MCP 扩展、Windows 语音听写与 Tailscale 远程访问。
+围绕本地 GGUF 模型构建的单窗口代理工作台：提供文件读写、终端、HTML 实时预览、听写、远程 Mac 控制与安全分析工具。桥接层用 Python 标准库实现，引擎为 llama.cpp 与 Project Maya，推理 100% 本地。机制上按 GGUF 头自动调上下文与 GPU offload；审批层在桥内强制执行，含硬停止规则与隐藏指令警告卡。限制：单人维护，输出质量取决于所用本地模型，并非完整源码编辑器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 GGUF 元数据与 GPU，自动调优上下文/GPU offload/KV cache 参数
-- 内置 llama-server 管理：找模型、启动、崩溃恢复，支持 MCP 扩展
-- Agent 工作区：文件编辑、符号查找、语法检查、测试运行、Git 操作、实时网页预览
-- 不可逆操作审批机制，禁用安全软件/删除备份/外传密钥在所有模式下硬停
+- 读取 GGUF 头自动选择上下文、GPU offload、KV cache 与投机解码
+- 审批层运行于 Python 桥内，含硬停止与隐藏指令警告卡（桥内强制，非系统提示）
+- 内置 MCP stdio 客户端、Discord 桥与 skills/ 目录的 markdown 技能
+- 本地 Moonshine 英语听写（CPU 运行，音频不落盘）
 
 ## 适用场景
 
-- 在自己 GPU 上离线运行编码 agent 完成文件编辑与测试
-- 本地处理安全分析任务（PCAP、APK、二进制、YARA）
-- 隐私敏感场景下不使用云端模型账号的开发工作区
+- 在本地 GPU 上运行具备文件与终端访问的编码代理
+- 对代理命令执行设置强制审批与硬停止安全边界
+- 通过 Tailscale HTTPS 从手机查看任务进度并审批操作
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` · 领域:编码与开发
+`推理引擎` `编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: Accuretta is an agent workspace built around a local model on your own GPU. Give it a job and it plans the steps, wr
-> L16: Most agents treat local models as an afterthought. Accuretta is built around them:
-> L27: |Local model runtime|Finds GGUF files, launches llama-server, switches models, watches for crashes, and restores th
+> L5:  A local agent workspace built around models running on your own GPU.
+> L116: - Accuretta is a front end and tool harness for `llama.cpp` and Project Maya. It does not replace those engines.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3834abe431e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `735782dde145` · [字段定义](../../DATASET.md)*

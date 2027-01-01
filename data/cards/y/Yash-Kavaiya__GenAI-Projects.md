@@ -2,9 +2,9 @@
 
 ⭐ 167 · 推送 2026-12-31 · [GitHub](https://github.com/Yash-Kavaiya/GenAI-Projects) · 个人维护
 
-**个人生成式 AI 与 AI Agent 项目作品集清单**
+**生成式 AI 项目与 AI Agent 作品集清单**
 
-作者以表格形式编目的个人项目集合，分三个板块：GenAI 项目（约 34 个）、AI Agents（约 22 个）、趣味/生活方式类项目（约 6 个）。每条列出项目名、描述、技术栈、演示链接与仓库链接，部分条目附 PPT、博客或 DevPost 资源。技术栈以 Google ADK、Dialogflow CX、Vertex AI、Gemini API 为主，另含 RAG、多 Agent 流水线、语音与直播工具等方向。README 不含安装步骤或运行说明，各项目入口指向各自仓库。
+一个以表格形式罗列的个人生成式 AI 项目与 AI Agent 作品集，按主项目、AI Agents、趣味/生活类三个板块组织，收录约 40 余个项目条目。每个条目列出描述、所用技术栈（Google ADK、Dialogflow CX、Gemini、Vertex AI、LangChain、RAG、NVIDIA NeMo 等）及演示/仓库链接。覆盖对话式客服、RAG 检索、法律/HR/IT 助手、直播工作室、语音合成等方向。README 未提供本清单整体的安装或运行说明，仅附各项目的外部链接。
 
 ## 筛选速览
 
@@ -20,16 +20,14 @@
 
 ## 能力要点
 
-- 以表格编目 60+ 个个人项目，含技术栈与演示/仓库链接
-- 项目覆盖对话式 AI、RAG、多 Agent、语音、直播等方向
-- 技术栈以 Google 生态（ADK/Dialogflow/Vertex AI/Gemini）为主
-- 部分条目附 DevPost、博客、PPT 等补充资源
+- 按三大板块组织约 40 余个项目条目的表格清单
+- 多数条目标注技术栈与 Live Demo/仓库链接
+- 技术栈覆盖 Google ADK、Dialogflow、Gemini、RAG、NVIDIA Garak/NeMo 等
 
 ## 适用场景
 
-- 浏览生成式 AI 与 Agent 项目的技术栈组合参考
-- 查找某个具体应用场景（如客服、法律、教育）的项目示例
-- 了解 Google ADK 与 Dialogflow 生态的项目实践
+- 浏览这些生成式 AI 项目各自的演示与源码仓库
+- 按技术栈（ADK/Dialogflow/RAG）查找相关项目条目
 
 ## 场景标签
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `0c1a3a5c61f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `76b3d7280d79` · [字段定义](../../DATASET.md)*

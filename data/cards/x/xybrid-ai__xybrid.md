@@ -2,9 +2,9 @@
 
 ⭐ 556 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/xybrid-ai/xybrid) · [官网](https://xybrid.ai) · 组织维护
 
-**给应用与游戏开发者的端侧 AI 工具包：离线运行 LLM/ASR/TTS**
+**为应用/游戏开发者提供端侧运行 LLM、语音识别与语音合成的多平台 SDK**
 
-跨平台端侧推理工具包，提供 Flutter、Swift、Kotlin、React Native、Unity、Rust、Python、Web SDK 与 CLI，在设备本地运行语言模型、语音识别与语音合成，无需云服务。通过模型注册表按 ID 加载模型，也可直接读入 GGUF、ONNX、SafeTensors 格式的自有模型；支持用 YAML 定义多模型推理管线（如语音助手）。平台有版本限制：iOS 16/macOS 14/Android 9+（0.16.0 起 Android 需 API 29）。
+Xybrid 是跨平台端侧 AI 工具包，核心是通过统一的模型注册表与运行接口，在 iOS、Android、macOS、Linux、Windows 上以离线方式加载并运行语言模型、语音转文字与文字转语音模型。提供 Flutter、Swift、Kotlin、React Native、Unity、Rust、Python、Web SDK 与 CLI 共 9 种接入形态；支持用 YAML 定义多模型推理管线（MMP，实验性）；模型可来自内置注册表、Hugging Face GGUF 或本地文件，BYM 支持为实验性。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 8 种语言/平台 SDK 与 CLI，模型下载与推理本地完成
-- YAML 定义多模型推理管线（MMP），各 SDK 均可调用
-- BYM：GGUF 零配置读取，ONNX 配 model_metadata.json，SafeTensors 支持 Whisper
-- 注册表收录 Qwen、Gemma、LFM、Whisper、Kokoro 等模型家族
+- 9 种 SDK/CLI 接入形态，覆盖 Flutter/Swift/Kotlin/React Native/Unity/Rust/Python/Web
+- YAML 定义多模型推理管线（MMP），可按阶段读取中间输出
+- 支持注册表模型、Hugging Face GGUF、本地 GGUF/ONNX/SafeTensors 三类加载路径
+- LLM、ASR（Whisper 等）、TTS（Kokoro/Phonon 等）统一加载接口
 
 ## 适用场景
 
-- 在移动应用或 Unity 游戏中离线集成 LLM、语音识别与合成
-- 用 3 行 YAML 组合 ASR+LLM+TTS 搭建端侧语音助手
-- 直接加载自己微调的 GGUF 模型而无需写入注册表元数据
+- 在移动应用中离线运行本地 LLM 或语音模型
+- 游戏内集成端侧推理（Unity SDK）
+- 用 YAML 串联 ASR→LLM→TTS 构建语音助手
+- 加载自己的 GGUF/ONNX 模型做端侧部署
 
 ## 场景标签
 
-`语音 Agent` `推理引擎` · 领域:对话与助手
+`语音合成` `语音识别` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7:  Run LLMs, ASR, and TTS natively in apps and games.
-> L8:  Flutter · Swift · Kotlin · React Native · Unity · Rust
-> L9:  Private, offline, no cloud required.
+> L37: Install and run a model in your language of choice.
+> L50: Each badge links to its platform setup. See the full
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ab0f4bfb221f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5e3851e10b25` · [字段定义](../../DATASET.md)*

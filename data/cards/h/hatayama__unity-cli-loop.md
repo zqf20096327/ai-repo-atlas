@@ -2,9 +2,9 @@
 
 ⭐ 630 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hatayama/unity-cli-loop) · 个人维护
 
-**让 LLM 工具经 CLI 驱动 Unity 项目编译、测试与运行**
+**让 AI Agent 通过 CLI 编译、测试并操作 Unity 项目**
 
-Unity 集成工具，通过 CLI 让 LLM 工具在现有 Unity 项目中自主执行编译、运行测试、读取日志、编辑场景、截图核对 UI、热重载代码、在任意源码行暂停读取变量等操作，覆盖 Edit Mode 与 Play Mode（模拟鼠标键盘输入、录制 MP4/WebM 视频）。支持与官方 Unity CLI 并用，要求 Unity 2022.3+，仅能在 Editor 内工作，不支持操作已构建的游戏。
+面向 Unity 开发者的 CLI/MCP 集成工具：让 Claude Code、Codex 等 LLM 工具驱动 Unity 项目完成编译、运行 Test Runner、读取日志、场景编辑、截图校验 UI 与 PlayMode 自动化操作。V3 移除 Node.js 设置与端口管理，提供 hot-reload（无需标注属性的方法体热重载）、pause-point（在源码行暂停并读取变量）、录屏、元素标注截图、逐行性能分析等官方 Unity CLI 没有的命令；仅支持 Editor 内运行，不支持操作构建产物。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Unity 集成工具，通过 CLI 让 LLM 工具在现有 Unity 项目中自主执
 
 ## 能力要点
 
-- pause-point 可不改代码停在任意源码行读取变量定位原因
-- hot-reload 无需属性标记即可热重载方法体并新增字段/类
-- screenshot --annotate-elements 标注可点击 UI 元素并给出坐标
-- record-video 录制 Game/Editor 窗口为 MP4/WebM 可附于 PR
+- pause-point：无需改代码即可在任意源码行暂停并读取当时变量
+- hot-reload：无需 [MethodReload] 属性即可编辑方法体并即时应用到运行中的游戏
+- record-video：录制 Editor/Game 视图为 MP4（Linux 为 WebM），可附到 GitHub issue
+- screenshot --annotate-elements：截图并标注可点击 UI 元素坐标
 
 ## 适用场景
 
-- 让 AI agent 自主完成 Unity 项目的编译-测试-修错循环
-- AI 通过截图与输入模拟在 Play Mode 验证游戏行为
-- 录制 AI 操作游戏过程的视频用于代码审查
+- 让 AI Agent 在 Unity 项目里自主完成编译、跑测试、查日志、修复问题
+- AI 通过截图与输入模拟验证新功能的实际运行效果
+- 录制 Agent 操作游戏的视频附到 PR 供人复核
+- 在 Editor 保持打开的情况下只运行受改动影响的测试
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6dddfd994259` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d61262aacf0b` · [字段定义](../../DATASET.md)*

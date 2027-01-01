@@ -2,9 +2,9 @@
 
 ⭐ 230 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/primaprashant/awesome-voice-typing) · [官网](https://www.agenticcodingweekly.com/p/5-best-open-source-speech-to-text-tools-in-2026) · 个人维护
 
-**开源语音输入/听写工具策展清单，覆盖桌面与移动端**
+**开源语音转文字与语音输入工具的跨平台策展清单**
 
-按 MIT 许可维护的开源语音转文字与听写工具清单，收录约 50 个项目，按名称目录组织，每个条目标注平台、本地/混合/云运行模式、所用的 ASR 引擎与功能摘要。附 30 天趋势星标表、Hacker News 讨论索引、推荐入门选择，以及 Whisper、whisper.cpp、Faster Whisper、Parakeet、Vosk 等底层识别引擎的相关项目章节。范围限定开源听写工具，排除闭源产品与会议机器人。
+收录面向桌面、移动端与 CLI 的开源语音听写/语音输入工具，按目录条目组织，每条标注平台、运行模式（本地/混合/云）与所用的语音识别引擎；另含 30 天星标增长榜单、Hacker News 讨论索引、相关语音识别引擎与模型清单，并在 Scope 一节声明只收开源听写类工具，排除闭源产品、会议机器人与独立语音 API。以 MIT 许可发布，接受 PR。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 约 50 个开源语音听写工具条目，按平台/模式/引擎三列标注
-- 区分 Local（离线）、Hybrid、Cloud 三种运行模式
-- 30 天趋势表与 Hacker News 讨论索引
-- Related Projects 章节列出 Whisper、whisper.cpp、Parakeet、Vosk 等底层引擎
+- 收录约 50 个跨 Linux/macOS/Windows/Android/iOS 的开源听写工具
+- 每个条目标注 Local/Hybrid/Cloud 模式与识别引擎
+- 附 30 天星标增长榜与 HN 讨论索引
+- 相关项目一节列出 Whisper、whisper.cpp、Parakeet、Vosk 等引擎
 
 ## 适用场景
 
-- 想找离线本地的语音输入工具时按平台筛选
-- 给 Linux/macOS/Android 配置按住说话的听写方案
-- 了解各听写工具支持哪些 ASR 引擎与模型
+- 为 Linux/macOS 挑选可离线运行的语音听写工具
+- 按本地/云模式与识别引擎筛选语音输入方案
+- 跟踪语音输入类开源项目的热度趋势
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7: A curated list of open-source speech-to-text tools for voice typing and dictation across desktop, mobile, and CLI.
-> L106: Speech recognition engines, models, and APIs that power the tools listed above.
+> L119: This list focuses on open-source apps, keyboards, and CLI tools for voice typing and dictation across desktop, mob
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d35cd0711165` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c2fff678872d` · [字段定义](../../DATASET.md)*

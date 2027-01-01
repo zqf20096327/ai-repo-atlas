@@ -2,9 +2,9 @@
 
 ⭐ 417 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/sao-coding/locus) · 个人维护 · 中文 README
 
-**面向开发者的 Windows GPU 渲染数据库客户端**
+**面向 Windows/Linux 的 GPU 渲染数据库客户端**
 
-用 Rust 与 GPUI 编写的 Windows 数据库客户端，内置 MySQL/MariaDB、PostgreSQL、SQLite、Redis 连接，Oracle 与 SQL Server 通过随附的 sidecar 辅助程序连接。提供流式结果网格、生产连接默认只读加定时解锁与审计日志、Spaces 多工作区、命令面板、关系图、SSH 隧道、CSV/Excel 导入与多种格式导出。安装包、便携 zip、单文件 exe 与 Linux AppImage 从 Releases 获取；另提供源码构建路径（需 Rust 与 Go）。可选内置 MCP server（默认关闭）供 Claude Code、Cursor 等客户端接入。
+用 Rust 与 GPUI 编写的桌面数据库客户端：查询结果流式加载不阻塞 UI，生产连接默认只读、写入需定时解锁并逐条确认，写入记录本地审计日志。支持 MySQL/MariaDB、PostgreSQL、SQLite、Redis、Oracle、SQL Server，无需额外驱动。提供 Spaces 分组、四分屏、命令面板、外键关系图、CSV/Excel 导入与多种格式导出、SSH 隧道。内置默认关闭、绑定 127.0.0.1 的本地 MCP 服务器供 Claude Code、Cursor 等 AI 客户端访问。无遥测、无账号。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 流式结果网格，查询运行期间不阻塞输入与切页，服务端取消
-- 生产连接默认只读，写入需定时解锁并记录审计日志
-- 内置 MCP server（127.0.0.1，默认关闭，需 token），支持按连接设置只读/读写
-- 支持 MySQL、PostgreSQL、SQLite、Redis 内置连接，Oracle/SQL Server 经 sidecar 连接
+- 流式结果网格，服务端取消查询，UI 不阻塞
+- 生产连接默认只读，写入需解锁并逐条确认，留本地审计日志
+- 内置 Rust 原生驱动，Oracle/SQL Server 通过打包 sidecar 连接
+- 内置本地 MCP 服务器（默认关闭）供 Claude Code、Cursor 等 AI 客户端使用
 
 ## 适用场景
 
-- 在 Windows 上集中管理 MySQL、PostgreSQL、Redis 等多种数据库连接
-- 查询生产库时防止误写入，所有写操作留审计记录
-- 通过 MCP 让 Claude Code 或 Cursor 读取数据库上下文
-- 流式浏览百万行大表并随时中止查询
+- 在 Windows/Linux 上管理 MySQL、PostgreSQL、SQLite、Redis、Oracle 等数据库连接
+- 需要防止误写生产库的日常查询与运维操作
+- 大数据量结果集的浏览、筛选与导出
+- 让 Claude Code、Cursor 等客户端通过 MCP 访问本地数据库连接
 
 ## 场景标签
 
- · 领域:数据库工具/开发工具
+ · 领域:数据库工具/开发者工具
 
 ## 证据(README 行号)
 
-> L3:  A database client for Windows that stays smooth. GPU-rendered, written in Rust, one small exe.
-> L121: **AI tools (MCP)**
-> L122: - Built-in MCP server on `127.0.0.1` for Claude Code, Cursor and other clients (off by default,
+> L3:  A GPU-rendered database client that stays smooth under load.
+> L91:  Built-in local MCP server (<code>127.0.0.1</code>, off by default, token-protected) for Claude Code, Cursor, and o
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e7b108cda17a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3dd7eabf8d51` · [字段定义](../../DATASET.md)*

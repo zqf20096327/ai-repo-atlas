@@ -4,7 +4,7 @@
 
 **一条命令把 DGX Spark/GB10 机器装成本地私有 AI 服务器**
 
-面向 GB10（DGX Spark、ASUS Ascent GX10 等）机器的开源安装器：一条命令安装并验证 24 条模型通道（文本、视觉、图像、带声音的视频、语音、OCR、嵌入），通道在 GPU 上轮流加载；通过内置 keepalive 代理提供 OpenAI 与 Anthropic 兼容 API，供 opencode、Claude Code、LiteLLM 等客户端指向本地；并提供浏览器驾驶舱查看内存与通道、生成图像视频、转录语音。要求 128 GB 或 64 GB 统一内存的 GB10 机器与 DGX OS，README 提示 GB10 统一内存计数陷阱。
+面向 NVIDIA DGX Spark 及其他 GB10 设备（ASUS、Dell、HP、Lenovo 等）的开源安装器：通过 curl 脚本一键安装 systemd 服务与浏览器驾驶舱，提供 24 条文本/视觉/图像/视频/语音/OCR/嵌入模型通道，通道在 GPU 上轮流切换。每条文本通道经内置 keepalive 代理提供 OpenAI 与 Anthropic 兼容 API，供 opencode、Claude Code 等客户端接入。安装时按 digest 校验镜像与 checkpoint，并在安装结束前以真实生成验证通道。限制：仅支持 GB10 统一内存设备，需 Docker CE 与 NVIDIA Container Toolkit，磁盘占用随通道可达约 2 TB。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 24 条固定版本（pinned）模型通道，驾驶舱一键切换加载
-- OpenAI 与 Anthropic 兼容 API，接入 opencode/Claude Code/LiteLLM 等 agent 客户端
-- 自建 GB10 Engine：基于 Mistral 的 vLLM fork 加自研 CUDA 内核与推测解码
-- 安装结束前以真实生成验证通道，发布前用真实客户端实测
+- 一条命令安装：curl 脚本部署 systemd 服务与驾驶舱
+- 24 条模型通道，浏览器内 Load 切换并显示实时内存
+- OpenAI 与 Anthropic 兼容 API 代理，适配 opencode/Claude Code/LiteLLM 等
+- 发布前以真实生成与真实客户端验证通道
 
 ## 适用场景
 
-- 把 DGX Spark 变成桌面私有 AI 服务器，数据不出机器
-- 为本地编码 agent（opencode/Claude Code）提供本地 API 后端
-- 在浏览器驾驶舱里生成图像、视频并转录语音
+- 在桌面的 DGX Spark 上自托管模型，不经云端处理提示与数据
+- 为 opencode、Claude Code 等 agent 客户端提供本地 API 端点
+- 用浏览器驾驶舱在笔记本或手机上生成图像与视频、转录语音
+- 用 Multi-Spark 从一个驾驶舱管理 2-8 台 Spark
 
 ## 场景标签
 
-`推理引擎` `图像生成` `视频生成` · 领域:内容生成
+`推理引擎` `图像生成` `视频生成` `OCR` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L46: Alzeo installs, pins and proves a private AI server on an NVIDIA DGX Spark, for whoever wants their models on their
-> L52: - **OpenAI- and Anthropic-compatible APIs** for every text lane, through a keepalive proxy built for agent clients:
-> L64: curl -fsSL https://get.alzeo.ai | bash
+> L59: Alzeo installs, pins and proves a private AI server on an NVIDIA DGX Spark, for whoever wants their models on their
+> L65: - **OpenAI- and Anthropic-compatible APIs** for every text lane, through a keepalive proxy built for agent clients:
+> L67: - **A cockpit** in the browser, from a laptop or a phone: what holds the memory, the lanes, an Agent view, and view
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c13ac141c7be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4ac66be16bf6` · [字段定义](../../DATASET.md)*

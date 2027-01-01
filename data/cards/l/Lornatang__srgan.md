@@ -2,9 +2,9 @@
 
 ⭐ 484 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Lornatang/srgan) · [官网](https://arxiv.org/abs/1609.04802) · 个人维护
 
-**PyTorch 实现的 SRGAN/SRResNet 图像超分辨率训练与推理工具**
+**PyTorch 的 2×/4×/8× 单图超分辨率模型库**
 
-以 Python 包形式提供 SRGAN 与 SRResNet 的实现，支持 2×、4×、8× RGB 图像超分辨率。提供 CLI（srgan 命令）与 Python API：下载预训练权重、批量推理（CUDA/CPU、半精度）、在 Set5/Set14 等基准上计算 PSNR/SSIM、以及从 ImageNet 子集训练与对抗微调，支持断点续训与 TensorBoard。仅支持 Python 3.12/3.13，权重通过 Release 分发并带 SHA-256 校验。
+以 PyTorch 实现 SRResNet 与 SRGAN，对 RGB 图像做 2×、4×、8× 单图超分辨率。提供 v1.0.0 发布的九个预训练权重（生成器/判别器，含 SHA-256 校验下载）、CLI 命令（download/predict/evaluate/train）、Python API 与大图分块推理（--tile-size）。支持两阶段训练（SRResNet→SRGAN 微调）、分布式多 GPU 与断点续训，并在 Set5/Set14/BSD100 上给出 PSNR/SSIM 基准结果。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 9 个预训练权重（SRGAN/SRResNet/判别器 × 2×/4×/8×），带 SHA-256 校验下载
-- srgan CLI 与 Python API 双入口，支持目录批量推理与 --half 半精度
-- Set5/Set14 评估报告 PSNR/SSIM，训练支持 --resume 断点续训
-- 先训练 SRResNet 再对抗微调 SRGAN 的流程配置
+- SRResNet/SRGAN 的 2×、4×、8× 预训练权重，下载时做 SHA-256 校验
+- CLI 与 Python API：predict 支持 FP16(CUDA)/FP32(CPU)、--tile-size 分块推理、批量处理
+- 两阶段训练配方、torchrun 分布式训练与 --resume 断点续训
+- 在 Set5/Set14/BSD100 上给出实测 PSNR/SSIM 基准表
 
 ## 适用场景
 
-- 将漫画、照片等 RGB 图像放大 2×/4×/8×
-- 在自己的数据集上复现或训练超分辨率模型
-- 在 Set5/Set14/Urban100 基准上评估超分模型指标
+- 将低分辨率图片放大 2×/4×/8×
+- 在自己的数据集上训练或微调超分模型
+- 在标准基准上评估超分模型的 PSNR/SSIM/LPIPS
 
 ## 场景标签
 
-`图像视频处理` `模型训练` `微调` · 领域:感知与多模态
+`图像视频处理` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: Train SRResNet, fine-tune SRGAN and upscale RGB images at 2×, 4× or 8× in PyTorch.
-> L18: srgan download srgan-x4
-> L26: Prediction selects CUDA when available. Use `--device cpu` for the CPU or `--device cuda:1` to select a GPU.
+> L3: Upscale RGB images by 2×, 4× or 8× with SRResNet and SRGAN in PyTorch.
+> L12: Use Python 3.13.x and PyTorch 2.16.0 or later.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e306d4a3ba83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1b77f5aede4c` · [字段定义](../../DATASET.md)*

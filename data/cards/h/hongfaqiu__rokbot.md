@@ -2,9 +2,9 @@
 
 ⭐ 432 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 组织维护 · 中文 README
 
-**自托管多机器人 AI 工作区，六端原生客户端**
+**自托管多 Bot AI 工作台：6 平台原生客户端+沙箱电脑**
 
-自托管的 multi-bot AI 工作区：每个 bot 可配置人设、Markdown 持久记忆与独立模型路由（API key + OAuth 热更新 + 最多 12 级回退），并可选挂载沙箱 Linux 桌面（noVNC 接管、Chromium/Playwright）。支持主动语音呼叫、后台非阻塞任务、屏幕演示教学、桌面 CUA 自动化、编码工作台与 MCP Bridge。控制面与执行后端分离，提供 4 种部署模式，最低 1C/512MB VPS 可跑。Web/macOS/Win/Linux/iOS/Android 六端客户端，AGPL-3.0 + 附加条款，另有商业许可。
+自托管的多 Bot AI 工作台：每个 Bot 可配置独立人设、Markdown 持久记忆与模型路由（API key + OAuth 热更新，最多 12 级 fallback），可挂载沙箱 Linux 桌面（Chromium/Playwright、noVNC 接管、最多 8 个并发桌面）。客户端覆盖 Web、Electron 桌面、SwiftUI iOS 与 Jetpack Compose Android，提供实时语音、屏幕视觉 CallBar、Teach by Demo 录制技能草稿、后台 CUA、MCP 统一桥接面板与插件平台。控制面（@rokbot/host）与执行后端（box）分离，支持容器/宿主/远程池/无 Box 四种部署模式，最低 1C/512M VPS 可运行纯聊天语音模式。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 多 bot 人设、Markdown 记忆与独立模型路由（API key + OAuth 热更新 + 12 级回退）
-- 4 种部署模式（Container Box/Host/Remote Pool/No-Box），控制面与执行后端分离
-- 后台无侵入 CUA（cua-driver）与演示教学式技能录制
-- 六端原生客户端（SwiftUI iOS / Jetpack Compose Android / Electron 桌面）与 MCP Bridge
+- 多 Bot 各自人设、Markdown 记忆与 API key+OAuth 2.1 模型路由（最多 12 级 fallback）
+- 沙箱 Linux 桌面（boxd）：Chromium/Playwright、noVNC 接管、最多 8 个并发 Fork 桌面
+- Teach by Demo：录制屏幕操作+语音讲解生成可运行技能草稿
+- Web/macOS/Win/Linux/iOS/Android 六端原生客户端与 delta OTA 更新
 
 ## 适用场景
 
-- 在自己服务器上搭建私有多 bot 团队并跨设备使用
-- 让 bot 在沙箱 Linux 桌面里自动完成浏览器/表单操作
-- 手机与桌面远程操控编码会话并共享 MCP 工具配置
-- 低配 VPS 上以 No-Box 模式运行纯对话与语音
+- 在自己服务器上部署私人 AI Bot 团队并跨设备使用
+- 让 Bot 在沙箱桌面里操作浏览器完成表单类任务
+- 通过录制演示教 Bot 学会可复用的操作流程
+- 在手机上远程查看和操控编码会话终端
 
 ## 场景标签
 
-`多智能体` `AI 助手` `浏览器自动化` `GUI 自动化` · 领域:Agent 开发
+`多智能体` `浏览器自动化` `GUI 自动化` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17:  A private, always-on AI team on your own server — with real computers, flagship polish, and six true native apps.
+> L19: **RokBot** isn't another thin chat wrapper. It's a cleanroom, self-hosted **multi-bot AI operating system** built f
 > L85: RokBot cleanly separates its control plane (`@rokbot/host`) from its execution backend (`box`), scaling from a tiny
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `0a94a32ecc24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `25a68eaba0b0` · [字段定义](../../DATASET.md)*

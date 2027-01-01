@@ -1,10 +1,10 @@
 # monbooru/monbooru
 
-⭐ 206 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/monbooru/monbooru) · [官网](https://demo.monbooru.com) · 个人维护
+⭐ 206 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/monbooru/monbooru) · [官网](https://demo.monbooru.com) · 组织维护
 
-**个人媒体库的自托管 Danbooru 风格标签画廊**
+**本地自托管的 Danbooru 风格图库，支持手动与 AI 自动打标**
 
-自托管的单机图库应用：以 Danbooru 风格的标签体系管理本地图片、视频、GIF 与漫画压缩包，支持文件监视、SHA-256 去重、标签管理（合并/别名/implication/来源追踪）、复杂搜索语法与批量操作。可选本地 ONNX 模型自动打标（WD14、PixAI 等，CPU 或 GPU）；联网功能由可选伴侣程序 monloader/monworker 承担。主体为单个 Go 二进制，每库一个 SQLite 文件，通过浏览器访问 localhost:8455。README 明确不建议直接暴露公网。
+面向个人收藏的本地 booru 图库应用：以 Danbooru 风格标签体系管理图片、视频、动图和漫画压缩包，支持标签合并/别名/含义链、标签来源溯源、SHA-256 去重、文件监视入库、重复图像检测、多图库与导入导出。自动打标通过本地 ONNX 模型（WD14 SwinV2、EVA02、JoyTag 等）完成，可由可选的 monworker 组件在本机或其他机器执行；本体不联网。技术上是单个 Go 二进制加 SQLite，无外部数据库，通过浏览器访问 localhost:8455，官方提示仅供可信局域网使用。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 ONNX 模型自动打标（WD14、JoyTag、PixAI 等，可多模型并行，支持视频与压缩包）
-- 标签来源追踪（provenance）：可按来源查看、映射与移除标签
-- SHA-256 去重与近似重复检测及并排清理工具
-- 读取 A1111/Forge 与 ComfyUI 的生成元数据（提示词、模型、种子、完整工作流）
+- ONNX 本地自动打标（WD14/EVA02/JoyTag/Camie/PixAI），CPU 或 GPU，支持视频与存档页
+- 标签来源溯源：按打标者过滤、映射、拒绝标签
+- SHA-256 去重与近似重复检测，带并排审查工具
+- 读取 A1111/Forge 与 ComfyUI 的生成元数据（提示词、模型、种子、工作流）
 
 ## 适用场景
 
-- 本地收藏的图片/漫画用标签体系组织并快速检索
-- 用本地模型为动漫图片批量自动打标
-- 管理 AI 生成图并保留完整的生成参数
-- 在局域网内多设备（含手机）浏览个人图库
+- 把分散的动漫图片、视频和漫画整理进一个可搜索的本地标签图库
+- 用本地模型给收藏自动打标签而无需上传到外部服务
+- 从 Hydrus 等 booru 应用迁移或导入现有收藏
+- 清理重复图片并管理标签别名与含义关系
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: Your own private, lightweight and fast booru: a Danbooru-style tag-based gallery for your local media.
-> L28: - **Auto-tagging** with ONNX models (WD14 SwinV2, animetimm EVA02, JoyTag, Camie v2, PixAI, or any compatible model
-> L6: Monbooru is fully functional as a standalone application. The app itself never touches the internet; online features
+> L5: Organize images, videos, animated GIFs and manga archives in one searchable library. Tag media by hand or automatica
+> L83: Monbooru is a single self-contained Go binary, web assets embedded, with few dependencies. Each gallery is one SQLi
+> L99: - **monworker**: Machine Learning worker; runs the auto-tagging models for monbooru and the models its plugins ask 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b552039505dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d4d5e437a1d1` · [字段定义](../../DATASET.md)*

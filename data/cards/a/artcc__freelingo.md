@@ -2,9 +2,9 @@
 
 ⭐ 418 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/artcc/freelingo) · [官网](https://www.arturocarreterocalvo.com/freelingo) · 组织维护
 
-**自托管开源语言学习平台：AI 导师+语音对话+间隔复习**
+**自托管 AI 语言学习平台：A1–C2 课程与语音 AI 导师**
 
-FreeLingo 是开源（AGPL-3.0）可自托管的 A1–C2 结构化语言学习平台，内置 AI 导师 Lingu。机制包括：自适应分级测试与确定性排课（4–16 周计划）、在课程大纲边界内由 LLM 生成课程内容、文本/语音辅导与用户可控记忆、50 个语音情景角色扮演、SM-2 间隔重复闪卡与三种学习游戏。架构为 Next.js 前端 + FastAPI 后端，PostgreSQL 16 与 Redis 7 存储，Docker Compose 部署；前端不直接调用 AI/语音服务商。默认本地语音容器需 NVIDIA GPU，CPU 主机需改用云端语音或适配 CPU 推理。
+开源语言学习平台，含结构化 A1–C2 课程、自适应定级测验、按 4–16 周排期的学习计划，以及 AI 语音/文本导师 Lingu。课程内容由 LLM 在课程边界内生成，附带 SM-2 间隔重复卡片、50 个语音情景角色扮演、语法练习与学习游戏，支持 25 种学习语言。Next.js 前端 + FastAPI 后端，Docker Compose 部署，数据存 PostgreSQL 与 Redis。自托管版为 AGPL-3.0，另提供商业许可与托管云服务；本地语音容器需 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ FreeLingo 是开源（AGPL-3.0）可自托管的 A1–C2 结构化语言学习�
 
 ## 能力要点
 
-- AI 导师 Lingu 支持文本与语音辅导，记忆由用户控制
-- 25 种学习语言，各配 A1–C2 课程、分级测试与语法库
-- SM-2 闪卡间隔重复与 XP/streak/技能分数进度体系
-- LLM 可选 Ollama/OpenAI/Anthropic/DeepSeek，TTS/STT 支持本地或云端
+- AI 导师 Lingu 支持文本与语音对话，用户可控记忆
+- SM-2 间隔重复闪卡与语法/词汇/听力/口语练习
+- 50 个日常情景语音角色扮演与 3 种学习游戏
+- 25 种学习语言，各配 A1–C2 课程与定级测验
 
 ## 适用场景
 
-- 自托管一套不依赖第三方托管的语言学习平台
-- 按 CEFR 等级生成个性化学习计划并跟练
-- 与 AI 导师做日常情景的语音对话练习
-- 用闪卡和间隔重复复习语法与词汇
+- 按结构化课程计划系统学一门新语言
+- 与 AI 导师做语音对话练习口语
+- 用闪卡与间隔重复复习词汇
+- 企业内网自建语言学习平台
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L18: FreeLingo is an open-source language learning platform with a structured A1–C2 curriculum and an AI
-> L27: 3. **Practise with Lingu.** Use text and voice tutoring with user-controlled memories. Completed
+> L106: - **Backend:** business logic, authentication, persistence, and all LLM, TTS, and STT integrations.
+> L213: - **Language model:** `LLM_PROVIDER` selects `ollama`, `openai`, `anthropic`, or `deepseek`.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c0ffecf09999` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c637bdd75e7d` · [字段定义](../../DATASET.md)*

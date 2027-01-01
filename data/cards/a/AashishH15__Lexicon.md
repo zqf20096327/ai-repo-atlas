@@ -2,15 +2,15 @@
 
 ⭐ 249 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AashishH15/Lexicon) · [官网](https://lexicon-writer.pages.dev/) · 个人维护
 
-**本地优先的离线写作助手：校对、改写与语气调整全程在本机**
+**本地离线写作助手：校对/改写/语气全在本机运行**
 
-一款无干扰富文本编辑器，内置 LanguageTool 本地校对与可下载的本地 AI 写作工具（改写、精简、多种语气转换、摘要、续写等），默认本地处理，无需账号或云服务。提供 Windows/macOS/Linux 安装包，首启可选下载三档本地模型，也可连接已存在的 Ollama 或 LM Studio 服务器。编辑与校对功能在不下载数学模型时仍可使用。提供 Chrome/Firefox 配套扩展与多种格式导入导出。Windows 构建未签名，macOS 构建未公证。
+Lexicon 是一个 local-first 富文本编辑器，提供行内校对（内置 LanguageTool）、改写/精简、多种语气转换、摘要与表格生成、LaTeX 公式、文档导入导出（DOCX/PDF/EPUB 等）与 Chrome/Firefox 浏览器扩展。AI 工具默认通过内置 llama.cpp 后端运行本地下载的模型，也可连接已有的 Ollama 或 LM Studio 服务器。无需账号，写作内容默认不发送到云端；Windows/macOS/Linux 提供安装包，为 pre-release 阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地 LanguageTool 校对与本地模型驱动的改写、语气、摘要、续写工具
-- 可选下载三档本地模型（Light/Standard/Quality），支持 Ollama 与 LM Studio 服务器
-- 支持 Windows CUDA/Vulkan GPU 加速包（带 SHA-256 校验）
-- Chrome/Firefox 配套扩展与 DOCX/HTML/Markdown/PDF/EPUB 导入导出
+- 内置 llama.cpp 后端本地运行模型，支持 Metal/CUDA/Vulkan 加速
+- 可选连接 Ollama 或 LM Studio 服务器作为引擎
+- LanguageTool 本地校对 + 语气检测与可读性评分
+- 三档本地模型（约 1.15 GB / 3.01 GB / 16.5 GB）
 
 ## 适用场景
 
-- 离线环境下校对与改写草稿
-- 处理不愿上传云端的私人文本
-- 在本地生成不同语气与格式的文章版本
-- 为多格式文档做整理与导出
+- 在无网或隐私敏感环境下校对与改写文档
+- 一键将草稿转换为多种语气或格式
+- 导出 PDF/EPUB/DOCX 等稿件格式
+- 配合浏览器扩展校对网页文本框
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L4:  Proofread, rewrite, format, and export your work with local processing by default.
-> L112: The editor and proofreading tools work without downloading an AI model. The AI
-> L25: Lexicon is a distraction-free rich-text editor with inline proofreading,
+> L26: Lexicon is a distraction-free rich-text editor with inline proofreading,
+> L115: The editor and proofreading tools work without downloading an AI model. The AI
+> L179: On supported builds, local AI transforms run through the included llama.cpp
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e986fb393e2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d6025ff24246` · [字段定义](../../DATASET.md)*

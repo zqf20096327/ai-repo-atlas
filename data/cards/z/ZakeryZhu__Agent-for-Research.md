@@ -2,9 +2,9 @@
 
 ⭐ 169 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZakeryZhu/Agent-for-Research) · 个人维护 · 中文 README
 
-**面向研究者的 Zotero 集成 AI 科研助手插件：检索文献、问答与溯源**
+**面向科研人员的 Zotero AI 文献助手插件**
 
-以 Zotero 8–11 插件（.xpi）加本地运行时形式提供的 AI 科研助手：支持对单篇或多篇 PDF 提问、跨集合选文献对比、检索已同步的 Zotero 库（关键词索引 + 可选嵌入与重排）、通过浏览器扩展或 TinyFish 检索 Web of Science/CNKI 等数据库，并用本地 RapidOCR 或云 MinerU 处理扫描页。模型接入支持 Codex、Claude Code、DeepSeek Harness、Antigravity 直连或自有模型 API。Windows 需 .NET Framework 4.8 与 PowerShell，安装需约 2 GB 空间；macOS 原生组件未经 Apple 公证。
+集成于 Zotero 8–11 的开源 AI 研究助手插件：可检索本地/同步文献库与在线数据库（经浏览器扩展访问 Web of Science、CNKI 等），对 PDF 段落与图表提问并回跳原文页核对引用，支持多篇论文对比、扫描件 OCR（本地 RapidOCR 或云端 MinerU）、嵌入检索与重排序，以及导入 SKILL.md 技能。连接方式分直连客户端（Codex、Claude Code、Antigravity、DeepSeek Harness）与模型 API 两类；文本提取、索引与 RapidOCR 在本地运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持单篇/多篇 PDF 问答，引用可回跳至 PDF 原页核验
-- 通过 Chrome/Edge 扩展检索用户已登录的 Web of Science、CNKI 等数据库，或用 TinyFish 公网检索
-- 本地 RapidOCR 与云 MinerU 两种扫描件 OCR 路径
-- 可导入 SKILL.md 等技能文件，在聊天中以 / 调用
+- 对 PDF 提问并沿引用跳回原文页核对出处
+- 多篇论文跨集合选取、主题归纳与方法对比
+- 本地 RapidOCR 或云端 MinerU 处理扫描件并保持可引用
+- 浏览器扩展检索已登录数据库（Web of Science/CNKI），TinyFish 做公开网页搜索
 
 ## 适用场景
 
-- 读论文时对段落或图表提问并核对引文出处
-- 跨集合选取多篇论文比较方法与结论
-- 在已登录数据库的浏览器中检索并下载文献全文
-- 让扫描版 PDF 可检索、可引用
+- 在读论文时针对段落、图表提问并核对引用
+- 为文献综述跨集合筛选并比较多篇论文
+- 让扫描版 PDF 变得可检索、可引用
+- 从 Web of Science/CNKI 等数据库检索并跟进全文
 
 ## 场景标签
 
-`科研工具` `文档问答` `OCR` · 领域:知识与检索
+`科研工具` `OCR` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3:  An open-source AI research assistant integrated into Zotero
-> L43:  In API mode, use the Chrome or Edge extension to search databases you’re signed in to, including Web of Science an
-> L166:  Zotero PDFs feed a local index with optional OCR. The research agent combines relevant passages with optional web
+> L39:  Ask about a passage or figure and follow a citation back to the PDF page.
+> L69: |**Direct client connection**|Expand Codex, Claude Code, Antigravity or DeepSeek Harness. Click **Install CLI** if 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `971c82a46e53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bbff47d4e648` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 105 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
-**Antigravity 桌面端/IDE 的工程规则与自动路由插件**
+**为 Google Antigravity IDE 提供工程规则与智能体自动路由的插件**
 
-面向 Google Antigravity Desktop/IDE 的插件，纯 Node.js 20+ 实现，通过单一 SessionStart 钩子按任务注入内置工程指令并做多智能体路由。提供右侧 Sidecar 面板中实时切换的 6 个默认关闭的工程开关，覆盖修复前复现、防膨胀守卫、外部跨模型审查、计划批准后轻量模型执行等。更新走 Ed25519+SHA-256 签名校验并支持原子回滚；v5 移除逐工具钩子与 transcript 扫描，开关全关时无 token 开销。面向使用 Antigravity 的开发者。
+面向 Google Antigravity 桌面端/IDE 的 Node.js 20+ 插件：通过单一 SessionStart hook 注入 6 个默认关闭、可在右侧 Sidecar 面板实时切换的工程开关，包括修复前复现、防膨胀守卫、先确认需求、外部跨模型评审（auto/codex/claude/orca/custom）、计划批准后派发轻量模型执行、以及最终回复通俗化。提供 PowerShell/bash 一行式安装脚本与带 SHA-256 校验的离线 ZIP，自更新强制 Ed25519 签名与摘要验证并支持原子回滚。v5 移除了 per-tool 钩子与 transcript 扫描，不做 per-tool 硬阻断或 Stop 自动重试。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一 SessionStart 钩子，开关全关时零 token 开销
-- 6 个默认关闭的工程开关，右侧面板实时切换
-- Ed25519+SHA-256 签名校验的自更新与原子回滚
-- 外部跨模型审查支持 auto/codex/claude/orca/custom
+- 6 个默认关闭的工程开关，可在 Sidecar 面板实时切换
+- 跨模型评审支持 auto/codex/claude/orca/custom 选项
+- Ed25519 签名与 SHA-256 摘要验证的自更新与原子回滚
+- 单一 SessionStart hook，开关全关时零 token 开销
 
 ## 适用场景
 
-- 在 Antigravity 中按任务自动注入工程规则
-- 计划批准后派工轻量模型执行、主会话校验
-- 对计划与编辑结果做只读跨模型审查
-- 需要签名校验与回滚的安装/更新流程
+- 让 Antigravity 智能体在改代码前先复现问题、确认需求
+- 计划批准后用轻量模型执行、主会话做验证
+- 对草稿计划引入外部模型评审
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Minimalist engineering-rule & auto-router plugin for Google Antigravity Desktop / IDE (v5 · pure Node.js 20+)**
 > L17: - **6 opt-in engineering switches**: all default-off, toggled live in the right-hand Sidecar panel (`sidecar://agy-
+> L46: 4. **External Cross-Model Review**. Request feedback on the draft plan and during verification. Reviewers can run i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d41be73151b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `8fb23eb892e7` · [字段定义](../../DATASET.md)*

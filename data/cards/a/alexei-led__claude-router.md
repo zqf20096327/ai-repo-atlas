@@ -2,9 +2,9 @@
 
 ⭐ 101 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alexei-led/claude-router) · 个人维护
 
-**为 Claude Code 每轮对话自动选模型与推理力度的插件**
+**为 Claude Code 每轮对话自动选模型与力度的插件**
 
-以 Claude Code 插件形式运行：内置分类器对每轮 prompt 评定档位（micro/low/medium/high）与活动类型，Router 按可自定义的路由表切换模型与 effort，仅在证据充分、上下文与缓存成本可接受时切换；README 声明它不是代理，请求仍由 Claude Code 发出。分类器可选 Jev（默认）、Clef（经 Cloudflare）、OpenAI、Valar，或本地 Ollama（默认文本不出本机）。通过 Claude Code 插件市场安装，提供 /router 系列命令与用量/成本估算视图。成本为标价估算，文档声明不构成节省证明。
+以 Claude Code 插件形式安装，内置小分类器对每轮提示评定难度层级（micro/low/medium/high）与活动类型，再按可编辑的路由表决定使用的模型与 effort，并将决策显示在提示上方的信息带中；仅在证据充分、上下文匹配且缓存成本可接受时切换。分类器可选 Jev（默认）、Clef、OpenAI、Valar 或本机 Ollama；提供 /router 系列命令控制开关、成本/质量倾向、层级锁定与会话报告。成本展示为标价估算而非实测节省。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 小分类器为每轮对话评级并据此切换模型与 effort
-- 路由表可自定义，支持 cost/balanced/quality 模式与按档固定
-- 分类器支持 Jev/Clef/OpenAI/Valar 与本地 Ollama（文本默认不出本机）
-- /router decisions 查看每轮路由决策原因，Usage 页对比无路由的估算成本
+- 每轮提示自动评定 tier 与 activity，按可编辑路由表选择模型与 effort
+- 分类器可选 Jev/Clef/OpenAI/Valar 或本机 Ollama（默认不出本机）
+- 发送前对疑似密钥文本做掩码处理
+- /router 命令支持开关、cost/quality 模式、pin 层级与决策追溯
 
 ## 适用场景
 
-- 让提交信息等简单 prompt 自动落到低档模型
-- 复杂任务自动升档到更高 effort 的模型
-- 用本地 Ollama 分类以避免 prompt 文本外发
+- 让简单提示自动使用轻量模型以降低标价成本
+- 在不手动换模型的情况下按任务类型调整模型强度
+- 查看会话内每轮路由决策与成本估算
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4273c8a4fd00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `220c1524f8b8` · [字段定义](../../DATASET.md)*

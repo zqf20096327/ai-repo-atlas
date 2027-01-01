@@ -2,9 +2,9 @@
 
 ⭐ 119 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
 
-**面向 AMD BC-250 与 Apple Silicon 的本地 LLM 推理引擎**
+**面向 AMD BC-250 与 Apple Silicon 的本地模型推理引擎**
 
-QuarkStar（q36）是一个自包含的本地推理引擎，专门运行项目自带的特定 GGUF 模型（Qwen4-35B-A3B、Qwen3.8-27B、Qwen3.6-35B-A3B、Inkling 2 Mini 等），不作为通用 GGUF runner。提供模型专属的 Vulkan 与 Metal 图执行器，内置 HTTP 服务器、交互式 CLI、原生 coding agent（文件/搜索/shell/网页工具）、视觉输入、投机解码（MTP 头）与方向转向向量。源码构建，Windows 暂不是构建目标，项目自述为 alpha 阶段，模型可能随更优权重出现而被移除。
+QuarkStar（仓库名 q36）是针对特定模型的自包含本地推理引擎，运行 Qwen4-35B-A3B、Qwen3.8-27B、Muse Glimmer 1.5、Inkling 2 Mini 等项目自带的 GGUF 权重，明确表示不是通用 GGUF runner。提供 Vulkan（Linux，主测设备为 AMD BC-250）与 Metal（Apple Silicon M1+）两条图执行路径，附 CPU 参考运行时；包含 CLI 多轮对话、内置文件/搜索/shell/网页工具的原生编码 agent、OpenAI 兼容 HTTP server、SSD 流式读取、推测解码与视觉输入。从源码构建，Windows 目前不支持构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ QuarkStar（q36）是一个自包含的本地推理引擎，专门运行项目�
 
 ## 能力要点
 
-- 针对 Qwen4-35B-A3B 等少数模型的专用推理引擎，非通用 GGUF runner
-- Vulkan（Linux/BC-250 主测试设备）与 Metal（Apple Silicon M1+）双原生后端，CPU 作为参考运行时
-- 内置 coding agent：文件、搜索、shell、进程、网页工具，支持会话保存/恢复与 SSD 流式加载
-- 服务器监听 127.0.0.1:8000，可供 Pi、OpenCode、Claude Code 等客户端接入
+- 针对 BC-250（Vulkan/RADV）与 Apple Silicon（Metal）的模型专用图执行路径
+- 内置编码 agent，工具覆盖文件、搜索、shell、进程与网页，会话可保存/恢复
+- SSD streaming 支持在 16 GB 内存甚至 8 GB Mac 上运行模型
+- 提供 q36-server（默认监听 127.0.0.1:8000）供 Pi、OpenCode、Claude Code 等客户端接入
 
 ## 适用场景
 
-- 在约 $150 的 BC-250 机器上通过 SSD 流式运行本地大模型
-- 在 Apple Silicon Mac 上运行同一套 CLI、agent、评测与服务器
-- 为本地项目提供带工具调用的编程 agent
-- 通过兼容 API 供其他编码客户端接入本地模型
+- 在 $150 的 BC-250 机器上本地运行 35B 级模型
+- 在 Apple Silicon 上运行同一套 CLI、agent 与评测/基准工具
+- 本地编码 agent 直接修改项目代码并执行 QA
+- 通过 HTTP server 为外部客户端提供 API 接入
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ QuarkStar（q36）是一个自包含的本地推理引擎，专门运行项目�
 ## 证据(README 行号)
 
 > L3: **QuarkStar** is a small native inference engine for **Qwen4-35B-A3B**.
-> L8: The main paths are model-specific Vulkan and Metal graph executors with
-> L9: Q36-specific loading, prompt rendering, tool calls, KV state, HTTP server,
+> L9: The main paths are model-specific Vulkan and Metal graph executors with
+> L10: Q36-specific loading, prompt rendering, tool calls, KV state, HTTP server,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ea72bc64550e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `12518864e086` · [字段定义](../../DATASET.md)*

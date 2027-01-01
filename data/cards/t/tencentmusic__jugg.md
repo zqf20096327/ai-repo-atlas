@@ -2,9 +2,9 @@
 
 ⭐ 623 · Java · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/tencentmusic/jugg) · [官网](https://tencentmusic.github.io/jugg/) · 组织维护 · 中文 README
 
-**Android 开发的秒级增量编译与热部署工具（CLI+IDE 插件）**
+**给 Android 开发者的秒级增量编译与热重载工具，支持 AI Agent 循环**
 
-腾讯音乐工程团队开源的 Android 增量构建与部署工具，以独立 CLI、AI Agent Skills 和 Android Studio/IntelliJ 插件形式提供。复用最近一次 Gradle 构建的可信产物，仅编译当前改动及其影响范围（调用者、子类、内联常量），跳过 Gradle 启动与配置开销，将日常改动在数秒内部署到设备；支持热加载、热修复、增量 APK、多设备部署，改动超出增量路径时自动回退 Gradle 并刷新基线，无需修改 Gradle 脚本或集成 SDK。不用于正式商店发布与签名流程，部分注解处理器与资源删除场景不在增量路径内。
+腾讯音乐工程团队开源的 Android 增量构建与部署工具，提供独立 CLI、AI Agent Skills 和 Android Studio / IntelliJ IDEA 插件三种形态。复用最近一次 Gradle 构建的可信产物，只编译当前改动及其影响范围，通过直接调用 Java、Kotlin、D8 和定制 AAPT2 跳过 Gradle 启动开销，实现秒级部署；增量路径外的改动自动回退 Gradle 并刷新基线，无需修改构建脚本。内置 DataBinding、ViewBinding 等注解处理器支持，不支持 Room/Hilt 等默认扩展与字节码插桩。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- CLI + AI Agent Skills + IDE 插件三种形态，安装器一键配置 Codex/Claude Code/Gemini/Cursor 等 agent 的技能与钩子
-- 直接调用 Java/Kotlin/D8/定制 AAPT2 编译改动文件，跳过 Gradle 启动开销
-- 支持热加载、热修复、增量 APK、多设备、Dynamic Feature 与失败恢复
-- 开源前在 10+ 大型代码库验证，累计 80 万+ 次增量编译
+- 复用 Gradle 基线产物，秒级增量编译并热重载/热修复/增量 APK 部署
+- 独立 CLI + MCP + Agent Skills，可接入 AI 编码代理的编辑-编译-部署-验证循环
+- 支持 Java/Kotlin 混编、Compose、KMP、多设备与 Dynamic Feature
+- 增量路径外改动自动回退 Gradle，可随时切回原生构建
 
 ## 适用场景
 
-- 大型 Android 项目日常开发中秒级查看代码改动效果
-- 让 AI coding agent 完成「编辑-编译-部署-验证」闭环
-- 多设备并行调试与增量部署
+- 大型 Android 工程日常开发中替代逐次完整 Gradle 构建加快调试循环
+- 让 AI 编码代理自动完成改代码到设备验证的闭环
+- 通过 IDE 插件的 Jugg Run Configuration 管理增量构建与部署
 
 ## 场景标签
 
- · 领域:开发工具/移动构建
+ · 领域:开发者工具/构建加速
 
 ## 证据(README 行号)
 
 > L10: Jugg is an open-source incremental build and deployment tool from the Tencent Music engineering team, available as 
-> L78: - **Non-goals**: Not for production store releases or official signing pipelines (release incremental compilation i
+> L45: Jugg does not replace Gradle—after a baseline build, it skips unrelated Gradle startup and configuration overhead b
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `cb03a8caf9e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c6286e15c972` · [字段定义](../../DATASET.md)*

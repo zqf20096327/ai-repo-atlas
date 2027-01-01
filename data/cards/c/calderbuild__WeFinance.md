@@ -2,9 +2,9 @@
 
 ⭐ 132 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/calderbuild/WeFinance) · [官网](https://anna.partners/store/@calderbuild/wefinance) · 个人维护 · 中文 README
 
-**面向个人与小微商户的票据识别与理财助手**
+**用照片生成结构化收支记录的 AI 个人记账助手**
 
-WeFinance 是一个 AI 个人理财助手：用户拍摄账单照片，GPT-4o Vision 将其转为结构化交易数据，系统在此之上提供预算追踪、对话式财务问答、带决策理由的投资建议（规则引擎+LLM 混合）与自适应阈值的异常消费检测。支持多行支付截图逐行提取、PDF/Excel 导入、中英双语。作者自测 10 张票据 72 笔交易全部识别正确，并提示样本量小仅作 sanity check。提供 Streamlit 自托管与 Anna App Store 两种使用方式，需自备 OpenAI 兼容 API key。
+WeFinance 是一个个人财务助理项目：上传账单照片后由 GPT-4o Vision 生成结构化交易数据，再在其上提供对话式问答、附带决策理由的投资建议和基于自适应阈值的异常消费检测。支持多行截图逐行识别、PDF（pypdfium2 渲染）与 Excel 导入，简体中文为默认界面语言。提供 Streamlit 网页与 Anna 应用两种前端，共享同一套服务。作者自述在 10 张账单图像（72 笔交易）的测试集上全部识别正确，并注明样本量小、仅作 sanity check。运行需要自备 OpenAI API key（或兼容端点）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ WeFinance 是一个 AI 个人理财助手：用户拍摄账单照片，GPT-4o Vi
 
 ## 能力要点
 
-- GPT-4o Vision 票据识别，多行截图按行提取交易
-- 规则引擎+LLM 混合的可解释投资建议
-- 自适应阈值的异常消费检测与商户现金流画像
-- 支持图片/PDF/Excel 导入，中英双语切换
+- 账单照片经 GPT-4o Vision 生成结构化交易数据（约 3 秒/张）
+- 支付应用多行截图按行计数并逐行提取（7-12 笔）
+- 规则引擎生成决策日志、LLM 生成解释的混合式可解释建议
+- 自适应阈值的异常消费检测与个体户现金流画像
 
 ## 适用场景
 
-- 拍照录入纸质账单并自动追踪预算
-- 用自然语言询问自己的消费情况
-- 小微商户分析客户集中度与现金流趋势
-- 检测异常支出以防欺诈
+- 拍照导入纸质账单和支付截图，自动记账并跟踪月度预算
+- 用自然语言询问自己的消费情况并获得带理由的建议
+- 发现异常支出与个体户/自由职业者的现金流集中度
 
 ## 场景标签
 
-`OCR` `数据分析` · 领域:效率与自动化
+`OCR` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: > AI personal finance assistant. Take a photo of a bill and a vision LLM turns it into structured transactions, then
 > L23: WeFinance uses GPT-4o Vision to read bills directly, then layers a conversational advisor, explainable investment s
+> L68: |**Vision OCR**|GPT-4o Vision (any OpenAI-compatible endpoint)|-|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `978692c4cf78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d4bf675f1e7b` · [字段定义](../../DATASET.md)*

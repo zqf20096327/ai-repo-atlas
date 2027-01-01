@@ -2,9 +2,9 @@
 
 ⭐ 322 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护 · 中文 README
 
-**为 pi coding agent 提供的原生桌面 GUI 客户端**
+**pi 编码 agent 的原生 Rust 桌面 GUI（跨三平台）**
 
-用 Rust 与 GPUI（Zed 的 UI 框架）编写的 pi coding agent 图形界面，无 Electron、无 webview，通过 RPC 驱动用户已有的 pi，沿用终端中的模型、扩展、技能与会话。功能覆盖多项目多会话侧边栏、斜杠命令与技能插入、git 变更面板与逐行评论、文件标签、会话树/分叉/全局搜索、ssh 远程 pi、插件系统（可在工具调用中绘制实时视图）、上下文用量环与令牌速率显示。需 pi 1.4+；Intel 版、Linux 与 Windows 版为 beta。
+用 Rust 与 GPUI（Zed 的 UI 框架）编写的 pi 编码 agent 图形界面，非 Electron、无 webview，通过 RPC 运行用户已装的 pi，沿用其模型、扩展、技能与会话。提供项目/会话侧栏、斜杠命令、技能调用、文件与 git 面板、会话树与分支、终端标签、ssh 远程 pi、插件系统与用量显示。macOS 提供 brew 安装包，Linux/Windows 为 beta；需 pi 1.4+，Linux 需 glibc 2.35+ 与 Vulkan 驱动。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Rust+GPUI 原生实现，README 称占用约 25 MB 磁盘、空闲约 75 MB 内存
-- 从终端会话无缝迁移：/gpui 命令或 pi-gpui:// 链接打开同一会话
-- 插件可跨语言提供按钮、键绑定、pi 工具与工具调用内的实时视图
-- ssh 连接服务器上的 pi 作为项目，支持 11 种界面语言
+- 原生 Rust/GPUI 实现，通过 RPC 驱动已有 pi，占用约 25 MB 磁盘/75 MB 空闲内存
+- 会话树、任意消息分叉、跨项目会话搜索与 @file/@session 引用
+- 任意语言插件系统，可在工具调用中绘制实时视图（示例运行 DOOM）
+- 经 ssh 连接服务器上的 pi 作为项目使用，支持 `/gpui` 将终端会话迁入 GUI
 
 ## 适用场景
 
-- 用图形界面管理多个项目中的 pi coding agent 会话
-- 在 GUI 中查看 git 变更、逐行评论并发送给 pi
-- 把终端里开始的 pi 会话迁移到桌面客户端继续
-- 通过 ssh 管理远程机器上的 pi 会话
+- 为终端里的 pi agent 提供桌面图形会话管理
+- 在一个窗口里同时查看代码变更、运行测试并与 agent 对话
+- 通过 ssh 在本机 GUI 中操作远程服务器上的 pi 会话
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: A native GUI for the pi coding agent, written in Rust with GPUI, the UI framework behind Zed. No Electron, no webvie
-> L44: Needs pi 1.4 or newer within pi 1.x. The app finds pi in `PI_EXECUTABLE`, `PATH` or your login shell (so nvm instal
+> L5: A native GUI for the pi coding agent, written in Rust with GPUI, the UI framework behind Zed. No Electron, no webvie
+> L46: Needs pi 1.4 or newer within pi 1.x. The app finds pi in `PI_EXECUTABLE`, `PATH` or your login shell (so nvm instal
+> L90: - Log pi in to model providers from the app: Settings → Model providers, or `/login` in a chat. pi's own `pi auth l
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `339fd4de278a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ada6d12798a0` · [字段定义](../../DATASET.md)*

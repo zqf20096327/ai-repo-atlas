@@ -2,9 +2,9 @@
 
 ⭐ 465 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/kigner/audio.cpp-webui) · 个人维护 · 中文 README
 
-**本地音频工作台：语音合成、识别、翻译配音、实时语音与音乐生成**
+**本地音频工作室：文字转语音、录音转字幕、视频翻译配音全走本地模型**
 
-以 WebUI 形式整合本地音频模型，覆盖语音合成与克隆、语音识别与字幕导出、视频翻译配音、实时语音对话、全局听写、音乐/音效生成及人声分离等音频工具。音频推理由 ggml 驱动的纯 C++ 后端完成，按 CUDA→Vulkan→CPU 顺序自动选择后端；对话与翻译可接入用户自行配置的本地或云端语言模型。提供 Windows 便携包（内置 Python 依赖），也可从源码构建后端并自建 Python 环境；模型中心管理 158 个模型家族的下载与加载。
+基于 ggml 的纯 C++ 音频推理引擎（audio.cpp）配套 WebUI 工作区，聚合语音合成与克隆、语音识别与字幕导出、视频翻译配音、实时语音对话、全局听写、音乐与音效生成、人声分离降噪等任务。音频模型经 CUDA→Vulkan→CPU 后端本地运行；对话与翻译可配置接入本地或云端语言模型。Windows 提供免编译便携包（内置 Python 依赖），源码方式需先编译 C++ 后端再配置 Python 3.11 环境，Linux 为可选项。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 C++（ggml）音频推理后端，无需 Python 即可推理
-- 模型中心 158 个家族 / 227 个条目的下载与加载管理
-- 实时语音对话支持同 Wi-Fi 手机扫码接入，自动跟随口说语言
-- 视频翻译配音流程含分段合成与可选背景音乐保留混音
+- 纯 C++（ggml）音频推理引擎，无 Python 推理依赖，支持 CUDA/Vulkan/CPU 三种后端
+- 工作台覆盖 186 个模型族、274 个条目，含模型下载/加载/删除管理
+- TinyASR 离线 CPU 语音转时间轴字幕，可预览纠错并复用于配音
+- 实时语音对话支持扫码从同 Wi-Fi 手机呼叫，自动跟随所说语言
 
 ## 适用场景
 
-- 把文稿转成配音或播客语音
-- 给视频转录、翻译并生成配音字幕
-- 在本机进行语音克隆和实时角色语音对话
-- 生成音效音乐并做人声伴奏分离
+- 把文字稿生成为配音，或用参考录音克隆音色
+- 离线转录录音/视频并校正导出字幕，再用于视频配音
+- 同 Wi-Fi 下用手机与所选角色进行实时语音对话
+- 分离人声与伴奏、降噪增强等音频处理
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L22: Aixora Audio brings local audio models into one workspace. Turn text into voiceovers, transcribe recordings into su
+> L52: The portable package includes Python and runtime dependencies. The launcher selects an available backend in **CUDA 
 > L30: |Speech synthesis and voice cloning|Enter text, choose a preset voice or reference recording, generate and listen; 
-> L64: The main instructions below target **Windows x64 with PowerShell**. To run from source, build the C++ backend first
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `57170a74545e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9642f5d7a95c` · [字段定义](../../DATASET.md)*

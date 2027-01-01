@@ -2,9 +2,9 @@
 
 ⭐ 624 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
 
-**语音优先的桌面 computer-use 工具，向编码 agent 交接任务**
+**面向编码 agent 的语音优先本地桌面操作框架**
 
-开源的 OpenAI Skydive 替代品：语音优先的 computer-use harness。用户说出目标后，它转录语音、运行轮转式规划循环、观察活动窗口并调用工具，每个动作经策略检查与语音/悬浮确认后执行，通过 TTS 播报结果。支持向 Claude Code、Codex、Gemini CLI 等 12 个编码 agent 交接结构化会话。运行时逻辑在 Go sidecar 中，Electron 为薄壳，无遥测。安装方式为下载平台安装包或源码构建。
+自称 OpenAI Skydive 的开源替代：语音优先的 computer-use harness，将用户语音转写后交由轮询规划模型决策，逐项操作经本地策略检查、语音确认后，把提示与截屏交给 Claude Code、Codex、Gemini CLI 等 12 个编码 agent 执行。提供 Windows/macOS/Linux 安装包，运行时核心为 Go sidecar（JSON-RPC 2.0），Electron 为外壳；支持 dry-run/审核/自动三种操作策略、本地 JSONL 审计日志与仅渲染回放。规划与语音模型依赖 MiniMax、DeepSeek、Qwen、Claude 等 API 密钥。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 语音输入→规划→策略检查→语音确认→TTS 播报的桌面操作循环
-- 动作审批与本地 JSONL 审计日志，回放不执行动作
-- 两套语音模式：Agent（轮转式规划）与 Realtime（连续会话）
-- Go sidecar 承载运行逻辑，Electron 为一次性外壳
+- 两种语音模式：Agent 轮询模式（默认 MiniMax 预设）与 Realtime 连续会话模式（Qwen-Omni-Realtime / Gemini Live）
+- 仅捕获活动窗口，交互界面默认排除在模型截图之外
+- 本地 JSONL 审计与仅渲染回放，无遥测、无监听端口
+- 面向 12 个编码 agent 的统一语音交接（Orb + handoff card）
 
 ## 适用场景
 
-- 用语音控制桌面并让编码 agent 修复屏幕上的错误
-- 需要对桌面自动化动作做审批与审计的场景
-- 向多个编码 agent 统一交接带截图上下文的任务
+- 语音口头下达桌面操作指令并逐项确认执行
+- 对着报错窗口说一句话，把修复任务交接给 Claude Code 等 agent
+- 需要本地审计日志与操作审批的桌面自动化流程
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8:  iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes you
 > L101: **Say it. Dive does it.** iCode Dive is an open-source, voice-first computer-use harness: a floating Orb, a transi
+> L103: **Status: v0.5.20.** Settings → Model → Voice mode selects between two voice modes: the default **Agent** mode — p
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9e654a85f1f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ebb8966d0b41` · [字段定义](../../DATASET.md)*

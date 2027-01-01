@@ -2,9 +2,9 @@
 
 ⭐ 241 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DobermanCore/Doberman-Core) · [官网](https://pypi.org/project/doberman-core/) · 组织维护
 
-**AI 编程 agent 的运行时守卫：拦截危险工具调用**
+**AI 编程 agent 的运行时工具调用护栏与授权网关**
 
-部署在 agent 与其工具之间执行路径上的安全层，通过 MCP 代理或宿主 hook 对每次工具调用给出 PASS/AUTH/BLOCK 三种裁决，在动作执行前阻断危险操作（如 rm -rf、密钥外泄、越权推送）。两条核心保证：fail closed（不确定即拒绝，审批超时转为拒绝）与 raise-only（策略只能自动收紧，放宽需带 TOTP 或本地密码的审计化人工批准）。配套仪表盘、决策日志、turn gate 输入层检查与可复现的检测基准。以 Python CLI（pip 安装）提供，本地优先运行。
+以 MCP 代理或宿主 hook 形式嵌入 agent 与工具之间的执行路径，对每次工具调用给出 PASS/AUTH/BLOCK 三种判定，拦截危险 shell 命令、密钥外泄、提示注入等动作。两条设计保证：fail closed（不确定即拒绝）与 raise-only（策略只能收紧，放宽需经 TOTP/本地密码等人审）。支持 Claude Code、Codex、OpenClaw、Cursor 及任何 MCP 兼容 agent，提供仪表盘、决策日志、turn gate 与检测基准。pip 安装，本地运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每次工具调用给出唯一裁决：PASS 直通、AUTH 暂停待批、BLOCK 拦截
-- fail closed 与 raise-only 两条可审计的安全保证，含审批超时兜底
-- 通过 MCP 代理或宿主 hook 接入 Claude Code、Codex、OpenClaw 等
-- turn gate 在模型推理前拦截 Tier-0 提示注入签名
+- 每次工具调用在执行前获得唯一判定：PASS/AUTH/BLOCK
+- fail closed 与 raise-only：不确定即拒绝，放宽策略需显式人审与持有因子（TOTP/本地密码）
+- 经透明 MCP 代理或宿主 hook 接入，兼容任何 MCP 客户端
+- 附带仪表盘、JSONL 决策日志、turn gate 与攻击绕过率/误报率基准
 
 ## 适用场景
 
-- 给本地运行的编程 agent 加一道工具调用审批与拦截层
-- 防止 agent 执行 rm -rf 或外泄 API 密钥等破坏性动作
-- 团队需要对 agent 高风险操作留审计日志并人工复核
+- 让 Claude Code/Codex 等 agent 在本地安全地执行文件与 shell 操作
+- 阻止 agent 泄露 API key 或被注入指令诱导外发数据
+- 团队对 agent 高危操作保留人工审批与可导出的审计记录
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: **Adaptive Authorization & Runtime Guardrails for AI Coding Agents**
 > L22: Doberman sits between the agent and its tools, through a transparent **MCP proxy** or **host hook** (MCP: Model Con
-> L35: Works with Claude Code, Codex, OpenClaw, and any MCP-compatible agent. Cursor is guarded through its native hooks *
+> L66: Doberman guards any MCP-compatible coding agent: pick your agent, run one command, and every tool call
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `62374c127ee1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `eeb59391a69d` · [字段定义](../../DATASET.md)*

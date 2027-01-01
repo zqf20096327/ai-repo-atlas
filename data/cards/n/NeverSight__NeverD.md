@@ -1,36 +1,36 @@
 # NeverSight/NeverD
 
-⭐ 590 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护 · 中文 README
+⭐ 590 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护
 
-**给安全研究员和 AI 代理的 LLVM 级二进制分析与反编译引擎**
+**面向 AI 与逆向工程者的多格式二进制反编译引擎**
 
-NeverD 是构建于 LLVM 之上的二进制分析与反编译引擎，读取 PE/ELF/Mach-O、EVM 字节码与 Solana SBF 程序，经 lift→decompile→patch 管线输出 LLVM IR、C、Rust、Solidity 或重写后的二进制；未覆盖指令默认抛错而非猜测。CLI、集成方与 agent 共用 libneverd 引擎的纯 C API，附 C 与 Python SDK，安装器提供 SKILL.md 供 AI 助手按提示词加载使用。仓库标注 WIP，许可证 AGPL-3.0，并在可接受使用条款中限制用于破坏客户端保护。
+基于 LLVM 的 1:1 指令级提升引擎，加载 PE/ELF/Mach-O/EVM/Solana SBF 等格式，输出 LLVM IR、C、Rust、Solidity 或改写后的二进制；语义手工编写并对未覆盖指令抛错以保证行为可观察。通过纯 C API（libneverd）供 CLI、集成方与 agent 共用同一引擎，附 C 与 Python SDK、插件、签名库及可选 Qt 桌面工作台。源码构建需编译 LLVM 子模块（30–60 分钟），另提供独立 CLI 安装脚本与 ZIP 安装包；AGPL-3.0 许可，标注 WIP。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1:1 指令级提升，strict 模式下未覆盖指令抛 UnliftedInstruction
-- 单一管线多出口：LLVM IR / C / Solidity / Rust / 重写二进制
-- libneverd 纯 C API 与结构化 JSON 输出，供 CLI、集成方与 agent 共用
-- 安装器附带 SKILL.md，供 AI 助手读取后演示 CLI 用法
+- 1:1 指令级提升，严格模式对未提升指令抛 UnliftedInstruction
+- 单一管线多出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→改写二进制
+- 纯 C API 与结构化 JSON 输出，供 CLI、集成方与 agent 共用 libneverd
+- 安装后附离线 SKILL.md 供 AI 助手读取使用
 
 ## 适用场景
 
-- 把 ELF/PE/Mach-O 二进制提升为 LLVM IR 或反编译为 C
-- 分析 EVM 智能合约字节码并生成 Solidity
-- 在 agent 工作流中通过 C API 批量分析二进制
-- 安全研究中分析恶意软件与客户端程序（遵守使用条款）
+- 分析恶意软件或 Claude Code 等客户端的安全性
+- 将 EVM 字节码反编译为 Solidity、SBF 反编译为 Rust
+- 为 ARM32/x86-64/AArch64 等多架构二进制生成 LLVM IR 或 C 代码
+- 让 AI agent 通过 C API/CLI 集成二进制分析能力
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `54c5a9b2e6e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `052606eb5a63` · [字段定义](../../DATASET.md)*

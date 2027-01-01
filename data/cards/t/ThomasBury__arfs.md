@@ -2,9 +2,9 @@
 
 ⭐ 146 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
 
-**Python 特征选择库：为 ML 建模筛出全部相关特征**
+**为数据科学家提供全相关特征选择的 Python 库**
 
-ARFS 是一个 Python 特征选择库，实现 All Relevant Feature Selection 方法族，包括 Leshy（基于 Boruta/BorutaPy）、BoostAGroota（基于 BoostARoota）、GrootCV（用 LightGBM 在交叉折叠中比较 SHAP 贡献与打乱副本）以及 MRMR 和 Lasso 选择器。提供可复现的 sklearn 式 pipeline，将编码器、选择器与模型串接并拟合到训练数据。支持分类变量处理、分箱学习、时间序列评估等，附教程文档。面向做机器学习特征工程的建模者。
+ARFS 是一个 Python 特征选择库，实现多种 All Relevant Feature Selection 方法：Leshy（基于 Boruta/BorutaPy）、BoostAGroota（基于 BoostARoota）、GrootCV（用 LightGBM SHAP 跨折对比打乱副本的重要性）、MRMR 与 Lasso 选择，并支持数值分箱与类别变量成组保留的树预处理。以可复现的 sklearn 式管线组织编码器、选择器与模型，提供 PyPI 安装、教程文档与回归/分类示例。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ ARFS 是一个 Python 特征选择库，实现 All Relevant Feature Selection �
 
 ## 能力要点
 
-- 实现 Leshy、BoostAGroota、GrootCV、MRMR、Lasso 多种选择器
-- GrootCV 基于 LightGBM SHAP 贡献跨折叠比较打乱副本
-- 可复现 sklearn pipeline：编码器+选择器+模型可克隆重拟合
-- 提供方法选择器与基础/进阶教程
+- 提供 Leshy、BoostAGroota、GrootCV 等多种全相关选择方法
+- GrootCV 使用 LightGBM SHAP 贡献跨折对比打乱副本
+- 支持 MRMR、Lasso、group lasso 与逐步选择
+- 可复现管线：克隆后以相同配置与种子重拟合
 
 ## 适用场景
 
-- 建模前筛出与目标相关的全部特征并剔除噪声列
-- 回归/分类任务中用 GrootCV 对比打乱特征做选择
-- 数值分箱与类别分组的树预处理
-- 时间序列数据的特征选择评估
+- 回归或分类建模前筛选全相关特征
+- 为类别变量学习数值分箱与分组
+- 构建从编码到选择到建模的可复现管线
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ ARFS 是一个 Python 特征选择库，实现 All Relevant Feature Selection �
 
 > L1: # ARFS feature selection
 > L36: GrootCV uses LightGBM to compare each predictor's importance with shuffled
-> L80: Leshy builds on Boruta and
+> L83: GrootCV compares LightGBM SHAP contributions across folds.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1d82aa6b6d7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e45167f764c7` · [字段定义](../../DATASET.md)*

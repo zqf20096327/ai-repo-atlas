@@ -2,9 +2,9 @@
 
 ⭐ 170 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CennoxX/spotify-ai-blocker) · 个人维护
 
-**在 Spotify 网页版自动屏蔽 AI 生成音乐的浏览器脚本**
+**在 Spotify Web 自动拉黑 AI 生成音乐艺人的用户脚本**
 
-一个 Tampermonkey/Violentmonkey 用户脚本，运行于 Spotify Web Player：每日从 GitHub 拉取社区维护的 AI 音乐艺术家 CSV 清单，通过挂钩页面内部 fetch 请求捕获访问令牌、从 localStorage 读取用户名，再调用 Spotify 私有 API 逐个屏蔽艺术家，并用 localStorage 记录已屏蔽对象与运行日期避免重复请求。屏蔽对账号全局生效。README 明确提示 Spotify 无官方屏蔽 API，脚本模拟网页请求可能违反其服务条款，使用风险自负。另提供无需安装脚本的在线清单检索。
+以 Tampermonkey/Violentmonkey 用户脚本形式在浏览器内运行：每日从 GitHub 拉取社区维护的 AI 音乐艺人 CSV 清单，劫持 Spotify 网页版内部 fetch 请求提取访问令牌，调用 Spotify 私有 API 将清单艺人加入屏蔽，并用 localStorage 记录已屏蔽对象与运行日期防止重复请求。屏蔽作用于账户级别，对所有设备生效；仅在 Web Player 中执行屏蔽操作。README 提示该脚本模拟网页播放器请求，可能违反 Spotify 服务条款。提供 GreasyFork 与 GitHub 两种安装入口。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 每日更新，自动拉取社区维护的 AI 艺术家 CSV 清单
-- 挂钩 Spotify 内部 fetch 请求捕获访问令牌并调用私有 API 屏蔽
-- Shift + 右键可匿名上报正在播放/打开的 AI 艺术家
-- 聚合 loved.music、Zoundhub、Spotify AI Blocklist 等数据源
+- 每日更新社区维护的 AI 音乐艺人 CSV 清单
+- 拦截 Spotify 网页版内部 fetch 请求获取访问令牌并调用私有 API 屏蔽
+- 支持 Shift+右键匿名提交正在播放/已打开的 AI 艺人
+- 聚合多个 CC BY 4.0/GPL-3.0/Unlicense 等来源的黑名单
 
 ## 适用场景
 
-- 在 Spotify 网页播放时自动屏蔽清单内的 AI 艺术家
-- 安装前先在线检索某艺术家是否在 AI 音乐清单中
-- 向社区清单提交新发现的 AI 生成音乐艺术家
+- 在 Spotify 上自动屏蔽 AI 生成音乐的艺人
+- 不想装脚本时在网页上搜索确认某艺人是否为 AI 生成
+- 向社区清单提交新的 AI 音乐艺人
 
 ## 场景标签
 
- · 领域:浏览器工具/内容过滤
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L6: **Block AI-generated music on Spotify**
-> L39: 1. **List Fetching:** Daily loads a crowd-sourced CSV list of artists generating AI music from GitHub.
+> L8: Automatically blocks artists known for AI-generated music using a community-maintained list.
+> L33: ## How It Works
 > L42: 4. **Blocking:** Sends POST requests with access token and username to Spotify’s private API to block each artist.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5ff867649b09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fa394d5b511e` · [字段定义](../../DATASET.md)*

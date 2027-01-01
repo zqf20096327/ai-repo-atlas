@@ -2,15 +2,15 @@
 
 ⭐ 525 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tony1223/better-agent-terminal) · 个人维护 · 中文 README
 
-**给开发者的多工作区终端聚合器，内置 Claude Code/Codex agent 面板**
+**开发者的多工作区终端聚合器，内置 Claude Code/Codex 面板**
 
-基于 Tauri 的桌面终端聚合应用：在单窗口内按项目文件夹组织多个工作区与多个持久终端（xterm.js，支持 Unicode/CJK），并提供文件浏览器、Git 提交历史与 diff 查看、PR/Issue 面板、代码片段管理、Markdown 预览和 Procfile 多进程面板。AI 部分内置 Claude Code（SDK 运行，含权限模式、会话恢复/分叉、上下文自动压缩、费用与限流状态栏）与可选的 Codex Agent 后端，支持 git worktree 隔离运行 agent。3.0 起移除 Electron，改用 Rust/Tauri 宿主加 React 渲染层。
+基于 Tauri 的桌面终端聚合应用：多工作区组织多个项目终端（xterm.js），内置 Claude Code（SDK 方式）与 Codex 两种 agent 面板，支持权限模式、会话恢复/分叉、subagent 跟踪、状态栏（token/费用/限流用量）与缓存成本提示。另提供文件浏览、Git 提交/diff 查看、GitHub PR/issue 面板、代码片段管理（SQLite）与 Procfile 进程面板。v3.0 起为 Tauri-only（移除 Electron），支持 iOS/Android 客户端（需 v3.1.3+）及英/繁中/简中界面。面向需要在一处管理多项目终端与编码 agent 的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 Claude Code（SDK 方式），支持权限模式、会话恢复/分叉与自动压缩
-- Codex Agent 可选后端，支持多模型切换与沙箱/审批策略
-- agent 可在隔离 git worktree 中运行，避免改动主工作树
-- 状态栏显示 token、费用、缓存与 5h/7d API 限流用量
+- 内置 Claude Code agent 面板：权限模式、会话恢复/分叉、subagent 跟踪
+- Codex 备用后端：沙箱模式、审批策略、git worktree 隔离运行
+- 状态栏 15 项指标：token、费用、5h/7d API 限流与缓存 TTL 提醒
+- 多工作区终端、文件浏览、Git/GitHub 面板与片段管理
 
 ## 适用场景
 
-- 在一个窗口里管理多个项目的终端、文件与 Git
-- 在终端应用内直接运行 Claude Code 处理编码任务
-- 用隔离 worktree 让 agent 安全地执行改动
-- 监控 agent 会话的 token 消耗与 API 限流额度
+- 在一个窗口管理多个项目的终端与 agent 会话
+- 在隔离的 git worktree 中运行编码 agent 以保护主工作树
+- 监控 Claude 会话的费用、限流与上下文用量
+- 远程/移动端访问开发机的 agent 会话
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `a980671aec90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `bf25bdad9f86` · [字段定义](../../DATASET.md)*

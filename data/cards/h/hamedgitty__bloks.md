@@ -2,9 +2,9 @@
 
 ⭐ 366 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hamedgitty/bloks) · [官网](https://bloks.dev) · 个人维护
 
-**本地运行的 AI agent 团队桌面客户端，类聊天界面管理多 agent**
+**本地运行的 AI agent 团队桌面客户端，消息应用形式**
 
-Bloks 是一款本地优先的桌面应用，把 AI agent 组织成聊天界面：每个 agent 是一个联系人，每个房间是群聊，全部在用户自己的计算机上运行。每个 agent 背后是一个真实的引擎会话（Claude Code、Codex、Gemini CLI 或用户持有密钥的任意 API），agent 流式输出回复、展示正在运行的命令、把学习内容保存在可读写的纯文本文件中。提供多工作区隔离、成员邀请与权限控制、用量统计与月度消费限额、iPhone/Android/Watch 配对客户端，以及卡片/表格/图表形式的结构化回答。无账号，无厂商服务器持有数据。
+Bloks 是一款本地优先的桌面应用，把个人 AI agents 组织成联系人/群聊式的界面：每个 agent 是一个真实引擎会话（Claude Code、Codex、Gemini CLI 或用户自持 API key 的引擎），在用户自己的电脑和密钥上运行工具，流式回复并展示所执行的操作。提供多工作区（各自独立的 agents/记忆/密钥）、成员邀请与角色权限、按引擎的用量统计与月度消费上限、手机端配对查看，以及卡片/表格/图表形式的结构化回复（生成式 UI，解析契约见 docs/GENERATIVE_UI.md）。FSL-1.1-MIT 许可，支持 macOS、Windows、Linux 及 iOS/Android 配对应用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Bloks 是一款本地优先的桌面应用，把 AI agent 组织成聊天界面�
 
 ## 能力要点
 
-- 每个 agent 映射到真实引擎会话：Claude Code、Codex、Gemini CLI 或自有密钥的 API
-- 多工作区隔离，各自独立的 agent、记忆、密钥与房间
-- 成员邀请（QR/码/链接）与角色、限额、私有对话控制
-- 用量按 agent 和引擎统计，可设引擎月度消费限额
+- 每个 agent 是真实引擎会话（Claude Code、Codex、Gemini CLI 或自持 API key）
+- 多工作区隔离：各自的 agents、记忆、密钥与房间
+- 按 agent/引擎的用量统计与月度消费上限、备用引擎切换
+- 生成式 UI：卡片/表格/图表形式的结构化回复，封闭集合解析
 
 ## 适用场景
 
-- 在同一台电脑上以聊天方式管理多个编码/日常 agent
-- 把家人或同事邀请进工作区共同使用你的 agent
-- 按引擎控制 API 密钥的月度开销
-- 通过手机远程查看和审批电脑上 agent 的操作
+- 在自己电脑上以群聊方式管理和运行多个 AI coding agents
+- 邀请团队成员按角色和限额共用你的 agents
+- 用手机或手表远程审批 agent 的操作
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: Bloks is a desktop app for personal AI agents. It looks like a messaging
 > L24: Underneath, every agent is a real engine session: Claude Code, Codex,
-> L30: and the Android app pair with the desktop app. Nothing runs on
+> L25: Gemini CLI and the others that run tools, or any API you hold a key for.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d6749d8afd62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `0ffb6fbd14b3` · [字段定义](../../DATASET.md)*

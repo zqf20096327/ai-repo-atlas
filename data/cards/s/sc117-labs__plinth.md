@@ -2,9 +2,9 @@
 
 ⭐ 275 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sc117-labs/plinth) · [官网](https://plinth.sc117.org/) · 组织维护 · 中文 README
 
-**给 Windows/Linux 用户在本机一键运行本地 LLM 的推理服务**
+**给 Windows/Linux 用户的本地 LLM 一键运行与 API 服务工具**
 
-Plinth 是一个本地 LLM 运行应用：用户从 Hugging Face 选模型，应用读取 GGUF 等文件头部，与显存、内存和磁盘比对后判断能否运行并给出建议版本，随后下载、启动模型并以 OpenAI 与 Anthropic 兼容格式提供 API（默认端口 17870）。内置 llama.cpp、Strata、PolyStrata、Basalt 四种引擎，可按显卡建议并回滚。提供 GUI 聊天页、实时监控、基准测试、SHA-256 校验下载与 hf-mirror/ModelScope 镜像选项。数据留在本机，无账号与遥测。目前不含语音与图像生成。
+Plinth 是一款本地运行大语言模型的桌面应用（Rust/Tauri）：用户选择 Hugging Face 模型后，它读取模型文件头部并与本机显存、内存、磁盘对比，给出能否运行的判断，再下载、启动并以 OpenAI 与 Anthropic 兼容 API 对外服务。应用管理四个推理引擎（llama.cpp、Strata、PolyStrata、Basalt），支持模型热切换而不改变连接地址，内置聊天页、实时监控与基准测试。限制：无 macOS 版本；Strata 等引擎仅在单一 RTX 5070 Ti 上测试过。
 
 ## 筛选速览
 
@@ -14,32 +14,31 @@ Plinth 是一个本地 LLM 运行应用：用户从 Hugging Face 选模型，应
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取模型文件头部并与本机显存/内存比对，下载前判断可否运行
-- 同时提供 OpenAI 与 Anthropic 兼容 API，应用接入后可自由换模型而地址不变
-- 内置四种推理引擎并支持引擎更新回滚
-- 提供 `plinth` 命令行（--json 输出）供 agent 与脚本使用
+- 读取模型文件头部，在下载前判断模型能否在本机运行
+- 提供 OpenAI 与 Anthropic 兼容 API，应用可切换模型而无需改配置
+- 四个引擎可切换，模型文件保留，转换前先询问
+- 文件经 SHA-256 校验，默认支持 hf-mirror.com 镜像，ModelScope 可选
 
 ## 适用场景
 
-- 在本机为自己的 Cherry Studio、Open WebUI、Cline 等应用接入本地模型
-- 下载大模型前先确认显存是否够用
-- 在同一地址下切换或并行运行多个模型
+- 在 Windows/Linux PC 上一键下载并运行 GGUF 等本地模型
+- 为 Cherry Studio、Open WebUI、Cline 等客户端提供统一的本地 API 地址
+- 在下载 40 GB 模型前确认显存是否够用
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: **Plinth runs large language models on your own PC, and keeps them steady.** Pick one and it tells you whether it wi
 > L27: Your apps connect to plinth, not to a model. Load a different model and the address stays the same, so there is not
-> L83: ## Four engines
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bdfb2602b8fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `acd0cf808de5` · [字段定义](../../DATASET.md)*

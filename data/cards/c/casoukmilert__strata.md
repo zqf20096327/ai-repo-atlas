@@ -1,44 +1,44 @@
 # casoukmilert/strata
 
-⭐ 375 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护
+⭐ 375 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护 · 中文 README
 
-**在消费级硬件上一键运行大模型的本地推理工具**
+**在自家电脑上一键运行大模型的本地推理引擎与桌面端**
 
-Strata 面向想在本地运行高参数模型的桌面用户，提供 Windows/Linux/Mac 一键安装。核心机制为分层执行运行时：自适应权重流式在主机内存与显存之间调度层驻留，量化 KV-cache 压缩控制长上下文的显存峰值，启动前执行自动分配诊断。通过 git clone 源码并以 python -m strata 运行；README 另含自测的 VRAM 适配检查表与 30 秒快速自检命令。
+Strata 定位为本地 AI 推理引擎加桌面应用，把大模型跑在用户自己的电脑上，提供聊天、写代码、处理图片等能力，无需云端。引擎支持 GPU/CPU 多后端推理，带自动调优的推理运行时，支持多种开源模型与量化格式。提供 Windows/Linux/macOS 一键安装，同时提供桌面端与终端两种使用形态，附带模型管理、基准测试与校验工具。推理在本地进行，仅下载模型时需要联网。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一键安装，支持 Windows/Linux/Mac
-- 分层执行运行时：权重在 DRAM 与显存间流式调度
-- 量化 KV-cache 压缩控制长上下文显存占用
-- 推理前运行自动 GPU 显存预算诊断
+- 本地推理引擎，GPU/CPU 多后端（engine/）
+- Windows/Linux/macOS 一键安装，含自动调优推理运行时
+- 桌面端与终端两种使用形态
+- 附带 tools/ 目录：模型、基准、校验工具
 
 ## 适用场景
 
-- 在没有大显存的消费级显卡上本地运行大模型
-- 不想手动配置推理环境，希望一键安装即用
-- 长上下文推理时控制显存峰值
+- 在没有云端依赖的本地环境运行大模型
+- 在消费级硬件上聊天、写代码、处理图片
+- 下载后离线使用本地推理能力
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: **Big AI models on any consumer hardware — one-click install for Windows / Linux / Mac**
-> L18: Across everyday desktop graphics cards with tight memory ceilings, high-parameter neural networks run locally throu
+> L14: Strata 是**本地 AI 推理引擎 + 桌面应用**：把大模型跑在你的电脑上——聊天、写代码、处理图片，不用云端。
+> L16: - **本地推理**：GPU / CPU 多后端（`engine/`）
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `0011edad7c76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `84b72952e4e2` · [字段定义](../../DATASET.md)*

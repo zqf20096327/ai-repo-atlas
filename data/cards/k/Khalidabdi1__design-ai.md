@@ -2,9 +2,9 @@
 
 ⭐ 257 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Khalidabdi1/design-ai) · 个人维护
 
-**为 AI 编码代理提供的网站 DESIGN.md 设计系统文件库**
+**供 AI agent 生成 UI 用的 DESIGN.md 设计系统文件库**
 
-从公开网站提取的 DESIGN.md 文件集合，覆盖 Apple、Stripe、Figma 等多个品牌，按社交、电商、金融、AI 等类别组织。每份文件遵循 9 段固定结构（视觉主题、色彩语义、排版、组件、布局、阴影层级、约束、响应式、Agent 提示词），供 AI 代理读取后生成与目标设计系统一致的 UI。使用方式为复制文件到项目根目录并在提示词中指定其为设计依据；仓库附 llms.txt 供机器解析，采用 MIT 许可。
+从公开网站提取的 DESIGN.md 文件集合，按社交、电商、开发者工具、金融、AI 等类别收录 Apple、Stripe、Figma 等品牌条目。每个文件遵循 9 段固定格式（视觉主题、色板语义角色、排版、组件样式、布局、阴影层级、风格约束、响应式、Agent 提示指南），供 AI coding/design agent 读取后生成与目标设计系统一致的界面。使用方式为选取文件复制到项目根目录并在提示中引用，附 llms.txt 机器可读摘要，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每份 DESIGN.md 遵循统一的 9 段结构并附 Agent Prompt Guide
-- 按品牌类别组织的可检索设计系统文件库
-- 包含 llms.txt 机器可读摘要
-- MIT 许可
+- DESIGN.md 文件遵循统一 9 段格式（色板/排版/组件/布局/响应式等）
+- 按社交、电商、开发者工具、金融、AI 等类别组织多品牌条目
+- 每份文件含 Agent Prompt Guide 与风格摘要提示片段
+- 附 llms.txt 供 AI 系统解析项目摘要
 
 ## 适用场景
 
-- 用 AI 编码代理生成贴近特定品牌设计语言的前端
-- 设计师做提示词驱动的 UI 生成实验
-- 研究结构化的公开设计系统参考
+- 给 AI coding agent 提供设计系统参照以生成前端界面
+- 为快速原型选定一个可识别的设计语言
+- 以结构化 markdown 形式研究公开网站的设计系统
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: This repository is a curated library of `DESIGN.md` files extracted from real public websites so AI agents can gener
 > L59: Every file follows a consistent 9-section format:
-> L465: - developers using AI coding agents to generate frontends
+> L470: - developers using AI coding agents to generate frontends
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7687c0be933b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b695237f8a06` · [字段定义](../../DATASET.md)*

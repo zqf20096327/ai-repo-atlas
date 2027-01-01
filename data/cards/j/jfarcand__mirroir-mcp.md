@@ -4,7 +4,7 @@
 
 **让 MCP agent 通过 iPhone Mirroring 操作真实 iPhone 的 MCP 服务器**
 
-基于 macOS iPhone Mirroring 的 MCP 服务器：agent（Claude、Codex、Cursor 等 MCP 客户端）可在真机上执行点按、输入、滑动、读屏等操作，手机端无需安装任何东西。提供 47 个 MCP 工具、技能生成（generate_skill 写 SKILL.md）、可编译为无 AI 参与的回放用于 CI 测试（含 DRIFT 判定），默认本地 OCR 读屏或使用 agent 视觉模型。安全机制包括默认只读 15 个工具、permissions.json 权限控制、密码提示不响应与 kill switch。通过 npx 或 brew 安装，要求 macOS 15+。
+通过 macOS iPhone Mirroring 让 Claude、Codex、Cursor 等 MCP agent 点击、输入、滑动并读取真实 iPhone 屏幕，手机端无需安装任何软件。提供 47 个 MCP 工具、以 SKILL.md 形式的技能生成，以及无 AI 参与的编译回放测试（CI 判定 pass/fail/DRIFT）。屏幕默认由本地 OCR 读取，也可用 agent 的视觉模型。默认只开放 15 个只读工具，支持 blockedApps、kill switch，无遥测。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 47 个 MCP 工具：点按、输入、滑动、读屏、监听与 run_steps 批量调用
-- 探索生成技能（SKILL.md），可编译为无 LLM 的回放用于 CI 测试
-- 默认只读模式与 permissions.json、blockedApps 权限控制
-- 标准 VNC 协议（RFB 3.3-3.8）实时查看器，供浏览器或 VNC 客户端接入
+- 47 个 MCP 工具：tap、type、swipe、读屏、listen 与 run_steps
+- 探索一次即生成技能，可编译为无模型参与的回放测试
+- 默认本地 OCR 读屏，可选 agent 视觉模型
+- 只读默认权限、blockedApps、暂停开关与无遥测设计
 
 ## 适用场景
 
-- 让 coding agent 代为操作手机上的应用：发消息、建日程、整理邮件
-- 对 iOS 应用登录界面等做自动化测试并在 CI 中回放
-- 跨 iPhone、浏览器与 HTTP 的场景测试并得到 DRIFT 判定
-- 从 CI 任务或另一台 Mac 远程驱动手机（经 Relay）
+- 让 agent 在 iPhone 上代为收发邮件、短信、管理日程
+- 在真实 iPhone 上自动化测试 App 登录界面
+- 跨 iPhone、浏览器与 HTTP 运行同一场景并给出 DRIFT 判定
+- 用 VNC 客户端或浏览器观看并操控手机画面
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L18: Claude, Codex, Cursor or any MCP agent taps, types, swipes and reads your iPhone through macOS iPhone Mirroring, wi
-> L60: your agent ──MCP──▶ mirroir ──iPhone Mirroring──▶ your iPhone
-> L95: - **Tools.** 47 MCP tools: tap, type, swipe, read the screen, listen, and `run_steps` for a sequence in one call.
+> L72: your agent ──MCP──▶ mirroir ──iPhone Mirroring──▶ your iPhone
+> L81: - **Tools.** 47 MCP tools: tap, type, swipe, read the screen, listen, and `run_steps` for a sequence in one call.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a9f22645127f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `808ac9f8f5c4` · [字段定义](../../DATASET.md)*

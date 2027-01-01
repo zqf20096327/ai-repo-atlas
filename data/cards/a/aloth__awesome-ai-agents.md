@@ -1,10 +1,10 @@
 # aloth/awesome-ai-agents
 
-⭐ 132 · Python · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/aloth/awesome-ai-agents) · [官网](https://aloth.github.io/awesome-ai-agents/) · 个人维护 · 中文 README
+⭐ 132 · Python · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/aloth/awesome-ai-agents) · [官网](https://aloth.github.io/awesome-ai-agents/) · 组织维护
 
-**AI agent 框架、工具、平台与论文的资源清单**
+**AI agent 框架与工具的策展清单，供开发者检索选型**
 
-以 awesome-list 形式维护的 AI agent 资源目录，按 Multi-Agent Orchestration、Single Agent、Code Agents 等类别收录框架、SDK、桌面编排工具与编码 agent 条目，每条附一句话说明与许可证标注；同时提供可搜索的在线目录站点，接受通过 issue 建议或 PR 提交新条目。README 声明以 CC0-1.0 发布并带 DOI，本体为链接与描述的集合，不包含代码或安装包。
+收录 AI agent 生态的开源项目与资源，按 Frameworks & Libraries（多智能体编排、单智能体、代码智能体）等类别组织，条目附一句话说明与许可/来源信息（如 MIT、Apache-2.0）。README 自述为策展清单，跟踪 LLM 自主系统生态；提供可搜索的网页目录，并说明通过 issue 或 PR 参与收录。正文为条目列表，不包含本产品自身的安装或运行说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按多智能体编排、单 agent、编码 agent 等类别组织的条目清单
-- 配套 aloth.github.io/awesome-ai-agents 在线可搜索目录
-- 接受 issue 建议或直接提交 PR 的社区贡献方式
-- 以 CC0-1.0 发布并带 DOI
+- 按多智能体编排、单智能体、代码智能体等类别组织的策展条目列表
+- 提供可搜索的网页版目录 aloth.github.io/awesome-ai-agents
+- 接受社区通过 issue 建议或直接 PR 收录项目
+- License 标注为 CC0-1.0，附 DOI
 
 ## 适用场景
 
-- 为项目选型时浏览 agent 框架与编排工具的生态概览
-- 查找与 Claude Code、Codex 等 CLI 编码 agent 配套的协作工具
-- 向该清单提交或建议收录新的 agent 项目
+- 为项目选型时查找多智能体框架和代码智能体工具
+- 按类别浏览 agent 生态的现状与许可信息
+- 寻找将自有 agent 项目提交收录的入口
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome AI Agents Awesome
 > L6: > A curated list of AI agent frameworks, tools, platforms, research papers, and resources.
-> L14: ## Frameworks & Libraries
+> L8: AI Agents are autonomous systems that use LLMs to reason, plan, and take actions. This list tracks the rapidly evolv
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `f5212565de27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `55edacc43c74` · [字段定义](../../DATASET.md)*

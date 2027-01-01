@@ -2,9 +2,9 @@
 
 ⭐ 113 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/widefleet/widefleet) · [官网](https://widefleet.com/) · 组织维护
 
-**供团队用 AI 生成内部应用并托管的开源 MCP 网关平台**
+**给团队用 AI 构建的内部工具提供部署、登录、权限、数据与日志的平台**
 
-开源的内部工具平台与 MCP 网关：AI（ChatGPT/Claude/Copilot 或编码 agent）编写应用后经 CLI 部署到平台，每个应用获得公司 SSO 登录、访问分组、独立数据库与文件存储、日志与回滚。本地以 Docker Compose 运行（Linux x86-64），支持自托管于单台服务器或 Kubernetes，可接入自有 PostgreSQL 与对象存储。MIT 许可，功能全量包含。
+开源的内部应用平台与 MCP 网关：AI 编码工具（ChatGPT、Claude、Copilot 或编码 agent）编写应用后经 CLI 部署到 Widefleet，每个应用自动获得公司 SSO 登录、访问组、独立数据库与文件存储、日志与回滚。本地以 Docker Compose 运行，生产可自托管于单机 Compose 或 Kubernetes，可接入自有 PostgreSQL 与对象存储；MIT 许可且包含全部功能（含 SSO）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 MCP 接入 ChatGPT/Claude/Microsoft 365 Copilot 等 AI 构建工具
-- 每个应用具备 SSO、访问组、独立数据库、文件存储、日志与回滚
-- CLI 完成 init/login/deploy/preview/logs 全流程
-- 支持 Docker Compose 单机与 Kubernetes 多节点自托管
+- 通过 MCP 接入 ChatGPT/Claude/Microsoft 365 Copilot 作为构建工具
+- 每个应用独立 Worker 与独立数据库、文件存储、键值绑定
+- 公司 SSO、访问组管理与共享应用目录
+- CLI 支持预览发布、部署历史、回滚与应用日志查询
 
 ## 适用场景
 
-- 为团队搭建带统一登录和权限管理的内部工具
-- 让 AI 编写应用后直接部署到公司内部目录供同事使用
-- 自托管一个带数据库与存储绑定的应用运行时
+- 让团队用 AI 编码工具搭建内部工具并统一部署管理
+- 为内部应用配置公司 SSO 登录与访问组权限
+- 在一个自托管平台上集中管理内部应用的日志与回滚
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `40271f06e098` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `c9c23c7762b1` · [字段定义](../../DATASET.md)*

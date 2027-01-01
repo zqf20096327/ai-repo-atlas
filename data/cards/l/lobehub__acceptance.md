@@ -2,9 +2,9 @@
 
 ⭐ 112 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lobehub/acceptance) · [官网](https://lobehub.com/acceptance) · 组织维护
 
-**为 AI Agent 产出做验收测试：生成检查项并附证据报告**
+**面向 coding agent 的开源验收测试：把提示转为可核验检查并出报告**
 
-面向 Agent 开发流程的验收测试工具：用户用自然语言描述预期结果，编码 Agent 将其转化为可观察的检查项，运行真实产品并生成报告，每个检查项附带截图、录像与日志。支持 Web、CLI、Electron、macOS 与 iOS Simulator 五类环境，覆盖暗色主题、多语言小屏、键盘焦点等人工检查点。报告默认本地生成于 .acceptances/ 目录，无需账号；登录 LobeHub 后可发布为团队评审链接，并可将单个检查项退回，历史反馈会进入下一轮。
+开源的 Agent 验收测试工具。使用者的 coding agent 按其 skill 将需求描述转成可观察的检查项，运行真实产品并逐项截图、录屏、记录日志，生成 report.html；无账号时报告在本地浏览器打开，登录 LobeHub 后可发布为团队评审链接。支持逐条退回检查项并保留已接受项，每轮沉淀退回原因供下一轮引用。覆盖 Web/CLI/Electron/macOS/iOS Simulator 五种界面，需 Node.js 22.15+ 的 lh CLI 渲染报告。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 自然语言描述转为可编辑检查项，Agent 运行真实产品采集证据
-- 每个检查项附截图、带章节的录像与日志，支持圈选区域退回
-- 覆盖 Web/CLI/Electron/macOS/iOS Simulator 五类表面
-- 本地 report.html 无需账号即可评审，登录 LobeHub 可分享
+- agent 将自然语言需求转为可编辑检查项并逐项附截图/录屏/日志
+- 检查项可单独退回，已接受项保留，退回意见进入下一轮
+- 本地 report.html 无需账号即可评审，发布共享需 LobeHub 登录
+- 覆盖 Web、CLI、Electron、macOS、iOS Simulator 五种运行面
 
 ## 适用场景
 
-- 验收 AI Agent 完成的功能改动，查看截图与录像证据
-- 团队在设计/产品/工程间共享同一份报告并逐项接受或退回
-- 检查暗色模式、多语言 320px 小屏、键盘 Tab 顺序等界面问题
+- 让 coding agent 交付功能后自动生成带证据的验收报告
+- 团队在同一个报告链接上评审、圈注并接受各检查项
+- 对深色模式、320px 窄屏、键盘 Tab 顺序等做视觉与交互检查
 
 ## 场景标签
 
-`模型评测` `浏览器自动化` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: Acceptance is open-source acceptance testing for Agents. Your coding agent turns a request into observable checks, 
 > L67: Any coding agent that can load skills and drive the surface you want to check. Use it with **LobeHub, OpenClaw, Cla
-> L82: Web checks run in a browser, CLI checks in the terminal, and native checks on the desktop or in the iOS Simulator. 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `2ca9402bfe74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4cc68d11f595` · [字段定义](../../DATASET.md)*

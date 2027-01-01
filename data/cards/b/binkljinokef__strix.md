@@ -1,18 +1,18 @@
 # binkljinokef/strix
 
-⭐ 573 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/strix) · [官网](https://binkljinokef.github.io/strix/) · 个人维护
+⭐ 573 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/strix) · [官网](https://binkljinokef.github.io/strix/) · 个人维护 · 中文 README
 
-**AI 渗透测试 CLI：对应用做漏洞检测并生成修复补丁**
+**给应用开发者的自主 AI 渗透测试工具，找漏洞并给修复**
 
-开源 AI 渗透测试工具，面向应用安全团队。机制上协调多个自主 code 与 endpoint 审查 agent，在被授权的 staging 环境与隔离沙箱中检查仓库变更和在线 HTTP 服务，确认疑似授权或输入处理弱点，并产出可复现的修复补丁，可纳入常规 pull-request 流程。通过 git clone 获取源码后以 Python 模块运行，扫描可用 docker 沙箱，自托管于本机，另有 Telegram 群提供的 free beta 渠道。
+Strix 以多 Agent 协作方式执行渗透测试：一个规划 Agent 带多个 worker Agent 运行扫描、探测与验证工具，每条漏洞发现须附可复现 PoC 证据与修复建议。扫描目标覆盖本地目录、GitHub 仓库、URL、OpenAPI/Swagger 文件与 Postman 集合。运行依赖 Docker 沙箱与用户自备的 LLM API key；提供 `strix view` 实时面板查看发现、Agent 地图与历史运行。以 PyPI 包 strix-agent 与 git clone 源码方式分发，Apache-2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 许可风险 | `permissive` | Apache-2.0 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多个自主 agent 协调执行代码与端点审查
-- 隔离沙箱内确认授权/输入处理类弱点
-- 生成可复现的修复补丁并支持 PR 检查集成
-- python -m strix scan 命令行运行，支持 docker 沙箱
+- 规划 Agent + worker Agent 的多 Agent 协作渗透测试
+- 每条漏洞附可复现 PoC 与修复建议
+- 多目标：本地目录/GitHub 仓库/URL/OpenAPI/Postman 集合
+- Docker 沙箱本地运行，自备 LLM key
 
 ## 适用场景
 
-- 上线前对应用做授权与输入处理的自动化漏洞核查
-- 把 AI 渗透扫描接入团队 PR 流程做持续验证
-- 自托管环境下复现弱点并获取修复补丁
+- 上线前对本地代码或 GitHub 仓库做自主漏洞扫描
+- 对线上站点和 OpenAPI/Postman 定义的接口做渗透测试
+- 用实时面板跟踪 Agent 运行与漏洞发现
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **Open-source AI penetration testing tool to find and fix your app's vulnerabilities**
-> L18: Coordinating autonomous code and endpoint reviewers across sanctioned staging environments gives application securi
-> L25: python -m strix scan ./app --sandbox docker
+> L5: # strix · AI 渗透测试工具（自主 AI 黑客）
+> L15: Strix 是**自主 AI 渗透测试**：一个规划 Agent 带着一群 worker Agent 真正跑工具（扫描、探测、验证），
+> L22: - **本地运行**：Docker 沙箱 + 你自己的 LLM key
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `44c00b766d6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `70e3b0c009e0` · [字段定义](../../DATASET.md)*

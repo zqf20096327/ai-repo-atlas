@@ -2,9 +2,9 @@
 
 ⭐ 206 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**让开发者在自有基础设施上批量后台运行编码代理的控制面**
+**自托管控制平面：在自己机器上按预算与策略批量运行编码 Agent**
 
-pi-dispatch 是一个开源控制面，用于在用户自己的电脑或服务器上后台运行 pi 编码代理：作业在一次性密封容器中执行，按用户设定的消费上限停止，状态在单一网页控制台实时展示。提供三级参与模式（in the loop / near the loop / out of the loop），支持定时、issue 标签、评论等触发方式，第二个代理可审查变更；GitHub/GitLab 上默认停在提议变更处，由人决定是否合并。安装依赖 Docker 与 Node.js 22.19+，使用自有 AI 提供商密钥或已有订阅。
+围绕 pi 编码代理的调度层：按计划、issue 标签或评论触发作业，在 Docker 容器内运行，支持每日/每周/每月及单作业支出限额、单作业隔离沙箱与受控网络访问，工作产出停在提议变更等待人工合并，可选第二个代理做审查。通过 Web 控制台查看队列、运行状态与花费，支持多机共享队列与统一预算。安装方式含安装脚本、npx、npm 手动安装；需 Docker 与 Node.js 22.19+，MIT 许可，代理调用模型的费用由用户向 AI 提供方支付。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ pi-dispatch 是一个开源控制面，用于在用户自己的电脑或服务�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@ pi-dispatch 是一个开源控制面，用于在用户自己的电脑或服务�
 
 ## 能力要点
 
-- 作业在一次性密封容器中运行，受用户设定的消费上限约束
-- 三级参与模式：逐步从陪同代理过渡到无人值守代理群
-- 支持定时、issue 标签、评论触发，可由第二个代理审查变更
-- 本地网页控制台，GitHub/GitLab 上默认停在人审的提议变更
+- 按日/周/月及单作业的支出限额，超限作业在启动前被拒绝
+- 每个作业一个一次性密封容器，仅访问允许的网络地址
+- 三级参与模式（在环/近环/离环）与 zero-touch 统计
+- 多机共享作业队列、统一预算与一键全局停止
 
 ## 适用场景
 
-- 夜间定时或 issue 打标签自动触发修复任务
-- 在自有服务器上同时管理多个后台编码代理
-- 让 AI 审查后再由人决定是否合并变更
-- 控制多代理运行的 API 消费预算
+- 夜间定时整理代码库、更新报告、分拣新 issue
+- 给 issue 打标签后自动生成修复提案
+- 多个项目共享一个队列、预算和监控页面
+- 在自建服务器上后台并行运行多个编码代理
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `工作流自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9: **Go from sitting next to one AI coding agent to running many in the background.**
-> L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
-> L34: **1. Have these ready.** A computer or server that stays on (on a Mac or Windows machine, jobs run only while you a
+> L7: pi-dispatch runs the pi coding agent for you, on your own computer or server. You say
+> L165: pi-dispatch looks after the agents and does not direct them: it adds no agent of its own, does not plan the work, 
+> L205: pi has no job queue, no concurrency control, no spend limit and, by its own README, no permission system. pi-dispa
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c6ba7184f7bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `94ced1e8003e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 410 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/OskarGroth/ZeroKit) · [官网](https://oskargroth.com/blog/zerokit-metal-ui) · 个人维护
 
-**macOS/iOS 直绘 Metal 的 UI 框架，支持 AI 可验证测试**
+**macOS/iOS 直连 Metal 的 UI 框架，面向 agent 时代开发**
 
-ZeroKit 是面向 macOS 14+ 与 iOS 17+ 的 direct-to-Metal UI 框架：在单个根 NSView/UIView 内直接绘制全部窗口 UI，提供 120 Hz 合成器（空闲 0 Hz）、可编程玻璃/模糊材质、GPU 矢量曲线、CoreText 文本、Flex 布局、虚拟化列表，同时接入 IME、VoiceOver、菜单等原生系统服务。架构上分为 SwiftPM 依赖的 ZeroKitCore 引擎、平台宿主、可复制源码的组件库（14 个控件）与全屏模块（17 个 blocks），配套 zerokit CLI 提供 init/add/verify/lint 等命令。面向希望在 coding agent 辅助下自行掌控渲染层与像素的开发者。
+ZeroKit 提供一套直接在 Metal 上绘制窗口 UI 的 Swift 技术栈：单个根 NSView/UIView 替代嵌套视图层级，包含 120 Hz 合成器、可编程玻璃/模糊材质、14 个控件、18 个可拷贝的全屏模块，通过 SwiftPM 依赖引擎并支持 zerokit CLI 将组件源码复制进用户仓库。内置 --agent-inspect 无头检查、MCP、像素 diff 与辅助功能测试等供编码 agent 自检的机制。要求 macOS 14+/iOS 17+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ ZeroKit 是面向 macOS 14+ 与 iOS 17+ 的 direct-to-Metal UI 框架：在单�
 
 ## 能力要点
 
-- 单根 NSView/UIView 直绘 Metal，120 Hz 渲染、空闲 0 Hz
-- headless agent inspector（--agent-inspect 与 MCP）、Retina 像素 diffing 与 160 项自动化测试
-- SwiftPM 引擎依赖 + 控件/全屏模块 copy-and-own 的使用模式
-- 14 个可复用控件与 17 个全屏 blocks，经 zerokit add 复制到应用仓库
+- 单根 NSView/UIView 直绘 Metal，空闲时 0 Hz
+- 14 个可复用控件 + 18 个可拷贝拥有的全屏模块
+- 内置无头 agent 检查器（--agent-inspect、MCP）与 zerokit verify/lint 验证链路
+- zerokit add 将控件/模块源码直接复制进用户仓库
 
 ## 适用场景
 
-- 为 macOS/iOS 应用构建自定义 GPU 渲染 UI 与 120 Hz 画布
-- 让 coding agent 脚手架组件并通过 headless 验证保持 UI 健康
-- 复制开源控件或全屏模块（图表、终端、看板）后自行定制
+- 为 macOS/iOS 应用构建直接控制像素的自绘界面
+- 让编码 agent 脚手架组件并无头验证点击与辅助功能
+- 渲染 10 万级数据的图表或大文件列表
 
 ## 场景标签
 
- · 领域:软件开发/UI 框架
+`代码生成` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `dcacb46be53f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `066d764ecd0d` · [字段定义](../../DATASET.md)*

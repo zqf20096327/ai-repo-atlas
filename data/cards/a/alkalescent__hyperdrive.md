@@ -1,10 +1,10 @@
 # alkalescent/hyperdrive
 
-⭐ 161 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alkalescent/hyperdrive) · [官网](https://Algotrade.io) · 组织维护
+⭐ 161 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alkalescent/hyperdrive) · [官网](https://Algotrade.io) · 个人维护
 
-**量化交易研究者：收集市场数据并做机器学习预测与回测**
+**用机器学习做算法交易的 Python 量化研究库**
 
-Python 编写的算法交易库，为 Algotrade.io 量化研究提供支撑，区别于一般回测库，侧重点在数据采集与量化研究。机制上：从 Polygon、Alpaca、BLS 聚合行情与经济数据并存入 S3；用 AutoGluon 做机器学习预测；基于 vectorbt 回测策略；通过 Binance、Alpaca、Kraken 下单执行。注意点：模型创建部分的代码仍闭源，README 示例中的回测信号基于事后价格，其收益不构成预测。
+hyperdrive 是一个 Python 算法交易库，供量化研究团队 Algotrade.io 使用，定位偏向数据采集与量化研究而非通用回测。功能包括：聚合 Polygon、Alpaca、BLS 的市场数据并存入 S3；用 AutoGluon 做机器学习预测；用 vectorbt 回测策略；通过 Binance、Alpaca、Kraken 下单执行。需要各服务的 API key 作为前置条件；模型创建部分代码仍为闭源，示例回测信号使用事后价格，其收益不代表预测。MIT 许可，依赖 vectorbt（带 Commons Clause）等各自许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 编写的算法交易库，为 Algotrade.io 量化研究提供支撑，�
 
 ## 能力要点
 
-- 从 Polygon、Alpaca、BLS 聚合市场数据并集成 S3 历史数据存储
+- 聚合 Polygon、Alpaca、BLS 市场数据，S3 历史数据存储
 - AutoGluon 机器学习预测与 vectorbt 策略回测
-- 支持在 Binance、Alpaca、Kraken 上执行交易
-- GitHub Actions 工作流自动化数据更新（CI/CD）
+- 支持在 Binance、Alpaca、Kraken 下单
+- GitHub Actions 自动化数据更新工作流
 
 ## 适用场景
 
-- 采集股票 OHLC、股息、拆分与失业率等历史数据
-- 训练机器学习模型生成交易预测
-- 用 vectorbt 对交易策略做回测
-- 通过交易所 API 程序化下单
+- 采集 OHLC、日内、分红、拆分等历史行情数据
+- 用 AutoGluon 训练市场预测模型
+- 回测交易策略并评估收益指标
+- 通过交易所 API 下单执行订单
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Python 编写的算法交易库，为 Algotrade.io 量化研究提供支撑，�
 ## 证据(README 行号)
 
 > L13: **_hyperdrive_** is an algorithmic trading library that powers quant research firm **Algotrade.io**.
+> L19: - **Data Collection**: Aggregate market data from Polygon, Alpaca, and BLS
 > L22: - **AI/ML**: Machine learning predictions with AutoGluon
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `5e54cb02091a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b4c957333b60` · [字段定义](../../DATASET.md)*

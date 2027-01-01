@@ -2,15 +2,15 @@
 
 ⭐ 406 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JuliaMath/MeasureTheory.jl) · 组织维护
 
-**Julia 测度论库：为概率编程与统计计算提供测度原语**
+**Julia 测度论建模库：组合概率组件并求密度/模拟/微分**
 
-面向 Julia 语言的基础数学库，围绕测度、密度与条件概率提供基础原语，并配有组合子与变换，用于支撑和统一 Julia 生态中的概率编程与统计计算。作者指出既有基础设施早于近年发展，本包旨在补足合适的词汇与工具。通过 Julia Pkg 安装，文档站提供用法说明，社区支持经 Zulip/Slack/Discourse 渠道，开发与问题跟踪在 GitHub 进行。配套有 JuliaCon 2021 文章阐述设计思路。
+以测度（measure）为基本单元的 Julia 统计建模库：将 zero_inflate、censor、missing_at_random 等小组件组合成模型，支持计算 logdensity、随机模拟、似然构造，并配合 ForwardDiff 求导；共轭先验下用 `|` 求精确后验、`▷` 求预测分布。覆盖多种参数化的分布、乘积/混合/截断等组合方式、马尔可夫链等随机过程，以及 Dirichlet 与 Pitman-Yor 等贝叶斯非参数过程。需要 Julia 1.10+，梯度示例依赖可选包 ForwardDiff。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,27 @@
 
 ## 能力要点
 
-- 以测度、密度、条件概率为核心的基础原语
-- 提供组合子与变换以统一概率编程与统计计算
-- 配套 JuliaCon 2021 文章说明设计理念
+- 以测度为统一抽象，覆盖非正规密度、非正常先验与混合连续/点质量情形
+- 组件化组合分布：零膨胀、截断、随机缺失、乘积、混合、卷积
+- 共轭先验下 `|` 给出精确后验、`▷` 给出预测分布
+- 支持 logdensity 计算、模拟与基于 ForwardDiff 的自动微分
 
 ## 适用场景
 
-- 在 Julia 中做概率编程时需要测度层面的抽象
-- 统计计算中构建与推导概率分布/测度
-- 贝叶斯推断相关包的基础组件开发
+- 在 Julia 中组合小组件构建统计模型并计算似然
+- 表达单一边正规化密度无法描述的模型（非正常先验、点质量混合）
+- 用共轭结构求精确后验与预测分布
+- 配合自动微分库做基于梯度的参数拟合
 
 ## 场景标签
 
- · 领域:科学计算/统计
+ · 领域:概率统计/科学计算
 
 ## 证据(README 行号)
 
-> L9: `MeasureTheory.jl` is a package for building and reasoning about measures.
-> L13: Probabilistic programming and statistical computing are vibrant areas in the development of the Julia programming l
+> L9: Build statistical models in Julia by combining small pieces, then evaluate, simulate, and differentiate them.
+> L83: - Bayesian nonparametrics, such as Dirichlet and Pitman-Yor processes
+> L88: Real models are full of things that a single normalized density can't describe: improper priors, unnormalized poste
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `e2ea40e59184` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5e14646085b4` · [字段定义](../../DATASET.md)*

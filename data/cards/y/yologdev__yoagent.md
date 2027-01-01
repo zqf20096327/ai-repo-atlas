@@ -2,9 +2,9 @@
 
 ⭐ 392 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yologdev/yoagent) · [官网](https://yologdev.github.io/yoagent/) · 组织维护 · 中文 README
 
-**Rust 的 agent 循环库：流式调用 7 种 LLM 协议并循环执行工具**
+**Rust 的 agent 循环库：接入 7 种 LLM 协议，运行工具直至完成**
 
-一个 Rust crate，将 agent 的核心循环——流式请求、工具调用、门控决策、结束判定、限制与重试——写成可复用的无状态函数，并以 Extension 契约在输入、模型调用、工具执行、最终回答各环节插入策略。原生实现 7 种线上协议（Anthropic Messages、OpenAI Completions/Responses、Azure、Gemini、Vertex、Bedrock），支持子 agent、会话树分叉、成本统计与 GASP 运行录制，可编译到 wasm32 运行于 Cloudflare Worker。以 cargo 依赖安装，附 22 个可运行示例，其中多个无需 API key（本地模型）。
+面向 Rust 开发者的 agent 循环库：封装提示、上下文、LLM 流式输出、工具调用、结束判定与限额的通用循环，提供 Extension 插件契约（工具策略、脱敏、预算、子代理）、树状会话历史、GASP 运行录制与离线可测试性。原生实现 7 种 wire 协议（Anthropic、OpenAI Completions/Responses、Azure、Gemini、Vertex、Bedrock），可编译为 wasm32 运行于 Cloudflare Worker。不含向量库与编排层，RAG/编排场景引导使用 rig 或 swiftide。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 7 种原生线上协议（Anthropic/OpenAI/Azure/Gemini/Vertex/Bedrock 等），保留协议特有特性
-- Extension 单一插件契约：输入检查、工具允许/修改/拒绝、结果脱敏、最终回答检查
-- 会话历史为树结构，支持分叉、检查点与重放；可用 MockProvider 离线测试整个循环
-- 同一代码库构建原生二进制与 wasm32（Cloudflare Worker，示例约 330 KiB gzipped）
+- 7 种原生 wire 协议接入 20+ 提供商，保留提供商特性（thinking 预算、prompt-cache 断点）
+- Extension 单一插件契约：修改/拒绝工具调用、脱敏、子代理策略，hook fail closed
+- 会话历史为树状结构，支持分叉、检查点与重放；运行可录制为 git 事件日志
+- 可编译为 wasm32，最小 Worker 约 330 KiB gzipped，支持 Cloudflare Workers 与任意语言插件
 
 ## 适用场景
 
-- 在 Rust 中构建需要调用工具的多轮 agent
-- 为 agent 工具调用实现统一的门控与策略层
-- 将 agent 部署到 Cloudflare Worker 等边缘环境
-- 用本地模型（如 Ollama）无 key 快速试用 coding agent
+- 用 Rust 构建带工具调用的 coding agent（内置 cli 示例含文件读写、shell、搜索）
+- 在 Cloudflare Worker 中部署低启动开销的 agent 服务
+- 为 agent 运行配置工具策略、脱敏与预算等宿主级管控
+- 通过 MockProvider 在无网络无 key 环境离线测试 agent 循环
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L12: **The agent loop for Rust.** Stream from any LLM protocol, run tools and extensions, loop until done.
-> L83: test, and keeps one rule for what goes in: **does every agent need it, the same way?** Anything
+> L14: A loop library, not an agent: it powers yoyo, a coding agent evolving its own source since March 2026. Your agent s
 > L101: - **7 native wire protocols**, not one OpenAI-compat shim with adapters bolted on. Anthropic
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5236dce18ba5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e162379c44c2` · [字段定义](../../DATASET.md)*

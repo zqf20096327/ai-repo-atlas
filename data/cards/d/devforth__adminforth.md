@@ -2,9 +2,9 @@
 
 ⭐ 392 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/devforth/adminforth) · [官网](https://adminforth.dev) · 组织维护
 
-**供开发者与 AI agent 使用的开源后台管理面板框架**
+**让 AI agent 通过 MCP 以团队权限操作业务后台数据的开源管理面板框架**
 
-TypeScript/Vue 3 的后台管理与业务应用框架：声明数据库资源即可生成列表、详情、创建、编辑页面，含过滤、校验与访问控制；同一资源可经 MCP server 插件暴露为工具，供 Claude Code、Codex 等 agent 以用户权限调用，审计日志记录每次变更的人与 agent。数据存于用户自有数据库（Postgres/MySQL/SQLite/MongoDB/ClickHouse），支持 TOTP/Passkey、OAuth SSO 等安全插件。MIT 许可、自托管；框架本身免费，模型用量与托管费用另计。
+AdminForth 是 TypeScript + Vue 3 的后台管理框架：基于数据库声明资源后生成列表、详情、创建、编辑界面，带过滤、校验、角色访问控制，并通过 MCP server 插件把同一资源暴露为 agent 工具；agent 的每次调用使用其所属用户权限并记入审计日志。支持 Postgres、MySQL、SQLite、MongoDB、ClickHouse 等数据源。提供 CLI 初始化命令连接现有或新建数据库；Node.js 22.14+/24/26 可运行，Node 20/21 不受支持。MIT 许可，自托管。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ TypeScript/Vue 3 的后台管理与业务应用框架：声明数据库资源即
 
 ## 能力要点
 
-- 声明式生成 CRUD 页面：过滤、校验、访问控制
-- MCP server 插件：per-agent 可撤销密钥或 OAuth 2.1，调用以用户权限执行
-- 审计日志记录每条变更的人员与 agent 归属
-- 生成物自带 AGENTS.md/CLAUDE.md，文档发布 llms.txt
+- 通过 MCP server 插件让 agent 以用户权限读写数据并记录审计日志
+- 每个 agent 独立可撤销密钥，人员支持 TOTP/passkey/OAuth SSO
+- CLI 一条命令基于现有数据库生成管理应用
+- 生成应用附带 AGENTS.md/CLAUDE.md/skills，文档发布 llms.txt
 
 ## 适用场景
 
-- 让团队及其 AI agent 在同一权限体系下管理业务数据
-- 为现有数据库快速生成后台管理界面
-- 自托管搭建客户、订单、库存等业务后台
+- 为自己数据库里的订单、客户、发票搭建管理后台
+- 让 Claude Code/Codex 等 agent 通过 MCP 查询和更新业务数据
+- 需要按角色控制人与 agent 各自可见数据范围的团队
 
 ## 场景标签
 
- · 领域:开发者工具/后台管理框架
+ · 领域:企业应用/后台管理
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a76fc659e21e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `be37f993637f` · [字段定义](../../DATASET.md)*

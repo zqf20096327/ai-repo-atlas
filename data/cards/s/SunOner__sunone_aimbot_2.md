@@ -2,9 +2,9 @@
 
 ⭐ 784 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/SunOner/sunone_aimbot_2) · 个人维护
 
-**面向 FPS/TPS 游戏的 AI 检测瞄准辅助程序**
+**基于 AI 目标检测的 FPS/TPS 游戏自动瞄准工具**
 
-基于 YOLO 检测模型的 C++ 瞄准辅助工具，实时读取游戏画面检测目标，右键触发瞄准；设置与模型选择通过 HOME 键呼出的 overlay 完成。提供预编译 exe（CUDA+NVIDIA 与 DirectML 全 GPU 两个版本），无需编译即可运行；也支持从源码构建。CUDA 版要求 NVIDIA 驱动与 CUDA 13.1，首次启动需导出模型（最长约 5 分钟），用户需自行放置 .onnx 模型。
+C++ 编写的 AI 瞄准工具，使用 YOLOv12 检测画面中的目标并自动移动准星，适用于 FPS/TPS 游戏。提供两个预编译版本：DirectML 版支持任意 GPU（含 AMD/Intel 核显）且无需 CUDA；CUDA+TensorRT 版仅支持 NVIDIA 特定型号 GPU，需最新驱动与 CUDA 13.1。下载解压后运行 ai.exe 即用，支持放入 .onnx 模型、App/Node 两种模式配置界面，可从源码构建，另有 iPhone 配套应用可经 Wi-Fi/USB 连接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 CUDA 与 DirectML 双版本预编译 exe，直接下载运行
-- DirectML 版支持 NVIDIA/AMD/Intel 含集成显卡的任意 GPU
-- 支持放置 .onnx 模型并在 overlay 中选择
-- 通过 KMBOX/MAKCU 等硬件链接的参考实现
+- 提供 DirectML 与 CUDA+TensorRT 两个预编译 .exe 版本，无需编译即可运行
+- 支持用户放置 .onnx 检测模型并经界面选择
+- 内置 GUI 配置界面（config.ini）与快捷键控制（瞄准/暂停/重载配置）
+- 可构建 iPhone 配套应用，经 Wi-Fi 或 USB 连接使用
 
 ## 适用场景
 
-- 在无 CUDA 环境的 AMD/Intel 显卡电脑上运行检测
-- 使用预编译包免编译快速上手
-- 从源码构建 TensorRT 版本以配合 NVIDIA GPU
+- 在 FPS/TPS 游戏中检测屏幕目标并自动瞄准
+- 在无 NVIDIA 显卡的 AMD/Intel 设备上用 DirectML 版本运行
+- 替换 .onnx 模型以调整检测行为
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L14: **You do NOT need to compile anything if you just want to use the aimbot!**
-> L61: * **Right Mouse Button:** Aim at the detected target
-> L55: 5. Place your `.onnx` model in the `models` folder and select it in the overlay (HOME key).
+> L1: # Sunone Aimbot 2 (C++)
+> L15: Precompiled `.exe` builds are provided for both CUDA (NVIDIA only) and DirectML (all GPUs).
+> L33: ### CUDA + TensorRT Build — High Performance (NVIDIA Only)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `5d63b56a3efc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `309879805855` · [字段定义](../../DATASET.md)*

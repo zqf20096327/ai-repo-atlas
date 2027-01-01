@@ -2,9 +2,9 @@
 
 ⭐ 175 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
-**在 Android 手机上运行 Codex CLI 与虚拟屏的 AI agent 自动化应用**
+**在 Android 手机上运行 Codex CLI 与虚拟屏幕，让 AI 代理操作应用**
 
-一个 Android ARM64 应用，将 Codex CLI 与最多四个虚拟屏幕运行在手机本地：AI agent 可在虚拟屏上操作淘宝、抖音等应用，用户同时可正常使用手机。通过 CC Switch 接入托管模型或自选供应商，支持语音控制、圈搜识图、报销提取、17 工具个人助理与手机端源码自构建 APK。要求 Android 10–17、无需 root，Android 12+ 支持无线配对。项目声明非 OpenAI 官方关联产品。
+codex go 是将 Codex CLI 与虚拟屏幕运行在 Android 设备上的项目，用户可在自己继续使用手机的同时，让 AI 代理在最多四个虚拟屏幕上执行跨应用任务（如比价、检索、发消息）。通过 CC Switch 选择托管模型或自接端点，支持无线调试配权与本地 helper。APK 内捆绑源码并支持在手机上自构建预览 APK，声明独立开发、非 OpenAI 官方产品。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在手机本地运行 Codex CLI 与最多四个隔离虚拟屏幕
-- CC Switch 可选 DeepSeek/OpenAI/Claude/Gemini/OpenRouter 或兼容端点
-- APK 内置源码，可用脚本在手机上构建预览 APK
-- 语音控制、圈搜识图与 17 工具个人助理
+- 在 Android 10–17 免 root 运行 Codex CLI 与最多四个虚拟屏幕
+- Skydive 实时屏幕共享配合 Talk with Codex 追问
+- 通过 CC Switch 接入自有模型端点（BYOK），无需 ChatGPT 登录
+- APK 内置源码，可在手机上自构建预览 APK
 
 ## 适用场景
 
-- 让 AI agent 代为比价、咨询卖家、核对商品
-- 购物或任务在后台虚拟屏并行执行，同时继续用手机
-- 拍照圈选识别植物/物品并本地检索
-- 导入票据自动提取明细并导出 CSV 报销报表
+- 让代理在虚拟屏幕上同时比较多个电商页面
+- 语音打开应用或对屏幕内容提问
+- 导入票据图片并导出 CSV 与来源报告
+- 在手机上编辑代码、查看 Git diff 并构建预览 APK
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Let Codex use your Android apps while you keep using your phone.** Run Codex CLI and virtual screens right on your
-> L99: 2. **Choose a model.** Sign in and select a hosted model or connect your own provider in CC Switch.
 > L126: Dot is built into codex go for follow-ups, daily tasks, goal breakdowns, meeting preparation and scheduled check-i
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b9045b0a89a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `01690055e94a` · [字段定义](../../DATASET.md)*

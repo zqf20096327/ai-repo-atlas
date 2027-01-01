@@ -2,9 +2,9 @@
 
 ⭐ 126 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
 
-**macOS 语音控制计算机操作代理，AI 代你点击输入**
+**macOS 语音控制的计算机操作 agent，免费开源替代 Skydive**
 
-开源的 macOS 语音控制 computer-use 代理：按住快捷键说出指令，AI 通过 macOS Accessibility 读取控件名称并代用户点击、输入、滚动；简单命令不经 AI 调用直接执行，需要时可选让 AI 请求一次截图。可运行于已有 Claude 计划（经 Claude Code）、ChatGPT 计划（经 Codex CLI）、本地模型（Ollama/LM Studio）或任意 OpenAI 格式 API，API key 存于 macOS keychain。需 macOS 13+、Xcode/Swift 6.2 源码安装，默认开启"危险步骤先询问"。为早期版本，README 提示可能出错且网页文本可能误导 AI。
+面向 macOS 用户的语音控制 computer-use agent：按住快捷键说出指令，agent 通过 macOS Accessibility 读取控件名称并代替用户点击、输入、滚动，简单命令不调用 AI。支持四种后端：Claude 计划、ChatGPT 计划（Codex CLI）、本地模型（Ollama/LM Studio）或任意 OpenAI chat 格式 API key；语音默认在本机识别，可选接入 Gemini Live、ElevenLabs、OpenAI Realtime。定位为 OpenAI Skydive 的免费开源替代，提供 Windows 早期版本。需自行授权辅助功能等系统权限，官方标注为早期版本，可能出错。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 语音指令驱动 AI 代用户点击、输入、滚动（macOS Accessibility）
-- 多种后端：Claude 计划、ChatGPT 计划、Ollama/LM Studio 本地模型、OpenAI 格式 API key
-- 简单命令不经 AI 调用，优先读控件名称、仅在需要时请求图片
-- 默认本地语音识别（Apple silicon 可装 NVIDIA Parakeet），可外接 Gemini Live/ElevenLabs/OpenAI Realtime
+- 语音驱动 AI 执行点击/输入/滚动，简单命令无需 AI 调用
+- 四种后端可选：Claude 计划、ChatGPT 计划、本地模型、API key
+- 默认本机语音识别，可选 Gemini Live/ElevenLabs/OpenAI Realtime
+- 通过 macOS Accessibility 读取控件名，按需才请求屏幕截图
 
 ## 适用场景
 
-- 双手不便时用语音操作 Mac 完成点击与输入
-- 用已有 Claude/ChatGPT 订阅驱动桌面自动化任务
-- 本地模型离线运行计算机代理以减少数据外发
+- 语音操作 Mac 完成打开应用、滚动浏览等日常操作
+- 无障碍场景下免手动控制电脑
+- 利用已有 Claude/ChatGPT 订阅驱动桌面自动化
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **Talk to your Mac and AI clicks, types and scrolls for you.** OsmoDive is a voice-controlled computer-use agent for
-> L17: - **Your choice of AI:** a Claude plan, a ChatGPT plan, a local model, or an API key.
-> L64: |Local model|Ollama or LM Studio, running on this Mac|Free|Beta. See Local models|
+> L16: - **Names first, pictures only when needed:** it reads the names of buttons, fields and rows through macOS Accessib
+> L59: |Choice|What you need|Cost|State|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7a8fe408e39f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `85fd12a84d0e` · [字段定义](../../DATASET.md)*

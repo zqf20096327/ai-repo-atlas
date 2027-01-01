@@ -2,9 +2,9 @@
 
 ⭐ 95 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) · [官网](https://zapplyjobs.github.io/New-Grad-Data-Science-Jobs-2027/) · 组织维护
 
-**面向应届生的美国数据科学/AI/量化职位清单，每10分钟更新**
+**面向应届生的美国数据科学/ML 岗位聚合清单，每 10 分钟更新**
 
-由 Zapply 维护的职位清单仓库，收录面向应届生与早期职业者的美国数据科学、数据分析、商业智能与机器学习岗位，按 Data Scientist、Data Analyst、Business Intelligence、Machine Learning 四个板块组织表格，含公司、地点、发布时间与签证担保标记；README 称每 10 分钟自动更新，并配套 Chrome 自动填表扩展、求职追踪与 Discord/LinkedIn 社区。数据允许引用复用，但需署名、不得提交至第三方聚合器，Zapply 的技能与签证字段为自动估算。
+由 Zapply 维护的应届生求职信息清单，按 Data Scientist、Data Analyst、Business Intelligence、Machine Learning 四类组织美国地区的 entry-level 岗位，每条含公司、职位、地点、发布时间、是否提供签证赞助及申请链接；标注 2 周内的新职位，共收录 46 家公司的 117 个岗位。数据每 10 分钟自动更新，社区可通过 issue 提交或修订岗位（24-48 小时内审核）；数据在署名与反链条件下可商用复用。仓库同时推广 Zapply 的求职网站与自动填表 Chrome 扩展。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 122 个岗位、来自 49 家公司，标注签证担保情况
-- 按 Data Scientist / Data Analyst / BI / Machine Learning 四类组织
-- README 称列表每 10 分钟更新，仅保留两周内新岗位
-- 数据可商用复用，条件是署名 Zapply 并回链仓库
+- 按 Data Scientist/Data Analyst/BI/ML 四类组织的岗位表，含签证赞助标注
+- 每 10 分钟自动更新，只保留 2 周内新职位
+- 社区通过 issue 提交岗位，团队 24-48 小时审核
+- 数据在署名与反链条件下允许包括商用在内的复用
 
 ## 适用场景
 
-- 查找 2027 届数据科学与机器学习应届岗位
-- 筛选提供签证担保的入门级 AI/数据岗位
-- 查找 AI/ML 与研究类实习机会
+- 查找 2027 届美国数据科学与 ML 校招岗位
+- 筛选提供签证赞助的 entry-level 职位
+- 在关联仓库中查找实习与简历/面试资源
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5:  🚀 Data science, analytics, and ML jobs for new graduates, updated every 10 minutes.
 > L41: |Company|Role|Location|Posted|Visa|**Apply**|
-> L213: Job listings are public information provided by employers, who remain responsible for their accuracy. The compilat
+> L200: **🎯 117 current opportunities from 46 companies**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1fd707b60b74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ed62f4a67256` · [字段定义](../../DATASET.md)*

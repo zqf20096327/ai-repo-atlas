@@ -2,9 +2,9 @@
 
 ⭐ 241 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
 
-**面向 RTX PRO 6000 GPU 的双模型本地推理引擎**
+**面向 RTX PRO 6000 的双模型本地推理引擎**
 
-针对 NVIDIA RTX PRO 6000 Blackwell 单卡或双卡环境，为 Qwen3.8 Flash-Next 与 Mistral 5 NemoChonk Nano 两个模型提供长上下文推理服务。基于 SGLang 与 FlashInfer 构建并含 SM120 自定义内核，通过 Rust HTTP 服务器对外提供 OpenAI 与 Anthropic 兼容接口。关键机制包括 HiCache/NIXL 会话缓存恢复、SM120 投机解码验证内核与专家权重压缩。限定 GPU 型号（96 GB Blackwell），不支持其他硬件。
+针对 1–2 块 NVIDIA RTX PRO 6000 Blackwell GPU 的专用推理引擎，服务 Qwen3.8 Flash-Next 与 Mistral 5 NemoChonk Nano 两个模型的升级版格式。基于 SGLang 与 FlashInfer 构建 SM120 内核，提供自定义 Rust HTTP 服务器（OpenAI Chat Completions、Responses、Anthropic Messages 接口）、HiCache/NIXL 长对话从内存或 NVMe 恢复、投机解码校验、专家尺度无损压缩。单卡最长支持每请求 524,288/1,048,576 token。已弃用 Python HTTP 服务器与 Python 缓存树。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单张 96 GB RTX PRO 6000 上支持最长 524,288（Flash-Next）与 1,048,576（Nano）token 请求
-- HiCache 与 NIXL 实现长会话从系统内存或 NVMe 恢复，含循环状态与稀疏注意力索引
-- SM120 投机解码内核：草稿提议与目标词表一次性验证
-- Flash-Next 专家 scales 无损压缩，缓存 token 容量提升 17.75%
+- 基于 SGLang 与 FlashInfer 的 SM120 内核：稀疏注意力、投机校验、量化专家执行
+- HiCache 与 NIXL 支持从系统内存或 NVMe 恢复长对话（含循环状态与稀疏注意力索引）
+- Rust HTTP 服务器提供 OpenAI 与 Anthropic 兼容接口、流式、工具调用与多模态输入
+- 同一原生构建或 Docker 镜像通过启动配置文件选择两个模型
 
 ## 适用场景
 
-- 在 RTX PRO 6000 工作站上本地部署 Qwen3.8 Flash-Next 或 Mistral 5 Nano
-- 长上下文编码与推理工作负载的高吞吐服务（98K 输入 C16 持续 1,261 tok/s）
-- 需要会话编辑、重启后恢复长对话的应用场景
-- 通过 OpenAI/Anthropic 兼容接口为本地客户端提供推理服务
+- 在 RTX PRO 6000 上本地运行超长上下文代码与推理工作负载
+- 为 agent 工作流提供低首 token 延迟的工具调用服务
+- 服务重启或对话编辑后从缓存恢复长对话
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5: **High-performance inference for NVIDIA RTX PRO 6000 Blackwell**
 > L16: Penny Royal is a specialized inference engine for **Qwen3.8 Flash-Next** and **Mistral 5 NemoChonk Nano (LeChonk)**
 > L18: Penny Royal builds on SGLang and FlashInfer with SM120 kernels for sparse attention, speculative verification and q
+> L68: Both profiles serve OpenAI Chat Completions, Responses and Anthropic Messages through Penny Royal’s Rust frontend. 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f7f53792b55e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0d8438cd1446` · [字段定义](../../DATASET.md)*

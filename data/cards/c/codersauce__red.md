@@ -2,9 +2,9 @@
 
 ⭐ 344 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 个人维护
 
-**给编码 agent 使用的 Vim 风格终端模态编辑器**
+**让编码 agent 在其中工作的 Vim 风格终端编辑器**
 
-Rust 编写的 Vim 风格终端模态编辑器，零配置打开文件即编辑。核心机制是让 Codex/Claude Code 等 CLI agent 通过编辑器自身的 buffer 修改文件，改动进入 undo 历史，支持截图粘贴与 agent 对话、终端内运行构建与测试。编辑器本体提供 Vim/Helix 键位、tree-sitter 高亮、LSP 默认配置、Lua 插件系统、Git 工作区与 Markdown 渲染；AI 功能可通过 disable_ai 配置关闭。跨 macOS/Windows/Linux 提供 Homebrew、Nix、Scoop、DEB/RPM 安装器，另有 Revide 桌面版。
+Rust 编写的模态终端编辑器，开箱即用无配置：提供 Vim/Helix 两套键位、多光标、tree-sitter 语法高亮、多语言 LSP 默认配置、Git 工作区（暂存/提交/rebase/分支管理）、本地索引的 code explore、Markdown 渲染阅读（表格对齐、Mermaid 图绘制）与 Lua 插件系统。AI 部分：Codex、Claude Code、oh-my-pi 可直接在编辑器缓冲区中执行编辑（可撤销、可回放历史），Flare 允许自然语言操作编辑器，支持粘贴截图对话；可用 disable_ai = true 关闭。提供 macOS/Windows/Linux 安装包、Homebrew/Nix/Scoop 及安装脚本，另有 Revide 桌面窗口封装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Rust 编写的 Vim 风格终端模态编辑器，零配置打开文件即编辑�
 
 ## 能力要点
 
-- Codex 与 Claude Code 通过编辑器 buffer 编辑文件，改动可撤销与回溯
-- Flare 自然语言控制编辑器（依赖 Codex 或 Claude Code，可关闭）
-- Vim/Helix 双键位、tree-sitter 高亮与多语言 LSP 默认配置
-- Git 工作区分支对比、暂存、rebase 与 Lua 插件 SDK
+- Codex/Claude Code/oh-my-pi 可通过编辑器缓冲区直接修改文件，支持撤销与 :AgentHistory 回审
+- Alt-g 唤起 Flare 以自然语言操作编辑器，保存或丢弃前会先询问
+- Vim 与 Helix 两套键位并存，Helix 行为在 CI 中对照固定版本验证
+- 内建 Git 工作区、树状文件浏览、本地索引 code explore 与 Lua 插件 SDK
 
 ## 适用场景
 
-- 在终端里用 Vim 键位编辑并让 agent 在同一编辑器内改代码
-- 在 agent 修改代码时保持光标位置并逐条回看/回退改动
-- 在编辑器内完成分支 diff 审查与提交管理
-- 在终端中阅读渲染后的 Markdown 与 Mermaid 图
+- 在终端里用 Vim 键位编辑代码，同时让 Codex/Claude Code 在同一编辑器内改代码、跑测试
+- 用自然语言让编辑器完成排版、注释等操作
+- 不离开编辑器地 review 分支、暂存 hunk 与管理分支
+- 把 Markdown 当文档阅读（表格、Mermaid 图、图片渲染）
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+ · 领域:开发者工具/编辑器
 
 ## 证据(README 行号)
 
 > L3:  A Vim-style terminal editor that your coding agent works inside.
-> L49: throws something away. Flare needs Codex or Claude Code, and `disable_ai = true`
+> L34: Codex, Claude Code and oh-my-pi can edit through Red's own buffers. The change appears in the
+> L49: throws something away. Flare needs Codex, Claude Code or oh-my-pi, and `disable_ai = true`
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `730890fdd06e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `42a57aa1e97d` · [字段定义](../../DATASET.md)*

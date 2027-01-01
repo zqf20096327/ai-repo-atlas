@@ -2,9 +2,9 @@
 
 ⭐ 248 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Hack23/cia) · [官网](https://hack23.com/cia-docs.html) · 组织维护
 
-**面向公民/记者/研究者的瑞典政治活动 OSINT 数据分析平台**
+**面向公民/记者/研究者：分析瑞典政治活动的 OSINT 情报平台**
 
-Citizen Intelligence Agency 是一个开源 OSINT 平台，监控瑞典议会、政府与公共机构，数据覆盖 1971 年至今的官方开放数据源（Riksdagen API、选举署、世界银行、ESV）。核心机制包括 50 条行为风险检测规则、110 个数据库视图、6 种分析框架（时间、比较、模式识别、预测、网络、决策），以及政客记分板与趋势分析，每项指标可回溯至原始议会数据。技术栈为 Java/Spring/Vaadin/PostgreSQL，49+ Maven 模块，Apache 2.0 许可，受 Hack23 公开 ISMS 治理。
+Citizen Intelligence Agency 是一个开源 OSINT 平台，读取瑞典议会、政府与公共机构的官方开放数据（可回溯至 1971 年），提供政治人物记分板排名、风险规则评估（50 条行为检测规则）、趋势分析（时间、比较、模式、预测、网络、决策 6 类框架）与 110 个数据库视图；技术栈为 Java/Spring/Vaadin/PostgreSQL，Apache 2.0 许可，按 Hack23 公开 ISMS 管理运行，不收集终端用户个人身份信息。导出 JSON 数据供同生态其他平台消费。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Citizen Intelligence Agency 是一个开源 OSINT 平台，监控瑞典议会、
 
 ## 能力要点
 
-- 50 条行为风险规则覆盖政客、政党、委员会、部委与决策
-- 110 个数据库视图与 6 种分析框架
-- 聚合 4 个官方 OSINT 数据源（Riksdagen/选举署/世界银行/ESV）
-- 每个指标可回溯至原始议会来源
+- 50 条风险规则与 6 类分析框架（含预测与模式识别）
+- 110 个数据库视图（77 常规 + 33 物化）与 49+ Maven 模块架构
+- 数据源为 Riksdagen、Valmyndigheten、World Bank、ESV 四类官方开放数据
+- 按公开 ISMS（ISO 27001/NIST CSF 对齐）管理，Apache 2.0 许可
 
 ## 适用场景
 
-- 查询政客与政党的长期表现与记分板数据
-- 对瑞典议会决策与政府财务做趋势与风险分析
-- 记者或研究者追溯指标对应的原始议会文件
+- 跟踪瑞典议会议员、政党与委员会的投票与决策记录
+- 对政治人物和政府部门进行风险规则评估与排名
+- 基于 50 年议会数据做政治趋势与比较分析
+- 向公民透明化展示政府绩效指标
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Citizen Intelligence Agency 是一个开源 OSINT 平台，监控瑞典议会、
 ## 证据(README 行号)
 
 > L60: The **Citizen Intelligence Agency (CIA)** is an independent, volunteer-driven, open-source-intelligence (OSINT) pla
-> L65: - ⚠️ **Risk assessment analytics** — 50 behavioral detection rules across politicians, parties, committees, ministr
+> L107: |🧠 **Analysis Frameworks**|**6**|Temporal · Comparative · Pattern Recognition · Predictive · Network · Decision In
 > L79: |🕵️ **Citizen Intelligence Agency (this repo)**|Sweden — full data backbone, 110 DB views, 50 risk rules, JSON expo
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `cd2566cf9a8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `531b8c3b0391` · [字段定义](../../DATASET.md)*

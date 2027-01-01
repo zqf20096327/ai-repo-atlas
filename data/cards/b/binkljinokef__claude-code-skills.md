@@ -2,34 +2,34 @@
 
 ⭐ 330 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/claude-code-skills) · [官网](https://binkljinokef.github.io/claude-code-skills/) · 个人维护 · 中文 README
 
-**面向 AI 剧集与漫画创作的 Claude Code 技能包**
+**给编剧与漫剧工作室的 Claude Code 短剧/漫剧创作技能包**
 
-一组用于 AI 剧集和漫画制作的 Claude Code 技能包：提供从剧本到分镜再到镜头的工作流技能（SKILL.md 文件），用户将 SKILL.md 放入 Claude Code 后使用；文档以中文为主，技能可与其他技能组合使用。安装方式为 git clone 仓库后通过 python 模块命令列出技能。README 提供免费内测（Telegram 群），采用 MIT 许可。
+一个面向编剧、漫剧工作室与编导的 Claude Code skills 集合，包含 12 个可组合的 SKILL.md 技能，按创作流程串联：从点子或原著出发，经故事开发、小说拆解、分集拆解、剧本写作、分镜脚本、图片/视频提示词生成，到资产清单、制作流程、剪辑脚本与审稿质检。技能可单独调用，也可由 short-drama 总控技能全链路运行。MIT 许可，通过 git clone 获取后将 skills 目录放入 Claude Code 的 skills 目录使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- script → storyboard → shots 的技能工作流
-- SKILL.md 直接放入 Claude Code 使用
-- 文档以中文为主，技能可组合
-- MIT 许可，全部本地运行
+- 12 个按创作流程串联的可组合技能
+- 覆盖从原著拆解到剪辑脚本、审稿质检的全流程
+- 支持单独调用或由总控技能全链路串联
+- MIT 许可，git clone 获取即用
 
 ## 适用场景
 
-- 用 Claude Code 生成剧本与分镜的工作流
-- 为 AI 漫画/短剧制作搭建技能组合
-- 查找中文文档的 Claude Code 技能包
+- 把小说原著拆解并生成分集剧本与分镜脚本
+- 从点子出发走完短剧创作全流程产出成片提示词
+- 为已有剧本生成图片和视频提示词与资产清单
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: **A pack of Claude Code skills for AI drama and comic production**
-> L18: A pack of Claude Code skills for AI drama and comic production — claude code skills 工具。Skill pack for script → stor
-> L21: - Drop SKILL.md into Claude Code
+> L5: # claude code skills · 短剧 / 漫剧创作技能包（12 个技能）
+> L15: 面向编剧、漫剧工作室与编导的 **Claude Code skills** 集合：12 个 `skills/short-drama-*/SKILL.md`，
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1d28f56488b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `747219bcd4cc` · [字段定义](../../DATASET.md)*

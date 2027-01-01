@@ -1,10 +1,10 @@
 # cold-atom/Orca
 
-⭐ 101 · GDScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cold-atom/Orca) · [官网](https://aiorca.dev) · 个人维护
+⭐ 101 · GDScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cold-atom/Orca) · [官网](https://aiorca.dev) · 组织维护 · 中文 README
 
-**Godot 编辑器内置的安全优先 AI 开发 agent 插件**
+**内置 Godot 编辑器的 AI 编码 agent 插件**
 
-以 Godot EditorPlugin 形式运行在编辑器内的 AI agent，可检查活动场景、节点、脚本、项目设置与依赖，提出修改提案并在 Apply/Reject 审核后应用；Plan 模式只读，Work 模式默认需审核，项目访问限定在 res:// 内，运行时验证有边界。接入方式支持 Orca Cloud、自带 API key 或通过 Ollama/LM Studio 等 OpenAI 兼容服务器使用本地模型，兼容 Godot 4.7.2/4.8，通过 GitHub Releases 归档安装。
+以 Godot EditorPlugin 形式运行在编辑器内的 AI agent，可读取活动场景、节点、脚本、项目设置与诊断信息，按 Plan（只读）/Work（需审阅 Apply/Reject）两阶段提出 Godot 相关改动，改动前经过路径、冲突与验证检查，可回滚。接入方式支持 Orca Cloud、自备 API key 或 Ollama/LM Studio 等本地 OpenAI 兼容服务器；可选 Python 分析 worker 可检视未知文件。要求 Godot 4.7.2 或 4.8，通过 GitHub Releases 下载归档安装。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Plan/Work 双模式，提案经 Apply/Reject 审核并校验后应用
-- 项目访问限定 res://，未保存文件受保护，工具调用有边界
-- 支持 Ollama、LM Studio 及任意 OpenAI 兼容本地服务器
-- 1.13.0 加入带审核的文件操作与资产工作流，删除带恢复副本
+- Plan 只读 / Work 审阅变更的两阶段工作流，变更可回滚
+- 以 EditorPlugin 形式感知场景、节点、脚本与编辑器状态
+- 支持 Ollama、LM Studio 及任意 OpenAI 兼容本地服务器，本地模式可免 API key
+- Agent 可结合短 Python 程序分析未知文件，需逐次审批运行
 
 ## 适用场景
 
-- 在 Godot 编辑器内用 AI 检查项目并提出经过审核的场景/脚本修改
-- 通过本地模型（Ollama/LM Studio）在不使用云端 API 的情况下运行 agent
-- 多步骤开发工作用 checklist 与历史对话管理
+- 在 Godot 编辑器内用 AI 检查并修改场景与 GDScript
+- 本地模型环境下做不外发代码的 AI 辅助开发
+- 需要每处改动都人工审阅的受控 agent 工作流
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L26: Orca is an MIT-licensed AI agent built directly into the Godot editor. It combines project exploration, editor awar
-> L28: Connect an **Orca Cloud account**, bring your own provider API key, or use a local model through **Ollama**, **LM S
+> L104: Orca can connect to local models served by **Ollama**, **LM Studio**, or another OpenAI-compatible server. Start t
+> L73: 3. Open the project in **Godot 4.7.2 or 4.8** and enable **Orca** in **Project > Project Settings > Plugins**.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ca3f6e2e7188` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `84d3a90b5188` · [字段定义](../../DATASET.md)*

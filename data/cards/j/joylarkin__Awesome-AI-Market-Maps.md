@@ -2,9 +2,9 @@
 
 ⭐ 359 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/joylarkin/Awesome-AI-Market-Maps) · 个人维护
 
-**为投资者与研究者收集 500+ 份 AI 市场图谱的清单**
+**面向 AI 社区的 500+ 份 AI 市场图谱清单，按季度整理**
 
-按季度（2024-2026）组织的 AI 初创公司市场图谱聚合清单，收录 500 余份由 VC、行业分析师与从业者发布的图谱、榜单与行业报告，按主题（AI Agent、AI 芯片、企业 AI、机器人等）分类，并附编辑对趋势节奏的观察。除 README 外提供 CSV 文件（双月更新）、MCP server、Hugging Face 数据集、RSS 订阅与博客文章；数据收集流程包含 Claude、Exa Websets 与人工策展；接受 Pull Request、推文或邮件提交新条目。
+一个聚合 AI 创业公司市场图谱（market maps）的 Awesome 清单，收录来自 VC、行业分析师与从业者的 500+ 份图谱，按季度组织以呈现行业讨论热点。维护流程包括 Claude、Exa Websets 与人工策展；README 定期更新，CSV 每两月更新一次，另提供 MCP server、Hugging Face 数据集、RSS 与博客文章等获取途径。接受 Pull Request、推文或邮件方式提交/更新条目。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 收录 500+ 份来自 VC 与分析师的 AI 市场图谱
-- 按季度与主题（Agent、芯片、安全、机器人等）组织
-- 提供 CSV、MCP server、Hugging Face 数据集与 RSS 订阅
-- 数据收集流程含 Claude、Exa Websets 与人工策展
+- 收录 500+ 份来自 VC、分析师与从业者的 AI 市场图谱
+- 按季度/月份组织条目，聚焦 2025-2026 图谱
+- 提供 CSV 检索、MCP server、Hugging Face 数据集与 RSS 订阅
+- 通过 PR、推文或邮件接受条目提交
 
 ## 适用场景
 
-- 跟踪某季度 AI 行业讨论的热门赛道
-- 为投资研究查找某细分领域的市场图谱
-- 订阅 RSS 实时获取新收录的图谱
+- 跟踪各季度 AI 行业图谱与细分领域盘点
+- 为某垂直方向（法律/医疗/机器人等 AI）查找图谱资料
+- 向清单提交自己发现的市场图谱
 
 ## 场景标签
 
-`精选清单` `金融量化` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: An Awesome List of Artificial Intelligence Startup Market Maps from 2026, 2025 and 2024.
 > L5: ***Now featuring over 500 AI Market Maps by top VCs, industry analysts, and AI practitioners.***
-> L11: METHODOLOGY
+> L12: The list is currently organized by quarter, to illustrate hot AI topics as they are discussed and how fast the indu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `572afe9b5bb8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `de5e31db42f4` · [字段定义](../../DATASET.md)*

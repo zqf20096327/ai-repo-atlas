@@ -2,16 +2,16 @@
 
 ⭐ 397 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/OEvortex/llm4free) · [官网](https://pypi.org/project/llm4free/) · 个人维护
 
-**将 40+ 逆向第三方 AI 网站后端统一为 OpenAI 兼容接口的 Python 工具包**
+**接入 40+ 免费逆向后端的 Python 统一 LLM 工具包**
 
-Python 包，收集经逆向工程得到的第三方 AI 网站后端，并将其适配到基于 OpenAI SDK 的统一接口：31 个聊天、13 个文生图、14 个 TTS、2 个 STT 提供方及 8 个搜索引擎。统一 Client 提供自动提供方选择、模型解析、实例缓存与故障转移，并附带 FastAPI 服务器（暴露 OpenAI 与 Anthropic 兼容端点）、CLI 和模型注册表。免费提供方无需 API key；README 声明第三方端点可能随时变更或限流，可用性为尽力而为，用户需自行遵守各提供方服务条款。
+Python 包，将第三方 AI 网站的逆向工程后端统一适配到 OpenAI SDK 风格接口：22 个免登录与 13 个带 key 的聊天提供商、13 个文生图、11 个 TTS 与 2 个 STT、9 个搜索引擎。统一 Client 提供自动提供商选择、模型解析、实例缓存与故障转移，默认排除需认证的后端。附带 FastAPI 服务器（OpenAI/Anthropic 兼容路由）与 Rich CLI（搜索/天气/翻译等）。依赖 Python 3.10+，内置零依赖 HTTP 客户端；服务器默认关闭鉴权与限流。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,24 +20,24 @@ Python 包，收集经逆向工程得到的第三方 AI 网站后端，并将其
 
 ## 能力要点
 
-- 统一 OpenAI 兼容接口覆盖聊天、图像、语音与搜索
-- 统一 Client 提供自动提供方选择、模型解析、缓存与 failover
-- FastAPI 服务器暴露 OpenAI /v1 与 Anthropic /v1/messages 端点
-- 免费提供方默认无需 API key，需鉴权的提供方默认排除
+- 统一 Client：自动提供商选择、模型解析、实例缓存与故障转移
+- OpenAI 兼容的 chat/images/audio 接口，支持流式与工具调用
+- FastAPI 服务器暴露 OpenAI 与 Anthropic 兼容端点
+- 内置标准库实现的 HTTP 客户端，可选浏览器 TLS 指纹伪装
 
 ## 适用场景
 
-- 用一个 Python 包调用多家免费 AI 聊天与生图后端
-- 本地起一个 OpenAI 兼容服务器供其他工具接入
-- 通过 CLI 做网页搜索、翻译、天气查询
-- 程序化枚举可用提供方、模型与语音列表
+- 无 API key 情况下用 Python 调用多种免费 LLM/文生图/TTS 后端
+- 本地起一个 OpenAI 兼容服务器统一访问多个逆向后端
+- 通过一个接口做网页搜索、翻译、天气等查询
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `图像生成` `语音合成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L9:  A collection of 35 chat, 13 image, and 11 text-to-speech providers plus 9 search engines — exposed through one Open
 > L28: LLM4Free is a Python package that collects **reverse-engineered backends for third-party AI websites** and exposes 
 > L36: - **Serving:** a FastAPI server exposing OpenAI- and Anthropic-compatible endpoints
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `dc51158f3400` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `576ac749b5a0` · [字段定义](../../DATASET.md)*

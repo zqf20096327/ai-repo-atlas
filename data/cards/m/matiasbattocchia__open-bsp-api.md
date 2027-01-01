@@ -2,9 +2,9 @@
 
 ⭐ 761 · TypeScript · Unlicense · 推送 2026-12-31 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
-**给商家与 agent 提供统一收发 WhatsApp/Instagram/TikTok 消息的 API**
+**给个人商家与服务商统一管理 WhatsApp/Instagram/TikTok 消息与发布的开源平台**
 
-开源的多租户 Business Service Provider 平台，基于 Deno 与 Postgres 构建，托管版运行在 Supabase。核心机制是把消息、帖子、评论、分析等数据存入 Postgres，通过 PostgREST 让每张表成为 REST 端点，配 webhook（Standard Webhooks 签名、失败重试 12 小时）做事件推送。同一能力以四种形态交付：REST API、MCP server（OAuth 2.1 与 API key 两种认证）、CLI 与 Claude Code 插件；内置轻量 agent 支持 chat-completions/responses 协议，高级 agent（OpenAI SDK、Google ADK）需部署为外部服务。托管版有 Free/Pro 两档计划。
+多租户商业服务平台，基于 Deno 与 Postgres（Supabase），将 WhatsApp、Instagram、TikTok（另含 Telegram、Slack）的消息、帖子、评论统一为数据库行：插入行即发送消息，Webhook 接收新消息（签名、12 小时重试）。提供 REST/Supabase SDK、MCP 服务器、CLI（npx 包）与 Web UI 四种访问方式，支持发帖排程、评论自动转 DM、WhatsApp 模板群发、账号指标。提供托管版（Free/Pro 计划，Pro $9/月），也可自托管。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- PostgREST 架构：每张数据库表即一个 REST 端点，可用任意 Supabase SDK 调用
-- MCP server 暴露 status/inbox/reply/publish/metrics/query/change 等 11 个工具，支持 OAuth 与 API key 认证
-- Webhook 带签名校验，失败投递重试 12 小时
-- 提供 n8n 社区节点与 Claude Code 插件
+- API/MCP/CLI/UI 四种入口共享同一账号与消息
+- 内置 AI agents：轻量内置（MCP/SQL/HTTP/计算器工具）或经 chat-completions、responses 协议接入外部 agent
+- 多租户与行级安全隔离，面向服务提供商场景
+- 媒体处理：音频、图像、视频、PDF 等转为文本供 agent 使用
 
 ## 适用场景
 
-- 统一管理 WhatsApp、Instagram、TikTok 的私信与评论回复
-- 让 Claude/Cursor 等 MCP 客户端代读代回社媒消息
-- 通过 webhook 把消息事件接入自己的自动化流程
-- 向其他企业提供消息服务，转型 Meta Business Partner
+- 在 Claude/ChatGPT/Cursor 中直接读取并回复三个平台的消息
+- 通过 webhook 接入自有产品，为客户托管 WhatsApp/Instagram 账号
+- 对联系人列表做 WhatsApp 模板营销群发
+- 用 n8n 触发工作流，让 AI 节点带完整对话历史回复
 
 ## 场景标签
 
- · 领域:开发者工具/API 服务
+ · 领域:商业通信/社交平台管理
 
 ## 证据(README 行号)
 
-> L3:  A single API, MCP, CLI or UI for WhatsApp, Instagram and TikTok
-> L180: OpenBSP API is a multi-tenant platform that connects to the official WhatsApp
-> L216: > This project prioritizes a decoupled architecture between communication and
+> L14:  Open-source Business Service Provider. Built with Deno 🦕 and Postgres 🐘, powered by Supabase ⚡.
+> L238: OpenBSP is a multi-tenant platform that connects accounts on WhatsApp,
+> L254: - 🤖 **AI agents**: built in, or your own, with
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `63cd4ee9c340` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f699603ac7fd` · [字段定义](../../DATASET.md)*

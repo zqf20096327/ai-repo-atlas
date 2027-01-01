@@ -2,9 +2,9 @@
 
 ⭐ 238 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/magicuidesign/mcp) · [官网](https://magicui.design) · 组织维护
 
-**面向 AI 编辑器的 Magic UI 组件检索 MCP 服务器**
+**给 AI 编辑器提供 Magic UI 组件检索与安装命令的 MCP 服务器**
 
-官方 Magic UI MCP 服务器：让编码 agent 从 Magic UI 注册表查找 React 组件，并获取安装命令、源代码、CSS 与示例。提供两个只读工具 listRegistryItems（分页列出组件名与描述）与 getRegistryItem（按名称返回安装命令、注册表 URL、依赖，可选返回源码/CSS 变量/示例/关联项）。要求 Node.js 22 以上，通过 npx 以 stdio 方式接入各客户端，MIT 许可。
+官方 Magic UI MCP 服务器，供编程 agent 从组件注册表查找 React 组件并获取安装命令、源码、CSS 与示例。提供只读工具：searchComponents 按关键词排序组件（本地缓存注册表，不外发搜索词），listRegistryItems 列出全部条目，getRegistryItem 获取安装命令与依赖，支持包含源码、示例与相关条目的选项。要求 Node.js 22 以上，通过 npx 以 stdio 方式接入多种客户端。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 两个只读工具：组件清单检索与按名称获取详情
-- 可返回组件源代码、CSS、CSS 变量与最多两条示例
-- 官方支持 8 个客户端（Cursor/Claude Desktop/VS Code 等）
-- 手动配置方式：npx -y @magicuidesign/mcp@latest 走 stdio
+- searchComponents 基于本地缓存的注册表排序，不外发搜索词
+- getRegistryItem 返回安装命令、源码、css/cssVars 与示例
+- 通过 mcpServers 配置以 stdio 方式接入多款客户端
 
 ## 适用场景
 
-- 在 AI 编辑器中用自然语言查找 Magic UI 组件并直接获取安装命令
-- 让编码 agent 读取组件源码与 CSS 后按需修改
-- 分页浏览注册表中的全部组件及关联依赖
+- 在 AI 编辑器里用自然语言描述需求找到对应 Magic UI 组件
+- 让编程 agent 直接读取组件源码与示例代码
+- 获取组件的安装命令与依赖清单
 
 ## 场景标签
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0dd9660c362b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e60b253bd11a` · [字段定义](../../DATASET.md)*

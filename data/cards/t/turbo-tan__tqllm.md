@@ -2,9 +2,9 @@
 
 ⭐ 239 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/turbo-tan/tqllm) · [官网](https://tqllm.com) · 个人维护
 
-**在自己的 GPU 上快速运行大型开源模型的 C++ 推理引擎**
+**本地 GPU 上的 C++ LLM 推理引擎，提供 OpenAI 兼容 API**
 
-用 C++ 编写的 LLM 推理引擎：使用 CUDA、Metal 或 Vulkan 在 NVIDIA、Apple Silicon 和 AMD GPU 上运行大型开放模型，同时小型的密集模型可以在 CPU 上单独运行。提供兼容 OpenAI 的 API 服务、聊天页面和实时监控功能。采用自定义 TurboQuant 权重格式、投机解码和 MoE 专家模型在系统内存中卸载（offloading），使得更大的模型能够适配消费级显卡。通过安装脚本、Homebrew、pip wheel、Docker 镜像或源码构建分发。支持每种模型的硬件矩阵有文档记录；在原生 Windows 上不支持 MoE 模型。
+单一 C++ 程序，在自有硬件上运行大型开源模型：支持 NVIDIA（CUDA）、Apple Silicon（Metal）、AMD（Vulkan）与 CPU-only 源码构建。提供 OpenAI 兼容 API、聊天页面与实时监控；自有权重格式与投机解码机制使大模型可在消费级显卡上运行，超出显存的专家权重保留在系统内存中，支持多 GPU 与 MoE。分发方式含安装脚本、brew、pip wheel、Docker 镜像与源码构建。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 NVIDIA (CUDA)、Apple Silicon (Metal) 和 AMD (Vulkan) 的一套 C++ 程序
-- 提供兼容 OpenAI 的 API 服务及内置聊天页面
-- TurboQuant 权重、投机解码以及在系统内存中加载 MoE 专家
-- 支持从 Docker 和 pip wheel 支持多 GPU 与 CPU-only 服务
+- 一套程序覆盖 CUDA/Metal/Vulkan/CPU 四类后端
+- OpenAI 兼容 API（/v1）与内置聊天页面
+- TurboQuant 权重格式与精确投机解码（DFlash2/MTP）
+- MoE 专家权重放系统内存、多 GPU 切分（--split layer）
 
 ## 适用场景
 
-- 在消费级 NVIDIA 显卡上运行超出 VRAM 容量的开源模型
-- 在 Apple Silicon Mac 上本地部署 OpenAI 兼容的 LLM API
-- 在 RTX 3090 等显卡上以 256K 以上 token 上下文运行模型
+- 在消费级显卡上本地部署 Qwen、DeepSeek 等开源模型
+- 为应用提供本地 OpenAI 兼容推理接口
+- 在 Mac/DGX Spark 上运行长上下文文档对话
+- 在 8-16GB 显存或 AMD Vulkan 卡上运行量化模型
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `75814319d1d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e22e101cddf5` · [字段定义](../../DATASET.md)*

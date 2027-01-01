@@ -2,9 +2,9 @@
 
 ⭐ 618 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PunithVT/ai-avatar-system) · [官网](https://github.com/sponsors/PunithVT) · 个人维护
 
-**自托管实时 AI 数字人平台：照片+声音克隆+唇形同步对话**
+**自托管数字人平台：上传照片与克隆声音实时对话**
 
-开源数字人对话平台：上传人脸照片，经 Whisper 语音识别、LLM 流式生成、TTS 与 MuseTalk 唇形同步视频管线，实时输出会说话的头像视频。支持 Claude/GPT-4o 或经 Ollama/vLLM/LM Studio 接入本地模型，可选 10 秒音频零样本声音克隆（Chatterbox，与 MuseTalk 不同装）。后端 FastAPI、前端 Next.js，含 JWT 认证、Postgres、限流、Prometheus 与测试；提供 Docker 与源码两种部署方式，唇形同步模型约 9 GB，GPU 下约 30 FPS。
+开源、可自托管的 AI 数字人平台：用户上传一张人脸照片并语音对话，系统经 Whisper 语音识别、LLM 流式回复、TTS、MuseTalk 唇形同步生成视频返回，首视频块可在模型回复结束前播放。支持 Claude/GPT-4o/Ollama/vLLM/LM Studio 多后端，10 秒音频零样本语音克隆（与 MuseTalk 不同装）。提供 Docker、源码两种安装方式与 AWS GPU 一键部署脚本，含 JWT 认证、会话历史、限流与测试。语音克隆与唇形同步目前不能同时启用。
 
 ## 筛选速览
 
@@ -14,31 +14,32 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 照片生成实时唇形同步视频，逐句流式输出
-- 零样本声音克隆（10 秒音频，23 种语言，可选）
-- 多 LLM 后端：Claude（prompt caching）、GPT-4o、Ollama/vLLM 本地模型
-- 支持打断（barge-in）与全本地模式（本地 Whisper/LLM/TTS/存储）
+- 照片+语音克隆驱动的实时唇形同步视频对话管线
+- 多 LLM 后端：Claude（prompt caching）、GPT-4o、Ollama/vLLM/LM Studio 本地模型
+- Barge-in 打断：对话中说话即让数字人让位
+- Docker 一键启动与 AWS g5.xlarge 一键部署脚本
 
 ## 适用场景
 
-- 自托管一个可用任意照片对话的数字人
-- 构建带认证与多用户的头像对话 Web 服务
-- 在 AWS GPU 上一键部署实时数字人
+- 上传一张照片与数字人实时视频对话
+- 录制 10–60 秒音频克隆自己的声音
+- 在 AWS GPU 上部署多用户数字人 Web 服务
 
 ## 场景标签
 
-`语音 Agent` `语音合成` · 领域:对话与助手
+`语音 Agent` `多模态` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L28: AvatarAI is an open-source, production-ready platform for building **photorealistic AI avatar conversations**. Uplo
 > L35: [mic] → Whisper STT → Claude / GPT / Ollama (streaming) → TTS → MuseTalk lip-sync → [video]
+> L90: |🤖 **LLM Backends**|Claude (prompt-cached) · GPT-4o · **Ollama / vLLM / LM Studio (local, free)**|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e262cda1d847` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `718484a5e4cc` · [字段定义](../../DATASET.md)*

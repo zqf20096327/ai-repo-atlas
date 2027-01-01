@@ -2,9 +2,9 @@
 
 ⭐ 216 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yoloshii/ClawMem) · 个人维护
 
-**给 AI 编码代理提供的本地记忆层，无需云服务与 API key**
+**面向 AI agent 的本机记忆层：检索、hooks 与 MCP 服务一体的本地系统**
 
-运行在本地的代理记忆层：将 markdown 笔记、项目文档、会话记录转为持久记忆，通过 BM25+向量+RRF+重排的混合检索、复合评分（时间衰减、置信度、共激活强化）、语义/时间/因果多图遍历与自演化记忆笔记来提供上下文。集成路径包括 Claude Code hooks、MCP server、OpenClaw 原生插件、Hermes MemoryProvider 插件，各路径写入同一本地 SQLite 库。TypeScript/Bun 实现，MIT 许可，支持 Claude Code/ChatGPT/Slack 等对话导出导入。
+以本地 SQLite 存储为统一 vault 的记忆层，面向 Claude Code、OpenClaw、Hermes 等 agent 运行时。集成方式包括 Claude Code hooks、MCP server（兼容任意 MCP 客户端）、OpenClaw 原生插件与 Hermes MemoryProvider 插件，各路径写入同一 vault。检索为多信号混合架构：BM25、向量搜索、倒数排序融合、查询扩展与 cross-encoder 重排，另含复合评分（时间衰减、置信度、共激活强化）、意图分类与语义/时间/因果多图遍历。使用本地 GGUF 模型从会话记录抽取决策与偏好，无需 API key 与云服务。TypeScript/Bun 编写，MIT 许可，支持 npm 或源码安装，Windows 建议经 WSL2 运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 混合检索：BM25+向量+RRF 融合+查询扩展+cross-encoder 重排
-- 四条集成路径（hooks/MCP/OpenClaw/Hermes）共享同一本地 SQLite 记忆库
-- 本地 GGUF 观察模型从会话转录中抽取决策、偏好、里程碑
-- 提示注入防护与矛盾检测、跨实体合并防护
+- 四条集成路径（Claude Code hooks / MCP server / OpenClaw 插件 / Hermes 插件）共享同一本地 vault
+- 混合检索：BM25 + 向量 + 倒数排序融合 + 查询扩展 + cross-encoder 重排
+- 本地 GGUF 观察模型抽取决策/偏好/里程碑，无 API key、无云依赖
+- 提示注入防护、矛盾检测与跨实体合并保护等安全机制
 
 ## 适用场景
 
-- 让 Claude Code 会话跨会话保留决策与偏好记忆
-- 多代理（OpenClaw/Hermes）共享同一项目记忆库
-- 导入历史对话导出并挖掘结构化事实
+- 让编码 agent 在多个会话间保留决策与偏好记忆
+- 导入 Claude Code/ChatGPT/Slack 对话导出并提取结构化事实
+- 为 MCP 兼容客户端提供本地记忆检索工具
+- 跨运行时（Claude Code/OpenClaw/Hermes）共享同一项目的记忆
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **On-device memory for Claude Code, OpenClaw, Hermes, and AI agents.** Retrieval-augmented search, hooks, and an MCP
 > L9: Integrates via Claude Code hooks, an MCP server (works with any MCP-compatible client), a native OpenClaw plugin, or
-> L11: TypeScript on Bun. MIT License.
+> L52: Runs fully local with no API keys and no cloud services. Integrates via Claude Code hooks and MCP tools, as a nativ
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a68471f09bcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7ff3801b5435` · [字段定义](../../DATASET.md)*

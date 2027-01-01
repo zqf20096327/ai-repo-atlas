@@ -2,15 +2,15 @@
 
 ⭐ 215 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/linuztx/alter-zero) · 个人维护
 
-**给开发者的轻量终端编码 agent，兼顾安全研究与自动化**
+**面向终端开发者的轻量 Rust 终端编码 Agent**
 
-Rust 编写的开源终端 AI 编码 agent，在工作目录内读取文件、编辑代码、运行命令并检查结果；主打低内存占用与持久会话，支持子 agent、skills、hooks 与 MCP 服务器扩展。通过 /login 接入订阅服务、API 提供商或本地模型服务器（Ollama、LM Studio），也可在 providers.toml 中添加任意 OpenAI 兼容后端。提供 install.sh/PowerShell 脚本、npm、AUR、源码编译及 Kali Docker 容器等多种安装方式。
+以 Rust 编写的开源终端 AI 编码 Agent，灵感来自 Claude Code 与 Codex CLI：在项目目录内读取文件、修改代码、运行命令并核对结果，也可用于安全研究、技术调查与日常自动化。单二进制设计，提供持久会话、内联图片与键盘操作；支持权限模式、变更审查与任务清单。通过订阅、API key 或本地模型服务接入模型，并可配置子 Agent、技能、hooks 与 MCP 服务器。未配置模型时提供离线脚本演示。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Rust 编写的开源终端 AI 编码 agent，在工作目录内读取文件、�
 
 ## 能力要点
 
-- 单个 Rust 二进制，基准数据显示低空闲 CPU 与内存占用
-- 接入 17 种模型提供商，含 Ollama/LM Studio 本地模型
-- 支持子 agent、可复用 skills、hooks 与 MCP 服务器扩展
-- 权限模式与变更审核控制执行过程
+- 单个 Rust 二进制，README 基准给出启动、空闲 CPU 与内存数据
+- 支持订阅登录、API key 与本地模型（Ollama/LM Studio）接入
+- 可扩展子 Agent、技能、生命周期 hooks 与 MCP 服务器
+- 提供 Kali Linux 容器运行方式
 
 ## 适用场景
 
-- 让 agent 定位并修复失败的测试
-- 对仓库做安全漏洞审查并溯源到代码
-- 梳理陌生项目的认证流程等机制
-- 编写日志汇总与报错标记脚本
+- 让 Agent 在终端里定位并修复失败的测试
+- 审查仓库中的安全漏洞并给出修复建议
+- 在容器化环境中做安全研究与调查
+- 让 Agent 编写日志汇总与报错标记脚本
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Rust 编写的开源终端 AI 编码 agent，在工作目录内读取文件、�
 
 > L37: Alter Zero is an open-source AI coding agent written in Rust, inspired by Claude Code and Codex CLI. It works direc
 > L43: |**Your choice of model**|Connect with a supported subscription or API key, run local models with Ollama or LM Stud
-> L195: |**Ollama**|Local model: enter your server's address, which is tested before it's saved; no key required.|Run infe
+> L189: |Provider|How you connect|Good to know|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `41888a494b69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2a2711ebbb20` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 104 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Aero-by-AI/demiurge) · 个人维护
 
-**从 SSD 直读、纯 CPU 运行 Qwen4-35B 的 C++ 推理调试引擎**
+**MCP 模型内部调试引擎：供 AI agent 检查与改写推理过程**
 
-从零编写的 C++20 引擎，读取 GGUF 格式的 Qwen4-35B-A3B 权重，直接从 SSD 逐词读取所需权重、仅用 CPU 推理，最低可在 1 GB 内存下运行，数值与参考实现逐位一致。除推理外，模型的每个组件有地址与接口，支持运行中调试（查询单词由哪些头/专家产出）、热编辑（关断/替换组件，不写模型文件），并运行 Pulse Core 编写的电路，将对话编译为权重电路以脱离上下文保存记忆。面向想在内存不足的机器上运行 35B 模型及做模型内部研究的用户。
+用 C++20 从零编写的推理与调试引擎，读取磁盘上的 Qwen4-35B GGUF 文件，通过 MCP 服务器向 AI agent 暴露四个工具：读取候选词、定位可疑注意力头与专家、将其摘除后重跑、用随机片段做对照。模型文件只读不写，改动以可插拔 circuit 形式进行，退出后权重逐位还原。支持 Linux 上的 AMD/Intel CPU，无需 GPU，提供会话记忆 circuit 等机制。状态标注 experimental。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 纯 CPU + SSD 直读推理，最低 1 GB 内存运行 35B 模型
-- C++20 无依赖，与参考实现逐位一致（同文件 0 差异）
-- 运行中调试与热编辑：定位单词对应的头/专家并可关断替换
-- Pulse Core 电路支持对话编译为权重记忆，模型文件不被写入
+- 通过 MCP 暴露 trace_read/trace_word/trace_test/trace_status 四个调试工具
+- 注意力头与专家均有地址，可摘除后重跑并用随机片段对照验证
+- circuit 以临时方式叠加权重，模型文件永不写入，退出后逐位还原
+- CPU 推理直接读 SSD，无需 llama.cpp 与 gufo，已在 1 GB 内存环境运行
 
 ## 适用场景
 
-- 在没有显卡且内存不足的电脑上运行 35B 模型
-- 查看某个词由哪些注意力头和专家产出并做消融
-- 把长对话压缩为权重电路以释放上下文
-- 为其他引擎提供逐层精确参考以排查差异
+- 让 AI agent 追查模型为何偏好某个输出词并自我证伪
+- 在不改权重的前提下对模型做临时微调与行为抑制
+- 低内存 CPU 环境下本地运行 35B 级 MoE 模型
+- 把长对话压缩为记忆 circuit 以腾空上下文
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10: **Demiurge** is an engine in C++, written from zero, for the Qwen4 35B (a mixture of experts; 30 of its 40 layers a
-> L12: It is not only an engine that answers. Every piece of the model has an address and a socket, and so it is also a **
-> L97: - **To debug another engine.** Demiurge works beside the engine you already use (gufo, llama.cpp): it follows gufo'
+> L19: **Demiurge** gives it the tools to do that, over MCP, on a real 35B model:
+> L39: Any agent that speaks MCP can use it. The server runs on the Linux machine that has the model. Compile the engine o
+> L30: Underneath is an inference engine in C++, written from zero for the Qwen4 35B, whose sums give **the same bits** as
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3c1daa4454d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `b1bf64e57462` · [字段定义](../../DATASET.md)*

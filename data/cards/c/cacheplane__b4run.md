@@ -2,9 +2,9 @@
 
 ⭐ 246 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cacheplane/b4run) · [官网](https://b4.run) · 组织维护
 
-**给 TypeScript 开发者的 LangGraph.js 代理框架**
+**面向 TypeScript 团队的 LangGraph.js 生产级 Agent 框架**
 
-B4.run 是一个围绕 LangGraph.js 的 TypeScript 代理应用框架（自称 meta-framework）：提供文件系统路由、生成类型、工作区、沙箱执行、工具审批与权限控制、SQLite 本地持久化，默认构建输出可运行的 Node 服务器、Dockerfile 与 LangSmith 图产物。采用 fixture 回放使测试确定性执行，离线无需 API key。要求 Node.js 24+、npm 11，仅支持 TypeScript/Node.js，不支持 Python，当前处于 pre-1.0 阶段。
+基于 LangGraph.js 的 TypeScript 框架，为 agent 开发添加文件系统路由、生成的类型、工作区、沙箱执行与审批机制。开发者在一个路由 index.ts 中写 agent 入口，工具放 src/tools/，框架在 typegen 与构建时生成路由/状态/工具声明；默认构建产出可运行的 Node 服务器、Dockerfile 与 LangSmith 图工件。测试默认用 fixture 离线回放，不调用模型。需 Node.js 24+ 与 npm 11；API 为 pre-1.0，仍在变动。
 
 ## 筛选速览
 
@@ -21,14 +21,15 @@ B4.run 是一个围绕 LangGraph.js 的 TypeScript 代理应用框架（自称 m
 ## 能力要点
 
 - 文件系统路由承载 agent/workflow/graph/chain 入口
-- tools.deny 与 tools.approve 工具策略，审批单次授权即失效
-- fixture 回放的确定性测试路径，离线无需模型调用
-- 默认构建输出 Node 服务器、Dockerfile 与 LangSmith 图产物
+- fixture 回放的确定性离线测试，失败于未匹配交互
+- tools.deny 与 tools.approve 工具策略，审批走一次性授权
+- 默认构建产出 Node 服务器、Dockerfile 与 LangSmith 工件
 
 ## 适用场景
 
-- 给 TypeScript 团队搭建带文件路由与类型生成的 LangGraph.js 应用
-- 对工具调用设人工审批门禁的代理流程
+- 用 TypeScript + LangGraph.js 搭建带文件路由规范的 agent 项目
+- 在关键工具调用（如提交工单）处加入人工审批门槛
+- 以 fixture 测试保证 agent 开发循环离线可复现
 - 将已有 LangGraph.js 图以 graph 路由增量迁移
 
 ## 场景标签
@@ -37,10 +38,9 @@ B4.run 是一个围绕 LangGraph.js 的 TypeScript 代理应用框架（自称 m
 
 ## 证据(README 行号)
 
-> L3:  An agent framework, the way I'd build it.
-> L9: and approval around LangGraph.js. Keep your application code in TypeScript.
-> L90: |**LangGraph.js**|The graph runtime, required by B4.run. B4.run adds application conventions around it rather than 
-> L137:  conventions, or if your project requires Python. B4.run requires LangGraph.js
+> L8: B4.run adds file-system routes, generated types, workspaces, sandbox execution,
+> L96: |**LangGraph.js**|The graph runtime, required by B4.run. B4.run adds application conventions around it rather than 
+> L139: - **A good fit:** a TypeScript team wants LangGraph.js with file-system routes,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `3a95b2d8a23a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `bb686db7a378` · [字段定义](../../DATASET.md)*

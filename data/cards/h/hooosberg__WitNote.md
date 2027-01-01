@@ -2,44 +2,44 @@
 
 ⭐ 572 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
 
-**本地优先的 Markdown 笔记编辑器，内置离线 AI 写作能力**
+**本地优先 Markdown 笔记编辑器，支持本地 Ollama 与 BYOK API**
 
-本仓库保存 WitNote v2.0.1 的 MIT 许可 Electron/TypeScript 代码，提供 macOS、Windows、Linux 预编译安装包，处于维护冻结状态；活跃的 v2.1+ 为闭源 Swift 版本，仅通过 Apple App Store 分发。编辑器将笔记保存为纯本地 .md/.txt 文件，支持 iCloud Drive 目录；AI 侧提供三条路径：Apple MLX 端上离线模型、连接本地/LAN Ollama、以及用户自填 OpenAI 兼容云端 API 密钥。核心编辑与 1942 打字机皮肤免费，Pro 为一次性 $9.99 解锁并支持家庭共享。
+Electron/TypeScript 编写的本地优先 Markdown 编辑器（v2.0.2 存档代码库，MIT，功能已冻结）：直接打开本地 .md/.txt 文件夹，无需账号与云同步数据库，双栏编辑带 GFM 实时预览、数学渲染、代码高亮、PDF/HTML 导出。AI 部分通过连接本地 Ollama 实例或自备 OpenAI 兼容 API key 实现。提供 macOS/Windows/Linux 预编译安装包；活跃开发已转移至闭源 Swift 版（App Store），与本仓库代码无关。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三条 AI 路径：Apple MLX 端上离线模型、本地 Ollama、BYOK OpenAI 兼容 API
-- 笔记为纯本地 .md/.txt 文件，无账号与专有云数据库
-- 1942 机械打字机皮肤支持导出 Desk Shot、PDF、DOCX、Markdown、HTML
-- v2.0.1 提供 macOS/Windows/Linux 预编译安装包与源码自构建
+- 本地优先：直接打开 .md/.txt 文件夹，无账号、无遥测
+- 连接本地 Ollama 实例或自备 OpenAI 兼容 API key
+- 双栏编辑器：GFM 实时预览、数学渲染、代码高亮、PDF/HTML 导出
+- 提供 macOS/Windows/Linux 安装包，含 SHA256 校验文件
 
 ## 适用场景
 
-- 在本地 Markdown 文件上做总结、翻译、润色与笔记问答
-- 通过本地或局域网 Ollama 服务器获得离线 AI 辅助
-- 在飞行模式下使用已下载的端上模型编辑笔记
+- 在本地管理纯 Markdown 笔记而不依赖云服务
+- 离线环境下配合本地 Ollama 使用 AI 辅助写作
+- 跨平台（macOS/Windows/Linux）桌面笔记编辑
 
 ## 场景标签
 
-`知识库管理` `AI 写作` · 领域:内容生成
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L48: **WitNote: Markdown Editor** is a **~23 MB native Swift** local-first Markdown editor and offline AI writing worksp
-> L50: Unlike 300 MB+ Electron apps or subscription-locked cloud note tools, WitNote keeps your documents as **100% plain 
-> L73:  - **BYOK Cloud API**: Plug in your own OpenAI, Claude, DeepSeek, or any OpenAI-compatible API key when you want fr
+> L5:  Local-first Electron/TypeScript Markdown editor with plain <code>.md</code> files, local Ollama, and BYOK API suppo
+> L46: - Opens plain local `.md` and `.txt` folders directly with no account, cloud sync database, or telemetry.
+> L48: - Connects to a local Ollama instance or your own OpenAI-compatible API key.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c5a3b67edbeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ede0b740f3d1` · [字段定义](../../DATASET.md)*

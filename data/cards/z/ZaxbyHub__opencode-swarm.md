@@ -2,9 +2,9 @@
 
 ⭐ 586 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZaxbyHub/opencode-swarm) · 组织维护
 
-**OpenCode 的多智能体编码编排插件：架构师分派、门禁评审后交付**
+**OpenCode 的多智能体编码编排插件：架构师分派、评审门禁把关**
 
-面向 OpenCode 用户的插件：由架构师 agent 制定分阶段实现计划，将任务委派给 26 个专职 agent（coder、reviewer、test_engineer、critic、sme 等），任务需通过评审与测试门禁（SAST、密钥扫描、树-sitter 语法校验、质量预算等本地工具）才算完成，证据存于 `.swarm/` 目录支持会话恢复。提供 Balanced/Turbo/Lean Turbo/Full-Auto/Epic 五种执行模式、GitHub/GitLab PR 审查与 GitHub Action 工作流。要求 Bun 1.3.13+ 或 Node.js 22.13+ 与 OpenCode 1.x/2.x，模型可任意指定，部分 OpenCode Zen 模型无需 API key。
+以插件形式接入 OpenCode：一个 architect 智能体规划任务并分派给 coder、reviewer、test_engineer 等 26 个角色智能体，任务须通过评审与测试门禁才算完成，证据记录在 .swarm/ 目录且会话可恢复。内置 SAST、密钥扫描、依赖审计等本地质量门禁，支持 Balanced/Turbo/Full-Auto 等执行模式与 GitHub/GitLab PR 审查。运行需 Bun 1.3.13+ 或 Node 22.13+ 及 OpenCode 1.x/2.x。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- hub-and-spoke 编排：architect 计划分派，读写与评审由不同 agent 分离
-- 任务级门禁流水线：QA、SAST、密钥扫描、变异测试等，通过才计入完成
-- 五种执行模式，独立任务可在隔离 worktree 并行
-- 26 个 agent 含 critic 家族（幻觉/漂移/架构校验）与知识策展 agent
+- 26 个角色智能体的 hub-and-spoke 编排，写代码与评审由不同智能体分离
+- 任务门禁流水线：评审、测试、SAST、密钥扫描、SBOM 生成等本地工具链
+- 5 种执行模式（Balanced/Turbo/Lean Turbo/Full-Auto/Epic），支持无冲突任务并行
+- 计划与证据存于 .swarm/ 目录，支持跨会话恢复
 
 ## 适用场景
 
-- 让多个 agent 分工完成带测试的功能开发
-- 对工作树或提交区间做整体 diff 评审
-- 通过 GitHub Action 对 issue 触发门禁式自动实现
-- 跨会话恢复中断的编码计划与证据记录
+- 让多个智能体协作完成带测试的编码任务
+- 无人值守地批量处理 issue 标记的实现任务
+- 对代码库做只读审计或对 PR 做评审与 CI 监控
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L12: OpenCode Swarm is a plugin for OpenCode. An architect agent plans the work and delegates each task to specialized a
 > L38: Follow progress with `/swarm status` and inspect test and review results with `/swarm evidence`. Requirements: Bun 
-> L189: Swarm works with any provider that OpenCode supports. On OpenCode 1 the architect's model is chosen in the OpenCod
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `beaa4498de4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c9c5bc3531ae` · [字段定义](../../DATASET.md)*

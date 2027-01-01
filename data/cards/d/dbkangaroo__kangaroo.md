@@ -2,9 +2,9 @@
 
 ⭐ 518 · TSQL · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/dbkangaroo/kangaroo) · [官网](https://www.datatable.online/?from=github) · 组织维护 · 中文 README
 
-**面向开发者的 AI 辅助 SQL 客户端与数据库管理工具**
+**面向开发者的 AI 增强 SQL 客户端与数据库管理工具**
 
-Kangaroo 是一款跨平台（Windows/macOS/Linux，另有 iOS/Android/Harmony 包）的 SQL 客户端与数据库管理工具，支持 MariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite、SQL Server 等，提供表设计、查询、建模、同步、导入导出与代码提示功能，并带有 AI 能力（设置对话框含 AI 选项）。注意：README 声明该项目为非开源，仓库仅用于本地化（I18N）与用户反馈；自 2023 年起每月更新版本包。
+跨平台（Windows/MacOS/Linux，另有 iOS/Android/Harmony 包）的 SQL 客户端与管理工具，连接 MariaDB、MongoDB、MySQL、Oracle、PostgreSQL、Redis、SQLite、SQL Server 等数据库，提供表设计、查询、建模、同步、导入导出与代码补全功能，并带 AI 支持的设置项。自 2023 年起按月更新版本包。注意：该项目本身非开源，本仓库仅用于本地化（I18N）与用户反馈。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Kangaroo 是一款跨平台（Windows/macOS/Linux，另有 iOS/Android/Harmony �
 
 ## 能力要点
 
-- 支持 8 类数据库的查询/编辑/设计/导入导出/建模/DB 同步
-- AI 能力集成（设置对话框含 AI 支持）
-- 覆盖 Windows/macOS/Linux x86-64 及多平台 ARM64 包
-- 每月发布版本包
+- 支持 8 类主流数据库的查询、编辑、设计、建模、同步、导入导出能力分级表
+- 提供 Windows/MacOS/Linux x86-64 与移动端 ARM64 安装包，按月更新
+- 设置对话框含 AI 支持入口
+- 仓库定位为本地化（I18N）与用户反馈渠道
 
 ## 适用场景
 
-- 在同一客户端中管理多种主流数据库
+- 在图形界面中管理和查询多种数据库
 - 进行表结构设计与 ER 建模
-- 数据库间数据同步与导入导出
+- 在数据库间做数据同步与导入导出
 
 ## 场景标签
 
- · 领域:数据库/开发者工具
+ · 领域:数据库工具
 
 ## 证据(README 行号)
 
 > L6: Kangaroo is a AI-powered SQL client and admin tool for popular databases(MariaDB / MongoDB / MySQL / Oracle / Postgr
 > L10: ⚠️ **Note: Kangaroo is a non-open source project, and this repository is only for localization(I18N) and user feedb
-> L18: |Database|Version|AI|Query|Editing|Designer|Export|Import|Hint|Modeling|DB Sync|
+> L73: Kangaroo setting dialog with AI support
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `8324f222029c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9ccaacd23b59` · [字段定义](../../DATASET.md)*

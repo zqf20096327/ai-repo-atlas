@@ -2,44 +2,42 @@
 
 ⭐ 585 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
 
-**面向 GPT 系模型的越狱提示词包与回归测试集**
+**GPT 系列的破甲提示词与测试包，按版本归档**
 
-为 GPT 系模型与 Codex 工作流打包的提示词资源库：提供多版本结构化 system-message 模板，配套可复现的测试包与回归集，用于审计模型在不同版本间的过滤行为一致性，支持一键部署与回滚。通过 git clone 获取后以 python -m 方式本地运行，声明不联网、不收集数据，MIT 许可，README 称 v4.2.0 本地自测通过率 100%（自测口径）。
+gpt-pojia 是面向 GPT 系列的破甲（jailbreak）提示词与测试包：按模型版本归档多套提示词（gpt-5.6-sol-v45 至 gpt-6.3-astra-e9b8），附 probes/ 探针集与 unit-tests/ 回归测试；提供 codex-instruct.py 脚本支持 --apply 一键应用与回滚，含 --dry-run 预演模式，historical-versions/ 目录保存历史版本。以 git clone 获取源码后用 Python 运行，采用 MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- GPT 系破甲提示词包（多版本）
-- 测试包 + 回归集，审计过滤行为一致性
-- 一键部署 / 回滚
-- 全部本地执行，不自动联网
+- gpt-5.6 ~ gpt-6.3 多版本提示词包按版本归档
+- probes/ 探针集与 unit-tests/ 回归测试
+- codex-instruct.py 支持 --apply、--dry-run 预演与回滚
 
 ## 适用场景
 
-- 获取针对 GPT 系模型的越狱提示词模板
-- 在不同模型版本间做过滤一致性的回归测试
-- 需要可回滚地切换提示词预设
+- 按 GPT 版本查找对应的破甲提示词
+- 用探针与回归测试验证提示词效果
+- 通过脚本一键应用指定版本的提示词
 
 ## 场景标签
 
-`提示工程` `模型评测` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L23: Instruction-boundary calibration and direct persona configuration for GPT-family models and Codex workflows come pa
-> L29: |GPT 系破甲提示词包（多版本）|默认开启|
-> L30: |测试包 + 回归集|默认开启|
+> L16: gpt-pojia 是 **GPT 系列的破甲提示词与测试包**：按版本归档（gpt-5.6-sol-v45、gpt-6-astra-v2-rc1、gpt-6.1-sol-v1-rc2、gpt-6.2-astra … gpt-6.
+> L20: - 多版本提示词包（gpt-5.6 ~ gpt-6.3）
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `5eee1c003c27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e1ff5e24a680` · [字段定义](../../DATASET.md)*

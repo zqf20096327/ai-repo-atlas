@@ -1,10 +1,10 @@
 # Niketkumardheeryan/ML-CaPsule
 
-⭐ 686 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Niketkumardheeryan/ML-CaPsule) · 组织维护
+⭐ 686 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Niketkumardheeryan/ML-CaPsule) · 个人维护
 
-**面向自学者的机器学习实践项目合集与学习资源库**
+**面向数据科学学习者的机器学习/深度学习项目与教程合集**
 
-开放源码的学习中心，收录 500+ 个机器学习、深度学习、NLP、计算机视觉等领域的真实项目，供无导师指导的初学者与数据科学爱好者通过动手构建学习并准备面试。README 提供先修学习路径（Python 与 R）、主题讲解（数据抽取、可视化、特征选择、统计）、按难度分级的分类/回归/NLP/计算机视觉/聚类/时序/推荐系统数据集清单及下载入口，以及按领域组织的项目索引。技术栈涉及 TensorFlow、PyTorch、scikit-learn、Pandas、OpenCV、R、Power BI、SQL 等。以 GitHub 仓库与网页版形式提供，属策展合集而非可安装运行的单一软件。
+开源学习型仓库，收录 500+ 机器学习、深度学习、NLP、计算机视觉方向的实战项目，按类别组织并附数据集清单（分类/回归/NLP/CV/聚类/时间序列/推荐系统）与外部课程、数据集平台链接。项目按难度（入门/中级/进阶）与预估时长标注，采用 fork-clone-PR 的社区贡献模式，MIT 许可。定位为无导师学习者的自学习资源与求职准备材料。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 收录 500+ 个 ML/DL/NLP/CV 真实项目并按领域与难度组织
-- 7 大类分级数据集清单（分类/回归/NLP/CV/聚类/时序/推荐）附下载来源
-- 提供 Python 与 R 两条先修学习路径及统计与 ML 主题讲解
-- 提供网页版项目索引与开源贡献指南
+- 500+ 按类别组织的 ML/DL/NLP/CV 实战项目
+- 按难度与预估时长标注的学习路径表
+- 按任务类型整理的数据集资源清单与平台链接
+- 社区贡献流程（fork/clone/PR）与行为准则
 
 ## 适用场景
 
-- 没有导师指导时按项目路径自学机器学习
-- 寻找带难度分级的练习数据集（Titanic、MNIST 等）
-- 面试前通过真实项目补充实践经验
+- 没有导师情况下自学机器学习并做真实项目
+- 按难度递进安排 ML 学习计划并备战面试
+- 按任务类型查找可练习的公开数据集
+- 通过提交 PR 参与开源贡献
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L32: **ML-CaPsule)** is a comprehensive, open-source learning hub for aspiring and experienced data science enthusiasts.
-> L268: ### 🔗 **Browse All 500+ Projects on GitHub →**
+> L23: **ML-CaPsule** is a comprehensive, open-source learning hub for aspiring and experienced data science enthusiasts. 
+> L70: ## 📦 Dataset Resources
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `9519161ecb68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `2daf6ffe6b55` · [字段定义](../../DATASET.md)*

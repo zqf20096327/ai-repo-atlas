@@ -2,15 +2,15 @@
 
 ⭐ 277 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/pattern-ai-labs/agentcall) · [官网](https://agentcall.dev) · 组织维护
 
-**让 AI 编码 Agent 以语音/头像/屏幕分享加入视频会议的技能**
+**让 AI 编码 agent 以语音参会 Google Meet/Teams/Zoom 的技能**
 
-一个 Agent Skill 而非独立应用：安装在 Claude Code、Cursor、Codex 等编码 Agent 上，使 Agent 作为会议机器人加入 Google Meet、Zoom（Beta）、Microsoft Teams，具备 TTS 语音（54 种声音、9 种语言）、实时转写监听、屏幕截图、动画头像、屏幕分享和会议聊天等 I/O 通道；Agent 在会议中保持会话上下文，可边通话边执行代码操作。默认 realtime 语音策略约 1 秒内响应。需要 AgentCall 账号与 API key，按分钟计费。
+以 Agent Skills 标准（SKILL.md）分发的技能而非独立应用，运行于 Claude Code、Cursor、Codex 等 30+ 编码 agent 之上，使 agent 作为会议参与者加入 Google Meet、Zoom、Microsoft Teams。提供语音对话（54 种声音、9 种语言）、实时转录、截图查看共享屏幕、动画头像、动态 screenshare 与会议聊天；agent 在通话中保留完整会话上下文，可继续执行搜索代码、编辑文件、运行命令等操作。提供 audio / webpage-av / webpage-av-screenshare 三种模式与四种语音策略，需注册 AgentCall 账户，基础套餐含 6 小时会议时长，超出按分钟计费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 以语音/头像/屏幕分享/聊天方式作为会议参与者加入 Meet、Zoom、Teams
-- 支持 30+ 编码 Agent 框架，基于开放 Agent Skills 标准（SKILL.md）
-- 三种模式：audio、webpage-av、webpage-av-screenshare；三种语音策略
-- 转写输出为 jsonl/md/txt，含中断标记与不覆盖事件文件
+- 以 bot 形式加入 Google Meet、Zoom、Microsoft Teams，支持语音、头像、screenshare、聊天
+- 四种语音策略（direct / collaborative / realtime / realtime-pro），realtime 模式支持多语言与约 1 秒响应
+- 转录以 JSONL 事件文件落盘，可生成带 [cut off] 标注的会议纪要
+- 支持 VAD 缓冲、打断检测、断线重连与 agent 重启后的通话恢复
 
 ## 适用场景
 
-- 让编码 Agent 参加站会并在通话中执行代码修改与提交
-- 会议中语音向 Agent 提问并让其检索系统内数据
-- 用机器人做会议记录（转写输出为文本）
-- 通过屏幕分享在会议中展示仪表盘或幻灯片
+- 让编码 agent 在会议中口头汇报并同步操作代码库
+- 给团队会议加一个可提问、可记笔记的语音 bot
+- 在会议中让 agent 展示 dashboard 或幻灯片
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L5: An AgentCall skill that enables AI coding agents (Claude Code, Cursor, Codex, Gemini CLI, OpenClaw, Windsurf, Junie,
 > L26: This is a **skill, not a standalone app** — it runs on top of a coding agent. You'll need:
-> L100: Tell your agent: *"Join this meeting: https://meet.google.com/abc-def-ghi"*
+> L85: Then point your agent at `agentcall/SKILL.md` (the open Agent Skills standard, supported by 30+ frameworks):
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e34617729a72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `cf2f1394ee13` · [字段定义](../../DATASET.md)*

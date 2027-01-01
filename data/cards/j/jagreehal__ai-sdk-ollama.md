@@ -2,9 +2,9 @@
 
 ⭐ 135 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jagreehal/ai-sdk-ollama) · [官网](https://www.npmjs.com/package/ai-sdk-ollama) · 个人维护
 
-**让 Vercel AI SDK 接入 Ollama 的 provider 库**
+**为开发者提供 Ollama 的 Vercel AI SDK 接入层**
 
-基于官方 ollama npm 包实现的 Vercel AI SDK provider，使开发者用统一的 AI SDK 接口调用本地或云端 Ollama 模型。按 AI SDK 主版本维护对应大版本（4.x 对 ai@^7，3.x 对 ai@^6）。在标准 provider 之上提供增强 generateText/streamText 包装、工具调用响应合成、JSON 级联修复、基于 Ollama web search API 的搜索工具、重排序、决策模型、中间件与 ToolLoopAgent。支持 Node.js 与浏览器（浏览器需处理 CORS）。前置要求本地运行 Ollama 与 Node.js 22+。
+基于官方 ollama npm 包实现的 Vercel AI SDK provider，让开发者通过统一的 AI SDK 接口调用本地 Ollama 模型。在标准 provider 之上提供封装函数：工具调用响应合成、JSON 级联修复、内置网页搜索工具、基于嵌入的重排序、带概率的决策模型输出、中间件系统与 ToolLoopAgent 自主循环。支持 Node.js 与浏览器环境，可访问 mirostat、num_ctx 等 Ollama 原生参数。运行前提为本地已安装并运行 Ollama、Node.js 22+ 及对应大版本的 ai 包；网页搜索功能需设置 OLLAMA_API_KEY。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 跨 provider 兼容的 Ollama provider，保留 mirostat/repeat_penalty/num_ctx 等原生参数
-- 工具调用响应合成与自动 JSON 修复（jsonrepair + Ollama 专属回退）
-- 基于 Ollama web search API 的内置搜索/fetch 工具与重排序
-- ToolLoopAgent 自主 agent 与中间件系统（defaultSettings/extractReasoning）
+- 工具调用响应合成与 JSON 级联修复（jsonrepair + Ollama 专用回退）
+- 内置网页搜索/fetch 工具与基于嵌入相似度的文档重排序
+- experimental_decide 输出带概率的类型化决策结果，experimental_extract 抽取类型化字段
+- 中间件系统与 ToolLoopAgent 工具循环 agent
 
 ## 适用场景
 
-- 用 Vercel AI SDK 统一接口调用本地 Ollama 模型
-- 在浏览器应用中通过 Ollama 生成文本（含 CORS 配置）
-- 为 Ollama 模型构建带工具循环的自主 agent
-- 对文档做嵌入重排序以改进 RAG 检索
+- 在 AI SDK 项目中把本地 Ollama 作为模型后端接入
+- 为 Ollama 模型补齐工具调用与结构化输出的边界情况处理
+- 在浏览器中直接调用 Ollama 做文本生成演示
+- 构建带工具循环的自主 agent 与 RAG 管线
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理接入
+`RAG` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: A Vercel AI SDK provider for Ollama, built on the official `ollama` package. Type-safe, cross-provider compatible, w
 > L12: > Each `ai-sdk-ollama` major targets one AI SDK major. Every line stays published on npm, so pick the one that matc
-> L235: - Ollama installed and running locally
+> L237: - AI SDK v7 (`ai` package)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f099a96cace3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3b20464b0e90` · [字段定义](../../DATASET.md)*

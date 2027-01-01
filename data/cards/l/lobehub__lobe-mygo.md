@@ -1,10 +1,10 @@
 # lobehub/lobe-mygo
 
-⭐ 346 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lobehub/lobe-mygo) · [官网](https://mygo.lobehub.com) · 组织维护 · 中文 README
+⭐ 346 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lobehub/lobe-mygo) · [官网](https://mygo.lobehub.com) · 组织维护
 
-**Go 桌面应用的 Lobe UI 组件库，纯 Go GPU 绘制**
+**给 Go 原生桌面应用提供 Lobe UI 设计语言的 GPU 绘制组件库**
 
-将 Lobe UI 设计语言移植到 MyGo 原生桌面应用的 Go UI 组件库：70+ 组件（按钮、输入、菜单、弹窗、标签页等），设计 token 由 @lobehub/ui 生成使 Go 应用与 Web 应用外观一致；支持明暗主题跟随系统、弹性动画、2300+ Lucide 图标、Markdown 流式渲染。纯 Go 无 cgo，可交叉编译为单二进制；需 Go 1.27+，提供桌面应用骨架示例与双语（英/简中）文案。
+将 Lobe UI 设计语言移植到 MyGo 原生桌面 UI 的 Go 组件库：70+ 组件（按钮、输入、菜单、模态、Toast 等），设计 token 由 @lobehub/ui 生成以保持与 Web 端一致，纯 Go 无 cgo，可交叉编译为单个小体积二进制。内置明暗主题、弹簧动画与共享元素过渡，提供全部 2,300+ Lucide 图标及中英文组件文案。需 Go 1.27+，依赖 MyGo 框架，附示例桌面工程与 WebAssembly 在线文档站。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 70+ 组件覆盖操作、表单、反馈、导航、布局等 12 个包
-- 设计 token 由 @lobehub/ui 生成，与 Web 端共享外观
-- 纯 Go 无 cgo，跨平台单二进制交叉编译
-- 2300+ Lucide 图标以 Go 函数提供
+- 70+ 组件，token 由 @lobehub/ui 生成，与 Web 端共享外观
+- 纯 Go 无 cgo，每平台单个小二进制，可任意机器交叉编译
+- 内置明暗主题切换、弹簧动画与共享元素过渡
+- 组件文案支持英文与简体中文，可经 lobe.<key> 覆写翻译
 
 ## 适用场景
 
-- 用 MyGo 开发原生桌面应用并保持 Lobe UI 设计语言
-- Go 应用与已有 Web 应用共享同一套视觉规范
-- 基于 examples/desktop 骨架快速搭建带侧栏、标签页的桌面应用
+- 用 Go 编写原生桌面应用并套用 Lobe UI 风格
+- 构建需要明暗主题与流畅动效的桌面工具
+- 开发需要中英文界面文案的应用
 
 ## 场景标签
 
- · 领域:桌面 UI/设计系统
+ · 领域:软件开发/UI 组件库
 
 ## 证据(README 行号)
 
-> L7: Lobe UI components for MyGo native UI, drawn on the GPU in pure Go.
+> L30: Lobe MyGo brings the Lobe UI design language to desktop apps written with MyGo's native UI: no HTML, no JavaScript 
 > L143: - **🍭 Lobe UI** - React component library for AI apps
+> L144: - **🐹 MyGo** - Desktop apps in Go, with native UI or a web frontend
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `7e00153f331c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `38fdbebe9d42` · [字段定义](../../DATASET.md)*

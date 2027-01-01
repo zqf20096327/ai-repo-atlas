@@ -2,16 +2,16 @@
 
 ⭐ 334 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/khang99kl/claude-skills-zh) · [官网](https://khang99kl.github.io/claude-skills-zh/) · 个人维护 · 中文 README
 
-**面向中文开发者的 Claude Code/Codex/Cursor skills 合集**
+**面向中文开发者的 24 个中文 Claude Code Agent Skills 合集**
 
-中文优先的 SKILL.md 格式 skills 合集，兼容 Claude Code / Codex / Cursor 三类 agent 工具。仓库以 git clone 获取后通过内置的 python -m claude_skills_zh list 命令列出条目，README 声明全部本地运行、无需远程服务，采用 MIT 许可；维护者通过 Telegram 群提供免费内测。README 未说明收录条目数量与分类结构。
+面向中文开发者的 Claude Code Skills 精选集，收录 24 个原创中文技能（skills/*/SKILL.md 格式），按中文体验、本地化、质量、安全/依赖、工程流五类组织，覆盖中文代码审查、文档生成、省 Token 模式、英文 Skill 本地化、单测生成、安全审计、CI/CD、Git 工作流等。声称兼容 Claude Code / Codex / Cursor / Gemini CLI 等支持 Agent Skill 的工具；可通过 claude plugin marketplace 安装，或直接将 SKILL.md 放入 skills 目录。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- SKILL.md 标准格式的 skills 合集
-- 兼容 Claude Code / Codex / Cursor
-- git clone 后用 python -m claude_skills_zh list 列出条目
-- MIT 许可，README 声明全部本地运行
+- 24 个原创中文 SKILL.md 技能，按 5 个类别组织
+- 包含英文 Skill 本地化工具 skill-translator 与技能收录评估 skill-curator
+- 支持 claude plugin marketplace 安装与手动放置 SKILL.md 两种方式
 
 ## 适用场景
 
-- 为 Claude Code / Codex / Cursor 查找中文 skills
-- 本地浏览和选用现成的 agent 技能条目
+- 为 Claude Code 配置中文代码审查与文档生成技能
+- 将英文 Skill 本地化为中文并做安全预检
+- 为项目补充测试生成、安全审计、CI/CD 等工程流技能
 
 ## 场景标签
 
@@ -36,8 +36,8 @@
 
 ## 证据(README 行号)
 
-> L18: 中文 Claude Code / Codex / Cursor skills 合集 — claude skills 中文 工具。中文优先的 skills 合集；兼容 Claude Code / Codex / Cursor；SKI
-> L22: - SKILL.md 标准格式
+> L15: 面向中文开发者的 Claude Code Skills 精选集：**24 个原创中文技能**（`skills/*/SKILL.md`），兼容 Claude Code / Codex / Cursor / Gemini CLI 等支
+> L17: ## 技能清单
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a41eb4a3e0d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0bf29738cf7d` · [字段定义](../../DATASET.md)*

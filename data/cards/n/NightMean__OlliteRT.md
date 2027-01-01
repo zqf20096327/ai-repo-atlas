@@ -4,7 +4,7 @@
 
 **把 Android 手机变成 OpenAI 兼容的本地 LLM 推理服务器**
 
-基于 Google LiteRT-LM 运行时的 Android 应用（arm64-v8a，Android 10+），在手机 GPU/CPU/NPU 上运行 .litertlm 模型，并对外提供 OpenAI 与 Anthropic 兼容的 HTTP API。功能包括从 Hugging Face 与 ModelScope 搜索下载模型、内置基准测试、请求日志、Prometheus 指标、Home Assistant REST 控制、bearer token 鉴权与热保护。限制：仅支持 ARM64 设备、不支持 GGUF、聊天模型一次只处理一个请求、工具调用为实验性。提供 APK 下载并可从源码构建。
+Android 应用，基于 Google LiteRT-LM 运行时在手机的 GPU/CPU/NPU 上运行 LLM，并在局域网提供 OpenAI 兼容及 Anthropic Messages 兼容的 HTTP API。应用内置模型搜索与下载（Hugging Face/ModelScope）、嵌入、语音转文字/文字转语音、基准测试、请求日志、Prometheus 指标与 Home Assistant REST 控制。限制：仅 arm64-v8a 设备、仅支持 .litertlm 格式（不支持 GGUF）、单聊天模型串行请求、tool calling 为实验性。面向希望在本地设备上运行和接入 LLM 的用户。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 兼容 API（chat/completions、messages、embeddings、音频转录等端点）
-- 支持 Google Tensor、Snapdragon、MediaTek Dimensity 部分 NPU 芯片加速
-- 应用内搜索 Hugging Face 与 ModelScope 并直接下载模型，支持导入本地 .litertlm 文件
-- Prometheus 指标、活动日志、Home Assistant REST API 远程控制
+- 在手机 NPU/GPU/CPU 上经 LiteRT-LM 运行 LLM，输出 OpenAI 兼容 HTTP API
+- 支持嵌入、STT/TTS 模型与聊天模型并行运行
+- Prometheus 指标（/metrics）与 Home Assistant REST API 远程控制
+- 内置基准测试与每模型推理配置、bearer token 认证
 
 ## 适用场景
 
-- 在无网络的本地环境为手机上的应用提供 LLM 推理服务
-- 用旧手机为 Home Assistant 提供本地语音命令与对话后端
-- 为支持 OpenAI 协议的客户端（Open WebUI、Python、curl 等）提供本地 API 端点
-- 在多台手机上测试比较模型性能以选择合适模型
+- 把旧手机变成局域网内的本地 LLM 服务器，供其他应用调用
+- 给 Home Assistant 接入本地语音命令与对话模型
+- 在手机上对比不同模型的推理表现以选择合适模型
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`模型评测` `语音合成` `推理引擎` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L9:  Turn your Android phone into an OpenAI-compatible API LLM server — fully local, private, and open source
 > L24: **Think of it as Ollama for Android.** Pick a model, tap Start, and your phone becomes an LLM server — runs LLMs on
-> L105: |`POST`|`/v1/chat/completions`|OpenAI Chat Completions API (streaming + non-streaming)|
+> L146: - **No GGUF support** — only `.litertlm` models are supported (LiteRT runtime limitation). Models are available on
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ea70c7d833a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0dadc98519f8` · [字段定义](../../DATASET.md)*

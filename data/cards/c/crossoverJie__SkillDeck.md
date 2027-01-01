@@ -2,9 +2,9 @@
 
 ⭐ 675 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/crossoverJie/SkillDeck) · [官网](http://crossoverjie.top/SkillDeck/) · 个人维护 · 中文 README
 
-**macOS 桌面 GUI：统一管理多个 AI 编码 Agent 的技能**
+**macOS 桌面 GUI：统一管理多个 AI 代码 agent 的 skills**
 
-面向 macOS 的原生 SwiftUI 应用，集中管理分布在多个 AI 编码 Agent（Claude Code、Codex、Gemini CLI、Cursor 等 15 个）技能目录中的 skills。核心机制：以文件系统为数据库（SKILL.md 目录），通过 symlink 与 lock file 管理技能在各 Agent 间的安装分配；提供 skills.sh 与 ClawHub 注册表浏览、调用次数统计、SKILL.md 编辑器、一键更新检查，并内置 skilldeck 技能支持自然语言管理。要求 macOS 14+，提供通用二进制、Homebrew 与源码构建三种安装方式，界面支持英文与简体中文。
+面向 macOS 的 SwiftUI 原生应用，用于集中管理 15 种 AI 代码 agent（Claude Code、Codex、Gemini CLI、Cursor 等）的 skills：统一仪表盘展示、skills.sh 与 ClawHub 目录浏览、GitHub 安装与本地导入并自动创建 symlink、SKILL.md 分栏编辑与实时预览、按 agent 分配/全局启停、调用次数统计、远程更新检测。内置 skilldeck skill 支持在终端里用自然语言管理。提供 GitHub Releases 通用二进制、Homebrew cask 与源码构建三种方式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 跨 15 个 AI 编码 Agent 的技能统一管理与 Agent 分配（symlink）
-- skills.sh 排行榜与 ClawHub 目录浏览，支持搜索/排序/过滤
-- 按技能跟踪 Codex、Claude Code、Copilot CLI 中的调用次数
-- 内置 skilldeck 技能，可在任意 Agent 中用自然语言管理技能
+- 支持 15 种 AI 代码 agent 的 skills 统一管理与 symlink 分配
+- skills.sh 排行榜与 ClawHub 目录的内置浏览、搜索与过滤
+- SKILL.md 分栏编辑器与 markdown 实时预览
+- 各 agent skill 调用次数统计与一键更新检查
 
 ## 适用场景
 
-- 我同时用多个 AI 编码 Agent，想在一处管理所有技能
-- 清理不再使用的技能，按调用统计排序
-- 从 GitHub 或本地文件夹导入技能并分配给指定 Agent
-- 用可视化编辑器修改 SKILL.md 并实时预览
+- 同时使用多个 AI 代码 agent 时集中管理 skills
+- 不再手工编辑 symlink 和 YAML 来安装/分配 skills
+- 通过调用统计清理不再使用的 skills
+- 在终端里通过自然语言让 agent 管理 skills
 
 ## 场景标签
 
- · 领域:开发者工具/AI Agent 生态管理
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  The desktop GUI for managing AI code agent skills on macOS.
-> L24: - **Multi-Agent Support** — Claude Code, Codex, Copilot CLI, OpenCode, Pi, Cursor, Kiro, CodeBuddy, Trae, Qoder, QC
-> L101: MVVM with `@Observable` (macOS 14+). The filesystem is the database — skills are directories containing `SKILL.md`
+> L15: **SkillDeck** is the first desktop GUI for managing skills across multiple AI code agents — Claude Code, Codex, Gem
+> L24: - **Multi-Agent Support** — Claude Code, Codex, Copilot CLI, OpenCode, Pi, Cursor, Kiro, CodeBuddy, Trae, Qoder, Wo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `db42463f5606` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `8283e8ee04e0` · [字段定义](../../DATASET.md)*

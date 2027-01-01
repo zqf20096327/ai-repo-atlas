@@ -1,10 +1,10 @@
 # wudahua/MCP_CREO_MechDog
 
-⭐ 110 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 组织维护 · 中文 README
+⭐ 110 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 个人维护 · 中文 README
 
-**让 AI 客户端通过 MCP 直接在 Creo 中参数化建模**
+**机械工程师用自然语言驱动 Creo 建模的本地 MCP 服务**
 
-本地 MCP 服务（stdio），将 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装为 130 个公开工具，供 Claude Desktop、Cursor、WorkBuddy 等 AI 客户端以自然语言驱动本机 Creo 生成带草图、尺寸、约束与特征树的原生可编辑 .prt/.asm。每次修改自动保存并重载回读核验特征、尺寸与体积；内置 revision 版本保护、状态守卫与失败自动回滚。限 Windows x64、Python 3.12+、Creo 9/10/12 及对应 Toolkit SDK、本机 PTC 许可；Toolkit 为串行单通道，不排队不自动重试。
+由机械狗社区发起的本地 MCP 服务（stdio），将 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装为 130 个公开工具，供 WorkBuddy、Claude Desktop、Cursor 等 AI 客户端在 Creo 中创建原生可编辑的参数化特征（草图/拉伸/旋转/孔/钣金/装配/工程图/放样）。每次修改自动保存并重载回读校验，带 revision 版本保护与失败回滚；几何计算全部在本机 Creo 进程内完成，不上传模型。限制：仅 Windows，需自备 Creo 许可与 Toolkit SDK，Toolkit 串行单通道无排队。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 130 个公开 MCP 工具覆盖草图、实体、钣金、装配、工程图、曲面建模
-- 每步保存后从磁盘重载并核对特征、尺寸、体积与参数
-- revision 版本保护、入口状态守卫与失败自动回滚
-- 纯本地运行，不上传模型文件、不执行任意系统命令
+- 130 个 MCP 工具覆盖草图、实体、钣金、装配、工程图、曲面建模
+- 保存后自动重载回读，核对特征、尺寸、体积与参数
+- revision 版本保护、执行入口状态守卫与失败自动回滚
+- 内置调用端建模 skill 手册与 12 枚种子、16 篇工程配方
 
 ## 适用场景
 
-- 用自然语言在 Creo 里快速生成参数化零件
-- 批量修改尺寸、产出零件变体
-- AI 驱动「草图→实体/钣金→孔/圆角→装配→工程图」工作流
+- 参数化零件快速建模与批量改尺寸/出变体
+- 让 AI 执行草图→实体/钣金→孔/圆角→装配→工程图工作流
 - 接管已有 Creo 模型继续修改
+- 装配后做干涉检查与分色展示
 
 ## 场景标签
 
- · 领域:机械 CAD/AI 工具链
+ · 领域:机械设计/CAD 自动化
 
 ## 证据(README 行号)
 
+> L20: > 让 AI 客户端通过 MCP，直接在 Creo Parametric 里创建**原生可编辑的参数化特征**——不是导出死网格，也不是脚本录屏模拟。
 > L22: **MCP_CREO_MechDog** 是由 **机械狗社区** 发起并开源的本地 MCP 服务（stdio）。它把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装成标准工具（当前 130 个公开工具，完整清单
-> L24: - **适合**：参数化零件快速建模、批量改尺寸/出变体、AI 驱动的「草图 → 实体/钣金 → 孔/圆角 → 装配 → 工程图」工作流、接管已有模型继续修改。
+> L56: |CAD 与 SDK|Creo Parametric 9 / 10 / 12 及**对应版本的 Toolkit C/C++ SDK**（Creo 11 / 13 也可按同样方式适配，详见 Issue #26）|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `df4d0a1ed175` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `164244ecb20a` · [字段定义](../../DATASET.md)*

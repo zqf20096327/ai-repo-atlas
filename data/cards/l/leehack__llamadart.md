@@ -2,9 +2,9 @@
 
 ⭐ 100 · Dart · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
-**Flutter/Dart 开发者的端侧 LLM 推理库**
+**给 Flutter/Dart 开发者的设备端 LLM 推理库**
 
-为 Flutter 与 Dart 应用提供的端上大模型推理库：通过统一 API 将 GGUF 模型路由到 llama.cpp，将 .litertlm 包路由到 LiteRT-LM，覆盖 Android、iOS、macOS、Linux、Windows 与 Web。推理全部留在设备上，无推理服务器、无需 API key。提供流式生成、结构化输出、工具调用、嵌入、语音转写与图像生成等能力，构建时下载预编译原生运行时，无需 C++ 工具链。Web 支持为实验性。
+llamadart 是一个 Dart/Flutter 库，通过统一 API 在用户设备上运行 LLM：GGUF 模型路由到 llama.cpp，.litertlm 包路由到 LiteRT-LM，覆盖 Android、iOS、macOS、Linux、Windows 与 Web（实验性）。提示词保留在设备本地，无推理服务器、无 API key，模型下载后原生端无需联网。功能含流式生成、多轮会话、结构化输出、工具调用、多模态输入、语音转录、图像生成与嵌入检索。Web 支持为实验性，不支持的平台组合抛出异常。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 统一 API 同时接入 llama.cpp（GGUF）与 LiteRT-LM（.litertlm）两套运行时
-- 支持流式生成、结构化输出、工具调用、嵌入/RAG、语音转写与图像生成
-- 构建钩子自动下载预编译原生运行时，无需 C++ 工具链
-- 原生平台模型下载一次后可离线运行
+- 统一 API：GGUF 走 llama.cpp、.litertlm 走 LiteRT-LM，按平台自动路由
+- 设备端推理：无推理服务器与 API key，原生端模型下载后可离线
+- 支持结构化输出、工具调用、嵌入/RAG、语音转录与图像生成
+- 构建钩子下载预编译原生运行时，无需 C++ 工具链
 
 ## 适用场景
 
-- 在 Flutter 应用中离线运行聊天与文本生成模型
-- 为移动端应用加入本地语音转写或多模态输入
-- 在设备端实现嵌入检索与 RAG 功能
+- 在 Flutter 应用中集成离线设备端对话与文本生成
+- 构建本地多模态应用（图像/音频/视频输入、OCR、语音转录）
+- 为移动端 RAG 应用生成嵌入向量与重排序
+- 在浏览器中通过 WebGPU 运行 GGUF 模型的实验性场景
 
 ## 场景标签
 
-`推理引擎` `语音识别` `图像生成` `RAG` · 领域:内容生成
+`推理引擎` `RAG` `多模态` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: **Run LLMs on the user's device from Flutter and Dart, with one API.**
-> L11: `llamadart` runs GGUF models through llama.cpp and `.litertlm` bundles through
-> L62: ```yaml
+> L16:  Your Flutter or Dart app calls one llamadart API. llamadart routes GGUF models to llama.cpp and .litertlm bundles 
+> L67: Requires Dart SDK `>=3.10.7`. Flutter apps need Flutter `>=3.38.6`, iOS `16.4`
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f93d166aa794` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4a4b900fbdc6` · [字段定义](../../DATASET.md)*

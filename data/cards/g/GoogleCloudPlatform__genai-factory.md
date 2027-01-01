@@ -2,9 +2,9 @@
 
 ⭐ 202 · HCL · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/GoogleCloudPlatform/genai-factory) · 组织维护
 
-**在 GCP 上以 Terraform 部署生成式 AI 基础设施的蓝图集**
+**在 GCP 上以 IaC 部署生成式 AI 基础设施的 Terraform 蓝图集**
 
-GenAI Factory 是一组面向 GCP 的端到端基础设施蓝图，使用 Terraform 与 Cloud Foundations Fabric 模块实现 IaC，遵循最小权限与共享 VPC 等安全实践。提供 10 个工厂（factories）：Gemini Enterprise Agent Platform、Agent Runtime、Cloud Run 部署、Vertex AI Model Garden 开源模型私有部署、NL2SQL agent、三种 RAG 架构（CloudSQL/AlloyDB/Vector Search）、Vector AI Search、Dialogflow CX 等。每个工厂分 0-prereqs 与 1-apps 两阶段，可复用已有网络栈，兼容 Cloud Foundation Fabric FAST。
+GoogleCloudPlatform 维护的一组端到端蓝图，用 Terraform 与 Cloud Foundations Fabric 模块在 GCP 部署生成式 AI 基础设施。覆盖多种工厂（factories）：Agent Runtime、Cloud Run 单体部署、私有模型服务、NL2SQL、三种 RAG 架构、AI 搜索、Dialogflow 等。每个工厂分 0-prereqs 与 1-apps 两阶段：前者创建项目、服务账号、IAM 与共享 VPC 等网络栈，后者部署平台资源与示例应用。遵循最小权限原则（无默认服务账号），与 Cloud Foundation Fabric v62.0.0 兼容。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ GenAI Factory 是一组面向 GCP 的端到端基础设施蓝图，使用 Terraf
 
 ## 能力要点
 
-- 10 个端到端 GCP 生成式 AI 基础设施蓝图
-- Terraform + Cloud Foundations Fabric 模块实现 IaC
-- 最小权限原则：无默认服务账号、原始角色最少化
-- 支持通过 Private Service Connect 私有部署 Model Garden 开源模型
+- 端到端 Terraform 蓝图，含 0-prereqs/1-apps 两阶段部署结构
+- 覆盖 Agent Runtime、RAG（Cloud SQL/AlloyDB/Vector Search）、NL2SQL 等多种工厂
+- 遵循最小权限原则：无默认服务账号、基本角色、最小权限
+- 支持通过 Private Service Connect 私有部署 Vertex AI Model Garden 开放模型
 
 ## 适用场景
 
-- 在 GCP 上搭建带安全基线的 RAG 系统
-- 私有化部署 Gemma 3 等开源模型
-- 以自然语言查询 BigQuery 数据
-- 部署并治理 agent 与 MCP 服务器
+- 在 GCP 上以安全基线快速搭建生成式 AI 应用的基础设施
+- 部署私有化开放模型（如 Gemma 3）并经 Cloud Run 暴露
+- 搭建基于 BigQuery 数据的自然语言查询 agent
+- 为 RAG 应用预配置共享 VPC、IAM 与网络栈
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3df645864b4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7f69b4f59d02` · [字段定义](../../DATASET.md)*

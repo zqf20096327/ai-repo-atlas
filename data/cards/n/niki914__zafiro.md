@@ -2,9 +2,9 @@
 
 ⭐ 455 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/niki914/zafiro) · 个人维护 · 中文 README
 
-**Android 上的 BYOK 智能体应用，跨应用执行任务并支持电话操作与工具扩展**
+**开源跨平台 BYOK 手机 AI Agent（Android/iOS）**
 
-运行于 Android 的 BYOK（自带密钥）Agent 应用，使用 Kotlin 与 Jetpack Compose 构建，经 Shizuku 运行。它通过无障碍树与截图操作手机应用界面完成任务，可在设备上原生运行 Shell、SSH 与 Python 3，支持 Skills、MCP、记忆与工作区扩展，并能通过 LSPosed 接管系统语音助手。需要用户提供各模型服务的 API 密钥；动态 Hook 与语音接管功能需要 Root 权限。提供 Release 下载与源码构建两种安装方式。
+基于 Kotlin Multiplatform 共享核心的开源 Agent 应用，用户自带 API key（BYOK），通过 Phone-Use（无障碍树/截图自动化）跨应用执行任务，支持 Skills、MCP 双向（客户端与服务端）、本地记忆与工作区；可原生运行 Python 3 与 Shell、SSH 连接远程机器，并可在设备上编写并即时生效的 Xposed hooks（需 Root）。敏感数据请求前本地脱敏，Shell 命令逐条审批。Android 提供 APK，iOS 提供 IPA，也可从源码构建。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Phone-Use 通过 Shizuku 虚拟显示器在后台执行手机操作
-- 支持 Skills、双向 MCP（可暴露为 MCP 服务器）、记忆与工作区
-- 设备端原生运行 Shell/SSH/Python 3，并支持动态 Xposed Hook
-- 敏感数据本地掩码与四级 Shell 命令审批策略
+- Phone-Use 跨应用自动化：无障碍树+截图，Shizuku 后台虚拟屏运行
+- 双向 MCP：连接外部 MCP 服务，或将手机暴露为 MCP server 供编码 agent 调用
+- CodeMode：QuickJS 沙箱 + BM25 渐进式工具发现以降低 token 消耗
+- 本地敏感数据脱敏与 Shell 四模式审批策略
 
 ## 适用场景
 
-- 让 Agent 代为操作手机应用（打开应用、点歌、点餐）
-- 通过 SSH 连接远程开发机并执行 Shell/Python 任务
-- 在手机上为应用编写 Xposed 模块去除广告
-- 将手机作为 MCP 服务器接入编码 Agent
+- 用自己的 API key 在手机上运行能跨应用执行任务的 Agent
+- 把手机作为 MCP 工具暴露给外部编码 agent
+- Root 设备上接管 Breeno/小爱等系统语音助手
+- 设备端编写并应用 Xposed hooks 定制应用行为
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L25: Zafiro is an intelligent BYOK Agent with elegant UI design, running on Android.
+> L25: Zafiro is an open-source cross-platform BYOK Agent powered by a shared Kotlin Multiplatform core, supporting Androi
 > L27: Zafiro is more than just a chatbot—it can perform tasks across apps through Phone-Use, with full support for Skills
-> L41: - **Out-of-the-Box** - built-in BYOK support for OpenAI, Anthropic, Google Gemini, DeepSeek, OpenRouter, etc.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `127fc7efdedf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4a090592d364` · [字段定义](../../DATASET.md)*

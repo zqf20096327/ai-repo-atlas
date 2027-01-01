@@ -2,9 +2,9 @@
 
 ⭐ 143 · Kotlin · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/AlexanderDetkov/droid) · [官网](https://getdroid.app/) · 个人维护
 
-**在你 Android 手机上代操作应用的 AI agent**
+**让 AI 在虚拟屏上替你操作 Android 应用的无 root Agent**
 
-Droid 是一个 Android 应用，通过隐藏虚拟屏幕（virtual display）以模拟点击与输入的方式替用户操作手机上的应用，跨应用查找信息并完成任务；支持并行多任务与定时/重复例程，语音输入通过长按电源键触发。接入方式可选：OpenCode 免费模型（无需账号或 API key）、ChatGPT（Codex）、Gemini、Claude（Claude Code）。无需 root，依赖无线调试配对；请求与屏幕画面会发送给所选 AI。提供 APK 安装包，可源码构建。
+Droid 是 Android 端开源 AI agent（GPL-3.0）：在隐藏虚拟屏（virtual display）上通过点击与输入控制用户的各类应用，用户可同时继续使用手机。支持定时与重复任务、长按电源键语音提问、多语言界面与语音输入。模型来源可选：经 OpenCode 的免费模型（无需账号/密钥）、ChatGPT 账号（Codex）、Google 账号（Gemini）或 Claude plan（Claude Code）。无 root 模式需开启无线调试与配对；安装为 droid-arm64.apk，需 Android 13+。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Droid 是一个 Android 应用，通过隐藏虚拟屏幕（virtual display）�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 隐藏虚拟屏幕上操控应用，用户可同时继续使用手机
-- 定时与重复任务例程（如每工作日 8:30 或每 2 小时）
-- 多种 AI 接入：OpenCode 免费模型 / Codex / Gemini / Claude Code
-- MobileWorld 92.3%（108/117）、KnowU-Bench 71.9%（138/192）自报成绩
+- 在隐藏虚拟屏上代操作用户应用，支持多任务并行
+- 接入多种模型来源：OpenCode 免费模型、Codex、Gemini、Claude Code
+- 定时/重复任务调度与语音输入
+- 无 root、无服务器架构，登录信息留在手机端
 
 ## 适用场景
 
-- 让 AI 代为在多个应用间填表、查找并完成事务
-- 设置定时例程让手机自动执行重复任务
-- 无 root 环境下实现手机界面自动化
+- 让 AI 代为跨应用完成填表、查找与操作任务
+- 设置每天固定时间自动执行的例行任务
+- 不动手机、长按电源键语音下发指令
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3ed73409e493` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `88c3b4e773b4` · [字段定义](../../DATASET.md)*

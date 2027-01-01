@@ -1,10 +1,10 @@
 # Omni-Scientist/Awesome-AI-Scientist
 
-⭐ 97 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 组织维护
+⭐ 97 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 个人维护
 
-**AI Scientist 系统与论文的资源清单：检索科研自动化生态**
+**面向科研者的 AI Scientist 论文/系统/基准策展清单**
 
-一份按研究闭环组织的策展清单，收录端到端 AI Scientist 系统、Co-Scientist 研究代理、可克隆运行的开源 Workbench、深度研究平台，以及基准、数据集与排行榜链接。条目附 arXiv、代码、Hugging Face Daily Papers 徽章与网站链接，按 News 记录更新节奏，接受 PR 投稿，单条收录标准为'一条优质条目胜过五条弱条目'。不提供可运行软件本身，定位为导航与追踪资源。
+按科研闭环（构思、发现、实验、写作、验证、知识）组织的 Awesome 清单，收录端到端 AI Scientist 系统、协作科学家 Agent、可克隆运行的开源科研平台、文献与深度研究工具，以及基准、数据集与排行榜。条目附论文（arXiv/Nature 等）、代码、Hugging Face Daily Papers 与网站链接，接受 PR 补充。清单本身不提供软件，安装与运行取决于各条目对应仓库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按 ideate/experiment/write/verify 研究闭环分类组织条目
-- 每条附 arXiv/Code/Daily Papers/Website 多重链接
-- 单设 Open-Source Workbenches 区块收录可本地运行平台
-- 接受 PR 持续更新，记录 News 变更
+- 按 ideate→discover→experiment→write→verify→knowledge 科研闭环分类组织
+- 收录约百个 AI Scientist/Co-Scientist 系统条目，附论文与代码链接
+- 设 Open-Source Workbenches 板块标注可本地克隆运行的平台
+- 条目关联 Hugging Face Daily Papers 徽章与社区讨论
 
 ## 适用场景
 
-- 调研科研自动化领域的系统与论文脉络
-- 挑选可本地部署的开源科研 agent 平台
-- 跟踪 AI for Science 相关基准与数据集
+- 调研自动化科研/自主发现方向的论文与系统
+- 寻找可克隆运行的科研 Agent 工作台
+- 为特定领域（化学/生物/材料）查找 co-scientist 工具
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: Awesome AI Scientist: end-to-end AI scientists, co-scientists and runnable workbenches, across the research loop of 
 > L5: > Papers, systems, benchmarks, datasets and leaderboards for AI that does science.
 > L19: ## Contents
+> L109: ## 🧰 Open-Source Workbenches
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ba1680b54502` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b342fe095812` · [字段定义](../../DATASET.md)*

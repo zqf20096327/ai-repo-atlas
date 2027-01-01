@@ -2,9 +2,9 @@
 
 ⭐ 635 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
 
-**本地优先的长视频 AI 切片与字幕校对工具，面向内容创作者**
+**本地优先的长视频切片与字幕校对审片桌面工具**
 
-本地运行的桌面/CLI 工具：从长视频（播客、直播回放、课程等）中自动提名高光片段并导出 9:16 竖版短视频，支持词级时间戳字幕校对（校正后锁定剪点）与离线审片（每版导出需重新批准）。机制包括 10 信号高光检测（ASR、直播聊天、B 站/抖音弹幕、YouTube 热度）、本地 VAD 验证词时间线、多段拼接、12 种动效字幕模板、EBU R128 响度母带，并可导出 Jianying 草稿/FCPXML/EDL。AGPL-3.0，无水印无账号；转录可选本地 ASR 或自带密钥的云服务。
+Electron 桌面应用与 CLI，面向播客/直播/课程等长视频创作者：导入本地文件或 YouTube/Bilibili/Twitch 等 URL，经本地词级转写加 10 类多模态信号（ASR、弹幕、直播聊天等）生成带传播分与理由的候选切片，支持多段拼接与 9:16 竖版重构；字幕更正锁定剪点，导出 FCPXML、剪映草稿、EDL、review.html 审片页及 shot-manifest.json；提供 16 工具 MCP server 与发布草稿桥。AGPL-3.0，无水印无账号。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 10 信号多模态高光检测（ASR + 直播聊天 + 弹幕导入 + 热度）
-- 字幕校正锁定剪点，新审片目录要求重新批准
-- 三个本地 CPU 友好 ASR 引擎（SenseVoice/Paraformer/FireRedASR2）及可选本地 Qwen3-ASR
-- 导出 Jianying/CapCut 草稿、FCPXML v1.10、CMX3600 EDL 与 shot-manifest.json
+- 10 信号多模态高光检测（ASR+弹幕+直播聊天+YouTube 热度图），输出传播分/开头钩子/理由
+- 字幕更正锁定剪点，新版导出需重新批准，离线 review.html 审片
+- 导出剪映草稿、FCPXML v1.10、CMX3600 EDL 与 shot-manifest.json v1.0
+- 16 工具零克隆 MCP server、24/7 监视文件夹与无头 CLI
 
 ## 适用场景
 
-- 把直播回放、播客、课程自动切成竖版短视频
-- 校正字幕时不破坏已确认的剪点与帧数
-- 离线对比两版导出并核对新版批准状态
-- 导出草稿或 EDL 交给专业剪辑软件继续加工
+- 把播客、直播回放切成竖版短视频并自动加字幕
+- 校对字幕时保持剪点与帧数不变并离线审片
+- 通过 MCP 让编码代理自动批量产出切片
+- 导出剪映/FCPXML 工程做后续精剪
 
 ## 场景标签
 
- · 领域:视频创作工具
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L108: 2. **Pick highlights**: Local word-level transcription (or import existing SRT/WebVTT) + 10-signal multimodal evid
-> L118:  Pick a transcription engine ② Pick an ASR engine — three local CPU-friendly tiers (SenseVoice / Paraformer / Fire
+> L9: # HotClip · Local video clipping and cut-locked caption review
+> L112: 2. **Pick highlights**: Local word-level transcription (or import existing SRT/WebVTT) + 10-signal multimodal evid
+> L107: - **Clips while you sleep**: 24/7 watch folder, durable task queue, headless CLI, and zero-clone 16-tool MCP serve
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `52576259ffe1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `de83c93d03b2` · [字段定义](../../DATASET.md)*

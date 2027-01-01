@@ -2,9 +2,9 @@
 
 ⭐ 302 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/open_asr_leaderboard) · 组织维护
 
-**ASR 模型公开评测排行榜：跨数据集对比语音识别准确率**
+**给研究者/开发者对比 ASR 模型在多数据集上准确率的评测榜单**
 
-维护 Open ASR Leaderboard 的评测代码：在 Hugging Face Hub 的公开基准（英语短音频、长音频、多语言、实体恢复等）上运行 ASR 模型转录并计算 WER/CER/RTFx，结果展示在托管于 hf-audio/open_asr_leaderboard 的 Gradio Space 上。评测通过 Hugging Face Jobs 在固定的 Docker 镜像与硬件（H200）上执行以保证可复现性；每个模型家族有独立镜像与 run_eval.py 入口，另含基准拟合检测脚本与私有集复评流程。使用者需具备 HF 账号、额度与存储桶。
+Hugging Face 官方的开放语音识别（ASR）评测榜单：通过 Gradio Space 展示各模型在英语短音频、长音频、多语言及实体恢复等基准上的 WER/CER/RTFx 结果。评测通过 HF Jobs 在固定的 Docker 镜像与统一硬件（H200）上运行以保证可复现性；模型作者可按贡献流程提交模型，维护者还会在私有测试集上追加评估。仓库提供各模型家族的评测脚本、数据集构建工具、评分 normalizer 及基准过拟合检测脚本，评测需 HF 账号、付费额度与存储桶。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖英语短/长音频、多语言（含中文按 CER 计分）与实体恢复等多类基准
-- 通过 HF Jobs + 固定 Docker 镜像保证评测可复现
-- 每个模型家族有独立的容器镜像与 run_eval.py 评测入口
-- 提供 benchmark_fitting 脚本检测模型是否过拟合测试集参考文本
+- 覆盖英语短/长音频、多语言（含中文 CER）与实体恢复等多类基准
+- 经 HF Jobs 在统一 Docker 镜像与 H200 硬件上运行以保证可复现
+- 提供每个模型家族的 run_eval.py 入口与可拉取的 OCI 容器镜像
+- 支持在评测后仅重打分（normalization 变更无需重跑推理）
 
 ## 适用场景
 
-- 为候选 ASR 模型在各公开基准上跑统一评测并对比 WER
-- 提交模型参与排行榜并接受私有测试集评估
-- 在归一化规则变更后对已有转录清单重新评分
+- 提交自己的 ASR 模型参与榜单评测
+- 本地复现某个模型在指定数据集上的 WER/RTFx 结果
+- 检测模型是否过拟合测试集参考文本
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: This repository contains the code for the Open ASR Leaderboard. The leaderboard is a Gradio Space that allows users 
 > L31: English short-form, English long-form, and multilingual evaluations use Hugging Face Jobs to guarantee reproducibil
+> L110: Each model family has a `run_eval.py` entry point, launched on HF Jobs by a `submit_jobs*.sh` script (e.g. `transf
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `399ddcf97e16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `14104d8c7c34` · [字段定义](../../DATASET.md)*

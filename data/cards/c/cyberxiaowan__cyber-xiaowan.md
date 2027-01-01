@@ -2,15 +2,15 @@
 
 ⭐ 430 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/cyberxiaowan/cyber-xiaowan) · [官网](https://xiaowanbuzai.com/?utm_source=github&utm_medium=repo_sidebar) · 个人维护 · 中文 README
 
-**给 Personal Agent 装的思考与决策外挂 Skill**
+**Personal Agent 的思考方法 Skill：帮你理顺决策、写作与商业判断**
 
-以 SKILL.md 加 references 形式分发的个人 Agent Skill 包：沉淀一套判断与思考方式，支持形成判断、内容写作改稿、澄清事实与感受、搭建问题结构、业务判断及诊断资料整理等协作姿态。安装器检测本机 Claude Code、Codex、Qoder、Cursor、Grok Build 等 skill 目录并写入，兼容文本 Bot 的 ZIP 导入；不含读取私有消息或自动发帖的脚本，隐私边界与渐进式加载规则写在其核心文件中。另提供零依赖的实验性桌宠模式。
+以 Skill 形式分发的个人思考助手：把作者公开提炼的系统思考、判断原则与表达方式沉淀为 SKILL.md 与 references 下的渐进式加载规则，安装到 Claude Code、Codex、Cursor、Qoder、Grok Build 等 Agent 宿主的 skill 目录后，用自然语言对话完成形成判断、写作改稿、问题澄清、业务诊断资料整理等任务。通过 npx 一行安装，含实验性桌宠模式与可选本地排盘工具；不拥有作者私人记忆，处理敏感材料前需用户确认。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- npx 一行安装，自动检测 7 类宿主的 skill 目录并备份旧版
-- Witness/Clarify/Audit/Architect/Act 五种协作姿态按需路由
-- 规则渐进式加载：通用判断在 SKILL.md，场景细则在 references/
-- 实验性桌宠模式，零依赖本地运行，随 Codex/DSH 会话事件点亮
+- npx github:cyberxiaowan/cyber-xiaowan 一行安装，自动检测多个宿主 skill 目录
+- 五种协作姿态路由（Witness/Clarify/Audit/Architect/Act），规则按场景渐进加载
+- 一次安装兼容 Claude Code、Codex、Qoder、Cursor、Grok Build 等宿主
+- 提供打包 Skill ZIP 供无 npx 环境或纯文本 Bot 使用
 
 ## 适用场景
 
-- 脑子里的想法或业务问题理不顺时让 Agent 帮我梳理并给判断
-- 写长文、公众号或内容改稿时获得点评与结构调整
-- 准备咨询诊断前生成标准化的资料包
+- 脑子里有件乱事时让 Agent 陪我梳理、区分事实与解释
+- 写公众号长文或做内容时获得点评与改稿
+- 做品牌、营销、业务决策前让 Agent 给出有依据的判断
+- 预约咨询前整理标准化诊断资料包
 
 ## 场景标签
 
-`AI 写作` `提示工程` · 领域:Agent 开发
+`AI 助手` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L22: > 面向 **Personal Agent（Grok Bot / Antigravity 等）** 以及 **Codex、Claude Code、Cursor、Qoder** 等环境。她不拥有小晚的私人记忆，也不会冒充小晚本人，但
-> L65: > **小提示**：赛博小晚 3.0 是纯粹的**思考与决策主脑**（不自带读取私有消息或自动发帖的脚本）。把她装进你的 Agent，再配合你自己的飞书、日历、笔记或浏览器工具一起用，大脑和手脚就齐了。
-> L131: 详细规则采用渐进式加载：通用判断写在 `SKILL.md`，对话、商业判断、隐私和诊断资料整理分别放在 `references/` 中，只在相关场景读取。
+> L49: 我认为接下来就是 Personal Agent 的时代。我希望大家手里的 Agent 更轻一点、更聪明一点：你想做的各种事情、脑子里的需求，直接丢给它就好，让它作为另一个外挂大脑，帮你把各种东西梳理顺。
+> L57: > 面向 **Personal Agent（Grok Bot / Antigravity 等）** 以及 **Codex、Claude Code、Cursor、Qoder** 等环境。她不拥有小晚的私人记忆，也不会冒充小晚本人，但
+> L63: - **形成判断**：给出当前最有依据的结论，指出决定性的原因；重要信息不足时，明确补什么或怎样验证。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ec1cb56f465c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `907c15180f4e` · [字段定义](../../DATASET.md)*

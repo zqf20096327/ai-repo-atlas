@@ -2,9 +2,9 @@
 
 ⭐ 383 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
 
-**自托管 AI 网关：私有 RAG、自然语言数据访问与工具调用代理**
+**自托管 AI 网关：统一入口提供 RAG、自然语言查数与 agent**
 
-ORBIT（Open Retrieval-Based Inference Toolkit）是一个自托管的 AI 网关，将数据库、文档与 API 接入统一的 OpenAI 兼容端点，提供 RAG 检索（混合检索与重排序）、MCP 工具调用代理与自然语言查询 SQL/NoSQL 能力。内置管理面板（API 密钥、用户、审计日志、SSO、配额、预算告警），支持本地（Ollama/llama.cpp）与托管模型，可空气隔离部署。自身数据可存 SQLite/PostgreSQL/MongoDB。Apache 2.0 许可，无付费分层。
+ORBIT（Open Retrieval-Based Inference Toolkit）以 Docker 镜像或源码包形式部署，对外暴露 OpenAI 兼容端点，将文件、SQL/NoSQL、向量库与 API 通过 YAML 适配器接入检索（含混合检索与重排），并支持 MCP 工具调用与多模型并行对比。内置管理面板提供 API key、用户、SSO、审计日志、预算与用量监控；数据存储支持 SQLite/PostgreSQL/MongoDB 三种后端。可本地推理（捆绑 Ollama 或 llama.cpp）或接入托管模型 API。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ORBIT（Open Retrieval-Based Inference Toolkit）是一个自托管的 AI 网关
 
 ## 能力要点
 
-- 统一 OpenAI 兼容端点，支持本地或托管模型与 provider 回退
-- YAML 配置适配器接入文件、SQL、NoSQL、向量库与 API，含混合检索与重排序
-- 内置管理面板：API 密钥、用户、审计日志、SSO、PII 检测、预算告警
-- MCP 工具调用、A2A 代理协调与自动技能路由
+- OpenAI 兼容单一端点，支持本地与托管模型及 provider 回退
+- YAML 适配器连接文件、SQL、NoSQL、向量库与 API，含混合检索与重排
+- 管理面板集成 API key、SSO、审计日志、预算告警与用量监控
+- MCP 工具调用与 A2A 多 agent 协调
 
 ## 适用场景
 
-- 在自己的基础设施（含空气隔离环境）上运行私有 RAG 问答
-- 用自然语言查询公司 SQL/NoSQL 数据库和文档
-- 为团队部署带 SSO、审计与预算控制的 LLM 网关
-- 将 MCP 工具接入代理并按请求路由到专门技能
+- 在企业自有基础设施上用自然语言查询数据库和文档
+- 为内部应用提供带密钥管理与审计的统一 LLM 网关
+- 离线/隔离环境用本地模型部署 RAG 与 agent 服务
+- 同时对比多个模型的回答并对多数据源做交叉分析
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `74dc9d5a60fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `fb685c691947` · [字段定义](../../DATASET.md)*

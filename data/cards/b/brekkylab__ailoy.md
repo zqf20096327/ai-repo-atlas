@@ -2,9 +2,9 @@
 
 ⭐ 345 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/brekkylab/ailoy) · [官网](https://ailoy.co) · 组织维护
 
-**三语言内置 microVM 沙箱的开源 agent SDK**
+**给开发者的开源 agent SDK，内置每 agent 专属 microVM 沙箱**
 
-Ailoy 是面向 Python、Node.js 与 Rust 的开源模型无关 agent SDK：SDK 在宿主机运行 agent 循环，配套 virtx 为每个 agent 提供独立 Linux microVM（基于 krun，无需 Docker），agent 可在其中安装软件、写代码、经 Vulkan 使用宿主 GPU 并持久化文件。模型接入默认走 Claude Code、Codex、Gemini CLI 登录，或经 API key 调用；0.3 版与 0.2 不兼容，API 仍处变动期，沙箱内不支持 CUDA，宿托管自动扩缩场景需另行选择。
+Ailoy 是面向 Python、Node.js 和 Rust 的开源、模型无关 agent SDK，把 agent 循环与沙箱合并在一个库中：每个 agent 获得由 virtx（基于 krun）运行的独立 Linux microVM，可在其中安装软件、写代码、使用 GPU 与保存文件，无需 Docker 或守护进程。默认通过 Claude Code、Codex、Gemini CLI 登录态调用模型，也可用 API key 或 Bedrock/OpenRouter/自建后端。支持 agent loop、shell 与文件工具、MCP、skills 与记忆；GPU 通过 Vulkan 暴露（沙箱内不支持 CUDA）。0.3 起 API 与 0.2 不兼容。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ Ailoy 是面向 Python、Node.js 与 Rust 的开源模型无关 agent SDK：SDK 
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每个 agent 获得独立 Linux microVM 沙箱，无需 Docker 与守护进程
-- Python/Node.js/Rust 三语言共用同一套 builder 与运行循环，源自同一 Rust 核心
-- 支持 Claude、GPT、Gemini 经 CLI 登录运行，无需 API key；也支持 API key 与 OpenRouter、Bedrock、自建服务后端
-- VM 经 Vulkan 使用宿主 GPU，agent 可在沙箱内运行 ML 模型
+- 每个 agent 独享 Linux microVM 沙箱，基于 virtx/krun，无需 Docker
+- Python/Node.js/Rust 三语言同一 API，源自一个 Rust 核心
+- 默认用 Claude/Codex/Gemini CLI 登录态运行，自有套餐无需 API key
+- 支持 MCP、skills、记忆，沙箱 GPU 走 Vulkan
 
 ## 适用场景
 
-- 为 agent 提供隔离沙箱来安装软件和执行自写代码
-- 在已有 Claude 或 ChatGPT 订阅下无需 API key 运行 agent
-- 让 agent 在沙箱 GPU 上分割视频或运行语音模型
-- 用统一 API 在三种语言中构建工具调用 agent
+- 让 agent 在隔离 VM 里安装软件并自主写代码执行
+- 在自有 Claude/ChatGPT/Gemini 订阅上跑 agent 而不买 API key
+- 在沙箱 GPU 上运行 SAM3、TTS 等 ML 模型的 agent 示例
+- 构建需要文件持久化与通用计算环境的 agent
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0582ea90a66b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e20386f80a3c` · [字段定义](../../DATASET.md)*

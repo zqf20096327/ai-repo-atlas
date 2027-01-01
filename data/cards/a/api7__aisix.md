@@ -2,9 +2,9 @@
 
 ⭐ 258 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/api7/aisix) · [官网](https://api7.ai/ai-gateway) · 组织维护
 
-**面向平台团队的 Rust LLM/AI agent 网关，统一代理各模型厂商**
+**面向平台团队的 Rust LLM 网关：统一 API 管理多模型流量**
 
-以单个二进制运行的 Rust 原生 AI 网关，在 OpenAI、Anthropic、Gemini/Vertex、Bedrock、Azure OpenAI、DeepSeek 等上游前提供统一的 OpenAI 兼容 API。功能覆盖路由与故障转移、限流、护栏、缓存、入站认证（API key/OIDC/JWT）、MCP 与 A2A 网关及可观测性导出。配置通过 resources.yaml 声明式管理，SIGHUP 热重载，或接 etcd 做多副本集群；商业控制面为独立的 Enterprise/Cloud 产品。
+以单二进制形式运行的 Rust 网关，在 OpenAI、Anthropic、Gemini/Vertex、Bedrock、Azure OpenAI、DeepSeek 等上游模型前提供统一的 OpenAI 兼容 API，并在中间层实现路由与故障转移、限流、护栏、缓存、可观测性等治理能力。配置通过单个 resources.yaml 声明并支持 SIGHUP 热重载，多副本集群可改用 etcd。开源版为 Apache-2.0，无控制面板；商业版 AISIX Enterprise/Cloud 提供集中管理、预算、审计与仪表盘。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 五类原生适配器：openai/anthropic/bedrock/vertex/azure-openai
-- 六种路由策略与 ensemble 模型（多模型并发+judge 合成）
-- MCP 网关与 A2A agent 网关，含网关持有的凭据管理
-- 护栏支持关键词/PII/Presidio/Lakera/Bedrock Guardrails 等
+- 统一 OpenAI 兼容 API，通过五类原生适配器桥接多种上游协议
+- 六种路由策略（round_robin/consistent_hash/failover/least_cost/least_latency/least_busy）与集成模型、语义路由
+- MCP 网关与 A2A agent 网关：代理 MCP 服务器与 A2A agent 并改写端点
+- 声明式 resources.yaml 配置，SIGHUP 热重载或 etcd 集群模式
 
 ## 适用场景
 
-- 用统一的 OpenAI 兼容端点接入多个模型厂商并按策略路由
-- 为 LLM 流量集中配置限流、护栏与响应缓存
-- 在网关层代理 MCP 服务器与 A2A agent 并管控访问
-- 导出 Prometheus 指标与 OTLP 追踪做流量观测
+- 为平台团队提供模型流量的统一路由、限流与护栏控制点
+- 在不改代码的情况下让 OpenAI 或 Claude SDK 切换底层模型
+- 代理并治理 MCP 服务器与 A2A agent 的访问
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: **One OpenAI-compatible API in front of every model.** Route, govern, secure, cache, and
-> L26: gateway puts a single, OpenAI-compatible API in front of every LLM provider — OpenAI,
+> L25: **AISIX OSS** is the open-source product built around the Rust-native AISIX gateway. The
+> L29: traffic, with first-class SSE streaming and low gateway overhead.
 > L101: - **One API, every model.** Speak the OpenAI *or* Anthropic wire format in; the gateway
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `880f5037dc1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e132879cec5f` · [字段定义](../../DATASET.md)*

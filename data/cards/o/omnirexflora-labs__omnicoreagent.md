@@ -2,9 +2,9 @@
 
 ⭐ 256 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) · [官网](https://docs-omnicoreagent.omnirexfloralabs.com/) · 个人维护
 
-**给开发者治理无人值守 agent 的 Python 运行时**
+**给开发者的治理式 Python agent 运行时：策略检查、崩溃恢复、全程留痕**
 
-面向开发者的 Python agent 运行时，围绕无人值守场景提供治理机制：每次工具调用前按 allow/ask/deny 策略检查，按步与按调用做检查点使运行可在 SIGKILL 后恢复且不自动重放非幂等调用，所有步骤留痕并可导出 ATIF v2.0、OTLP、LangSmith、Opik、JSONL。支持预算限额（美元/令牌/调用/沙箱秒）、Docker/E2B/Modal 等沙箱执行、MCP 服务器接入、子代理、目标型长任务、OmniServe REST/SSE 服务。需 Python 3.12-3.14。
+一个 Python agent 运行时，面向需要在无人值守场景下受控运行的 agent：每次工具调用前按 allow/ask/deny 策略检查，模型调用前冻结预算，每步落检查点，崩溃后可恢复且不自动重放非幂等调用。支持 MCP 工具目录、沙箱执行（Docker/E2B/Modal 等）、子 agent、后台任务、长期目标与遥测导出（ATIF v2.0/OTLP/LangSmith/Opik）。需要 LLM API key，Python 3.12–3.14；默认策略拒绝宿主机 shell 命令。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 每次工具调用前经策略检查（allow/ask/deny），决策记录策略哈希
-- 按步检查点使运行可在崩溃后恢复，不自动重放非幂等调用
-- 美元/令牌/调用数/沙箱秒多级预算，模型调用前预扣估算成本
-- Python 函数与 MCP 服务器（stdio/SSE/HTTP/OAuth）统一工具目录
+- 每次工具调用前经 allow/ask/deny 策略门控，决策带策略哈希
+- 逐步检查点与崩溃恢复，中断的非幂等调用不自动重放
+- 美元/令牌/调用/沙箱时长多维预算限额，调用前冻结估算成本
+- 轨迹导出 ATIF v2.0、OTLP、LangSmith、Opik、JSONL
 
 ## 适用场景
 
-- 让 agent 执行涉及付款/退款等敏感操作并要求人工审批
-- 在 CI 中以 headless 模式跑修复测试类任务并留轨迹
-- 构建需在崩溃后从检查点续跑的后台 agent
-- 为团队提供带鉴权与预算的 agent REST/SSE 服务
+- 无人值守 agent 涉及支付等敏感操作时强制人工审批
+- 长周期任务按目标推进，崩溃后从检查点继续
+- 生产环境中给 agent 设预算与沙箱并全程留痕
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L24: OmniCoreAgent is a Python agent runtime. When it resumes the run, it doesn't repeat that call on its own. It tells 
-> L118: |**Tools & MCP**|Python functions and MCP servers (stdio, SSE, streamable HTTP, OAuth) in one catalog; parallel ba
-> L130: |**OmniServe**|`omniserve run --agent agent.py` exposes REST and SSE endpoints for runs, approvals, budgets, backg
+> L49: - **Checks each tool call before it runs:** allow it, ask a person, or deny it.
+> L60:  How a run works: your app calls OmniCoreAgent, which checks every tool call against a policy, with budgets and san
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1b40d18da6b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e3f614bbdea5` · [字段定义](../../DATASET.md)*

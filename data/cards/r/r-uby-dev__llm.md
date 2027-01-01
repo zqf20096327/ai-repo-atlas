@@ -1,10 +1,10 @@
 # r-uby-dev/llm
 
-⭐ 138 · Ruby · MIT · 推送 2026-12-31 · [GitHub](https://github.com/r-uby-dev/llm) · 个人维护
+⭐ 138 · Ruby · MIT · 推送 2026-12-31 · [GitHub](https://github.com/r-uby-dev/llm) · 个人维护 · 中文 README
 
 **面向系统程序员的 Ruby agentic 运行时**
 
-以 Ruby 标准库为默认依赖的 agent 运行时，提供 LLM::Agent 工具循环管理（重试与工具调用预算）、异常就地回报、中断恢复（LLM.interrupt）、文件系统记忆持久化、上下文压缩器与追踪器扩展点，以及流式输出接口。并发/并行工具执行可在 Ractor、Kernel.fork、Thread、Fiber、Async 间一行切换。内置 eval 评测框架与 CLI runner，按需加载内置工具（如 git 工具集），支持 MCP 与 A2A 工具接入，声明支持 14+ 提供商。需 Ruby4+ 与 JSON v3。
+r.uby.dev 旗下的 agentic 运行时项目，使用 Ruby 编写，定位为面向系统程序员的 agent 运行环境。README 目前内容较简略，仅含项目简介、多语言文档入口（英文/简体中文）、徽章、赞助者与 MIT 许可证信息；主题标签显示其涉及 a2a（agent2agent）协议、LLM agent 与 LLM 框架等方向。具体安装方式与功能细节在可见 README 中未给出。
 
 ## 筛选速览
 
@@ -13,34 +13,31 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 工具循环内建重试预算、工具调用预算与异常就地回报机制
-- 并发/并行工具执行可在 Ractor/Kernel.fork/Thread/Fiber/Async 间一行切换
-- 内建 eval 框架与 runner，输出文本与 JSON 报告
-- 支持 MCP、A2A 及提供商 server-side 工具，默认仅依赖 Ruby 标准库
+- 以 Ruby 语言实现的 agentic runtime
+- 主题标签包含 a2a/a2a-client（agent2agent 协议）
+- 提供英文与简体中文文档入口
+- MIT 许可证
 
 ## 适用场景
 
-- 用 Ruby 编写带工具循环与预算控制的 agent
-- 为 agent 编写 eval 评分并生成分析报告
-- 通过 MCP/A2A 接入远程工具服务
-- 在 Rack/Rails 应用中嵌入 agent 能力
+- 在 Ruby 项目中运行 agent
+- 使用 agent2agent（A2A）协议进行互操作
 
 ## 场景标签
 
-`模型评测` `Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 框架
 
 ## 证据(README 行号)
 
-> L17: > An agentic runtime for system programmers - in Ruby.
-> L74: The
-> L125: An eval is like a unit test but for your agent. The runtime
+> L13: An agentic runtime.
+> L23: MIT License
 
 ## 星数曲线
 
@@ -56,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `efaf1e87fb1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `60ec46a76e55` · [字段定义](../../DATASET.md)*

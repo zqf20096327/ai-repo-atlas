@@ -2,9 +2,9 @@
 
 ⭐ 1,182 · Java · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · [官网](https://reachai.w8123.com:9443/) · 组织维护 · 中文 README
 
-**让企业业务系统快速接入 AI 智能体的开发底座**
+**给企业业务系统接入 AI 智能体的开源开发平台**
 
-ReachAI 是面向 ERP、CRM、OA、eHR 等已有业务系统的企业级智能体开发底座，提供 Java/Spring Boot 后端与六语言 SDK（Java、C#、Python、Node.js、Go、PHP）及前端嵌入与页面操控组件。AI 以员工身份调用业务方法、操作页面，沿用原系统权限与事务；关键写操作支持参数冻结、人工审批与幂等防重。内置 Workflow 编排、流程进化、Skill 沉淀与统一运营监管。部署支持预构建镜像一条命令安装，或源码启动（JDK 17 + Maven + Node.js 20+）。
+ReachAI 是面向 ERP、CRM、OA、eHR 等业务系统的企业级智能体开发平台，开源可自部署。核心机制：六语言后端 SDK 复用原系统登录态、数据权限与事务；前端 Page Bridge 显式注册 AI 可执行的页面动作；透传员工身份、原系统保留最终鉴权；关键写操作支持参数冻结、人工审批与幂等防重；提供 Workflow 编排、Skill 沉淀与运营监管中心。平台服务端采用 Apache 2.0 含商业附加条款，组织内部免费，商业交付需另行授权。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ReachAI 是面向 ERP、CRM、OA、eHR 等已有业务系统的企业级智能�
 
 ## 能力要点
 
-- 六语言后端 SDK 与前端页面操控组件（Embed Chat SDK、Page Bridge）
-- 透传员工身份，原系统保留最终鉴权，写操作支持审批与防重
-- Agent 探新→Workflow 固化→Skill 沉淀的演进闭环
-- 平台 MCP 对接 Codex、Claude Code 等工具自动改造业务系统
+- 六语言 SDK（Java/C#/Python/Node.js/Go/PHP）接入原业务代码、权限与事务
+- Page Bridge 显式注册筛选、跳转、填表动作，驱动业务页面交互
+- 写操作支持参数冻结 + 人工审批 + 幂等防重，全程 Trace 可回溯
+- Agent 探新 → Workflow 固化 → SKILL.md 沉淀的演进闭环
 
 ## 适用场景
 
-- 给存量 ERP/CRM 系统嵌入 AI 助手查数据、办业务
-- 让 AI 以员工权限操作业务页面并保留审计记录
-- 对关键写操作接入人工审批与幂等防重
-- 用运营中心统计各部门员工的 AI 使用情况
+- 在 ERP 页面嵌入助手，按员工权限查库存、建单
+- 让员工用 Codex、Claude Code 等工具以本人身份办理业务
+- 对新建客户等关键写操作开启审批与防重
+- 按部门/员工/工具统一监管 AI 调用与 Token 费用
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ ReachAI 是面向 ERP、CRM、OA、eHR 等已有业务系统的企业级智能�
 
 ## 证据(README 行号)
 
-> L5:  面向 ERP、CRM、OA、eHR、工单、商城等已有与在研系统的开源企业级智能体开发底座。
+> L5:  面向 ERP、CRM、OA、eHR、工单、商城等系统的企业级智能体开发平台。平台开放源码，组织内部自用免费，商业交付需另行授权。
 > L67: ReachAI 把智能体内核、模型网关、知识检索、隔离沙箱、身份透传、写操作审批与页面操控全部封装为标准组件，开发者不用从零拼装 AI 基础设施：
 > L71: |**后端接入 SDK（6 语言 · MIT）**|Java（Spring Boot 2/3 Starter）、C#、Python、Node.js、Go、PHP；老系统支持 OpenAPI / Postman / HAR 零代码导
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f759df94bd71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d1edd8e88a50` · [字段定义](../../DATASET.md)*

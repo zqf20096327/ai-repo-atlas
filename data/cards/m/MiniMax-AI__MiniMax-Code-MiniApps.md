@@ -2,9 +2,9 @@
 
 ⭐ 114 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
 
-**MiniMax Code 桌面应用的社区 MiniApp 插件目录（104 个）**
+**MiniMax Code 桌面应用的社区 MiniApp 插件目录仓库**
 
-MiniMax Code 桌面应用官方社区仓库，聚合以 MiniMax Plugin 形式打包的 MiniApp 插件，按作者目录组织，共收录 104 个应用并分为官方精选、Agent 协作、代码/DevOps、创意/写作、桌面陪伴等 6 类。每条插件附源文件与使用说明，用户可下载后手动安装进 MiniMax Code，或以源码为起点开发自己的插件；仓库通过 pull request 接受社区贡献。架构上插件运行于桌面宿主的 Electron 界面与 Node.js 运行时，通过权限桥接调用 Agent、MCP 服务器与 Connector。
+面向 MiniMax Code 桌面应用的官方社区仓库，收录 106 个以 MiniMax Plugin 形式打包的 MiniApp 插件，按官方精选、Agent 协作、代码/Git/DevOps、创意、写作效率、模型配置等类别组织，每个插件附源文件与使用说明。社区成员通过 pull request 投稿插件，用户下载后在 MiniMax Code 中手动安装。插件运行在桌面宿主的四层架构上（宿主桥与权限、Chromium 展示面、Node.js 运行时、MCP/Connector 接入）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ MiniMax Code 桌面应用官方社区仓库，聚合以 MiniMax Plugin 形式打
 
 ## 能力要点
 
-- 104 个插件按 6 大类别组织，含官方与社区贡献插件
-- 插件以 MiniMax Plugin 打包，含源文件与安装说明
-- 架构覆盖 Electron 界面、Node.js 运行时、MCP/Connector 接入与权限管理
-- 以 pull request 接受社区贡献
+- 收录 106 个社区贡献的 MiniApp 插件，按 6 个类别组织
+- 插件可调用 MCP servers、第一方插件与宿主权限体系
+- 采用 Electron 宿主 + Chromium 界面 + Node.js 运行时的四层架构
+- 每个插件附完整源文件，可作二次开发起点
 
 ## 适用场景
 
-- 为 MiniMax Code 桌面应用查找并安装所需插件
-- 下载插件源码作为起点开发自己的 MiniApp
-- 为垂直行业工作流构建专业 IDE 式插件界面
+- 为 MiniMax Code 桌面端查找并安装社区插件
+- 参考插件源码开发自己的 MiniApp 并投稿
+- 在专业工作流中接入 Agent 能力同时保留人工审核
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:AI 应用生态/插件分发
 
 ## 证据(README 行号)
 
 > L5: The official community repository for **MiniApps built for the MiniMax Code desktop app**. Discover useful tools, pl
-> L39: A MiniApp is a MiniMax Plugin running inside the MiniMax Code desktop host across four cooperating layers:
+> L11: This repository is open to the community: anyone can contribute a MiniApp plugin by opening a pull request. MiniApp
 > L41: - **Host bridge & permissions:** The Host manages Electron surfaces, on-demand Node process lifecycle, loopback aut
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `144f5dbc8e66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `81eee07296f7` · [字段定义](../../DATASET.md)*

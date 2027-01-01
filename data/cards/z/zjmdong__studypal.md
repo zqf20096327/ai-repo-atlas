@@ -2,9 +2,9 @@
 
 ⭐ 212 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zjmdong/studypal) · 个人维护 · 中文 README
 
-**看纸面手指位置、语音提问给步骤提示的多模态 AI 学习伙伴**
+**面向学生：指尖指纸面提问，即时给出步骤提示的多模态 AI 家教**
 
-面向纸笔学习的桌面应用：摄像头检测纸面并透视校正，追踪指尖，按住某一步 1.5 秒后语音提问，获得针对该步骤的简短口播提示而非完整答案。唤醒词与语音端点检测离线运行，数学公式以 KaTeX 渲染并按教学口吻朗读；内置长期记忆板记录薄弱点与学习偏好，支持照片/PDF 读取、项目分组与本地数据库存储。仅问题所需内容发送至模型服务，摄像头与麦克风数据在本机处理。提供 macOS（Apple Silicon）与 Windows 安装包，可从源码构建。
+一款桌面端多模态 AI 学习伙伴：摄像头检测并展平纸面、追踪指尖，按住 1.5 秒后语音提问，返回针对该步骤的简短语音提示而非完整答案。支持离线双语唤醒词、PDF/照片读取、KaTeX 数学渲染与口语化公式朗读，并长期记录学习者的薄弱点与偏好（本地数据库与本地向量检索，仅必要内容发送至模型服务）。提供 macOS（Apple Silicon）与 Windows x64 安装包，也可从源码构建，需自备模型服务 API key。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 指尖指向纸面步骤 + 语音提问，输出针对性提示而非完整答案
-- 离线唤醒词（可自定义训练）与语音端点检测
-- 长期记忆板记录卡点与学习偏好，可编辑导出
-- KaTeX 公式渲染与教师口吻的语音朗读
+- 摄像头纸面检测（ONNX+OpenCV）与指尖追踪的点选提问交互
+- 离线唤醒词检测（可自定义录制五个样本训练）
+- 本地记忆系统：关键词与设备端向量（multilingual E5）混合检索
+- Rust 模块化 harness：上下文、工具、记忆、模型客户端分离
 
 ## 适用场景
 
-- 写作业卡在某一步时口头提问获取提示
-- 把整份 PDF 讲义或照片交给 AI 逐页讲解
-- 按科目组织学习项目并追踪自己的薄弱环节
+- 在纸质作业上指着卡住的步骤要提示
+- 口语向 AI 家教提问数学/物理/化学问题
+- 上传 PDF 讲义按需精读相关页面
 
 ## 场景标签
 
-`语音 Agent` `多模态` `语音识别` `Agent 记忆` · 领域:Agent 开发
+`语音 Agent` `多模态` `目标检测` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: A nonintrusive multi-modal AI tutor that looks at the paper you are working on.
-> L27: Most AI homework helpers want you to type the whole problem or photograph the page and wait for a full solution. St
-> L91: 3. Open **Settings → API** and enter your API key (or set the `DEEPSEEK_API_KEY` user environment variable), then c
+> L28: Most AI homework helpers want you to type the whole problem or photograph the page and wait for a full solution. St
+> L101: **Requirements:** Windows 10/11 (x64) · macOS 13+ (Apple Silicon) · a webcam (a 1080p USB camera like the Logitech
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `512c105b8da3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c04ac0da205d` · [字段定义](../../DATASET.md)*

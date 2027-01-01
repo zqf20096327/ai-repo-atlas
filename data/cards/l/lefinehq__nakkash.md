@@ -2,35 +2,35 @@
 
 ⭐ 232 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lefinehq/nakkash) · [官网](https://nakkash.lefine.ai) · 组织维护
 
-**面向 AI agent 的可编程动态图形与视频渲染引擎**
+**面向 AI agent 的 JSON 驱动动态图形与视频渲染引擎**
 
-以 Rust 编写的视频/动态图形渲染引擎：场景以 JSON 数据描述，引擎逐帧计算并原生输出 H.264/HEVC/ProRes/AV1，无需浏览器。为 agent 工作流设计——一行改动即可重渲染、`nakkash check` 以数字逐条报告问题及修复。提供 Claude Code/Codex 等 agent 技能（标题、影片、数据图表、音效等 6 个 skill）、TypeScript SDK（Bun/Node 22+），并可部分导入 .aep/.prproj/.fcpxml/Lottie 等既有工程格式。面向使用 agent 生成视频的开发者与动效设计师。
+用 Rust 编写的可编程动态图形/视频引擎：场景以 JSON 数据描述，逐帧计算并原生渲染，输出 H.264/HEVC/ProRes/AV1，无需浏览器或时间线。为 agent 工作流设计：单行改动、check 命令逐项返回错误、contact sheet 供 agent 查看；提供面向 Claude Code 及读取 .agents/skills 的 agent 的技能安装命令，以及 TypeScript SDK 支持参数化场景。安装途径含 crates.io、GitHub Releases 预编译二进制、源码构建与 Colab 笔记本；从 AE/PR/FCP 等项目文件的导入为部分兼容。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 场景即 JSON 数据，改一行重渲染出新视频
-- check 机制以逐条数字报告问题与修复，供 agent 闭环迭代
-- 原生渲染引擎输出 H.264/HEVC/ProRes/AV1，无需浏览器
-- 支持导入 .aep/.prproj/.fcpxml/.mogrt/Lottie 等格式（部分兼容）
+- JSON 场景文件一行改动即可重新渲染生成视频
+- nakkash check 逐项返回错误、contact sheet 提供帧预览，形成 agent 迭代回路
+- 原生渲染支持 H.264/HEVC/ProRes/AV1 输出与浮点合成、真实运动模糊
+- 可导入 .aep/.prproj/.fcpxml/.motn/.drp/.mogrt/Lottie 等文件（部分兼容并报告遗漏项）
 
 ## 适用场景
 
-- 让 agent 根据简报生成产品发布短片
-- 从 JSON 模板批量生成标题卡、字幕条、竖版社交短视频
-- 把小数据表转成图表影片
-- 复用 After Effects 等工程的既有素材转成场景
+- 让编码 agent 根据简报生成产品发布视频或标题卡
+- 同一 JSON 模板批量产出多个版本的视频
+- 9:16 竖版社交媒体短视频的自动化生成
+- 把小型数据表转为图表视频
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **Motion graphics from a JSON file. Built for AI agents, open source, written in Rust.**
-> L79: - **Made for agents.** One-line edits, checks that answer in numbers, and no frames to look at.
-> L40: nakkash skill install --to claude-project   # Claude Code
+> L35: ## Use it with your agent
+> L79: - **Made for agents.** One-line edits, checks that answer in numbers, and one sheet to look at.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `f0a5fee9cd60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `6557d70088b8` · [字段定义](../../DATASET.md)*

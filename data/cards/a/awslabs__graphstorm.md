@@ -2,9 +2,9 @@
 
 ⭐ 462 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/awslabs/graphstorm) · 组织维护
 
-**面向ML科学家的十亿级图机器学习框架**
+**为 ML/数据科学家在十亿级图上训练部署图机器学习模型**
 
-面向企业级图的图机器学习框架，简化在十亿节点/边规模图上开发与部署 GML 模型。内置模型集合可用单条命令训练无需写代码；提供大量配置项自定义模型实现与训练管线；另有编程接口以分布式方式训练用户自定义模型。依赖 PyTorch 1.13+、DGL 1.0+、transformers 4.3.0+、Python 3.8+；训练推理支持 CPU 或 NVIDIA GPU；分布式训练推荐 Amazon SageMaker AI。README 提供 OGB arxiv 节点分类与链接预测快速上手示例。
+面向工业级图的图机器学习（GML）框架，支持数十亿节点/边的建模。提供内置 GML 模型集合，可用单条命令完成训练与推理而无需写代码；同时提供大量配置项定制模型实现与训练流程，并开放编程接口以分布式方式训练自定义模型。兼容 Python 3.8+，依赖 PyTorch 1.13+、DGL 1.0+、transformers 4.3.0+；README 注明 DGL 官方 wheel 索引已不可用，用户需自行获取匹配的 DGL 构建。支持 CPU 或 NVIDIA GPU，推荐配合 Amazon SageMaker AI 做分布式训练。
 
 ## 筛选速览
 
@@ -15,20 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单命令 GML 模型训练与推理
-- 支持十亿级节点/边的分布式训练与推理
-- 内置 GML 模型集合，并提供自定义模型分布式训练接口
-- 开箱即用的 AWS 集成（SageMaker）
+- 单命令完成 GML 模型训练与推理
+- 支持十亿级节点/边图的分布式训练与推理
+- 提供内置模型集合与自定义模型编程接口
+- 开箱即用的 AWS 集成
 
 ## 适用场景
 
-- 在十亿级工业图上训练 GNN 做节点分类
-- 训练 RGCN 模型进行链接预测
+- 在工业级大图上做节点分类或链接预测
+- 不写代码、用单条命令训练 GNN 模型
+- 用 SageMaker 起分布式 GNN 训练集群
 - 生成节点嵌入用于相似度查询
 
 ## 场景标签
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: GraphStorm is an enterprise-grade graph machine learning (GML) framework designed for scalability and ease of use.
+> L12: GraphStorm provides a collection of built-in GML models and users can train a GML model
 > L21: - Distributed training/inference on industry-scale graphs (billions of nodes/edges)
-> L129: title = {GraphStorm: All-in-one Graph Machine Learning Framework for Industry Applications},
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4f0eeaa3549c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4fd335ae864e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 340 · Python · 推送 2026-12-31 · [GitHub](https://github.com/qianlima-lab/awesome-lifelong-llm-agent) · [官网](https://arxiv.org/abs/2501.07278) · 组织维护 · 中文 README
 
-**LLM Agent 终身学习论文与资源清单（TPAMI 综述配套）**
+**面向 LLM agent 终身学习研究者的论文与资源清单**
 
-qianlima-lab 团队为 TPAMI 2026 综述《Lifelong Learning of Large Language Model based Agents: A Roadmap》维护的配套论文清单。按综述框架将收录论文组织在 Perception、Memory、Action 三大模块下，并细分单模态/多模态感知、工作/情景/语义/参数化记忆、工具/网页/游戏环境动作、检索与推理等子类，每条列出论文标题、发表场所与日期。另提供中文版 README，并关联其 LifelongAgentBench 基准（含论文、源码与数据集）。
+作为 TPAMI 2026 综述论文《Lifelong Learning of Large Language Model based Agents: A Roadmap》的配套仓库，收录 LLM agent 终身学习（又称持续学习、增量学习）的论文资源，按综述提出的感知（Perception，含单模态/多模态）、记忆（Memory，含工作记忆/情景记忆/语义记忆/参数记忆）、行动（Action，含工具/网页/游戏环境、检索、推理）三模块分类组织条目，条目含标题、发表场所与日期，并附带中文版 README。仓库通过 assets/paper.json 维护新增论文。不提供可运行代码，用途为文献检索与综述配套阅读。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ qianlima-lab 团队为 TPAMI 2026 综述《Lifelong Learning of Large Language M
 
 ## 能力要点
 
-- 按 Perception/Memory/Action 三模块组织论文条目
-- 条目含论文标题、发表场所与日期
-- 提供中文版 README 与论文 JSON 维护方式（assets/paper.json）
-- 关联 LifelongAgentBench 基准的论文、源码与数据集
+- 按感知/记忆/行动三模块分类组织论文条目
+- 与 TPAMI 2026 综述论文配套，附 BibTeX 引用
+- 提供中文版 README
+- 通过 assets/paper.json 统一维护新增论文
 
 ## 适用场景
 
-- 调研 LLM Agent 终身学习/持续学习方向的论文
-- 按感知、记忆、动作模块查找相关文献
-- 跟踪该综述团队的后续更新与基准发布
+- 查找 LLM agent 终身学习方向的论文
+- 按感知/记忆/行动模块定位相关研究
+- 综述阅读时配合检索延伸文献
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # TPAMI 2026 | Lifelong Learning of Large Language Model based Agents: A Roadmap
 > L5: Welcome to the repository accompanying our survey paper on **Lifelong Learning of Large Language Model based Agents:
 > L26: ## Perception Module
+> L80: ## Action Module
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4f5eb9b85ab8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9174c8a06c96` · [字段定义](../../DATASET.md)*

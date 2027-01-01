@@ -2,15 +2,15 @@
 
 ⭐ 235 · Perl · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/SyntheticAutonomicMind/CLIO) · 个人维护
 
-**终端里的纯 Perl AI 编程 agent：接多模型完成任务闭环**
+**终端里的纯 Perl AI 编码 agent，端到端完成代码任务**
 
-以 Perl 编写的终端原生 AI 开发 agent 与 agent 运行框架：给定任务后检索代码库、提出计划、经批准后实现、运行测试并提交，支持任意按键中断与跨会话恢复。内置 9 个默认工具（文件操作、git、shell、记忆、Web 等）与长期记忆、多 agent 协调、六层安全机制（密钥脱敏、路径授权、沙箱、容器隔离）。仅依赖核心 Perl 5.32+ 与标准 Unix 工具，无 CPAN/pip/npm 外部依赖，支持 25 个 AI 提供商及任意 OpenAI 兼容端点。
+以 Perl 编写的终端 AI 编码 agent 与 agent harness，覆盖调研代码库、提出计划、经批准后实现、运行测试并提交 git 的完整流程，支持中断后续接会话。默认九个工具模块（文件读写/grep/语义搜索、git、shell、长期记忆、网页、todo、补丁等），跨会话记忆与多 agent 通过 Unix socket 消息总线协作。安全机制包括密钥脱敏、路径授权、Unicode 注入过滤、沙箱与 Docker 容器隔离。要求 Perl 5.32+ 与标准 Unix 工具，无外部 CPAN 依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 任务端到端执行：调查、计划、实现、测试、提交，可中断并跨会话恢复
-- 支持 25 个 AI 提供商与任意 OpenAI 兼容端点，含 llama.cpp/LM Studio 本地模型
-- 9 个默认工具 + MCP/插件动态加载，子 agent 经 Unix socket 消息总线协调
-- 六层安全机制：密钥脱敏、路径授权、风险分级、OS 沙箱、容器隔离
+- 支持 25 个 AI provider，含本地 llama.cpp/gufo/LM Studio 及任意 OpenAI 兼容端点
+- 九个默认工具模块：文件操作、git、shell、记忆、web、todo、代码智能等
+- 子 agent 并行协作：文件/git 锁 + Unix socket 消息总线
+- 多层安全：密钥脱敏、风险分级 shell、路径授权、bubblewrap 沙箱与 Docker 隔离
 
 ## 适用场景
 
-- 在终端中让 AI agent 修复 bug、补回归测试并跑测试
-- 本地模型后端下保持代码与上下文不出本机
-- 多台机器并行部署 agent 任务并回收结果
+- 在终端里让 agent 修 bug、写回归测试并提交
+- 让多台机器上的 agent 并行处理仓库任务
+- 用本地模型后端在离线环境跑编码 agent
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `69ff0ea0d239` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `27bf348b5e55` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 154 · C++ · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/betweentwomidnights/gary4juce) · [官网](https://thecollabagepatch.com) · 个人维护
 
-**给音乐人的 DAW 内 AI 音乐生成 VST3/AU 插件**
+**把 9 个 AI 音乐模型装进 DAW 的 VST3/AU 插件**
 
-一个把九个开源 AI 音乐模型装进 DAW 的 VST3/AU/独立应用插件，支持 Windows、macOS 与 Linux（preview）。模型覆盖歌曲生成（YuE2）、文本生成音频（stable-audio-3）、音频延续（musicgen）、BPM 对齐循环（stable-audio-open-small、foundation-1）、stems 生成与翻唱（ace-step、ACE Music）、音频变换（melodyflow）与实时伴奏（magenta realtime）。后端可选远程自托管服务或本地 gary4local 应用（需 GPU），插件内另含基于 stems.cpp 的本地 stem 分离。通过 Gumroad 分发安装包。
+基于 JUCE 的音频插件（VST3/AU/独立应用），让音乐人在 Ableton、FL Studio 等宿主内直接调用 9 个开源 AI 音乐模型：YuE2 歌曲生成与 MIDI 乐谱、stable-audio-3 文本到音频、musicgen 续写、melodyflow 音频变换、ace-step/ACE Music 分轨生成等；另有基于 stems.cpp 的分轨分离与 dettato MIDI 转写，均在插件内运行。后端可选远程自托管服务或本地 gary4local 应用（Windows/Linux 用 CUDA/Vulkan，macOS 用 Metal）；本地生成推荐 10 GB+ VRAM。通过 ZIP/DMG 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 九个 AI 音乐模型以 VST3/AU/独立应用形式在 DAW 内运行
-- 本地后端支持 CUDA/Vulkan（Windows、Linux）与 Metal（macOS）
-- 生成结果可导出为可编辑乐谱并作为 MIDI 拖入 DAW
-- 内置基于 stems.cpp 的本地 stem 分离，支持 Vulkan 或 CPU 回退
+- 9 个 AI 音乐模型（YuE2、stable-audio-3、musicgen、ace-step 等）在 DAW 内运行
+- stems.cpp 分轨分离与 dettato MIDI 转写在插件内本地运行，无需后端
+- 远程自托管后端 + 本地 gary4local 双后端，支持跨机部署（端口 8020 配对）
+- 生成结果带可编辑乐谱，可直接拖入 DAW 作为 MIDI
 
 ## 适用场景
 
-- 在 Ableton/FL Studio 等宿主中直接生成或延续音频片段
-- 把自己的录音交给模型做伴奏、变换或翻唱
-- 将生成的乐谱导出 MIDI 继续编曲
+- 在 Ableton/FL Studio 会话中直接生成或续写音频片段
+- 把录音 buffer 交给模型做风格变换或伴奏渲染
+- 把生成或录制的音频转成分轨和 MIDI 便于编辑
 
 ## 场景标签
 
- · 领域:音频/音乐制作
+ · 领域:音乐制作/音频工具
 
 ## 证据(README 行号)
 
 > L44: gary4juce now gives you **nine AI music models** directly in your DAW:
-> L164: - **remote backend** - self-hosted on a DGX Spark, free for now, limited to the models I have loaded
-> L171: Use gary4local for localhost. it's one app on windows, macOS (Apple
+> L64: > yuey runs on the remote backend for everyone, and locally through gary4local on Windows, macOS and Linux.
+> L168: - **remote backend** - self-hosted on a DGX Spark, free for now, limited to the models I have loaded
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `49dc9be09047` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d5048c2c5bb8` · [字段定义](../../DATASET.md)*

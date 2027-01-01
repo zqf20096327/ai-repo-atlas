@@ -2,9 +2,9 @@
 
 ⭐ 1,005 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
 
-**Apple Foundation Models 的 Swift 平替包，可接入自定义模型提供商**
+**给 Swift 开发者的 Apple Foundation Models 兼容替代库，可接入自定义模型**
 
-一个 Swift 包，提供与 Apple Foundation Models 框架 API 兼容的直接替换实现，开发者只需修改 import 语句即可切换；在此基础上扩展了图像输入等能力（扩展在文档中单独标注）。支持 Apple Foundation Models、Core ML、MLX、llama.cpp、Ollama 及 OpenAI/Anthropic/Gemini 等云端 API。通过 Swift Package Manager traits 按需引入后端依赖以控制包体积；README 还给出 BYO 与代理服务器两种 API 凭据管理方案及其权衡。要求 Swift 6.3+/Xcode 26.4+。
+Swift 包，提供与 Apple Foundation Models 框架 API 兼容的替代实现，开发者只需替换 import 语句即可切换。通过 trait 机制按需启用后端：Core ML、MLX、llama.cpp 等本地模型，以及 Ollama、Anthropic、Google Gemini、OpenAI 等远程 API。在 Apple 原有 API 之上扩展了图片输入、文档 OCR（示例用 GLM-OCR）、引导生成等能力。README 详述 BYO 与代理服务器两种 API 凭据管理方式及其权衡，要求 Swift 6.3+ 并列出各平台的可用性限制。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 与 FoundationModels API 兼容，改 import 即可替换
-- 支持 9 类模型后端：Apple/Core ML/MLX/llama.cpp/Ollama/OpenAI/Anthropic/Gemini/Open Responses
-- SPM traits 可选启用后端依赖，减小二进制体积
-- 所有设备端模型支持 @Generable 引导生成
+- 改一行 import 即可替换 Apple Foundation Models 框架
+- 支持 10 类模型提供方：Apple 本地/云端、Core ML、MLX、llama.cpp、Ollama、Anthropic、Gemini、OpenAI 等
+- Swift trait 按需启用后端，减小二进制体积与构建时间
+- 扩展图片输入与文档 OCR（GLM-OCR）能力
 
 ## 适用场景
 
-- Swift 应用在不绑定 Apple 系统模型的情况下调用本地或云端 LLM
-- 在 Foundation Models 不可用的平台（Linux/WASI/旧系统）复用同一套 API
-- 按需挑选模型后端以控制应用体积
+- 让 iOS/macOS 应用突破单一系统模型限制，接入多模型后端
+- 用 @Generable/@Guide 获得强类型结构化输出
+- 在设备端用 MLX/GGUF 模型运行语言模型会话
+- 从文档图片读取文本、表格与公式
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理接入
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2d5dcebaf64e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9420a8cf3749` · [字段定义](../../DATASET.md)*

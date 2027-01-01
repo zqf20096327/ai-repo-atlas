@@ -2,9 +2,9 @@
 
 ⭐ 650 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Indras-Mirror/Xolotl) · [官网](https://indrasmirror.au/blog-xolotl-frontier-models-one-gaming-pc) · 个人维护
 
-**在单台游戏 PC 上运行前沿 MoE 大模型的本地推理服务引擎**
+**单台游戏 PC 上运行前沿 MoE 大模型的本地推理引擎与服务**
 
-面向 Linux/NVIDIA 环境的本地 LLM 推理与部署工具：一条安装脚本下载模型、构建引擎并生成按硬件自调优的启动器，通过 OpenAI/Anthropic 兼容服务器对外提供。核心机制包括自研 XQ/XQ-EXL3 量化格式、专家分层到第二张显卡、NVMe 换页、drafting、运行时 LoRA 与 Focus 思考压缩；xol-release 允许已加载模型临时让出 GPU 执行图片生成、训练等任务后恢复会话。限制：XQ 系列文件需自家引擎，不兼容上游 llama.cpp/Ollama/LM Studio，仅支持 x86_64 + NVIDIA。
+Xolotl 是一个 Linux/Windows 上的本地 LLM 推理引擎与服务器，为 DeepSeek-V4.1-Flash、Qwen4-35B-A3B、GLM-5.3、ERNIE-5.5 等一系列 MoE 模型提供自研引擎，支持自有的 XQ/XQ-EXL3 量化格式与 GGUF、EXL3，并暴露 OpenAI 与 Anthropic 兼容接口。机制包括第二张显卡存放专家（不切分层）、NVMe 直读、运行时 LoRA、Kintsugi 修复、MTP 草稿等，安装脚本会按硬件自调优。限制：XQ 系列文件不能用于上游 llama.cpp/Ollama/LM Studio；目标硬件为 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单卡/双卡运行 552B MoE 模型，专家分层与 NVMe 换页机制
-- OpenAI 与 Anthropic 兼容服务器，一条命令自调优安装
-- 运行时 LoRA、Focus 压缩文件与 drafting 等可选机制
-- xol-release 让模型让出 GPU 执行外部任务后恢复会话
+- RTX 4090+3060 上以约 60 tok/s 运行 552B 的 DeepSeek-V4.1-Flash（512K 上下文）
+- 自有 XQ / XQ-EXL3 量化与 EXL3/GGUF 格式支持，运行时 LoRA 与专家分层
+- OpenAI 与 Anthropic 兼容 API 服务器，一条命令安装并按硬件自调优
+- xol-release 机制：模型临时让出 GPU 给渲染/训练等任务后自动恢复
 
 ## 适用场景
 
-- 在单张 RTX 4090 或 4090+3060 上本地部署超大 MoE 模型
-- 用 OpenAI 兼容接口把本地模型接入下游应用
-- 让本地模型在对话中调用 GPU 跑渲染或训练任务
+- 在单张或两张消费级 NVIDIA 显卡上本地运行超大 MoE 模型
+- 通过 OpenAI 兼容接口把本地模型接入现有应用
+- 让本地大模型在对话间隙调度渲染、训练等 GPU 任务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5:  DeepSeek-V4.1-Flash 1214, all 552 billion parameters, on one gaming PC at about 60 tok/s (RTX 4090 + 3060, DSpark; 
-> L22: > - **XQ, XQT and XQ-EXL3 files need Xolotl's engines**, not upstream llama.cpp, Ollama or LM Studio: they use trel
-> L41: It sets up the `xolotl` command, walks you through picking a model for your PC, downloads it from Hugging Face, bui
+> L20: > - **XQ, XQT and XQ-EXL3 files need Xolotl's engines**, not upstream llama.cpp, Ollama or LM Studio: they use trel
+> L30: curl -fsSL https://raw.githubusercontent.com/Indras-Mirror/Xolotl/main/install.sh | sh
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `09512f1b1635` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d56c73959740` · [字段定义](../../DATASET.md)*

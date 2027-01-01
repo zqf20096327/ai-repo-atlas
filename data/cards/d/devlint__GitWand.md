@@ -1,10 +1,10 @@
 # devlint/GitWand
 
-⭐ 211 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 个人维护
+⭐ 211 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 组织维护
 
-**面向开发者的桌面 Git 客户端：确定性模式自动解决无需人工决策的合并冲突**
+**面向开发者的原生 Git 客户端：冲突自动消解与 AI agent 工作区**
 
-基于 Tauri 2 + Rust + Vue 3 的 macOS/Linux/Windows 桌面 Git 客户端，覆盖暂存提交、历史（Git Tree 图、组合 diff、引导式 bisect）、分支重写（堆叠分支一键 restack、交互式 rebase）、PR 审查（支持六种代码托管平台）与多仓库工作台。核心是确定性冲突解决引擎：12 个模式中 8 个自动应用，处理琐碎 hunk，其余交还用户并附置信度与决策轨迹；同一引擎以库、CLI、MCP server 与 VS Code 扩展形式发布。本地优先，无需账号；提交前本地 secrets 扫描。
+基于 Tauri 2 + Rust + Vue 3 的桌面 Git 客户端（macOS/Linux/Windows），覆盖日常 Git 工作流：变更提交、Git Tree 历史、堆叠分支、PR 评审（GitHub/GitLab/Bitbucket 等）、worktree 与多仓库收件箱。核心为确定性冲突消解引擎：合并前用 git merge-tree 模拟预测冲突，自动处理无需人工决策的 hunk，其余给出置信度与解释。支持可选 AI 功能：Commit Review、AI 冲突建议、自然语言提交搜索。同一引擎以 @gitwand/core、CLI、MCP server 和 VS Code 扩展发布。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 12 个冲突模式注册表，8 个确定性自动应用，每个 hunk 有置信度与决策轨迹
-- Conflict Predictor 用 git merge-tree 预演合并，只停在需要人的 hunk
-- 同一引擎发布为 @gitwand/core 库、CLI、MCP server 和 VS Code 扩展
-- worktree 即环境：AI 任务在独立 worktree 中运行，完成后经预览合回
+- 确定性冲突引擎：8 种模式自动消解琐碎 hunk，其余附带置信度与决策轨迹
+- Conflict Predictor：合并前模拟，仅在实际需要人工的 hunk 停下
+- Workspace：每任务独立分支与文件夹，支持 Claude Code/Codex/OpenCode 等 agent 并行
+- 本地优先：无需账号，AI 功能全部可选，遥测可关闭
 
 ## 适用场景
 
-- 在合并/变基中自动消化机械性冲突，只人工裁决真正的分歧
-- 多仓库日常：分支堆叠维护、PR 审查、跨仓库待办收件箱
-- 隔离运行 AI 编码 agent 并将其产出合回主分支
-- 提交前本地扫描暂存 diff 中的密钥与 token
+- 与多个 coding agent 并行开发时提前发现任务间冲突
+- 减少 trivial 合并冲突的人工介入
+- 一站式管理分支、PR 评审与跨仓库待办
 
 ## 场景标签
 
-`代码审查` `AI 助手` · 领域:编码与开发
+ · 领域:开发者工具/Git
 
 ## 证据(README 行号)
 
-> L27: GitWand is a desktop Git client for macOS, Linux and Windows, built with Tauri 2, Rust and Vue 3. It covers the dai
-> L29: It is local-first: no account is required, nothing leaves your machine unless you connect a forge or an AI provider
-> L110: ### AI, optional and explicit
+> L6:  A native, open-source Git client that shows conflicts before the merge, and resolves the ones that don't need you
+> L39: GitWand is a desktop Git client for macOS, Linux and Windows, built with Tauri 2, Rust and Vue 3. It covers the dai
+> L41: It is local-first: no account is required, your code stays on your machine unless you connect a forge, an AI provid
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `ae65eafa2860` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `bd1a45c99836` · [字段定义](../../DATASET.md)*

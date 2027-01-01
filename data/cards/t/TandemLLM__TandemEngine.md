@@ -2,9 +2,9 @@
 
 ⭐ 112 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
 
-**面向 DGX Spark 的本地推理引擎，投机解码加速并暴露 OpenAI 兼容 API**
+**面向 DGX Spark 的本地推理引擎：自投机解码，暴露 OpenAI 兼容 API**
 
-TandemLLM 项目的推理引擎，面向单台 NVIDIA DGX Spark，通过 OpenAI 兼容的 /v1/completions 端点提供文本生成。机制为投机解码：小型 drafter 模型猜测后续 token，大模型一次批量校验，猜错的 token 由模型自身补上，输出与纯 greedy 解码一致。支持 NVFP4 与 EXL3 量化格式的多款开源模型（Qwen、LFM2.5、Nemotron、Ornith 等），用 use-profile.sh 脚本下载权重、校验 sha256 并在 8000 端口启动引擎；聊天应用 TandemApp 另行提供且处于 beta。
+TandemLLM 项目的推理引擎组件，设计运行于一台 NVIDIA DGX Spark，通过脚本下载并校验（sha256）Hugging Face 上的公开量化权重后启动，在端口 8000 提供 OpenAI 兼容 API。核心机制为自投机解码：小 drafter 猜测后续 token，主模型一次批量验证，首个不一致处由主模型自身 token 接管，输出与贪心解码文本一致（文档记载一处 ulp 级例外）。支持 NVFP4 与多档 EXL3 量化档位，附 KL、top-1 一致率与分场景 tok/s 基准表；聊天层 TandemApp 处于 beta，未纳入测速。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ TandemLLM 项目的推理引擎，面向单台 NVIDIA DGX Spark，通过 OpenAI 
 
 ## 能力要点
 
-- 投机解码：drafter 猜测、大模型单遍批量校验，输出等同纯 greedy 解码
-- 支持 NVFP4 与六档 EXL3 量化，权重公开于 Hugging Face，无需 token 下载
-- OpenAI 兼容 /v1/completions 端点，三条命令完成新机部署
-- 每版附基准报告，可用一条命令在自有 GPU 上复现
+- 自投机解码：drafter 猜测、主模型单次批量验证，输出等于贪心解码文本
+- 支持 NVFP4 与 EXL3 六档量化，每档给出 KL vs BF16 与速度表
+- use-profile.sh 下载权重并校验 hub sha256，无需 Hugging Face token
+- 一条命令可为自有 GPU 与模型生成基准报告页
 
 ## 适用场景
 
-- 在 DGX Spark 上自托管本地大模型推理服务
-- 以 OpenAI 兼容 API 接入现有应用调用本地模型
-- 按显存预算选择不同量化档位运行 27B–122B 模型
-- 复现官方基准报告以评估自有硬件上的解码速度
+- 在一台 DGX Spark 上自托管多款开源模型并提供 OpenAI 兼容 API
+- 按显存与质量需求在多个 EXL3/NVFP4 量化档位间选择
+- 复现或生成自己的推理速度基准报告
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `f3445bc4a29e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 low · 依据 README sha `91b043ef7873` · [字段定义](../../DATASET.md)*

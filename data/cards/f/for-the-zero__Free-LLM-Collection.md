@@ -2,9 +2,9 @@
 
 ⭐ 773 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/for-the-zero/Free-LLM-Collection) · [官网](https://for-the-zero.github.io/Free-LLM-Collection/) · 个人维护 · 中文 README
 
-**免费大模型 API 入口合集：汇总可长期免费调用的服务商**
+**免费大模型 API 合集：给开发者汇总可长期免费调用的 LLM 接口**
 
-一份以清单形式维护的免费大模型 API 合集，按入选规则（长期免费、非一次性额度、速率限制可刷新）收录各家服务商的 API 端点、速率限制与可用模型列表，涵盖国内外多个提供商。数据以 Markdown 与 flc.json 两种形式提供，可通过 GitHub Pages 在线浏览，或经 JSDeliver/JSDMirror/GitHubContent 读取 JSON 供程序调用。
+以清单形式汇总提供免费额度的 LLM API 服务，每条目列出 API 端点、速率限制与可用模型名。入选规则要求长期免费、非一次性额度、速率限制可刷新。数据以 flc.json 通过 GitHub Pages、JSDeliver 等渠道分发，README 内以 Markdown 分节罗列约 20 家服务商，包括国内外的官方免费层与中转服务，部分条目附密钥获取或认证提示。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按入选规则（长期免费、非一次性额度、速率限制可刷新）筛选服务商
-- 每条目列出 API 端点、速率限制与模型清单
-- 提供 flc.json 结构化数据及 JSDeliver/JSDMirror 读取途径
-- GitHub Pages 在线页面展示
+- 按服务商分节列出 API 端点、速率限制与模型清单
+- flc.json 结构化数据经 GitHub Pages/JSDeliver 分发
+- 入选规则限定：长期免费、非一次性额度、速率限制可刷新
 
 ## 适用场景
 
-- 为个人项目寻找可长期免费调用的 LLM API
-- 按速率限制对比选择免费服务商
-- 程序读取 flc.json 动态获取免费模型列表
+- 找可长期免费调用的 LLM API 做开发测试
+- 对比各免费渠道的速率限制与可用模型
+- 通过 JSON 数据在程序中消费这份接口清单
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `23f8d019e9ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e8beb43adf9b` · [字段定义](../../DATASET.md)*

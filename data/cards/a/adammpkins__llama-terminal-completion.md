@@ -2,9 +2,9 @@
 
 ⭐ 194 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/adammpkins/llama-terminal-completion) · [官网](https://adammpkins.github.io/llamaterm/) · 个人维护
 
-**终端 AI 助手：接入任意 OpenAI 兼容 API 完成问答与命令生成**
+**终端里的 AI 助手：接任意 OpenAI 兼容 API 生成命令、答疑**
 
-单二进制 Go 编写的终端 AI 助手，通过 OpenAI 兼容 API 接入 Ollama、LM Studio、OpenAI 等提供商。提供 ask/cmd/chat/agent 等约 40 个子命令：问答、shell 命令生成、代码解释、多步工具调用 agent（含文件读写、undo 回滚）、RAG 索引、语音转录、后台任务等。默认配合本地 Ollama 开箱即用，配置支持 YAML/环境变量/CLI 标志三层覆盖。提供 Windows/macOS/Linux 预编译二进制，也可用 Go 1.25+ 从源码构建。
+以单个 Go 二进制分发的终端 AI 助手：提供 ask/cmd/chat/agent 等子命令，覆盖问答、shell 命令生成、代码解释、错误修复、流式聊天 TUI 与多步工具调用循环；支持 MCP 服务器、RAG 索引、角色预设、会话持久化与文件变更回滚。默认对接本机 Ollama，也可配置其他 OpenAI 兼容端点；提供命令确认与危险命令检测，Windows/macOS/Linux 均有预编译二进制。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 兼容任意 OpenAI-compatible API，默认连本地 Ollama 无需 API key
-- 多步 agent 循环：工具调用、MCP 服务器、仓库地图、按回合 undo 回滚
-- RAG 索引、结构化输出、图像输入、会话与项目记忆持久化
-- 命令确认、危险命令检测与 agent 审计日志
+- 多步 agent 工具循环，含计划模式与仓库地图
+- 内置工具集并支持任意 MCP 服务器
+- RAG 索引、图像输入、JSON schema 约束输出
+- 多模型 swarm 比较并保留最优回答
 
 ## 适用场景
 
-- 在终端里用自然语言生成和执行 shell 命令
-- 配合本地 Ollama 离线使用 LLM 助手
-- 让 agent 多步完成文件修改类任务并可回滚
-- 为 git 提交、脚本流水线接入无人值守的 agent 运行
+- 在终端里用自然语言生成并执行 shell 命令
+- 接本地 Ollama 离线做代码解释与答疑
+- 用 agent 循环自动完成多步文件修改任务
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: **AI assistant in your terminal** — works with any OpenAI-compatible API.
-> L15: - 🔌 **Universal** — Works with Ollama, LM Studio, OpenAI, and more
-> L129: ## Supported Providers
+> L150: |`lt agent <task>`|Run a multi-step agentic task with tools (alias: `lt do`)|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ceae129b173c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fa957e9f8642` · [字段定义](../../DATASET.md)*

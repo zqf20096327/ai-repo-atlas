@@ -2,9 +2,9 @@
 
 ⭐ 567 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
-**面向授权安全测试者的自主 LLM 渗透测试平台**
+**安全测试者的 LLM 多智能体自动化渗透测试平台**
 
-REDCELL 用一组 LLM agent 在 Kali 容器内端到端执行渗透测试并生成报告：orchestrator 通过 LangGraph plan/act 循环分配目标，executor agent 运行 nmap、nuclei、Metasploit 等结构化工具并记录 findings。模型经 LiteLLM 可插拔，运行按检查点续跑；提供聊天式操作台、agent 浏览器、反向 shell 终端与网络隧道。报告导出 PDF/JSON/SARIF。架构为 FastAPI + React + PostgreSQL + Redis，仅授权测试用途。
+REDCELL 由编排器与执行器两类 LLM agent 组成，以 LangGraph plan/act 循环驱动，在 Kali 容器内通过 docker exec 运行 nmap、nuclei、Metasploit 等真实工具，产出 findings、loot、攻击面与渗透报告。提供聊天驱动的操作台、实时活动流、agent 浏览器（Chromium）、反弹 shell 终端与网络 pivoting。模型经 LiteLLM 可插拔；每次运行有 checkpoint 可断点恢复。仅限授权范围内的教育与安全测试用途，支持 read-only 等工具门强制约束。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ REDCELL 用一组 LLM agent 在 Kali 容器内端到端执行渗透测试并生�
 
 ## 能力要点
 
-- LangGraph plan/act 多 agent 引擎，orchestrator 委派 executor 在 Kali 容器内运行真实工具
-- 模型经 LiteLLM 可插拔（OpenAI/Anthropic/DeepSeek/Ollama 等）
-- 支持反向 shell 捕获、chisel SOCKS 隧道网络 pivoting 与 agent 驱动的 Chromium 浏览器
-- 报告导出 PDF/JSON/SARIF，findings 支持人工 triage
+- LangGraph plan/act 多智能体引擎，编排器委派执行器运行 shell 工具
+- 经 LiteLLM 接入 OpenAI/Anthropic/Google/DeepSeek/Ollama 等，模型可插拔
+- Kali 容器内真实工具执行，支持本地或 SSH 远程执行服务器
+- 报告导出 PDF/JSON/SARIF，工具门强制 read-only 等约束
 
 ## 适用场景
 
-- 对自有或获书面授权的目标系统执行自动化渗透测试
-- 对公开 git 仓库或本地目录做源码安全审查
-- 在本地启动 DVWA/Juice Shop/WebGoat 作为练习靶场
+- 对自有或获书面授权的系统执行端到端自动化渗透测试
+- 对公开 git 仓库或本地文件夹做源代码安全审查
+- 用 DVWA/Juice Shop/WebGoat 等本地靶场练习渗透流程
 
 ## 场景标签
 
-`网络安全` `多智能体` · 领域:Agent 开发
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `184f8172fca5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `95ac61ac9d6e` · [字段定义](../../DATASET.md)*

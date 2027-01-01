@@ -2,9 +2,9 @@
 
 ⭐ 622 · Kotlin · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://abrahampaulj.github.io/nightmare-mobile/) · 个人维护
 
-**Android 端离线 AI 图像/视频/音乐生成应用**
+**Android 端本地离线 AI 图像/视频/音乐生成应用**
 
-面向 Android 手机的本地生成应用：在 Snapdragon Hexagon NPU 上离线运行文生图、图像编辑、重绘、视频与音乐生成，内置 110 余个可下载模型，支持从 CivitAI 导入 FLUX.2/Z-Image/Qwen Image 等家族的 checkpoint 与 LoRA，无需转换；提供触摸版 ComfyUI 风格节点图、ControlNet/IP-Adapter/ADetailer 等编辑工具，并暴露兼容 AUTOMATIC1111 的本地 API。要求 Android 12+ 且为指定 Snapdragon 芯片，模型不随 APK 分发，构建需 NDK/Rust/CMake。
+一款免费 Android 应用，在手机端离线运行 Stable Diffusion 1.5、SDXL、FLUX.2、Qwen Image 等图像模型，以及 Wan 2.2、MiniMax H3 视频模型和 ACE-Step 音乐模型，应用内提供 110+ 可下载模型并支持从 CivitAI 导入 .safetensors/GGUF 微调模型。功能覆盖文生图、图生图、inpainting、ControlNet、IP-Adapter、LoRA、放大、指令编辑和 ComfyUI 风格节点图。主要依赖骁龙 Hexagon NPU，无骁龙芯片的手机仅 SD 1.5 可在 CPU/GPU 上实验性运行；部分模型需 12GB 内存。模型需逐一下载，APK 内不含模型。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 在 Snapdragon NPU 上离线运行图像、视频与音乐生成，模型按需下载
-- 支持 CivitAI checkpoint（.safetensors/GGUF）与 LoRA 免转换导入
-- 触摸版节点图与一键 Default 视图，结果可回溯为生成流程
+- 110+ 内置模型，支持 CivitAI 检查点免转换导入
+- ComfyUI 风格触控节点图，含单步 Default 视图
+- 骁龙 NPU 运行，含 INT8 加速与存储流式加载 14B 视频模型
 - 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img
 
 ## 适用场景
 
-- 在没有网络时用手机离线生成图片、短视频和歌曲
-- 用 ComfyUI 风格节点在手机上搭建自己的生成流程
-- 把 CivitAI 下载的微调模型直接导入手机运行
+- 在手机上离线生成图片、短视频和歌曲，无需云端服务
+- 导入自己的 CivitAI 微调模型和 LoRA 在手机上出图
+- 用触控节点图搭建多模型工作流
+- 把手机作为其他应用的本地图像生成后端
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **A free Android app for on-device AI image generation, video and music, fully offline.** Run Stable Diffusion 1.5, 
-> L91: Android 12 or newer and a Snapdragon with a Hexagon NPU. Models are not in the APK: each one downloads when you
+> L5: over 110 ready models, plus your own from CivitAI, with ComfyUI-style nodes made for touch. Download a model once: a
+> L107: Android 12 or newer and, for most models, a Snapdragon with a Hexagon NPU (without one). Models are not in the APK
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `06a8160fbb4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `cd8049ddfdc1` · [字段定义](../../DATASET.md)*

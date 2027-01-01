@@ -1,35 +1,35 @@
 # yyexee/dsh-go
 
-⭐ 559 · Dart · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
+⭐ 559 · Dart · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护 · 中文 README
 
-**在手机上运行并远程控制电脑上 DeepSeek Harness 会话的客户端**
+**在手机上运行与遥控 DeepSeek Harness 等 coding agent 的客户端**
 
-dsh-go 提供面向移动终端的 DeepSeek Harness 运行方式：以 Go 编译的静态二进制分发，针对智能手机 CLI 容器环境做了低内存占用设计，会话管理可容忍蜂窝网络的间歇性连接，并提供命令快捷方式以简化小屏幕触屏上的提示词发送与输出查看，同时支持远程控制 PC 上的 DSH 会话。通过 git clone 获取后以 python 模块方式运行；README 中未给出桌面安装包或完整文档细节。
+dsh-go 是 DeepSeek Harness、Claude Code、Codex、Antigravity 等 coding agent 的社区客户端，基于 Flutter 构建多端应用。功能上支持在手机本机运行 agent 运行时，或通过远程连接控制电脑上的 agent 会话；带插件与市场目录（market/、packages/）。仓库提供 git clone 获取源码的快速开始路径，各平台构建说明分散在 docs 与各端 app 子目录的 README 中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Go 编译静态二进制分发，面向手机 CLI 容器环境的低内存占用
-- 会话管理容忍间歇性蜂窝网络连接
-- 远程控制 PC 上的 DSH 会话
-- 命令快捷方式简化触屏提示词发送与输出查看
+- 多端覆盖：Android、iOS、HarmonyOS、Windows、macOS、Linux
+- 手机本机直接运行 agent 运行时
+- 远程遥控电脑上的 agent 会话
+- 支持多个 agent：DeepSeek Harness / Claude Code / Codex / Antigravity
 
 ## 适用场景
 
-- 在手机上运行 DeepSeek harness 工作流
-- 远程控制电脑上正在进行的 DSH 会话
-- 弱网/蜂窝网络环境下维持会话操作
+- 在手机上直接运行 coding agent 处理任务
+- 出门时用手机遥控家里电脑上的 agent 会话
+- 在平板或桌面端使用统一的 agent 客户端
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ dsh-go 提供面向移动终端的 DeepSeek Harness 运行方式：以 Go 编译
 
 ## 证据(README 行号)
 
-> L9: **DeepSeek​ Harness in your pocket — runs on your phone, and remote-controls your PC**
-> L20: On handheld terminals and portable shell environments, dsh-go delivers a lightweight, Go-compiled distribution tail
+> L7: **DeepSeek Harness / Claude Code / Codex / Antigravity 等 Agent 的手机客户端** — 手机本机运行，也能遥控你的电脑；Android · iOS · HarmonyOS 
+> L15: dsh-go 是 DeepSeek Harness（以及 Claude Code / Codex / Antigravity 等）的**社区客户端**：
+> L19: - **本机运行**：手机上直接跑 agent 运行时
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `d8c682995f70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9b1285b23eab` · [字段定义](../../DATASET.md)*

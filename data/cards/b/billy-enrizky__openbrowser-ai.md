@@ -2,9 +2,9 @@
 
 ⭐ 468 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://openbrowser.me/) · 个人维护
 
-**让 LLM 写代码自主操作浏览器的自动化框架**
+**LLM 写 Python 代码驱动的智能浏览器自动化框架**
 
-OpenBrowser 是一个浏览器自动化框架：结合 Chrome DevTools Protocol（CDP）直连与 CodeAgent 架构，LLM 在持久命名空间中编写并执行 Python 代码，以导航、交互和提取网页信息。功能包括原生网络搜索、截图视觉理解、CAPTCHA 本地检测与人工/服务商交接、CLI 守护进程、批量抓取、会话录制与 Jupyter/爬虫代码导出、MCP Server 接入 Claude Desktop 等助手。安装需 Python 3.12+，提供 macOS/Linux/Windows 一键安装脚本；托管云版（cookie 保存、定时任务）需加入等待名单。
+基于 CDP 直连与 CodeAgent 架构的浏览器自动化框架：LLM 在持久命名空间中编写 Python 代码来导航、交互并从网页提取信息。支持截图视觉理解、原生网页搜索、15 个 LLM 提供商、MCP 服务器、CLI 守护进程与附加已有 Chrome、批量抓取、工作流录制与视频录制、插件系统（8 个引导技能）。CAPTCHA 检测与求解为可选交接，提供本地无密钥路径与授权远程打码服务。MIT 许可，需 Python 3.12+。
 
 ## 筛选速览
 
@@ -21,26 +21,26 @@ OpenBrowser 是一个浏览器自动化框架：结合 Chrome DevTools Protocol�
 ## 能力要点
 
 - CodeAgent 架构：LLM 在持久命名空间写 Python 代码驱动浏览器
-- 直接 CDP 通信与截图视觉理解
-- 支持 15 个 LLM 提供商，含 Ollama/AWS Bedrock 等本地与云后端
-- CAPTCHA 检测与本地 solve、人工交接、2Captcha/CapSolver 接入
+- 直连 Chrome DevTools Protocol（CDP）通信
+- MCP Server 支持 Claude Desktop、Claude Code、Codex 等 AI 助手接入
+- CAPTCHA 检测与可选求解（本地 interactive/reCAPTCHA 音频、2Captcha/CapSolver）
 
 ## 适用场景
 
-- 自动抓取电商商品信息并批量处理多个 URL
-- 让 AI 助手通过 MCP 完成网页表单填写与端到端测试
-- 录制浏览器操作流程并导出为 Jupyter 笔记本或爬虫代码
-- 对已登录的 Chrome 页面执行一次性自动化脚本
+- 自动抓取电商商品页面数据
+- 自动填写网页表单与预订流程
+- 将浏览器会话录制导出为 Jupyter notebook 或爬虫代码
+- 通过 MCP 让桌面 AI 助手操作浏览器
 
 ## 场景标签
 
-`浏览器自动化` `网页抓取` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L44: OpenBrowser is a framework for intelligent browser automation. The framework combines direct CDP communication with
+> L54: - **CodeAgent Architecture** - LLM writes Python code in a persistent Jupyter-like namespace for browser automation
 > L58: - **15 LLM Providers** - OpenAI, Anthropic, Google, Groq, AWS Bedrock, Azure, Ollama, DeepSeek, Cerebras, OpenRoute
-> L59: - **MCP Server** - Model Context Protocol for Claude Desktop, Claude Code, Codex, OpenCode, and other AI assistants
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `15ca99ef3d98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d414e921170c` · [字段定义](../../DATASET.md)*

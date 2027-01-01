@@ -2,9 +2,9 @@
 
 ⭐ 104 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hengfengliya/beayy) · [官网](https://beayy.com) · 个人维护 · 中文 README
 
-**跨电脑手机的自动生活日志应用：AI 写摘要与日记**
+**个人生活记录应用：多设备记一天，AI 写摘要与日记**
 
-本地优先的开源生活记录应用：Mac/Windows 电脑端采集 app 切换、打字、屏幕文字与在场状态，iPhone/安卓记录使用时长与位置停留点，Apple Watch 全天录音转写；模型按 10 分钟至 60 分钟间隔写摘要，每晚生成日总结并汇成周、月总结与个人画像。数据存本机，经 XChaCha20-Poly1305 加密后可选 iCloud/WebDAV/官方服务器/自部署同步；内置只读 MCP 服务可接入 Claude Code、Cursor 查询过去记录。官方模型每月送 5 万 token，天天用需自配 OpenAI 兼容模型。
+Beayy 在 Mac、Windows、iPhone、安卓与 Apple Watch 上后台记录时间、地点与活动，本地存储、开源（MIT）、可自部署。内置模型按可配置间隔（10-60 分钟）写分段摘要，每晚生成日总结并汇总周、月总结与个人画像。数据经 XChaCha20-Poly1305 加密后同步，支持 iCloud、WebDAV、官方服务器或 docker compose 自建。提供本机只读 MCP 服务，可接入 Claude Code、Claude 桌面版、Cursor 查询自己的记录。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 电脑、手机、手表多端采集，10 分钟粒度摘要与日/周/月总结
-- 内置本机 MCP 服务，接入 Claude Code/Cursor 只读查询记录
-- 本机存储、XChaCha20-Poly1305 加密同步，支持自部署服务端（docker compose）
-- 同步与官方模型分离，可配任意 OpenAI 兼容接口模型
+- 按 10-60 分钟间隔生成分段摘要，日/周/月总结与 16 型个人画像
+- 本机只读 MCP 服务，暴露 list_days/get_day/search 等工具供外部 AI 查询
+- 数据本地优先，支持 iCloud/WebDAV/官方服务器/docker compose 自部署同步
+- 记录本机压缩并 XChaCha20-Poly1305 加密，服务器只存密文
 
 ## 适用场景
 
-- 自动记录每天在电脑和手机上做了什么，生成日记
-- 通过 AI 工具查询『上周三下午在忙什么』这类问题
-- 多设备间加密同步个人活动记录，或完全不同步
+- 自动记下每天在电脑和手机上做了什么并生成日记
+- 通过 MCP 问 Claude「上周三下午我在忙什么」
+- 在多台设备间加密同步生活记录而不上传明文
 
 ## 场景标签
 
-`AI 写作` `Agent 记忆` · 领域:Agent 开发
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `07fcfa96f99e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `839b8ff109c2` · [字段定义](../../DATASET.md)*

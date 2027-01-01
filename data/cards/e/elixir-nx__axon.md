@@ -2,9 +2,9 @@
 
 ⭐ 1,696 · Elixir · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/elixir-nx/axon) · 组织维护
 
-**Elixir 开发者用 Nx 构建和训练神经网络**
+**Elixir 开发者的神经网络构建与训练库**
 
-基于 Nx 的 Elixir 神经网络库，由三部分组成：Functional API（defn 形式的激活、初始化、层、损失、指标等基础实现）、Model Creation API（模型初始化与应用）、Training API（受 PyTorch Ignite 启发的训练循环）。所有 API 解耦，可独立使用；优化 API 由 Polaris 提供。网络可经任意 Nx 编译器/后端做 JIT/AOT 编译，并可转换为 TensorFlow Lite 与 ONNX 格式。安装需 Elixir 环境，通过 mix 依赖引入，实用负载建议搭配 EXLA 编译器。
+基于 Nx 的 Elixir 神经网络库，由三层 API 组成：函数式底层 API（激活、初始化、层、损失、指标）、高层模型创建 API（负责模型初始化与应用）以及受 PyTorch Ignite 启发的训练 API。各组件可独立使用；模型以 Elixir 结构体表示，可经任意 Nx 编译器或后端做 JIT/AOT 编译，并可转换为 TensorFlow Lite、ONNX 等格式；优化 API 由 Polaris 提供，且可独立用于任意可微目标函数。安装需先有 Elixir 环境，实际训练负载建议搭配 EXLA 编译器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三层解耦 API：Functional / Model Creation / Training，可独立使用
-- 基于 defn 实现，可用任意 Nx 编译器或后端加速
-- 支持导出为 TensorFlow Lite 与 ONNX 格式
-- 优化 API 依赖 Polaris，可优化任意可微目标函数
+- 函数式/模型创建/训练三层解耦 API，可独立使用
+- 模型可经任意 Nx 编译器或后端 JIT/AOT 编译，并可转换为 TensorFlow Lite 与 ONNX
+- 优化 API 基于 Polaris，可优化任意可微目标函数
+- 提供 Axon.Display 等模型结构可视化工具
 
 ## 适用场景
 
-- 在 Elixir 项目中定义、训练和运行神经网络
-- 将模型转换为 ONNX/TensorFlow Lite 供其他平台使用
-- 用 Training API 搭建带指标与事件处理的训练循环
+- 用 Elixir 定义、初始化并训练神经网络模型
+- 将模型导出为 ONNX 或 TensorFlow Lite 格式
+- 在不依赖 Axon 模型的情况下用其优化 API 训练自定义目标函数
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `abe9eb5e86c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `05b9924853eb` · [字段定义](../../DATASET.md)*

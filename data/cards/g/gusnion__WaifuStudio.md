@@ -2,9 +2,9 @@
 
 ⭐ 156 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gusnion/WaifuStudio) · [官网](https://www.patreon.com/gusnon) · 个人维护
 
-**动漫创作工作室：本地/私有云 GPU 生成图像、角色、音视频**
+**本地/私有云 GPU 的开源二次元创作工作室**
 
-面向成人创作者的开源动漫内容生成套件，覆盖图像生成、inpaint 蒙版绘制、OC 角色构建、参考图编辑、图生视频、语音与环境音生成、放大与时间线合成导出 MP4。基于 ComfyUI 引擎，支持本地 NVIDIA GPU 或接入 Google Cloud/RunPod/Vast.ai 私有云 GPU；内建 Model Hub 浏览 Civitai 与 Hugging Face 并按 VRAM 兼容性一键安装模型。画廊、角色与数据库全部存于本地 SQLite，无账号与遥测。MIT 许可，不预装第三方模型权重。
+面向动漫创作者的开源桌面应用，基于 ComfyUI 引擎与 FastAPI Web 界面（127.0.0.1:8765）。功能覆盖动漫图像生成（Anima/SDXL/Illustrious/Pony）、自然语言图像编辑、OC 角色卡与多视图生成、Wan 2.2 图生视频、语音与音效生成、RealESRGAN 放大、内置时间线导出 MP4。支持本地 NVIDIA GPU 或接入 Google Cloud/RunPod/Vast.ai 远程 GPU 两种模式；内置 Model Hub 浏览 Civitai 与 Hugging Face 模型并按 VRAM 适配安装；画廊与数据全部保存在本地，MIT 许可，不含预装模型权重。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 图像/角色/编辑/视频/音频/时间线全流程模块
-- 内建 Model Hub：Civitai 与 Hugging Face 搜索、VRAM 徽标、一键安装与分类管理
-- 本地优先：SQLite 画廊、无账号、无遥测，数据留在本机
-- 双模式运行：本地 NVIDIA GPU 或自接私有云 GPU（支持低 VRAM 与 macOS）
+- 图像/角色/编辑/视频/音频/时间线一站式动漫创作流水线
+- Model Hub 内置浏览 Civitai 与 Hugging Face，带 VRAM 适配徽章
+- 本地 GPU 或私有云 GPU（Google Cloud/RunPod/Vast.ai）双模式
+- CPU 运行的本地 LLM 提示词助手，0 VRAM 占用
 
 ## 适用场景
 
-- 在本地 GPU 上生成动漫图像并管理角色与作品库
-- 笔记本或 macOS 通过私有云 GPU 远程运行生成流程
-- 从 Civitai/Hugging Face 按显存挑选并安装模型
-- 将生成的图像、视频与音频在时间线中合成导出 MP4
+- 在本机 GPU 上生成和管理动漫图像与角色设定
+- 低配或 macOS 设备连接云 GPU 远程出图
+- 生成短视频并配音效后在时间线导出 MP4
+- 从 Civitai/Hugging Face 一键检索安装模型
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5:  Open-source anime creation studio for images, characters, editing, audio and short video.
-> L28: |**Image**|Generate with Anima 2.9B and SDXL / Illustrious / Pony checkpoints, prompt zones with 91k Danbooru tag a
-> L37: |**AI Prompt Assistant**|Optional local LLM running on CPU (0 VRAM used) to expand ideas into prompts or describe r
+> L11:  Powered by ComfyUI
+> L20: - **Your PC or your own Cloud GPU:** run ComfyUI on demand on your local NVIDIA GPU, or connect your own private GP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b7413b234d22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d80e3af347da` · [字段定义](../../DATASET.md)*

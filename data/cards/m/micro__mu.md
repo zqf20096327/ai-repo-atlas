@@ -2,15 +2,15 @@
 
 ⭐ 448 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/micro/mu) · [官网](https://micro.mu) · 组织维护
 
-**个人 AI agent 工作区：对话式委托任务并管理成果**
+**给个人用户/自托管者的 AI agent 工作区平台**
 
-Mu 是一个自托管的个人工作区，内置助手 Micro，用户用自然语言描述需求（如晨间简报或生成小应用），agent 在后台执行，结果进入 Inbox 或 Apps，任务进度在 Work 中跟踪。功能覆盖聊天、Feed、邮件消息聚合、Studio 应用生成与工作流调度、MCP 接入外部助手、日历/笔记等工具服务。单一 Go 二进制提供服务器、Web 工作区与 CLI，可选择本地或托管模型；核心服务在不配置模型时也可运行。AGPL v3 开源，另提供商业许可。
+Mu 是一个可本地或服务器自托管的个人 AI 工作区，单个 Go 二进制同时提供服务器、Web 工作区与 CLI。内置助手 Micro 以对话方式代用户完成任务并生成应用，工作成果进入 Inbox/Apps，任务在 Work 中追踪。通过 Studio 描述即可创建应用、agent 与定时工作流；Services 为 agent 接入日历、笔记、搜索等工具，并支持经 MCP 连接其他助手；核心服务（笔记、日历）可在不选模型的情况下运行。采用 GNU AGPL v3 开源，另提及商业许可与支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Mu 是一个自托管的个人工作区，内置助手 Micro，用户用自然�
 
 ## 能力要点
 
-- 按 @ 唤起内置助手 Micro，自然语言委托任务并后台执行
-- Studio 中描述、试用并迭代生成应用，可分享链接
-- Inbox 聚合邮件、消息与 agent 结果，Work 跟踪任务运行
-- 单一 Go 二进制自托管服务器/Web/CLI，支持 MCP 连接外部助手
+- 单 Go 二进制自托管：服务器、Web 工作区与 CLI
+- 内置助手 Micro 以自然语言生成应用、agent 与定时工作流
+- Services 工具接入与 MCP 协议连接其他助手
+- 可搭配本地或托管模型，核心服务无模型亦可运行
 
 ## 适用场景
 
-- 用自然语言让 agent 生成并维护个人小应用
-- 把日历、笔记、搜索等工具开放给 agent 调用
-- 自托管环境里调度周期性任务并查看运行结果
-- 在终端通过 CLI 向同一个助手提问
+- 自托管一个由 agent 代办事务的个人工作区
+- 用自然语言描述并发布小型私人应用
+- 为日历、笔记、搜索等工具配置 agent 定时任务
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `知识库管理` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: Mu is a personal workspace where AI agents do work for you. Press **@** to open a conversation with Micro, the built
-> L18: - **Self-hosting** — Run the server, web workspace and CLI from one Go binary with a local or hosted model.
+> L5: Mu powers Micro. Run it locally or install it on your server to host accounts, services, apps and agents.
+> L11: Mu is a personal workspace where AI agents do work for you. Press **@** to open a conversation with Micro, the buil
+> L22: - **Self-hosting** — Run the server, web workspace and CLI from one Go binary with a local or hosted model.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4aadbddb198b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d3c0985015f0` · [字段定义](../../DATASET.md)*

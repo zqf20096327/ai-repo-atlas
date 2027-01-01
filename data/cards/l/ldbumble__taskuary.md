@@ -2,16 +2,16 @@
 
 ⭐ 162 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
 
-**把邮件/聊天/工单整合为任务清单并交 AI agent 处理的本地应用**
+**本地运行的 AI 工作收件箱：邮件聊天工单合并由 agent 起草、人工审批**
 
-开源工作台，将邮件、聊天消息和工单汇总为一个按规则排序的任务清单；AI agent 可调查请求、收集文件并起草回复，所有回复保持草稿状态，需用户审核后才能发送。工作区支持选择 Claude Code、Codex、Gemini、API 提供商或本地模型；可配置自动启动 agent、每日 AI 调用上限与保存权限。收件箱与报告支持 Windows/macOS/Linux，运行 agent 需 Windows 或 macOS；提供 Windows 安装包与 PyPI 安装方式。
+Taskuary 将邮件、聊天与工单合并为一个任务列表，AI agent 可调查请求、收集文件并起草回复；所有回复保持草稿状态，直到用户按下发送，付款、合并、发布等操作同样等待人工批准。排序机制按来源、发件人、会话上下文与用户规则分派任务，未知发件人或含可疑指令的消息先等待审查。支持接入 Gmail/Outlook/Teams、GitHub/GitLab 仓库，可选择 Claude Code、Codex、Gemini、API 或本地模型作为 agent 后端，数据在用户电脑上本地运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 邮件/聊天/工单合并为统一任务清单，含规则路由与 FYI 分流
-- agent 起草回复，发送前需用户审核（human-in-the-loop）
-- 支持 Claude Code、Codex、Gemini、API 提供商或本地模型作为后端
-- 本地运行，含演示模式（无需账号或 AI key）
+- 邮件/聊天/工单合并为一个按规则排序的任务列表
+- 人工审批机制：回复保持草稿，发送前需用户确认
+- agent 自动跟进：等待回复或定时回查并起草追补消息
+- 本地运行，无需账户即可体验带脚本 agent 会话的 demo
 
 ## 适用场景
 
-- 把供应商邮件整理成任务并由 agent 起草报价回复
-- 审计类多封邮件合并为一个任务并自动收集文件
-- 连接 GitHub 仓库让编码 agent 复现并修复问题后审核
+- 把供应商邮件自动整理为任务并由 agent 起草回复
+- 审计邮件合并为一个任务，核对文件后逐条审批发送
+- 在 GitHub 仓库让编码 agent 复现修复问题并审查是否开 PR
+- 对 LinkedIn 帖子发布前检查账号、受众与措辞
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: **Taskuary brings email, chats and tickets into one task list.** AI agents can investigate requests, gather files a
-> L51: |An agent can handle the request|On work from people you know, an agent can start by itself. You can turn that off,
-> L101: 1. Choose **Claude Code**, **Codex**, **Gemini**, an API provider or a local model. Your provider may charge for u
+> L100: 1. Choose **Claude Code**, **Codex**, **Gemini**, an API provider or a local model. Your provider may charge for u
+> L105: Replies stay drafts until you press **Send**. Payments, merges and releases wait for your press too. Your AI appro
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0f5663f7359c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d7a8f594eb04` · [字段定义](../../DATASET.md)*

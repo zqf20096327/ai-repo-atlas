@@ -1,34 +1,34 @@
 # casoukmilert/ponytail
 
-⭐ 314 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护
+⭐ 314 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护 · 中文 README
 
-**让编码 Agent 以极简风格输出的提示词与 JS 技能包**
+**让编码 Agent 按最小化原则写代码的提示词技能包**
 
-提供 agent 提示词与可直接接入的 JavaScript 技能，用于让编码 Agent 遵循资深工程师的克制风格：优先使用标准库原语、削减冗余样板输出、约束 diff 范围以保持 PR 小而可读。README 称自测平均削减约 37% 冗余行，附带 8 个预设。通过 git clone 获取后以 python -m ponytail 运行，无需配置。
+Ponytail 以一条 SKILL.md 提示词为核心，让编码类 AI Agent 在写代码前先评估是否需要写、能删则删，减少代码量与 token 消耗；附带 20 个 Agent 插件清单，提供 /ponytail 强度调节、diff 审查、全仓库审计、shortcut 注释债务台账、量化战报、任务转 GitHub PR 等命令。安装方式为 Claude Code 插件市场命令，或复制 AGENTS.md / SKILL.md 到项目。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | MIT |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 agent 提示词与 drop-in JavaScript 技能两种形态
-- 包含 8 个经过验证的预设
-- 约束 diff 范围，保持 PR 精简
-- 无需配置，clone 后单命令运行
+- 单文件 SKILL.md 提示词，可装入多种编码 Agent
+- 7 个斜杠命令：强度调节、diff 审查、仓库审计、债务台账、量化战报、任务转 PR
+- 附带 Claude Code / Codex / Cursor / Gemini / OpenCode 等 20 个 Agent 的插件清单
 
 ## 适用场景
 
-- 让编码 Agent 减少过度设计与冗余样板代码
-- 控制自动生成补丁的体积与可读性
+- 让编码 Agent 写更少的代码、消耗更少的 token
+- 按资深开发标准审查当前 diff 或整个仓库
+- 把 issue 或文本任务转成 GitHub PR 并审查
 
 ## 场景标签
 
@@ -36,8 +36,8 @@
 
 ## 证据(README 行号)
 
-> L7: **Makes your AI agent think like the laziest senior dev in the room**
-> L18: Channeling the pragmatic restraint of a veteran staff engineer who favors minimal code over ornate abstractions, co
+> L7: **Makes your AI agent think like the laziest senior dev in the room.** — 一句话：最好的代码是你没写的代码。一个 `SKILL.md` 提示词 + 20 个 A
+> L14: Ponytail 是**一条提示词**（`skills/ponytail/SKILL.md`）：让 AI Agent 在写代码前先停下来问「这真的需要写吗」，
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `2ab836f8246e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a9386d28c19d` · [字段定义](../../DATASET.md)*

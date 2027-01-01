@@ -2,9 +2,9 @@
 
 ⭐ 592 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 个人维护 · 中文 README
 
-**给用 AI 建站的开发者提供 1050+ 网站模板与提示词库**
+**面向开发者/设计师的 AI 生成前端模板与组件开源库**
 
-开源的 vibe coding 资产库，收录由 17 个 AI 模型生成的 1,050 个网站模板（2,005 个在线演示）、161 个独立 UI 组件、147 个 60fps 动效和 80 套 DESIGN.md 设计系统；每个资产附原始提示词，可替换变量后粘贴进 Claude Code、Cursor、Codex 等 AI 编码工具复现，组件支持 npx shadcn 安装。按资产类型、站点类别、风格和模型浏览，并提供同提示词跨模型对照。许可为 CC BY-NC 4.0，非商业使用。
+由 AI 编码模型生成的资产目录：1,120 个网站模板（2,107 个在线演示）、167 个 UI 组件、155 个动效与 80 个 DESIGN.md 设计系统，每个资产附带生成它的 prompt 与设计规范，可粘贴到 AI 编码工具复现结果。按资产类型、网站分类、风格与 AI 模型浏览，提供同 prompt 跨模型对比页面，组件可通过 npx shadcn 命令添加。采用 CC BY-NC 4.0 许可，内容托管于 VibeFather 站点。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 1,050 个网站模板与 2,005 个在线演示，按 10 个站点类别组织
-- 每个资产附带构建它的确切提示词与 DESIGN.md 设计规范
-- 87 组同一提示词由两个模型生成的并排对照
-- 161 个组件支持 npx shadcn@latest add 一条命令安装
+- 1,120 个 AI 生成的网站模板与 2,107 个在线演示
+- 每个资产附带精确 prompt 与 DESIGN.md 设计规范
+- 87 组同一 prompt 跨模型对比（17 个 AI 模型）
+- 167 个组件支持 npx shadcn 命令直接添加
 
 ## 适用场景
 
-- 想用 AI 快速生成落地页或 SaaS 站点时找现成提示词起点
-- 对比不同模型对同一前端提示词的产出差异
-- 需要可复用的 shadcn UI 组件和动效素材
+- 为新产品找一个已测试过 prompt 的落地页/SaaS 模板起步
+- 对比不同 AI 模型在同一前端 prompt 下的输出
+- 为 AI 编码工具积累可复用的设计系统与 prompt
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`精选清单` `代码生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9:  1,050 original website templates, 161 UI components, 147 60fps motion effects and 80 free design systems built by A
-> L21: **Awesome Vibe Coding Websites** is a free, open library of **1,050 original website templates** (2,005 live demos)
+> L21: **Awesome Vibe Coding Websites** is a free, open library of **1,120 original website templates** (2,107 live demos)
 > L23: It's made for developers, designers, indie hackers and anyone who builds on the web with AI. Browse by asset kind, 
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5c18ddf64439` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `e6175b43d2cd` · [字段定义](../../DATASET.md)*

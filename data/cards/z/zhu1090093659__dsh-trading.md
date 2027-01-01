@@ -2,9 +2,9 @@
 
 ⭐ 416 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/zhu1090093659/dsh-trading) · [官网](https://dsh-trading.win) · 个人维护 · 中文 README
 
-**给个人交易者的 agent-native 多市场交易终端**
+**面向个人交易者的 agent 原生多市场交易终端**
 
-基于 DeepSeek Harness（DSH）与 Cordis 微内核的开源桌面交易终端，覆盖加密货币、美股、A股、港股、国内期货及全球商品/外汇/预测市场，提供 19+ 可热插拔连接器。内置 TradingView Lightweight Charts 行情图、策略回测与选股器、知识图谱，以及由 master 领队的多 agent 团队（研究员/交易员/风险审查员）。默认 dry-run 模拟，实盘下单需 liveTrading 显式开启、人工逐单审批与 Ed25519 授权；API 密钥与持仓账本全部本地存储（BYOK）。提供 Electron 与 Go/WebView 双轨桌面安装包。
+基于 DeepSeek Harness (DSH) 与 Cordis 微内核的开源交易终端与多智能体量化研究平台，桌面形态覆盖 macOS/Windows。统一加密货币、美股、A股、港股、国内期货与全球商品/外汇/预测市场行情，内置 K 线图表、策略回测、选股器与知识图谱。角色化多 agent 团队（master/trader/risk-reviewer 等）通过原生工具读取行情与下单；实盘订单默认 dry-run，需显式开启 liveTrading 并逐单人机审批，无头环境 fail-closed；API 密钥与持仓账本仅存本地。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 六市场统一工作区与 23 个连接器
-- master 领队的角色化多 agent 团队与两阶段工具加载
-- 零信任双轨下单闸门：默认 dry-run，实盘需人工逐单审批
-- Electron 与 Go/WebView 双轨桌面构建，内置应用更新器
+- 六大市场行情与 23 个 connector 集成于单一工作区
+- 多 agent 编排：master 主导 + 3 个 delegate 预设 + 两阶段工具加载
+- 零信任双轨审批门：默认 dry-run，实盘需逐单人工批准
+- 策略回测引擎支持 6 种范式与 5 个市场筛选器
 
 ## 适用场景
 
-- 在一个终端里同时看加密货币、美股、A股、港股行情
-- 让 AI agent 按机构式清单做交易前风险检查并起草交易计划
-- 回测 Donchian、RSI 均值回归等六类策略范式并筛选标的
-- 实盘下单前强制人工审批，避免程序化误操作
+- 在一个终端里同时看加密货币、美股、A股和港股行情
+- 让 AI agent 按机构级清单做交易前风险检查
+- 用内置回测引擎验证突破、均值回归等策略
+- 实盘下单前要求每次都经过人工审批
 
 ## 场景标签
 
-`多智能体` `知识图谱` `金融量化` · 领域:Agent 开发
+`金融量化` `多智能体` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **dsh-trading** is an open-source, agent-native AI trading terminal, cross-platform desktop application (macOS / Win
-> L32: - **Agent-Native Multi-Agent Orchestration & Tool Batching:** `master` coordinates three delegate presets (`researc
-> L76: 2. **The agent can trade, but the gate is in your hands.** Market data, order books, derivatives positioning, news,
+> L35: - **Zero-Trust Dual-Track Gate & BYOK Privacy:** Order routing defaults to dry-run simulation; live orders require 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `7d5dc77057fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d0b683cb7013` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 700 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hybridgroup/yzma) · [官网](https://yzma.ai) · 组织维护
 
-**Go 开发者在应用中直接集成 llama.cpp 做本地推理的库**
+**让 Go 开发者在应用中直接集成 llama.cpp 做本地推理**
 
-yzma 是一个 Go 库与配套命令行工具，让 Go 应用通过 llama.cpp 预编译库在本机运行 LLM/VLM 推理。机制上使用 purego 和 ffi 绑定，无需 CGo 与 C 编译器，函数调用在同一进程内完成、不需要外部模型服务器；yzma install 可按平台下载 llama.cpp 预构建库并做 SHA-256 校验，支持 CUDA、Metal、OpenVINO、Vulkan、ROCm 等硬件加速，也可经 TinyGo 编译为 WebAssembly 在浏览器运行。文档列出了与 llama.cpp 各版本号的兼容对照表；运行需自行准备 GGUF 模型文件。
+yzma 是一个 Go 语言库，通过 purego 与 ffi 包绑定 llama.cpp 库，无需 CGo 与 C 编译器即可在同一进程内调用本地大模型推理。支持文本与视觉语言模型（VLM）、聊天、采样器链、嵌入等能力，可在 Linux/macOS/Windows 及浏览器（TinyGo + WebAssembly，CPU 或 WebGPU）运行。命令行工具负责下载与校验 llama.cpp 预编译库（SHA-256），并自动检测 CUDA/ROCm；版本兼容表明确了 llama.cpp 与 yzma 的对应关系。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ yzma 是一个 Go 库与配套命令行工具，让 Go 应用通过 llama.cpp �
 
 ## 能力要点
 
-- 通过 purego/ffi 直接调用 llama.cpp，无需 CGo 和 C 编译器
-- 同进程调用 llama.cpp，不依赖外部模型服务器
-- 支持 CUDA/Metal/OpenVINO/Vulkan/ROCm 硬件加速，自动检测 CUDA 与 ROCm
-- TinyGo+WebAssembly 在浏览器运行，模型不离开用户机器
+- 通过 purego/ffi 绑定 llama.cpp，无需 CGo 与 C 编译器
+- 同进程函数调用，无需外部模型服务器
+- 支持 CUDA、Metal、OpenVINO、Vulkan 等硬件加速
+- 支持浏览器端 WebAssembly 运行（WebGPU/CPU），模型不出用户机器
 
 ## 适用场景
 
-- 在 Go 应用中直接嵌入本地 LLM 推理
-- 在浏览器端运行文本生成或图像理解功能
-- 跨平台部署模型推理，包括树莓派、Jetson 与 Arduino UNO Q
+- 在 Go 应用中直接嵌入本地 LLM/VLM 推理
+- 浏览器端本地运行文本与图像模型
+- 跨平台（含树莓派、Jetson）部署本地推理程序
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ yzma 是一个 Go 库与配套命令行工具，让 Go 应用通过 llama.cpp �
 ## 证据(README 行号)
 
 > L7: `yzma` lets you write Go applications that directly integrate `llama.cpp` for fully local inference using hardware a
-> L228: The idea is to make it easier for Go developers to use language models as part of "normal" applications without ha
+> L12: - `yzma` uses the `purego` and `ffi` packages so CGo is not needed.
+> L234: `yzma` is now ready to be used to build complete applications that incorporate language models directly into your 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e78749553774` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `99d29b6fc310` · [字段定义](../../DATASET.md)*

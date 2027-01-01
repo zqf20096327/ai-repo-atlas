@@ -2,9 +2,9 @@
 
 ⭐ 402 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dzianisv/opencode-mobile) · [官网](https://agentlabs.cc/opencode) · 组织维护
 
-**在手机上运行 opencode AI 编码代理会话的 Android 客户端**
+**手机上控制自托管 opencode 编码 agent 的安卓客户端**
 
-OpenCode Mobile 是一个 Android 移动客户端（React Native/Expo 构建），通过 opencode 的 HTTP+SSE API 连接用户自托管的 opencode 服务器，支持浏览/创建/恢复编码会话、逐 token 流式聊天、diff 查看、工具调用审批。支持局域网、Cloudflare Tunnel、ngrok 或 Tailscale 多种连接方式，多连接管理与生物识别解锁。提供离线演示模式；无 iOS 版本，IzzyOnDroid 提交尚待审。模型调用由服务器处理，客户端不代理代码或对话。
+基于 React Native/Expo 的安卓客户端，通过 opencode 开放 HTTP+SSE API 连接用户自托管的 opencode 服务器，实现会话浏览与创建、逐 token 流式聊天、diff 查看器、工具调用审批、多连接管理（局域网/Cloudflare Tunnel/ngrok/Tailscale）以及生物识别解锁。模型调用由服务器端完成，应用不接触用户 API key，代码与对话不经第三方代理。MIT 许可，无功能门槛；iOS 暂不可用。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ OpenCode Mobile 是一个 Android 移动客户端（React Native/Expo 构建）�
 
 ## 能力要点
 
-- 通过 opencode HTTP+SSE API 连接自托管服务器，支持流式聊天与工具调用审批
-- 多连接管理：局域网、Cloudflare Tunnel、ngrok、Tailscale
-- 离线演示模式，无需服务器即可查看 bug 修复流程演示
-- 凭据经 expo-secure-store 存储于 Android Keystore，支持生物识别解锁
+- 支持多服务器连接：局域网、Cloudflare Tunnel、ngrok、Tailscale
+- 工具调用审批 UI：agent 执行前可批准或拒绝
+- token 级流式响应与逐文件 diff 查看
+- 凭据经 expo-secure-store 存于 Android Keystore
 
 ## 适用场景
 
-- 在手机上查看并审批 AI 编码代理的代码修改
-- 外出时通过 Tailscale 远程连接自己的 opencode 服务器继续编码会话
-- 安装后无需服务器先用演示模式了解代理工作流程
+- 出门在外用手机查看并推进编码会话
+- 远程审批 agent 的工具调用与文件改动
+- 通过 Tailscale 从手机接入家中/办公电脑上的编码环境
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **The open-source Android client for the opencode AI coding agent.**
 > L99: OpenCode Mobile is a thin client. It speaks the opencode HTTP + SSE API: listing sessions, sending messages, stream
-> L39: OpenCode Mobile is a React Native / Expo app that brings the power of the opencode AI coding agent to your phone. C
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c77ff3540498` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `df58c8b714ca` · [字段定义](../../DATASET.md)*

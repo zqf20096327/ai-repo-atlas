@@ -2,9 +2,9 @@
 
 ⭐ 1,741 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
 
-**让网站 AI 功能跑在访客自有 AI 账户上的 SDK**
+**网站 AI 功能 SDK，用访客自己的 ChatGPT/Claude/Gemini 账户计费运行**
 
-TensorPass 的开源 SDK，供网站接入聊天、可回答的搜索条或 AI 模式，推理计费走访客自己的 ChatGPT/Claude/Gemini/Grok/OpenRouter 账户，站点无需持有 provider key、不按回答付费。访客通过 AI Wallet 浏览器扩展或 TensorPass iOS/Android 应用连接账户；站点数据与工具以 MCP server 暴露，由访客的模型经页面调用。提供 React、Web Components、WordPress、Shopify 等集成包，React 包要求 React 19 及以上。
+TensorPass 的开源 SDK：网站接入 AI 聊天、可回答的搜索栏或 AI 模式时，请求由访客自己的 AI 账户经 AI Wallet（浏览器扩展或 TensorPass 移动应用）发往服务商，站点不承担推理费用、不持有服务商密钥。站点可暴露 MCP 服务器供访客的模型调用其数据与工具。提供 React/Web Components 组件、WordPress 插件与 Claude Code 插件；访客无账户时也可选择 TensorPass 自有套餐。使用前需获取站点密钥并在域名上发布验证行。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ TensorPass 的开源 SDK，供网站接入聊天、可回答的搜索条或 AI �
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 访客账户计费模式：站点不付推理费、不持 provider key，凭据留在钱包内
-- 站点以 MCP server 暴露自身数据与工具，模型经 SDK 循环调用
-- 四个 @tensorpass npm 包：核心客户端、React 组件、Web Components（<aiconnect-chat>/<aiconnect-search>）、CSS 设计令牌
-- WordPress 插件与 Claude Code 插件（含 skills 与两个 MCP server）
+- 请求由访客自己的 AI 账户计费，站点不持有服务商密钥
+- 站点数据与工具以 MCP 服务器形式暴露给访客的模型
+- 提供 React、Web Components、WordPress、Claude Code 等多种集成形态
+- 通过 .well-known 文件或 TXT 记录在域名上验证站点密钥
 
 ## 适用场景
 
-- 为网站添加不产生按次推理成本的 AI 聊天
-- 在电商或文档站接入能读取站点数据的 AI 搜索
-- React/Vue/Svelte/Next.js 项目中以组件形式嵌入 AI 对话
+- 给文档站或电商站添加由访客自己账户计费的 AI 聊天
+- 让网站的目录搜索、预订查询等工具被访客的模型调用
+- 在不购买服务商 API 密钥的情况下为站点添加 AI 模式
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L87: AI Connect is the open source SDK of TensorPass that lets the AI features of a website run on the AI account each v
-> L95: AI Connect is for sites that want a chat, a search bar that answers, or an AI mode, without paying for every answer
-> L123: The SDK is four packages under the `@tensorpass` scope, plus a demo, three examples, a WordPress plugin and a Clau
+> L127: |`@tensorpass/aiconnect`|`AiConnect`, the connection to the visitor's AI through the wallet. `AiConnect.fetch` and
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b1798a860252` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `80284708aa8f` · [字段定义](../../DATASET.md)*

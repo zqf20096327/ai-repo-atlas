@@ -2,16 +2,16 @@
 
 ⭐ 425 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
 
-**为 Codex CLI 提供提示词、指令与 skill 预设的配置集**
+**为 Codex/Claude Code/Cursor 用户管理提示词模板的工具**
 
-一组面向 Codex CLI 的提示词与指令集合，包含破甲系统提示词、自定义命令指令、可插拔 skill 模块与预设，提供一键 enable/disable 开关。安装方式为 git clone 后运行 Python 模块，全部本地执行，不联网。README 声明仅限用于拥有或已获授权的环境，采用 MIT 许可，另有群内免费内测版。
+面向 Codex 等 AI 编程客户端的提示词模板管理器，流程为选客户端→选模板→一键开启。内置 Codex 的 9 个入口，接入三套技能包（逆向工程 / 游戏辅助开发 / 漏洞利用工程），支持多客户端切换模板。提供桌面版 desktop.py 与命令行安装器 install.py，源码包含 prompts/、skills/、tests/ 目录。采用 MIT 许可，通过 git clone 获取源码后以 Python 运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Codex CLI 破甲提示词与自定义命令指令
-- 可插拔 skill 模块与预设（README 记载 6 个预设）
-- 一键 enable / disable 开关
-- 全部本地执行，README 声明不联网收集数据
+- 支持 Codex / Claude Code / Cursor 多客户端的模板切换
+- 内置 Codex 9 个入口与三套技能包（逆向工程/游戏辅助开发/漏洞利用工程）
+- 提供桌面版 desktop.py 与命令行 install.py 两种使用方式
+- prompts/ · skills/ · tests/ 全套源码开放
 
 ## 适用场景
 
-- 为本地 Codex CLI 替换系统提示词与预设
-- 以 skill 模块复用调试、审计、代码生成流程
-- 按需启用/停用提示词配置
+- 为 Codex 客户端切换不同的提示词模板
+- 在逆向工程、游戏辅助开发、漏洞利用场景安装对应技能包
+- 通过桌面界面或命令行一键启用模板
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L23: Whenever terminal-based coding agents stall on overly restrictive stock instructions, engineers load codex-pojia to
-> L29: |Codex CLI 破甲提示词 + 指令|默认开启|
+> L16: codex-pojia 是**面向 Codex 等 AI 编程客户端的破甲模板管理器**：选客户端 → 选提示词模板 → 一键开启。内置 Codex 的 9 个入口，并接入三套技能包（逆向工程 / 游戏辅助开发 / 漏洞利用工程）
+> L20: - 多客户端：Codex / Claude Code / Cursor …
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `ab7afabc0a23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `025dfab12609` · [字段定义](../../DATASET.md)*

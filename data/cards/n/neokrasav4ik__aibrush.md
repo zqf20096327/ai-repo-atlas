@@ -1,16 +1,16 @@
 # neokrasav4ik/aibrush
 
-⭐ 190 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/neokrasav4ik/aibrush) · 个人维护 · 中文 README
+⭐ 190 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/neokrasav4ik/aibrush) · 个人维护
 
-**供 AI 模型逐笔作画的 Python 绘画引擎**
+**供 AI 模型逐笔作画的绘画引擎，模拟颜料与笔毛物理**
 
-从 Python 逐笔构建画面的绘画引擎，每笔由模拟笔毛、颜料与压力组成。当前版本支持油画与干性画材（炭笔、赭红、2H-8B 石墨铅笔、色粉），含 Kubelka–Munk 湿画混色、调色刀、流体倾倒、图层干燥、画布纹理等机制；提供笔触数值报告、动作日志与可复现回放。API 与文档为俄语。需要 Python 3.10+、NumPy、SciPy，示例另需 Pillow。面向让模型使用的使用者。
+一个供 AI 模型调用的 Python 绘画引擎：每一笔由笔毛、颜料与压力构成，支持油画（Kubelka–Munk 湿画法混色、颜料沿笔画消耗）、炭笔、赭石、铅笔（2H–8B）、色粉等干性媒介，含画刀、泼洒流淌、图层干燥、亚麻布纹与纸张纹理模拟。提供逐笔数值报告、日志与逐位可复现回放。API 名称与文档为俄语。需 Python 3.10+、NumPy、SciPy，示例需 Pillow。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 九种笔刷预设与调色刀，可改任意笔刷参数
-- Kubelka–Munk 湿画混色，颜料沿笔画消耗、笔刷变脏
-- 日志回放逐位复现画布，支持回滚与崩溃后恢复
-- 16-bit PNG、逐层 PNG 与颜料厚度图输出
+- 逐笔构建于笔毛/颜料/压力模拟之上，湿画法混色采用 Kubelka–Munk 模型
+- 九种笔刷预设及画刀、抹布、遮蔽胶带等工具
+- 日志回放逐位可复现：回滚、存档、崩溃恢复、编辑过去笔画
+- 多核一致结果，输出 16-bit PNG、分层 PNG、颜料厚度图
 
 ## 适用场景
 
-- 让 LLM agent 通过 Python 调用逐笔生成油画或素描
-- 以照片为底层进行覆盖式绘画
-- 对笔触与画材物理效果做程序化模拟研究
+- 让 LLM agent 逐笔在数字画布上创作油画或素描
+- 以 AI 复现照片或特定画家风格的绘制过程
+- 研究非真实感渲染与笔刷/颜料物理模拟
 
 ## 场景标签
 
- · 领域:AI 创作/绘画工具
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **For people:** to let a model use the engine, give it a link to this repository, or download the latest version and
 > L5: **For models:** a painting engine for AI models. Paintings are created from Python, and every stroke is built from b
-> L26: The API names and docs are in Russian; models read them without trouble.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `5edb98eb089f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `5f28b6aea61b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 227 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Hash-7777/HashCortX) · [官网](https://hashcortx.com/) · 个人维护
 
-**本地优先桌面 AI 工作台：聊天、编码代理与 ERP 一体**
+**本地优先的 AI 桌面工作台：聊天、编码代理、ERP 一体**
 
-基于 Tauri v2 的 Mac/Windows 桌面应用，含七个工作区：多提供商聊天（22 家云服务加本地模型）、HashGentic 编码代理（带沙箱与权限确认的 harness）、多代理协作画布、3D 模型生成、ERP 生成器、财务数据读取与不可信代码检查。文档 RAG 用内置 bge-small-en-v1.5 离线索引。无后端、无遥测、无需账号，MIT 许可。Mac 需 macOS 13.3+，构建需 Node 18+ 与 Rust。
+基于 Tauri v2 的 macOS/Windows 桌面应用，含七个工作区：多模型聊天、HashGentic 编码代理（带 harness、沙箱命令、测试回验）、代理团队画布、3D Forge 生成 STL/OBJ/3MF/STEP、ERP 应用生成、财务报表解析与恶意代码检查。接入 22 家云服务商或本地模型（Ollama 等），PDF/文档在本机做 RAG 索引，无后端、无遥测、无账户，MIT 许可。安装走 dmg/exe 安装包，或 Node 18+ 与 Rust 从源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 22 家云提供商自带密钥，支持 Ollama 与通用本地模型接口
-- HashGentic 编码代理：diff 保留/撤销、测试验证、命令沙箱（macOS/Linux/Windows）
-- 本地 RAG：PDF/文本在本机分块索引，嵌入模型 bge-small-en-v1.5 内置离线运行
-- ERP 工作区可生成含收银、库存与报表的商店应用
+- HashGentic 编码代理：diff 保留/撤销、命令沙箱、测试回验、可配置许可模式
+- 22 家云服务商自带密钥，另支持 Ollama 与通用本地聊天格式
+- 本地 RAG：内置 bge-small-en-v1.5 离线搜索模型，按词与语义检索
+- 代理团队画布、3D 零件生成与 ERP 应用生成
 
 ## 适用场景
 
-- 在一个桌面应用中同时使用云模型与本地模型聊天
-- 在自己的项目仓库里运行带权限确认与沙箱的编码代理
-- 在本地离线检索 PDF 与笔记并基于其回答问题
-- 为小店生成收银与库存管理应用
+- 在本地一个应用里对比多个云模型和本地模型对话
+- 在真实仓库中用编码代理改代码并自动跑测试验证
+- 用自然语言为小店生成收银、库存和利润报表应用
+- 离线索引和检索本机 PDF 与笔记
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `RAG` `文档问答` · 领域:Agent 开发
+`多智能体` `编码 Agent` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: ### Every AI model. One desktop. Nothing leaves without you.
-> L58:  Every model, side by side Twenty-two cloud providers with your own keys, Ollama, and any local model app that spea
-> L86:  HashGentic A coding agent on your real project: file tree, diffs, terminal, Undo
+> L7: Chat, a coding agent, agent teams, a 3D CAD forge and an ERP builder,
+> L65:  Every model, side by side Twenty-two cloud providers with your own keys, Ollama, and any local model app that spea
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dc98e108fe66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4adf05ac237e` · [字段定义](../../DATASET.md)*

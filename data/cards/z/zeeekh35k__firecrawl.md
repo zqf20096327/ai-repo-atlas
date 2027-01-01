@@ -1,18 +1,18 @@
 # zeeekh35k/firecrawl
 
-⭐ 538 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/firecrawl) · [官网](https://zeeekh35k.github.io/firecrawl/) · 个人维护
+⭐ 538 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/firecrawl) · [官网](https://zeeekh35k.github.io/firecrawl/) · 个人维护 · 中文 README
 
-**面向 Agent 的知识基建：把网页转成干净 Markdown**
+**给 AI Agent 用的网页抓取基础设施：网页转 LLM 可用内容**
 
-一个可编程的网页转数据摄取引擎，供工程团队将多页网站转换为训练语料与检索索引。机制包括：递归站点遍历发现嵌套路由（无 sitemap 时亦可）、无头渲染解析客户端单页应用、基于 schema 的抽取器输出净化 Markdown 或带类型的 JSON，供下游向量管线使用。自述可自托管运行在本地机器，MIT 许可，通过 git clone 获取源码并以 Python 模块方式运行 CLI。
+将任意 URL 或整站抓取并转换为干净的 Markdown/JSON/HTML，供 LLM 与 RAG 使用，提供 scrape、crawl、map、search、extract、batch 六类操作。部署方式为自托管 Docker Compose（Postgres + Redis + Playwright service + API），并提供 Python/JS SDK 与 CLI 接入。许可证为 AGPL-3.0。README 未提及托管服务计费或模型训练相关内容。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | AGPL-3.0 |
-| 部署形态 | `None` |  |
+| 许可风险 | `viral` | AGPL-3.0 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 递归站点遍历，可在无 sitemap 时发现嵌套路由
-- 无头渲染解析客户端渲染的单页应用
-- schema 驱动抽取，输出净化 Markdown 或带类型 JSON
-- 支持自托管，本地运行
+- 六类操作：scrape/crawl/map/search/extract/batch
+- extract 支持按 schema 结构化抽取
+- 自托管 docker compose 一键部署（Postgres/Redis/Playwright/API）
+- 提供 Python、JS/TS SDK 与 CLI
 
 ## 适用场景
 
-- 把多页网站转成训练语料或检索索引
-- 为向量数据库准备结构化 Markdown 数据
-- 抓取客户端渲染（SPA）网站的内容
+- 为 RAG 知识库抓取网页并转成 Markdown
+- 按 schema 从页面结构化抽取字段
+- 批量爬取整站内容供 LLM 处理
 
 ## 场景标签
 
-`网页抓取` `文档解析` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: **Knowledge infrastructure for agents — turn web pages into clean Markdown**
-> L18: To convert sprawling multi-page websites into clean training corpora and retrieval indexes, engineering teams deplo
+> L5: # firecrawl · 给 AI Agent 用的网页数据基础设施
+> L15: Firecrawl 是**给 AI Agent 用的网页数据基础设施**：把任何 URL / 站点抓成干净 Markdown / JSON，供 LLM 与 RAG 使用。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `230ebca33324` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `99c4a73ba7f2` · [字段定义](../../DATASET.md)*

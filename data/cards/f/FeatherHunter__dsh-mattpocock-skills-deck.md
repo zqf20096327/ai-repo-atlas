@@ -2,9 +2,9 @@
 
 ⭐ 496 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
 
-**DSH 插件：把 mattpocock/skills 变成任务面板管理 issue**
+**DSH 插件：将 mattpocock/skills 技能套件化作 issue 任务面板管理**
 
-面向 DeepSeek 官方 DSH CLI 的插件，安装即内置 mattpocock/skills v1.3.2 的 27 个技能，无需手动安装。将技能工作流转化为侧边栏任务板：展示探索地图、实施地图与普通 issue 列表，支持一键注入 prompt、多工作区多会话并发处理、单票详情查看、胶囊状态栏、六步初始化流程、GitHub/本地 Markdown/GitLab 三种后端切换与环境自检，并附带版本管理（fetch/pull/push/commit/工作树）与标签调色板设置。本地 Markdown 后端为预览版，GitLab 尚无人力开发。
+一个 DSH 侧边栏插件，安装即内置 mattpocock/skills v1.3.2 的 27 个技能原文，无需手动安装。功能包括任务板（探索地图/实施地图/ISSUE 列表）、胶囊状态栏、需求引导流程、技能面板、多后端（GitHub/GitLab/本地 Markdown，本地版为预览版）、环境自检、版本管理与标签调色板。GitHub 后端依赖本机 gh 登录账号的 push/triage 权限，只读账号仅可浏览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 安装即内置 27 个 mattpocock/skills v1.3.2 技能，并提供技能原文查看
-- 侧边栏任务板支持任务拆分、多工作区多会话并发与一键注入 prompt
-- GitHub / 本地 Markdown / GitLab 三种后端切换与环境逐项自检
-- 内置版本管理页面：改动、提交历史与工作树
+- 安装即内置 mattpocock/skills v1.3.2 全部 27 个技能及原文
+- 支持 GitHub、GitLab、本地 Markdown 三种 issue 后端切换
+- 内置任务板支持任务拆分与多工作区多会话并发
+- 提供六步工作区初始化流程与环境逐项自检
 
 ## 适用场景
 
-- 在 DSH 中用任务面板批量拆分并并发处理 GitHub issue
-- 新手通过内置技能原文学习 mattpocock/skills 套件
-- 需要 issue 处理与版本管理一体的工作台
+- 在 DSH 中用任务面板管理 GitHub/GitLab issue 驱动开发
+- 查看并注入 mattpocock 技能原文辅助上手
+- 多工作区并发处理拆分后的任务
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L21: npm install -g @deepseek-ai/dsh
+> L6: 让 mattpocock/skills 在 DSH 里化作游戏系统的任务面板。
 > L30: DSH侧边栏-总览任务面板全貌。通过插件内置SKILLS的任务拆分，可以做到session并发处理。效率加倍省心。
-> L61: 根据办公环境不同提供多样后端：GitHub、本地 Markdown、GitLab。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `803899bcbdb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `56203b94e5bf` · [字段定义](../../DATASET.md)*

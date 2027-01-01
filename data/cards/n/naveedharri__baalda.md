@@ -2,9 +2,9 @@
 
 ⭐ 450 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/naveedharri/baalda) · [官网](https://baalda.com) · 组织维护
 
-**基于本地 Markdown 的团队协作知识库，AI 可读写共享笔记**
+**给团队的 Markdown 知识库：实时协作并由 AI 读写**
 
-桌面应用形式的团队笔记与知识管理工具：所有笔记为磁盘上的普通 Markdown 文件，通过 CRDT 实现多人实时协作编辑，支持文件夹/单笔记级别的查看/编辑权限控制与离线本地搜索。AI 接入方式有两种：本地 agent（Claude Code、Codex 等 CLI）直接编辑 vault 文件夹；云端 agent（Claude、ChatGPT）经 MCP 服务端连接，AI 继承创建 token 者的权限。Apache-2.0 开源，可托管或自建（Node+Postgres，提供 docker compose 部署），ee/ 目录含商业授权功能。
+桌面应用形态的团队笔记与知识库，笔记以普通 .md 文件存储在本地文件夹，通过 CRDT 实现多人实时协同编辑，支持文件夹共享、按人或按组的查看/编辑权限、离线搜索与链接标签，恢复联网后同步。AI 接入分两条路径：本地 agent（Claude Code、Codex 等 CLI）直接编辑 vault 文件；云端 agent 通过 MCP 以 token 连接并继承连接者的权限。提供 macOS/Windows/Linux 安装包，服务端可自托管（Node + Postgres）。ee/ 目录含商业许可功能。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 笔记为本地普通 Markdown 文件，可用任意编辑器打开或放入 Git
-- CRDT 实时协作，人、AI 与队友的编辑合并而非覆盖
-- 本地 agent 直接编辑文件，云端 agent 经 MCP 连接并继承用户权限
-- 按人/组的文件夹与单笔记粒度权限，支持离线使用
+- 笔记为磁盘上的普通 Markdown 文件，可用任意编辑器打开或放入 Git
+- CRDT 实时协同，人、AI 与队友的编辑合并而非覆盖
+- 本地 agent 直接编辑文件，云端 agent 经 MCP 连接且权限继承自连接者
+- 支持 Docker Compose 自托管，同一套服务端代码
 
 ## 适用场景
 
-- 团队用共享 Markdown 笔记做协作知识库
-- 让 Claude Code 等 CLI agent 直接读写团队笔记
-- 自托管部署并按组管理笔记访问权限
+- 团队共用一套可离线使用的 Markdown 知识库并实时协同编辑
+- 让 AI 助手以队友身份读写团队笔记并遵守共享权限
+- 自托管场景下掌控知识库数据与部署
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: Baalda is a desktop app for your team's notes and knowledge. Every note is a plain `.md` file in a folder on your c
 > L17: - **Your AI as a teammate.** A local agent (Claude Code, Codex) edits the files directly. Cloud agents connect over
-> L42: **Local agents** need no setup. Point Claude Code, Codex or any CLI tool at your vault folder and it edits the note
+> L24: The `.md` file on disk is the source of truth. A live CRDT keeps every open copy in sync, so edits from a person, a
+> L44: **Cloud agents** use MCP. Create a token in **Vault settings → MCP**, then add the server, for example in Claude Co
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ded247feef60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d06841010043` · [字段定义](../../DATASET.md)*

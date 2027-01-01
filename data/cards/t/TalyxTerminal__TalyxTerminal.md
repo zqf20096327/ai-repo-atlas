@@ -2,9 +2,9 @@
 
 ⭐ 451 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/TalyxTerminal/TalyxTerminal) · 个人维护 · 中文 README
 
-**本地运行的开源金融终端：图表、量化研究与 AI Agent**
+**本地运行的模块化开源金融终端：图表、量化研究与 AI 代理**
 
-模块化的桌面金融终端，在用户本地计算机运行，数据不经第三方服务器。由 Chart、Quant、Agent、Market、Developer 五个官方模块组成，模块间通过公开契约互操作，官方与第三方模块使用同一接口。图表支持多种类型与 Python 指标，Quant 提供因子测试、多市场回测（Rust 引擎，8 种市场规则）与组合配置，Agent 可通过 MCP 接入模型并使用与用户相同的操作。当前支持 Windows x64，macOS Apple Silicon 处于 Discord 社区测试阶段。
+在本地电脑运行的金融终端，采用薄平台加模块的架构：Chart 提供多种图表类型与 Python 编写指标；Quant 提供信号检验、策略回测与组合配置，使用 Rust 编译的策略引擎覆盖 8 种市场规则；Agent 模块可连接用户选择的模型，通过 MCP 让外部 AI 工具接入同一工作区；Market 模块聚合免费行情与财报数据源，数据存储在本地。仅官方支持 Windows x64 安装包，macOS Apple Silicon 处于 Discord 社区内测阶段。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 模块化架构：官方与第三方模块使用同一公开契约
-- Rust 回测引擎覆盖 8 种市场规则集，含费用、印花税、资金费率等成本模型
-- Agent 与用户使用相同操作，外部工具可经 MCP 接入同一工作区
-- 数据源直连本地存储，提供免费数据源开箱可用
+- 模块化架构：官方模块与第三方模块使用相同的公开契约
+- Agent 模块与人使用相同操作，支持 MCP 外部接入、权限确认与逐次撤销
+- Rust 策略引擎覆盖 8 种市场规则集，含 tick 级执行与前视检查
+- 数据直接从数据源获取并本地存储，不经过项目服务器
 
 ## 适用场景
 
-- 在本地完成加密货币与股票的图表分析与盯盘
-- 测试量化因子并对策略做参数扫描与滚动验证
-- 让 AI Agent 代为取数、建图、写指标或跑回测
-- 编写自定义模块或 Python 指标扩展终端功能
+- 在本地看盘与研究加密货币、美股、A股等市场行情
+- 对策略进行参数扫描与滚动验证回测
+- 让 AI 代理按计划执行盘前简报、告警触发等任务
+- 开发自己的数据源或指标模块接入终端
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L22: **A financial terminal that runs on your own computer, and is open all the way down.**
+> L30: TalyxTerminal is not one big application. It is a thin platform and a set of modules.
 > L34: - **People and AI use the same actions.** Whatever you can do in the interface, the AI can do too, and external AI 
 > L55: **Agent: an AI that understands your workspace.** Connect the model you choose; it works with the same tools you do
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `69f2fae618b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f8d664077465` · [字段定义](../../DATASET.md)*

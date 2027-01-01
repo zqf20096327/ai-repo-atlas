@@ -2,34 +2,34 @@
 
 ⭐ 95 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HamsterKun/Agent-Parliaments) · [官网](https://github.com/HamsterKun/Agent-Parliaments/releases/latest) · 个人维护 · 中文 README
 
-**多 AI Agent 圆桌议会桌面应用：多 Agent 讨论、互评、投票达成共识**
+**多 AI Agent 圆桌议会桌面应用：讨论互评投票达共识后交付**
 
-基于 Electron 的桌面应用，让本机已安装的多个编码 Agent（Codex、Claude Code、Antigravity、DeepSeek 等）在同一界面协作：讨论模式下各 Agent 独立提案、交叉评审、按全票/过半等规则表决，通过后交付文档；代码模式下由不同席位规划、改代码、自动跑测试并对照真实 diff 审查；另有群聊模式支持 @ 点名与接力。提供流程编辑器自定义会议环节。依赖本机已装的 Agent CLI，当前仅提供 Windows 安装包，也可从源码运行。
+基于 Electron 的 Windows 桌面应用，把本机已安装的多个编码 Agent（Codex、Claude Code、Antigravity、DeepSeek 等）组织到同一会议中：席位可各自配置 Agent/模型/角色，流程编辑器支持搭积木式设计会议环节（盲提、交叉评审、表决等），内置五套流程模板。提供讨论、代码（规划-实现-运行检查-审查交付）、群聊三种模式，改动可逐文件查看与一键撤销，记录只存本机。仅支持 Windows，也可从源码运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 Agent 独立提案、交叉评审、可配置表决规则（全票/过半/三分之二）
-- 代码模式自动运行测试并以真实 diff 为审查依据，不通过自动打回
-- 流程编辑器支持积木式自定义会议环节与内置流程复制修改
-- 记录仅存本机，Agent 请求不经过项目统计服务器
+- 多 Agent 背对背提案、交叉评审、全票表决后交付
+- 代码模式下自动运行测试并对照真实 diff 审查，未通过自动打回
+- 流程编辑器可自定义会议环节，内置五套流程模板
+- 支持十余家 Agent，未安装的可应用内一键安装
 
 ## 适用场景
 
-- 让多个 AI Agent 背对背出方案并互相挑刺，拿到推敲过的答案
-- 组一支 AI 开发组写代码，自动跑测试并审查改动
-- 在群聊里给 Agent 分职位，@ 谁谁干活
+- 让多个 Agent 对同一问题出方案并投票选出共识答案
+- 组建 AI 开发组写代码、跑测试、互相审查后交付
+- 拉多个 Agent 进群聊分工协作写文档改代码
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L9: 背对背写方案、交叉评审、全票表决，交给你一份它们都同意的答案； 组成开发组时，一个动手写代码，其他人审查真实改动，全员同意才交付。
+> L64: ## 代码模式：召集你的 Agent 开发组
 > L19:  Agent Parliaments：多个 Agent 独立提案、交叉评审、全票表决并交付成果；代码模式下规划、实现、运行检查、审查改动后交付
-> L156: 除自定义 API 外，以上 Agent 都可以在应用内一键安装，在同一个讨论组或群聊里也会接着上次的对话继续，不用每次从头读起（Kimi Code、Qwen Code、Grok Build 需要命令行支持）。左下角能看到每个 A
-> L166: 目前支持 Windows。从 Releases 下载 `Agent-Parliaments-x.y.z-Setup.exe`，双击安装即可；也可以从源码运行（见下方）。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `aa4d0a238352` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a4eb33df583a` · [字段定义](../../DATASET.md)*

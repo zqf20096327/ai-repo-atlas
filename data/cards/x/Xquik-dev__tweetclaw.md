@@ -2,9 +2,9 @@
 
 ⭐ 99 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
-**OpenClaw 的 X (Twitter) 数据插件：搜索、抓取、导粉与发帖**
+**给 OpenClaw 接入 X (Twitter) 数据 API 的插件与机器人**
 
-由 Xquik 提供的 OpenClaw X (Twitter) 插件与技能：将 Xquik 的 Twitter 数据 API 接入 OpenClaw，支持按日期搜索推文、抓取推文、导出关注者列表、监控账号与发帖回复。读取走 Xquik 基础设施（按结果计费 $0.00015），写操作需连接 X 账号并逐次经 OpenClaw 审批。通过 explore/tweetclaw 两个工具运行，explore 为本地免费目录。非 MCP 服务器，但提供远程 MCP 端点。依赖 Xquik API key 或 MPP/USDC 付费。
+TweetClaw 是 OpenClaw 的 Twitter 插件、技能与机器人，将 OpenClaw 连接到 Xquik 的 X (Twitter) 数据 API，支持推文搜索、时间线读取、粉丝导出、账号/关键词监控与经审批的发帖。公共读取无需 X 开发者账号，写入操作需连接 X 账号并逐次审批。计费通过 Xquik API key 预付积分、MPP HTTP 402 按次支付或预付费访客钱包完成；提供本地 explore 目录搜索工具与 3 个斜杠命令。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 接入 OpenClaw 的 X (Twitter) 搜索、抓取、导粉、监控与发帖工具
-- 写操作、付费调用、私有读取逐次触发 OpenClaw 审批提示
-- explore 工具离线免费查询 API 目录，无需网络
-- 支持 prepaid credits、MPP HTTP 402（Tempo USDC）与 Guest Wallet 三种付费方式
+- 推文搜索、时间线读取、粉丝/关注列表导出、账号与关键词监控
+- 写入操作（发帖、回复、DM）逐次审批，写请求要求 idempotencyKey
+- 三种付费方式：API key 预付积分、MPP 直付（Tempo USDC）、预付费访客钱包
+- 以 OpenClaw 插件、SKILL.md 技能包与远程 MCP 端点三种方式提供
 
 ## 适用场景
 
-- 让 OpenClaw agent 按自然语言搜索和抓取推文
-- 导出 X 账号的关注者/关注列表
-- 无需 X 开发者账号运行 Twitter 高级搜索
-- 经逐次审批后由 agent 代发推文或回复
+- 让 agent 用自然语言搜索和抓取推文并导出为 JSON
+- 监控指定账号或关键词并通过签名 webhook 接收告警
+- 经人工审批的自动化发帖与回复流程
+- 在 OpenClaw 之外通过 REST 或 MCP 端点按次读取 X 数据
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L6: TweetClaw brings the Xquik X (Twitter) data API and Twitter scraper to OpenClaw, documented at docs.xquik.com.
-> L22: ## Install the OpenClaw Twitter plugin
-> L133: TweetClaw is an OpenClaw plugin, not an MCP server.
+> L3: TweetClaw is an OpenClaw Twitter plugin, OpenClaw Twitter skill, and OpenClaw Twitter bot that connects OpenClaw to 
+> L107: TweetClaw is an OpenClaw plugin, not an MCP server.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `86a165bc472b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `cc2527c66d96` · [字段定义](../../DATASET.md)*

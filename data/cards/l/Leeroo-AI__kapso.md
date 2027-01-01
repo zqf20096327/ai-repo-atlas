@@ -2,9 +2,9 @@
 
 ⭐ 232 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Leeroo-AI/kapso) · [官网](https://docs.leeroo.com/docs) · 组织维护
 
-**给开发者的实验引擎：跑实验、部署最优解、沉淀经验库**
+**面向开发者的自动实验引擎：跑实验、部署最优解、沉淀经验库**
 
-Kapso 是 Leeroo 开源的自动化实验引擎：从领域 harness 出发，给定目标与成功标准后运行实验树（提出假设、实现并验证），将最优解部署到目标栈，并把每次运行的结果以带 credence 分数和适用边界的 lesson 形式存入经验库。推理通过 coding-agent CLI（Claude Code/Codex）执行，无直接 API 回退；以 Python 包发布于 PyPI，带 CLI 与 Claude Code/Codex 插件。依赖 Node.js 与已登录的 agent CLI，部分功能（Weaviate/Neo4j 索引、部署目标）为可选。
+Kapso 是一个开源引擎：给定目标与成功标准后，从领域 harness 出发运行一棵实验树（提出假设、实现、由独立评估器验证），把最优解部署到目标栈，并从每次运行中归纳带置信分与适用边界的经验条目存入经验库（构建在 git 上，支持 share/list/update）。通过编码代理 CLI 执行推理（无直接 API 回退），模型可配置，提供 Claude Code/Codex 插件、Python 包与 CLI。部署目标支持 Docker、Modal、BentoCloud、LangGraph Platform。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ Kapso 是 Leeroo 开源的自动化实验引擎：从领域 harness 出发，给
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 实验树机制：假设提出、分支实现、指纹化验证器核验
-- 经验库学习：每条 lesson 带可信度分数、适用边界与 A/B 重建验证
-- 部署适配：支持 docker/modal/bentoml/langgraph/local 目标
-- 以 Claude Code/Codex 插件与 CLI 两种方式接入
+- 实验树搜索：假设提出、分支实现与指纹化评估器验证
+- 经验库学习：每条 lesson 带置信分、适用边界与证据，可选 A/B 检验
+- 部署适配：Docker/Modal/BentoCloud/LangGraph Platform 目标与健康检查
+- 模型无关：默认模型与编码代理均可在单一配置文件中替换
 
 ## 适用场景
 
-- 在 Kaggle 类 ML 竞赛任务上自动化跑实验并提交
-- 把训练好的最优方案自动部署到本地或云端运行时
-- 为团队领域积累可复用的实验经验库（harness + lessons）
+- 在 Kaggle 类 ML 竞赛上自动迭代提交方案（MLE-Bench 场景）
+- 关系数据上的预测建模实验与最优方案部署
+- 算法优化问题的长程自动搜索（ALE-Bench 场景）
+- 把团队实验经验沉淀为可复用的领域 harness 与经验库
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `MLOps` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L47: Kapso is an open-source engine that runs experiments, deploys the best solution, and learns from every run. It star
 > L53: Over time the domain harness carries a bank of lessons: the experimented best practices of that environment. Kapso 
-> L84: **1. Prerequisites.** Kapso runs its inference through coding-agent CLIs
+> L61: |**Deployment**|`.deploy()`|A shorter experimentation of the same kind adapts the best solution to the target stack
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `05d4bd0d0ff6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `88e75c5a7a5c` · [字段定义](../../DATASET.md)*

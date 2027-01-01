@@ -1,10 +1,10 @@
 # setall-ai/setall
 
-⭐ 314 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/setall-ai/setall) · [官网](https://go.openwaka.com/github) · 组织维护 · 中文 README
+⭐ 314 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/setall-ai/setall) · [官网](https://go.openwaka.com/github) · 组织维护
 
-**开源 AI 员工：接入 Slack/WhatsApp/Telegram 完成团队任务**
+**给团队的 Slack/WhatsApp/Telegram AI 员工：接任务并交付结果**
 
-Setall 是面向团队的 AI 员工应用：用户在 Slack 线程、WhatsApp、Telegram、iMessage 或 Web 聊天中下达任务，由 agent 执行并回传结果。机制上以团队为单位共享技能、文档与已连接应用，支持定时自动化、文件沙箱执行脚本、团队/个人/频道记忆，以及对外发消息、付款、删除等不可逆操作的人工审批。开源版生产部署仅支持 Vercel，也可用 Docker Compose 本地运行全栈；自托管需 OOMOL API key（集成）与 AISA_API_KEY（外部数据），AI 回复依赖 Vercel AI Gateway。
+自称开源替代 Viktor 的团队 AI 员工应用：成员在 Slack、WhatsApp、Telegram、iMessage 或网页聊天中布置任务，结果回传同一会话，支持定时自动化、团队/个人记忆、内置文档技能与审批机制（对外消息、付款、删除等默认需成员确认）。通过 OpenConnector 提供 1,700+ 应用集成与外部数据 API。生产部署仅支持 Vercel，本地可用 Docker Compose 一键启动应用、PostgreSQL、存储与沙箱，需 AI Gateway API key；多团队托管需商业许可。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@ Setall 是面向团队的 AI 员工应用：用户在 Slack 线程、WhatsApp、
 
 ## 能力要点
 
-- Web/Slack/WhatsApp/Telegram/iMessage 多渠道对话与任务交付
-- 默认审批机制：外部消息、付款、永久删除等操作需成员确认
+- Web/Slack/WhatsApp/Telegram/iMessage 多渠道收发任务并回传结果
+- 默认审批机制：对外消息、付款、永久删除等需成员确认
+- 定时自动化、团队/个人/频道记忆与可分享团队技能
 - 1,700+ 应用集成（OpenConnector）与 6,000+ 外部数据 API
-- 团队技能库、记忆系统与定时/ webhook 触发的自动化
 
 ## 适用场景
 
-- 每周一自动汇总 Stripe 收入与 Google Ads 花费并发回 Slack
-- 客服团队匹配工单与订单、按退货政策起草回复后人工审批
-- 市场团队对比竞品价格与广告素材并更新团队文档
-- 销售团队筛选潜在客户并生成跟进邮件草稿
+- 每周自动汇总 Stripe 支付与 Google Ads 花费到 Slack 报告
+- 客服团队在回复前核对订单、退货政策与历史对话
+- 销售团队筛选优先跟进的线索并起草邮件
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `聊天机器人` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Hi, I’m Setall, your team’s AI employee. Hire me where your team works and connect your apps.
-> L40: Mention Setall in a Slack thread or send a direct message on WhatsApp, Telegram or iMessage. Setall brings the resu
 > L99: - **Models** — Any model on Vercel AI Gateway, set with `WAKA_MODEL`. The default is Claude Sonnet 5.6. Optionally 
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fa6fe68c563b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `703d1e300efa` · [字段定义](../../DATASET.md)*

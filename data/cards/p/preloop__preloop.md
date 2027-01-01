@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/preloop/preloop) · [官网](https://preloop.ai) · 组织维护
 
-**AI 代理的控制平面：治理代理的工具与模型调用**
+**AI agent 控制平面：治理 agent 的工具与模型调用**
 
-介于 AI 代理与其工具、模型之间的控制平面：以 OpenAI/Anthropic/Gemini 兼容网关对模型调用做归因与预算控制，以 YAML+CEL 规则对工具调用允许、拒绝或挂起审批，审批可经手机、Slack、Teams 等渠道完成。提供会话时间线、成本核算、哈希链审计，以及由 issue/PR/webhook/CI 触发代理工作的流程（25 个预设）。无需 SDK、不改代理代码，兼容 Claude Code 等 MCP 客户端。Apache 2.0，可 Docker Compose/Helm 自托管。
+位于 AI agent 与其工具、模型之间的治理层：记录每次工具调用、模型调用、策略决定、审批与花费，通过 YAML+CEL 规则允许、拒绝或挂起工具调用，挂起的调用路由到手机、Slack、邮件等渠道人工审批；提供与 OpenAI/Anthropic/Gemini 兼容的模型网关，按 agent/session/key 归属 token 与支出并设预算硬上限。Flows 可在 issue、PR、webhook、定时任务触发时运行 agent。Apache 2.0，可用 Docker Compose 或 Helm 自托管，无 SDK、无需修改 agent 代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 兼容 OpenAI/Anthropic/Gemini 端点的模型网关，按代理/会话/API key/流程归因并设软硬预算
-- YAML+CEL 规则对任意工具调用允许、拒绝或挂起审批，覆盖 MCP 与内置工具
-- 审批请求可达手机、手表、Slack、Teams、邮件、webhook 或 CLI，超时默认拒绝
-- 流程在自有 runner 或容器中启动代理，每步受同一防火墙、审批与预算约束
+- MCP 防火墙：按 YAML+CEL 规则对任意工具调用允许/拒绝/挂起审批
+- 兼容 OpenAI/Anthropic/Gemini 的模型网关与预算、token 归因
+- 审批请求可送达手机、手表、Slack、Teams、邮件、webhook、CLI
+- Flows 从 issue/PR/webhook/CI 触发 agent，25 个内置预设
 
 ## 适用场景
 
-- 统一查看团队所有代理的调用、成本与预算
-- 对高风险命令设置人工审批流程
-- 用流程自动处理 issue 实现、PR 审查与 CI 修复
+- 为团队的 AI agent 设置工具白名单与危险命令审批流
+- 按 agent/会话追踪并封顶模型调用支出
+- 在 issue 或 PR 事件触发时让 agent 在受控规则下干活
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L12: **The open-source AI agent control plane and software factory.**
 > L14: Preloop sits between your AI agents and the tools and models they use. You see what each agent does and what it cos
-> L38: No SDK and no changes to agent code. Works with Claude Code, Codex CLI, OpenCode, Cursor, Gemini CLI, Copilot CLI, 
+> L29: - **Know what they cost, and cap it.** An OpenAI-, Anthropic- and Gemini-compatible gateway attributes every model 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `1cdc20c1c5dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `20903024f229` · [字段定义](../../DATASET.md)*

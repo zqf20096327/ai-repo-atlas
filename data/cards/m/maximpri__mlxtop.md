@@ -2,9 +2,9 @@
 
 ⭐ 174 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
-**本地 LLM 推理性能监控 TUI：定位变慢原因**
+**本地 LLM 推理监控工具：定位生成变慢的原因**
 
-一个面向本地 LLM 的终端监控工具（top 类），检测并监控 17 种推理引擎（llama.cpp、vLLM、Ollama、LM Studio、MLX-LM 等），展示 token 速率、GPU 负载、内存压力与 paging，支持按键排序瓶颈、对比两个时刻。通过代理模式测量 Ollama/LM Studio 的单请求读数；Advisor 按近期请求对比上下文长度、slot 数与 KV cache 精度的配置方案。提供 JSON 导出、Prometheus 指标与离线回放，macOS/Linux/Windows 提供安装包或脚本，无需管理员权限。
+终端版监控工具，针对本地推理引擎展示 token 速率、GPU 负载、内存压力与分页读数，并按瓶颈排序、对比两个时刻定位请求变慢原因。支持检测 17 种本地推理服务，对 Ollama/LM Studio 等通过代理获取逐请求读数；Advisor 在不改动服务器的情况下比较上下文长度、并发槽位与 KV 缓存精度的配置方案。提供 macOS/Linux/Windows 安装包，图表需要 72×22 终端。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 检测并监控 17 种本地推理引擎的 token 速率、队列与缓存
-- 代理模式测得 Ollama/LM Studio 等引擎的逐请求读数
-- Advisor 对比上下文长度、slot 数与 KV 精度的配置方案
-- JSON 快照、stream、Prometheus 指标与录制回放导出
+- 支持 17 种本地推理引擎的检测与监控，一次监控一个
+- 代理模式为 Ollama/LM Studio 等提供逐请求读数
+- Advisor 在不改服务器的前提下对比并发槽位与 KV 精度方案
+- 瓶颈排序（b）与时刻对比（i）定位生成变慢原因
 
 ## 适用场景
 
-- 排查本地推理为何变慢：对比 token 速率、GPU 与 swap 变化
-- 定位 agent 请求在哪一环节等待（prompt 增长、缓存、工具耗时）
-- 基准测试多个本地 OpenAI 兼容端点的配置方案
-- 通过 Prometheus 指标接入既有监控体系
+- 排查本地 LLM 推理吞吐下降的原因
+- 对比不同上下文/槽位/精度配置对工作负载的适配
+- 查看 agent 请求在等待阶段的耗时分布
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **top for your local LLM**
-> L69: mlxtop detects local servers and monitors one at a time. Press `5` to switch
+> L198: |Live through the proxy|Ollama, LM Studio, MLX-LM, LocalAI, Jan, GPT4All, Magnitude|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `443a2c4a3080` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `88de981d0b98` · [字段定义](../../DATASET.md)*

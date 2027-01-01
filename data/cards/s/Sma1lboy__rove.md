@@ -2,9 +2,9 @@
 
 ⭐ 205 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
 
-**终端里统一管理和调度多个编码 Agent 的工作区**
+**在终端统一管理多个编码 agent 的工作区**
 
-Rove 是一个运行于终端的 agentic 开发环境（ADE）：在同一界面并排运行 Claude Code、Codex、Copilot 等十余个编码 Agent CLI，每个任务分配独立的 git worktree 与分支，断开连接后会话继续在主机上运行。支持任务在配额耗尽时切换到其他引擎并由其续接上下文、Agent 之间通过 `rove api` 直接交接工作、Kanban 看板、定时任务（Routines）、SSH 多机注册，以及 TUI、桌面应用、浏览器与手机多端查看同一会话。安装需 PATH 上有 git 与至少一个 Agent CLI；原生 Windows 需 Node.js 与 Git Bash。
+Rove 是一个面向终端的 agentic 开发环境（ADE），将 Claude Code、Codex、Copilot 等多个编码 agent CLI 汇聚在同一窗口：每个任务运行在独立 git worktree 与分支上，断开后 agent 继续运行。核心机制包括用量耗尽时把任务切换到另一 agent 并在同分支续做、agent 间通过 `rove api` 直接交接任务、TUI/桌面应用/浏览器/手机访问同一会话、Kanban 任务板、定时与 CI 触发的 Routines，以及通过 Mods 扩展面板与引擎。运行依赖 git 与至少一个 agent CLI，支持 macOS/Linux/Windows（Bun ≥ 1.3.11）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rove 是一个运行于终端的 agentic 开发环境（ADE）：在同一界面
 
 ## 能力要点
 
-- 内置与目录收录数十种编码 Agent CLI，按任务选择引擎
-- 每任务独立 git worktree 与分支，任务互不覆盖文件
-- 任务在引擎配额耗尽时可切换到另一 Agent 并续接同一分支
-- TUI/桌面/浏览器/手机多端访问同一会话，支持 WeChat/Lark 消息
+- 每个任务独立 git worktree 与分支，多任务并行互不覆盖
+- 一个 agent 用量耗尽可切换到另一引擎并在同分支继续
+- TUI、桌面应用、浏览器、手机访问同一套会话
+- Mods 系统以 rove-mod.toml 清单扩展面板、命令与引擎
 
 ## 适用场景
 
-- 在同一终端里并行管理多个编码 Agent 的任务
-- Claude Code 用量耗尽时把任务切换到 Codex 继续进行
-- 通过定时或 CI 事件触发 Agent 无人值守执行任务
-- 离开电脑后用手机或浏览器查看并回复 Agent 会话
+- 同时运行多个编码 agent 处理重构、修 bug、评审等不同任务
+- Claude Code 配额用尽时把任务无缝交给 Codex 继续
+- 通过 SSH 在远程机器或沙箱中运行 agent 并随时重连查看
+- 定时提示或 CI 失败时自动触发无人值守任务
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Rove 是一个运行于终端的 agentic 开发环境（ADE）：在同一界面
 
 > L3:  Rove: one workspace for every coding agent. One agent splits a job and hands the parts to Claude Code, Codex, Antig
 > L5: Rove is an agentic development environment (ADE) for your terminal. Claude Code, Codex, Copilot and a dozen more wor
-> L38:  Any agent CLI. Pick one per task. Built in: Claude Code, Codex, GitHub Copilot, Kimi Code, Pi, OMP, IBM Bob. From 
+> L43: - **The real CLIs.** Each task picks its engine; Rove runs that CLI with its own auth, permissions and models (Engi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2247a5f6b5b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `94ea3ff10e34` · [字段定义](../../DATASET.md)*

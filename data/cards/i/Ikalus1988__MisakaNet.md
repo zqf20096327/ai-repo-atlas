@@ -1,10 +1,10 @@
 # Ikalus1988/MisakaNet
 
-⭐ 549 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Ikalus1988/MisakaNet) · [官网](https://misakanet.org) · 个人维护 · 中文 README
+⭐ 549 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Ikalus1988/MisakaNet) · [官网](https://misakanet.org) · 个人维护
 
-**给编码 agent 用的失败记忆库：检索已验证的修复经验**
+**给编码 agent 提供已验证失败教训检索的 MCP 服务器**
 
-以 git 仓库形式维护的失败记忆（failure memory）：每条 lesson 是一个 Markdown 文件，按 E0–E4 证据分级并像代码一样评审；agent 遇错时检索已有修复而非重新猜测，未命中则返回 no_match 和可上报的 intake。检索以 Python 标准库实现的 BM25 为主，本地用增量 SQLite FTS5 缓存，托管端点提供可选 bge-m3 语义回退（可关闭）。通过 MCP server（stdio 11 工具/WebMCP 8 工具）、多种编码 agent 插件、Python 库、curl 直连端点和 GitHub Action 提供。
+面向 AI 编码 agent 的失败记忆服务：把调试中踩过的错误与修复整理为按证据分级（E0–E4）的 Markdown 教训库，存于 D1 数据集；agent 遇错时通过 MCP 工具（托管 8 个工具、本地 stdio 11 个）检索现成修复，未命中则产出 intake 表单供上报。检索以纯标准库 BM25 为主，托管端点可选 bge-m3 语义回退，本地提供 SQLite FTS5 缓存。通过 PyPI、npm 安装器、Claude Code/DeepSeek Harness 插件或 GitHub Action 使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 1.5k+ 条按 E0–E4 证据分级的失败修复 lesson，E4 需两个独立客户端实际检索过
-- BM25 基于标准库实现，本地无需向量库，热查询约 2 ms 内（测试预算口径）
-- 一次 npx 安装覆盖 Claude Code、Codex、Cursor、Gemini CLI 等 18+ 宿主
-- 未命中返回可上报 intake，贡献者可获得 lesson 署名与溯源
+- E0–E4 证据分级体系，E4 需两个不同客户端实际复检
+- 纯标准库 BM25 检索，无本地向量库依赖；托管端点可选语义回退
+- 提供 MCP server、WebMCP、llms.txt、Pi 扩展与 GitHub Action 多种接入方式
+- 语料可下载引用，带版本化 bundle、SHA-256 与逐文件许可
 
 ## 适用场景
 
-- 让编码 agent 遇到 sqlite 锁库、编码错误等故障时先查已验证修复
-- CI workflow 失败时自动在 PR 上评论最接近的 lesson
-- 向语料库上报新故障并跟踪其成为 lesson 的过程
+- agent 再次遇到 database is locked 类错误时检索现成修复
+- 把未命中的错误上报为 intake，沉淀为后续教训
+- CI 工作流失败时自动检索最接近的教训并评论在 PR 上
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L88: MisakaNet is a git-backed failure memory for AI coding agents. When an error shows up, the agent
-> L96: |**Lessons**|failure-recovery knowledge base, open and auditable under `lessons/`|
-> L104: |❌ a mandatory vector database / RAG stack|✅ BM25 first; optional, disable-able semantic fallback on the hosted en
+> L88: MisakaNet is a D1-backed failure memory for AI coding agents. When an error shows up, the agent
+> L96: |**Lessons**|failure-recovery knowledge base; D1 is the sole corpus source, with public revisions and audit history
+> L103: |❌ an agent runtime|✅ a searchable lesson database|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8da948007169` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3a912ee96d03` · [字段定义](../../DATASET.md)*

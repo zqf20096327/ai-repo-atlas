@@ -2,9 +2,9 @@
 
 ⭐ 120 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kenz1117/dsh-ui-usage-billing) · [官网](https://www.npmjs.com/package/@kenz1117/dsh-ui-usage-billing) · 个人维护 · 中文 README
 
-**DSH 宿主的用量计费仪表盘插件：账本化统计模型开销**
+**为 DeepSeek Harness 提供用量计费仪表盘的插件**
 
-面向 DeepSeek Harness（DSH）宿主的插件，由服务端与浏览器端两部分组成：服务端从宿主持久化会话日志增量聚合真实用量并维护独立账本，浏览器端渲染八个分区的仪表盘（概览/队列/账单/用量/趋势/智能体/费率/设置）。计价结合 models.dev 实时目录、内置 25 厂商 241 款模型目录与自定义单价，DeepSeek 按官方变更节点分段峰谷计价；支持 7 家官方余额查询、订阅额度识别与余额差对账。需配合 DSH 宿主运行，通过 `dsh plugin add` 安装。
+面向 DSH（DeepSeek Harness）宿主的计费插件，由服务端与浏览器端组成：服务端读取宿主持久化会话日志聚合真实用量，浏览器端渲染含概览、队列、账单、用量、趋势、智能体、费率、设置八分区的仪表盘。内置 25 厂商 241 款模型单价目录，叠加 models.dev 实时目录与自定义单价，支持 DeepSeek 分时峰谷计价、7 家官方余额查询与订阅额度识别、余额差对账与预算提醒。通过 dsh plugin add 或 DSH Community Market 安装，依赖 DSH 宿主 0.1.2-alpha.1~0.4.1-alpha.1。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 从持久化会话日志实时聚合用量，官方余额与本地账本交叉对账
-- 内置 25 厂商 241 款模型价目，DeepSeek 分时峰谷分段计价且调价不回写旧账
-- 覆盖 DeepSeek/Kimi/智谱 GLM/腾讯云 TokenHub 等 7 家官方余额与订阅额度
-- 支持按中转站绑定自定义单价、通道可见性过滤与 CSV/JSON 导出
+- 从持久化会话日志实时聚合用量，支持空快照与损坏容错
+- 内置 25 厂商 241 款模型价格目录，叠加 models.dev 实时目录与自定义单价
+- DeepSeek 分时段峰谷计价，价格调整不回写旧账
+- DeepSeek/Kimi/智谱 GLM/腾讯云 TokenHub 等 7 家官方余额与订阅额度同屏展示
 
 ## 适用场景
 
-- 追踪我在 DSH 中各模型、各通道的真实 token 花费
-- 给模型用量设预算并在超支前收到提醒
-- 核对官方余额扣款与本地账本是否一致
-- 按峰谷时段安排低谷任务队列以节省费用
+- 查看各会话、工作区、中转站的 LLM 费用明细与趋势
+- 按预算和余额设置分档提醒
+- 对中转站账单与官方余额做交叉对账
+- 在低谷时段队列执行批量任务以降低费用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L21: 市面计费插件大多停在「token 数 × 单价」。dsh-ui-usage-billing 把计费做成一条**可对账的账本链路**——用量是真的、价格是活的、峰谷跟着模型走。
-> L115: 当前 `main` 支持 DSH `0.1.2-alpha.1` ~ `0.4.0-rc.1`。正式版与预览版共享同一兼容矩阵：正式版使用 npm `latest`，预览版使用 `alpha`。当前 `latest` 指向 `1
+> L1: dsh-ui-usage-billing — 把每一分模型开销，看得清清楚楚
+> L89: - **官方余额**：覆盖 DeepSeek、Kimi、阶跃星辰、硅基流动、xAI、智谱 GLM、腾讯云 TokenHub，并按近 7 天消耗估算可用天数。DeepSeek 开放平台余额通过 API Key 查询。登录钱包是可选服
 > L164: - **服务端**（`src/index.ts`）：注入 `webServer`、`sessionPersistence` 与 `credentials`，注册用量、定价、余额、订阅、中转站、完成提醒、工具开关及 `GET/PO
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `9340b24da7b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `8f3b4e1bbb10` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 484 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
 
-**零依赖本地 LLM 推理引擎，为个人与开发者本地运行 GGUF 模型**
+**零依赖本地 LLM 推理引擎：单文件跑 GGUF 模型并提供 OpenAI/Anthropic API**
 
-FLYX 是一个零依赖的本地 LLM 推理引擎，以约 80 MB 的单文件发布，内置推测解码（MTP、DFlash2、DSpark、prompt lookup）与原生长上下文，自带 CPU 渲染的桌面控制台 flyx-ui 用于模型下载、对话与吞吐/显存监控。面向想在自己 GPU 上跑模型并向脚本与编码 agent 提供 API 的用户，通过 OpenAI 与 Anthropic 兼容端点对外服务。限制：仅支持列出的特定 GGUF 架构，要求 NVIDIA 驱动 ≥580，提供 23 种 NVIDIA GPU 的实测调优表。
+FLYX 是一个零依赖的本地 LLM 推理引擎，随附 CPU 渲染的桌面控制台 flyx-ui。读取 GGUF 模型，内置投机解码（MTP、DFlash2、DSpark、prompt lookup）与原生长上下文，内置 23 款 NVIDIA GPU 的实测调优表并按显存自动分配上下文与 K/V 精度。通过 OpenAI 与 Anthropic 兼容 API 向脚本和编码 agent 提供服务。以单文件 Windows .exe、ZIP 或 Linux tarball 分发，仅需 NVIDIA 驱动（≥580），也可源码编译或 Docker 部署。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ FLYX 是一个零依赖的本地 LLM 推理引擎，以约 80 MB 的单文件发
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单文件便携发布，CUDA 与 C++ 运行时静态链接，无需 CUDA Toolkit、Python 或 Docker
-- 内置推测解码（MTP、DFlash2、DSpark、prompt lookup）与自动 K/V 精度、上下文、显存放置规划
-- 通过 OpenAI 与 Anthropic 兼容 API 提供服务，可从控制台一键启动 Claude Code / Codex CLI
-- 提供实测的 23 种 NVIDIA GPU 内核调优表并自动配置，无手动参数
+- 零依赖单文件分发，CUDA 与 C++ 运行时静态链接，仅需 NVIDIA 驱动（≥580）
+- 内置投机解码（MTP/DFlash2/DSpark/prompt lookup）与逐 GPU 实测调优表
+- 提供 OpenAI 与 Anthropic 兼容 API，可一键启动 Claude Code / Codex CLI
+- 原生桌面控制台 flyx-ui：模型管理、聊天、吞吐与显存监控
 
 ## 适用场景
 
-- 在自己显卡上本地运行 GGUF 模型并监控显存与吞吐
-- 给本地脚本和编码 agent 提供 OpenAI/Anthropic 兼容 API
-- 消费级显卡上跑长上下文会话
+- 在没有 Python 和 Docker 环境的 Windows/Linux 机器上本地运行 GGUF 模型
+- 给 Claude Code、Codex CLI 等编码 agent 提供本地推理后端
+- 在消费级 GPU 上跑长上下文会话（README 称 16 GB 显存可跑 1M 上下文）
+- 用 Docker 按卡部署带 API key 的推理容器
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b076adcb73fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4b5cb02fc260` · [字段定义](../../DATASET.md)*

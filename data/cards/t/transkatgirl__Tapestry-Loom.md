@@ -2,9 +2,9 @@
 
 ⭐ 149 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/transkatgirl/Tapestry-Loom) · 个人维护
 
-**面向 LLM 基座模型的高阶用户界面客户端**
+**面向高级用户的 LLM 基座模型交互界面**
 
-以 Rust 编写的桌面应用，为直接使用 LLM base model（非对话微调模型）的用户提供界面，支持以分支树（weave）形式探索生成文本，并与外部推理引擎通过 OpenAI 兼容接口对接。README 给出 llama.cpp llama-server 的推荐配置、vLLM 所需的额外请求参数，以及各推理提供方的已知兼容性问题；提供 releases 页面的预编译二进制与源码编译两种获取方式，并说明从其他 Loom 实现迁移 weaves 的路径。当前处于开发中阶段。
+一个基于 Rust/egui 的桌面图形界面，用于与 LLM 基座模型（base models）交互，设计灵感来自 mikupad、exoloom 等多个同类项目。通过 OpenAI 兼容接口连接外部推理引擎（推荐 llama.cpp 的 llama-server，也说明 vLLM 所需的额外请求参数），支持 logprobs、token ID、seriation 嵌入等功能；提供 weave 文件迁移工具，并可作为 universal-weave 框架的参考实现。提供 Windows/macOS/Linux 预编译二进制，也可从源码编译（需 Rust 与 C 编译器）。README 声明项目仍在开发中。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 为 LLM 基座模型设计的高阶用户界面，支持 weaves 结构的分支探索
-- 对接 llama.cpp llama-server / vLLM 等 OpenAI 兼容推理引擎
-- 提供从其他 Loom 实现迁移 weaves 的迁移助手
-- 预编译二进制发布与 Rust 源码编译两种安装途径
+- 通过 OpenAI 兼容客户端连接 llama-server、vLLM 等推理引擎
+- 推荐 llama-server 以支持除 prompt logprobs 外的全部功能
+- 内置推荐基座模型清单，支持 EmbeddingGemma 2 做嵌入/seriation
+- 作为 universal-weave 的参考实现，AGPLv3 许可
 
 ## 适用场景
 
-- 在本地通过界面交互式探索基座模型的多种生成分支
-- 搭配 llama-server / vLLM 运行基座模型做文本生成实验
-- 将其他 Loom 实现的 weaves 迁移到本工具继续使用
-- 作为基于 universal-weave 构建应用的参考实现阅读
+- 用本地推理引擎探索和试用 LLM 基座模型
+- 基于 universal-weave 构建应用时参考其实现
+- 从其他 Loom 实现迁移 weave 文件到此界面
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A power user focused interface for LLM base models, inspired by the designs of loom, loomsidian, exoloom, logitloom,
-> L92: llama.cpp's llama-server is recommended, as it has been confirmed to work properly with *all* of the features withi
+> L99: llama.cpp's llama-server is recommended, as it has been confirmed to work properly with *all* of the features withi
+> L121: Most inference providers support OpenAI-compatible clients and should work with minimal configuration.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6342e9b32e94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4a2c8e7528e9` · [字段定义](../../DATASET.md)*

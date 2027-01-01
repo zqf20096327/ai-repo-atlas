@@ -2,15 +2,15 @@
 
 ⭐ 685 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Muvon/octomind) · [官网](https://octomind.run) · 组织维护
 
-**省 token 的开源终端 AI 编码 agent，可接入任意模型与 MCP 工具**
+**面向终端与 CI 的开源终端编码 Agent，强调降低 token 消耗**
 
-运行在终端、CI 或 daemon 的开源 AI 编码 agent（Apache 2.0）：读取并编辑代码、执行命令与测试。核心机制包括上下文压缩（旧消息替换为摘要、可按块原样恢复）、以 TOML 文件定义的 guardrails（guards/hooks/validators，不依赖模型判定）、以及默认附带的闭源插件 Besydr（免费，负责完成度检查与经验学习，可关闭）。支持 ChatGPT 订阅、各家 API key、Octomind hub 付费服务或本地模型服务。提供 curl 安装脚本、Homebrew、Cargo 等安装方式。
+以 Rust 编写的开源（Apache 2.0）编码 Agent：读取与编辑代码、运行命令与测试，支持交互式 CLI、非交互 CI 脚本、daemon、WebSocket 服务器与 ACP 编辑器集成五种运行方式。关键机制包括上下文压缩（旧消息替换为摘要且可原样召回）、TOML 文件定义的 guards/hooks/validators 规则层，以及默认搭载的闭源免费插件 Besydr，负责完成度检查与经验学习。模型来源可选付费 hub、多家 API 提供商、ChatGPT 登录或本地模型服务；默认不询问即执行命令，沙箱依赖 Linux Landlock 内核。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 上下文压缩：摘要替换旧消息，recall 工具可原样恢复原文块
-- TOML 文件式 guardrails（guards/hooks/validators），规则不经过模型
-- 五种运行面：交互 CLI、非交互 CI、daemon、WebSocket 服务、ACP（Zed/JetBrains/VS Code/Neovim）
-- MCP 客户端支持 stdio 与 Streamable HTTP，含 OAuth
+- 上下文压缩与 recall 工具：摘要替换旧消息且保持 prompt 缓存有效
+- guardrails.toml 定义 guards/hooks/validators，无模型参与判定，可复用于 CI 与 daemon
+- Besydr 插件在循环五个事件点介入：注入经验、拒绝冲突调用、检查完成度等
+- 五种运行面：CLI、非交互 --format、daemon、WebSocket、ACP（Zed/JetBrains/VS Code/Neovim）
 
 ## 适用场景
 
-- 在终端让 agent 读代码、改代码并运行测试修复 bug
-- 在 CI 或定时任务中以非交互方式运行编码 agent
-- 在 IDE（Zed/JetBrains/VS Code/Neovim）中通过 ACP 接入 agent
-- 用自己的 ChatGPT 订阅或本地模型驱动编码助手
+- 在终端会话中让 Agent 直接读取代码、修 bug 并运行测试
+- 在 CI 或定时任务中以 --format jsonl 非交互运行编码任务
+- 在 Zed/JetBrains/VS Code 等 ACP 编辑器中内嵌 Agent
+- 通过 TOML 规则阻止危险命令（如 rm -rf）并在 Agent 结束后自动校验
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  The open-source AI coding agent that burns fewer tokens.
-> L42: Use it with your ChatGPT plan, an API key from OpenAI, Anthropic, OpenRouter, DeepSeek or another provider, or a mo
+> L26: Octomind reads and edits your code and runs commands and tests, in your terminal or in CI. On the same model, gpt-6
 > L77: You're now in a session with the `developer` agent. Type what you want done. It reads your code and runs commands w
+> L146: |Surface|Use it for|Docs|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `759bcbbb6e13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `03c4daec8464` · [字段定义](../../DATASET.md)*

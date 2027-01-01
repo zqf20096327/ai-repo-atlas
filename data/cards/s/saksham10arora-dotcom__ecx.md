@@ -1,10 +1,10 @@
 # saksham10arora-dotcom/ecx
 
-⭐ 217 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
+⭐ 217 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
 
-**为多个编码 agent 提供共享记忆、危险命令防护与手机访问的工具**
+**为 Claude Code/Codex 等编码 agent 提供共享记忆库与危险命令防护**
 
-ECX 为 Claude Code、Codex、Cursor、Antigravity、OpenCode 等编码 agent 提供一个共享记忆库（vault）：所有 agent 读写同一组 Markdown 笔记与 hot.md，并可互相查看最新消息，任务可在不同 agent 间交接。在 Claude Code 中对每条 shell 命令执行 danger guard 检查。可选组件包括 agent mail、qmd 记忆库检索、语义搜索+知识图谱（ChromaDB/LightRAG）、MCP server 与手机 vault 同步。提供 Mac/Windows/Linux 桌面应用与终端安装两种方式，需已有至少一个已登录的 agent。
+ECX 是面向编码 agent 的共享记忆与协作工具：所有接入的 agent 读写同一个 Markdown 笔记库（vault）与 hot.md，从而跨 agent 传递任务上下文。核心机制包括启动时的记忆加载钩子、agent 间的消息（agent mail）、Claude Code 中对每条 shell 命令的前置检查（danger guard），以及可选的 qmd 检索（keyword/向量/知识图谱三级）。提供 Mac/Windows/Linux 桌面应用与纯终端两条路径；仓库本身为 Bash/Python 脚本，需 git、Python 3.9+ 且至少装有一个受支持的 agent。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ ECX 为 Claude Code、Codex、Cursor、Antigravity、OpenCode 等编码 agent �
 
 ## 能力要点
 
-- 多个编码 agent 共享同一 vault 记忆，跨工具任务交接
-- Claude Code 中对每条 Bash 命令运行 danger guard
-- 可选 qmd 检索与 ChromDB+LightRAG 语义/图谱搜索（本地运行）
-- 通过私有 GitHub repo 同步 vault 实现手机访问
+- 多 agent 共享同一 vault 记忆，支持跨 agent 任务交接
+- Claude Code 危险命令前置检查（danger guard）
+- agent mail 消息互通与桌面端 Agent Room 多 agent 协作页
+- 三级记忆检索：grep / qmd 关键词 / 语义+知识图谱（Ollama）
 
 ## 适用场景
 
-- 在 Claude Code 开始任务、在 Codex 中继续而不重复说明背景
-- 让多个 agent 围绕同一目标各自起草并互相校验
-- 合上笔记本后在手机上继续查阅 agent 记忆
+- 在多个编码 agent 之间共享项目上下文，避免重复说明
+- 拦截 Claude Code 中高风险的 shell 命令
+- 通过手机（git 同步的 vault）在合盖状态下访问 agent 记忆
+- 让多个 agent 对同一目标分工起草与互查
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: Works with Claude Code, Codex, Antigravity, OpenCode, Cursor / Grok Build, Copilot CLI, Cline and Amp.
+> L22: **One memory for every coding agent you use, plus a danger guard for Claude Code.**
 > L26: Every agent you use reads the same notes folder (your vault) and the same `hot.md`, and sees the newest messages fr
 > L79: Everything in the left column is free, local and in this repo. The app is optional.
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `b68d14d74bff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `9b40ab715cc3` · [字段定义](../../DATASET.md)*

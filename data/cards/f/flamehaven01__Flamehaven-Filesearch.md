@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/flamehaven01/Flamehaven-Filesearch) · [官网](https://flamehaven.space/work/flamehaven-filesearch/) · 个人维护
 
-**自托管文档搜索引擎：本地索引+混合检索+可选多模型答案生成**
+**自托管 RAG 文档搜索引擎：34 种格式检索+多 LLM 答案生成**
 
-面向需要在自己基础设施上检索文档的开发者：对 34 种文件格式做本地解析与分块索引，提供 BM25、语义、混合三种检索模式，检索产物存储在用户自控的存储（SQLite 或 PostgreSQL+pgvector）中，通过 Python SDK 或 FastAPI API 提供服务。答案生成为可选项，通过 LLM_PROVIDER 环境变量在 Gemini/Ollama/OpenAI/Anthropic/OpenAI 兼容端点间切换；不配置模型时返回最相关段落。内置四道文档安全门（隐藏文本过滤、提示注入防护、链接外泄拦截）与带权限、配额的 API key 体系。文档与向量驻留内存，大规模语料需拆分部署。
+自托管的本地文档搜索引擎：对本地文档做解析与索引，支持 34 种文件格式，提供 BM25、语义与混合检索，检索产物存放在用户自控的基础设施上。答案生成可通过环境变量切换 Gemini、Ollama、OpenAI/兼容端点或 Anthropic，未配置模型时返回最佳段落。交付形态包括 Python SDK、FastAPI API、浏览器 Dashboard 与 Docker 部署；内置四级文档安全门（隐藏文本剔除、提示标记、链接/图片出站限制）、带权限的 API key 与 OAuth2/OIDC，并附 28 项攻击基准。限制：文档与向量驻留内存，无模型时仅返回段落。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 34 种文件格式本地解析，BM25/语义/混合检索，支持英韩词形与自定义同义词
-- search_confidence / low_confidence / missing_words 检索置信机制
-- 面向 AI agent 的段落接口：引用校验、问题记忆，适配 LangChain/LlamaIndex/Haystack/CrewAI
-- 28 项攻击基准（run.py attacks）与文档级安全门（guard.py）
+- 34 种文件格式解析与 BM25/语义/混合三种检索模式
+- 环境变量一键切换 Gemini/Ollama/OpenAI/Anthropic 等答案生成后端
+- 四级文档安全门与 28 项可复现攻击基准
+- LangChain、LlamaIndex、Haystack、CrewAI 适配器
 
 ## 适用场景
 
-- 自托管个人/团队知识库检索（含 Obsidian vault）
-- 为 AI agent 提供带引用校验的文档段落检索
-- 通过 REST API 或 Python SDK 在自有基础设施上提供文档搜索服务
+- 自托管知识库并保持索引数据在自己控制的基础设施上
+- 为 AI agent 提供带引用核查的段落检索接口
+- 用 Ollama 本地模型在离线环境生成文档问答答案
+- 对 Obsidian vault 做笔记级检索
 
 ## 场景标签
 
-`文档解析` `RAG` `语义搜索` · 领域:知识与检索
+`RAG` `文档问答` `语义搜索` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a87578ed0f70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c42931c71b0f` · [字段定义](../../DATASET.md)*

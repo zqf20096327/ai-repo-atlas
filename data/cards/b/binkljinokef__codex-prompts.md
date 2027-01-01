@@ -2,16 +2,16 @@
 
 ⭐ 219 · JavaScript · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/codex-prompts) · [官网](https://binkljinokef.github.io/codex-prompts/) · 个人维护 · 中文 README
 
-**为 Codex CLI 用户提供可粘贴的提示词与配置片段库**
+**各家 AI 系统提示词的归档库，供对照研究**
 
-面向 Codex CLI 用户的提示词与配置集合仓库：按任务组织可直接粘贴的 Codex 提示词，收录 AGENTS.md 配方与 config.toml 配置片段，条目带版本化与中文使用说明。通过 git clone 获取后用内置 Python 模块列出内容，本地运行，MIT 许可，另在 Telegram 群提供免费内测信息。
+一份按厂商分目录组织的 system prompt 档案库，收录 Claude、ChatGPT/Codex、Gemini、Grok、Kimi、Qwen、DeepSeek、Cursor、Perplexity 等各家模型、CLI、桌面端与浏览器助手的系统提示词，以 `厂商/产品.md` 形式归档，便于对照研究各家如何编写规则、工具说明与安全策略。仓库以 git clone 获取文本文件使用，无运行时依赖；内容版权归各家所有，仓库本身采用 CC0-1.0 许可并附 NOTICE，声明仅供对照研究用途。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | CC0-1.0 |
+| 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 按任务分类的即贴即用 Codex CLI 提示词
-- AGENTS.md 与 config.toml 配方及配置片段
-- 中文友好的使用说明
-- 版本化条目，git clone 后本地列出与使用
+- 按厂商分目录归档各家模型/CLI/助手产品的 system prompt
+- 覆盖 10+ 家厂商（Anthropic、OpenAI、Google、xAI、Kimi、Qwen 等）
+- 仓库以 CC0-1.0 许可发布，收录内容按 `厂商/产品.md` 结构组织
 
 ## 适用场景
 
-- 查找特定任务的 Codex CLI 提示词模板
-- 复用他人整理的 AGENTS.md 配置
-- 为 Codex CLI 调整 config.toml 配置片段
+- 对照研究各家 AI 产品如何编写系统提示词与安全策略
+- 查找特定厂商或产品的 system prompt 原文档案
+- 分析各家工具说明与规则措辞的差异
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets**
-> L18: Codex提示词：A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets。收集可直接粘贴的 Codex CLI 提示词、AGENT
-> L20: - Ready-to-paste Codex prompts by task
+> L5: # Codex提示词 · 各家 AI 系统提示词归档
+> L14: 一份按厂商整理的 **system prompt 档案库**：把各家模型 / CLI / 桌面端 / 浏览器助手的系统提示词按 `厂商/产品.md` 归档，
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6260df8880f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a5c75b7190bd` · [字段定义](../../DATASET.md)*

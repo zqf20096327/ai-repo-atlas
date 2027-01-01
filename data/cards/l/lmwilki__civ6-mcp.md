@@ -2,9 +2,9 @@
 
 ⭐ 278 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lmwilki/civ6-mcp) · [官网](https://civ6-mcp.lwilko.com) · 个人维护
 
-**让 LLM agent 通过 MCP 完整游玩《文明 VI》的服务器**
+**让 LLM agent 通过 MCP 游玩《文明 VI》的服务器**
 
-基于 FireTuner 调试协议的 MCP 服务器：通过 TCP 连接运行中的《文明 VI》，在游戏的两个 Lua VM 内生成并执行代码，读取状态、操控单位、管理城市与外交并以文本叙述返回给模型。提供 76 个覆盖完整玩法循环的工具，end_turn 输出回合前后快照，支持存档轮换、自动恢复、broker 共享调谐器连接，并附带 evals/civbench.py 基准测试环境。依赖已购《文明 VI》并启用 Tuner 设置。
+一个 MCP 服务器，通过《文明 VI》自带的 FireTuner TCP 调试接口连接运行中的游戏，供 Claude Code、Codex、Gemini CLI 等 MCP 客户端中的 agent 读取游戏状态、操作单位与城市、进行外交并结束回合，全程走游戏自身的规则校验 API，无需视觉模型、不作弊。提供 80 个工具覆盖完整游玩循环，每回合 end_turn 输出回合前后快照与事件报告；另含 OCR 菜单导航的 GUI 自动化、co-pilot 建议模式、回放日志与 benchmark harness（evals/civbench.py）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 76 个工具覆盖单位/城市/外交/宗教/世界议会等完整玩法循环
-- 通过游戏自带规则引擎接口操作，不使用作弊、无需视觉模型
-- 内置 civbench.py 基准环境，评估 LLM 多回合战略推理
-- end_turn 生成回合快照与事件报告，支持 JSONL 回放记录
+- 80 个工具覆盖单位/城市/外交/科技/宗教/世界议会等完整游玩循环
+- 通过游戏自带 FireTuner 规则接口操作，无作弊、无需视觉模型
+- end_turn 每回合输出快照与事件报告；支持 replay jsonl 回放记录
+- co-pilot 模式：真人游玩时 agent 仅提供建议；附带 benchmark harness
 
 ## 适用场景
 
-- 让 Claude Code 等 MCP 客户端里的 agent 代打文明 VI 对局
-- 构建 LLM 战略推理的多回合基准评测
-- 通过回放日志复盘 agent 的整局决策过程
+- 让 MCP 客户端里的 agent 自主玩一整局文明 VI
+- 跑无人值守的 agent 对局评测基准
+- 真人游玩时让 agent 作为副驾驶给出建议
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: An MCP server that lets LLM agents play full games of Civilization VI.
 > L5: Connect any MCP-compatible client — Claude Code, Codex, Gemini CLI, or your own — to a running Civ 6 game. The agent
-> L228: The server maintains a persistent TCP connection to Civ 6 via the FireTuner debug protocol. It generates Lua code,
+> L9: 80 tools covering the full gameplay loop:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `04603a54850f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `771fff754d72` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # jmagly/aiwg
 
-⭐ 240 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jmagly/aiwg) · [官网](https://aiwg.io) · 组织维护
+⭐ 240 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jmagly/aiwg) · [官网](https://aiwg.io) · 个人维护
 
-**为已有 AI 编程工具提供可复用项目上下文与专家工作流的框架**
+**为已有 AI 编码工具提供可复用项目上下文与专家工作流**
 
-AIWG 以 agents、skills、rules、templates 等资产形式为 AI 编程助手提供项目上下文与专家流程（如安全审计、测试架构），通过 `aiwg use` 将 Markdown/YAML 源文件部署到各 provider 读取的路径，一套源适配 19 个命名集成加一个 generic 适配器。支持项目级、用户级镜像和全局三种部署范围，`.aiwg/` 目录持久化跨会话工件；另提供可选的 Cockpit 与自托管 Agentic Sandbox 隔离执行器，以及需显式 opt-in 的 Jev 决策卸载。通过 npm 全局安装，MIT 许可。
+AIWG 将 agents、skills、rules、templates 等资源部署到用户已有的 AI 工具（如 Claude、Codex、Copilot、Cursor）可读取的路径，保持单一事实来源。核心机制是 `aiwg use` 把 Markdown/YAML 文件复制到各 provider 的项目或用户级路径，支持 19 个命名 provider 集成加一个 generic 适配器。附带持久化工件记忆（.aiwg/）、后台编排、成本遥测、健康诊断等可选工具，以及可选的 Jev 决策卸载。通过 npm 全局安装 CLI，提供引导式 setup 访谈（检查-审查-应用三步），并可另行安装带 Docker/KVM 沙箱执行器的 AIWG Cockpit。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ AIWG 以 agents、skills、rules、templates 等资产形式为 AI 编程助手�
 
 ## 能力要点
 
-- 一套源文件部署到 19 个命名 provider 集成，另有 generic 适配器输出可移植文件
-- Agents/Skills/Commands/Rules/Behaviors/Templates 六类构建块，工件经 .aiwg/ 跨会话延续
-- Primary Author → Reviewers → Synthesizer → Approval → Archive 的多角色评审流程
-- 可选 Cockpit + 自托管 Docker/KVM 沙箱执行器，带审计与控制路径验证
+- 单一事实来源部署到 19 个命名 provider 集成，另有 generic 适配器
+- 项目/用户/全局三种部署 scope，支持多项目共享
+- 持久化工件记忆（.aiwg/）使决策跨会话延续
+- 可选 Agentic Sandbox 执行器（Docker 或 KVM/libvirt）支持隔离运行
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等助手遵循团队的安全评审与测试流程
-- 多个项目共享同一套 agent 指令与项目约定
-- 为长期运行的 agent 搭建自托管的隔离执行环境
+- 给 Claude Code/Copilot/Cursor 等工具安装统一的团队工作流与规则
+- 跨会话维护需求、评审报告等软件工程工件
+- 多个仓库共享同一套 agent 指令与专家角色配置
 
 ## 场景标签
 
-`提示工程` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6: **Reusable project context and specialist workflows for the AI tools you already use.**
-> L165: instructions to your provider: `aiwg use` copies markdown and YAML source files into the paths each provider reads
+> L164: AIWG gives your AI assistant reusable project context and specialist workflows. Its deployment layer connects thos
 > L166: one source of truth works across 19 named provider integrations. A twentieth `generic` adapter emits portable file
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a9910d32feb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3c25fca745b2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lobbystack/lobbystack) · [官网](https://lobbystack.com) · 组织维护
 
-**自托管的 AI 电话/聊天前台：接听、预约、留言、转接**
+**给企业/代理商自托管的电话与聊天 AI 前台，含预约与白标转售**
 
-MIT 许可的 TypeScript 单体仓库，为商家接听来电与网站聊天、预约、留言并转接人工。含合作伙伴控制台（白标转售、Stripe Connect 计费）、电话号码管理（Twilio/Telnyx）与日历同步（Google Calendar/Cal.com/Calendly）。语音依赖 OpenAI GPT-Live 且暂不支持其他语音模型，智能体可用任意 OpenAI 兼容端点；仅处理呼入电话，不同步 CRM。
+TypeScript 单体仓库（PostgreSQL + Redis）构建的开源 AI 前台：通过 Twilio/Telnyx 号码接听 15 种语言的来电，同一 agent 核心同时处理网站聊天与 Instagram DM，提供预约（同步 Google Calendar/Cal.com/Calendly）、留言、转接人工与知识库问答。面向想自建前台服务的开发者与代理商，提供白标伙伴控制台、Stripe Connect 计费、REST API、CLI 与 MCP server。限制：仅接听来电、不与 CRM 同步、语音仅支持 OpenAI GPT-Live。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MIT 许可的 TypeScript 单体仓库，为商家接听来电与网站聊天、�
 
 ## 能力要点
 
-- 一个 agent 核心同时服务电话与聊天渠道，工具跨渠道生效
-- 白标合作伙伴控制台，通过自有 Stripe 账户向客户计费
-- REST API、CLI 与 MCP 服务器，支持 Zapier 连接
-- Docker Compose/Railway/自有服务器自托管
+- 同一 agent 核心驱动电话、网站聊天与 Instagram DM 多渠道
+- 白标伙伴控制台：多商户、自有域名与 Stripe Connect 计费
+- REST API + CLI + MCP server 三种程序化接入方式
+- Docker 一键脚本部署，MIT 许可可 fork 转售
 
 ## 适用场景
 
-- 为诊所等商家自动接听来电并完成预约
-- 代理商以自有品牌转售 AI 前台服务给多个客户商家
-- 在浏览器测试通话中验证 agent 配置
+- 为诊所等商户自托管电话预约前台
+- 代理商白标转售 AI 前台服务并按自有品牌计费
+- 把 Claude/ChatGPT 等 MCP 客户端接入商户数据做管理操作
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `73472449f5ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c94a2ec88853` · [字段定义](../../DATASET.md)*

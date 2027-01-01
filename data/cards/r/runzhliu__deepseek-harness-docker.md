@@ -2,9 +2,9 @@
 
 ⭐ 239 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/runzhliu/deepseek-harness-docker) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness（DSH）提供 Docker/Kubernetes 社区打包部署**
+**为 DeepSeek Harness（DSH）Agent 运行时提供社区 Docker/Kubernetes 封装**
 
-将官方 npm 发行物 @deepseek-ai/dsh 封装为可复现的 Docker 镜像，提供 Docker Compose、Rootless Podman 与 Helm（StatefulSet+PVC）三种部署路径，面向需要把 Agent 运行环境部署到云端、按任务创建实例的企业内部 Agent 化场景。镜像内置非 root Node.js 24 运行时、Web UI 与可视 Chromium/noVNC 桌面，支持 Headless CLI；通过回环端口 TCP 中继、Caddy LAN overlay（HTTPS+Basic Auth）处理网络安全，显式管理 DSH_HOME 数据持久化边界，不修改 DSH 源码，每日工作流跟踪上游版本。
+将官方 @deepseek-ai/dsh npm 发行物封装为可复现的 Docker 镜像，不修改 DSH 源码，提供 Docker Hub/GHCR 双架构镜像、Docker Compose、Rootless Podman overlay 与 Helm Chart（StatefulSet + PVC）。默认含 Web UI、非 root Node.js 24 运行时与可视 Chromium/noVNC 桌面，可选插件市场、bubblewrap 沙箱变体与 Caddy HTTPS 局域网入口；默认仅发布回环端口，面向本机单用户开发环境，公网暴露不在支持范围。上游仍处预发布阶段，镜像需跟随官方版本迁移。面向需要把 DSH 部署到容器/云环境的用户。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Docker Hub/GHCR 双架构（amd64/arm64）镜像，提供 Compose、Rootless Podman、Helm 部署
-- 非 root UID 1000、只读根文件系统、cap_drop ALL 等容器加固配置
-- 无 Landlock 内核时可选 bubblewrap 沙箱后端变体
-- SKILL.md 发布到腾讯云 SkillHub，供 Agent 辅助部署与排障
+- 提供 Docker Compose、Rootless Podman 与 Helm（StatefulSet/PVC/NetworkPolicy）多种部署方式
+- 非 root（UID 1000）、只读根文件系统、drop ALL capabilities 的加固镜像
+- DSH_HOME 持久化到命名卷，容器可重建而会话与配置保留
+- 无 Landlock 内核时可选 bubblewrap 沙箱后端 overlay
 
 ## 适用场景
 
-- 把 DSH Agent 运行环境部署到 Kubernetes 并按任务创建实例
-- 在无 Landlock 的 NAS/设备内核上用 bubblewrap 变体运行
-- 本机单用户开发环境通过 Web UI 与容器内 Chromium 交互
+- 在 Docker/Kubernetes 中运行 DeepSeek Harness 的 Agent 实例
+- 需要会话、配置随容器重建而保留的持久化部署
+- 局域网内通过 HTTPS 受保护入口访问 DSH Web UI
 
 ## 场景标签
 
- · 领域:开发运维/容器化部署
+ · 领域:LLM 基础设施/Agent 运行时部署
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bd8911b3ad79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `261e3ffbd1cd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 99 · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jassics/awesome-genai-security) · 个人维护
 
-**GenAI/LLM/Agent 安全资源清单：链接、事件、课程与实践**
+**GenAI/LLM/Agent 安全资源清单：聚合学习与实践资料**
 
-面向从业者的生成式 AI 安全资源策展清单，覆盖 LLM、RAG、MCP、Agent 与多智能体安全等子域。结构上按七个类别页面组织（各自含论文/标准、工具、攻击事件、CTF 练习），另设书籍、视频/播客、课程、认证、红队指南、真实事件时间线等跨领域板块，并以威胁演变表归纳 2023-2026 年攻击模式。原 awesome-agentic-ai-security 清单已并入本列表。许可证为 GPL v3，接受 PR 贡献。
+按 GenAI 安全子领域组织的资源聚合清单，覆盖 LLM、RAG、MCP、Agent 与多智能体安全七个分类页面，每类含论文/标准、工具、攻击事件与 CTF 实践材料。正文收录书籍、视频/播客、教程、付费/免费课程、学习路线图、认证考试、红队方法论及真实安全事件时间线与威胁演化模式表。面向希望进入或深耕 AI 安全的从业者，标注免费与付费资源，并以 GPL v3 许可发布，接受 PR 投稿。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 按 LLM/RAG/MCP/Agent/多智能体等 7 个安全子域分类组织资源
-- 收录书籍、课程、认证、红队指南、CTF 与实践路线图
-- 维护真实攻击事件时间线（JADEPUFFER、EchoLeak、墨西哥政府入侵等）
-- 合并了原 awesome-agentic-ai-security 清单内容
+- 按 LLM/RAG/MCP/Agent/多智能体等 7 个安全子域组织专属页面
+- 收录书籍、课程、认证、红队指南与真实事件时间线
+- 含 2023–2026 年威胁演化模式表与季度事件汇总指引
+- 合并了原 awesome-agentic-ai-security 清单
 
 ## 适用场景
 
-- 入门 GenAI/LLM 安全并查找系统学习路线
-- 为 AI 应用红队演练与安全评估寻找工具与指南
-- 跟踪最新 Agent/MCP 安全事件与攻击模式
-- 备考 AI 安全认证（CAISP/GAIPS 等）
+- 系统学习 GenAI 与 LLM 应用安全
+- 备考 AI 安全相关认证（CAISP/GAIPS 等）
+- 查找 LLM 越狱、提示注入等攻击的案例与研究资料
+- 了解 Agentic AI 安全威胁的最新演化
 
 ## 场景标签
 
-`精选清单` `网络安全` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Awesome GenAI Security Awesome
 > L8: A curated list of links, references, books, videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices, etc.
 > L15: Each sub-domain of GenAI security has its own page with papers/standards, tools, attacks & incidents, and practice/
-> L30: ## Table of Contents
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `81f527c1c080` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `f97138445619` · [字段定义](../../DATASET.md)*

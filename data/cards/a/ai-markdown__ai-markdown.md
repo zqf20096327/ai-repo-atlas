@@ -2,9 +2,9 @@
 
 ⭐ 172 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ai-markdown/ai-markdown) · [官网](https://ai-markdown.github.io/) · 个人维护 · 中文 README
 
-**面向 AI 应用的流式 Markdown 渲染库（React/Vue）**
+**为 AI 应用提供流式 Markdown 渲染的 React/Vue 组件库**
 
-为 AI 聊天界面提供 Markdown 渲染的组件库：支持增量流式更新（每条消息传入累积文本并标记 streaming 状态）、未完成 LaTeX 公式预览、GFM、CJK 排版、未闭合链接/加粗的显示端闭合处理、跨 tool 调用共享脚注与链接。架构上分为共享 core/engine 与 React、Mantine、Vue 三层集成包，支持 React/Vue SSR，并附带 Vercel AI SDK 示例与编码 agent 文档。基准测试显示块复用（blockMemo）可降低 2 万字符 334 次更新的总耗时。
+面向构建 AI 聊天类应用的前端开发者，提供 React 与 Vue 的流式 Markdown 渲染组件：未完成公式可预览、已完成块复用、脚注与链接跨工具调用保持关联。支持 GFM 表格、KaTeX 数学、Mermaid 图与 CJK 排版，提供 React+Mantine 组件包，支持服务端渲染。要求 Node.js 22.12+，React 19 或 Vue 3.5.13+，katex 为必装依赖。请求的发送与取消由宿主应用自行处理。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 流式渲染未完成公式、闭合未完成链接/加粗（createRemendPreprocessor）
-- 已完成块复用与增量解析（blockMemo，React/Vue 默认开启）
-- 同一 documentId 跨 tool 调用共享脚注与链接
-- 支持 React/Vue SSR 与固定集合的 remark/rehype 插件
+- React 与 Vue 双适配器，支持服务端渲染
+- 未完成公式预览与增量解析（块复用）
+- GFM 表格、KaTeX 数学、Mermaid 图、CJK 排版
+- Mantine 组件包提供排版、代码高亮与图表
 
 ## 适用场景
 
-- 为 LLM 聊天应用渲染逐段到达的流式回复
-- 渲染含数学公式与技术文档的模型输出
-- 用 CJK 排版支持中文等东亚语言的消息展示
+- AI 聊天界面逐字流式渲染模型回复
+- 渲染包含数学公式与图表的回答内容
+- 优化长消息高频更新的渲染性能
 
 ## 场景标签
 
- · 领域:前端组件库/AI 应用开发
+ · 领域:前端组件/AI应用UI
 
 ## 证据(README 行号)
 
 > L3: Render **streaming Markdown in React and Vue**. AI Markdown previews unfinished formulas, reuses completed blocks an
-> L87: ## Why ai-markdown?
+> L85: Your app handles requests and cancellation. The chat guide includes a mock server, stop and retry controls, and a V
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6c176082b7af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a0a595abb6ee` · [字段定义](../../DATASET.md)*

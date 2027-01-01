@@ -2,9 +2,9 @@
 
 ⭐ 138 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/srpadmanabhuni/agentest) · [官网](https://srpadmanabhuni.github.io/agentest/) · 个人维护
 
-**AI Agent 行为的离线确定性测试框架：从记录轨迹核验真实行为**
+**AI Agent 行为的离线确定性测试插件：从录制 trace 核验真实行为**
 
-开源（Apache-2.0）pytest 插件形式的 AI agent 评测框架：读取 OpenTelemetry GenAI 轨迹、A2A AgentCard 与 MCP 工具清单，运行规则检查，覆盖未实现却声称成功的回答、未授权工具调用、提示注入与 PII 泄露。完全离线、无需 API key、无 LLM judge，检查结果确定性可复现，可在 CI 中以退出码作门槛。内置示例轨迹可直接运行 demo，提供 GitHub Action 与 MCP server，支持从 LangGraph/LangChain、OpenAI Agents SDK、CrewAI、Google ADK 等框架导入已记录的运行。
+以 pytest 插件与 CLI 形式提供的 AI agent 评测框架：对录制的 OpenTelemetry GenAI trace、A2A AgentCard 与 MCP 工具清单运行规则化检查，覆盖无依据的成功声明、未授权工具调用、提示注入与 PII 泄露，全程离线、无 LLM judge、无需 API key，每次判定结果一致。内置 refill 与购物 agent 演示样例，提供 GitHub Action 在 CI 中作为门禁（检查失败即退出码 1）。需 Python 3.11+，pytest 需另行安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 规则检查不依赖 LLM judge 与 API key，结果确定性
-- 捕获未earned成功声明、未授权工具调用、提示注入、PII 泄露
-- 内置示例轨迹，agentest demo 命令离线演示 FAIL/PASS
-- 提供 pytest 插件、GitHub Action 与 MCP server 集成
+- 基于录制 trace 的规则化检查，无 LLM judge、无 API 成本
+- 内置 demo 样例（refill 购药助手、购物 agent），无需克隆仓库即可体验
+- 提供 LangGraph/LangChain、OpenAI Agents SDK、CrewAI、Google ADK 的录制与判定示例
+- GitHub Action 一行接入 CI 门禁，并提供 MCP server 供编码 agent 检查 trace
 
 ## 适用场景
 
-- 在 CI 中对 agent 轨迹做回归门槛检查
-- 核查 agent 是否真的执行了它声称完成的操作
-- 检测 agent 轨迹中的提示注入与 PII 泄露
-- 离线评测 LangGraph/CrewAI/OpenAI SDK 等框架记录的运行
+- 在 CI 中对 agent trace 做回归检测，拦截虚假的 "Done" 声明
+- 检测 agent 的未授权工具调用与提示注入行为
+- 审计 agent 回复中的 PII 泄露
+- 对 LangGraph/CrewAI/OpenAI Agents SDK 等框架的运行记录做离线判定
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L21: agentest (agentest-ai on PyPI) is an open-source, offline, deterministic evaluation framework for AI agents. Built 
-> L61: **Test what your agent did, not what it said.** agentest is an open-source (Apache-2.0) pytest plugin that checks w
-> L184: Most agent evals I tried needed an LLM grader or a specific framework. I wanted something I could run in CI like a
+> L36: agentest (agentest-ai on PyPI) is an open-source, offline, deterministic evaluation framework for AI agents. Built 
+> L76: **Test what your agent did, not what it said.** agentest is an open-source (Apache-2.0) pytest plugin that checks w
+> L199: Most agent evals I tried needed an LLM grader or a specific framework. I wanted something I could run in CI like a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `a68124515382` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8a476300f430` · [字段定义](../../DATASET.md)*

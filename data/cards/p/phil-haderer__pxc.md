@@ -2,9 +2,9 @@
 
 ⭐ 375 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
 
-**给 PhotoCraft 加本地生成式 AI 图像编辑的伴侣应用**
+**给 PhotoCraft 加本地生成式 AI 的配套应用：文生图与编辑**
 
-PxC 是 PhotoCraft 的伴侣应用，通过本地 ComfyUI 运行模型，向 Photoshop 风格工作流提供文生图、扩图、填充、移除、背景替换、编辑与放大等生成功能，结果以新图层形式返回文档。支持 Ideogram、Qwen Image、Flux、MiniMax、MOSS 等多个本地模型与十种生成模式，内置 LLM 提示词增强、SAM 3/BiRefNet 抠图、队列批量与自定义 LoRA 管理。仅支持本地 GPU 推理，部分模型许可限制非商用。作者来自平面设计背景，已在实际专业工作中使用。
+运行在用户自己电脑上的 PhotoCraft 配套窗口应用，通过 ComfyUI 调用本地模型，提供 11 种生成模式：文生图、布局生图、扩展、选区填充、移除、换背景、协调、编辑、精修、变体与放大，结果以新图层形式回到文档。支持 Ideogram、Qwen Image、Flux、MiniMax 等多个模型，内置 LLM 提示词增强与抠图模型，仅在本地 GPU 上运行。安装分 Windows/Linux/macOS 三条路径，需先具备 ComfyUI。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PxC 是 PhotoCraft 的伴侣应用，通过本地 ComfyUI 运行模型，向 Pho
 
 ## 能力要点
 
-- 十种生成模式：文生图、扩图、选区填充、移除、背景替换、放大等
-- 结果以新图层形式送入 PhotoCraft 文档
-- 内置 LLM 提示词增强，素描/涂鸦模式可读取画面自动写提示词
-- SAM 3、BiRefNet、RMBG 系列抠图，RMBG-3.0 支持软遮罩
+- 11 种生成模式，结果以新图层返回 PhotoCraft 文档
+- 仅本地模型，经 ComfyUI 在用户 GPU 上运行
+- 内置提示词增强 LLM 与 4 个抠图模型（BiRefNet/RMBG/SAM 3）
+- 支持 extra_model_paths.yaml 中的模型目录与自定义 checkpoint
 
 ## 适用场景
 
-- 在 PhotoCraft 里用本地模型给照片做填充、移除和背景替换
-- 把排版布局草图直接生成完整图像
-- 本地放大和修复小尺寸、模糊或压缩过的照片
+- 在 PhotoCraft 里用文字提示生成或扩展图像
+- 选区局部填充、移除对象或替换背景
+- 为老照片做放大与精修
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: **A companion app that brings Photoshop-style generative AI to PhotoCraft, running on your own PC.**
-> L114: - **Supported models:** local only, they run in ComfyUI on your GPU.
-> L131: - **Ten generation modes** (what each does, with tips: Functions at a glance):
+> L123: - **Supported models:** local only, they run in ComfyUI on your GPU.
+> L140: - **Eleven generation modes** (what each does, with tips: Functions at a glance):
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d6b56411a9e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7313241c3798` · [字段定义](../../DATASET.md)*

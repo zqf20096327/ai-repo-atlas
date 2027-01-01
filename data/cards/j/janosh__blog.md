@@ -2,9 +2,9 @@
 
 ⭐ 125 · Typst · MIT · 推送 2026-12-31 · [GitHub](https://github.com/janosh/blog) · [官网](https://janosh.dev) · 个人维护
 
-**作者分享 ML、数据可视化与 Web 开发学习的个人博客**
+**个人博客：材料科学与机器学习等主题文章**
 
-个人博客仓库，作者在其中撰写机器学习、数据可视化、Web 开发与编程最佳实践方面的学习笔记，仓库内包含一篇与行星（Planets）相关的内容。以文章集合形式提供，无安装或运行说明，面向想阅读这些主题文章的读者。
+janosh 的个人博客站点，发布内容覆盖材料科学、机器学习、软件开发主题，并包含物理笔记与开源项目介绍。以静态博客形式存在，README 仅说明站点标题与内容范畴，未提供安装、运行或部署说明。
 
 ## 筛选速览
 
@@ -20,22 +20,22 @@
 
 ## 能力要点
 
-- 文章主题覆盖机器学习、数据可视化、Web 开发与编码最佳实践
-- 包含数据可视化（data-viz）相关的行星主题内容
+- 内容主题涵盖材料科学与机器学习
+- 包含物理笔记与开源项目介绍
 
 ## 适用场景
 
-- 阅读机器学习与 Web 开发方面的学习笔记
-- 查找数据可视化主题的文章
+- 阅读材料科学与机器学习相关文章
+- 查看作者开源项目的说明文章
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:博客/知识内容
 
 ## 证据(README 行号)
 
-> L3: # My Blog
-> L5: I write about things I learned in machine learning, data visualization, web development and coding best practices.
+> L1: # janosh.dev
+> L3: Posts about materials science, machine learning and software development, physics notes, and open-source projects.
 
 ## 星数曲线
 
@@ -51,4 +51,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `abe591d1e1f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `bca16cd89c43` · [字段定义](../../DATASET.md)*

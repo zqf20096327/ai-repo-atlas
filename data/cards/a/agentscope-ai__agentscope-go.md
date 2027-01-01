@@ -2,9 +2,9 @@
 
 ⭐ 99 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/agentscope-ai/agentscope-go) · 组织维护
 
-**Golang 库：面向 agent 编程构建 LLM 应用**
+**Go 库：用 agent、工具与多 agent 工作流构建 LLM 应用**
 
-AgentScope Go 是一个用 Go 构建基于 agent、工具与多 agent 工作流的 LLM 应用的库，通过 Go 接口、context 与 channel 实现 AgentScope 核心概念，可嵌入服务或命令行程序。提供工具调用与执行确认、pipeline/消息路由/leader-worker 团队等多 agent 协调、记忆与检索中间件、HTTP 服务与浏览器 UI、trace 记录与评测。内置沙箱、工作区快照/恢复、权限检查等机制；README 提示非核心包含实验性接口，权限检查不提供完整进程/网络/资源隔离。
+AgentScope Go 是面向 Go 语言的 agent 框架库，实现 AgentScope 核心概念（接口、context、channel），可嵌入服务或命令行程序。提供工具调用（含并发上限控制）、pipeline/消息路由/leader-worker 团队等多 agent 协作、记忆与检索中间件、HTTP 服务与浏览器 UI、trace 记录与评测。附 70 余个示例覆盖流式输出、MCP/A2A、边缘部署、快照回滚等。要求 Go 1.26.12+，模型能力依赖所选 provider 与模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ AgentScope Go 是一个用 Go 构建基于 agent、工具与多 agent 工作流�
 
 ## 能力要点
 
-- 多 provider 适配器：OpenAI/Anthropic/DashScope/DeepSeek/Gemini/Ollama 等 11 个
-- 多 agent 协调：pipeline、消息路由、leader/worker 团队与实验性 TeamPipeline
-- 记忆、RAG、MCP 工具发现、A2A HTTP 通信、tracing 与评测示例
-- 工作区快照/Diff/Restore 与沙箱策略、审计日志
+- 工具调用支持人工确认与并发上限（WithToolConcurrencyLimit）
+- 多 agent 协作：pipeline、消息路由、leader/worker 团队、MsgHub
+- 11 家模型 provider 适配器与流式输出（ChatStream/ReplyStream）
+- 70+ 示例：MCP、A2A、边缘部署、RAG、评测与负载测试
 
 ## 适用场景
 
-- 用 Go 构建可调用工具、带确认机制的 assistant
-- 编排多 agent 工作流或 agent 团队协作
-- 部署云边协同或本地模型（Ollama）的 agent 服务
-- 为 agent 应用接入 HTTP/SSE 服务与评测、负载测试
+- 在 Go 服务中构建带工具调用与人工确认的助手
+- 编排多 agent 工作流（pipeline、团队协作）
+- 通过 MCP/A2A 集成外部工具与其他 agent
+- 本地/边缘设备上部署云端-本地混合 agent 应用
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ AgentScope Go 是一个用 Go 构建基于 agent、工具与多 agent 工作流�
 ## 证据(README 行号)
 
 > L11: AgentScope Go is a Go library for building LLM applications with agents, tools
-> L12: and multi-agent workflows. It implements the core concepts of
+> L23: - **Multi-agent workflows:** coordinate agents with pipelines, message routing
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `91b6c9dbadef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d9d3565fa260` · [字段定义](../../DATASET.md)*

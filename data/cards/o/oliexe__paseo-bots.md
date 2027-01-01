@@ -1,16 +1,16 @@
 # oliexe/paseo-bots
 
-⭐ 113 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护 · 中文 README
+⭐ 113 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护
 
-**Paseo 插件：托管可配置的持久化 AI 机器人团队**
+**Paseo 应用内的个人 AI 机器人插件：配置指令、记忆与定时任务**
 
-为 Paseo 应用提供 Bots 功能的插件：为每个机器人配置指令、模型、记忆、技能与工具，支持 cron/webhook 例行任务、多机器人团队协作（Chief of Staff 分派）、/learn 将任务沉淀为技能、MCP 服务器导入与 Composio 应用接入。机器人运行在标准 Paseo 应用中，无需自定义构建。安装要求 Paseo 0.18.0+ 及已配置的 agent provider，例行任务需要宿主机 PATH 中有 paseo CLI。
+作为 Paseo 的插件运行，让用户在应用内创建并管理多个个人 bot：每个 bot 可配置指令、模型、权限与头像，具备 MEMORY.md 记忆与每日日志、cron/webhook 定时例程、Chief of Staff 团队分工、技能与 MCP 服务器按 bot 开关、Composio 连接应用接入。依赖宿主机上的 Paseo 0.18.0+ 与已配置的 agent provider；多机部署时记忆与技能不随 Host 设置迁移。UI 支持简体中文等语言。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 每个机器人独立维护 MEMORY.md 记忆与每日聊天日志
-- cron/interval/一次性/webhook 四种例行任务调度与时区支持
-- 技能与 MCP 服务器可从 GitHub、Claude Code、Claude Desktop、Cursor 导入
-- 团队模式：请求由 Chief of Staff 分派给成员机器人
+- bot 持久化 MEMORY.md 记忆与每日聊天日志
+- Routines 支持 cron、固定间隔、一次性运行与本地 webhook
+- 技能库与 MCP 服务器可从 GitHub、Claude Code、Claude Desktop、Cursor 导入
+- /learn 将任务过程自动写成技能
 
 ## 适用场景
 
-- 在 Paseo 中创建邮件分诊或研究助理等角色机器人并长期对话
-- 用例行任务定时运行提示并汇总结果
-- 把多个机器人组成团队协作完成请求
-- 通过 Composio 让机器人操作 Gmail、Slack、Notion 等应用
+- 在 Paseo 侧边栏管理多个有独立记忆的个人 bot
+- 设置定时例程自动执行简报或提醒
+- 让多个 bot 组成团队分工处理请求
+- 接入 Gmail/Slack/Notion 等外部应用让 bot 操作
 
 ## 场景标签
 
-`聊天机器人` `多智能体` `工作流自动化` · 领域:Agent 开发
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: Personal bots for Paseo. Give each bot instructions, a model, memory, skills and tools, then chat with it in Bots or
 > L40: Requires Paseo **0.18.0 or later** on the host and connected clients, with plugins enabled and an agent provider co
-> L13: |**Routines**|Cron schedules with time zones, fixed intervals, one-time runs and local webhooks. Manage run history
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `07bc4580f2a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7eb5d5f76fff` · [字段定义](../../DATASET.md)*

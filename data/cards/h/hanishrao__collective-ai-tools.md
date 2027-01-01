@@ -2,9 +2,9 @@
 
 ⭐ 282 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护 · 中文 README
 
-**面向开发者与研究者的 AI 工具与资源策展目录**
+**面向开发者/研究者的 AI 工具与资源策展清单，可按标签筛选**
 
-collectiveai.tools 的开源仓库，维护一个按类别组织的 AI 工具与资源清单，覆盖 3D、农业、应用构建、艺术、音频与语音、头像等领域，每条目附 `#free`/`#freemium`/`#paid`/`#opensource` 等标签供搜索过滤，部分条目标注 MCP server。社区通过 Pull Request 按贡献指南新增条目，提供 Telegram、中文网站、博客与赞助渠道。仓库本身不安装运行，内容以网页目录形式访问。
+collectiveai.tools 的开源社区策展项目，按类别（3D、农业、应用构建、艺术、音频与语音、头像等）收录 AI 工具与资源条目，每条附一句话描述与定价标签（#free/#freemium/#paid/#opensource），部分条目标注 MCP 服务器。README 自述欢迎通过 Pull Request 贡献新条目，并提供贡献指南、赞助与博客入口，附带 Telegram、中文网站等社区渠道。本仓库以清单形式组织，本身不提供可安装的软件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ collectiveai.tools 的开源仓库，维护一个按类别组织的 AI 工具与
 
 ## 能力要点
 
-- 按 3D、农业、App Builder、Art、Audio & Speech、Avatars 等类别组织的策展条目
-- #free/#freemium/#paid/#opensource 标签用于搜索过滤
-- 社区以 Pull Request 协作贡献，附贡献指南
-- 部分条目标注远程 MCP server 地址
+- 按领域类别的 AI 工具策展清单，覆盖 3D、农业、应用构建、艺术、音频等分类
+- 每条目附 #free/#freemium/#paid/#opensource 定价标签用于筛选
+- 部分条目标注远程 MCP 服务器端点
+- 接受社区 Pull Request 贡献并提供贡献指南
 
 ## 适用场景
 
-- 按类别浏览寻找某领域的 AI 工具
-- 用付费/开源标签筛选工具
-- 通过 PR 向目录贡献新工具
+- 按类别和定价标签查找特定领域的 AI 工具
+- 寻找提供 MCP 接口的工具服务
+- 通过提交 PR 向清单添加新工具
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ collectiveai.tools 的开源仓库，维护一个按类别组织的 AI 工具与
 
 ## 证据(README 行号)
 
-> L3: # collectiveai.tools
 > L5: > Explore a curated selection of AI tools and resources.
+> L6: We're thrilled to invite you to this our open-source community dedicated in creating a comprehensive collection of t
 > L36: ## 3D
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4d283d72aefe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `65695233293f` · [字段定义](../../DATASET.md)*

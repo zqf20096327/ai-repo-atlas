@@ -2,15 +2,15 @@
 
 ⭐ 395 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/karimz1/imgcompress) · [官网](https://imgcompress.karimzouine.com) · 个人维护
 
-**自托管图片工具箱：本地压缩、转换格式与 AI 抠图/放大**
+**自托管图像工具箱：压缩、格式转换与 AI 抠图/放大**
 
-以单个 Docker 容器运行的自托管图片处理应用，提供 Web 界面与 CLI 两种使用方式。功能覆盖 70+ 格式的读取与转换（HEIC、PSD、SVG、EPS 等）、批量压缩、浏览器内编辑（裁剪、文字、Logo、社交尺寸预设）、图片转分页 PDF、AI 抠图与 AI 放大（最高 16K，CPU 运行）。全部处理在本地容器内完成，不上传外部服务，支持 12 种界面语言，GPL-3.0 许可。
+以单个 Docker 容器交付的自托管 Web 图像处理工具，覆盖压缩、70+ 格式转换（含 PSD/HEIC/SVG）、裁剪编辑、批量转 PDF、AI 背景移除与 AI 放大（最高 16K，提供 General/Anime 模式）。所有处理包括 AI 都在容器内本地运行，无需云 API，可离线使用。面向无 IT 背景的普通用户与自托管爱好者，提供 Web UI 和 CLI，GPL-3.0 许可，支持 12 种语言界面。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 70+ 图片格式读取与转换，含 HEIC、PSD、SVG、EPS、PDF
-- 内置 AI 抠图与 AI 放大（General/Anime 模式，CPU 运行，无需显卡）
-- 单容器部署，Web 界面与 CLI 双入口，离线可用
-- 浏览器内图片编辑器：裁剪、精确尺寸、文字水印、社交平台尺寸预设
+- 支持 70+ 输入格式（PSD、HEIC、RAW 等）与批量转换
+- 内置 AI 背景移除与 AI 放大，本地 CPU 运行、无需显卡
+- Web 界面加 CLI 自动化，单容器包含全部功能
+- 12 种界面语言，含简体中文
 
 ## 适用场景
 
-- 把手机 HEIC 和设计稿 PSD 批量转成常见图片格式
-- 本地一键去除照片背景，文件不出服务器
-- 将低分辨率图片或动漫图放大到高分辨率
-- 把截图或图片批量合成 PDF 用于邮件分享
+- 在 NAS 或家庭服务器上批量压缩照片
+- 把 HEIC/PSD 文件转成常见格式或 PDF
+- 给照片一键去背景并放大到高清尺寸
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L57: ImgCompress is a **self-hosted image app in a single Docker container**, easy for everyone with no IT knowledge nee
-> L64: |**AI Background Removal**|Built in and ready to use. No account, no subscription, no upload|
+> L66: ImgCompress is a **self-hosted image app in a single Docker container**, easy for everyone with no IT knowledge nee
+> L73: |**AI Background Removal**|Built in and ready to use. No account, no subscription, no upload|
+> L115: Remove the background from a photo in one click, without uploading it anywhere. The AI is already built in and run
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `bea4cc9cf9a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `29e689a864f8` · [字段定义](../../DATASET.md)*

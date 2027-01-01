@@ -1,10 +1,10 @@
 # tianma-if/leeef-reader
 
-⭐ 105 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/tianma-if/leeef-reader) · [官网](https://leeefreader.org) · 个人维护 · 中文 README
+⭐ 105 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/tianma-if/leeef-reader) · [官网](https://leeefreader.org) · 组织维护
 
-**开源跨平台电子书阅读器，支持加密私有云同步与本地 MCP 接入 AI**
+**跨平台电子书阅读器：加密私有云同步 + 内置 MCP 供 AI 访问书库**
 
-覆盖 macOS/Windows/Linux/Android/iOS 的电子书阅读器，支持 EPUB、PDF（含重排）、TXT、MOBI、AZW3、FB2 等格式，提供摘录、引文卡片、阅读统计与 TTS 朗读。同步侧通过用户自有的 S3 兼容存储或 WebDAV 实现端到端加密的私有云同步，无需账号。AI 侧内建本地 MCP 服务器（仅监听 127.0.0.1，Bearer token 鉴权），外部 AI agent 可经两阶段确认流程执行批量导入、书库整理等操作，或查询全文与摘录作为写作的外部知识；亦可配置 OpenAI 兼容 API 做跨书问答、翻译与章节总结。许可证为 AGPL v3。
+面向拥有本地电子书库的重度读者的开源跨平台阅读器，覆盖 macOS/Windows/Linux/Android/iOS。核心功能包括 EPUB/PDF/TXT/MOBI/AZW3/FB2 格式阅读、PDF 重排、E-Ink 模式、TTS 朗读与阅读统计；书库通过用户自有的 S3 兼容存储或 WebDAV 做端到端加密同步，无需账号与订阅。摘录笔记可按书/章节实时同步到 EdgeEver、Notion、Obsidian。桌面端内置本地 MCP 服务器（默认仅 127.0.0.1，Bearer 鉴权，写操作两阶段确认），供外部 AI 代理查询全文/摘录或代管书库整理。许可证为 AGPL v3。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 内建本地 MCP 服务器，支持 MCP Tools 与 leeef:// Resources
-- S3 兼容存储或 WebDAV 的端到端加密私有云同步，无账号
-- 支持 EPUB/PDF/TXT/MOBI/AZW3/FB2 格式与 E-Ink 模式、TTS
-- 所有变更操作采用两阶段确认（confirm_write → apply_write）并记录审计日志
+- 桌面端内置本地 MCP 服务器，支持 MCP Tools 与 leeef:// Resources，写操作走两阶段确认与审计日志
+- 通过自有 S3 兼容存储/WebDAV 做端到端加密同步，零账号零订阅
+- 支持 EPUB、PDF（重排）、TXT、MOBI、AZW3、FB2 多格式与 E-Ink 模式
+- 摘录笔记按书/章节实时同步至 EdgeEver/Notion/Obsidian，支持 library.json 开放导出
 
 ## 适用场景
 
-- 把自有书库接入 AI agent 做批量整理与去重
-- 跨设备加密同步书籍、进度与笔记且不依赖平台账号
-- 让 AI 基于个人藏书与摘录检索引用辅助写作
-- 在 E-Ink 设备或移动端离线阅读多格式电子书
+- 在自己的私有云上同步多设备书库，不依赖商业阅读平台
+- 让 AI 代理批量导入、整理书架、去重并补全书籍元数据
+- 写作时让 AI 从自己的书籍与摘录中检索论据和引用
+- 摘录自动整理进 Obsidian/Notion 做结构化笔记复习
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`语音合成` `知识库管理` `文档问答` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4:  Open-source, cross-platform ebook reader with encrypted private-cloud sync and native MCP—turning your library into
-> L44: - **A two-way AI knowledge loop**: Your books and highlights form a personal knowledge base. With native MCP, exter
-> L66: - **Built-in local MCP server**: Enabled automatically on desktop (can be disabled anytime)—copy the connection con
+> L78: - **Built-in local MCP server**: Enabled automatically on desktop (can be disabled anytime)—copy the connection con
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b439e0edff4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `361155a31dbc` · [字段定义](../../DATASET.md)*

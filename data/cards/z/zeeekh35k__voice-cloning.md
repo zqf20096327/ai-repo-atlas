@@ -2,16 +2,16 @@
 
 ⭐ 277 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/voice-cloning) · [官网](https://zeeekh35k.github.io/voice-cloning/) · 个人维护 · 中文 README
 
-**开源 AI 语音克隆工具：克隆、听写、生成语音**
+**本地 AI 语音工作室：克隆声音、生成语音与听写**
 
-README 自述为开源 AI 语音工作室，提供克隆、听写与生成语音的功能，以 CLI 形式运行，声明支持本地推理，不依赖云端，宣称支持 600+ 语言。快速开始通过 git clone 源码后用 Python 模块命令运行。README 提供教程文档链接，通过 Telegram 群提供免费内测，采用 MIT 许可。具体模型架构、训练数据与系统依赖在可见内容中未说明。
+本地运行的语音 I/O 全栈工具，功能覆盖声音克隆（几秒参考样本）、多语言 TTS 生成（宣称 600+ 语言）、语音转文字听写并注入任意 App，以及用克隆声音与 Agent 对话；推理默认不出本机。提供 Tauri 桌面应用、后端服务与 CLI 三种形态。通过 git clone 源码安装，更多安装、模型与 GPU 说明位于 docs/ 目录。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,25 @@ README 自述为开源 AI 语音工作室，提供克隆、听写与生成语音
 
 ## 能力要点
 
-- 语音克隆、听写与生成三类功能
-- 本地推理，README 声明全部本地运行
-- CLI 使用方式（python -m voice_cloning）
-- README 宣称支持 600+ 语言
+- 几秒样本即可克隆音色
+- 多语言 TTS，宣称支持 600+ 语言
+- 语音转文字听写并可注入任意 App
+- 桌面应用（Tauri）+ 后端服务 + CLI 三种形态
 
 ## 适用场景
 
-- 在本地克隆指定声音生成语音
-- 通过命令行批量进行语音生成任务
-- 不想把音频上传到云端服务的场景
+- 用自己的声音克隆音色并生成语音
+- 在任意应用里用语音听写输入文字
+- 离线环境下本地运行语音生成
 
 ## 场景标签
 
-`语音合成` `语音识别` · 领域:内容生成
+`语音合成` `语音识别` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: **Open-source AI voice studio: clone, dictate, create**
-> L18: Open-source AI voice studio: clone, dictate, create — 语音克隆 工具。Clone, dictate and generate；Local inference；600+ lang
+> L7: **开源本地 AI 语音工作室** — 克隆任意声音、生成语音、在任意 App 里听写、用你自己的声音和 Agent 对话；完整语音 I/O 栈全部跑在本机。
+> L14: 本地运行的语音 I/O 全栈：**克隆声音 → 生成语音 → 听写 → 和 Agent 用你的声音对话**。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `baad310ea86f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `28785042b145` · [字段定义](../../DATASET.md)*

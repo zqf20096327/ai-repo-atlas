@@ -2,15 +2,15 @@
 
 ⭐ 380 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/calderbuild/VibeDoc) · [官网](https://vibedoc-seven.vercel.app) · 个人维护 · 中文 README
 
-**面向开发者的 PRD/架构图生成与后端代码缺口审计工具**
+**给开发者：把代码/想法转成架构图、缺口审计与 agent 规格包**
 
-VibeDoc v2.0 是一个双向工具：其一，将现有后端代码（Python FastAPI/Flask/Django、JS/TS Express/Fastify/Hono/Next.js）解析为 Mermaid 架构图与 7 项确定性缺口检查（认证缺失、未校验载荷、硬编码密钥等），1 秒内完成且零 API key；其二，将产品想法编译为 SPEC.md/AGENTS.md/TASKS.md 等 agent 可直接消费的规格包。通过 FastAPI Web Studio、CLI CI 门禁（GitHub Actions 可用）与零依赖 stdio MCP server 三种形态提供，可选接入多家 LLM 做语义审查。
+一个双向架构工作室：Backend Lens 将粘贴或上传的后端代码（FastAPI/Flask/Django/Express 等）在 1 秒内生成 Mermaid 架构图、请求鉴权时序图与 7 项确定性缺口检查（鉴权缺失、输入未校验、硬编码密钥等），输出健康分与修复 prompt；Spec Studio 将产品想法编译为 SPEC.md/AGENTS.md/TASKS.md 等 agent 可直接消费的规格包。核心分析零 API key 本地运行，可选接入多家 LLM 做语义审查；提供 FastAPI Web Studio、CLI CI 门禁与零依赖 stdio MCP server 三种形态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@ VibeDoc v2.0 是一个双向工具：其一，将现有后端代码（Python Fas
 
 ## 能力要点
 
-- 7 项确定性缺口检查，<1s 且零 API key，附 file:line 引用与健康分
-- 生成 SPEC.md/AGENTS.md/TASKS.md 规格 包，含 Mermaid 图与 .zip/.docx/.pdf 多格式导出
-- 零依赖 stdio MCP server 暴露 3 个工具调用，适配 Claude Code/Cursor/Codex
-- 6 级 provider 优先级链，无 key 时回退离线确定性模式
+- 7 项确定性缺口检查（<1s，零 API key），含 file:line 定位与 0-100 健康分
+- 想法→SPEC.md/AGENTS.md/TASKS.md 的 agent-ready 规格包编译
+- CLI 子命令支持 --fail-on 阈值退出码，可用于 GitHub Actions
+- 零依赖 stdlib JSON-RPC MCP server，暴露 3 个分析工具
 
 ## 适用场景
 
-- 把粗略产品想法编译成编码 agent 可执行的规格包
-- CI 流程中设置审计阈值门禁，拦截高危后端缺口
-- 把既有后端仓库映射为架构图并输出修复提示词
-- 通过 MCP 在 Claude Code/Cursor 中调用架构分析工具
+- CI 流水线里对后端仓库做安全与健壮性缺口门禁
+- 把一行想法快速变成编码 agent 可执行的规格与任务切片
+- 梳理现有后端路由的架构图与鉴权旁路问题
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L9: **Map existing backend code into architecture diagrams and gap audits in under 1 second, or compile a product idea i
 > L19: VibeDoc v2.0 closes both sides of that loop inside one zero-build FastAPI Web Studio, a CLI CI gate, and a zero-dep
-> L56: The same Python core powers terminal workflows and agent tool calls:
-> L63: VibeDoc never defaults to a paid OpenAI Platform key. When `VIBEDOC_PROVIDER=auto` (default), it selects the first 
+> L59: - **stdio MCP server (`python -m vibedoc mcp`)**: Pure standard-library JSON-RPC 2.0 server exposing `analyze_backe
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `76e53315bc1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `13a4e4febe5c` · [字段定义](../../DATASET.md)*

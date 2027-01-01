@@ -2,9 +2,9 @@
 
 ⭐ 167 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/paiml/aprender) · [官网](https://paiml.github.io/aprender/) · 组织维护
 
-**纯 Rust 单二进制 ML 框架：运行/训练/量化/检查模型**
+**纯 Rust 的机器学习框架与模型运行/训练 CLI**
 
-以纯 Rust 实现的机器学习框架，`cargo install` 后得到单一 `apr` 命令行二进制，同时以 Rust 库形式发布。功能覆盖模型运行、推理服务、微调（LoRA/QLoRA）、蒸馏、量化、合并、格式转换、检查与评测；支持 GGUF、SafeTensors 及自有 .apr 格式，可从 Hugging Face 拉取模型。默认 CPU 构建，GPU 与训练/可视化能力为 feature flags。带 1837 条契约的五层离线验证体系（含 Lean 4 证明与 SHACL），部分首跑命令标注尚未全部实现。
+以 Rust 库与 `apr` 单二进制 CLI 两种形式提供的机器学习框架：一条 cargo install 命令安装后即可运行、服务、微调、量化与检查 GGUF、SafeTensors 及自有 .apr 格式模型。命令覆盖推理、LoRA/QLoRA 微调、蒸馏、剪枝、模型转换合并导出、嵌入与重排序、RAG 管线等。默认 CPU 构建，GPU 后端与训练/可视化组件为可选 feature flag。另以五层契约（YAML 前后置条件、Lean 4 证明、W3C SHACL 等）做离线 fail-closed 验证。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单二进制 `apr` 覆盖推理、服务、微调、量化、合并、导出等模型全流程命令
+- 单二进制 `apr` 覆盖推理、训练、量化、检查、评测等百余个子命令
 - 支持 GGUF、SafeTensors 与自有 .apr 模型格式互转
-- 五层契约验证：YAML 前后置条件、Lean 4 证明、编译宏、SHACL Core/SPARQL，离线字节确定性
-- MCP server、TUI 监控、Roofline 剖析与 GPU/CPU parity 检查等配套工具
+- 默认 CPU 构建，CUDA 等 GPU 后端为可选 feature flag
+- 五层契约验证：YAML 前后置条件、Lean 4 证明、编译器宏、SHACL Core/SPARQL
 
 ## 适用场景
 
-- 在无 Python 依赖的环境用纯 Rust 工具链运行和微调模型
-- 对本地模型做量化、合并、分片与完整性校验
-- 从 Hugging Face 拉取模型并本地推理或蒸馏
+- 在本地命令行下载并运行 Hugging Face 上的语言模型
+- 对模型做 LoRA/QLoRA 微调与量化压缩
+- 离线验证模型完整性与构建能力边界
 
 ## 场景标签
 
-`微调` `模型量化` `模型评测` · 领域:评测与运维
+`微调` `模型量化` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L24: A machine-learning framework in pure Rust. One `cargo install` gives you `apr`, a single binary that runs, serves, 
-> L54: `apr run` downloads the model, caches it and generates. `apr list` shows what is cached and `apr rm` removes it. Th
 > L60: |Inference|`apr run`, `apr chat`, `apr serve`|
+> L102: |`apr finetune`|Fine-tune model with LoRA/QLoRA (GH-244)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `ee891eef9e65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `74cd40eec831` · [字段定义](../../DATASET.md)*

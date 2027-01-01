@@ -2,9 +2,9 @@
 
 ⭐ 295 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Yasine8710/orbit) · [官网](https://orbit-sandy-two-36.vercel.app) · 个人维护
 
-**Windows/Linux 桌面划词 AI 助手：选中文字即调 AI 处理**
+**Windows/Mac/Linux 划词调用 AI 的桌面效率工具**
 
-以 Rust 编写的桌面工具：在任意应用中选中文字后按快捷键弹出环形菜单，调用 AI 完成 Fix（拼写语法修正）、Translate（111 种语言）、Simplify、Summarize、Rewrite、Explain 等操作，结果以卡片显示在指针旁，确认后才替换原文。AI 后端需自行接入：Gemini/OpenAI/Anthropic 用 API key，Ollama 本地运行可离线，或填任意 OpenAI 兼容服务器地址。附加 OCR 取屏上文字、朗读、随处聊天与实验性电脑控制；API key 本地加密存储，无追踪。安装包约 5.5 MB，未签名。
+用 Rust 编写的桌面工具，常驻光标旁：在任意应用中选中文本后按快捷键呼出环形菜单，直接获得修正、翻译、简化、总结、解释等 LLM 结果，并可一键替换原文。支持 111 种语言翻译、屏幕取词 OCR、朗读与全局聊天。AI 侧自带密钥加密存储、支持 Ollama 离线运行与任意 OpenAI 兼容服务器；截图文本与 OCR 在本地处理。提供安装包与便携版，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 划词快捷键弹出环形菜单，按内容长度自动排序动作
-- 支持 Gemini/OpenAI/Anthropic/自定义 OpenAI 兼容服务器与本地 Ollama
-- OCR 抓取屏幕图片中的文字，朗读与 111 种语言翻译
-- API key 本地加密，Ollama 模式下文本不出本机
+- 选中文本即呼出环形菜单，固定 8 种动作加 4 个自定义动作
+- 支持 Gemini/OpenAI/Anthropic API、本地 Ollama 及任意 OpenAI 兼容服务器
+- 屏幕取词 OCR 在本地完成，图片不上传
+- 提供 Windows 安装包、便携版、macOS DMG 与 Linux deb/rpm/AppImage
 
 ## 适用场景
 
-- 在任意应用里选中文字后直接修正语法或翻译
-- 用本地 Ollama 离线处理文本，内容不离开电脑
-- 从图片或视频画面中抓取文字
-- 任意位置随想随问的快捷聊天
+- 在任意应用里划词修正拼写和语法
+- 阅读外文时划词翻译并朗读
+- 长邮件/长段落一键总结
+- 用本地 Ollama 离线处理文本、数据不出机
 
 ## 场景标签
 
-`AI 助手` `OCR` `语音合成` · 领域:对话与助手
+`AI 助手` `语音合成` `OCR` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L17: With Orbit it stays where it is. Select text in almost any app, press Ctrl Alt Space and pick what you want. The an
-> L89:  Bring your own AI. The cursor pulls the lever of a slot machine and gets Claude, Gemini, OpenAI and Ollama, which 
+> L19: With Orbit it stays where it is. Select text in almost any app, press Ctrl Alt Space and pick what you want. The an
+> L89: 3. Double-click the Orbit icon next to the clock, open **AI provider** and connect an AI.
+> L91:  Bring your own AI. The cursor pulls the lever of a slot machine and gets Claude, Gemini, OpenAI and Ollama, which 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cd51c9d50855` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fb236deaa9d3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 566 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mobile-next/mobilewright) · [官网](https://mobilewright.dev) · 组织维护
 
-**给 iOS/Android 应用自动化与 E2E 测试的 Playwright 式框架**
+**给开发者的移动端自动化测试框架：一套 API 控制 iOS/Android**
 
-统一 API 驱动 iOS 与 Android 的模拟器、仿真器与真机的移动自动化与测试框架，开发者体验参照 Playwright。提供四种使用形态：扩展 Playwright Test 的测试框架（device/screen fixtures、auto-waiting、HTML 报告）、供 shell 命令控制设备的 CLI（返回带元素引用的 accessibility 快照）、供 AI agent 调用结构化工具的 MCP 服务器，以及 JavaScript/TypeScript 脚本库。附带配套 agent skill 与迁移自 Appium 的 skill。要求 Node.js 22.12+，本地自动化需 Xcode 或 JDK 与 Android SDK。
+面向移动自动化与端到端测试的 Node.js 框架，受 Playwright 开发体验启发，提供四种使用形态：Test（扩展 Playwright Test 的测试运行器）、CLI（供编码 agent 经 shell 控制设备并输出可访问性快照）、MCP server（供 agent 经 Model Context Protocol 结构化调用设备工具）、Library（JS/TS 脚本自动化）。支持模拟器、仿真器与真机，含自动等待、断言重试、HTML 报告、Appium/Maestro 迁移技能，测试与脚本也可接云端设备商。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 统一 API 控制 iOS/Android 模拟器、仿真器与真机
-- 四种形态：Test 测试框架、CLI、MCP 服务器、脚本库
-- CLI 输出带元素引用的 accessibility 快照并可生成测试代码
-- 提供 Claude Code/Cursor 插件与 Appium 迁移 skill
+- 四种使用形态：Test / CLI / MCP / Library，统一一套 API
+- iOS 与 Android 的模拟器、仿真器、真机自动化
+- CLI 返回含元素引用的可访问性快照，操作后打印对应测试代码
+- 提供 Appium 与 Maestro 迁移的 agent skill
 
 ## 适用场景
 
-- 给 iOS 和 Android 应用写可重复运行的端到端测试
-- 让编码 agent 通过 CLI 或 MCP 探索并操作真机上的应用
-- 用脚本自动化移动应用的交互与截图
-- 把已有 Appium 测试套件逐步迁移过来
+- 为 iOS/Android 原生与混合应用写端到端测试并在 CI 运行
+- 让编码 agent 探索设备上的应用流程并生成可复用测试
+- 把既有 Appium 或 Maestro 用例逐步迁移到本框架
+- 在脚本中自动化截图与设备操作
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L7: **Mobilewright is a framework for mobile automation and testing.** Control iOS and Android devices, simulators, and 
 > L282: - **Agent workflows** — use the CLI for shell-based agents or MCP for agents that call structured tools.
+> L211: Mobilewright MCP gives AI agents device control through the Model Context Protocol. The `@mobilewright/mcp` packag
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4ea68c170fff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6a92fb92d2fe` · [字段定义](../../DATASET.md)*

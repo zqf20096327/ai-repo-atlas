@@ -2,9 +2,9 @@
 
 ⭐ 219 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/oratis/LISA) · [官网](https://meetlisa.ai) · 组织维护 · 中文 README
 
-**面向个人的开源 AI 助手：规划、写作与个人知识管理**
+**面向个人用户的开源 AI 助手：日程规划、写作与个人知识库**
 
-提供 Mac 应用、CLI/自托管 Web 与 iOS 客户端三种入口，覆盖日程规划、写作草稿、个人知识库（链接保存、文章与视频字幕摄取、wiki 检索）以及并行运行编码 agent（Claude Code、Codex 等会话的观察与 Fleet 并行任务）。通过 22 个只读连接器接入文档、任务、日历、邮件；本地数据存于 ~/.lisa，Web 聊天默认 Warden 审批机制，托管任务默认关闭。支持 Anthropic、OpenAI、Gemini、OpenAI 兼容服务与本地模型。
+运行于 Mac 的开源个人 AI 助手，提供四种入口：签名 DMG 的 Mac 应用、Homebrew/npm 安装的 CLI 与自托管 Web 工作区、托管的 LISA Cloud、以及 iOS 端 Lisa Pocket。功能覆盖日程规划与草稿写作、跨会话的文件化记忆与身份（SOUL/DESIRES/HEARTBEAT 机制）、链接收藏与文章/视频转录入库的个人知识库、并行管理 Claude Code/Codex 等编程 agent 的 Fleet 模块，以及 22 个只读本地连接器。支持 Anthropic/OpenAI/Gemini 及本地模型；本地 Web 聊天默认启用 Warden 审批机制，托管任务默认关闭。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Mac 应用 / CLI / 自托管 Web / iOS 四种入口，可选择云端或自托管实例
-- 文件化持久记忆机制（SOUL/DESIRES/HEARTBEAT/Rêve 反思与可恢复版本）
-- 22 个只读本地连接器（Box、Obsidian、Feishu 文档等）
-- Fleet 并行运行 Claude Code / Codex 任务，OS 沙箱内审批每次编辑
+- Mac 应用/CLI/自托管 Web/Cloud/iOS 五种入口，模型密钥可自选
+- 文件化持久记忆与身份机制（SOUL、Rêve 反思可回溯）
+- Fleet 在 OS 沙箱内并行运行多个编程 agent 任务
+- 22 个只读连接器覆盖文档、任务、日历、邮件与设计工具
 
 ## 适用场景
 
-- 在 Mac 上规划日程、起草消息并积累个人知识库
-- 并行管理多个编码 agent 任务并审查 diff
-- 通过连接器读取本地文档、日历与邮件作为助手上下文
-- 接入自己的模型 key 或 Ollama / LM Studio 本地模型自托管
+- 在 Mac 上规划日程、起草消息与整理想法
+- 积累跨会话的个人知识库与记忆
+- 并行协调多个编程 agent 完成仓库任务
+- 连接 Box、Obsidian、飞书文档等本地数据源
 
 ## 场景标签
 
-`AI 助手` `知识库管理` `编码 Agent` · 领域:编码与开发
+`AI 助手` `聊天机器人` `知识库管理` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L14: **An open-source AI Personal Assistant for planning, writing and personal knowledge.** Plan a day, draft a message,
-> L27: |**LISA Cloud**|Account-based chat, memory and knowledge tools, without setting up a Mac|Sign in; usage allowance a
-> L54: Anthropic, OpenAI, Gemini, OpenAI-compatible services and local models are supported. See providers for keys, model
+> L61: - **Run coding agents in parallel, on this Mac or a paired one.** Control observes Claude Code, Codex, Cursor CLI, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `211ffb74b835` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `18489f952a91` · [字段定义](../../DATASET.md)*

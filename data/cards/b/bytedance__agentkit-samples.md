@@ -2,9 +2,9 @@
 
 ⭐ 516 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bytedance/agentkit-samples) · 组织维护 · 中文 README
 
-**火山引擎 AgentKit 平台的 Agent 示例与教程集**
+**火山引擎 AgentKit 平台的 Agent 示例与教程合集**
 
-字节跳动/火山引擎维护的 AgentKit 代码工坊，为该企业级 AI Agent 开发平台提供从入门到进阶的示例与教程，覆盖基础对话智能体、多智能体协作、RAG、记忆管理、MCP/A2A 集成、沙箱操作、实时语音等 20 余个完整用例。要求 Python 3.10+，依赖 veadk-python 与 agentkit-sdk-python，Docker 可选用于本地容器构建；Runtime 兼容 LangChain、LangGraph、Strands、Google ADK 等框架，并提供 agentkit migrate 迁移入口。Apache 2.0 许可。
+字节跳动（火山引擎）维护的 AgentKit 平台官方示例仓库，包含基础教程与使用案例两类内容，覆盖从 hello_world 到多智能体协作、RAG 知识库问答、记忆管理、MCP/A2A 集成、实时语音、沙箱代码执行、企业客服等约 25 个样例。所有样例依赖 Python 3.10+、veadk-python 与 agentkit-sdk-python，Docker 可选用于本地容器构建；Runtime 层兼容 LangChain、LangGraph、Strands、Google ADK 等框架并提供迁移命令。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 20+ 个覆盖基础到进阶的 Agent 完整示例（多智能体、RAG、记忆、MCP、A2A、沙箱）
-- Runtime 兼容 LangChain、LangGraph、Strands、Google ADK，agentkit migrate 可生成部署入口
-- 包含混合云部署、企业技能中心等企业场景用例
-- 提供旅行规划、客户服务、电商营销视频等具体业务案例
+- 约 25 个分级样例：基础教程与进阶使用案例
+- 覆盖 RAG、记忆管理、MCP、A2A、实时语音、沙箱代码执行等场景
+- Runtime 兼容 LangChain/LangGraph/Strands/Google ADK，提供 agentkit migrate 迁移命令
+- Apache 2.0 许可证开源
 
 ## 适用场景
 
-- 快速上手火山引擎 AgentKit 平台开发智能体应用
-- 参考多智能体协作、RAG、记忆管理示例搭建业务智能体
-- 将现有 LangChain/LangGraph 项目迁移到 AgentKit Runtime
+- 为火山引擎 AgentKit 平台快速搭建并部署企业 Agent 应用
+- 参考多智能体协作、RAG、记忆管理等样例实现业务智能体
+- 将现有 LangChain/Google ADK 项目迁移到 AgentKit Runtime
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `语音 Agent` `RAG` · 领域:Agent 开发
+`教程课程` `多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: AgentKit 是火山引擎推出的企业级 AI Agent 开发平台，为开发者提供完整的 Agent 构建、部署和运维解决方案。平台通过标准化的开发工具链和云原生基础设施，显著降低复杂智能体应用的开发部署门槛。
-> L7: 本代码库包含了一系列示例和教程，帮助您理解、实现和集成 AgentKit 的各项功能到您的应用中。
-> L59: AgentKit Runtime 原生支持主流智能体框架，已兼容 LangChain、LangGraph、Strands、Google ADK，以及基于 Bedrock AgentCore Runtime 构建的项目。无需重写现有
+> L66: AgentKit Runtime 原生支持主流智能体框架，已兼容 LangChain、LangGraph、Strands、Google ADK，以及基于 Bedrock AgentCore Runtime 构建的项目。无需重写现有
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `9a2fd52aeeac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `17cfbd8f4d1a` · [字段定义](../../DATASET.md)*

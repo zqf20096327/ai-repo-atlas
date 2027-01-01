@@ -2,9 +2,9 @@
 
 ⭐ 109 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/joybro/obsidian-similar-notes) · 个人维护
 
-**Obsidian 插件：在笔记底部显示语义相似笔记并提供语义搜索**
+**Obsidian 插件：为笔记提供语义相似推荐与搜索**
 
-Obsidian 插件，打开笔记时在其底部展示语义相似笔记（编辑后几秒刷新），并支持按语义而非关键词搜索整个 vault；在编辑器中输入 `;;` 可按语义选取笔记并插入链接。嵌入模型可选：桌面端内置 Sentence Transformer（ONNX，约 90MB，经 Transformers.js/ONNX Runtime Web 本地运行，WebGPU 加速），也可配置 Ollama、任意 OpenAI 兼容 API、OpenRouter 或 Google Gemini；移动端默认走云 API。索引存储在设备本地 IndexedDB，不随同步工具迁移。另提供把相似笔记结果导出为 JSON 供外部 coding agent 复用的命令。
+Obsidian 插件，打开笔记时在底部显示语义相似的笔记并随编辑刷新，另提供快捷键唤起的语义搜索和编辑器内按语义插入链接（输入 ;;）。桌面端默认用内置嵌入模型本地运行，无需 API key；也可切换 Ollama、任何 OpenAI 兼容 API 或 Gemini。支持移动端（低内存设备默认走云端 API），索引存于本地 IndexedDB 且不跨设备同步。相似结果可导出 JSON 供外部 agent 复用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Obsidian 插件，打开笔记时在其底部展示语义相似笔记（编辑�
 
 ## 能力要点
 
-- 写笔记时实时刷新的相似笔记列表与 `;;` 语义插链
-- 内置模型本地运行，无需 API key，笔记文本不出本机
-- 支持 Ollama、OpenAI 兼容 API、OpenRouter、Gemini 多种嵌入后端
-- 相似笔记结果可导出 JSON 供外部 agent 使用
+- 内置嵌入模型本地运行，默认不发送笔记文本（Transformers.js + WebGPU/CPU 回退）
+- 支持 Hugging Face 上带 ONNX 权重的任意 Sentence Transformer 模型
+- 兼容 Ollama、OpenAI 兼容 API、Gemini 嵌入模型
+- 相似结果可导出 JSON 供外部编码 agent 复用
 
 ## 适用场景
 
-- 在 Obsidian 写作时自动发现没想起去找的相关笔记
-- 用语义搜索替代关键词检索 vault
-- 通过云 API 在移动端使用语义搜索
-- 让 coding agent 复用插件的相似度检索结果
+- 写作时自动发现库中相关笔记并插入链接
+- 按含义而非关键词搜索整个 Obsidian 库
+- 移动端配合云端 API 建立语义索引
+- 让编码 agent 通过导出文件复用相似度搜索
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Obsidian 插件，打开笔记时在其底部展示语义相似笔记（编辑�
 
 ## 证据(README 行号)
 
-> L5: Find semantically similar notes using AI. Choose local models for privacy or cloud APIs for flexibility.
-> L21: - **Similar notes while you write**: notes you didn't think to look for show at the bottom of the note and in a sid
-> L43: Supports any Sentence Transformer model from Hugging Face that ships ONNX weights. Local processing, no API keys re
+> L1: # Similar Notes for Obsidian
+> L3: When you open a note, similar notes appear at the bottom of it, and they refresh a few seconds after you edit.
+> L5: It finds them by meaning, with a small AI model. On desktop the model runs on your computer, and no note text is sen
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0f0e41097dcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `255381e1bfb4` · [字段定义](../../DATASET.md)*

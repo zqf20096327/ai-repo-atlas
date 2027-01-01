@@ -2,9 +2,9 @@
 
 ⭐ 115 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/spiral/json-schema-generator) · 组织维护
 
-**从 PHP DTO 类生成 JSON Schema，用于 LLM 结构化输出与工具参数**
+**从 PHP DTO 类生成 JSON Schema，用于 LLM 结构化输出**
 
-Spiral 维护的 PHP Composer 包：通过 Generator::generate 读取 DTO 类（含 PHP 8 联合类型、枚举、构造器提升属性），生成 JSON Schema；主要用途是为 LLM 定义结构化输出与工具（function calling）参数。支持从 PHPDoc 注解（array<Movie>、positive-int、shaped array 等）与 PHP 属性（Pattern/Range/Length/Enum/Format 等）提取校验规则，可将 anyOf/oneOf、additionalProperties 写入 schema。属性数据提取器系统可定制约束来源；另给出与 Valinor 映射校验库配合完成数据映射与运行时校验的工作流。限制：需 PHP 环境，schema 生成不涉及模型调用本身。
+一个 PHP 库（composer 包），将数据传输对象（DTO）类转换为 JSON Schema，README 声明其主要用途是为 LLM 定义结构化输出与工具参数。机制上通过 PHP 属性（attributes）与 PHPDoc 注解提取类型信息，支持数组、anyOf 多态数组、PHP 8.0 联合类型、约束属性（Pattern/Length/Range 等）、格式校验与 additionalProperties；属性数据提取器可组合与自定义，并提供 GeneratorInterface 以接入依赖容器。另含与 Valinor 包配合做数据映射与校验的集成说明。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Spiral 维护的 PHP Composer 包：通过 Generator::generate 读取 DTO 类（
 
 ## 能力要点
 
-- 从 PHP DTO 类生成 JSON Schema，含联合类型 oneOf 与多态 anyOf
-- PHPDoc 注解与 PHP 属性双通道提取校验规则（Pattern/Range/Enum 等 12 种 Format）
-- 可定制的属性数据提取器（PropertyDataExtractorInterface）
-- 与 Valinor 配合实现同一套约束下的映射与运行时校验
+- 从 PHP DTO 类生成 JSON Schema，支持属性与 PHPDoc 双途径提取约束
+- 支持多态数组 anyOf、联合类型 oneOf、枚举、格式与 additionalProperties
+- 属性数据提取器系统可组合与自定义
+- 提供与 Valinor 的数据映射与运行时校验集成方案
 
 ## 适用场景
 
-- 在 PHP 项目中为 LLM 结构化输出/工具参数生成 schema
-- 复用同一 DTO 定义生成 API 文档 schema 与运行时数据校验
-- 配合 Valinor 完成 JSON 到强类型 DTO 的映射与错误处理
+- 为 LLM 的 function calling 定义工具参数 JSON Schema
+- 为 LLM 结构化输出生成 schema
+- 为 API 文档生成 JSON Schema 并配合 Valinor 做入参校验
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:LLM 基础设施/开发工具
 
 ## 证据(README 行号)
 
 > L12: This package generates JSON schemas from Data Transfer Object (DTO) classes. Its main use case is defining structur
-> L412: 2. **Schema Generation**: Generate JSON schemas for API documentation or LLM structured output
+> L21: composer require spiral/json-schema-generator
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `fcec627c7c53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d00a5ba28e20` · [字段定义](../../DATASET.md)*

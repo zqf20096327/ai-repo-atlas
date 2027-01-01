@@ -2,9 +2,9 @@
 
 ⭐ 187 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
 
-**终端里的 AI bug bounty agent：自动侦察并取证漏洞**
+**终端里的 AI bug bounty 代理：自动侦察、找洞并给出实证**
 
-Go 编写的开源渗透测试/挖洞 agent：给定范围内目标后执行侦察、爬取、请求测试，对 IDOR、XSS、SSRF、SQL 注入、命令执行等漏洞类别做证据校验后才报告，另含 94 个 playbook 作为线索。命令运行在沙箱内，限制写入与网络访问范围，支持 kill switch 与操作日志。通过 /connect 接入多家模型 API 或本机模型服务；面向 bug bounty、渗透测试与 CTF 参与者。
+osm 是运行在终端的开源漏洞赏金代理（bugbounty、pentesting、CTF），Go 编写、零 Go 模块依赖。用户给定范围内目标后，它执行真实命令做侦察、抓取请求并测试漏洞，对 IDOR、XSS、SSRF、SQL 注入、命令执行等类型自行验证证据而非仅由模型判断；另含 94 个 playbook、离线 CVE 搜索与 50+ CTF 工具调用。命令在沙箱内运行，默认只触达 scope，支持 yolo/auto/ask 模式、kill switch 与全量调用日志。报告可导出为 .md/.json/.sarif，浏览器端 /graph 可视化攻击面图谱并审批代理请求。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Go 编写的开源渗透测试/挖洞 agent：给定范围内目标后执行侦�
 
 ## 能力要点
 
-- 自校验证据后判定漏洞，涵盖 IDOR/XSS/SSRF/SQL 注入等类别
-- 支持任意模型：Anthropic/OpenAI/OpenRouter/Gemini 等 API 或本机 llama.cpp/Ollama/vLLM
-- 沙箱限制写入目录与网络范围，提供 kill switch 与调用日志
-- 94 个 playbook 覆盖 JWT、OAuth、请求走私、竞态等场景
+- 对 IDOR/XSS/SSRF/SQLi/命令执行等漏洞用真实证据自证，不止依赖模型判断
+- 支持 Anthropic/OpenAI/OpenRouter/Gemini/DeepSeek 等 API 与本地 llama.cpp/Ollama/LM Studio/vLLM 模型服务器
+- 沙箱限制写入范围与网络访问，带 kill switch 与运行记录
+- 94 个 playbook 与 50+ CTF 工具，结果可导出 .md/.json/.sarif
 
 ## 适用场景
 
-- 在 bug bounty 项目 scope 内自动侦察并寻找漏洞
-- CTF 练习中由 agent 定位并证明 flag
-- 用本地模型在自己机器上做离线挖洞
-- 将验证过的发现输出为 .md/.json/.sarif 报告
+- 在授权的 bug bounty 范围内做自动化侦察与漏洞验证
+- CTF 练习中按类别安装工具并自动找 flag
+- 接入 Burp Suite 项目文件做攻击面图谱与导出报告
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Go 编写的开源渗透测试/挖洞 agent：给定范围内目标后执行侦�
 
 ## 证据(README 行号)
 
-> L29: osm is an open-source bug bounty agent (bugbounty, pentesting and CTF). It runs real commands, reads what comes bac
-> L47: **2. Connect a model**, once: `/connect` in osm. It knows Anthropic, OpenAI, OpenRouter (which has free models), Ge
-> L48: finds llama.cpp, Ollama, LM Studio and vLLM on your machine by itself. More on models.
+> L37: osm is an open-source bug bounty agent (bugbounty, pentesting and CTF). It runs real commands, reads what comes bac
+> L43: ## Setup
+> L87: The model doesn't decide what counts as a bug. osm checks the evidence itself:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0b1a6dea14a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `630d3e8ac597` · [字段定义](../../DATASET.md)*

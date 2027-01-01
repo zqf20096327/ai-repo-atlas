@@ -2,9 +2,9 @@
 
 ⭐ 567 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/humanfia/humanize) · [官网](https://humanfia.ai/humanize/) · 个人维护
 
-**调度多个 coding agent 的运行基础设施：预算、环境与记录**
+**为编码 agent 流程做调度与预算管理的基础设施**
 
-Humanize（hmz）定位为 flow 运行之上的基础设施：一个 flow（用 Python 或任意程序按 hmz.toml 清单编写）向多个 nous（harness+账户+模型+effort）发起请求，系统负责调度、重试与降级、统一预算控制，并保留可恢复、可追踪的运行记录。代理环境可分布在本机、SSH 主机、Docker 容器、Slurm 集群。提供 CLI、TUI、Web 界面与 Python SDK，附桌面安装包；自身不内置任何 flow，需从 flowverse 安装或自写。面向使用 Claude Code、Codex 等 coding agent CLI 的开发者。
+Humanize 定位为运行 agent 流程（flow）的基础设施而非流程本身：将一次请求拆解为多个 nous（harness、账号、模型与 effort 的组合）进行调度，提供带重试与回退的执行环境，可在本机、SSH、容器或集群运行，并对整个运行统一预算与记录以支持恢复和追溯。本产品不自带流程，流程从官方 flowverse 安装或以 Python/任意程序自写，配 hmz.toml 清单。提供 CLI、终端界面、Web 界面与 Python SDK，桌面版支持 macOS 与 Windows（依赖 WSL 2）。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ Humanize（hmz）定位为 flow 运行之上的基础设施：一个 flow（用 
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 调度多个 nous（harness/账户/模型/effort），带重试与降级链
-- 统一预算控制（budget.cost）与可恢复、可追踪的运行记录
-- 环境驱动支持本机、SSH、Docker、Slurm
-- 提供 CLI/TUI/Web/Python SDK 与 macOS、Windows 桌面安装包
+- 调度多种 nous 组合（harness/账号/模型/effort），带重试与回退
+- 执行环境覆盖本机、SSH、Docker 容器与 Slurm 集群
+- 整次运行统一预算（budget.cost）并可恢复与追溯
+- CLI、终端界面、Web 界面与 Python SDK 多形态交付
 
 ## 适用场景
 
-- 用一条 flow 编排多个 coding agent 并控制总花费
-- 把 agent 任务分布到 SSH 主机、容器或 Slurm 集群上运行
-- 为自研 agent flow 找一个带记录与恢复能力的调度层
-- 中断后从记录恢复并追踪长时间运行的 agent 任务
+- 让单个流程长时间驱动多个 coding agent 并行完成大型任务
+- 跨多台机器（SSH/容器/Slurm）分配 agent 执行环境
+- 对 agent 运行做成本预算控制与运行记录追溯
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: Humanize is infrastructure, not a flow. A flow is a program that says what to ask and of
-> L9: nous is a harness, an account, a model and an effort -- gives each agent an environment to work
-> L19: done by one model in one session, so what Humanize is built around is the scheduling: many
+> L37: Humanize CLI needs Python 3.13 or newer, uv, and a coding agent
+> L113: Humanize ships no flow: install one from the official
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a6dd646a2c3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f13621d7141f` · [字段定义](../../DATASET.md)*

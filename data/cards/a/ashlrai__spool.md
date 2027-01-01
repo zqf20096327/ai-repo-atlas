@@ -2,9 +2,9 @@
 
 ⭐ 118 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ashlrai/spool) · [官网](https://spoolsf.com) · 个人维护
 
-**把已有编码 agent、模型与算力编排进一条验证循环的开发者工具**
+**编排多个编码 agent 与算力的本地工厂调度工具**
 
-Spool 是一个开源的"软件工厂"编排工具，将用户已接入的编码 agent（Claude Code、Codex、Devin、Grok Build、Antigravity 等）、API 模型与本地/远程计算资源统一调度：按配额余量与路由学习分配任务，以测试通过作为变更采纳依据，未决事项汇总给用户。提供桌面应用与 CLI（Rust 构建），支持 macOS/Linux/Windows 及 SSH 远程机器，结果以补丁或分支形式等待用户放行。
+Spool 将用户已有的编码 agent、模型订阅与本地/远程计算机统一到一个调度循环中：Balancer 按订阅配额剩余与重置时间分配任务，Router 根据历史结果学习任务与模型的匹配，Proof 机制要求改动通过可复现的测试才被接受，Inbox/leader 汇总需人工决策的事项。提供 CLI 与桌面应用，结果以补丁或分支形式等待用户确认合并。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Spool 是一个开源的"软件工厂"编排工具，将用户已接入的编码
 
 ## 能力要点
 
-- Balancer 按订阅配额余量与重置时间调度任务，自有模型兜底
-- Router 从结果学习哪类任务适合哪个模型/档位
-- Proof 机制：变更须有能复现失败的测试才被采纳
-- Leader/Inbox 把需要人工决策的事项汇总为一处，可经 Telegram/Slack/Discord/邮件通知
+- Balancer 按 plan 配额剩余与重置时间排序分配任务
+- Proof 机制：改动需通过没有它就失败的测试才被接受
+- 支持接入 Claude Code、Codex、Devin 等内置 worker 与 Ollama、LM Studio、vLLM 本地模型
+- CLI 管道输出 JSON，可通过 Telegram/Slack/Discord/邮件跟进
 
 ## 适用场景
 
-- 把多个订阅的闲置配额自动投入自己的开源或业务项目
-- 夜间无人值守运行 agent 循环，醒来审查已验证的补丁
-- 在多台本地与 SSH 机器间分配 agent 任务
+- 把闲置的订阅配额调度到自己的开源项目上
+- 夜间无人值守地运行经过测试验证的改动循环
+- 在多台本地/SSH 计算机间分配编码任务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Spool 是一个开源的"软件工厂"编排工具，将用户已接入的编码
 ## 证据(README 行号)
 
 > L8: into one. It hands out the work to the agents, models and computers you already have,
-> L77: |Router|Learns from results which model, at which effort, does which kind of job well|1 job in 20 tries something n
-> L198: |Agents|Claude Code, Codex, Grok Build, Devin and Antigravity. By their name also Muse Code, Grok Build's former C
+> L76: |Balancer|Gives a job first to the plan that would lose its rest soon, and to a model of your own when no plan is l
+> L277: |Models at home|Ollama, and anything that speaks the OpenAI protocol, such as LM Studio or vLLM|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e7de54d74d49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3669d8f1c657` · [字段定义](../../DATASET.md)*

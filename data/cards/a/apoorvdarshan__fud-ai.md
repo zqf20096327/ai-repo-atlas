@@ -2,9 +2,9 @@
 
 ⭐ 638 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/apoorvdarshan/fud-ai) · [官网](https://fud-ai.app) · 个人维护
 
-**多平台开源 AI 卡路里与健身追踪应用，自带 AI key**
+**多平台 AI 卡路里与锻炼记录应用，语音/拍照/扫码记录饮食**
 
-免费开源的卡路里与锻炼追踪应用，覆盖 iPhone、Android、Mac、Windows、Linux、Chrome 与终端。通过语音、拍照、扫码或文字输入记录饮食，由 AI 计算克数与营养成分，用户确认后写入本地日记；另有 AI Coach 读取日记后回答问题、881 条动作图库的锻炼记录、体重趋势与预测。隐私上无账号无广告，数据本地存储，支持 18+ 提供商的自备 key 或手机端模型，共 20 种语言。AI 估算结果需人工核对后保存。
+开源卡路里追踪应用，覆盖 iOS、Android、Mac、Windows、Linux、Chrome 与终端。用户通过语音、拍照、扫条码或输入文字记录饮食，AI 计算克数与营养成分，用户确认修正后写入本地日记，无需账号。还提供体重趋势与目标预测、881 个动作的锻炼记录、AI Coach 多轮问答（读取日记、体重、运动、饮水、步数等数据）以及 18 种维生素矿物质统计。AI 部分支持自带 key 接入多家服务商，或在手机上运行本地模型；提供 Plus/Pro 托管服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 语音/拍照/扫码/文字四种录入方式，AI 估算后需人工确认保存
-- 支持 18+ AI 提供商自备 key 或手机本地模型，可设备份模型
-- 881 条带照片的锻炼动作库，记录组数/次数/重量
-- 同一日记覆盖手机、桌面、浏览器与终端（npx/brew 安装）
+- 语音/照片/条码/文字四种录入方式，AI 计算营养并经用户确认后保存
+- 支持自带 key 接入 18 家服务商，或使用手机上的本地模型
+- AI Coach 读取日记、体重、运动、饮水与步数数据后回答
+- 本地优先、无账号、无广告，支持 20 种语言
 
 ## 适用场景
 
-- 说一句话或拍张照就记录一餐的卡路里和营养
-- 用 AI 教练查询自己的体重、纤维摄入、训练情况
-- 不用账号、本地保存日记的健康追踪
-- 在终端用一行命令记录饮食
+- 用语音或拍照快速记录每日饮食并核对热量与宏量营养
+- 追踪体重趋势并预测达到目标的时间
+- 记录健身房训练组数、次数与重量
+- 向 AI Coach 询问当天剩余热量或营养摄入情况
 
 ## 场景标签
 
- · 领域:健康/健身工具
+ · 领域:健康/生活工具
 
 ## 证据(README 行号)
 
-> L5:  A free, open-source calorie tracker for iPhone, Android, Mac, Windows, Linux and Chrome.
-> L51: |**Live Voice**|Talk to log meals, scan food and ask about your day, with an Undo for every change. Runs on Plus or
 > L147: 2. **Your AI** works out the grams and nutrients.
+> L51: |**Live Voice**|Talk to log meals, scan food and ask about your day, with an Undo for every change. Runs on Plus or
+> L60: |**AI Models**|Use any of 18 providers with your own key, or a model on your phone. Add backups, and see the free o
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `51ed75582434` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `35f94d1d7c17` · [字段定义](../../DATASET.md)*

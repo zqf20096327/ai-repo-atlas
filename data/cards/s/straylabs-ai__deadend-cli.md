@@ -2,9 +2,9 @@
 
 ⭐ 350 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/straylabs-ai/deadend-cli) · 组织维护
 
-**自主 Web 渗透测试 agent：反馈驱动迭代生成漏洞利用 payload**
+**自托管的自主 Web 渗透测试 Agent CLI**
 
-面向安全测试人员的自主 Web 应用渗透测试 CLI：采用侦察→利用两阶段流程与 supervisor-subagent 架构，当标准工具失效时生成自定义 Python payload，观察响应并迭代改进直至突破；包含污点分析、源/汇点检测、认证处理与置信度决策机制。通过 LiteLLM 抽象层支持任意兼容 provider（Kimi、Claude、Ollama 等），本地执行，XBOW 104 题验证集上 Kimi K2.5 约 80%。需 Docker，Linux x86_64 / macOS ARM64 提供预编译二进制，处于活跃开发中。
+Deadend CLI 是一个自主式 Web 应用渗透测试工具：采用 ADaPT 架构（supervisor-subagent 层级），分侦察与利用两阶段执行，当标准工具失败时生成自定义 Python payload 并根据响应反馈迭代。模型接入通过 LiteLLM 抽象，配置写入 ~/.deadend/config.json，支持文本生成与嵌入两类模型。全本地执行，工具链基于 Playwright、Docker、WebAssembly 沙箱。README 声明在 XBOW 104 题验证集（黑盒）上使用 Kimi K2.5 达到约 80%。需 Docker，提供 Linux x86_64 / macOS ARM64 安装脚本与源码构建路径，`--codebase` 功能尚未实现。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 反馈驱动迭代：工具失败时生成自定义 Python payload 并根据响应精化
-- 通过 LiteLLM 抽象层支持多家 LLM provider，含本地 Ollama
-- 本地执行、沙箱化工具（Playwright、Docker、WebAssembly）
-- XBOW 104 题验证集黑盒模式约 80%（Kimi K2.5，约 122 美元 API 成本）
+- 反馈驱动迭代：工具失败时自动生成并调优自定义 Python payload
+- ADaPT supervisor-subagent 架构与置信度决策（0-1.0 分级）
+- 通过 LiteLLM 支持任意可部署 LLM，含本地 Ollama 与嵌入模型配置
+- 完全本地执行，沙箱化工具（Playwright/Docker/WebAssembly）
 
 ## 适用场景
 
-- 对自建 Web 应用自动化开展 SQL 注入、XSS、IDOR 等漏洞测试
-- 授权渗透测试中自动化生成与验证定制 payload
-- 在 API 端点上做认证与访问控制安全测试
+- 对授权目标做黑盒 Web 漏洞测试（SQL 注入、XSS、SSRF、IDOR 等）
+- 用本地模型自托管运行渗透测试 Agent，数据不出内网
+- 安全团队对比不同 LLM 在渗透任务上的表现
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L35: Deadend CLI is an autonomous web application penetration testing agent that uses feedback-driven iteration to adapt
-> L39: - Model-agnostic design (works with any deployable LLM)
+> L41: - ADaPT-based architecture with supervisor-subagent hierarchy
 > L262: Deadend CLI uses LiteLLM for model abstraction, which provides a unified interface to multiple LLM providers. Mode
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `1c4632f76ac6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `0561854a5169` · [字段定义](../../DATASET.md)*

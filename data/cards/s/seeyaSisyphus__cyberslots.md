@@ -2,9 +2,9 @@
 
 ⭐ 176 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
 
-**统一调度 8 个本地 AI 编码 CLI 的桌面/手机工作台**
+**8 个本地编码 Agent 的桌面/移动统一编排客户端**
 
-基于 Electron 的桌面客户端，把用户已安装的本地 CLI（claude、codex、kimi、opencode、omp、pi、dsh、agy）编排为一个工程团队：多模型竞速（盲写计划→交叉驳斥→评审综合→构建→独立审计）、经内置 MCP 跨引擎派发子代理、会话中途无损切换引擎并自动交接上下文。复用各 CLI 自身的配置与鉴权，不设代理层；配套 Shadow Git 回滚、Git Worktree 隔离、Dev Browser、移动端 PWA 远程操控。使用前提是本机至少装有一个受支持的 CLI。
+基于 Electron 的桌面客户端，将用户本机已装的 8 个编码 Agent CLI（Claude Code、Codex、Kimi Code、opencode、Oh My Pi、Pi、DeepSeek Harness、Antigravity）编排为一个工作台：会话中切换引擎并保留上下文、通过内置 MCP 跨引擎派发子代理、2–3 模型盲写规划-交叉反驳-评审合成-独立审计的 Race 流程，并附带 Shadow Git 回滚、Worktree 隔离、内置浏览器与手机 PWA 远程控制。不内置代理服务，复用本地 CLI 的配置与鉴权，需至少装一个受支持的 CLI 才能工作。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 8 个本地 CLI 引擎，中途切换自动交接上下文
-- 多模型竞速流程：盲写规划、交叉驳斥、评审综合、独立审计与分阶段成本统计
-- 经内置 MCP 跨引擎派发子代理（任务卡片、权限转发、worktree 隔离）
-- 移动端 PWA 扫码远程操控整个桌面工作台
+- 支持 8 个本地编码 CLI，零代理、复用本地配置与登录
+- 跨引擎子代理（XAgent）：任意引擎经内置 MCP 派发其他引擎，任务卡与 Worktree 隔离
+- Multi-Model Race：盲写规划→交叉反驳→评审合成→构建→盲审计，含分阶段成本统计
+- 手机 PWA 扫码远程控制桌面：中途转向、工具审批、diff 审阅、Worktree 合并
 
 ## 适用场景
 
-- 把多个编码 agent 组成团队并行处理子任务
-- 让 2-3 个模型就同一方案互相驳斥再综合
-- 在手机上远程查看和控制电脑上的编码会话
-- 用 worktree 隔离并行编辑并合并回主分支
+- 同时使用多个编码 CLI，想在同一界面切换与并行派活
+- 让 2–3 个模型对同一任务独立出方案并互相挑错后合并
+- 出门在外用手机查看和干预家里电脑上跑的编码任务
+- 给编码 Agent 的改动做独立审计与一键回滚
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L29: **CyberSlots orchestrates the 8 local AI Agents you already use into one engineering team.** Make rivals challenge 
-> L62: - **8 Engines, Direct Local CLI** — Supports **Claude Code, Codex, Kimi Code, opencode, Oh My Pi (omp), Pi, DeepSee
-> L41: Grab a prebuilt installer from **GitHub Releases (latest)** — no Node.js required. Just make sure you have at least
+> L28: **CyberSlots orchestrates the 8 local AI Agents you already use into one engineering team.** Make rivals challenge 
+> L40: Grab a prebuilt installer from **GitHub Releases (latest)** — no Node.js required. Just make sure you have at least
+> L61: - **8 Engines, Direct Local CLI** — Supports **Claude Code, Codex, Kimi Code, opencode, Oh My Pi (omp), Pi, DeepSee
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `8a1235a4e9bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0ca46f69797a` · [字段定义](../../DATASET.md)*

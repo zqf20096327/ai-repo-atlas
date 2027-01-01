@@ -2,9 +2,9 @@
 
 ⭐ 260 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
 
-**对 AI 回答的数字、日期与字段做确定性核验并留存签名证据的引擎**
+**对 LLM 回答做确定性核验的引擎：比对来源并留存签名证据**
 
-以 Rust 实现的确定性核验引擎：将回答中的数字、计算、日期与结构化字段与来源记录比对，输出 PASS/REVIEW/FAIL 及带签名的证据记录，全程不调用第二个 LLM。可配置策略（policy）以映射字段、绑定公式与舍入规则；与 Langfuse、OpenTelemetry/Grafana、MCP 及 OpenClaw 集成，可通过 MCP 或技能在 Claude Code、Cursor 等客户端中调用。基准含 SEC、Jira、NYC 311、FinQA、RAGTruth 数据集，作者自注结果仅描述受控测试用例。字段语法仅覆盖部分英文与西班牙文表达，超出范围的表述路由至人工或 judge。
+以 Rust 为核心引擎、Python 包形式分发的确定性核验工具：对照来源记录核对数字、计算、日期与结构化字段，输出 PASS/REVIEW/FAIL 判定并生成带签名的证据记录。与 LLM-as-judge 配合时先跑精确检查，FAIL 可拦截送判调用。支持通过 sink 存储签名记录，集成 Langfuse 观测、Grafana/OpenTelemetry 指标与告警，并以 MCP 服务器暴露五个只读工具供 Claude Code、Cursor 等 IDE 客户端调用。基础包本地运行，无需模型、API key 或额外 Python 依赖；字段语法覆盖部分英文与西班牙文表达，需解释性判断的内容会被送交人工或 judge。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 确定性检查优先，无需第二 LLM 或 API key
-- PASS/REVIEW/FAIL 判定附带签名证据记录，可经 JSONL sink 落盘
-- 提供 Langfuse 观测、OpenTelemetry 指标与 Grafana 面板/告警集成
-- 通过 MCP 暴露五个只读工具，兼容 Claude Code、Codex、Cursor、VS Code 等客户端
+- 确定性检查不调用第二个 LLM，FAIL 可拦截 judge 调用
+- 判定记录带签名，可经 sink 存储为 JSONL
+- 提供 Langfuse 观测集成与 Grafana/OpenTelemetry 指标、仪表盘与告警配置
+- 以 MCP 服务器形式暴露 verify_answer/verify_batch 等五个只读工具
 
 ## 适用场景
 
-- 在助手发送含数字的回答前核验其与来源文档一致
-- 为 LLM 回答的合规审查留存带签名的判定证据
-- 在 Langfuse 或 Grafana 中监控回答失败率并设置告警
+- 在信用助理等场景核验回答中的数字与字段是否有来源支持
+- 为现有 LLM-as-judge 流程前置一层精确检查以减少送判量
+- 按 EU AI Act 等治理要求留存带签名的核验证据
+- 通过 Grafana 监控回答失败率并设置告警
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L18:  Check figures, calculations, dates and structured fields against sources. No second LLM. Apply your policy and kee
-> L24:  Keep it. With a judge-enabled policy, GroundLens runs the exact checks first. A FAIL stops the call to the judge. 
-> L237: GroundLens 7.1.0 exposes five read-only tools over stdio. Check one draft with `verify_answer` or up to 32 with `v
+> L16:  Check figures, calculations, dates and structured fields against sources. No second LLM. Apply your policy and kee
+> L24:  Deterministic
+> L182: - **Observation `groundlens.check`:** type `guardrail`. The reasons are its status message, one per line. Its leve
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `20af7c3d0f70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `2524ca14206e` · [字段定义](../../DATASET.md)*

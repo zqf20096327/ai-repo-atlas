@@ -2,9 +2,9 @@
 
 ⭐ 163 · Kotlin · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/dengxuezhao/TypeFree) · [官网](https://typefree.xuezhao.space) · 个人维护 · 中文 README
 
-**本地优先的 Rime 双引擎输入法，带离线语音听写与 BYOK AI**
+**本地优先的 AI 语音与 Rime 三端输入法：离线听写+净写**
 
-覆盖 Android、Windows、macOS 的开源输入法：librime 1.17.0 中文引擎加独立智能英文引擎，内置雾凇全拼、九键 T9、6 种双拼，支持一键导入 Rime 方案包与词库。AI 部分：独立 :local_ai 进程运行 8 款 sherpa-onnx 离线语音识别模型与微调 Qwen 0.8B 净写模型，断网可用；也可填 DeepSeek、百炼、豆包、Gemini、OpenAI 或内网 Ollama 的 API Key 获得流式听写、帮写与改写。采用 Open-Core：基础打字与离线语音免费，跨端互联、进阶模型等为 Pro 买断。
+基于 librime 与独立智能英文引擎的 Android/Windows/macOS 输入法，提供全拼、双拼、九键 T9、五笔等方案与主题集市。AI 部分通过独立 :local_ai 进程运行 sherpa-onnx 离线语音识别与微调 Qwen 0.8B 净写模型，断网可用；也可自带 API Key（BYOK）接入云端服务商实现流式听写、帮写与改写。采用 Open-Core 模式：基础打字、离线语音与 BYOK 永久免费，跨端互联与进阶模型为 Pro 买断功能。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 原生 librime + 智能英文双引擎，全平台离线打字
-- sherpa-onnx 8 款离线识别模型 + Qwen 0.8B 离线净写，免 Key 断网可用
-- BYOK 直连 DeepSeek/Gemini/OpenAI/内网 Ollama 等，约 0.3s 流式听写
-- 手机与 Windows/macOS 局域网 mTLS 直连：无线麦克风、双向剪贴板、拍图 OCR
+- librime 1.17.0 双引擎本地打字，开箱内置雾凇全拼、九键 T9 与 6 种双拼
+- 离线语音净写：8 款 sherpa-onnx 听音模型 + 微调 Qwen 0.8B（:local_ai 进程隔离）
+- BYOK 接入 DeepSeek/百炼/豆包/Gemini/OpenAI/Ollama，约 0.3s 流式出字
+- 手机与 Windows/macOS 局域网 mTLS 直连互联（Pro）
 
 ## 适用场景
 
-- 断网或飞行模式下免费语音输入并自动去口水词
-- 不想用订阅制云输入法、语音不上传服务器的用户
-- 导入五笔、虎码、小鹤音形等 Rime 方案和自建词库
-- 手机当电脑的无线语音麦克风并跨端同步剪贴板
+- 不想让语音数据经过厂商服务器的离线听写输入
+- 用自带 API Key 在键盘内实现语音净写、选中改写与问 AI
+- 手机当电脑无线麦克风、跨设备互传文字图片
+- 无需手写 YAML 地使用 Rime 方案与自定义词库
 
 ## 场景标签
 
-`语音识别` `OCR` · 领域:感知与多模态
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L7:  本地优先的双引擎输入法 × 端侧离线 / 自有 Key AI 语音与写作（Android · Windows · macOS）
-> L52:  原生 C++ `librime 1.17.0 + Lua` 搭配独立智能英文引擎（滑行输入 / 拼写纠错 / 词组预测）。开箱内置雾凇全拼、原生九键 T9、6 种双拼，集市一键安装五笔 86、虎码、星空键道 6、仓颉等开源方案，
-> L54:  独立 `:local_ai` 进程内置 8 款 `sherpa-onnx` 离线听音模型与微调 `Qwen 0.8B` 离线净写模型（永久免费、零流量）；也可填入 DeepSeek、阿里云百炼、火山豆包、Google Gemin
+> L53: - **⌨️ 双引擎本地打字（全平台离线可用）**
+> L56:  独立 `:local_ai` 进程内置 8 款 `sherpa-onnx` 离线听音模型与微调 `Qwen 0.8B` 离线净写模型（永久免费、零流量）；也可填入 DeepSeek、阿里云百炼、火山豆包、Google Gemin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `558ca29710d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5c372ea189da` · [字段定义](../../DATASET.md)*

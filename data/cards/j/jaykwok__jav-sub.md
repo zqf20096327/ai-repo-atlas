@@ -2,9 +2,9 @@
 
 ⭐ 466 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jaykwok/jav-sub) · [官网](https://github.com/jaykwok/jav-sub/releases/latest) · 个人维护 · 中文 README
 
-**给日语视频一键生成本地中文/日文 SRT 字幕的 Windows 桌面工具**
+**为 JAV 日语视频一键生成中日双语 SRT 字幕**
 
-面向 JAV 日语视频的本地字幕生成桌面程序：选择视频或日文 SRT 后，自动完成语音识别、时间轴对齐与翻译，导出仅译文、双语或仅日文 SRT，并可零重编码封装 MKV 软字幕。识别基于 GGML 运行 MOSS-Transcribe-Diarize，翻译默认用内置 Hy-MT3-7B 离线模型，可切换任意 OpenAI 兼容 API。提供批量队列、无头 CLI 与 HTTP/SSE 接口；仅支持 Windows 10/11，需 ≥8 GB 显存的独立显卡，发布包外组件首次运行自动下载。
+Windows 桌面工具：选择视频或日文 SRT 后自动完成日语语音识别（MOSS-Transcribe-Diarize，含说话人时间轴）、本地翻译（Hy-MT3-7B，GGML/llama.cpp 运行）与字幕导出，内置 FFmpeg，零配置离线可用；也可切换任意 OpenAI 兼容 API 翻译。支持批量队列、缓存复用、MKV 软字幕封装、无头 CLI 与 HTTP/SSE 接口。限制：仅支持 Windows 10/11，需 ≥8GB 显存的独立显卡，首次运行需联网下载约 7GB 模型。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 本地全链路离线生成：内置 FFmpeg，自动部署 MOSS 语音识别与 Hy-MT3-7B 翻译
-- 支持 OpenAI 兼容 /chat/completions API 翻译，可配置术语表与翻译风格
-- 提供无头 CLI 与本机 HTTP / SSE 接口，支持批量队列与缓存复用
-- 支持 NVIDIA CUDA 13、AMD/Intel Arc Vulkan 显卡与国内镜像加速下载
+- 本地全链路离线：内置 FFmpeg，自动部署语音识别与 7B 本地翻译模型
+- 输出仅译文/双语/仅日文，支持翻译风格、术语表与语气词过滤
+- 已处理任务可复用缓存重译或零重编码封装 MKV 双轨软字幕
+- 提供无头 CLI 与本机 HTTP/SSE 接口用于自动化对接
 
 ## 适用场景
 
-- 给日语视频批量生成中文双语 SRT 字幕
-- 已有日文 SRT 时离线翻译成中文或双语字幕
+- 给日语视频批量生成中文或双语字幕
+- 已有日文 SRT 只需翻译成中文
 - 通过 CLI 或 HTTP 接口把字幕生成接入自动化流程
 
 ## 场景标签
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b8d868808b83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `70a5e495bdad` · [字段定义](../../DATASET.md)*

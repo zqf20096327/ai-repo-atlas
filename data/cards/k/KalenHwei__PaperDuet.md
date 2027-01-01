@@ -2,9 +2,9 @@
 
 ⭐ 124 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/KalenHwei/PaperDuet) · [官网](https://paperduet.com) · 个人维护 · 中文 README
 
-**学术 PDF 双栏对照离线翻译阅读器，面向研究者**
+**给科研读者离线翻译论文的双栏对照 PDF 阅读器**
 
-面向 macOS/Windows/Linux/Android 的学术 PDF 翻译阅读器：原文与译文逐页并排同步滚动，段落悬停双向高亮，保留公式、图表与脚注位置。内置本地翻译模型（首次启动后可离线翻译，无需账号），也支持用户自备 API key 接入在线服务。附带双语笔记标注、PDF/Markdown 导出、论文库 Space 可视化、阅读统计与 AI 全文搜索。许可为 PolyForm Noncommercial，商用需联系获取商业许可。
+面向学术阅读的桌面 PDF 翻译应用：原文与译文逐页并排显示，公式、图表位置保持不动，段落悬停互相高亮，支持双语大纲跳转与批注（导出带批注 PDF/Markdown）。翻译默认使用本地下载的翻译模型，无需账号；也可接入用户自己的 API key。附 AI Search 全文检索、论文库组织、阅读记录统计与 Space 主题图谱。PolyForm Noncommercial 许可，商业使用需联系作者授权。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 原文与译文逐页并排同步，段落级双向高亮
-- 本地模型离线翻译，支持 7 个可选模型（0.3GB–5.1GB）
-- 公式、数字与语序自动检查，失败重译并维护术语表
-- 笔记/高亮同步显示在原文与译文，可导出带标注 PDF
+- 本地模型离线翻译，可选 7 个不同大小的翻译模型
+- 原文/译文逐页并排联动滚动与段落级互译高亮
+- 翻译后自动检查公式、数字与语序并重试，支持术语表
+- 支持 Mac/Windows/Linux/iOS/Android 多端
 
 ## 适用场景
 
-- 逐段对照阅读外文学术论文
-- 在无网络或不想上传论文的环境下离线翻译
-- 管理个人论文库并按主题浏览和检索
+- 离线阅读英文论文并对照中文译文
+- 在译文上做批注并导出到 Zotero 等工具
+- 没有外网或不愿上传论文内容时翻译 PDF
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Mirror your translation.
-> L31: Translate with a local model or your own API key.
-> L82: Choose a model on first launch. Once you’ve downloaded it, you can translate offline. To switch, go to Settings › M
+> L33: Translate with a local model or your own API key.
+> L84: Choose a model on first launch. Once you’ve downloaded it, you can translate offline. To switch, go to Settings › M
+> L174: Select **Use an API** and enter your key for OpenAI, Claude, DeepSeek, Qwen, Kimi, GLM, Doubao, or another OpenAI-
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `25fe20ab4b29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bd84b3c8faea` · [字段定义](../../DATASET.md)*

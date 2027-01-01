@@ -1,36 +1,36 @@
 # PerryLink/dsh-industry-research
 
-⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-industry-research) · [官网](https://www.npmjs.com/package/dsh-industry-research) · 个人维护 · 中文 README
+⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-industry-research) · [官网](https://www.npmjs.com/package/dsh-industry-research) · 组织维护 · 中文 README
 
-**面向 DeepSeek Harness 的行业与公司研究领域包，产出可溯源研究报告**
+**DeepSeek Harness 的行业研究插件：可核查证据链式报告**
 
-以 DeepSeek Harness 插件形式提供的行业研究工具集：包含 industry_source、industry_map、industry_track、company_scan、industry_report 共 5 个工作区工具，以及中英双语方法论技能。核心机制是证据链约束——任何带值指标必须绑定带 SHA-256 哈希的已登记来源，缺口以显式槽位保留，所有产物经 versions.jsonl 记录哈希账本。核心计算为本地确定性读写，不额外调用模型，联网仅经宿主 ctx.web 抓取公开来源；声明仅供研究，不构成投资建议。
+面向 DeepSeek Harness 的社区插件（与官方无关），把行业与公司研究拆成流水线：登记来源（SHA-256 快照）、构建产业链图、跟踪公开政策与要闻、扫描公司生成速览卡，最后经契约闸门组装可核查报告。每个带值指标必须绑定 sourceRef，无值槽位显式留缺口；提供 5 个工具与 2 套中英双语方法论技能，核心计算为本地确定性读写，不额外调用模型；仅研究用途，不解析 PDF。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 5 个工具覆盖来源登记、产业链建图、政策跟踪、公司扫描与报告组装
-- 带值指标强制绑定 SHA-256 来源引用，无值槽位显式保留为缺口
-- versions.jsonl 版本账本对每次落盘计算校验哈希
-- 缺少可选宿主能力时响亮报错或显式标注 builtin-fallback 降级
+- 5 个工作区工具 + 2 套中英双语方法论技能
+- 带值指标强制绑定 sourceRef，缺口显式声明，无来源数值响亮报错
+- versions.jsonl 追加式账本对每次落盘做 SHA-256 校验
+- 声明零遥测、offline 模式可完全离线运行
 
 ## 适用场景
 
-- 为行业研究建立带来源与日期的证据链和产业链结构图
-- 跟踪公开源政策与要闻并版本化合并时间线
-- 扫描公司资料生成结构化速览卡
-- 组装可核查的研究报告并声明数据缺口
+- 构建并维护某行业的上中下游产业链图并标注数据缺口
+- 跟踪公开政策与行业要闻形成版本化时间线
+- 批量扫描公司资料生成研究速览卡
+- 生成每个数字带来源与日期的可核查行业报告
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `a9232497dc64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5d9a47caf053` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 224 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
-**为 AI Agent 记忆投毒攻击提供运行时防护的 Python 库**
+**拦截 AI agent 记忆投毒的运行时防护中间件**
 
-OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）的参考实现。以中间件形式置于 Agent 与其记忆存储之间，对每次写入执行检测器流水线与声明式策略：内置提示注入、密钥/PII 泄露、受保护键篡改、尺寸异常与自我强化循环检测，动作支持 allow/redact/quarantine/block。本地运行、无需 API key、无外部调用。提供 LangChain 集成包、OpenAI Agents/AutoGen/mem0/CrewAI 示例，并附带 amg-bench 基准工具为任意记忆系统评分。
+面向 AI agent 记忆持久层的运行时安全组件，对应 OWASP ASI06（记忆与上下文投毒）：在 agent 与记忆存储之间筛查每次写入/读取操作，内置提示注入、敏感数据泄漏、受保护键篡改、尺寸异常、自我强化循环等检测器，配合 YAML 声明式策略输出 allow/redact/quarantine/block 动作。每次决策产生结构化 SecurityEvent，支持 OpenTelemetry 导出与快照回滚；自持 55 案例基准与框架中立的 AMSB 评分工具 amg-bench。无需 API key、本地运行，pip 安装，为 LangChain/OpenAI Agents/AutoGen/CrewAI/mem0 提供集成示例。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）的参考实
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 针对记忆投毒的运行时检测，攻击在上下文重置后仍可被捕获
-- YAML 声明式策略与 SHA-256 完整性基线
-- 带 source_class 溯源、SecurityEvent 取证快照与回滚
-- amg-bench 基准可对 mem0/Letta/Zep 等任意记忆系统评分
+- 拦截可跨上下文重置存活的记忆投毒写入，本地运行无外部调用
+- SHA-256 完整性基线 + 多类内置检测器 + YAML 策略动作（allow/redact/quarantine/block）
+- 四类 source_class 来源标记与自我强化冷却检测
+- amg-bench 可为任意实现三方法适配器的记忆系统打 0–100 韧性分与等级
 
 ## 适用场景
 
-- 为生产环境 Agent 的持久记忆层加防护
-- 满足 NIST AI RMF / EU AI Act 合规映射需求
-- 用 AMSB 基准评估自家记忆栈的抗投毒能力
+- 给 LangChain agent 的记忆层加防护中间件，筛查工具输出再入记忆
+- 按 OWASP ASI06 为 agent 记忆系统做安全评分与整改
+- 为安全团队生成记忆写入的审计事件并对接 SIEM
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）的参考实
 
 ## 证据(README 行号)
 
-> L9:  🏆 Official OWASP Lab Project · reference implementation for ASI06: Memory &amp; Context Poisoning
+> L12:  Runtime defense that catches memory poisoning — even after a context reset.
 > L83: Agent Memory Guard sits between the agent and its memory store, screening every operation through a pipeline of det
 > L149: - **Drop-in middleware** — ships with `GuardedChatMessageHistory` for LangChain; framework-agnostic `MemoryStore` 
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `150e24ca5060` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ab7726f51af3` · [字段定义](../../DATASET.md)*

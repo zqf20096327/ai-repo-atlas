@@ -2,9 +2,9 @@
 
 ⭐ 380 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tomehq/tome) · [官网](https://tome.center) · 组织维护
 
-**开发者的开源文档平台：写 Markdown 生成文档站**
+**面向开发者的开源文档平台：写 Markdown 生成文档站**
 
-面向开发者的开源文档平台：用 Markdown/MDX 写作并构建为静态文档站，可自托管或部署到 Tome Cloud。功能包括 OpenAPI 自动生成 API 参考与交互式 playground、Pagefind/Algolia 搜索、多版本与多语言、GitHub Actions 自动部署、从 GitBook/Mintlify 一键迁移。AI 相关为可选功能：在 `tome dev` 或自建服务器上用用户自己的 OpenAI/Anthropic key 流式问答并附引用，另提供 MCP server 输出机器可读内容。MIT 许可，通过 npm 脚手架创建项目。
+Tome 是一个面向开发者的开源文档平台：用 Markdown/MDX 写作，生成静态文档站，可自托管或部署到 Tome Cloud。功能覆盖 OpenAPI 自动生成 API 参考、Pagefind/Algolia 搜索、多语言与多版本、主题预设、GitHub Actions CI/CD 部署、内容从 GitHub/Notion/API 拉取，以及基于用户自带 OpenAI 或 Anthropic key 的 AI 聊天和 MCP server 输出。通过 npx create-tome 脚手架起步，含 CLI 与多个 npm 包。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- Markdown/MDX 写作，构建为可部署任意位置的静态站点
-- 从 OpenAPI 规范自动生成带交互 playground 的 API 参考
-- AI chat 使用用户自备的 OpenAI/Anthropic key 流式输出带引用
+- Markdown/MDX 写作，静态输出可部署到 Vercel/Netlify/S3 或自托管
+- OpenAPI 规格自动生成 API 参考与交互式 playground
+- AI 聊天使用用户自带的 OpenAI/Anthropic key，答案带引用流式输出
 - 提供 MCP server，为 AI 工具输出机器可读内容
 
 ## 适用场景
 
-- 为开源项目搭建自托管文档站
-- 从 OpenAPI 规范生成 API 参考文档
-- 从 GitBook/Mintlify 迁移现有文档
-- 在文档站中接入基于自有 API key 的问答
+- 为开源项目或 API 产品搭建文档站
+- 从 GitBook/Mintlify 一键迁移现有文档
+- 本地搜索与多版本、多语言文档管理
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+ · 领域:开发者工具/文档
 
 ## 证据(README 行号)
 
 > L6: Tome is an open-source documentation platform for developers. Write Markdown, get a beautiful docs site. Self-host f
-> L39: - **AI chat** — Stream answers with citations using your OpenAI or Anthropic key in `tome dev` or on your own serve
-> L40: - **MCP server** — Machine-readable output for AI tools
+> L38: - **AI chat** — Stream answers with citations using your OpenAI or Anthropic key in `tome dev` or on your own serve
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0924f677833e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d61d8a131109` · [字段定义](../../DATASET.md)*

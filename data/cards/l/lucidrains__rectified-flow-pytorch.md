@@ -2,9 +2,9 @@
 
 ⭐ 491 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lucidrains/rectified-flow-pytorch) · 个人维护
 
-**PyTorch 版 rectified flow 生成建模库及后续改进实现**
+**Rectified Flow 及后续研究的 PyTorch 实现库**
 
-以 PyTorch 库形式实现 rectified flow 及其多篇后续研究/改进（如 Mean Flow、SoFlow、一致性流匹配、Laplacian 多尺度流匹配等），提供 RectifiedFlow、Reflow、Trainer 等接口，Trainer 基于 accelerate 构建；附 oxford flowers 示例训练脚本与 Franka Panda 逆运动学实验。面向深度学习研究者与工程师，用于训练流匹配生成模型；README 以代码示例和引用文献为主，未提供预训练模型或服务化部署说明。
+以 PyTorch 库形式实现 rectified flow 及其后续研究改进，包括 Unconstrained Alignment Flow、Laplacian 多尺度 flow matching、SoFlow、Split Mean Flow 等实现（L17-19），提供 RectifiedFlow、Reflow 及基于 accelerate 的 Trainer 等组件（L31-51），附 oxford flowers 训练示例（L56-65）与 Franka Panda 逆运动学实验（L72-73）。面向深度学习研究者与开发者，安装通过 pip 完成。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 提供 RectifiedFlow、Reflow 与基于 accelerate 的 Trainer 接口
-- 实现 rectified flow 的多篇后续研究（Mean Flow、SoFlow、一致性流匹配等）
-- 附 oxford flowers 快速训练示例与 IK 实验脚本
+- 实现 rectified flow 及多篇后续研究（UA Flow、Laplacian flow matching、SoFlow、Mean Flow 等）
+- 提供 RectifiedFlow/Reflow/Trainer 组件与基于 accelerate 的训练接口
+- 附带 oxford flowers 快速训练示例与逆运动学实验脚本
 
 ## 适用场景
 
-- 训练流匹配/rectified flow 生成模型
-- 复现论文中的 flow matching 改进方法
-- 将 flow 匹配用于逆运动学等优化任务实验
+- 在 PyTorch 中训练 rectified flow 生成模型
+- 复现或实验 flow matching 相关论文方法
+- 将 flow matching 用于机器人策略或优化任务
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 ## 证据(README 行号)
 
 > L5: Implementation of rectified flow and some of its followup research / improvements in Pytorch
-> L45: With a `Trainer` based on `accelerate`
+> L31: from rectified_flow_pytorch import RectifiedFlow, Unet
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e8d977d13f5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1af20e98305a` · [字段定义](../../DATASET.md)*

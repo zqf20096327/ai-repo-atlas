@@ -1,10 +1,10 @@
 # straff2002/OpenGlasses
 
-⭐ 165 · Swift · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护
+⭐ 165 · Swift · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护 · 中文 README
 
-**面向 iPhone/耳机/手表/智能眼镜用户的私有 AI 助手**
+**面向 iPhone/耳机/手表/智能眼镜用户的私人语音 AI 助手**
 
-Avenkin 是 iOS 上的私人 AI 助手应用：通过相机进行场景描述、文字识别与实时视觉辅导，支持语音对话、翻译、记忆保存与会议记录，并可连接日历、Home Assistant、MCP 工具服务器等执行操作。用户可分别选择云端模型、自托管服务器或 Apple MLX / llama.cpp 本地模型（含 GGUF 导入）实现离线运行。支持 Meta（Ray-Ban/Oakley）、HeyCyan、Rokid、Even G2 及任意蓝牙眼镜。面向消费者与现场技术人员，Field Assist/团队知识库为独立访问层级。以 BSL 1.1 许可发布，TestFlight beta 可用，也可 Xcode 26+ 从源码构建。
+iOS 端私人 AI 助手应用：将摄像头画面、语音对话、翻译、记忆笔记与设备控制接入同一会话，用户可分别选择云端模型、自建服务器或完全在设备上运行（Apple MLX / llama.cpp 本地推理，GGUF 导入，SenseVoice 语音识别）。支持 Meta/HeyCyan/Rokid 等多款智能眼镜及任意蓝牙眼镜；面向视障用户的 Reading/Blind Assistant 预设；Field Assist 为技术团队提供操作手册与远程专家协作（独立访问层级）。当前为 beta，经 TestFlight 分发，源码可自行构建。BSL 1.1 许可，商业使用需单独授权。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Avenkin 是 iOS 上的私人 AI 助手应用：通过相机进行场景描述、
 
 ## 能力要点
 
-- 可分别选择 AI 模型、语音识别与发声语音，按请求路由到不同模型
-- Apple MLX / llama.cpp 本地推理 + SenseVoice 语音识别 + Kokoro 语音，无云 API key 离线对话
-- 支持 Meta、HeyCyan、Rokid、Even G2 等多款智能眼镜及任意蓝牙耳机
-- Field Assist 提供现场作业引导与团队知识库（独立访问层级）
+- 多硬件形态：iPhone、AirPods、Apple Watch、五类智能眼镜与任意蓝牙眼镜
+- 完全离线语音链路：MLX/llama.cpp 本地模型 + SenseVoice + NeuTTS/Kokoro
+- 模型/语音识别/发声可分别配置，不同请求可路由到不同模型
+- Field Assist 团队功能：自建手册知识库、来源引用、临床录音合规选项
 
 ## 适用场景
 
-- 戴智能眼镜免提询问眼前事物、翻译对话
-- 视障用户使用 Reading/Blind Assistant 语音朗读与描述
-- 现场技术人员按语音引导查阅手册并回报读数
-- 完全离线在 iPhone 上进行语音 AI 对话
+- 通过眼镜或耳机免手操作，问所见、翻译对话、记录信息
+- 视障场景下的语音阅读与实时环境描述辅助
+- 现场技术人员按语音步骤执行手册并呼叫远程专家
+- 在无网络环境用本地模型保持语音助手可用
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ Avenkin 是 iOS 上的私人 AI 助手应用：通过相机进行场景描述、
 
 > L5: Avenkin is a private AI assistant that works for you, not for a platform: your choice of AI, your memory on your dev
 > L94: Take your assistant beyond Wi-Fi and mobile coverage. Run compatible local models with **Apple MLX** or **llama.cpp
-> L135: Start on an **iPhone running iOS 26+**; the phone is enough on its own. Add **smart glasses** to go hands-free: Me
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4435ad6b1334` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2bb9e5d8ed87` · [字段定义](../../DATASET.md)*

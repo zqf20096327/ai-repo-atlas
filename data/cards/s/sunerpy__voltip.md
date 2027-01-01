@@ -2,9 +2,9 @@
 
 ⭐ 186 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/sunerpy/voltip) · [官网](https://voltip.firlab.app/) · 个人维护 · 中文 README
 
-**按键说话的跨平台语音听写工具，本地或云端识别**
+**跨平台按键说话语音输入工具：说话即转文字**
 
-面向 Windows、Linux、macOS 与 Android 的按住即说话听写应用：按键开始/结束，语音经云端服务商或本机模型识别后粘贴到当前焦点应用；可选 LLM 润色、翻译、语音问答与改写选中文本。支持词典、场景切换、最长两小时录音并导出 SRT 字幕；Android 手机可独立使用或经 QR 配对为电脑的加密麦克风与键盘。提供一键安装脚本、多种安装包与无头命令行接口。
+面向 Windows/macOS/Linux/Android 的按住说话听写应用：按键开始/结束录音，经云端或本地模型识别后将文本粘贴到当前焦点应用，可选 LLM 清洗、翻译、语音改写选中文本；支持词典、按应用切换场景、最长两小时长录音导出 SRT。云端接入多家语音识别服务商，本地支持 Qwen3-ASR、SenseVoice、Paraformer 等模型；Android 手机可独立使用或端到端加密配对作电脑麦克风/键盘。内置 AI 清洗服务于 2027 年 1 月 15 日关闭，届时需自备 AI 服务。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地识别：Qwen3-ASR 0.6B/1.7B、SenseVoice、Paraformer（transcribe.cpp/sherpa-onnx）
-- 云端识别接入十余家服务商及任意 OpenAI 兼容端点
-- 手机经端到端加密（Opus）配对作为电脑麦克风与键盘
-- 无头 CLI：模型下载、文件转录、列出可用 GPU
+- 云端或本地识别：Qwen3-ASR/SenseVoice/Paraformer 离线运行，GPU（Vulkan/Metal）或 CPU
+- LLM 文本清洗、翻译与语音编辑助手，支持 OpenAI 兼容端点
+- Android 手机端到端加密配对为电脑麦克风与键盘，也可独立听写
+- 长录音边说边转写，导出 SRT 字幕；本地开放 OpenAI 兼容转写接口
 
 ## 适用场景
 
-- 在任意应用中按键口述文字代替打字
-- 离线环境下用本机模型识别且音频不出机
-- 录长音频并导出 SRT 字幕
-- 用手机作电脑的远程麦克风和键盘
+- 在任何应用里按键说话代替打字输入
+- 开会/访谈长录音后生成带字幕的文稿
+- 用语音让 AI 改写或翻译选中的文本
+- 无网环境下用本地模型离线听写
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L16: Voltip is a dictation app for Windows, Linux, macOS and Android. On the computer, press a key to
-> L54: - Recognition from a cloud provider or on-device. Cloud: OpenAI, Groq, xAI Grok, Mistral AI,
-> L58:  Qwen3-ASR 0.6B / 1.7B and Google's MedASR for English medical dictation through transcribe.cpp,
+> L48: - Recognition from a cloud provider or on-device. Cloud: OpenAI, Groq, xAI Grok, Mistral AI,
+> L52:  Qwen3-ASR 0.6B / 1.7B and Google's MedASR for English medical dictation through transcribe.cpp,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d7732898dac3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `ec4aedc3e50d` · [字段定义](../../DATASET.md)*

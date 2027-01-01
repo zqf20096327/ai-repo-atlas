@@ -1,10 +1,10 @@
 # X-GenGroup/Flow-Factory
 
-⭐ 782 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/X-GenGroup/Flow-Factory) · 组织维护
+⭐ 782 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/X-GenGroup/Flow-Factory) · 组织维护 · 中文 README
 
-**面向开发者的扩散/流匹配模型统一微调框架**
+**扩散与流匹配模型统一微调框架，整合在线 RL 与离线微调**
 
-Flow-Factory 是一个用于扩散与流匹配模型在线 RL 和离线微调的统一框架：通过一份配置接口选择模型、训练范式、算法与 GPU 布局，注册 20 种训练器（SFT、DPO、GRPO、DRaFT-K、蒸馏等）和 19 个模型适配器（图像、编辑、视频、音视频），支持全量权重或 LoRA、DDP/DeepSpeed ZeRO-2/FSDP2 后端以及 TP/SP/CP 并行。模型与算法在框架接口层解耦。要求 Python 3.11+ 与 PyTorch 2.11+，提供 CUDA Docker 镜像与多节点启动文档。
+面向扩散/流匹配模型的统一微调框架，通过一个配置界面选择模型、目标函数与训练方法，覆盖图像、图像编辑、视频与音视频联合模型。注册 22 种训练算法（SFT、DPO、GRPO、ReFL、蒸馏等）与 19 类模型适配器，支持 LoRA/全量权重微调、DDP/DeepSpeed ZeRO-2/FSDP2 后端及 TP/SP/CP 并行布局。模型与算法在框架接口层解耦，提供异步奖励与优化重叠、固定拓扑断点续训。需 Python 3.11+ 与 PyTorch 2.11+，README 明确并非所有组合均已实测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Flow-Factory 是一个用于扩散与流匹配模型在线 RL 和离线微调的
 
 ## 能力要点
 
-- 20 种注册训练器：SFT、DPO、GRPO、ReFL、DRaFT-K、DMD2、iTDM 等
-- 19 个模型适配器覆盖图像/编辑/视频/音视频模态，声明 TP/SP/CP 路径
-- DDP、DeepSpeed ZeRO-2、FSDP2 训练后端与 FSDP2×TP×CP 并行组合
-- ff-prompt-enhance 命令在训练前批量重写数据集提示词
+- 22 种注册训练算法与 19 个模型适配器，模型与算法接口解耦
+- 支持 DDP/DeepSpeed ZeRO-2/FSDP2 后端与 TP/SP/CP 并行组合
+- 覆盖 LoRA 与全量权重微调，含异步奖励与断点续训
+- ff-prompt-enhance 支持训练前用模型的 prompt enhancer 改写数据集提示词
 
 ## 适用场景
 
-- 对 SD3.5、FLUX、Qwen-Image、Wan 等模型做 LoRA 或全量微调
-- 用奖励模型对图像/视频生成模型做在线 RL 优化
-- 在 4/8 卡 GPU 上配置 FSDP2 与张量/序列/上下文并行训练
-- 为团队统一管理多种微调算法与模型组合的实验配置
+- 对 FLUX、Qwen-Image、Wan 等模型做 GRPO 在线强化学习微调
+- 用 SFT/离线 DPO 在自备偏好对或演示数据上微调扩散模型
+- 多 GPU 环境下按 TP/SP/CP 布局训练大尺寸视频生成模型
+- 用 LoRA 快速实验不同训练算法与模型组合
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ Flow-Factory 是一个用于扩散与流匹配模型在线 RL 和离线微调的
 ## 证据(README 行号)
 
 > L5:  Unified Online RL and Offline Fine-Tuning for Diffusion and Flow-Matching Models
-> L18: |Training backend|DDP, DeepSpeed ZeRO-2 and FSDP2|Choose a backend|
+> L172: Models and algorithms are decoupled at the framework interface. Browse selected recipes in
+> L9: Train image, editing, video and joint audio-video models through one configuration interface.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d2b02c2026f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `21b32a47be14` · [字段定义](../../DATASET.md)*

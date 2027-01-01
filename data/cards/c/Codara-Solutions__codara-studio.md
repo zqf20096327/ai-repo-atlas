@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Codara-Solutions/codara-studio) · [官网](https://studio.codarasolutions.com) · 组织维护
 
-**统一管理多个 AI 编码 agent 的桌面控制台**
+**开发者的 AI 编码 agent 桌面控制台：统一管理多个 agent 会话**
 
-开源 Electron 桌面应用，将本机已有的 Claude Code、Codex、Grok、Pi 等 agent 工具集中到一个窗口运行：同一会话可在聊天与终端间切换，支持 agent 互相调用（子 agent）、共享任务清单与校验文件，提供 diff 审查、worktree 并行、GitHub PR 流程、内置浏览器与 MCP 服务器（agent 可操作页面）、SSH 工作区与手机访问。自身不提供模型，使用用户已有的账号与订阅。
+一个开源桌面应用（Electron），在单个窗口中运行并监督 Claude Code、Codex、Grok、Pi、Oh My Pi、Antigravity 等 AI 编码 agent 工具。核心机制：直接调用用户电脑上已装的 agent 工具及其已有账号订阅，不自带模型；同一会话可在聊天与终端间切换；支持 agent 互相调用（子代理）、共享任务列表（TASKS.md + verify.json 校验）、diff 审查、worktrees 并行工作、内置浏览器与 MCP server、SSH 远程工作区、手机配对访问。Linux 需自行从源码构建 AppImage。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同一会话在 Chat 与 Terminal 间切换且进度保留
-- 多 agent 协作：互相调用、共享 TASKS.md 任务清单与 verify.json 校验
-- 内置 MCP 服务器使 agent 可控制浏览器页面
-- SSH 工作区配合 tmux 可在断开后继续运行
+- 在同一窗口运行多个本地已装的 agent 工具，复用用户已有账号
+- 同一会话在 Chat 与 Terminal 间无缝切换，支持子代理协作与共享任务列表
+- 内置浏览器与 MCP server，agent 可操作页面、读取控制台与网络
+- SSH 远程工作区配合 tmux 可在断开后继续运行 agent
 
 ## 适用场景
 
-- 在多个项目中同时管理多个编码 agent 并追踪谁需要人工介入
-- 让一个 agent 起草、另一个 agent 审查代码改动
-- 通过手机远程处理终端、文件和 PR
+- 同时监督多个 AI 编码 agent 的进度、用量与待审批事项
+- 提交前用 diff 与 agent review 检查 agent 的改动
+- 在手机上远程处理终端、文件与 pull request
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L7:  A free, open source desktop app for working with Claude Code, Codex, Grok, Pi,
 > L24: Codara Studio puts them on one desk. It runs the agent tools already on your
 > L27: work before you commit it. Studio has no model of its own to sell you.
-> L113: Agents connected to Studio's MCP server can open pages,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9aafe2137517` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `95df4f4959ac` · [字段定义](../../DATASET.md)*

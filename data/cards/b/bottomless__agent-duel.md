@@ -2,9 +2,9 @@
 
 ⭐ 119 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/bottomless/agent-duel) · [官网](https://agentduel.com) · 组织维护
 
-**给开发者的编码 Agent 对战评测桌面应用**
+**让开发者盲评编码 Agent 对战结果的桌面应用**
 
-Electron 桌面应用：用户提交一个编码任务，两个随机抽取的模型在本地仓库副本上各自完成，用户在模型名揭晓前盲选胜者或平局，选中的结果应用到自己的仓库；投票进入公开排行榜。官方版经其云服务与 OpenRouter 调用模型，另有 BYOK 构建直接用用户自己的 key；执行留在本机，历史记录存于本地 SQLite。提供 macOS/Windows/Linux 安装包，开发需 Node.js 22、Bun 与 OpenRouter key。
+Electron 桌面应用：用户提交一个编码任务，系统随机抽取两个模型，各自在仓库副本上独立完成；用户在模型名公布前对比差异摘要、变更文件与预览并投票，被选中的结果回写到本地仓库。支持单 Agent 模式与免费推理，投票汇入公开排行榜。执行留在本机（本地 daemon 与 Arena 运行时），模型调用经官方云服务走 OpenRouter，或在 BYOK 构建中直接使用自己的 OpenRouter key；云服务闭源，历史记录以 SQLite 存于本地。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ Electron 桌面应用：用户提交一个编码任务，两个随机抽取的�
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同题盲测两模型并在揭晓前投票，胜者结果可续用到本机仓库
-- 单 Agent 模式与免费推理（官方版推理包含在内）
-- 执行留在本机：本地 daemon + Arena 运行时操作本地仓库
-- 投票喂给公开排行榜，模型性能数据可查
+- 同一 prompt 下两个模型并行作业，盲投票后揭晓模型身份
+- 本地执行：本地 daemon + Arena 运行时，历史存 SQLite
+- 投票汇入公开 leaderboard，提供 macOS/Windows/Linux 安装包
+- 基于 Paseo 的 fork，战斗引擎基于 OpenCode 的 vendored fork
 
 ## 适用场景
 
-- 盲测两个编码 Agent 在同一任务上的产出并挑选胜者
-- 用胜出的代码版本直接继续自己的仓库工作
-- 查看公开排行榜了解当前支持的模型表现
+- 对比两个模型解决同一编码任务的表现并择优保留
+- 为编码 Agent 贡献盲测投票数据
+- 在本地用自有 OpenRouter key 运行对战流程
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  A desktop app for head-to-head coding agent battles, with single-agent mode and free inference. Pick the winning ag
-> L61:  On your machine: Electron UI, then the local daemon, then the local Arena runtime, then local repositories and age
-> L143: Agent Duel adds blinded coding-agent battles, side-by-side comparison, and voting that carries the selected result
+> L55: See leaderboard for model performance
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d8bca2558314` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `93fde0be388a` · [字段定义](../../DATASET.md)*

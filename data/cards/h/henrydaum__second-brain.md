@@ -2,9 +2,9 @@
 
 ⭐ 709 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/henrydaum/second-brain) · 个人维护
 
-**自托管的微内核架构 AI agent 框架，插件化扩展**
+**自托管 AI agent 操作系统：微内核+插件扩展自身能力**
 
-自托管的 AI agent 框架，采用微内核+插件架构：内核约 10,700 行标准库 Python，负责安全调度；agent 循环、浏览器、模型后端、聊天界面等均为可替换插件。支持与 agent 共享真实 Chrome 浏览器、后台定时任务、在对话中让 agent 编写新插件并热加载。安全策略按调用链判定 free/ask/never，零第三方依赖。需 Python 3.12 与 git，从源码 git clone 运行，支持 Windows/macOS/Linux，可经 Tailscale 在手机主屏使用。
+自托管的 AI agent，采用微内核架构：内核约 10,300 行标准库 Python，负责安全策略；agent 循环、模型后端、浏览器、终端与 Web 前端均为插件，可热加载/替换/删除。内置共享浏览器（人在回路接管）、后台任务与定时提醒、通过对话让 agent 编写新插件实现自我扩展。零第三方依赖，模型后端直连各厂商 API。MIT 许可，个人项目。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 微内核架构：约 10,700 行标准库 Python 内核，全部功能为插件
-- 零依赖设计：无 pip/npm 安装，模型后端直接对接各提供商 API
-- 插件热加载：保存即加载，可让 agent 在聊天中编写新插件
-- 调用链安全策略：按链路判定 free/ask/never，无人值守默认拒绝
+- 微内核 + 插件：内核约 10,300 行纯标准库 Python，插件保存即热加载
+- 与 agent 共享真实 Chrome 浏览器，多设备实时查看并可人工接管
+- 支持 ChatGPT 计划登录及多家模型 API 与本地 Ollama/LM Studio
+- 单一调用链安全模型：策略按链路判定 free/ask/never，约 435 个测试
 
 ## 适用场景
 
-- 自托管一个可扩展的 AI agent 助手
-- 让 agent 操控本机 Chrome 完成浏览与自动化任务
-- 通过编写插件为 agent 添加自定义能力
-- 通过手机远程使用家庭内网的 agent
+- 让 agent 自主浏览网页、处理后台任务并推送手机通知
+- 通过对话让 agent 为自己编写新插件和页面
+- 在本地用自有模型跑一个可审计的私人 AI 助手
 
 ## 场景标签
 
-`Agent 框架` `浏览器自动化` `AI 助手` · 领域:Agent 开发
+`浏览器自动化` `AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Second Brain is a self-hosted AI agent built like an operating system. This GitHub repository comes with two parts: 
+> L107: - **A microkernel.** The kernel is about 10,300 lines of standard library Python. Everything else is a plugin in `
 > L21: **Any model you like.** Sign in with a ChatGPT plan and no API key, or use Claude, OpenAI, Gemini, OpenRouter, Deep
-> L74: - **A microkernel.** The kernel is about 10,700 lines of standard library Python. Everything else is a plugin in `b
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `54bd4909389b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `7b95c91df769` · [字段定义](../../DATASET.md)*

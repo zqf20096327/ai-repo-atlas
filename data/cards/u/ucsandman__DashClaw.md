@@ -2,9 +2,9 @@
 
 ⭐ 321 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ucsandman/DashClaw) · [官网](https://www.dashclaw.io/) · 个人维护
 
-**无人值守 AI agent 的远程审批、策略拦截与决策留痕层**
+**为无人值守 AI agent 提供远程审批与执行留痕的治理层**
 
-在 agent 决定调用工具与工具实际执行之间插入审批层：命中策略的调用被拦截并路由到 Approvals 收件箱，用户可远程批准、拒绝或授予限时/任务范围的权限；每条决策写入带 Ed25519 签名回执的账本，并按用户裁决校准打断频率。机械式 fail-closed 拦截仅在 Claude Code/Codex/Hermes hook、OpenClaw 网关与 dashclaw_invoke 等接缝处成立，其余 SDK/API/MCP 集成为协作式，需调用方遵从裁决。面向运行数小时无人值守编码 agent 会话的个人开发者或小团队。
+在 agent 决定调用工具与工具实际执行之间插入治理层：拦截高风险调用并路由到审批收件箱，可通过 Slack、Telegram、电话 PWA 等渠道远程裁决，决策写入带 Ed25519 签名的账本。通过 Claude Code/Codex/Hermes 钩子与 OpenClaw 网关实现 fail-closed 机械拦截，其余集成（SDK/API/MCP）为协作式，需调用方自行遵从判定。默认规则包较窄，策略阈值与置信度校准决定打断频率。目标用户是跑数小时无人值守编码任务的个人开发者或小团队。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- fail-closed 拦截：Claude Code/Codex/Hermes hook 与 OpenClaw 网关可在执行前取消调用
-- 远程审批收件箱与 Telegram/Discord 等远程通道
-- 决策账本带 Ed25519 签名回执与可回放记录，默认开启提示注入扫描
-- 决策格 allow<warn<allow_contained<require_approval<block，block 不可降级
+- fail-closed 钩子拦截（Claude Code/Codex/Hermes PreToolUse、OpenClaw 网关、dashclaw_invoke）
+- 远程审批渠道覆盖 Slack/Teams/邮件/SMS/PagerDuty/Telegram/Discord
+- 决策账本与 Ed25519 签名回执支持事后审计
+- 默认开启提示注入扫描，决策格 allow<warn<allow_contained<require_approval<block
 
 ## 适用场景
 
-- 夜间/CI 无人值守编码 agent 运行前拦截 rm -rf、force push 等危险命令
-- 不在键盘前时通过手机远程批准或拒绝 agent 的高危操作
-- 小团队对多个 agent 运行时施加共享策略并留存可审计决策链
+- 通宵无人值守的编码 agent 会话中远程拦截危险命令
+- 小团队为多个 agent 运行时配置统一策略与审计留痕
+- 对 agent 自称置信度与实际结果做校准跟踪
 
 ## 场景标签
 
- · 领域:AI 基础设施/agent 治理
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `e29ab9b64c1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1fc849689c4f` · [字段定义](../../DATASET.md)*

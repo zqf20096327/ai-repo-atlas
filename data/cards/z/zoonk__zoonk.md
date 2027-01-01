@@ -2,9 +2,9 @@
 
 ⭐ 163 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zoonk/zoonk) · [官网](https://zoonk.com) · 组织维护
 
-**输入想学的内容，AI 生成第一课和学习计划**
+**面向想学但不知从何学起者的 AI 学习应用**
 
-面向学习者的 AI 学习应用：用户输入想学的主题，应用在几分钟内生成第一课，随后生成完整学习计划。仓库为多应用 monorepo（main/api 等），基于 Next.js 与 PostgreSQL，生成类功能经由 Vercel AI Gateway，可用 Zoonk 的 Vercel 团队接入或自设 AI_GATEWAY_API_KEY。本地无需环境变量即可运行，未配置的服务保持关闭；本地开发含登录码本地邮箱、测试、E2E、i18n 等完整工作流，并为 Codex/T3 Code/Claude Code 提供 worktree 自动初始化脚本。
+开源学习应用：根据用户想学的主题生成学习计划，并以短小的互动课程进行教学。计划与课程等内容生成通过 Vercel AI Gateway 完成，可用 Zoonk 的 Vercel 团队账号接入，或自行配置 AI_GATEWAY_API_KEY。技术栈为 Next.js monorepo（pnpm），依赖本地 PostgreSQL，未配置的服务默认关闭、无需环境变量即可本地运行；带登录码本地邮箱、i18n、E2E 测试等开发流程，另为 Codex/Claude Code 等 agent 提供工作树自动初始化配置。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 输入主题即生成第一课与后续学习计划
-- 生成类功能统一走 AI Gateway，支持自带 API key
-- 本地默认配置零环境变量即可启动
-- 为 Codex/T3 Code/Claude Code 提供 worktree 自动化设置钩子
+- 生成学习计划并以短互动课程教学，内容由 AI Gateway 生成
+- 无环境变量即可本地运行：本地默认值+登录码投递本地邮箱，未配置服务自动关闭
+- 为 Codex、T3 Code、Claude Code 提供工作树自动 setup 的 agent 集成配置
+- pnpm monorepo 带静态检查、类型检查、Vitest/Playwright 测试与 i18n 流程
 
 ## 适用场景
 
-- 为任意主题快速生成入门课程和学习计划
-- 本地自托管一套 AI 学习应用进行二次开发
-- 在云 agent 环境中用脚本一键搭建开发环境
+- 想学一个新主题但不知道从哪里开始时，让应用生成学习路径
+- 以互动小课逐步学习，而不是面对整块教材
+- 开发者本地自托管运行并自行配置 AI 网关密钥
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:教育/学习工具
 
 ## 证据(README 行号)
 
-> L3:  Type what you want to learn. Your first lesson is ready in a few minutes, and a study plan follows it.
-> L25: No environment variable is required: the apps use local defaults, sign-in codes land in the local mailbox, and serv
+> L5:  Zoonk builds you a study plan and teaches you in short, interactive lessons.
+> L27: No environment variable is required: the apps use local defaults, sign-in codes land in the local mailbox, and serv
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `3a4a85cfd9b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `8c8632a84dfd` · [字段定义](../../DATASET.md)*

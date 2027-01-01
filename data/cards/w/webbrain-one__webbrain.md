@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,979 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
+⭐ 1,979 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
 
-**浏览器侧栏 AI agent 扩展：与页面对话并自动执行任务**
+**面向浏览器用户的开源 AI agent 扩展，支持页面问答与多步自动化**
 
-面向 Chrome、Firefox、Edge 的浏览器扩展，在侧栏中提供 AI agent：读取当前页面、回答问题，或在 Act/Dev 模式下点击、输入、导航、填表、上传下载，执行多步工作流（可配置至多 195 步）。模型可自选：内置托管默认模型（无需 key）、本地 OpenAI 兼容服务器（llama.cpp/Ollama/vLLM 等）或云 API（171 张内置 provider 卡）。通过可访问性树读取页面，含截图视觉模式、计划审批、可复用工作流与定时/轮询任务。源码以 GPL-3.0-or-later 发布，可从商店安装或加载源码。
+WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏提供 AI agent：可读取当前页面并回答问题，也可代用户点击、输入、导航以执行多步任务。核心机制包括 Ask/Act/Dev 三种权限模式、基于无障碍树而非选择器的页面读取、结构化计划审批、可复用的工作流保存与定时/轮询任务。模型可自选：托管默认端点、OpenAI 兼容的本地服务器（llama.cpp/Ollama/vLLM 等）或云 API。以 GPL-3.0-or-later 许可发布，支持商店安装或从源码加载。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Ask/Act/Dev 三模式控制 agent 权限，支持 /ask /act /dev 前缀指定
-- 任选模型：托管默认、本地 llama.cpp/Ollama/vLLM/LM Studio 等 OpenAI 兼容服务器、171 张云 API provider 卡
-- 经可访问性树读取页面文本、表单、PDF，另有截图坐标操控的视觉模式
-- 可复用工作流、/schedule 定时任务、/watch 页面轮询、token 感知自动压缩上下文
+- Ask/Act/Dev 三模式控制 agent 权限，支持 /ask /act /dev 前缀切换
+- 多步 agent 工具循环，最多可配置 195 步（默认 130）
+- 兼容 OpenAI 协议的本地推理服务器与 172 张内置云 provider 卡片
+- Vision 模式基于截图坐标操作，逐次仅发送屏幕变化部分
 
 ## 适用场景
 
-- 让 AI 总结当前页面并高亮原文出处
-- 自动填写表单、抓取链接、跨站点导航执行任务
-- 论文阅读：arXiv/PubMed 页面总结、引用核验与文献检索
-- 本地模型离线驱动浏览器自动化，无需云 API
+- 总结当前页面并定位引用原文
+- 让 agent 代为填写表单、搜索和导航
+- 在 arXiv/PubMed 上总结论文并核验引用
+- 将成功的自动化步骤保存为可复用工作流
 
 ## 场景标签
 
-`浏览器自动化` `聊天机器人` · 领域:效率与自动化
+`浏览器自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
 > L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
-> L26: type, and navigate its way through. It runs on the model you choose — a local
+> L122: **WebBrain Compass 1.0** is the default and needs no API key or local setup.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `dbf1f935d000` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4947ee11ae77` · [字段定义](../../DATASET.md)*

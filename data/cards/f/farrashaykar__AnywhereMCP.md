@@ -2,9 +2,9 @@
 
 ⭐ 116 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/farrashaykar/AnywhereMCP) · [官网](https://farrashaykar.github.io/AnywhereMCP/) · 个人维护
 
-**自托管 MCP 网关：让远程 AI 助手受控访问你的机器**
+**自托管 MCP 网关：让 AI 助手受控访问本机，带人工审批与审计**
 
-用 Rust 编写的自托管 MCP 网关，为远程 AI 助手提供对本地开发机/服务器工作区的受限访问：每个客户端持有带租期与作用域的 Bearer token，工具规则分 Allow/Ask/Deny 三级，Ask 类请求需所有者人工批准，全部调用记入审计账本。批准可通过桌面控制台、CLI、Telegram、WhatsApp、webhook 或 ntfy 送达。内置 SQLite 记忆存储（关键词/语义/混合搜索）、任务调度、连接器与 Rust SDK。v2.0.0 移除浏览器控制台，改为 Tauri 桌面应用。
+Rust 编写的自托管 MCP 网关，为远程 AI 助手提供对开发者机器/服务器工作区的受控访问。每个客户端持有独立 Bearer token（含期限、模式、工具/任务范围与并发上限），工具规则分 Allow/Ask/Deny 三档，Ask 级调用需所有者在桌面控制台、CLI 或 Telegram/WhatsApp/webhook/ntfy 渠道审批，代理无法自批；全部决策写入审计账本。内置会话记忆（SQLite，关键词/语义/混合检索）、定时任务、连接器、Linux 虚拟桌面、kill switch，并提供 Rust SDK。支持 MCP Registry 列名；v2.0.0 移除浏览器控制台，改由 Tauri 桌面应用承载。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每客户端独立 token，Allow/Ask/Deny 工具规则与人类审批队列
-- 审批通道覆盖控制台、CLI、Telegram、WhatsApp、webhook、ntfy
-- SQLite 记忆库支持关键词、语义与混合搜索及本地模型
-- kill switch 一键吊销全部 token 并停用任务、通道与虚拟桌面
+- 每客户端独立 token + Allow/Ask/Deny 工具规则，Ask 需所有者人工审批
+- Telegram/WhatsApp/签名 webhook/ntfy 审批渠道，首次决定生效
+- 审计账本记录每次调用；kill switch 可撤销全部 token 并锁定
+- 会话记忆（SQLite 语义/混合检索）、定时任务、Rust SDK 与虚拟桌面
 
 ## 适用场景
 
-- 让托管 AI agent 在不直接拿到 shell 的前提下操作我的代码仓库
-- 写操作前需要在手机上人工确认并保留审计记录
-- 给不同客户端分配不同工具权限与并发上限
+- 让远程托管的 AI 代理安全访问我电脑上的代码仓库，敏感写操作由我审批
+- 离开电脑时通过 Telegram 手机审批代理的写请求
+- 审计记录每次 AI 助手对工作区做了什么，需要时一键回滚
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L7:  A self-hosted MCP gateway for remote AI assistants. Each client gets its own scoped token, tool rules decide what r
-> L55: Every call carries an agent token. The gateway checks the token lease, the connection scope and the tool rule befor
-> L93: The gateway needs current stable Rust with Cargo and a C compiler for bundled SQLite. Node.js 24 with npm is only n
+> L64: |Owner approvals|Requests marked Ask wait in the console or CLI, or arrive through Telegram, WhatsApp Business, a s
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b7fb4f0dac79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `489fa3770963` · [字段定义](../../DATASET.md)*

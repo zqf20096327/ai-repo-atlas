@@ -2,9 +2,9 @@
 
 ⭐ 233 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/typechat.net) · 组织维护
 
-**帮助 .NET 开发者用强类型构建语言模型自然语言接口的库**
+**为 .NET 开发者提供的自然语言接口构建库**
 
-TypeChat.NET 是跨平台 .NET 库集合，将语言模型输出翻译为符合 schema 的强类型 JSON 对象并做校验，校验错误回传模型进行修复；包含 JSON 翻译、程序合成（Plans/JSON DSL）与 Semantic Kernel 集成三个程序集。支持多模态提示（图文混合）、OpenAI Chat Completions 与 Responses API、Typescript schema 导出、词汇表约束与失败结果诊断信息。状态为活跃开发中，文档随代码演进。
+TypeChat.NET 将 TypeChat 的思路移植到 .NET，提供跨平台类库：用语言模型把用户意图翻译成符合 schema 的强类型 JSON 对象，随后进行验证与反序列化，验证错误会回传给模型触发修复（repair）；另含 JSON 程序（Plans）的合成、类型检查、解释执行与编译为 .NET 代码。以 NuGet 包分发，由多个程序集组成，包含 Microsoft.TypeChat、TypeChat.Program 及 Semantic Kernel 集成库，支持多模态提示、词表约束、Typescript schema 导出与失败结果元数据访问。README 声明项目处于活跃开发阶段，仅测试过 Typescript schema。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@ TypeChat.NET 是跨平台 .NET 库集合，将语言模型输出翻译为符合 
 
 ## 能力要点
 
-- JSON 翻译、校验、修复与反序列化流程，校验错误回传模型修复
-- 将自然语言请求合成为带语法的 JSON 程序（Plans），可解释运行或编译为 .NET 代码
-- 多模态提示支持图片与文本一起发送给视觉模型
-- OpenAI Responses API 自动选择与 Azure v1 路由支持
+- JSON 翻译、验证、修复与反序列化的完整流程
+- 自然语言到 JSON 程序（Plans）的合成与解释运行
+- 多模态提示支持，图像可与文本一同发送给视觉模型
+- 与 Microsoft Semantic Kernel 的集成程序集
 
 ## 适用场景
 
-- 在 .NET 应用中把用户自然语言意图转为强类型对象
-- 用 JSON 程序/Plan 表示并执行自然语言表达的操作序列
-- 结合 Semantic Kernel 在现有 .NET 项目中接入模型能力
+- 在 .NET 应用中把自然语言请求转成强类型业务对象
+- 构建带类型校验的对话式命令界面
+- 把自然语言请求编译为可执行的 JSON 计划程序
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`Agent 框架` `代码生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: TypeChat.NET brings the ideas of TypeChat to .NET.
 > L7: TypeChat.NET provides **cross platform** libraries that help you build natural language interfaces with language mod
 > L29: TypeChat uses language models to translate user intent into JSON that conforms to a schema. This JSON is then valid
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b457e49407cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2ddf0943f7e2` · [字段定义](../../DATASET.md)*

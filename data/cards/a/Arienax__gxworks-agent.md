@@ -1,10 +1,10 @@
 # Arienax/gxworks-agent
 
-⭐ 151 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Arienax/gxworks-agent) · [官网](https://github.com/Arienax/gxworks-agent) · 个人维护 · 中文 README
+⭐ 151 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Arienax/gxworks-agent) · [官网](https://github.com/Arienax/gxworks-agent) · 个人维护
 
-**让 AI 智能体读取、生成、编辑、编译与仿真测试三菱 PLC 工程的 MCP 工具链**
+**让 AI agent 解析、生成、编译与测试三菱 PLC 工程的 MCP 工具链**
 
-面向三菱 MELSEC PLC 的开源 MCP 服务器与工具链：直接读写 GX Works2 (.gxw)、GX Works3 (.gx3) 与 Simple Motion (.pcw) 原生工程，覆盖梯形图、ST、FBD、SFC 语言，提供解析、静态检查、设备追踪、原生编译、新进程重开验证与 GX Simulator2/3 场景测试；含 89 册官方手册的按需 PDF 检索与 Git 可审阅的文本 diff 导出。通过 stdio MCP 接入各类 AI agent 客户端；明确声明不操作物理 PLC，现场硬件仅限只读 Web 监控。提供 Windows x64 发布包与源码运行方式。
+面向 Mitsubishi MELSEC PLC 的工程工具链与 MCP server：直接读写原生 .gxw/.gx3/.pcw 文件，覆盖梯形图、ST、FBD、SFC 语言，提供多 POU 解析、静态检查、设备追踪、SVG 预览、原生命译调用与 GX Simulator2/3 仿真场景执行，并附 89 份官方手册检索与 Git 可审阅的文本 diff 导出。通过 stdio MCP 接入 Codex、DeepSeek Harness、Gemini CLI、Cursor 等 agent 客户端。明确声明不操作物理 PLC，现场写入不在支持范围；Windows x64 提供 Release，也可从 main 源码运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 直接读写 .gxw/.gx3/.pcw 原生工程文件，保留未触及 POU、注释与布局
-- 通过 MCP 暴露检查、编辑、编译、重开、仿真测试等工具，可接入任意 stdio 客户端
-- GX Simulator2/3 官方仿真验证与故障注入、互锁静态检查
-- 内置 89 册三菱官方手册的按需 PDF 页检索
+- 直接读写原生 .gxw/.gx3/.pcw，保留未触及的 POU、注释与布局
+- 接入 GX Simulator2/3 做仿真测试与故障注入验证
+- 21 种 iQ-F/iQ-R CPU 与 FX/Q/L 的 LD/ST/FBD 编译矩阵验证记录
+- 89 份官方手册的按需 PDF 页检索
 
 ## 适用场景
 
-- 让 AI agent 检查与排查不熟悉的三菱 PLC 工程文件
-- 对生成的梯形图/ST 程序做编译与仿真器自动化验证
-- 对项目版本差异导出 Git 可审阅的 diff 评审
-- 跨代 CPU 设备错误在编译前做静态预检
+- 让 AI agent 检查并修改既有 GX Works2/3 工程
+- 编译前用静态预检发现跨代设备的指令错误
+- 用官方模拟器运行故障注入与互锁测试场景
+- 导出 Git 可审阅的工程差异供团队评审
 
 ## 场景标签
 
-`编码 Agent` `代码生成` `代码审查` · 领域:编码与开发
+`代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: **Open-source AI engineering toolchain and MCP server for Mitsubishi MELSEC PLC programming, troubleshooting, and au
 > L9: GXWorks Agent brings AI-assisted PLC programming and local engineering verification to native **GX Works2** (`.gxw`)
+> L43: ## Executable read-only MCP example
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `a45477f2c5ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `dc4c8e700303` · [字段定义](../../DATASET.md)*

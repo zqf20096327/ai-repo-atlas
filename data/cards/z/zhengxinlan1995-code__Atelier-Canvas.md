@@ -2,9 +2,9 @@
 
 ⭐ 170 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zhengxinlan1995-code/Atelier-Canvas) · 个人维护 · 中文 README
 
-**给设计师/创作者的 AI 多模态无限画布桌面工作室**
+**给创作者的 AI 驱动多模态无限画布桌面工作室**
 
-基于 Tauri 2 + React + TypeScript 的跨平台桌面应用，将无限节点画布、图像与 3D 创作工具箱（PhotoCraft 图像编辑、3D 地形编辑器、PSD 工坊、Spine 动画等数十项工具）、BYOK 多渠道模型网关和 MCP 双向编排整合在统一工作台。模型服务由用户自配 API Key、聚合网关、本地服务或通用 HTTP 协议，数据本地 SQLite 持久化，可选云图床。安装需 Node.js 与 Rust 编译环境。
+基于 Tauri 2 + React + TypeScript + Three.js 的跨平台桌面应用，将无限节点画布、图像与 3D 创作工具箱（PhotoCraft、3D 地形编辑器、PSD 工坊、Spine 实验室等数十项工具）、多渠道 AI 模型网关与 MCP 双向编排整合在同一工作台。采用 BYOK 模式：模型服务由用户自配 API Key、聚合网关、本地模型或通用 HTTP 协议。本地优先存储（SQLite、缓存目录，可选 OSS/S3 图床）。需 Node.js 与 Rust 环境编译桌面端，浏览器可预览前端。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 无限节点画布支持文本/绘画/视频/音乐/语音/3D 多模态节点连线编排
-- 内置数十项创作与游戏美术工具（PhotoCraft、3D 地形、PSD 转 Unity UI、像素序列帧等）
-- BYOK 开放网关：官方 API、聚合网关、本地 Ollama/llama.cpp、通用 HTTP 自定义协议
-- 内置 Canvas MCP Server，可被 Codex/Claude/Cursor 等客户端调用画布能力
+- 无限节点画布支持文本、绘画、视频、音乐、语音、3D 等多模态节点连线编排
+- 内置 84 项图像精修、电商套图、空间设计与游戏美术工具
+- 内置 Canvas MCP Server，开放画布读写、PSD 切图、3D 导演台等工具给外部 agent 客户端
+- BYOK 开放协议：支持官方 API、聚合网关、本地 Ollama/llama.cpp 与通用 HTTP 自定义协议
 
 ## 适用场景
 
-- 在一张无限画布上完成文本→绘画→视频的多模态连线创作
-- 游戏美术生产：像素角色序列帧、3D 地形、Spine 动画与地图拼接
-- 用自带密钥统一管理多家模型服务的图像/视频生成工作流
-- 通过 MCP 让外部 AI 客户端读取和操作画布节点
+- 在无限画布上完成文本→绘画→视频的多模态连线创作流程
+- 批量处理 PSD 图层、游戏像素序列帧与 Spine 动画等设计生产任务
+- 通过 MCP 客户端以 agent 方式操作画布节点与切图工具
+- 统一管理多厂商 API 密钥与自定义协议通道
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `80cd3d0d15fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `189fadf54c6a` · [字段定义](../../DATASET.md)*

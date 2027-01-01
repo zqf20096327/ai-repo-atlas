@@ -2,9 +2,9 @@
 
 ⭐ 446 · PHP · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/minthcm/minthcm) · [官网](https://minthcm.org/) · 组织维护
 
-**给中小企业和集成商的开源 HCM 人力资源管理系统**
+**面向组织的 AI-enabled 开源人力资本管理系统**
 
-MintHCM 是一个以 AGPL-3.0 发布的开源人力资本管理系统，覆盖员工全生命周期：招聘、入职离职、考勤、请假、绩效、组织架构、差旅报销、报表分析等 50 多个模块，提供 REST API、移动应用，可自托管或使用官方云。AI 部分核心机制是内置 MCP server（4.2.0 起）：Claude 等 MCP 客户端可在其账号权限下查询、读写记录和运行报告。薪酬模块不含在内，需外部系统对接。
+MintHCM 是开源人力资本管理系统（HCM），覆盖 50+ 模块：招聘与候选人管理、入离职、员工档案、时间考勤、休假、绩效发展、组织架构、差旅费用、报表分析，并配有 iOS/Android 移动应用。4.2.0 版起核心内置 MCP server，MCP 客户端（如 Claude）可在账户权限内检索、读写记录和运行报表。基于 SugarCRM Community Edition 与 SuiteCRM 开源代码重建为专职 HR 系统。薪酬（payroll）不含在内，需从外部系统接入。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ MintHCM 是一个以 AGPL-3.0 发布的开源人力资本管理系统，覆盖�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内置 MCP server（自 4.2.0 起为核心组件），MCP 客户端可搜索、读写记录、运行报告
-- 50+ 模块覆盖招聘到离职的员工全生命周期
-- AGPL-3.0，无功能门槛，支持本地/云端自部署或 MintHCM Cloud
-- 基于 SugarCRM CE 与 SuiteCRM 代码重建，提供 REST API 与 iOS/Android 应用
+- 核心内置 MCP server（4.2.0 起），支持 MCP 客户端读写 HR 数据
+- 50+ 相连模块覆盖员工全生命周期
+- 提供 REST API、模块化架构与自定义工作流
+- 支持本地/云/混合部署及 MintHCM Cloud 托管
 
 ## 适用场景
 
-- 中小企业自托管管理 HR 数据与员工生命周期
-- 在自己权限体系下把 AI 助手接入 HR 数据
-- 系统集成为客户实施定制化 HR 系统
+- 中小组织自托管并掌控自己的 HR 数据
+- 将 AI 助手按自有权限接入 HR 数据做查询与录入
+- 一体化管理招聘、考勤、休假与绩效流程
 
 ## 场景标签
 
- · 领域:企业应用/人力资源
+ · 领域:企业信息化/人力资源
 
 ## 证据(README 行号)
 
 > L18: MintHCM is a free, **AI-enabled open source HCM** (Human Capital Management) system for organizations that care abo
-> L27: - 🤖 **AI-enabled today:** an MCP server is part of the core since version 4.2.0
-> L35: - 🔗 **MCP server (available):** any MCP client, such as Claude, can search, count and read records, run reports, an
+> L33: MintHCM is AI-enabled today: AI assistants can already work with it through its MCP (Model Context Protocol) server
+> L57: - Recruitment & candidate management
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `3213b977bc05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d4c27a99de8b` · [字段定义](../../DATASET.md)*

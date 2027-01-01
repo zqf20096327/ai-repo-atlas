@@ -1,10 +1,10 @@
 # GHSaiMo/antigravity-mobile
 
-⭐ 336 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
+⭐ 336 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护
 
-**Google Antigravity 的 iOS/Watch/Android 原生远程伴侣应用**
+**Google Antigravity 的原生 iOS/Watch/Android 移动伴侣客户端**
 
-为 Google Antigravity 编码代理提供的多平台原生伴侣客户端：在手机上打开聊天会话、审查代码变更、在锁屏/Dynamic Island/Apple Watch 上批准或拒绝高风险命令，并用 5 小时/每周额度小组件跟踪配额。架构为本地 Go 编写的 mgy 网关与移动端配对，中继会话端到端加密；支持 LAN/Tailscale/IPv6/自托管中继连接，提供 App Store、Google Play、APK 与 Web/PWA 多种分发形式。使用前提是桌面端 Antigravity 保持登录在线。
+MIT 许可的原生伴侣应用，覆盖 iOS/iPadOS/Apple Watch/Android/Web，连接本机运行的 Antigravity 网关（mgy），支持在手机上查看代码变更、锁屏与手表审批高风险命令、5 小时/每周配额小组件、PTY 终端、语音通话、计划审批与多子代理状态追踪。中继会话端到端加密，配对无需在手机输入 Google 密码；网关需在主机前台或服务方式运行，支持 LAN/Tailscale/IPv6/自建中继连接。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 锁屏、Dynamic Island、Apple Watch 与 CarPlay 上的一键命令批准
-- 5 小时/每周配额小组件、燃耗仪表与低额度推送告警
-- 本地 E2EE Go 网关（mgy），支持自托管中继
-- PTY 终端、Git Commit/Push、全双工语音与 20 种语言界面
+- 锁屏、Dynamic Island 与 Apple Watch 的命令审批（Allow/Deny）
+- 5h/7d 配额小组件与低配额本地化推送告警
+- 本地 E2EE Go 网关 mgy，支持自建中继
+- PTY 终端、Git Commit/Push 与代码 diff 审查
 
 ## 适用场景
 
-- 离开电脑时在手机上审查并批准代理的命令执行
-- 随时查看 5 小时/每周额度消耗并收到低额度提醒
-- 通过 Apple Watch 或 CarPlay 远程跟踪后台代理任务
+- 离开电脑时在手机上审批 Antigravity 代理的高危命令
+- 用 Apple Watch/桌面小组件实时查看代理任务进度
+- 追踪 Gemini 与 Claude 配额池的剩余用量与燃速
+- 在移动端审查计划、diff 与子代理运行状态
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L9: Multigravity is an independent, MIT-licensed native companion for Google Antigravity across iOS (App Store), iPadOS,
 > L21: **1.** Keep your computer or server online with the Antigravity desktop app open and signed in. For a headless host
-> L23: **2.** Choose one installer. Run `mgy` in the foreground and leave it running. If the service is already running, s
+> L55: Multigravity connects to your workspace over LAN, Tailscale, IPv6 or a relay you can host yourself. Use a PTY termi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fd1d4bfa42fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ef2eee76890a` · [字段定义](../../DATASET.md)*

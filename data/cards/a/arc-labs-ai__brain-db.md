@@ -2,9 +2,9 @@
 
 ⭐ 100 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/arc-labs-ai/brain-db) · [官网](https://docs.arc-labs.ai) · 组织维护
 
-**为 AI agent 提供带溯源与时间有效性的记忆数据库**
+**为多租户 AI 代理提供带溯源与双时态记忆的数据库**
 
-面向 agent 技术栈的记忆数据库，将向量检索、图存储、全文索引与抽取流水线合并为单一 Rust 进程。存储 Memory/Entity/Statement/Relation 四类记录，带出处、置信度与双时间戳；检索融合语义（HNSW）、词法（BM25）与实体图三路结果。镜像内置嵌入与抽取模型，可独立启动，LLM 密钥由租户按 BYOK 提供。Apache-2.0，Linux-only，提供 Docker 镜像与源码构建路径。
+面向为众多终端用户持有记忆的应用构建的记忆数据库：代理以自然语言写入，按语义读取，而非按 key。它自持存储、线协议与索引，用单进程替代向量库、图库、全文索引与抽取管线的组合。多租户按 (namespace, space) 构造隔离，行按 subject 端到端加密，销钥即擦除并出具签收回执。运行时为 Linux-only（依赖 io_uring 等，内核 ≥5.15），Rust 编写，Apache-2.0，处于 pre-release。SDK 提供 Rust/Python/TypeScript。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Memory/Entity/Statement/Relation 四类记录，带出处与双时间有效性
-- HNSW/BM25/实体图三路检索经倒数排名融合
-- 三级抽取流水线（pattern→GLiNER→LLM）内置于镜像
-- namespace/space 结构化租户隔离，密钥 BLAKE3 哈希认证
+- 融合语义（HNSW）、词法（tantivy BM25）与图（实体/关系/声明）三路召回
+- 多租户构造隔离 + 按 subject 加密封存，销钥擦除并出具签名回执
+- 三层抽取管线（模式→分类器→LLM）派生实体、声明与关系，带证据回溯
+- 声明式读取形状：PASSAGES/SINGULAR/SET/CONTESTED/EMPTY，显式空结果
 
 ## 适用场景
 
-- 为多租户 agent 平台提供结构化长期记忆存储
-- 需要回答“何时得知/何时为真”的时间敏感记忆查询
-- 替代自拼的向量库+图库+全文索引组合栈
+- 为多租户 agent 应用集中托管每个终端用户的长期记忆
+- 需要按用户销毁数据并取得合规回执的场景
+- 替代向量库+图库+全文索引的多组件拼接方案
+- 对记忆做双时态有效性查询与溯源审计
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: brain — a memory database for AI agents
-> L13: **A memory database for AI agents.** One Rust core, one wire protocol, one schema — in place of the vector store + 
-> L37: Today's agent stacks duct-tape four or five storage systems together: a vector database for similarity, a graph dat
+> L11: **A memory engine for AI agents.** Your agent writes what it learns in natural
+> L17: It is built for applications that hold memory **on behalf of many end users**.
+> L41: `brain-sdk` (Rust, Python,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `4befa4a2c3de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0a324ab8384b` · [字段定义](../../DATASET.md)*

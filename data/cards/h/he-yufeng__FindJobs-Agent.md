@@ -2,9 +2,9 @@
 
 ⭐ 255 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/he-yufeng/FindJobs-Agent) · 个人维护 · 中文 README
 
-**面向求职者的 LLM 职位分析与 AI 模拟面试工具**
+**面向求职者的职位抓取、简历匹配与 AI 模拟面试工具**
 
-全栈求职助手：爬取多家公司招聘页职位，用 LLM 提取要求与技能标签并归类职位体系；解析 PDF/Word 简历并计算职位-简历匹配度与技能缺口；可基于职位描述运行多轮 AI 模拟面试并生成反馈报告；附带投递状态看板、CSV/iCal 导入导出与浏览器语音朗读/识别。提供离线 Demo 模式（确定性 stub LLM、SQLite 示例数据），无需 API key 即可跑通全流程；正式使用需 OpenAI 兼容 key。
+全栈求职助手：爬取腾讯、网易、字节、Amazon 等公司招聘页职位，用 LLM 抽取要求与技能标签并归入职位分类，解析 PDF/Word 简历并计算匹配百分比与技能缺口，同时可基于任意职位描述生成多轮模拟面试并输出评分与反馈报告。提供 React 前端与 Flask 风格 API 后端，SQLite 持久化，含离线 demo 模式（确定性 stub LLM，无需 API key）、语音朗读/语音输入面试与应用追踪看板。运行需 Python 3.10+、Node.js 18+，Selenium 爬虫需 Chrome。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 爬取腾讯、网易、字节、Amazon 等来源并做清洗去重与增量爬取
-- 简历解析、技能评分与职位匹配缺口（top_skill_gaps）输出
-- 基于职位描述的多轮 AI 模拟面试，含实时反馈与历史记录
-- 离线 Demo 模式：内置 56 条样例职位与确定性 stub LLM
+- 职位爬取→LLM 分析→简历匹配→模拟面试的完整流程
+- 离线 demo 模式使用确定性 stub LLM，无需 API key
+- 基于浏览器原生语音合成与识别的语音面试
+- 支持 20+ 职位来源适配器与可插拔 JobSource 接口
 
 ## 适用场景
 
-- 批量抓取目标公司职位并分析技能要求
-- 上传简历查看与各职位的匹配度与技能缺口
-- 针对某个 JD 进行多轮模拟面试并获得评分反馈
-- 用看板跟踪投递状态与跟进日期
+- 抓取并结构化科技公司职位，查看与简历的匹配度和技能缺口
+- 针对某个职位描述进行多轮 AI 模拟面试并获得反馈报告
+- 用看板追踪投递状态、跟进日期并导出 CSV/日历
 
 ## 场景标签
 
-`网页抓取` `文档解析` · 领域:效率与自动化
+`网页抓取` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: A full-stack job search assistant that crawls postings from major tech companies, analyzes them with LLMs, parses y
-> L41: - **LLM analysis** — extracts education/major requirements, scores skill tags (1–5), and classifies each posting in
 > L45: - **AI mock interview**: generates questions from any job description and runs a multi-turn interview with real-tim
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4364efbab966` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2706e6e12690` · [字段定义](../../DATASET.md)*

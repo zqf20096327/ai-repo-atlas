@@ -2,9 +2,9 @@
 
 ⭐ 249 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/InferMatrixLab/vllm-rlt) · 组织维护 · 中文 README
 
-**基于 vLLM 的循环 Transformer 推理服务插件**
+**基于 vLLM 的循环 Transformer 推理插件，支持循环级调度**
 
-vLLM 插件形式的推理引擎，服务在单次 token 前向中重复执行同一层块的循环语言模型。核心机制为循环级连续批处理（CDB）：不同循环深度的请求共享批次，调度器按 Prelude/Core/Coda 操作粒度派发，复用 vLLM 的服务、执行基础设施、模型加载、算子与 KV 分配。面向使用循环/自适应深度模型的部署者，要求 CUDA 平台，Python 3.11–3.14，Apache 2.0 许可。
+vLLM-RLT 是一个 vLLM 插件，用于服务在 token 前向中重复执行同一层块的循环语言模型。核心机制是连续深度批处理（CDB）：处于不同循环深度的请求可共享批次，调度器按操作粒度（Prelude/Core/Coda）规划并在 GPU 上执行，KV 分配复用 vLLM 基础设施。要求 Python 3.11–3.14 与 CUDA 平台，通过 quickstart 安装 vLLM v0.35.0rc0 与本插件，并以 OpenAI 兼容接口发送请求；列出多个已验证 checkpoint 及其各自行数配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ vLLM 插件形式的推理引擎，服务在单次 token 前向中重复执行�
 
 ## 能力要点
 
-- 循环级连续批处理：不同循环深度的请求可共享批次
-- 操作感知调度与混合深度批处理（含 prefill 与 decode）
-- 自适应计算：固定深度、请求级解码深度、按 token 学习退出
-- 原生 vLLM 集成，复用其服务与执行基础设施
+- 循环级连续批处理：不同深度的请求可共享批次并独立推进
+- 操作感知调度：按就绪状态、批次容量与派发时长选择 Prelude/Core/Coda
+- 自适应计算：支持固定深度、请求级解码深度与学习的逐 token 退出
+- 复用 vLLM 的服务、执行基础设施、模型加载、算子与 KV 分配
 
 ## 适用场景
 
-- 部署循环 Transformer / 循环语言模型检查点
-- 研究可变解码深度对延迟、吞吐与质量的影响
-- 在 vLLM 生态中以 OpenAI 兼容接口服务循环模型
+- 部署以循环 Transformer 为架构的语言模型推理服务
+- 研究不同计算预算（解码深度）对延迟、吞吐与质量的影响
+- 复现基准测试以对比原生 vLLM 全深度执行与 RLT 插件的开销
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ vLLM 插件形式的推理引擎，服务在单次 token 前向中重复执行�
 ## 证据(README 行号)
 
 > L16: vLLM-RLT is a vLLM plugin for serving language models that repeat a block of
-> L41: vLLM's EngineCore coordinates the RLT scheduler and the GPU executor.
 > L54: - **Native vLLM Integration** reuses
+> L56: - **Loop-Level Continuous Batching**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c1bf7cab6905` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `73df63984aa8` · [字段定义](../../DATASET.md)*

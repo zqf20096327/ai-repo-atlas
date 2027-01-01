@@ -2,9 +2,9 @@
 
 ⭐ 520 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/openspline/openspline) · [官网](https://www.openspline.dev/) · 组织维护
 
-**给语音 AI agent 加实时数字人视频的开发库**
+**为语音 AI agent 生成实时对口型头像视频的 SDK**
 
-OpenSpline 将一张人像与生成的音频合成为口型同步的实时视频，供语音 AI agent 使用。以 Python SDK、Node SDK 与自托管 GPU 服务形式提供，也提供 Cloud 托管；通过连接器接入 OpenAI Realtime、Gemini Live、ElevenLabs Agents、LiveKit 等现有 agent 会话，保留原有的提示词、工具与转写处理。自托管需 NVIDIA GPU（不支持 AMD/Apple GPU），Linux/WSL2 通过安装脚本部署，内置 viewer 与 React/Web 组件用于展示。
+将一张肖像照与 agent 生成的音频流转换为口型同步的实时视频，以 Python/Node SDK 提供，支持 Cloud 托管与自托管 GPU 两种运行方式。内置 OpenAI Realtime、Gemini Live、ElevenLabs、LiveKit 等连接器，也支持任意异步 PCM 音频迭代器的自定义连接器；提供内置 viewer、React 组件与 web component 展示。自托管需 NVIDIA GPU（Linux/WSL2），AMD 与 Apple GPU 尚不支持。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ OpenSpline 将一张人像与生成的音频合成为口型同步的实时视频
 
 ## 能力要点
 
-- 5 行代码将人像+音频转为口型同步的实时视频
-- 提供 OpenAI Realtime、Gemini Live、ElevenLabs、LiveKit、Pipecat 等连接器
-- Cloud 托管与自托管 GPU 两种运行方式，支持多 GPU worker 配置
-- Python 与 Node 双 SDK，内置 viewer、React 与 web 组件
+- 5 行代码将肖像照+音频流转为实时同步头像视频
+- 提供 OpenAI Realtime/Gemini Live/ElevenLabs/LiveKit 连接器与自定义 PCM 连接器
+- Python 与 Node 双 SDK，内置 viewer、React 与 web component
+- Cloud 托管或自托管 GPU，支持多 worker 与 low/high 质量配置
 
 ## 适用场景
 
-- 给现有语音 agent 加上可视化数字人形象
-- 本地 GPU 上自托管实时 avatar 生成服务
-- 在 LiveKit 会话中向前端推送同步音视频
+- 给自己的语音 agent 加上实时可视化头像
+- 在 LiveKit 会话中展示口型同步的数字人视频
+- 无 GPU 时通过 Cloud API 生成头像视频
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: **Add a live face to any voice AI agent in five lines.** Turn a portrait and generated audio into synchronized video
-> L100: These snippets plug into an existing async agent. Openspline owns output playback; disable your previous speaker o
+> L46: **GPU compatibility:** PyTorch uses CUDA 12.8 for Blackwell (including RTX 50-series) and CUDA 12.6 for older NVIDI
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `0c4d4e838456` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fcbd82d37c43` · [字段定义](../../DATASET.md)*

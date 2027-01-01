@@ -2,15 +2,15 @@
 
 ⭐ 271 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Zuehlke/labview-mcp) · 组织维护
 
-**让 AI 客户端读取、编写并运行本机 LabVIEW 代码的 MCP 服务器**
+**让 AI 助手读写并运行本机 LabVIEW 代码的 MCP 服务器**
 
-以 MCP 服务器形式运行于 Windows 本机，将运行中的 LabVIEW（2019 及更新版本）暴露给支持 MCP 的 AI 客户端：VI 可作为文本被读取与生成，支持读取框图、生成并保存 .vi、就地编辑、作为顶层 VI 运行并读回输出、执行构建规范、检索已安装选板与示例，以及把库/项目导出为带结构图的 Word 文档。文件级读写由内置的 pylabview 处理，无需运行 LabVIEW；仅运行类操作调用 LabVIEW。写操作带 destructiveHint 并每次要求确认。另提供 CLI 直接调用同一套工具，并附 8 个 LabVIEW 专用 agent。
+通过 MCP 协议将本机运行的 LabVIEW（2019 及更新版本）暴露给 AI 客户端：以文本形式读取 VI 框图、从文本生成并保存 .vi、就地编辑、执行 VI 并回读输出、执行构建规范、检索已安装面板与示例，并附带把库/项目导出为 Word 文档的 agent。VI 文件的读写由内置 pylabview 处理，无需 Python；运行类操作通过 ActiveX 驱动 LabVIEW。写入工具带 destructiveHint 需确认，项目自述为 research-grade，建议在副本上操作并用版本控制兜底。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- VI 读写无需运行 LabVIEW，由内置 pylabview 解析 .vi 容器
-- 运行/单元测试/项目工具类操作驱动本机 LabVIEW 完成
-- 读操作带 readOnlyHint 可允许列表，写操作每次提示确认
-- 支持 MCP 服务器之外的同功能 CLI（LabVIEWMCP.exe）
+- 以文本形式读取、生成、编辑并运行 .vi 文件（LabVIEW 2019+）
+- 内置 pylabview 处理 VI 文件，运行时操作经 ActiveX 驱动 LabVIEW
+- 提供 8 个 LabVIEW agent（VI 生成/编辑/文档/类/DQMH/单元测试）
+- 写操作强制确认提示，读操作可 allow-list
 
 ## 适用场景
 
-- 让 AI 助手为数据文件生成并验证一个 LabVIEW VI
-- 让助手解释现有 VI 的框图功能并补充错误处理
-- 把 LabVIEW 库或项目自动生成带结构图的 Word 文档
-- 在 MCP 被策略禁止时通过 shell 让 agent 调用同一工具集
+- 让 AI 助手解释现有 VI 的功能结构
+- 用自然语言生成带校验的新 VI 并保存到工程
+- 让 AI 就地给现有 VI 添加错误处理等修改
+- 把 LabVIEW 库或项目自动生成带结构图的文档
 
 ## 场景标签
 
-`代码生成` `文档解析` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L15: **An AI assistant that can read, write and run the LabVIEW code on your machine.**
 > L56: LabVIEW MCP borrows the IDE's own hands. It drives a running LabVIEW, any version from 2019 on, and exposes it over
 > L57: MCP, so a VI becomes something an assistant can read as text and
+> L138: **You need:** Windows x64, an MCP-capable AI client, and **LabVIEW 2019 or newer**. No
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `36ab84e93d20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a3cb8d096d36` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # he-yufeng/ContractGuard
 
-⭐ 156 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护
+⭐ 156 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
 
-**上传合同即输出红旗条款与解释的 CLI AI agent**
+**给签约者秒级体检合同，输出红旗条款与修改建议**
 
-命令行工具：读取 PDF/DOCX/RTF/TXT/MD 合同文本，用 LLM 自动识别合同类型并逐条审查，将结果分为红旗、警告、保护条款、缺失保护四类，并生成 A+ 到 F 的公平性评分。同时运行确定性的法条核对清单，支持中国与美国加州两类辖区。默认走 OpenAI 兼容 API，可配置 OpenRouter、OpenAI、Ollama 本地模型等。MIT 许可，Python 3.10+，README 明确声明不构成法律意见。
+CLI 形式的合同分析 agent：读取 PDF/DOCX/RTF/TXT/MD 合同，先解析文本并自动识别合同类型，再调用 LLM 将条款分类为红旗、警告、保护条款与缺失保护，生成 A+ 至 F 的公平性评分；同时并行运行确定性法规核对清单，支持中国与加州等辖区的硬性规则校验。结果以 Rich 终端报告呈现，也可导出 Markdown/JSON/HTML。通过 OpenAI 兼容接口接入任意 LLM 提供商。声明为教育工具，不构成法律意见。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 四类分级（红旗/警告/保护/缺失保护）加公平性评分输出
-- 确定性法条核对清单与 LLM 并行，--jurisdiction 支持 cn/us-ca
-- PDF/DOCX/RTF/TXT/MD 多格式解析，DOCX 保留修订痕迹
-- --json 输出 Pydantic 结构化结果，退出码可用于 CI/CD
+- 条款四分类输出（红旗/警告/保护/缺失保护）与公平性评分（A+~F）
+- 确定性法规清单与 LLM 并行校验，支持 cn/us-ca 辖区判定
+- 支持 PDF（含 OCR）、DOCX（含修订痕迹）、RTF、TXT、MD 输入
+- 任意 OpenAI 兼容 API 接入，含 Ollama 本地私有模式
 
 ## 适用场景
 
-- 签租约或劳动合同前快速查看红旗条款
-- 用本地 Ollama 模型审查涉隐私合同
-- CI/CD 中对合同做结构化批量扫描
+- 签约租房/工作合同前扫描红旗与不公平条款
+- 审查 NDA 或竞业限制条款的时长与补偿
+- 本地 Ollama 模式处理保密合同不上云
+- CI/CD 中用 --json 输出批量检查合同文件
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: Upload any contract → get red flags, unfair terms, and plain-English explanations in seconds.
 > L16: **ContractGuard** changes that. It's an open-source AI agent that reads every clause of your contract, flags proble
 > L130: 3. **Analyze** — The AI agent reviews every clause and categorizes findings into four groups:
+> L138: 5. **Verify** — A deterministic statute checklist runs alongside the LLM, checking the rules where a wrong answer 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `976d5539b6cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0340145f04a7` · [字段定义](../../DATASET.md)*

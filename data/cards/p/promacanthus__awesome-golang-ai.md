@@ -2,9 +2,9 @@
 
 ⭐ 124 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/promacanthus/awesome-golang-ai) · [官网](https://promacanthus.github.io/awesome-golang-ai/) · 个人维护 · 中文 README
 
-**为 Go 开发者收录 AI/机器学习库与工具的清单**
+**面向 Go 开发者的 AI/机器学习库与工具精选清单**
 
-面向 Go 开发者的 AI 与机器学习资源聚合清单，按 LLM 开发（模型 API/SDK、应用框架、Agent、模型网关）、MCP、检索增强生成（向量数据库）、机器学习（通用库、神经网络、NLP、计算机视觉、数值计算）等类别组织条目，每条附一句功能描述，含中英双语版本，部分条目标注 Archived 或不再公开等状态。
+以 awesome-list 形式组织的 Go 语言 AI 与机器学习资源编目，覆盖 LLM 开发（模型 API SDK、应用框架、Agent、本地推理、模型网关）、MCP、检索增强生成（数据摄取、向量数据库及客户端）、机器学习（通用库、神经网络推理、NLP、计算机视觉、数值计算、DataFrame、分类回归）等类别，条目附一句话功能描述，提供英文与中文双语版本，未含安装命令或硬件要求。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 LLM/MCP/RAG/机器学习等类别组织条目
-- 收录官方与社区 Go SDK 及本地推理运行时条目
+- 按 LLM 开发、MCP、RAG、机器学习等大类组织条目
+- 收录官方与社区 Go SDK（OpenAI/Anthropic/Cohere/DeepSeek 等）
+- 标注 Archived 与 Historical 状态条目
 - 提供中英双语版本
-- 标注条目 Archived/上游不可访问等状态
 
 ## 适用场景
 
-- 为 Go 项目查找 LLM/Agent 相关库与框架
-- 查找 Go 生态的向量数据库客户端与 NLP 库
-- 了解 Go 机器学习与推理库的分布情况
+- 查找某个 LLM 提供商的 Go 客户端库
+- 调研 Go 生态中的 Agent 框架与 MCP 工具
+- 为 Go 项目选型向量数据库与机器学习库
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of AI and machine learning libraries, frameworks, tools, and books for Go developers.
-> L14: ## LLM development
+> L12: ## Contents
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8f817c38ecbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `96e381b58db1` · [字段定义](../../DATASET.md)*

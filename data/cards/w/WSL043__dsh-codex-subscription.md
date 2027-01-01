@@ -2,9 +2,9 @@
 
 ⭐ 674 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
 
-**把 ChatGPT Codex 订阅接入 DSH 的插件，免 API Key**
+**把 ChatGPT Plus/Pro 订阅接入 DSH 的插件，无需 API Key**
 
-DeepSeek Harness（DSH）插件：用 ChatGPT Plus/Pro 订阅浏览器登录，在 DSH 中使用 Codex 模型、订阅联网搜索、图片生成与编辑，无需 OpenAI API Key、不依赖 Codex CLI。提供账号切换与额度查看提醒、模型目录同步、草图画板与 Agent 绘图、ChatGPT 手机 App 配对远程控制、语音对话等。以 npm 包名安装进 DSH 插件系统，需拥有 Codex 权限的 ChatGPT 账户，与官方 DSH 兼容版本范围绑定。维护者声明已降低维护频率。
+DeepSeek Harness（DSH）的插件，通过 ChatGPT 订阅登录调用 Codex 模型、推理档位、订阅联网搜索、图片生成与编辑、额度查看与提醒，无需 OpenAI API Key，也不依赖 Codex CLI。支持多账号管理、自动切号、草图画板与 Agent 绘图、语音对话，以及 ChatGPT 手机 App 配对远程控制电脑上的 DSH（Beta）。通过 DSH 插件页面或 dsh plugin 终端命令安装，需要拥有 Codex 访问权限的 ChatGPT 账户。维护者声明近期降低维护频率。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ DeepSeek Harness（DSH）插件：用 ChatGPT Plus/Pro 订阅浏览器登录，�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -21,26 +21,26 @@ DeepSeek Harness（DSH）插件：用 ChatGPT Plus/Pro 订阅浏览器登录，�
 ## 能力要点
 
 - 订阅登录使用 Codex 模型，无需 API Key
-- 多账号管理与额度查看、提醒、续航预测
-- 订阅生图、区域标注编辑与草图画板（Beta）
-- ChatGPT 手机 App 配对远程控制 DSH（Beta）
+- 多账号管理、额度查看、提醒与自动切号
+- 图片生成/编辑与草图画板，Agent 绘图（Beta）
+- ChatGPT 手机 App 配对远程控制 DSH（Beta，默认关闭）
 
 ## 适用场景
 
-- 已有 ChatGPT Plus/Pro 订阅，想在 DSH 中复用 Codex 模型
-- 在输入框实时查看和管理订阅额度与账号
-- 在草图画板上让 Agent 逐步绘制可编辑图形
-- 外出时用 ChatGPT 手机 App 控制电脑上的 DSH
+- 在 DSH 中用已有 ChatGPT 订阅聊天与联网搜索
+- 通过手机 App 远程操作电脑上的 DSH 会话
+- 管理多个 ChatGPT 账号的额度与重置时间
+- 用订阅生成和编辑图片、手绘草图
 
 ## 场景标签
 
-`编码 Agent` `图像生成` · 领域:编码与开发
+`聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: 用 ChatGPT Plus / Pro 订阅登录，即可在 DSH 中使用 GPT-6 等 Codex 模型、查额度、联网搜索和生图。无需 OpenAI API Key，也不依赖 Codex CLI。
-> L52: 请使用官方 DSH 的兼容版本。插件发布前会验证 DSH 在 npm 上的 `latest` 和 `next` 渠道。可安装的 DSH 版本范围见插件清单中的 `engines.dsh`。
-> L22: > **维护频率说明**：作者日常主力已转向其他模型，近期较少使用 GPT / Codex，本项目将降低日常维护与新功能迭代频率（仍会按需跟进关键兼容性与故障修复）。欢迎提交 PR。
+> L62: ## 安装
+> L83: dsh plugin --profile web add dsh-codex-subscription@3.7.3
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `88f9789dea9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bb28a11103e2` · [字段定义](../../DATASET.md)*

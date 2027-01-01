@@ -2,15 +2,15 @@
 
 ⭐ 137 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/JacobJandon/OnionClaw) · [官网](https://github.com/JacobJandon/OnionClaw) · 个人维护
 
-**给 AI agent 提供 Tor 暗网访问能力的 OpenClaw 技能**
+**给安全团队的暗网 OSINT 工具：AI agent 搜 Tor 并写报告**
 
-OnionClaw 以 OpenClaw 技能和独立命令行两种形式提供 Tor 网络与 .onion 隐藏服务访问：7 个脚本覆盖 Tor 状态检查、线路/身份轮换、17 个暗网搜索引擎检索、页面抓取、LLM OSINT 分析（4 种模式）以及自动化 Robin 流水线（精炼查询→多引擎检索→过滤→批量抓取→分析）。基于 SICRY 引擎，面向 OSINT、威胁情报与安全研究用途；LLM key 可选，可通过本地 Ollama 实现无 key 的本地推理；README 明确讨论双用途风险并要求使用者自行承担法律合规责任。
+以 OpenClaw skill 和独立终端工具两种形式运行，通过 7 个 Python 脚本暴露 Tor OSINT 能力：验证 Tor 连接、轮换出口节点、探测 17 个暗网搜索引擎、多引擎并发搜索、抓取 .onion 页面、LLM 分析（4 种模式）以及一条命令跑完完整 Robin 流水线（检索→过滤→抓取→分析出报告）。v2.4 增加持续监控集群，聚合 ransomware.live、CISA KEV 等来源并输出 webhook 告警与 STIX 导出。LLM key 可选，无 key 时多数命令仍可运行；仅读取公开页面，不购买不发帖，屏蔽儿童虐待内容搜索。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,27 @@ OnionClaw 以 OpenClaw 技能和独立命令行两种形式提供 Tor 网络与 
 
 ## 能力要点
 
-- 7 个命令覆盖 Tor 检查、身份轮换、17 引擎暗网搜索、抓取与 OSINT 流水线
-- LLM 分析可选：无 key 时 7 个命令中 5 个可完整运行，或配置本地 Ollama 推理
-- pipeline.py 一条命令完成查询精炼→搜索→过滤→并发抓取→报告的自动化流程
-- 捆绑 SICRY 引擎并提供 sync_sicry.py 增量同步
+- 7 个命令覆盖 Tor 连接验证、身份轮换、17 引擎搜索与页面抓取
+- Robin 流水线一步完成检索、过滤、抓取与 LLM 分析报告
+- 无 LLM key 时搜索/抓取/验证命令照常工作，可配 Ollama 本地推理
+- 监控集群聚合 ransomware.live/CISA KEV/mempool.space 并输出 webhook 告警与 STIX/ATT&CK 映射
 
 ## 适用场景
 
-- 对勒索软件博客、漏洞市场等暗网信息源做持续威胁情报监控
-- 监控泄露板与 paste 站点上与自身域名/API key 相关的凭据泄露
-- 安全研究中批量抓取 .onion 服务页面并生成 OSINT 分析报告
+- 检查公司名称或数据是否出现在暗网售卖页面
+- 跟踪勒索软件组织的受害披露与钱包变动
+- 对指定 .onion 站点做持续内容变更监控
+- 安全团队做 Tor 网络的威胁情报收集与 IOC 汇总
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: > **OpenClaw skill + standalone tool** — full Tor / dark web access for AI agents
-> L13: OnionClaw gives AI agents full access to the Tor network and .onion hidden services. It runs as an OpenClaw skill (
+> L17: OnionClaw lets an AI assistant search those pages and write a short report with the places it found. A security tea
+> L28: OnionClaw gives AI agents full access to the Tor network and .onion hidden services. It runs as an OpenClaw skill (
+> L58: |`ask.py`|LLM OSINT analysis of scraped content (4 modes)|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `ea31e1f61564` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a0f02f94caa6` · [字段定义](../../DATASET.md)*

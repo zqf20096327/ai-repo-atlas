@@ -1,10 +1,10 @@
 # joungminsung/OpenPhoneUse
 
-⭐ 335 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 组织维护 · 中文 README
+⭐ 335 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 个人维护 · 中文 README
 
-**Android 手机上的 AI 代理应用：替你读屏、点按、输入完成任务**
+**安卓手机上的 AI 操作代理：读屏、点击、输入替你完成任务**
 
-开源 Android 应用，通过无障碍服务读取屏幕并执行点按、输入、滚动、切换应用等操作，按自然语言指令完成比价、改设置、设闹钟等任务，无需 PC、root 或 ADB。AI 模型由用户自选（ChatGPT 登录或 API key），除模型外全部计算在本机运行。内置支付/删除/发送前的强制确认、Stop 按钮、密码由用户输入等安全机制；依赖 Android 11+，需开启无障碍权限，屏蔽截屏的应用（部分银行/支付类）无法操作。
+一个开源（MIT）Android 应用，通过 AccessibilityService 读取屏幕文本与截图，由用户选择的 AI 模型逐步决定点击、输入、滚动或打开应用，循环执行直至完成自然语言描述的任务。支持以 ChatGPT 账号登录或填入 OpenAI/Claude/Gemini/Grok 等 API key，除模型外全部在手机本地运行，无自有服务器。内置支付/删除/发送前的强制确认、密码由用户输入、Stop 按钮等安全机制；基于时间、地点、通知、设备或日历事件可固化为例行任务。需 Android 11+，从 GitHub 下载 APK 安装，不支持 iPhone 与 Play 商店上架。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 通过 AccessibilityService 读取屏幕并执行点按/输入/滚动/切换应用
-- 支持 ChatGPT、Claude、Gemini、Grok、OpenRouter、Ollama 等模型接入
-- 支付与安全变更前强制确认，无自有服务器
-- 支持按时/地/通知/日历触发的 Routine 重复任务
+- 通过 AccessibilityService 驱动任意已装应用，无需 PC、root、ADB 或 Shizuku
+- 支持 ChatGPT 登录或 OpenAI/Claude/Gemini/Grok/OpenRouter/Ollama 的 API key
+- 支付、安全变更、删除、发送前强制确认，密码由用户手动输入
+- 基于时间/地点/通知/设备/日历事件的例行任务（Routines）
 
 ## 适用场景
 
-- 用自然语言让手机自动比价、设闹钟、改系统设置
-- 为长辈一键调大字体与显示尺寸
-- 把重复操作固化为由时间/地点/通知触发的例行任务
+- 用一句话让手机自动完成多步操作，如比价、设闹钟、调字体大小
+- 帮长辈或不熟悉手机的人配置设备设置
+- 把重复操作固化为例行任务，如到公司自动静音
+- 无电脑环境下用自然语言控制手机应用
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5e2ebf20c22d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `13491ee07eee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 427 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
 
-**给 Hermes agent 增加定时唤醒、观察者与角色的插件**
+**给 Hermes agent 增加定时唤醒、监视器与角色的插件**
 
-Hermes 插件，让 agent 在消息之间持续工作：支持角色（带章程、笔记本与自设节奏）、自主时间、定时跟进与确定性观察者（文件/进程/URL/命令/Hermes 事件，条件满足前不消耗模型调用）。所有唤醒在同一聊天、同一模型内进行。通过 SQLite 持久化调度，提供每日回合数、消息数与花费上限、静默时段、无应答静音等预算护栏，并给出 /pulse 系列命令查看状态。需 Hermes ≥ 0.21.6 与消息网关或 0.23+ 桌面/TUI，Python ≥ 3.11。
+以 Hermes 插件形式发布（hermes plugins install），为 agent 提供消息间隙的自主工作能力：一次性提醒/跟进、周期性检查、基于文件/进程/URL/命令/事件的确定性 watcher（未触发时不消耗模型调用）、可移交的长期角色与角色的'桌面'视图。调度与声明持久化在 SQLite 中，支持每日轮次/消息/花费上限、静音时段与静默后暂停等护栏。需要 Hermes ≥ 0.21.6 及消息网关（Telegram/Discord/Slack/WhatsApp 等）或 0.23+ 的 Desktop/TUI，Python ≥ 3.11；无 API key，无需额外安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Hermes 插件，让 agent 在消息之间持续工作：支持角色（带章程
 
 ## 能力要点
 
-- 确定性观察者在条件满足前不消耗模型调用
-- SQLite 墙钟持久调度，重启/睡眠后错过的触发合并为一次
-- 每日回合、消息与花费上限、静默时段与静音等预算护栏
-- 角色（role）机制：长期职责、笔记本与 agent 自设节奏
+- 确定性 watcher 无条件命中前不消耗模型调用
+- SQLite 持久化调度，重启/睡眠后错过触发合并为一次
+- 每日轮次、消息与可选花费上限等预算护栏
+- /pulse 命令查看队列、状态与角色桌面
 
 ## 适用场景
 
-- 让 agent 盯夜间构建，失败时主动发消息
-- 把发布说明、社媒草稿等长期职责交给 agent 定期处理
-- 设置提醒，agent 到点主动发起对话
-- 限制 agent 每日回合与花费，防止消息刷屏
+- 让 agent 盯 CI/构建日志，只在失败时主动发消息
+- 设置定时提醒与跟进并让 agent 主动开口
+- 把发布说明等长期职责交给 agent 按节奏维护
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: HeartBeat 2.0: wakes and watchers for Hermes agents
+> L5: **Give your Hermes agent a working life between messages: wakes, watchers and roles, within daily turn and message c
+> L16: hermes plugins install electricsheephq/heartbeat2 --enable
 > L19: It needs Hermes ≥ 0.21.6 with a messaging gateway (Telegram, Discord, Slack, WhatsApp and the other gateway platfor
-> L44: - **Same conversation, same model.** Every wake is a turn in the chat it belongs to, on that chat's own model. Ther
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ccdd99b28672` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5f72ddee1562` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 169 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
 
-**为 AI agent 提供本地 Markdown 记忆库，支持溯源与决策重审**
+**给 AI agent 的本地 Markdown 溯源记忆系统，兼容 Obsidian 与 Git**
 
-基于 MCP 的 agent 记忆系统：通过 hooks 捕获对话位置与哈希，由后台 fork 会话每九条回答复核一次对话，蒸馏出带来源的 Markdown 笔记，存入本地 vault（兼容 Obsidian 与 Git）。笔记用 derived-from 链接决策与依据，来源变更时自动标记需重审的决策。知识组织为 Scope/Domain/Person 三个空间，治理规则（宪法/细则/引擎规范）独立存放于 _governance/。要求 Python 3.11+ 与 Git；默认 BM25 检索，可加 Ollama + bge-m3 语义检索。作者自述处于 public beta，日常仅在 Windows 11 使用。
+基于 MCP 的 agent 记忆系统：通过 hooks 捕获对话位置与哈希，由后台 fork 会话按宪法规则审阅对话，提炼为带来源的 Markdown 笔记（含 derived-from 决策溯源链接），存入本地知识库并按 Scope/Domain/Person 三个空间组织；源笔记变更时标记依赖它的决策待复核。检索默认用本地 BM25 索引，可用 Ollama + bge-m3 加语义搜索。支持 Claude Code、Codex CLI、Antigravity、Kiro、OpenCode 等 agent，按环境分 A/B/C 评级。需 Python 3.11+ 与 Git，公开测试版，作者主要在 Windows 11 上日常使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- hooks 捕获 + 后台 fork 会话定期复核对话并蒸馏笔记
-- 笔记与来源以 derived-from 链接，来源变更触发决策重审标记
-- 本地 Markdown vault，兼容 Obsidian 图谱与 Git 历史
-- 按 agent 环境给出 A/B/C 分级的复核支持矩阵
+- hooks 捕获对话，后台 fork 每 9 条回答审阅提炼一次
+- derived-from 链接实现决策溯源，源变更时标记复核
+- 宪法/章程等治理文档规范笔记的写入与拆分规则
+- 本地 Markdown 存储，兼容 Obsidian 图谱与 Git 历史
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 跨会话保留项目决策及其原因
-- 在 Obsidian 中浏览和维护 agent 积累的项目知识图谱
-- 上游资料变动后回顾哪些旧决策需要重新评估
+- 让多个 agent 共享同一项目决策记忆及其原因
+- 关键依赖信息变更后回溯哪些决策需要重新评估
+- 用 Obsidian 浏览和编辑 agent 沉淀的项目知识库
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  osk-system — Let your sessions grow into knowledge.
 > L9:  Model Context Protocol
-> L80: 1. **Capture** — Hooks record the location and hash of each exchange. The full transcript stays in the original app
+> L44: So I started `osk-system` with a constitution. It sets out **what to keep and what to discard, when to split topics
+> L139: OSK counts each conversation separately. Short chats do not add up to nine answers. A review may find nothing wort
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ab147a300abb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4ae9ba1bc45f` · [字段定义](../../DATASET.md)*

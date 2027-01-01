@@ -2,9 +2,9 @@
 
 ⭐ 1,192 · C · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/openairymax/agentrt) · [官网](https://atomgit.com/openairymax) · 组织维护 · 中文 README
 
-**AgentRT 仓库的 CI/CD 与多平台发布工程文档**
+**AgentRT 仓库的 CI/发布自动化工程文档**
 
-该 README 描述 AgentRT 仓库 `.github/` 目录承载的自动化工程：覆盖 Linux/macOS/Windows 三平台构建与门禁测试、ASan/UBSan 检测、ABI 冻结等质量门禁，以及九平台（Linux 5/macOS 2/Windows 2）的发布流水线。发布采用自包含安装包、干净环境离线安装核验、cosign+GPG 签名，并三段式分发到 GitHub/Gitee/AtomGit，以 AtomGit 为权威源。四个协作仓（agentrt/sdk/ecosystem/products）按语言归属划分编译与测试边界。
+该目录是 AgentRT 仓库的 .github/ 自动化工程说明：覆盖跨平台（Linux/macOS/Windows 及 RISC-V）构建与门禁测试、静态质量门禁、ASan/UBSan 检测、syscall 契约代码生成校验、签名发布流水线与镜像托管平台同步。面向想参与开发的贡献者，说明流水线触发条件、目录结构、四仓编译测试边界与版本发布流程；安装使用需参照仓库根 README。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 九平台发布矩阵：Linux x86-64/32、arm、riscv-64，macOS、Windows
-- fail-closed 发布：任一平台失败或干净环境核验不通过即阻断
-- cosign 制品签名 + GPG，三段式幂等发布流程
-- GitHub/Gitee/AtomGit 三端镜像同步，AtomGit 为权威源
+- 9 个平台（Linux 5 / macOS 2 / Windows 2）的发布矩阵与干净环境安装核验
+- Quality Gates 含 46 项伞仓门禁、ABI 冻结、安全扫描，fail-closed
+- 发布采用 cosign 制品签名 + GPG，GitHub/Gitee/AtomGit 三端分发，AtomGit 为权威源
+- 四仓（agentrt/sdk/ecosystem/products）按语言归属划分编译与测试边界
 
 ## 适用场景
 
-- 了解 AgentRT 的构建、测试与发布流程如何运作
-- 为多平台 C 项目设计 CI/CD 与跨仓流水线时参考
-- 参与 AgentRT 开发前了解门禁与贡献要求
+- 为跨平台 C 项目搭建多平台构建与发布流水线
+- 了解参与 AgentRT 开发时的门禁与贡献流程
+- 参考多镜像托管平台（GitHub/Gitee/AtomGit）的发布同步机制
 
 ## 场景标签
 
- · 领域:AI 基础设施/Agent 运行时工程
+ · 领域:开发工具/CI-CD 基础设施
 
 ## 证据(README 行号)
 
-> L1: # AgentRT `.github/` — 自动化与发布工程
-> L67: - **机制核与产品件的真实编译、跨平台测试与发行**只在 `agentrt`：C 构建系统
-> L103: 发布面以 AtomGit 为权威源
+> L3: > 本目录承载 AgentRT 仓库的自动化工程：跨平台构建与测试、静态质量门禁、
+> L17: - **每次 push / pull request**：在 Linux、macOS、Windows 上自动构建并运行
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `2014df285e2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 low · 依据 README sha `f2f164c2fdad` · [字段定义](../../DATASET.md)*

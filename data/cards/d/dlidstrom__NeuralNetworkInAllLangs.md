@@ -2,15 +2,15 @@
 
 ⭐ 119 · Assembly · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dlidstrom/NeuralNetworkInAllLangs) · 个人维护
 
-**用 14 种编程语言实现的入门级 vanilla 神经网络教学仓库**
+**用主流编程语言实现同一神经网络的教程式仓库**
 
-以同一套全连接、单隐层、sigmoid 激活的网络为模板，用 C#、Rust、F#、C/C++、Go、Java、Kotlin、Zig、COBOL、Fortran、x86-64 汇编等语言各实现一份，并给出 0-4 级成熟度分级与统一测试。训练用 XOR 等逻辑函数与 Semeion 手写数字数据集，采用随机（逐样本）反向传播，各实现被要求学到相同权重以便交叉验证。目标读者是爱好者与业余程序员，作者声明不面向专业级性能需求。代码追求零依赖、可直接复制粘贴。
+以单一隐藏层、sigmoid 激活的全连接网络为对象，用 Rust、C#、C/C++、Go、Java、Zig、COBOL、x86-64/ARM64 汇编等 18 种语言分别实现同一套代码，作为 AI 编程的入门样本。训练任务为 6 个逻辑函数与 Semeion 手写数字数据集，采用随机梯度反向传播，并规定统一的随机数生成算法使各语言学到相同权重；按 Level 0-4 成熟度模型组织实现，各语言附用法示例链接。面向爱好者与业余程序员学习网络实现，作者声明不追求性能。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 同一神经网络在 14 种语言/平台的对照实现
-- 逻辑函数作为实现的'石蕊测试'（24 权重即可学成）
-- 统一随机数生成器规范，保证各实现学到相同权重
-- Semeion 手写数字识别，14 隐神经元、10 epoch、学习率 0.5
+- 同一 vanilla 神经网络的 18 种语言实现，含汇编与 COBOL
+- 逻辑函数+Semeion 手写数字两套训练数据集
+- 统一随机数生成器规范，各实现学习相同权重
+- Level 0-4 成熟度模型与单元测试验证
 
 ## 适用场景
 
-- 对比同一神经网络在不同语言中的写法与性能
-- 作为进入 AI 编程的学习入门材料
-- 为 lack 依赖的环境复制粘贴一个最小神经网络实现
-- 为新语言贡献实现并按成熟度等级验证
+- 学习神经网络前向传播与反向传播的底层实现
+- 对比同一算法在不同编程语言中的写法
+- 为自己的语言贡献实现并作为入门练习
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L43: This repository aims to implement a vanilla neural network in all major
-> L48: recognitions, categorizations, or predictions. This is intended as your entry
-> L248: |Language|Level 0|Level 1|Level 2|Level 3|Level 4|Contributor|
+> L46: This repository aims to implement a vanilla neural network in all major
+> L51: recognitions, categorizations, or predictions. This is intended as your entry
+> L52: level into ai programming, i.e. for the enthusiast or hobby programmer (you and
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `213c9046cca1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `deed7522e071` · [字段定义](../../DATASET.md)*

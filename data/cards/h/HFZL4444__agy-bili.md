@@ -2,9 +2,9 @@
 
 ⭐ 120 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HFZL4444/agy-bili) · [官网](https://glama.ai/mcp/servers/HFZL4444/agy-bili) · 个人维护 · 中文 README
 
-**给 AI 编码代理读取 B 站视频内容的 MCP 服务器与插件**
+**给 AI 编码代理读取 B 站视频的插件与 MCP 服务器**
 
-面向 Google Antigravity、Claude Code、Codex 等 MCP 客户端的 Bilibili 只读读取插件：通过持久化 QR 登录与 cookie 自动轮换保持会话，提供官方 AI 摘要、光标分页字幕、评论雷达、多 P 课程解析、弹幕、关键词搜索与历史/稍后看/收藏读取；按需调用 FFmpeg 生成关键帧拼图、音频与切片，可选本地 ASR 转录。直连 B 站端点并剥离代理环境变量以规避海外 IP 限流，本地 SQLite FTS5 索引已查看内容，凭据仅存本地，限制为只读、面向个人学习研究。
+以字幕优先架构为 Antigravity、Claude Code、Codex 等代理提供 9 个只读 MCP 工具：读取视频 AI 摘要、章节、游标分页字幕、评论中的勘误/避坑卡片，按需用 FFmpeg 生成关键帧拼图、音频与切片；本地 SQLite FTS5 索引已看字幕形成知识库，支持导出 Obsidian 笔记与 Anki CSV。需 Python 3.10+，FFmpeg 为可选依赖，凭据仅存本地，不执行写操作。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 9 个 MCP 工具覆盖字幕/评论/弹幕/媒体/搜索/历史读取
-- QR 登录一次并自动轮换 cookie，凭据仅存本地
-- FFmpeg 按需生成幻灯片/高能拼图、音频与切片，可选 faster-whisper 本地转录
-- SQLite FTS5 本地知识库支持中英检索与跨视频对比
+- 9 个固定只读 MCP 工具（登录/提取/系列/评论/弹幕/媒体/搜索/列表/诊断）
+- 本地 ASR 顾问支持 faster-whisper、whisper.cpp、whisper CLI，无强制重依赖
+- SQLite FTS5 本地知识库，BM25 回退与可选本地向量 RRF（fastembed/Ollama）
+- QR 登录自动刷新 cookie、多账号隔离、提示注入隔离（untrusted_content）
 
 ## 适用场景
 
-- 让 Claude Code / Codex 等代理总结指定 B 站视频或课程合集
-- 把教程视频导出为带时间戳字幕与幻灯片的 Obsidian/Anki 学习笔记
-- 代理检索视频评论区获取勘误与避坑反馈
-- 海外代理网络环境下规避 -352/-412 限流读取 B 站内容
+- 让 Claude Code/Codex 等代理直接读取并总结 B 站课程视频
+- 40+ 小时长课中定位精确到分秒的字幕片段
+- 把课程导出为带 PPT 拼图的 Obsidian 笔记和 Anki 卡片
+- 海外代理环境下诊断 Bilibili -352/412 反爬限制
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`知识库管理` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: **100% Read-Only, Transcript-First Bilibili Reader Plugin & MCP Server for Google Antigravity, Claude Code, and Code
-> L20: `agy-bili` solves all three with a **Transcript First, On-Demand Vision** architecture inspired by `dsh-bilibili`, 
-> L53: - **Zero-Friction Auto-Bootstrap & 100% Read-Only**: Ships an auto-bootstrapping MCP launcher (`scripts/run_mcp.py`
+> L20: `agy-bili` solves all three with a **Transcript First, On-Demand Vision, Local Second-Brain** architecture — strict
+> L68: Sign in once via the Antigravity **AGY Bili** sidebar QR tab, ask the agent to run `bili_login(action="start")`, or
+> L74: claude mcp add agy-bili -- uvx --from agy-bili agy-bili-mcp
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8c89c1cc916a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `262892af6003` · [字段定义](../../DATASET.md)*

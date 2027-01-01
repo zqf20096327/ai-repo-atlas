@@ -4,13 +4,13 @@
 
 **本地多向量检索引擎与终端语义代码搜索工具**
 
-包含两部分：NextPlaid 是本地优先的多向量检索数据库，提供 REST API、内置 ONNX 编码、内存映射索引、乘积量化（2/4-bit）、增量更新与基于 SQLite 的元数据预过滤；ColGREP 是构建其上的终端语义代码搜索工具，将正则过滤与语义排序结合，单 Rust 二进制运行，代码不出本机。面向需要代码检索与通用检索服务的开发者。Agent 模式需一次性下载 2.5GB 本地模型，可代替大模型执行搜索并返回精确代码行。
+NextPlaid 是本地优先的多向量检索数据库，通过 REST API 提供服务，内置 ONNX 编码、内存映射索引、2/4-bit 乘积量化、增量更新与 SQLite 元数据预过滤。ColGREP 基于其构建，面向终端与编码 agent 提供语义代码搜索，检索结合正则过滤与语义排序，全部本地运行，代码不离开机器；`--agent` 模式由 2B 本地搜索模型反复调用 colgrep 并返回精确代码行。单 Rust 二进制，无服务器依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- ColGREP 正则过滤+语义排序，本地单二进制运行
-- Agent 模式：本地 2B 搜索模型调用 colgrep 并返回精确代码行
-- NextPlaid 内存映射索引、量化压缩、增量更新与元数据预过滤
-- 支持 Claude Code/OpenCode/Codex/Copilot/Hermes 五种 agent 集成
+- 多向量检索：每文档约 300 个 128 维嵌入，MaxSim 查询，配合量化与内存映射索引
+- ColGREP 单 Rust 二进制，本地运行，正则过滤结合语义排序
+- agent 模式：本地 2B 搜索模型探索代码库并返回回答问题的精确代码行
+- 提供 Claude Code、Codex、GitHub Copilot 等 8 种编码 agent 集成
 
 ## 适用场景
 
-- 在终端对本地代码库做语义搜索
-- 让编码 agent 复用 colgrep 检索而不消耗主模型上下文
-- 自托管多向量检索 API 服务文档/文本检索
+- 在终端里对代码库做语义搜索，结合正则精确定位代码
+- 让编码 agent 把搜索委托给本地模型，节省主模型上下文
+- 自建多向量文本检索服务（REST API + Python 客户端/CLI）
+- 离线环境下检索代码，代码不出本机
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L14: Semantic code search for your terminal and your coding agents. Searches combine regex filtering with semantic ranki
-> L129: A local-first multi-vector database with a REST API. It's what powers ColGREP under the hood, but it's a general-p
-> L131: - **Built-in encoding.** Pass text, get results. Ships with ONNX Runtime for ColBERT models, no external inference
+> L2:  NextPlaid is a multi-vector search engine. ColGREP is semantic code search, built on it.
+> L132: A local-first multi-vector database with a REST API. It's what powers ColGREP under the hood, but it's a general-p
+> L96: **Agent mode.** Your coding agent (Claude, GPT, Gemini, …) can call `colgrep` itself, or hand the whole question to
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3531a28ce660` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1bfb04f2ebb9` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 205 · PowerShell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/sre-agent) · 组织维护
 
-**Azure SRE Agent 的官方资源中心：事件诊断运维助手**
+**Azure SRE Agent 官方资源中心：问题反馈、实验与文档入口**
 
-该仓库是 Azure SRE Agent 的官方社区资源中心，本身不含安装代码，提供问题反馈入口、文档/博客/视频链接索引、Hands-on Lab 实验环境（labs/ 目录）与官方插件仓库链接。产品本体为运行在 Azure 上的 AI 可靠性助手，可自动调查生产事件、执行修复流程、集成 Azure Monitor/GitHub/Dynatrace 等连接器，并提供 hooks 治理与插件市场机制。面向使用 Azure 的工程与运维团队，通过门户创建与管理 agent，按 active flow 计费。
+该仓库是 Azure SRE Agent 的官方社区资源中心，本身不提供可安装的源码或包，收录内容为：通过 GitHub Issues 反馈问题的入口、面向动手实验的 labs 文件夹（部署/破坏/修复应用）、以及策划的文档、视频、博客与社区链接。页面同时聚合 Microsoft Ignite 2026 与 Build 2026 的会议录像、GA 发布说明、计费模式更新（基于 token 的 Active Flow 计费）及 Terraform Provider、官方插件仓库等外部资源链接。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 官方资源中心：文档、博客、视频、Labs 的索引入口
-- 自动调查生产事件并执行修复，支持 Azure Monitor/Log Analytics/App Insights 连接器
-- 提供 hooks 治理机制（stop/PostToolUse/global hooks）与私有插件市场
-- 多租户场景支持 Azure Lighthouse 委托管理
+- 提供 labs 文件夹内的动手实验与示例环境
+- 通过 GitHub Issues 收集 bug、功能请求与反馈
+- 聚合官方文档、门户、定价、博客、视频等 aka.ms 链接
+- 列出官方插件仓库与 Terraform Provider 入口
 
 ## 适用场景
 
-- 自动调查与缓解 Azure 生产环境告警事件
-- 在 Teams 中协作处理运维工单以缩短 MTTR
-- 跨多个订阅/租户集中监控管理资源
-- 通过 labs 环境演练部署、故障与修复流程
+- 搭建实验环境，练习用 SRE Agent 部署、破坏并修复应用
+- 为 Azure SRE Agent 提交 bug 和功能反馈
+- 查找 SRE Agent 的官方文档、定价与上手视频
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+ · 领域:云计算/运维可靠性
 
 ## 证据(README 行号)
 
-> L3: This repository is the official community hub for Azure SRE Agent. Here you'll find:
-> L11: Meet your AI teammate for cloud operations: investigate incidents, reduce operational toil, and move from reactive 
+> L1: # Azure SRE Agent — Resources
+> L7: - **🧪 Labs** — Hands-on labs and sample environments to deploy, break, and fix apps with Azure SRE Agent (see the `l
 > L104: |Portal (Create & Manage Agents)|<https://aka.ms/sreagent>|
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `eedd03f3d66e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `88c5fc80ee02` · [字段定义](../../DATASET.md)*

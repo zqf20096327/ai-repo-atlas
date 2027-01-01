@@ -1,10 +1,10 @@
 # Quartermaster-Labs/Quartermaster
 
-⭐ 96 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermasterlabs.dev) · 组织维护
+⭐ 96 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermasterlabs.dev) · 个人维护
 
-**本地 GPU 多模型推理管理器：自动算参数并按需热切换**
+**家用 GPU 本地模型管理器：自动算参数并按需换载模型**
 
-在自有机器上运行 AI 模型的本地服务：读取 GGUF 文件头与剩余 VRAM，自动计算上下文长度、GPU 层数、KV cache 等启动参数，并按请求加载/卸载模型，将所有模型置于一个兼容 OpenAI 与 Anthropic 的 API 之后。模型由 llama.cpp、stable-diffusion.cpp、whisper.cpp、vLLM 等引擎执行。内置家庭聊天应用（文本、图像、视频、语音、音乐、3D、转写）。以安装包、Docker 镜像或源码构建提供，MIT 许可，无遥测。
+在自有电脑上运行 AI 模型的本地程序：扫描模型文件夹并读取 GGUF 架构信息，按空闲 VRAM 计算上下文长度、GPU 层数、KV cache 等启动参数，按请求自动加载与卸载模型，并在所有模型前提供统一的 OpenAI 与 Anthropic 兼容 API。附带多人账户的家庭聊天应用（网页搜索、图像、视频、语音、音乐、转写）、应用生成功能与多机互联；支持 Windows/Linux/macOS 与 NVIDIA/AMD/Intel GPU，MIT 许可，无遥测。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 读取 GGUF 头与可用 VRAM，自动计算启动参数并允许覆盖
-- OpenAI 与 Anthropic 兼容 API，按请求热切换模型并持久化 KV cache
-- 自动下载适配引擎，多 GPU 合并为一个显存预算
-- 内置多用户聊天应用覆盖文本/图像/视频/语音/音乐/3D
+- 读取 GGUF 架构自动计算 VRAM/RAM 分配与启动参数，加载前可视化预览
+- OpenAI 与 Anthropic 兼容 API 统一暴露全部本地模型，按需加载与卸载
+- KV cache 落盘使模型切换后长对话可快速恢复
+- 家庭聊天应用含图像/视频/语音/音乐/3D/转写等多种模型房间
 
 ## 适用场景
 
-- 在同一台 GPU 机器上管理多种类型模型的加载与切换
-- 给 Open WebUI、Cline、Claude Code 等客户端统一提供本地 API
-- 家庭成员通过各自的登录使用本地聊天、画图与语音功能
+- 在一台 GPU 电脑上统一管理全家使用的本地模型
+- 把本地模型接入 Open WebUI、Cline、Claude Code 等已有工具
+- 无 GPU 的笔记本调用家中台式机上的模型
+- 无头服务器上通过终端或 SSH 管理模型服务
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` `图像生成` `语音识别` · 领域:对话与助手
+`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L23: Quartermaster runs AI models on your own computer. Point it at your models folder: it works out what
-> L27: - **For your tools:** one OpenAI- and Anthropic-compatible API in front of every model you have.
-> L31: It is one program and one config file. The models themselves run in the engines you already know
+> L26: Quartermaster runs AI models on your own computer. Point it at your models folder: it works out what
+> L30: - **For your tools:** one OpenAI- and Anthropic-compatible API in front of every model you have.
+> L37: (llama.cpp, stable-diffusion.cpp, whisper.cpp, audio.cpp, Strata, vLLM, or any server that speaks
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5ceb78ff7984` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bcffeb3401df` · [字段定义](../../DATASET.md)*

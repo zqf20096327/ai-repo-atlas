@@ -2,9 +2,9 @@
 
 ⭐ 348 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护 · 中文 README
 
-**面向开发者的 Jev/System One 生态证据分级索引清单**
+**TypeSafe System One/Jev 生态的证据分级项目索引清单**
 
-一个自动重建的 Awesome 清单，收录 Jev（TypeSafe AI 的 System One 模型）生态项目：官方 SDK、社区客户端/适配器、MCP 工具、Agent 工具与应用。每两小时由仓库内流水线重新采集与核验，当前收录 807 条、覆盖 25 种实现语言，页面提供 20 种语言版本。核心机制是证据分级（official/observed/inferred/unverified），条目附星数、更新时间与标签，并按类别给出 Picks 排名。
+每 2 小时由本仓库流水线自动重建的 Jev 生态索引，收录 798 个条目、覆盖 26 种实现语言、20 种界面语言。条目按四级证据等级（official/observed/inferred/unverified）分级，便于按验证程度过滤；含官方 SDK、社区客户端、评测基准、开源复现等分类，每类按证据等级与 star 数给出精选位。MIT 许可，数字与时间戳来自数据源而非手写快照。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每两小时自动重建的实时索引，807 条条目、25 种实现语言
-- 四档证据分级：official/observed/inferred/unverified，可按核实程度过滤
-- 20 种语言的多语言页面
-- 按类别给出 Picks 排名，每次更新重算
+- 每 2 小时自动重建，798 条目、26 种实现语言
+- 四级证据分级：official/observed/inferred/unverified
+- 20 种界面语言本地化
+- 每类目按证据等级与 star 重算精选位
 
 ## 适用场景
 
-- 查找接入 Jev/System One 模型的官方与社区 SDK
-- 按证据等级筛选可核验的生态项目
-- 跟踪 Jev 生态新收录工具与开源复现
+- 查找接入 TypeSafe System One/Jev 的 SDK 与工具
+- 按证据等级过滤、评估 Jev 生态项目的可信收录
+- 跟踪 Jev 生态新增项目与每日热门收录
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  The evidence-graded Jev index that rebuilds itself every two hours.
-> L81: Most lists in this space assert inclusion. This one says how much it actually verified, then lets you filter accord
-> L87: |`inferred`|Matched on an ambiguous signal plus corroborating vocabulary, but not yet read line by line.|
+> L20:  Every entry below was collected, filtered and re-checked by the pipeline in this repository. Numbers and timestamp
+> L79: ## How entries are graded
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8098605fdbaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7a14c5f55bdc` · [字段定义](../../DATASET.md)*

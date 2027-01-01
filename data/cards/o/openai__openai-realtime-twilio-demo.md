@@ -2,9 +2,9 @@
 
 ⭐ 539 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/openai/openai-realtime-twilio-demo) · 组织维护
 
-**把 OpenAI 实时语音 API 接入 Twilio 电话的示例应用**
+**用 OpenAI Realtime API 与 Twilio 构建语音通话助手**
 
-OpenAI 官方提供的快速入门示例，展示如何将 Twilio 电话通话桥接到 Realtime API：Twilio 通过 TwiML webhook 发起双向音频流，Express 后端在通话与 gpt-realtime-2.1 的 Realtime WebSocket 之间转发 8 kHz G.711 μ-law 音频，Next.js 前端提供通话配置与转录面板。支持服务器端语音活动检测与打断、函数调用工具、离线模拟器（无需电话/账号/密钥）与 Playwright CI 测试。限制：单通话单操作员，实时通话需 ngrok 隧道与付费服务。
+官方示例项目，演示将 Twilio 电话呼入经 WebSocket 桥接到 gpt-realtime-2.1 实时语音模型：双向转发 8 kHz G.711 μ-law 音频，服务端语音活动检测驱动打断与转录（gpt-transcribe），支持函数调用（含 get_weather_from_coordo 后端工具）。含两个 npm 包：websocket-server 桥接器与 Next.js webapp 配置/转录面板。提供无需 API key 的离线模拟器与 Playwright CI 测试；真实通话需 Twilio 账号、ngrok 隧道与付费服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenAI 官方提供的快速入门示例，展示如何将 Twilio 电话通话�
 
 ## 能力要点
 
-- Twilio↔Realtime API 双向 G.711 μ-law 音频桥接
-- 服务器端语音活动检测与打断播放
-- 函数调用工具（含天气工具与面板手动回复）
-- 离线模拟器无需电话、账号、麦克风或 API key
+- Twilio 音频流与 Realtime WebSocket 的双向桥接（G.711 μ-law，8 kHz）
+- 服务端 VAD 打断与 gpt-transcribe 实时转录
+- 离线模拟器：无电话/账号/麦克风/API key 即可验证事件处理
+- 函数调用支持自动后端工具与手动面板回复
 
 ## 适用场景
 
-- 构建接听电话的 AI 语音助手原型
-- 本地离线验证实时音频桥接与事件处理逻辑
-- 学习 Twilio 双向媒体流与 Realtime WebSocket 的对接方式
+- 搭建接听电话并语音对话的 AI 助手原型
+- 在本地离线环境验证实时语音事件处理逻辑
+- 学习 Twilio Media Streams 与 OpenAI Realtime API 的对接方式
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ OpenAI 官方提供的快速入门示例，展示如何将 Twilio 电话通话�
 ## 证据(README 行号)
 
 > L3: Combine OpenAI's Realtime API and Twilio's phone calling capability to build an AI calling assistant.
-> L45: The demo connects Twilio to `gpt-realtime-2.1` over a Realtime WebSocket. It forwards 8 kHz mono G.711 μ-law audio 
-> L49: 1. `webapp`: NextJS app to serve as a frontend for call configuration and transcripts
+> L51: The demo connects Twilio to `gpt-realtime-2.1` over a Realtime WebSocket. It forwards 8 kHz mono G.711 μ-law audio 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7556f5c108d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ff99b194ce61` · [字段定义](../../DATASET.md)*

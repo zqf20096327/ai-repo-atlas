@@ -2,9 +2,9 @@
 
 ⭐ 439 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dialectmaterial/extensa) · [官网](https://extensa.run) · 个人维护
 
-**8GB 显卡本地运行 35B 模型的 AI 编码推理栈**
+**本地运行 Qwen/Mistral 模型的 AI 编码栈：引擎+LoRA+草稿器**
 
-面向本地编码场景的推理栈，由三个组件构成：C++/CUDA 原生推理引擎（直接加载 Hugging Face 权重、提供 OpenAI/Anthropic/Gemini 兼容 API）、45 MiB 编码 LoRA 适配器、量化感知的投机草稿模型。针对 Qwen4-35B-A3B，可在 8 GB VRAM 笔记本 GPU 至 32 GB 工作站运行，提供 131K 上下文。提供 Linux 预编译二进制安装脚本与源码编译路径，并用 `extensa setup` 写入 pi、codex、claude-code 等 agent 的配置。
+Extensa 是一套本地 AI 编码栈，由三部分组成：原生 C++/CUDA 推理引擎（直接加载 Hugging Face safetensors 原始权重）、45 MiB 从零训练的编码 LoRA 适配器、量化感知的投机草稿器。引擎在本地提供 OpenAI、Anthropic、Gemini 格式的 API 服务，附 `extensa setup` 命令为 Claude Code、Codex CLI、OpenCode 等客户端写入配置。提供 Linux/Windows 预编译双模型二进制，亦可从源码构建以支持更老或数据中心 GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- C++/CUDA 引擎直接读取 Hugging Face 原始权重，无需转换
-- 提供 OpenAI、Anthropic、Gemini 兼容的本地 API 端点
-- 投机草稿器经无损验证，8 GB 笔记本解码速度提升 2.73×
-- 一键写入 pi/codex/claude-code/opencode 等 agent 配置
+- 原生 C++/CUDA 引擎直接读取原始 Hugging Face safetensors，无需转换
+- 提供 OpenAI / Anthropic / Gemini 兼容 API 与 `extensa setup` 客户端配置写入
+- 45 MiB 编码 LoRA 与投机草稿器组合，README 附双 GPU 基准与复现脚本
+- 支持 sm_61–sm_121a 架构、8 GB 显存起步，可选 Vulkan 后端
 
 ## 适用场景
 
-- 在 8 GB 显存的笔记本 GPU 上本地运行 35B 模型供编码 agent 调用
-- 为 Codex CLI、Claude Code 等编码 agent 提供本地推理后端
-- 在无网络环境下自托管 OpenAI/Anthropic 兼容 API
+- 在本地 GPU 上运行 Qwen4-35B-A3B 服务编码代理会话
+- 为 Claude Code / Codex CLI 等客户端接入本地模型端点
+- 在 8 GB 显存笔记本上以量化 KV 与草稿器加速解码
 
 ## 场景标签
 
-`推理引擎` `微调` `模型量化` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L16: **Extensa** is a local AI coding stack for **Qwen4-35B-A3B** — engine, coding LoRA, and speculative drafter built t
-> L20: - **01 · Extensa Engine** — Native C++/CUDA runtime that loads raw Hugging Face weights directly with no conversion
-> L37: Serves on `http://127.0.0.1:8087` (`qwen4-35b-a3b`) one request at a time. Connect Pi, Oh My Pi, Codex CLI, or Open
+> L18: **Extensa** is a local AI coding stack for **Qwen4-35B-A3B** and **Mistral 5 / NemoChonk-Nano-95B-A7B**: native C++
+> L22: - **01 · Extensa Engine:** Native C++/CUDA runtime that loads raw Hugging Face weights directly with no conversion.
+> L39: Serves on `http://127.0.0.1:8087` (`qwen4-35b-a3b`) one request at a time. Connect OpenCode, Oh My Pi, Codex CLI, o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `04520920666a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f143c78f415c` · [字段定义](../../DATASET.md)*

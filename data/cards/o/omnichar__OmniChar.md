@@ -1,10 +1,10 @@
 # omnichar/OmniChar
 
-⭐ 642 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 个人维护
+⭐ 642 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 组织维护
 
-**给图像/视频创作者的角色一致性 LoRA 训练与生成工作台**
+**角色 LoRA/LoKr 训练与生成工作室：一次构建角色多模型复用**
 
-以 Python 包与源码方式提供的本地 Web UI：内置 LoRA 训练器，支持对 9 个图像与视频扩散模型做角色训练与生成，将角色（脸、身体、服装、声音）打包为可携带的 .char 文件，并在 ComfyUI/SwarmUI 中读取同一文件；自动打标用 Florence-2 或 BLIP，快照对比与连续性打分用于挑选训练步数。支持无 GPU 时使用 Omnichar Cloud 云训练，并提供 MCP server 让 Claude 调用角色。安装需 Python 3.11+，NVIDIA/AMD/Apple Silicon/CPU 各有支持状态差异。
+以 Python 包形式提供的 Web 工作室，内置 LoRA 与 LoKr 训练器，支持 9 个图像与视频模型的训练与生成，并覆盖 Krea 2、Ideogram 4.6、MOSS-Image 的全量微调。核心机制是把面部、身体、服装与语音打包进一个可移植的 .char 文件，ComfyUI 与 SwarmUI 节点读取同一文件，每个生成结果附 0-100 的连续性评分。自动打标用 Florence-2 或 BLIP；无 GPU 时可用 Omnichar Cloud，并提供 MCP server。硬件表标注部分平台为未验证状态。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 内置 LoRA 训练器，覆盖 9 个图像与视频模型及部分全量微调
-- .char 单文件保存角色参考与身份指纹，ComfyUI/SwarmUI 共用
-- 自动打标（Florence-2/BLIP）、快照并排评分与连续性分数
-- 提供云端训练入口与 MCP server 接入 Claude
+- 内置 LoRA/LoKr 训练器，覆盖 9 个图像与视频模型，含全量微调支持
+- 一个 .char 文件打包角色要素，ComfyUI/SwarmUI 节点读取同一文件
+- 每个生成结果附连续性评分，视频含声音
+- 安装脚本按 GPU compute capability 自动选择匹配的 CUDA PyTorch 构建
 
 ## 适用场景
 
-- 在自己的 GPU 上为 FLUX/Qwen-Image 等模型训练角色 LoRA
-- 在 ComfyUI 工作流中复用同一角色做多镜头生成
-- 训练带声音的视频角色并追踪连续性漂移
-- 无本地 GPU 时改用云端训练角色
+- 用一两张照片训练角色 LoRA，在多个模型间保持人物一致
+- 在 ComfyUI 工作流中复用本地构建的角色文件
+- 无 GPU 时通过云端训练角色 LoRA
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: **Train character LoRAs and LoKrs across models, packaged as one .char.**
 > L28: - **LoRA training** on 9 models, image & video. Ideogram 4.6 trains on a 6GB card.
-> L30: - **Characters:** one `.char` file holds the face, body, clothes & voice, & every take gets a continuity score.
-> L34: - **ComfyUI & SwarmUI** read the same `.char`.
+> L36: - **Omnichar Cloud** trains without a GPU, & an MCP server lets Claude drive your characters.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `59d7b4313e77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9b8a1dc4c802` · [字段定义](../../DATASET.md)*

@@ -4,13 +4,13 @@
 
 **本地优先的个人 AI 助理工作台与自主任务系统**
 
-基于 Tauri 2 + Rust 的桌面应用，将本地文件夹作为 Agent 工作区，支持定时/周期/Cron 任务与本地命令检测——命中变化才唤醒 AI，平时零 Token 空转。内置 Claude Agent SDK、DeepSeek Harness、托管 Codex，并可直连本机 Claude Code/Codex/Antigravity CLI，切换引擎时一键接续上下文。通过 Channel 接入 Telegram、钉钉、飞书、企业微信等 IM，AgentNet 支持同账号多设备端到端加密组网。安装包双击即用，数据保存在本地；AgentNet 与 Space 云服务额度以应用内说明为准。
+基于 Tauri 2 + Rust 的桌面应用，面向日常事务的 AI 助理工作台：Task 定时任务配合本地命令检测，仅命中变化时唤醒 AI，平时不消耗模型额度；支持多 Harness 切换（Claude Agent SDK、DeepSeek Harness、托管 Codex 及本机 Claude Code/Codex/Antigravity CLI）并一键接续会话上下文；通过 Channel 接入 Telegram、钉钉、飞书、企业微信等 IM 共用主对话；AgentNet 支持同账号多设备端到端加密组网。数据与记忆以本地文件保存，客户端 Apache-2.0 开源，模型订阅与 AgentNet/Space 服务按对应规则计费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 本地命令条件检测：仅命中变化时唤醒 AI，平时零 Token 消耗
-- 多 Harness 统一工作台：Claude Agent SDK、DeepSeek Harness、托管 Codex 及本机 CLI 一键切换接续
-- Channel 接入 Telegram/钉钉/飞书/企业微信等，手机与桌面共用主对话
-- AgentNet 同账号多设备端到端加密组网，附离线语音转写的 Record 记录
+- Task + 本地命令检测：命中变化才唤醒 AI，平时零 Token 消耗
+- 多 Harness 工作台：Claude/Codex/Antigravity/DeepSeek 间切换并接续上下文
+- Channel 接入 Telegram、钉钉、飞书、企业微信等，手机与桌面共用主对话
+- AgentNet 同账号多设备端到端加密组网，纯文本本地长期记忆
 
 ## 适用场景
 
-- 持续盯网页、目录或服务，命中变化才让 AI 分析推送
-- 桌面做研究写作，出门用手机 IM 接着指挥同一任务
-- 在 Claude/Codex/Antigravity/DeepSeek 间切换写代码且不丢上下文
-- 把家里和公司多台电脑串成个人执行集群
+- 持续盯网页、目录或服务，只在有变化时让 AI 分析
+- 桌面做研究写作，出门用手机 IM 继续推进同一条对话
+- 多引擎写代码，避免被单一订阅锁死
+- 把家里和公司的多台电脑串成个人执行集群
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` `Agent 框架` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `735fc34012ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7b2f22ad4ad8` · [字段定义](../../DATASET.md)*

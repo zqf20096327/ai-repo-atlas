@@ -2,9 +2,9 @@
 
 ⭐ 148 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/KazKozDev/book-translator) · 个人维护
 
-**本地整书 AI 翻译应用：用 Ollama 把 EPUB/PDF/DOCX 译成完整书**
+**用本地 LLM 翻译整本书的开源桌面应用**
 
-基于 Ollama 的开源图书翻译 Web 应用：上传 TXT/EPUB/PDF/DOCX，先用 GLiNER 与 BGE-M3 从全书构建术语表，再按约 1200 字符分块翻译，精炼模型提出局部修改并由独立校验模型核对后落稿，最后在对照审校台导出 TXT/PDF/EPUB。支持本地模型或 Ollama Cloud，数据存于本地 SQLite；限制包括 PDF 不保留版式、整书需 10–15 小时且需配置多种角色的模型。通过 git clone 与启动脚本安装，需 Python 3.10+ 与 Ollama。
+Tolmach 是一个本地运行的 AI 图书翻译应用：用户上传 TXT/EPUB/PDF/DOCX，先扫描全书生成术语表供人工批准，再分块翻译并保持角色名与术语一致；润色模型的每处编辑由独立校验器对照原文检查。通过浏览器界面（Flask，localhost:5001）逐段审阅三栏对照文本，导出 TXT/PDF/EPUB。依赖同机 Ollama 与 Python 3.10+，全书本地翻译需 10–15 小时， scanned PDF 需先 OCR。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 全书级术语表（exact/inflectable/preferred 规则）跨章节保持人名地名一致
-- 精炼-校验双模型流程：每处局部修改先与原文核对再应用
-- 来源/初稿/终稿三栏对照审校台，支持暂停恢复与任务归档
-- 确定性质检（数字变更、术语违规、回译 chrF、LaBSE、COMET-Kiwi 可选）
+- 全书扫描生成术语表，跨章节锁定人名、地名与术语
+- 润色编辑经独立校验器对照原文检查，拒绝漏译或删段
+- 源文、初稿、可编辑终稿三栏对照审阅界面
+- 本地 Ollama 模型运行，文本保留在本机（可选 Ollama Cloud）
 
 ## 适用场景
 
-- 把整本外文小说离线翻译成母语并导出 EPUB
-- 翻译时锁住人名、地名与术语保持全书一致
-- 对敏感书稿在本地模型上完成翻译，不外发文本
+- 把英文小说整本翻译成其他语言并保持人名一致
+- 手稿隐私敏感、希望文本不出本机的译者
+- 翻译后逐段对照原文审阅并人工修改
 
 ## 场景标签
 
- · 领域:翻译/电子书工具
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4:  Open-source AI book translator powered by Ollama, with local models or Ollama Cloud.
-> L51: Upload → Prepare → Start → Continue → Review → Download
-> L63: Then open the **Review desk**: source, first draft, and editable final text side by side. Export to **TXT, PDF, or 
+> L48: Upload → Prepare → Start → Continue → Review → Download
+> L88: - **Local models** keep the book on your computer. **Ollama Cloud models** (the `-cloud` ones) send text to Ollama'
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `0644ea2a0c42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a8c34a5336a7` · [字段定义](../../DATASET.md)*

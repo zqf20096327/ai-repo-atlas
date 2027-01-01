@@ -1,10 +1,10 @@
 # Hsu1023/DuQuant
 
-⭐ 192 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Hsu1023/DuQuant) · [官网](https://arxiv.org/abs/2406.01721) · 组织维护
+⭐ 192 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Hsu1023/DuQuant) · [官网](https://arxiv.org/abs/2406.01721) · 个人维护
 
-**面向研究者的 LLM 4-bit 权重-激活量化代码库**
+**LLM 4-bit 权重-激活量化的研究工具：双重变换消除离群值**
 
-NeurIPS 2024 Oral 论文 DuQuant 的官方实现，通过旋转与置换双重变换消除 LLM 中的激活离群值，执行 W4A4/KV4 后训练量化。流程包含预处理（生成旋转矩阵与激活尺度）、量化（RTN/GPTQ、可选 LWC）与评估（PPL、zero-shot 任务、MMLU、MT-Bench）。提供 Ada/Ampere/Hopper 三个 CUDA INT4 推理后端。安装需 conda 环境、git clone 与 pip 安装 requirements.txt；量化模型支持 LLaMA 1/2/3、Vicuna、Mistral 系列。
+NeurIPS 2024 Oral 论文 DuQuant 的官方代码库，用旋转变换与置换变换消除 LLM 中的大量与普通离群值，实现 W4A4（含 KV4）后训练量化。提供预处理、量化（RTN/GPTQ/LWC）与评测流程，并实现 Ada/ Ampere/Hopper 三个 INT4 CUDA 推理后端；另有 video-quantization 分支支持 MiniMax H3 与 Wan2.2 视频生成模型量化。安装需 conda 环境与 git clone 源码，打包解码需独立 Triton>=3.3.0 环境。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NeurIPS 2024 Oral 论文 DuQuant 的官方实现，通过旋转与置换双重�
 
 ## 能力要点
 
-- 旋转+置换双重变换消除 FFN down_proj 层离群值，输出量化模型
-- 提供 Ada/Ampere/Hopper 三个 INT4 CUDA 推理后端，自动选择
-- 支持 RTN/GPTQ 导出与 LWC 可学习权重裁剪训练
-- 评估覆盖 PPL、7 项 zero-shot 任务、MMLU 与 MT-Bench
+- 旋转+置换双重变换消除 down_proj 层大量离群值，支持 W4A4KV4
+- Ada（RTX 4090）、Ampere（A100/A40）、Hopper（GH200）三个 INT4 CUDA 推理后端自动选择
+- video-quantization 分支支持 MiniMax H3 与 Wan2.2-T2V-A14B 视频量化
+- 用 nanolize 重构代码库，保留 58 个 CLI 选项与 272 个公开接口名
 
 ## 适用场景
 
-- 把 LLaMA/Mistral 系列模型量化到 4 bit 并评估精度损失
-- 在 RTX 4090/A100/GH200 上跑打包 INT4 权重与 KV cache 推理
-- 复现论文的量化基线对比实验
+- 对 LLaMA/Qwen 等模型做 4-bit 权重-激活量化并评测 PPL 与零样本任务
+- 在 A100/A40/RTX 4090/GH200 上运行打包 INT4 推理
+- 对视频生成模型（Wan2.2/MiniMax H3）做 W4A4 量化
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`模型量化` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L24: - DuQuant proposes to use **Rotation transformation** and **Permutation transformation** to effectively eliminate b
-> L95: ## 🔧 Installation
-> L136: Currently, we support LLaMA series (LLaMA 1, 2 and 3), Vicuna series, and Mistral models.
+> L9: Welcome to the official code repository for "DuQuant: Distributing Outliers via Dual Transformation Makes Stronger Q
+> L28: - DuQuant proposes to use **Rotation transformation** and **Permutation transformation** to effectively eliminate b
+> L49: We implement an Ada (SM89) CUDA backend for DuQuant, including calibrated dual rotations and permutations, packed I
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `17e653a7b571` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f2ab4dfe5d7d` · [字段定义](../../DATASET.md)*

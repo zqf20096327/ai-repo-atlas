@@ -1,10 +1,10 @@
 # Enderfga/claw-orchestrator
 
-⭐ 682 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Enderfga/claw-orchestrator) · [官网](https://github.com/Enderfga/claw-orchestrator#readme) · 个人维护 · 中文 README
+⭐ 682 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Enderfga/claw-orchestrator) · [官网](https://github.com/Enderfga/claw-orchestrator#readme) · 个人维护
 
-**给开发者一个运行时统一调度多家编码 agent CLI**
+**统一运行时调度多家编码 Agent CLI 并以独立校验判定完成**
 
-一个以 npm 发布的编码 agent 编排运行时：把 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 及任意 ACP/A2A agent 作为持久会话纳入同一 API 之下，支持跨引擎委派、规划/执行分离、用量上限后的会话接力、预算封顶与逐轮成本/模型/token 记账。核心机制是运行时执行的验收契约——任务完成判定依赖 agent 本人未编写的检查，输出 verified/refuted/unverified。提供 CLI、MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK 多种接入方式。
+以单一运行时统一管理 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 等 CLI 与 ACP/A2A agent，将其作为持久会话挂在一个 API 后。提供跨引擎委派、计划与执行分离、用量限额自动切换引擎、群协作、每轮成本与模型台账，以及由运行时执行的验收契约——完成判定为 verified/refuted/unverified。要求 Node 22+ 且至少安装并登录一个引擎 CLI，通过 npm 全局安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 跨引擎 fan-out、council、委派与会话接力，多厂商 agent 在同一任务内协作
-- 运行时执行验收契约，判定 verified/refuted/unverified，agent 无法自写检查
-- maxBudgetUsd 预算封顶与逐轮 model/tokens/cost/CLI 版本账本
-- 崩溃可恢复的工作流检查点、resume/retry 与 goal 无人值守循环
+- 跨引擎 fan-out、群协作与会话在不同引擎间交接
+- 运行时执行 agent 不可编辑的验收契约与 holdout 检查
+- 每轮记录模型、token、成本与 CLI 版本，支持 maxBudgetUsd 预算上限
+- 提供 CLI、MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK
 
 ## 适用场景
 
-- 在同一任务里让一个模型规划、另一个引擎执行
-- 会话撞到用量上限时自动换引擎续跑
-- 给无法自证的任务结果加独立验收检查
-- 把编码 agent 以 MCP/ACP/A2A 形式接入编辑器与服务
+- 让一个模型规划、另一个引擎执行编码任务
+- 会话撞到用量上限时自动切到下一个引擎继续
+- 要求代码修改必须通过 agent 未编写的检查才算完成
+- 在编辑器（Zed/JetBrains/Neovim 等）中通过 ACP 使用多引擎编码 agent
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  A Unified Runtime for Coding Agent CLIs
 > L19: **Claw Orchestrator** runs Claude Code, Codex, Antigravity, Grok Build, Cursor, OpenCode, any
-> L82: subagents and Codex's parallel attempts stay within one vendor. Claw Orchestrator is a headless runtime underneath:
+> L21: as persistent sessions behind one API. Agents on different engines work together inside one task: an agent hands
+> L78: - 🔌 **Fits your tools**: a CLI, an MCP server, an ACP agent for editors, an A2A agent, an OpenAI-compatible endpoin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3e12fc5af20d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bc150e49fe06` · [字段定义](../../DATASET.md)*

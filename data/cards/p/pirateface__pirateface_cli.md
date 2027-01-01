@@ -2,9 +2,9 @@
 
 ⭐ 235 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
 
-**P2P 分享 Hugging Face 模型的 BitTorrent CLI 工具**
+**从 BitTorrent 种子网络下载 Hugging Face 模型的 CLI 工具**
 
-pirateface_cli 是一个命令行工具，通过 BitTorrent 协议从 Pirate Face 做种网络下载 Hugging Face 模型。提供 HF hook：transformers、diffusers 与 hf download 会从 swarm 拉取文件，文件经 Hugging Face SHA-256 校验后方可信任，模型不在 swarm 时回退到 Hugging Face 官方源。支持 magnet/infohash 下载、模型做种、torrent 构建工作器（含租约、断点续传、检查点机制）与 Smart Seeding 状态监控。需要 Python 3.12/3.13，Windows 需 VC++ Redistributable。
+pirateface_cli 是一个 Python CLI 工具，通过 BitTorrent 从 Pirate Face 种子网络下载 Hugging Face 模型。提供 pf download 命令写入 HF 缓存，支持 magnet/infohash 原始目标下载；作为 HF hook 安装后，transformers、diffusers、hf download 的下载改从 swarm 拉取，文件校验 Hugging Face SHA-256，不可用时回退到 HF 官方源。还提供 pf work/pf seed 等做种与造种命令，含租约、断点续传、JSON 事件监控等机制。需 Python 3.12/3.13。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ pirateface_cli 是一个命令行工具，通过 BitTorrent 协议从 Pirate Fac
 
 ## 能力要点
 
-- transformers/diffusers/hf download 自动改从 BitTorrent swarm 拉取模型
-- SHA-256 校验后信任文件，swarm 不可用时回退 Hugging Face
-- pf work/seed 支持 torrent 构建、做种与 JSON 事件监控
-- 断点续传与并发哈希（--hashing-threads）
+- pf download 将模型下载进 Hugging Face 缓存，支持 magnet 与 infohash 目标
+- HF hook：transformers/diffusers/hf download 经 swarm 拉取，SHA-256 校验并自动回退 HF 源
+- pf work 从 Xet 流式读取模型构建 torrent，支持断点续传与并发哈希
+- pf seed --status 输出本地做种节点与造种 worker 的 JSON 快照
 
 ## 适用场景
 
-- 通过 P2P 方式获取 Hugging Face 模型文件
-- 为模型分发网络做种以扩大 swarm 覆盖
-- 在不改动现有 HF 工作流的情况下接入 P2P 下载
+- 通过 P2P 网络下载 Hugging Face 上的模型权重
+- 运行本地做种节点为模型分发贡献带宽
+- 为大型分片模型批量造种并保持做种
 
 ## 场景标签
 
- · 领域:机器学习基础设施/模型分发
+ · 领域:模型分发/P2P 基础设施
 
 ## 证据(README 行号)
 
 > L3: Downloads HF models over BitTorrent from Pirate Face seeders.
 > L39: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
+> L44: pf download org/model      # download into the Hugging Face cache (--local-dir DIR for a folder)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `6eafee95107e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4da2e2148fa2` · [字段定义](../../DATASET.md)*

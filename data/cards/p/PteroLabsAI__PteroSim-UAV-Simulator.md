@@ -2,9 +2,9 @@
 
 ⭐ 168 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/PteroLabsAI/PteroSim-UAV-Simulator) · [官网](https://pterolabs.ai/) · 组织维护
 
-**面向无人机开发者的仿真平台，提供6自由度动力学与可编程API**
+**面向无人机开发测试研究的仿真平台，支持 PX4/ArduPilot SITL**
 
-PteroSim 是一个无人机（UAV）仿真平台，用于无人机开发、测试与研究。提供 6-DOF 飞行动力学（最高 10 倍实时）、风与湍流建模、PX4 与 ArduPilot 的 SITL 支持，传感器仿真覆盖 IMU、GPS、气压计、空速与相机。飞行器以 JSBSim XML 与 glTF 网格的松散文件夹形式发布，可在任意许可层级（含 Free）复制修改为自定义机型；通过 gRPC API 与 Python SDK 支持多机编排。软件为专有许可，发布版内置 JSBSim 与 FFmpeg 库。
+PteroSim 是一个 UAV 仿真平台，供无人机开发、测试与研究使用。提供 6-DOF 飞行动力学（基于 JSBSim）、PX4/ArduPilot/Betaflight SITL 支持、手柄/键盘手动飞行，传感器仿真覆盖 IMU、GPS、气压计、相机、深度相机等，并支持绳索、绞盘、抓手、网枪、降落伞等载荷。通过 gRPC API 和 Python SDK 可编程控制多机。机型以 JSBSim XML + glTF 文件夹形式发布，可自由复制修改。以安装包形式发布，专有软件，功能按 Free/Edu/Pro 许可分级。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ PteroSim 是一个无人机（UAV）仿真平台，用于无人机开发、测�
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,17 +20,17 @@ PteroSim 是一个无人机（UAV）仿真平台，用于无人机开发、测�
 
 ## 能力要点
 
-- PX4 与 ArduPilot SITL 原生支持
-- 飞行器以 JSBSim XML 文件夹形式松散发布，可复制修改自定义机型（Free 层级即可）
-- gRPC API 与 Python SDK（pip install pterosim）支持多无人机编排
-- 传感器仿真：IMU、GPS、气压计、空速、相机
+- 支持 PX4、ArduPilot、Betaflight 三种 SITL 仿真
+- gRPC API 与 Python SDK 可编程控制，支持多机（Edu/Pro）
+- 机型为松散发布的 JSBSim XML + glTF 文件夹，任意许可层可复制修改
+- 传感器仿真含 IMU/GPS/气压计/空速/相机/深度相机
 
 ## 适用场景
 
-- 在仿真环境中开发与测试 PX4/ArduPilot 固件的飞行行为
-- 通过 Python/gRPC API 编排多无人机仿真实验
-- 复制现有机型文件修改为自定义飞行器模型
-- 无人机研究中的传感器与风场扰动建模
+- 在仿真环境中开发调试 PX4/ArduPilot 固件
+- 用 Python SDK 编写脚本控制仿真中的多架无人机
+- 修改自带机型 XML 定义自己的飞行器
+- 进行风与湍流条件下的飞行研究（Edu/Pro）
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ PteroSim 是一个无人机（UAV）仿真平台，用于无人机开发、测�
 
 ## 证据(README 行号)
 
-> L32: PteroSim is a UAV simulation platform for drone development, testing, and research. Accurate 6-DOF flight dynamics,
-> L41: - Programmatic gRPC API for multi-drone orchestration
-> L100: PteroSim is proprietary software by PteroLabs AI.
+> L32: PteroSim is a UAV simulation platform for drone development, testing, and research.
+> L102: PteroSim is proprietary software by PteroLabs AI.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `0f0d7005f6db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2245cac041a8` · [字段定义](../../DATASET.md)*

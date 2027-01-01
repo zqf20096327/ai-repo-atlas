@@ -2,15 +2,15 @@
 
 ⭐ 461 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/guregodevo/memdoor) · [官网](https://memdoor.ai) · 个人维护
 
-**开源命令行编码代理：本地或云端模型执行读写码与工作流**
+**终端里的开源编码 agent 与工作流运行器，支持本地模型**
 
-Memdoor 是一个用 Go 编写、以单一二进制分发的编码代理与工作流运行器：代理可读取文件、编辑代码并运行检查；工作流以 YAML 定义步骤图，支持并行执行、检查通过判定、审批门、失败续跑，并可由手动、CI 或本地 cron 触发。模型接入支持 OpenRouter、Anthropic、OpenAI 等服务商 API key，或通过 memdoorllm/Ollama/llama.cpp/LM Studio 连接本地模型。内置十余个 GitHub Actions 工作流（PR 审查、测试编写、issue 分诊等），并提供 TUI、编辑器集成（ACP 协议）与脚本化 headless 模式。
+以单个 Go 二进制分发的编码 agent 与工作流运行器：agent 可读文件、编辑代码、运行检查；工作流用 YAML 定义步骤图，支持并行执行、检查通过判定、审批门、失败续跑、CI 与 cron 触发。接入方式包括 OpenRouter、Anthropic、OpenAI 等云提供商的 key，或通过 memdoorllm/Ollama/llama.cpp 等本地运行时免 key 运行。附带决策模型降低 token 消耗，内置十多个 GitHub Actions 工作流，提供 TUI、编辑器（ACP 协议）与脚本三种使用形态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Memdoor 是一个用 Go 编写、以单一二进制分发的编码代理与工�
 
 ## 能力要点
 
-- YAML 工作流：并行步骤、检查判定、审批门、失败续跑
-- 决策模型过滤读取以降低输入 token 消耗
-- 本地模型路径：memdoorllm（MLX/CUDA）或 Ollama/llama.cpp/LM Studio
-- 内置 14 个 GitHub Actions 工作流（pr-review、write-tests 等）
+- YAML 工作流：并行步骤、检查通过判定、审批门、失败续跑
+- /connect 支持云提供商与本地运行时（Ollama/llama.cpp/LM Studio/vLLM）免 key 运行
+- 内置 pr-triage、pr-review、security-review 等 GitHub Actions 工作流
+- 通过 ACP 协议被 Zed、JetBrains 原生托管，VS Code 经扩展接入
 
 ## 适用场景
 
-- 在终端让代理读代码、改代码、跑测试
-- 用 YAML 工作流编排可复现的多步骤编码任务
-- 在 GitHub Actions 中做 PR 审查与 issue 分诊
-- 无 API key 时用本地开源模型运行编码代理
+- 让 agent 修失败测试、审 diff、写测试并跑检查
+- 夜间 cron 自动处理仓库 issue 并开 PR
+- 在无 key 的本地机器上用开源权重模型跑编码任务
+- 在 CI 中对 pull request 做验证式审查
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Memdoor 是一个用 Go 编写、以单一二进制分发的编码代理与工�
 ## 证据(README 行号)
 
 > L24: Memdoor is a coding agent and workflow runner. Give the agent a task to read
-> L26: checked steps, parallel tasks and approval gates. Run it with a local model or
 > L85: |`/connect`|Add a provider: OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, Baseten, Groq, xAI, any OpenAI-compati
+> L26: checked steps, parallel tasks and approval gates. Run it with a local model or
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bf83784d4b84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a99aef477d39` · [字段定义](../../DATASET.md)*

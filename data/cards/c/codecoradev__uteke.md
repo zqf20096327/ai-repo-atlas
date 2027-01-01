@@ -2,9 +2,9 @@
 
 ⭐ 351 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/codecoradev/uteke) · [官网](https://uteke.app) · 组织维护
 
-**给 AI agent 提供本地长期记忆的 MCP 服务**
+**给 AI agent 提供本地运行的长期记忆（MCP）**
 
-单个 Rust 二进制实现的 agent 长期记忆存储：记忆以本地向量与 SQLite 全文检索融合排序，通过 MCP（stdio 或 HTTP）供 Claude Code、Cursor、Codex 等客户端共享同一记忆库，检索路径无 LLM 调用、纯 CPU 运行。README 给出 LongMemEval-S 基准的 recall@5 数字及原始输出供复算，并说明自托管与 Uteke Cloud 两种运行方式；首次运行需下载约 200 MB 嵌入模型。
+以单个 Rust 二进制形式提供的 agent 长期记忆服务，离线运行、无需 API key，首次运行下载约 200 MB 嵌入模型。通过 MCP（stdio 或 HTTP）供 Claude Code、Claude Desktop、Cursor、Codex 等客户端共享同一记忆库，检索路径为零 LLM 调用：本地向量与 SQLite 全文搜索经 RRF 融合排序，仅用 CPU。支持多 agent 共享 Rooms、时间点回溯、关系图与衰减，提供 self-host 与 Uteke Cloud 两种运行方式。检索在 LongMemEval-S 上自报 recall@5 98.2%，原始输出已提交可复算。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制、离线运行，检索路径 0 LLM token、纯 CPU
-- 向量 + FTS5 全文融合排序（RRF），本地嵌入模型下载一次
-- Rooms 多 agent 共享记忆，带作者归属与时间点回溯（--at）
-- 兼容任何 MCP 客户端，非 MCP agent 可走 CLI
+- 单二进制离线运行，检索路径零 LLM 调用、零 token 消耗
+- MCP 接入多种 agent 客户端，Rooms 实现多 agent 共享记忆与作者归属
+- 向量 + FTS5 全文经 RRF 融合检索，支持 --at 时间点回溯与墓碑拒绝值
+- LongMemEval-S 成绩附原始输出与复算脚本
 
 ## 适用场景
 
-- 让 Claude Code/Cursor/Codex 跨会话记住用户偏好与项目上下文
-- 多个 agent 共享同一份团队记忆并区分写入者
-- 数据不出本机的自托管记忆后端
+- 让 Claude Code / Cursor 等多个 agent 共享同一份长期记忆
+- 本地敏感数据不出机器的前提下保存 agent 会话记忆
+- 复算或验证 agent 记忆基准成绩
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L5:  Long-term memory for any AI agent.
 > L40: { "mcpServers": { "uteke": { "command": "uteke-mcp" } } }
 > L120: - **One memory, every agent.** Claude Code, Claude Desktop, Cursor, Codex, Hermes and any MCP client share the sam
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `8b3d059e900e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1c0f191e5aff` · [字段定义](../../DATASET.md)*

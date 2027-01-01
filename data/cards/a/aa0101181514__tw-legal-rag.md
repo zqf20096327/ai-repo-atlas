@@ -2,9 +2,9 @@
 
 ⭐ 408 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/aa0101181514/tw-legal-rag) · [官网](https://dr-legal.com.tw) · 个人维护 · 中文 README
 
-**台湾法律 MCP 服务器与 CLI：检索 2,296 万笔裁判与法条**
+**律师/研究者接入 AI 检索台湾裁判与法条**
 
-公开原始码命令列工具与托管 MCP 端点，连接 Dr.Legal 建置的台湾裁判语义检索服务，涵盖 2,296 万余笔裁判书、现行法规条文、行政函释与劳动裁决，支持自然语言语义检索、案号精确调卷、审级关联（case_history）与引用白名单。CLI 不呼叫 LLM，检索结果打包为 bundle 供用户自己的 AI 工具使用，并提供 bundle 层级的确定性引用检查。免费使用，连接时需登入 Dr.Legal 帐号。
+面向台湾法律场景的 MCP 服务器与命令行工具：后端为 Dr.Legal 建置的 2,297 万笔裁判语义检索服务，另涵盖现行法条、行政函释、劳动裁决与审级关联。AI 工具通过 MCP 端点（OAuth 登录、免 API key）直接调用六个检索工具；CLI 用 pip 安装，提供检索、打包 bundle 与引用白名单检查。本工具自身不调用任何 LLM、不生成法律意见，答案由用户自选的 AI 生成；使用需登录免费 Dr.Legal 账号。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP 端点可直接接入 Claude、ChatGPT、Gemini CLI、Copilot、Cursor 等工具
-- 2,296 万余笔裁判书的语义检索与案号精确调卷，附审级关联与废止标记
-- allowed_citations 引用白名单与 bundle 层级 citation check，针对捏造字号的引用防護
-- CLI 不呼叫 LLM，仅依赖 httpx/typer/rich
+- 语义检索 22,971,939 笔台湾裁判书，每日增量同步司法院公开资料
+- 附引用白名单 allowed_citations 与 bundle 层级 citation check，针对字号真实但见解捏造的幻觉形态
+- 判决随附 case_history 审级关联与废弃/撤销/驳回旗标
+- 提供 Remote MCP、REST/OAuth、CLI 与 Claude Code Skill 四种接入方式
 
 ## 适用场景
 
-- 为法律研究以自然语言检索相关判决与现行法条
-- 在 Claude/ChatGPT 等 AI 工具中接入台湾法律检索并核验引用
-- 引用前核验判决是否已被上级审废弃或函释是否已废止
+- 用自然语言查找概念相近但用词不同的台湾判决
+- 写法律意见前核验引用判决是否存在及是否已被上级审废弃
+- 把检索结果打包成 bundle 喂给自己常用的 AI 工具并做引用检查
 
 ## 场景标签
 
-`语义搜索` `科研工具` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: > **免費、免 API key，連接時登入Dr.Legal 帳號** 的台灣法律 MCP 伺服器：在 Claude、ChatGPT、Gemini CLI、Microsoft 365 Copilot、Codex、Cursor 加入
 > L45: does **not** generate legal advice, does **not** call any LLM, and does **not**
-> L208: - 本 CLI **不內建判決庫**，也不暴露後端模型權重、向量索引或檢索管線細節；
+> L52: 繁中：Taiwan Legal RAG CLI 是一個公開原始碼命令列工具,連接 Dr.Legal 法律偵探建置的 2,297 萬筆
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5aafdfe6eec0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e88fd47a4765` · [字段定义](../../DATASET.md)*

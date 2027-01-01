@@ -2,9 +2,9 @@
 
 ⭐ 117 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · [官网](https://yuzhiqiang1993.github.io/antigravity-studio/) · 个人维护 · 中文 README
 
-**为 Google Antigravity 四类客户端提供本地网关与 BYOK 模型接入的桌面应用**
+**Google Antigravity 的本地 BYOK 网关与悬浮 HUD 工具**
 
-本地运行的 Go 原生桌面网关，为 Antigravity App/IDE/CLI/VS Code 四类客户端提供 127.0.0.1 回环代理：将 OpenAI、Anthropic、Gemini、DeepSeek、Ollama 等 34 种预设模型接入原生模型选择器，切换模型不丢失上下文。附带 Composer HUD（配额/速度/上下文分解）、本地账户保险库（密码/TOTP/隔离浏览器配置）、可选多账户池调度、跨客户端会话搜索与用量统计。支持 Homebrew/GitHub Releases 安装，构建未经公证/签名，首次启动需手动处理系统警告。
+本地运行的 Go 桌面应用，为 Antigravity App/IDE/CLI/VS Code 四类客户端提供 BYOK 网关与 Composer HUD：接入 OpenAI/Anthropic/Gemini/DeepSeek/Ollama/vLLM 等 34 个预设模型通道，聊天中途切换模型不丢失上下文，提供配额显示、速度与上下文窗口分解、本地账号保险库与可选多账号池调度、跨客户端会话搜索与费用统计，100% 本地无中继服务器。提供 brew/安装包安装，支持 studioctl+MCP 让 AI 助手代为安装调试。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 34 种 BYOK 模型预设 + Custom，接入 Antigravity 原生模型选择器，中途切换不丢上下文
-- 本地 Account Vault：密码、实时 TOTP、按账户隔离的浏览器配置，可选多账户池调度
-- 纯 Go + MyGo 原生 UI（无 WebView2），Composer HUD 显示路由/配额/TTFT/TPS
-- 一键安装 studioctl CLI + SKILL.md / MCP，交由 AI 助手完成安装与调试
+- BYOK 接入 34 个模型预设（含本地 Ollama/LM Studio/vLLM），中途换模型不丢上下文
+- Composer HUD 显示路由、配额、TTFT/TPS 与上下文窗口分解
+- 本地账号保险库与多账号池调度（Failover/轮询等策略）
+- 纯 Go 原生桌面应用，10 种 UI 语言，100% 本地无中继
 
 ## 适用场景
 
-- 在 Antigravity 中使用自有 API key 或本地 Ollama 模型
-- 跨 Gemini 与 Claude 配额做多账户自动切换与调度
-- 追踪各客户端的用量、花费与缓存命中率
-- 用 AI 编码助手代为完成安装与配置
+- 在 Antigravity 中使用 DeepSeek/Ollama 等自有模型通道
+- 管理多个 Gemini/Claude 账号并自动在配额间调度切换
+- 查看各客户端的会话、缓存命中与开销统计
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Local desktop gateway and companion for Google Antigravity — App, IDE, CLI, and VS Code.**
+> L5: **Local BYOK Gateway & Composer HUD for Google Antigravity — App, IDE, CLI, and VS Code.**
 > L24: - **Bring your own models into native Antigravity (BYOK)** — Plug OpenAI, Anthropic, Gemini, Vertex AI (service acc
-> L51: |**AI Control Plane**|One-click install of `studioctl` CLI + `SKILL.md` (Antigravity, Claude Code, Codex, Cursor) o
+> L27: - **All four clients, cross-client analytics & AI self-setup** — Auto-detects Antigravity App, IDE, CLI, and the VS
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8bbe88e3829f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6dfaf8320c3e` · [字段定义](../../DATASET.md)*

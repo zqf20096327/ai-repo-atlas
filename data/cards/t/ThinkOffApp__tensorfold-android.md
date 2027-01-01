@@ -2,9 +2,9 @@
 
 ⭐ 176 · Java · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
 
-**离线安卓语音/文字聊天应用：模型在手机 GPU 上本地运行**
+**安卓离线语音/文本聊天：Qwen4-35B 在手机 GPU 上本地运行**
 
-Android 端离线聊天应用 LocalFrontier，内置四个模型（LFM3-1.7B 至 Qwen4-35B-A3B），语音识别、语音回复与文本生成全部在手机上运行，无服务器与云端调用。引擎 TensorFold 通过 Vulkan 在 GPU 上运行模型，MoE 层按 token 按需从存储读取专家权重，并用 draft head 做两级推理。要求 12 GB 以上内存与 Vulkan 1.2。提供 OpenAI 兼容本地 API、语音控制手机、Canvas、本地工具调用。应用 AGPL-3.0，引擎 Apache 2.0。
+面向 Android 用户的应用 LocalFrontier，提供完全离线的语音与文本聊天，内置四款模型（LFM3-1.7B 至 Qwen4-35B-A3B），通过 Vulkan 在手机 GPU 上推理，Fast 模式可在 Snapdragon NPU 上读取提示词。附 Dreamworld 绘本生成（故事/图像/声音/朗读模型均在手机上运行）、Remote 语音控制手机、OpenAI 兼容 API（Connect/Server 模式）供其他应用与设备调用。要求 12 GB 以上内存与 Vulkan 1.2；APK 约 47 GB（Qwen4）。应用 AGPL-3.0，引擎 Apache 2.0。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ Android 端离线聊天应用 LocalFrontier，内置四个模型（LFM3-1.7B 至
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四个模型全部在手机 GPU（Vulkan 1.2）上离线运行，最大 Qwen4-35B-A3B 约 47 GB
-- MoE 专家按需从存储流式读取，配合 draft head 单次 GPU 产出两 token
-- 对外提供 OpenAI 兼容 API（本机 Connect / 局域网 Server mode）
-- 语音控制手机（control 版 APK）、本地工具调用与 Canvas 页面运行
+- 四款模型可切换，Qwen4-35B-A3B 全程在手机 GPU 上运行
+- Dreamworld 在手机端生成六页绘本（故事+图像+声音+朗读）
+- OpenAI 兼容 API：Connect（127.0.0.1:8765/v1）与 Server 模式
+- Remote 控制版可通过语音操作手机其他应用
 
 ## 适用场景
 
-- 无网络环境下在手机上运行大模型对话
-- 把手机作为局域网内的私有模型服务器供其他设备调用
-- 语音指令操控手机应用与系统功能
-- 聊天中生成并运行 HTML 页面
+- 无网络环境下在手机上与本地大模型聊天
+- 把手机作为局域网内其他设备的私有模型服务器
+- 在手机上生成图文声音绘本
+- 语音指令控制手机应用操作
 
 ## 场景标签
 
-`语音识别` `聊天机器人` · 领域:对话与助手
+`聊天机器人` `语音 Agent` `图像生成` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  Offline voice and text chat on Android. Choose from four AI models, up to Qwen4-35B, all running on the phone
-> L129: No server and no cloud calls: the language models, speech recognition and spoken replies all run on the phone.
+> L190: The language models, speech recognition and spoken replies all run on the phone, without a server. Web search, con
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2ba2445e55b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ff0b6cef84e6` · [字段定义](../../DATASET.md)*

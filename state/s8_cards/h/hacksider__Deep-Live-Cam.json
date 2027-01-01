@@ -1,1 +1,78 @@
-{"fn": "hacksider/Deep-Live-Cam", "sha": "0d647e51d550", "source": "readme", "identity": {"one_liner": "单张图片实现实时换脸与一键视频 deepfake 的桌面工具", "review": "基于 Python 的实时换脸工具：用户选择一张源人脸图片后，可对图像/视频执行换脸导出，或在 Webcam 模式下通过 OBS 等工具实时直播换脸。功能包括额头/嘴部遮罩保留原始表情、多人 Face Mapping 同时使用不同人脸。运行依赖 Python、pip、git、ffmpeg，需手动下载 gfpgan 与 inswagger ONNX 模型（约 300MB）；可选 CUDA、CoreML、DirectML、OpenVINO 执行提供者加速。内置内容检查阻止处理不当媒体，另有付费 Ultimate 预编译版本。", "highlights": ["单张图片即可实时换脸与视频 deepfake", "支持 CUDA/CoreML/DirectML/OpenVINO 四种 GPU 加速执行提供者", "Face Mapping 支持多主体同时使用不同人脸", "内置内容检查阻止处理裸露、血腥等不当媒体"], "use_cases": ["为视频内容替换人脸并导出成片", "直播时用 OBS 搭配实现实时换脸", "为动画角色设计制作换装/换脸素材"]}, "filters": {"ai_role": "ai-native", "license_risk": "viral", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "medium", "maturity": null}, "eval": {"target_user": "消费者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["deepfake", "实时换脸", "视频处理", "直播工具"], "domain": "图像/视频生成", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L3:  Real-time face swap and video deepfake with a single click and only a single image.", "L186: **Run:** If you don't have a GPU, you can run Deep-Live-Cam using `python run.py`. Note that initial execution will down", "L323: - Click \"Live\"."], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-31", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "hacksider/Deep-Live-Cam",
+ "sha": "0d647e51d550",
+ "source": "readme",
+ "identity": {
+  "one_liner": "单张图片实现实时换脸与一键视频 deepfake 的桌面工具",
+  "review": "基于 Python 的实时换脸工具：用户选择一张源人脸图片后，可对图像/视频执行换脸导出，或在 Webcam 模式下通过 OBS 等工具实时直播换脸。功能包括额头/嘴部遮罩保留原始表情、多人 Face Mapping 同时使用不同人脸。运行依赖 Python、pip、git、ffmpeg，需手动下载 gfpgan 与 inswagger ONNX 模型（约 300MB）；可选 CUDA、CoreML、DirectML、OpenVINO 执行提供者加速。内置内容检查阻止处理不当媒体，另有付费 Ultimate 预编译版本。",
+  "highlights": [
+   "单张图片即可实时换脸与视频 deepfake",
+   "支持 CUDA/CoreML/DirectML/OpenVINO 四种 GPU 加速执行提供者",
+   "Face Mapping 支持多主体同时使用不同人脸",
+   "内置内容检查阻止处理裸露、血腥等不当媒体"
+  ],
+  "use_cases": [
+   "为视频内容替换人脸并导出成片",
+   "直播时用 OBS 搭配实现实时换脸",
+   "为动画角色设计制作换装/换脸素材"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "viral",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "medium",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "消费者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "deepfake",
+   "实时换脸",
+   "视频处理",
+   "直播工具"
+  ],
+  "domain": "内容生成",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "image-generation",
+   "image-video-processing"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L3:  Real-time face swap and video deepfake with a single click and only a single image.",
+   "L186: **Run:** If you don't have a GPU, you can run Deep-Live-Cam using `python run.py`. Note that initial execution will down",
+   "L323: - Click \"Live\"."
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-31",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

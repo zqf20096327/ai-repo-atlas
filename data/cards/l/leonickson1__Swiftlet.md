@@ -2,9 +2,9 @@
 
 ⭐ 708 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/leonickson1/Swiftlet) · [官网](https://monishsoundarraj.com) · 个人维护
 
-**在 Apple 设备上低内存本地运行大型 Qwen MoE 模型的推理运行时**
+**在 Apple 设备低内存运行大型 Qwen MoE 模型的本地推理运行时**
 
-用 Swift 与 Metal 实现的 Qwen3-Next/Qwen3.5/3.6/Qwen4 MoE 混合模型家族本地运行时：仅将稠密核心常驻内存，路由专家权重打包进 .qpack 容器存放于 SSD，按需经 LRU 缓存流式读取，使 35B/80B 模型能在数 GiB 内存下解码。以 Swift 包、CLI、OpenAI 兼容 loopback 服务器和嵌入 SwiftletCore 的 iPhone 应用四种形式提供。仅覆盖该 Qwen 模型家族，需 Apple Silicon 与 macOS 14+/iOS 17+。
+用 Swift 与 Metal 实现的推理运行时，面向 Qwen3-Next/Qwen3.5/3.6/Qwen4 混合 MoE 模型家族。机制：仅将约 1.3 GB 的稠密核心常驻内存，路由专家权重重排为 .qpack 容器留在 SSD，按需经带 LRU 淘汰的专家缓存读取；75% 层用固定状态线性注意力，无增长 KV 缓存；前向全程用运行时编译的 Metal shader。提供 Swift 包、CLI、OpenAI 兼容回环服务器、Mac 聊天应用与 iPhone 应用五种使用方式。限制：仅支持 Apple Silicon、macOS 14+/iOS 17+，需要为模型容器预留 18–111 GB SSD 空间；180B 模型需源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 稠密核心常驻+专家权重 SSD 流式读取，35B 在 iPhone 上约 2.5 GB 内存运行
-- 专家打包为固定步长 blob，单次 pread 读取，LRU 缓存命中 83-92%
-- swiftlet-server 提供 OpenAI chat-completions 兼容接口
-- 逐层对照 mlx-lm 参考实现做正确性验证，输出与缓存开关无关
+- 稠密核心常驻 + SSD 专家流式读取，35B 模型约 3.5 GiB 内存运行，80B 约 3.6 GiB
+- 专家按 fixed-stride blob 重排，读取一次专家恰为一次 pread，无 mmap
+- 服务器实现 OpenAI chat-completions API，兼容任意 OpenAI 端点聊天 UI
+- 逐层对照 mlx-lm 参考实现验证正确性，输出位级一致
 
 ## 适用场景
 
-- 在低内存 Mac 或 iPhone 上本地对话 35B/80B Qwen 模型
-- 为 iOS 应用嵌入 SwiftletCore 提供本地流式聊天
-- 接任意 OpenAI 兼容聊天界面使用本地模型
+- 在 16 GB 内存 Mac 或 iPhone 上本地运行 35B 级 MoE 模型对话
+- 为本地模型起一个 OpenAI 兼容端点接入现有聊天界面
+- 把 SwiftletCore 嵌入自己的 macOS/iOS 应用实现流式生成
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L25: Swiftlet is a Swift + Metal runtime for the Qwen3-Next, Qwen3.5/3.6 and Qwen4
-> L217: 3. **The server.** `swiftlet-server` speaks the OpenAI chat-completions API
-> L161: Requirements: Apple Silicon, macOS 14+ or iOS 17+, and free SSD space for the
+> L228: 3. **The server.** `swiftlet-server` speaks the OpenAI chat-completions API
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0250b7fc6272` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b9afd4ef317b` · [字段定义](../../DATASET.md)*

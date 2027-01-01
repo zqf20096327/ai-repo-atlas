@@ -2,15 +2,15 @@
 
 ⭐ 231 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/off-grid-ai/OGAD) · [官网](getoffgridai.co/pro) · 个人维护
 
-**macOS/Windows/Linux 本地运行的私人 AI 助手，无云无账号**
+**本地优先的桌面 AI 运行时与工作室：在自有设备运行多模态开源模型**
 
-本地优先的桌面 AI 运行时与工作室，内置模型目录（支持任意 GGUF），推理全部在本机经自研引擎 OGAI-E 完成（聚合 llama.cpp、stable-diffusion.cpp、whisper.cpp、sherpa-onnx、Kokoro）。应用含三部分：聊天/图像生成/语音/RAG 项目的 studio、本地 OpenAI 兼容 API 网关（127.0.0.1:7878，可 headless 运行），以及付费 Pro 的屏幕感知、记忆、复盘与经审批执行层。Pro 为闭源私有包，需购买许可激活，一许可覆盖 5 台设备。
+Off Grid AI 是一个本地优先的桌面 AI 运行时+工作室，内置模型目录并可从 Hugging Face 获取任意 GGUF 模型，推理通过自带开源引擎 OGAI-E（整合 llama.cpp、stable-diffusion.cpp、whisper.cpp、sherpa-onnx、Kokoro）在本机完成。应用包含三部分：聊天/图像生成/语音/Artifacts/RAG 项目的工作室、无密钥的本地 OpenAI 兼容网关（可 headless 运行）、以及付费的 Pro 层（屏幕 OCR 记忆、会议转录、听写、剪贴板历史、审批式执行），Pro 为独立私有包、许可证经 Keygen 激活，许可覆盖 5 台设备。提供 macOS/Windows/Linux 安装包及源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地 OpenAI 兼容网关，覆盖 chat/图像/语音/embeddings 端点，支持 headless 运行
-- OGAI-E 引擎（MIT）聚合 llama.cpp/stable-diffusion.cpp/whisper.cpp/sherpa-onnx/Kokoro
-- Pro 层：屏幕 OCR→本地蒸馏记忆、本地转写会议与听写、审批队列执行
-- MCP 连接器可在聊天中调用，含预设目录
+- OGAI-E 引擎整合 llama.cpp/stable-diffusion.cpp/whisper.cpp/sherpa-onnx/Kokoro，本地推理
+- 本地 OpenAI 兼容网关（127.0.0.1:7878），覆盖 chat/images/audio/embeddings 端点，可无 UI headless 运行
+- MCP 连接器可在聊天中调用，含预设目录与 token/OAuth 认证
+- Pro 层：屏幕 OCR→观察蒸馏、日/实体/回放记忆、本地会议转录、审批队列
 
 ## 适用场景
 
-- 在无网络/无云环境下本地使用文本、视觉、图像、语音模型
-- 给本机或局域网内其他应用提供 OpenAI 兼容的本地模型 API
-- 把日常屏幕活动转为可检索的本地记忆与会议纪要
+- 在无云、无账号环境下本地使用文本/视觉/图像/语音模型
+- 为自建应用提供本地 OpenAI 兼容 API 网关
+- 对本地文档做带引用来源的 RAG 问答
+- 本地记录并转录会议、屏幕活动与听写内容
 
 ## 场景标签
 
-`AI 助手` `模型网关` `图像生成` `RAG` · 领域:Agent 开发
+`模型网关` `AI 助手` `图像生成` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L36: Off Grid AI is a **local-first AI runtime** for your desktop. Download open models from the
-> L49: 1. **A studio** — chat (text + vision + reasoning), on-device image generation, voice
 > L52: 2. **A gateway** — one local OpenAI-compatible API (`http://127.0.0.1:7878/v1`, no key)
+> L54: 3. **Off Grid AI Pro** — an always-on private layer that _sees_ your work (screen → OCR),
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3f72ff3ceb18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `fa0f0b708841` · [字段定义](../../DATASET.md)*

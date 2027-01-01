@@ -2,9 +2,9 @@
 
 ⭐ 142 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/d-kavinraja/revora) · [官网](https://revora-pr.vercel.app/) · 个人维护
 
-**自托管的仓库级 AI 代码审查平台，供团队审查 PR**
+**自托管的仓库级上下文 AI 代码审查平台**
 
-自托管、自带密钥（BYOK）的 AI 代码审查平台：每次 PR 时克隆仓库，构建全仓库索引（8 类代码图与仓库情报分析），检索与 diff 相关文件并压缩进预算化提示词后调用用户配置的 LLM，再由验证引擎对发现逐条复核、去重、分级后发布到 GitHub。栈为 FastAPI + Next.js + SQLite/PostgreSQL，提供 Docker Compose 与无 Docker 启动器两种部署路径；另含临时/持久 AI 聊天工作台、kLLM 本地推理与可选 kLLM Cloud 中继、管理控制台。MIT 许可。
+自托管、自带 API key 的 AI 代码审查平台：每次 PR 时克隆仓库，构建含 8 类代码图的全仓库索引，检索与 diff 相关的文件并按 token 预算压缩后调用用户配置的 LLM；验证引擎在发布前逐条复核发现，去重、排序并过滤幻觉。通过 LiteLLM 路由接入多家提供商，支持 Docker Compose 或无 Docker 启动器两种运行方式，默认本地 SQLite 存储，另含临时/持久聊天工作台与 kLLM 本地推理及管理控制台。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 全仓库索引：8 类代码图（import/call/module/file/API/config/DB/test）加仓库情报分析
-- 验证引擎对模型发现逐条复核、去重、分级后再发布
-- BYOK：经 LiteLLM 路由接入多家 provider，执行上下文运行中不可切换
-- 上下文工程管线：多路检索回退链、分阶段压缩、4k–128k token 预算
+- 每次 PR 构建全仓库索引（8 类代码图）后做上下文检索与分阶段压缩
+- 验证引擎复核模型发现，过滤幻觉、去重并按严重度排序
+- BYOK 多提供商接入（Gemini/OpenAI/Claude/DeepSeek/Ollama 等）经 LiteLLM 路由
+- Docker Compose 与无 Docker 启动器两种自托管路径，默认本地 SQLite 存储
 
 ## 适用场景
 
-- 让 AI 基于仓库上下文审查团队的 PR
-- 在本地/内网自托管，数据与密钥由自己掌控
-- 用本地 kLLM 推理做代码审查与 AI 聊天
+- 对 GitHub 仓库的 PR 做带仓库上下文的自动审查
+- 在内网私有化部署代码审查并自持数据与 API key
+- 本地 checkout 模式下无需 GitHub App 即可审查代码
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Self-hosted AI code review that indexes your whole repo before commenting on your PR.
-> L36: Revora is **self-hosted** and **bring-your-own-key**: you run the stack (Docker Compose or the
-> L65: - **Bring your own key** across Gemini, OpenAI, Claude, DeepSeek, Groq, NVIDIA NIM, OpenRouter, TrustedRouter, Cohe
+> L29: Most AI review bots see only the diff. Revora is built around the idea that useful review
+> L32: diff-relevant files, compresses them into a budgeted prompt, and only then calls the LLM.
+> L66: - **Managed inference**: kLLM for local inference on your own machine (server-owned provider with model readiness/a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `86a68a4341bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `48cb85df6394` · [字段定义](../../DATASET.md)*

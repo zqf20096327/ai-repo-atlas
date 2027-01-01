@@ -2,9 +2,9 @@
 
 ⭐ 95 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ultrametricai/ultrametric) · [官网](https://ultrametric.ai) · 组织维护
 
-**面向创始人的 agentic 时代开源创业知识库与流程/排名数据集**
+**面向创始人的 agentic 时代创业开源知识库：流程、法律、文档与计算模块**
 
-以开源仓库形式组织 agentic 时代的创业全程资料：open-processes 按分步、计时、可逆性标注创始人流程，open-modules 提供股权、融资、税务、财务等标准计算的代码与算例，open-law/open-documents/open-lore 汇集法域规则、公开法律文档与创始人经验。另含 rankings-engine，按 agent 可访问与控制程度（API/CLI/MCP/computer use）对银行、cap table、支付、政府服务等供应商排名。配套站点 ultrametric.ai 提供在线浏览。
+以仓库形式组织创业全周期资料：open-processes 提供按步骤、耗时与可逆性标注的创始人流程；open-modules 提供 cap table、SAFE 转换、稀释、runway、期权税等标准创业计算的可运行代码，公式引用来源并有测试复现已发布算例；open-law、open-documents、open-artifacts、open-lore 按司法辖区与用途收录法律规则、公开法律文档与业务对象字段标准；另含 rankings-engine 代码与 open-rankings，按 AI agent 接入与控制难易对银行、支付、CRM、政府服务等供应商排名。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 创始人流程以路由、计时、执行评估与不可逆标记的步骤编写
-- 供应商按 AI/agent 访问与控制能力排名（banking、cap table、支付、政府服务、CRM 等）
-- 开源模块覆盖 cap table、SAFE 转换、稀释、409A、runway、-unit economics 等计算，公式引用来源并有测试复现算例
-- 公开法律文档与 artifact/字段 JSON Schema，跨多法域覆盖
+- 创业计算模块库：cap table、SAFE、稀释、sale waterfall、runway 等，公式引用来源并以测试复现算例
+- 创始人流程按步骤拆解，标注执行评估、耗时与可逆难度，并列出可执行该步骤的供应商评分
+- 按 agent 可访问与控制能力（API/CLI/MCP/computer use）对银行、 payroll、政府服务等供应商排名
+- 共享字段与 JSON Schema 标准：模块与流程读写同一组公司字段，数据形状发布于 schemas/
 
 ## 适用场景
 
-- 查找在某个法域注册公司、处理 cap table 或 409A 的分步流程
-- 比较各 SaaS 供应商对 AI agent 的可操作性后再选型
-- 直接运行开源模块计算稀释、SAFE 转换或 runway
+- 创办公司时按流程指引完成 C-Corp 注册、83(b) 申报、409A 估值等事项
+- 运行开源模块计算 cap table、稀释、runway 与合规截止日期
+- 为 AI agent 选择可被其接入和操作的银行、支付、CRM 等供应商
+- 查阅按用途分组的公开法律文档与各司法辖区的创业法律规则
 
 ## 场景标签
 
- · 领域:创业/商业知识库
+ · 领域:创业/企业服务知识库
 
 ## 证据(README 行号)
 
-> L5: **The open repo for the whole startup journey in the agentic era.**
-> L33: We've looked at all the tools and vendors needed for founders to start and operate their company. Vendors are then 
+> L11: ├── open-rankings/ per-market products, stories, evidence, verdicts
+> L19: ├── rankings-engine/ the code that crawls, probes, judges, scores
 > L89: The standard startup calculations are ready to run: cap table math, SAFE conversion,
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `63e1251b57e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e1869a232425` · [字段定义](../../DATASET.md)*

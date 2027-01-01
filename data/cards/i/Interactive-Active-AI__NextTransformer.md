@@ -2,9 +2,9 @@
 
 ⭐ 532 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Interactive-Active-AI/NextTransformer) · [官网](https://interactive-active-ai.github.io/NextTransformer/) · 组织维护 · 中文 README
 
-**面向研究者的下一代 Transformer 架构统一框架与基准平台**
+**面向研究者的下一代 Transformer/LLM 统一框架与算力对齐基准平台**
 
-统一框架，将 65 种 Dense 与 MoE 语言模型架构（52 Dense、13 MoE）接入同一训练器、数据管线与评估流程；所有模型在相同数据（49.152B tokens）、相同 FLOPs（±1%）预算下训练并评估，结果为可审计的文件记录。以 PyPI 包提供 PyTorch 与 Hugging Face Transformers 双 API，模型 ID 两端一致。另设 Arena v2：通过 MCP 工具、计量算力与研究轨迹，让 AI agent 在同一协议下自主研究新架构。完整训练路径面向 Linux/NVIDIA GPU，数据集约 600 GB。
+NextTransformer 提供统一的 PyTorch 与 Hugging Face Transformers API，覆盖 65 种 Dense 与 MoE 架构方法（GQA、NSA、DeltaNet、RWKV-7 等），在同一数据（49.152B tokens）与相同训练 FLOPs 协议下训练并评估。它同时是一个 auto-research 平台：Arena v2 提供带 MCP 工具与计量算力的研究环境，供 AI agent 在同一协议下研究新架构；结果以可审计的文件记录形式发布于观测台与排行榜。快速上手用 pip 安装即可在 CPU 上初始化小模型；完整训练流程要求 Linux、NVIDIA GPU（8 GPU 节点起）与约 600 GB 数据集。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 65 种架构方法（Dense+MoE）共用统一训练器与评估协议
-- PyTorch 与 Hugging Face Transformers 双 API，同一方法同一 ID
-- 算力匹配基准协议：训练 compute ±1% 审计，全部结果文件化可复现
-- Arena v2 支持带 MCP 工具与计量算力的 agent 自主架构研究
+- 统一 API 覆盖 65 种 Dense/MoE 方法，PyTorch 与 HF Transformers 同 ID
+- 算力匹配基准协议：同数据、同 FLOPs（±1% 准入、±2% 全程）、同检查点评估
+- Arena v2 agent 原生研究：MCP 工具、计量算力与研究轨迹
+- 观测台提供学习曲线、可回放排行榜、22 个 CORE 任务与模型卡
 
 ## 适用场景
 
-- 在同一预算下公平对比不同注意力/循环深度/MoE 架构
-- 在自己的 PyTorch 或 Transformers 模型中复用 mHC、AttnRes 等组件
-- 让 agent 在固定协议与算力配额下自主开展架构实验
-- 下载已评估模型的权重或查看学习曲线与排行榜
+- 在自己的模型中复用 GDN、mHC、AttnRes 等注意力与残差组件
+- 在固定算力预算下公平对比不同语言模型架构
+- 让 AI agent 在标准化协议下自主研究新架构
+- 从 Hugging Face 下载已评估架构的模型权重
 
 ## 场景标签
 
-`模型训练` `模型评测` `Agent 框架` · 领域:Agent 开发
+`模型训练` `模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1224fcee4b5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `28f207f65f1d` · [字段定义](../../DATASET.md)*

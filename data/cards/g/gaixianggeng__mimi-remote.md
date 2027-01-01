@@ -2,9 +2,9 @@
 
 ⭐ 121 · Swift · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/gaixianggeng/mimi-remote) · [官网](https://remote.code89757.com/) · 组织维护 · 中文 README
 
-**用 iPhone/iPad 远程掌控本机 Codex、Claude Code 等 coding agent 会话**
+**iPhone/iPad 上远程控制本机编码 Agent 的开源客户端**
 
-由 iOS/iPadOS 客户端与桌面 host（agentd 网关）组成：手机端实时查看 agent 的回复、工具步骤、子代理进度与 diff，回答提问、批准/拒绝命令、排队下一条提示或中断当前回合。支持 Codex、Claude Code、Antigravity、DeepSeek Harness 四种运行时及多主机切换。连接走局域网、Tailscale、自托管 Tailcat 或可选付费 Mimi Relay；无云账户，会话保存在用户自己的电脑上。要求 iOS/iPadOS 18+ 与 macOS 15+/Windows 10/11/Linux 主机。
+在手机/iPad 上远程查看与操控运行在电脑端的 Codex、Claude Code、Antigravity、DeepSeek Harness 会话：实时查看回复、工具步骤、子代理进度，回答 Agent 提问、批准或拒绝命令、排队下一条提示、审查代码 diff。会话与历史保留在用户自己的电脑上，通过局域网、Tailscale、自托管 Tailcat 或可选付费 Mimi Relay 连接，无云端账号。桌面主机端提供 Mac/Windows/Linux 安装包，移动端来自 App Store、TestFlight 或源码构建。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 一个应用接入四种 agent 运行时（Codex/Claude Code/Antigravity/DeepSeek Harness）
-- 手机端审批命令、回答提问、查看 diff 与子代理进度
-- QR 码配对，多电脑凭证管理，锁屏回合结束通知
-- 局域网/Tailscale/自托管 Tailcat 连接免费，无云账户与会话托管
+- 一个应用内切换四类编码 Agent 运行时
+- 实时对话、审批命令、diff 审查的移动原生界面
+- 会话数据保留本地，无 Mimi 账号与云托管
+- QR 码配对，支持一台手机配对多台电脑
 
 ## 适用场景
 
-- 离开工位时在手机上继续跟进电脑上的编码 agent 会话
-- 在手机上审批或拒绝 agent 提议执行的命令
-- 在 iPad 多栏工作区同时管理多个项目与活跃会话
+- 离开工位时在手机上跟进编码 Agent 的执行进度
+- 远程批准或打断 Agent 的命令执行
+- 在 iPad 多栏工作区同时管理多个项目的会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/Agent 会话管理
 
 ## 证据(README 行号)
 
 > L7:  Remote control for Codex , Claude Code , Antigravity , and DeepSeek Harness from your iPhone and iPad. Your Mac, Wi
+> L24: - **One app, four agents:** switch between **Codex**, **Claude Code**, **Antigravity (`agy`)**, and **DeepSeek Harn
 > L92: `agentd` on your computer authenticates the app and routes requests to the selected runtime. There is no Mimi accou
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a1f9ba59f0a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0ba4e1a4c93b` · [字段定义](../../DATASET.md)*

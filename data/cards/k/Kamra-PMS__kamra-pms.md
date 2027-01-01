@@ -2,9 +2,9 @@
 
 ⭐ 192 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Kamra-PMS/kamra-pms) · [官网](https://kamrapms.com) · 组织维护
 
-**开源酒店 PMS：前台/客房/账务/POS 一体，支持 AI 接管前台**
+**面向酒店/度假村/民宿的开源免费 PMS，内置 AI 助手与 MCP**
 
-基于 Frappe 框架的开源酒店物业管理系统，Apache-2.0 许可、无许可费，覆盖前台入住与房态图、客房清洁、账单与税务、餐厅 POS、宴会管理、收益报告与自建预订引擎，内置针对多国税制的 country packs。AI 部分：内置 Kamra Agent 助手与 178 个 MCP 工具，使 Claude、ChatGPT 等 MCP 客户端可在员工同等权限与审计规则下执行前台操作；价格始终由 Kamra 计价代码计算。提供 Cloud、Frappe Cloud、Docker 与 Bench 四种安装方式。
+基于 Frappe 构建的酒店物业管理系统，Apache-2.0 许可，无许可费与按房间计费，覆盖前台、预订引擎、账单与税务、餐厅 POS、客房清洁、宴会、收益报告及多国税务合规模块。AI 部分：内置 Kamra Agent 助手（自带 API key，支持多家模型提供商）与 178 个 MCP 工具，使 Claude/ChatGPT 以员工同等权限操作前台；所有写入经同一治理函数校验并记入活动日志。提供 Cloud 托管、Frappe Cloud、Docker、Bench 四种安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 178 个 MCP 工具，Claude/ChatGPT 可按员工权限操作前台
-- 560+ REST 端点；预订、税率、押金由 Kamra 计价代码统一计算
-- 支持 eZee/Cloudbeds CSV 预设导入，兼容 Channex.io/STAAH/AioSell 渠道管理器
-- 内置 13+ 国家税务合规模包（GST/VAT/ZATCA 等）
+- 178 个 MCP 工具供 Claude/ChatGPT 等 MCP 客户端调用
+- 内置 Kamra Agent 助手，自带 OpenAI/Gemini/Groq/OpenRouter/Ollama 等 key
+- 前台、预订引擎、账单税控、POS、客房清洁、宴会全模块开源
+- 按国家内置税务合规包（印度 GST、沙特 ZATCA、中国支付宝/微信支付等）
 
 ## 适用场景
 
-- 替代按年付费的商业酒店 PMS，自持数据
-- 让 AI 助手在权限与审计约束下执行入住、收款等前台操作
-- 面向多国物业按国家套包处理税务与发票合规
+- 独立酒店替代按年付费的商业 PMS 并自持数据
+- 让 Claude 或 ChatGPT 以受控权限代管前台操作
+- 多国物业统一管理并按属地应用税务/发票规则
+- 通过渠道管理器对接 Booking.com、Expedia、Airbnb 等 OTA
 
 ## 场景标签
 
- · 领域:酒店/物业管理软件
+ · 领域:酒店业/企业管理软件
 
 ## 证据(README 行号)
 
-> L32: Kamra is that PMS. It is open source under Apache-2.0, so every feature is in the free app: no editions, no locked 
+> L6:  A complete property management system for hotels, resorts, villas and short-term rentals.
 > L97: **AI and MCP**
-> L109: - **Kamra Agent** is built in and on by default. Bring your own key from OpenAI, Gemini, Groq, OpenRouter, Ollama,
+> L116: - **One write path.** The desk, the REST API, Kamra Agent and MCP clients all call the same governed functions. Ea
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `281f824481fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7e69056fbb91` · [字段定义](../../DATASET.md)*

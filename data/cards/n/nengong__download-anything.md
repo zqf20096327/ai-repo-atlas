@@ -2,9 +2,9 @@
 
 ⭐ 287 · Python · 推送 2026-12-31 · [GitHub](https://github.com/nengong/download-anything) · [官网](https://github.com/nengong/download-anything#readme) · 个人维护 · 中文 README
 
-**个人与 AI Agent 用的全能下载与结构化归档 CLI**
+**给个人与 AI Agent 的全能下载与结构化归档 CLI/Skill**
 
-提供命令行 CLI 与 Agent Skill 双入口的下载工具：输入链接、DOI、ISBN、App 分享口令或包名，下载视频、图文、播客、文章、论文、电子书、网盘文件、字体与安装包等，并同步落盘字幕、封面、BibTeX、本地化 Markdown 等附件。机制上包含口令净化、按内容类型匹配驱动、基于 ffprobe/pypdf/Pillow 的完整性校验与 Obsidian 知识库同步。要求 Python 3.10+，音视频功能依赖 FFmpeg，通过 install.py 装入独立虚拟环境，支持凭据注入与无头运行。
+提供 CLI 与 Agent Skill 双入口的下载工具：输入链接、分享口令、DOI、ISBN 或包名，下载视频、图片、播客、文章、论文、电子书、网盘文件与安装包，并自动落盘字幕、封面、音轨、BibTeX 与 Markdown 等配套附件。内置口令剥离、基于 ffprobe/pypdf 等的完整性校验、500MB 单文件上限、SQLite 缓存索引与 Obsidian 同步。凭据可通过浏览器提取或环境变量注入，支持无头/Docker/CI 运行。Python 3.10+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 从分享口令/脏链接提取 URL、提取码、DOI、ISBN 与 MD5
-- 多格式完整性校验（ffprobe 音视频双轨、pypdf/EPUB/ZIP 结构检查）
-- 结构化归档：.srt 字幕、citation.bib、本地化 Markdown，可同步 Obsidian
-- 覆盖 B站/抖音/小红书/YouTube、网盘、学术、字体、APK/微软商店离线包等多源
+- 口令与脏链接剥离：识别 URL、网盘提取码、DOI、ISBN 与 MD5
+- 主文件与配套附件同步落盘（.srt/.bib/.info.json/.md 等）
+- 基于 ffprobe/pypdf/Pillow/zipfile 的文件完整性校验
+- 支持 Obsidian Vault 同步与 SQLite 本地索引缓存
 
 ## 适用场景
 
-- 把社交平台分享口令或论文 DOI 交给 CLI 一键下载并归档
-- 作为 Claude Code 等 Agent 的 Skill，让 Agent 代为下载与整理资料
-- 将文章与播客内容转成 Markdown 同步进 Obsidian 知识库
+- 把 B 站/抖音/小红书等分享口令直接交给命令行批量下载归档
+- 让 Claude Code 等 Agent 安装 Skill 后代为下载并总结内容
+- 下载 arXiv/DOI 论文并自动生成 BibTeX 引用
+- 公众号与技术文章转 Markdown 并本地化配图同步到 Obsidian
 
 ## 场景标签
 
-`网页抓取` `知识库管理` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: > **All-in-one downloader CLI & AI Agent Skill** for videos, articles, podcasts, academic papers, books, cloud-driv
-> L29: 把这句话发给 Claude Code、Codex 等 Agent：
+> L19: > **面向个人与 AI Agent 的全能下载与结构化归档工具**：提供 **命令行 CLI** 与 **Agent Skill** 双入口。从 App 分享口令或原始链接一键下载内容，自动落盘配套字幕、原画封面、独立音轨、Bi
+> L41: 3. 将仓库的 `skills/download-anything` **整个文件夹**复制或链接到当前 Agent 的用户级技能目录：Codex 为 `~/.agents/skills/download-anything`，Cl
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `d8b0caf32783` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `032a4f132385` · [字段定义](../../DATASET.md)*

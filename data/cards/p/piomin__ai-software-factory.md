@@ -2,9 +2,9 @@
 
 ⭐ 347 · Python · 推送 2026-12-30 · [GitHub](https://github.com/piomin/ai-software-factory) · 个人维护
 
-**在 K8s/OpenShift 上把 GitHub issue 自动转成 PR 的自托管流水线工厂**
+**在 Kubernetes/OpenShift 上把 GitHub issue 自动变为 PR 的流水线工厂**
 
-自托管的软件工厂：Tekton Triggers 接收 GitHub issue、评论与 PR review 事件，触发 Tekton pipeline，由编码 agent（默认 OpenCode，可选 Claude Code）在 OpenShell 沙箱 pod 中读取需求、开分支并创建 PR，等待人工审批后自动合并。模型由集群内 vLLM 服务（OpenAI 兼容 API，张量并行 2 GPU，NVFP4 量化，面向 Blackwell GPU），代码与 issue 文本不出集群。需求扫描 CronJob 按依赖顺序拆分任务 issue，同时最多 3 个。安装依赖 OpenShift 集群、GPU 节点与多个 Operator。
+自托管软件工厂：GitHub issue、评论与 PR review 事件经 Tekton Triggers 触发流水线，由编码 agent（默认 OpenCode，可选 Claude Code）在沙箱 pod 中实现改动并开 PR，人工批准后自动合并并关闭任务 issue。模型由集群内 vLLM 在 GPU 节点上提供 OpenAI 兼容 API，代码与 issue 文本不出集群。带 requirements 标签的 issue 由每小时 CronJob 拆解为按依赖排序的任务（最多 3 个并行）。安装依赖 OpenShift 集群、GPU 节点与多个 Operator。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- issue/评论/PR review 三类事件各自对应一条 Tekton pipeline，自动产出计划、分支与 PR
-- agent 默认 OpenCode，可通过 pipeline 参数切换为 claude-code，共用同一本地模型
-- 每次 agent 运行在 Agent Sandbox operator 创建的沙箱 pod 中，网络策略限定可访问主机
-- vLLM 提供连续批处理推理，多个并行 agent 共享一份 GPU 部署
+- 四条流水线：issue 计划与实现、@ai 指令、PR review 改动、requirements 自动拆解
+- agent 强制运行于 OpenShell 沙箱 pod，网络策略仅放行模型、包仓库与评论端点
+- vLLM 提供连续批处理推理与工具调用，模型可通过一项配置切换
+- GitHub App 短期安装令牌鉴权，触发器仅接受 OWNER/MEMBER/COLLABORATOR 事件
 
 ## 适用场景
 
-- 让 GitHub issue 直接流转为实现 PR 并保留人工审批环节
-- 在内网集群中运行编码 agent 而不把代码发给外部 API
-- 按小时扫描带 requirements 标签的 issue 自动拆解为任务 issue
+- 让团队在自建集群里用开源模型自动处理 issue 到 PR 的流程
+- 要求代码不出内网的数据敏感仓库自动化
+- 把标了 requirements 的需求 issue 自动拆解为任务并逐个实现
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`代码审查` `编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L4: GitHub events are received by Tekton Triggers, executed as Tekton pipelines, and handled by a
+> L3: A self-hosted "software factory" that turns GitHub issues and comments into pull requests.
+> L30: The `agent` parameter of every pipeline chooses the coding agent: `opencode` (the default) or
 > L46: |**vLLM**|High-throughput inference with continuous batching, so parallel agents share one GPU deployment. It serve
-> L49: |**Agent Sandbox and OpenShell**|Optional. Agent Sandbox is the Kubernetes API (`Sandbox`) for isolated, singleton 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `a6916c3a6cfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a66c2b28109f` · [字段定义](../../DATASET.md)*

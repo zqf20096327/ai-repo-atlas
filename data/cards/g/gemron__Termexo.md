@@ -2,9 +2,9 @@
 
 ⭐ 132 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
-**本地优先的多编码 Agent 工作台：一人管理多个 CLI 终端**
+**给开发者集中管理多个编码 agent CLI 的本地工作台**
 
-基于 Tauri 2 与 Angular 22 的桌面工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 等编码 Agent 各提供一个项目内终端，提供跨项目的全局工作中心、跨 Agent 项目记忆、会话交接、GitHub Issue 跟踪与手机远程队列。不包含模型订阅，需自行安装并配置 Agent CLI 与模型访问。MIT 许可，无需账号。
+基于 Tauri 2 + Angular 22 的桌面工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 各分配一个项目终端，并提供全局工作中心（跨项目查看待输入/审批/失败状态）、项目记忆保存与跨 agent 会话交接、本地 MCP 服务器让 agent 相互操作、手机远程回复与任务队列、GitHub Issue 转发布草稿及多机 Fleet 配套应用。不含模型订阅，需自行安装配置所选 agent CLI 与模型访问；Windows/Mac/Linux 提供安装包，也可经 npx 运行 npm 包。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 全局 AI 工作中心（Ctrl+ShiftK）汇总各工作区待输入、审批与失败状态
-- 本地 MCP 服务器让一个 Agent 用自然语言操作另一个 Agent 的终端
-- 会话交接：在可用上下文中把对话交给另一个 CLI 与模型
-- 手机经自托管中继/可信 LAN/VPN 回连，排队非交互检查
+- 跨项目全局工作中心（Ctrl+ShiftK）与浮窗状态 HUD
+- 项目记忆、本地 transcript 搜索与跨 agent 会话交接
+- 内置本地 MCP 服务器，八种 CLI 自动连接无需配置
+- 手机经自建 relay/LAN/VPN 远程回复与队列非交互检查
 
 ## 适用场景
 
-- 一人同时用多个编码 Agent 分工实现、测试与代码评审
-- 在手机上查看进度、回复审批并下发指令
-- 在多个 Agent 之间保存并传递项目决策上下文
+- 在一台开发机上并行跑多个编码 agent 并切换跟进
+- 从手机回复 agent 的审批请求并排队后续检查
+- 把一个 agent 的会话上下文交接给另一个 agent
+- 将 GitHub Issue 跟踪到本地 release 草稿与验证回执
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L25: One developer, multiple AI agents, shipping continuously from anywhere. Let Claude Code implement a change while Co
 > L102: MCP connects AI to Termexo. **Ask in everyday language; no tool names or code required.** Install and sign in to t
-> L71: 1. **Download the latest stable release**. Choose Windows EXE/MSI, the Mac DMG for Apple Silicon (`aarch64`) or Int
+> L104: 1. Open **Settings → AI control (MCP)**. Enable the local server, keep automatic connection checked, and allow ter
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `40cc4233ba81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3d4492f1e7e1` · [字段定义](../../DATASET.md)*

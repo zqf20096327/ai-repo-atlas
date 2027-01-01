@@ -2,9 +2,9 @@
 
 ⭐ 303 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/fanzhongli-pojia) · [官网](https://yyexee.github.io/fanzhongli-pojia/) · 个人维护 · 中文 README
 
-**Antigravity 环境的提示词补丁与规则技能管理工具**
+**Antigravity 的提示词/补丁/后端改道安装套件**
 
-面向 Antigravity 环境的提示词补丁与规则技能工具：提供指令覆写提示词、可组合的规则包（工具调用、仓库约定、结构化代码生成），不修改宿主程序二进制；含 IDE 等长补丁与模型后端改道功能，以及 CLI 面板与一键回滚。通过 git clone 获取后以 Python 模块运行，默认本地执行、无遥测，采用 MIT 许可。README 说明仅限用户拥有或已获授权的环境使用。
+面向 Antigravity 编辑器用户的工具套件，包含提示词、规则技能、IDE 等长补丁与模型后端改道脚本，附带 bin/fanzhongli-pojia.mjs 命令行工具，提供 install/status/verify 子命令，支持 Windows/Linux/macOS 三端安装脚本与回滚操作。通过 git clone 获取源码后以 Node 运行 CLI 完成安装与验证。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 提示词补丁与可组合规则技能包，默认开启
-- IDE 等长补丁与模型后端改道功能
-- CLI 面板与一键回滚
-- 默认本地运行，无遥测，MIT 许可
+- bin/fanzhongli-pojia.mjs 提供 install/status/verify 子命令
+- IDE 等长补丁（声明不改文件长度）
+- 模型后端改道与代理脚本
+- Windows/Linux/macOS 三端安装脚本与回滚
 
 ## 适用场景
 
-- 在 Antigravity 环境中切换和管理提示词预设
-- 统一管理破甲/预设/技能规则包
-- 对 AI 工具做二次开发时复用规则配置
+- 为 Antigravity 应用提示词与规则技能
+- 通过 CLI 一键安装并验证补丁状态
+- 需要回滚时恢复原有配置
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编辑器周边
 
 ## 证据(README 行号)
 
-> L23: When AI coding assistants stall behind verbose caveats or overly rigid reply habits, fanzhongli-pojia supplies targ
-> L29: |反重力破甲提示词 + 规则技能|默认开启|
-> L31: |CLI 面板 + 一键回滚|默认开启|
+> L16: fanzhongli-pojia 是 **Antigravity 的反重力破甲套件**：提示词、规则技能、IDE 等长补丁、模型后端改道，附带 `bin/fanzhongli-pojia.mjs` CLI（install / st
+> L23: - bin/fanzhongli-pojia.mjs install / status / verify
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `2d4a812a80fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `1e80349e5e35` · [字段定义](../../DATASET.md)*

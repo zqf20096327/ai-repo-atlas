@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Naton1/printer) · 个人维护
 
-**自托管的 LLM 交易 agent 运行时，带风控与记录面板**
+**自托管的长期自治 LLM 交易代理运行时，带风控与仪表盘**
 
-Printer 以 YAML 策略文件定义自然语言交易指令，运行长驻的 LLM agent 会话：agent 通过 MCP 工具研究市场、下单，每次订单先经代码级风险管理器校验仓位与亏损上限，各会话在共享券商账户上维护独立虚拟账本。系统记录每轮运行、工具调用与订单，在 Web 面板展示，并支持 watcher 唤醒、记忆维护与运维监控。要求 macOS/Linux、uv、Alpaca 或 Kalshi 账户与模型登录；默认纸面交易，实验性状态。
+Printer 运行以自然语言策略书（YAML mandate）驱动的 LLM 代理，长期会话式地研究市场、通过带风控检查的工具下单（股票/期权/加密经 Alpaca，预测市场经 Kalshi），并自行决定下次唤醒时间。每个会话有独立内存、虚拟持仓账本与仓位限制；代码级风控管理器在模型之外拦截超限订单；所有周期、工具调用与订单被记录并在 Web 仪表盘展示。支持模拟盘与实盘，实验性状态，macOS/Linux 运行，可用 Docker 沙箱部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Printer 以 YAML 策略文件定义自然语言交易指令，运行长驻的 LL
 
 ## 能力要点
 
-- 代码级风险管理器在模型外校验每笔订单（仓位、订单大小、亏损上限）
-- 每会话独立虚拟账本并与券商对账，全程记录运行、工具调用与订单
-- 可插拔 agent harness：自研循环、Claude Agent SDK、Codex CLI 或脚本类
-- Web 面板展示会话、watcher、长期记忆与成本估算
+- 代码级风控管理器：每笔订单先过仓位/亏损限制检查，模型不可绕过
+- 会话级虚拟账本与经纪账户对账，多会话共存
+- 可插拔代理 harness：OpenAI Responses API、Claude Agent SDK、Codex CLI 或脚本化 Python
+- watcher/dream/ops monitor 后台代理负责唤醒、记忆维护与运行审查
 
 ## 适用场景
 
-- 用自然语言策略让 agent 在 Alpaca 纸面账户上交易股票、期权与加密货币
-- 在 Kalshi 预测市场上以模拟撮合运行预测市场策略
-- 通过面板审计每个 agent 会话的决策、订单与成本
+- 用自然语言策略书在模拟盘上试验 LLM 自主交易
+- 让代理自主交易但用代码限制单会话最大仓位与亏损
+- 在仪表盘回看每次代理决策、工具调用与订单记录
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Printer 以 YAML 策略文件定义自然语言交易指令，运行长驻的 LL
 ## 证据(README 行号)
 
 > L3: Printer runs LLM agents that trade stocks, options, and crypto through Alpaca and prediction markets through Kalshi.
-> L24: - A **strategy** is a YAML file with a mandate in plain language, the markets it trades, its model, and its risk li
+> L25: - Each **cycle**, one agent gets the session's context (positions, market state, its own notes and memory), researc
 > L29: - Agents run on pluggable **harnesses**: Printer's own loop on OpenAI's Responses API, the Claude Agent SDK, the Co
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `c7a4a6bbb00b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `fc5cdc59aadd` · [字段定义](../../DATASET.md)*

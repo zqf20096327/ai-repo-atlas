@@ -2,9 +2,9 @@
 
 ⭐ 3,744 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
 
-**让 Claude Code 在用量超限后切换到本地模型继续工作**
+**让 Claude Code 在用量用尽后切到本地模型继续工作**
 
-一个 Python 代理服务器（proxy/server.py），以 Anthropic Messages API 格式应答 Claude Code，使其在无 API key、无云端的条件下使用 MLX（Apple Silicon）或 llama.cpp（Linux/Windows）运行的本地模型。配套 keep going 命令在同一终端续接上一次 Claude Code 会话，setup 按机器内存自动选型；含终端编码 agent、工具调用 JSON 解析与提示缓存复用、doctor 自检脚本及 voice/browser 等附加组件。需 Apple Silicon Mac 或 Linux/Windows 机器与 Claude Code。
+一个 Python 代理服务器（proxy/server.py），以 Anthropic Messages API 格式（含流式输出）应答 Claude Code，并将在 Apple MLX 或 llama.cpp 上运行的本地开源模型接入 Claude Code，无需 API key 与云端。附带 keepgoing 命令在同一终端续接上一次 Claude Code 会话（可选 OpenRouter 免费云模型）、单文件终端编码 Agent Native Engine、Doctor 自检脚本（--fix/--report）与 Desktop 双击启动器；安装脚本按 Mac 内存自动选择模型档位，8/16 GB 小内存机器建议单步请求。支持 Mac/Linux/Windows。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 代理服务器直接说 Anthropic Messages API 格式，Claude Code 无需改动
-- 8GB 起 MacBook 可运行，setup 按内存自动选择模型
-- keep going 在同一终端续接上次 Claude Code 会话（本地或 OpenRouter 免费云模型）
-- 工具调用格式转换（Gemma 4/Qwen/Llama JSON→Claude 工具调用）与 prompt 缓存复用
+- 代理服务器直接说 Anthropic API 语言，将各模型自有 tool-call 格式转为 Claude Code 工具调用并修复损坏的 tool JSON
+- keep going 在同一终端续接上次 Claude Code 会话，可选免费云模型或本机模型
+- 按 Mac 内存（8GB–96GB+）自动挑选并下载适配的模型档位
+- Doctor 脚本检查 Claude Code、模型服务器、模型文件、Python 与 llama.cpp 并支持 --fix
 
 ## 适用场景
 
-- Claude Code 用量达限时在本地模型上继续当前任务
-- 无网络/无 API key 环境下保持编码工作流离线可用
-- 按 Mac 内存档位自动装一个能跑的本地编码模型
+- Claude Code 撞到 5 小时/每周用量限制后继续当前任务
+- 代码不出本机的离线开发环境
+- 在 16 GB MacBook 上让 Claude Code 接本地小模型工作
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L57: **In one sentence:** a small Python server (`proxy/server.py`) runs open AI models on your Mac's chip with Apple's 
-> L64:  01. What I built. The glue that makes local models usable inside Claude Code
-> L72: - 🔋 **`bin/keepgoing`** + `bin/keepgoing.py`: finds your last Claude Code conversation in this folder and resumes i
+> L163: - 🍎 A Mac with **Apple Silicon** (M1 or newer). On Linux or Windows, see below
+> L69: - ⚡ **`proxy/server.py`**: the MLX server. Speaks the Anthropic Messages API with streaming, turns each model's own
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `758192fb7e85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `02108a4a7c8b` · [字段定义](../../DATASET.md)*

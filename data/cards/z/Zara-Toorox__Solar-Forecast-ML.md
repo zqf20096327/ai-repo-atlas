@@ -2,9 +2,9 @@
 
 ⭐ 324 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Zara-Toorox/Solar-Forecast-ML) · [官网](https://solarforecastml.com/en/) · 个人维护
 
-**Home Assistant 本地 AI 光伏发电量预测集成**
+**在 Home Assistant 本地运行的光伏发电预测集成**
 
-运行在 Home Assistant 内的太阳能发电预测集成：基于注意力机制的 Transformer 模型在用户自有硬件上训练与推理，结合天气数据与系统几何参数生成未来 72 小时的逐小时发电预测，并输出准确率、偏差等质量指标。无云服务、无外部 AI 调用。要求 DC 功率传感器与系统参数配置；核心代码部分使用 PyArmor 保护，许可为专有非商业（个人与教育免费）。可选配套模块提供 UI 与能源管理功能。
+面向 Home Assistant 用户的太阳能发电预测集成：内置注意力 Transformer 模型，在用户自己的硬件上训练并生成未来 72 小时的逐小时发电预测，结合系统几何、天气与实测数据构建电站数字孪生，并输出准确率等质量指标。全部计算本地完成，无云服务与外部 AI 调用。需要 DC 功率传感器，不支持交流耦合电池系统；部分模块用 PyArmor 保护，许可为专有非商业。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地运行注意力 Transformer，训练与预测均在自有硬件上完成
-- 72 小时逐小时预测，学习阴影、天气与逆变器限幅等因素
-- 按自身安装实测数据持续训练并报告预测准确度
-- HACS 安装，自带六种仪表盘卡片（配套模块）
+- 本地注意力 Transformer 在家庭硬件上训练与推理，无需 TensorFlow/PyTorch
+- 模型以多年天气气候数据预训练，再学习用户自家电站
+- 预测每小时重算，涵盖阴影、逆变器限功率与积雪雾霾等因素
+- 通过 HACS 安装，以传感器形式发布预测到 Home Assistant
 
 ## 适用场景
 
-- 为自己屋顶的光伏系统生成考虑遮挡的本地发电预测
-- 在不外传数据的家用服务器上运行太阳能预测
-- 结合电价与预测做电池充电计划（配套模块）
+- 为家庭光伏系统生成未来 72 小时的逐小时发电预测
+- 在不联网上传数据的前提下管理自家太阳能电站
+- 配合智能充电策略安排电池充放电
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:智能家居/能源管理
 
 ## 证据(README 行号)
 
 > L5:  The first and only Home Assistant integration that forecasts solar production with a local AI — a transformer with 
-> L35: Solar Forecast ML runs a complete local AI stack inside Home Assistant. It trains on your measurements, corrects it
 > L42: - **A transformer with attention, inside Home Assistant.** Not a call to a remote model — the architecture itself r
+> L50: Solar Forecast ML builds a **digital twin of your system** instead: solar physics, weather data, your system geomet
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b05b8439ce4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e30c3fd6ea59` · [字段定义](../../DATASET.md)*

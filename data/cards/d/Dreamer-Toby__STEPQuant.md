@@ -1,16 +1,16 @@
 # Dreamer-Toby/STEPQuant
 
-⭐ 105 · Python · 推送 2026-12-30 · [GitHub](https://github.com/Dreamer-Toby/STEPQuant) · [官网](https://arxiv.org/abs/2609.38169) · 组织维护
+⭐ 105 · Python · 推送 2026-12-30 · [GitHub](https://github.com/Dreamer-Toby/STEPQuant) · [官网](https://arxiv.org/abs/2609.38169) · 组织维护 · 中文 README
 
-**Delta-rule 模型循环状态量化的论文代码库（ICLR 2027）**
+**Delta-rule 循环状态量化的论文配套代码库**
 
-ICLR 2027 论文 STEPQuant 的官方代码仓库，研究 Delta-rule 模型循环状态的训练后量化。方法按误差寿命与关键行做逐位分配，固定分配一次校准，配合打包状态内核与异步写回做推理。仓库提供校准、SGLang 服务与评测脚本，支持 Qwen 与 Kimi-Linear 检查点，测试栈为 SGLang 0.5.12 / PyTorch 2.11.0 / Triton 3.7.1，示例需要 CUDA 与四块 GPU。
+ICLR 2027 论文 STEPQuant 的官方代码仓库，针对 Delta-rule 模型的持久循环状态做后训练量化：按误差生命周期分配比特（when）并按 key 行做双轴缩放拟合（where），校准一次后以打包状态内核与异步写回运行推理。仓库提供基于 SGLang 环境的校准、服务与评测脚本，可在 Qwen/Kimi 等模型上复现论文结果；示例需模型 checkpoint、CUDA 工具与四张 GPU。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ ICLR 2027 论文 STEPQuant 的官方代码仓库，研究 Delta-rule 模型循�
 
 ## 能力要点
 
-- 寿命感知逐位分配 + key 行感知双轴拟合的量化方法
-- 论文报告循环状态内存压缩 5.03×/5.08×，总内存降低 68.7%/53.7%
-- 提供校准、服务与评测套件的复现脚本
-- 论文发表于 ICLR 2027 并提供 arXiv 与 OpenReview 链接
+- 生命周期感知比特分配与 key-row 感知双轴拟合两类量化机制
+- 校准一次后打包状态内核与异步写回运行推理
+- 提供复用 SGLang/评测/校准三个环境的脚本与评测套件
+- 论文报告状态显存压缩 5 倍以上、总显存降低逾半
 
 ## 适用场景
 
-- 复现论文中 Qwen/Kimi 模型状态量化的实验结果
-- 对 Delta-rule 模型进行低比特状态量化校准
-- 在长生成任务上评测量化后模型的精度与吞吐
+- 复现论文中 Qwen/Kimi 模型的循环状态量化结果
+- 在长生成任务上评估低比特状态量化的精度
+- 在并发服务场景下压缩 Delta-rule 模型的状态显存
 
 ## 场景标签
 
-`模型量化` `模型评测` · 领域:评测与运维
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3:  ICLR 2027 paper on OpenReview
-> L9: Welcome to the official code repository for **STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State 
 > L26: **STEPQuant** compresses the persistent recurrent states of Delta-rule models. It decides **when** errors will last
+> L66: Run from the repository root. The tested stack uses **SGLang 0.5.12**, **PyTorch 2.11.0**, and **Triton 3.7.1**. Yo
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d55254f5977e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `64312548de9e` · [字段定义](../../DATASET.md)*

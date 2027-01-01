@@ -2,9 +2,9 @@
 
 ⭐ 172 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MXINGXXX/aftereffects-tutorial-skills) · 个人维护 · 中文 README
 
-**教 AI Agent 操作 AE 制作动效的教程技能库**
+**为 AI 智能体提供的 AE 动效教程技能库（157 份）**
 
-将从 AE胡老师 获授权的 151 份 After Effects 教程整理为 AI 可检索、操作与核验的 Skills，每份含中文说明与标注配图（1,219 张），并附 79 个 JSX 示例脚本与 147 个 GLB 模型。教程按原生效果与第三方插件（Trapcode Particular/Form、Element 3D、Stardust 等）分类标注，提供供应商中立的 AE MCP 规范与 ok-use → computer use → 模板/人工 三级执行链；版本逐批复核脚本运行与表达式。许可为 CC BY-NC-SA 4.0，不含原视频再发布与商业使用授权。
+从 B 站 AE胡老师 公开教程中提炼的 After Effects 技能集，共 157 份技能，含选效索引、画面规范与图解教程，覆盖文字动效、粒子拖尾、转场、3D 合成等主题；附 79 个 JSX 脚本示例与 147 个 GLB 模型。使用方式为将 skills/ 目录复制到 Adero、Claude Code、Codex 或 Cursor 的技能目录，或让智能体直接读取 SKILL.md。授权为教程作者的非营利整理，原创文档采用 CC BY-NC-SA 4.0，授权不含商业使用。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 151 份教程 Skills，含 1,219 张标注配图与 79 个 JSX 脚本示例
-- 147 个原创 GLB 模型含整件与分件，49 份三维教程提供 E3D/Blender 双路线
-- 统一标注 `[需插件: ...]` / `[纯 AE 原生]`，多数插件示例附原生替代方案
-- 供应商中立的 AE MCP 规范与三级执行链描述
+- 157 份技能：1 份选效索引、7 份画面规范、149 份图解教程
+- 79 个 JSX 脚本示例与 147 个 GLB 模型附件
+- 兼容 Adero、Claude Code、Codex、Cursor 的技能目录，支持 AE MCP 与脚本接口
+- 1,206 张教程配图，技能脚本标注依赖工具（Particular、E3D 等）
 
 ## 适用场景
 
-- 让 AI Agent 按步骤复现 AE 动效并核验结果
-- 按画面效果查找对应的 AE 原生或插件制作方法
-- 用 JSX 脚本在 AE 中直接生成可编辑合成做教学演示
+- 让 AI 智能体按画面描述查找并指导 AE 效果制作
+- 按技能目录复现 Trapcode Particular、Element 3D 等动效步骤
+- 为动效项目查找可编辑的 JSX 脚本与 GLB 模型素材
 
 ## 场景标签
 
-`教程课程` `编码 Agent` · 领域:编码与开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: **从老胡（将来会增加更多视频主）的教程中提炼的面向 AI 的丹药**
-> L12: **AE九转还魂丹skills** 把 AE胡老师 的教程整理成智能体可以检索、操作和核验的步骤。每份教程都含中文说明与配图。读者可以按界面手工操作，也可以用现有的 AE 接口实现同一套图层关系。
-> L59: - **v0.2.0（2026-12-24）**：新增第二批 **44 份** After Effects 实战 Skills（316 张高清标注图 + 4 份长教程全量参数表）；全部 **51 份** Skills 统一补充顶部
+> L3: **从 AE胡老师 的教程中提炼的 AI 动效技能库**
+> L25: 解压后，把 `skills/` 下的文件夹复制到 Adero、Claude Code、Codex 或 Cursor 的技能目录，保留子目录。也可以让智能体直接读取 `skills/ae-shot-standard/SKILL.md
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `20028f9b1ea3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `340262e6f139` · [字段定义](../../DATASET.md)*

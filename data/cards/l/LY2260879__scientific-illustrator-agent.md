@@ -2,9 +2,9 @@
 
 ⭐ 378 · Python · 推送 2026-12-31 · [GitHub](https://github.com/LY2260879/scientific-illustrator-agent) · 个人维护 · 中文 README
 
-**为科研人员在 Adobe Illustrator 中生成可编辑科学插图的 Agent Skill**
+**让 agent 在 Illustrator 中生成可编辑科研插图的技能**
 
-以 Agent Skill 形式运行的绘图工具：Agent 解析描述或参考图，生成 FigureSpec 场景与编辑计划，通过 COM（Windows）或 AppleScript 桥（macOS）驱动本地已安装的 Adobe Illustrator，输出含原生路径、分组与文本的 .ai/.png 文件。提供三种绘制模式（SVG 源顺序逐步绘制、2–30 个彩色光标的多光标批量绘制、实验性 Pen 模式仅限 Windows）。CLI 自身不含 OCR 或语言模型；图件的科学含义与视觉保真需人工复核。macOS 需含 AppleScript 桥的检出，v0.5.0 归档不含该桥。
+一个面向科研绘图的 Agent Skill：将想法或参考图转为可编辑的矢量图形，输出 Adobe Illustrator 原生对象或独立 SVG，两种后端共用同一场景描述。提供顺序绘制、2–30 光标的多光标群绘和实验性单笔 Pen 三种绘制模式；交付前有几何检查、参考探针与交付审计（delivery plan + check）。CLI 不含 OCR 或语言模型，需由 Codex 等外部 agent 解释请求；Windows 需已授权的本地 Illustrator，SVG 后端无需 Adobe 软件。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 输出 Adobe Illustrator 原生路径、分组与文本，逐标签可编辑
-- 多光标模式支持 2–30 个彩色光标分批绘制展示过程
-- 交付验证流程：preflight 校验与 delivery audit 证据检查
-- Windows 离线测试矩阵覆盖 Python 3.9 与 3.12
+- 三种绘制模式：顺序绘制、多光标群绘（2–30 光标）、实验性 Pen 模式
+- SVG 后端仅用标准库即可运行，无需 Adobe 软件
+- 语义矢量重建：按科学含义分组对象，保留可编辑路径与文本
+- 交付审计流程：delivery plan、verify check 与证据记录
 
 ## 适用场景
 
-- 为论文绘制保持可编辑文本与路径的工作流程图
-- 从参考图重建图形摘要并微调单个标签
-- 以逐步/多光标模式录制插图绘制过程用于展示
+- 把论文参考图重建为可编辑的矢量插图
+- 为论文生成图形摘要并保持文字可编辑
+- 通过 Codex 等对话 agent 从描述直接绘制科研示意图
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: **Create editable scientific figures in Adobe Illustrator on Windows and macOS.** With semantic vector reconstructio
-> L21: ## How It Works · 工作原理
-> L30: Prepare the edit plan before formal rendering. A quick preview can omit that step. For native multi-cursor jobs ret
+> L5: **Draw editable scientific figures in Adobe Illustrator or as standalone SVG.** In v0.6.0, both backends use the sam
+> L111: **With Codex** or another agent that can load a Skill and run local commands, try this request.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b501f3f3079c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `f2619747aa0e` · [字段定义](../../DATASET.md)*
