@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ravenwits/mcp-server-arangodb) · 个人维护
 
-**让 AI 客户端通过 MCP 操作 ArangoDB 的 TypeScript 服务器**
+**给 AI 客户端接入 ArangoDB 的 MCP 服务器**
 
-基于 TypeScript 实现的 Model Context Protocol 服务器，向 MCP 客户端（Claude Desktop、VSCode Copilot Agent、Cline、OpenCode、WARP）暴露 30 个操作 ArangoDB 的工具，覆盖 AQL 查询与校验、集合/文档/索引管理、ArangoSearch 全文检索、图遍历与最短路径、JSON 文件备份。通过环境变量配置连接，工具返回 JSON 与 structuredContent，读操作带 limit 边界，查询支持 memoryLimit/maxRuntime 等护栏。README 明确声明仅限本地开发环境使用，不建议连接生产数据库。
+基于 TypeScript 的 Model Context Protocol 服务器，为 MCP 客户端提供 ArangoDB 数据库操作工具集，覆盖 AQL 查询、集合/文档/索引管理、ArangoSearch 视图与分析器、图遍历与最短路径、JSON 备份等 30 余个工具。内置查询防护：只读查询有 64 MiB 内存、30 秒运行时上限，写入操作需确认参数。通过环境变量配置连接。README 声明仅用于本地开发环境，明确不建议连接生产数据库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 30 个 MCP 工具覆盖查询、集合、文档、索引、ArangoSearch、图操作与备份
-- 查询工具支持 bind 变量、limit 边界与 memoryLimit/maxRuntime 护栏
-- 备份工具拒绝绝对路径、路径穿越与符号链接逃逸
-- 支持 Claude Desktop / VSCode Copilot / Cline / OpenCode / WARP 配置接入
+- 提供查询、集合、文档、索引、ArangoSearch、图、备份等分类的 30+ 个 MCP 工具
+- 只读查询内置内存与运行时上限、并发限制与结果体积限制
+- 备份路径含防绝对路径、目录穿越与符号链接逃逸的校验
+- 给出 VSCode/Claude Desktop/OpenCode/Cline 等客户端的配置方法
 
 ## 适用场景
 
-- 在 Claude 等 AI 客户端中用自然语言查询和管理 ArangoDB
-- 开发环境下让 agent 执行 AQL、插入文档或建集合
-- 对 ArangoSearch 视图做 BM25 检索与图遍历分析
+- 在 Claude Desktop 或 VSCode 中用自然语言查询和操作 ArangoDB
+- 让 AI 客户端浏览数据库结构、执行只读分析查询
+- 通过 AI 助手管理集合、索引与 ArangoSearch 视图
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: A Model Context Protocol server for ArangoDB
 > L7: This is a TypeScript-based MCP server that provides database interaction capabilities through ArangoDB. It implement
+> L47: All tools return JSON text and `structuredContent` when successful. Read-heavy tools expose bounded `limit` paramet
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `711c45035d74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d679cd46d513` · [字段定义](../../DATASET.md)*

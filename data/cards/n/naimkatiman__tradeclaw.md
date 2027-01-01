@@ -1,35 +1,35 @@
 # naimkatiman/tradeclaw
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护 · 中文 README
+⭐ 47 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护
 
-**自托管交易信号研究终端：公开成本调整后的信号账本**
+**自托管交易信号研究终端：公开可查的成本后信号账本**
 
-自托管的交易信号研究与审计工具：TA 引擎生成 BUY/SELL 信号并记录到可检视的 PostgreSQL 账本，公布成本调整后的完整结果（含亏损）。支持多周期技术指标（RSI/MACD/EMA/BB/Stoch/ADX）、回测 UI、可选的 fail-closed 模拟执行，以及信号审计 CLI——可对任意 Telegram 频道或 CSV 呼叫按真实价格重放并计算跟随者实际成本后收益。面向量化交易研究者与信号频道核查者。Next.js + PostgreSQL monorepo，MIT 许可，托管版免费、不售付费信号订阅。
+自托管的 BUY/SELL 信号研究终端，含 Next.js + PostgreSQL 单体仓库、可导出 CSV/JSON 的公开信号账本、预注册研究档案（含被否决策略）。核心组件 signal-audit 可回放任意 Telegram 信号频道或 CSV 调用，按真实价格与建模成本计算发布者视角与跟随者视角的差距，检出缺失止损、事后编辑等；支持以 Claude Code 插件运行并输出 --brief JSON。自有利信号公开记录为成本后平均亏损，不构成盈利声明；执行默认禁用（fail-closed）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 公开成本调整后的信号账本，CSV/JSON 导出与来源溯源端点
-- signal-audit CLI 对 Telegram 频道/CSV 呼叫重放并标记缺失止损、事后编辑、删除帖
-- 预注册研究档案，包括被否决策略的记录与研究 owner 决策流程脚本
-- 可选模拟执行默认禁用，需通过 90 天成本调整证据门控
+- signal-audit 工具按真实价格回放信号频道，区分'发布时'与'跟随者成交'两种口径并计入成本
+- 公开信号账本与成本调整后追踪记录（净期望 −0.56R/笔），含 CSV/JSON 导出
+- 预注册研究流程：提交—评审—owner 决策—发布，逐级可校验的 manifest/handoff 工具链
+- 可选纸面/testnet 执行默认禁用，需通过 90 天成本调整证据门控
 
 ## 适用场景
 
-- 付费前核查某个信号频道的真实成本后表现
-- 自托管运行自己的信号研究终端并公开记录
-- 在回测 UI 中比较不同策略预设的表现
+- 付费前审计某个 Telegram 交易信号频道的真实成本后表现
+- 自托管一套信号生成、记录与追踪的研究环境
+- 以 Claude Code 插件形式让助手代跑信号审计
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L19: TradeClaw is a self-hostable research terminal for BUY/SELL signals, an inspectable PostgreSQL ledger, and the publ
-> L66: - A Next.js + PostgreSQL monorepo you can inspect or self-host
-> L185:   → ta-engine.ts (RSI, MACD, EMA, BB, Stoch, ADX, Volume)
+> L32: It replays every call on real prices and shows the gap channels hide: what the calls look like **as posted**, and w
+> L51: `--brief` prints a short JSON answer. Exit codes: `0` audited, `1` bad input or no calls, `2` a source could not be
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a118ed8bbd56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `35e6a8727426` · [字段定义](../../DATASET.md)*

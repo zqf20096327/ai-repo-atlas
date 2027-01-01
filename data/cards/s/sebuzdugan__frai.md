@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sebuzdugan/frai) · [官网](https://frai.cc) · 个人维护
 
-**为 AI agent 承诺做自动化测试并签名结果的 CLI 工具**
+**AI agent 行为承诺的本地测试工具：跑 100 次并签署证据**
 
-FRAI 通过伪造客户对 agent 运行 100 次测试，记录其全部工具调用，用普通代码（无 AI 评审）统计违规次数，验证 agent 是否遵守承诺（如大额退款需人工审批）。结果签名为单个文件，可离线用 npx frai verify 复核；支持 --ci 模式使构建在承诺不成立时停止。面向 agent 开发者，通过 npm 分发，需 Node 18+，MIT 许可；当前仅支持测试退款类两种承诺，另提供付费的官方运行签名服务。
+FRAI 是一个 npm CLI 工具，用模拟客户对 AI agent 做行为测试：通过代理记录 agent 的每次工具调用，统计承诺规则（如大额退款需人工批准）在 100 次运行中的遵守情况，其中 50 次为关闭规则的对照组。无 AI 评判者，由普通代码计数；测试结束生成单个签名证据文件，可离线用 npx frai verify 复核；支持 --ci 模式在 CI 中阻断构建。当前仅测试两种退款类承诺，本地运行，需要 Node 18+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FRAI 通过伪造客户对 agent 运行 100 次测试，记录其全部工具调
 
 ## 能力要点
 
-- 100 次对照运行（审批步骤开/关各 50 次）验证 agent 承诺
-- 代理记录每次工具调用，纯代码计数无 AI 评审
-- 结果为单个签名文件，支持离线 npx frai verify 复核
-- --ci 模式集成到构建流程
+- 代理记录全部工具调用，按行为而非声明计数
+- 无 AI 评判，普通代码统计；含 50 次对照自检
+- 生成单个签名证据文件，支持离线复核
+- 支持 CI 集成（--ci 模式阻断构建）
 
 ## 适用场景
 
-- 测试退款 agent 是否在无人审批时支付大额退款
-- 在 CI 中阻断承诺不成立的 agent 构建
-- 生成可供买方离线复核的签名测试结果
+- 上线前测试退款类 agent 是否真的执行人工审批
+- 在 CI 流水线中阻断违反承诺的构建
+- 生成可离线复核的签名测试证据交付买方
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ FRAI 通过伪造客户对 agent 运行 100 次测试，记录其全部工具调
 ## 证据(README 行号)
 
 > L6:  FRAI runs your agent 100 times with fake customers and counts every broken promise.
-> L66: - **Reads what the agent did,** not what it says it did. FRAI records every tool call sent through its proxy.
-> L73: It tests two promises today, both for agents that handle refunds: a human approves the big ones, and every tool cal
+> L67: - **No AI judge.** Plain code counts.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `65a5e5ce2f51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `457bfcd03e1e` · [字段定义](../../DATASET.md)*

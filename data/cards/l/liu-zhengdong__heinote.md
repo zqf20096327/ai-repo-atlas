@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/liu-zhengdong/heinote) · [官网](https://heinote.shrc.babelgo.cn/s/home) · 个人维护 · 中文 README
 
-**自托管个人与团队知识库：文档、数据库、共编与 AI Agent 协作**
+**自托管个人/团队知识库：块级写作+多视图数据库+AI Agent 协作**
 
-以 Docker 或桌面安装包部署的自托管知识库，提供块级中文编辑器、五种视图数据库（20 余种字段类型）、闪念笔记、待办、多人实时共编与页面讨论室。AI 部分：为 Agent 提供只读/读写令牌、开放接口、heinote CLI 与远程 MCP 服务，支持 Webhook 事件推送、讨论室 @Agent 唤醒，以及承载 Agent 生成的交互式应用页面。支持导入 Obsidian/Notion、导出 Markdown/HTML/PDF，桌面端基于 Wails v3 嵌入系统 WebView。
+自托管知识库，服务端为纯 Go 单二进制，前端基于 Node.js 构建。功能覆盖块级中文编辑（全角标点触发 Markdown 转换、双链、Mermaid、数学公式）、五种视图数据库、闪念笔记与待办、多人实时共编与页面讨论室、版本历史。AI 部分：通过只读/读写令牌、官方 CLI（heinote）、远程 MCP 服务与 Webhook 供 AI Agent 接入，支持讨论室 @Agent 唤醒执行整理笔记、更新数据库等操作，并可承载 Agent 生成的交互式应用页面。支持导入 Obsidian/Notion/Markdown，导出 MD/HTML/PDF，WebDAV 自动备份。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 块级中文编辑与多视图数据库，每行数据即完整页面
-- 多人实时共编、页面讨论室划词引用与公开分享
-- AI Agent 原生接入：令牌授权、CLI、MCP、Webhook 与 @Agent 唤醒
-- 导入 Obsidian/Notion，导出 Markdown/HTML/PDF，支持 WebDAV 自动备份
+- 块级编辑器：中文输入法适配、双链、Mermaid、数学公式
+- 数据库五种视图（表格/看板/列表/画廊/日历）与 20 余种字段
+- 多人实时共编、页面讨论室划词引用与 @Agent 唤醒
+- AI Agent 通过 CLI/MCP/Webhook/令牌接入，可运行交互式应用页
 
 ## 适用场景
 
-- 自托管个人笔记与文档写作，数据完全归自己
-- 小团队知识库：多人共编、权限分级与页面讨论
-- 让 AI Agent 读写笔记、整理内容、更新数据库
-- 从 Obsidian 或 Notion 迁移笔记库
+- 自托管个人笔记与闪念记录
+- 团队知识库多人协作与权限分级管理
+- 让 AI 助手代为整理笔记、更新数据库
+- 从 Obsidian/Notion 迁移并保留双链
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L5:  数据完全归自己的自托管知识库：文档写作、多视图数据库、闪念与待办、多人实时协作，以及面向 AI Agent 的原生工作台。
 > L54: ## AI Agent 原生协作
-> L56: 小黑笔记把 AI Agent 视为一等协作者，而不只是外挂脚本：
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e9f80745d849` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ed302449c59f` · [字段定义](../../DATASET.md)*

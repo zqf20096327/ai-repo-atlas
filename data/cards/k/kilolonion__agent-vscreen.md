@@ -2,9 +2,9 @@
 
 ⭐ 420 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
 
-**给 AI agent 提供安卓后台虚拟副屏，代你操作应用**
+**给 AI agent 一个安卓后台副屏，代为操作应用不占主屏**
 
-在安卓手机上创建一个不可见的虚拟显示屏，让手机本地、电脑或云端的 agent 在副屏上打开应用、点击、滑动、输入并逐步校验，主屏保持不受干扰；悬浮窗实时显示 agent 动作并支持接管/停止。通过 Shizuku（或 root）获得权限，提供 CLI / MCP / HTTP 三种接入方式，模型无关——应用本身不为 agent 调用任何模型。含逐 agent 令牌与权限表、支付等高危操作生物识别确认、本地 OCR 感知等机制。
+在 Android 11+ 手机上创建不可见的虚拟显示屏，手机、电脑或云端的 AI agent 可在其上打开并操作应用（点击、滑动、输入、按键并校验），用户同时正常使用手机。接入方式为 vscan CLI、MCP 或 HTTP，模型无关，应用本身不调用模型；权限来自 Shizuku 或 root。提供浮窗实时查看与接管、按 agent 的 token 与权限表、高风险操作需生物识别/PIN 确认；本机感知用只读无障碍加 PP-OCRv6/ML Kit OCR。分发以 APK 为主，另可从源码构建（需 JDK 21 与 Android SDK）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 隔离虚拟屏后台执行：打开应用、点击、滑动、输入并逐步校验
-- CLI / MCP / HTTP 三种传输，模型无关，应用自身不调用模型
-- 逐 agent 令牌、6 档权限表、高危操作生物识别/PIN 确认
-- 端上 OCR（PP-OCRv6 / ML Kit）感知与时间线回放
+- 隔离虚拟显示屏上的后台应用操作，支持接管与停止浮窗
+- CLI / MCP / HTTP 三种传输接入，模型无关
+- 按 agent 的 token 与 6 行权限表，支付等操作需生物识别/PIN
+- 只读无障碍+本机 OCR（PP-OCRv6 / ML Kit）的感知与时间线回放
 
 ## 适用场景
 
-- 让手机上的 agent 在后台副屏操作应用，同时自己继续用主屏
-- 把电脑或云端 agent 接入手机进行应用自动化
-- 通过 Tailscale/SSH 在私有网络远程控制手机上的 agent
+- 让电脑或云端的 agent 代我在手机上操作应用，同时继续看自己的内容
+- 给不同 agent 分配不同操作权限并随时接管
+- 通过 Tailscale 或 SSH 从私有网络远程驱动手机任务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6045467d6bcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fb9e7f5cf68e` · [字段定义](../../DATASET.md)*

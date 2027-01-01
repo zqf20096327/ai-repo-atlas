@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hyeonsangjeon/Repolis) · [官网](https://hyeonsangjeon.github.io/Repolis/) · 个人维护
 
-**把公开 GitHub 仓库变成可漫游 3D 小镇的展示模板**
+**把公开 GitHub 仓库变成可漫步 3D 小镇的展示模板**
 
-输入 GitHub 用户名或仓库地址，将公开元数据（访客、浏览、克隆、fork、star、近期活动）映射为可漫游的 Three.js 三维小镇：建筑高度对应访客数、屋顶装饰对应 star 等；按主题分区设道路与标识，居民角色在街区中按日常例程活动，Gitber 支持自然语言搜索并驾车导航到结果。通过 GitHub Pages 模板部署，启用 Actions 每日刷新数据，无需注册或构建。公共 API 模式下无流量数据时以 star、fork、更新时间投影。
+输入 GitHub 用户名、owner/repo 或仓库 URL，将公开仓库元数据与流量信号（访客、fork、clone、views、stars）投影为可步行的 Three.js 3D 小镇：访客数映射楼高、forks 映射地块宽度、stars 映射屋顶装饰等。仓库按主题分区；Gitber 提供自然语言搜索并驾车带路；支持城市卡片嵌入 README、Growth Replay 时间线、Twin Towns 双人链接。Fork 模板启用 Actions+Pages 即可发布自己的小镇，无需 token；可选配置 GH_PAT 以 enrich 建筑数据。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 公开仓库元数据到 3D 城市建筑的确定性映射（访客→高度、fork→地块、star→屋顶装饰等）
-- Gitber 自然语言搜索并导航到目标仓库
-- ?user=<login> 无需 token/fork 即可为任意公开账号建镇
-- Actions + Pages 部署，每日刷新，可选 GH_PAT 引入真实流量数据
+- 公开元数据投影为 3D 城市：流量信号决定建筑形态（访客→楼高、forks→地块、stars→屋顶饰）
+- Gitber 自然语言搜索后驾车送达目标仓库
+- ?user=<login> 参数即时用任意公开账号重建小镇，无需 token 或登录
+- Fork 模板 + GitHub Actions + Pages 即可发布个人小镇，可选 GH_PAT 增强流量数据
 
 ## 适用场景
 
-- 把个人开源作品集做成可漫游的 3D 城市展示
-- 在 profile README 中嵌入城市卡片与分享链接
-- 按可达性查找当前可参与的开源 issue
-- 重放并分享自己的开源仓库成长时间线
+- 在自己的 GitHub profile README 里放一张可交互的城市卡片
+- 把某个开源项目以 3D 展馆形式分享给他人
+- 用 Walkthrough 找当前适合上手的开源 issue
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+ · 领域:开发者工具/数据可视化
 
 ## 证据(README 行号)
 
 > L7: **Public GitHub repos become a walkable 3D town. Traffic shapes the buildings, residents live there, and Gitber driv
-> L67: |Gitber searches in natural language, then drives to the result|repository discovery becomes an interaction rather 
-> L103: Forks automatically infer `<owner>.github.io` as the town owner and do **not** call the upstream AI or realtime Wo
+> L116: Forks automatically infer `<owner>.github.io` as the town owner and do **not** call the upstream AI or realtime Wo
+> L131: Repositories are grouped into topic districts with roads, signs, hubs, and a world map. The owner's town refreshes
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `fdacaa33634d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4ac7a0cfb425` · [字段定义](../../DATASET.md)*

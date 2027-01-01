@@ -1,10 +1,10 @@
 # timwuhaotian/killi
 
-⭐ 61 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/timwuhaotian/killi) · [官网](https://timwuhaotian.github.io/killi/) · 个人维护 · 中文 README
+⭐ 61 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/timwuhaotian/killi) · [官网](https://timwuhaotian.github.io/killi/) · 个人维护
 
-**终端里的 Rust 编写 AI 编码 agent，单二进制低内存运行**
+**终端里的开源 AI 编码 Agent，Rust 单二进制实现**
 
-以 Rust 编写的终端 AI 编码 agent，分发为单个原生二进制（8.8–11.5 MB，macOS 与 Linux），无需安装运行时，启动低于 10 ms，运行单个 prompt 约占 18 MB 内存。读取代码、运行命令并编辑文件，支持 MCP、子 agent、plan 模式、skills、hooks 与 AGENTS.md。机制上固定系统提示与工具列表、历史只追加，以提升 provider prompt 缓存命中率（README 称 70–90%）。默认不弹审批提示，以 /undo 与 git 兜底；不支持 Windows 与 LSP。
+用 Rust 编写的终端 AI 编码 Agent，以单一原生二进制分发，支持 macOS/Linux/Windows 的 x64 与 arm64。读取代码文件、执行修复任务等编辑操作，提供子代理/集群、计划模式、MCP、skills、hooks、AGENTS.md 与会话间通信等机制，通过固定系统提示与追加式历史提升缓存命中。通过 brew、install.sh 脚本或 cargo 从源码安装。README 明示命令与编辑默认不经批准执行，无 LSP，属早期软件。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单原生二进制分发，8.8–11.5 MB，无需运行时
-- 固定提示与工具列表设计，README 称 prompt 缓存命中 70–90%
-- 子 agent/群集（最多 128）、plan 模式、MCP、hooks、AGENTS.md
-- Skydive 面板：macOS 上语音驱动操作应用（需 macOS 14+ 与视觉模型）
+- 单二进制（约 8.8–11.5 MB）无运行时依赖，启动 <10 ms
+- 支持 OpenAI 兼容、Anthropic 兼容及 OpenAI Responses 模型，含 ChatGPT 订阅登录
+- 完整 Agent 工具集：subagents/swarms、plan mode、MCP、skills、hooks、AGENTS.md、undo
+- macOS /skydive 悬浮面板支持文本与语音指令（Apple 本地语音识别）
 
 ## 适用场景
 
-- 在终端中让 agent 读写代码、跑命令并修测试
-- 长时间编码会话中控制输入 token 开销
-- 多会话并行协作与后台任务管理
+- 在终端中让 AI 直接修复失败测试或改动代码
+- 用子代理与计划模式管理多步编码任务
+- 在低内存设备上运行终端编码 Agent
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: **killi is a fast, tiny, free and open-source AI coding agent for your terminal**, written in
-> L12: in under 10 ms, and uses about 18 MB of memory while running a prompt. It reads your code, runs commands and edits 
-> L14: servers, subagents, plan mode, skills, hooks and `AGENTS.md`.
+> L3: Fast, tiny, open-source AI coding agent for your terminal. Rust. macOS + Linux + Windows x64 and arm64.
+> L69: - **Full agent kit:** subagents/swarms, plan mode, MCP, skills, hooks, `AGENTS.md`, memory, background tasks, undo.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1ce45f5d7449` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7075a3f514c3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
 
-**自托管的 TypeScript LLM Agent 运行时框架**
+**自托管 TypeScript 运行时：构建/运行生产级 LLM agent**
 
-一个运行在自有基础设施上的 TypeScript Agent 运行时：从单 Agent 与工具起步，可扩展到多 Agent 集群、持久化工作流、经 HTTP/MCP/A2A 提供服务。提供 Zod 类型化工具、权限引擎、OS/Docker/WASM 沙箱、带来源的记忆与 RAG、检查点恢复的持久运行，以及可视化调试的 Cogitator Studio。面向工程师，npm 包 `@cogitator-ai/core` 仅 7 个依赖，兼容 Claude Code 的规则、hooks、插件格式。
+Cogitator 是一个运行在自有基础设施上的 TypeScript LLM agent 运行时，面向工程师。核心 API 为 `Agent`、`tool()` 和 `Cogitator`，工具用 Zod 定义并经 JSON Schema 校验。内置 12 个 LLM provider，支持多 agent 协同（8 种 swarm 策略）、带检查点的持久化工作流、权限规则引擎、OS/Docker/WASM 沙箱、MCP 客户端与服务端、A2A 双向协议，以及带溯源的记忆与 BM25+向量混合检索。配套 Studio 调试器展示 trace、成本与审批，traces 可导出 OpenTelemetry 与 Langfuse。核心理念是同一套 API 从单 agent 扩展到 swarm 与 HTTP/MCP/A2A 服务。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 12 个模型提供商接入，改模型字符串即可切换
-- 检查点与恢复机制：工作流重启或换机器后从上一步继续
-- 兼容 Claude Code 的权限规则、hooks、子代理与插件格式
-- MCP 双向、A2A 双向及 OpenAI 兼容 API 协议支持
+- 内置 12 个 LLM provider，切换只需改模型字符串
+- Redis/Postgres 检查点的持久化工作流与崩溃可恢复的 agent run
+- MCP 双向、A2A、AG-UI、OpenAI 兼容 API 多协议支持
+- macOS Seatbelt / Linux bubblewrap 的 OS 级沙箱与权限规则引擎
 
 ## 适用场景
 
-- 在自己的服务器上构建和运行带审批机制的 Agent 应用
-- 构建可中断恢复的长时间运行数据处理工作流
-- 给现有 Express/Next.js 项目添加带记忆与 RAG 的 Agent
-- 用多 Agent 集群搭建流水线式内容生成或任务协作系统
+- 在自己的服务器上运行带审批与审计日志的生产 agent
+- 构建多 agent 协作的流水线或任务板团队
+- 搭建带记忆、RAG 与知识图谱的长期对话应用
+- 用 cron/webhook 触发的定时 agent 任务
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 框架
 
 ## 证据(README 行号)
 
 > L22: Cogitator is a TypeScript runtime for LLM agents that runs on your own infrastructure. Start with one agent and a c
-> L24: It works with 12 providers, from OpenAI, Anthropic and Google to local models through Ollama, and `@cogitator-ai/co
+> L78: - **Speaks the protocols.** MCP as client and server (2026-07-28 with multi round-trip requests, tasks, OAuth and M
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `310925cd7cfd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ebcde1eaaa14` · [字段定义](../../DATASET.md)*

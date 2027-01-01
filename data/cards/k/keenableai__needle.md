@@ -2,15 +2,15 @@
 
 ⭐ 58 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/keenableai/needle) · [官网](https://keenableai.github.io/needle/) · 组织维护
 
-**给搜索/检索引擎做在线评测的基准测试套件**
+**面向开发者的实时搜索与检索引擎评测基准 CLI**
 
-来自 Keenable.ai 的搜索与检索基准：每个基准是一个查询集加评分方法，覆盖新闻、金融、学术、法律、稀有词五类，通过 `generate` 从公开来源按需生成 gold，`run` 并行评测多个搜索引擎并输出 JSON 报告。评分机制包括 LLM 相关性判卷（nDCG@5）与确定性答案匹配（recall/MRR@K），并统计延迟、账户错误与服务错误。CLI 通过 uv 安装，引擎各需 API key，无 key 的 Keenable 端点受速率限制。
+由 Keenable.ai 提供的搜索/检索评测基准，每个基准是查询集加评分方法，含 news、finance、scholar、legal、agentic_rare 五个模块，统一通过 generate 生成查询、run 评测引擎并输出 JSON 报告。gold 标准按需从公开来源（RSS、Google Trends、Wikidata、SEC、arXiv 等）生成，仓库不提交标注数据。评测对象为 Exa、Tavily、Brave 等 20 余个搜索 API 引擎，统一截断证据文本与并发以保证延迟可比；news/agentic_rare 用 LLM 相关性裁判计 nDCG@5，finance/scholar/legal 用确定性匹配计 recall/MRR。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 5 个基准模块（news/finance/scholar/legal/agentic_rare），统一 generate/run 两步接口
-- 并行评测多引擎，统一 snippet 预算保证证据文本可比
-- 确定性评分（answer-recall@K、MRR@K）加可选 LLM 判卷兜底
-- 支持 20+ 搜索引擎，含通过 Claude/ChatGPT 服务端 web 搜索工具的通道
+- 五个基准模块：news/finance/scholar/legal/agentic_rare，统一 generate+run CLI 接口
+- gold 按需从公开来源生成，仓库不提交任何标注数据
+- 统一 --snippet-chars 截断与单请求并发控制，使跨引擎延迟与证据可比
+- 确定性匹配为主、LLM 裁判为辅（finance 的 judge 只可升级不可撤销命中）
 
 ## 适用场景
 
-- 横向对比多个搜索 API 在时效性查询上的排序质量
-- 评测检索引擎对金融事实、论文与判例的已知项检索能力
-- 按统一评分方法复现搜索评测并生成 JSON 报告
+- 对比多个搜索 API 引擎在时事类查询上的排序质量
+- 评测引擎对 SEC 财报、判例、论文等已知项的检索能力
+- 以固定查询样本做可复现的延迟与错误率对比
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6: Search and retrieval benchmarks from Keenable.ai. A
-> L7: benchmark is a query set plus a scoring method. Each one is a module under
-> L17: |`news`|fresh, time-sensitive queries from live RSS + Google Trends|LLM relevance judge → nDCG@5|
+> L12: needle <benchmark> run --queries queries.jsonl ...    # evaluate engines on them (JSON report)
+> L56: Every bench queries all engines in parallel, and each engine has one request in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `880da7dfee8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0057d65bb99a` · [字段定义](../../DATASET.md)*

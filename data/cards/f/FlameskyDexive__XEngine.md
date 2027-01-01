@@ -2,9 +2,9 @@
 
 ⭐ 64 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FlameskyDexive/XEngine) · 个人维护 · 中文 README
 
-**AI 原生开源 C# 2D/3D 游戏引擎，Agent 可读写工程**
+**为游戏开发者提供纯 C# 的 AI 原生 2D/3D 游戏引擎**
 
-以纯 C# 编写、运行于 .NET 11/CoreCLR 的开源（MIT）实时 2D/3D 游戏引擎，包含运行时、编辑器与工具链，采用 GameObject + MonoBehaviour 组件化模型。核心设计是把 AI Agent 作为一等公民：MCP 内建于内核，提供 127 个离线 Host 工具加 20+ 编辑器运行时工具，带风险分级、dryRun 预演与幂等键；场景、预制体、Shader Graph 等资产全部为可 diff 的文本格式。渲染提供一套 RHI 七个后端（D3D12/D3D11/Vulkan/OpenGL/Metal/WebGPU/WebGL2）。
+以现代 C# 编写、运行于 .NET 11/CoreCLR 的开源实时 2D/3D 游戏引擎，含运行时、编辑器与工具链，采用 GameObject+MonoBehaviour 组件化模型。引擎将 AI Agent 作为内建设计：MCP 通道内建于内核，提供 127 个离线 Host 工具与 20+ 编辑器运行时工具，Agent 可读取编辑场景、资产并运行工程验证。资产全部为可 diff 文本。支持 Windows/Linux/macOS 桌面与微信/抖音小游戏，鸿蒙与 iOS 链路标注进行中。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 双 MCP 通道内建 AI 工具面（127 离线工具 + 20+ 编辑器运行时工具，四级 RiskLevel、dryRun）
-- 全部源资产为 git diff 可读文本，Agent 可安全编辑
-- 一套 RHI 七个图形后端，含实时 GI、Virtual Geometry、硬件光线追踪与 Shader Graph
-- 微信/抖音小游戏链路已验收：WebGL2 渲染、四阶段首屏加载、AssetBundle 分包
+- 双 MCP 通道：127 个 CLI 工具 + 20+ 编辑器运行时工具，带风险分级与 dryRun 预演
+- 一套 RHI 抽象层支持七个图形后端（D3D12/D3D11/Vulkan/OpenGL/Metal/WebGPU/WebGL2）
+- 场景、预制体、Shader Graph 等资产全部为 git diff 可显示的文本
+- MIT 协议开源，基于 Prowl Game Engine 核心架构演进
 
 ## 适用场景
 
-- 用 C# 组件化工作流开发 2D/3D 游戏
-- 让 MCP 客户端中的 Agent 读取和编辑游戏场景、资产与代码
-- 面向微信/抖音小游戏平台构建并分发游戏
-- Windows/Linux/macOS/Android 多平台打包发布
+- 用 AI 编程助手通过提示词创建和修改游戏工程
+- 开发需发布到微信/抖音小游戏平台的 2D/3D 游戏
+- 基于组件化工作流开发桌面端 3D 游戏并需要实时全局光照
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L38: XEngine 是一个**开源（MIT 协议）的实时 2D/3D 引擎** —— 运行时、编辑器与工具链 —— 全部以现代 C#
-> L45: - **引擎把 AI Agent 当作一等公民设计。** MCP 内建于内核而非外挂插件。Agent 可以读取和编辑场景、
+> L55: XEngine 是一个**开源（MIT 协议）的实时 2D/3D 引擎** —— 运行时、编辑器与工具链 —— 全部以现代 C#
+> L62: - **引擎把 AI Agent 当作一等公民设计。** MCP 内建于内核而非外挂插件。Agent 可以读取和编辑场景、
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `0c804b626cb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f67caf8a2f2f` · [字段定义](../../DATASET.md)*

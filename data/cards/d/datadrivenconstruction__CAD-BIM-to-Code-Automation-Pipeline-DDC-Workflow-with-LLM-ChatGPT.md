@@ -2,15 +2,15 @@
 
 ⭐ 60 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/datadrivenconstruction/CAD-BIM-to-Code-Automation-Pipeline-DDC-Workflow-with-LLM-ChatGPT) · [官网](https://datadrivenconstruction.io/) · 组织维护
 
-**n8n 工作流：将 Revit/IFC/DWG 文件转 Excel 并用 LLM 生成 Python 分析**
+**用 n8n+LLM 从 Revit/IFC/DWG 数据自动生成 Python 分析代码**
 
-基于 n8n 的自动化流水线，使用 DataDrivenConstruction 的离线 .exe 转换器将 Revit (.rvt)、IFC、AutoCAD (.dwg)、MicroStation (.dgn) 文件转换为 Excel 元素数据矩阵、Collada 几何、明细表与 PDF 图纸，无需 Autodesk 或 openBIM 工具。转换后可让 AI（ChatGPT/LLM）根据自然语言提示生成定制 Python 代码，产出图表、统计与汇总，并附带验证规则做质量控制。面向 AEC 领域希望离线自动分析 BIM/CAD 数据的用户，需自行安装 n8n（npm/桌面版）并配置转换器路径。
+基于 n8n 的工作流模板，将 Revit (.rvt)、IFC、AutoCAD (.dwg)、MicroStation (.dgn) 文件通过离线 exe 转换器导出为 Excel 元素数据表、Collada 几何、明细表与 PDF 图纸，再由 ChatGPT 生成项目定制的 Python 代码做体量分组、图表、质检报告等分析，全程可离线运行，不依赖 Autodesk 或 openBIM 工具。面向 BIM/CAD 工程与数据处理人员，通过导入 JSON 工作流并配置转换器路径完成部署。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- rvt/ifc/dwg/dgn 转 Excel 元素矩阵与 Collada 几何
-- 自然语言提示让 AI 生成定制 Python 分析代码
-- 离线 .exe 转换器，无需 Autodesk/openBIM 工具
-- 内置质量控制验证规则与 Revit/IFC 验证模板
+- 将 .rvt/.ifc/.dwg/.dgn 转换为 Excel 元素属性矩阵与 .dae 几何
+- LLM 按自然语言提示生成定制 Python 分析代码，输出图表与统计
+- n8n 工作流支持完全离线运行，无需 Autodesk/openBIM 工具
+- 内置带验证规则的质检查看流程
 
 ## 适用场景
 
-- 把 Revit 模型数据导出 Excel 做统计分析
-- 用自然语言让 AI 生成分组统计和图表，无需写代码
-- 离线环境下批量处理 BIM/CAD 文件
+- 从 Revit 模型按类型汇总体量并生成柱状图
+- 对 IFC/DWG 项目数据做质量检查与验证报告
+- 不写代码即可从 BIM 模型提取统计与摘要
 
 ## 场景标签
 
-`工作流自动化` `文档解析` `代码生成` · 领域:效率与自动化
+`工作流自动化` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: **Revit (.rvt), AutoCAD (.dwg), IFC, MicroStation (.dgn) → Excel + AI-Generated Python Analysis — no Autodesk® or op
-> L19: - 🤖 Ask AI to generate custom Python code
-> L92: - `n8n`
+> L5: # 🚀 CAD-(BIM)-to-Code Automation Pipeline with LLM (ChatGPT)
+> L9: > 🔄 Built for fully offline workflows using n8n + DataDrivenConstruction Converters
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `af4c877a3060` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9ce25014fda9` · [字段定义](../../DATASET.md)*

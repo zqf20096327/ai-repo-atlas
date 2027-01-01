@@ -2,9 +2,9 @@
 
 ⭐ 77 · Shell · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/inceptionstack/lowkey) · 组织维护
 
-**在自有 AWS 账户部署自托管 AI 编码 Agent 全栈的一键安装器**
+**把多种自托管 AI 编码 Agent 一键部署进自己的 AWS 账户**
 
-LowKey Deployer 通过交互式或非交互式安装脚本，将多种 AI 编码 Agent 运行时（OpenClaw、Claude Code、Hermes、Kiro CLI、Codex CLI、KiroCrew 等 pack）以 CloudFormation 方式部署到用户的 AWS 专用沙箱账户。通过 pack/permission profile 两级配置控制代理权限（builder/account_assistant/personal_assistant），提供 Telegram 集成、引导脚本（bootstraps）、安装遥测（可关闭）与卸载脚本。要求 AWS CLI 与管理员权限，并建议在干净的专用账户中部署。
+一个部署器：通过交互式或非交互式安装脚本，把 OpenClaw、Claude Code、Hermes、Kiro CLI、Codex CLI、KiroCrew 等 Agent 打包部署到用户的 AWS 账户，基于 CloudFormation 提供 EC2 实例、IAM 权限档（builder/account_assistant/personal_assistant）、模型接入（Bedrock 或登录方式）等配置，并提供监控告警、Telegram 集成、磁盘与安全策略等引导程序，附卸载脚本清理资源。面向有 AWS 管理权限、想自托管 AI Agent 的开发者与运维人员；README 建议在独立沙箱账户中部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ LowKey Deployer 通过交互式或非交互式安装脚本，将多种 AI 编码
 
 ## 能力要点
 
-- 一键脚本安装 8 种 agent pack（openclaw/claude-code/hermes/kiro-cli/codex-cli/roundhouse/troika/kirocrew）
-- 3 种 IAM 权限 profile 控制代理可操作的 AWS 资源范围
-- bedrockify 基础 pack 提供 OpenAI 兼容的 Amazon Bedrock 代理
-- 支持从 AWS CloudShell 直接运行安装，无需本地配置
+- 8 种 Agent pack 一键部署（curl 安装脚本 + CLI flags）
+- 3 种 IAM 权限档（builder/account_assistant/personal_assistant）控制 Agent 的 AWS 权限
+- 支持 Bedrock 模型接入与 Claude/Codex 模型区域选择
+- 提供 Telegram 集成、监控告警、卸载清理脚本
 
 ## 适用场景
 
-- 给自己开一个带 Agent 的 AWS 沙箱账户来构建应用和管理基础设施
-- 部署只读的分析代理做成本分析与架构审查
-- 通过 Telegram 与自托管的编码 Agent 交互
+- 在自己的 AWS 账户里自托管一个 24/7 在线的 AI 编码 Agent
+- 给只读权限的账户助手做成本分析与架构审查
+- 通过 Telegram 与部署在云上的 Agent 对话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: # LowKey Deployer: Self-Hosted AI Coding Agents on AWS — KiroCrew, OpenClaw, Claude Code, Codex, Hermes
+> L64: |`--pack <name>`|Agent pack: `openclaw`, `claude-code`, `hermes`, `kiro-cli`, `codex-cli`, `roundhouse`, `troika`, 
 > L51: Run `curl -sfL install.lowkey.run | bash` — the installer walks you through **pack**, **profile**, **instance size*
-> L171: Lowkey uses a **pack-based architecture** for deploying different AI agent runtimes. Each pack is a self-contained
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `4c5b3a560090` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 low · 依据 README sha `e8a3b7ca76ec` · [字段定义](../../DATASET.md)*

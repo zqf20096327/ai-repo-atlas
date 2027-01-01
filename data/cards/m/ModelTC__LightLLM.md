@@ -2,9 +2,9 @@
 
 ⭐ 4,398 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ModelTC/LightLLM) · 组织维护 · 中文 README
 
-**基于 Python 的 LLM 推理与服务框架**
+**面向开发者的 Python LLM 推理与 serving 框架**
 
-LightLLM 是以 Python 实现的 LLM 推理与 serving 框架，设计为轻量、易扩展，并集成了 FasterTransformer、TGI、vLLM、FlashAttention 等开源实现的组件。提供 Docker 部署（README 含 Docker 徽章），支持 Prefix KV Cache 在 DP rank 间转移等特性，发布 v1.1.0。其组件被 vLLM、SGLang、Aphrodite 等项目引用，多篇论文（ACL2025 约束解码、ASPLOS'25 请求调度器）基于其研究。采用 Apache-2.0 许可。
+基于纯 Python 与 Triton 内核的 LLM 推理与 serving 框架，支持 DeepSeek、Qwen、Llama、Whisper 等主流开源模型及多模态、奖励模型。核心机制包括 TokenAttention 细粒度 KV 缓存管理、Prefill-Decode 分离部署、FP8/NVFP4 量化与投机解码。对外提供 OpenAI 兼容端点与实验性 Anthropic Messages API，支持函数调用与推理解析器。硬件后端模块化，覆盖 NVIDIA CUDA、Ascend、MUSA 及自定义插件。推荐通过 Docker 部署，亦可用于生产部署与系统研究。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ LightLLM 是以 Python 实现的 LLM 推理与 serving 框架，设计为轻量�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@ LightLLM 是以 Python 实现的 LLM 推理与 serving 框架，设计为轻量�
 
 ## 能力要点
 
-- 纯 Python 实现与 token 级 KV Cache 管理
-- Prefix KV Cache 在 DP rank 间转移（2025/11）
-- 约束解码论文 Pre³ 获 ACL2025 杰出论文奖
-- 组件被 vLLM、SGLang、Aphrodite 等项目引用
+- OpenAI 兼容端点（/v1/chat/completions）与实验性 Anthropic Messages API
+- TokenAttention 多级 KV 缓存管理与跨 DP 前缀缓存传输
+- Prefill-Decode 分离部署与 FP8/NVFP4 量化、投机解码（MTP/EAGLE）
+- 模块化硬件后端：CUDA、Ascend、MUSA 及自定义插件
 
 ## 适用场景
 
-- 部署 LLM 推理服务
-- 作为 LLM serving 相关研究的二次开发基础
-- 结构化生成场景下使用约束解码能力
+- 为内部应用部署 OpenAI 兼容的 LLM API 服务
+- 高并发 SLA 敏感场景下做多节点模型 serving
+- 开展 LLM serving 系统的学术研究
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L10: LightLLM is a Python-based LLM (Large Language Model) inference and serving framework, notable for its lightweight 
-> L53: Also, LightLLM's pure-python design and token-level KC Cache management make it easy to use as the basis for resear
+> L20: LightLLM is a Python-based LLM inference and serving framework designed for **lightweight architecture**, **easy ex
+> L28: - **OpenAI & Anthropic Compatible APIs**: Drop-in OpenAI-compatible endpoints (`/v1/chat/completions`, `/v1/complet
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `0fbc29189172` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `941e3151b761` · [字段定义](../../DATASET.md)*

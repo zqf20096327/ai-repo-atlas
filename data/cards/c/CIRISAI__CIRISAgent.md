@@ -1,10 +1,10 @@
 # CIRISAI/CIRISAgent
 
-⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 个人维护
+⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 组织维护
 
-**给普通用户可核查推理过程的 AI 聊天助手**
+**可审计推理的开源 AI 助手，支持人工暂停与29种语言**
 
-开源 AI 聊天助手，提供常规对话之外加入问责机制：每条回答经伦理、常识、领域与推理脆弱性多道评估，决策附签名并写入哈希链审计日志，不确定时升级给指定人工。支持移动端（App Store/Google Play）、桌面与自托管（pip/pipx 安装，含本地 API 服务器与 Discord bot 适配器），托管版可登录 Google 免费使用或自带 API key。AGPL-3.0 许可，版本 2.x，处于活跃开发中，已在 Discord 社区审核场景运行。
+面向终端用户的对话式 AI 助手：每个回答经过伦理、常识、领域与推理脆弱性多轮检查，决策写入哈希链审计日志并带密码学签名，不确定时升级给指定人工（Wise Authority）。桌面与自托管通过 pip/pipx 安装，也可作为 Discord bot 运行；可接入托管模型或自带 API key。底层为类型安全的 agent 框架（22 个核心服务、6 总线架构、200+ API 端点），AGPL-3.0 许可，Windows 安装包有代码签名。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每次决策带加密签名与哈希链审计日志
-- 不确定决策升级给指定人工（Wise Authority）
-- 伦理推理系统支持 29 种语言
-- 可作 Discord bot 运行，提供 200+ API 端点
+- 多轮评估管道：伦理/常识/领域/推理脆弱性检查，决策可查看理由
+- 哈希链审计日志与密码学签名的可验证决策
+- 不确定决策升级给指定人工而非猜测
+- 整个伦理推理系统支持 29 种语言
 
 ## 适用场景
 
-- 在手机上使用可查看推理依据的聊天助手
-- 自托管私有对话服务，数据不被记录
-- 为 Discord 社区提供带审计的审核机器人
+- 在设备本地运行注重隐私的对话助手
+- 以 Discord bot 形式做社区内容审核
+- 为教育与医疗等场景部署可审计的 AI 代理
+- 作为开发者框架扩展适配器或嵌入应用
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: CIRIS replaces apps like ChatGPT and Grok everywhere you need AI. It's the
 > L45: CIRIS wraps every AI response in a reasoning pipeline: multiple evaluation
 > L87: Under the consumer app, CIRIS is a type-safe, auditable AI agent framework —
+> L16: CIRIS replaces apps like ChatGPT and Grok everywhere you need AI. It's the
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `624165f81b1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `72ab95476854` · [字段定义](../../DATASET.md)*

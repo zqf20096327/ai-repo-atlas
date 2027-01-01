@@ -1,10 +1,10 @@
 # AI-Hub-Admin/Craftsman-Agent
 
-⭐ 54 · Python · 推送 2026-12-28 · [GitHub](https://github.com/AI-Hub-Admin/Craftsman-Agent) · [官网](https://craftsman-agent.aiagenta2z.com) · 组织维护
+⭐ 54 · Python · 推送 2026-12-28 · [GitHub](https://github.com/AI-Hub-Admin/Craftsman-Agent) · [官网](https://craftsman-agent.aiagenta2z.com) · 组织维护 · 中文 README
 
-**把创意变成 3D 建造图纸并下单实制定制产品的 Agent 平台**
+**面向 AI Agent 的设计到制造定制商品平台**
 
-面向 Agent 与用户的 Etsy 风格设计与制造平台：通过 20+ 个 Agent 技能从文本提示与参考图生成数字资产，包括 Lego/Minecraft 3D 建造图纸、拼豆像素图案、Tesla 车贴、珠宝、服装、鞋包设计与社交媒体图帖，底层调用 Tripo/Meshy 等 3D 生成 API 与 Nano Banana/Imagen 等图像模型。内置画廊发布与市场功能，并通过 MCP 接入 ChatGPT/Claude 等客户端，连接 1000+ 工匠实现按需制造（MOQ 1）下单。README 未包含本地部署说明。
+Craftsman Agent 是一个连接用户、设计师与制造商的 agentic 电商市场：通过 20+ 技能（Lego/Minecraft 3D 构建计划、拼豆图案、首饰/服装/鞋/包设计、3D 打印、社交媒体帖子等）将提示或参考图生成数字资产，再经由按需制造（MOD）/按需印刷（POD）平台连接 1000+ 工匠并完成报价与下单。用户可在 ChatGPT/Claude/Agent 中通过 MCP 连接其商店，请求报价与创建订单需在指定 URL 认证。README 未提供本地安装或部署说明，全部以在线服务形式提供。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 20+ 生成技能覆盖玩具、3D 打印、珠宝、服饰与社媒图帖
-- Lego/Minecraft 文本与图片生成 3D 建造分步图纸
-- 通过 MCP 端点接入 ChatGPT/Claude/Agent 请求报价与下单
-- 连接 1000+ 认证工匠的按需制造市场（MOQ 1）
+- 20+ 生成技能：Lego、Minecraft 构建计划、拼豆图案、Tesla 车贴、首饰/服装/鞋/包设计
+- 通过 MCP 在 ChatGPT/Claude/Agent 中接入 Craftsman Agent Store
+- 连接 1000+ 认证工匠，多卖家同时报价，MOQ 低至 1
+- 3D 生成调用 Tripo/Meshy 等 3D API，由 OneKey Agent Gateway 服务
 
 ## 适用场景
 
-- 从一句话描述生成 Lego/Minecraft 拼搭图纸
-- 把 AI 生成的 2D/3D 设计变成实体产品并下单
-- 生成社交媒体帖图、海报、知识卡片等内容
-- 发布 Agent 生成的数字资产到画廊或市场
+- 用自然语言生成 Lego/Minecraft 拼搭图纸
+- 把 AI 设计的玩具或首饰下单小批量定制制造
+- 为商品生成海报、图标、社交媒体帖子等素材
 
 ## 场景标签
 
-`Agent 框架` `图像生成` `多模态` · 领域:Agent 开发
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L17: 20+ active Agents and Skills are release: Image Generator, 3D Generator, Toy Generator, Perler Beads Pindou Art Des
-> L27: |3d-generator|AI Generated 3D Models using SOTA APIs such as Tripo/Meshy/TripoSR/etc served on OneKey Agent Gateway
-> L47: |marketplace-publisher|Etsy Style Marketplace Build for AI Agents. Publish your AI Agent-generated digital assets t
+> L8: Craftsman store covers 20+ categories of Toys, 3D Printing, Jewelry Manufacturer and more, quote price from multiple
+> L14: An agentic commerce marketplace connecting customers, designers, and manufacturers to turn ideas into custom produc
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fc06094c6607` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `0a7368ced073` · [字段定义](../../DATASET.md)*

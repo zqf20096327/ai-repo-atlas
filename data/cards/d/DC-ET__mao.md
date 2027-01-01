@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DC-ET/mao) · [官网](https://mao.etarch.cn/welcome) · 个人维护 · 中文 README
 
-**团队自托管 AI Agent 平台：集中管理角色型 Agent 与审计成本**
+**团队级自托管 AI Agent 平台：集中管理、多端接入、可审计**
 
-自托管的团队级 Agent 平台：模型密钥、工具、RBAC 权限在自有服务器集中配置，成员通过 Web、桌面（Electron）、Android、CLI、飞书/钉钉/微信及可嵌入 chat widget 使用同一批角色 Agent。核心为 Think-Act-Observe 执行框架，含后台子 Agent、经验库归档、会话与逐调用 LLM 账单审计、按全局/用户/Agent 的月度预算告警与拦截，可选 Docker 每用户容器隔离及 CLOUD/LOCAL 双执行边界。部署依赖 MySQL 8 与 Node.js 22+，产品 UI 当前仅中文。
+Mao 将 Agent 作为团队基础设施：模型 API key、工具、基于角色的 Agent 在自有服务器上集中配置，成员通过浏览器、手机、终端、飞书/钉钉/微信或内嵌聊天组件直接使用，无需本地安装。核心是 Think-Act-Observe Agent 框架，支持后台子 Agent、版本化系统提示词、MCP/HTTP 工具、经验库归档、容器级隔离（Docker 运行时）、完整审计日志与多维度成本分析和预算拦截。产品 UI 目前为中文，国际化尚未落地。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多客户端共用：Web/桌面/Android/CLI/飞书/钉钉/微信/Embed SDK
-- 完整审计链路：会话轨迹、逐调用 LLM 账单、多维成本分析与预算拦截
-- 可选 Docker 容器隔离与 CLOUD/LOCAL 双执行边界
-- 后台子 Agent 与按 Agent 归档的经验库
+- 一次部署，团队通过 Web/桌面/移动/CLI/飞书/钉钉/微信多端共享角色化 Agent
+- 完整审计链路：会话轨迹、逐次调用 LLM 账本、多维成本分析与月度预算告警/拦截
+- 可选 Docker 容器级隔离，CLOUD/LOCAL 双执行边界与危险操作审批
+- Agent 经验库：排障路径与领域知识按角色归档，执行前检索
 
 ## 适用场景
 
-- 团队集中管理模型 API key 与 Agent 权限，成员零安装使用
-- 在 IM 群聊中 @ Agent 处理任务并查看进度
-- 对 Agent 会话与成本做审计与月度预算管控
-- 将 Agent 以 chat widget 嵌入内部系统
+- 为工程/运维/客服/数据分析团队分别搭建专属 Agent 并集中管理权限与费用
+- 让成员在飞书/钉钉群聊中 @ 提及即可使用团队 Agent
+- 通过 Embed SDK 把聊天组件嵌入内部系统
+- 对 Agent 的每次会话、工具调用与 token 消耗做审计与成本治理
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`Agent 框架` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Self-hosted AI agent platform for teams
 > L28: **Mao treats agents as team infrastructure.** Models, tools and role-based agents are configured centrally on your 
 > L36: - **Role-based agents** — build separate agents for engineering, ops, support and data analysis, each with its own 
+> L38: - **Container-level isolation** — optionally enable the Docker runtime so cloud shells, file access and processes r
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `768918761f71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `02dfab3cfac6` · [字段定义](../../DATASET.md)*

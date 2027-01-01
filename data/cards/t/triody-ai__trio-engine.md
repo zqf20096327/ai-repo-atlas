@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/triody-ai/trio-engine) · [官网](https://triody-ai.github.io/trio-engine/) · 组织维护
 
-**实时推理引擎：为全双工语音/视频 live 模型提供低延迟服务**
+**实时原生推理引擎：在单 GPU 上调度多路实时语音/视频会话**
 
-面向 live 模型（全双工语音、边播边控视频等）的实时推理引擎：将各会话的编码器/解码器/vocoder 等阶段置于同一 deadline 调度器与每 GPU 共享内存池下，提供 `trio serve` 服务器与 `/v1/realtime`、`/v1/chat/completions` 等 API 端点，覆盖十余种 pipeline（Moshi、Qwen3-Omni、DiT、MiniMax-H3 等），并以 goodcall（Poisson 到达 + 帧延迟 SLO）给出并发/延迟基准。面向需在 GPU 上托管实时会话模型的开发者；PersonaPlex 权重需在 Hugging Face 接受许可，语音示例需 Linux + NVIDIA GPU。
+面向 live 模型（边听边说、边播边导的视频、边看边动的机器人）的推理引擎：把传统多级流水线合并为单一 deadline 调度器与每 GPU 一个共享内存池，以降低延迟并提升并发。通过 trio serve 提供多种 pipeline（全双工语音、同声翻译、语音对话、文生图/视频等），暴露 /v1/realtime、OpenAI 兼容等端点。附 bench 工具、cookbook、Docker 镜像与 Kubernetes 部署文档；以 research preview 形式开源，Apache 2.0。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单一 deadline 调度器 + 每 GPU 共享内存池的统一会话调度
-- `trio serve` 提供 OpenAI 兼容端点（/v1/realtime、/v1/chat/completions 等）
-- 支持 14 种 pipeline：全双工语音、同声翻译、流式视频生成等
-- 提供 `trio bench` 基准与 Docker/Kubernetes 部署文档
+- 单一 deadline 调度器 + 每 GPU 一个内存 arena 的实时调度机制
+- 支持 16 种 pipeline：全双工语音、同声翻译、语音/视频生成等，一行 trio serve 启动
+- 暴露 /v1/realtime 与 OpenAI 兼容端点，配 trio bench 基准工具
+- 提供 Docker 镜像、Kubernetes 部署与在线 playground
 
 ## 适用场景
 
-- 在单卡 GPU 上托管全双工语音通话模型并控制延迟
-- 通过 OpenAI 兼容 API 服务多模态实时模型
-- 评估不同服务器在延迟预算下的并发容量
+- 在单张 GPU 上承载多路全双工语音通话会话
+- 为 live 模型提供带延迟 SLO 的推理服务部署
+- 通过 OpenAI 兼容 API 在笔记本 CPU 上跑小型对话模型
+- 流式语音翻译与边生成边控制的视频推理
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L24: **trio is the first realtime-native inference engine for live models:**
+> L5: Realtime-native inference engine for live models
 > L31: stage of every session under one deadline scheduler and
-> L97: |`personaplex`|Full-duplex speech: a call, both sides at once|`nvidia/personaplex-7b-v1`|`/v1/realtime`, `/v1/realt
+> L65: trio serve nvidia/personaplex-7b-v1
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `453453863767` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0059b6e34532` · [字段定义](../../DATASET.md)*

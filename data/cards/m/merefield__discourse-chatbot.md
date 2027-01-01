@@ -2,43 +2,44 @@
 
 ⭐ 87 · Ruby · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
 
-**为 Discourse 论坛提供带 RAG 问答的 AI 聊天机器人插件**
+**Discourse 论坛 RAG 聊天机器人插件，覆盖主题/私信/聊天客服**
 
-Discourse 插件，为社区的话题、私信、聊天频道与线程提供 AI 机器人，可基于论坛自身内容生成客服式回答。通过嵌入索引实现本地论坛语义搜索，支持配置工具调用（搜索 Wikipedia、新闻、Google、行情数据、数学计算、图片理解与生成、PDF 输入）。按信任级别配置工具白名单与配额控制访问。嵌入索引不做逐请求可见性检查，存在敏感内容泄漏风险，README 提示以基准用户或分类范围限定权限。安装需走 Discourse 自托管插件流程，本地搜索依赖 PostgreSQL pgvector 扩展。
+以 Discourse 插件形式安装的 AI 聊天机器人，可在 Topics、私信、Chat 频道与线程中响应 @mention 或直接回复，并基于论坛内容做 RAG 回答（客服场景）。通过各 provider 的 OpenAI 兼容端点调用工具（本地论坛搜索、Wikipedia、新闻、数学计算、图像理解与图像生成、PDF 输入），按信任级别配置工具白名单与访问配额。本地搜索依赖 PostgreSQL pgvector 扩展（≥0.5.1），嵌入需后台任务生成，大站点种子化需数天；语义搜索不做每请求可见性校验，存在内容泄露需自行配置防护。不接受 PR，仅通过 GitHub issue 反馈。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 支持 OpenAI、Anthropic、Google Gemini、xAI 及 Azure/OpenAI 兼容代理接入
-- 基于论坛内容嵌入的本地语义搜索（RAG）
-- 按信任级别配置工具白名单与用户配额
-- 支持图片理解、图像生成、PDF 输入等多种工具
+- 在 Topics/私信/Chat 频道与线程中对话，支持 @mention 触发与自动回复
+- 基于论坛嵌入的本地 RAG 搜索，可混合 Discourse 关键词搜索与语义搜索
+- 工具按信任级别白名单配置，含搜索、视觉问答、图像生成、市场数据等
+- 内置配额系统，按信任级别/付费状态控制访问量
 
 ## 适用场景
 
-- 让机器人基于社区内容回答站内客服问题
-- 在话题与聊天频道中与用户对话交流
-- 按用户信任级别或付费身份控制机器人使用量
+- 为 Discourse 社区搭建基于站内内容的客服问答机器人
+- 让论坛成员在主题与聊天频道中直接向 AI 提问站内问题
+- 按会员信任等级差异化控制机器人使用额度与可用工具
 
 ## 场景标签
 
-`聊天机器人` `RAG` · 领域:对话与助手
+`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L4: # discourse-chatbot
-> L38: * Supports OpenAI, Anthropic, Google Gemini, and xAI, plus Azure and OpenAI-compatible proxy connections.
+> L19: * Can provide customer-support answers grounded in your community content; see Building a technical support chatbot
+> L36: * Uses the tool-calling capabilities of OpenAI, Anthropic, Google Gemini, and xAI models through their OpenAI-compa
+> L78: Local forum search requires PostgreSQL's `pgvector` extension, version 0.5.1 or newer. Most supported Discourse ins
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ef3be224570e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9767a98783fa` · [字段定义](../../DATASET.md)*

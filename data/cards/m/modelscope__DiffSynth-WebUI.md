@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/modelscope/DiffSynth-WebUI) · 组织维护 · 中文 README
 
-**浏览器中完成扩散模型 LoRA 微调全流程的训练 WebUI**
+**浏览器中完成扩散模型 LoRA 微调训练的 WebUI**
 
-基于 DiffSynth-Studio 构建的开源训练 WebUI，用户在浏览器中完成数据集管理、AI 自动打标、LoRA 训练配置、实时监控与训练后采样，无需编写脚本或编辑 YAML。每次运行完整保存配置以支持复现与重跑；训练在独立进程中运行，关闭浏览器不中断任务。安装需 Node.js ≥ 20 并通过 pip 安装本仓库（内含完整 DiffSynth-Studio 代码）。支持图像、视频、音频三类生成模型的训练。
+基于 DiffSynth-Studio 构建的开源训练 WebUI，把图像/视频/音频生成模型的 LoRA 微调全流程搬到浏览器：数据集管理与多种导入方式、接入 OpenAI 兼容多模态模型做批量自动打标、按模型架构选择训练配方并配置 LoRA/分辨率/优化器、训练日志与损失曲线实时监控、训练完成后自动采样并可在页面下载 checkpoint。每次运行的完整配置被保存，结果可复现与重跑；训练在独立进程运行，关闭浏览器不中断。需 Node.js ≥20 构建前端，通过 git clone 与 pip 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 浏览器内完成数据集→打标→配置→监控→采样的完整 LoRA 训练流程
-- 连接任意 OpenAI 兼容多模态模型进行批量自动打标
-- 训练在独立进程运行，关闭浏览器不中断，可重跑与复现配置
-- 支持图像/视频/音频生成模型的 LoRA 训练与训练后采样
+- 数据集管理支持文件/文件夹/元数据/Studio 示例四种导入方式与 metadata.jsonl 维护
+- 接入 OpenAI 兼容多模态模型批量生成或改写样本描述
+- 训练任务实时监控：状态、启动命令、流式日志与损失曲线
+- 训练结束自动用最新 checkpoint 生成采样结果供验证
 
 ## 适用场景
 
-- 为图像生成模型训练 LoRA 而不想写训练脚本
-- 批量管理训练数据集并自动生成/改写样本描述
-- 在网页中实时查看训练日志与 loss 曲线并下载 safetensors
+- 不用写命令行脚本，在浏览器里为图像/视频模型训练 LoRA
+- 批量给训练数据集做自动打标或人工编辑提示词
+- 训练过程中实时查看损失曲线并下载 safetensors 产物
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 
 > L3: **An Open-Source Training WebUI for Diffusion Models**
 > L19: Run the entire diffusion LoRA fine-tuning workflow from your browser: **no training scripts, no YAML to edit, no co
-> L243: DiffSynth-WebUI and DiffSynth-Studio are maintained by the same team:
-> L244: Studio provides the model implementations and the training framework, while the WebUI brings the whole training wo
+> L259: Studio provides the model implementations and the training framework, while the WebUI brings the whole training wo
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9cad7ec2bdeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `63077ccc3371` · [字段定义](../../DATASET.md)*

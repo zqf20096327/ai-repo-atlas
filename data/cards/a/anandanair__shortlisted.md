@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/anandanair/shortlisted) · [官网](https://github.com/anandanair/shortlisted/releases/latest) · 个人维护
 
-**求职者的 AI 求职代理：抓职位、匹配简历、生成申请材料**
+**给求职者的 AI 求职代理：找职位、评分并定制简历**
 
-运行在本地电脑的桌面应用（Windows/Mac），每小时从 LinkedIn、公司招聘页（Greenhouse/Lever/Ashby）、RemoteOK 等来源抓取职位，按用户简历打分并给出技能缺口；用三步 AI 流程为意向职位定制简历、求职信、筛选问答与面试准备，并跟踪每个申请的状态。数据默认存本地，AI 调用使用用户自带的 API key；也支持一键脚本安装和 Vercel+Supabase 云部署。曾名 JobTrack（anandanair/job-scraper）。
+面向求职者的桌面应用（Windows/Mac），每小时从 LinkedIn、公司招聘页（Greenhouse/Lever/Ashby）、RemoteOK 等来源抓取职位，按用户简历打匹配分，生成定制简历、求职信、筛选问题回答与面试准备材料，并跟踪每份申请的状态与分析。数据默认保存在本地，AI 使用用户自带 API key，支持 Gemini 免费档；也可一行脚本安装或部署到 Vercel+Supabase。项目处于 beta，旧版 JobTrack 自动迁移。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每小时抓取 LinkedIn、Greenhouse/Lever/Ashby、RemoteOK、CareersFuture 职位并按简历打分
-- 三步 AI 定制简历流程，保留真实履历并生成 ATS 友好 PDF
-- Company Intel：汇总公开来源的公司新闻、评价与 AI 风险摘要
-- 支持 Gemini/OpenAI/Anthropic/Fireworks 或本地 Ollama 模型
+- 每小时从 LinkedIn、Greenhouse/Lever/Ashby、RemoteOK、CareersFuture 抓取职位
+- 按简历给每个职位打分并展示技能缺口
+- 三步 AI 流程生成保留真实经历的定制简历与求职信
+- 数据本地存储，支持 Gemini/OpenAI/Anthropic/Fireworks/Ollama key
 
 ## 适用场景
 
-- 自动盯守多渠道职位信息并筛选值得投递的岗位
-- 为每个意向职位快速生成定制简历和求职信
-- 记录申请进度并在该跟进时收到提醒
-- 用演示模式向他人展示应用而不暴露个人数据
+- 让应用整天自动帮我搜集匹配的职位机会
+- 为心仪岗位生成定制简历和求职信再投递
+- 跟踪每份申请的面试进度并按提醒跟进
 
 ## 场景标签
 
-`网页抓取` `AI 写作` · 领域:效率与自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: **Shortlisted finds jobs for you through the day, scores each one against your resume, tailors your resume and cover
-> L30: - **Your data stays yours.** Everything is kept on your computer by default. No account to sign up for, and the AI 
+> L49: - **Every application gets its own resume.** For the jobs you like it writes a tailored resume that keeps your real
+> L51: - **Your data stays yours.** Everything is kept on your computer by default. No account to sign up for, and the AI 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1c938978a8ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e4468d123437` · [字段定义](../../DATASET.md)*

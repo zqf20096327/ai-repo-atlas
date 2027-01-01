@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · 推送 2026-12-30 · [GitHub](https://github.com/Hazrat-Ali9/Expense-Tracker-API) · [官网](https://github.com/Hazrat-Ali9/Expense-Tracker-API) · 个人维护
 
-**个人收支记账 REST API 后端（FastAPI + PostgreSQL）**
+**个人收支记账的 RESTful 后端：注册、JWT 鉴权与交易 CRUD**
 
-基于 FastAPI、SQLAlchemy、PostgreSQL、Pydantic 与 JWT 认证的个人收支交易管理后端。提供用户注册（Argon2 哈希）、OAuth2 登录签发访问令牌，以及收支交易的增删改查；所有交易查询限定在已认证用户自身数据范围内。支持按类型、类别、金额区间过滤，内置 OpenAPI 交互文档与 6 个 pytest 用例，提供 Docker Compose 开发环境和 Render Blueprint 部署配置。
+以 FastAPI 构建的个人收支记录后端服务，配合 SQLAlchemy、PostgreSQL 与 Pydantic，提供用户注册（Argon2 哈希）、OAuth2 登录与过期 JWT 访问令牌，以及收入/支出事务的增删改查与按类型、类别、金额区间过滤。所有事务查询限定在已认证用户范围内，防止跨用户访问。运行方式包括 Docker Compose（同时启动 API 与 PostgreSQL）与本地 Python 环境，附带 6 个 pytest 用例、`/docs` OpenAPI 文档及 render.yaml 一键部署到 Render。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- JWT 认证下每条交易查询限定为当前用户数据
-- 按类型/类别/最小/最大金额过滤交易
+- JWT/OAuth2 鉴权，事务查询按认证用户隔离
+- 交易 CRUD 与 type/category/金额区间过滤端点
 - Docker Compose 一键启动 API 与 PostgreSQL
 - render.yaml 支持 Render Blueprint 部署
 
 ## 适用场景
 
-- 为自己的收支流水搭建自托管后端
-- 作为学习 FastAPI 认证与 CRUD 的示例项目
-- 需要多用户隔离的个人记账 API
+- 为个人记账应用搭建后端 API
+- 学习 FastAPI + SQLAlchemy + JWT 的完整认证实现
+- 快速部署一个带数据库的 REST 服务到 Render
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A production-ready personal expense tracker built with FastAPI, SQLAlchemy,
-> L4: PostgreSQL, Pydantic, and JWT authentication. Every transaction query is scoped
+> L11: - OAuth2-compatible login with expiring JWT access tokens
+> L44: docker compose up --build
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `7d041d4cffc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `0559e28da48b` · [字段定义](../../DATASET.md)*

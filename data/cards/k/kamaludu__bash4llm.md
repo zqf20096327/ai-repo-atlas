@@ -2,15 +2,15 @@
 
 ⭐ 68 · Shell · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/kamaludu/bash4llm) · [官网](https://kamaludu.github.io/bash4llm/) · 个人维护
 
-**纯 Bash 实现的 LLM API 命令行调用工具，供开发者在终端直接使用模型**
+**给开发者用 Bash 直接调用 LLM API 的安全命令行封装**
 
-面向开发者的 LLM API 包装器：核心为单文件 Bash 脚本，仅依赖 POSIX 标准命令（bash 4.0+、curl、jq 等），默认接入 Groq，通过 extras 模块扩展 Gemini、Mistral、HuggingFace 等 OpenAI 兼容后端。提供 CLI 单次调用、管道输入、多轮会话线程、批量执行，以及纯 Bash TUI REPL；可选 Python/FastAPI 浏览器 WebApp（需 Python 3.10+）。内置多项安全机制：API 密钥 OpenSSL 加密保管、进程表密钥泄漏检测、模块 SHA-256 清单与 Ed25519 签名校验。兼容 Linux/macOS/WSL/Cygwin/Termux/BSD。
+以单个 Bash 脚本（v2.9.0.0）封装 LLM API 调用，内置 Groq（OpenAI 兼容）驱动，可通过模块扩展接入 gemini、huggingface、mistral、openrouter 及本地模块。提供 CLI 与 TUI REPL 两种 Bash 原生交互模式，另有可选的 Python (FastAPI) 本地 WebApp GUI。安全机制包括 API 密钥 OpenSSL 加密 Vault、文件系统隔离、输出净化与 SML 结构化输出校验。CLI/TUI 无需 Python/Node 运行时，WebApp 需 Python ≥3.10；排除 Bash <4.0 与非 Bash shell。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 核心为零外部依赖的 Bash 脚本，CLI/TUI 100% 原生 Bash
-- 动态拉取 provider 模型列表，无硬编码模型标识
-- API 密钥 AES-256-CBC/PBKDF2 本地加密保管（--vault）
-- 模块加载经 SHA-256 清单与 Ed25519 签名校验，支持 Termux/Android
+- 单文件 Bash 脚本调用 LLM API，支持 CLI/TUI REPL 与流式输出
+- API 密钥 AES-256-CBC 加密 Vault（Encrypt-then-MAC）与网络传输隔离
+- 多 provider 模块化扩展：gemini/huggingface/mistral/openrouter/本地模块
+- SML v2.0 结构化输出校验与 ECMA-48/Bidi/UTF-8 输出净化
 
 ## 适用场景
 
-- 在终端或脚本/管道中直接调用 LLM API 完成生成与分析任务
-- 在 Termux/Android 等无重型运行时的环境使用 LLM
-- 以多轮线程与批量文件方式跑提示词任务
+- 在纯终端或 Termux 环境里用 Bash 脚本调用 LLM API
+- 把 LLM 调用嵌入需要可校验结构化输出的 shell 自动化流程
+- 在无 Python/Node 运行时的环境中使用命令行 LLM 客户端
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L19: Wrapper in ambiente Bash per l'interfacciamento con API LLM compatibili con lo standard OpenAI. Integra un provider
-> L88: ./bash4llm "Fornisci una spiegazione del protocollo SSH."
+> L19: Wrapper in ambiente Bash (`v2.9.0.0`) per l'interfacciamento sicuro con API LLM. Integra un provider predefinito (`
+> L21: Il Core del progetto (`./bash4llm`) è un singolo script Bash autonomo basato sulle sole dipendenze di sistema stand
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `d87a05ce2931` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `ed29d83eb050` · [字段定义](../../DATASET.md)*

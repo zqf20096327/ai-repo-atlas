@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/glowfin-dev/Glowfin) · [官网](https://glowfin-dev.github.io/Glowfin/) · 组织维护
 
-**本地优先 RAG 代码问答引擎，带逐句引用核验与文档漂移检查**
+**本地优先 RAG 代码问答工具：逐句引用核验并揪出漂移文档**
 
-面向开发者的本地代码问答工具：将磁盘上已检出的代码用 tree-sitter 解析为函数、类与符号表，四路检索加本地重排后交给语言模型生成逐句带 file:line 引用的回答，并在本地重读引用行、用本地模型标注每句是否被支持。索引、搜索、核验均在本机 CPU 运行，无需 GPU 与 PyTorch。提供 ask/chat/guide/tour/drift 等命令、MCP 服务器接入编码代理，以及可在 PR 上运行文档漂移检查的 GitHub Action。前身为 RepoLens，0.2 起改名。
+面向开发者的代码库问答引擎：对本地 checkout 建索引（tree-sitter 解析 + 符号表），四路混合检索后由语言模型基于编号摘录生成带 file:line 引用的答案，再用本地模型逐句核验引用是否支持。除一次模型调用外全部在本地 CPU 运行，无需 GPU 与 PyTorch；支持通过 MCP 接入编码代理，GitHub Action 可在 PR 上运行文档漂移检查。安装方式为 pipx/pip/uv。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 逐句 file:line 引用并在本地核验（verified/partly/not supported）
-- 索引、检索、重排与核验全本地 CPU 运行，无需 GPU/PyTorch
-- 文档漂移检查可经 GitHub Action 在每个 PR 上运行并导出 SARIF
-- 经 MCP 供 Claude Code、Cursor、VS Code 等调用
+- 每句答案带 file:line 引用并由本地模型核验（verified/partly/not supported）
+- 文档漂移检测可经 GitHub Action 在每个 PR 上运行并导出 SARIF
+- 支持 25 种编程语言按语法树切分，索引与检索全本地
+- 通过 glowfin mcp 向 Claude Code、Cursor 等客户端提供工具
 
 ## 适用场景
 
-- 向仓库提问并获得带出处的回答
-- 新入职时用 guide/tour 快速了解陌生代码库
-- CI 中检查文档与代码是否脱节
-- 给编码代理接入可核验的代码搜索工具
+- 接手陌生代码库时生成带引用的整体导览
+- 在 PR 流程中自动发现与代码不一致的文档
+- 核验文档、评审或 AI 回答中的代码事实声明
+- 让编码代理通过 MCP 查询本仓库代码
 
 ## 场景标签
 
-`RAG` `代码审查` · 领域:编码与开发
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L7: Ask about any repository and get answers taken only from its checked-out code,
 > L35: - **Answers come from your checkout, not from memory.** Glowfin searches the code you have on disk,
-> L45: - **It is cheap and private.** Indexing, search and checking run on your machine. An answer is one
+> L88: your checkout ─► index ─► search ─► language model ─► check ─► answer with citations
+> L96:  names and by exact text. Two local reranking models put the code that answers it first, and the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bd44bd0ab16d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1789af7eeee9` · [字段定义](../../DATASET.md)*

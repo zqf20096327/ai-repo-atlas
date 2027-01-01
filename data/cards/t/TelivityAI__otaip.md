@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/TelivityAI/otaip) · [官网](https://telivity.app) · 组织维护
 
-**旅行行业的 AI agent 编排平台：预订全流程拆成类型化 agent**
+**为旅游业构建 AI agent 订票编排的平台：77 个带管线的 agent**
 
-OTAIP 将机票与酒店预订的完整生命周期（搜索、定价、订座、出票、改签、退款、BSP/ARC 结算）建模为 77 个带流水线契约的类型化 agent，配套 7 个分发适配器（Amadeus/Sabre/Navitaire/Duffel/Hotelbeds 等）。核心机制是六道校验门（schema、语义、意图锁、一致性、置信度、动作分类）约束 LLM 编排调用，防止幻觉报价 ID 或未授权出票；agent 本身无需 LLM 即可运行。TypeScript 编写，以 pnpm monorepo 的 20 个 npm 包发布，另有幻觉对比基准评测包。面向开发者与企业构建 OTA、TMC 中台或航司分发层。
+面向旅游业的开源 AI agent 编排平台，将机票与酒店订票全生命周期（搜索、定价、订座、出票、改签、退款、BSP/ARC 结算）建模为 77 个类型化 agent，覆盖 12 个业务阶段；通过 27 个分销适配器接入 Amadeus、Sabre、Duffel、Hotelbeds 等 GDS/NDC/酒店渠道。LLM 编排的调用须经过六道管线门（schema 校验、意图锁定、置信度门控等），并提供幻觉基准评测工具。TypeScript 编写，pnpm 安装，Mock 适配器可零 API key 演示。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@ OTAIP 将机票与酒店预订的完整生命周期（搜索、定价、订座�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 77 个类型化 agent 覆盖 12 个运营阶段，全部声明流水线契约
-- 六道校验门的流水线验证器约束 LLM 编排调用
-- 7 个真实供应商 HTTP 适配器，含限流、熔断与安全重试
-- 确定性幻觉基准：18 个对抗样例对比原始工具调用
+- 77 个带 AgentContract 的类型化 agent，覆盖 12 个订票业务阶段
+- 27 个分销适配器，含 GDS、NDC、LCC、bedbank、PMS 等渠道
+- 六门管线校验系统拦截 LLM 幻觉（伪造 Offer ID、意图漂移等）
+- 内置确定性幻觉评测工具 @otaip/evals 与 CLI
 
 ## 适用场景
 
-- 构建多供应商 OTA，自动渠道回退搜索与出票
-- 搭建 TMC 中台，执行企业差旅政策与照管
-- 开发带工具调用的旅行 AI 助手并接入供应商渠道
-- 审计 agent 编排的路由与性能
+- 搭建 OTA 平台，跨多供应商搜索、订票、出票并自动切换渠道
+- 航空公司构建 NDC + GDS 分销路由层
+- 开发带工具校验的旅行 AI 助手
+- 构建 TMC 中台自动化与企业差旅合规管控
 
 ## 场景标签
 
-`模型评测` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L23: - **A travel AI assistant** — AgentLoop + pipeline validator + MCP/OpenAPI tool generation
-> L82: 77 agents across 12 operational stages. Every agent implements `Agent<TInput, TOutput>` — typed inputs, typed outpu
-> L103: The pipeline validator enforces six gates on every LLM-orchestrated call: schema conformance, semantic validation,
+> L3: The full airline and hotel booking lifecycle — search, pricing, booking, ticketing, exchange, refund, and BSP/ARC se
+> L5: **77 agents. 27 distribution adapters. 77 pipeline-contracted agents. TypeScript strict.** See PRODUCTION_DOD.md for
+> L123: The pipeline validator enforces six gates on every LLM-orchestrated call: schema conformance, semantic validation,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1aa55d274dfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5eec12738b23` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 69 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 个人维护
 
-**面向 R 用户的贝叶斯加性回归树（BART）建模包**
+**R 及 15 语言包的 BART 贝叶斯加性回归树机器学习库**
 
-R 语言的 BART（贝叶斯加性回归树）实现，按 Chipman 等人 2010 年论文实现 MCMC 采样器，支持回归、分类、不确定性量化与变量选择。1.x 版本依赖 Java/rJava 引擎（≥1.4 需 JDK 21），加载前需设置 java.parameters 与堆内存；≥2.0 计划切换为 C++ 引擎并不再需要 Java。可选通过 TornadoVM 编译获得 GPU 预测加速，预测、后验样本与可信区间等操作在测试记录数 ≥1000 时派发至 GPU。提供 CRAN、R-universe 安装与源码编译两种途径，并附 JSS 论文 vignette。
+实现 Chipman, George & McCulloch 的 BART 算法，支持回归、二/多类分类、有序与删失响应、缺失数据、因果效应（贝叶斯因果森林）、生存与竞争风险、交叉验证、变量重要性与选择、交互检测和收敛诊断（R-hat、ESS、Geweke）。全部计算在一个 C++17 引擎中，各语言包为薄封装层，同一 seed 在任意语言与平台产生逐位相同的结果，模型文件 model.bart 可跨语言互读。v2.0 起 C++ 引擎取代 Java，不再需要 Java/rJava。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@ R 语言的 BART（贝叶斯加性回归树）实现，按 Chipman 等人 2010 �
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持回归、分类、不确定性量化与变量选择（置换检验）
-- 多链 MCMC 与收敛诊断（R-hat、有效样本量、Geweke）
-- 可选 TornadoVM GPU 加速预测（CUDA/Metal/OpenCL 后端）
-- 提供 bart_machine_export() 导出可移植模型格式
+- 单一 C++17 引擎，15 种语言包共享同一模型文件与逐位一致的结果
+- 多链 MCMC 采样与 rank-normalised split R-hat、ESS、Geweke 收敛诊断
+- 支持因果效应/贝叶斯因果森林、生存分析、竞争风险、hurdle 模型等扩展模型
+- Python 包提供 scikit-learn 风格估计器，JavaScript 版可运行于浏览器（WebAssembly）
 
 ## 适用场景
 
-- 在 R 中用 BART 做回归与分类建模
-- 对特征做变量重要性排序与选择
-- 获得预测的可信区间与后验样本做不确定性量化
+- 在 R 或 Python 中做带不确定性量化（预测区间）的回归与分类
+- 估计因果效应并做变量重要性与变量选择
+- 在多种语言间训练与部署同一模型（如 R 训练、Go/Java 服务化）
+- 对贝叶斯树模型做跨链收敛检查与校准研究
 
 ## 场景标签
 
- · 领域:统计机器学习
+ · 领域:机器学习/统计建模
 
 ## 证据(README 行号)
 
-> L18: An R-Java Bayesian Additive Regression Trees implementation (BART)
-> L28: This is a Java implementation of the algorithm found in Chipman, George, & McCulloch
-> L74: `bartMachine` requires `rJava` which requires the JDK; you cannot just have a JRE! Download the latest Java JDK and
+> L36: bartMachine implements the algorithm of Chipman, George & McCulloch, [BART: Bayesian Additive Regression Trees. The
+> L41: All of it is computed in one engine written in C++17 (`R/src`). Each language package is a thin layer that checks
+> L44: * **The same seed gives the same bits** in every language, on every platform, for any number of threads.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f9c55f205502` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `1bdb5eb127be` · [字段定义](../../DATASET.md)*

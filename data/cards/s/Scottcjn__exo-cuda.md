@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Scottcjn/exo-cuda) · [官网](https://rustchain.org) · 个人维护
 
-**exo 的 CUDA 分支：用 tinygrad 在多块 NVIDIA GPU 上分布式运行 LLM**
+**为 exo 恢复 NVIDIA CUDA 的分布式 LLM 推理 fork**
 
-exo 的社区分支，通过 tinygrad 后端恢复对 NVIDIA CUDA 的支持，可跨多节点/多 GPU 运行 Llama、Qwen、Mistral 等模型，节点经 UDP 广播自动发现，也可用 peers.json 手动配置。提供 ChatGPT 兼容 API（/v1/chat/completions）。要求 Ubuntu/Debian、Python 3.10+、NVIDIA 驱动 525+、CUDA 12.0+、每节点 GPU 显存 8GB+；已在 Tesla V100/M40、RTX 3090 上验证。GPL-3.0，由 Elyan Labs 维护。
+exo 的 fork，原版聚焦 Apple Silicon（MLX），此项目通过 tinygrad 后端恢复 NVIDIA CUDA 支持，使 LLM 可跨多台 NVIDIA GPU 服务器分布式推理。节点通过 UDP 广播自动发现，无需手动配置，也可用 peers.json 手动指定节点；对外提供 ChatGPT 兼容的 HTTP API。限制方面：要求 Ubuntu/Debian、Python 3.10+、NVIDIA 驱动 525+、CUDA 12.0+，每节点至少 8GB 显存；文档以 Tesla V100/M40 与 RTX 3090 的实测记录为主。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ exo 的社区分支，通过 tinygrad 后端恢复对 NVIDIA CUDA 的支持，�
 
 ## 能力要点
 
-- tinygrad 后端实现 NVIDIA CUDA 推理，替代原 exo 的 MLX 路径
-- 多节点集群通过 UDP 广播自动发现，支持手动 peers.json 配置
-- 提供 ChatGPT 兼容 API 端点
-- 在 Tesla V100/M40、RTX 3090 及多节点集群上验证
+- 通过 tinygrad 在 NVIDIA GPU 上运行 exo 分布式推理
+- 多节点 UDP 广播自动发现，支持 peers.json 手动配置
+- 提供 ChatGPT 兼容 API（/v1/chat/completions）
+- 附实测硬件清单与故障排查 FAQ
 
 ## 适用场景
 
-- 在多块 NVIDIA GPU 服务器上分布式运行大语言模型
-- 用 ChatGPT 兼容 API 接入自有模型服务
-- 把旧 Tesla 计算卡组成集群跑 LLM
+- 把多台 NVIDIA GPU 服务器组成集群运行大模型
+- 在 Tesla V100/M40 等旧卡上跑分布式推理
+- 用 OpenAI 兼容 API 接入本地 LLM 服务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: **First verified working NVIDIA CUDA distributed inference for exo**
 > L17: The original exo focuses on Apple Silicon (MLX). This fork restores **full NVIDIA CUDA support** via tinygrad:
-> L71: exo --inference-engine tinygrad --chatgpt-api-port 8001 --disable-tui
+> L79: **That's it!** Nodes auto-discover via UDP broadcast. No manual configuration.
+> L115: exo provides a **ChatGPT-compatible API**:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `9d7aeb20b3c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `5241c9252630` · [字段定义](../../DATASET.md)*

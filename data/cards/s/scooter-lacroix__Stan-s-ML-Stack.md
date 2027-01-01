@@ -2,9 +2,9 @@
 
 ⭐ 56 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/scooter-lacroix/Stan-s-ML-Stack) · 个人维护
 
-**AMD/ROCm 消费级 GPU 的 Rust CLI/TUI ML 环境安装器与性能面板**
+**AMD GPU 上本地 AI/ML 工具栈的安装与性能管理 CLI**
 
-面向 AMD GPU 的机器学习环境安装器，以 Rust CLI/TUI 交付，替代原有的 shell 脚本与 Python UI。通过 ROCm/HIP 提供 CUDA 兼容路径，自动检测硬件并安装 PyTorch、ONNX Runtime、Flash Attention、vLLM、DeepSpeed、ComfyUI 等组件，内置多 GPU RCCL 故障探测与修复、组件风险分级与失败隔离，附带性能对比 dashboard。硬件要求 AMD RX 5000 系列及以上，OS 为 Ubuntu 22.04+；Windows 支持处于 ALPHA 测试阶段。
+Rust 编写的 CLI/TUI 安装器与性能面板，面向消费级 AMD Radeon GPU（RDNA 2-4）用户，用于安装、更新和维护 ROCm 及 ML 组件。扫描已装组件、生成变更计划供预览、安装 PyTorch/ONNX Runtime/vLLM/ComfyUI/DeepSpeed 等并验证环境；含硬件自动检测、manifest 信任模型、验证分级（validated/candidate/experimental/blocked）、故障隔离与修复能力，以及跨软件更新的前后性能对比面板。Linux 为主平台，Windows 构建为 alpha。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- cargo install 一键安装，交互式 TUI 引导
-- ROCm 6.4.3/7.2.3/7.2.4 三通道可选
-- 双 GPU all_reduce 探测与 RCCL 修复 overlay
-- 180 秒稳定性基准与匿名遥测（opt-in）
+- 变更前预览（--scan-only）与更新计划器，按风险级别排序执行
+- Rusty Llama：强制的 HIP/ROCm 隔离式 llama.cpp 运行时（禁用 CUDA/Vulkan/Metal）
+- TUI 性能面板跟踪软件更新前后的性能差异
+- RCCL 多 GPU 探针与按指纹触发的修复 overlay 机制
 
 ## 适用场景
 
-- 在 RX 7900 XTX 等消费级 AMD GPU 上搭建 PyTorch/LLM 环境
-- 安装经 HIP/ROCm 隔离配置的 llama.cpp 运行时
-- 排查多卡 ROCm/RCCL 集合通信故障
-- 跟踪软件更新前后的 GPU 性能变化
+- 在 Radeon RX 7000/9000 系显卡上一键搭建 PyTorch ROCm 环境
+- 管理本地 LLM 推理组件（llama.cpp/vLLM）的安装与更新
+- 多 GPU ROCm 环境的 RCCL 通信故障诊断与修复
+- 对比驱动/组件升级前后 GPU 性能变化
 
 ## 场景标签
 
- · 领域:ML 基础设施/开发环境
+ · 领域:机器学习基础设施/环境管理
 
 ## 证据(README 行号)
 
-> L7: **Rusty Stack** is a comprehensive machine learning environment optimized for AMD GPUs. It provides a complete set o
-> L9: Formerly known as "Stan's ML Stack", this project has been fully migrated to Rusty Stack — a native Rust CLI and TUI
-> L211: cargo install rusty-stack --locked
+> L3: **Set up and maintain local AI tools on AMD GPUs.**
+> L5: Rusty Stack helps you see what's already installed, plan changes to your ROCm
+> L36: - **AMD GPU setup**: ROCm and ML component workflows for Radeon systems; check support for your hardware and compon
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6d4868db6b0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `1b8ada9c77b4` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,44 @@
 
 ⭐ 53 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
 
-**给 PLC 工程师的 AI 程序本地验证与修复连接组件**
+**Windows 本地桥接组件：让 RealPLC AI 生成的 PLC 程序在 CODESYS/TIA 中编译验证**
 
-运行在 Windows 本地的工业软件连接组件，负责连接 RealPLC AI 与本机 CODESYS / TIA Portal 开发环境。核心流程为 Generate → Validate → Diagnose → Fix → Validate Again：AI 生成的 Structured Text / SCL 程序导入真实工程环境编译，诊断结果回传后由 AI 分析错误并继续修复。提供安装包（Windows x64，安装需管理员权限），依赖本机已安装 CODESYS V3.5 SP15+ 与官方 Scripting 组件、对应版本的 TIA Portal Openness；云端 AI 与本地工程环境分离，验证在工程副本或 Target Project 中执行。
+运行在 Windows 工程电脑上的连接组件，本仓库为官方安装包与文档发布仓库，产品实现源码未公开，采用 RealPLC 专有许可。作用：发现本机 CODESYS / TIA Portal，接收 RealPLC AI 生成的 ST/SCL 候选程序，在已授权的 IDE 或测试工程中执行编译验证，返回诊断供工程师分析和修复，形成生成—验证—诊断—修复闭环。强调工程身份与授权边界，不自动下装到真实 PLC。安装需 Windows x64 与管理员权限，候选版安装包未签名。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Generate → Validate → Diagnose → Fix → Validate Again 的闭环验证流程
-- 支持 CODESYS 与 TIA Portal 双 IDE，导入候选程序、原生编译并读取块级诊断
-- 优先使用 Target Project 与工程副本，云端与本地工程环境分离
-- 提供最近 30 天任务记录、日志轮转与 SHA-256 校验
+- 发现本机 CODESYS / TIA Portal，建立项目与版本上下文
+- 在实际授权 IDE 环境执行编译验证并返回真实诊断
+- Generate→Validate→Diagnose→Fix→Rebuild 复验闭环
+- 本地 HTTP/MCP 连接与配对码配对机制
 
 ## 适用场景
 
-- 让 AI 生成的 PLC 程序先在 CODESYS 测试工程中编译验证
-- 根据编译诊断让 AI 自动修复并再次编译复验
-- 在不改动原始工程的前提下验证 TIA Portal SCL 程序
+- 把 AI 生成的 PLC 候选程序送入本地 IDE 做真实编译验证
+- 编译失败后的诊断分析与多轮修复复验
+- 在测试工程或工程副本中安全试用 AI 辅助 PLC 编程
 
 ## 场景标签
 
-`编码 Agent` `代码生成` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L16: **RealPLC Agent** 是运行在 Windows 本地的工业软件连接组件。
-> L18: 它负责连接 **RealPLC AI** 与本机 PLC 开发环境，让 AI 不仅能够生成 PLC 程序，还可以进一步进入真实工程环境进行验证。
-> L118: **Generate → Validate → Diagnose → Fix → Validate Again**
+> L24: **RealPLC Agent** 是运行在 Windows 工程电脑上的连接组件，让 RealPLC AI 生成的 PLC 候选程序进入本地工程工具获取真实编译诊断。工程师掌握决策，AI 辅助分析和修复；原生工具验证不能用模型自
+> L28: |连接|发现本机 CODESYS / TIA Portal，建立项目和版本上下文|
+> L34: RealPLC AI  ── ST / SCL 候选 ──► RealPLC Agent
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `931b14c63f6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `77c474a8f350` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rustic-ai/uni-db) · [官网](https://rustic-ai.github.io/uni-db/) · 组织维护
 
-**嵌入式多模态数据库：属性图+向量检索+列式存储一体**
+**嵌入式多模态数据库：属性图+向量搜索+列式存储单引擎**
 
-以库形式嵌入应用运行的数据库引擎，合并三类存储：OpenCypher 属性图查询（MATCH/CREATE/WHERE 等）、K-NN 向量检索（L2/余弦、预过滤与 BM25 混合融合）、Lance 列式持久化（本地磁盘或 S3/GCS 对象存储）。默认开启快照隔离与乐观并发控制的可串行化事务，内置 PageRank、Louvain 等图算法库，支持 Datalog 风格递归规则推理，并提供命名图分支（嵌套、TTL、结构 diff）。提供 Rust crate 与 PyO3 Python 绑定及同步/异步 API，另有 uni-pydantic OGM 包。
+以库形式嵌入应用的数据库引擎，将 OpenCypher 属性图、K-NN 向量搜索与 Lance 列式存储合并为单一引擎，可持久化到本地磁盘或 S3/GCS/Azure 对象存储。默认启用快照隔离与乐观并发控制的事务；支持 Datalog 风格递归规则（含概率语义与神经谓词）、PageRank/Louvain 等图算法、可命名分支与结构化 diff。提供 Rust crate 与 PyO3 Python 绑定及 uni-pydantic OGM；Rust 需 1.97+，Python 需 3.12+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 嵌入式 serverless：作为库运行，无服务进程
-- OpenCypher 属性图查询 + 向量/BM25 混合检索
-- Lance 列式存储，支持本地与 S3/GCS 对象存储
-- Rust crate 与 Python 绑定（PyO3），含同步/异步 API
+- 库形态嵌入应用运行，无需服务器进程
+- OpenCypher 属性图查询与 K-NN 向量搜索（含混合 BM25 融合）
+- Lance 列式存储，支持 S3/GCS/Azure 对象存储持久化
+- Rust 原生 crate 与 PyO3 Python 绑定，另有 uni-pydantic OGM
 
 ## 适用场景
 
-- 为本地应用提供图、向量、列式统一的数据访问层
-- 构建 RAG 类应用所需的向量检索与知识图谱
-- 基于对象存储实现数据的持久化与分支管理
+- 在应用内嵌图与向量数据，不部署独立数据库服务
+- 为 agent 或知识管理场景提供图+向量混合存储
+- 以 S3/GCS 为后端实现本地快速访问与持久 durability
 
 ## 场景标签
 
-`知识图谱` `向量数据库` · 领域:知识与检索
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: **Uni** is an embedded database that combines a property graph (OpenCypher), vector search, and columnar storage (La
 > L13: - **Embedded & Serverless:** Runs as a library within your application — no server process.
-> L17: - **Vector Search:** K-NN similarity search (L2, cosine) with pre-filter and threshold support, plus hybrid vector 
+> L16: - **Locy Reasoning:** Datalog-style recursive rules over the graph, with probabilistic semantics and neural predica
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `3e817e860d69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8b99a5a096de` · [字段定义](../../DATASET.md)*

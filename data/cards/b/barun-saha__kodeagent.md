@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/barun-saha/kodeagent) · [官网](https://kodeagent.readthedocs.io/en/latest/) · 个人维护
 
-**给开发者的极简 Python AI agent 引擎/构建框架**
+**给开发者的轻量级无框架 AI Agent 构建引擎**
 
-KodeAgent 是一个基于 Python 3.10+ 的无框架式 AI agent 构建库，定位为嵌入更大系统中的推理核心而非完整平台。提供 ReActAgent、CodeActAgent、FunctionCallingAgent 三类 agent，支持 Planner 规划与内部 Observer 自检纠偏，FunctionCallingAgent 面向小语言模型优化并带重试逻辑。模型接入基于 LiteLLM，可在 Gemini/GPT/Claude/Ollama 间切换。工具即普通 Python 函数，内置 10 个工具；代码执行支持 host 与 E2B 沙箱两种环境。默认跨任务无记忆，支持 Recurrent 模式与手动注入 Chat History，不提供持久化层；可观测性经 Langfuse/LangSmith 集成。项目自称处于活跃开发期、能力有限。
+KodeAgent 定位为嵌入更大系统的推理核心而非完整平台，支持 ReAct、CodeAct 与原生 Function Calling 三种范式，内置 Planner 与 Observer 机制监测循环/停滞并给出纠正反馈。基于 LiteLLM 实现模型无关切换，FunctionCallingAgent 针对 SLM 优化。默认跨任务无记忆，支持 Recurrent 模式与手动注入 Chat History。通过 pip 安装，代码执行可选 host 或 E2B 沙箱；README 明示项目处于活跃开发期、能力有限。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ KodeAgent 是一个基于 Python 3.10+ 的无框架式 AI agent 构建库，定�
 
 ## 能力要点
 
-- ReAct/CodeAct/Function Calling 三种 agent 范式开箱支持
-- 基于 LiteLLM 的模型/提供商无关接入（Gemini/GPT/Claude/Ollama）
-- Planner + 内部 Observer 的计划监控与纠偏机制
-- 代码执行支持本机 host 与 E2B 沙箱两种环境
+- 支持 ReAct、CodeAct、Function Calling 三种 agent 范式
+- 内置 Planner/Observer 自动纠错与循环检测
+- 基于 LiteLLM，可在 Gemini/GPT/Claude/Ollama 间切换
+- 内置 10 个工具（网络搜索、arXiv、YouTube 转录、图像生成等）并支持自定义 Python 函数工具
 
 ## 适用场景
 
-- 在自己的应用中嵌入一个可执行代码、调用工具的 agent 推理核心
-- 在函数调用能力有限的小语言模型上构建 agent
-- 在 serverless 环境以少量依赖运行轻量 agent
+- 在不引入大型框架的前提下为应用添加 agent 推理核心
+- 用小型语言模型跑 Function Calling agent
+- 让 agent 动态生成并执行 Python 代码完成复杂任务
+- 通过 Langfuse/LangSmith 对 agent 运行做追踪观测
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b293e096c047` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4280e7208373` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # galfrevn/typ0
 
-⭐ 75 · C · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/galfrevn/typ0) · [官网](https://typ0.sh) · 组织维护
+⭐ 75 · C · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/galfrevn/typ0) · [官网](https://typ0.sh) · 个人维护
 
-**轻量开源终端编程 agent：探索代码、并行试改、审查后提交**
+**终端编码 agent CLI：探索代码、并行试修复、审查后再提交**
 
-运行于终端的编程 agent CLI：可搜索探索代码库、用 race 机制让多个 agent 在项目副本中并行尝试修复并取首个通过测试的补丁、通过 /diff /undo /redo 审查与回滚改动、用 /sandbox 控制文件与网络访问。提供 typ0 ask/commit/pr 子命令用于 shell 管道分析 diff、生成提交信息与操作 GitHub PR。支持 MCP 服务器、AGENTS.md 项目规则、ACP 客户端与 GitHub Actions。README 自述为实验性项目，建议配合版本控制使用；Windows/Android 默认无沙箱运行命令。
+面向开发者的终端编码 agent，支持探索代码库、并行运行多个 agent 修复同一失败测试、用 /review 让 agent 相互找 bug 与反驳、以 /check 挂接测试命令自动修复失败项。通过环境变量 API key、Ollama/LM Studio 本地模型或 ChatGPT 订阅登录接入模型。提供 /diff、撤销/重做、成本上限与 /sandbox 权限控制。0.3 MB 可执行文件，官方脚本安装至 ~/.local/bin；源码构建需 Blood 0.0.26 与 LLVM 23；README 标注为实验性，Windows 与 Android 默认无沙箱。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- race 并行修复机制：多个 agent 在项目副本中工作，审查首个通过测试的补丁
-- /sandbox 检查文件与网络访问控制
-- 首次启动自选模型提供商，可连 Ollama/LM Studio 本地模型
-- 启动体积 299.8 KB、首屏 6.5 ms（README 自测基准）
+- race 模式在项目副本中并行尝试修复并审查首个通过的补丁
+- 支持 Ollama/LM Studio 本地模型与 ChatGPT 订阅浏览器登录
+- /check 挂接测试命令、失败自动修复（最多三次），/cost 可设费用上限
+- 集成 ACP 客户端、GitHub Actions、AGENTS.md 规则与 MCP 服务器
 
 ## 适用场景
 
-- 在终端里用自然语言探索和修改项目代码
-- 让多个 agent 并行尝试修复失败的测试再择优审查
-- 从 shell 管道分析 git diff 并生成提交信息与 PR
+- 在终端里让 agent 探索和解释陌生代码库
+- 对失败测试并行生成多个修复并挑选通过者
+- 自动生成提交信息与更新 GitHub PR
+- 无网络或本地环境下用 Ollama 运行编码 agent
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  A lightweight, open-source coding agent for your terminal.
-> L42: Use `/connect` to switch providers or run a local model with Ollama or LM Studio. With a ChatGPT subscription, run 
-> L47: - **Compare fixes.** Give `race` a failing test. Agents work in separate copies of your project so you can review t
+> L46: Use `/connect` to switch providers or run a local model with Ollama or LM Studio. With a ChatGPT subscription, run 
+> L79: - **Editors and automation.** Connect an ACP client, write a script or run the agent in GitHub Actions.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `4fedf2a0bd31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5dff013fb364` · [字段定义](../../DATASET.md)*

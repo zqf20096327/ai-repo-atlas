@@ -1,10 +1,10 @@
 # koelony/munia
 
-⭐ 44 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/koelony/munia) · [官网](https://koelony.com/munia/) · 个人维护 · 中文 README
+⭐ 44 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/koelony/munia) · [官网](https://koelony.com/munia/) · 组织维护 · 中文 README
 
-**Mac/Win/Android 语音输入应用：按快捷键说话，文字直接落进当前应用**
+**macOS/Windows/Android 语音输入工具：说按即转文字、润色并翻译**
 
-Munia 是一个语音键盘应用：按住或点按快捷键说话，将语音转为文字，去除填充词、应用自纠错、加标点并粘贴到光标处，还支持翻译和针对高亮文本提问。内置 whisper.cpp 做识别、llama.cpp server 做 AI 润色，可一键下载适配硬件的模型并校验 SHA-256；也支持任意 OpenAI 兼容语音/聊天服务器与云 API。通过语言预设与路由机制区分口述语言，预设为 Markdown 文件可由社区贡献。MIT 开源，无遥测，账户可选。
+Munia 是一款开源（MIT）语音键盘应用，覆盖 macOS、Windows 与 Android。用户在任意应用中按快捷键或 Android 悬浮球说话，应用将语音转为文字，去除填充词、套用自纠错规则、添加标点并粘贴到输入位置；支持口述翻译、对高亮文本提问。架构上内嵌 whisper.cpp 做语音识别、llama.cpp server 做 AI 润色，一键下载模型并校验 SHA-256；也可接入任意 OpenAI 兼容服务器或自有云服务密钥。粤语（香港）场景提供微调模型与语言预设目录。曾以 Typelite、OraType 名称发布。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ Munia 是一个语音键盘应用：按住或点按快捷键说话，将语音�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按快捷键在任何应用中口述、润色并粘贴文字
-- 内置 whisper.cpp 识别 + llama.cpp 润色，一键下载模型并校验 SHA-256
-- 口述时最多切换 3 个翻译目标语言
-- 语言预设为 Markdown 文件，社区可贡献粤语等预设
+- 内嵌 whisper.cpp 语音识别与 llama.cpp server 本地润色，一键下载并校验模型
+- 语言预设与路由机制：按识别语言自动套用该语言的书写规则
+- 支持最多 3 个翻译目标语言，说话中按键切换
+- 提供 Koelony 自研的香港粤语 Qwen3-ASR 微调模型
 
 ## 适用场景
 
-- 在任何应用里用语音代替打字输入
-- 说话同时实时翻译成目标语言粘贴
-- 高亮文本后让 AI 改写或回答问题
-- 粤语使用者的语音输入方案
+- 在任意应用中用快捷键口述插入已清理标点的文字
+- 粤语/普通话/英语混合口述并按语言路由书写规则
+- 口述翻译或对高亮文本提问改写
+- 完全本地运行、无遥测的隐私语音输入方案
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Munia 是一个语音键盘应用：按住或点按快捷键说话，将语音�
 
 ## 证据(README 行号)
 
-> L19: Munia is a voice keyboard for macOS and Windows. Hold or tap a shortcut and speak. Munia turns your
-> L99: whisper.cpp handles speech recognition inside the app,
-> L106: Prefer a GPU computer on your network or a cloud key? Munia works with any OpenAI-compatible
+> L19: Munia is a voice keyboard for macOS, Windows and Android. Hold or tap a shortcut (or use the
+> L114: whisper.cpp handles speech recognition inside the app,
+> L135: |Where speech and AI run|The Typeless cloud|Your computer, your own server, Koelony Cloud, or another cloud servic
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d843494e94d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4454185295f0` · [字段定义](../../DATASET.md)*

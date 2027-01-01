@@ -1,10 +1,10 @@
 # GaryYang12345/GUI-HARVEST
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/GaryYang12345/GUI-HARVEST) · [官网](https://arxiv.org/abs/2610.00948) · 个人维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/GaryYang12345/GUI-HARVEST) · [官网](https://arxiv.org/abs/2610.00948) · 组织维护
 
-**冻结模型下自动改进 GUI agent 执行框架（harness）的优化工具**
+**自动进化 GUI agent 可执行 harness 的研究框架（模型冻结）**
 
-面向计算机操作类 GUI agent 的研究工具：保持模型权重、基准任务、评测器与环境全部冻结，仅对包裹模型的可执行 harness（提示词、上下文构造、记忆、动作接口、控制流、验证与恢复等）做自动优化。机制上通过重复 rollout 收集证据，Evidence Analyst 与 Cross-task Clusterer 归纳失败模式，Harness Engineer 编辑候选源码，Validator 按分数与行为门槛决定晋升或回滚，Test 集保持密封至优化结束。不捆绑基准与 harness，需自行安装 OSWorld 与种子 harness（如 Agent S3），以 Python 包加 CLI 交付。
+ICLR 2027 论文的官方实现：保持底层模型冻结，通过分析重复 GUI rollout 识别复现的失败模式，由 Evidence Analyst、Cross-task Clusterer、Harness Engineer、Validator 等角色对 harness 的提示词、记忆、工具接口或执行逻辑提出并验证编辑，仅在通过固定性能与行为门控（ΔSearch≥0、ΔValidation≥0、行为预测与 L0/L1 检查）时保留修改。命令行工具形式提供，不自带 benchmark 或 harness，需从各自仓库安装 OSWorld 与种子 harness（如 Agent S3），并配置模型 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 优化对象限定为 harness，模型权重与评测环境冻结
-- Search/Validation/Test 分层任务集，Test 密封至优化结束
-- 晋升需同时满足 ΔSearch≥0、ΔValidation≥0 及行为预测与 L0/L1 检查
-- 支持本地编码 agent、外部命令或 API 后端三种 Engineer 模式
+- 证据驱动的 harness 编辑流程：分析失败→提出编辑→门控验证→晋升或回滚
+- Search/Validation/Test 三段式协议，Test 集在优化结束前密封（361 任务划分）
+- Engineer 支持本地 coding agent、外部命令或受限 API 循环三种后端
+- 配置由 gui-harvest.toml 驱动，CLI status 显示当前状态与下一步
 
 ## 适用场景
 
-- 在不改动模型权重的前提下迭代 GUI agent 的 harness 实现
-- 对 OSWorld 类计算机操作基准做受控的 harness 优化实验
-- 以密封 Test 集防止优化过程中的基准过拟合
+- 在 OSWorld 任务套件上自动改进自研 GUI agent 的 harness
+- 研究模型冻结条件下 harness 层面的自我改进方法
+- 复现论文中 Search/Validation/Test 协议的评测实验
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: GUI-HARVEST automatically improves the executable harness around a frozen
-> L8: The optimized object is the **harness**: prompts, context construction, memory,
-> L10: Model weights, benchmark tasks, evaluators, environments, and resource limits
+> L7: This repository contains the official implementation of **GUI-HARVEST**, a
+> L8: framework for automatically improving the executable harness of a GUI agent
+> L39: GUI-HARVEST does not bundle a benchmark or a harness. Install OSWorld and a seed
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `4b80f94f068a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b6fdb70e62e7` · [字段定义](../../DATASET.md)*

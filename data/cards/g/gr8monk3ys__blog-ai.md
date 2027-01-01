@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/gr8monk3ys/blog-ai) · [官网](https://blog-ai.vivancedata.com) · 个人维护
 
-**为内容创作者训练品牌口吻生成博客与书籍并发布的工具**
+**面向写作者的多阶段长文/书籍生成与发布流水线**
 
-Next.js Web 应用加 FastAPI 后端加浏览器扩展，生成训练过品牌口吻的长文博客与书籍并发布。生成是流水线：联网检索（最多 8 个引用来源）、大纲、按节撰写、校对与人性化，另有可选的 SEO 循环和逐条事实核查。每个阶段是 apps/api/src/ 下的独立函数并带测试，可通过 OpenAI/Anthropic/Gemini 三个提供商的统一 generate_text() 调用，含重试与限速。支持本地 Bun+Python 运行、Vercel 部署，含 Stripe 计费与测试购买脚本。
+Next.js + FastAPI 构建的内容生成系统：以多次小粒度 LLM 调用组成流水线，依次完成联网检索（最多 8 个引用来源）、大纲、逐节起草（携带品牌语调摘要与研究上下文）、校对与人性化改写，另有两个可选阶段——SEO 迭代改写至分数达标、逐条声明事实核查。各阶段为独立函数并带测试，前端经 server-sent events 展示每个阶段执行情况。含 Clerk 认证、Stripe 订阅计费、Neon/Postgres 存储；Clerk 与数据库在开发环境可不配置，回退为公开路由与内存存储。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Next.js Web 应用加 FastAPI 后端加浏览器扩展，生成训练过品牌�
 
 ## 能力要点
 
-- 小步 LLM 调用流水线：研究、大纲、逐节撰写、校对、人性化
-- 可选 SEO 改写循环与逐条事实核查阶段
-- 多提供商统一 generate_text() 接口，含重试与限速
-- Stripe 测试模式购买路径可一条命令本地走通
+- 流水线式多阶段生成：研究→大纲→逐节起草→校对→人性化
+- SEO 打分迭代改写与逐条声明事实核查（可选阶段）
+- OpenAI/Anthropic/Gemini 统一封装在 generate_text() 后，含重试与超时处理
+- 以 SSE 实时展示各阶段执行状态及未运行原因
 
 ## 适用场景
 
-- 按品牌口吻批量生成引用来源的长文博客
-- 生成带 SEO 优化与事实核查的书籍内容
-- 本地或 Vercel 上自托管内容生成流水线
+- 按训练好的品牌语调批量生成长篇博客文章
+- 生成整本书稿并保留引用来源
+- 对生成内容做逐条事实核查与 SEO 优化
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Next.js Web 应用加 FastAPI 后端加浏览器扩展，生成训练过品牌�
 ## 证据(README 行号)
 
 > L3: Generates long-form blog posts and books in a trained brand voice, then publishes them.
-> L6: The design decision that matters: generation is a pipeline of small LLM calls, not one
-> L11: diagnosable and swappable. Providers (OpenAI, Anthropic, Gemini) sit behind one
+> L7: prompt. A post is researched (web search, up to 8 cited sources), outlined, written one
+> L24: apps/web/        Next.js 16 app (Clerk auth, Sentry, Neon via route handlers)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `97b8a4939002` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a24f5ae214d8` · [字段定义](../../DATASET.md)*

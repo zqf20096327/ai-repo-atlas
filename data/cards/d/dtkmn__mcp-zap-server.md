@@ -2,9 +2,9 @@
 
 ⭐ 72 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dtkmn/mcp-zap-server) · [官网](https://danieltse.org/mcp-zap-server/) · 个人维护
 
-**给 AI 客户端自托管 ZAP 网络安全扫描的 MCP 服务器**
+**自托管 MCP 服务器：让 AI 客户端操作 ZAP 进行引导式 Web 安全扫描**
 
-通过 MCP over Streamable HTTP 将自托管基础设施上的 OWASP ZAP 暴露给 AI 客户端，提供爬取、主动/被动扫描、API 导入、findings 读取、HTML 报告生成与扫描历史等工具。支持 API key 与可选 JWT 认证、运行时策略包、扫描队列（SQLite/PostgreSQL）、速率限制与审计日志。部署路径为 Docker Compose、JVM 容器镜像与 Helm/Kubernetes；需 Docker 20.10+ 与支持 Streamable HTTP 的 MCP 客户端。开源核心为 Apache-2.0，企业能力以独立扩展形式存在。
+通过 MCP over Streamable HTTP 将 OWASP ZAP 暴露给 AI 客户端，使 agentic 工具能在自有基础设施上运行操作者受控的安全工作流：爬取、主动/被动扫描、读取发现结果与报告。内置扫描队列、API key/JWT 认证、运行时策略包、速率限制与审计事件等运营护栏；支持 Docker Compose、JVM 容器镜像与 Helm/Kubernetes 部署，多副本经 PostgreSQL 共享队列。声明为独立实现，与 ZAP 项目无隶属关系。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP 工具覆盖爬取、主动/被动扫描、findings、报告与扫描历史
-- API key 默认认证与可选 JWT 模式，附速率限制与审计事件
-- SQLite 本地或 PostgreSQL 共享队列，支持多副本 worker 与 Helm 部署
-- 运行时策略包支持 dry-run 与 enforcement 模式
+- 扫描工具覆盖爬取、主动/被动扫描、API 导入、发现结果与报告
+- 扫描队列与历史由 PostgreSQL 存储，支持多副本
+- API key 默认认证、可选 JWT，带运行时策略包与工具范围授权
+- 提供本地 Docker Compose、OCI 镜像与 Helm/Kubernetes 部署路径
 
 ## 适用场景
 
-- 在自己基础设施上让 AI 客户端对授权站点执行引导式安全扫描
-- 团队共享扫描队列并留存 findings 与报告历史
-- 在生产环境中以限流与工具授权约束 agent 的扫描操作
+- 让 Claude Code/Cursor 等 MCP 客户端对授权站点执行爬取与扫描并读取报告
+- 在自己服务器上托管扫描基础设施，避免把扫描器直接暴露给 agent
+- 通过 Helm 在 Kubernetes 中部署可持久化的扫描队列与报告历史
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5:  Use your AI client to crawl a site, scan it with ZAP and read the findings and reports on your own infrastructure.
 > L14: `mcp-zap-server` exposes ZAP through MCP over streamable HTTP so agentic tools can run operator-controlled security
+> L147: Docker Compose remains the easiest installation path because the MCP server is designed to operate with a ZAP side
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e4be99c4c488` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a0b2ffac7023` · [字段定义](../../DATASET.md)*

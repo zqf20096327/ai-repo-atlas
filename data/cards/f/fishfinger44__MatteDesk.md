@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/fishfinger44/MatteDesk) · 个人维护
 
-**浏览器交互的 VFX 抠像/逐帧工具，为镜头生成 alpha matte**
+**给 VFX 从业者的浏览器内抠像/roto 工具，批量生成 alpha 遮罩**
 
-面向 VFX 合成流程的交互式抠像工具：先对破损底片帧做一次性修复（坏帧检测、去闪、去噪、对齐、深度图），再经 SAM3.1 选择、多边缘引擎（MatAnyone2/VideoMaMa/ViTMatte/BiRefNet/LTX-2.5）精修、人工逐帧修正与质检，导出 EXR/PNG alpha 及 Nuke、After Effects、Resolve 工程数据。全部本地运行，依赖 ComfyUI 装载模型，提供 REST API 与 CLI 供 AI agent 和脚本调用。仅提供 Windows 安装包。
+面向影视合成流程的桌面工具：先修复损坏的底片帧（缺失、曝光跳变、重复帧等，支持 mean/flow/gain 等修复方法），再用文本或点选提示驱动 SAM 3.1 逐帧传播遮罩核心，CoTracker3 笔刷修正、MatAnyone2/VideoMaMa/ViTMatte/LTX-2.5 处理边缘细节，多个对象与对象部件分层计算。导出 EXR/PNG alpha 及 Nuke、After Effects 节点。0.60 版新增 Cleanup 模式，用遮罩驱动视频修复（去除/替换对象）。本地 REST API 与 CLI（tools/md.py）向 AI agent 和脚本开放全部 UI 功能。仅 Windows，本地运行不依赖云端。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SAM3.1 文本/点选生成全镜头掩膜，CoTracker3 笔刷修正传播
-- 底片修复链：坏帧检测、曝光跳变修复、去闪去噪、辅助底片对齐
-- REST API + CLI（tools/md.py）暴露全部 UI 功能给 AI agent
-- Environment Doctor 自动检测并一键安装 ComfyUI、节点与模型
+- SAM 3.1 文本/点选提示逐帧传播遮罩，只需修正坏帧并前后重算
+- 多引擎边缘管线：MatAnyone2、VideoMaMa、ViTMatte/BiRefNet、LTX-2.5 Alpha-Gen
+- 底片修复链：QA 检测、去闪/去噪、clear plate 对齐、深度图（DepthCrafter）
+- 本地 REST API + CLI 完整镜像 UI 功能，供 AI agent 调用
 
 ## 适用场景
 
-- 替代逐帧手动 roto，为合成镜头抠出多个对象
-- 修复破损或曝光跳变的底片帧后统一使用
-- 把遮罩与 roto 形状导出到 Nuke/After Effects 工程
-- 通过 API 让 AI agent 批量执行抠像流程
+- 把镜头中的对象抠出并导出 Nuke/After Effects 合成
+- 批量修复拍摄素材中损坏、闪烁的底片帧
+- 用 Cleanup 模式从视频中移除或替换对象
+- 通过 REST API 让脚本/agent 自动化抠像流程
 
 ## 场景标签
 
-`图像视频处理` `目标检测` · 领域:感知与多模态
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: **An interactive tool for cutting objects out of shots – alpha, matte, roto – right in the browser.**
 > L9: `SAM3.1` · `CoTracker3` · `MatAnyone2` · `VideoMaMa` · `BiRefNet / ViTMatte` · `Sapiens2` · `LTX 2.5 Alpha Gen` · `C
-> L171: ### 🤖 API for AI agents and scripts
+> L127: - **SAM3.1** finds the object from points or a text prompt in keyframes and propagates the core through the shot; 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `551915a72e26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `27157066edb4` · [字段定义](../../DATASET.md)*

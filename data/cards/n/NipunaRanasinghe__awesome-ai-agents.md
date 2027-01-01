@@ -2,9 +2,9 @@
 
 ⭐ 74 · HTML · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/NipunaRanasinghe/awesome-ai-agents) · [官网](https://nipunaranasinghe.github.io/awesome-ai-agents) · 组织维护
 
-**构建与部署 AI Agent 的框架和工具精选清单**
+**构建与部署 AI agent 的框架和工具策展清单**
 
-以 CC0-1.0 许可发布的精选清单（awesome list），收录用于构建和部署 AI Agent 的框架、工具与资源，按核心框架、编程 Agent、研究 Agent、创意 Agent、网页与计算机操作 Agent 等类别组织，每条以表格列出名称与描述，并附网站、更新日志、贡献指南与提交入口，由社区贡献维护。
+以 CC0-1.0 许可维护的 awesome 清单，收录用于构建和部署 AI agent 的框架、工具与资源。内容按类别组织：核心框架（AutoGen、LangChain、CrewAI 等）、编码 agent、研究 agent、创意 agent、网页与计算机使用 agent 等。每个条目附简短描述，提供网站入口、新增项目提交渠道及 lint/链接校验。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 Core Frameworks、Coding/Research/Creative/Web & Computer Use Agents 等类别组织条目
-- 以表格形式收录大量 Agent 框架与工具的名称及描述
-- 提供网站、What's new、贡献者与项目提交入口
+- 核心框架分类收录 AutoGen、LangChain、CrewAI、smolagents 等多 agent 框架
+- 按用途细分编码、研究、创意、网页/计算机使用等专门 agent
+- 带 lint 与链接校验的社区贡献流程
 
 ## 适用场景
 
-- 寻找构建 AI Agent 的框架时做候选筛选
-- 了解不同任务类别下有哪些开源 Agent 项目
-- 将自己的 Agent 项目提交到清单获取曝光
+- 为 agent 项目选型时查找可用的框架与工具
+- 按编码/研究/自动化等场景发现专门 agent 项目
+- 把自己的 agent 项目提交收录到清单
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 
 > L5: A curated list of frameworks, tools, and resources for building and deploying AI agents.
 > L20: ## 🌟 Core Frameworks
+> L22: Frameworks for building and managing AI agents.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e54d54e03776` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bbece7c156e5` · [字段定义](../../DATASET.md)*

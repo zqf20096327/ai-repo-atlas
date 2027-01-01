@@ -2,9 +2,9 @@
 
 ⭐ 57 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
 
-**为 DSH 会话提供跨设备 git 镜像同步的插件**
+**DeepSeek Harness 跨设备会话同步插件：git 镜像、冲突双留**
 
-面向 DeepSeek Harness 的纯主机端插件：把 $DSH_HOME/sessions 按不透明字节镜像到专用 git 工作树并推送至用户自有的私有 git 远端，不解析会话内容、不依赖第三方云服务。冲突采用 append-only 三方合并，远端版本存为 fork 文件，不执行 force-push/reset/rebase；支持可选 age 端到端加密、跨平台 cwdMap 路径投影、自动推送与定时拉取，所有写入同步经确认门且远端 URL 凭据脱敏。要求 DSH >=0.4.0-rc.1 与 Node 24+。
+面向 DeepSeek Harness（DSH）的主机端会话同步插件：将 $DSH_HOME/sessions 按不透明字节镜像到专用 git 工作树并推送至用户自控的私有 git 远端，无需第三方云服务。分歧采用 append-only 三方合并，远端版本存为 fork 文件而非覆盖；支持可选 age 端到端加密、跨平台 cwdMap 路径投影、自动推送/定时拉取，每次写入前经确认门。前置条件为配置免交互 SSH 或 Git Credential Manager。通过 dsh plugin 命令安装，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- append-only 三方合并：分歧保留双方版本，绝不静默覆盖
-- 可选 age 远端加密，密钥缺失时显式告警并降级为明文 git
-- 跨平台 cwdMap 路径前缀投影（Windows ↔ Linux）
-- /sync 命令与 sync_* 模型可调用工具，带确认门与路径收容校验
+- 不透明字节镜像，零解析 JSONL/zstd，无额外模型调用
+- append-only keep-both 合并：远端版本存为 fork 文件，不覆盖不 force-push
+- 可选 age 远端加密与跨平台 cwdMap 路径投影
+- 提供 /sync 命令与 sync_* 工具，写入操作均经确认门
 
 ## 适用场景
 
-- 在多台设备之间同步 DeepSeek Harness 的 agent 会话记录
-- 用自己控制的私有 git 仓库保存会话而不上传第三方云服务
-- 跨 Windows/Linux 设备恢复同一会话的工作路径
+- 多台设备间同步 DeepSeek Harness 的会话记录
+- 担心云服务隐私，想用自控私有 git 仓库存会话
+- 双端同时修改会话后需要保留双方版本不丢数据
+- Windows 与 Linux 间恢复会话时需要路径映射
 
 ## 场景标签
 
- · 领域:AI Agent 工具链/开发者工具
+ · 领域:开发者工具/agent 会话管理
 
 ## 证据(README 行号)
 
 > L27: `dsh-session-sync` 是面向 DeepSeek Harness 的纯主机端跨设备会话同步插件。它将 `$DSH_HOME/sessions` 按不透明字节镜像到专用 git 工作树并同步至你自己控制的私有 git 
-> L101: DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · 协议 `harness-profile` · 许可证 `Apache-2.0`
+> L118: `dsh-session-sync` 是 PerryLink DSH 插件家族成员，可与记忆、备份与工作流插件协同使用。完整 99 个插件目录见 docs/family.md。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `72f00acfdec1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d69b6a41b5cf` · [字段定义](../../DATASET.md)*

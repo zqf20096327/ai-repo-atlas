@@ -1,10 +1,10 @@
 # YuqingNicole/variant-design-skill
 
-⭐ 51 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/YuqingNicole/variant-design-skill) · [官网](https://variantdesign.xyz) · 个人维护 · 中文 README
+⭐ 51 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/YuqingNicole/variant-design-skill) · [官网](https://variantdesign.xyz) · 个人维护
 
-**给 Codex/Claude Code 的设计技能：一份简报生成三个可比方向**
+**面向 Codex/Claude Code 的设计 agent 技能：一份需求生成三个可对比方案**
 
-一个面向 Codex 与 Claude Code 的 agent skill，读取设计简报后在用户项目内生成三个共享任务与数据、各含取舍说明的 A/B/C 设计方向。提供三种模式：Generate（场景检测、设计系统参考、质量门禁、React/.tsx 或零依赖 HTML 输出）、UX Review（基于 Nielsen Norman Group 研究的 13 类可用性评审）、Analyze（扫描现有代码提取 design tokens 并生成迁移计划）。支持快照回滚、集成基线校验与 DTCG tokens 导出；安装时要求完整保留仓库目录，依赖 Git 与 Node.js 22+。
+一个安装在用户项目内运行的 agent 技能，读取设计需求后生成三个共享同一任务与功能、各有取舍的 UI 方向（A/B/C），先快照再编辑并支持回滚。含生成模式（场景检测、设计系统参考加载、质量门检查、React/HTML 输出）、基于 Nielsen 启发式的 UX 审查模式（13 类检查）与既有站点分析模式（token 提取、风格报告、迁移计划）。安装时需完整仓库目录，agent 需具备文件访问与 Node.js 环境。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单份简报生成三个带取舍说明的可比设计方向
-- UX Review 模式含 13 类评审：启发式、认知负荷、暗黑模式扫描、WCAG 2.1 AA 等
-- Analyze 模式扫描 HTML/CSS/JSX/Vue/Svelte 提取 design tokens 并生成迁移计划
-- 每次替换前做快照，支持 pick/apply ds/undo 流程并导出 DTCG tokens
+- 一次需求生成三个方向，各自声明优化点与取舍，附推荐理由
+- 生成前快照、集成步骤可回滚，不覆盖未确认的用户修改
+- UX Review 模式提供 13 类检查（启发式、认知负担、无障碍、暗黑模式等）
+- 选中方向可派生完整设计系统并导出 DTCG design tokens
 
 ## 适用场景
 
-- 在现有项目里快速产出多个 UI 方案做对比选型
-- 对现有站点做样式一致性与可访问性审计
-- 从选定方向派生完整设计系统并导出 tokens 给 Figma
+- 在现有项目中让 agent 产出多个可对比的 UI 方案再挑选
+- 对既有页面做可用性与风格一致性审查
+- 从选中方案派生设计系统并导出 tokens 到 Figma
 
 ## 场景标签
 
-`代码生成` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: > Open-source agent skill for Codex and Claude Code that turns one design brief into three complete, comparable dire
-> L35: 1. **Detects your scenario** — dashboard, SaaS landing page, editorial, e-commerce, mobile app, creative tool, educ
-> L88: Install the **complete repository**, preserving `SKILL.md`, `skills/`, `references/`, `scripts/`, `assets/`, and `V
+> L38: 4. **Runs mechanical and visual quality gates** — scans generated code, checks that the three recorded directions a
+> L90: To have your agent do it, tell it to read https://variantdesign.xyz/install/agent.md. It asks where to install, che
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `71e92e4aafe6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bbed23b9ab23` · [字段定义](../../DATASET.md)*

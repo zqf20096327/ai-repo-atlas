@@ -2,16 +2,16 @@
 
 ⭐ 76 · Swift · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/tamtom/phonedive) · [官网](https://omartamimi.com/tools/phonedive/?lang=en) · 个人维护
 
-**Android/iOS 手机语音视觉控制助手，开源 Skydive 替代**
+**Android/iOS 语音与视觉实时手机操控助手**
 
-开源移动应用，通过实时语音与屏幕视觉让 AI 助手代为操作手机：读取屏幕（无障碍树/截屏 + Set-of-Marks 标注）、执行点击与输入、并核对结果。支持 8 种 AI 选项，包括 Gemini Live 全双工语音+视觉、OpenAI Realtime WebSocket、ChatGPT OAuth、DeepSeek 流式、OpenRouter 模型选择器及本地 Claude CLI 桥接。敏感步骤前会请求确认，API 密钥存储在本机 Keystore/Keychain。Android 提供预编译 APK，iOS 走 TestFlight 公测。
+开源的 Android/iPhone 手机操控应用：用语音或文字下达指令，AI 读取屏幕内容并代为点击、输入、校验结果，操作过程可视化且可随时中断。支持 Gemini Live、OpenAI Realtime、ChatGPT、DeepSeek、OpenRouter、Claude Code 等 8 种 AI 接入方式，各自走不同的 API/授权路径。敏感步骤前请求确认；API key 存于 Android Keystore/iOS Keychain。Android 提供 APK 或 gradlew 源码构建，iPhone 走 TestFlight 或 Xcode 脚本构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Gemini Live 全双工语音+视觉（BidiGenerateContent WebSocket）与 OpenAI Realtime 协议接入
-- 本机即时命令（stop/wait/continue 等）无需 AI 调用，Silero VAD 与 "Hey Jarvis" 唤醒词本机运行
-- Android 用 AccessibilityService 执行触控，iOS 用回环 VPN + Rust idevice HID
-- API 密钥仅存于 Android Keystore（AES-GCM）与 iOS Keychain
+- 实时语音+屏幕帧输入，全双工对话式操控（Gemini Live/OpenAI Realtime）
+- 本地即时命令（Stop/wait/continue 等）不经 AI 调用直接执行
+- 屏幕视觉采用 Accessibility tree/OCR + Set-of-Marks 标注
+- API key 与 OAuth token 仅存设备本地（Keystore/Keychain，AES-GCM）
 
 ## 适用场景
 
-- 动口不动手地开关系统设置、启动应用、在手机内执行操作
-- 观看视频时继续用语音控制手机（Android 13+ 回声消除）
-- 用自有 API key 选择偏好的模型来驱动手机自动化
+- 用语音让手机自动打开设置并切换深色主题
+- 在第三方应用里代为点击、输入并核对结果
+- 免提场景下通过唤醒词和 PTT 控制手机
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L1: PhoneDive: free, open-source Skydive for Android and iOS
-> L20:  Your choice of AI. Skydive, Gemini, ChatGPT, OpenAI Realtime, DeepSeek, OpenRouter or Claude.
-> L37: ## Supported AI Providers
+> L2:  Say it or type it. PhoneDive does it on your phone.
+> L21:  Your choice of AI. Skydive, Gemini, ChatGPT, OpenAI Realtime, DeepSeek, OpenRouter or Claude.
+> L55: |**Screen Vision**|Accessibility tree + API 34+ screenshots + Set-of-Marks (`#N`) + split-screen awareness|On-devic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `b933228a485d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `49d2164ebff9` · [字段定义](../../DATASET.md)*

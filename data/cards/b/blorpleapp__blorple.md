@@ -1,10 +1,10 @@
 # blorpleapp/blorple
 
-⭐ 66 · Dart · MIT · 推送 2026-12-31 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 个人维护
+⭐ 66 · Dart · MIT · 推送 2026-12-31 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
 
-**安卓离线本地 AI 聊天应用：手机上运行 GGUF/LiteRT-LM 模型**
+**离线优先的 Android 本地 LLM 聊天应用与本地模型运行器**
 
-面向 Android 的本地优先聊天应用与本地 LLM 运行器：通过 llama.cpp 在设备上运行量化 .gguf 模型，或运行 LiteRT-LM 包，也可连接 Ollama、LM Studio、vLLM 等自控服务器。功能覆盖本地 PDF 问答（关键词/语义/混合检索与出处引用）、59 种语言离线翻译、录音转写、Stable Diffusion 文生图、MCP 工具服务器接入、OpenAI 兼容本地服务端等。数据留在应用沙箱，支持 Strict Offline Mode 与 AES-256-GCM 加密备份。安装需 Android 7.0+ 的 APK，armeabi-v7a 构建不含本地推理。
+面向 Android 用户的本地优先离线 AI 聊天应用：通过 llama.cpp 在设备上运行量化 GGUF 模型、运行 LiteRT-LM 捆绑包，或连接 Ollama、LM Studio、vLLM 及 OpenAI 兼容服务器。功能覆盖 PDF/文档问答与来源引用、59 语言离线翻译、语音听写与转录、Stable Diffusion 文生图、MCP 工具服务器接入、SKILL.md 技能导入，并内置本地 OpenAI 兼容 API 服务器与 Termux 云编码 Agent 桥接。无账号、无订阅、无广告，数据留在应用沙箱。安装方式为 GitHub Release 下载 APK，需 Android 7.0+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- llama.cpp/LiteRT-LM 设备端推理，另支持 Ollama、LM Studio、vLLM 与 OpenAI 兼容端点
-- 本地文档问答与混合检索（BM25+向量），输出来源段落引用
-- Strict Offline Mode 一键阻断非 loopback 流量，带网络策略审计日志
-- MCP 工具服务器接入与本地 OpenAI 兼容服务端（/v1/chat/completions）
+- llama.cpp GGUF 与 LiteRT-LM 模型在设备端推理，含 RAM 适配性检查与安全回退
+- 本地 PDF/文档混合检索（BM25+向量）并给出处引用，59 语言离线 ML Kit 翻译
+- MCP 工具服务器接入与本地 OpenAI 兼容 API 服务器（/v1 端点、SSE）
+- Strict Offline Mode 单开关阻断所有非 loopback 流量，网络策略网关带审计日志
 
 ## 适用场景
 
-- 在无网络或隐私敏感环境下使用手机本地大模型对话
-- 对本地 PDF/文档做带出处的离线问答
-- 把手机作为客户端连接自己局域网内的 Ollama/vLLM 服务
-- 离线翻译 59 种语言或在手机上生成图像
+- 在手机上离线运行 GGUF 模型进行私密对话
+- 基于本地 PDF/文档做带引用的问答检索
+- 连接局域网内自建的 Ollama/LM Studio/vLLM 服务器
+- 通过 MCP 工具服务器扩展手机上的工具调用能力
 
 ## 场景标签
 
-`图像生成` `文档问答` `语音识别` · 领域:内容生成
+`图像生成` `文档问答` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L33: Blorple is a private, local-first offline AI chat app and local LLM runner for
 > L35: `.gguf` models on-device with `llama.cpp` or `.litertlm` bundles with LiteRT-LM,
-> L212: verify it against `SHA256SUMS.txt`. Requires Android 7.0 (API 24) or newer.
+> L36: chat with local PDFs, translate 59 languages offline, or connect to Ollama,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `124b90afac30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `67d1226dfd10` · [字段定义](../../DATASET.md)*

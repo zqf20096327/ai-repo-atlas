@@ -2,15 +2,15 @@
 
 ⭐ 330 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/idavidov13/agentic-playwright) · 个人维护
 
-**面向 AI 编码代理的 Playwright 测试脚手架**
+**为 AI 编码代理预置规则与工作流的 Playwright 测试脚手架**
 
-以 npm create 初始化的 Playwright + TypeScript 测试脚手架，自带可运行的测试框架：Page Object 模型、fixture 注入、Zod 校验的 API 测试、多浏览器配置、CI 与报告。其特色在代理规则层：一份 AGENTS.md 宪法与 17 个 skills 由 Codex/Cursor/Copilot 原生读取、Claude Code 经 CLAUDE.md 导入，并配 PreToolUse 钩子在写入时拦截 XPath、硬等待等 18 类违规模式，pre-commit 与 CI 复扫同一规则。作者声明这是脚手架而非成品框架，示例文件需替换为真实应用；规则只保证测试形态，测试价值由人工评审决定。
+通过 npm create 生成的 Playwright + TypeScript 测试工程模板：内置页面对象、fixture 依赖注入、API 测试（Zod 校验）、多浏览器配置、认证存储态、CI 与 HTML 报告。AI 部分以规则文件为核心：一份 AGENTS.md 宪法、17 个技能文件、Claude Code 写入时钩子（拦截 18 类违规模式）以及提交前/CI 的规则扫描；支持置信度门控工作流，低置信度时要求 agent 停止并向用户提问。前置要求 Node.js 22+、npm 10+ 与可用的 python3。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- AGENTS.md 宪法 + 17 个 skills 自动加载，支持 Claude Code/Codex/Cursor/Copilot
-- 写入时钩子拦截 18 类违规模式，pre-commit 与 CI 复扫
-- npm create 一条命令完成脚手架、依赖与浏览器安装并跑冒烟测试
-- 置信度门控工作流：低于 5 分时代理须停下询问用户
+- AGENTS.md 宪法 + 17 个自动加载的技能文件（.claude/skills 与 .agents/skills 同步）
+- Claude Code PreToolUse 钩子机械拦截 18 类违规写法，pre-commit 与 CI 复用同一扫描
+- 置信度门控工作流：低于 5 分强制 agent 停止提问而非猜测
+- npm create 一条命令完成脚手架、依赖安装与冒烟测试
 
 ## 适用场景
 
-- 为 Web 项目搭建带 AI 规则约束的 E2E 与 API 测试框架
-- 让 AI 编码代理按统一规范生成 Playwright 测试
-- 在 CI 中对代理产出的测试做规范漂移扫描
+- 让 Claude Code/Codex/Cursor/Copilot 按统一规范生成 Playwright 测试
+- 为团队搭建带 CI 与页面对象模型的 E2E/API 测试工程
+- 在 pre-commit 与 CI 阶段强制执行测试编写约定
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`浏览器自动化` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14:  Production-grade Playwright + TypeScript Scaffold for Agentic Testing.
-> L16:  plus the AI rules your assistant picks up automatically, from the very first prompt.
 > L82: - **AI-Assisted Development** -- One orchestrator, `AGENTS.md`, holds the Constitution, the workflow and the Skills
+> L83: - **Confidence-Gated Workflow** -- The `ai-native-workflow` skill is the sole entry-point router for non-trivial wo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ca99de409b50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b16ef91fcd95` · [字段定义](../../DATASET.md)*

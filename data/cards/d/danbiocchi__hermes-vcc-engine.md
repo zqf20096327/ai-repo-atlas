@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
 
-**为 Hermes Agent 提供无 LLM 调用的即时上下文压缩**
+**Hermes Agent 的零 LLM 调用上下文压缩插件**
 
-Hermes Agent 的插件：当会话填满上下文窗口时，用固定规则（非模型调用）在约 0.05 秒内生成中间段摘要，保留确切的命令、退出码、错误与文件，每行通过 [#N] 链回原始消息，原始消息由 Hermes 归档且可经 session_search 查看。适用于在本地或较慢模型上运行 Hermes、长会话因压缩停顿的用户；云 API 用户可通过 only_local_models 仅对本地模型启用。需 Hermes 0.21.7+，无依赖，可随时切回官方引擎。
+Hermes Agent 的上下文压缩引擎插件：当对话填满上下文窗口时，用固定规则直接从已记录消息复制生成摘要，不调用 LLM，保留命令、退出码、错误与文件信息，每条引用链接回原始消息 id，可通过 session_search 查看原文。支持预算、本地模型限定、空闲压缩等配置项，并可随时切回 Hermes 内置压缩。仅引用不推理，无 Key Decisions 部分；需 Hermes 0.21.7+，无依赖，运行时不发起网络调用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Hermes Agent 的插件：当会话填满上下文窗口时，用固定规则（�
 
 ## 能力要点
 
-- 无 LLM 调用的规则式摘要，压缩步中位数 0.055 秒
-- 摘要逐条 [#N] 链回原始消息，原文可经 session_search 检索
-- only_local_models 可对本地/托管模型分别使用 vcc 与官方摘要
-- 运行时无网络调用、无子进程、仅用 Python 标准库
+- 规则式摘要，每次压缩 0 次 LLM 调用，同输入同输出
+- 保留命令、退出码、错误与文件，[#N] 链接回原消息
+- 支持 only_local_models 仅本地模型启用、fallback_to_llm 回退
+- 运行时仅用 Python 标准库，无网络调用与遥测
 
 ## 适用场景
 
-- 本地模型跑 Hermes 长会话时避免每次压缩等待数分钟
-- 压缩后保持命令成败、报错与改动文件的事实准确
-- 托管与本地模型混用时只对本地路径启用快速压缩
+- 本地慢模型跑 Hermes 长会话时消除压缩等待
+- 压缩后仍需记住哪些命令失败、改了哪些文件
+- 托管模型走内置摘要、本地模型走 VCC 的混合配置
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: When a Hermes Agent conversation fills its context window, Hermes stops and asks your model to summarize everything
-> L29: It needs Hermes `0.21.7` or newer and has no dependencies. The tests pass on `v0.21.7`, `v0.22.2`, `v0.22.4`, `v0.2
+> L25: Restart Hermes: on Hermes v1.0 and later that is the gateway, where every session runs (the CLI, the TUI, the Webap
+> L39: Hermes compacts by keeping the start and the recent end of the conversation and replacing the middle with a summary
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `ddb96fe9bc55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `eff99445da0a` · [字段定义](../../DATASET.md)*

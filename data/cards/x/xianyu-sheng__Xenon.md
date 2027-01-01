@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
 
-**核验 AI 编码代理**
+**AI 编程 Agent 的独立验证层：对照 Git 核查声明**
 
-AI 编码代理的验证与审计工具：对照 Git 工作区检查代理会话日志中的声明，区分
+Xenon 定位为 AI 编程 Agent 的独立验证层：将 Agent 会话日志中的声明与 Git 工作区的实际改动对照，标记仍需复核的部分，按 matched/contradicted/out_of_scope 输出。提供两种使用方式：会话后用 Audit 核查外部 Agent（Claude Code、Codex、DeepSeek Harness、Pi、OpenHands、SWE-agent）日志，或作为 MCP 服务器在 Agent 回答前调用验证工具。验证全部不经过 LLM，由确定性检查完成；默认只读、fail-closed，git push 等破坏性命令需人工批准。README 标注为 research beta，称未在 SWE-bench 重新基准测试，勿用于生产。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ AI 编码代理的验证与审计工具：对照 Git 工作区检查代理会话
 
 ## 能力要点
 
-- 审计外部代理会话日志，分离声明与工作区实测（matched/contradicted/out_of_scope）
-- 以 MCP server 形式提供 5 个工具（run_task/verify/evidence/blocking_reason/audit），默认只读且 fail-closed
-- append-only 证据账本与 hash 链，七条内核不变量，回放产生字节一致投影
-- 适配 Claude Code、Codex、DeepSeek Harness、Pi、OpenHands、SWE-agent 六种会话格式
+- 对照 Git 工作区核查 Agent 声明，输出 matched/contradicted/out_of_scope
+- 审计 6 种 Agent 的会话日志（Claude Code、Codex、DeepSeek Harness、Pi、OpenHands、SWE-agent）
+- 以 MCP 服务器形式提供 xenon_verify/xenon_audit 等 5 个工具
+- 验证不使用 LLM，由确定性检查与 append-only 账本完成
 
 ## 适用场景
 
-- 代理声称完成任务后，核验文件改动是否真实发生
-- 在 Claude Code/DeepSeek Harness 中注册 MCP 工具，代理回答前先做证据检查
-- 审计他人代理会话日志中的矛盾与不可验证声明
-- 复现并断言审计结论（离线、无需 API key）
+- Agent 编码会话结束后核查声明的改动是否真实存在
+- 在 Agent 回答完成前通过 MCP 验证其声明
+- 通过 append-only 账本回放检查 Agent 每一步的证据
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L14: Use **Audit** to compare a session log with Git, or call **MCP** to check file changes before an agent answers.
-> L55: > **The model proposes; the harness proves.** Xenon does not use an LLM judge or seven isomorphic engines. It keeps
-> L88: Xenon exposes one way to run a task and four ways to answer "does that claim count?" for other agents:
+> L14: **Xenon is an independent verification layer for AI coding agents.** It compares claimed changes with Git and flags
+> L14: **Xenon is an independent verification layer for AI coding agents.** It compares claimed changes with Git and flags
+> L64: > **The model proposes; the harness proves.** Xenon does not use an LLM judge or seven isomorphic engines. It keeps
+> L177: Capability-wise the two are close: a terminal agent, multi-turn, tool calls, MCP, plan mode, approvals. If you wan
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `212bd3af651c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b8663a1cdd16` · [字段定义](../../DATASET.md)*

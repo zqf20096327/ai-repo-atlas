@@ -2,9 +2,9 @@
 
 ⭐ 55 · C++ · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/sdevil7th/OpenStudio) · [官网](https://openstudio.org.in) · 个人维护
 
-**开源本地优先的 DAW，内置可选本地 AI 音乐工具**
+**开源本地优先 DAW，录混编与本地 AI 音乐生成一体**
 
-基于 JUCE/React 的原生桌面 DAW，面向 Windows/macOS/Linux，提供多轨录音、剪辑、混音、VST3/CLAP/LV2 插件宿主、图形化音高编辑、Lua 脚本与 NAM A1/A2 吉他机架。AI 为可选工具层：本地人声分离、ACE-Step/MiniMax Music 3/Stable Audio 生成与变体、audio-to-MIDI（Basic Pitch 小模型已内置）。大型生成模型为可选下载，FFmpeg 相关操作在 macOS/Linux 需系统 FFmpeg。基础应用按 AGPLv3 发布，无付费轨道数限制。
+基于 JUCE 9 与 React/TypeScript 的跨平台（Windows/macOS/Linux）桌面数字音频工作站，覆盖多轨录音、MIDI 编辑、钢琴卷帘、混音路由、VST3/CLAP/LV2 插件宿主、图形化音高编辑、渲染导出与交付工具。AI 部分为可选运行时： stem 分离、ACE-Step 音乐生成、MiniMax Music 3 歌曲生成、Stable Audio 3 文本到音频、片段变奏/修补/续写，大模型运行时需另行下载。基础应用按 AGPLv3 提供，发布安装包可能落后于源码。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多轨录音/剪辑/混音/插件宿主的完整 DAW 功能，本地工程文件
-- NAM A1/A2 放大器捕获机架、踏板、箱体 IR 免费内置
-- 可选本地 AI 工具：stem 分离、文本生成音频、audio-to-MIDI、变体与续写
-- Lua 脚本 API、JSFX 脚本效果、19 套 DAW 键盘方案
+- 多轨录音、MIDI、混音、插件宿主与渲染交付的完整 DAW 功能表
+- 可选本地 AI 工具：stem 分离、ACE-Step/Stable Audio 3/MiniMax 生成与变奏
+- NAM A1/A2 吉他/贝斯放大器捕获机架与效果链
+- Lua 脚本 API 与 JSFX 脚本效果扩展
 
 ## 适用场景
 
-- 在本地完成录音、编辑、混音到出品的完整流程
-- 吉他/贝斯玩家免费使用 NAM 捕获与效果链
-- 在 DAW 内用本地 AI 生成、变体、分离音频素材
+- 在本地完成录音、编曲、混音到渲染的完整音乐制作流程
+- 用本地 AI 模型生成或变奏音乐片段而不离开工程
+- 用 NAM 捕获搭建吉他/贝斯录音机架
 
 ## 场景标签
 
- · 领域:音乐制作/桌面音频软件
+ · 领域:音频/音乐制作工具
 
 ## 证据(README 行号)
 
 > L5:  The open-source local-first DAW + AI music production alternative.
 > L64: |AI|Optional AI Tools runtime, stem separation, ACE-Step music generation, MiniMax Music 3 lyrics/section-based son
-> L43: OpenStudio is for people who want a real DAW surface, not just a prompt box: record or import material, edit it dee
+> L7:  Native JUCE audio, real timeline editing, plugin hosting, local project files, and optional AI tools. No Electron s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `36c28a9d3fd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `72dcc5c9c8f5` · [字段定义](../../DATASET.md)*

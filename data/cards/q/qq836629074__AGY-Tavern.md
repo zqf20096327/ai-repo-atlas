@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/qq836629074/AGY-Tavern) · 个人维护 · 中文 README
 
-**零依赖本地 AI 角色扮演/跑团引擎，兼容 SillyTavern**
+**面向角色扮演玩家与小说读者的本地 AI 互动酒馆与穿书阅读器**
 
-纯 Python 标准库实现的本地 AI 互动引擎，双形态：/m 极简书架阅读器支持 epub/docx 等格式直读并从任意章节切入互动跑团；完整工作台提供 SillyTavern V2/V3 兼容角色卡、世界书、Galgame 舞台、创意工坊与 AI 管家。通过前缀缓存策略降低多轮对话费用，存档与 Key 全部留存本机。Windows 免装便携版与 Android 离线 APK 分发，需自行配置 LLM API。
+双形态本地 AI 互动引擎：其一为 /m 极简书架与阅读器，支持导入本地小说与 Legado 在线书源，可在任意章节一键转入 AI 互动剧情；其二为完整跑团工作台，提供 SillyTavern 兼容世界书、Galgame 舞台、楼层剧情 CG、创意工坊 DLC、记忆与世界树快照等模块。纯 Python 3.10+ 标准库实现，无 pip 依赖；Windows 提供便携压缩包，Android 提供 APK。通过多平台 API 直连调用外部模型生成本地无法完成的内容，密钥与存档仅存本机。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 兼容 SillyTavern V2/V3 JSON/PNG 角色卡、预设与正则
-- system_prompt 静态化 + 尾部挂载实现 97%+ 前缀缓存命中
-- 小说直读与任意章节一键穿书开团，10% 预蒸 + 实时微蒸馏
-- Windows 双击便携运行与 Android 离线 APK（内置 Python）
+- 兼容 Legado 书源的本地阅读器，支持任意章节一键转入 AI 互动剧情
+- 兼容 OpenAI 协议、Gemini、Claude、Ollama 等多平台 API 直连
+- 静态前缀加 stride=16 滑窗的前缀缓存机制（README 实测命中率 97.7%–98.5%）
+- Windows 便携包与 Android 离线 APK 双端分发，纯标准库零 pip 依赖
 
 ## 适用场景
 
-- 用 SillyTavern 角色卡在本地跑团玩角色扮演
-- 读小说读到某章直接切入互动剧情
-- 在 Android 手机离线游玩 AI 剧场
-- 用 AI 管家一句话生成剧本或角色卡
+- 导入小说并在读到任意章节时穿书开团
+- 使用 SillyTavern 兼容角色卡进行长线角色扮演跑团
+- 在 Android 离线使用 Legado 书源阅读与听书
 
 ## 场景标签
 
-`聊天机器人` `AI 写作` · 领域:对话与助手
+`聊天机器人` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L22: **AGY-Tavern** 是一套面向小说读者、角色扮演玩家与创作者的 **双形态本地 AI 互动引擎**：
-> L55: |**🌌 双引擎直连 & 全能 AI 管家**|原生兼容 OpenAI 协议（DeepSeek / GLM / OpenRouter / 中转站）、Gemini、Claude、Ollama，并支持 **反重力 `agy` CLI 
+> L25: **AGY-Tavern** 是一套面向小说读者、角色扮演玩家与创作者的 **双形态本地 AI 互动引擎**：
+> L71: |**🌌 双引擎直连 · AI 管家 · ST 生态**|兼容 OpenAI 协议（DeepSeek / GLM / 硅基流动 / OpenRouter / 中转）、Gemini、Claude、Ollama 与 **反重力 `ag
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6033a602ab8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `6dfc33f789b9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 54 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bzdvdn/speckeep) · [官网](https://bzdvdn.github.io/speckeep/) · 个人维护
 
-**给编码 agent 的任务卡工作流：每张卡带可核验证据**
+**为编码 agent 提供 Proof Cards 任务化开发流程的 CLI 工具**
 
-以 Go 编写的 CLI 工具，围绕 Proof Cards 概念组织 AI 编码工作流：每个交付物一张任务卡（do.md/spec.md/tasks.md），完成的任务必须附 Proof 证据行，check/guard/archive 命令据此阻断不合规收尾。通过 19 个 agent 适配器以 skills-first 方式向 Claude Code、Codex、Cursor 等工具的标准 skills 目录写入斜杠技能，CLI 本身作为确定性检查闸门；提供 OpenSpec/Spec Kit 导入迁移与 GitHub Action CI 门禁。面向使用 AI 编码 agent 的开发团队。
+用 Go 编写的 CLI 工具，为使用 AI 编码 agent 的团队提供基于文件的轻量流程：每个交付物一张 do.md 卡片（目标/验收标准/任务/Proof 证据），完成后由 speckeep check/guard/archive 机器校验，无证据不得关闭任务。提供 19 种 agent 适配器（skills-first 技能包写入各 agent 的 skills 目录）、CI 门禁 GitHub Action、OpenSpec/Spec Kit 迁移导入及归档/追溯命令。通过 npm、原生安装脚本、Homebrew、Scoop、go install 或源码构建分发。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Proof 证据机制：勾选任务缺少证据条目时 check 与归档被阻断
-- 19 个 agent 适配器，以 skills 方式写入各工具的 skills 目录
-- speckeep guard 作为 CI 门禁校验功能是否可关闭
-- speckeep import 可迁移 OpenSpec/Spec Kit 包
+- 19 种编码 agent 适配器（Claude Code/Codex/Cursor 等），以 skill 包形式安装到各 agent 目录
+- Proof: 证据机制——勾选任务必须附证据，check/guard/archive 强制校验
+- speckeep guard CI 门禁 GitHub Action，PR 级验证功能可关闭性
+- speckeep import 支持 OpenSpec/Spec Kit 包迁移
 
 ## 适用场景
 
-- 用 Claude Code/Codex 等 agent 开发时让需求与验收标准可追溯
-- 跨会话交接时保留任务上下文与实现证据
-- 在 CI 中拦截未满足验收标准的功能合并
+- 使用 AI 编码 agent 时保持跨会话上下文与需求一致性
+- 在 CI 中验证每个 PR 触及的功能都可关闭
+- 将现有 OpenSpec/Spec Kit 项目迁移到 Proof Cards 流程
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: **Proof Cards: task-first development for coding agents.** One card per deliverable, checked evidence for every clo
-> L39: Teams using AI coding agents face a common problem: agents lose context between sessions, drift from requirements, 
 > L46: - **19 agent adapters** — Claude Code, Codex, Cursor, Copilot, OpenCode, aider, Amazon Q, Gemini, Jules, Cline, Dev
+> L93: Agent support is **skills-first**: `speckeep init --agents opencode,claude` lays the 2.0 skill pack (`do`, `package
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9f57a2c2b358` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8571cfd9a0a9` · [字段定义](../../DATASET.md)*

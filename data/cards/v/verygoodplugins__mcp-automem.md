@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/verygoodplugins/mcp-automem) · [官网](https://automem.ai/) · 组织维护
 
-**MCP 客户端：为 Claude/Cursor 等 AI 工具接入 AutoMem 持久记忆**
+**给 MCP 客户端接入 AutoMem 图+向量持久记忆的服务端**
 
-本仓库是连接 AI 平台与 AutoMem 图-向量记忆服务的 MCP 客户端，提供配置向导、平台集成（Cursor 规则、Claude Code 钩子）与 .mcpb 扩展包。记忆操作含 store_memory（单条/批量≤500）、recall_memory（ID/标签枚举/混合排序检索）、associate_memories（11 种关系类型）、update/delete 与健康检查。需单独运行 AutoMem 后端（FalkorDB+Qdrant），可选本地 Docker、Railway 云部署或远程 HTTP sidecar。
+本仓库是连接 AI 平台与 AutoMem 记忆后端的 MCP 客户端/集成层：提供 npx 引导安装器（写 .env、配置各客户端、带 .bak 备份与 dry-run）、Claude Desktop 的 .mcpb 扩展、Claude Code 插件与 hooks、Cursor 规则文件等平台集成。记忆本身由独立的 AutoMem 服务提供（FalkorDB + Qdrant 的图+向量存储），需先本地 git clone/make dev 或 Railway/Docker 部署，支持 11 种记忆关系类型、store/recall 等工具与远程 HTTP MCP 桥接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- store/recall/associate/update/delete 六类记忆操作，批量支持 ≤500 条
-- 混合排序检索：向量、关键词、标签、时间与图扩展多路组合
-- 覆盖 Claude Desktop、Cursor、Claude Code、Codex 等多平台安装配置
-- 可选远程 MCP sidecar（Streamable HTTP/OAuth）服务无法运行本地进程的客户端
+- npx 引导安装器：选择部署位置、验证连接、写 .env 并配置多个 agent（支持 --dry-run）
+- 记忆后端为 FalkorDB + Qdrant 的图+向量存储，支持 11 种可声明的记忆关系类型
+- 提供 Claude Desktop .mcpb 一键扩展、Claude Code 插件、Cursor 本地插件等多平台集成
+- 可选 sidecar 将 AutoMem 暴露为 HTTPS 远程 MCP 端点（Streamable HTTP/SSE/OAuth）
 
 ## 适用场景
 
-- 让编码助手跨会话记住项目决策与编码偏好
-- 多设备间同步同一份 AI 记忆库
-- 为网页版/移动端客户端部署远程 MCP 记忆端点
+- 让 Claude Code / Codex 等编码助手跨会话记住项目决策与代码风格
+- 多设备间同步同一份 AI 记忆
+- 为不支持本地进程的客户端（如网页版 Claude）提供远程记忆接入
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L198: - MCP client that connects AI platforms to AutoMem
 > L30: AutoMem MCP connects your AI to persistent memory powered by **AutoMem** - a graph-vector memory service.
-> L206: - API server with FalkorDB + Qdrant
+> L199: **This repo (mcp-automem):**
+> L201: - MCP client that connects AI platforms to AutoMem
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f06ec9d7a306` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `25c8e9760ef7` · [字段定义](../../DATASET.md)*

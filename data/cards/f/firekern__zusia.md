@@ -2,15 +2,15 @@
 
 ⭐ 55 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/firekern/zusia) · 个人维护
 
-**Zotero 内的论文研读助手面板，接入已有 CLI agent 或本地模型**
+**Zotero 内的论文学习助手面板：向你已有的 AI 助手提问**
 
-以 Zotero 7-11 插件（.xpi）形式提供的论文问答面板：读取当前打开的 PDF（分页、带印刷页码与公式/图表阅读地图），将论文内容交给用户已登录的助手处理。支持 LaTeX 数学渲染（KaTeX）、定理/引理编号框与可点击跳转的交叉引用、回答内绘图并可存为 Zotero 笔记、图片提问、逐论文阅读记忆（/remember、/forget）。通过 Claude Code、Codex、Antigravity、任意 ACP agent 或本地 Ollama/Unsloth 端点使用，无 Zusia 服务器、无 Zusia 账号、无需 API key。
+Zusia 是一个 Zotero 7–11 插件（.xpi 安装），在 PDF 旁提供聊天面板，读取整篇论文并回答问题。回答支持 KaTeX 渲染的 LaTeX、定理编号盒与可跳转的交叉引用链接，以及可保存为 Zotero 笔记的绘图；可读取当前页/截图/粘贴图片。它按页切分论文并生成阅读地图，仅发送所需页面；为每篇论文保存阅读记忆与 /remember 笔记。它本身是客户端，不设中间服务器，复用用户在 Claude Code、Codex、Antigravity、ACP agent 或本地模型（Ollama、Unsloth）中的登录，无需购买 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 分页阅读地图按需打开页面并引用页码，追问不重发全文
-- KaTeX 数学渲染、定理编号框与可跳转的 \ref 链接
-- 回答内绘图，可保存为 PNG/SVG 或 Zotero 笔记
-- 接入 ACP registry 一键添加 agent，或本地 Ollama/Unsloth /v1 端点
+- 读取整篇论文并按页与阅读地图按需引用，追问不重复发送全文
+- LaTeX 定理盒与可跳转/返回的交叉引用链接，绘图可存为 Zotero 笔记
+- 复用已有助手的订阅登录，无 Zusia 服务器、无 API key
+- 支持 ACP registry 一键添加 agent 与本地模型（Ollama/Unsloth）
 
 ## 适用场景
 
-- 读论文时在侧栏直接提问公式推导与证明正确性
-- 选中 PDF 段落让助手解释并保留澄清记录
-- 把当前页图表发给助手进行图像问答
-- 断网或本地环境下通过 Ollama 使用本地模型答疑
+- 读论文时直接向 Claude Code 等助手提问定理证明与推导
+- 选中 PDF 段落让助手解释或按自定义问题追问
+- 用本地模型在无 API key 的情况下辅助阅读论文
 
 ## 场景标签
 
-`AI 助手` `科研工具` · 领域:对话与助手
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  Your study buddy inside Zotero. Ask about the paper you're reading. Get maths, drawings and proofs back.
-> L19: - 💬 A chat **next to the PDF** that reads the **whole paper**, in its own panel at the side of the window.
+> L12:  Agent Client Protocol client
 > L29:  How Zusia works: the paper open in Zotero goes to the Zusia panel, which asks the assistant you already use with y
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `55691c4b0fbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `89937c3b7603` · [字段定义](../../DATASET.md)*

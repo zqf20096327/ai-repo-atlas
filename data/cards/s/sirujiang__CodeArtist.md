@@ -1,10 +1,10 @@
 # sirujiang/CodeArtist
 
-⭐ 74 · Python · 推送 2026-12-28 · [GitHub](https://github.com/sirujiang/CodeArtist) · [官网](https://sirujiang.github.io/CodeArtist/) · 组织维护
+⭐ 74 · Python · 推送 2026-12-28 · [GitHub](https://github.com/sirujiang/CodeArtist) · [官网](https://sirujiang.github.io/CodeArtist/) · 组织维护 · 中文 README
 
-**将绘画风格转为可复用 Python 代码的绘制引擎，供 AI agent 生成插画与动画**
+**把绘画风格编译为可复用 Python 代码的绘图引擎，供 AI agent 调用**
 
-CodeArtist 把绘画风格编码为可复用的 Python 渲染代码：场景定义内容与运动，渲染器负责颜色、笔触与纹理；不同 coding agent 可使用同一风格，运行时无需访问原画。内置 24 种风格（starry_night、the_scream 等），提供 codeartist 与 codeartist-style-lab 两个技能入口，后者可从用户提供的画作提取新风格。支持本地 Python 3.10+ 渲染静态图与视频，无需 API key。随附 arXiv 论文与多组动画示例。
+CodeArtist 将绘画风格编码为可复用的 Python 渲染代码，场景定义运动与构图，渲染器负责配色、笔触与纹理；渲染时无需读取参考画作。提供 24 种内置风格，通过 agent skill（codeartist、codeartist-style-lab 等）在编码 agent 中以自然语言提示驱动绘图、重绘与新建风格；研究分支增加 200 shapes、8 风格与文字绘图/素材重绘/风格创建三项技能。渲染本地运行、无需 API key，仅支持 Python 3.10+ 源码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CodeArtist 把绘画风格编码为可复用的 Python 渲染代码：场景定�
 
 ## 能力要点
 
-- 24 种内置风格，渲染器不读取参考画
-- codeartist-style-lab 可从用户画作提取可复用新风格
-- 本地渲染无需 API key，支持插画与视频输出
-- 输出可编辑的 Python 场景源码
+- 把绘画风格转为可复用 Python 代码，渲染时不读参考画作
+- 提供 agent skills：文字绘图、参考图重绘、从画作创建新风格
+- 24 种内置风格与研究分支 8 风格、200 shapes
+- 本地渲染，无需 API key，支持生成动画（video 扩展）
 
 ## 适用场景
 
-- 让 coding agent 用多种艺术风格绘制同一场景并输出对比图
-- 把自己的画作风格固化成可复用的代码风格
-- 以可编辑 Python 源码形式保存并二次修改生成的作品
+- 让编码 agent 用指定画风生成插画或动画
+- 把自己的画作提炼成可复用的画风代码
+- 科研插图按统一风格批量绘制（细胞、卫星、DNA 等）
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ CodeArtist 把绘画风格编码为可复用的 Python 渲染代码：场景定�
 ## 证据(README 行号)
 
 > L9: CodeArtist turns a painting style into reusable Python code. The scene defines **what moves and where**. The rendere
-> L50: python -m pip install -e "./engine[video]"
-> L64: Same harbor, 24 ways to paint it. Copy a style ID into your prompt or pass it to `--style`. Reference paintings are
+> L13: - **2026-12-28** · CodeArtist Research adds 200 shapes, 8 styles and 3 agent skills for drawing from text, redrawin
+> L55: python -m pip install -e "./engine[video]"
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `10e931cd7e04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `67be4bccd869` · [字段定义](../../DATASET.md)*

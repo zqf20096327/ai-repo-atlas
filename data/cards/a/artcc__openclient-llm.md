@@ -2,9 +2,9 @@
 
 ⭐ 49 · Swift · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/artcc/openclient-llm) · [官网](https://www.arturocarreterocalvo.com/openclient-llm) · 个人维护
 
-**苹果平台原生 AI 聊天客户端：本地离线或自建服务器运行 LLM**
+**苹果生态原生 AI 聊天客户端：本地 MLX/Apple Intelligence 离线或接自建服务器**
 
-用 SwiftUI 编写的 iOS/iPadOS/macOS 原生 AI 聊天客户端，无需账号或订阅。支持两条路径：在 Apple silicon 设备上通过 Apple Intelligence 或下载的 MLX 模型离线对话；或连接 LiteLLM、Ollama、LM Studio 等 OpenAI 兼容服务器。功能覆盖流式 Markdown 输出、图片/PDF 多模态附件、语音输入输出、图像生成、function calling 与 MCP 工具、记忆与提示词模板、iCloud 同步、Shortcuts/小组件集成。采用 GNU AGPL v3.0 许可。
+用 SwiftUI 编写的 iOS/iPadOS/macOS 原生 LLM 聊天客户端，AGPL v3 开源。支持离线聊天（Apple Intelligence 或下载的 MLX 模型）与连接 LiteLLM、Ollama、LM Studio 等 OpenAI 兼容服务器。功能包括流式 Markdown、多模态附件、语音输入输出、图像生成、MCP 工具、LiteLLM Skills Hub 技能、iCloud 同步、小组件与 Shortcuts 集成。面向拥有 Apple 设备、希望自带服务器或本地推理的用户；无需本产品账号或订阅。构建需 Xcode 26+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 通过 Apple Intelligence 或 MLX 模型在设备上离线对话
-- 连接 LiteLLM、Ollama、LM Studio 等 OpenAI 兼容服务器
-- MCP 工具接入 GitHub、文件系统、数据库等外部服务
-- 流式输出、多模态附件、语音、图像生成与 agentic 工具调用循环
+- 离线聊天：Apple Intelligence 或 MLX Swift LM 本地推理
+- 接入 LiteLLM/Ollama/LM Studio 等 OpenAI 兼容服务器，BYOK
+- MCP 工具、function calling、LiteLLM Skills Hub 技能
+- iCloud 同步、Shortcuts/小组件/菜单栏等 Apple 生态集成
 
 ## 适用场景
 
-- 在 iPhone/iPad/Mac 上离线使用本地模型聊天
-- 通过自建 LiteLLM/Ollama 服务器接入自有模型
-- 在聊天中调用 MCP 工具审查 GitHub PR 或查询数据库
-- 按 BYOK 方式自选后端并跟踪 token 用量与成本
+- 在 iPhone/iPad/Mac 上不联网与本地模型聊天
+- 通过自己的 LiteLLM/Ollama 服务器统一接入多家模型
+- 在聊天中调用 MCP 工具审查 GitHub PR 或查询外部服务
+- 按对话切换模型并追踪 token 用量与成本
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `图像生成` · 领域:对话与助手
+`聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L10: OpenClient lets you chat offline on a compatible device or connect directly to your AI server. No OpenClient accoun
-> L47: |**Your server**|Connect to LiteLLM, Ollama, or another server that implements the OpenAI-compatible endpoints you 
-> L110: |MLX Swift LM|Local inference with downloadable models|
+> L2:  OpenClient — Your AI, Your Way. Native AI chat for LiteLLM, Ollama and OpenAI-compatible servers.
+> L46: |**On Device**|Chat offline with Apple Intelligence or a downloaded MLX model on a compatible iPhone, iPad, or Mac.
+> L14: It works with LiteLLM, Ollama, LM Studio and other OpenAI-compatible servers that provide the endpoints used by you
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `93a8153d373d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `704e2a8f9cc7` · [字段定义](../../DATASET.md)*

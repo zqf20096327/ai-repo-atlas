@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/crit-labs/crit) · [官网](https://crit-hub.dev) · 组织维护
 
-**让编码代理构建和优化适配 GPU 的 LLM 推理引擎**
+**面向开发者的推理引擎构建工具包：让 agent 为你的 GPU 与模型定制高性能推理引擎**
 
-crit 是一个供编码代理调用的工具包：代理负责构建引擎，crit 提供运行时基础（请求调度、内存、采样、模型文件读取等）、以插件形式组织的推理加速技术条目、在本机针对目标 GPU 调优的 CUDA/Triton 内核模板，以及基于硬件极限测量的评估套件。构建流程按候选迭代，每步经冒烟检查、消融与 Eval 认证并记录存档。一个引擎可挂载多模型路由，通过 crit serve 在同一地址分发。限制：单模型同时加载，切换需 14–15 秒；无预编译内核，全部本地构建。
+crit 是一个 agentic toolkit：用户给编码 agent 一段 prompt，agent 基于 crit 提供的 Core SDK、插件化推理策略、GPU kernel 模板与质量评估套件（crit-eval），从 Hugging Face checkpoint 构建专属推理引擎。用户预先设定质量预算（speed/preserve 与 relaxed/strict），引擎按 perplexity ratio、mean KL、p99 KL 指标认证后交付；多个引擎经 crit serve 以路由方式在同一地址下运行。README 未给出独立安装命令，使用方式为向 coding agent 提供仓库引用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ crit 是一个供编码代理调用的工具包：代理负责构建引擎，cri
 
 ## 能力要点
 
-- 将成熟推理引擎的加速策略提炼为可复用、带测试的插件条目
-- 内核以模板形式在本机按模型形状调优，不下载预编译产物
-- 一个引擎支持多模型路由，按请求中的 model 字段分发
-- 评估套件测量 GPU 物理极限并以 FP64 参考校验内核正确性
+- 插件化推理策略（attention、KV cache、drafter 等槽位）与消融评估机制
+- 自带 GPU kernel 模板，在本机按模型形状调优并对照 FP64 参考校验
+- 质量预算机制：speed/preserve 与 relaxed/strict 两维可配置并冻结记录
+- 多模型多路由统一运行时：crit serve 在同一地址后加载请求指定的模型
 
 ## 适用场景
 
-- 为特定 GPU 和模型从零构建一个推理引擎
-- 在已有引擎上追加新模型而不影响已认证的既有路由
-- 合并多个独立构建的引擎并在单一地址统一提供服务
-- 让编码代理按瓶颈选择投机解码、量化投影等加速技术
+- 为自己的模型和 GPU 构建一个可长期维护的专属推理引擎
+- 让 coding agent 在设定的质量预算内自动调优推理性能
+- 把多个自建引擎统一到单一服务地址下按路由加载
+- 按硬件物理极限评估引擎还有多少优化空间
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L4: ### Agentic toolkit for building and optimizing high-performance inference engines tailored to your GPU and desired 
-> L14: **Your coding agent builds the engine; `crit` gives it the runtime, the techniques, the kernels and the measurement
-> L130: **Core is the plumbing every engine needs,
+> L14: **`crit` is an agentic toolkit for building an inference engine for your model, on your GPU.**
+> L44: **Curated high-impact inference strategies 📊**
+> L55: > Every bespoke engine you build would normally be one more server to run. In `crit` each model is a route with its
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `34f137568e7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `ec8e035f106a` · [字段定义](../../DATASET.md)*

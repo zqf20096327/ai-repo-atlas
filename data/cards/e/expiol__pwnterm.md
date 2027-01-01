@@ -2,9 +2,9 @@
 
 ⭐ 73 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/expiol/pwnterm) · [官网](https://pwnterm.sh) · 个人维护 · 中文 README
 
-**终端里的红队授权安全评估 agent，本地 SQLite 攻击图记忆**
+**面向红队与授权安全评估的终端 AI agent**
 
-面向授权渗透测试与红队工作的 CLI agent：以 SQLite（platform.db）持久化主机、路由、多角色身份、假设与 FTS5 HTTP 流量形成攻击记忆，支持 pwnterm resume 续接。默认挂载 15 个核心工具，按需加载 80 个内置原语并可经用户 [y/N] 确认安装缺失 CLI。模型声明须经 7 个确定性验证 oracle 复核后才算验证。含作用域/代理熔断、零 MITM Chrome 抓包、macOS Seatbelt/Linux bubblewrap 沙箱与报告导出。要求 Go 1.26+，MIT 许可。
+以 CLI 形式运行的终端安全测试 agent：维护持久化 SQLite 攻击图记忆（主机、路由、多角色身份、假设与 FTS5 HTTP 流量索引），默认仅挂载 15 个核心工具，按需加载 83 个内置原语；模型声明须通过 7 个 Go 验证 oracle 才转正，另提供范围漂移告警、代理断路开关、零 MITM Chrome 抓包与 macOS Seatbelt/Linux bubblewrap 沙箱插件执行。仅用于授权测试场景。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SQLite 混合攻击记忆：FTS5 索引 HTTP 流量与 JSONL rollout、asciinema 录制
-- 7 个确定性验证 oracle（bola-diff、oast-callback 等）与离线可验证 proof 胶囊
-- 默认 15 核心工具、按需加载 80 内置原语，插件/工具安装需实时确认
-- 作用域与代理层熔断：隧道断开立即切断流量
+- SQLite 持久化攻击记忆：主机、路由、身份、假设与 FTS5 流量索引，支持 pwnterm resume
+- 7 个确定性验证 oracle（bola-diff、bfla-write 等），模型结论须验证后才成立
+- 默认精简模式：15 个核心工具起步，经 ToolSearch 按需加载 83 个原语
+- 范围与代理断路开关：版本化 RoE、目标门控，隧道中断即切断流量
 
 ## 适用场景
 
-- 授权渗透测试中持续记录主机、路由与多角色身份假设
-- 漏洞赏金项目内按 RoE 作用域约束执行验证与出报告
-- 配合 ffuf/nuclei/nmap 等外部扫描器提炼与复核发现
+- 在授权渗透测试中管理目标范围与攻击假设
+- 对 API 做多角色 BOLA 复测矩阵验证
+- 导出标准/高管/技术报告与离线可验证证据包
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L3:  Red-team and authorized security assessment agent for your terminal.
+> L36: |**Persistent hybrid attack memory**|Indexes hosts, routes, multi-role identities, hypotheses, and FTS5 HTTP traffi
 > L45: 1. **Launch `pwnterm`** — Pick any model provider (DeepSeek, Claude, OpenAI, Gemini, Ollama/vLLM, or any compatible
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1f932beadaf4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c4d54d160b73` · [字段定义](../../DATASET.md)*

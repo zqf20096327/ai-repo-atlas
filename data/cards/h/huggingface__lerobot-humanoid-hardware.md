@@ -2,15 +2,15 @@
 
 ⭐ 45 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/huggingface/lerobot-humanoid-hardware) · 组织维护
 
-**LeRobot 人形机器人的开源硬件复现资料库**
+**给自制人形机器人的硬件复刻资产库：CAD/BOM/装配文档**
 
-HuggingFace 维护的 LeRobot Humanoid 双足平台硬件仓库：提供机械装配文档、Onshape CAD 源与导出的 STL 几何（75 个打印件）、电子接线与连接器映射、机器可读 BOM 与电机预装配调试工具（自包含 commission_motor.py，不依赖 robstride_toolkit）。当前范围仅覆盖双足平台，上半身硬件暂不包含。BOM 含 RobStride 电机、树莓派 5、IMU、CAN FD 适配器等，估算总价约 2,635.84 美元；控制运行时位于独立仓库 lerobot-humanoid-runtime。
+Hugging Face LeRobot 人形项目的硬件仓库，存放复刻双足平台所需实物资产：机械装配文档、制造文件与注记、电子接线与连接器映射、物料清单（BOM）、电机预装配调试工具。CAD 以 Onshape 为源，STL 按腿/躯干子装配拆分导出；BOM 提供机器可读 CSV 与人读表格，并给出分部件成本估算（约 2635.84 USD）。含人工与 Agent 的推荐启动顺序，运行时控制代码在独立的 lerobot-humanoid-runtime 仓库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@ HuggingFace 维护的 LeRobot Humanoid 双足平台硬件仓库：提供机械�
 
 ## 能力要点
 
-- Onshape CAD 源与按左右腿/躯干组织的 75 个 STL 打印件
-- 机器可读 BOM 与逐件成本估算（约 2,636 USD）
-- 自包含电机调试脚本 commission_motor.py（CAN 通道向导式）
-- 从采购、打印、电机调试到装配与上电的完整启动顺序文档
+- Onshape 公开 CAD 为设计源，导出 75 个 STL 按子装配组织
+- BOM 提供 CSV 与表格两种格式并附分部件成本估算
+- 自包含电机调试脚本（commission_motor.py wizard）
+- 给出人工+Agent 的六步构建启动顺序
 
 ## 适用场景
 
-- 按文档与 BOM 从零复现 LeRobot 人形机器人双足平台
-- 采购 RobStride 电机、轴承与紧固件等部件
-- 3D 打印 STL 零件并按指南装配与接线上电
+- 按 BOM 采购零件并 3D 打印复刻双足平台
+- 装配前对每个电机做协议/ID 调试与运动检查
+- 根据成本估算预算自制人形机器人的开销
 
 ## 场景标签
 
- · 领域:机器人硬件/具身智能
+ · 领域:机器人/开源硬件
 
 ## 证据(README 行号)
 
 > L3: Hardware repository for **LeRobot Humanoid**.
+> L5: This repo stores the practical build assets needed to reproduce the robot hardware:
 > L48: Runtime repository (robot model and control runtime) lives in:
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `984febb40f89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a0e9e59c27d4` · [字段定义](../../DATASET.md)*

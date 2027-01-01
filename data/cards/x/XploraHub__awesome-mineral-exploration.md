@@ -2,9 +2,9 @@
 
 ⭐ 58 · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/XploraHub/awesome-mineral-exploration) · [官网](https://xplorahub.com) · 组织维护
 
-**矿产勘探开源软件策展清单：地球物理到成矿预测**
+**矿物勘探开源软件清单：覆盖物探、地质建模、钻孔与地统计**
 
-由 XploraHub 维护的矿产勘探开源软件清单，覆盖地球物理正反演、地质建模、钻孔与测井、地质统计与资源估算、地球化学、遥感与成矿预测等类别，并附使用的数据门户。每条注明语言、许可证及维护信号（自动化测试、结果验证、版本发布、历史年限），收录标准为开源且近 18 个月有更新，末尾单列不再维护的条目。清单以 CC0 发布，接受 PR 补充，并支持从 Claude 或 ChatGPT 连接检索。
+由 XploraHub 维护的矿物勘探开源软件精选清单，条目覆盖地球物理正反演、地质建模、钻孔与测井、地统计与资源估算、地球化学、遥感与成矿预测等领域，每条标注语言、许可证及维护状态标记（自动化测试、结果验证、版本发布、历史超一年）。收录标准为开源、有许可证且近 18 个月内有更新，末尾单列不再维护的条目，并附可用的开放数据门户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按地球物理、地质建模、钻孔、地统计、地球化学等类别组织条目
-- 每条标注语言、许可证与维护信号（tests/validated/released/1 year+）
-- 收录标准：开源、有许可证、近 18 个月有更新
-- 提供 Claude / ChatGPT 检索入口
+- 条目覆盖地球物理、地质建模、钻孔、地统计、地球化学等多个勘探领域
+- 每条标注语言、许可证与 tests/validated/released/1 year+ 维护标记
+- 收录标准：开源、有许可证、近 18 个月内有更新
+- 附开放数据门户及 No longer maintained 区段
 
 ## 适用场景
 
-- 为勘探项目寻找地球物理反演或地质建模的开源工具
-- 对比各工具的许可证与维护活跃度
-- 查找钻孔数据处理与地统计估算的可用库
+- 为矿产勘探项目查找某个物探或地质建模环节的开源工具
+- 按许可证与维护标记筛选可靠的地球科学软件
+- 了解勘探数据格式（如 geoh5、LAS、OMF）相关的开源生态
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L13: A curated list of open-source software for mineral exploration: geophysics, geological modelling, drillholes, geost
-> L19: Curated by XploraHub, open ground for exploration & mining technology. To search the list from Claude or ChatGPT, c
+> L15: Every tool here is open source, has a licence and has been updated in the last 18 months, except those under No lon
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `999eb0593cf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1873374fbc3c` · [字段定义](../../DATASET.md)*

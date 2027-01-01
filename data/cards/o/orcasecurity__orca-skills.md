@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/orcasecurity/orca-skills) · [官网](https://orca.security/) · 组织维护
 
-**为 Claude Code/Codex 提供 Orca 云安全分析技能与自动修复插件**
+**云安全分析师：通过 Claude Code/Codex 技能分析 Orca 告警与修复**
 
-Orca Security 官方发布的插件市场，包含两个插件：orca-skills 提供 22 个云安全分析技能（告警分诊、修复影响分析、攻击路径优化、合规差距、CVE 影响范围等），经 Orca MCP 服务器读取环境数据并生成分析结论与修复代码；security-engineer 为自主修复代理，直接调用 Orca API 并按修复逐个开 PR。支持 Claude Code、Claude Desktop 与 Codex 客户端安装，需配置 Orca MCP 服务器或 API token；orca-code-scanner 例外，本地运行 Orca CLI。
+Orca Security 官方发布的技能与插件市场，面向使用 Orca 云安全平台的团队。包含两个插件：`orca-skills` 提供 22 个技能，通过 Orca MCP 服务器读取云环境数据，完成告警分诊、修复影响分析、攻击路径优化、合规差距、身份权限审查等分析并给出修复代码；`security-engineer` 是自治代理，直接调用 Orca API 修复代码仓库问题并按修复开 PR，需 Python 3.10+、gh CLI 与 ORCA_API_TOKEN。支持 Claude Code/Codex/Claude Desktop 安装，也可手动克隆。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Orca Security 官方发布的插件市场，包含两个插件：orca-skills 提
 
 ## 能力要点
 
-- 22 个云安全技能覆盖告警分诊、合规、身份、数据暴露、CVE 等场景
-- security-engineer 自主修复代码并按修复开 PR
-- 支持 Claude Code / Claude Desktop / Codex 三种客户端安装
-- MCP 服务器为技能必需数据通道，OAuth2 或 token 认证
+- 22 个云安全技能：告警分诊、影响分析、合规差距、CVE 影响面、身份权限审查等
+- security-engineer 自治代理按修复自动开 PR
+- 支持 OAuth2 或 API token 两种 MCP 认证方式
+- 提供日常运维、事件响应、审计预备等 10 类推荐工作流
 
 ## 适用场景
 
-- 日常分诊 Orca 云安全告警并生成修复建议
-- 评估修复某个告警会关闭哪些问题、又会破坏哪些生产依赖
-- 事件响应时追溯告警来源与攻击路径
-- 代码提交前扫描刚修改的代码是否可发布
+- 对 Orca 平台产生的安全告警做分诊与自动化调查
+- 评估修复某项风险会影响哪些告警与生产依赖
+- 上线前扫描刚修改的代码是否可发布
+- 批量接入 Kubernetes 集群并排查连接器问题
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ Orca Security 官方发布的插件市场，包含两个插件：orca-skills 提
 ## 证据(README 行号)
 
 > L21: |`orca-skills`|22 skills for cloud security analysis and guided remediation through the Orca MCP server, plus `orca
-> L124: **Required:** These skills need the Orca Security MCP server to access your environment data.
+> L97: **Next step:** Configure the Orca Security MCP server (see MCP Configuration below).
+> L200: Intelligent alert triage that transforms raw Orca alerts into analyst-friendly summaries with behavioral timelines
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `9ff86a8795e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `89c77417ae52` · [字段定义](../../DATASET.md)*

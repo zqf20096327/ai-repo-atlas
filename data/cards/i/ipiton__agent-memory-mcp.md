@@ -2,9 +2,9 @@
 
 ⭐ 48 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ipiton/agent-memory-mcp) · 个人维护
 
-**给编码 Agent 提供持久记忆与文档语义检索的本地 MCP server**
+**为编码 agent 提供带语义检索的持久化记忆的本地 MCP server**
 
-以 Go 编写的单二进制 MCP server，用 SQLite 为编码 Agent 提供长期记忆：将决策、事实、流程与项目文档（ADR、runbook）合并排序检索，每条命中附带可信度元数据（来源、confidence、freshness、owner）。内置 steward_run 清理重复/矛盾/过期记忆项，drift_scan 检测源文件变更导致的记忆漂移，条目需经 promote_to_canonical 人工确认才生效。默认本地运行，另提供团队共享的 HTTP 模式；接入需指定一个 embedding provider（独立服务器模式下）。
+一个基于 SQLite 的本地 MCP server，为编码 agent 提供长期记忆与项目文档检索：决策、事实、流程与 ADR、runbook 一起被排序检索，每条命中附带可信度元信息（来源、置信度、新鲜度）。内置 steward_run 清理重复与过时条目，drift_scan 检测记忆对应源文件的变更，条目需通过 promote_to_canonical 才成为权威记录。以单个二进制运行，支持共享团队 HTTP 模式；提供 Claude Code 插件安装与面向 Codex/Cursor 等多 agent 的独立安装方式，独立模式需要一个 embedding provider。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 记忆与项目文档联合语义检索，命中附带可信度元数据
-- steward_run 记忆清理与 drift_scan 源文件漂移检测
-- promote_to_canonical 机制要求人工确认，Agent 不能自证笔记
-- 单二进制 + SQLite 本地运行，支持 HTTP 共享模式
+- 记忆与项目文档（ADR/runbook）联合语义检索，命中附带可信度标注
+- steward_run 清理重复/冲突/过时条目，风险条目进入审查队列
+- drift_scan 检测记忆所源自文件的变更或消失
+- promote_to_canonical 机制要求人工确认，agent 无法自行认定权威笔记
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 Agent 记住架构决策的原因
-- 事故时让 Agent 检索匹配的 runbook
-- 团队共享一份记忆实例供多人协作
+- 让编码 agent 记住架构决策的原因并在后续会话中检索
+- 事故排查时检索匹配的 runbook
+- 团队共享一个记忆实例供多个 agent 使用
 
 ## 场景标签
 
-`Agent 记忆` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Long-term memory and project-docs search for coding agents, in one local MCP server backed by SQLite.
-> L11: **Claude Code.** Nothing else to set up: no service, no model, one local database per project. Details.
-> L17: **Codex, Cursor, Gemini CLI, OpenCode, VS Code, Windsurf, or Claude Code without the plugin.** A standalone server,
+> L34: - **Stays local.** One binary and SQLite. An HTTP mode is there for a shared team instance.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2b1e0c7e1488` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d15d8c55219b` · [字段定义](../../DATASET.md)*

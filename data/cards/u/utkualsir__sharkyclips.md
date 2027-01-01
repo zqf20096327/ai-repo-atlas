@@ -1,10 +1,10 @@
 # utkualsir/sharkyclips
 
-⭐ 48 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
 
-**给主播本地剪辑直播录像成 Shorts 桌面工具**
+**给主播把长视频自动切成可发布的短视频剪辑**
 
-本地运行的桌面应用：拖入视频或粘贴 Kick/Twitch/YouTube 链接，自动定位精彩片段、裁成 9:16 加字幕、消音脏话并生成标题，经 Share 按钮发布到 YouTube/TikTok/Instagram。语音识别、标题生成与视频剪辑均在用户 PC 上执行，视频不上传。针对 League of Legends 等游戏读取本地对局数据定位击杀事件；提供 12 种语言界面、应用内更新、Telegram 手机端审批。Linux 无安装包，需从源码运行；macOS 版本测试较少。
+本地运行的桌面剪辑工具：拖入视频文件或粘贴 Kick/Twitch/YouTube 链接后，自动找出高光时刻，剪成 9:16 竖屏并加字幕、消脏话、写标题，通过 Share 按钮发布到 YouTube/TikTok/Instagram。语音识别、标题生成与视频剪辑均在本地 PC 运行，无需账号与订阅，MIT 开源。提供 Windows 安装包、macOS 脚本安装；Linux 需源码运行。可选接入 Zernio 服务实现 TikTok/Instagram 自动发布。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 自动剪辑加字幕、脏话消音与标题生成，全流程在本地 PC 执行
-- 读取 League of Legends 本地对局数据（击杀/大龙等）按真实事件切片
-- 12 种语言的语音识别、字幕与脏话词表
-- 整场录像自动剪成 10-14 分钟 YouTube 视频并生成章节与封面
+- 本地语音识别与标题生成，视频不出 PC
+- 12 种语言的脏话消音与成品预览一致
+- League of Legends/Delta Force 等游戏数据对齐剪辑点
+- 整场录像自动剪成 10-14 分钟 YouTube 长视频
 
 ## 适用场景
 
-- 把 Twitch/Kick 直播录像批量剪成可发布的 Shorts
-- 玩英雄联盟时按击杀事件自动生成精彩集锦
-- 不愿上传视频到云端、希望剪辑全程在本机完成
-- 通过手机 Telegram 审批并发布剪辑片段
+- 把 Twitch/Kick 直播录像快速变成 Shorts
+- 游戏主播按击杀等事件自动定位剪辑点
+- 一次剪辑后分发到 YouTube/TikTok/Instagram
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L33: 1. **Drop** a video file, or paste a Kick, Twitch or YouTube link.
 > L42: No account, no subscription, no watermark and no clip limits. Speech recognition, the AI that writes
-> L34: 2. **Clips appear.** SharkyClips finds the best moments, cuts them to 9:16 with captions, bleeps
+> L164: |Graphics card|Not needed: it also runs on the processor, more slowly|NVIDIA GeForce RTX with 6 GB or more|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0b5da621579e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4961a7d68ddd` · [字段定义](../../DATASET.md)*

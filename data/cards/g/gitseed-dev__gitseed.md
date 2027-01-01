@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/gitseed-dev/gitseed) · [官网](https://gitseed.dev) · 组织维护
 
-**AI 编码 agent 的自托管控制平面：沙箱运行与密钥隔离**
+**AI 编码代理的自托管管控平台：代理写码但不接触 Git 密钥**
 
-GitSeed 是一个自托管的 AI 编码 agent 控制平面，将 Claude Code、Codex、Gemini CLI、Antigravity、OpenCode 等编码 agent 运行在无 Git 凭据的沙箱容器中；独立的只读 broker 容器扫描 diff 中的密钥与 blocked paths，经人工批准后打开 PR，每个 PR 附带 Ed25519 签名回执。支持 Anthropic/OpenAI/Gemini/xAI/Amazon Bedrock/Ollama/vLLM 作为模型后端，经 LiteLLM 设置硬性美元支出上限。以 Docker Compose 部署，提供 Web UI、CLI/TUI、Helm chart 与 MCP 服务器。
+GitSeed 是面向 AI 编码代理的自托管控制平面：在无 Git 凭据的沙箱容器中运行 Claude Code、Codex、OpenCode、Gemini CLI、Antigravity、Grok Build 等编码代理，经三阶段 prepare→agent→finalize 流程，由只读 broker 做密钥扫描与 blocked_paths 检查后在人工批准后开 PR，每个 PR 附 Ed25519 签名的治理回执。提供 5 阶段 SDLC 工作流（Streamlined/Full/Fast-Track）、命名策略、按门审批角色、LiteLLM 硬性支出上限与 79 工具 MCP 服务器。依赖 Docker Compose 部署，要求约 4 GB 内存与 6 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ GitSeed 是一个自托管的 AI 编码 agent 控制平面，将 Claude Code、C
 
 ## 能力要点
 
-- 3 阶段容器隔离（prepare→agent→finalize），agent 持零 Git 凭据
-- 每个 PR 附带可离线验证的 Ed25519 签名治理回执
-- 5 阶段 SDLC 流水线与 Named Policies、每门审批角色
-- 经 LiteLLM 对多种模型后端强制单次运行美元上限
+- 三阶段容器隔离：代理容器零 Git 凭据，finalize 只读容器执行密钥扫描与推送
+- Ed25519 签名 PR 治理回执，可离线验证
+- 支持 6 种 CLI 运行时及 Cloud BYOK、Amazon Bedrock、Ollama/vLLM/LM Studio 本地模型
+- 命名策略、按门审批角色与硬性 LiteLLM USD 支出上限
 
 ## 适用场景
 
-- 团队在沙箱中统一运行多种编码 agent 并审批其 PR
-- 隔离 agent 与 SSH/云凭据以降低凭证泄露风险
-- 对 agent 产生的代码变更留存可验证的审计回执
-- 通过 cron 例程运行夜间安全巡检与依赖审计
+- 团队自托管管控 AI 编码代理，避免代理接触 Git/云凭据
+- 对 AI 生成的 PR 做密钥扫描与人工门审批
+- 限制 AI 编码支出的按运行 USD 上限管控
 
 ## 场景标签
 
-`代码审查` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: GitSeed is a self-hosted, open-source control plane for AI coding agents. It runs **Claude Code**, **Codex**, **Gemi
+> L7: GitSeed is a self-hosted, open-source control plane for AI coding agents. It runs **Claude Code**, **Codex**, **Open
 > L9: Apache 2.0 · zero telemetry · Cloud APIs, Amazon Bedrock, Personal Mode, or air-gapped with Ollama/vLLM
-> L22: **Prerequisites:** Docker 24+ with Compose v2, ~4 GB RAM, and ~6 GB free disk space (pulls pre-built multi-arch ima
+> L52: **Why not just run `claude`, `codex`, or `opencode` on your laptop?** Local CLIs are great for interactive work, bu
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c675c40109ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `6dd8d62ee405` · [字段定义](../../DATASET.md)*

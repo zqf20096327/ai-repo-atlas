@@ -2,15 +2,15 @@
 
 ⭐ 67 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/abdel-darwish-27/bambu-cloud-mcp) · 个人维护
 
-**MCP 服务器：让 AI 助手在云模式下搜索、切片并打印 Bambu 模型**
+**让 AI 助手在云模式下搜索、切片并打印 Bambu 打印机任务**
 
-面向 Bambu Lab 打印机用户的 MCP 服务器：助手可在 MakerWorld/Printables 搜索并下载模型，检查悬空与朝向，用用户自己的 Bambu Studio 预设切片，预览托盘后发送打印，并通过摄像头帧监控打印、识别拉丝等异常并暂停作业。打印机保持云模式，Bambu Handy 可继续使用。依赖已安装并登录的 Bambu Studio（加载其网络插件、后台运行其命令行切片器）；暂停/恢复/停止的云模式签名仅 Linux 支持，Mac 与 Windows agent 为实验性且默认关闭。
+面向 Bambu Lab 打印机的 MCP server：在打印机保持云模式的前提下，通过 MCP 客户端（如 Claude）实现 MakerWorld/Printables 搜索下载、调用 Bambu Studio 命令行切片、悬垂检查、板材预览、相机查看、AMS 多色映射与发送打印。通过加载 Bambu Studio 自带网络插件实现云控制，无需开发者模式或提取密钥。构建需 Node.js 18+、make/g++、ffmpeg 与 Python 3（Pillow）；Linux 云模式暂停/恢复/停止需 Flatpak 版 Studio，Mac/Windows agent 默认关闭且属实验性。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 MakerWorld/Printables 搜索、下载与模型编辑（缩放/旋转/放平/加厚底座）
-- 使用用户自己的 Bambu Studio 预设后台切片并生成托盘预览
-- 读取 AMS 料盘并支持多色打印映射（ams_mapping）
-- print_file 仅接受 10 分钟内一次性的 preview_id，先预览后打印
+- 打印件发送前强制 preflight 预览确认，print_file 仅接受一次性 preview_id
+- 读取 AMS 料盘自动匹配耗材颜色，支持多色打印映射
+- watch_print 比对前后相机帧，识别拉丝/掉件并暂停任务
+- edit_model 纯 Python 实现 STL/3MF 缩放、旋转、放平与加厚底座
 
 ## 适用场景
 
-- 通过对话在 MakerWorld 找模型并直接发送到 Bambu 打印机
-- 打印中让助手看摄像头帧，发现拉丝或掉件时自动暂停
-- 多色模型自动匹配 AMS 料盘与耗材设置
+- 在 Claude 等 MCP 客户端中用自然语言完成从找模型到打印的流程
+- 打印时保留 Bambu Handy 云模式功能不被中断
+- 发送打印前用相机检查热床是否清空
 
 ## 场景标签
 
- · 领域:3D打印/工具
+ · 领域:3D打印/IoT 设备控制
 
 ## 证据(README 行号)
 
-> L8: Find a model on MakerWorld, check how it will print, slice it with your Bambu Studio presets, and send it from your 
+> L6: # Bambu Cloud MCP
 > L16: **Built to replace Bambu Studio, not to drive it.** Nothing here needs the Studio app running: the server loads Bam
-> L114: Run `preflight_print` to see the selected plate, the matched AMS tray and a filament check. `print_file` only acce
+> L44: Add the server to your MCP client, replacing the path with your checkout:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9458d1f93b8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `f1cfeb038c9f` · [字段定义](../../DATASET.md)*

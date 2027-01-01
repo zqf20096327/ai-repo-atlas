@@ -2,9 +2,9 @@
 
 ⭐ 61 · Kotlin · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SKaiNET-developers/SKaiNET) · [官网](https://skainet-developers.github.io/SKaiNET/) · 组织维护
 
-**Kotlin Multiplatform 神经网络引擎：张量、DSL、编译器与 CPU 后端**
+**Kotlin 多平台神经网络引擎：在设备端构建与运行 AI 模型**
 
-SKaiNET Core 是 Kotlin Multiplatform 库，提供张量运算、神经网络 DSL（sequential/dag）、自动微分与 SGD/AdamW 优化器、模型编译器（MLIR/StableHLO 生成）及 CPU/eager 后端。同一 DSL 模型可立即执行或捕获为 ComputeGraph 后经代码生成后端编译；JVM 上以 eager 执行为主路径。支持 GGUF/ONNX/SafeTensors 读取、内置 MNIST 等数据集加载器，目标覆盖 JVM、Android、iOS、macOS、Linux、浏览器与 WASI。LLM 推理（Llama/Qwen/Gemma/GGUF 聊天）在姊妹仓库 SKaiNET-transformers 中，本仓库是其底层引擎。当前状态为 beta。
+SKaiNET Core 是一个 Kotlin Multiplatform 库，提供张量运算、神经网络 DSL（Sequential/DAG）、自动微分、模型编译器（MLIR/StableHLO→IREE）与 CPU/native 后端，面向 JVM、Android、iOS、macOS、Linux、浏览器与 WASI。同一 DSL 定义可通过捕获为 ComputeGraph 后编译导出或直接 eager 执行，无需重写。通过 GGUF/SafeTensors 读取模型权重，覆盖全部 ggml 量化类型。核心不涉及具体模型类型，语言模型（Llama/Qwen/Gemma/GGUF 对话）由配套的 SKaiNET-transformers 提供。当前处于 beta 阶段，模型加载器为 alpha。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ SKaiNET Core 是 Kotlin Multiplatform 库，提供张量运算、神经网络 DS
 
 ## 能力要点
 
-- Kotlin DSL 定义模型，同一图可 eager 执行或经 StableHLO/MLIR 编译
-- GGUF 流式读取，完整 ggml 1.0 量化类型覆盖，与 llama.cpp 位级一致
-- TurboQuant 运行时向量压缩编码（3/4/8 位量化、位打包）与 2-4 位向量索引
-- 目标平台覆盖 JVM、macOS、JS、WASM，微控制器后端在 SKaiNET-labs 孵化
+- Kotlin/Java 编写并训练神经网络，跨 JVM/Android/iOS/macOS/Linux/浏览器/WASI
+- DSL 定义一次：eager 执行或经 StableHLO/MLIR 编译到 native/edge 目标
+- GGUF 流式读取，覆盖全部 ggml 量化类型，与 llama.cpp 位级一致解码
+- 内置 TurboQuant 向量压缩与 2-4 位嵌入索引（turbovec 文件兼容）
 
 ## 适用场景
 
-- 在 Kotlin/Java 中构建并训练神经网络
-- 读取 GGUF 模型权重并加载分词器词表
-- 将 Kotlin DSL 模型导出为 MLIR/IREE 兼容图用于原生或边缘部署
+- 在 Android/iOS 设备上本地运行 GGUF 语言模型
+- 用 Kotlin DSL 构建并训练自定义神经网络
+- 将模型编译为 MLIR/IREE 用于边缘或加速器部署
+- 读取与解析 4 位以下量化的模型权重
 
 ## 场景标签
 
-`推理引擎` `模型量化` `模型训练` · 领域:训练与推理
+`推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L18: Build, train and run neural networks in Kotlin and Java. SKaiNET is a Kotlin
 > L38: > this repository is the engine underneath it (tensors, NN DSL, compiler, CPU/native
-> L205:  accelerator targets and the wider MLIR ecosystem. This is the backend in core.
+> L132: This repository is the general core: tensors and networks, and nothing about a particular kind of model or data. W
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `35ad6d790592` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3cc1b4cfea84` · [字段定义](../../DATASET.md)*

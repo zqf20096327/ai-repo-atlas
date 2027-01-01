@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Sagargupta16/claude-cost-optimizer) · [官网](https://sagargupta.online/claude-cost-optimizer/) · 个人维护
 
-**为 Claude Code 用户评分配置并统计近 30 天用量成本的工具集**
+**为 Claude Code 用户评测配置并核算近30天用量成本的工具集**
 
-一组围绕 Claude Code 的成本工具：claude-rate 用单个 stdlib Python 脚本本地读取项目与 ~/.claude，按 7 类评分（A+ 到 F）并统计近 30 天 token 花费、缓存命中率与可执行的修复命令；cost-mode 是可安装的 skill，通过精简输出、建议便宜模型与 CLI 工具来降低 token 消耗；另有基于 Anthropic 定价、感知缓存的费用计算器、Repo Analyzer/Badge Checker 等 GitHub Pages 网页工具、MCP cost server 与 VS Code 扩展。脚本流式运行无需安装与注册，数据不离开本机，需 Python 3.10+。
+面向 Claude Code 用户的成本核算与配置评测工具集：claude-rate 脚本在本地读取转录，按七类标准打分、按官方价格拆分缓存读写与输出的费用占比；cost-mode 以插件/skill 形式注入简短回答、模型路由与会话管理等规则；另含带美元上限的 budget hooks、缓存感知计算器、公开仓库网页分析器与 12 篇指南。亦可通过 npx 安装到 Grok Build、GitHub Copilot、Gemini CLI 等 agent。需 Python 3.10+。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- claude-rate 单命令评分项目与用户配置并输出 --fix 修复命令
-- --usage 统计近 30 天花费、缓存命中、按会话/项目拆分与 --what-if 换模型重定价
-- cost-mode skill 提供三档输出精简模式并建议 /model haiku 等省钱操作
-- 网页版 Repo Analyzer / Cost Calculator / Badge Checker 全在浏览器运行
+- claude-rate 一条命令完成配置评分（7 类，A+–F）与近 30 天用量计费拆分
+- cost-mode skill 提供简短回答、模型路由、/compact 与 /clear 会话建议等五组规则
+- budget hooks 提供美元上限、缓存警告与构建输出精简
+- 本地读取转录，不上传数据；另提供三个浏览器端网页工具
 
 ## 适用场景
 
-- 评估我的 Claude Code 配置并拿到可复制的优化命令
-- 统计我最近 30 天各模型的 token 花费与缓存命中情况
-- 为仓库加一个成本评分的 shields.io 徽章
-- CI 中在评分低于 B 或常驻指令超预算时失败构建
+- 核算我近 30 天 Claude Code 用量的费用构成与缓存命中率
+- 给项目配置打分并获取可粘贴的修复建议
+- 在会话中让模型自动建议更便宜的模型或 CLI 命令
+- 为团队仓库设置美元预算上限的 hooks
 
 ## 场景标签
 
- · 领域:LLM 基础设施/成本工具
+ · 领域:开发者工具/LLM 成本管理
 
 ## 证据(README 行号)
 
-> L11: **One command grades your Claude Code setup, prices your last 30 days of usage, and prints the fixes.** Nothing to 
-> L124:  How the toolkit fits together, in three rows. Top row, what the tools read: any public repo, your repo (CLAUDE.md
+> L11: See what your Claude Code sessions cost and where the money goes, then change what costs most. A grader for your se
+> L58: `claude-rate` is one Python file that runs on your machine: no signup, no install, no upload. Python 3.10 or later 
+> L103: The local rater works on private and uncommitted repos and inspects things the web analyzer can't reach: `settings
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cf1be06c64e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `ecb5573db018` · [字段定义](../../DATASET.md)*

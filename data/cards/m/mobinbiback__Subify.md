@@ -1,10 +1,10 @@
 # mobinbiback/Subify
 
-⭐ 53 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mobinbiback/Subify) · [官网](http://sub-ify.site/) · 个人维护
+⭐ 53 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mobinbiback/Subify) · [官网](http://sub-ify.site/) · 个人维护 · 中文 README
 
-**给网页视频用户提供 AI 字幕翻译、双语字幕与配音的浏览器扩展**
+**为视频字幕与配音提供 AI 翻译的语言学习浏览器扩展**
 
-面向 Chromium 与 Firefox 的开源浏览器扩展（Manifest V3），为网页视频与文本内容提供实时翻译、双语字幕、AI 配音、整页翻译、词典与词汇学习复习等功能，字幕可导出为 SRT/VTT/TXT。采用 Provider-based 架构，用户自行配置 AI 服务与 API key，设置与词汇学习数据本地保存，测试平台包括 YouTube、Udemy、edX 等。提供商店安装与 Release 手动安装，开发可加载 Unpacked Extension。
+面向 YouTube 与网页视频的浏览器扩展与 Web 应用：实时双语字幕翻译（含波斯语字体）、SRT/VTT 文件翻译（带自动影视术语表与断点续译）、基于字幕或语音→文本→翻译→语音链路的 AI 配音，以及点词释义、SRS 闪卡等语言学习工具。支持多引擎（Subify Pro/Lite）与两种后端：Subify Server（按量充值）或用户自有 API key。Chrome 商店与 Firefox Add-ons 安装，源码为无构建步骤的原生 JavaScript。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 实时翻译与预翻译（提前处理后续内容以降低延迟）
-- AI 配音：音量、原声降低、语速、声音可选
-- 双语字幕与词汇学习系统（本地保存，Learn 复习）
-- Provider-based 架构，用户自带 API key
+- 实时双语字幕翻译，支持 YouTube 与网页视频
+- SRT/VTT 文件翻译，带自动影视术语表与断点续译
+- AI 配音：无字幕视频走语音→文本→翻译→语音链路
+- 语言学习工具：点词释义、IPA、SRS 闪卡、句子语法
 
 ## 适用场景
 
-- 在线课程（Udemy/edX/Khan Academy）看外文视频时显示双语字幕
-- 用 AI 配音跟随翻译后的视频内容
-- 看外文网页时整页翻译并查词典
-- 保存生词并定期复习外语词汇
+- 为 YouTube 视频生成双语字幕辅助观看
+- 将 SRT/VTT 字幕文件翻译成其他语言
+- 借助字幕与闪卡进行语言学习
+- 为视频生成 AI 配音
 
 ## 场景标签
 
- · 领域:浏览器工具/翻译与语言学习
+`语音合成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L26: **سابیفای یک افزونه رایگان و متن‌باز برای ترجمه، درک و یادگیری از محتوای چندزبانه در وب است**
-> L28: با Subify می‌توانی محتوای ویدیویی و متنی را ترجمه کنی، زیرنویس دوزبانه داشته باشی، از قابلیت دوبله صوتی با هوش مصنو
-> L101: سابیفای از معماری Provider-based استفاده می‌کند تا بتوانی سرویس مورد استفاده برای قابلیت‌های هوش مصنوعی را انتخاب 
+> L24: |🎬 **Live subtitle translation**|YouTube and web videos, bilingual view, bundled Persian fonts|
+> L30: |🔑 **Your choice of backend**|Subify Server (pay-as-you-go Toman wallet, no required subscription) or your own key:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `803dcfaf779c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fd9370908acb` · [字段定义](../../DATASET.md)*

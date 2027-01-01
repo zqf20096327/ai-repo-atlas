@@ -2,9 +2,9 @@
 
 ⭐ 61 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/LatentPort/latentport) · [官网](https://latentport.com) · 个人维护
 
-**给开发者的 LLM 内部状态快照库：捕获/迁移/压缩推理记忆**
+**面向 LLM 推理的状态快照库：捕获/迁移/压缩模型内部状态**
 
-LatentPort 提供 Python 运行时，把模型内部状态做成可复用快照：capture 读取上下文、translate 在兼容模型间迁移记忆、compact 压缩 KV 存储、combine/fork/append/save 支持状态组合、分支与持久化，模型权重与提示不变。LPTune 组件在生成中做一次学习调整以减少输出 token。需 Python 3.11+、NVIDIA GPU、CUDA 环境的 PyTorch，支持 llama.cpp/vLLM/Basalt 后端，Apache-2.0 许可。
+以 Python 包形式提供，将 LLM 的内部状态（working memory）变为可编程对象：capture 把上下文读成可复用快照，bridge 可将快照迁移给兼容的目标模型而无需重放原文，compact 用学习到的选择器减少注意力 KV 存储，另有 combine/append/fork/save-load 等状态操作。LPTune 子功能在编码 agent 场景中于首 token 后对循环记忆做一次学习到的调整，声明不改权重与提示。依赖 NVIDIA GPU 与 CUDA 构建的 PyTorch，支持 llama.cpp、vLLM 等运行时与 BF16/NF4/GGUF 权重格式，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ LatentPort 提供 Python 运行时，把模型内部状态做成可复用快照�
 
 ## 能力要点
 
-- 捕获模型工作记忆为可复用快照，支持迁移、压缩、组合、分支与持久化
-- LPCompact 用学习选择器压缩注意力 KV，保留原始 token 位置
-- LPTune 在不改权重和提示的情况下减少输出 token
-- 兼容 llama.cpp、vLLM 与 Basalt，BF16/NF4/GGUF 权重格式
+- 状态操作集：capture/transfer/compact/combine/append/fork/save-load
+- 快照跨模型迁移（LPBridge 定向桥接表）
+- LPCompact 学习式 KV 压缩，保留原始 token 位置
+- LPTune 输出 token 节省模式，兼容 OpenAI 客户端端点
 
 ## 适用场景
 
-- 编码 agent 用更少输出 token 完成修复任务
-- 长上下文下压缩 KV 缓存以降低显存占用
-- 把一个模型的对话记忆迁移到另一个兼容模型继续推理
+- 编码 agent 中减少输出 token 与等待时间
+- 长上下文会话的 KV 内存压缩
+- 把一个模型的上下文状态迁移给另一模型
+- 分支、保存与恢复推理状态以复用
 
 ## 场景标签
 
-`推理引擎` `Agent 记忆` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: **LatentPort makes LLM internal states programmable.**
-> L121: |Capture|`model.capture(context)`|Read context into a reusable inference snapshot.|
-> L123: |Compact|`state.compact()`|Reduce the attention key/value (KV) storage used by a snapshot.|
+> L135: ## State operations
+> L183: ### Serve LPCompact with vLLM
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `284d2f4c1570` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `aca3e6407d82` · [字段定义](../../DATASET.md)*

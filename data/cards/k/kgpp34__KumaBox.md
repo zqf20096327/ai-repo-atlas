@@ -2,16 +2,16 @@
 
 ⭐ 79 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/kgpp34/KumaBox) · 个人维护 · 中文 README
 
-**面向 AI agent 的 KVM microVM 沙箱运行时**
+**面向 AI agent 的 Linux microVM 沙箱运行时**
 
-KumaBox 在 Linux 主机上用 Cloud Hypervisor 提供的 KVM microVM 运行 agent 与不受信任工作负载，通过 CLI 与 HTTP API 管理镜像、沙箱生命周期、访客命令执行、文件传输、TAP/eBPF 网络、存储与快照。架构上由常驻 daemon 通过 Unix socket 接收 CLI 操作，管理 SQLite 元数据并监督 VMM 进程；每个沙箱有独立内核与可写 ext4 磁盘。提供快照克隆、暖池、批量克隆与增量内存捕获等机制。运行需要 Linux、/dev/kvm 与 root 权限。
+基于 Cloud Hypervisor 与 KVM 的单机 microVM 运行时，通过 CLI 与 HTTP API 管理镜像、沙箱生命周期、来宾命令执行、网络、存储与快照；提供守护进程架构、warm pool、批量克隆与增量内存快照等机制。目标用户为需要隔离运行 agent 或不受信任工作负载的开发者。限制：需 Linux、/dev/kvm 与 root 权限；README 附带 2026 年基准测试数据及测试环境说明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,26 @@ KumaBox 在 Linux 主机上用 Cloud Hypervisor 提供的 KVM microVM 运行 age
 
 ## 能力要点
 
-- 在 KVM 隔离的 microVM 中运行 agent 工作负载，基于 Cloud Hypervisor
-- 支持快照保存/恢复/克隆/休眠与批量克隆（1–64 个）
-- TAP/eBPF 网络、cgroup v2 资源隔离、virtio-fs 共享与 VFIO 直通
-- 提供 CLI 与 HTTP API，含 E2B 兼容接口与参考 SDK
+- 在 KVM 隔离 microVM 中运行 agent 工作负载，后端为 Cloud Hypervisor
+- CLI + HTTP API 管理镜像/沙箱/快照/网络/存储
+- 快照克隆与 mmap restore，支持批量克隆（单批 1–64）
+- TAP/eBPF 网络、cgroup v2 资源限制、VFIO PCI 直通
 
 ## 适用场景
 
-- 为 AI agent 提供隔离的代码执行沙箱环境
-- 在单机上批量克隆沙箱 worker 并行运行任务
-- 运行不受信任的工作负载并限制其 CPU/内存/进程资源
+- 为 AI agent 提供隔离的命令执行沙箱
+- 在单机上运行不受信任的工作负载
+- 需要快照克隆批量创建 worker 的自动化场景
 
 ## 场景标签
 
- · 领域:云计算基础设施/沙箱运行时
+ · 领域:基础设施/沙箱运行时
 
 ## 证据(README 行号)
 
 > L3:  A Linux microVM runtime for AI agents.
 > L9: KumaBox runs agent workloads in KVM-isolated microVMs backed by Cloud Hypervisor.
+> L11: snapshots on a single host, through a CLI and HTTP API.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ae399f37bbc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `cf1e1020cc72` · [字段定义](../../DATASET.md)*

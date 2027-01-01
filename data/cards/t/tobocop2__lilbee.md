@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tobocop2/lilbee) · [官网](https://lilbee.sh) · 个人维护
 
-**单可执行文件的本地模型引擎，对自有文件做带引用的检索问答**
+**单文件本地 AI 引擎：跑本地模型并提供带引用的文件/网页搜索**
 
-lilbee 将模型运行、混合检索、文档读取、网页爬虫、MCP 服务与 HTTP API 打包为一个本地可执行文件。用户指向文件夹后即可用自然语言提问，答案附到行/页级引用，并可爬取网站入库、在本地模型上启动编码代理（经 MCP 连接检索）。索引与问答默认留在本机、无遥测；仅在用户配置云 API key 时才访问云端。项目处于 active beta，安装需 --pre，命令与磁盘格式可能在版本间变化。
+lilbee 将本地模型运行、混合检索、网络爬虫、文档读取、Wiki 生成与 MCP 服务器打包为一个可执行文件。指向本地文件夹后即可对文件、笔记、代码与已抓取网页提问，答案逐行/逐页标注来源，模型基于 llama.cpp 在本地 GPU/CPU 运行，支持 Metal/Vulkan/CUDA/ROCm 与多卡分配。面向希望在自有硬件上本地运行 AI 并检索私有资料的开发者与个人用户，当前处于活跃 beta 阶段，命令与磁盘格式可能变动。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ lilbee 将模型运行、混合检索、文档读取、网页爬虫、MCP 服务
 
 ## 能力要点
 
-- 单一可执行文件包含搜索引擎、模型运行器、爬虫、文档读取与 MCP/API 服务
-- 基于 llama.cpp 运行 GGUF 模型，提供 Metal/Vulkan/CUDA/ROCm 构建并支持多 GPU 分配
-- 答案带行/页级引用，本地发布 MS MARCO 检索基准成绩
-- 支持 Hugging Face 拉取模型、模型与 GPU 适配检查，及与已有 Ollama/LM Studio 模型互通
+- 单可执行文件集成模型运行、混合检索、爬虫、文档读取与 MCP 服务器
+- 答案带行/页级引用，未命中库内内容时明确说明
+- chat/embedding/vision/rerank 多任务跨多 GPU 协同分配，大模型可跨卡运行
+- 以 llama.cpp 为推理后端，支持 Metal、Vulkan、CUDA、ROCm 及旧 CPU 构建
 
 ## 适用场景
 
-- 在本地对自己的文档、笔记与代码做带引用的问答
-- 离线保存并检索整个文档站
-- 让编码代理连接本地模型的检索能力（MCP）
-- 在消费级 GPU 上运行和管理本地模型
+- 在本地对个人文档、笔记和代码库提问并核查引用来源
+- 把整个文档站抓取进本地库后离线检索
+- 通过 MCP 让本地编码 agent 基于项目代码作答并给出 file:line 引用
+- 在没有云依赖的消费级硬件上运行本地模型
 
 ## 场景标签
 
-`文档问答` `推理引擎` `网页抓取` · 领域:效率与自动化
+`RAG` `文档问答` `推理引擎` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7:  The whole local AI stack in one executable: it runs and manages the models, and searches everything you own with th
 > L39: lilbee runs your models and puts them to work as a search engine you can talk to. It searches your files, notes, co
-> L61: - **Native speed underneath.** Models run in [llama.cpp] (C and C++). The index, the document reader, the crawler a
+> L57: lilbee is built for consumer hardware and for people who don't want to babysit infrastructure. It isn't another mod
+> L96: |**Agent server**|MCP for coding agents, plus an Anthropic- and OpenAI-style API|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1a9bcd79d8c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4d30d2ef5bf2` · [字段定义](../../DATASET.md)*

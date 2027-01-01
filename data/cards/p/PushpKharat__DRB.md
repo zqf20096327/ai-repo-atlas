@@ -2,9 +2,9 @@
 
 ⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PushpKharat/DRB) · [官网](https://pkboost.vercel.app/) · 个人维护
 
-**面向不平衡数据的 Rust 原生梯度提升库**
+**面向不平衡表格数据的 Rust 梯度提升库**
 
-DRB（原名 PKBoost）是一个 Rust 原生的梯度提升项目，支持二分类、one-vs-rest 多分类与回归，基于直方图提升并结合 Shannon 熵引导与类别不平衡处理（类权重、中位数插补），以 Rayon 实现并行训练路径；实验性组件提供分布漂移的监测与自适应重训练，作者声明仍在验证中。提供 Python 包（PyPI，带 sklearn 接口）与 Rust crate，现有包名仍沿用 pkboost。README 标注 2027 年 1 月计划以 drb-rs 包名开展受邀 beta，稳定版尚待正确性与兼容性检查。
+Rust 原生的表格数据梯度提升库，结合直方图提升、Shannon 熵引导与类别不平衡处理工具，并提供实验性的数据漂移检测与响应组件；支持二分类、one-vs-rest 多分类与回归。Python 分发名为 drb-rs，提供 scikit-learn 适配器；Rust crate 沿用 pkboost 以保持下游兼容。项目处于受限诊断构建阶段，多分类、自动配置与自适应训练不在当前支持范围内，正式发布日期尚待验证。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ DRB（原名 PKBoost）是一个 Rust 原生的梯度提升项目，支持二分
 
 ## 能力要点
 
-- 直方图梯度提升 + Shannon 熵引导 + 类别不平衡工具（类权重、ROC-AUC/PR-AUC 指标）
-- 实验性漂移监测与自适应重训练组件
-- Rayon 并行训练路径；提供 Python（sklearn 兼容接口）与 Rust crate 两种形态
-- 缺失数值的中位数插补
+- 直方图梯度提升结合 Shannon 熵引导
+- 内置类别不平衡处理工具
+- 实验性数据漂移检测与响应组件
+- 提供 scikit-learn 适配器（drb_rs.sklearn）
 
 ## 适用场景
 
-- 欺诈检测等类别不平衡场景的分类建模
-- 数据分布可能随时间变化的分类/回归任务
-- 在 Python 中用 sklearn 风格接口训练梯度提升模型
+- 在 Python 中用 scikit-learn 接口训练不平衡表格数据的分类模型
+- 在需要漂移监测的场景中试验检测数据分布变化
+- 通过 Rust crate pkboost 在 Rust 项目中调用模型训练
 
 ## 场景标签
 
- · 领域:机器学习/结构化数据建模
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L7: A Rust-native gradient boosting project for imbalanced data and changing distributions.
-> L18: DRB combines histogram-based gradient boosting with Shannon entropy guidance, class-imbalance tools, and experiment
+> L7: A Rust-native gradient boosting library for tabular data, with classification, regression, and experimental drift mo
+> L15: DRB combines histogram-based gradient boosting with Shannon entropy guidance, class-imbalance tools, and experiment
+> L17: The intended Python distribution is `drb-rs`. Import `drb_rs` for native estimators or `drb_rs.sklearn` for scikit-
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b91ad142f0bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `65d9a02f0224` · [字段定义](../../DATASET.md)*

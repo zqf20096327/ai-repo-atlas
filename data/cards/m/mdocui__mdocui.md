@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mdocui/mdocui) · [官网](https://mdocui.dev) · 个人维护
 
-**让 LLM 输出流中嵌入交互式 UI 组件的 React 渲染库**
+**给 AI 聊天应用渲染流式生成式 UI 的开源库**
 
-基于 Markdoc `{% %}` 标签语法的生成式 UI 库：LLM 在同一条流式响应中同时输出 markdown 文本与图表、表单、按钮等组件标签，由自研的逐字符流式解析器分离为文本节点与组件节点，再用 React 渲染器输出（24 个内置组件，含错误边界与动画）。提供核心解析、React 渲染、Vercel AI SDK/LangChain/AG-UI 适配包及 CLI 脚手架，组件可用 Zod schema 自定义与校验。当前为 Beta，API 可能随小版本变化。
+mdocUI 是面向 AI 聊天与应用的开源生成式 UI 库：模型输出普通 markdown 并以 Markdoc 标签插入图表、表单、表格、卡片和按钮，库在回复流式传输时同步渲染。支持 React 渲染器（24 个默认组件）与 Web Components（适配任意框架），提供流式解析器、组件注册表、系统提示词生成器、CLI 脚手架和 devtools 调试面板，并提供对接 Vercel AI SDK、AG-UI、LangChain/LangGraph 的适配包。当前为 Beta 状态，API 可能随小版本变更。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自研逐字符流式解析器，无需回溯即可分离文本与组件节点
-- 24 个内置组件（布局/交互/数据/内容），支持自定义与覆盖
-- 提供 Vercel AI SDK、LangChain/LangGraph、AG-UI 适配包
-- generatePrompt() 自动从组件注册表生成系统提示词
+- 流式渲染：回复传输过程中同步解析并渲染 markdown 与 Markdoc 标签组件
+- React 渲染器与 Web Components 自定义元素两种接入方式
+- 提供 Vercel AI SDK、AG-UI、LangChain/LangGraph 适配包
+- CLI 脚手架、系统提示词生成器与 devtools 调试面板
 
 ## 适用场景
 
-- 聊天应用中让 AI 回答直接带图表和可交互表单
-- 流式渲染 LLM 生成的仪表盘、行程规划等界面
-- 为已有 AI SDK/LangChain 管道补充 UI 渲染层
+- 为 LLM 聊天应用渲染带图表、表单、卡片的流式回复
+- 用 Web Components 在非 React 框架中接入生成式 UI
+- 搭建产品分析、预订助手、行程规划类 AI 界面
 
 ## 场景标签
 
- · 领域:LLM 应用开发/前端渲染
+ · 领域:AI 应用开发/UI 库
 
 ## 证据(README 行号)
 
-> L18: Generative UI library for LLMs using Markdoc `{% %}` tag syntax inline with markdown prose.
-> L43: mdocUI borrows **only the `{% %}` tag syntax** from Markdoc. We do not use Markdoc's parser, runtime, compiler, sch
-> L84: |`@mdocui/react`|React renderer, 24 default components, `useRenderer` hook|Beta|
+> L18: Open-source generative UI library for AI chat and apps. Works with React, or with any framework through web compone
+> L42: |`@mdocui/ai-sdk`|`<MdocMessage>` for Vercel AI SDK `useChat` messages|Beta|
+> L44: |`@mdocui/langchain`|Stream LangChain and LangGraph output into any mdocUI renderer|Beta|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `826322374a2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b267780b732a` · [字段定义](../../DATASET.md)*

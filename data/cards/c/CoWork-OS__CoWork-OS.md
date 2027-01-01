@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 596 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
+⭐ 596 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
 
-**本机运行的桌面 AI agent，替代 Claude Cowork 处理文件/邮件/浏览器任务**
+**本地运行的桌面 AI Agent 应用，可接任意云端或本地模型**
 
-Electron 桌面应用（macOS/Windows/Linux），在用户本机运行 AI agent，操作文件、文档、浏览器、收件箱与定时任务；通过审批卡与访问档案控制越界动作（发送、联网、凭证）。模型可自带 API key（OpenAI、Anthropic、Gemini、OpenRouter、Groq）或经 Ollama/LM Studio 本地运行；可经 WhatsApp/Telegram/Slack/Discord 消息交互；记忆为本地 git 中的 markdown；另提供 cowork CLI、无头服务器与 Docker 自托管。
+基于 Electron 的桌面应用，运行在 macOS、Windows 和 Linux 上。用户给 Agent 描述任务（如整理发票生成表格），逐步审批命令与文件变更，结果在对话旁打开。核心机制包括：CoWork 自带 Agent 可接入 ChatGPT、OpenRouter、Grok、API key 或 Ollama/LM Studio 本地模型；可托管用户已装的 Claude Code、Codex 等外部 Agent；Studio 支持多 Agent 分工协作与消息频道；工作数据与历史存储在本地。部分特性依赖 macOS 或 Windows，Linux 功能有差异；应用未经 Apple/Microsoft 证书签名。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Electron 桌面应用（macOS/Windows/Linux），在用户本机运行 AI agent�
 
 ## 能力要点
 
-- 工作区内自由执行、越界动作先弹审批卡，4 种访问档案+硬限制
-- 多模型接入：OpenRouter 免 key 登录、ChatGPT 登录、Ollama/LM Studio 本地、各厂商 API key
-- 生成可编辑文件（表格/文档/网页/PDF）并自检保存结果，附时间线逐步可见
-- 记忆为本地 git 中的 markdown，可编辑；支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置
+- 自带 Agent 支持云端模型、API key 与 Ollama/LM Studio 本地模型接入
+- 可运行用户已安装的 Claude Code、Codex、GitHub Copilot、Cursor 等 Agent 程序
+- Studio 多 Agent 分工协作：角色分配、共享频道、文件提交与审批流程
+- 支持浏览器接管、邮件日历审批、定时 Bots/Automations 与可编辑的本地记忆
 
 ## 适用场景
 
-- 让 agent 把一批发票文件夹整理成带汇总的表格
-- 自然语言代管收件箱：分拣、摘要、起草回复由我确认后发送
-- 在可见浏览器窗口里做调研并回收带来源的报告
-- 给 Telegram/Slack 挂定时 bot 做晨报
+- 给 Agent 一个发票文件夹，让它生成按供应商汇总的表格并逐条审批
+- 在 Studio 中组建写作/研究团队，多 Agent 分章协作并人工审批成稿
+- 通过 WhatsApp/Slack/Discord 等聊天渠道向 Agent 下达任务
+- 用 Ollama 本地模型在桌面上处理文件而不依赖云端订阅
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: CoWork OS is a free, open-source alternative to Claude Cowork: an AI agent desktop app for macOS and Windows that d
-> L56: |**Any model you choose, switch any time**|OpenRouter sign-in with free models, ChatGPT sign-in, local Ollama or LM
+> L3:  The free, open-source Claude Cowork alternative: one desktop app for your AI agents.
+> L17: Give an agent a folder of invoices and ask for totals by vendor. Review the command it wants to run, then open the 
+> L104: - **CoWork's own agent, with the model you choose.** Sign in with ChatGPT, OpenRouter or Grok, add an API key for 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `58686fdaea10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d6818d33b11a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/upstash/box) · [官网](https://upstash.com/docs/box) · 组织维护
 
-**Upstash Box 的 TypeScript/Python SDK 与 CLI：沙箱化 AI 编程 agent**
+**面向开发者的 Upstash Box 沙箱 AI 编码代理 SDK 与 CLI**
 
-Upstash 官方为 Box 服务（沙箱化 AI 编程 agent，支持流式输出、结构化输出、文件 I/O、git 与快照）提供的客户端工具集：@upstash/box TypeScript SDK、upstash-box Python SDK（同步+异步客户端，发布于 PyPI）以及 REPL 优先的 @upstash/box-cli 终端 CLI。TS 部分位于 pnpm workspace，Python SDK 独立工具链；包含 Vitest/pytest 单元与集成测试、Changesets 版本管理与 OIDC 发布流程。
+为 Upstash Box 沙箱化 AI 编码代理服务提供 TypeScript SDK、Python SDK 和 REPL 优先的 CLI 三种接入方式，支持流式输出、结构化输出、文件 I/O、git 操作与快照。仓库为 pnpm workspace 结构，TS 与 Python SDK 独立版本发布（npm 与 PyPI），通过 Changesets 与 OIDC Trusted Publishing 自动化发布流程；测试分为单元与集成两套，集成测试需设置 API 环境变量。要求 Node.js >= 18 与 Python >= 3.9。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Upstash 官方为 Box 服务（沙箱化 AI 编程 agent，支持流式输出、
 
 ## 能力要点
 
-- TypeScript SDK、Python SDK（sync+async）与 REPL 优先 CLI 三个包
-- 覆盖 Box API 的流式输出、结构化输出、文件 I/O、git、快照能力
-- npm 与 PyPI 各自独立版本化，经 OIDC Trusted Publishing 发布
-- 单元/集成测试分离，集成测试依赖 UPSTASH_BOX_API_KEY 环境变量
+- TypeScript SDK、Python SDK（sync+async）、CLI 三种接入方式
+- 支持流式输出、结构化输出、文件 I/O、git 与快照
+- npm 与 PyPI 独立版本发布，基于 OIDC 的自动化发布工作流
+- 单元/集成测试分离，集成测试以 API key 为门控
 
 ## 适用场景
 
-- 在 TypeScript 或 Python 项目中编程调用 Upstash Box 沙箱化编程 agent
-- 通过终端 CLI 以 REPL 方式使用 Box 服务
-- 为基于 Box 构建的自动化编码流水线提供 SDK 接入
+- 在自己的应用中以编程方式调用沙箱化 AI 编码代理
+- 通过 CLI 以终端交互（REPL）方式使用 Box 代理
+- 为代理任务管理沙箱内的文件、git 与快照
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: TypeScript SDK, Python SDK, and CLI for Upstash Box — sandboxed AI coding agents with streaming, structured output, 
 > L9: |`@upstash/box`|TypeScript SDK — programmatic access to the Box API|
+> L11: |`@upstash/box-cli`|CLI — REPL-first terminal interface wrapping the SDK|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7be2e8ce9db4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `092167710603` · [字段定义](../../DATASET.md)*

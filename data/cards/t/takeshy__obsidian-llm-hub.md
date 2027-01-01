@@ -2,15 +2,15 @@
 
 ⭐ 48 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/takeshy/obsidian-llm-hub) · 个人维护
 
-**Obsidian 插件：笔记对话、语义检索与工作流自动化**
+**面向 Obsidian 用户的笔记 AI 助手插件：对话、RAG 搜索与工作流自动化**
 
-面向 Obsidian 用户的 AI 助手插件，提供三类功能：与所选 LLM 供应商的聊天界面、基于本地向量索引的库内语义搜索（RAG），以及带 27 种节点类型的可视化工作流构建器。通过函数调用让模型读取、写入和检索笔记，支持多供应商同时配置与聊天中切换模型，可配合 Ollama、LM Studio、vLLM 等本地运行时或 Antigravity/Claude Code/Codex 等 CLI 后端（账号认证、无需 API key）。提供编辑历史 diff 追踪、聊天历史加密、Gemini/OpenAI 实时语音对话；iOS 与 Android 为实验性支持。
+Obsidian 插件，为笔记库提供三类功能：与所选 LLM 提供商对话（含流式输出与语音实时对话）、本地向量语义搜索（RAG，含专用搜索页与 PDF 预览）、以及可视化节点编辑器构建多步工作流（27 种节点）。支持同时配置多个提供商并在聊天中切换，通过 function calling 让 AI 读取、写入、编辑笔记并保留 diff 编辑历史；可选密码加密聊天记录。CLI 后端（Claude Code/Codex CLI/Antigravity）仅需账号无需 API key；移动端为实验性支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多供应商聊天：Gemini/OpenAI/Anthropic/OpenRouter/Grok/本地 LLM/CLI 后端
-- 本地向量语义搜索（RAG），含专用搜索标签页与结果转聊天流程
-- 可视化节点编辑器的工作流自动化（27 种节点类型）
-- AI 笔记编辑历史 diff 追踪与聊天历史密码加密
+- 多提供商聊天：Gemini/OpenAI/Anthropic/OpenRouter/Grok 及本地 LLM、CLI 后端
+- 本地向量语义搜索（RAG）带专用搜索页与结果转入聊天
+- 可视化工作流构建器，27 种节点类型自动化多步任务
+- function calling 读写编辑笔记，带 diff 视图编辑历史与密码加密
 
 ## 适用场景
 
-- 在 Obsidian 中用自然语言提问并让 AI 读取、编辑我的笔记
-- 对整个 vault 做语义搜索找到相关笔记和 PDF
-- 把多步骤的笔记处理任务做成可视化工作流自动执行
-- 离线环境下用 Ollama 等本地模型聊天和检索
+- 在 Obsidian 中与笔记对话并按语义检索整个库
+- 用可视化工作流自动化重复的笔记处理任务
+- 通过 Ollama/LM Studio 用本地模型处理私有笔记
+- 用语音与 Gemini/OpenAI 实时对话并操作笔记
 
 ## 场景标签
 
-`AI 助手` `知识库管理` `RAG` `工作流自动化` · 领域:效率与自动化
+`知识库管理` `RAG` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Free and open-source** AI assistant for Obsidian with **Chat**, **Workflow Automation**, and **Semantic Search (RA
-> L13: - **Vault Operations** - AI reads, writes, searches, and edits your notes with function calling (Gemini, OpenAI, An
+> L7: > **Use any LLM provider:** Gemini, OpenAI, Anthropic, OpenRouter, Grok, OpenCode Zen / Go, local LLMs (Ollama, LM S
 > L16: - **Semantic Search (RAG)** - Local vector search with dedicated search tab, PDF preview, and result-to-chat flow
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `3398c91fe149` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `99ef1d002c32` · [字段定义](../../DATASET.md)*

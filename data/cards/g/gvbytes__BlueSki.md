@@ -2,9 +2,9 @@
 
 ⭐ 74 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gvbytes/BlueSki) · [官网](https://blueski.gvbytes.com) · 个人维护
 
-**macOS/Windows 原生语音桌面助手：说话即可操控电脑**
+**macOS/Windows 语音驱动桌面助手：说一句话让电脑执行操作**
 
-以 Swift 和 Rust 编写的原生桌面助手，常驻屏幕顶部小圆点，按住快捷键语音或输入指令来控制电脑：本地命令直接执行（打开应用、滚动、窗口排列、音量等），复杂任务结合 ScreenCaptureKit 屏幕帧、密钥/提示注入遮蔽与两级安全检查。接入订阅 CLI（Codex/Antigravity/Claude Code）、API 密钥（Gemini/OpenAI/OpenRouter）与本地模型（Ollama/LM Studio/vLLM/Apple Intelligence）作为'大脑'。内置 15 工具 Rust MCP 服务器、本地语音识别、四种执行模式。作者声明仅部分 provider 经过实测，部分未经测试。
+基于 AppKit/SwiftUI、ScreenCaptureKit、Apple Vision 与 Accessibility API 的原生桌面助手，附带 15 工具 Rust MCP server。按住快捷键语音或输入指令，简单操作（开关应用、滚动、窗口分屏、音量）本地直接执行，复杂任务交给所选模型，支持 Drive/Background/Guide/Dry-run 四种模式与三级安全检查，截图前掩码敏感信息。提供 DMG/ZIP/安装包、Homebrew Cask 与源码构建三种安装方式；作者注明部分模型接入尚未实测。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生构建（AppKit/SwiftUI + Rust），无 Electron、运行无需 Python
-- 订阅 CLI（Codex/Antigravity/Claude Code）与本地模型（Ollama/LM Studio/vLLM/Apple Intelligence）多种接入方式
-- 四种执行模式：Drive/Background/Guide/Dry-run，含 Esc 双击紧急停止
-- 15 工具 Rust MCP 服务器，本地语音（Apple Speech 或 Whisper）与本地视觉跟踪
+- 订阅 CLI（Codex/Antigravity/Claude Code）、API key（Gemini/OpenAI/OpenRouter）与本地模型（Ollama/LM Studio/vLLM/Apple Intelligence）三类后端
+- Drive/Background/Guide/Dry-run 四种执行模式与 Balaned/Strict/Unleashed 安全等级
+- 本地语音识别（Apple Speech、Whisper MLX、Parakeet、Moonshine）零云端音频传输
+- 内置 15 工具 Rust MCP server 供其他 MCP 客户端复用同一权限与安全检查
 
 ## 适用场景
 
-- 通过语音指令打开应用、排列窗口、控制音量播放
-- 让 AI 代为移动光标、点击、输入来完成复杂操作
-- 在本地模型下离线使用电脑助手，数据不出本机
-- 通过 MCP 服务器让其他客户端检查窗口并执行操作
+- 语音口述让电脑打开应用、分屏窗口、复制链接
+- 复杂桌面操作前用 Dry-run 预览执行计划
+- 摄像头场景下本地追踪手指/人脸并悬浮标注
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Talk or type, and your computer does the work. A small native assistant for macOS (~9 MB, Swift and Rust) and Windo
-> L20: Blueski is a native macOS app built on AppKit/SwiftUI, ScreenCaptureKit, Apple Vision, Accessibility APIs, and a 15
-> L24: It sits under your notch (or top center) as a small orb. Hold **Option + Space**, say what you want, and let go. Si
+> L23: It sits under your notch (or top center) as a small orb. Hold **Option + Space**, say what you want, and let go. Si
+> L67: - **Subscription CLIs (no API key):** Codex (`codex app-server`), Antigravity (`agy acp`), Claude Code (`claude`)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7d1f80c76ad9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a65e1dce32cb` · [字段定义](../../DATASET.md)*

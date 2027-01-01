@@ -1,10 +1,10 @@
 # HiAi-gg/docsmint
 
-⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/HiAi-gg/docsmint) · [官网](https://docsmint.com) · 组织维护
+⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/HiAi-gg/docsmint) · [官网](https://docsmint.com) · 个人维护
 
-**给个人与 AI agent 用的自托管知识库：写作、混合检索、GraphRAG、MCP**
+**自托管知识库，供 AI agent 通过 MCP 读写文档**
 
-DocsMint 是一个文档/知识管理工作区：提供富文本与 Markdown 编辑、按文件夹/分类/标签组织文档，检索层组合关键词、语义、容错与图关系实现跨语言混合搜索，文档编辑后台自动刷新索引。对外通过 MCP、REST、TypeScript SDK 和 CLI 暴露搜索、读取与更新能力，自托管 stdio 桥接提供 24 个工具、2 个 prompts、3 个 resources，类别密钥可授予 read/edit/write 级别的访问范围。部署方式为 Docker 快速启动（内置 PostgreSQL、Redis、SeaweedFS），或使用托管版 DocsMint Cloud；嵌入/生成支持 OpenRouter 或本地 Ollama。
+DocsMint 是可自托管的知识库/wiki：富文本编辑器与 Markdown 双视图、关键词+语义混合检索（含重排序与容错匹配）、GraphRAG 文档图、版本历史、导入导出（Markdown/DOCX/PDF）、带密码与有效期的分享。通过内置 MCP server、REST、TypeScript SDK 和 CLI 暴露 24 个工具，让 Claude、ChatGPT、Gemini 及自有代码读写同一文档库；提供 agent skills 和官方插件。Docker 一键部署，支持 OpenRouter 或本地 Ollama 作为 AI provider，无需 provider 时基础功能仍可用。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ DocsMint 是一个文档/知识管理工作区：提供富文本与 Markdown 编
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@ DocsMint 是一个文档/知识管理工作区：提供富文本与 Markdown 编
 
 ## 能力要点
 
-- 混合搜索：关键词+语义+容错+图关系，跨语言检索
-- MCP 接入：托管 Streamable HTTP 与自托管 stdio 桥（24 工具）及 HTTP /mcp 端点
-- 类别作用域密钥控制 read/edit/write 权限
-- Docker 一键启动，本地可用 Ollama（bge-m3、qwen3:8b）
+- 内置 MCP server、REST、SDK、CLI，24 个工具供 AI agent 检索读写文档
+- 混合检索：关键词+语义+容错匹配，重排序可提升 MRR/nDCG
+- 数据留在自有的 PostgreSQL（pgvector、Apache AGE）与 S3 兼容存储；Ollama 时模型本地运行
+- 支持 Docker 自托管与托管 Cloud 两种方式，移动端经浏览器安装使用
 
 ## 适用场景
 
-- 把个人笔记和项目文档整理成可被 AI agent 检索的知识库
-- 团队自托管文档站并通过 MCP/REST 接入自有工具链
-- 在无外网云端依赖的环境下用本地模型做文档嵌入与检索
+- 为个人或团队的 AI agent 搭建可读写的知识库/agent memory
+- 搭建支持语义搜索与文档图谱的自托管 wiki
+- 让 Claude Code/ChatGPT 等客户端跨会话记住决策与结果
 
 ## 场景标签
 
-`知识库管理` `RAG` · 领域:知识与检索
+`知识库管理` `Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Turn your documents into knowledge you and your AI agents can use.**
-> L80: - **Keep agents close to the source.** Let your tools search, read, and update
-> L157: - Docker Engine or Docker Desktop
-> L160:  - an OpenRouter API key; or
+> L3:  The self-hosted knowledge base your AI agents can read and edit.
+> L82: Every client gets the same 24 tools to search, read, write, and organize documents,
+> L165: - **Your infrastructure.** Documents, search index, and files stay in your own
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9464e84f7381` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5b708a95fd88` · [字段定义](../../DATASET.md)*

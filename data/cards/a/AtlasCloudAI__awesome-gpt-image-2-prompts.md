@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts) · [官网](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US) · 组织维护
 
-**面向 GPT Image 2 用户的社区文生图提示词合集（1145 条）**
+**面向 GPT Image 2 用户的 1145 条社区创意提示词合集**
 
-收录社区贡献的 OpenAI GPT Image 2 创意提示词，共 1145 条，按用例（头像、社媒贴文、电商主图、游戏素材等）、风格（摄影、动漫、像素画、水墨等）与题材分类组织，每条附提示词文本与生成图预览，标注作者与来源。部分提示词支持 Raycast Snippets 动态参数替换；另提供 Atlas Cloud 网页画廊浏览与一键生成入口，以及通过 Claude Code / Codex / Gemini CLI 安装 skill 或 CLI 运行提示词的方式。声明内容为社区收集、仅供教育用途，侵权内容将被移除。
+为 OpenAI 图像模型 GPT Image 2 收集的社区提示词清单，收录 1145 条提示词并附生成预览图，按用途（头像、社媒帖、电商主图、游戏素材等）、风格（摄影、动漫、像素画等）与题材三类组织。部分提示词支持 Raycast Snippets 动态参数语法，可替换变量快速迭代。另有 Atlas Cloud 网页画廊提供全文检索与一键生成入口，README 提供十余种语言的版本切换。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 1145 条 GPT Image 2 提示词，附真实生成图预览与作者来源
-- 按用例 / 风格 / 题材三类目组织，支持分类浏览
-- 支持 Raycast Snippets 动态参数语法
-- 提供网页画廊与 CLI / Skill 一键运行入口
+- 收录 1145 条社区提示词并附真实生成预览图
+- 按用途/风格/题材三类组织，6 条精选提示词
+- 部分提示词支持 Raycast Snippets 动态参数替换
+- README 提供多语言版本与网页画廊入口
 
 ## 适用场景
 
-- 为 GPT Image 2 挑选或改编现成的文生图提示词
-- 参考结构化提示词写法设计海报、贴纸、漫画类图像
-- 通过网页画廊浏览生成效果后再套用提示词
+- 为图像生成任务查找特定风格的现成提示词
+- 通过 Raycast 参数化提示词快速试不同文案
+- 了解 GPT Image 2 社区测试的能力范围
 
 ## 场景标签
 
-`图像生成` `精选清单` · 领域:内容生成
+`提示工程` `精选清单` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: > 🎨 A curated collection of creative prompts for OpenAI's GPT Image 2 — with **real previews generated via Atlas Clo
-> L46: ### 🏷️ Browse by Category
 > L126: |📝 Total Prompts|**1145**|
+> L46: ### 🏷️ Browse by Category
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d1b2edff6d5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c1e628a993a0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 85 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
 
-**面向 AMD Radeon 玩家 PC 的本地 MoE 大模型推理引擎与应用**
+**给游戏 PC 玩家：在显存放不下的 MoE 大模型上跑本地 LLM**
 
-用 Rust 从零编写的 mixture-of-experts 模型推理引擎，附自带桌面应用：应用负责下载 GGUF 模型文件（SHA-256 校验）、启动引擎并让模型在用户文件夹内工作。机制上把常用 expert 常驻 VRAM、其余放锁定 RAM（大模型再加 NVMe 层），GPU 与 CPU（AVX-512/AVX2）并行计算，配合 drafting head 的推测解码。提供 Exact 与 Never waiting 两种模式。限制：一次只处理一个请求，长上下文降速。通过 zip 包分发，无需安装，自带 Node.js。
+用 Rust 从零编写的 MoE 模型推理引擎，附带一个桌面应用：应用负责下载 GGUF 模型文件（SHA-256 校验）、启动引擎并在用户指定文件夹内工作。机制上按使用频率把专家分层放置于 VRAM、锁定内存与 NVMe，CPU/GPU 并行计算，配合起草头推测解码与批量长读取；支持 exact 与更快等模式，并提供 CLI 以 OpenAI/Anthropic 兼容 API 对外服务。声明限制包括一次只处理一个请求、长上下文降速。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- MoE expert 分层放置：VRAM/锁定 RAM/NVMe 三级存储
-- GPU 与 CPU 同时计算，hand-written Vulkan 内核
-- 推测解码每次推理通过约 4.2 个 token
-- 对外提供 OpenAI 与 Anthropic 兼容 API（127.0.0.1:8080/v1），支持流式、工具调用与图片
+- Rust 从零编写、手写 Vulkan 内核的 MoE 推理引擎，带独立桌面应用与 CLI
+- 专家分层放置：VRAM/锁定内存/NVMe 三级，CPU 用 AVX-512/AVX2 并行计算
+- 起草头推测解码（最多提前 7 个 token）与批量长 prompt 读取
+- 以 OpenAI 与 Anthropic 兼容 API 提供服务，支持流式、工具调用与图片
 
 ## 适用场景
 
-- 在 16 GB 显存的 Radeon 显卡上运行超过 VRAM 容量的本地大模型
-- 给 Claude Code 等编码工具接本地模型推理
-- 在局域网内为多台设备提供模型 API 服务
-- 本地读取/写入文件夹的代理式任务
+- 在 16 GB AMD 显卡的游戏 PC 上本地运行超大 MoE 模型
+- 把本地模型接入 Claude Code 或 OpenAI/Anthropic 客户端使用
+- 用 CLI 在无窗口环境下以 API 方式服务本地模型
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L18: **Keyhole runs AI models bigger than your graphics card, fast and exact.** It is an engine for mixture-of-experts m
-> L101: One layer, two compute paths: the Rust host loads the GGUF files and schedules the work; the GPU computes the expe
-> L123: - **OpenAI and Anthropic clients**: `keyhole-cli serve qwen4-35b-iq4xs` serves both APIs at `http://127.0.0.1:8080
+> L131: - **OpenAI and Anthropic clients**: `keyhole-cli serve qwen4-35b-iq4xs` serves both APIs at `http://127.0.0.1:8080
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3ec9159f9bfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `305fdf730b2e` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # YanpengQi7/ai-reliability-copilot
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/YanpengQi7/ai-reliability-copilot) · [官网](https://ai-reliability-copilot.vercel.app) · 个人维护
+⭐ 74 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/YanpengQi7/ai-reliability-copilot) · [官网](https://ai-reliability-copilot.vercel.app) · 个人维护 · 中文 README
 
-**给 on-call 工程师的事件诊断助手：每条结论附带证据引用**
+**只读 AI 事故诊断代理：每条结论附带可验证证据**
 
-面向生产事故响应的 AI 副驾驶：用户粘贴告警后，只读 agent 收集 metrics、logs、部署记录与 runbook，返回带引用的可能原因、严重度、含回滚步骤的缓解措施和事后复盘草稿；代码自动核验引用记录是否存在且数字匹配，核验失败则修正或不输出诊断。提供 Web（Next.js）、CLI（sre 命令）与两个 MCP 服务器三种入口；自定义调查可接 Prometheus/Loki，模型 key 默认用 DeepSeek，也可换 OpenAI、Anthropic 或本地 Ollama。README 明示未在真实事故中验证过，评测样本较小。
+面向生产事故的只读诊断代理，读取 Prometheus 指标与 Loki 日志及部署/运行手册，输出可能原因、严重度、含回滚步骤的缓解方案与事后复盘草稿。核心机制：代码自动核验每条引用的记录与结构化数字是否存在，核验失败则修正或撤回诊断。模型只能从预配置指标中选择，不能写 PromQL/LogQL。提供 Web、CLI（sre 命令）与两类 MCP 服务器，附单文件 vLLM 卡死检测。README 自述尚无真实事故验证结果。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 引用核验机制：cited records 存在性与数字匹配检查，失败则修正或拒绝输出
-- 三种使用入口：Web 界面、sre CLI、两个 MCP 服务器（本地遥测与事件数据）
-- 可接入 Prometheus 指标与 Loki 日志，凭据模式在送至模型前脱敏
-- 用盲评、多次重复的 LLM 评测公开测量效果与评审偏置
+- 引用核验机制：引用不成立时诊断被修正或不予输出
+- 单文件 vLLM 引擎卡死检测，无需模型与 API key
+- Web/CLI/MCP 三种接入方式，测试与其失败记录公开发布
+- 支持配置 DeepSeek/OpenAI/Anthropic/本地 Ollama 模型
 
 ## 适用场景
 
-- 值班时粘贴 Datadog/PagerDuty 告警快速获得带出处的诊断
-- 给 Claude Code 等 MCP 客户端接入自建 metrics/logs 查询工具
-- 对 vLLM 服务卡死等故障做根因排查
-- 生成事故复盘草稿并归档到知识库
+- 粘贴生产告警后获得带证据引用的初步诊断
+- 快速检测 vLLM 服务健康状态返回 200 但引擎已卡死的情况
+- 通过 MCP 让 Claude Code 等客户端读取自建遥测数据
+- 自托管事故诊断服务并接入自有 Prometheus/Loki
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: **Paste a production alert. Get a diagnosis where every factual claim links to its evidence.**
 > L10: A read-only agent collects metrics, logs, deploys and runbooks. It returns likely causes, a severity, mitigations w
-> L53: To investigate your own incidents, run `cp .env.local.example .env.local`, add a `DEEPSEEK_API_KEY` and restart. To
+> L89: The model can only pick from the metrics you list and supply literal search text; it never writes PromQL or LogQL. 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d5c466bbb34d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5c761f074087` · [字段定义](../../DATASET.md)*

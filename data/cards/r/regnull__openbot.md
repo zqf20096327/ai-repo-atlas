@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/regnull/openbot) · 个人维护
 
-**自托管多 AI bot 协作平台：工具+记忆+互相交接**
+**自托管多 AI bot 协作平台：持久 bot 组队干活**
 
-OpenBot 是一个开源、自托管的平台，用于运行一组持久化 AI bot：每个 bot 有名称、描述与行为指令，在共享线程中与人及其他 bot 对话，使用可插拔工具与长期记忆（LangMem），并可经 HTTP webhook/REST API 被外部系统访问。核心是统一的 actor 模型——bot、人、外部系统均有持久收件箱，bot 收到消息后运行 LLM 驱动的 agent 循环。内置 shell/文件/HTTP 工具、Python 插件工具与 MCP 服务器工具，敏感操作可要求人工审批。前端为 React，桌面端为 Electron，默认 SQLite、可切 Postgres。注：`run_shell` 未沙箱化。
+自托管平台，用于运行一组持久化 AI bot。每个 bot 有名称、描述与行为指令，通过统一 actor 模型通信：bot、人类与外部系统都是带持久 inbox 的 actor，bot 被消息唤醒后运行带工具与记忆的 LLM agent 循环。支持多 bot 工作流（@mention 交接、防循环跳数限制）、插件式工具（内置 shell/文件/HTTP、Python 插件、MCP 服务器）、LangMem 长期记忆、人工审批暂停机制、REST/webhook 外部接入、React 前端（SSE 实时更新）与 SQLite/Postgres 存储。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ OpenBot 是一个开源、自托管的平台，用于运行一组持久化 AI bo
 
 ## 能力要点
 
-- 统一的 actor 模型：bot、人、外部系统均以收件箱+线程方式通信
-- 工具支持内置 shell/文件/HTTP、自写 Python 插件与任意 MCP 服务器（含 OAuth）
-- 每 bot 长期记忆（LangMem）与自动后台反思，敏感操作可暂停等待人工审批
-- 提供 macOS/Linux 桌面安装包及 Electron 桌面端，LLM 提供商可插拔
+- 统一 actor 模型：bot、人类、webhook 外部系统共用同一消息机制
+- 工具可插拔：内置 shell/file/HTTP、自定义 Python 插件、任意 MCP 服务器（含 OAuth）
+- per-bot 长期记忆（LangMem）与每次运行后的后台反思
+- 敏感操作前人工审批（ask_human），run 暂停等待回答
 
 ## 适用场景
 
-- 搭建多 bot 流水线：主官 bot 派活给工程师 bot，再由评审、QA bot 接力
-- 把外部系统以 webhook actor 身份接入同一对话线程
-- 给 bot 配置长期记忆让其在多次任务中积累上下文
-- 本地运行需要人工审批环节的自动化工作流
+- 搭建多 bot 工作流，如 engineer 开 PR、reviewer 审查、qa 测试合并
+- 让外部系统通过 webhook/REST 与 bot 团队交换消息
+- 在需要人工把关的场景中让 bot 请求批准后再执行敏感操作
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` `Agent 记忆` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: OpenBot is an open-source, self-hosted platform for running a team of persistent AI bots. Each
-> L21: external systems over HTTP. Chains of bots form workflows: for example, a Chief of Staff bot
-> L27: when mail arrives, runs an LLM-driven agent loop with tools and memory, and replies, which in turn
+> L19: OpenBot is an open-source, self-hosted platform for running a team of persistent AI bots. Each
+> L28: when mail arrives, runs an LLM-driven agent loop with tools and memory, and replies, which in turn
+> L49: - **Tools**: built-in shell/file/HTTP tools rooted at a workspace directory, a plugin
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `88043e69ad26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `045eecb42e74` · [字段定义](../../DATASET.md)*

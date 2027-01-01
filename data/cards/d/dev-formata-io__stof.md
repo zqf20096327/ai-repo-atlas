@@ -2,9 +2,9 @@
 
 ⭐ 69 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dev-formata-io/stof) · [官网](https://stof.dev) · 个人维护
 
-**给开发者一个数据与逻辑同文档的沙箱 DSL，AI 按需补全函数体**
+**数据与逻辑合一的可运行文档语言，支持 AI 生成函数体**
 
-Stof 是一种数据与逻辑共存于单一文档的 DSL 及其多语言运行时：文档可在 Rust、JavaScript/TypeScript、Python 中进程内沙箱执行，支持从 JSON/YAML/TOML/CSV 等格式解析、合并、导出，可序列化为二进制在主机间传输。其 Intent Programming 机制允许函数只声明意图，首次调用时由模型生成函数体并通过示例/检查验证后固化，此后调用为纯代码；模型生成的代码默认运行在无网络、无文件访问、带时间与内存限制的沙箱中，并可被 seal 封锁。提供 npm/cargo/pip 安装与 CLI。
+Stof 是一种将数据与函数放在同一文档中的格式与运行时，可在 Rust、JavaScript/TypeScript、Python 应用内以进程内沙箱方式解析、执行和导出文档，兼容 JSON/YAML/TOML 导入导出。其 intent 编程机制：首次调用时由模型编写并测试函数体，通过后固化为普通代码，之后调用不再经过模型；模型生成的代码默认无文件/网络/环境访问，带时间与内存限制，可 seal 锁定。文档可序列化传输到其他主机运行，提供 npm/cargo/pip 包与 CLI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Stof 是一种数据与逻辑共存于单一文档的 DSL 及其多语言运行�
 
 ## 能力要点
 
-- intent 函数首调用由模型生成、测试并固化，后续调用不再调用模型
-- 模型生成代码默认沙箱化：无文件/网络/env，带时间与内存上限
-- 文档即堆：可二进制序列化并在主机间迁移、结果一致
-- 同时提供 Rust、JavaScript/TypeScript、Python 嵌入库与 CLI
+- intent 函数：首次调用由模型写代码并通过示例/检查后固化，后续调用无模型开销
+- 默认沙箱：无文件、网络、环境访问，每次调用有时间（默认 2 分钟）与内存（256 MB）限制
+- 文档可打包为二进制跨主机传输，doc 即堆，行为一致
+- 提供 TS/Python/Rust 嵌入 SDK、CLI（run/test/包管理/语言服务器）与浏览器 Playground
 
 ## 适用场景
 
-- 在应用内嵌一段带逻辑的数据文档并在沙箱中执行
-- 为每个用户/账号在运行时生成个性化页面或逻辑
-- 跨服务传输携带逻辑的数据包，在远端沙箱执行
-- 让模型按意图补全函数体并用测试约束产出
+- 为不同账号/用户在运行时生成各自的带逻辑文档与界面
+- 把带业务逻辑（如定价）的文档发送到边缘节点执行
+- 在不迁移现有 JSON 数据的前提下为其添加逻辑与测试
+- 让模型生成的代码在受限沙箱中安全运行
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Stof 是一种数据与逻辑共存于单一文档的 DSL 及其多语言运行�
 
 ## 证据(README 行号)
 
-> L21: AI writes the function body to satisfy the intent as it runs. The first call has a model write it, test it, and kee
 > L36: Stof is data with its logic inside (everything-as-data), and it goes where JSON already does: into your TypeScript,
-> L91: Every doc is its own sandbox, personalized at runtime, for AI-driven interfaces and a lot more.
+> L21: AI writes the function body to satisfy the intent as it runs. The first call has a model write it, test it, and kee
+> L139: ```bash
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `26c6866ce493` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `85662f7f91cd` · [字段定义](../../DATASET.md)*

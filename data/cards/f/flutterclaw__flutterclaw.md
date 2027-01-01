@@ -2,9 +2,9 @@
 
 ⭐ 61 · Dart · MIT · 推送 2026-12-31 · [GitHub](https://github.com/flutterclaw/flutterclaw) · [官网](https://flutterclaw.ai) · 组织维护
 
-**在手机上独立运行的 OpenClaw 移植 AI 助手（Android/iOS）**
+**在手机上运行的独立 AI 代理，兼容 Hermes/OpenClaw 客户端**
 
-用 Flutter 实现的移动端 AI 助手应用，将 OpenClaw 的 WebSocket 网关与 agent 运行时完整运行在 Android/iOS 设备上，而非薄客户端。支持 11 家 LLM 提供商（OpenAI/Anthropic/Bedrock/Ollama 等），内置 40+ 工具与可选 MCP 服务器扩展，提供多 agent 管理、子 agent 编排，以及 Telegram、Discord、WhatsApp、Slack、Signal 等多通道消息接入。设备能力覆盖定位、健康数据、相机、日历、UI 自动化等。Android 端通过 PRoot 提供 Alpine 风格沙箱。README 自述处于早期 alpha 阶段，需从源码构建（Flutter/Dart 3.11+），iOS 构建需 macOS 与 Xcode。
+用 Flutter 构建的 iOS/Android 应用，在手机本地运行完整代理：多代理会话、记忆、技能、定时例程、工具、内嵌 Alpine Linux 运行程序，并接入 WhatsApp/Telegram/Signal/Discord/Slack 等 Messenger 与 IMAP/SMTP 邮件。同时实现 hermes-gateway-v1 与 OpenClaw 协议第 4 版，可被已有桌面/TUI/CLI 客户端连接，也可反向连接外部 Hermes/OpenClaw 服务器。模型由用户自行选择账号或本地服务器，无厂商服务器、账号与遥测。源码需 Flutter 构建，Android 也提供 Google Play 与 releases 安装包。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 完整 OpenClaw 网关与 agent 运行时运行于设备端（localhost:18789 WebSocket）
-- 11 家 LLM 提供商接入，含 OpenRouter 免费模型
-- 多通道消息适配：Telegram、Discord、WhatsApp、Slack、Signal、WebChat
-- 40+ 内置工具调用原生设备能力（GPS、健康、相机、UI 自动化、沙箱 shell）
+- 手机本地运行多代理（记忆/技能/例程/内嵌 Alpine Linux），Android 可代理操作其他应用
+- 实现 hermes-gateway-v1 与 OpenClaw 协议 v4，可作网关或客户端双向连接
+- 接入 WhatsApp、Telegram、Signal、Discord、Slack 与 IMAP/SMTP 邮件
+- 支持浏览器账号、API key、自建服务器及端侧模型（Apple Intelligence/Gemini Nano/本地下载模型）
 
 ## 适用场景
 
-- 在手机上 7×24 运行个人 AI 助手并接入常用聊天平台
-- 让 agent 使用手机定位、健康、日历等原生能力执行任务
-- 通过多 agent 与子 agent 编排处理复杂任务
+- 在旧手机上常驻代理服务器并接入我的聊天软件
+- 让已有的 Hermes/OpenClaw 桌面或终端客户端连接手机继续对话
+- 设置定时/位置/邮件触发的代理例程
+- 无网络环境下用端侧模型离线回答
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Standalone AI assistant for Android and iOS — the full OpenClaw gateway and agent runtime, running entirely on your 
-> L48: - **Multi-provider LLM support**: OpenAI, Anthropic, AWS Bedrock, Groq, DeepSeek, Gemini, Zhipu, OpenRouter, Volcen
-> L46: - **Standalone gateway + agent** running 24/7 in the background (Android foreground service, iOS background modes)
+> L14: FlutterClaw runs a complete agent on Android and iOS: sessions, memory, skills, routines, tools and messengers, wit
+> L26: **A gateway for the clients you have.** The phone speaks `hermes-gateway-v1` and version 4 of OpenClaw's protocol. 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `c2caad6678f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a14f10ef24f7` · [字段定义](../../DATASET.md)*

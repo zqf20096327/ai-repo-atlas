@@ -2,9 +2,9 @@
 
 ⭐ 77 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/myrialabs/clopen) · [官网](https://clopen.myrialabs.dev) · 组织维护
 
-**自托管的 AI 编程 agent 统一工作区，浏览器多端访问**
+**AI 编码 agent 的自托管一体化工作台（聊天+文件+终端+git）**
 
-Clopen 是一个在本地电脑或服务器上运行、通过浏览器访问的 AI 编程 agent 工作区：一个界面接入 Claude Code、OpenCode、Codex、Copilot、Qwen Code 等 8 个 agent，支持每 agent 多账号、聊天中切换 agent、检查点回滚与逐行变更审查。同时内置文件编辑器、Git、终端、浏览器预览、数据库客户端、SSH、MCP 集成与 token 用量统计。要求 Bun.js 与至少一个受支持的 agent，agent 从设置面板按需安装并登录。
+运行在本机或服务器、浏览器访问的 AI 编码 agent 工作台。可在一处与 Claude Code、OpenCode、Codex、Copilot、Qwen Code 等 8 个 agent 对话，聊天旁边集成文件编辑（Monaco）、git、终端、实时浏览器预览、多协议数据库客户端与 SSH 等开发工具。提供聊天中途切换 agent、检查点回滚、多账号/用量统计、跨设备同步、Telegram 控制等机制。需 Bun v1.2.12+，Node.js/Deno 不支持；通过 npm 包、一键脚本或 Docker 部署，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Clopen 是一个在本地电脑或服务器上运行、通过浏览器访问的 
 
 ## 能力要点
 
-- 一个界面接入 8 个编程 agent，支持多账号与聊天中途切换
-- 检查点回滚恢复文件且不动 git 历史，逐行查看 AI 改动
-- 统一管理 Skills/MCP 集成/权限，一次配置对所有 agent 生效
-- 跨设备同步（手机/平板），支持 Telegram bot 与 Cloudflare 公网隧道
+- 接入 8 个 AI 编码 agent，聊天中途可切换
+- 集成文件编辑、git、终端、实时浏览器预览、数据库客户端、SSH
+- 检查点回滚：恢复聊天任意时点及对应文件状态
+- 跨设备同步与 Telegram bot 远程控制，凭据加密存储
 
 ## 适用场景
 
-- 在同一界面用多个 AI 编程 agent 开发项目
-- 在手机上继续和查看电脑上运行的 agent 会话
-- 管理个人与工作多个 agent 账号并跟踪 token 花费
+- 在一个界面里同时使用多个 AI 编码 agent 写代码
+- 在手机上继续电脑上未完成的 AI 编码会话
+- 自托管部署，团队或个人集中管理 agent 账号与用量
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Clopen 是一个在本地电脑或服务器上运行、通过浏览器访问的 
 ## 证据(README 行号)
 
 > L19: Clopen is a workspace for AI coding agents that runs on your own computer or server and opens in any browser. Chat 
-> L94: - At least one supported AI agent — Claude Code, OpenCode, Codex, GitHub Copilot CLI, Qwen Code, Pi, Cline, or Grok
+> L72: - **Integrations** — Connect a service or any MCP server, with OAuth or your own keys, and choose which tools each 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `650d50e9d4c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b1d918a50584` · [字段定义](../../DATASET.md)*

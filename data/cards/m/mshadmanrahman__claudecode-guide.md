@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mshadmanrahman/claudecode-guide) · [官网](https://claudecodeguide.dev) · 个人维护
 
-**面向初学者到团队负责人的 Claude Code 使用指南站**
+**面向职场非开发者的 Claude 与 Claude Code 免费开源指南**
 
-发布于 claudecodeguide.dev 的 Claude Code 实践教程网站：34 页 5 大章节，覆盖 CLAUDE.md 配置、会话管理、权限、MCP Servers、子代理、CI/CD 等主题，配 45+ 交互式终端演示，另含 15 个面向不同受众（开发者、PM、无终端用户）的动手教程，以及与 Cursor、GitHub Copilot 等的对比章节。读者无需安装或克隆本仓库，直接访问网站阅读。作者同系列还维护 pm-pilot 等配套工具。
+以教程/文档形式组织的 Claude 与 Claude Code 开源指南，内容站点为 claudecodeguide.dev，本仓库存放内容与站点代码。面向 PM、设计师、教师等职场用户：按职业分类给出可直接复制使用的提示词（教师/营销/HR/设计师/Office 用户等），并为开发者提供完整的 Claude Code 文档（CLAUDE.md、权限、Skills、hooks、subagents、MCP 等）。站点无需安装、无账号、无付费墙；声称独立于 Anthropic，价格与功能信息对照官方来源核验。另记录作者 SEO 事故复盘。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 34 页 5 章节内容，含 45+ 交互式终端演示
-- 15 个动手教程，覆盖开发者/PM/无终端用户
-- 与 Cursor、GitHub Copilot、Windsurf、Codex、Gemini CLI 的对比章节
-- 配套 PM Toolkit 工具族（pm-pilot、root-kg 等）
+- 按职业分类的指南：教师、营销、HR、设计、PM 等各配成品提示词
+- Claude Code 文档覆盖 CLAUDE.md、Skills、hooks、subagents、MCP 等主题
+- 提供多份现成 CLAUDE.md 模板（Next.js、Python、monorepo、PM 工作区）
+- 站点提供 llms.txt 供 AI 工具读取；有孟加拉语版本
 
 ## 适用场景
 
-- 初次安装 Claude Code 后不知道下一步怎么做的用户入门
-- 团队负责人制定可复制的 Claude Code 推广手册
-- PM 用模板和教程完成需求发现、会议纪要转工单等工作
+- 我不会终端和代码，想用 Claude 做教案、营销文案或 PRD
+- 想从 ChatGPT 迁移到 Claude，需要入门路径
+- 开发者按 9 步指南配置 Claude Code 并查找工作流模式
+- 不确定哪些工作内容可以安全粘贴给 Claude
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **The practitioner's guide to Claude Code.**
-> L44: The guide is 34 pages across 5 sections, plus **15 hands-on tutorials** for every audience. Here's the full table o
+> L5: **Free, open guides to Claude and Claude Code, for people who use them at work.**
+> L7: Pick your job, copy a prompt, leave with finished work. Developers get the full Claude Code docs.
+> L28: ## Guides by job
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `482fdb31d1e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a3c201b0599f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ratneshjha/Clapboard) · 个人维护
 
-**把故事文本转成分镜、剧照与 AI 视频片段的本地应用**
+**把故事转化为分镜、剧照与 AI 视频片段的本地/云端电影制作应用**
 
-基于 Flask 的本地 Web 应用（浏览器打开）：读取用户故事，用 LLM 拆分为场景节拍并写对白（默认印地语），调用 Qwen-Image/P-H3/Ideogram 生成剧照，通过 ComfyUI 本地工作流或 fal.ai 云端生成 MiniMax H3 视频片段，最后拼接为完整影片。提供角色照片与服装计划保持人物一致、180 度轴线规则、连续性检查、语音样本配音、SRT 字幕及导出 EDL 给 DaVinci Resolve。Windows 提供安装包与便携 zip，Mac/Linux 从源码运行；写作者模型可完全离线（Ollama），云端方案不需强力显卡。
+运行在本机并通过浏览器打开的 Flask 应用，流程为：故事拆分为场景节拍→撰写对白（默认印地语）→生成剧照→生成 MiniMax H3 视频片段并拼接成片。通过角色照片与服装计划保持人物一致性，含 180 度轴线规则、连续性检查、风险评分、草稿预渲染、字幕 SRT 输出及导出 DaVinci Resolve 的 EDL。撰写端可离线（Ollama/llama.cpp），图像与视频可走本地 ComfyUI 或 fal.ai/Ideogram 云服务，因此强显卡为可选项；Windows 提供安装器，Mac/Linux 需从源码运行。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 故事→节拍→对白→剧照→视频片段→成片的完整流水线
-- 写作者模型支持 Ollama/llama.cpp/LM Studio 离线运行，或 Gemini/NVIDIA/OpenAI 兼容 API
-- 角色照片多年龄段管理、服装计划与线程机制保持跨场景一致
-- 云渲染设置中带消费上限，渲染前可用小尺寸草稿与风险分数预览
+- 角色照片与服装计划保持人物与服装一致
+- 撰写端支持 Ollama/llama.cpp 离线运行，渲染可走本地 ComfyUI 或云服务
+- 风险评分、连续性检查与花费上限控制
 
 ## 适用场景
 
-- 把自己的故事在本地转成带对白与配乐计划的短片
-- 无强力显卡时用 fal.ai/Ideogram 云服务渲染片段与剧照
-- 导出片段、EDL 和镜头清单交给 DaVinci Resolve 剪辑
+- 在没有强显卡的笔记本上用云服务把故事做成短片
+- 离线用 Ollama 和 ComfyUI 全本地生成 AI 视频
+- 导出 EDL 与镜头清单到 DaVinci Resolve 进行后期剪辑
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2254b362caaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2caca442d5cc` · [字段定义](../../DATASET.md)*

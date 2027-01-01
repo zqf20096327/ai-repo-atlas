@@ -2,9 +2,9 @@
 
 ⭐ 56 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MasihMoafi/Elpis) · [官网](https://elpis.masihmoafi.com/) · 个人维护
 
-**Linux 上的开源编码 agent 工作区：按文件控制上下文与权限**
+**Linux 上的并行编码 agent 工作区：按文件选上下文并追踪改动来源**
 
-基于 OpenAI Codex 的开源 fork，提供共享同一 Rust 引擎的桌面（Electron）与终端两个应用。核心机制：按文件选择 agent 可见的上下文（Context Ledger 含 token 估算）、为每个 agent 分配独立 Git worktree 并检查越界写入、任务板上编排带检查器的多 agent 工作流、从变更回溯到产生它的对话。支持语音输入、插件技能导入与从 Codex/Claude Code/fx 导入历史。当前为 alpha，仅支持 Linux x86_64。
+基于 OpenAI Codex 的开源 fork，提供共享同一 Rust 引擎与本地聊天记录的桌面（Electron）与终端两个应用。核心机制：Context Ledger 逐项控制下一请求包含的文件并给出 token 估算；每个 writer agent 分配独立 Git worktree，按 Rust 所有权规则约束写路径；工作流支持顺序/并行/递归/投票编排（Kahn 算法分波调度）；Map 可查看 agent 间消息，Smart Prune 在工具结果进入历史前做可审计压缩。仅支持 Linux x86_64，0.5.5 为 alpha 版，无官方 macOS/Windows 构建。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按文件控制 agent 上下文可见性与写权限，Context Ledger 显示 token 估算
-- 每个 writer agent 使用独立 Git worktree，越界写入的步骤会被判失败
-- 对话可分支为数百个 agent，Map 视图展示分支结构并支持跳转
-- Smart Prune 在工具输出进入历史前做压缩，并保留原始文本审计记录
+- Context Ledger 逐项选择上下文并显示 token 估算
+- 每个 writer agent 拥有独立 Git worktree，写路径互斥
+- Map 可追踪 agent 间消息，从工作流卡片回溯到产生改动的对话
+- Smart Prune 压缩工具输出并保留原始记录供审计
 
 ## 适用场景
 
-- 在 Linux 上以图形界面或终端运行多 agent 编码工作流
-- 限制每个编码 agent 能看到和能改动的文件范围
-- 从某次代码变更回溯定位产生它的对话与检查记录
+- 多 agent 并行修改同一 Git 项目时避免写路径冲突
+- 在发送请求前审查模型将看到的上下文内容
+- 排查某个工作流步骤失败时查看相关 agent 的消息往来
+- 导入既有 Codex 与 Claude Code 会话继续工作
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Elpis is an open-source fork of OpenAI Codex for Linux. Its desktop and terminal apps share one Rust engine and a l
-> L90: In a Git project, Elpis gives each writer a separate worktree. Two writers scheduled in parallel must have disjoint
-> L107: Use GPT, Claude, Gemini or OpenRouter with a supported account or key. Elpis keeps the conversation, context choic
+> L16: Elpis is an open-source fork of OpenAI Codex. Its desktop and terminal share one Rust engine and a local chat histo
+> L169: Use GPT, Claude, Gemini or OpenRouter through a supported account or key. You can switch models in the same conver
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c27ab97c2615` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `10cb337dcd96` · [字段定义](../../DATASET.md)*

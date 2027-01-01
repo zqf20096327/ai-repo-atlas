@@ -1,10 +1,10 @@
 # PerryLink/dsh-lsp-actions
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 组织维护 · 中文 README
+⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness agent 接入真实语言服务器的 LSP 工具插件**
+**为 DeepSeek Harness 补齐 LSP 动作面的插件：诊断/格式化/重命名等 8 工具**
 
-面向 DeepSeek Harness 的 LSP 动作面插件，提供 8 个 lsp_* 工具（诊断、符号、签名、内联提示、补全、格式化、重命名、代码动作），补齐官方 ctx.lsp seam 之外的读写闭环；默认仅注册 5 个只读工具，零网络请求，写入工具须显式开启并共用 fs/write-intent 沙箱与审批通道。支持 monorepo 多工程路由，并附带冻结版 lsp-actions/v1 协议供 VS Code 等外部编辑器作为 IDE 后端。语言服务器二进制需用户自行预装。
+DeepSeek Harness（DSH）的社区插件，在不与官方 ctx.lsp 接缝冲突的前提下补齐语言服务器动作闭环：默认注册 5 个并发安全只读工具（诊断、符号、签名提示、内联提示、补全），3 个写入工具（格式化、重命名、代码动作）须显式开启并经 fs/write-intent 沙箱与 approveEscalation 审批。按 fileGlobs→projectMarkers→extensionToLanguage 确定性路由多语言服务器，优先复用官方接缝，缺失时回退本地 stdio 语言服务器；另提供 lsp-actions/v1 JSON-RPC 编辑器协议可作外部编辑器后端。要求 DSH >=0.3.0-rc.4 <0.5.0-0 与 Node ^24.22.3 || >=26.13.1。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 8 个 LSP 动作工具，默认 5 个只读、写入面需显式开启
-- 写入操作经 fs/write-intent 沙箱与审批链，冲突时 fail-closed 拒绝
-- 按 fileGlobs/projectMarkers/extensionToLanguage 三级规则做多工程路由
-- 冻结版 lsp-actions/v1 JSON-RPC 协议可作外部编辑器后端
+- 8 个读写 LSP 工具：默认只读 5 个并发安全，写入 3 个需显式开启并走审批链
+- fileGlobs→projectMarkers→extensionToLanguage 确定性多项目路由，优先官方 ctx.lsp、自动回退本地 stdio 服务器
+- 冻结版 lsp-actions/v1 JSON-RPC 编辑器协议，可作外部编辑器后端
+- 零默认网络请求与零副作用 PATH/PATHEXT 探测
 
 ## 适用场景
 
-- 让 AI agent 在编码时读取类型诊断并应用快速修复
-- 跨文件重命名与格式化并保留沙箱审批
-- 把插件作为 VS Code 扩展的 headless IDE 后端
-- monorepo 中 Node 与 Deno 工程分别路由到对应语言服务器
+- 让 AI Agent 在真实代码库中获得实时诊断、符号大纲与补全能力
+- 在受控审批下让 Agent 执行格式化、跨文件重命名与代码修复
+- 将 LSP 动作面通过 JSON-RPC 协议接入外部编辑器
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L23: `dsh-lsp-actions` 是面向 DeepSeek Harness 的 LSP 动作面插件。官方 `ctx.lsp` seam 负责跳转与导航，本插件补齐完整的读写动作闭环（8 个 `lsp_*` 工具），并附带冻结版本
-> L25: 默认仅注册 5 个只读工具，零网络请求；所有写入面工具须显式开启 `enableWriteTools: true`，并与官方 `write`/`edit` 共用同一条 `fs/write-intent` 沙箱与审批通道。
-> L105: - **不绑定语言服务器二进制**：需在宿主机 `PATH` 中预先安装所需语言服务器（如 `typescript-language-server`、`pyright-langserver`、`rust-analyzer`、`d
+> L3: **面向 DeepSeek Harness 的完整 LSP 动作面插件：8 个读写语言服务器工具、确定性多项目路由、`lsp-actions/v1` 编辑器协议与零副作用 PATH 探测**
+> L15: 官方 `ctx.lsp` 接缝覆盖了代码跳转与导航，但 Agent 在真实代码库中改代码时，还需要实时诊断、符号大纲、签名提示、内联类型、补全，以及在受控审批下执行格式化、跨文件重命名与代码修复。`dsh-lsp-actions`
+> L17: - **默认只读、写入受控审批**：默认仅注册 5 个并发安全只读工具（`lsp_diagnostics`、`lsp_symbols`、`lsp_signature`、`lsp_inlay_hints`、`lsp_completi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f78133309b2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `810b7517c5a6` · [字段定义](../../DATASET.md)*

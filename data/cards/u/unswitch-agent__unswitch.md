@@ -1,10 +1,10 @@
 # unswitch-agent/unswitch
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
 
-**本地优先的个人 AI 助手：整合邮件/日历/笔记并需人工批准**
+**本地优先的个人 AI 助手：整理笔记邮件日历生成会议简报**
 
-Unswitch 是一个开源、本地优先的个人助手应用，运行在用户自己的电脑上，可选用离线模型或云端提供商。它将用户选择的笔记、邮件和日历事件整理为会议简报，提供 Start 页、Today 简报、日历/收件箱/任务等界面，并支持自定义 tiles。关键机制包括：聊天、记录、附件的本地加密，发送邮件/删除等操作的 human-in-the-loop 审批卡片，OS 级沙箱执行（Seatbelt/Bubblewrap/Gondolin VM），以及 Whisper/Kokoro/llama-server 等本地离线模型组件。安装提供预构建脚本与源码构建两条路径，Windows 依赖 WSL 2。
+运行在用户自己电脑上的开源本地优先个人助手，覆盖 macOS、Windows（经 WSL）与 Linux。它将用户授权的笔记、邮件、日历事件整理为晨间简报与会议简报，提供 Start 页与磁贴自定义界面、聊天问答、任务/收件箱/日历管理、个人记忆与用户自定义 Skills。默认采用 Ask first 人工审批，代码执行在 Gondolin Linux VM 沙箱内，本地模型与转录在无网络沙箱中离线运行，密钥存于 AES-256-GCM 加密保险库。可选择离线模型或云服务商接入。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@ Unswitch 是一个开源、本地优先的个人助手应用，运行在用户�
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地优先与加密存储，AES-256-GCM 密钥库接入系统密钥链
-- human-in-the-loop 审批卡：发送/删除/共享默认 Ask first
-- OS 强制沙箱：Gondolin Linux VM 与 Seatbelt/Bubblewrap 隔离进程
-- 离线语音、搜索与聊天模型（Whisper、Kokoro-82M、llama-server）
+- 本地优先：聊天、转录、记忆、附件加密存储，默认 Ask first 审批
+- 支持离线语音转录（Whisper/tinyasr）与本地离线聊天模型（llama-server）
+- 连接 Gmail、Outlook、Drive、Slack、Notion 及自定义 MCP 服务器
+- 代码执行运行于 Gondolin Linux VM，进程受 macOS Seatbelt / Linux Bubblewrap 沙箱限制
 
 ## 适用场景
 
-- 把邮件、笔记和日历整合成每日晨报与会议简报
-- 本地运行隐私优先的个人助手，数据不出本机
-- 对 AI 代发邮件、删改文件等敏感操作逐一审批
+- 开会前用自己授权的笔记和邮件生成会议简报与决策清单
+- 在本地离线环境下处理邮件、日历和任务并逐项审批发送动作
+- 通过磁贴持续跟踪个人项目、票务趋势等自定义信息看板
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Unswitch is an experimental, open-source, local-first personal assistant. It runs on your computer with your choice 
-> L27: Unswitch connects to Gmail, Outlook, Calendar, Drive, OneDrive, Slack, Notion, iCloud, Proton Mail, Yahoo Mail, and
-> L124: |**AI Models**|Connect **OpenRouter** (Zero Data Retention routing by default), **ChatGPT**, **Claude** (API key o
+> L29: Unswitch connects to Gmail, Outlook, Calendar, Drive, OneDrive, Slack, Notion, iCloud, Proton Mail, Yahoo Mail, and
+> L46: - **Offline voice, search, and chat models:** Whisper and tinyasr transcription, Kokoro-82M (`Apache-2.0`, GPL-free
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f7836c489eef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6fbd3319e634` · [字段定义](../../DATASET.md)*

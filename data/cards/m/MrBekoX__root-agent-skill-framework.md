@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MrBekoX/root-agent-skill-framework) · 个人维护
 
-**在 Grok Bot 上运行的 Root Agent 编排技能框架**
+**运行在 Grok Bot 上的 Root Agent 多 Bot 协调框架（提示与技能模板）**
 
-一个提示词与技能工程项目（非代码项目）：提供 Root Agent 的描述、19 个 Root 技能与 2 个可选 Lead 技能模板，文本被复制进 Grok Bot 或附加到 Bot。Root Agent 作为用户单一入口，澄清请求、按难度分级（tier 0-3）组建 Bot 团队、将 tier 2/3 领域委托给 Lead 管理、持有独立评审门并回传带证据的结果。运行平台为 Grok Bot（v0.68.1 桌面版无 `/` 技能菜单的兼容性已说明）；当前版本 0.3.12 的线上行为未经验证。
+非代码项目，而是提示与技能工程仓库：提供 Root Agent 的角色描述、20 个 Root 技能与 2 个可选 Lead 技能模板，文本被复制到 Grok Bot 或通过分享链接添加。Root Agent 作为用户单一入口，澄清需求后按 0–3 分级模型决定团队结构：tier 0 由其自做，tier 1 直管单个 Specialist，tier 2/3 将日常管理移交 Lead，并保留独立评审门与回读校验。支持每日自动更新自身技能文本，用户可关闭或撤销；需注意 live Grok Bot 行为未经完整验证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 19 个 Root 技能覆盖接单、规划、组建、派发、质量、恢复、报告、清理等阶段
-- 按 tier 0-3 模型确定团队结构，无固定人数，超限时拆分为多个 Lead 团队
-- Lead 交接包带交付密钥与回读门，旧版本或转述不能释放新工作
-- 每个技能统一六段结构，含审批边界与密钥卫生规则
+- 按任务范围自动选择 0–3 分级的团队结构，Lead 接管 tier 2/3 日常管理
+- 20 个具名技能覆盖澄清、规划、名册、派发等阶段（route-and-dispatch / lead-handoff 等）
+- 交接包与回读门：delivery key 防重复执行，独立评审与审批过期机制
+- 每日自动检查仓库并更新自身技能，支持撤销与保留用户自定义规则
 
 ## 适用场景
 
-- 在 Grok Bot 中用一个入口把请求拆解为多 Bot 协作任务
-- 需要独立评审门与交接审计的多领域工作流
-- 按任务复杂度自动匹配单专家或 Lead 管理团队
+- 在 Grok Bot 上让一个 Root 入口自动组建并管理多 Bot 团队完成复合任务
+- 需要跨多个领域分工并带独立评审环节的请求处理
+- 希望 Bot 团队的技能描述随上游仓库自动更新
 
 ## 场景标签
 
-`多智能体` `提示工程` `AI 助手` · 领域:Agent 开发
+`Agent 框架` `多智能体` `提示工程` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: This repository is the source for the description, skills and templates of **Root Agent**, a coordinator Bot that ru
-> L33: Root Agent is the user's single entry point. The user writes what they want and never has to create a Bot or design
-> L57: Root Agent chooses the structure based on **the whole accepted scope**, not how the request is worded. Apply distin
+> L55: Root Agent is the user's single entry point. The user writes what they want and never has to create a Bot or design
+> L79: Root Agent chooses the structure based on **the whole accepted scope**, not how the request is worded. Apply distin
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3bb920869ef1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4c8fa99235ca` · [字段定义](../../DATASET.md)*

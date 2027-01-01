@@ -2,9 +2,9 @@
 
 ⭐ 231 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
 
-**面向 Intel Arc Battlemage GPU 的本地 LLM 推理引擎**
+**面向 Intel Arc Battlemage GPU 的 C++20 本地 LLM 推理引擎**
 
-基于 Intel Level-Zero 的 C++20 LLM 推理引擎，面向 Linux 上的 Intel Arc Battlemage 独显（B570 至 Pro B70，10–32 GB VRAM）。内置 Xe2 AOT 内核包，原生执行 KroQ 量化并零转换加载公开 EXL3/XeBit 等格式；支持 VRAM→RAM→NVMe 三层 MoE 专家流式读取、1M 单卡上下文与多卡并行。对外暴露 OpenAI Chat/Responses 与 Anthropic Messages 兼容 API，支持无损投机解码。不依赖 oneAPI/SYCL/Python/PyTorch，提供源码编译、预编译 tarball 与 Docker 安装。
+基于 Intel Level-Zero 构建的 C++20 LLM 推理服务引擎，针对 Linux 下的 Intel Arc Battlemage 独显（B570/B580/Pro B50/B60/B65/B65 Super/B70）。原生执行自研 KroQ（Apache-2.0）量化及 EXL3、XeBit、MXFP4、FP8 等 7 种格式，无需 oneAPI/SYCL/Python/PyTorch，通过 g++ 编译或预构建 tarball/Docker 安装。提供 OpenAI Chat、Anthropic Messages、OpenAI Responses 兼容 API，支持无损投机解码、三层 VRAM→RAM→NVMe MoE 流式加载、1M 单卡上下文与多卡张量/流水线并行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 原生 KroQ 量化与零转换 EXL3/XeBit 权重加载
-- OpenAI Chat/Responses 与 Anthropic Messages 兼容 API
-- VRAM→RAM→NVMe 三层 MoE 流式读取，覆盖 16 GB RAM PC
-- 12 个模型引擎，支持多卡 --tp/--pp/--ep 扩展
+- 原生执行 KroQ、EXL3、XeBit、MXFP4、FP8、INT4 QAT、BF16 共 7 种量化格式
+- 暴露 OpenAI Chat、Anthropic Messages（/v1/messages）与 OpenAI Responses（/v1/responses）API
+- 三层 VRAM→RAM→NVMe MoE 专家流式加载，支持 16 GB RAM PC 与 10–32 GB VRAM 卡型
+- 支持 12 个模型引擎与多卡扩展（--tp 2 / --pp auto / --ep 2）
 
 ## 适用场景
 
-- 在 Intel Arc B580/B65 等 GPU 上本地运行量化 LLM
-- 为编码 agent 提供本地 OpenAI/Anthropic 兼容推理后端
-- 在 16 GB RAM 的低配 PC 上通过 NVMe 流式运行大 MoE 模型
+- 在 Intel Arc Battlemage 显卡上本地运行量化 LLM 并对外提供 OpenAI 兼容 API
+- 用 16 GB 内存的 PC 借助 NVMe 卸载运行大参数 MoE 模型
+- 为 claude/codex/opencode 等编码 Agent 提供本地推理后端
+- 在本地复现并提交真实采样（T>0）硬件基准报告
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L1: xe-serve: Standalone C++20 Level-Zero Inference Engine for Intel Arc
 > L14: `xe-serve` is a standalone C++20 LLM inference engine built directly on Intel Level-Zero with prebuilt, 0-spill Xe2
 > L19: - **Quality-first serving:** exposes OpenAI Chat, Anthropic Messages (`/v1/messages`), and OpenAI Responses (`/v1/r
-> L42: Docker images are published at `ghcr.io/sergiiob/xe-serve:stable` (`:edge` for pre-releases). See `docs/UPGRADING.m
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `eaf59ffb873f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `4d477f035628` · [字段定义](../../DATASET.md)*

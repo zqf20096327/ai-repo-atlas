@@ -2,9 +2,9 @@
 
 ⭐ 223 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
 
-**用语音控制 Mac 的开源桌面 agent，复用已有 Claude 套餐**
+**语音操控 Mac 的开源桌面 agent，可复用已有 Claude/ChatGPT 订阅**
 
-Rust 编写的 macOS 语音控制 agent：语音经本地 Cohere Transcribe Nano 转写，思考由用户自己的 Claude Code（Claude 套餐）完成，通过屏幕截图与真实点击/键盘操作执行打开应用、查日程、发邮件、多步任务、定时重复等指令；本地语音不出 Mac，仅任务请求计入套餐额度。支持 14 种语言理解、Esc 双击 50ms 内急停、菜单栏面板与 token 用量显示；也可改配 ChatGPT 套餐、本地模型或 API key 后端。仅 macOS 支持全部功能，Windows/Linux 为预览版且只能按键说话。
+Rust 编写的 macOS 语音控制 agent：监听语音并本地转录（Cohere Transcribe Nano，481 MB 语音模型），将指令交给所选模型执行打开应用、点击输入、查日历、定时任务等操作，支持 14 种语言与二次 Esc 急停。默认通过用户自己的 Claude Code（Claude 订阅）完成推理，也可换用 ChatGPT 计划、API key 或本地模型（Ollama/vLLM 等）。要求 Apple silicon Mac 与 macOS 14+；Windows/Linux 为预览版且只支持键盘输入。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Rust 编写的 macOS 语音控制 agent：语音经本地 Cohere Transcribe Nano
 
 ## 能力要点
 
-- 本地语音转写（Cohere Transcribe Nano），语音不出 Mac
-- 通过用户自有 Claude Code/套餐驱动，无积分制
-- 多步任务清单、定时重复执行与 Esc 双击急停
-- 支持 14 种语言理解，可用 Ollama/LM Studio/vLLM 等本地后端
+- 语音指令驱动真实点击与按键，支持 14 种语言，二次 Esc 可在 50ms 内停止
+- 推理复用用户已有 Claude/ChatGPT 订阅（经 Claude Code/Codex CLI），语音在本地转录
+- 支持切换 OpenAI/Anthropic/Gemini 等按 key 接入，或 Ollama/vLLM 本地视觉模型
+- 单一 Rust 程序（57 MB），无服务器、无账户、无开放端口
 
 ## 适用场景
 
-- 全语音操作 Mac：打开应用、翻页、点按钮、输入并发送消息
-- 让 agent 执行多步流程，如查车票、加日历、通知联系人
-- 定时任务：每 10 分钟检查邮件是否到达并提醒
-- 在不额外购买积分的情况下全天使用语音助手
+- 通过语音让 Mac 打开应用、回复邮件、查日历、执行多步任务
+- 复用已有的 Claude 或 ChatGPT 订阅驱动桌面 agent，不另付积分费用
+- 要求语音数据不出本机的本地语音控制场景
+- 用本地小模型（如 qwen3-vl）执行打字输入的单步指令
 
 ## 场景标签
 
-`语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  Dardo is an agent for your computer that you control by talking.
-> L191: Claude Code with Sonnet 5.6 does the thinking, and Cohere Transcribe Nano writes down what you say, on your Mac. O
-> L223: |🧠 **Thinks**|Claude Sonnet 5.6, through your own Claude Code. It writes the whole way at once, a line for each st
+> L34:  It thinks with the Claude or ChatGPT plan you already have, an API key, or a model of your own.
+> L191: Claude Code with Sonnet 5.6 does the thinking, and Cohere Transcribe Nano writes down what you say, on your Mac. A
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7249e626d831` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `be7d51eda3c9` · [字段定义](../../DATASET.md)*

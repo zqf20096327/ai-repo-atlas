@@ -2,9 +2,9 @@
 
 ⭐ 59 · Shell · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Neeeophytee/awesome-ai-workflows) · [官网](https://flowstacks.xyz) · 组织维护
 
-**CI 验证的 AI 工作流配方索引：供开发者查找可复现流程**
+**为开发者提供 100+ 条经 CI 验证的 AI 工作流配方索引**
 
-一个策展型索引仓库，收录 agent 框架、本地推理、RAG 管线、编程 agent 配置与自动化等类别的 AI 工作流配方。关键机制是对每条配方的确定性部分接入 CI 检查，配方失效时 CI-verified 徽章自动摘除；README 称 139 条配方由 CI 在每次变更时验证。条目按类别组织并标注所依赖的工具栈，内容由 WebAfterAI newsletter 与 FlowStacks 关联推广。
+收录 agent 框架、本地推理部署、RAG 管线、编码 agent 配置与自动化等 100+ 条工作流配方（recipe）的索引清单。每条配方链接到展示其当前是否可运行的页面，其中 142 条的确定性步骤接入 CI，步骤失效时 CI-verified 徽章自动撤销，以应对 AI 配方随模型、参数、依赖变化而失效的问题。内容按编码与代码审查、agent 与编排等类别组织，标明每条配方的技术栈组合。清单本身以 CC0-1.0 许可发布，由 WebAfterAI 社区维护并配合 newsletter 分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 139 条配方由 CI 在每次变更时自动验证可用性
-- 配方失效时 CI-verified 徽章自动降级
-- 条目按类别组织并标注完整工具栈（Stack）
-- 许可证为 CC0-1.0
+- 每条配方标注 CI-verified 或 author-tested 状态，CI 失败时徽章自动撤销
+- 142 条配方由 CI 在每次变更时验证可运行性
+- 每条配方标明技术栈组合（Stack）
+- 以 awesome-list 形式按编码、agent 编排等类别组织
 
 ## 适用场景
 
-- 查找已被 CI 验证仍可运行的编程 agent 配置流程
-- 为 agent 记忆方案选型时参考已有配方
-- 搭建 RAG 或自动化管线前查同类配方
+- 查找已被 CI 验证仍可运行的编码 agent 工作流
+- 为团队搭建本地推理或 RAG 管线时参考现成配方
+- 了解 agent 记忆、编排类工具的实际用法与组合
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L1: Awesome AI Workflows. Real, reproducible AI workflows, verified to still work.
 > L15: A curated index of AI workflows that real builders actually run: agent harnesses, local-inference setups, RAG pipel
 > L17: Why "verified" is the whole point: AI recipes rot fast. Models change, flags break, packages move. A recipe that ra
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `49aae9fb216f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b27154ba759a` · [字段定义](../../DATASET.md)*

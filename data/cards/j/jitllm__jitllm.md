@@ -2,9 +2,9 @@
 
 ⭐ 64 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jitllm/jitllm) · [官网](http://jitllm.org/) · 个人维护
 
-**单二进制 LLM 推理引擎：自动适配硬件，超内存模型可分页运行**
+**面向本地硬件的 LLM 推理引擎：JIT 内核加分页让超大模型也能跑**
 
-定位为「LLM 推理的操作系统」的推理引擎，用 Go 编写，每个程序为单一自包含二进制。核心机制：加载时按本机 CPU/GPU 即时生成内核（x86/Arm 机器码、CUDA PTX、SPIR-V、Metal、AMDGPU），内存层级统一分页使大于内存的模型从磁盘按需读入，MoE 专家按页路由，层可在 CPU/GPU 间携带 KV 状态迁移。提供 server（OpenAI/Anthropic/Connect API、工具调用、连续批处理）、CLI、桌面应用与 TUI 四种形态。支持 65 个 GGUF 架构与 30 个 HuggingFace 类的权重转换。
+自称 LLM 推理的操作系统：加载时按本机 CPU/GPU 生成 JIT 内核（x86/Arm 机器码、PTX、SPIR-V、Metal），以分页层次统一磁盘/RAM/VRAM，使超过内存的模型从磁盘按需读取；支持会话中在设备间迁移层并携带 KV 状态。提供单二进制的服务器（OpenAI/Anthropic 兼容 API、连续批处理、控制面）、CLI、TUI 与桌面应用；读取 GGUF 与 Hugging Face safetensors 权重并转换为 .jlm。安装覆盖 macOS/Windows/Linux，提供 Docker 镜像。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 加载时为本机生成专用内核：CUDA PTX、Vulkan SPIR-V、Metal、x86/Arm 机器码
-- 磁盘-RAM-VRAM 统一分页，超过内存的模型可运行，MoE 专家按页按需读取
-- 层可在 CPU 与多 GPU 间迁移并携带 KV/循环状态，对话不中断
-- server 提供 OpenAI/Anthropic API、24 族工具调用格式与 JSON schema 结构化输出
+- 按机器即时生成内核：CUDA PTX、Vulkan SPIR-V、Metal、CPU 指令集，无厂商数学库
+- 磁盘-RAM-VRAM 分页机制，MoE 每 expert 独立分页，超出内存的模型可运行
+- 服务器暴露 OpenAI/Anthropic 兼容 API，24 个家族的工具调用格式与 JSON schema 结构化输出
+- 会话中途在 CPU/GPU 间迁移模型块并保留 KV 历史与对话状态
 
 ## 适用场景
 
-- 在显存不足的机器上本地运行大模型
-- 一个二进制起多模型多会话的推理服务
-- 在 CPU/GPU 之间动态调整模型分布并保持对话
-- 把 GGUF 或 HuggingFace 权重转换后本地部署
+- 在显存不足的机器上运行大参数量模型
+- 搭建本地 OpenAI 兼容 API 服务
+- 管理 GGUF/HF 权重的转换与按名加载
+- 用 TUI 观察并调整模型块在 CPU/GPU 间的放置
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  An operating system for LLM inference.
-> L54: That's why I call it an operating system for LLM inference. It detects your CPUs
-> L90: - **OpenAI, Anthropic and Connect APIs**: chat, completions, messages,
+> L51: it's running on. jitllm brings those ideas together to make inference faster,
+> L55: and GPUs, generates optimized kernels, and orchestrates model placement at
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0f5449398efa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d388e5a035dc` · [字段定义](../../DATASET.md)*

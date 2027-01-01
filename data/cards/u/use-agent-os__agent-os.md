@@ -2,9 +2,9 @@
 
 ⭐ 89 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
-**本地优先的开源 AI 交易代理：链上换币/跨链/DCA/止损**
+**给加密货币交易者的本地优先链上交易 AI agent**
 
-开源的加密交易代理，持有本机 EVM 钱包，通过 AgentOS DEX 在 Base 与 Robinhood Chain 上执行 swap、bridge、DCA 计划、价格触发与止盈止损；密钥存于本地加密 vault，网关按订单阈值/日上限/价格冲击等 guardrail 强制限额，大额订单需人工批准。同时是通用 agent：内置 Pilot Router 分级选模型、20+ LLM provider、50+ 技能与 MCP、本地 Markdown 记忆、沙箱隔离、多渠道入口（桌面/CLI/Telegram 等）。费用方面 swap 20 bps、bridge 5 bps，其余功能免费。
+开源、本地优先的链上交易 agent：持有本地加密保管库中的 EVM 钱包，经 AgentOS DEX 执行 swap、bridge、DCA 定投、止盈止损与 Uniswap V4 流动性操作，覆盖 Base、Robinhood Chain 与 Arbitrum One。密钥密码加密存于本机，签名本地完成，服务端不持钥不广播；网关层强制单笔、日上限与价格冲击护栏，超限订单需人工批准。交易之外也是通用 agent：20+ 模型提供方、50+ 技能与 MCP、本地记忆、沙箱、多渠道界面，可作 stdio MCP 服务器供其他客户端调用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 本地签名：密钥不出机器，DEX 返回未签名 calldata
-- 网关强制 guardrail（单笔/日上限/价格冲击），大额需人工批准
-- 20+ LLM provider 可切换，默认 OpenRouter，含本地小模型路由
-- 可作为 stdio MCP server 被其他 MCP 客户端调用
+- 本地加密保管库存钥，签名在本机完成，服务端不持钥不广播
+- 网关强制执行单笔阈值、日上限与价格冲击护栏
+- 20+ LLM 提供方可切换，Pilot Router 按消息选择模型层级
+- 可作 stdio MCP 服务器，供其他本地 MCP 客户端调用会话流程
 
 ## 适用场景
 
-- 在 Base 链上用自然语言下单做换币与跨链
-- 设置每周定投与止盈止损计划自动执行
-- 让通用 agent 做代币调研并定时推送报告
+- 让 agent 在 Base/Robinhood Chain 上代为执行 swap、bridge 与转账
+- 设置定时 DCA 定投与价格触发的止盈止损
+- 用聊天或桌面 Trading Desk 下单，同时跟踪成本与盈亏
+- 从其他 MCP 客户端接入 AgentOS 会话工作流
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  AgentOS — The AI agent that trades for you. Your machine, your keys.
 > L25: AgentOS is an open-source AI agent that holds its own EVM wallets and
+> L89: your own model provider key. The on-device Pilot Router sends each message
 > L101: |**20+ LLM providers**|OpenRouter (default), the Bankr LLM Gateway, OpenCAP, Surplus Intelligence, OpenAI, Anthrop
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4a051ff043ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0bf6136dde8f` · [字段定义](../../DATASET.md)*

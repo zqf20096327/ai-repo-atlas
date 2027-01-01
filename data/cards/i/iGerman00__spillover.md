@@ -2,9 +2,9 @@
 
 ⭐ 82 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/iGerman00/spillover) · [官网](https://spillover.igerman.cc) · 个人维护
 
-**本地歌曲分离为人声/鼓/贝斯/其余四轨的 Rust 桌面应用**
+**桌面歌曲分离工具：拆出人声/鼓/贝斯/其他四轨**
 
-基于 egui 与 wgpu 的跨平台桌面应用（Windows/macOS/Linux），将歌曲拆分为 vocals、drums、bass、other 四个 WAV 文件，可拖入 DAW。使用 Facebook Research 的 Stem Fission 网络以 Rust 重写，不依赖 Python 与 PyTorch，全部本地运行。提供 GUI 与 spillover-cli 命令行两种方式，支持 Small/Large 两种模型；GPU 失败时可回退到处理器继续运行。构建需 Rust 1.95+，Linux 需 ALSA 头文件。MIT 许可。
+基于 Rust 与 egui 的桌面应用（Windows/macOS/Linux），将歌曲分离为人声、鼓、贝斯与其他四个声部，输出 WAV/FLAC/MP3。核心网络 Stem Fission 由 Facebook Research 提供，本项目用 Rust 重写，不依赖 Python 或 PyTorch，全部在本地运行。提供大小两种模型（1.8 GB / 4.1 GB），GPU 通过 Vulkan/Metal/Direct3D 12 运行，GPU 失败时回退到 CPU；另有 spillover-cli 命令行工具与快捷键操作。源码构建需 Rust 1.95+，Linux 需 ALSA 头文件。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Stem Fission 网络的 Rust 重写，无 Python/PyTorch 依赖
-- GUI 与 CLI 双入口，输出四轨 WAV 可拖入 DAW
-- 支持 Vulkan/Metal/Direct3D 12 的 GPU，失败时回退 CPU
-- Small/Large 双模型，支持按需选择 stems 与输出目录
+- Rust 重写的 Stem Fission 网络，无 Python/PyTorch 依赖，本地运行
+- 支持 Vulkan/Metal/Direct3D 12 的 GPU，失败时自动回退 CPU
+- GUI 与 spillover-cli 命令行两种使用方式，输出 WAV/FLAC/MP3
+- 多种 GPU 上的处理时长与显存需求数据表
 
 ## 适用场景
 
-- 把歌曲拆成伴奏与人声用于翻唱或混音
-- 在 DAW 中对四轨分别处理做音乐制作
-- 无网络环境下本地批量提取歌曲分轨
+- 为 DAW 制作准备分轨 WAV 素材
+- 本地提取歌曲伴奏或人声
+- 在无 Python 环境的机器上做 stem 分离
 
 ## 场景标签
 
- · 领域:音频/音乐制作工具
+ · 领域:音频/音乐工具
 
 ## 证据(README 行号)
 
 > L2:  Splits songs into vocals, drums, bass and the rest.
-> L11: Drop a song and get four WAV files to drag into your DAW. Everything runs on your computer. The networks are Stem F
+> L11: Drop a song and get four WAV files to drag into your DAW, or save the mix as you set it as WAV, FLAC or MP3. Everyt
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `faef2da251be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `82f6e22a7b89` · [字段定义](../../DATASET.md)*

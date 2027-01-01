@@ -2,9 +2,9 @@
 
 ⭐ 240 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/EynaExp/reva) · [官网](https://github.com/EynaExp/reva#readme) · 组织维护
 
-**自托管逆向工程工作台：AI 分析师驱动真实工具分析二进制**
+**自托管逆向工程工作台：AI 分析师驱动工具解析二进制与固件**
 
-自托管的逆向工程工作台，用户上传二进制、固件、包、脚本或归档后，文件进入无网络、默认不挂载主机的 Docker 沙箱，AI 模型通过 MCP 工具链调用反编译、反汇编、交叉引用、字符串、加密检测、SBOM、脱壳与模拟等真实工具，产出带证据引用的发现并可映射到 MITRE ATT&CK、导出 JSON/Markdown/SARIF。每会话独立沙箱与 MCP 容器；不配置 AI 提供商时仍可运行本地 REA 分析与确定性工具路由。安装途径包括 install.sh 脚本、.deb 包、tarball 与 Windows 客户端 zip。
+自托管的逆向工程工作台：上传二进制、固件、APK、脚本或压缩包后，系统在无网络、无宿主挂载的独立 Docker 沙箱中运行 REA MCP 工具链，由 AI 模型调用工具完成反编译、反汇编、交叉引用、字符串搜索、加密检查、漏洞发现等任务，并把证据与发现保存在同一工作区，可导出 JSON/Markdown/SARIF 并映射 MITRE ATT&CK。安装需 Docker Compose v2.17+ 与 Bash，提供安装脚本、.deb、tarball 与 Windows 客户端包；不配置 AI 提供商时仍可运行本地 REA 分析与确定性工具路由。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每会话独立 Docker 沙箱，默认无网络、无主机挂载
-- REA MCP 工具链覆盖反编译、xrefs、加密检测、SBOM、脱壳与模拟
-- 支持 ELF/PE/Mach-O/APK/WASM/固件/GGUF 等多格式自动识别
+- 每会话独立 Docker 沙箱，默认无网络、无宿主挂载
+- REA MCP 工具链覆盖反编译、反汇编、xrefs、加密检查、SBOM、模拟与脱壳
+- 覆盖 ELF/PE/Mach-O/APK/WASM/固件/GGUF 等多平台格式的自动检查
 - 发现可映射 MITRE ATT&CK 并导出 JSON/Markdown/SARIF
 
 ## 适用场景
 
-- 在隔离沙箱中安全分析可疑二进制或固件
-- 用 AI 驱动 Ghidra/radare2 类工具完成多步逆向调查
-- 对 APK、Electron 应用或固件镜像做格式化检查
-- 把逆向发现整理成 MITRE ATT&CK 映射报告
+- 在隔离沙箱中安全分析不明二进制或固件样本
+- 让 AI 分析师多步骤调查函数调用关系与漏洞
+- 给漏洞发现建立证据链并导出 SARIF 报告
+- 团队自托管部署统一的逆向分析工作台
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L6:  A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain
+> L10: Upload a binary, firmware, package, script or archive. REVA opens it in an isolated sandbox, runs real reverse-engi
 > L27: - **Let an AI analyst do the work.** Tool calling, multi-step investigation, live reasoning and tool activity in th
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `bc494a5dc3ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e0257bb94528` · [字段定义](../../DATASET.md)*

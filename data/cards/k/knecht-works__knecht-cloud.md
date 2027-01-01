@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/knecht-works/knecht-cloud) · [官网](https://knecht.works) · 组织维护
 
-**自托管平台：AI 代理在沙箱中复现、修复并验证 DDEV 项目 bug**
+**自托管的 AI 代理平台：在沙箱中自动复现并修复 DDEV 项目的 bug**
 
-面向开发团队的 bug 自动修复平台：接收 bug 报告后，在隔离容器中启动 DDEV 项目沙箱，AI 代理进入沙箱复现故障、修改代码并自行验证修复结果，最终以 pull request 和预览环境的形式交付。以 GitHub App 形式集成，提供可配置的 workflow 流水线与 Nuxt 构建的 dashboard。要求专用 Linux 主机（Mac 需经 Lima VM），通过 shell 安装脚本部署，数据自托管于用户服务器。
+面向开发团队的自动化工具：将用户的 DDEV 项目在隔离容器中启动，让 AI 代理在其中复现 bug、修改代码并自行验证修复结果，最终以 pull request 连同预览环境 URL 的形式交付。提供可配置的 workflow 管道、以 GitHub App 形式接入的 GitHub 集成、基于 Nuxt 的 dashboard。自托管于自有服务器，要求专用 Linux 主机、Docker 28+ 与独立域名，安装脚本通过 docker compose 部署并经 Caddy 提供 TLS。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- AI 代理自主完成复现→修复→验证的闭环流程
-- 每次运行启动独立容器、网络与数据库的隔离沙箱
-- GitHub App 集成，修复以 pull request 交付并附带预览环境 URL
-- 通过安装脚本一键部署，含 Caddy TLS 与 docker compose
+- AI 代理自主完成复现、修复与验证三步
+- 每次运行启动独立的 ddev 项目容器、网络与数据库
+- 以 GitHub App 接入，修复以 pull request 交付并附预览环境 URL
+- 发布经 CI 构建到 ghcr.io，dashboard 内提供更新按钮
 
 ## 适用场景
 
-- 让代理自动复现并修复仓库中的 bug 报告
-- 团队自托管维护自有代码数据的自动化修复流水线
-- 通过预览环境检查代理产出的修复结果
+- 报告 bug 后由代理自动产出修复 PR
+- 为每次修复运行生成独立的预览环境供检查
+- 在自己的服务器上托管并掌控全部数据
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `df8e873f3f56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e54d57515555` · [字段定义](../../DATASET.md)*

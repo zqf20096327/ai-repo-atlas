@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/amgasanoff/AM-Studio) · [官网](https://amgasanoff.github.io/AM-Studio/) · 个人维护
 
-**本地 AI 图像生成/修复/超分的跨平台桌面 GUI**
+**本地 AI 图像生成、照片修复与 4x 放大的跨平台桌面 GUI**
 
-基于 stable-diffusion.cpp 的原生桌面图形界面，支持 Windows、Linux 与 macOS Apple Silicon，提供文生图、照片编辑、老照片修复与 2x/4x 放大三类工作区。内置模型管理器可在应用内一键下载量化 GGUF 模型及配套编码器、VAE 与 ESRGAN 放大器；依托 Vulkan 与 Apple Metal 运行，声明无需 Python/PyTorch/CUDA 或手动 C++ 编译。另支持 LoRA、最多 3 张参考图、批量文件夹处理与中英双语界面。安装通过 Releases 页的各平台安装包进行。
+基于 stable-diffusion.cpp（Vulkan/Metal 后端）的桌面 GUI，提供文生图、照片编辑、老照片修复（上色/去划痕/去物）、外扩与 2x/4x 放大。内置模型管理器一键下载量化 GGUF 模型及配套 VAE、ESRGAN 放大器，支持 LoRA、最多 3 张参考图、高清分块修复、批量文件夹处理与双语（EN/RU）界面。通过安装包或便携包分发，无需 Python/PyTorch/CUDA 环境或手动编译。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三模式工作区：Create · Edit · Upscale
-- 应用内一键下载 GGUF 模型与配套编码器/VAE/ESRGAN
-- Vulkan/Apple Metal 后端，无需 CUDA 或手动编译
-- 批量文件夹处理（含 TIFF）与 HD 分块修复
+- 基于 stable-diffusion.cpp 的 Vulkan/Metal 本地推理，无需 Python/PyTorch/CUDA
+- 内置模型管理器一键下载 GGUF 量化模型与配套 VAE、ESRGAN 放大器
+- 照片修复预设、高清分块修复、批量文件夹处理
+- 英/俄双语界面零刷新切换与 3 套主题
 
 ## 适用场景
 
-- 本地生成 AI 图像而不依赖云端服务
-- 批量修复老照片、去划痕、黑白上色
-- 对整批图片做 2x/4x 放大
+- 在无 CUDA 的普通 GPU/核显电脑上本地生成图像
+- 批量修复老照片、上色、去除划痕与灰尘
+- 对高分辨率扫描件做分块无损放大
+- 管理并下载量化 GGUF 图像模型
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L10: **AM-Studio** is a lightweight native cross-platform desktop GUI (**Windows 10–11, Linux, macOS Apple Silicon**) fo
-> L15: - **3-Mode Workspace (`Create` · `Edit` · `Upscale`):** Clean single-window layout that automatically hides irrelev
+> L16: - **Built-in Model Manager (1-Click Download):** Download ready-to-use quantized GGUF builds inside the app (**Fibo
+> L40: * **GPU:** Any GPU / iGPU with **Vulkan** support (AMD Radeon, NVIDIA, Intel) or **Apple Metal** (M1–M5)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `ae931506b5e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `832b729240d6` · [字段定义](../../DATASET.md)*

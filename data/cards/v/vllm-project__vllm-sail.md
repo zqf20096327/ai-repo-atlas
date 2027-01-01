@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/vllm-project/vllm-sail) · 组织维护 · 中文 README
 
-**vLLM 的 T-Head 真武加速器硬件插件**
+**vLLM 连接 T-Head 真武 AI 芯片的硬件插件**
 
-vLLM SAIL 是 vLLM 的硬件插件，将 vLLM 推理引擎连接到平头哥 SAIL 软件栈，为标准 vLLM Python API 与 OpenAI 兼容服务器提供 PPU 算子、注意力后端、量化和模型集成。要求真武 810E/M890 芯片、Linux、Python 3.10–3.13、SAIL SDK 及 hgcc/CMake/Ninja 构建工具链；vLLM 须以 VLLM_TARGET_DEVICE=empty 构建。通过 git clone 源码安装，无需真实设备即可运行部分测试。
+vLLM SAIL 是 vLLM 的硬件插件，将 vLLM 推理引擎接入 T-Head SAIL 软件栈：通过 HGGC 编译原生 PPU 内核，提供 FlashAttention/FlashMLA 等注意力后端、多种量化路径以及稠密与 MoE 模型的注册适配，接入标准 vLLM Python API 和 OpenAI 兼容服务器。要求 Zhenwu 810E/M890 AI 芯片、Linux、SAIL SDK 及 hgcc/CMake/Ninja 等构建工具，从源码安装，另提供无需 PPU 的测试工具链。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ vLLM SAIL 是 vLLM 的硬件插件，将 vLLM 推理引擎连接到平头哥 SAI
 
 ## 能力要点
 
-- 将 PPU 内核、注意力后端、量化与模型集成接入 vLLM 标准 API 与 OpenAI 兼容服务器
-- PPU FlashAttention 2/3、FlashMLA、线性注意力等多种注意力路径
-- BF16/FP16、INT8、FP8、MXFP4 等量化路径与加载时在线量化
-- 提供无需 PPU 设备即可运行的测试工具链
+- 通过 vLLM 平台与通用插件入口点被自动发现
+- PPU FlashAttention 2/3、FlashMLA 等注意力后端与 INT8/FP8/MXFP4 等量化路径
+- 提供无需 PPU 即可运行的测试、内核生成与 CI 矩阵等开发者工具
 
 ## 适用场景
 
-- 在真武 AI 芯片上部署 vLLM 推理与在线服务
-- 以 OpenAI 兼容接口提供本地模型服务
-- 为 PPU 后端做内核验证与准确性测试
+- 在 T-Head Zhenwu AI 加速器上运行 vLLM 推理与在线服务
+- 面向真武芯片的模型集成与量化部署验证
+- 为 PPU 后端做内核基准测试与性能调优
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L13: vLLM SAIL is a hardware plugin for vLLM.
+> L14: It connects vLLM's inference engine to the SAIL software stack, bringing PPU
 > L16: vLLM Python API and OpenAI-compatible server.
-> L56: |Hardware|Zhenwu 810E and Zhenwu M890 AI chips; build targets `ppu_10` and `ppu_15`|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `be144b77b755` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f95d1fca46b8` · [字段定义](../../DATASET.md)*

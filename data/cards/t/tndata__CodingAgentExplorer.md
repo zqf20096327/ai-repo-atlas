@@ -1,10 +1,10 @@
 # tndata/CodingAgentExplorer
 
-⭐ 55 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 组织维护
+⭐ 55 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tndata/CodingAgentExplorer) · [官网](https://nestenius.se/ai/introducing-the-coding-agent-explorer-net/) · 个人维护
 
-**为开发者提供实时检视 AI 编码代理 API 调用的代理与面板**
+**查看 Claude Code 与 API 间请求的 .NET 代理仪表盘**
 
-基于 .NET 的反向代理加 Web 面板，部署在本机（端口 8888 代理、5001 面板），拦截并展示编码代理与 Anthropic Messages API 之间的每个请求与响应，包括头部、请求体、SSE 流事件、token 用量与时延。面板提供 HTTP Inspector、对话视图、Agent Timeline、Context 构成估算、Cost 缓存分析、Anthropic 模型参数总览、Token lab 与 MCP 流量观察等视图。需要 .NET 10 SDK，从源码构建运行；上游可改指向任意 Anthropic 兼容端点（如 LM Studio 本地模型），但不翻译 OpenAI 格式。
+以 .NET 编写的实时反向代理与 Web 仪表盘，拦截并展示编码 agent 与 Claude API 之间的全部请求/响应：HTTP Inspector 查看头、体与 SSE 事件，会话渲染为聊天流并按主 agent/子 agent 过滤，Agent Timeline 以类 git 图展示运行分布，另有 Context、Cost、Models、Token lab 与 MCP Observer 页面。围绕 Claude Code CLI 构建，也支持 Claude Desktop 与 VS2026 Copilot Chat。需 .NET 10 SDK，从源码构建运行；上游可改为任意 Anthropic Messages API 兼容服务（如 LM Studio），OpenAI-only 服务器不可用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 实时捕获并展示请求/响应头部、正文与流式 SSE 事件
-- Agent Timeline 以 git 图形式展示主代理与子代理分支
-- Context 页估算请求构成（工具、系统提示、CLAUDE.md、历史等）
-- MCP Observer 作为代理捕获 Claude Code 与 HTTP MCP 服务器间流量
+- 实时捕获全部 API 请求/响应头、体与流式 SSE 事件
+- Agent Timeline 以 git 图展示主 agent 与子 agent 运行分布
+- Context/Cost 页拆解请求构成、token 去向与缓存节省
+- MCP Observer 作为代理捕获 Claude Code 与 HTTP MCP 服务器的工具调用
 
 ## 适用场景
 
-- 调试 Claude Code 会话中的 API 请求与工具调用细节
-- 分析会话 token 消耗与缓存节省，定位最贵的提示
-- 检视子代理编排过程与 MCP 工具调用流量
-- 对比模型在不同 effort 级别下的输出表现
+- 调试 Claude Code 的 API 流量与子 agent 行为
+- 分析会话 token 花费与缓存命中情况
+- 检查 MCP 工具调用流量
+- 对比不同 effort 级别的模型输出
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: A real-time .NET proxy and dashboard for the Claude API. See every request and response between your coding agent an
 > L29: In a second terminal, point Claude Code at the proxy (`source EnableProxy.sh`, or `EnableProxy.bat` / `.\EnableProx
-> L130: - **Port 8888** - The reverse proxy (HTTP, point your coding agent here)
+> L42: The dashboard offers several views for inspecting your coding agent's activity: HTTP Inspector, Conversation View, 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e4da3e5aa215` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a963a3db463c` · [字段定义](../../DATASET.md)*

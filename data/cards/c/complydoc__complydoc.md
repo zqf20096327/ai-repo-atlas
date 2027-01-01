@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/complydoc/complydoc) · [官网](complydoc.io) · 组织维护
 
-**给 AI 应用做安全文档加载：脱敏、去隐藏指令、选最省读取器**
+**Python 安全文档加载器：LLM/RAG 读取前脱敏 PII 并清除隐藏注入文本**
 
-complydoc 提供 cd.load() 作为面向 AI 的文档加载步骤：按页选择成本最低的可用读取器，掩码个人与财务标识符，移除人眼不可见但模型可读的隐藏文本，并给出安全判定；全程本机运行且阻断外连。它可与 LangChain、LlamaIndex、Unstructured、Haystack、Docling 等配合使用，另带 MCP server 供 Claude、Cursor 等客户端接入，viewer UI 展示各加载步骤的时间、成本与标识符流转，并提供 CI 检查与 finance/legal/hr 预置策略。限制：路由基于 ParseBench 2 训练评分，图表少的文档收益较低。
+complydoc 为 LLM 或 RAG 索引加载 PDF、Word、Excel、PowerPoint、HTML、Markdown 与邮件文件，内置安全步骤：按成本路由选择每页读取器、脱敏个人与金融标识符、移除肉眼不可见但模型可读的隐藏文本与 prompt injection，并给出是否可安全使用的判定（verdict）。输出可对接 LangChain、LlamaIndex 文档格式，也可清洗已有加载器的结果。默认在本地运行且阻断出站连接，名称级脱敏需安装可选模型。另提供查看器 UI、MCP 服务与 CI 检查的 GitHub Action。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ complydoc 提供 cd.load() 作为面向 AI 的文档加载步骤：按页选择�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,28 @@ complydoc 提供 cd.load() 作为面向 AI 的文档加载步骤：按页选择�
 
 ## 能力要点
 
-- cd.load()：按页路由九个读取器，掩码个人/财务标识符并移除针对模型的隐藏指令
-- cd.observe() 记录 ingestion 每步的设置、时间、token 与成本，viewer 并排对比
-- MCP server 以掩码形式向 Claude/Cursor/VS Code 等客户端开放文档读取
-- complydoc check 支持 CI 中按策略检查文档文件夹，含 finance/legal/hr 预置
+- 加载文档时移除隐藏白字文本与 prompt injection，输出 verdict 判定
+- 脱敏个人与金融标识符（姓名/公司需安装可选名称模型）
+- 页面路由器按成本选择文本层或视觉模型读取（基准中 25% 页面送视觉模型）
+- 提供 LangChain/LlamaIndex 格式输出、MCP 服务器与 CI GitHub Action
 
 ## 适用场景
 
-- RAG 摄取前清洗文档：脱敏 PII 并剔除隐藏注入文本
-- 对比多个 loader/splitter 的读取结果、耗时与成本
-- 通过 MCP 让助手读取含敏感信息的本地文档
-- 在 CI 中对文档仓库执行合规策略检查
+- 给 RAG 索引提供文档前防止数据泄露和隐藏指令进入模型
+- 把含 PII 的 PDF 送 ChatGPT 或 Claude 前先脱敏
+- 在简历/CV 等文档中检查白字与 prompt injection
+- 在 CI 中按 policy.yaml 批量检查文档目录
 
 ## 场景标签
 
-`RAG` `文档解析` · 领域:知识与检索
+`网络安全` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L12:  The complydoc viewer: a LangChain ingestion pipeline traced step by step, each loader, splitter, vector store and 
-> L33: says so. It works beside LangChain, LlamaIndex, Unstructured, Haystack, Docling, LlamaParse,
+> L17: complydoc loads PDF, Word, Excel, PowerPoint, HTML, Markdown and email files for an LLM or a RAG
+> L18: index, with the security steps built in. It masks personal data (PII) and removes hidden white
+> L19: text and prompt injection before a model reads the file. It is MIT licensed and runs on your
+> L163: complydoc runs on your machine and every run blocks outbound connections. `complydoc mcp` reads
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `cbbb56b3485a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `cfe6cd22a474` · [字段定义](../../DATASET.md)*

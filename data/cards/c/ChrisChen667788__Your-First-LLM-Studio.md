@@ -2,9 +2,9 @@
 
 ⭐ 79 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio/blob/main/docs/README.md) · 个人维护 · 中文 README
 
-**在自己的任务上比较本地 LLM 的评测工作台**
+**用自己的任务比较本地 LLM，复测旧失败再决定是否换模**
 
-一个本地 LLM 评测与比较工具：用户连接 Ollama、LM Studio、MLX 网关等本地服务，在自己的任务包上对比模型、量化与 LoRA 适配器，报告逐题原答、耗时、正确性与并行负载表现；可保存失败用例并在新模型上复测，输出建议切换/保留/补充证据的判定。支持匿名盲评、多语言任务导入（Belebele、MMMLU）、MATH-500 与 Math-Verify 复算。升级评测仅接受本地目标；远程聊天与基准调用会将内容发送到设备外并可能产生费用。需 Git 与 Node.js 22.13+ 从源码运行。
+一个本地运行的模型评估工作台：在同一组自有任务上对比两个模型、量化版本或 LoRA 适配器，记录每次回答与等待时间，并生成建议切换/保留/继续收集证据的报告。支持保存失败用例，在新模型发布后于同一项目与场景下复测。支持配对重试提升可比任务数、匿名评审后揭示模型身份、并发负载测试与首次出字延迟阈值重放。源码运行需 Git 与 Node.js 22.13+，示例无需模型权重或 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 在用户自有任务上对比模型、量化与 LoRA，逐题展示原答与耗时
-- 保存失败用例并在新模型发布后复测，报告给出切换/保留/补证据建议
-- 并行负载测试：测量正确率、吞吐与首字延迟（P50）等指标
-- 匿名盲评界面与多语言任务导入（Belebele、MMMLU 本地文件）
+- 保存失败用例并在新模型上自动复测，报告给出切换/保留/证据不足判定
+- 配对重试机制提升可比任务数（示例中 3/6 提升至 5/6）
+- 并发负载与延迟阈值测试，支持无推理重放已保存运行
+- 支持匿名对比评审写作/翻译/代码后再揭示模型身份
 
 ## 适用场景
 
-- 换新模型前用自己的任务验证它是否修复了旧错误
-- 评估量化或 LoRA 微调在关键任务上是否可用
-- 测量本机在并发请求下的正确率与延迟表现
-- 对写作/翻译/代码答案做匿名盲评后再揭示模型身份
+- 在新模型或量化版本发布后决定是否替换现有本地模型
+- 评估 LoRA 适配器是改进了答案质量还是仅改变格式
+- 测试本机在并发请求下的延迟与吞吐是否达标
+- 复测此前保存的失败用例验证新模型是否修复
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: **Will the next local model fix the mistakes you care about?** Compare models, quantizations and LoRA adapters on yo
-> L165: |Ollama or LM Studio|Start the server, then connect from the upgrade page. Check that a model returns visible text
-> L167: |GGUF, llama.cpp, LocalAI, vLLM or SGLang|Load weights in a compatible server. Check loopback discovery and stream
+> L3: **Should you switch local models?** Compare two models, quantizations or LoRA adapters on your own tasks. Inspect th
+> L30: 2. **Run your own comparison.** Open Evaluate an upgrade, connect your local server, and pick two configurations. U
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2d1f6c303680` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0ac4b4faf9cc` · [字段定义](../../DATASET.md)*

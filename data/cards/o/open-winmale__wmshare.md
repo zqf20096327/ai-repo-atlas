@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/open-winmale/wmshare) · [官网](https://open.winmale.com) · 组织维护 · 中文 README
 
-**个人投资者的 A股/港股/美股财经数据 Python SDK，AI 可直接调用**
+**面向个人投资者的 A股/港股/美股财经数据 Python SDK**
 
-开放平台 winmale.com 的官方 Python 封装：覆盖 41 个数据域、493 个底层函数、3056 个指标代码，含 K 线、分时、资金流、财报、估值分位等预计算指标；统一口径与单位校验做在客户端，支持免注册匿名取数与按 EC 计费的成本预估。AI 侧提供 MCP server（本地 stdio 与官方远程托管）、随包分发的 Agent skill 与 llms.txt 索引；不面向逐笔 Level-2/高频场景，云端数据服务需开放平台账号。
+赢麻开放平台的官方 Python SDK，提供 41 个数据域、494 个底层函数、3109 个指标代码的 A股/港股/美股数据查询，覆盖 K线、分时、资金流、财报、估值分位、可转债、ETF、宏观等。指标由服务端预计算直出，口径与单位统一。无需注册即可通过 from_env 匿名取数，付费分免费/基础/专业三档。另提供 MCP server（本地 stdio 与远程托管）、llms.txt 索引与 46 个金融 Skill，供 AI 客户端接入；EC 按取数行计费，带成本估算接口。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 3056 个指标代码，估值分位/多窗口均值等行业相对位指标服务端预计算直出
-- MCP server 双接入：本地 stdio（pip install "wmshare[mcp]"）与官方远程托管 Streamable HTTP
-- skill 随包分发，可复制进 .agents/.cursor/.claude 等 skills 目录；附 46 个金融 Skill + 4 个投研 Role 的 SkillHub
-- CLI 装完即得，四个任务动词直出 md/csv/xlsx，cost_estimate 取数前估 EC 成本
+- 41 数据域 / 494 函数 / 3109 指标码，A+港+美三市场数据
+- 估值分位、多窗口均值等行业相对位由服务端预计算直出
+- 免注册匿名取数，免费档即可日常使用
+- MCP server（stdio + 远程托管）与 Agent Skill 随包分发
 
 ## 适用场景
 
-- 写 Python 脚本查 A股财报、资金流与估值分位做日常研究
-- 在 AI 助手里用自然语言查行情与财报（MCP/Skill 接入）
-- 10 行代码筛高股息低估值的股票
-- 生成可转债全景日报等图文投研成品
+- Python 里查 A股/港股/美股的财报与估值数据
+- 用 AI 助手自然语言查询股票指标与筛选
+- 可转债/股息等投研场景的日更数据管道
+- 低成本做个人投研与回测数据获取
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: **个人投资者的首选数据接入方案**——不用自建数据管线、不必另购机构终端，一个 SDK 拿全 A股/港股/美股：
+> L7: ## 定位：个人金融数据库的 Python SDK
 > L16: - **AI 亲和**：机器可读目录 + llms.txt + MCP server + Agent 技能；国内客户端优先 WorkBuddy、CodeBuddy、TRAE、通义 / Qoder，豆包工作、千问办公走 MCP
-> L213: - **MCP server**：29 个 task tools + **全部 309 个 friendly API**（285 核心 + 24 个组合接口，`wmshare_call(target=..., mode="api
+> L213: - **MCP server**：29 个 task tools + **全部 310 个 friendly API**（286 核心 + 24 个组合接口，`wmshare_call(target=..., mode="api
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `06eead2c7af7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e52af477f019` · [字段定义](../../DATASET.md)*

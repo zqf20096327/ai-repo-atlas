@@ -2,9 +2,9 @@
 
 ⭐ 69 · PowerShell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lsszz2100/Claude_100) · 个人维护
 
-**面向入门到进阶学习者的 Claude Code 中文教程书原稿（韩语）**
+**面向 Claude 学习者的韩文 100 篇进阶教程书稿**
 
-以 Markdown 原稿形式组织的 100 篇系列教程，覆盖 Claude 与 Claude Code 基础概念、提示词结构、CLAUDE.md 项目管理、Skills/Hooks/MCP/Subagents、安全与 CI/CD 等内容，并按章节给出推荐学习路径。面向 Claude 入门者、开发者、自动化负责人、产品规划者与团队负责人。正文可在 WikiDocs 免费阅读，同时以 PDF/EPUB 电子书形式在多个渠道售卖；仓库含出版校验脚本与 MIT 许可。
+由 AI_Innovation_Studio 编写的 Markdown 书稿仓库，共 100+ 篇章节，覆盖 Claude 概念、提示词结构、Claude Code 操作、项目运营（CLAUDE.md、PRD、会话管理）、Skills/Hooks/MCP/Subagents/Agent Teams 扩展以及安全、CI/CD、Docker、成本优化等运维内容。正文在 WikiDocs 免费阅读，另以 PDF/EPUB 电子书形式付费出售。仓库含 TOC.md、章节原稿 pages/ 与出版前校验脚本 tools/，MIT 许可。目标读者为 Claude 入门者、开发者、自动化负责人与团队负责人。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 1-100 编号的系列教程，含 2026 年 11/12 月更新章节
-- 覆盖 Skills、Hooks、MCP、Subagents、Agent Teams 与部署运维
-- 含命令速查表、团队引入指南与 10 个最终项目
-- tools/ 目录提供出版前校验 PowerShell 脚本
+- 100+ 篇章节覆盖 Claude Code 安装、提示词、项目运营到 Skills/Hooks/MCP/Subagents
+- 提供推荐学习路径，团队引入者可直接读 MCP/Subagents/团队引入指南章节
+- tools/ 提供出版前校验脚本（链接、页序、密钥模式等检查）
+- 正文在 WikiDocs 免费开放，电子书在多家书店付费销售
 
 ## 适用场景
 
-- 从零开始系统学习 Claude Code 的使用流程
-- 为团队引入 Claude 编写与项目管理工作流做准备
-- 查找 MCP、Subagents 等功能的实操教程章节
+- 从零开始系统学习 Claude 与 Claude Code 的使用
+- 团队引入 Claude 时查阅 MCP、Subagents 与引入指南
+- 查找命令速查表、模板与 10 个最终项目练习
 
 ## 场景标签
 
-`教程课程` `提示工程` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L13: Claude, Claude Code, MCP, Skills, Hooks, Subagents, Agent Teams, RAG, 평가, 배포, 운영까지 한 번에 연결하는 실전형 100선 원고입니다.
-> L50: - 형식: WikiDocs 출판용 Markdown 원고
-> L76: 추천 학습 경로
+> L27: 1. **무료로 본문 읽기** — 위키독스 book/19729에서 100개 절 전체를 무료로 읽습니다. 이 저장소의 `pages/`와 같은 내용입니다.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `60f09a12e3eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8e4b90f4f5d5` · [字段定义](../../DATASET.md)*

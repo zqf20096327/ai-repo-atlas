@@ -4,7 +4,7 @@
 
 **AgentBus 的自托管浏览器控制台：查看会话、模型调用与成本**
 
-面向 AgentBus 平台的参考控制台，通过公开 API 展示 agent 会话、每个回合、每次模型调用及其成本。AgentBus 发布版内置该控制台（agentbus up 即可使用），本仓库供开发者修改控制台本身，提供 Vite 开发服务器、构建与测试脚本。使用需运行同版本 AgentBus 并从数据目录复制 token 连接；也支持 ?recorded 打开录制样例。许可为免费使用，但不得作为竞争产品出售，发布两年后转为 Apache 2.0。
+基于 React/TypeScript 的 Web 控制台，随 AgentBus 主项目一同分发（agentbus up -open），也可在本仓库用 Vite 开发服务器单独开发；通过公开 AgentBus API 用 token 连接，展示 agent 会话、每轮结果、每次模型调用及其成本、上下文与工具事件。支持管理 agent 配置、Packages/Library、定时 Automations、多机器接入（agentbus join）与 API key 策略。构建产物为静态 dist/，可由 agentbus 打包或任意静态主机托管。许可证为限制性条款加两年后转 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 展示 agent 会话、每个回合的模型调用与成本
-- 仅使用公开 AgentBus API，程序可读取相同数据
-- 支持多机管理与 API key 权限行配置
-- 发布版随 AgentBus 二进制打包分发
+- 展示每个会话、每轮结果与每次模型调用的成本
+- 只使用公开 AgentBus API，第三方代码可读取同样的数据
+- 管理 agent 配置、自动化任务与多机器接入
+- ?recorded 参数可用录制样本离线查看
 
 ## 适用场景
 
-- 查看 agent 会话中每次模型调用的明细与成本
-- 在同一对话里把消息发给不同的 agent 并查看回复
-- 管理多台机器上的 runner 审批与 API key 权限
+- 查看 agent 在我文件夹里做了哪些修改、调了哪些模型
+- 按 key 检查各 agent 的权限策略与登录设备
+- 配置定时或回合结束后触发的自动化步骤
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L13: It shows your agents' sessions, every turn, every model call and its cost. It uses only the public
-> L16: **The cockpit ships inside AgentBus.** `agentbus up` serves it on its own address and opens it
-> L21: This repository is for working on the cockpit itself, with its dev server.
+> L76: - **Click a turn** to see its result, its changes, the prompt, the events, every model call with its
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `752e2c9a5e7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `210e70dedd21` · [字段定义](../../DATASET.md)*

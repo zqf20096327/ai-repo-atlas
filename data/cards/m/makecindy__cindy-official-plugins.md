@@ -2,9 +2,9 @@
 
 ⭐ 45 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/makecindy/cindy-official-plugins) · 组织维护 · 中文 README
 
-**Cindy 插件市场官方插件源码仓：投稿即自动上架**
+**Cindy 插件市场官方插件源码仓与合入即上架的发布流程**
 
-Cindy 客户端插件市场中全部官方插件（Ghost）的源码仓库，收录约 40 个插件：接入 GitHub/GitLab/Notion/Gmail/Google 全家桶/Slack/钉钉/企业微信等服务的工具插件，图像与短视频生成插件，模型评测与探测插件，以及多模型任务分派插件（AgentCompass）。用户在 Cindy 客户端内一键安装即可；开发者按四步流程提交 PR，合并到 main 后自动提交至 Global Plugin Platform，经审批后上架。审校分 L1/L2/L3 三级，默认沙箱运行并要求声明最小能力。
+该仓库存放 Cindy 插件市场中全部官方插件（Ghost）的源码，并承担外部贡献入口：普通用户通过 Cindy 客户端一键安装即可，无需本仓库；插件开发者按贡献流程提交 PR，合入 main 后自动提交至 Global Plugin Platform，经审批后对兼容客户端可见。README 定义了三级评审流程（L1 例行更新/L2 边界变更/L3 仓库治理）、四条安全设计原则、四语言本地化与 DCO 签署要求。CN 包提交通道已移除。收录插件覆盖邮件、网盘、日历、代码托管、模型评测等类别。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Cindy 客户端插件市场中全部官方插件（Ghost）的源码仓库，收
 
 ## 能力要点
 
-- 收录约 40 个官方插件，覆盖代码托管、邮件、办公协作、地图、通知等服务接入
-- PR 合入 main 后自动提交插件市场，审批通过即上架
-- 三级审校（L1 例行更新/L2 边界变更/L3 仓库治理）与自动化审校
-- 默认沙箱运行，插件需在 ghost.json 声明最小所需能力
+- 合入 main 自动提交插件包到 Global Plugin Platform，审批后上架
+- 分级评审：L1 快速通道、L2 边界变更、L3 仓库治理
+- 要求 ghost.json 声明最小能力集，常规插件在隔离沙箱运行
+- 收录 30+ 官方插件（GitHub/Gmail/Notion/模型评测等）
 
 ## 适用场景
 
-- 为 Cindy 客户端安装官方插件扩展邮件、文档、代码托管等能力
-- 开发自己的 Cindy 插件并提交到插件市场
-- 用 Evaluation Lab / Model Probe 对模型做实测评估
+- 为 Cindy 客户端扩展邮件、网盘、代码托管等能力
+- 向插件市场提交自己开发的插件
+- 参考官方插件源码学习插件开发规范
 
 ## 场景标签
 
-`模型评测` `视频生成` `图像生成` · 领域:评测与运维
+ · 领域:AI Agent 插件生态/开发工具
 
 ## 证据(README 行号)
 
 > L14: This is the source for every official plugin (Ghost) in the
-> L21: - **Want to build a plugin?** This repository accepts external contributions.
 > L22:  CN package submission has been removed. Merging to `main` automatically submits
+> L74: ||AgentCompass|`agentcompass`|Hands independent work to the model that fits it: a model profiles the task through C
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5d8c7a6c2d25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ac709dafe5c7` · [字段定义](../../DATASET.md)*

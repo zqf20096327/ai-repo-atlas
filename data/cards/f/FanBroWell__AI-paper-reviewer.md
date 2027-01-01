@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FanBroWell/AI-paper-reviewer) · 个人维护 · 中文 README
 
-**顶会论文投稿前自审的 prompt 工具箱（Claude/ChatGPT 可用）**
+**面向顶会投稿者的论文自审 prompt 工具箱**
 
-面向 NeurIPS/ICML/ICLR/AAAI/KDD 投稿场景的自审 prompt 集合：14 个 Markdown prompt 文件覆盖主审工作流、段落级精细审查、章节专项、双盲合规扫描、BibTeX 转换、符号一致性、reproducibility checklist、rebuttal 起草等。使用方式为将 prompt 复制到 Claude/ChatGPT/Gemini/Codex 对话框，再粘贴论文段落获取审查与改写建议。框架包含 10 维度审查与 4 级红旗体系，附中英双语 prompt 文件与示例案例。
+一组可直接复制到 AI 对话工具（Claude/ChatGPT/Gemini/Codex）的论文审查 prompt 文件，按工作流组织为核心审稿、章节专项、双盲检查、rebuttal 起草等 15 个入口。综合多届顶会 reviewer guidelines 与 OpenReview 公开讨论整理出 10 维度审查框架和 4 级红旗体系。无需安装配置，用户粘贴 prompt 与去标识化的论文段落即可获得分级问题与改写建议。README 明确声明它不是独立自动审稿软件，不保证发现所有问题或录用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 14 个 prompt 文件覆盖工作流/章节专项/双盲扫描/rebuttal 等
-- 10 维度审查框架与 4 级红旗体系
-- 中英双语（prompts/ 与 prompts_en/）
-- 21 项 NeurIPS/ICML reproducibility checklist 助手
+- 10 维度审查框架：逻辑/实证/写作/引用/符号/双盲/格式/语言/结构/红旗
+- 4 级红旗体系（Critical/Major/Minor/Pass）标注修复优先级
+- 15 个分场景 prompt 文件，覆盖整篇审查到 rebuttal 起草
+- 中英双版本 README 与对应 prompts
 
 ## 适用场景
 
-- 投稿前逐段自审论文的 claim、引用与数字一致性
-- 扫描正文与 metadata 中的双盲泄露
-- 起草 rebuttal 与填写可复现性问卷
+- 投稿 NeurIPS/ICML/ICLR 等顶会前自查 claim 与实验表述
+- 检查正文和 metadata 里的双盲匿名泄露
+- 起草 rebuttal 回应审稿意见
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ee906742338e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `890784468595` · [字段定义](../../DATASET.md)*

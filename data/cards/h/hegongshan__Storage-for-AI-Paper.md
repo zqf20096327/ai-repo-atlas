@@ -2,9 +2,9 @@
 
 ⭐ 67 · 推送 2026-12-28 · [GitHub](https://github.com/hegongshan/Storage-for-AI-Paper) · 个人维护
 
-**面向系统与存储研究者的 AI 存储方向论文清单**
+**面向存储系统研究者的 AI 存储论文清单**
 
-
+从存储视角加速 AI 训练与推理的必读论文合集，按数据加载、数据预处理、模型训练与推理、容错检查点等类别组织，覆盖存储格式、存储系统、缓存、DataLoader、CXL、近存储处理与 checkpointing 等方向。每条目附 PDF/代码/幻灯片链接，收录 2018-2026 年会议论文（如 FAST、ATC、SOSP、ISCA、HPCA 等）。读者为存储系统与 MLSys 方向的研究者和工程师。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按数据加载、预处理、训练与推理、容错等主题分类组织
-- 每条目附论文出处、会议年份及 PDF/代码链接
-- 覆盖存储格式、缓存系统、CXL/近存计算、checkpoint 等方向
+- 按 Data Loading / Preprocessing / Training & Inference / Checkpointing 分类的论文目录
+- 多数条目附 PDF、代码或幻灯片链接
+- 覆盖 CXL、计算存储、分布式缓存等硬件相关方向
 
 ## 适用场景
 
-- 调研存储系统对 AI 训练/推理加速的相关工作
-- 为 MLSys 方向选题查找已有论文与基线
-- 按主题快速定位 checkpointing 或 dataloader 的研究进展
+- 调研存储系统对 AI 训练/推理加速的学术进展
+- 为存储方向的论文写作查找相关工作
+- 了解 checkpointing 与数据加载的代表性系统
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 
 > L1: # Storage for AI
 > L5: ## Data Loading
+> L175: #### Checkpointing
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8431e57ec979` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8054a40f97db` · [字段定义](../../DATASET.md)*

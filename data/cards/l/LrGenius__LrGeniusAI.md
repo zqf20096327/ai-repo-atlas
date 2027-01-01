@@ -2,9 +2,9 @@
 
 ⭐ 74 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/LrGenius/LrGeniusAI) · [官网](https://lrgenius.com) · 个人维护
 
-**把 LLM 带入 Lightroom Classic 的照片标注/检索/修图插件**
+**Lightroom Classic 插件：AI 打标、描述、语义搜索与编辑**
 
-面向 Adobe Lightroom Classic 的插件，由 Lua 插件与 Rust 后端（geniusai-server）组成。功能包括：LLM 自动生成标签与描述、AI 修图配方（beta）、语义自由文本搜索（SigLIP2 嵌入）、相似图查找、选片分组、人脸检测聚类（YuNet+FaceNet）、基于 BioCLIP 2 的端侧物种识别。本地推理支持 macOS 的 MLX 与 Windows 的 llama.cpp（GGUF/Vulkan），亦可接云端 API。提供 MCP 接口供 Claude Code、Cursor 等 AI 助手操作目录。安装方式为下载 Release ZIP 后经 Plug-in Manager 挂载；AGPL-3.0 许可，首次运行前需备份目录。
+面向 Lightroom Classic 用户的插件，为照片自动生成标签与描述、支持自然语言语义搜索、AI 辅助 develop 编辑（beta）、照片分拣、人脸聚类与基于 BioCLIP 2 的端侧物种识别。内置本地后端服务器（Rust），macOS 走 MLX、Windows 走 llama.cpp，也支持 Ollama、LM Studio 及 OpenAI 兼容云端接口。安装方式为下载 release ZIP 并经 Plug-in Manager 加载；README 提示首次运行前备份目录，且安装包未做代码签名。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 本地推理引擎随平台内置：macOS 用 MLX，Windows 用 llama.cpp（GGUF/Vulkan），也支持 Ollama、LM Studio 与任意 OpenAI 兼容服务器
-- BioCLIP 2 端侧物种识别，不确定时停在确定的分类阶元
-- MCP 接口让 Claude Code、Cursor 等助手检索并操作 Lightroom 目录
-- Style Training：从用户自己的修图记录学习编辑风格
+- 本地视觉模型打标/描述，macOS 用 MLX、Windows 用 llama.cpp（Vulkan）
+- 自然语言语义搜索并自动生成相关性排序的 Collection
+- BioCLIP 2 端侧物种识别，无 LLM 幻觉学名
+- MCP 接口让 Claude Code 等助手操作图库目录
 
 ## 适用场景
 
-- 为照片库批量生成标签、描述与关键词
-- 用自然语言在图库中做语义搜索
-- 离线环境下私密地完成图像分析与物种识别
-- 通过 MCP 让 AI 助手代为选片、评分与编辑
+- 给大量照片自动生成关键词与描述元数据
+- 用自然语言在图库中找回特定场景的照片
+- 在本地离线环境做隐私优先的照片分析
 
 ## 场景标签
 
-`语义搜索` `人脸识别` `目标检测` · 领域:知识与检索
+`语义搜索` `目标检测` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: **LrGeniusAI** brings the power of modern Large Language Models (LLMs) directly into Adobe Lightroom Classic. It an
-> L26: - **🏠 Built-In Local AI (no external app):** The backend runs vision models itself, using whichever engine suits th
-> L27: - **☁️ Local & Cloud Models:** Also supports local AI models via **Ollama** and **LM Studio** (found automatically)
+> L24: - **🦋 Species Identification (on-device):** Identify animals, plants and fungi down to the species with **BioCLIP 2
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8bb82b62aff8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3819e151196e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
 
-**在 Mac Studio 上用本地 LLM 驱动 DaVinci Resolve 后期工作站的脚本套件**
+**本地 LLM 驱动 DaVinci Resolve 剪辑的工作站安装与启动脚本**
 
-提供一套安装与启动脚本，把本地 LLM 引擎（Splash）、OpenCode 代理、三个 Resolve MCP 服务器、无头 Blender 渲染管线和实时监控面板组装在一台 Apple Silicon 机器上，实现无人值守的时间线读取、剪辑、渲染与校验（ffprobe 回读）。面向具备 DaVinci Resolve Studio 许可、能承受数十 GB 模型下载的本地化后期制作用户。限制：Resolve 21.1 起外部脚本需要 Studio 版；首个启动需下载模型且建议外接 SSD 作前缀缓存。
+一套在 Apple Silicon Mac 上部署后期制作工作站的脚本集合：本地 LLM 引擎经 OpenCode agent 通过三个 Resolve MCP 服务器操作 DaVinci Resolve Studio，另有 Blender 无头渲染字幕/标题、实时仪表盘观测、可选 Brave Search 联网检索与安全层。README 给出 install.sh 与 start.sh 两条命令完成安装与启动，列出内存、Resolve Studio 版本、Homebrew/Python/Node 等前置条件。依赖 Resolve Studio 21.1+（外部脚本功能），免费版路径受限。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- install.sh 一键装配 OpenCode + 三个 Resolve MCP + 本地引擎
-- start.sh/stop.sh 启动器，支持 --Qwen4 备用模型与 --no-metrics 参数
-- 三路 MCP 合计 74 个工具，含 dry-run/confirm-token/自动归档护栏
-- 可选 Blender 无头标题管线与本地图像生成（Draw Things）
+- 三个 Resolve MCP 服务器合计 74 个工具，含 dry-run/confirm-token 防护
+- 本地模型与 agent 全程不出机，编辑路径无需 API key
+- 每次渲染经 ffprobe 探针校验帧数/编码/时长
+- 可选视觉模块：YuNet/SFace 人脸检测与 MediaPipe 关键点
 
 ## 适用场景
 
-- 让本地代理读取时间线并代为执行剪辑与渲染任务
-- 在没有云端与 API key 的环境下搭建后期制作工作站
-- 为渲染结果做 ffprobe 自动校验与 Blender 标题生成
+- 在本地 Mac 上让 agent 读取时间线并执行剪辑、标记、渲染
+- Blender 无头生成 3D 标题并导入 Resolve
+- 本地 whisper 转录并写入字幕轨
+- 用仪表盘与 macmon 观测本地引擎内存与缓存状态
 
 ## 场景标签
 
- · 领域:音视频制作/本地 AI 工作流
+`语音识别` `人脸识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L11: A complete, scripted post-production workstation: **OpenCode driven by a
-> L29: |**Splash 1.9.2** (incoai/tap, brew)|Local LLM engine — daily default **Muse Glimmer 1.5 30B INT4-Q4_K** (since 202
-> L31: |**Community `davinci-resolve` MCP** (samuelgursky/davinci-resolve-mcp, pinned 11.16.0)|The hands: 37 action-dispat
+> L29: |**Splash 1.9.3** (incoai/tap, brew)|Local LLM engine — daily default (trial from 2026-12-30) **Mistral 5 Nano UD-Q
+> L31: |**Community `davinci-resolve` MCP** (samuelgursky/davinci-resolve-mcp, pinned 11.19.0)|The hands: 37 action-dispat
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1e6ac964d8f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 low · 依据 README sha `547c90654629` · [字段定义](../../DATASET.md)*

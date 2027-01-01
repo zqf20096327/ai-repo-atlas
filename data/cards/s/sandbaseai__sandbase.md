@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sandbaseai/sandbase) · [官网](https://www.sandbase.ai) · 组织维护 · 中文 README
 
-**给开发者提供 4500+ 模型与数据 API 的聚合目录、SDK 与 Agent 运行环境**
+**一个 API key 接入 8,568 模型与数据 API，构建个人 agent**
 
-本仓库包含 SandBase 平台的 Python/TypeScript/Go SDK、示例与每日更新的 API 目录快照，收录 850+ AI 模型与 3700+ 数据 API（社媒、搜索/SEO、电商、金融等 350+ 平台）。所有能力通过统一 `POST /v1/run` 调用，端点与 OpenAI SDK 兼容，同时接受 Anthropic 与 Gemini 请求格式；Agent 遵循 OpenAI Agents API，自带沙箱（兼容 E2B SDK）与 discover/inspect/run 工具。沙箱、Agent 与每日 100 次数据 API 调用免费，其余按目录中的结构化价格表计费。
+SandBase 提供统一 API key 的模型与数据 API 聚合目录（890 个 AI 模型、7,678 个数据 API，来自 1,074 个平台），每日刷新目录快照并提供 Python/TypeScript/Go 三种 SDK。用户可创建在独立沙箱中运行的 agent，agent 默认自带 discover/inspect/run 工具，可检索目录并自行调用模型与 API；agent 遵循 OpenAI Agents API，沙箱兼容 E2B SDK。沙箱、agent 与每日 100 次数据 API 调用免费，其余按量付费。也支持 CLI/MCP 接入编码客户端，或经 new-api/one-api/LiteLLM 网关中转。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 4,500+ 模型与数据 API 统一 `POST /v1/run` 调用，目录每日刷新并记录价格历史
-- Python/TypeScript/Go 三语言无依赖 SDK，附 OpenAPI 3.1 规范与四种语言示例
-- Agent 遵循 OpenAI Agents API，默认带 discover/inspect/run 工具并在兼容 E2B SDK 的沙箱中运行
-- 沙箱、Agent 与每日 100 次数据 API 调用免费，价格表按参数预计算
+- 单一 API key 覆盖 890 个 AI 模型与 7,678 个数据 API，目录每日刷新
+- 一次调用创建个人 agent：独立沙箱 + 自动发现与调用工具，遵循 OpenAI Agents API
+- 沙箱兼容官方 E2B SDK；Anthropic Messages 与 Gemini 格式端点均可调用
+- 提供 Python/TypeScript/Go SDK 与离线目录检索示例（无需 API key）
 
 ## 适用场景
 
-- 为个人 Agent 一键接入 4500+ 模型与数据 API
-- 在自己的应用中用同一个 key 直接调用模型、搜索或社媒数据接口
-- 用 new-api/one-api/LiteLLM 做网关中转时读取导出的价格文件
-- 离线浏览与检索目录快照、比较不同定价档位的请求成本
+- 在应用中通过统一接口调用 LLM、图像/视频/音频模型与各平台数据 API
+- 让 agent 自动检索 API 目录、检查价格与 schema 并代为调用获取结果
+- 在 Claude Code、Codex、Cursor 等客户端中通过 CLI/MCP 接入
+- 离线浏览目录快照比较模型价格与参数后再决定调用
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L32: This repository contains SDKs, examples and the daily catalog snapshot. Use the CLI repository to install and conne
-> L61: Create an agent, give it a job, get the answer. Every agent can find and call any of the 4,500+ models and APIs on 
-> L233: **Is SandBase OpenAI-compatible?** Yes. Chat Completions, Responses and the Agents API work with the official Open
+> L11:  SandBase brings AI models, data APIs and sandboxes together under one API key.
+> L99: Create an agent, give it a job, get the answer. Each agent works in its own sandbox, searches the catalog of 8,568 
+> L123: Keep the conversation going with `sb.send(reply["session_id"], "...")`. When the agent is ready, deploy it as an H
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `374f7d9546e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `10c5dfa51c3e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 73 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yyydsz/doubao2api) · 个人维护 · 中文 README
 
-**把豆包工作模式封装为 OpenAI 兼容 API 的号池网关**
+**豆包工作模式转 OpenAI/Anthropic 兼容 API 的网关+号池面板**
 
-Go 单二进制网关，将豆包客户端「工作模式」的 /chat/completion 协议转换为 OpenAI 与 Anthropic 兼容接口，内置多账号 Cookie 号池（会话粘性、限流冷却、鉴权失败停用）、密钥分发与用量统计、每日自动签到与额度监控。另附 FastAPI 管理面板（8 个页签：账号/密钥/日志/测试台等）与内置 MCP Server（Bash/Read/Write/List 工具）。网关可从预编译包或源码获得；面板需 Python 3.10+；仅支持文本对话，Anthropic 路径暂不含 tool_use。
+Go 单二进制网关将豆包客户端「工作模式」协议封装为 OpenAI Chat、OpenAI Responses 与 Anthropic Messages 三种兼容接口，配合 FastAPI 管理面板实现账号 Cookie 导入、优先级号池调度、限流冷却、额度感知换号、每日签到与密钥用量统计。支持流式 SSE、看图、工具调用桥接、内置 MCP Server 及 23 个上游模型的思考强度后缀控制。使用需自备豆包账号 Cookie，面板默认绑定 127.0.0.1。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Go 单二进制网关，将豆包客户端「工作模式」的 /chat/completion
 
 ## 能力要点
 
-- OpenAI 与 Anthropic Messages 兼容接口（流式/非流式）
-- 多账号号池调度：会话粘性、限流冷却、密钥级用量统计
-- 内置 Streamable HTTP MCP Server（Bash/Read/Write/List）
-- FastAPI 管理面板含账号管理、签到记录与对话测试台
+- 三协议统一适配（OpenAI Chat / Responses / Anthropic Messages）
+- 优先级号池：会话粘性、限流冷却、额度用完自动换号、独立代理
+- 工具调用桥接含流式畸形 JSON 多层修复，内置 MCP Server
+- 面板支持账号管理、模型同步、请求日志与对话测试台
 
 ## 适用场景
 
-- 让只支持 OpenAI API 的客户端接入豆包工作模式
-- 多账号轮询与额度监控管理
-- 把豆包接入 Cursor/Claude Desktop 等 MCP 客户端
+- 让 Claude Code / Codex CLI 等客户端通过 OpenAI 兼容接口调用豆包工作模式模型
+- 管理多个豆包账号做负载与额度调度
+- 为团队签发独立 API Key 并统计各密钥用量
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Go 单二进制网关，将豆包客户端「工作模式」的 /chat/completion
 
 ## 证据(README 行号)
 
-> L3: **将豆包客户端「工作模式」的 `/chat/completion` 协议封装为 OpenAI & Anthropic 兼容网关**
-> L18: - **OpenAI 兼容接口**：`/v1/chat/completions`（流式 + 非流式，完整输出首帧 `role: assistant`、`model`、`system_fingerprint` 及 `stream_o
-> L24: - **智能号池调度**：Cookie 账号池、会话粘性（Sticky TTL）、限流/过载自动冷却、鉴权失败自动停用、大请求滑动窗口预算，重启自动加载 `accounts.json`。
+> L3: **将豆包客户端「工作模式」的 `/chat/completion` 协议封装为 OpenAI Chat / Responses & Anthropic 兼容网关**
+> L60:     Clients["客户端 (OpenAI / Codex CLI / Claude Code / Cherry Studio)"] -->|"/v1/chat/completions · /v1/responses · /
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `144693b1a6fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `c1d78dc4eb20` · [字段定义](../../DATASET.md)*

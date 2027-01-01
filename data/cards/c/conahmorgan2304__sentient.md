@@ -2,15 +2,15 @@
 
 ⭐ 63 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/conahmorgan2304/sentient) · 个人维护
 
-**为 Home Assistant 提供跨语音助手共享记忆与家庭规则的组件**
+**给 Home Assistant 全屋语音助手加上共享记忆与家庭规则的 AI 大脑**
 
-作为 Home Assistant 自定义组件运行，为家中所有语音助手与自动化提供单一的共享记忆、房屋规则与统一播报通道。简单指令（开关设备、调节音量）以规则直接执行、不调用 AI；复杂问题交给 Home Assistant 已有的对话 agent，并在回复前核验工具是否真的执行。记忆按事实/偏好/例程/纠正分类，可编辑与遗忘。多数扩展功能默认关闭，由用户逐项开启。
+作为 Home Assistant 的自定义集成（HACS 安装），为家中所有语音助手与自动化提供单一共享的'家庭大脑'：跨房间的记忆存储（事实/偏好/惯例/纠正分类管理）、按人所在位置与时段调度的广播、提醒/监视/后续跟进、简报、设备历史记录与文档问答。关键机制是简单指令不调用 AI 直接执行、回答前自检工具实际结果、标注设备先询问再动作；大量功能默认关闭需手动开启，复用 Home Assistant 已有的 AI 而无需额外账号或 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 一个共享大脑供所有语音助手与自动化使用，复用 Home Assistant 已有 AI，无需额外账号或 API key
-- 回复前自检：比对 AI 回答与实际发生的设备动作
-- 记忆分类存储（事实/偏好/人物/例程/纠正），支持钉选、搜索、编辑与遗忘
-- 统一播报通道管理房间定位、安静时段、音量与防重复
+- 所有语音助手共享一份记忆与家庭规则，记忆可读取、搜索、编辑、固定或遗忘
+- 回答前自检：未实际执行的工具动作不会被报为'Done'，无响应设备如实报告
+- 简单指令（开关灯、音量等）即时执行，不调用 AI
+- 标注设备动作前先询问，Never touch 列表完全排除
 
 ## 适用场景
 
-- 在多个房间的语音助手间共享记忆与上下文继续对话
-- 让提醒播报到有人所在的房间并避开安静时段
-- 用自然句子添加房屋规则并让 AI 在操作特定设备前先询问
+- 全屋多个语音助手共用同一份家庭记忆与规则
+- 让广播只出现在有人所在的房间并遵守安静时段
+- 用自然语言查询家中设备历史和说明书文档
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`语音 Agent` `文档问答` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **The household brain for Home Assistant: it remembers, speaks in the right room, notices what's going on and learns
 > L7: There is one brain, shared by every voice assistant and automation in the house. It uses the AI you already have in 
 > L21: Sentient works inside Home Assistant's own voice assistants. Tick it for a conversation agent and that agent gets t
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d21689e7fa25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1adcebea4d10` · [字段定义](../../DATASET.md)*

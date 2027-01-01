@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/berkaygediz/SolidWriting) · 个人维护
 
-**跨平台 DOCX/ODT/RTF/Markdown 文字处理器，支持 PDF 导出**
+**面向个人用户的跨平台 DOCX/ODT/RTF 等格式文字处理器**
 
-基于 Python 与 PySide6 的桌面与移动端文字处理器，覆盖 DOCX/DOCM、ODT/OTT/FODT、RTF、Markdown 与 HTML 的导入导出及 PDF 输出，采用自称实际上不限页数的文档模型以控制内存占用。功能包含 30 个内置模板、7 种主题、13 种界面语言、命令面板、可恢复自动保存、打印预览，以及 MCP 工具集成；桌面与 Android 通过原生打包共用同一编辑模型。从源码安装，依赖 uv 管理环境。
+基于 Python 与 PySide6 构建的桌面及移动端文字处理器，支持 DOCX（含样式、表格、图片、图表、公式、修订追踪）、ODT/OTT/FODT、DOC/DOCM、RTF、Markdown、HTML 的导入导出及 PDF 导出。提供 30 个起始模板、15 种界面语言、七种工作区主题、邮件合并、无障碍检查、自动恢复保存等功能，桌面、Android 与 Web/PWA 共用同一编辑模型。源码方式安装，依赖 Python 3.14+ 与 sibling 目录下的 unified-libs 共享库。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- DOCX 原生导入导出，支持样式、表格、图片、公式与修订内容
-- ODT/RTF/HTML/Markdown/PDF 多格式导入导出
-- MCP 工具集成
-- 30 个内置模板与 13 种界面语言、命令面板
+- DOCX 原生导入导出，含样式、表格、图片、图表、公式与修订追踪
+- 桌面、Android 与 Web/PWA 使用同一编辑模型
+- 30 个内置模板、15 种界面语言、42 款捆绑开源字体
+- 支持自动恢复保存、PDF 导出与 MCP 工具集成
 
 ## 适用场景
 
-- 跨桌面与 Android 编辑 DOCX/ODT 等办公文档
-- 处理 Markdown 与 HTML 并导出为 PDF
-- 以只读模式或暗色主题打开文档查阅
+- 跨平台编辑和转换 DOCX/ODT/RTF/Markdown 文档
+- 需要带模板与邮件合并的信件、报告、发票写作
+- 导出排版文档为 PDF
 
 ## 场景标签
 
- · 领域:办公/文档工具
+ · 领域:办公/生产力工具
 
 ## 证据(README 行号)
 
 > L3: SolidWriting is a desktop and mobile word processor for DOCX, DOC, DOCM, ODT/OTT/FODT, RTF, Markdown and HTML files,
-> L16: - Recoverable autosave, print preview, PDF export, and MCP tool integration.
+> L20: - Recoverable autosave, print preview, PDF export, and MCP tool integration.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0ee64ff59880` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `4bff10c53614` · [字段定义](../../DATASET.md)*

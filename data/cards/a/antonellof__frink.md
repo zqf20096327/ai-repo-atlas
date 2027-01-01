@@ -2,9 +2,9 @@
 
 ⭐ 81 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/frink/) · 个人维护
 
-**纯 Rust 的 GGUF 推理引擎，本地运行大模型并兼容 OpenAI API**
+**纯 Rust 编写的 GGUF 本地推理引擎，供开发者运行大模型**
 
-Frink 用纯 Rust 实现加载器、内核、注意力与专家路由，从命令行或 OpenAI 兼容服务器运行 GGUF 模型，无 C/C++ 引擎底层。支持 120 种模型架构（稠密与 MoE）、K-quants/IQ/MXFP4 等量化格式，权重内存映射并保持量化。服务器提供 OpenAI/Anthropic/Responses API、工具调用、JSON schema、GBNF 输出、嵌入、重排与图像输入，含连续批处理与前缀共享。提供推测解码、量化/切分/基准等工具，并可作为 Rust 库（frink-inference）嵌入。安装脚本目前只覆盖 macOS arm64 与 Linux x86_64。
+以 Rust 实现加载器、内核、注意力与专家路由的 GGUF 推理引擎，覆盖 CPU、Apple Metal 与 CUDA 后端，不依赖 C/C++ 引擎。支持 120 种稠密与 MoE 架构、多种量化格式，提供 CLI 与兼容 OpenAI/Anthropic/Responses API 的服务器，含投机解码、连续批处理、前缀共享及 download/quantize/imatrix 等工具子命令。命令与参数与 llama.cpp 一致，并以逐 logit 对比校验一致性。预装二进制覆盖 macOS arm64 与 Linux x86_64，其他后端需自行编译。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Frink 用纯 Rust 实现加载器、内核、注意力与专家路由，从命�
 
 ## 能力要点
 
-- 纯 Rust 实现，无 C/C++ 引擎底层，命令与 llama.cpp 一致
-- 120 种架构支持 logit 对比验证，稠密与 MoE
-- 服务器提供 OpenAI/Anthropic/Responses API 与工具调用、结构化输出
-- 推测解码：draft 模型、MTP 头或无第二模型的 n-gram 草稿
+- 120 种稠密与 MoE 架构，逐 logit 与参考实现对比验证
+- 服务器提供 OpenAI/Anthropic/Responses API、工具调用、JSON schema、GBNF、嵌入与重排序
+- 投机解码：draft 模型、MTP 头或无第二模型的 n-gram 方案
+- 提供 frink-inference Rust 库供程序嵌入
 
 ## 适用场景
 
-- 在本地 CPU/Metal/CUDA 机器上运行 GGUF 模型推理
-- 起一个 OpenAI 兼容的本地推理服务器供编码 agent 接入
-- 对模型做量化、imatrix、切分与基准测试
-- 在 Rust 程序中嵌入流式文本生成能力
+- 在 Mac（Metal）或本地 CPU/CUDA 机器上运行 GGUF 模型
+- 部署 OpenAI 兼容的本地推理服务器供编码 agent 接入
+- 量化模型并检查与参考实现的输出一致性
 
 ## 场景标签
 
-`推理引擎` `模型量化` `模型评测` · 领域:评测与运维
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: **A GGUF inference engine in pure Rust, for CPU, Apple Metal and CUDA.**
 > L21: Frink runs GGUF language models from the command line or behind an
+> L24: Commands and flags are the same as in llama.cpp, the reference it is
+> L32: - **Server.** OpenAI, Anthropic and Responses APIs, tool calls, JSON
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bbc964a75433` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `792dca33e25b` · [字段定义](../../DATASET.md)*

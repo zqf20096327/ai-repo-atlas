@@ -2,9 +2,9 @@
 
 ⭐ 61 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mandarwagh9/MachineAuth) · [官网](https://machineauth.vercel.app/) · 个人维护
 
-**为 AI agent 提供访问 API 的认证与权限基础设施**
+**为 AI agent 提供 API 访问认证与权限基础设施**
 
-MachineAuth 是面向 AI agent 的认证与权限基础设施，提供 OAuth 2.0 Client Credentials 流程、RS256 JWT 签发、令牌内省/撤销/刷新、JWKS 公钥发现等机器间认证能力。围绕 agent 提供全生命周期管理：CRUD、凭据轮换、细粒度 scope、使用量跟踪与自服务端点；支持组织/团队多租户隔离、机构级 API key、带重试与投递跟踪的 webhook。附 React 管理面板，默认 JSON 文件存储免数据库，生产可切换 PostgreSQL，另提供 TypeScript 与 Python SDK。
+以 Go 编写的认证与权限基础设施服务，参照 OAuth 2.0 客户端凭证模式为 AI agent 签发短期 RS256 JWT，替代共享长期 API key。提供 agent 的增删改查与凭证轮换、按 agent 的用量统计与审计日志、组织/团队多租户隔离、带重试与投递追踪的 webhook，以及 React 编写的管理后台。开发模式用 JSON 文件零数据库运行，生产环境可切换 PostgreSQL。附 TypeScript 与 Python SDK。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ MachineAuth 是面向 AI agent 的认证与权限基础设施，提供 OAuth 2.0
 
 ## 能力要点
 
-- OAuth 2.0 Client Credentials 与 RS256 JWT 令牌签发、内省、撤销、刷新
-- agent 全生命周期管理：凭据轮换、scope 控制、使用量跟踪、自服务端点
-- 组织/团队多租户隔离与机构级 API key 管理
-- 内置 webhook 通知系统与 React 管理面板
+- OAuth 2.0 Client Credentials 流程与 RS256 JWT 签发，支持 RFC 7662 内省与 RFC 7009 撤销
+- agent 生命周期管理与零停机凭证轮换，按 agent 记录用量与审计日志
+- 组织/团队多租户隔离，JWT 声明包含 org_id/team_id
+- 零数据库模式（JSON 文件存储）与 Postgres 生产配置，附管理后台与 TS/Python SDK
 
 ## 适用场景
 
-- 为调外部 API 的 AI agent 签发短期令牌替代长期 API key
-- 按组织/团队隔离管理大量 agent 的权限与凭据
-- 通过 webhook 跟踪 agent 的令牌与账号事件
-- 在管理面板查看 agent 使用统计与审计日志
+- 为调用外部 API 的 AI agent 签发短期凭证，避免暴露长期 API key
+- 按组织与团队隔离管理多个 agent 的访问范围
+- 通过审计日志与用量统计追踪 agent 的 API 访问活动
 
 ## 场景标签
 
- · 领域:AI 基础设施/认证授权
+ · 领域:AI 基础设施/认证与权限
 
 ## 证据(README 行号)
 
 > L29: MachineAuth provides **authentication and permission infrastructure** that allows AI agents to securely access APIs
+> L31: **MachineAuth is OAuth for AI agents.**
 > L35: MachineAuth solves this. We provide secure identity, permission, and access control for AI agents — allowing them t
-> L70: - **OAuth 2.0 Client Credentials** — Industry-standard M2M authentication flow
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b48bdec1df5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `92b84c6cd6ec` · [字段定义](../../DATASET.md)*

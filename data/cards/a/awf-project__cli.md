@@ -2,9 +2,9 @@
 
 ⭐ 50 · Go · EUPL-1.2 · 推送 2026-12-31 · [GitHub](https://github.com/awf-project/cli) · [官网](https://docs.awf-project.ai/cli) · 组织维护
 
-**用 YAML 状态机编排 AI agent 工作流的 Go CLI**
+**编排 AI agent 与传统自动化任务的 Go CLI 工作流框架**
 
-以 Go 编写的 CLI 工具，将 AI agent 调用编排为 YAML 定义的状态机工作流，支持基于退出码、命令输出或表达式的条件转移。可通过 CLI 工具（Claude、Codex、Gemini、GitHub Copilot、Mistral Vibe、OpenCode）或 HTTP（OpenAI 兼容 API、Ollama、vLLM、Groq）调用 agent，提供会话恢复、token 追踪、MCP 代理审计、gRPC 插件系统、OpenTelemetry 追踪、JSONL 审计日志与 TUI 面板。README 含安全免责声明：工作流直接执行 shell 命令且默认无沙箱，不应运行来自不受信来源的 YAML。安装支持安装脚本、go install 与源码构建。
+AWF 是一个用 Go 编写的 CLI 工具，通过 YAML 配置的工作流以状态机方式编排 AI agent 与传统自动化步骤，支持按退出码、命令输出或表达式进行条件转移、并行执行、循环、子工作流、重试与超时控制。Agent 步骤可通过 CLI 工具（Claude、Codex、Gemini、GitHub Copilot、Mistral Vibe、OpenCode）或 HTTP（OpenAI 兼容 API，含 Ollama、vLLM、Groq）调用，并提供 token 跟踪、MCP 代理审计、OTel 分布式追踪、JSONL 审计日志、gRPC 插件系统、TUI 与 HTTP REST API 服务。安装提供脚本、go install 与源码构建三种方式。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- YAML 状态机工作流：条件转移、并行、循环、子工作流、重试与超时
-- 多 agent 接入：CLI 工具与 OpenAI 兼容 HTTP 双通道，带 prompt 模板与 token 追踪
-- MCP 代理拦截并审计 agent 工具调用，含 OTel span 与结构化日志
-- gRPC 插件系统、GitHub Releases 分发的 workflow packs、JSONL 审计与交换记录
+- YAML 状态机工作流：条件转移、并行、循环、子工作流、重试退避
+- 多 provider 接入：CLI agent 工具与 OpenAI 兼容 HTTP 端点（Ollama/vLLM/Groq）
+- MCP 代理拦截审计 agent 工具调用，OTel 追踪与 JSONL 审计日志
+- gRPC 插件系统、Workflow Packs 分发、TUI 与 REST API 服务
 
 ## 适用场景
 
-- 把多步 AI agent 任务定义成可复现、可审计的工作流
-- 统一编排多个 agent CLI 工具与自建模型服务
-- 需要对 agent 工具调用做拦截审计与分布式追踪的自动化流水线
-- 在 Zed 等 ACP 兼容编辑器中以 agent 形式调用工作流
+- 将多步 AI agent 调用编排为可复现、可审计的自动化流程
+- 在团队内以 YAML 模板与 Workflow Packs 共享标准化工作流
+- 通过 OpenTelemetry 与审计日志监控 agent 工作流执行
+- 通过 ACP 将工作流暴露为编辑器可用的 agent 服务
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2c94bf6bc341` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `14408ce7e9d1` · [字段定义](../../DATASET.md)*

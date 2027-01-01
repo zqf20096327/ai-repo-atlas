@@ -2,9 +2,9 @@
 
 ⭐ 64 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Fangyuan025/Chaty) · [官网](https://chaty.ca) · 个人维护 · 中文 README
 
-**本地运行开源模型的桌面应用：聊天、编码、图像、音乐、文档问答**
+**本地开源模型桌面应用：聊天、编程Agent、图像音乐生成全在一个窗口**
 
-Chaty 是一个隐私优先的桌面应用，把磁盘上的开源模型投入实际使用，集成六类功能：聊天、面向小模型设计的编码 agent、文生图、文生音乐、基于本地文档的问答与语音对话。模型完全本地运行，无需账户、云服务或 API key；后端在 llama.cpp（Metal/Vulkan）上跑 GGUF，Apple Silicon 上原生支持 MLX，图像走 stable-diffusion.cpp，音乐走 audio.cpp，均在独立 helper 进程中运行。针对小模型的工具调用格式、编辑校验与缓存复用做了专门处理。提供 macOS、Windows、Linux 下载。
+一款运行在 macOS/Windows/Linux 的桌面应用，把磁盘上的开源模型组织进六个功能：聊天、编码 Agent、图像工作室、音乐工作室、本地文档问答与语音对话。模型经 llama.cpp（GGUF，Metal/Vulkan）或 Apple Silicon 上的 MLX 运行，图像走 stable-diffusion.cpp，音乐走 audio.cpp，内置模型商店可搜索 Hugging Face。编码 Agent 针对小模型的工具调用格式、编辑校验与缓存复用做了适配。无账号、无云、无遥测，MIT 许可，提供 Release 安装包。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Chaty 是一个隐私优先的桌面应用，把磁盘上的开源模型投入�
 
 ## 能力要点
 
-- 一个应用集成聊天、编码 agent、图像与音乐工作室、文档问答、语音
-- GGUF 走 llama.cpp（Metal/Vulkan），Apple Silicon 原生 MLX
-- 编码 agent 按模型训练格式处理工具调用，编辑边写边校验，五档权限模式
-- MCP 服务器扩展、Markdown 技能、应用内 Hugging Face 模型搜索与下载
+- 六个功能共用同一批本地模型：聊天、编码 Agent、图像、音乐、文档问答、语音
+- GGUF 走 llama.cpp（Metal/Vulkan），Apple Silicon 上原生支持 MLX
+- 编码 Agent 按各模型训练时的格式处理工具调用，编辑边写边校验
+- MCP 服务器、Markdown 技能与浏览器驱动等可扩展工具
 
 ## 适用场景
 
-- 在笔记本上离线跑本地模型聊天和写代码
-- 用本地模型生成图片和音乐
-- 对本地 PDF/Word/幻灯片做检索问答并引用出处
-- 免提语音对话（英语或中文）
+- 在笔记本上离线运行开源模型聊天和写代码
+- 本地生成图片和音乐并管理自己的模型文件
+- 用本地模型索引和检索自己的 PDF/文档并引用出处
+- 免开服务器、无 API key 地搭建语音对话
 
 ## 场景标签
 
-`聊天机器人` `编码 Agent` `图像生成` `文档问答` · 领域:编码与开发
+`编码 Agent` `图像生成` `文档问答` `语音 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: Chat, a coding agent, image and music studios, answers from your own documents, and a voice to talk to —
-> L10: on open models running entirely on your own Mac or PC. No account, no cloud, no telemetry.
-> L27: - **One app, six jobs.** Chat, a coding agent, an image studio, a music studio, answers from your own documents, an
+> L19:  macOS (Apple Silicon) · Windows 10/11 · Linux (AppImage) — GGUF on llama.cpp, MLX natively on Apple Silicon, text-
+> L29: - **GGUF and MLX, both native.** llama.cpp on Metal or Vulkan on every platform, MLX on Apple Silicon, and a model 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `0891ccf26b85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `625429634ca9` · [字段定义](../../DATASET.md)*

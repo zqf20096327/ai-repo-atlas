@@ -1,10 +1,10 @@
 # goodmai/basalt
 
-⭐ 56 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/goodmai/basalt) · [官网](https://bas-alt.vercel.app) · 个人维护
+⭐ 56 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/goodmai/basalt) · [官网](https://bas-alt.vercel.app) · 组织维护
 
-**把 Mac 变成本地 LLM 服务器的纯 Swift 推理服务**
+**把 Mac 变成本地 LLM 服务器的 Swift 推理服务端**
 
-面向 Apple Silicon 的本地推理服务器：单个 Swift 二进制同时提供 OpenAI API、Anthropic API 与 MCP 三种接口，运行 Qwen、Gemma、DeepSeek、Llama、gpt-oss 等开源权重模型，基于 MLX/Metal，运行时无 Python。除推理外还提供量化、LoRA/PV-MACaQ 训练、多模型 compose 编排、Model X-Ray 权重观测工具与原生 macOS 应用，并带 86 种离线安全审计方法。模型检查点从 Hugging Face 或 ModelScope 获取，Anthropic 闭源模型不在其内。
+面向 Apple Silicon 的本地推理服务端：单个 Swift 6.4 二进制同时提供 OpenAI API、Anthropic API 与 MCP 三种接口，使 Claude Code 等编码代理可直接连接本地模型。除推理外还包含量化、LoRA 训练、多模型 compose 编排、模型 X-Ray 观测工具与原生 macOS 应用，运行时不依赖 Python，默认不使用云端。模型权重从 Hugging Face 或 ModelScope 获取。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个 Swift 二进制同时讲 OpenAI API、Anthropic API 与 MCP
-- 基于 MLX/Metal 在 Apple Silicon 上运行，运行时无 Python、无云端依赖
-- 内置量化、LoRA/PV-MACaQ 训练与多模型 compose 编排
-- 86 种离线安全/对齐/可解释性审计方法（basalt bench report --audit）
+- 单二进制同时提供 OpenAI API、Anthropic API 与 MCP 三种接口
+- 支持量化与 LoRA/PV-MACaQ 训练及多模型 compose 编排
+- 运行时无 Python 依赖，默认本地运行不调用云端
+- 支持加载 mlx-community 及 goodmai 发布的 LLM/VLM 权重
 
 ## 适用场景
 
-- 在 Mac 上起一个兼容 OpenAI/Anthropic 客户端的本地推理服务
-- 让 Claude Code 等编码 agent 直连本地模型
-- 对本地模型做量化与 LoRA 微调
-- 对模型做离线安全与行为审计
+- 在 Mac 上本地部署开放权重模型并通过 OpenAI 兼容接口调用
+- 把 Claude Code 等编码代理指向本地模型运行
+- 同时运行多个模型并统一编排配置
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: > Serve, train, quantize, compose and dissect open LLMs, VLMs, image/video/music DiTs, segmentation, neural TTS, ASR
-> L52: **Five things in one repo:** a local inference server speaking OpenAI/Anthropic/MCP, universal any-to-any quantizat
-> L49:  Open models basalt runs: Qwen, Gemma, Ornith, gpt-oss, DeepSeek, Llama
+> L58: **Five things in one repo:** a local inference server speaking OpenAI/Anthropic/MCP, universal any-to-any quantizat
+> L67: |Connect an application or coding agent|REST API for OpenAI and Anthropic clients, integrations for MCP over standa
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d7dcd4d9cdbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3156b7b7c13d` · [字段定义](../../DATASET.md)*

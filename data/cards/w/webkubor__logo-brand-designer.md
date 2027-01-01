@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/webkubor/logo-brand-designer) · [官网](https://webkubor.github.io/logo-brand-designer/) · 个人维护 · 中文 README
 
-**给 Codex、Claude Code 等 AI 助手的 Logo 设计技能**
+**给 AI 助手的 Logo 设计技能：评审流程化交付 SVG 图标**
 
-将品牌标识设计流程固化为 Agent Skill：先做「一个想法/换名测试/记忆点」三问与黑白剪影评审，再比较配色依据、深浅底与小尺寸（16px/32px）表现，最后交付可复现的透明底 SVG、颜色规范与实装截图。发布为 .skill 文件可导入 AI 助手技能目录，附带 Python CLI 支持本地评审与托管工作台（MUSE AV 账号登录、批量任务、阶段提交）。CLI 与离线评审工具需要 Python 3.9+。
+把品牌设计流程固化为 Agent Skill，供 Codex、Claude Code 等 AI 助手加载：按四阶段推进——黑白轮廓探索、配色与小尺寸核对、质感与风格确认、定稿实装，最终交付透明底 1:1 SVG、颜色规范与实装截图。配套 Python CLI（需 Python 3.9+）支持本地评审页与托管工作台（MUSE AV 账号与凭据），可批量发起、接续任务并提交候选。MIT 许可证，案例标识权利归各产品所有者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 四阶段评审流程：轮廓、配色、质感风格、定稿实装
-- 交付透明底 SVG、颜色规范与真实使用截图
-- 托管工作台支持批量任务、阶段提交与进度记录
-- 提供 install.sh 安装脚本与 Python CLI
+- 三问与黑白剪影评审、深浅底与 16px/32px 小尺寸核对的设计流程
+- 交付可复现的透明底 SVG 与实装截图
+- CLI 支持本地 serve 评审与托管工作台（--hosted）两种模式
+- 提供 .skill 包导入或 git clone 源码两种安装方式
 
 ## 适用场景
 
-- 让 AI 助手为项目按专业流程设计 Logo
-- 多人协作下用工作台发起批量标识设计任务
-- 对已有标识做深浅底与小尺寸表现核查
+- 让 AI 助手按评审流程给项目设计品牌 Logo
+- 批量发起多个项目的标识设计任务并跟踪进度
+- 在浏览器中分阶段确认候选形态、配色与质感
 
 ## 场景标签
 
- · 领域:设计/开发工具
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5:  给 Codex、Claude Code 等 AI 助手的开源品牌标识设计技能：从黑白轮廓、配色评审到透明底 1:1 SVG 与应用图标。
-> L45: 直接让 AI 生成项目 Logo，通常会得到渐变圆角方底板、星芒圆环这类通用图形，或是换台机器就走样的系统字体字标。`logo-brand-designer` 把专业品牌设计流程固化为可执行的 Agent Skill：先过「一个想
+> L43: 直接让 AI 生成项目 Logo，通常会得到渐变圆角方底板、星芒圆环这类通用图形，或是换台机器就走样的系统字体字标。`logo-brand-designer` 把专业品牌设计流程固化为可执行的 Agent Skill：先过「一个想
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `f5e3803e6b3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `91fe0bed3adc` · [字段定义](../../DATASET.md)*

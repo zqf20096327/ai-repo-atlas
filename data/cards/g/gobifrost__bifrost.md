@@ -2,9 +2,9 @@
 
 ⭐ 78 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/gobifrost/bifrost) · [官网](https://gobifrost.com) · 个人维护
 
-**面向 Integration Services 的多租户自动化平台**
+**面向 MSP/集成服务的多租户自动化开发平台**
 
-开源自动化平台，定位 Integration Services 行业：保留 RPA 式的管理抽象层（OAuth 流程、监控、配置、密钥管理），同时用 Python 全语言能力编写工作流，去除传统 RPA 的语法限制。核心机制包括多租户数据隔离、自动 OAuth 刷新、Fernet 加密密钥、动态表单、Git 版本控制与热重载，支持 Docker Compose 自托管，提供 Rewst 迁移插件。面向 MSP 背景从业者与希望构建自动化业务的开发者。
+用 Python 编写工作流的开源自动化平台，保留 RPA 类工具的管理层抽象（OAuth 刷新、监控、配置、密钥加密存储），同时以完整编程语言能力替代其语法限制；核心架构为多租户，含组织级数据隔离、动态表单、可复用集成模块（NinjaOne/HaloPSA/Pax8/Microsoft CSP）。技术栈为 FastAPI + PostgreSQL + Redis + React，Docker Compose 一键启动，支持热重载、Git 版本管理与 Sigstore 签名验证；附带从 Rewst 迁移定义的插件。面向 MSP 从业者与集成服务供应商。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多租户架构，按组织隔离数据与配置
-- Python 编写工作流，OAuth/密钥/监控由平台抽象
-- Docker Compose 自托管，含 React 客户端与 FastAPI 后端
-- 提供 bifrost:rewst-migration 迁移插件
+- 多租户架构：组织级数据隔离与全局/组织级功能作用域
+- OAuth 自动刷新、Fernet 加密密钥管理与集中连接管理
+- Python 原生工作流与热重载，Git 版本控制
+- 提供 bifrost:rewst-migration 迁移插件与 Zero Trust 权限检查
 
 ## 适用场景
 
-- 为多家客户规模化交付集成自动化服务
-- 管理多平台的 OAuth 凭证与密钥存储
-- 从 Rewst 迁移现有自动化定义
+- 为多个客户构建可复用的集成模块而无需重复部署
+- 托管企业间 SaaS 平台（PSA/Pax8/CSP）间的自动化流程
+- 自助托管一套带密钥与凭据管理的自动化平台
+- 借助 AI 编码工具以自然语言辅助编写工作流
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L18: Bifrost Integrations is an open-source automation platform designed to democratize best-in-class tooling for the em
 > L96: - **AI-Assisted Development** - Built for modern AI coding workflows
-> L99: - **Self-Hostable** - Run anywhere with Docker Compose
+> L122: - **Scheduler and Worker** - Executors that run workflows and agent runs
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `68d511a2161f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3038a58cd4fd` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 58 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
 
-**让 AI agent 驱动 Godot/Blender 从描述生成完整游戏的 harness**
+**让 AI agent 驱动 Godot/Blender 自动开发完整游戏的开源 harness**
 
-桌面端 harness：用户描述想做的游戏，AI agent 负责规划、写代码、生成模型/纹理/音乐/语音/音效，并运行、试玩、调试游戏后交付。底层引擎为 Godot 4，Unreal Engine 5.9 为可选替代（WASD 维护的 fork）；内置 56 个经过筛选的 Godot/Blender 插件，agent 按需安装并学习使用。桌面应用自动下载 Blender、MakeHuman 与所选引擎；使用内置游戏开发 AI 或接入用户已有的付费 agent。含自动 devlog、版本历史、云备份与多人游戏托管（免费玩家主机与付费专用服务器）。
+桌面应用形式的 agent harness：用户描述想做的游戏，由内置或自带的外部 agent 负责规划、写代码、生成模型/贴图/音乐/语音，并运行、试玩、调试后交付。底层使用 Godot 4（Unreal 可选），集成 Blender 3D 美术工具链，附带 56 个可由 agent 按需安装的游戏开发 add-on（地形、角色动画、物理、NPC 对话、UI、音频等）。提供版本历史、账号云备份、多人联机（玩家主机或专用服务器）与就近语音聊天。需 macOS 13+/Apple silicon 或 64 位 Windows。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单一直播流 agent 闭环：规划、编码、生成资产、试玩调试、交付
-- Godot 4 为主引擎，Unreal Engine 5.9 fork 可选
-- 56 个 Godot/Blender 插件按需自动安装，覆盖地形/角色/物理/玩法/UI/音频
-- 自动 devlog 视频生成与每回合/5 分钟粒度的版本历史与云备份
+- agent 全流程生成游戏：规划、编码、美术、音频、试玩自检
+- 内置 AI 3D 美术（Blender）与 56 个按需安装的 Godot/Blender add-on
+- 支持接入用户自有的外部 agent，也可用内置游戏开发 AI
+- 版本历史自动保存、账号云备份、多人联机与语音聊天
 
 ## 适用场景
 
-- 用自然语言让 agent 从零做出并交付一个完整游戏
-- 已有付费 AI agent 的开发者接入自己习惯的模型做游戏开发
-- 为游戏添加最多 8 人玩家主机联机或专用服务器多人模式
-- 自动生成带旁白与配乐的开发日志视频用于发布
+- 用一段描述让 agent 生成一个可玩的完整游戏
+- 给已有付费订阅的 agent 接上游戏开发工具链
+- 为生成的游戏添加最多 8 人联机与就近语音
+- 自动产出带剪辑与解说的开发日志视频
 
 ## 场景标签
 
-`编码 Agent` `图像生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  WASD Engine lets any AI agent use
+> L8:  to build complete games in a single open-source agent harness.
 > L27: Describe the game you want. Your agent plans it, writes the code, makes the models, textures, music, voices, and so
-> L53: The Desktop app downloads Blender, MakeHuman, the animation libraries, and the engine you pick, so there is nothing
+> L30:  Godot 4 The game engine under the hood. Your agent runs, play-tests, and debugs your game, which speeds up every d
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `0402f9618e64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `f019a9a754ac` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tevfik/gleann) · 个人维护
 
-**面向 AI 编码代理的本地 RAG 工作区与持久记忆框架（Go 单二进制）**
+**本地 AI 工作区与 RAG/记忆框架：为 AI 编码代理提供代码检索与跨会话记忆**
 
-Go 实现的本地 AI 工作区，为 AI 编辑器与终端用户提供代码库语义索引、AST 调用图、文档抽取与跨会话持久记忆。通过 MCP/REST/A2A 接入 Claude Code、Cursor 等编辑器，`gleann install` 可自动注册到 17+ 平台；终端侧提供 search/ask/chat 等 RAG 命令。lite 变体纯 Go 无守护进程，bitllm 变体内嵌 GGUF 嵌入与重排；FAISS 后端需源码构建，A2A 与多模态标注为实验性。
+用 Go 实现的单二进制本地工具（约 70 MB，内嵌 UI），提供代码库与文档的语义索引、RAG 问答、AST 调用图、PDF/表格提取与跨会话分层长期记忆。通过 MCP、REST、A2A 接口接入 Claude Code、Cursor 等 17+ AI 编辑器/代理平台，可自动检测本地 Ollama/GGUF 模型。lite 变体零依赖纯 Go，FAISS 后端需源码构建；多模态、Web UI、A2A 为实验性状态。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Go 实现的本地 AI 工作区，为 AI 编辑器与终端用户提供代码库
 
 ## 能力要点
 
-- 单 Go 二进制约 70 MB，含嵌入式 UI，本地运行，无需 Docker
-- MCP 服务器一键注册到 17+ AI 平台（Claude Code/Cursor/Windsurf 等）
-- Go AST + Tree-sitter 调用图与文档双向链接，支持 blast radius 分析
-- 分层长期记忆自动注入提示；增量同步仅重嵌入被改 chunk
+- 单二进制本地运行，支持 MCP/REST/A2A 接入 17+ AI 平台
+- AST 调用图与向量检索结合，支持 callers/blast radius 分析
+- 分层长期记忆自动注入提示，跨会话持久化
+- 增量 chunk 复用同步与离线零重嵌入压缩
 
 ## 适用场景
 
-- 为本地代码库建立语义与调用图索引，供 AI 编辑器通过 MCP 检索
-- 终端内对文档与代码做多索引 RAG 问答
-- 让 AI 编码助手跨会话记住架构决策与约定
+- 让 AI 编辑器通过 MCP 检索本地代码库语义与调用关系
+- 在终端直接对代码库/文档做 RAG 问答与语义搜索
+- 为 AI 编码助手维护跨会话的架构决策记忆
+- 离线/无守护进程环境下索引多语言 monorepo
 
 ## 场景标签
 
-`RAG` `Agent 记忆` `聊天机器人` · 领域:Agent 开发
+`RAG` `Agent 记忆` `文档解析` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **High-performance local AI workspace, codebase intelligence, and persistent cross-session memory for AI coding agen
-> L95: ### 🤖 1. Supercharge Your AI Agent / Editor (MCP & A2A)
+> L97: - **1-Click Setup**: Run `gleann install` to automatically register the Model Context Protocol (MCP) server across 
 > L194: gleann mcp                     # Launch stdio MCP server
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `65fa9220f9fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `52139dba3bc7` · [字段定义](../../DATASET.md)*

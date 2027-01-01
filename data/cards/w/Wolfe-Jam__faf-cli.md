@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Wolfe-Jam/faf-cli) · [官网](https://faf.one) · 个人维护
 
-**从仓库真实技术栈为 AI 编码 agent 生成上下文文件的 CLI**
+**为 AI 编码 agent 生成统一上下文文件的 CLI 工具**
 
-faf-cli 从仓库实际声明的技术栈检测并填充 IANA 注册的 project.faf 文件，再由 export/sync 命令生成 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 及 Copilot 指令文件。带 AI 就绪度评分（0–100%，Trophy 100% 机制）、语义 diff、pre-commit 防回归钩子、测试回执 CI 工作流，以及可移植的 .fafm agent 记忆格式。通过 npm/bunx/pnpm 或 Homebrew 分发，也可用 Bun 编译为跨平台单文件二进制。
+faf-cli 从仓库实际技术栈中检测事实，写入 IANA 注册的 .faf 格式文件（application/vnd.faf+yaml），再由 export/sync 命令生成 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 及 Copilot instructions。提供栈检测打分（0-100%，33 槽位）、交互式确认（faf go）、事实核对（faf check --facts）、语义 diff、pre-commit 钩子与 CI Test Receipt。需 Bun 或 Node 22+ 运行，可编译为单文件二进制。文档站点为 docs.faf.one。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ faf-cli 从仓库实际声明的技术栈检测并填充 IANA 注册的 project.
 
 ## 能力要点
 
-- 一条 .faf 文件生成 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 和 Copilot 指令
-- faf score 提供基于 33 个 Mk4 槽位的 AI 就绪度评分
-- faf memory 支持 Claude Code 记忆目录转换为 IANA 注册的 .fafm 格式
-- 支持编译为 darwin/linux/windows 四平台单文件二进制
+- 一个 .faf 文件导出为 AGENTS.md、CLAUDE.md、GEMINI.md、.cursorrules 等多种 agent 上下文文件
+- 从仓库检测技术栈并打分（Always-33 槽位模型，0-100%）
+- faf check --facts 将 .faf 事实与仓库比对，支持 CI 中 --fail-on-mismatch
+- Git-native：上下文随代码版本化，提供 hooks、diff、语义 log
 
 ## 适用场景
 
-- 新仓库初始化时自动生成 AI agent 上下文文件
-- 让团队项目随 git 克隆携带一致的 AI 上下文
-- 检查仓库对 AI 编码工具的上下文就绪程度并持续跟踪
+- 给项目生成一份可被多种 AI agent 读取的统一上下文文件
+- 在 CI 中校验 agent 上下文与仓库实际状态是否一致
+- 避免每次向 AI 重复解释项目背景
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ faf-cli 从仓库实际声明的技术栈检测并填充 IANA 注册的 project.
 
 ## 证据(README 行号)
 
-> L10: The context every AI coding agent reads — authored from your repo's real stack, never guessed.
-> L27: - **One file, every agent:** `bunx faf-cli export` and `bunx faf-cli sync` write `AGENTS.md`, `CLAUDE.md`, `GEMINI.
+> L12: One IANA-registered `.faf` file (`application/vnd.faf+yaml`) becomes `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` and `.cu
+> L29: - **One file, every agent:** `bunx faf-cli export` and `bunx faf-cli sync` write `AGENTS.md`, `CLAUDE.md`, `GEMINI.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `82925727528e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `9995b9e477f9` · [字段定义](../../DATASET.md)*

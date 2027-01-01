@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/cwdaniel/medvault) · 个人维护
 
-**本地隐私医学影像工作站：读取 CT/MRI/X 光光盘并生成 AI 标注与通俗摘要**
+**本地私有医学影像工作站：管理 CT/MRI/X 光并获得 AI 阅片笔记**
 
-面向个人用户运行在本地 PC 的 DICOM 影像工作站：将影像光盘或任意 DICOM 文件夹导入统一仪表盘，在浏览器中提供 2D/3D 查看器（CT/MRI/X 光/透视序列）。AI 部分：通过 Ollama 运行 MedGemma 逐序列读取图像并生成通俗语言摘要；TotalSegmentator 对 CT 做约 117 个器官/骨骼/血管的分割、体积测量与左右不对称检查；SynthSeg 对脑 MRI 做详细脑结构分割。仪表盘仅监听 127.0.0.1，数据不出本机。README 明确声明 AI 输出来自研究模型、可能有遗漏和编造，放射科医生报告才是参考。
+面向个人与家庭用户的本地医学影像工作站：导入影像光盘中的 DICOM 文件，在浏览器仪表板中进行 2D/3D 查看，支持 CT、MRI、X 光与透视 cine 循环。AI 部分包括通过 Ollama 运行的 MedGemma 逐序列读图并生成通俗语言摘要，TotalSegmentator 在 CT 上勾画约 117 个器官/骨骼/血管并测量体积，以及读取健康记录（支持 MyChart 导入）并回答问题。附带就诊准备页、疼痛标注图、家庭时间线等功能，多成员账号通过 Keycloak 登录隔离。README 注明 AI 为研究模型，可能漏检或编造，放射科医生报告才是参考。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 通过 Ollama 本地运行 MedGemma 生成逐研究通俗摘要与逐图 AI 笔记
-- TotalSegmentator 做 CT 器官分割、体积测量与不对称检查并叠加彩色器官图层
-- SynthSeg（FreeSurfer 8.2）对脑 MRI 分割脑叶与深部结构并给出体积
-- 自然语言 Assistant 操作查看器，数值来自测量工具而非模型记忆
+- MedGemma（经 Ollama 本地运行）逐序列读图并生成通俗语言研究摘要
+- TotalSegmentator 勾画约 117 个器官/骨骼/血管，测量体积并生成彩色叠加
+- 统一查看器覆盖 CT、MRI、X 光与透视 cine 循环
+- 健康记录聚合（MyChart 导入/PDF/照片）与本地 AI 问答
 
 ## 适用场景
 
-- 把影像光盘的 CT/MRI 导入本机统一查看，免去各光盘自带查看器
-- 在医生报告旁对照影像，定位报告提到的病灶并就当前图像提问
-- 本地运行器官/脑结构分割获得体积数据
-- 用通俗语言摘要帮助准备向医生提出的问题
+- 把影像光盘里的 CT/MRI 导入本地统一查看，不再依赖各光盘自带的查看器
+- 让本地 AI 生成通俗摘要，帮助理解影像并准备向医生提问
+- 集中管理全家的就诊记录、化验报告并按成员登录隔离
+- 记录疼痛位置与感受，打印成图表带给医生
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`知识库管理` `文档问答` `目标检测` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: - **MedGemma** (through Ollama) reads representative images from every series
-> L11: - **TotalSegmentator** maps ~117 organs, bones and vessels on CT, measures their
-> L17: Nothing leaves your PC. The dashboard only listens on `127.0.0.1`.
+> L25: Your scans, your records and the AI stay on your PC. MedVault only contacts the hospitals you connect, and public s
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `dcbeafa48b3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2cbac95f80f0` · [字段定义](../../DATASET.md)*

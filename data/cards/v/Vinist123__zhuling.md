@@ -2,9 +2,9 @@
 
 ⭐ 75 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Vinist123/zhuling) · [官网](https://blog.csdn.net/vinist/article/details/163280950) · 个人维护 · 中文 README
 
-**Java 开发者的零配置 AI Agent 开发框架：一份 YAML 启动 Agent**
+**Java 开发者的零配置 AI Agent 开发脚手架**
 
-面向 Java 开发者的 AI Agent 开发脚手架，基于 SpringBoot 4.1 + Spring AI 2.0 + DDD 六边形架构。通过编写 YAML 配置文件即可注册运行 Agent，提供多 Agent 运行时隔离、多轮会话记忆与 MySQL/PostgreSQL 持久化、MCP 工具调用（Local/SSE/Stdio）、Skills 脚本包、ReAct 执行内核、Token 统计与 Trace 可观测性，并内置纯静态对话工作台 UI。需 JDK 21+、Maven 3.8+，从源码编译运行；多模态支持尚在路线图中未完成。
+基于 SpringBoot 4.1、Spring AI 2.0 与 DDD 六边形架构的 Java Agent 开发框架：用户编写一份 YAML 配置即可注册多 Agent，运行时提供同步与 SSE 流式对话接口、多轮会话记忆与 MySQL/PostgreSQL 持久化、MCP 工具调用（Local/SSE/Stdio）与 Skills 脚本包加载。内置单 Agent ReAct 执行内核、Token 统计与 Trace ID 等可观测能力，附带浏览器直接打开的对话工作台 UI。要求 JDK 21+、Maven 3.8+，源码编译后以 jar 运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 一份 YAML 配置注册 Agent，支持配置校验与启动失败提示
-- 单 Agent ReAct 内核：thought → act → observe 多步执行与步骤轨迹
-- MCP 工具调用（Local/SSE/Stdio）与 @Tool 注解的 Java 本地工具开发
-- 可观测性：Token 统计、工具遥测、Trace ID、上下文占用比
+- 一份 YAML 定义并启动 Agent，支持多 Agent 独立注册与运行时隔离
+- MCP 工具调用支持 Local / SSE / Stdio 三种模式，@Tool 注解暴露 Java 本地工具
+- ReAct 执行内核输出 thought → act → observe 步骤级轨迹事件
+- 离线轨迹回放评测基线，不依赖真实 LLM、网络或数据库
 
 ## 适用场景
 
-- 在 Java/Spring 技术栈中快速搭建 Agent 应用
-- 为业务系统接入多个隔离运行的 Agent 与 Workflow
-- 通过 MCP 或 @Tool 注解将业务函数暴露给 LLM 调用
-- 调试时观察 ReAct 步骤轨迹、Token 消耗与工具遥测
+- 在 Java/Spring 技术栈中快速搭建对话 Agent 服务
+- 为业务系统接入 MCP 工具调用与多 Agent 管理
+- 需要 Token 统计、Trace 与工具遥测的 Agent 运维场景
+- 对 Agent 行为变化做离线评测回归
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` `LLM 可观测性` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: > 铸造 AI 灵魂 —— 基于 SpringBoot 4.1 + Spring AI 2.0 + DDD 六边形架构的 AI Agent 开发脚手架
 > L16: 铸灵（ZhuLing）帮助 Java 开发者**零代码启动 Agent 应用**。只需编写一份 YAML 配置文件，即可获得：
-> L26: - ✅ **单 Agent ReAct 执行内核**（多步 `thought → act → observe`、过程级观测、实时步骤轨迹）
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `76a5786258b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4837d0758a6f` · [字段定义](../../DATASET.md)*

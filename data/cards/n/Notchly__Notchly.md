@@ -1,10 +1,10 @@
 # Notchly/Notchly
 
-⭐ 65 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Notchly/Notchly) · [官网](https://notchly.xyz) · 组织维护
+⭐ 65 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Notchly/Notchly) · [官网](https://notchly.xyz) · 个人维护 · 中文 README
 
-**把 MacBook 刘海变成控制面板的 macOS 应用，带 Codex AI 通知**
+**macOS 刘海坞工具：音乐/文件/会议控制与编码 agent 任务跟踪**
 
-基于 SwiftUI 的原生 macOS 应用（要求 macOS 14.6+），将笔记本刘海区域扩展为交互空间：提供 Spotify/Apple Music 音乐控制、电池与充电指示、锁屏控制、专注动画、滑动手势与多显示器行为。AI 部分为 Codex 任务通知：通过本地 hook 追踪任务状态、审批请求与完成提醒，事件记录写入本地 jsonl 文件，不保存提示词与响应。通过 DMG 安装，也可用 Xcode 从源码构建。
+基于 mac 刘海区域的状态工具，功能覆盖音乐播放控制、文件暂存架、剪贴板历史、计时器/番茄钟、日历会议一键加入、外接显示器适配等。AI 相关部分：通过本地 hook 安装跟踪 Codex、Claude Code、Cursor 的任务状态并显示计时与结果通知，Grok Bot 走桌面横幅检测；可选 AI Translator 需单独下载 1.35 GB Tencent Hy-MT3 模型，在 Apple silicon 上离线翻译 17 种语言。以签名 DMG 分发，要求 macOS 14.6+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 刘海区域显示 Codex 任务运行时长、审批请求与完成提醒
-- 本地 hook 仅记录状态与会话标识，不收集个人数据
-- Spotify/Apple Music 音乐控制与锁屏支持
-- 提供 DMG 安装包与 Xcode 源码构建
+- 通过本地 hook 跟踪 Codex/Claude Code/Cursor 会话的运行状态与计时
+- hook 仅记录状态标识符，排除提示词、响应与工具参数
+- 可选本地翻译模型（Tencent Hy-MT3，Apple silicon + Metal，离线可用）
+- DMG 签名公证分发，兼容无刘海显示器
 
 ## 适用场景
 
-- 在刘海区域快速控制音乐与查看电池状态
-- 让 Codex 任务审批请求常驻可见，避免错过
-- 多任务会话时查看活跃任务数量与耗时
+- 在刘海区查看编码 agent 的任务进度并跳回终端
+- 管理剪贴板历史与常用文件拖拽
+- 离线翻译选中文本并回贴
 
 ## 场景标签
 
- · 领域:桌面工具/系统增强
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L38: **Notchly** is a lightweight native macOS app that turns the MacBook notch into a compact control surface.
-> L40: It adds music controls, battery status, lock screen support, focus animations, gestures, smooth transitions, and Co
-> L59: While the island is closed, **Codex running** shows the elapsed time since the oldest active task started. When mul
+> L3:  Control music, drop files, join meetings, and follow coding tasks from your Mac’s notch.
+> L81: Open **Settings → Extensions → AI Translator** and choose **Install**. The optional 1.35 GB Tencent Hy-MT3 model ru
+> L103: Open **Settings → AI Agents** and install a hook for each coding agent you use. Grok Bot uses desktop banners inst
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b45f675c9846` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `87ecc0d9697f` · [字段定义](../../DATASET.md)*

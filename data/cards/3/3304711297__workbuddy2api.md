@@ -2,9 +2,9 @@
 
 ⭐ 51 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/3304711297/workbuddy2api) · 个人维护 · 中文 README
 
-**将腾讯 WorkBuddy 订阅转成本地三协议 API 网关的桌面工具**
+**腾讯 WorkBuddy 订阅转本地三协议 API 网关，供 Coding Agent 接入**
 
-基于 Tauri v2 的桌面控制台与本地 API 网关，将腾讯 WorkBuddy / CodeBuddy 订阅授权转换为 OpenAI Chat、Anthropic Messages 与 OpenAI Responses 三种标准端点，供 Codex CLI、Claude Code CLI、Cline 等客户端接入。提供多账号到期日分层调度、429 毫秒级 Failover、夜间限免时段感知、用量 SVG 趋势图与请求快照调试台；凭据仅存本机，默认绑定 127.0.0.1，含 CSRF/DNS Rebinding 防护与日志脱敏。提供 NSIS 安装包（内置 Rust 边车，无需 Python）与源码构建两种方式。
+以 Tauri v2 桌面应用形式提供的本地 API 网关：用户在浏览器完成腾讯 WorkBuddy/CodeBuddy 网页授权后，可将订阅额度转换为 OpenAI Chat、Anthropic Messages、OpenAI Responses 三种标准本地端点（默认 127.0.0.1:8787），供 Claude Code CLI、Codex CLI、Cline 等客户端直接配置使用。提供多账号分层调度、429 自动切号、用量统计与请求快照调试台；凭据仅存本机，默认仅回环监听。提供 Windows NSIS 安装包，源码构建需 Node.js 与 Rust。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@
 ## 能力要点
 
 - 原生三协议端点：/v1/chat/completions、/v1/messages、/v1/responses
-- 多账号调度：到期日优先分层、Failover 切号、轮询负载均衡
-- 100% 本地运行存储，默认回环绑定与 Host+Origin 双校验防护
-- 900+ 项自动化契约测试，MIT 协议开源
+- 多账号调度：到期日优先分层、Failover 毫秒级切号、轮询负载均衡
+- 用量分析下钻与最近 200 条请求快照调试台
+- 凭据仅本地存储，Host+Origin 双校验与日志自动脱敏
 
 ## 适用场景
 
-- 用 WorkBuddy 订阅额度驱动 Claude Code / Codex CLI 做 coding agent 工作流
-- 在 Cherry Studio、NextChat 等 OpenAI 兼容客户端中使用本地网关端点
-- 管理多个账号额度并避免临期作废与 429 频控
+- 让 Claude Code CLI / Codex CLI 通过本地端点使用 WorkBuddy 订阅额度
+- 统一管理多个 CodeBuddy 账号并自动按到期日调度消耗
+- 在 Cherry Studio、NextChat 等 OpenAI 兼容客户端中接入本地网关
+- 排查 Agent 调用失败原因并重放请求快照
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L17:  A standalone Tauri v2 desktop console & local tri-protocol API gateway converting Tencent WorkBuddy / CodeBuddy su
-> L87: ### 🔄 原生三协议全兼容 (Tri-Protocol Engine)
-> L112: 本地服务默认监听 `http://127.0.0.1:8787`，提供以下标准 API 与工具端点：
+> L94: ### 🔄 原生三协议全兼容 (Tri-Protocol Engine)
+> L125: |**Anthropic Messages 协议**|`POST /v1/messages`|**Claude Code CLI**, Cline, Roo Code, Anthropic SDK|`x-api-key: <ke
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6eeb906b26ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `aa6aaf17f4d8` · [字段定义](../../DATASET.md)*

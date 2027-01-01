@@ -2,9 +2,9 @@
 
 ⭐ 59 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lilyzono-world/lilyzono) · 个人维护
 
-**开源 Windows 漫画翻译应用：语音或文字指令驱动的翻译工作台**
+**给漫画读者的本地漫画翻译 Windows 应用：浏览器内实时看译文**
 
-面向个人读者与译者的 Windows 桌面应用，包含三个模块：LilyDive 通过语音或文字指令操作翻译流程；Studio 提供漫画翻译流水线（打开 CBZ/PDF/PSD、检测气泡与文字并 OCR、抹除原文并重绘背景、翻译、排版、导出 PNG/PSD/PDF/CBZ）；Companion 在浏览器或阅读器窗口上叠加显示译文，无需导入页面。文本检测、OCR、抹除与内置翻译模型均在本地运行，模型下载后可离线使用，无需 NVIDIA 显卡；也支持 Google Translate、ChatGPT 登录或多家 API key 翻译。目标语言为越南语、英语等 8 种。
+开源 Windows 应用（Apache 2.0），面向漫画/韩漫/国漫读者与译者。三个模块：Companion 在浏览器或阅读器窗口上叠加实时译文（滚动后约 0.4-0.7 秒）；Studio 执行完整流程——打开图片/CBZ/ZIP/PDF/PSD、检测气球并 OCR、抹字重绘、翻译、排版、导出 PNG/PSD/PDF/CBZ，并含批量处理与书架；LilyDive 提供英文/越南语语音控制，简单指令本地解析无需 AI 模型，复杂指令交给接入的模型并逐步确认。文本查找/抹除/排版均在本地运行，模型下载后可离线；提供 RTX 4060 笔记本与无显卡下的耗时实测数据。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 语音/文字指令驱动操作，简单指令本地解析不依赖 AI 模型，复杂指令交由 ChatGPT、Ollama、LM Studio 等模型执行
-- 本地流水线：气泡检测、OCR、文本抹除重绘、翻译、排版、批量处理与书架管理
-- 多翻译后端：Google Translate、ChatGPT 账号登录、OpenAI/Gemini/DeepSeek 等 API key，以及 5 个本地翻译模型
-- 内置语音识别（越南语/英语）本地运行，操作前有 Allow 确认机制
+- 本地检测、抹字、重绘与排版，模型下载后可离线，不发图片到外部
+- Companion 在任意阅读窗口上实时叠加译文，滚动后亚秒级完成
+- LilyDive 语音/文字操控，内置语音识别支持 78 种语言，无需显卡
+- Translator 可选 Google Translate、ChatGPT 账号登录或多种 API key 接入
 
 ## 适用场景
 
-- 把日/韩/中漫画翻译成越南语或英语等 8 种语言并导出
-- 在浏览器或漫画阅读器里滚动阅读时实时显示译文
-- 批量翻译整本章节并保留排版可手工微调
-- 通过语音指令让应用代为执行翻译步骤
+- 读日文/韩文/中文原版漫画时实时看本国语言译文
+- 整章扫描网页漫画后在 Studio 里批量翻译并导出
+- 手动调整对话框排版、统一术语与查找替换译文
 
 ## 场景标签
 
-`OCR` `图像视频处理` · 领域:感知与多模态
+`语音识别` `OCR` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5:  Say “translate page 2”, and LilyDive does it. A free, open-source Windows app that translates manga, manhwa and man
-> L20: - **Studio** removes the text, translates it and letters it again, for one page or a whole chapter.
-> L23: The app finds, removes and letters text on your computer and sends no picture anywhere for it. Once the models are 
+> L5:  Open a comic in your browser, and the Companion letters it in your language in under a second. A free, open-source 
+> L25: The app finds, removes and letters text on your computer and sends no picture anywhere for it. Once the models are 
+> L107: 2. **Detect & OCR** finds balloons, text outside them and sound effects, and reads the original.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bcbf99219893` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d21f1fd6a0e3` · [字段定义](../../DATASET.md)*

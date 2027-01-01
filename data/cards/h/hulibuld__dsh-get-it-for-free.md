@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hulibuld/dsh-get-it-for-free) · [官网](https://www.npmjs.com/package/dsh-get-it-for-free) · 个人维护 · 中文 README
 
-**把各厂商免费/签到型账号渠道接入 DSH 的插件**
+**把免费/签到型大模型账号渠道接入 DeepSeek Harness 的插件**
 
-DeepSeek Harness（DSH）的插件：将华为云 CodeArts、腾讯 WorkBuddy、Qoder、TRAE、Raccoon、豆包、千问办公、DevEco Code、DeepSeek 网页版等约 18 条渠道的账号登录后模型接入 DSH 的模型选择器，以普通 provider 形式出现。支持浏览器授权/设备码/cookie 等多种登录方式、每日签到（手动或自动）、模型池定时探测与目录同步、账号看板；另提供本机 OpenAI 兼容网关、免费搜索渠道与可选 CodeBuddy/Antigravity CLI 通道。纯本地运行，凭据存本机文件，无遥测。需 Node 22.19+/24+ 与 DSH 0.3.0-rc.1 以上。
+DeepSeek Harness（DSH）的插件，把多个免费或签到制的大模型账号渠道（华为 CodeArts、腾讯 WorkBuddy、Qoder、TRAE、豆包、DevEco Code、DeepSeek 网页版等约 18 条车道）以普通 provider 形式接入模型选择器：提供账号看板（登录/签到/启停）、模型池定时探测与目录同步、OpenAI 兼容本机网关（127.0.0.1:8326）、内置免费搜索与短上下文压缩模块。凭据只存本机目录，权限 0600，无遥测。要求 Node ^22.19.0 或 >=24，且宿主为 DSH 0.3/0.4 系列。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ DeepSeek Harness（DSH）的插件：将华为云 CodeArts、腾讯 WorkBuddy、
 
 ## 能力要点
 
-- 约 18 条免费/签到渠道接入，模型以普通 provider 出现在选择器
-- 每日自动签到（10:05 补跑）与账号看板统一管理
-- 模型池定时探测、远端目录同步与新增/下线快照对比
-- 内置 OpenAI 兼容本机网关（127.0.0.1:8326/v1）与免费搜索渠道
+- 约 18 条免费/签到渠道以普通 provider 形式接入模型选择器
+- 账号看板统一管理登录、每日签到与多账号轮询
+- 内置 OpenAI 兼容本机 API 网关与 OpenAI/Anthropic 兼容转发端口
+- 模型池定时探测、目录快照对比（新增/下线/能力变更）
 
 ## 适用场景
 
-- 在 DSH 中聚合多个厂商的免费账号模型额度
-- 自动完成各渠道每日签到与积分领取
-- 通过本机 OpenAI 兼容网关把账号模型暴露给其他客户端
-- 跟踪上游渠道模型目录的新增与下线
+- 用自己的免费或签到制账号在 DSH 里使用多家模型
+- 统一管理各渠道的登录、签到与账号池
+- 在本机向其他客户端暴露 OpenAI 兼容接口
 
 ## 场景标签
 
@@ -39,8 +38,7 @@ DeepSeek Harness（DSH）的插件：将华为云 CodeArts、腾讯 WorkBuddy、
 ## 证据(README 行号)
 
 > L3: 把免费、签到型的大模型账号渠道接进 DeepSeek。设置里登录账号、每日签到、同步可用模型池，模型以普通 provider 出现在模型选择器里。
-> L5: 纯本地运行，没有遥测，不发任何回连请求。账号凭据只写在本机 `~/.dsh/get-it-for-free/`。
-> L16: 要 Node `^22.19.0 || >=24.0.0`，DSH `0.3.0-rc.1` 及以上。
+> L89: 定时探测每个账号当前可用的模型，按可用和区域受限两档注册成 provider。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e7bc49fcb7de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `696cfa000093` · [字段定义](../../DATASET.md)*

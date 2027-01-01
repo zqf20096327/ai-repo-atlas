@@ -1,17 +1,17 @@
 # nagisanzenin/nagi-quant
 
-⭐ 60 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/nagisanzenin/nagi-quant) · [官网](https://huggingface.co/nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF) · 个人维护
+⭐ 60 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/nagisanzenin/nagi-quant) · [官网](https://huggingface.co/nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF) · 组织维护
 
-**面向 llama.cpp 的 2-bit GGUF 量化编译器，附 Lean 4 形式化证明**
+**面向 llama.cpp 的 2-bit GGUF 量化编译器与 Lean 4 证明集**
 
-该仓库发布 Nagi-CDQ 量化编译器：以位精确方式生成 2-bit GGUF 权重，可直接在未修改的 stock llama.cpp 中运行，并输出实验套件（E01–E18c）、负结果记录与 14 条经验边界法则。仓库同时提供 13 个纯 Lean 4.37.1 模块（0 依赖 Mathlib，0 sorry）与 verify_all.sh 校验脚本。许可 Apache-2.0，作者个人维护。README 未给出编译器本身的安装命令，基准均在 H100 GPU 上执行。
+Nagi Quant 为原生 llama.cpp 提供低比特 GGUF 量化方案：编译器利用校准数据估计舍入敏感度，跨层分配比特并在导出前修正量化权重；提供 CDQ/Omega、VCQ、ACT 三种方法（ACT 针对稀疏专家模型），附 24 个 Lean 4 证明模块（318 项公理检查）与 36 条实证边界结论。README 发布六个量化构建的下载与困惑度数据，推理使用 llama.cpp 标准内核；验证需 Python（uv 运行 pytest）与 Lean 4.37.1，模型运行依赖 llama.cpp 与 Hugging Face CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Nagi-CDQ 编译器在未修改的 stock llama.cpp 上生成 2-bit GGUF（零 C++ 改动、零自定义内核）
-- 13 个自包含 Lean 4 证明模块，143 条编号定理/1,140 条声明，0 sorry
-- 19 组实验套件（E01–E18c）包含负结果与 14 条经验边界法则
-- 编译器带 pytest 测试（111/111 通过），支持 verify-logits 位精确对齐验证
+- 三种量化方法（CDQ/Omega、VCQ、ACT），最小构建 7.72 GiB、2.38 bpw
+- 24 个 Lean 4 机器验证证明模块与 318 项公理检查
+- 发布成对基准数据（WikiText-2、LiveCodeBench、IFEval、EvalPlus）
+- MoE 模型提供含 embedding 分片的双文件下载方案
 
 ## 适用场景
 
-- 为 30B 级模型生成小于 10 GiB 的 2-bit GGUF 量化权重
-- 在 stock llama.cpp 中直接部署量化模型并核对 logits 一致性
-- 研究极端低位量化（IQ2 系列）的失败模式与理论依据
+- 为 llama.cpp 生成亚 10 GiB 的 2-bit 量化 GGUF 模型
+- 复现或验证量化方法的 Lean 形式化证明
+- 按困惑度与任务基准对比选择量化档位
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: > **Why this repository is open:** Most extreme GGUF quantization pipelines ship only final weights without exposin
-> L19: All benchmarks run identically on **unmodified stock `llama-server`** (`-ngl 99 -fa on --jinja`, greedy `temp=0.0`,
+> L5: Nagi pairs Lean 4 proofs with experiments on six low-bit GGUF builds for stock llama.cpp.
+> L134: Nagi uses calibration data to estimate where rounding weights will change model outputs most. The compiler allocat
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae36c29a51fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `05a290ac9585` · [字段定义](../../DATASET.md)*

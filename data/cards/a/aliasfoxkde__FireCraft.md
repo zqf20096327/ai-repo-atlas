@@ -2,9 +2,9 @@
 
 ⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/aliasfoxkde/FireCraft) · [官网](https://aliasfoxkde.github.io/FireCraft/) · 个人维护
 
-**纯 Rust 重写的开源位图/矢量/Web 图形编辑器**
+**Rust 编写的开源矢量+位图图形编辑器，致敬 Adobe Fireworks**
 
-以 clean-room 方式独立实现的 Adobe Fireworks 风格图形编辑器，用 Rust 编写，Windows 与 Linux 原生运行，也可通过 WebAssembly + PWA 在浏览器中运行。功能覆盖矢量与位图混合编辑、图层、文本、符号、动画补间、SVG/PSD 等多格式导入导出，以及原生 .fw.png 文件读写。通过共享命令注册表同时驱动 GUI、headless CLI、MCP JSON-RPC 服务器与 SDK，并提供可选扩展（Intelligence、Notebook、Terminal、Debug）。提供发布下载包、网页版与源码构建路径。
+以纯 Rust 实现的栅格、矢量与 Web 图形编辑器，运行于 Windows/Linux 原生环境，并可通过 WebAssembly 与 PWA 在浏览器中使用。功能覆盖贝塞尔路径、布尔运算、位图绘制与滤镜、多停止渐变、SVG/PSD 等多格式导入导出、符号与动画状态。原生读写 .fw.png（mkTS/mkBT 树）并保留未知块。共享命令注册表驱动 GUI、headless CLI、MCP JSON-RPC 服务器与可选扩展（Intelligence、Notebook、Terminal、Debug）。提供 Release 安装包、源码构建与 Docker 打包。CS6 完全对齐仍在 issue #289 跟踪。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 矢量+位图混合编辑，含贝塞尔、布尔运算与非破坏性 Live Effects
-- 原生 .fw.png 读写（mkTS/mkBT 树与未知块保留）
-- 同一命令注册表驱动 GUI、headless CLI、MCP 服务器与 SDK
-- Windows/Linux 原生与 WebAssembly + PWA 浏览器运行
+- 矢量+位图混合编辑：Bézier 路径、布尔运算、Live Effects、非破坏性效果
+- 原生 .fw.png 读写（mkTS/mkBT 树，未知块保留），SVG/PSD 等多格式导入导出
+- 共享命令注册表驱动 GUI、CLI、MCP 服务器与 SDK
+- WebAssembly + PWA 形态可在浏览器直接运行，并支持 postMessage 跨应用文件交接
 
 ## 适用场景
 
-- 在 Windows/Linux 或浏览器中做矢量与位图设计
-- 读写 Adobe Fireworks 的 .fw.png 工程文件
-- 通过 CLI 脚本或 MCP 服务器自动化图形处理任务
+- 在 Windows/Linux/浏览器中进行矢量与位图混合图形设计
+- 读取和继续编辑 Adobe Fireworks 的 .fw.png 工程文件
+- 通过 CLI 或 MCP 服务器对图形文档做脚本化批处理
+- 导出 SVG、网页 sprite（HTML/CSS）等 Web 图形资产
 
 ## 场景标签
 
- · 领域:图形设计/桌面与 Web 工具
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L3:  Open-Source Raster, Vector &amp; Web Graphics Editor
-> L43:  Scriptable &amp; Opt-In
-> L91: - **Import / Export:** PNG, JPEG, GIF (static/animated), BMP, TIFF, WebP, WBMP, SVG (two-pass `<defs>` gradients, i
+> L44:  Shared command registry powers the GUI, headless CLI, MCP server, SDK, and opt-in extensions (Intelligence, Notebo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bb6492b4fead` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `95d30798d10d` · [字段定义](../../DATASET.md)*

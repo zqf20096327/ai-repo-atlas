@@ -2,16 +2,16 @@
 
 ⭐ 51 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
 
-**免费翻译聚合接口，兼容 OpenAI/DeepL 协议供客户端直连**
+**免费聚合翻译接口，兼容 OpenAI/DeepL 协议供客户端直用**
 
-以 Node.js/Docker 部署的翻译接口聚合服务，将多家公开免费翻译通道聚合为一个端点，同时暴露 OpenAI 协议与 DeepLX/DeepL 协议，几路引擎自动切换。支持纯文本、HTML 标签、长段落处理，提供多渠道结果对比页面与模型列表查询接口。不记录原文与访问者 IP；无 SLA，声明仅供个人学习自用，本体质是协议转换层，译文由第三方服务提供。
+翻译聚合 API 服务：聚合多家上游免费翻译通道，自动在几路引擎间切换，对外同时暴露 OpenAI 协议与 DeepLX/DeepL 协议接口。提供 Docker Compose 部署或 Node.js 20+ 直接运行，默认端口 3100；支持多渠道结果对比页面、模型列表查询（GET /v1/models）与访问令牌（ACCESS_TOKEN）。声明不记录原文与访问者 IP，无 SLA，仅供个人学习自用；许可证为 MITNC-1.1，不属于 OSI 开源许可证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 同时提供 OpenAI 协议与 DeepLX/DeepL 协议端点
-- 多路引擎自动切换，某引擎失败自动换下一个
-- 提供多渠道结果对比页面与 GET /v1/models 模型查询
-- 支持 ACCESS_TOKEN 令牌与默认目标语言等配置项
+- 同时提供 OpenAI 协议与 DeepLX/DeepL 协议接口
+- 多路引擎自动切换与页内多渠道结果对比
+- Docker Compose 一键部署，或 Node.js 20+ 直接运行
+- 支持 ACCESS_TOKEN 访问控制与默认目标语言配置
 
 ## 适用场景
 
-- 给陪读蛙、沉浸式翻译等浏览器翻译工具填一个免 Key 翻译地址
-- 为 NextChat/LobeChat 提供 OpenAI 兼容的翻译端点
-- 本地部署一个不记录原文与 IP 的自用翻译接口
+- 给沉浸式翻译或陪读蛙填一个免 Key 的翻译接口
+- 在 NextChat/LobeChat 里把翻译当 OpenAI 兼容服务用
+- 自部署一个不记录原文和 IP 的个人翻译 API
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:翻译/协议转换服务
 
 ## 证据(README 行号)
 
 > L13: 不用申请 Key 的翻译接口。几路引擎自动切换，同时支持 **OpenAI 协议** 和 **DeepLX / DeepL 协议**，陪读蛙、沉浸式翻译、Pot 填上地址就能用。
-> L88: 本项目只做协议转换，译文由第三方服务提供，作者不对内容准确性负责。如相关权利方有异议，删除对应渠道即可。
+> L20: docker compose up -d
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6a4481095928` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `764c84ab9f88` · [字段定义](../../DATASET.md)*

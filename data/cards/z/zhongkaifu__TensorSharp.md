@@ -2,9 +2,9 @@
 
 ⭐ 742 · C# · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护 · 中文 README
 
-**.NET 本地 GGUF 推理引擎与 Agent 运行时，提供 CLI/网页/API 多入口**
+**.NET 本地 GGUF 大模型推理引擎，含 CLI、网页聊天与 API 服务**
 
-面向 .NET 开发者与本地模型使用者的推理引擎：读取 GGUF 模型与部分 Safetensors 权重，覆盖文本、多模态输入、嵌入、图像/视频生成、语音识别与合成等模态。提供 CLI、浏览器聊天、Ollama/OpenAI/Anthropic 兼容 HTTP API 四种使用方式，可嵌入 .NET 应用；后端按平台在 Metal/CUDA/Vulkan/CPU 间选择，支持连续批处理、前缀共享 KV 缓存与投机解码。附带 TensorAgent 桌面/移动应用与 17 个内置 Agent 技能；服务器默认无认证与 TLS，需自行置于反代之后。
+面向 .NET 开发者的本地 GGUF 模型推理引擎与 Agent 运行时：通过 CLI、浏览器聊天界面、Ollama/OpenAI/Anthropic 兼容 HTTP API 或嵌入自有 .NET 应用运行文本、多模态、嵌入、图像/视频生成与语音模型。支持托管 C# CPU 内核及 CUDA/Metal/Vulkan 后端；内置连续批处理、Radix 前缀共享 KV cache、投机解码。附 TensorAgent 桌面/移动应用与 17 个内置 Agent 技能。服务器无内置认证，需自行置于防火墙或反代之后。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单一引擎提供 CLI、浏览器聊天与 Ollama/OpenAI/Anthropic 兼容 API
-- 支持 Metal/CUDA/Vulkan/CUDA 多后端与纯 C# CPU 内核（无原生依赖）
-- 连续批处理、Radix 前缀共享 KV 缓存默认开启，支持投机解码与多 GPU
-- TensorAgent 桌面应用与 17 个内置 Agent 技能（文件/shell/文档工作流）
+- 提供 Ollama/OpenAI/Anthropic 兼容的 HTTP API 与浏览器聊天界面
+- 支持 CUDA、Metal、Vulkan 原生后端与纯 C# CPU 后端
+- 默认启用连续批处理与 Radix 前缀共享 KV cache，支持投机解码与多 GPU
+- 内置 17 个 Agent 技能，含文件、shell、文档工作流与子代理委托
 
 ## 适用场景
 
-- 在 Windows/macOS/Linux 本地运行 GGUF 大模型并通过 API 接入自己的应用
-- 需要嵌入 .NET 程序的本地推理能力
-- 本地搭建多模态生成（图像/视频/语音）服务
-- 用个人知识集合做带引用定位的本地文档问答
+- 在本地或自建服务器上部署 GGUF 模型并提供 API 服务
+- 在 .NET 应用中嵌入 LLM 推理能力
+- 搭建本地个人知识库检索与聊天（BM25 默认，可选嵌入语义检索）
+- 用本地 Agent 技能执行文档、代码等任务流程
 
 ## 场景标签
 
-`推理引擎` `文档问答` `多模态` `视频生成` · 领域:内容生成
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10: **TensorSharp is a .NET 11 inference engine for local GGUF models and supported Safetensors checkpoints.** Run it o
-> L12: Current source covers text and reasoning, multimodal input, embeddings, image generation/editing, video with audio,
-> L28: - **Agent Skills and code tools.** `TensorSharp.AgentHost` adds file, shell and document workflows. The 17 bundled 
+> L19: - **Local models, several interfaces.** One engine for CLI use, browser chat and Ollama/OpenAI/Anthropic-compatible
+> L26: - **Efficient serving.** Continuous batching and a paged, Radix prefix-shared KV cache are on by default. Speculati
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `81f545c70c46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `817af8cf6cc8` · [字段定义](../../DATASET.md)*

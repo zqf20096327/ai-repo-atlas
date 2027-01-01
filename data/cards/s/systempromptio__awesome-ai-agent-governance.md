@@ -1,10 +1,10 @@
 # systempromptio/awesome-ai-agent-governance
 
-⭐ 65 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 个人维护
+⭐ 65 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 组织维护
 
-**生产环境 AI Agent 治理工具与标准策展清单**
+**面向生产环境 AI agent 治理的工具、标准与资源策展清单**
 
-以 awesome 清单形式组织的 AI Agent 运行时治理资源目录，范围限定在策略执行、审计追踪、访问控制、成本管理与合规工具，明确排除 AI 安全研究与对齐理论。内容分为国际标准（ISO 42001 等）、监管框架（EU AI Act、NIST AI RMF）、行业标准与开源治理工具包多个板块，逐条附一句话说明与许可信息，收录 Claude Code、Cursor 等编码代理的治理钩子机制及 MCP 安全相关工具。
+以 awesome 清单形式聚合 AI agent 生产运行时治理资源，范围限定在策略执行、审计追踪、访问控制、成本管理与合规工具，明确排除 AI 安全研究与对齐理论。内容按国际标准（ISO/IEC 42001 等）、监管框架（EU AI Act、NIST AI RMF 等）、行业标准（OWASP、MITRE ATLAS 等）与开源治理工具包分类组织，收录带简述的条目并标注许可证与安装方式。面向需要在企业软件团队中为 agent 落地治理控制的读者。
 
 ## 筛选速览
 
@@ -20,21 +20,19 @@
 
 ## 能力要点
 
-- 覆盖国际标准、监管框架、行业标准三类治理参考
-- 收录数十个开源 Agent 治理工具并标注许可证
-- 按策略执行、审计追踪、访问控制、合规等维度组织
-- 明确划定范围：运行时治理，不含安全研究与伦理讨论
+- 按国际标准/监管框架/行业标准/开源工具包四类组织条目
+- 覆盖 EU AI Act、NIST AI RMF、ISO/IEC 42001 等合规资源
+- 收录 agent 工具调用授权、审计收据、预算控制类开源工具
 
 ## 适用场景
 
-- 为进入生产环境的 AI Agent 查找审计与策略执行工具
-- 对照 EU AI Act、ISO 42001 等法规整理合规证据
-- 为编码代理（Claude Code/Cursor）配置治理钩子与权限控制
-- 了解 Agent 安全威胁模型（OWASP/MAESTRO/MITRE ATLAS）
+- 为生产环境中的 AI agent 选型策略执行与审计工具
+- 查找 EU AI Act 与 NIST AI RMF 合规参考资料
+- 了解 agent 安全威胁模型与治理相关标准
 
 ## 场景标签
 
-`精选清单` `网络安全` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `b830d483d1de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `4e63578e0609` · [字段定义](../../DATASET.md)*

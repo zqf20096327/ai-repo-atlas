@@ -1,10 +1,10 @@
 # PerryLink/dsh-data-quality
 
-⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护
+⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的数据画像/清洗/核查插件**
+**为 DSH agent 提供确定性数据画像/清洗/核查的插件**
 
-以 DeepSeek Harness 插件形式分发（dsh plugin add 安装），主题标签覆盖 data-profiling、data-cleaning、data-verification 与 developer-tools。README 内容未随窗口提供，除描述与标签外的安装步骤、工具清单、运行依赖与许可条款无法逐行核实，故仅依据描述与候选行号编目。
+面向 DeepSeek Harness 的社区插件，将数据画像、清洗、schema 契约核查与报告生成从模型心算改为宿主进程内纯 TypeScript 的确定性计算。提供 data_profile/data_clean/data_verify/data_report 4 个工具、/data-quality 命令、workflow 技能与 ctx.dataQuality 跨插件服务，支持 CSV/TSV/JSON/JSONL 及 gz，输出六维 DAMA 计分卡与带证据行的离线 HTML 报告；通过 workspaceRoot、扩展名白名单、行数与文件体积上限约束安全边界。要求 DSH 0.4.x 与特定 Node 版本。
 
 ## 筛选速览
 
@@ -20,23 +20,27 @@
 
 ## 能力要点
 
-- 确定性数据画像（data profiling）
-- 确定性数据清洗（data cleaning）
-- 数据核查（data verification）
-- 以 DSH 插件形式接入 DeepSeek Harness
+- 纯 TypeScript 确定性计算六维 DAMA 计分卡，accuracy 无契约时标注未判定
+- 4 个工具 + 斜杠命令 + workflow 技能 + ctx.dataQuality 服务接口
+- 报告附原始行证据，支持 compareReports 追踪清洗前后变化
+- workspaceRoot/扩展名白名单/行数与体积上限的安全边界
 
 ## 适用场景
 
-- 为接入 DeepSeek Harness 的数据工作流补充画像与核查工具
-- 清理表格类数据集前做质量检查
+- 让 DSH agent 直接对工作区 CSV/JSON 数据生成质量画像与计分卡
+- 按 schema 契约做数据合规门禁核查
+- 核验报告正文数字与底层数据是否一致
+- 清洗前保留原文件并比对前后质量指标
 
 ## 场景标签
 
- · 领域:数据质量/开发者工具
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: > 社区插件，与 DeepSeek 官方无关。唯一上游仓库：PerryLink/dsh-data-quality（Gitee 镜像）。
+> L27: `dsh-data-quality` 是面向 DeepSeek Harness 的确定性数据质量插件。所有统计、去重、schema 契约核查与六维 DAMA 计分均在宿主进程内以纯 TypeScript 完成，避免模型心算表格数据
+> L90: DSH `>=0.4.0-rc.1 <0.5.0-0`（已对齐 `0.4.1-alpha.1` PTC 默认模式：只读 `data_profile` / `data_verify` / `data_report` 标注 `isCo
 
 ## 星数曲线
 
@@ -52,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `cabe49e76a11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a225bcaf3f33` · [字段定义](../../DATASET.md)*

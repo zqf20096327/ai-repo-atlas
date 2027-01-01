@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
 
-**为 AI agent 提供 Dynatrace 可观测性接入示例的开发者示例库**
+**面向 AI agent 开发者的 Dynatrace 可观测性接入示例集**
 
-由 Dynatrace 维护的示例仓库，展示如何用 OpenTelemetry/OneAgent 对 AI agent 工作负载进行埋点，采集性能、token 消耗、成本、工具调用与依赖链路等遥测数据；覆盖多种模型 SDK、agent 框架与 AI 编码 agent 的演示，内置 LLM 评估（faithfulness、PII、bias 等）。面向构建 AI 应用、运维 AI 系统的开发者/平台工程师，需 Dynatrace 租户，演示通过 make install/run 流程运行。
+Dynatrace 官方维护的示例仓库，演示如何用 OpenTelemetry 或 OneAgent 为 AI agent 工作负载接入可观测性，覆盖运行时监控（工具调用、依赖、token 消耗、成本）、执行链路追踪调试、LLM 评估（faithfulness/PII/bias 等指标）与编码 agent 的零代码观测。每个 demo 通过 make install/run/request 三步运行，需 uv、make 与 Dynatrace 租户；目标读者为构建 AI 应用的开发者、平台/DevOps 工程师与 agent 框架使用者。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 提供多种模型 SDK 与 agent 框架的 OpenTelemetry/OneAgent 埋点示例
-- 采集 token 消耗、成本、工具调用、服务依赖与拓扑等运行时遥测
-- 内置 LLM 评估维度：faithfulness、PII 泄露、bias、上下文相关性
-- AI 编码 agent 零代码变更接入（捕获内置 OTel 信号）
+- 覆盖 20+ 模型 SDK 与 agent 框架的接入示例（OpenAI、Anthropic、LangChain、CrewAI 等）
+- 编码 agent（Claude Code、Cursor、Copilot 等）零代码接入观测
+- 内置 LLM 评估：faithfulness、PII 泄露、bias、上下文相关性等指标
+- 支持 OneAgent、OTel SDK 或 OTel Collector 三种遥测上送路径
 
 ## 适用场景
 
-- 为自建 AI agent 接入 Dynatrace 监控与链路追踪
-- 按模型/用户/团队维度统计 AI 调用成本与 token 用量
-- 调试复杂 agent 工作流中的工具调用与依赖问题
-- 对 agent 回答做规模化评估（忠实度/PII/bias）
+- 为自建 AI agent 接入运行时监控与成本追踪
+- 排查 agent 工作流中的调用链与依赖问题
+- 在 Dynatrace 租户内批量评估 agent 回答质量
+- 监控团队内编码 agent 的 token 消耗与工具使用情况
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` · 领域:评测与运维
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: This project demonstrates how to instrument AI agents with Dynatrace to gain observability into Agentic AI workloads
-> L9: Telemetry can be shipped directly via OneAgent or the OpenTelemetry (OTel) SDK, or routed through an **OTel Collecto
+> L33: Evaluate AI agent responses at scale with built-in evaluation criteria—assess faithfulness, PII leakage, bias, cont
+> L43: This repository is designed for:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4f5e68f15170` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ef751e66abc4` · [字段定义](../../DATASET.md)*

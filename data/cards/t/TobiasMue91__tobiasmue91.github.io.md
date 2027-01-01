@@ -2,9 +2,9 @@
 
 ⭐ 58 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TobiasMue91/tobiasmue91.github.io) · [官网](https://www.gptgames.dev/) · 个人维护
 
-**面向玩家的纯前端浏览器游戏与工具集，绝大多数由 LLM 编写**
+**由语言模型编写的 135 款浏览器小游戏与 230 个工具合集**
 
-一个收录约 130 款浏览器游戏和 220 多个浏览器工具的静态站点，全部为单文件 HTML/CSS/JS，无框架无构建。据 README 声明约 99.3% 代码由语言模型编写，早期用 ChatGPT，现主要用 Claude Code 在仓库工作流中开发（分支、PR、合并即发布到 GitHub Pages）。站点自身无追踪无 cookie；约二十多个页面通过 Cloudflare Worker 代理调用语言模型，密钥不落页面。MIT 许可，npx http-server 即可本地运行。
+收集约 135 款浏览器游戏和近 230 个浏览器工具，全部由语言模型编写，每页为单个自包含的 HTML/CSS/JS 文件，无框架无构建步骤。站点无分析与追踪、不设自有 cookie，多数内容在浏览器本地运行；少数在线对战游戏依赖 Firebase，约二十多个游戏/工具通过 Cloudflare Worker 代理将输入发送给语言模型。开发流程当前完全经 Claude Code 进行：分支开发、PR 合并后由 GitHub Pages 发布，仓库含 CLAUDE.md 约定与 util/ 脚本及检查工具。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 约 130 款游戏与 220+ 工具，每页为单一自包含 HTML 文件
-- 工作流基于 Claude Code：CLAUDE.md 约束、IDEAS.md 积压、PR 合并即发布
-- AI 页面经 Cloudflare Worker 代理调用语言模型，页面不含 API key
-- 无分析、无追踪、无自有 cookie，本地存档与设置留在浏览器
+- 每页为单文件自包含 HTML/CSS/JS，无框架、无构建步骤
+- 无分析、无追踪、无自有 cookie，本地保存设置与进度
+- AI 类页面通过 Cloudflare Worker 代理调用语言模型，页面不存放 API key
+- 开发流程由 Claude Code 执行，PR 合并即发布到 GitHub Pages
 
 ## 适用场景
 
-- 直接在浏览器里玩单文件小游戏或使用小工具
-- 参考用 LLM 协作开发游戏的工作流与提示词存档
-- 本地起服务浏览或二次修改这套游戏源码
+- 直接在浏览器里玩无需安装的单文件小游戏
+- 在本地起静态服务器浏览全部工具（如 120+ 格式转换器）
+- 参考 CLAUDE.md 与 Prompt Examples 了解用语言模型生成页面的工作流
 
 ## 场景标签
 
- · 领域:游戏/网页工具集
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: Some 130 browser games and over 220 browser tools, almost all of them written by language models.
-> L39: - **AI pages:** about two dozen games and tools send what you type to a language model, through a Cloudflare
+> L3: Some 135 browser games and nearly 230 browser tools, written by language models.
+> L31: - **AI pages:** about two dozen games and tools send what you type to a language model, through a Cloudflare
+> L41: Today I no longer edit the code myself: all changes go through Claude Code,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d0cd3c9d1477` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `0247724bebb9` · [字段定义](../../DATASET.md)*

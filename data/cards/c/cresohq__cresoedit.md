@@ -2,9 +2,9 @@
 
 ⭐ 69 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护 · 中文 README
 
-**原生跨平台代码编辑器，集成多个 AI 编码 agent**
+**Rust 原生跨平台代码编辑器，内置多 AI agent 集成**
 
-用 Rust/GPUI 编写、GPU 渲染、不基于 Electron 与 VS Code 的代码编辑器，覆盖 Linux、macOS、Windows。核心机制是把九个 agent CLI（Codex、Claude Code、Cursor、Copilot 等）接入统一聊天界面，可在对话中切换提供方与账号；Creso Pilot 按 agent:ready 标签逐个处理 GitHub issue 并产出 PR。编辑器部分提供 Quick Open、SSH 远程项目、Git 操作、终端与任务等常规功能，文件 I/O 与索引在后台运行。
+用 Rust 与自有 UI kit 编写的原生代码编辑器，GPU 渲染，不依赖 Electron/WebView，支持 macOS、Linux 与 Windows。核心机制是在同一聊天界面接入九个 agent CLI（Codex、Claude Code、Cursor Agent、Copilot 等），复用用户已有订阅，可在对话中途切换 agent 或账号；支持逐条撤销 agent 修改、agent 互问。Creso Pilot 将标记的 GitHub issue 在独立 Git worktree 中处理并产出 PR。编辑器本体含 Quick Open、多光标、Git inline blame、远程 SSH 等功能。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 九个 agent CLI 集成于同一聊天界面，支持会话中切换提供方与账号
-- Creso Pilot 按 agent:ready 标签逐个处理 issue，以 Git worktree 隔离运行并产出 PR
-- Rust/GPUI 原生实现，GPU 渲染，无 Electron 与 WebView
-- 支持 SSH 远程项目、内嵌 Git、终端任务与远程手机伴侣
+- 单界面接入九个 agent CLI，支持中途切换 provider 或账号
+- 逐条查看与撤销 agent 消息产生的代码变更
+- Creso Pilot：issue 自动在独立 worktree 完成并提出 PR，用量超限时自动切换 agent
+- 无 Electron/WebView 的 GPU 渲染原生实现，无遥测
 
 ## 适用场景
 
-- 在一个编辑器里同时使用多个 AI 编码 agent 并对比改动
-- 把带标签的 GitHub issue 批量交给 agent 生成 pull request
-- 通过手机远程查看、审批和暂停 agent 会话
+- 在同一编辑器里并排使用多个编码 agent 而不必切换工具
+- 把一批 GitHub issue 批量交给 agent 自动完成成 PR
+- 在低内存机器上运行带 AI agent 的代码编辑器
+- 通过手机远程跟进和批准 agent 的操作
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7:  One editor. Multiple AI agents.
-> L45: - **Truly native.** Written in Rust on GPUI and rendered on the GPU. No Electron, no WebView, and not a VS Code for
-> L46: - **Bring your own agent.** Nine agent CLIs in one chat UI. Turn on the ones you use, switch provider or account mi
+> L9:  Run Claude Code and Codex side by side in a native code editor for Linux, macOS, and Windows.
+> L27: - **Truly native.** Written in Rust on our own UI kit, `creso-kit`, and rendered on the GPU. No Electron, no WebVie
+> L36: - **Agents:** OpenAI Codex, Claude Code, Google Antigravity, Cursor Agent, OpenCode, Pi, GitHub Copilot, Qwen Code,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `10ada7b496c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `727a81b8bd50` · [字段定义](../../DATASET.md)*

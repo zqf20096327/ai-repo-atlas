@@ -1,10 +1,10 @@
 # midagedev/bloomery
 
-⭐ 91 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/midagedev/bloomery) · 组织维护
+⭐ 91 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护
 
-**单工作站运行 MoE 大模型的 Rust 推理服务器，兼作 llama-server**
+**单工作站运行 MoE 大模型的 GPU+CPU 混合推理服务器**
 
-用 Rust 从 HTTP 层写到 CUDA/Metal 内核的混合 GPU+CPU 推理引擎，定位为 llama-server 的直接替换，提供 OpenAI 与 Anthropic 两种 API。核心机制是按热度把专家张量在 GPU、系统内存与 NVMe 之间自动分配，使可运行模型超过显存容量；直接读取 GGUF、NVFP4/MXFP4、MLX 4-bit 目录，无需转换。支持多槽并发、跨轮提示缓存、压缩 K/V 缓存与图像输入。提供安装脚本、Homebrew、Docker、Windows 预览包与源码构建文档。
+以 Rust 编写（含 CUDA 与 Metal 内核）的 MoE 模型混合 GPU+CPU 推理引擎，作为 llama-server 的替代服务器提供 OpenAI 与 Anthropic 兼容 API。模型专家自动分布到显存、内存与 NVMe，活跃专家自动置于 GPU，支持超过显存容量的模型。直接加载 GGUF、NVFP4/MXFP4 与 MLX 4-bit 检查点，无需转换。提供 install.sh、Homebrew、Docker 镜像与预编译包，无需 CUDA toolkit 或 Rust 工具链；支持 NVIDIA sm_86+ 与 Apple Silicon，AMD GPU 暂不支持。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 混合 GPU+RAM+NVMe 专家分配，可运行超出显存的模型
-- 提供 OpenAI 与 Anthropic Messages 双 API，兼容现有客户端与编码 agent
-- GGUF/NVFP4/MXFP4/MLX 4-bit 原样加载，无需转换
-- 多槽并发、跨轮提示缓存与压缩 K/V 缓存（-ctk/-ctv）
+- OpenAI 与 Anthropic API 兼容，可接入 Claude Code 等客户端
+- 专家自动分布 GPU/内存/NVMe，可运行超过显存的模型
+- GGUF、NVFP4、MXFP4、MLX 4-bit 检查点原样加载
+- K/V 压缩缓存与跨轮 prompt cache，面向 coding agent 场景
 
 ## 适用场景
 
-- 在单张消费级 GPU 工作站上运行超出显存容量的 MoE 模型
-- 给 Claude Code 或编码 agent 提供本地推理后端
-- 用 Docker 在 Linux 服务器上部署多槽并发 LLM 服务
-- 在 Apple Silicon 上以 Metal 运行量化模型
+- 在工作站或 Mac 上本地运行大型 MoE 模型
+- 给 Claude Code 或编程 agent 提供本地推理后端
+- 无转换地服务已下载的 GGUF / NVFP4 / MLX 模型文件
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ec028ef1e189` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c71d11cdd8d4` · [字段定义](../../DATASET.md)*

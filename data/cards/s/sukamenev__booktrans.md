@@ -1,10 +1,10 @@
 # sukamenev/booktrans
 
-⭐ 66 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sukamenev/booktrans) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sukamenev/booktrans) · 个人维护 · 中文 README
 
-**整本书翻译流水线 CLI： scout→翻译→编辑→校验一次完成**
+**整本书 AI 翻译流水线：探测、翻译、编辑、脚注一次完成**
 
-命令行工具，读取 epub/fb2/html/pdf/md/txt，输出 epub/fb2/html/md/txt/LaTeX/pdf 成书。流水线检测出版商标记、scout 叙事者与专名、分块带共享术语与情节摘要翻译、无原文编辑、对照原文校验、添加脚注，可中断续跑，重构建不重复模型调用。用户可通过 agent CLI（Claude Code/Antigravity/Codex）或 API 接入模型并自行选择翻译规则；PDF 读取需可选 poppler 或内置 pypdfium2 提取。不支持 DRM 加密 EPUB。
+命令行整本书翻译流水线：输入 epub、fb2、pdf、html、md、txt，输出 epub、fb2、html、md、txt、LaTeX 或 pdf。流程包括检测出版商标记并扫描叙述者、人名、术语，随后分块翻译并共享术语表与滚动情节摘要，再进行编辑、对照校验、添加脚注与格式构建；支持中断后续跑、无模型调用的格式重建、系列书人名一致性继承与双语对照输出。面向需要把整本书交给 LLM 翻译的个人译者与读者；拒绝 DRM 加密 EPUB，声明不替代人工译者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 整本书一次运行完成：scout、分块翻译、编辑、校验、构建输出
-- 支持 Claude Code/Antigravity/Codex 等 agent CLI 及 API 后端，可按 pass 指定模型
-- 中断可续跑，重构建不发起模型请求
-- 保留脚注、链接、表格、诗歌，支持系列书一致性（--like）与双语版输出
+- 分块翻译共享术语与滚动情节摘要，跨章保持人名术语一致
+- 中断续跑与无需模型调用的输出格式重建
+- 首轮做样式普查，由模型判定标记角色并写入可手编的 structure.json
+- 多 agent 后端：Claude Code/Antigravity/Codex/OpenCode 或 API
 
 ## 适用场景
 
-- 将整本小说翻译成目标语言并保留排版与脚注
-- 为语言学习者生成双语对照书籍
-- 系列书籍保持人名与术语一致翻译
-- 先跑 QA 预检再决定是否长时间翻译
+- 一次跑完整本小说的翻译并得到可发布格式的电子书
+- 制作原译对照的双语书供语言学习
+- 系列书翻译时继承先前人名与译法
+- 翻译前用 --only qa 快速检查版式解析是否正确
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **Translate a whole book in one run.** Takes epub, fb2, html, pdf, md or txt;
-> L23: book-level workflow, whether you use Antigravity, Claude Code, Codex or an API.
-> L38: The pipeline detects markup, scouts the book, translates, edits, verifies and
+> L39: The pipeline detects markup, scouts the book, translates, edits, verifies and
+> L42: **Claude Code is the default agent.** Shell wrappers select ready-made profiles:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `87e71eb45b84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `dffba891ca24` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/uttam-gelot/payo) · [官网](https://payo.uttamgelot.com/) · 个人维护
 
-**面向 AI 编码工具用户：访谈后生成项目规则文件与执行钩子**
+**访谈式 CLI：为项目生成 AGENTS.md 与 agent 技能文件及强制钩子**
 
-Payo 是一个交互式 CLI：通过访谈了解项目的语言、框架、数据库、测试与约定，生成 AGENTS.md 入口与 .agents/skills/ 下的技能文件，并提供 git hook 与 Claude/Cursor/Copilot/Codex/Antigravity 的 pre-tool 门禁来强制执行这些规则。有已装 agent CLI 时驱动其 AI 生成项目专属内容，否则回退模板；从清单读取栈信息、解析本地 git 历史推断约定；200+ 问题覆盖 100+ 技术模块；无后端、无账号、无遥测，本地运行。
+交互式 CLI 工具，通过问答访谈了解项目的技术栈、目录约定、测试与提交规范，生成 AI 编码助手读取的 AGENTS.md 入口与 .agents/skills/ 下的 SKILL.md 技能文件；支持读取 package.json、pyproject.toml 等清单自动检测 8 种语言的既有项目，并可解析本地 git 历史推断分支与提交规范。在有 agent CLI（claude/codex/cursor-agent 等）时驱动其生成内容，否则回退模板。可同时写入 git hook 与工具原生 pre-tool 门禁强制执行规范，全部数据本地处理、无后端与遥测。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Payo 是一个交互式 CLI：通过访谈了解项目的语言、框架、数�
 
 ## 能力要点
 
-- 访谈后生成 AGENTS.md 与统一布局的技能文件，多工具共用单一 SKILL.md（symlink 指向）
-- git hook 与 agent pre-tool 门禁双层强制执行规则
-- 从 manifests 与本地 git 历史检测栈与约定，检测不到则跳过而非填默认值
-- 可重复运行：增量更新、中断恢复、无遥测
+- 访谈生成按需裁剪的技能文件（200+ 问题库、100+ 技术模块）
+- git hook 与 agent pre-tool 门禁双层强制规范，不止于建议
+- 从清单与本地 git 历史自动检测既有项目栈（历史不进入 AI 提示）
+- 单一通用布局，通过 symlink 让多工具读取同一份 SKILL.md
 
 ## 适用场景
 
 - 新仓库从第一次提交就让 AI 助手遵循团队约定
-- 团队成员的多个 AI 工具读取同一份项目规则
-- 在既有仓库自动检测技术栈并生成对应指导文件
-- 用 git hook 硬性拦截违反约定的提交或推送
+- 团队成员在不同 AI 工具间切换时保持同一套项目规范
+- 为已有仓库生成贴合实际栈与提交习惯的规则文件
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:开发者工具/AI 编码辅助
 
 ## 证据(README 行号)
 
 > L20: AI coding assistants are only as good as the context they're given. Payo is an
-> L25: It supports **Claude, Cursor, GitHub Copilot, Codex, Windsurf, Zed, and
-> L43: The fix is the guidance files agents read — an `AGENTS.md` entrypoint plus
+> L78: It runs the agent CLI you already have installed and authenticated — `claude`,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `22acf20ca7d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f6b6b9f73a13` · [字段定义](../../DATASET.md)*

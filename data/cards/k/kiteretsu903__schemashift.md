@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kiteretsu903/schemashift) · 个人维护
 
-**多轮工具调用 Agent 的确定性模拟评测框架与 4B 后训练案例**
+**给开发者测试工具调用 Agent 的有状态模拟与评测框架**
 
-SchemaShift 提供一个可扩展的模拟器与评测框架，用于多轮 tool-calling Agent：内置多轮工具循环、写操作前置守卫、确定性状态转移评分（不使用 LLM-as-a-Judge）、离线轨迹回放验证、分层配对 bootstrap 置信区间与流式 TTFT/TPOT/TTLT 基准。通过声明式 ApiProfile 可在不改评测代码的情况下适配新的 API 命名约定，也支持子类化扩展到其他业务域。附带的案例研究记录了基于 Qwen3-4B 的五步后训练链（SFT/RGRPO/修复），目标是 unseen API 工作流准确率、通用调用保持与亚 300ms 延迟。README 未见安装命令。
+SchemaShift 是一个工具调用 Agent 的测试与安全防护框架：通过 ApiProfile 模式映射将测试引擎与具体厂商 API 解耦，可在模型写入前拦截非法调用，按精确结果状态打分，离线回放保存的会话记录，并测量真实流式延迟。附带的案例研究对 Qwen3-4B 做微调用于快速工具调用，所有基准回放、成本与延迟数字可在本地复现，无需 API key 或 GPU。不同领域可通过子类化 GuardedSchemaShiftEnvironment 自定义状态与安全规则。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ SchemaShift 提供一个可扩展的模拟器与评测框架，用于多轮 tool
 
 ## 能力要点
 
-- 确定性状态转移评分与写操作前置守卫（无 LLM-as-a-Judge）
-- 声明式 ApiProfile 注册新 API 命名约定，无需改评测代码
-- 三套冻结评测集：Kestrel-96、Blind-BFCL-160、E76-Latency
-- 分层配对 bootstrap（20,000 次抽样）区分真实差异与噪声
+- ApiProfile 模式映射使测试引擎可切换到不同伙伴 API 的工具与字段名
+- 写入前安全防护拦截非法调用，按精确结果状态评分
+- 保存的会话可离线回放，本地复现全部评测数据（无需 API key/GPU）
+- 流式请求真实 TTFT 延迟测量（单流与 8 并发）
 
 ## 适用场景
 
-- 评测多轮工具调用 Agent 在未见 API 上的工作流表现
-- 检测微调后模型通用 function calling 是否遗忘
-- 测量自托管或商用 API 的流式 TTFT/TPOT/TTLT 延迟
+- 在接入伙伴真实 API 前，用映射后的模拟环境测试 Agent 的工具调用
+- 拦截模型非法写入，避免测试污染真实状态
+- 评估微调后的本地模型在未见过的 API 工作流上的准确率与延迟
+- 离线复现基准结果并重新生成图表
 
 ## 场景标签
 
-`模型评测` `微调` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5: SchemaShift is an extensible, deterministic simulator and evaluation harness for multi-turn tool-calling agents, pai
-> L25: The core harness supplies the multi-turn tool loop, preflight mutation guard, deterministic state-transition scorin
-> L36: Teams targeting a different business domain (such as billing refunds or order fulfillment) can subclass `GuardedSch
+> L5: **An extensible simulator and safety guard for testing tool-calling agents**
+> L7: Testing multi-turn agents with LLM judges or static mocks misses silent bad writes, breaks when partner APIs rename 
+> L9: To test the harness in practice, we fine-tuned Qwen3-4B (non-reasoning) for fast tool calling. SchemaShift caught a 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `9ea893fa9a0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4c0a85b8be32` · [字段定义](../../DATASET.md)*

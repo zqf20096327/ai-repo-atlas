@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ariffazil/arifOS) · [官网](https://arif-fazil.com) · 个人维护
 
-**给 AI agent 加的治理内核：执行前按十三条规则裁决**
+**AI agent 行为的宪法式治理内核：执行前先裁决**
 
-arifOS 是一个面向 AI agent 的宪法式治理内核，以 MCP 服务器形式运行：在动作执行前将提议对照十三条规定（F1–F13）评估，返回 SEAL/SABAR/HOLD/VOID 四种裁决，每次受治理动作在追加式账本 VAULT999 留下记录。设计上把理解、提议、裁决、执行、验证五种职责分离，agent 不得自行授权，人类保留最终否决权（F13）。公开 MCP 端点提供 9 个工具；作者自述部分环节尚未经独立验证。
+arifOS 是一个面向 AI agent 的治理内核，以 MCP 服务器形式运行：agent 提出行动提案，内核按 13 条宪法条款（F1–F13）评估并返回 SEAL/SABAR/HOLD/VOID 四种裁决，任何受治理行动只有获得 SEAL 才可执行，且最终否决权（F13）保留给人类。所有裁决记录写入只追加账本 VAULT999。系统显式区分智能、裁决与执行三重职责，并自带联邦架构（AAA、A-FORGE、GEOX 等组件）。README 明确自述部分环节尚未被独立验证。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ arifOS 是一个面向 AI agent 的宪法式治理内核，以 MCP 服务器形�
 
 ## 能力要点
 
-- 执行前对照 13 条 constitutional floors 输出 SEAL/SABAR/HOLD/VOID 裁决
-- 以 MCP 服务器形式运行，任何支持 MCP 的 agent 可接入（公开端点 9 个工具）
-- VAULT999 追加式账本记录每次受治理动作
-- 人类最终否决权由 F13 保护，agent 不可自行授权
+- 13 条宪法条款的非补偿性裁决机制（SEAL/SABAR/HOLD/VOID）
+- 以 MCP 服务器运行，任何支持 MCP 的 agent/框架均可接入，提供公共端点
+- VAULT999 只追加账本记录每次受治理行动
+- 人类最终否决权（F13），agent 不得自我授权
 
 ## 适用场景
 
-- 让 agent 在执行高风险操作前先经过权限裁决
-- 为多 agent 协作系统建立职责边界与可审计记录
-- 在 agent 工作流中强制不可逆操作需人工批准
+- 为多 agent 系统加一道执行前的授权裁决层
+- 需要可审计决策记录（账本回执）的 agent 部署
+- 要求人类保留最终否决权的高后果自动化场景
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI 治理/agent 基础设施
 
 ## 证据(README 行号)
 
-> L43: arifOS is a constitution with a codebase attached. It is the judging kernel of the arifOS Federation: before a cons
+> L26: |**What arifOS does**|Checks a proposed action against thirteen rules and answers `SEAL`, `SABAR`, `HOLD` or `VOID`
 > L55: arifOS runs as a Model Context Protocol (MCP) server, so any agent that speaks MCP can call it, whatever model or f
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c2749cb911ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `62aff6a4c6d7` · [字段定义](../../DATASET.md)*

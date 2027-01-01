@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/OuincheWinch/DiffusionBear) · [官网](https://www.diffusionbear.com/) · 个人维护
 
-**Apple Silicon Mac 本地离线 AI 图像生成工作室**
+**Apple Silicon Mac 上的本地离线 AI 图像生成工作室**
 
-面向 Apple Silicon Mac 用户的本地图像生成应用，基于 Apple MLX 框架通过 Metal GPU 运行多款扩散模型（Ideogram 4.6、FLUX 系列、Qwen-Image、SDXL 及衍生、Krea 2、Z-Image-Turbo 等），权重一次下载后可完全离线使用，无账号、无云端调用、无按图计费。功能涵盖文生图、生成式填充、参考图编辑、LoRA、图层分解、背景移除与 SVG 矢量化。以 arm64 安装包分发，MIT 许可；仅支持 macOS Apple Silicon，无 CUDA 或 CPU 路径。
+面向 Apple Silicon Mac 用户的本地图像生成应用：基于 Apple MLX/Metal 框架，内置 28 个模型与工具（覆盖 15 个模型家族，含 FLUX、SDXL、Qwen-Image、Krea 2、Z-Image-Turbo、ERNIE-Image 等），支持文生图、参考图编辑、生成填充、图层分解、LoRA、SVG 矢量化与背景移除。模型权重首次下载后完全离线运行，无需账号或云服务。仅提供 macOS Apple Silicon 版本（zip 安装包），无 CUDA 或 CPU 路径。附带 Local API 文档与 MCP/AI agents 教程章节。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 基于 MLX/Metal，仅支持 Apple Silicon，100% 本地运行、无账号无 token
-- 支持多款图像模型：FLUX.1/2/3、SDXL、Qwen-Image 2.1 & Edit & Turbo、Krea 2、Z-Image-Turbo、Ideogram 4.6 Q4 MLX 等
-- 生成式填充、参考图编辑、LoRA、图层分解、RMBG-3.0 背景移除、实验性 SVG 矢量化
-- 提供 Agentic API（本地 API + /docs 文档，可选 LAN Bearer 认证）与 MCP/AI agents 能力
+- 内置 28 个模型与工具，覆盖 15 个模型家族
+- 基于 MLX/Metal，权重下载后 100% 离线运行，无需账号与云服务
+- 支持生成填充、图层分解、LoRA、图生 SVG、背景移除等工具
+- 提供 Local API 与 AI agents/MCP 支持，附 EP.00-EP.10 视频教程
 
 ## 适用场景
 
 - 在 Mac 上离线生成图像，不依赖云服务
-- 带蒙版做局部重绘与对象移除
-- 用参考图做多轮编辑与图层合成
-- 通过本地 API 接入 agent 工作流
+- 用参考图做多轮编辑与生成填充
+- 本地批量测试不同开源图像模型的出图效果
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L18:  macOS, Apple Silicon only
+> L17:  Built on MLX / Metal
 > L27: **DiffusionBear** — a free macOS studio that runs **Ideogram 4.6 Q4 MLX**, SDXL (and its derivatives), FLUX.1, FLUX
-> L29: It is built on Apple's MLX framework, so it is
+> L30: **Apple Silicon only**. There is no CUDA or CPU path — MLX is macOS/Metal
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c99982cba023` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 low · 依据 README sha `39f392c2a38b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 93 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xiabai2008/ruoyi-scan) · [官网](https://xiabai2008.github.io/ruoyi-scan/) · 个人维护 · 中文 README
 
-**面向安全人员的若依框架专项漏洞扫描器**
+**若依框架专项漏洞扫描器：三态判定与可交付报告**
 
-针对若依（RuoYi）及其二开变体的 Python 专项漏洞扫描器，提供指纹识别（5 变体细分）、82 个 POC 插件、三态判定（CONFIRMED/SAFE/UNKNOWN）、WAF 绕过、漏洞利用链、组件版本检测与 CVE/CNVD 映射、7 种格式报告输出及 FastAPI Web API。面向安全测试与企业合规交付场景。AI 功能为可选增强（默认关闭）：`--ai` 自然语言生成 POC 插件、`--ai-triage` 结果分流，支持本地 Ollama 或兼容端点，无 Key 时降级为规则模板。判定数字来自自建仿真靶场，README 明确声明未经大规模实战检验。分发形态含 pip 包、免安装 exe、NSIS 安装包与 Docker 镜像。
+面向若依及国产 Java 生态（Spring Boot/JeecgBoot/芋道）的专项漏洞扫描工具，插件化架构，覆盖指纹识别、组件版本检测、WAF 绕过、漏洞利用链、批量扫描与 7 种格式报告。核心机制是三态判定（CONFIRMED/SAFE/UNKNOWN）与自建仿真靶场 Ground Truth 实测。面向安全测试人员与政企安服场景，需合法授权使用。分发形态包括 pip 包、免安装 exe、桌面端与 Docker 镜像。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 82 个 POC 插件 + 若依 5 变体识别与逐版本 POC 过滤
-- 三态判定：网络异常强制 UNKNOWN，不做存在性冒充
-- nuclei 模板兼容执行（http 协议子集）
-- 可选 AI 增强：自然语言生成 POC、结果分流与报告解读
+- 三态判定：CONFIRMED/SAFE/UNKNOWN，网络异常强制 UNKNOWN
+- 84 个 POC 插件，含 CVE/CNVD 映射与版本感知过滤
+- AI POC 生成与增强默认关闭，支持本地 Ollama/兼容端点
+- nuclei 模板兼容执行（http 协议子集 + 安全白名单）
 
 ## 适用场景
 
-- 对政企若依二开系统做授权渗透测试与漏洞确认
-- 生成等保 2.0 / OWASP 映射的合规交付报告
-- CI/CD 中以 SARIF 集成漏洞扫描
-- 用自建靶场复现并验证扫描器判定质量
+- 对若依二开项目做授权安全评估与漏洞确认
+- 安服交付：批量扫描并输出合规格式报告
+- 配合 nuclei 等通用扫描器做广度排查后的深度确认
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `034f6b52cd08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0c1782b07018` · [字段定义](../../DATASET.md)*

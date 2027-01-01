@@ -2,9 +2,9 @@
 
 ⭐ 46 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
 
-**终端编码 agent：单 Rust 运行时驱动 TUI/CLI 与多语言 SDK**
+**给终端开发者的轻量 Rust 编码 agent，带 CLI/TUI 与三语言 SDK**
 
-以 Rust 运行时为核心的终端编码 agent：一个内核统一管理会话、上下文编译、提示缓存、工具准入、OS 沙箱与权限生命周期，驱动交互式 TUI、无头 CI CLI、本地 Web 轨迹查看器及 Rust/Python/Swift 6 原生 SDK。沙箱层在 Linux 用 Landlock+seccomp、macOS 用 Seatbelt 隔离命令执行，默认断网并隔离 API key；支持 /swarm 分形子代理编排、SKILL.md 技能与 HTTP MCP。预编译二进制约 26.8 MiB，无需 Node 运行时。
+以 Rust 运行时为核心构建的终端编码 agent：单一核心统一管理会话、上下文编译、prompt 缓存、工具准入、OS 沙箱与权限，驱动交互式 TUI、无头 CI 模式的 CLI、本地 Web 轨迹查看器，以及 Rust/Python/Swift 原生 SDK。使用需接入 LLM 提供商（OpenAI、Anthropic 或 ChatGPT 登录）。沙箱基于 Linux Landlock+seccomp、macOS Seatbelt，Windows 默认主机模式。安装以预编译二进制为主，源码编译需 Rust 1.95+。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 单一 Rust 内核统一沙箱、权限、重试与压缩策略，TUI/CI/SDK 零策略重复
-- Linux Landlock+seccomp 与 macOS Seatbelt 默认沙箱隔离，凭据进程外存放
-- /swarm 分形子代理编排，子代理可递归派生并出具确定性回执
-- Rust/Python/Swift 6 原生 SDK 与静态二进制分发
+- 统一 Rust 运行时驱动 TUI、无头 CI 与 Rust/Python/Swift 三套 SDK
+- Linux Landlock+seccomp、macOS Seatbelt 沙箱隔离，网络默认关闭
+- 递归子代理 /swarm 编排与 HTTP MCP、SKILL.md 支持
+- 静态二进制约 26.8 MiB，无 Node 运行时或后台守护进程
 
 ## 适用场景
 
-- 在终端里以交互式 TUI 进行长会话编码与代码审查
-- 在 CI 中以无头模式运行编码任务
-- 通过 MCP 与 SKILL.md 扩展 agent 能力
-- 以 SDK 形式在 Rust/Python/Swift 项目中嵌入编码代理
+- 在终端中让 agent 执行修复测试、代码审查等编码任务
+- CI 中以无头模式运行编码任务而不落盘
+- 为 Rust/Python/Swift 项目集成编码 agent 能力
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: Merry — Lightweight terminal coding agent powered by a unified Rust runtime
 > L28: What started as a personal terminal agent grew into a **runtime-first Rust architecture**: one core owns sessions, 
-> L36:  Stop choosing between endless approval prompts and <code>--dangerously-skip-permissions</code>. Linux Landlock + s
+> L42:  One static binary with no Node runtime or background daemon (benchmarks). Bring OpenAI, Anthropic, or your ChatGPT
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `9ea4a6e3984c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `aaf94ab9ae39` · [字段定义](../../DATASET.md)*

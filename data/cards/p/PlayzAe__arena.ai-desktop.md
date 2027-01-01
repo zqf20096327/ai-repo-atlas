@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PlayzAe/arena.ai-desktop) · 个人维护
 
-**面向开发者的 arena.ai 非官方桌面客户端：聊天、模型对战与本地编码 Agent**
+**非官方 arena.ai 桌面客户端：聊天、模型对战与本地 Agent 编码**
 
-arena.ai 的非官方 Electron + React 桌面客户端，底层为 Python 引擎，仅监听本机 127.0.0.1。功能包括：双模型对战与合并回答、Arena Agent（从仓库到 PR 的编码 Agent）、本地终端、对话回溯、113 个插件连接器、定时自动化，并支持使用自己的 API key 或离线模型。提供 Windows 安装包/便携版、Linux AppImage/deb、macOS beta（未经验证）。README 声明其登录方式走浏览器窗口并调用 arena.ai 内部地址，账号可能受限，且不含免费额度之外的绕过手段。
+为 arena.ai 网站制作的非官方桌面应用（Electron + React 窗口，底层 Python 引擎），在本地窗口内提供聊天、双模型对战、图片对比、Merge、Rewind、定时 Automations、终端与插件连接器等功能；可使用 arena.ai 账号登录，也可在同一窗口中使用自己的 API key 或离线模型。提供 Windows 安装包/便携版、Linux AppImage/deb 和 beta 版 macOS 安装包，也可自行从源码构建。README 明确该应用未经官方认可，arena.ai 条款不允许程序化访问，账号可能受限。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ arena.ai 的非官方 Electron + React 桌面客户端，底层为 Python 引擎
 
 ## 能力要点
 
-- 双模型对战、合并（Merge）与回溯（Rewind）机制
-- Arena Agent 本地作用于所选文件夹，可用自选模型，支持 GitHub 私有仓库并开 PR
-- 内置终端（PowerShell/CMD/Git Bash/WSL）与定时自动化
-- 支持自有 API key 与本地离线模型，与 arena.ai 会话隔离
+- 使用自有 API key 或离线模型的本地聊天与模型对战界面
+- Arena Agent 可在本地文件夹或 GitHub 仓库副本上工作并开 Pull Request
+- 内置终端（PowerShell/CMD/Git Bash/WSL）与 113 个插件连接器
+- Windows/Linux/macOS 安装包，MIT 许可
 
 ## 适用场景
 
-- 在本机桌面窗口里使用 arena.ai 的聊天与模型对战功能
-- 让编码 Agent 在本地文件夹或 GitHub 仓库上工作并生成 PR
-- 每日免费额度用完后改用本地离线模型或自己的 key 继续对话
+- 在桌面上使用 arena.ai 的模型对战与聊天功能
+- 让 Agent 在本地项目文件夹里读写代码并提交变更
+- 免费额度用完后改用自己的 API key 或离线模型继续工作
 
 ## 场景标签
 
-`编码 Agent` `聊天机器人` `AI 助手` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  An unofficial desktop app for arena.ai. Chat, battle models, build real projects on your own computer,
 > L52: - **The agent works on your PC again.** Press Agent and pick a folder. No GitHub account needed. This one uses the 
-> L121:     W["Window<br/>Electron + React"] <-->|"127.0.0.1, with a new key on every start"| E["Engine<br/>Python"]
+> L110: - **This isn't an official app.** It signs in to arena.ai in a real browser window and then talks to the same inte
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `3bb2055cfc92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8eae6395a46b` · [字段定义](../../DATASET.md)*

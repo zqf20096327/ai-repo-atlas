@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bandr-ai/opentrain) · [官网](https://bandr.ai/write-up/opentrain/) · 组织维护
 
-**用 Agent 为开源模型做后训练：自动找数据、训练并发布**
+**让 agent 一句话完成开源模型后训练的工具：自选数据与方法并交付权重**
 
-OpenTrain 是一个后训练 Agent：用户给出改进目标，它读取本地文件、数据集与编码 Agent 会话日志，检索 Hugging Face/Kaggle/GitHub 数据，构建评分检查，在 prompt 优化、SFT、拒绝采样、蒸馏与 RL 之间做选择并执行训练，逐版本打分后发布胜出版本，输出为 OpenAI 兼容端点或 GGUF 导出。Agent 可运行在 Claude、ChatGPT、Cursor 订阅或任意 OpenAI 兼容服务器上；训练在本地 Mac（Unsloth MLX）、自有 GPU 或 Modal/RunPod 等云上完成。付费步骤需用户批准，会话日志默认上传 Bandr（可关闭）。
+OpenTrain 是一个由 agent 驱动的模型后训练工具：读取论文与代码、构建或检索训练数据、生成评测 grader、在 SFT/拒绝采样/蒸馏/RL 等方法中选择并执行训练，最终以 OpenAI 兼容端点交付胜出版本。agent 可由已有的 Claude/ChatGPT/Cursor 订阅或任意 OpenAI 兼容服务运行；训练在本机（Mac MLX 或自有 GPU）或 Modal/RunPod 等云账户上进行。付费步骤需用户批准，每个决策附来源引用。以 uvx 安装的 CLI/Web 应用形式提供。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenTrain 是一个后训练 Agent：用户给出改进目标，它读取本地�
 
 ## 能力要点
 
-- Agent 自动完成找数据、建评分、选方法、训练与发布的完整后训练流程
-- 支持本地 Mac 训练（Unsloth MLX），也支持 Modal/RunPod/Tinker/Fireworks 等云端
-- 训练循环可插拔：Unsloth（默认）、TRL、ART、SkyRL 或自定义命令
-- 提供 MCP 安装方式，可从 Claude Code 中调用
+- 研究/数据/测试/训练/交付全流程由 agent 执行，方法涵盖 SFT、拒绝采样、蒸馏、RL
+- 训练循环支持 Unsloth（默认）、TRL、ART、SkyRL 或自定义命令
+- Mac 上经 Unsloth MLX 训练，NVIDIA/AMD/Intel GPU 均可训练
+- 训练产物以 OpenAI 兼容端点运行，可导出 GGUF 供 Ollama 或 LM Studio 使用
 
 ## 适用场景
 
-- 用自己的代码仓库和编码会话历史训练专属编码模型
-- 在 Mac 上把小模型针对客服工单等任务做微调
-- 在不增加按 token 费用的前提下复用已有的 Claude/ChatGPT/Cursor 订阅跑 Agent
+- 用自己的代码仓库和 coding agent 会话训练专属编程模型
+- 在 Mac 上本地微调小模型处理客服工单分类
+- 通过 MCP 在 Claude Code 中调用训练流程
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ OpenTrain 是一个后训练 Agent：用户给出改进目标，它读取本地�
 
 ## 证据(README 行号)
 
-> L3: ### The agent that post-trains open models
-> L5: Tell it what to get better at. It finds the data, picks the method, trains the model and ships it.
-> L20: is better. OpenTrain's agent does all of it.
+> L5: Give it a goal. OpenTrain reads the research, finds or makes the data, builds the test, picks the model and the meth
+> L35: |**Training**|A better prompt, SFT, rejection sampling, distillation or RL, on Unsloth, TRL, ART, SkyRL or your own
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fbcb81afa0a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `727f4334ba2f` · [字段定义](../../DATASET.md)*

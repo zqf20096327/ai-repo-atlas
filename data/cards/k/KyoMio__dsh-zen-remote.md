@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
-**DSH 用户的手机 PWA 远程操控与多机加密互联插件**
+**为 DSH 提供手机 PWA 远程操控与多机加密互联的插件**
 
-面向 DeepSeek Harness (DSH) 的单包插件：手机扫码在 Safari/Chrome 打开独立 PWA，提供锁屏 Web Push（工具审批与提问通知）与会话管理；另一台 DSH 电脑可将远端 workspace 挂载到原生气泡侧边栏，支持远端终端、文件树、Git 面板与第三方插件桥接。连接默认走官方托管网关，可单容器自托管开源 gateway-server，也支持经 LAN/Tailscale/Caddy/Cloudflare Tunnel 的无网关直连，流量经 X25519+AES-256-GCM 端到端加密。
+单个 npm 包形式的 DeepSeek Harness 插件：手机扫码打开独立 PWA 远程操控桌面端 DSH 会话，支持锁屏 Web Push 审批提醒与多机工作区挂载。连接默认走官方托管网关，可用开源 gateway-server 单容器自托管，也支持经 LAN、Tailscale、Caddy 或 Cloudflare Tunnel 的无网关直连；流量用 X25519+AES-256-GCM 端到端加密，无需公网 IP 或端口转发。兼容 DSH 0.2.1 至 0.4.1-alpha.1。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 扫码即开的独立 PWA，免 App Store/APK，支持锁屏 Web Push
-- 远端 workspace 挂载至 DSH 原生侧边栏，默认并行 8 主机（可配至 64）
-- 直连优先传输：LAN→UDP 打洞→E2EE 中继 1 秒自动回退
-- 官方网关、自托管 gateway-server、无网关直连三种部署方式
+- 扫码即开的独立手机 PWA，锁屏 Web Push 推送工具审批与提问通知
+- 多机工作区挂载：默认 8 个并发远程主机（可配置至 64）
+- 直连优先传输：LAN 直连→UDP 打洞→E2EE 加密中继 1 秒自动回退
+- 单一 Docker 容器自托管开源网关，中继层不持解密密钥
 
 ## 适用场景
 
-- 离开电脑时用手机审批 Agent 工具调用与回答提问
-- 把办公室电脑和 Linux 服务器的 workspace 挂到家用电脑侧边栏
-- 在自托管 VPS 上自建中继网关管理多台设备
+- 在手机上审批 AI agent 的工具调用，不用守在电脑前
+- 在办公电脑侧边栏直接挂载家中或服务器上的 DSH 工作区
+- 团队 VPS 自托管中继网关，不依赖官方托管服务
+- 无公网 IP 的内网机器对外提供远程访问
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI agent 远程访问
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `3da19525dcf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `046d2ac1e5af` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jimdawdy-hub/Local-LLM-Launcher-GUI) · 个人维护
 
-**本地 LLM 运行的硬件感知 GUI 启动面板**
+**本地 LLM 运行引擎的图形控制面板：降低参数配置门槛**
 
-面向不愿记忆命令行参数的本地 LLM 用户，提供浏览器控制面板来下载、配置和运行模型。启动前按本机内存估算并给出红绿灯式建议，支持 llama.cpp、ik_llama.cpp、vLLM、TabbyAPI(ExLlamaV3)、SGLang、TGI、Strata、NInfer、TensorFold 等引擎；Dashboard 可发现终端启动的模型服务、显示 GPU 占用与推理速度，并内置对话、基准测试、设置收藏与 Tailscale 远程访问。依赖 Python 3.10+ 和至少一个已安装引擎。
+基于浏览器的本地 LLM 启动器 GUI，统一管理 llama.cpp、vLLM、SGLang、TabbyAPI、TGI 等推理引擎。启动前按可用内存检查模型并给出预设建议，提供模型下载（含内存预估）、基准测试、GPU 内存仪表、终端内已启动服务的检测与内置聊天。面向不想记忆命令行参数的用户。要求 Python 3.10+ 与至少一个推理引擎；服务默认仅监听本机回环地址。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 启动前按本机内存估算并给出参数建议（traffic-light 指引）
-- 支持 9 种本地推理引擎的统一管理与启动
-- Dashboard 显示 GPU 内存占用与 prefill/decode 速度，支持内置对话
-- Benchmarks 页可对 GGUF 模型跨设置/模型对比速度
+- 启动前按硬件内存检查模型并给出设置建议
+- 支持 8 种推理引擎（llama.cpp/ik_llama.cpp/vLLM/TabbyAPI/SGLang/TGI/Strata/NInfer/TensorFold）
+- GGUF 基准测试比较各模型/设置的生成速度
+- Dashboard 检测外部引擎进程并显示各 GPU 内存占用
 
 ## 适用场景
 
-- 不用记命令行参数地在本地跑 LLM
-- 在有限显存/内存的机器上反复试配模型参数
-- 集中监控和终止占用 GPU 的模型服务
-- 通过 Tailscale 在其他设备访问本地模型
+- 在一台机器上统一下载、启动和管理多个本地 LLM 推理服务
+- 避免逐个试错地调整引擎启动参数
+- 在 Apple Silicon 或 NVIDIA GPU 上运行本地模型
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L18: A friendly, browser-based control panel for downloading and running large
-> L26: **Launch** checks the model against your computer's memory before you start it.
 > L67: 3. **At least one "engine"** — the program that actually runs the model:
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `92e04821aa1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `1a146bb3dd36` · [字段定义](../../DATASET.md)*

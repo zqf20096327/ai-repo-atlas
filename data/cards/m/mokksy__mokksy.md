@@ -2,9 +2,9 @@
 
 ⭐ 57 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
 
-**本地 mock 服务器：替代真实 LLM API 做集成测试**
+**LLM/Agent API 的本地 mock 服务器：无 API key 测试集成**
 
-面向集成测试的本地 mock 服务器：将 OpenAI、Anthropic、Gemini、Ollama、MCP、A2A 等端点打桩，客户端 SDK 无需修改只需指向该服务器即可获得含真实 SSE/NDJSON 分块流式、工具调用、延迟与错误注入的响应。核心为独立 Rust 二进制，通过 /__mokksy/* 管理 API 注册打桩并读取请求日志，提供 TypeScript/Python/Java/Kotlin 客户端及通用 HTTP 管理 API，无需 API key。管理 API 无认证，共享部署需置于可信网络。
+本地运行的 mock 服务器，供对 OpenAI、Anthropic、Gemini、Ollama、MCP、A2A 及任意 HTTP API 的调用代码做集成测试。用户代码保留真实 SDK，仅将请求指向 Mokksy，获得预置响应，支持逐块 SSE/NDJSON 流、工具调用、延迟、错误与断连模拟，并记录请求事件日志供 verify 校验。内核为 Rust 二进制，提供 Java/Kotlin/TypeScript/Python 测试客户端、Admin API 与 YAML stub。文档见 mokksy.dev；Admin API 无鉴权，共享服务器需置于可信网络。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 真实线级格式的分块流式（SSE/NDJSON），测试客户端实际解析行为
-- 可打桩 HTTP 错误、慢分块、断流与断连等故障路径
-- 四种语言客户端加通用 HTTP 管理 API，OpenAPI 3 文档描述
-- CI 集成：GitHub Actions 的 setup-mokksy 与 pytest fixture
+- 真实线格式流式输出：SSE/NDJSON 逐块发送
+- 可模拟 HTTP 错误、慢分块、断流与断连等失败路径
+- 支持 Webhook 回调与 WebSocket stub
+- Java/Kotlin/TypeScript/Python 客户端及纯 HTTP Admin API
 
 ## 适用场景
 
-- 本地与 CI 中对调用 LLM API 的代码做确定性集成测试
-- 无需 API key 验证流式解析与工具调用处理
-- 模拟慢响应、错误码等故障路径
-- 对非 LLM 的任意 HTTP API 做打桩测试
+- 为调用 LLM API 的代码编写确定性集成测试
+- 在 CI 中无 API key、无网络依赖地跑测试
+- 测试流式解析与失败/重试路径
+- 模拟支付回调等 webhook 场景
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:开发工具/软件测试
 
 ## 证据(README 行号)
 
 > L14: **Mokksy** is a local mock server for integration tests of code that calls **OpenAI, Anthropic, Google Gemini,
-> L134: The mock engine is one standalone Rust binary, `mokksy`. Your SDK sends requests to its mock endpoints. Your test
+> L17: you stubbed, including true **SSE and NDJSON streaming**, tool calls, delays and errors.
+> L222: The mock engine is one standalone Rust binary, `mokksy`. Your SDK sends requests to its mock endpoints. Your test
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `fc309baec3c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1556194a753f` · [字段定义](../../DATASET.md)*

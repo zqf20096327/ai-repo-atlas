@@ -1,10 +1,10 @@
 # Proof-Line/proofline
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Proof-Line/proofline) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Proof-Line/proofline) · 组织维护 · 中文 README
 
-**给 LLM/PyTorch 开发者的零 GPU 性能分析与内核编译规划工具**
+**AI 系统虚拟实验室：在 CPU 上剖析与编译 PyTorch/LLM 工作负载**
 
-Proofline 是面向 PyTorch 与 LLM 工作负载的 MLSys 分析工具：在 CPU 上对模型或内核做静态分析（roofline 估算、VRAM 占用、集群规模测算），无需加载权重即可解析 HF config.json/.safetensors/.gguf/.onnx 并输出 vLLM/SGLang 启动命令；可生成 PyTorch 补丁、Triton/CUDA autograd 内核与跨厂商微内核规划，并带 Z3 反例检查与配对基准测试。通过 CLI（26 个子命令）、MCP server（21 个工具）与 32 个技能手册供 Agent 调用；安装需 Python 3.10+ 与 C++23 编译器。
+面向 PyTorch 与 LLM 工作负载的剖析与编译工具链：在无 GPU 的 CPU 环境中完成模型/内核静态分析、LLM 与集群规模推算（0 权重加载）、跨厂商微内核规划，并输出可验证的 PyTorch 补丁、Triton/CUDA 内核代码。提供 26 个 CLI 子命令、21-22 个 MCP 工具与 33 个内嵌 Markdown 技能文件，供 AI Agent 通过 `proofline skill`/`proofline mcp` 调用；含 Z3 反例检查与配对基准校准。静态编译无需导入模型或 GPU，但生成代码需在真实硬件上运行验证。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Proofline 是面向 PyTorch 与 LLM 工作负载的 MLSys 分析工具：在 CPU
 
 ## 能力要点
 
-- 零权重解析模型文件，输出 VRAM/成本/ETTR 与 vLLM/SGLang 启动命令
-- 静态 Python AST → C++23 IR → 可编辑 .py 补丁与 git apply patch
-- 内置 38 个硬件预设（NVIDIA/AMD/Apple/TPU/Ascend 等 8 家厂商），支持 15 秒实测校准
-- 提供 MCP server（21 个 JSON-RPC 工具）与 32 个渐进式技能手册供 AI Agent 使用
+- 零权重加载解析 HF config.json/.safetensors/.gguf/.onnx，输出 VRAM、$/1M tok 与 ETTR 及 vLLM/SGLang 启动命令
+- 原生 MCP server 暴露 22 个 JSON-RPC 工具，33 个渐进式披露技能文件供 Agent 按需拉取
+- 静态 Python AST → C++23 IR 编译，生成可编辑 .py 与 git apply 补丁
+- 38 个内置硬件档案覆盖 NVIDIA/AMD/Apple/TPU/Ascend 等 8 个厂商，支持 15 秒实测校准
 
 ## 适用场景
 
-- 上 GPU 之前在 CPU 上估算 LLM 服务的 VRAM、成本与集群规模
-- 静态分析并生成 PyTorch 优化补丁，替代 torch.compile 的部分场景
-- 对现有 CUDA/HIP/Metal/Triton 内核做静态审计与竞态检查
-- 让 Claude Code 等 Agent 通过 MCP 工具调用性能分析与调优流程
+- 在租用 GPU 前在 CPU 上推算 LLM 集群 VRAM 与部署命令
+- 把 AI Agent 接入 MCP，让其剖析工作负载并产出经过验证的 PyTorch 补丁
+- 对现有 CUDA/HIP/Metal/Triton 内核做静态审计与跨厂商规划
+- 用配对基准与校准档案复现性能对比数据
 
 ## 场景标签
 
- · 领域:机器学习系统/性能分析与编译
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  Zero-GPU Roofline, C++23 Compiler &amp; Micro-Kernel Planner for PyTorch, LLMs &amp; Coding Agents.
-> L25: Most users never read a 500-line profiler manual — hand this prompt directly to **Claude Code, Codex, Cursor, or An
-> L33: - **Native MCP server (`proofline mcp`)**: exposes **21 JSON-RPC tools** sharing the exact same C++23 engine and Du
+> L33: - **Native MCP server (`proofline mcp`)**: exposes **22 JSON-RPC tools** sharing the exact same C++23 engine and Du
+> L142: All 26 CLI subcommands (`proofline <verb>` or `python -m proofline <verb>`) and 21 MCP tools (`proofline mcp`) rou
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `87b9b4096699` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d8999c769659` · [字段定义](../../DATASET.md)*

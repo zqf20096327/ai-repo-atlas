@@ -2,9 +2,9 @@
 
 ⭐ 89 · C++ · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
 
-**为 Intel Arc Pro B70/B65/B60/D270 GPU 提供本地 LLM 推理服务**
+**为 Intel Arc Pro B 系显卡提供本地 LLM 推理服务器**
 
-从零编写的 Intel Arc 显卡 LLM 推理服务器：手写 Level Zero 内核，不依赖 PyTorch 或 vLLM，对外暴露 OpenAI 兼容 API 与 Anthropic Messages API，面向长时间编码 agent 会话。支持 MTP/DFlash 2 等 drafter 的推测解码、tensor 并行与副本模式、前缀缓存与视觉输入。模型不自动下载，需预先经 Hugging Face 缓存获取。需 Linux 及 xe 内核驱动，双卡需 P2P 与 GuC 固件更新。
+用 C++/Level Zero 从零编写的 LLM 推理服务器，为 Intel Arc Pro B70/B65/B60 及 D270 数据中心 GPU 提供服务；手写内核，不依赖 PyTorch 或 vLLM，内置投机解码（MTP/DFlash 2/DSpark/DSpine drafter）、张量并行与副本并发，通过 OpenAI 兼容 API 与 Anthropic Messages API 暴露模型。支持 7 个模型的量化导出、多模态图像输入、1M 上下文。模型需用 hf download 自行下载，运行需 Linux + xe 内核驱动；提供 Docker 镜像、tarball 与源码构建三种途径。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 手写 Level Zero 内核，不含 PyTorch 或 vLLM 依赖
-- OpenAI 兼容 API 与 Anthropic Messages API（供 Claude Code 使用）
-- 支持 MTP/DFlash 2/DSpine drafter 推测解码与多卡 tensor 并行
-- 镜像带 cosign 签名、SBOM 与构建溯源
+- 手写 Level Zero 内核，无 PyTorch/vLLM 底层依赖
+- OpenAI 兼容 API 及 Anthropic Messages API（供 Claude Code 使用）
+- 多 drafter 投机解码、张量并行/副本部署与并发请求调度
+- Docker 镜像带 cosign 签名、SBOM 与构建溯源，支持 USB 离线安装
 
 ## 适用场景
 
-- 在 Intel Arc Pro 显卡上本地部署 Qwen/Muse Glimmer 等模型的推理服务
-- 为编码 agent（如 Claude Code、opencode）提供长会话本地后端
-- 离线环境通过 U 盘迁移镜像与模型部署推理服务
+- 在 Arc Pro B 系显卡上本地运行 Qwen、Mistral 等开源模型
+- 为长编码 agent 会话提供本地 OpenAI 兼容推理端点
+- 无网环境下通过 USB 携带镜像与模型部署推理服务
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: **A fast LLM server for Intel Arc Pro B70, B65 and B60 cards, written from scratch.**
 > L5: Hand-written Level Zero kernels for every model it runs, no PyTorch or vLLM underneath, and an OpenAI-compatible
-> L246: That serves an OpenAI-compatible API on port 8000, and Anthropic's Messages API for
+> L259: That serves an OpenAI-compatible API on port 8000, and Anthropic's Messages API for
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f5ccd2e776fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `861e245da153` · [字段定义](../../DATASET.md)*

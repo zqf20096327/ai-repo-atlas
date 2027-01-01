@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/carrythroughsystems/omp-session-gateway) · [官网](https://carrythroughsystems.github.io/omp-session-gateway/) · 组织维护
 
-**在手机浏览器中查看和响应终端 OMP agent 会话的网关**
+**在手机浏览器集中查看并响应终端里的 OMP 编码代理会话**
 
-面向在终端使用 Oh My Pi（omp）编码 agent 的用户：网关在主机上以 Bun 后台服务运行，每 10 秒自动发现开启协作的 omp 会话，生成仅元数据的会话目录；当会话等待输入时切换到 Needs you 状态并优先展示最旧请求，点击后打开 OMP 自带的加密 View/Control 客户端完成只读查看或回复。链路仅经 Tailscale tailnet HTTPS（TUN 模式必需，禁用 Funnel），守护进程只绑定 loopback，链接按次获取不存储。要求 omp 18.1.20+ 与 Bun 1.4.5+，提供 doctor 检查命令。
+面向使用 Oh My Pi（OMP）编码代理的开发者的会话网关：自动发现主机上启用协作的 omp 进程，在私有网页目录中列出活跃会话；会话等待输入时切到 Needs you 状态并按最旧请求排序，点击即可打开 OMP 自带的加密 View（只读）或 Control（交互）客户端，支持照片附加、后台提醒、最多八个主机，以及经管理员批准后在 Tern 中新建会话。守护进程仅绑定回环地址，访问经 Tailscale tailnet HTTPS 与登录白名单，不存储转录、链接或遥测。要求 Bun 1.4.5+、OMP 18.1.20+ 与 Tailscale TUN 模式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动发现主机上的协作 omp 会话，无需二维码或逐会话复制链接
-- Needs you 状态按最旧请求优先排列，一键打开 OMP 加密 View/Control 客户端
-- loopback-only 守护进程 + Tailscale Serve + 登录允许列表，不存链接与转录
-- 支持最多 8 个主机的多主机列表与跨主机告警
+- 自动发现协作会话，10 秒轮询无需二维码或复制链接
+- Needs you 状态按最旧等待请求优先排序
+- 通过 OMP 自带加密 View/Control 客户端打开具体请求
+- 回环守护进程 + Tailscale 白名单 + 元数据-only 目录
 
 ## 适用场景
 
-- 离开工位时用手机处理编码 agent 的批准和提问
-- 在一个页面统一查看多台主机上的活动 omp 会话
-- 按需开启推送提醒，会话等待输入时收到通知
+- 在手机上响应终端编码代理的提问与审批
+- 同时管理多个主机上的 OMP 会话
+- 远程阅读正在运行的代理会话进展
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: Keep using Oh My Pi in your terminal. OMP Session Gateway lists your collaboration-enabled sessions, shows which nee
 > L27: 1. **Discover automatically.** Every collaboration-enabled `omp` process on the host appears in **OMP Sessions**, t
-> L49: - Tailscale on the host and on your phone: a TUN-mode client on the host, and Serve over tailnet HTTPS, **never Fun
+> L17: Works with stock OMP 18.1.20+ — no fork or custom build.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `984168d1ecc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `6ff922897575` · [字段定义](../../DATASET.md)*

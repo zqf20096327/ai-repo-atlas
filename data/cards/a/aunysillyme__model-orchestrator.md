@@ -2,9 +2,9 @@
 
 ⭐ 72 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aunysillyme/model-orchestrator) · [官网](https://model-orchestrator.aunysillyme.dev) · 个人维护
 
-**为 AI 编码 agent 安装模型路由规则：例行任务分流到更便宜模型**
+**给 AI 编码 agent 的模型路由器：将常规工作分配到低成本模型**
 
-以 npm 安装器形式分发，向 Claude Code、Codex、Antigravity CLI、Hermes、Grok、Qwen Code、OpenCode 等 agent 项目写入路由规则、8 个子代理、hooks 与 lane runner，按任务类型（批量工作、阅读、评审、构建等）在轻量模型与强推理模型之间分配工作。支持单客户端（Level 1）与多客户端协调（Level 2），带本地路由指标、--dry-run 预览、时间戳备份与卸载恢复。作者声明其工作在请求层之上，不替代 HTTP 代理/网关。
+以 npm 安装器形式发布，向 Claude Code、Codex、Antigravity CLI、Hermes、Grok、Qwen Code、OpenCode 等编码 agent 写入路由规则、子代理、hooks 与 lane runner 配置文件。机制包括：按任务类型（批量工作、阅读、评审、规划等）分级选择模型的决策树、8 个具名子代理、委托结果校验（退出码与 JSON 检查）、本地路由统计，以及某 lane 触发配额时切换到其他已安装工具。分 Level 1（单客户端）与 Level 2（多客户端协调）两档，需 Node.js 18+。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 交互式安装器为各 agent 写入路由决策树、8 个子代理与 hooks
-- lane runner 提供退出码、文件/JSON 校验、配额用尽时切换 lane
-- Level 2 多客户端协调：指定主 agent 与 helper，逐任务检查 provider/模型/成本
-- 本地路由指标与 --dry-run、--verify、--no-apply 等控制开关
+- 路由规则决策树按任务类型分配模型档位
+- 8 个子代理与 Claude Code hooks 集成
+- lane runner 记录每次运行的模型与成本并支持配额切换
+- npx 一条命令交互式安装，支持 --dry-run 预览与时间戳备份
 
 ## 适用场景
 
-- 让编码 agent 的例行任务走轻量模型、难任务走强推理模型以控制开销
-- 在同一项目中协调多个编码 CLI 分工协作
-- 为已订阅的多家 AI 工具配置统一路由规则而不额外购 API
+- 让编码 agent 把常规任务交给低成本模型处理
+- 在一个项目中协调多个编码 CLI 分工协作
+- 查看本地模型路由分布与子代理活动统计
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0ffc0945c55b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e11d2dd2eb69` · [字段定义](../../DATASET.md)*

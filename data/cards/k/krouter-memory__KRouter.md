@@ -2,9 +2,9 @@
 
 ⭐ 84 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/krouter-memory/KRouter) · [官网](https://krouter-memory.github.io/KRouter/) · 个人维护 · 中文 README
 
-**为编码 agent 提供本地纯 Markdown 记忆的 MCP 服务器**
+**面向编码 agent 的100%离线 Markdown 记忆与 MCP 服务器**
 
-KRouter Memory v4.0 是一个完全离线、无需 API key 的持久化记忆与 MCP 服务器，面向 Claude Code、Codex、Cursor、Claude Desktop 等编码 agent 与 MCP 客户端。记忆以用户自有 Git/Obsidian 中的纯 Markdown 存储，写入阶段零 LLM token，读取判断由本地 KRouter-Gate-2B（Gemma 底座 + LoRA GGUF，经 llama-server 回环运行）完成；每条回答引用来源页，无内容时拒绝回答而非猜测，支持中英双语与已废弃规则隐藏。提供 Python SDK，维护者自述为早期个人项目。
+为 Claude Code、Codex、Cursor、Claude Desktop 等 MCP 客户端提供持久化记忆层：记忆以纯 Markdown 存于本地 Git/Obsidian，配合 SQLite FTS5 与链接图做检索，零 API key、零云端调用、零写入期 LLM token。读取时由本地 KRouter-Gate-2B（Gemma 基座 + 92MB LoRA GGUF，经 llama-server 环回运行）做 Top-1 判定与拒答，被取代规则默认隐藏，实体隔离；无内容时明确拒绝而非猜测。支持 CPU 模式与零模型关键词快速路径，提供基准复现脚本。README 自述为 solo-maintained early project。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ KRouter Memory v4.0 是一个完全离线、无需 API key 的持久化记忆与
 
 ## 能力要点
 
-- 纯 Markdown + SQLite FTS5 本地存储，写入零 LLM token，数据留在本机
-- 本地 KRouter-Gate-2B 判断（llama-server 回环运行），无 gate 时回退内置词法核心
-- 实体隔离与 superseded 规则正文默认隐藏，回答引用来源页
-- 一条命令接入 Claude Code/Codex/Cursor/Claude Desktop 及任意 MCP 客户端
+- 纯 Markdown + SQLite FTS5 本地存储，写入期 0 LLM token
+- 本地 KRouter-Gate-2B 环回判定，heldout3 96.0%、LoCoMo 81.57%（README 自述基准）
+- 实体隔离与 superseded 规则隐藏，无据可查时干净拒答
+- 一条命令启用本地栈（gate enable-2b / doctor / reproduce.py）
 
 ## 适用场景
 
-- 让编码 agent 记住项目规则与偏好并按现行规则回答
-- 在离线/内网环境中为 agent 提供持久记忆
-- 用 Git/Obsidian 管理可审计、可版本化的 agent 记忆库
+- 让编码 agent 跨会话记住项目规则且数据不出本机
+- 在 Git/Obsidian 中管理可被引用与追溯的 agent 记忆
+- air-gapped 或 CI 环境下运行带拒答能力的本地检索
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ KRouter Memory v4.0 是一个完全离线、无需 API key 的持久化记忆与
 ## 证据(README 行号)
 
 > L9: **KRouter v4.0** is a single-architecture, **100% offline, zero-API-key** persistent memory and MCP server for **Cla
-> L40: - **Hardware note:** `krouter gate enable-2b` downloads the `~2.9 GB` `gemma-4-E2B-it-Q4_K_M.gguf` base model + `92
-> L75: *SDKs & extensions:* Python (`pip install krouter-memory`), JS/TS SDK & 7 agent frameworks (`docs/FRAMEWORKS.md`) ·
+> L53: - **How to read the two benchmark tiers below:** Small-vault rule & blind suites (`heldout3`, `entity_isolation`, `
+> L72: - **Known limits:** Requires ~2.9 GB model storage + ~2 GB RAM for `KRouter-Gate-2B` (slower on CPU-only laptops; `
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bc2b1e2b2e7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0b3c6a7517c0` · [字段定义](../../DATASET.md)*

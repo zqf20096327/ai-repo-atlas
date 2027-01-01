@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DeepL/deepl-cli) · [官网](https://www.deepl.com) · 组织维护
 
-**面向开发者的命令行工具：调用 DeepL API 做翻译与写作润色**
+**面向开发者的命令行工具：调用 DeepL API 做翻译与写作改进**
 
-DeepL 官方的 TypeScript 命令行客户端，封装 DeepL 翻译、Write 与 Voice API。功能覆盖文本/文件/文档（PDF、DOCX、PPTX、XLSX 等）翻译、语法与风格改写、拼写纠正、WebSocket 实时语音翻译、i18n 文件增量同步（11 种格式解析器）、术语表与翻译记忆管理、本地 SQLite 缓存与成本统计。使用前需注册 DeepL API 账号并配置密钥；文档翻译在 DeepL 服务器异步执行。
+DeepL 官方发布的 TypeScript 命令行工具，封装 Translate、Write 和 Voice 三个 API：支持文本与文件翻译（含 PDF/DOCX/PPTX/XLSX 等文档格式并保留排版）、i18n 结构化文件增量同步、语法风格改写、WebSocket 实时语音翻译（Pro/Enterprise）。带本地 SQLite 缓存、术语表、翻译记忆、批量并行处理、watch 模式与 Git hooks/CI 集成。需要 DeepL API key，按 API 计费字符计成本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ DeepL 官方的 TypeScript 命令行客户端，封装 DeepL 翻译、Write 与 
 
 ## 能力要点
 
-- 文本/文件/文档多模式翻译，保留代码块、变量与版式
-- deepl sync 增量同步 i18n 文件，支持 11 种格式解析器
-- 本地 SQLite 缓存与每批最多 50 条文本的请求合并
-- 术语表、翻译记忆、风格规则与 Git hooks/CI 集成
+- 翻译、写作增强、语音翻译三类 DeepL API 的命令行封装
+- 12 种 i18n 格式解析的增量同步（deepl sync）
+- 本地 SQLite 缓存避免重复 API 调用，术语表与翻译记忆管理
+- 批量并行翻译与 CI/CD、Git hooks 集成
 
 ## 适用场景
 
-- 在 CI/CD 流水线中批量翻译文档与本地化文件
-- 翻译 PDF、DOCX 等文档并保留原始排版
-- 用 Write API 对文本做语法与风格改写
-- 管理软件项目的多语言 i18n 词条同步
+- 在终端里快速翻译文本和文档文件
+- 持续同步项目中的 i18n 语言文件
+- 在 CI 流水线中自动化翻译与本地化任务
+- 用术语表和翻译记忆保持译文一致
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:翻译/本地化工具
 
 ## 证据(README 行号)
 
-> L8: **DeepL CLI** is a comprehensive, developer-friendly command-line tool that integrates DeepL's powerful translation 
-> L12: - **🌍 Translation** - High-quality translation using DeepL's next-gen LLM
-> L15: - **🎙️ Voice Translation (Pro/Enterprise)** - Real-time speech translation via WebSocket streaming (Voice API)
+> L7: **DeepL CLI** is a comprehensive, developer-friendly command-line tool that integrates DeepL's powerful translation 
+> L11: - **🌍 Translation** - High-quality translation using DeepL's next-gen LLM
+> L14: - **🎙️ Voice Translation (Pro/Enterprise)** - Real-time speech translation via WebSocket streaming (Voice API)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0c5245a7ee49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d06b5fc40a53` · [字段定义](../../DATASET.md)*

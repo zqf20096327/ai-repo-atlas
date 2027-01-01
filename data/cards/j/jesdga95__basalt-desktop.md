@@ -2,9 +2,9 @@
 
 ⭐ 67 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jesdga95/basalt-desktop) · [官网](https://basaltllm.com) · 个人维护
 
-**安装、配置并运行 Basalt 引擎的桌面客户端**
+**一键安装、配置并运行 Basalt 引擎的桌面客户端**
 
-Rust/GPUI 编写的桌面应用，用于在本机或远程 GPU 机器上安装、配置、运行 Basalt 引擎：内置聊天界面（Ask/Plan/Auto 模式、文件夹工作区、编辑需审批）、引擎版本并列切换与健康检查回滚、存储与 GPU/RAM/CPU 监控。配套 Manager 二进制部署到 GPU 机器，负责读硬件、下载引擎与模型包、写配置并回传状态；支持本机配对、LAN mDNS 发现与 SSH 安装，配对经 SPAKE2，发布包经 Minisign 签名验证。
+Rust/GPUI 编写的桌面应用，用于在本机或远程 GPU 机器上安装、配置、运行 Basalt 推理引擎。应用内含聊天界面（Ask/Plan/Auto 三模式、文件夹工作区、diff 审批卡）、模型与引擎版本切换（失败自动回滚）、存储与 GPU/RAM 监控；配套 Manager 小程序部署在 GPU 机器上，负责读硬件、下载模型包、写配置并经 HTTPS 固定证书配对。限制：模型机需 NVIDIA Blackwell GPU，安装包未经系统代码签名，首次启动需手动放行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Rust/GPUI 编写的桌面应用，用于在本机或远程 GPU 机器上安装�
 
 ## 能力要点
 
-- 聊天支持 Ask/Plan/Auto 三模式，文件编辑与命令需逐条审批
-- 引擎多版本并列，切换前检查配置、不健康自动回滚
-- Manager 通过 HTTPS 固定证书 + SPAKE2 配对管理远程 GPU 机器
-- 发布与更新均校验 Minisign 签名与 SHA-256
+- 聊天支持 Ask/Plan/Auto 模式，文件编辑以 diff 卡片等待审批
+- 引擎版本并列共存，切换前检查配置、失败自动回滚
+- Manager 经 mDNS 发现、SPAKE2 配码配对、签名清单校验更新
+- 自动检查更新并校验 Minisign 签名与 SHA-256
 
 ## 适用场景
 
-- 在带 NVIDIA Blackwell GPU 的机器上运行本地模型并在桌面端对话
-- 通过 SSH/LAN 让桌面应用控制远程 GPU 服务器上的推理引擎
-- 在聊天中对 AI 的文件编辑逐条批准或拒绝
+- 在远程 GPU 机器上跑模型，本地电脑当聊天客户端
+- 聊天中让模型读写文件夹并用审批卡控制改动
+- 多台机器通过 LAN 或 SSH 接入并统一管理模型
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` · 领域:编码与开发
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Basalt Desktop installs, configures and runs the Basalt engine, either on this
-> L28: - **The Manager** (`manager/`, Rust) is one small binary on each GPU machine, for Linux and Windows. It reads the
+> L20: - **Engine versions** sit side by side. The Engine page lists every release, and one click plus a confirm switches 
+> L31: - **The Manager** (`manager/`, Rust) is one small binary on each GPU machine, for Linux and Windows. It reads the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `56b316fea175` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e9d943568e26` · [字段定义](../../DATASET.md)*

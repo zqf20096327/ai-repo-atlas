@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · 推送 2026-12-31 · [GitHub](https://github.com/ituracingdriverless/TTVS) · 组织维护
 
-**土耳其交通标志数据集：贡献标注换取全量访问**
+**土耳其交通标志数据集：贡献标注换取完整访问**
 
-由 ITU Racing Driverless 发起的土耳其交通标志众包数据集，收录 73 个团队标注的 6 万余张图像与 8 万余个 YOLO 格式边界框标签。访问机制为贡献换全量：需标注至少 500 张图像（可用 LabelImg/makesense.ai/CVAT），图像传 Google Drive、标签经 Git PR 提交，仓库提供类别号转换、标签校验与图像-标签合并脚本。旧版标签在 v1 tag 下。
+由 ITU Racing Driverless 发起的土耳其交通标志数据集协作项目：73 个团队通过标注至少 500 张图像换取完整数据集访问权，图像存于 Google Drive、YOLO 格式标注存于本仓库。README 提供完整的贡献流程：邮件申请、图像命名规范、LabelImg/makesense.ai/CVAT 标注、类编号转换为统一 siniflar.yaml 编号、校验脚本检查与 PR 提交。附带 Python 工具脚本完成标注校验、编号转换与图像标注合并，当前累计 61530 张图像、87525 个标注。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 73 个团队、61,023 张图像、86,459 个 YOLO 格式标注
-- 统一的 siniflar.yaml 共享类别编号体系
-- 附带类别号转换、标签校验与数据合并脚本
-- PR 中自动运行标签校验
+- 门槛式数据共享机制：标注 500 张图像换取完整数据集访问
+- 统一的 siniflar.yaml 类编号体系，跨团队标注可合并
+- 附带标注校验、编号转换、图像-标注合并三个 Python 工具脚本
+- 标注采用 YOLO 格式，兼容 LabelImg、makesense.ai、CVAT
 
 ## 适用场景
 
-- 训练交通标志检测/分类模型
-- 以标注贡献方式获取土耳其道路场景数据
-- 为自动驾驶课程或比赛准备数据集
+- 训练土耳其交通标志检测/分类模型前获取标注数据
+- 自动驾驶车队参与众包标注并贡献数据集
+- 需要一个统一类编号的多团队交通标志标注基准
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # TTVS (Türkiye Trafik Veri Seti)
-> L37: LabelImg, makesense.ai ya da CVAT gibi bir programla görüntüdeki her levhayı ve trafik ışığını kutu içine alın, son
+> L11: Bu veri setine erişebilmek için en az 500 adet görüntüyü etiketlemeniz gerekmektedir. Bu şekilde veri setimizin doğ
+> L155: Erişiminiz açılınca Drive'daki `TTVS` klasörünü indirin, içindeki zip ve rar dosyalarını kendi takım klasörlerine 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2cae5f064de5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `81d16b1c2617` · [字段定义](../../DATASET.md)*

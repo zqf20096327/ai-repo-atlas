@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
 
-**为 Claude Code/Codex/Antigravity 安装统一工程规范与工作流配置**
+**为 Claude Code/Codex/Antigravity 安装统一工程规范与工作流**
 
-Engine 是一个配置安装器：为 Claude Code、Codex CLI 和 Google Antigravity 部署共享的工程标准、任务工作流（skill）、hooks 与安全检查。安装器保留用户已有个人配置，默认安装通用的 stack 无关 Core 层，Darkroom 工作栈用户可用 --darkroom 启用 studio 层。工作流覆盖探索、修复、构建、评审、验证、合并、交接等环节，大任务会拆分给后台 focused agents。支持 npx/curl/PowerShell/git clone 安装、状态检查与回滚。
+一个配置安装器：向 Claude Code、Codex CLI 和 Google Antigravity 写入共享的工程标准、任务工作流、安全检查与验证门槛，安装时保留个人配置并支持回滚。提供 fix/build/review/proof-of-work/land/handoff 等 skill，长任务分派给后台专项 agent（探索/实现/测试/审查/安全）。默认安装通用 Core 层，团队可选 --darkroom 层；通过 npx、shell 脚本或 PowerShell 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Engine 是一个配置安装器：为 Claude Code、Codex CLI 和 Google Antigra
 
 ## 能力要点
 
-- 为 Claude Code、Codex CLI、Google Antigravity 三种工具统一安装配置
-- 带证明门（proof gates）：发布前需通过真实构建与测试
-- 大任务自动拆分给 explore/implement/test/review/security 等后台 agents
-- 提供 /handoff 会话状态保存与恢复、/rollback 卸载回滚
+- 一条安装命令为 Claude Code、Codex CLI、Google Antigravity 写入共享配置
+- skill 工作流：/fix、/build、/dr-review、/proof-of-work、/land、/handoff
+- 多文件/安全敏感任务分派给后台专项 agent 并回报
+- 支持 --status 健康检查与 --rollback 回滚
 
 ## 适用场景
 
-- 团队想让 Claude Code 会话遵循统一的工作流与检查清单
-- 需要让 AI 代码修改先复现问题、命名原因再修复
-- 跨机器保持相同的工程规范与"完成"标准
+- 给团队的多台机器配置统一的 AI 编码助手规范
+- 让 'fix this bug' 走先定位原因再修复的工作流
+- 提交前强制跑真实 typecheck、lint 与测试作为验证门槛
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI 编码助手配置
 
 ## 证据(README 行号)
 
 > L3: Engine gives Claude Code, Codex, and Google Antigravity shared engineering
-> L4: standards, task workflows, safety checks, and proof gates. One installer applies the setup
-> L23: Install and authenticate the products you use. Engine configures
+> L64: The default target starts with Claude Code and detects `codex` and `agy` on `PATH`.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c9874a870a40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f299ed00a457` · [字段定义](../../DATASET.md)*

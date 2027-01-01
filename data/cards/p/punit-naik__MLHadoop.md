@@ -2,9 +2,9 @@
 
 ⭐ 58 · Java · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/punit-naik/MLHadoop) · 个人维护
 
-**从零实现的 Hadoop MapReduce 机器学习算法集（Java）**
+**用 Hadoop MapReduce 从零实现的分布式机器学习算法集**
 
-用 Java 从零实现（不依赖机器学习库）的一系列 MapReduce 机器学习程序：线性/逻辑回归（迭代版）、K-Means 聚类、KNN 分类、购物篮分析、共同好友计算等。开发环境为 Eclipse IDE 与 HDT 插件，Hadoop 版本为 1.2.1。作者自述代码为初学时期所写、效率低且待优化，并指出可通过自定义 Secondary Sort 改善 shuffle-sort 阶段的耗时与内存占用。以 Eclipse Public License 2.0 授权（附 GPL v2 附带 Classpath Exception 的次级许可选项）。
+以 Java/Maven 多模块工程提供的 14 个 Hadoop MapReduce 项目，不依赖任何机器学习包，从零实现线性/逻辑回归、K-Means、KNN、ID3 决策树、朴素贝叶斯、协同过滤推荐、频繁项集挖掘、图互友计算及矩阵分解等算法。构建目标为 Java 8+ 字节码、Apache Hadoop 3.4.3，也可在 Hadoop 2.10.2 独立 tarball 上运行；支持 JUnit 测试、Docker 多节点集群验证以及 Eclipse/HDT 本地执行。
 
 ## 筛选速览
 
@@ -15,29 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 线性/逻辑回归（迭代版）、K-Means、KNN 等算法的 MapReduce 从零实现
-- 不依赖任何机器学习包或库
-- 附购物篮分析（MBA）与共同好友等数据处理作业
+- 14 个从零实现的 MapReduce 算法模块（回归/分类/聚类/挖掘/图计算）
+- JUnit 集成测试基于 LocalJobRunner，含多 split 场景
+- 提供 Docker 多节点 HDFS+YARN 集群脚本与冒烟测试
+- 支持 Eclipse HDT 本地 profile 与 Hadoop 2.10.2 tarball 两种运行方式
 
 ## 适用场景
 
-- 学习 MapReduce 编程范式下机器学习算法的手写实现
-- 在 Hadoop 1.x 集群上运行分布式机器学习作业
-- 研究 shuffle-sort 与 Secondary Sort 对 MapReduce 性能的影响
+- 在 Hadoop 集群上运行回归、聚类、分类等批处理训练任务
+- 学习 MapReduce 机器学习算法的分布式实现方式
+- 在多节点 HDFS+YARN 环境中验证作业执行
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L2: This repository contains Machine-Learning MapReduce codes for Hadoop which are written from scratch (without using a
-> L11: Hadoop version used: 1.2.1
+> L3: Machine learning, graph, mining, and data-processing algorithms implemented from scratch using **Apache Hadoop MapRe
+> L13: |`LinearRegression_MapReduce`|Regression|Iterative exact batch gradient descent linear regression|
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f44468f3b060` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `be0dd5eb4973` · [字段定义](../../DATASET.md)*

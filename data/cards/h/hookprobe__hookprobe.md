@@ -2,9 +2,9 @@
 
 ⭐ 55 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 组织维护
 
-**家庭与小型网络使用的本地安全操作系统**
+**把家用设备变成本地网络安全运行系统的开源系统**
 
-HookProbe OS 是一个 source-available 的安全操作系统，当前运行在 Raspberry Pi CM5 上，提供网络观测、威胁检测、证据关联与本地执行。管理通过统一 management ABI 进行：内核内单一配置写入者 cfgd 负责鉴权、签名校验、trial 与回滚；客户端包括内置 shell hsh、设备自托管的 Mission Control web UI 与 AI copilot 工具。检测与执行本地完成，不依赖云、账号或 AI 服务；检测规则可热重载，配置以所有者签名的 bundle 交付。商业使用需另行许可，当前为 v0.0-26 pre-release，生产就绪度自报 76%。
+HookProbe OS 是一个本地优先的安全操作系统，运行于 Raspberry Pi CM5 等硬件，将家庭/小型办公网络流量观测、可疑活动检测、证据关联与策略控制整合在设备端完成，不依赖云或账号。管理面通过统一 management ABI 与内核内单一配置写入者 cfgd 走签名配置流程；AEGIS 负责状态调和，AI 仅作为可选规划助手，策略执行由内核负责。当前为 v0.0-26 预发布版本，生产就绪度自报 76%。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HookProbe OS 是一个 source-available 的安全操作系统，当前运行在 
 
 ## 能力要点
 
-- 本地检测与执行，不要求云连接、账号或 AI 服务
-- cfgd 单一配置写入者：签名校验、trial、自动回滚
-- 证据图连接资产、事件、检测与响应，多个工作区共享同一状态
-- 自报 37 项 release gate 的生产就绪度评分（76%）
+- 本地检测与策略阻断，无需云、账号或 AI 服务作为前提
+- 签名配置 + trial/自动回滚的配置管理（cfgd 单一写入者）
+- 自报 76% 生产就绪度，37 项发布门每晚重算
+- 检测—证据图谱关联，多工作区共享同一事实模型
 
 ## 适用场景
 
-- 给家庭或小型办公室网关提供本地入侵检测与防护
-- 在离线环境下运行网络观测与安全检测
-- 以统一界面管理一台到多台安全设备
+- 给家庭网络部署一台本地安全网关并查看告警证据
+- 在断网环境下独立运行入侵检测与策略防护
+- 管理从小型网络到多设备节点的安全运维
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ HookProbe OS 是一个 source-available 的安全操作系统，当前运行在 
 
 ## 证据(README 行号)
 
-> L41: HookProbe OS is designed to put practical security within reach: a local-first security operating
-> L110: authorized desired state deterministically; an optional AI planner can help turn intent into an
+> L43: HookProbe OS is designed to put practical security within reach: a local-first security operating
+> L113: authorized desired state deterministically; an optional AI planner can help turn intent into an
+> L135: |**Local packet and policy path**|Examines supported traffic and applies an explicit, locally enforceable verdict.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b9da0f7a103b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7efd54f0cea0` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 81 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AKzar1el/mcp-geo) · [官网](https://digestseo.com/geo-mcp/) · 个人维护
 
-**给 SEO 从业者测量品牌在 AI 引擎中提及与引用的 MCP 服务器**
+**自托管 MCP 服务器：测量品牌在七个 AI 回答界面的可见性**
 
-开源、可自托管的 MCP 服务器，用于测量品牌在 ChatGPT、Claude、Gemini、Perplexity 等 AI 问答界面上的提及与来源引用。工作流程为三步：track_brand 建立品牌与提示词，refresh_brand 触发扫描，check_visibility/get_citations 查看分数与证据；另提供竞品份额对比、分数不确定性上下界、提示词集可比性警告、未测量引擎原因标注等审计机制。本地 stdio 运行，需用户自备各引擎 API key，扫描可能产生费用；亦支持 Cloudflare 托管。
+一个可自托管的 MCP 服务器（MIT 许可，TypeScript 编写），用于测量品牌提及、提供商返回的来源链接与竞品可见性，覆盖七个 AI 回答界面。支持本地 SQLite 运行或部署到 Cloudflare Workers（D1）。服务器存储证据供后续分析；实时扫描使用用户自行配置的提供商 API key，可能产生费用。核心工具链包括 track_brand、refresh_brand、check_visibility、get_citations、get_content_gaps、compare_competitors、get_observation_evidence 等，并输出覆盖缺口、分数不确定区间与提示词集可比性告警等审计辅助字段。无 key 时可进行工具发现与合成演示。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 提供 track_brand/refresh_brand/check_visibility/get_citations/compare_competitors 等 MCP 工具
-- 分数不确定性上下界与 per-engine 可用/预期提示词数分解
-- 提示词集可比性、配置可比性警告与未测量引擎原因关联
-- 区分品牌提及（engines_mentioned_in）与品牌链接出现（engines_with_brand_link）
+- 覆盖七个 AI 回答界面的品牌提及与来源链接测量
+- 基于存储证据的审计：来源 URL 摘录、提及份额按引擎分解、内容缺口分析
+- 分数不确定区间、覆盖率与未测量原因等字段区分缺失证据与零分
+- 支持本地 stdio+SQLite 或 Cloudflare Workers+D1 自托管
 
 ## 适用场景
 
-- 跟踪品牌在多个 AI 问答引擎中的提及与引用情况
-- 与竞品按引擎对比提及份额并抽取证据样本
-- 审计扫描覆盖缺口、历史身份变更与提示词集更替的影响
+- 跟踪品牌在 ChatGPT、Gemini 等 AI 回答中的出现情况
+- 对比自家与竞品在各 AI 界面的提及份额
+- 为 AEO/GEO 审计留存可回溯的证据记录
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:AI 搜索可见性监测/SEO 工具
 
 ## 证据(README 行号)
 
-> L17: **mcp-geo** is a free, self-hostable MCP server for measuring brand mentions and, where providers return them, sour
-> L55: Runs locally over stdio with your own API keys. Brands, scan history, and cached responses are stored on your machi
-> L57: **Runtime:** Node.js 22.13+ (CI exercises Node 22 and 24).
+> L3: Self-hostable, MIT-licensed MCP server for measuring brand mentions, provider-returned source links and competitor v
+> L73: Runs locally over stdio with your own API keys. Brands, scan history, and cached responses are stored on your machi
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `542aa38fe607` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `40448b53f3d8` · [字段定义](../../DATASET.md)*

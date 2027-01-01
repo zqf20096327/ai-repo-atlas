@@ -1,10 +1,10 @@
 # hftsoi/symbolfit
 
-⭐ 76 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/hftsoi/symbolfit) · [官网](https://hftsoi.github.io/symbolfit/) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/hftsoi/symbolfit) · [官网](https://hftsoi.github.io/symbolfit/) · 组织维护
 
-**为数据分析者自动搜索闭式拟合函数的符号回归库**
+**自动符号回归参数化建模库：为数据寻找闭式拟合函数**
 
-SymbolFit 是一个 Python 库，为 1D/2D 及更高维数据自动搜索闭式参数化模型：PySR 做符号回归探索函数形式，LMFIT 重优化参数并经协方差矩阵提供不确定度估计，再按 chi2/NDF、p 值、RMSE、R2 评分，输出 CSV 候选表与 PDF 拟合图。起源于高能物理实验分析，输出可用于下游假设检验。支持 PyPI/conda 安装，PySR 算子与复杂度可配置，Julia 后端首次导入时自动安装。
+SymbolFit 将三步串成流水线：PySR 符号回归搜索候选函数形式，LMFIT 重优化数值参数并经协方差矩阵给出不确定度估计，随后按 chi2/NDF、p-value、RMSE、R2 评分并输出 CSV 表与 PDF 图。面向实验高能物理分析开发，也适用于需要可解释参数模型的任意 1D/2D/高维数据集。README 提示：在同数据上挑选候选会使 in-sample p-value 偏乐观，需用独立验证数据或 holdout 得到诚实的拟合优度。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SymbolFit 是一个 Python 库，为 1D/2D 及更高维数据自动搜索闭式�
 
 ## 能力要点
 
-- PySR 符号回归自动发现函数形式，无需预设模板
-- LMFIT 重优化参数并提供协方差矩阵不确定度估计
-- 自动评分（chi2/NDF、p-value、RMSE、R2）并输出 CSV 与 PDF 共 6 种文件
-- 支持 1D/2D/更高维数据与自定义 PySR 算子配置
+- PySR 符号回归搜索函数形式，无需预定义模板
+- LMFIT 重优化参数并经协方差矩阵提供不确定度估计
+- 批量候选函数按拟合优度评分，输出 CSV 与 PDF 图
+- 支持自定义 PySR 算子与方程约束
 
 ## 适用场景
 
-- 高能物理分析中自动生成可用于假设检验的参数化模型
-- 为实验数据寻找可解释的闭式拟合公式并估计参数不确定度
-- 批量比较候选拟合函数的优度指标后选型
+- 高能物理分析中拟合质量分布等参数化模型（如用于假设检验）
+- 为数据寻找可解释的闭式函数形式而非黑盒模型
+- 无输入误差时的非加权最小二乘拟合
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`科研工具` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: **SymbolFit automatically finds closed-form functions that fit your data with uncertainty estimation, no manual gues
+> L11: SymbolFit was originally developed for experimental high-energy physics (HEP) analyses, but it works on any 1D, 2D,
 > L15: 1. **Function search**: PySR (symbolic regression) explores combinations of mathematical operators to discover func
-> L16: 2. **Re-optimization**: LMFIT re-optimizes the numerical parameters in each candidate function and provides uncerta
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2004f934dd26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `989a6ba0a5b7` · [字段定义](../../DATASET.md)*

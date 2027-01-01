@@ -2,9 +2,9 @@
 
 ⭐ 81 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/johnsonlee/graphite) · [官网](http://johnsonlee.io/graphite/) · 个人维护 · 中文 README
 
-**为 AI agent 提供可查询代码程序图的 MCP 工具**
+**为 AI agent 提供可查询的程序图：让 LLM 结构化理解代码库**
 
-Graphite 从 JVM 字节码、编译后的 JavaScript 产物、Swift/Objective-C 项目构建程序图（节点为程序元素，边为调用与数据流关系），通过 MCP、CLI、HTTP 与 Web Explorer 以 Cypher 查询输出结构化结果，使 agent 无需读取全部源文件即可获取聚焦上下文。支持 openCypher M23 双方言、跨图查询与 Rust 后端常驻服务；依赖 JDK 17+ 分析 JVM 制品，反射与动态加载的关系可能无法解析。
+Graphite 从 JVM 字节码、编译后 JavaScript 产物、Swift/Objective-C 项目构建可查询的程序图，节点为程序元素、边为调用与数据流等关系；agent 通过 MCP 用 Cypher 查询图，也可经 CLI 与 Web Explorer 访问同一图。JVM 前端无需源码即可分析应用与第三方依赖；生产部署单进程支持 50 图 1.2 亿节点。限制：图为静态分析产物，反射与动态加载可能留下未解析的关系；图保存后为只读。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Graphite 从 JVM 字节码、编译后的 JavaScript 产物、Swift/Objective-C 
 
 ## 能力要点
 
-- 从字节码构建程序图，无需源码即可分析应用与第三方依赖
-- 通过 MCP/CLI/HTTP 以 Cypher 查询，支持 openCypher M23 方言（通过 3,897 个官方 TCK 场景）
-- 生产部署单进程服务 50 个图、1.2 亿节点（默认 8 GB 内存）
-- 前端覆盖 JVM/Android APK、编译后 JS/TS 产物、Swift/Objective-C 项目
+- 从编译产物构建程序图，无需源码即可分析 JVM 与 Android 依赖
+- 通过 MCP 以 Cypher 查询，支持 graphite 与 opencypher-m23 两种方言
+- 生产规模：单进程 50 图 120M 节点，默认 8GB 内存
+- CLI、HTTP 服务与 Web Explorer 访问同一程序图
 
 ## 适用场景
 
-- 让编码 agent 回答'哪些常量流入这个 API''谁调用了这个方法'类问题
-- 分析没有源码的第三方依赖与 APK
-- 在大型多仓库代码库中做跨图静态关系查询
-- 为反编译/反射注册等场景提供类字面量与资源引用线索
+- 让 AI agent 查询方法调用关系、常量数据流等代码问题
+- 无源码情况下分析第三方 JAR 依赖的调用结构
+- 调查功能开关：哪些常量流入 flag API、哪些方法包含调用点
+- 静态分析 Android APK、JS 编译产物或 Swift 工程生成知识图
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: **Structured codebase context for LLMs.** Graphite builds queryable program graphs from JVM bytecode, compiled JavaS
 > L32: schema, query the graph with Cypher through MCP, and receive structured results.
-> L57: provides a program-graph foundation, persistent storage, and Cypher/MCP access
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `171c3387fafe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `3980ae042408` · [字段定义](../../DATASET.md)*

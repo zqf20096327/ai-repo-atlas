@@ -1,10 +1,10 @@
 # evilbruce666/1c-odata-mcp
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护
 
-**经 OData 将 1C:Enterprise 接入 MCP 客户端的连接器**
+**把 1C 企业数据库通过 OData 接入 AI 助手的 MCP 服务器**
 
-MCP 服务器，在本机运行，通过 1C 标准 OData 接口让 Claude Desktop、ChatGPT(Codex)、Cursor、VS Code、LM Studio 等 MCP 客户端读取 1C 数据库。默认只读，写入需两个独立开关并默认先预览再确认。共 122 个工具（52 读取 + 70 写入），自动识别配置（Бухгалтерия 3.0、УТ 11、Розница 3.0、КА 2.6、ERP 2 等），1C 端无需安装扩展，仅需发布 OData。要求 Node.js 22+，经 npx 一行安装。
+运行在用户本机的 MCP 服务器，通过标准 OData 接口把 1C:Enterprise（会计3.0、贸易管理11、零售3.0、综合自动化2.6 等）数据库暴露给 Claude Desktop、ChatGPT(Codex)、Cursor 等客户端，无需在 1C 中安装扩展。默认只读，写入需两个独立开关且先预览后确认，无物理删除。提供 128 个工具（54 读取/74 写入）与预置场景 prompts。要求 Node.js 24（22.12+）与已发布的 OData，一行 npx 命令接入，支持本地模型路径使数据不出内网。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ MCP 服务器，在本机运行，通过 1C 标准 OData 接口让 Claude Deskto
 
 ## 能力要点
 
-- 122 个 MCP 工具（52 读取 + 70 写入），全部带 outputSchema
-- 默认只读，写入经预览与 confirm 双重确认，无物理删除
-- 自动识别 1C 配置类型，覆盖 Бухгалтерия/УТ/Розница/КА/ERP
-- 支持本地模型（Ollama/LM Studio）走 MCP，数据不出内网
+- 128 个工具（54 读取/分析 + 74 写入），自动识别 1C 配置类型
+- 默认只读，写入需双开关且先预览确认，无物理删除
+- 支持多种客户端配置（Claude Desktop、Codex、Cursor、VS Code、Ollama 等）
+- 本地进程无网络端口，无遥测；配本地模型数据不出网
 
 ## 适用场景
 
-- 让 AI 助手回答应收款、门店库存等来自 1C 的数字
-- 月结前让 AI 检查未过账凭证与异常余额
-- 为管理层生成晨报与月度销售分析
-- 在本地模型环境下查询 1C 数据保持数据不出网
+- 领导晨间汇总：账户余额、逾期应收、待付账单
+- 会计月结检查：未过账凭证、赤字余额、科目 90/91/26
+- 零售/贸易查询门店库存、销售与毛利分析
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ MCP 服务器，在本机运行，通过 1C 标准 OData 接口让 Claude Deskto
 ## 证据(README 行号)
 
 > L11: **Подключите ИИ к своей 1С без изменения конфигурации.** Это MCP-сервер: он запускается у вас на компьютере и даёт
-> L21: Ставится одной строкой `npx -y 1c-odata-mcp` в конфиге приложения, несколько баз и организаций подключаются сразу.
+> L118: MCP-клиент (Claude, Codex, Cursor…) ⇄ stdio ⇄ 1c-odata-mcp на вашем компьютере ⇄ HTTPS, OData ⇄ ваша база 1С
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `083a89e4b7ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3fc8a436aedf` · [字段定义](../../DATASET.md)*

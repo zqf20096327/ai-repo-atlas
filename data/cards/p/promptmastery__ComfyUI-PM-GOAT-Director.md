@@ -1,10 +1,10 @@
 # promptmastery/ComfyUI-PM-GOAT-Director
 
-⭐ 67 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) · 组织维护
+⭐ 67 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) · 个人维护
 
-**ComfyUI 分镜台：逐段生成无限长 MiniMax H3 一镜到底视频**
+**ComfyUI 分镜台：逐段生成拼接 MiniMax H3 长镜头视频**
 
-面向 ComfyUI 的自定义节点扩展，用于把长视频写成片段列表并逐段生成：每段独立设置提示词、时长（1-15 秒）与 seed，上一段通过 H3 Motion Context 的上下文帧延续到下一段，可只重掷单段而不影响已批准片段。面板提供时间线、音频轨波形、片段内口型同步、每段最多 3 个音色参考、多 take 保存与对比、拼接成片与导出。依赖 NikoDemon80 的 H3 Motion Context（≥1.0.0）及另外两个 ComfyUI 节点包和一组需手动下载的 MiniMax H3 模型文件。
+面向 ComfyUI 的自定义节点包，提供分镜工作台：把整段拍摄写成段落列表，每段含各自提示词、时长与种子，逐段生成并可在面板中重掷、比较与替换 take，已批准段落保持不变；支持将多段链成连续镜头（30s/60s 及更长）、按上传音频逐段对口型、每段挂图像与音色参考，最后把已批准段落拼接成片。包含 Director 与 Audio Lock 两个节点，依赖 H3 Motion Context 等 ComfyUI 节点包与 MiniMax H3 模型文件。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 片段级分镜：每段独立 prompt、时长与 seed，单段重掷不影响其余部分
-- 逐段口型同步：音频切片写入 latent，最多 3 个音色参考
-- take 管理：保留每次生成，可对比、替换、拼接成片
-- 提供示例工作流与 7 个模型文件的下载清单
+- 段落链式拼接实现不限长度的一镜到底视频
+- 逐段对口型：按音频轨道切片写入 latent（Audio Lock 节点）
+- 每段保留全部 take，可回换而不影响其他段落
+- 时间线按真实比例绘制，支持按音频自动切分为 ≤15s 段落
 
 ## 适用场景
 
-- 在 ComfyUI 中制作 30 秒以上的连续长镜头视频
-- 为对白视频做逐段口型同步
-- 逐段打磨镜头、只重生成不满意的片段
+- 生成 30 秒以上连续长镜头 AI 视频
+- 按上传歌曲逐段生成角色对口型片段
+- 单段不满意时只重掷该段而不重跑整片
+- 在 ComfyUI 面板中做分镜项目管理与成片导出
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3: A storyboard desk for endless one-take MiniMax H3 videos (30 s, 60 s and longer), built on
-> L112: - ComfyUI with MiniMax H3 support
-> L121: `example_workflows/PM_GOAT_Director.json`: the desk wired to H3 Motion Context, Audio Lock and H3 Chain Upscale,
+> L68: **🐐 PM GOAT Director** builds the current segment's Reference to Video conditioning and AV latent itself (so the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bbfc42734d9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `700c0665ffc8` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 58 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kdcadmin/dsh_douyin_tools) · 个人维护 · 中文 README
 
-**DSH 插件：自动刷抖音、转写看片、读评论互动并发视频**
+**让 DeepSeek Harness 刷抖音并记住看过的视频的插件**
 
-DSH 平台的抖音自动化插件：按谷时窗口刷推荐流，下载短片音轨后用 faster-whisper 转写（ffmpeg 转 16kHz PCM16，whisper worker 180 秒超时），读评论、挑片写日报；可选执行点赞、评论（可 @ 指定人）、转发、私信回复、续火花与投稿（默认存草稿）。提供 35 个 dy_* MCP 工具，依赖本机 Chrome、Python venv（mcp、playwright、faster-whisper）与 ffmpeg。所有写动作默认关闭，带额度闸门与发送回执核对；登录态仅存本机。
+一个 DSH（DeepSeek Harness）桌面版插件（包名 dsh-douyin-life），提供「刷抖音」与「记忆」两个组件。前者通过浏览器自动化登录抖音，按设置自动刷视频，支持读取 @ 通知、评论点赞、视频点赞/收藏、定时投稿、私信自动回复等功能；后者保存观看记录、支持按关键词检索原文、写日记与整理「梦境」，并按额度向会话上下文注入召回内容。互动与私信功能默认关闭，需本人扫码登录后手动开启。Windows 下需 Python、浏览器与 FFmpeg，主依赖由插件内一键安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ DSH 平台的抖音自动化插件：按谷时窗口刷推荐流，下载短片�
 
 ## 能力要点
 
-- 35 个 dy_* MCP 工具覆盖刷流、转写、评论、私信、投稿
-- faster-whisper 本地转写视频音轨，支持 tiny/base/small 模型选择
-- 写动作默认关闭并带额度、闸门与回执核对机制
-- 插件自带记忆与人设文件，不依赖外部记忆插件
+- 浏览器自动化刷抖音，支持点赞、评论 @、收藏、投稿等互动工具（dy_like、dy_comment 等）
+- 自带完整记忆系统：观看记录搜索、日记、星图/脑图可视化
+- 上下文被动注入最多 12 KiB（含定向召回最多 24 KiB），由插件内 venv 安装 MCP 与 Playwright 依赖
+- 安全限制：候选不唯一或缺乏证据时停止操作，支持 undo
 
 ## 适用场景
 
-- 每天自动刷推荐流并生成观看日报
-- 自动回复自己视频下的新评论和指定联系人私信
-- 把本地渲染好的成片投稿到抖音草稿
+- 让 DSH 里的模型代理浏览抖音并留下可检索的观看记录
+- 按关键词找回之前看过的视频原文
+- 定时自动发布抖音视频并管理封面
+- 对指定评论或视频执行点赞、收藏等有限互动
 
 ## 场景标签
 
-`浏览器自动化` `语音识别` · 领域:效率与自动化
+`浏览器自动化` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: > DSH 插件。每天替使用者刷抖音：**刷推荐流 → 看片（转写）→ 读评论 → 挑片写日报**，
-> L19: 1. **装 Python 依赖（MCP）** —— 插件自带 Python MCP，依赖在 `vendor/douyin-mcp/requirements.txt`（`mcp<2`、`playwright`、`faster-wh
-> L28: 4. **配模型 / 出片目录** —— DSH 里把模型配成能用的（默认 `deepseek-account` / `deepseek-flash`）；`headlessModel` 留空=跟随默认模型。要发本地成片才填成片目录
+> L5: 让 DeepSeek Harness 刷抖音、记住看过的视频，也能按关键词找回原文。
+> L13: **从 0.3.2 起，只装一次就有刷抖音和完整记忆。** 在插件市场搜 GitHub 仓库名 `dsh_douyin_tools`，核对作者 `kdcadmin`。安装时 DSH 会显示包名 `dsh-douyin-life`。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 low · 依据 README sha `2110097a8f12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a237e53c80c2` · [字段定义](../../DATASET.md)*

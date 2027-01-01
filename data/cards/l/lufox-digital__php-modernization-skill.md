@@ -2,15 +2,15 @@
 
 ⭐ 73 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/lufox-digital/php-modernization-skill) · 组织维护
 
-**面向开发者的 PHP 8.x 现代化 Agent Skill 及验证工具集**
+**PHP 8.x 现代化 Agent Skill：为 AI 代理提供类型安全改造模式与验证工具**
 
-一个遵循 Agent Skills 开放标准的技能包，为将 PHP 应用现代化到 PHP 8.x 提供流程知识与可执行工具：包含 Python 编写的校验器 verify_php_project.py、编排器 modernize_loop.py 与项目分析器 introspect.py，输出 JSON/SARIF/JUnit 格式的机器可读报告，检测项目原型（Symfony/TYPO3/monorepo/generic-composer）并内置五条强制拒绝规则（如不对 Doctrine 实体加 readonly、未 dry-run 不应用 Rector）。覆盖 PHP 8.0–8.5 特性、PHPStan/PHPat/Rector/PHP-CS-Fixer/Infection 静态分析栈与 PSR/PER-CS 规范，可在 Claude Code、Cursor 等兼容平台上加载。
+面向支持 Agent Skills 开放标准的 AI 代理（Claude Code、Cursor、GitHub Copilot 等）发布的 PHP 现代化技能包，覆盖 PHP 8.0–8.5 特性、PSR/PER-CS 规范、PHPStan/Rector/PHPat/PHP-CS-Fixer/Infection 静态分析栈，以及 DTO、backed enum 等类型安全模式。附带 agent contract：Python 编写的验证器、编排器与剖析脚本，输出 JSON（schema_version 1.1.0）、SARIF 2.1.0 或 JUnit XML 格式的机器可读报告，并内置五条强制拒绝规则与项目原型检测。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 包含 Python 校验器/编排器/分析器三个可执行工具，输出 JSON/SARIF/JUnit 报告
-- 内置五条强制拒绝的 guardrails（SKILL.md 声明）
-- 按原型（symfony-app/typo3-extension 等）分支校验与编排
-- 覆盖 PHP 8.0–8.5 特性参考与 PHPStan/PHPat/Rector 等工具要求
+- agent contract：verify_php_project.py / modernize_loop.py / introspect.py 三个 Python 工具
+- 输出 JSON、SARIF 2.1.0、JUnit XML 机器可读验证报告与 archetype 检测
+- 五条绑定式 guardrails（如 Doctrine 实体禁用 readonly、Rector 须先 dry-run）
+- 四种项目原型（symfony-app、typo3-extension 等）分支处理
 
 ## 适用场景
 
-- 把旧 PHP 7.x 项目升级到 PHP 8.x 并补全类型声明
-- 在 agent 中执行 PHPStan level 9+ 与架构测试检查
-- 让 agent 以 dry-run 方式安全地运行 Rector 重构
+- 让 AI 代理把 PHP 7.x/8.0–8.3 项目升级到 8.4/8.5
+- 为项目配置 PHPStan level 10 与 PHPat 架构测试
+- 在 CI 中运行验证器并上传 SARIF 到 GitHub Code scanning
+- 改造 HTTP client 为 PSR-18 合规
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: Expert patterns for modernizing PHP applications to PHP 8.x with type safety, PSR / PER-CS compliance, static-analys
 > L7: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-plat
 > L16: Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills spec
+> L20: - **Agent contract**: a Python verifier (`verify_php_project.py`), orchestrator (`modernize_loop.py`), and cheap pr
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `e0719363fcc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `786299a49b89` · [字段定义](../../DATASET.md)*

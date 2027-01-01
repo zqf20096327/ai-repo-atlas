@@ -1,10 +1,10 @@
 # modelplan/modelplan
 
-⭐ 71 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 个人维护 · 中文 README
+⭐ 71 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护 · 中文 README
 
-**给 AI 编码订阅用户的 Mac 配额仪表盘与模型选择助手**
+**macOS 菜单栏面板：管理 AI 编码订阅的额度、重置与模型档位选择**
 
-面向使用 AI 编码订阅的开发者的 macOS 工具：以菜单栏应用、插件、Skill 和 CLI 形式，读取已授权的配额与用量数据并在本机处理，展示剩余额度、重置时间与耗尽预测；基于公开基准构建的校验发布数据提供各模型能力、参考任务成本与★推荐 effort 对比。支持 Claude Code/Codex 插件、npx 安装的 Skill、单文件静态二进制 CLI 及免安装网站。采用只读原则，不自动切换模型或 effort，匿名无遥测。需 Apple silicon 与 macOS 15+。
+面向使用 AI 编码订阅（Claude Code、Codex 等）的开发者的 macOS 配额仪表盘：读取各工具的额度窗口、剩余量与重置时间，在本地处理个人用量记录；提供模型能力与各推理档位的成本/耗时对比，并以 ★ 标注推荐档位；日历汇总官方重置公告与高峰/低峰时段。原则声明为只读、匿名、无遥测，从不代用户切换模型或档位。另有网站、CLI、Skill 与 Claude Code/Codex 插件形态，数据发布为 MIT 许可、数据为 CC BY 4.0。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Mac 应用集中展示各编码工具配额窗口、剩余额度与重置时间
-- 各模型原生 effort 的能力/成本/耗时对比，★标记推荐档位
-- Claude Code 与 Codex 插件提供 /modelplan:* 命令与状态行
-- 免 key 只读 API、llms.txt 与 ICS 日历供外部工具使用
+- Mac 菜单栏应用显示配额窗口、剩余量与重置时间，个人数据仅本地处理
+- 模型原生推理档位的能力/成本/耗时对比，★ 推荐档位标注
+- Claude Code 与 Codex 插件在编码会话中提供额度提示与模型选择建议
+- 开放只读 API（无需 key）、llms.txt 与 ICS 日历供自有工具使用
 
 ## 适用场景
 
-- 在长任务前判断当前配额窗口能否撑到重置
-- 为重构等任务询问该用哪个模型和 effort 档位
-- 在一个面板管理 Claude、Codex、Copilot 等多个订阅的用量
-- 规划高峰/低谷时段以利用非高峰额外配额
+- 在订阅额度耗尽前规划接下来的编码任务节奏
+- 为具体任务选择合适的模型与推理档位以平衡成本
+- 跟踪各厂商的低峰时段与官方额外重置公告
+- 在 Claude Code 会话中询问剩余额度是否值得提高档位
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:开发者工具/AI 编码辅助
 
 ## 证据(README 行号)
 
+> L4: See your remaining quota, reset times and model efforts on your Mac, and decide what to run next using checkable pub
 > L17: The ModelPlan Mac app (beta) brings your coding tools' quota, models and efforts together in one dashboard. It read
-> L106: Public benchmarks, vendor pages, plan rules and news feed a verified, content-hashed publication. The Mac app, web
-> L108: **Principles:** open source (MIT) · read-only · anonymous, no account, no telemetry · quota is read on your machin
+> L108: Public benchmarks, vendor pages, plan rules and news feed a verified, content-hashed publication. The Mac app, web
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f0ac57c2e010` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bd3d693cd4c9` · [字段定义](../../DATASET.md)*

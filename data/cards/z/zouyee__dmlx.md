@@ -1,10 +1,10 @@
 # zouyee/dmlx
 
-⭐ 68 · Zig · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
+⭐ 68 · Zig · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护 · 中文 README
 
-**Apple Silicon 本地 LLM 推理运行时，面向 AI agent 工作负载**
+**Apple Silicon 上的单二进制本地 LLM 推理运行时与本地服务**
 
-dmlx 是一个运行在 Apple Silicon Mac 上的本地推理运行时，以单个 7.9 MB 的 Zig 原生二进制交付，不依赖 Python 运行时或 mlx-c/libmlx 链接。执行引擎组合 Metal GPU、Apple Neural Engine 与 CPU SME 三种异构卸载路径，支持无损投机解码（T=0/T=1）、2-4 槽连续批处理、8 槽 PrefixCache 前缀快照与磁盘持久化。提供 dmlx serve/pull/connect 等 CLI，可一键把 Claude Code、Codex、aider、Cline 等 agent harness 接到本地 OpenAI/Anthropic 兼容 API 上；模型存放于 ~/.cache/dmlx/models/。限制：仅面向 macOS Apple Silicon，6 条旗舰原生路径按特定型号与内存档位调优。
+dmlx 是一个以 Zig 编写的原生推理运行时，单个 7.1 MB 二进制面向 macOS Apple Silicon，无 Python 运行时依赖。提供本地服务器（OpenAI / Anthropic / WebSocket Realtime 协议端点）、CLI（pull/serve/ask/status/doctor）、模型拉取与推测解码（DFlash2/DSpine/Dual-SAM）、两级前缀缓存与 KV 量化，并可通过 `dmlx connect` 自动配置已安装的编码 agent CLI（Claude Code、Codex、pi、OpenCode、dsh）。安装方式为 curl 脚本、Homebrew 或源码编译（Zig 0.16+）。README 附带与 Splash 1.9.1 的对照基准数据。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ dmlx 是一个运行在 Apple Silicon Mac 上的本地推理运行时，以单�
 
 ## 能力要点
 
-- 单 7.9 MB 自包含 Zig 二进制，零 Python/libmlx 依赖
-- Metal + ANE + CPU SME 三引擎异构卸载
-- 无损投机解码（DFlash2/DSpine/MTP drafter）与 8 槽 PrefixCache
-- dmlx connect 一条命令接入 7 种 coding-agent CLI，暴露 OpenAI/Anthropic 兼容 API
+- 单个 7.1 MB 纯 Zig 二进制，零 Python/ML 运行时链接
+- 本地服务器暴露 OpenAI / Anthropic / WS Realtime 协议端点
+- dmlx connect 一条命令配置多个编码 agent CLI 的 provider
+- 无损推测解码与 L1 RAM + L2 NVMe 两级前缀缓存
 
 ## 适用场景
 
-- 在 Mac 上为本地 coding agent 提供低 TTFT 推理后端
-- 在有限内存（≤24GB/48GB）的 Apple Silicon 上运行大参数模型
-- 为 Claude Code/Codex 等工具配置本地推理服务
-- 本地运行多模态/实时语音模型（Qwen3-Omni realtime）
+- 在 Mac 本地运行大模型供编码 agent 调用
+- 为已安装的编码 agent CLI 一键切换本地推理后端
+- 在 Apple Silicon 上以 CLI 问答与诊断本地服务状态
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ dmlx 是一个运行在 Apple Silicon Mac 上的本地推理运行时，以单�
 
 ## 证据(README 行号)
 
-> L3: **Zero-MLX native Metal + ANE + CPU SME inference runtime for local AI agents on Apple Silicon.**
-> L57: - **One-command harness wiring:** `dmlx connect --all --apply` configures **Claude Code**, **Codex** (`/v1/response
+> L5: **Single `7.1 MB` native Metal 4 + ANE + CPU SME inference runtime for local AI agents on Apple Silicon.**
+> L63: `dmlx connect` detects installed coding-agent CLIs, backs up existing settings, and configures their providers in o
+> L27: dmlx serve -d     # start background server (auto-selects model, drafter & hardware tier)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8635bb013a4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `23ec7670c489` · [字段定义](../../DATASET.md)*

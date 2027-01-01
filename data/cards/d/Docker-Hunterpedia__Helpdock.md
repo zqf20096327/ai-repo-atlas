@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Docker-Hunterpedia/Helpdock) · [官网](https://helpdock.oday-bakkour.com) · 组织维护
 
-**自托管客服平台：工单、帮助中心、聊天组件与知识库 AI**
+**开源自托管客服平台：工单、帮助中心、在线聊天与知识库 AI**
 
-自托管的开源客服平台，单次部署支持多品牌，提供工单与 SLA 管理、多渠道接入（邮件、Telegram、WhatsApp、Messenger、Instagram、聊天组件、Web 表单、REST API）、每品牌独立的知识库帮助中心，以及仅基于品牌知识库作答、引用来源、无法回答时转人工的 AI 助手。管理端、帮助中心与组件支持英文和阿拉伯文（RTL 布局）。AGPL-3.0 许可，通过 Docker Compose 部署，需 2 vCPU 与 4 GB 内存的服务器及 S3 兼容存储。
+NestJS 构建的自托管客服平台，一次部署支持多品牌：工单系统含 SLA、业务时间、自动化规则与宏；帮助中心按品牌独立域名发布，支持英文与阿拉伯语及 RTL 布局；聊天组件通过 WebSocket 实时接入，另有 Email、Telegram、WhatsApp、Messenger、Instagram、Web 表单与 REST API 等渠道统一进同一工单池。AI 部分仅基于品牌知识库回答并引用来源，知识库无法回答时转人工。面向需要数据留存在自有服务器的客服团队。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 多渠道工单汇聚：邮件、Telegram、WhatsApp、Messenger、Instagram、聊天组件、REST API
-- Grounded AI：仅从知识库作答、引用来源、置信度低于阈值时转人工
-- 单次部署多品牌，Postgres 行级安全隔离租户
-- 提供 Zendesk、Freshdesk、Zoho Desk 导入器与双语迁移向导
+- 多品牌隔离：Postgres 行级安全强制 brand_id 隔离
+- AI 仅从知识库回答、引用来源并支持转人工
+- Email/Telegram/WhatsApp/Messenger/Instagram/聊天组件/Web 表单/REST API 八种渠道统一工单
+- Zendesk、Freshdesk、Zoho Desk 导入器与 CSV 手动映射迁移
 
 ## 适用场景
 
-- 用自有服务器替代 Zendesk/Freshdesk 管理客服工单
-- 面向英语与阿拉伯语用户运营多品牌帮助中心与聊天组件
-- 让 AI 只基于自有知识库回答客户问题并保留人工兜底
+- 自托管替代商业客服工单系统并迁移历史数据
+- 一个服务器同时服务多个品牌站点
+- 搭建中英/阿双语帮助中心与聊天组件
+- 让 AI 仅基于自有知识库回复客户咨询
 
 ## 场景标签
 
-`RAG` `AI 助手` · 领域:对话与助手
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `9ef54e55f135` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `5a46cd59f9cc` · [字段定义](../../DATASET.md)*

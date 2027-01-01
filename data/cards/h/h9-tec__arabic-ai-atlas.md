@@ -1,10 +1,10 @@
 # h9-tec/arabic-ai-atlas
 
-⭐ 57 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 个人维护
 
-**阿拉伯语 AI 生态地图与清单，可装进 agent 的技能库**
+**阿拉伯语 AI 生态图谱：地图+清单+可安装的 agent 技能**
 
-以 awesome-list、交互式地图和可安装技能三种形态编目阿拉伯语 AI 生态：按 18 个阿拉伯国家/国际分类组织 LLM、ASR、TTS、OCR、嵌入、数据集、工具、基准、论文与机构条目，数据以 data/ 下 YAML 为唯一手工维护源，CI 按 schema 校验 PR，每夜任务拉取 Hugging Face 下载数并重新生成地图、README 与 dist/atlas.json。仓库本身是 Claude Code 插件（5 个技能 + MCP server），支持任意 MCP 客户端通过 recommend/lineage 工具离线查询。
+将阿拉伯语 AI 生态整理为按国家组织的条目集，覆盖 LLM、ASR、TTS、OCR、Embedding、数据集、工具、基准、论文与机构，条目含许可证与 Hugging Face 下载量。数据源为 data/ 下手工维护的 YAML，CI 按 schema 校验 PR，夜间任务拉取下载量并重新生成地图、README、atlas.json 与 llms.txt。仓库同时打包为 Claude Code 插件（5 个 skills + MCP server），agent 可离线读取图谱并通过 recommend/lineage 等 MCP 工具查询。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按国家×类型组织的生态条目表与可搜索交互地图
-- YAML 数据源 + CI schema 校验 + 每夜自动重建流水线
-- 作为 Claude Code 插件提供 5 个技能与离线 MCP server
-- MCP 提供 recommend 与 lineage（base_model 家族树）工具
+- 按国家×类型组织的阿拉伯语 AI 条目集（含 1163 个数据集、393 个 LLM、174 个 ASR 等）
+- 以 Claude Code 插件分发：5 个 skills + 可离线读取图谱的 MCP server
+- YAML 为唯一人工编辑源，CI 按 schema 校验并夜间重建地图与分发文件
+- MCP 工具支持 recommend 推荐与基于 base_model 链接的 lineage 谱系查询
 
 ## 适用场景
 
-- 按方言、许可证、国家筛选阿拉伯语模型与数据集
-- 让 agent 通过 MCP 工具推荐可用的阿拉伯语 TTS/ASR 模型
-- 追踪阿拉伯语 NLP 生态各条目的下载量与更新
+- 让 agent 回答“哪个开源阿拉伯语 TTS 能在手机上跑”这类生态选型问题
+- 按方言、国家或许可证筛选阿拉伯语模型与数据集
+- 查看各国阿拉伯语 AI 资源的分布与下载量
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: **The Arabic AI ecosystem as a map, a list, and a skill your agent can install.**
-> L36: - YAML in `data/` is the only hand-edited source.
 > L40: - The repo is itself a Claude Code plugin: 5 skills + an MCP server that reads the atlas offline.
+> L36: - YAML in `data/` is the only hand-edited source.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6125bc54e2fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f266f62ba0be` · [字段定义](../../DATASET.md)*

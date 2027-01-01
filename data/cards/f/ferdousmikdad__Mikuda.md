@@ -1,10 +1,10 @@
 # ferdousmikdad/Mikuda
 
-⭐ 74 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ferdousmikdad/Mikuda) · [官网](https://mikuda.ferdousmikdad.com/) · 个人维护
+⭐ 74 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ferdousmikdad/Mikuda) · [官网](https://mikuda.ferdousmikdad.com/) · 个人维护 · 中文 README
 
-**开源 Windows 语音桌面助手：替你点击和输入的计算机操作 agent**
+**Windows 桌面语音助手：说话即代替你点击和输入操作电脑**
 
-Mikuda 是面向 Windows 10/11 的免费开源桌面语音助手与 computer-use agent，以 Rust 编写、MIT 许可。工作流程四步：Ctrl+Space 或唤醒词语音输入（本地 Whisper 转文字）、简单命令无需 AI 直接处理（支持英语与孟加拉语）、按屏幕观察并用鼠标键盘执行操作、口头与文字汇报结果。AI 后端可选 Claude、Codex（ChatGPT 套餐）、Gemini 或本地模型，支持私有模式阻断全部云服务，并提供四类安全控制（触碰鼠标暂停、风险步骤确认、双击 Esc 停止、语音撤销）。当前为 beta，Mac 支持较早，Linux（X11）非常早期，Wayland 尚无法读取屏幕。
+Rust 编写的开源桌面语音助手与 computer-use agent，MIT 许可。用户按 Ctrl+Space 或说唤醒词下达任务，日常命令本地处理无需 AI，复杂任务交给所选模型（Claude、Codex、Gemini、本地模型），由其读取屏幕文本/图片并用鼠标键盘操作既有应用，无需逐应用插件。语音转文字由 Whisper 在本地完成，Bangla 可选 Sarvam 云服务。提供私密模式、风险步骤确认、双击 Esc 停止等安全机制；自称 beta，Linux Wayland 下尚不能看到屏幕。可经 mikuda mcp 作为 MCP 服务器供其他助手使用。
 
 ## 筛选速览
 
@@ -13,28 +13,27 @@ Mikuda 是面向 Windows 10/11 的免费开源桌面语音助手与 computer-use
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 语音输入经本地 Whisper 在本机转文字，简单命令不调用 AI（英语与孟加拉语）
-- 观察屏幕并以鼠标键盘操作任意应用，无需逐应用插件
-- AI 后端可选：Claude（经 Claude Code）、Codex、Gemini、本地模型或无 AI
-- `mikuda mcp` 提供 MCP 服务器，其他 AI 助手可经其操作屏幕
+- 语音或文字驱动屏幕操作，日常命令本地匹配、无需 AI（支持英文与 Bangla）
+- Whisper 本地语音转文字，私密模式阻断全部云服务
+- 可选 Claude、Codex、Gemini 或本地模型，Claude Code 测试最多
+- mikuda mcp 提供 MCP 服务器，供 Claude Code 等助手操作屏幕
 
 ## 适用场景
 
-- 用一句话让电脑在已有应用中执行任务（如搜视频并填入表格）
-- 在孟加拉语场景下进行本地语音控制
-- 通过本地模型或私有模式实现不外发的日常命令
-- 让 Claude Code 等助手经 MCP 查看并使用屏幕
+- 语音让电脑自动在既有应用中完成多步任务
+- 本地/离线处理日常命令与语音输入
+- 让 Claude Code 等助手通过 MCP 查看和操作屏幕
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `语音识别` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `87689e2303e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d7c6d41cbf8a` · [字段定义](../../DATASET.md)*

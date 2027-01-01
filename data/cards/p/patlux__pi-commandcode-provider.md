@@ -2,9 +2,9 @@
 
 ⭐ 223 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/patlux/pi-commandcode-provider) · [官网](https://pi.dev/packages/pi-commandcode-provider) · 个人维护
 
-**为 pi/OMP 接入 Command Code API 的自定义 provider 扩展**
+**为 pi 接入 Command Code API 的自定义 provider 扩展**
 
-面向 pi 与 Oh My Pi 主机的社区维护扩展包，通过 npm 安装后将 Command Code Provider API 注册为模型提供方，覆盖 Claude、GPT、DeepSeek、Kimi、GLM、MiniMax、Qwen 等模型目录。机制包括：浏览器登录或 API key 认证、多凭据读取顺序（环境变量/auth 文件）、按模型 supported_endpoints 自动选择 Messages/Responses/Chat Completions 三种线协议、持久化端点覆盖与离线目录缓存。限制：需自备带 Provider API 权限的 Command Code 账户，Go 计划不含 API 访问，属于非官方集成。
+pi 的社区维护自定义 provider 包（非官方），将 Command Code Provider API 接入 pi 与 Oh My Pi 主机。机制包括：浏览器登录或 API key 认证、从 Provider API 拉取模型目录并缓存（离线时用缓存目录启动）、按模型 supported_endpoints 自动选择 Anthropic Messages / OpenAI Responses / Chat Completions 三种协议线路、提供 /commandcode-endpoint、/commandcode-status 等管理命令。限制：需要带 Provider API 权限的 Command Code 套餐（Go 套餐无 API 权限），模型可用性取决于账户套餐。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- npm 一键安装，支持 pi 与 Oh My Pi 两种宿主
-- 按模型目录自动路由 Anthropic Messages/Responses/Chat Completions 三种线协议
-- 模型目录离线缓存，启动不等待网络
-- /commandcode-status、/commandcode-refresh 等运行时诊断与刷新命令
+- 接入 pi 与 Oh My Pi（omp plugin install）双主机
+- 按模型自动路由三种协议线路，支持持久化 endpoint 覆盖
+- 模型目录缓存与离线启动、后台刷新机制
+- 支持环境变量与多路径 auth 文件读取凭证
 
 ## 适用场景
 
-- 在 pi 中通过订阅账户使用 Command Code 托管的多个模型
-- 为不同模型指定持久的端点/线协议覆盖
-- 离线环境下用缓存目录继续启动 pi
+- 在 pi 中通过 Command Code 订阅使用 Claude、DeepSeek 等 18 个模型
+- 为同一主机上共享凭证的扩展（后台 agent、memory worker）复用连接
+- 需要按模型固定或切换 endpoint 线路的场景
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L6: A custom provider for pi that connects to the Command Code Provider API.
-> L12: This extension requires Provider API access. GOAT, Pro, Max, Team and Provider accounts with API entitlement use th
+> L22: ## Install
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `609ebcd250f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7189fa058824` · [字段定义](../../DATASET.md)*

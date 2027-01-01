@@ -2,9 +2,9 @@
 
 ⭐ 80 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kekzl/imp) · 个人维护
 
-**在 NVIDIA Blackwell 显卡上私有运行大语言模型的推理引擎**
+**本地运行 AI 聊天模型的推理引擎，面向 Blackwell 显卡**
 
-一个仅面向 NVIDIA GeForce RTX 50 与 RTX PRO Blackwell 系列显卡的本地聊天模型推理引擎：以单个 Docker 容器交付，提供 OpenAI 与 Anthropic 兼容 API 及内置网页聊天，数据不出本机。支持 NVFP4/FP8 格式的 SafeTensors 模型，可将 MoE 专家权重放入主机内存以运行超出显存容量的模型。仅支持单卡、不支持多 GPU/CPU/AMD；维护者声明仅在一块 RTX 5090 上测试，所有代码由 AI coding agent 编写并保留审计记录。
+在 NVIDIA Blackwell（RTX 50 / RTX PRO）单卡上本地运行 AI 聊天模型的推理服务器，以 Docker 容器分发，提供 OpenAI 与 Anthropic 兼容 API 及内置聊天界面，数据不出本机。仅支持 NVFP4/FP8 SafeTensors 模型，可将专家权重放入主机内存以运行超出显存的模型。不支持多 GPU、CPU 与 AMD；开发者为个人，仅在一块 RTX 5090 上测试。代码由 Claude Code 生成并保留审计记录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 兼容 API，指向 http://localhost:8080/v1 即可接入应用与 coding agent
-- MoE 专家权重驻留主机内存，可运行超出显存的模型（123.6 GiB 模型跑在 32 GB 卡上）
-- 单 docker run 启动，无需 CUDA toolkit 与 Python
-- 提供内置聊天网页界面与推理速度显示
+- 提供 OpenAI 兼容 API（base URL 设为 /v1），兼容 Claude Code、Codex 等 OpenAI 应用
+- 专家权重驻留主机内存，可在 32 GB 显卡上运行 123.6 GiB 的模型
+- 单 Docker 容器启动，无需安装 CUDA toolkit 或 Python
+- 内置聊天界面，支持工具调用、JSON 输出、流式输出
 
 ## 适用场景
 
-- 在自己的 RTX 50/RTX PRO 显卡上离线私有运行聊天模型
-- 为 Claude Code、Codex 等本地 coding agent 提供兼容 API 后端
-- 在浏览器中与本地部署的模型对话
+- 在个人 RTX 50 显卡上私有运行聊天模型
+- 让本地编码 agent 通过 OpenAI 兼容 API 接入自托管模型
+- 在 32 GB 显卡上运行超出显存容量的大模型
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L10: **imp runs AI chat models on your own NVIDIA graphics card** (any GeForce RTX 50 or RTX PRO Blackwell). Chat apps a
-> L29: **You need:** an RTX 50 or RTX PRO Blackwell card, Linux or Windows with WSL2, Docker with the NVIDIA Container Too
+> L69: - **Your apps and coding agents** (Claude Code, Codex, any OpenAI app): set the base URL to **`http://localhost:808
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `be53e4bde626` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `28b45c18efe8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 76 · Shell · 推送 2026-12-29 · [GitHub](https://github.com/pkhamre/opencode-container) · 个人维护
 
-**在加固容器中隔离运行 OpenCode CLI 的封装环境**
+**以安全加固容器隔离运行 OpenCode CLI 的启动器**
 
-为 OpenCode CLI（AI 编程 agent）提供 Docker/Podman 容器化运行环境：只读根文件系统、丢弃全部 Linux capabilities、阻断提权、非 root 用户、4GB 内存/4 CPU 资源限制，当前目录作为唯一可写工作区挂载。API 密钥以文件形式在启动时挂载到 /run/secrets，由 bootstrap.py 读取并注入环境变量，支持 Anthropic/OpenAI/Vertex AI/AWS Bedrock 等提供商密钥文件。镜像为多阶段构建的 distroless 运行时（Debian 13 + Node 24 + Python 3），提供 bin/opencode-container 封装脚本与 Makefile 构建命令。
+将 OpenCode CLI 封装在 Docker/Podman 容器中运行：只读根文件系统、移除全部 Linux capabilities、禁止提权、以非 root 用户运行，并施加 4 GB 内存/4 CPU 默认限额。API 密钥以文件形式挂载到 /run/secrets 而非命令行传入；当前目录挂载为唯一可写工作区，会话与配置持久化在 ~/.opencode-container/。提供包装脚本、Makefile 构建流程及代理/自定义 CA 构建支持。面向需要在隔离环境中运行 OpenCode 的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 只读根文件系统 + 全部 capabilities 丢弃 + no-new-privileges 的多层隔离
-- 文件式密钥管理：/run/secrets 挂载并由 bootstrap.py 加载为环境变量
-- 数据持久化到 ~/.opencode-container/（会话、缓存、设置）
-- distroless 多阶段构建，安装器校验和验证
+- 多层容器安全限制：只读根文件系统、cap-drop=ALL、no-new-privileges、非 root 用户
+- 文件式密钥管理：API key 挂载只读、不进入镜像或命令行
+- 当前目录作为唯一可写工作区，会话/缓存/设置持久化于 ~/.opencode-container/
+- 支持 Docker 与 Podman 双引擎，含 SELinux :Z 标签适配
 
 ## 适用场景
 
-- 在受限沙箱中运行 AI 编程 agent，降低其操作宿主机的风险
-- 管理 OpenCode 的多个提供商 API 密钥且不经命令行传递
-- 在 Fedora/SELinux 环境下安全运行容器化 OpenCode
+- 在隔离容器中运行 OpenCode 处理本机项目代码
+- 为 AI 编码 agent 的运行配置资源限额与密钥隔离
+- 在 SELinux/Fedora 环境下以容器方式运行 AI CLI 工具
+- 通过 --host-access 让容器内 agent 访问宿主机服务（如本地网关）
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI Agent 运行环境
 
 ## 证据(README 行号)
 
 > L3: Run the OpenCode CLI inside a locked-down container (Docker or Podman): read-only root filesystem, all Linux capabil
-> L84: - **Distroless runtime:** no package manager and no compiler; a minimal POSIX shell (`/bin/sh`) is present because 
-> L242: - **Bootstrap:** `bootstrap.py` loads supported secrets from `/run/secrets`, then execs OpenCode
+> L28: The OpenCode TUI starts inside the container. Your current directory is mounted at `/workspace`; sessions, cache, a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `3fc39b9dd3d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `db2bdeb07650` · [字段定义](../../DATASET.md)*

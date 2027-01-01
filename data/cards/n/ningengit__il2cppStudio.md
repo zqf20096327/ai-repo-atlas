@@ -2,9 +2,9 @@
 
 ⭐ 47 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ningengit/il2cppStudio) · 个人维护
 
-**面向 Unity IL2CPP 二进制的纯 C# 反编译与分析套件**
+**给 Unity IL2CPP 游戏逆向者的纯 C# 反编译与分析套件**
 
-针对 IL2CPP 构建的 Unity 游戏（原生代码剥离托管 DLL 后常规 .NET 反编译器无法读取的场景），将解包、解析 global-metadata.dat、原生指令提升回 CIL 并反编译为可编译 C# 的流程整合为单一工具。支持 CLI 无头运行与 Avalonia GUI，覆盖 Windows/Linux/Android/WebGL/PS4/Switch 等目标；内置 stdio MCP 服务器供 AI 编码代理调用搜索类型、检查元数据与反编译方法。作者自述为 vibe-coded 且仍在开发中，输出在部分边缘情况可能不完善。
+针对 IL2CPP 后端构建的 Unity 游戏：还原被剥离的托管 DLL，解析 global-metadata.dat，将原生指令（x86/x64/ARM/Wasm32/asm.js 六种 lifter）提升回 CIL 并反编译为可编译 C#。支持 Windows/Linux/macOS/Android 的 GUI 拖放与无头 CLI，直接打开 apk/ipa/pkg/nsp 等归档，覆盖 Unity 5.3–7000.0 元数据版本。内置 stdio MCP 服务器（20 个工具）供 AI 编码代理查询类型、检查元数据与反编译方法。作者自述仍处开发中，边缘场景输出可能不完善。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 6 个纯托管 C# 提升器（x86/x64/ARMv7/ARM64/Wasm32/asm.js），无原生依赖
-- 一站式加载多平台归档：.apk/.xapk/.ipa/.nsp/.pkg/WebGL 构建
-- 内置 stdio MCP 服务器，支持 Claude Desktop/Claude Code/Cursor/Antigravity 接入
-- 元数据版本覆盖 v16–v112（Unity 5.3–7000.0）
+- 纯 C# 实现全部 6 种架构 lifter，无原生依赖
+- 支持 Windows/Linux/Android/PS4/Switch/WebGL 等多平台目标格式
+- 内置 MCP 服务器（20 个工具）供 AI 代理调用反编译与元数据查询
+- NativeAOT 单程序集冷导出约 6.7 秒
 
 ## 适用场景
 
-- 对 Unity IL2CPP 游戏做 mod 制作与兼容性研究
-- 恢复自己丢失源码的编译产物
-- 通过 MCP 让 AI 代理检索类型与反编译方法
-- 跨 PC/移动/WebGL/主机目标分析构建产物
+- 检查游戏类结构、字段偏移、方法 RVA 与交叉引用以制作 mod
+- 找回自己丢失源码的 IL2CPP 编译项目
+- 导出 IDA/Ghidra 注释脚本辅助逆向分析
+- 让 AI 编码代理通过 MCP 直接检索和反编译方法
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Il2CppStudio** is a fast, 100% MIT-licensed, pure-C# decompiler and binary analysis suite built specifically for *
 > L17: - **AI-Assisted Reverse Engineering:** Run Il2CppStudio headlessly via CLI or its built-in **MCP server** so AI cod
-> L80: `Il2CppStudio.Cli` includes a built-in stdio MCP server (JSON-RPC 2.0 over `stdin`/`stdout`, with diagnostics stric
+> L79: ## MCP Server (AI / Agent Integration)
+> L81: `Il2CppStudio.Cli` includes a built-in stdio MCP server (JSON-RPC 2.0 over `stdin`/`stdout`, with diagnostics stric
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c84746198ab0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6c96b84b4d29` · [字段定义](../../DATASET.md)*

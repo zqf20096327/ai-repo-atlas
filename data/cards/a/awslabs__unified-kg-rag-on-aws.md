@@ -2,15 +2,15 @@
 
 ⭐ 52 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/awslabs/unified-kg-rag-on-aws) · 组织维护
 
-**在 AWS 账户内部署与评测知识图谱 RAG 的框架**
+**在 AWS 上构建知识图谱 RAG 并回答带引用问题的框架**
 
-面向想在自有 AWS 账户中运行图谱 RAG 的团队：把多语言文档集合构建为 Neptune 上的知识图谱与 OpenSearch 索引，通过 Bedrock 回答问题并以 [n] 标注文档与页码出处。同一索引上可按查询选择 GraphRAG、LightRAG、HippoRAG 2 与可选 RAPTOR 四种方法，检索融合 BM25、向量与图遍历；支持增量索引、种子图合并、LLM 免费评测指标与逐查询成本计量。可经 CDK 部署，也可无 AWS 账户在本地以 SQLite+Ollama 运行（约 6 GB 模型下载）。
+awslabs 开源的 Python 框架，将多语言文档集摄入为 Amazon Neptune/OpenSearch 上的知识图谱，经 Amazon Bedrock 模型生成带 [n] 来源引用（文档与页码）的回答。同一索引上可选运行 GraphRAG、LightRAG、HippoRAG 2 与可选 RAPTOR 四种方法，检索融合 BM25、向量与图遍历，支持增量索引、种子图合并、MCP 只读服务、本地 Web 控制台与评测（LLM-free 指标加可选 RAGAS）。可无 AWS 账户在本地用 Ollama 快速启动；AWS 部署含 CDK 栈，计费按模型调用与存储小时计。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四种已发表方法（GraphRAG/LightRAG/HippoRAG 2/RAPTOR）共享一个索引，按查询选择
-- BM25+向量+图遍历的混合检索，RRF 融合并经 Bedrock 重排
-- 增量索引：仅重建新增与变更文档，删除只移除无他处声明的部分
-- 提供只读 MCP server、本地 Web 控制台与 LLM-free 评测指标
+- 四种方法（GraphRAG/LightRAG/HippoRAG 2/RAPTOR）共享同一索引，按问题选择策略
+- 混合检索：BM25 + 向量 + 图遍历，RRF 融合与 Bedrock rerank
+- [n] 引用标注到文档与 PDF 页码，含溯源轨迹与图谱可视化
+- 增量索引与文档状态注册表，只重建新增/变更文档
 
 ## 适用场景
 
-- 在自己的 AWS 账户里搭建带引用溯源的图谱 RAG 问答
-- 对多种 RAG 策略做同索引对比评测与成本计量
-- 文档持续变更场景下保持索引增量更新
-- 把索引作为 MCP 工具暴露给 agent 调用
+- 在自己的 AWS 账户中为多语言文档库搭建图谱 RAG 问答
+- 在本地用 Ollama 对比各检索策略的效果与成本
+- 通过 MCP 服务器把知识图谱问答暴露给 agent 使用
+- 用 run-eval 对不同策略做评测与成本计量
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L11: Unified Knowledge Graph RAG on AWS turns a large, multilingual document collection into a knowledge graph on Amazon
 > L13: **For** teams who want graph RAG (retrieval-augmented generation over a knowledge graph) in their own AWS account a
 > L19: - **Four methods on one index.** GraphRAG (community summaries), LightRAG (dual-level keywords), HippoRAG 2 (Person
-> L77: |**Local mode** (development, no AWS)|Embedded SQLite graph and vector stores and registry, no server; or Gremlin S
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4ef21541be10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `abf26598a58b` · [字段定义](../../DATASET.md)*

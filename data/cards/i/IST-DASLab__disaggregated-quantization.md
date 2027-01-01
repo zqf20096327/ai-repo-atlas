@@ -2,15 +2,15 @@
 
 ⭐ 48 · Jupyter Notebook · 推送 2026-12-29 · [GitHub](https://github.com/IST-DASLab/disaggregated-quantization) · [官网](https://arxiv.org/abs/2609.26333) · 组织维护
 
-**LLM 预填充/解码阶段差异化量化（DQ）的研究代码库**
+**LLM 预填/解码分离量化的论文官方代码库**
 
-IST-DASLab 发布的论文官方代码库：提出 disaggregated quantization，为 LLM 的 prefill 与 decode 阶段分别配置计算格式与权重（如 NVFP4 原生 prefill + 权重仅量化 decode），并通过 QADD 量化感知蒸馏训练两条路径。提供 Qwen3.8-27B NVFP4 prefiller 检查点（Hugging Face），支持 SSD 卸载 prefill 权重的 ODP 方案，含 vLLM 分离式 serving 与 llama.cpp 集成。复现需 SLURM/容器集群与多 GPU（默认 4 GPU/节点×2 节点），面向科研人员。
+配套 arXiv 论文的研究代码库，实现分解量化（DQ）：为 prefill 与 decode 两阶段分别训练计算格式、权重与存储布局，提出 QADD 量化感知蒸馏方法与 ODP 从 SSD 流式加载 prefill 权重的方案。仓库含训练、量化器、导出、vLLM 服务、评测驱动、CUDA/Triton 内核与绘图 notebook；复现实验面向 SLURM/容器集群环境（每节点 4 GPU、默认 2 节点），并给出格式与量化器标识对照表。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ IST-DASLab 发布的论文官方代码库：提出 disaggregated quantization，
 
 ## 能力要点
 
-- prefill/decode 阶段分别选择量化格式与权重存储
-- QADD 蒸馏一次前向反向同时训练两条路径
-- ODP 从 SSD 流式加载 prefill 权重，不增加设备权重驻留
-- 提供 vLLM 分离式 serving 与 llama.cpp 集成
+- QADD 训练、阶段专属格式与 checkpoint 导出代码（qad/）
+- 分解式 vLLM 服务与核心评测驱动（qad/serving、qad/eval）
+- NVFP4 prefill、SSD offload 与 LUT2/LUT3 CUDA/Triton 内核基准
+- 覆盖 Qwen 3 与 Gemma 3 多尺寸、NVFP4/LUT3/LUT2 格式的实验配置
 
 ## 适用场景
 
-- 复现论文中 Qwen 3 / Gemma 3 的量化训练与评测实验
-- 在不重训已发布量化 decoder 的情况下训练 NVFP4 prefiller
-- 生成论文图表与表格
+- 复现论文中 prefill/decode 分离量化的训练与评测
+- 在 vLLM 服务中测试分离量化格式的精度
+- 对已发布的 weight-only 量化 decoder 训练 NVFP4 prefiller
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ IST-DASLab 发布的论文官方代码库：提出 disaggregated quantization，
 ## 证据(README 行号)
 
 > L8: Prefill and decode reward different quantization choices: hardware-native low-precision
-> L10: traffic during generation. **Disaggregated quantization (DQ)** specializes computation
-> L104: |qad/training/, qad/quantizers/, qad/export/|QADD, phase-specific formats and checkpoint export|
-> L113: The launch scripts target a SLURM/container environment, not a standalone laptop.
+> L64: (270M, 1B, 4B, 12B), with NVFP4, LUT3 and LUT2 formats.
+> L108: |qad/serving/, qad/eval/|Disaggregated vLLM serving and core benchmark drivers|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ecbb3fd77d5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d8ebdee29160` · [字段定义](../../DATASET.md)*

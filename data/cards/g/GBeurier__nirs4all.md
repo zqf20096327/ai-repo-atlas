@@ -2,9 +2,9 @@
 
 ⭐ 46 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/GBeurier/nirs4all) · [官网](https://nirs4all.org/) · 组织维护
 
-**近红外光谱数据分析的 Python 库，供科研人员建模预测**
+**近红外光谱与化学计量学机器学习流水线库，面向科研人员**
 
-面向近红外光谱（NIRS）数据的机器学习框架，覆盖数据加载、预处理、模型训练与评估全流程：内置 SNV、MSC、Savitzky-Golay 等 30+ 光谱变换，15+ 种 PLS 变体模型，以及 Kennard-Stone、SPXY 等划分方法。通过声明式语法定义 pipeline，支持 scikit-learn/TensorFlow/PyTorch/JAX 多后端、Optuna 超参优化、joblib 并行执行，训练后可导出为 .n4a 便携包，并提供 sklearn 兼容包装以接入 SHAP。另提供面向非编程用户的桌面版 nirs4all Studio（独立仓库）。
+统一框架连接光谱数据与机器学习，覆盖数据加载、光谱预处理（SNV、MSC、Savitzky-Golay 等 30+ 变换）、模型训练与评估。内置 15+ PLS 变体，支持 scikit-learn、TensorFlow、PyTorch、JAX 多后端，提供声明式流水线语法、并行折执行、超参搜索、SHAP 解释及导出为 .n4a 可移植模型包。同一模型可在 Python、R、JavaScript/WebAssembly、Rust、MATLAB/Octave 中预测。另有桌面版 nirs4all Studio（独立仓库）。许可证为 CeCILL-2.1 或 AGPL-3.0 双许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 30+ NIRS 专属光谱预处理变换（SNV/MSC/Savitzky-Golay/OSC/EPO 等）
-- AOM-PLS、POP-PLS、OPLS 等 15+ PLS 变体，支持自动算子选择
-- 声明式 pipeline 语法，scikit-learn/TensorFlow/PyTorch/JAX 多后端
-- 训练后导出 .n4a 便携包，NIRSPipeline 兼容 sklearn 与 SHAP
+- 30+ NIRS 专用光谱预处理变换与 15+ PLS 变体
+- 多后端 ML：scikit-learn/TensorFlow/PyTorch/JAX
+- 模型导出为 .n4a 包，跨 5 种语言共享预测
+- SHAP 解释与预测区间校准 API
 
 ## 适用场景
 
-- 用近红外光谱预测食品/农产品成分含量
-- 在多个 PLS 与深度学习后端间批量对比建模
-- 对光谱回归模型做 SHAP 可解释性分析
-- 将训练好的光谱 pipeline 导出部署做预测
+- 对近红外光谱数据做回归/分类建模与交叉验证
+- 在食品或农业研究中预测成分含量（如山药淀粉直链含量）
+- 把训练好的光谱模型部署到其他语言环境预测
+- 比较多个预处理与模型组合的流水线实验
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L7: **A comprehensive Python library for Near-Infrared Spectroscopy data analysis**
-> L39: NIRS4ALL bridges the gap between spectroscopic data and machine learning by providing a unified framework for **dat
-> L45: - **NIRS-Specific Preprocessing** — SNV, MSC, Savitzky-Golay, Norris-Williams, wavelet denoise, OSC/EPO, and 30+ sp
+> L52: NIRS4ALL bridges the gap between spectroscopic data and machine learning by providing a unified framework for **dat
+> L60: - **Multi-Backend ML**: Seamless integration with scikit-learn, TensorFlow, PyTorch, and JAX
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `10ae44296451` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `036105a03d3d` · [字段定义](../../DATASET.md)*

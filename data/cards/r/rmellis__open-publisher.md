@@ -2,9 +2,9 @@
 
 ⭐ 57 · JavaScript · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rmellis/open-publisher) · [官网](https://openpublisher.app) · 个人维护
 
-**面向大众的免费开源桌面排版应用，可编辑 .pub/PDF/Word**
+**免费开源的桌面排版工具，替代 Microsoft Publisher**
 
-GNU GPL v2 的 WYSIWYG 桌面出版应用，定位为 Microsoft Publisher 的替代品。支持从零创建或打开编辑 .pub（1995-2021）、PDF（本地处理）、.doc/.docx 文件；提供 280+ 多层可编辑模板、129 个可变字体、700+ 背景主题、Wrap Text 与多栏排版、20 种内置界面语言（含中文与阿拉伯 RTL 镜像），可导出 150/384 DPI PDF 并支持小册子拼版。覆盖 Windows/macOS/Linux/Freebsd/Web（PWA），内置 AI Studio 提供自然语言排版与 FLUX.1 图像生成，无需注册或 API key。桌面包采用混合架构，启动时需联网加载工作区；完全离线需克隆仓库本地运行。
+GNU GPL v2 授权的 WYSIWYG 桌面排版应用，定位为 Microsoft Publisher 的开源替代。支持从头创建通讯、传单、小册子、名片、海报，并打开编辑 .pub（1995-2021）、PDF、Word 文件；内置 30 种界面语言（含简繁中文与 RTL）、280+ 多层可编辑模板、129 个可变字体、384 DPI 打印与矢量文本 PDF 导出。提供 Windows/macOS/Linux/FreeBSD 安装包、浏览器 PWA，以及面向树莓派等设备的本地自托管方式；桌面包启动需联网加载工作区，100% 离线需克隆仓库本地运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ GNU GPL v2 的 WYSIWYG 桌面出版应用，定位为 Microsoft Publisher 的替
 
 ## 能力要点
 
-- 打开并编辑 .pub/.pubx（1995-2021）、PDF（本地处理）与 .doc/.docx 文件
-- 280+ 多层可编辑模板、129 个可变字体、214 种 WordArt 样式
-- 20 种内置界面语言，含阿拉伯语完整 RTL 工作区镜像
-- 内置 AI Studio：自然语言排版与 FLUX.1 图像/SVG 生成，无需注册或 API key
+- 打开并编辑 .pub/.docx/PDF/Excel 等格式，.docx 与 PDF 处理 100% 本地离线
+- 内置 AI Studio：自然语言排版、FLUX.1 图像与 SVG 矢量生成，无需注册或 API key
+- 280+ 多层可编辑模板、129 可变字体、214 WordArt 样式与 3,403 透明剪贴画
+- 384 DPI 打印、 booklet imposition、矢量文本与可点击链接 PDF 导出
 
 ## 适用场景
 
-- 恢复和编辑旧版 Microsoft Publisher .pub 文件
-- 设计传单、手册、名片、小册子并直接高质量打印
-- 离线低配设备或学校环境中做课堂工作表与拼图素材
+- 在没有订阅软件的环境下设计传单、小册子和名片
+- 打开和修改旧的 Microsoft Publisher .pub 文件
+- 打印高质量的 384 DPI 印刷品并导出可选择文本的 PDF
+- 在 iPad/Android 平板或浏览器中进行触控排版
 
 ## 场景标签
 
- · 领域:桌面出版/办公创意工具
+ · 领域:桌面出版/设计工具
 
 ## 证据(README 行号)
 
 > L33: Open Publisher is a free, open-source (GNU GPL v2) WYSIWYG desktop publishing application built as a modern alterna
-> L133: |**Free AI Studio & Tablet Touch**|Built-in **AI Studio** (natural-language layouts, FLUX.1 raster images, and SVG
-> L134: |**Privacy-First & Open Source**|Licensed under **GNU GPL v2** with zero ads and zero accounts. Local `.opub` and 
+> L151: |**Free AI Studio & Tablet Touch**|Built-in **AI Studio** (natural-language layouts, FLUX.1 raster images, and SVG
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `385a9ded49aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d9802913c614` · [字段定义](../../DATASET.md)*

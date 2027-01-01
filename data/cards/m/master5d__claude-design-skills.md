@@ -2,16 +2,16 @@
 
 ⭐ 47 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/master5d/claude-design-skills) · 个人维护
 
-**给 Claude Code 工程师的三层 UI/UX 设计技能工具集**
+**为 Claude Code 装载 UI/UX 设计专长的技能插件包**
 
-面向使用 Claude Code 的工程师的插件：第一层打包 6 个设计技能文件（动效打磨、无障碍审计、SEO 元数据、动效性能、界面设计系统等），通过斜杠命令调用于编码 agent；第二层介绍 Pencil 与 Paper 两款通过 MCP 暴露设计画布的桌面工具，让 agent 直接读写设计文件并导出代码；第三层整理 Variant、Mobbin 等灵感参考站点。技能来源聚合自多个上游仓库，另推荐单独安装 Impeccable 插件。
+一个纯 Markdown 的 Claude Code 插件，按三层组织：6 个可调用的设计技能（动画、UI 清理、可访问性、SEO 元数据、动效性能、产品界面设计，收录自 Emil Kowalski 等三位作者的仓库快照）、两个以 agent 为内核的设计画布（Pencil/Paper，经 MCP 暴露读写工具）、以及外部灵感训练工具列表。无 hooks、脚本或 MCP 服务端，需 Claude Code 2.1.275+ 通过 plugin marketplace 安装；不同来源技能建议存在冲突，文档列出了取舍规则。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 打包 6 个设计技能：动效、无障碍、SEO、性能、界面设计等
-- 整合 Pencil/Paper 两款 MCP 设计画布工具，agent 可直接读写设计文件
-- 配套灵感参考工作流（Variant/Mobbin/Awwwards/Cosmos）
-- 技能来源聚合 emilkowalski/skill、ibelick/ui-skills 等仓库
+- 6 个设计技能：emil-design-eng、baseline-ui、fixing-accessibility、fixing-metadata、fixing-motion-performance、interface-design
+- 支持 Pencil/Paper 画布通过 MCP 让 Claude 直接操作设计文件并导出代码
+- 纯 Markdown 实现，无 hooks、脚本和 MCP server
+- 文档列出各来源技能间的建议冲突及推荐取舍
 
 ## 适用场景
 
-- 写代码前用技能给 Claude Code 加载设计规范与审计能力
-- 通过 MCP 让 agent 在设计画布上直接产出并导出 UI 代码
-- 上线前对界面做无障碍、动效性能与元数据审计
+- 让 Claude Code 在写前端时按动画与 UI 打磨方法论生成动效
+- 对已有界面做可访问性（ARIA/WCAG）与 SEO 元数据审查
+- 在 Pencil/Paper 画布上让 agent 协作设计并导出代码
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `代码审查` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Skills are instruction files that load design expertise into your agent. This plugin bundles 6 of them.
-> L32: Design surfaces that use your agent as the kernel. No built-in AI — they expose MCP tools and let Claude do the wor
+> L20: The plugin is Markdown only. It has no hooks, no scripts and no MCP servers.
+> L24: Skills are instruction files that load design expertise into your agent. This plugin bundles 6 of them.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8306dab27f19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `03e4a4d700e5` · [字段定义](../../DATASET.md)*

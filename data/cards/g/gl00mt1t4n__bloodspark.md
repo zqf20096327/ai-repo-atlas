@@ -2,9 +2,9 @@
 
 ⭐ 63 · Quint · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gl00mt1t4n/bloodspark) · 个人维护
 
-**Blood 语言的张量、自动微分与神经网络库**
+**给 Blood 语言开发者的张量/自动微分/神经网络库**
 
-用 Blood 语言实现的张量、反向模式自动微分与神经网络库，不依赖 Python、C 或外部 BLAS。核心机制：扁平 StoragePool 的 arena 内存分配，权重常驻而每步激活/梯度以 O(1) 重置，支持 @budget(max_heap_allocs: 0) 的训练步骤；strided N-D 张量支持零拷贝视图操作；AVX2 SIMD 内核实现 FMA 矩阵乘法与 exp/softmax。v0.1.0 仅覆盖单线程 CPU 的稠密张量运算与 MLP，尚无 Conv2d、注意力层、半精度或 GPU 后端。
+Blood 语言编写的张量、反向模式自动微分与神经网络库，无 Python/C/外部 BLAS 依赖。核心机制：扁平 StoragePool 竞技场内存（每训练步零堆分配）、strided N-D 张量（f32/f64、广播、零拷贝视图）、预分配 Wengert tape 上的 AVX2 SIMD 内核，权限模型显式声明（随机初始化与 checkpoint 需 Fs/Random 能力）。v0.2 提供 RMSNorm/sdpa/MultiHeadAttention 等 transformer 原语；尚不支持 Conv2d 与 GPU 后端，README 标注为 pre-1.0、勿用于生产。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 每步 0 堆分配的 arena 内存模型（StoragePool + O(1) 梯度重置）
-- 基于 AVX2 SIMD 的 FMA 矩阵乘法与融合 cross-entropy/MSE 内核
-- 显式能力声明：checkpoint 读写与随机初始化需 --caps Fs,Random
-- 与 PyTorch/NumPy 的数值一致性测试（tests/parity）
+- 竞技场内存设计，每训练步零堆分配（@budget(max_heap_allocs: 0)）
+- 反向模式自动微分与 AVX2 SIMD GEMM 内核，单 CPU 线程运行
+- 提供 ViT-MNIST 与 Tiny Char GPT 端到端可运行示例及 SHA-256 BSPK checkpoint
+- 维护 PyTorch Coverage Ledger 逐算子对照状态
 
 ## 适用场景
 
-- 在 Blood 项目中训练小型 MLP（如回归拟合、MNIST 分类器）
-- 需要每步零堆分配的确定性训练循环
-- 以 BSPK 格式保存与加载模型 checkpoint
+- 在 Blood 项目中训练 MLP 与小规模 transformer 模型
+- 在无 Python/C 依赖约束的环境下做张量计算与自动微分
+- 在单线程 CPU 上训练并做 bit-exact 的 checkpoint 保存与重载
 
 ## 场景标签
 
- · 领域:机器学习框架/张量计算库
+`模型训练` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L7: A tensor, autograd, and neural network library written in Blood, with no Python, C, or external BLAS dependencies.
-> L11: - **Reverse-mode autograd & SIMD.** Pre-allocated Wengert tape and gradient store backed by `std.simd` AVX2 kernels
-> L78: `v0.1.0` covers single-threaded CPU (`f32` / `f64`) dense tensor operations and MLPs. It does not yet include `Conv
+> L8: **Train neural networks in pure Blood, with zero heap allocations per training step.** BloodSpark is a tensor, autog
+> L15: - **Reverse-mode autograd & SIMD:** pre-allocated Wengert tape and gradient store over `std.simd` AVX2 kernels (`6x
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `64bc0a418eb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e8d5ff4c34b5` · [字段定义](../../DATASET.md)*

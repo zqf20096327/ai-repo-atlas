@@ -2,9 +2,9 @@
 
 ⭐ 74 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/catex-lab/opc-agent) · 组织维护 · 中文 README
 
-**给装了多个 Agent CLI 的用户：把各 Agent 收进 IM 界面协作**
+**把本机多个 Agent CLI 收进 IM 界面的桌面客户端**
 
-Electron + TypeScript 桌面应用，把本机已安装的 Agent CLI 注册为通讯录好友，支持单聊、群聊分派任务，统一事件协议与块模型展示执行轨迹。接入走三条通道：写死白名单的 CLI 探测、3 家官方 SDK 直连、8 家 ACP 原生会话，内置 21 条 Agent。应用本身不含模型，须本机至少装一个 Agent CLI 才能用；依赖 Node.js 22+（node:sqlite）。附权限审批中心、四层记忆、跨 Agent 会话检索与 Playwright 驱动的行为验证链。
+Electron + TypeScript 桌面应用，将本机已安装的 Agent CLI 收进即时通讯式界面：Agent 显示为好友，支持单聊、群聊分派任务，执行过程折叠展示并给出耗时与行级 diff。接入以白名单为准，覆盖 21 条内置 Agent，通道分 CLI 探测、官方 SDK 直连与 ACP 原生会话三类；提供权限审批中心、断线续传、跨 Agent 历史检索、四层记忆与应用内更新。应用本身不含模型，需本机至少装一个 Agent CLI 才能使用。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@ Electron + TypeScript 桌面应用，把本机已安装的 Agent CLI 注册为�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 21 条内置 Agent，白名单探测 + 官方 SDK 直连 + ACP 原生会话三条接入通道
-- 单聊/群聊任务分派，执行轨迹含工具调用、行级 diff 与耗时
-- 权限审批中心拦截越权操作，越权须人工放行
-- 跨 Agent 知识库按会话/工作区/项目/全部范围检索历史对话
+- 21 条白名单内置 Agent，CLI 探测 / SDK 直连 / ACP 会话三条通道
+- 群聊按人分派任务，统一事件协议与执行轨迹展示
+- 全局权限审批中心，越权操作需人工放行
+- 跨 Agent 历史会话检索与四层记忆作用域
 
 ## 适用场景
 
-- 本机装了多个 Agent CLI，想在一个界面里切换使用
-- 把多个 Agent 拉群按人分派协作任务
-- 审计 Agent 的执行过程并审批危险操作
+- 在同一个界面里与多个已装的 Agent CLI 对话协作
+- 把几个 Agent 拉群，按人分派开发任务并追踪执行过程
+- 对 Agent 的越权操作做统一审批管控
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `bf07ab03ccb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9fcb4458e826` · [字段定义](../../DATASET.md)*

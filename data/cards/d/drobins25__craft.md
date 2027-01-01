@@ -2,9 +2,9 @@
 
 ⭐ 87 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
 
-**给 Claude Code 用户的插件：先问产品问题再规划构建功能**
+**Claude Code 插件：主导产品问答，规划、构建并测试功能**
 
-以 Claude Code 插件形式分发（marketplace 安装），在编码工作流中加入产品决策环节：将故事相关问题汇总到一个可交互 artifact 上供用户逐项选择；在用户批准前将 Claude 的 Write/Edit 工具门控为只读（Shell 不门控）；记录决策卡片并沉淀为 design tokens，在后续构建中自动读取；提供基于 playwright-cli 的浏览器自检（隐藏浏览器、一次登录）、worktree 并行构建、QA 发现自动入 bugs 列表等命令。仅对用 craft 初始化的项目生效。
+作为 Claude Code 插件运行，向开发者提出产品层面的问题并自动处理技术决策；功能以故事（story）和周期（cycle）为单位规划、构建并测试。核心机制包括 Write Gate（在未批准前将 Claude 的文件编辑工具限制为只读）、Decision Memory 决策记录、Taste Engine 将批准的样式固化为 design tokens、基于 playwright-cli 的隐藏浏览器自动点击测试，以及通过 git worktree 并行构建多个功能。安装依赖 Claude Code 的插件市场命令，浏览器检查需另装 playwright-cli。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Write Gate：批准前代码库只读，门控 Claude 的 Write/Edit 工具
-- 问题汇总到单一 artifact，一次粘贴批量回答
-- 决策记忆与 Taste Engine：批准的样式转为 design tokens
-- 基于 playwright-cli 的隐藏浏览器自检与 worktree 并行构建
+- Write Gate：批准前代码库保持只读，仅门控文件工具、不门控终端命令
+- 产品问题集中在单一 artifact 上一次性回答，可整页粘贴回传
+- Taste Engine 将批准的修改自动转为 design tokens 并在每次构建前读取
+- git worktree 支持多会话并行构建，各会话独立门控
 
 ## 适用场景
 
-- 在让 agent 动手前先敲定产品细节与交互取舍
-- 让 Claude 自动点击真实页面做回归检查并记录 bug
-- 在多个 worktree 中并行构建不同功能分支
+- 用自然语言描述需求，让插件规划并逐个构建功能
+- 对着运行中的页面标注修改意见并实时看到变更落地
+- 用隐藏浏览器让 Claude 预先点击测试自己的真实应用
+- 在独立 worktree 与分支上并行推进多个功能开发
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 ## 证据(README 行号)
 
 > L25: Craft is a Claude Code plugin that asks you the product questions and works out the technical ones. Features get pl
+> L27: Claude's Write and Edit tools stay gated until you open a channel: a planned story, an investigated fix, a live twe
 > L34: claude plugin marketplace add drobins25/craft
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `eedc09bf28ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `82fa113cb1ce` · [字段定义](../../DATASET.md)*

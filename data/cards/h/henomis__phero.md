@@ -2,9 +2,9 @@
 
 ⭐ 79 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/henomis/phero) · [官网](http://simonevellei.com/phero/) · 个人维护
 
-**Go 语言多智能体 AI 系统构建框架**
+**Go 多智能体系统构建框架，供开发者编排 agent**
 
-Go 语言多智能体框架，提供核心编排包（agent）、LLM 抽象层（支持 OpenAI 兼容端点、Anthropic、Google Gemini）、运行时 agent 接力（handoffs）、A2A 协议与 NATS 微服务形式的跨进程 agent 通信。内置函数工具（自动 JSON Schema）、SKILL.md 技能系统、MCP 集成、RAG 管道（Qdrant/pgvector/Weaviate 向量库）、LLM 中间件（重试、限流、护栏、语义缓存）与 span 级 tracing（文本树/NDJSON/OpenTelemetry）。面向用 Go 构建多智能体应用的开发者，要求 Go 1.25.5+ 与至少一个 LLM provider。
+Phero 是一个用 Go 编写的多智能体 AI 系统构建框架。它提供 agent 编排（运行时 handoff、A2A/NATS/ACP 协议）、provider 无关的 LLM 抽象层（OpenAI 兼容端点、Anthropic、Google Gemini）、内置 RAG 管线（embeddings、Qdrant/pgvector/Weaviate 向量存储、文本分块）、SKILL.md 技能系统、MCP 工具集成、文件/Bash 工具及基于 span 的 tracing（含 OpenTelemetry 导出与 token 用量/成本统计）。面向使用 Go 构建智能体应用的开发者，需 Go 1.26.4 及以上和一个 LLM provider，以库形式使用，examples/ 目录含 30 余个示例。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Go 语言多智能体框架，提供核心编排包（agent）、LLM 抽象层�
 
 ## 能力要点
 
-- 多智能体编排与运行时 handoffs（含 fan-out）
-- A2A 协议与 NATS Agent Protocol 跨进程 agent 通信
-- 内置 RAG 管道，支持 Qdrant/pgvector/Weaviate 向量库
-- LLM 中间件（重试/限流/护栏/语义缓存）与 OpenTelemetry 追踪
+- 多 agent 编排：角色分工、运行时 handoff、fan-out
+- LLM 抽象层支持 OpenAI 兼容端点、Anthropic 与 Google Gemini，带中间件（重试/限流/缓存）
+- 内置 RAG 管线与 Qdrant、PostgreSQL/pgvector、Weaviate 向量存储
+- A2A/NATS/ACP 协议支持，agent 可作为 HTTP 服务或 NATS 微服务暴露
 
 ## 适用场景
 
-- 用 Go 构建多智能体工作流（编排者-工人、辩论委员会等）
-- 将 agent 通过 A2A 或 NATS 暴露为跨进程服务
-- 搭建带语义记忆与 RAG 的对话式 agent
+- 用 Go 构建多 agent 协作工作流（如 orchestrator-workers、辩论委员会）
+- 搭建带语义记忆或本地文档检索（RAG）的聊天机器人
+- 将 agent 暴露为 A2A HTTP 服务或接入 Zed 等编辑器
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `RAG` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Phero is a modern Go framework for building multi-agent AI systems. Like ants in a colony, agents in Phero cooperate
-> L27: - **🧩 LLM abstraction** Work with OpenAI-compatible endpoints (OpenAI, Ollama, etc.), Anthropic and Google Gemini
+> L13: - **🤝 Agent orchestration** Multi-agent workflows with role specialization, coordination, and agent handoffs
+> L28: - **🧩 LLM abstraction** Work with OpenAI-compatible endpoints (OpenAI, Ollama, etc.), Anthropic and Google Gemini
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `71cc67b8607f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ab412c985fa1` · [字段定义](../../DATASET.md)*

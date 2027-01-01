@@ -2,15 +2,15 @@
 
 ⭐ 66 · Elixir · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Oeditus/yoke) · [官网](https://yoke.yokerhood.com/) · 个人维护
 
-**基于 Elixir/OTP 的 agentic CLI 编码 harness，面向 DeepSeek 模型**
+**基于 Elixir/OTP 的 DeepSeek agentic CLI 编码工具**
 
-用 Elixir 与 Erlang/OTP 构建的终端编码代理 harness，默认接入 DeepSeek 官方 API（deepseek-chat/coder/reasoner），并支持 OpenRouter、OpenCode Go 端点及 SGLang/Ollama/LM Studio/vLLM 本地推理引擎。架构上采用 Brain/Hands 进程分离：认知状态运行于隔离的 GenServer，工具执行可分发至本地、远程 Erlang 节点或 Docker 容器；提供 OTP 监督树故障隔离、时空检查点回滚、工具热重载、并行子代理与并发任务引擎。支持 Reasoning/Silent 两种思维链模式切换及本地/远程 provider 配置。
+用 Elixir 与 Erlang/OTP 构建的 agentic CLI 编码工具，最初为 DeepSeek 模型设计，也支持 OpenRouter、OpenCode Go 与本地推理引擎。架构上把认知状态（Brain GenServer）与工具执行（Hands Executor）分离，提供 OTP 监督树故障隔离、执行前状态检查点与 /undo 回滚、插件热重载、并行子代理，以及远程 Erlang 节点/Docker 容器执行。REPL 内可切换模型、端点，并控制推理链（CoT）输出或静默模式；通过 `.yoke/config.json` 配置。安装方式含 brew、二进制与源码编译（窗外行）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Brain/Hands 解耦架构：GenServer 会话进程与工具执行分离，故障由 OTP 监督树隔离
-- 检查点快照支持 /undo 时间回退与状态分支，工具可热重载
-- 支持 DeepSeek/OpenRouter/OpenCode Go 与本地引擎（SGLang/Ollama/LM Studio/vLLM）
-- Reasoning/Silent 模式控制思维链输出，REPL 内可实时切换
+- Brain/Hands 进程隔离架构，OTP 监督树隔离工具执行故障
+- 检查点快照支持 /undo 时间回退与状态分支
+- 支持 DeepSeek 官方 API、OpenRouter、OpenCode Go 及 SGLang/Ollama/LM Studio/vLLM 本地后端
+- 推理模式与静默模式切换，CoT 实时流式渲染
 
 ## 适用场景
 
-- 在终端里用 DeepSeek 模型进行代码生成、重构与调试
-- 通过 OpenRouter 免费端点调用 llama/qwen 等模型
-- 本地 GPU 运行 Ollama 量化模型进行零 API 费用编码
-- 利用 OTP 分布式节点把工具执行分发到远程主机或容器
+- 在终端用 DeepSeek 模型进行代理式编码与多工具任务
+- 通过本地 Ollama/vLLM 运行本地模型做离线编码会话
+- 把工具执行分发到远程 Erlang 节点或 Docker 容器
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L4:  An agentic CLI coding harness (originally built for DeepSeek models,) purely on Elixir &amp; Erlang/OTP
 > L11: An agentic CLI coding harness for **DeepSeek** models (`deepseek-chat` V3, `deepseek-coder` V2.5, and `deepseek-rea
 > L22: In traditional AI harnesses (typically single-threaded Node.js or Python runtimes), a tool execution error or unhan
-> L121: While `yoke` defaults to the official remote **DeepSeek API** (`https://api.deepseek.com/chat/completions` with `d
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `12eab78a44e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d5818ff80007` · [字段定义](../../DATASET.md)*

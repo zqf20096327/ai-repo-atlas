@@ -2,9 +2,9 @@
 
 ⭐ 47 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kingcharleslzy-ai/deepfall) · [官网](https://github.com/kingcharleslzy-ai/deepfall/releases/latest) · 个人维护 · 中文 README
 
-**Mac/Windows 双端开源桌面 AI 助手，看屏幕替你操作电脑**
+**Mac/Windows 双端开源桌面 AI 助手，用语音指挥 DeepSeek 跨应用操作**
 
-专为 DeepSeek 打造的桌面 computer-use 助手：按 ⌥/Alt + 空格语音或打字下指令，模型看着屏幕截图，经本机苹果视觉识别标注可点元素坐标后在 Chrome、WPS、Finder 等应用中点击、输入、核对。内置独立无界面的专用 DSH 后台进程，与日常 DSH 隔离；支持中途改口、人手接手即停、应用禁止名单；默认 DeepSeek Flash，可换 GPT/Gemini/Kimi 或自定义 OpenAI 兼容接口。安装包免管理员权限，国内镜像加速。声明为实验版，复杂界面可能出错。
+面向 Mac 与 Windows 的开源桌面 AI 助手：按快捷键说一句话或打字，模型看屏幕截图，跨 Chrome、WPS、Finder 等应用自动点击、输入并核对结果。默认接 DeepSeek Flash，可换 GPT、Gemini、Kimi 或自填 OpenAI 兼容接口；支持后台点击、用户一接手即暂停、办公文档批量直编、原创桌宠蓝铃形态。安装包经 Apple 公证，国内可自动切换官方源与 npmmirror 镜像下载；README 注明目前为实验版，复杂界面仍可能出错。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 语音/文字指令驱动跨应用桌面操作（computer-use）
-- 本机视觉识别预标注坐标，后台点击不抢前台，用户触碰即停
-- 默认 DeepSeek Flash，可换 GPT/Gemini/Kimi 或自填 OpenAI 兼容接口
-- 可选「办公文档直编」扩展批量编辑 Word/Excel/PPT 与处理 PDF
+- AI 看截图按坐标直接点击，后台控件编号点击不抢前台
+- 用户一触碰正在操作的应用即暂停，说"停"随时叫停
+- 批量直编 Word/Excel/PPT，支持读写合并 PDF
+- 零监听端口，密钥存于系统钥匙串/凭据管理器，支持应用禁止名单
 
 ## 适用场景
 
-- 用一句话跨浏览器和 WPS 搜图做 PPT
-- 批量修改点名的办公文档或读屏问答
-- 整理下载文件夹等日常桌面操作
-- 国内免代理环境下一键安装使用
+- 一句话让 AI 跨软件搜图并生成 PPT 页面
+- 语音下指令整理文件、填表算账等桌面操作
+- 批量修改点名办公文档
+- 读屏问答，让 AI 读取当前窗口内容回答问题
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3:  专为 DeepSeek 打造的开源桌面 AI 助手 · Mac 和 Windows 双端
 > L5:  按一下 ⌥ + 空格 （Windows 是 Alt + 空格 ），说句话或打几个字。DeepSeek Flash 看着你的屏幕，跨应用替你把事做完。
-> L77: 把模型接上截图和鼠标，谁都能做。难的是让 DeepSeek Flash 点得准、跑得快、不添乱。Deepfall 为此做了这几件事：
 > L24: - **专为 DeepSeek Flash 调优的中文桌控。** 中文界面，直接说中文就行，也可以换成英文；默认就用它，点得准、跑得快，你一接手它就让。也可以换成你自己的 GPT、Gemini 或 Kimi，或者自己填一个接口地址
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `af4e32f3bda4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `83d202ee5278` · [字段定义](../../DATASET.md)*

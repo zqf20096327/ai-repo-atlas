@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MihaiBuilds/memory-vault) · [官网](https://mihaibuilds.com) · 个人维护
 
-**为 AI 应用提供自托管持久记忆库：混合检索+MCP+知识图谱**
+**为 AI 应用提供自托管持久记忆库：混合检索+知识图谱**
 
-基于 PostgreSQL + pgvector 的自托管记忆层，存储决策、对话、笔记等项目上下文，提供语义+关键词混合检索（RRF 融合）。通过 MCP 暴露 recall/remember/forget 等 7 个工具供 Claude 在会话中读写记忆；另有本地 LLM 聊天（LM Studio，答案带来源）、React 仪表盘、REST API、CLI 四种客户端。嵌入与实体抽取均在 CPU 运行（sentence-transformers + spaCy），无 GPU 要求。纯删除操作被有意限制为两步确认以防 agent 误删。
+基于 PostgreSQL 16 + pgvector 的自托管记忆数据库，将决策、对话、笔记等记忆以向量嵌入+全文索引方式存于单一数据库，提供语义+关键词混合检索、自动实体抽取的知识图谱、记忆空间命名空间。对外暴露四条接入路径：MCP 七个工具供 Claude 读写记忆、带来源引用的本地 LLM 聊天（LM Studio）、REST API（bearer 认证+限流）与 Web 仪表盘。嵌入与实体抽取默认 CPU 运行，无需 GPU；purge 类操作设计为不直接物理删除以降低 agent 误删风险。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- MCP 集成 7 个工具，Claude 会话中原生读写记忆
-- 单一 Postgres 库内实现向量+全文+关系数据，混合检索
-- 知识图谱自动抽取实体与关系，memory spaces 命名空间隔离
-- CPU-only 默认运行，数据留在本地自托管
+- MCP 暴露 7 个工具（recall/remember/forget 等）供 Claude 会话中读写记忆
+- 语义+关键词混合检索（vector + full-text + RRF），单 Postgres 库内完成
+- 自动抽取实体与关系的知识图谱，仪表盘可视化
+- CPU-only 默认路径：onnxruntime 嵌入 + spaCy 实体抽取，无 GPU 需求
 
 ## 适用场景
 
-- 让 Claude 跨会话记住项目决策与已解决问题
-- 通过本地 LLM 私有地检索自己的记忆库并核验来源
-- 为自己的 AI 应用通过 REST API 接入记忆能力
-- 按项目/领域用 memory spaces 分区管理笔记与上下文
+- 让 Claude 在会话中记住并回忆项目决策与上下文
+- 通过本地 LLM 私有检索自己的笔记与对话记录
+- 为自建 AI 应用接入持久记忆 REST API
+- 多项目/多领域隔离的记忆空间管理
 
 ## 场景标签
 
-`知识图谱` `RAG` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **The memory database for AI applications.** Self-hosted Postgres + pgvector with hybrid search, MCP-native, and a 
-> L110: - **MCP integration** — four tools (`recall`, `remember`, `forget`, `memory_status`) that Claude can use natively 
 > L114: - **REST API** — integrate AI memory into any application
+> L127: - **Frontend-agnostic.** The dashboard is one consumer of the API, not the API itself. MCP, REST, CLI, and your ow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `a866ca25c74f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `7b446b0ec71e` · [字段定义](../../DATASET.md)*

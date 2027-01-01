@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tinyfish-io/tinyfish-web-agent-integrations) · [官网](https://docs.tinyfish.ai) · 组织维护
 
-**把 TinyFish 网页工具接入 AI agent 与自动化工作流的集成库**
+**把 TinyFish 网页工具接入各类 AI agent 与自动化工作流的集成集**
 
-TinyFish 官方维护的集成仓库：为 Claude、Grok、Kiro、OpenClaw 等 AI 助手/编码 agent 提供 hosted MCP 工具与技能，为 Mastra、LangChain、Pydantic AI、LlamaIndex 等 agent 框架提供 Search/Fetch/Web Agent/Browser 工具包，并为 Dify、n8n、Convex 提供插件节点。底层能力由 TinyFish 托管服务完成：网页搜索、页面内容读取（含 JS 渲染）、给定 URL 和目标的浏览器自动化任务、远程浏览器会话与定时监控。Search/Fetch 每日免费额度内可用，自动化与浏览器会话消耗 TinyFish 账户余额。
+为 TinyFish 托管的网页工具提供多平台集成：通过 MCP 工具、SDK 插件、框架包与工作流节点，让 agent 搜索网页、读取页面内容、执行基于目标的浏览器自动化并创建远程浏览器会话。覆盖 Claude/Codex/Grok 等助手、LangChain/LlamaIndex/Pydantic AI 等框架、Dify/n8n 等工作流平台，并含 API 快速开始与示例（n8n 抓取商品价格）。Search 与 Fetch 在每日额度内免费，自动化与浏览器会话消耗 TinyFish wallet 额度。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ TinyFish 官方维护的集成仓库：为 Claude、Grok、Kiro、OpenClaw 等 A
 
 ## 能力要点
 
-- 覆盖 AI 助手、agent 框架、后端与工作流平台四类集成目标
-- 提供 Search、Fetch、Web Agent、远程 Browser、定时监控五类工具
-- MCP 工具支持已登录站点的浏览器 profile 保存
-- n8n/Dify/Convex 可作为工作流节点调用
+- 提供 Search、Fetch、Web Agent、远程 Browser、Monitoring 五类工具能力
+- 覆盖 MCP 客户端、agent 框架包（LangChain/LlamaIndex/Pydantic AI 等）、Dify/n8n 工作流节点
+- Fetch 支持 Markdown/HTML/JSON 输出，含 JavaScript 渲染页面
+- MCP 工具支持已登录站点的浏览器配置文件保存
 
 ## 适用场景
 
-- 给 agent 框架添加实时网页搜索与页面抓取工具
-- 在 n8n/Dify 工作流中自动采集网页数据并写入表格
-- 用目标描述驱动浏览器完成表单填写等站点任务
+- 让 agent 检索实时网页并获取带来源 URL 的结果
+- 给 Web Agent 一个 URL 与目标，自动填表、点击并返回结果
+- 在 n8n/Dify 工作流中定期采集网页数据并存入表格或推送通知
 
 ## 场景标签
 
-`浏览器自动化` `工作流自动化` `网页抓取` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: These integrations let your agents search the web, read pages, and complete tasks in a real browser. TinyFish handle
-> L24: ### Agent frameworks
-> L41: ### Workflow platforms
+> L25: ### Agent frameworks
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b961745dbaad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9d96b2122fe0` · [字段定义](../../DATASET.md)*

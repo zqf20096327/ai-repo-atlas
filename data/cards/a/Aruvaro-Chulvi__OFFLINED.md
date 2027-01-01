@@ -1,16 +1,16 @@
 # Aruvaro-Chulvi/OFFLINED
 
-⭐ 64 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED) · [官网](https://www.offlined.org/) · 组织维护
+⭐ 64 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED) · [官网](https://www.offlined.org/) · 个人维护
 
-**离线全家桶桌面应用：本地 AI、维基、地图、办公套件离线运行**
+**离线一体化套件：维基百科、地图、办公与本地 AI，无需联网**
 
-面向无网络环境用户的 Windows 离线应用套件：读取 ZIM 文件提供维基百科与课程，内置本地 AI 聊天（基于 llama-cpp-python 运行 GGUF 模型，回答引用维基条目）、世界离线地图（数据来自 OpenStreetMap）、办公套件（Word/Excel/PDF 读写）、照片与邮件导入、家庭档案与家长控制。免安装，可从文件夹或 USB 运行；下载约 1 GB，支持 10 种语言。README 声明本仓库应用本身不开源，个人使用免费，生态子项目各自开源。
+面向 Windows 10/11 的免安装离线应用，从文件夹或 USB 运行：离线阅读 Wikipedia 等 ZIM 文件（兼容 Kiwix 格式）、OpenStreetMap 离线地图与 3D 飞行/潜水、办公套件（Word/Excel/PDF 编辑）、个人数据导入、家长控制与多档案，以及一个运行在本地、引用维基文章的 AI 聊天。首次下载约 1 GB，之后完全本地运行，无遥测；免费供个人使用，本仓库本身不开源，部分生态子项目以 MIT 等开源许可发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地 AI 聊天运行于用户计算机，回答引用维基来源，无需联网
+- 本地 AI 聊天可引用 Wikipedia 文章并支持 Sources/工具调用
 - 读取 Kiwix 同款 ZIM 文件，地图来自 OpenStreetMap
-- 办公套件支持 Word/Excel/PowerPoint/PDF 就地编辑
-- 免安装运行，支持 USB 便携与多用户档案、家长控制
+- 办公套件支持 Word/Excel/PowerPoint/PDF 原地编辑
+- 免安装，可从 USB 棒运行，10 种语言界面
 
 ## 适用场景
 
-- 低网络或高网络成本地区的学生、图书馆与教育项目离线获取知识
-- 从 Google/Apple/微软导出个人数据后在本地统一管理
-- 家庭共享设备上为孩子设置独立档案与家长控制
-- 无需联网即可使用维基百科、地图与 AI 问答
+- 低网络连接地区的学校与图书馆离线获取维基百科和课程
+- 在无互联网环境下用本地 AI 提问并核对维基出处
+- 家庭离线共享照片、邮件、日历与学习内容
+- 应急准备与户外场景下离线查阅地图与资料
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L32: **The problem:** Wikipedia, maps, your documents, your photos and your AI live on other people's servers — when the
-> L63: Offlined stands on the shoulders of great projects. It reads the same ZIM files as Kiwix, and its maps come from Op
-> L125: This project is designed to run **fully offline** on a modest CPU-only machine. Below are the **technical requirem
+> L35: - 🤖 **A private AI chat** that runs on your computer: nothing you type ever leaves it.
+> L128: - **CPU:** x86_64 with **AVX2** support (for good `llama-cpp-python` performance).
+> L15: Wikipedia, offline maps, courses, an office suite and a private AI, on your own computer or USB stick. No internet 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `76948e4b2717` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3e38fd1ed20c` · [字段定义](../../DATASET.md)*

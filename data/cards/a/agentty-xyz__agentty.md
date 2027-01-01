@@ -2,9 +2,9 @@
 
 ⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
-**终端中的 ADE：在会话中运行 AI 编码 agent 并审查其改动**
+**Rust 编写的 agentic 开发工具集：harness、路由、任务跟踪与 PR 审查**
 
-一套 Rust 编写的开源 agentic development 工具集，包含终端 ADE（在独立 Git worktree 分支上按会话运行 AI 编码 agent，合并前展示各会话输出与 diff）、带 serve 协议的模型聊天 harness、基于 MCP 记录任务完成情况的自托管 Sync 服务器、经 GitHub Actions 执行的只读 PR 审查工具 Vision、PTY 端到端测试框架 Testty，以及若干可嵌入应用的 Rust 库（ag-harness/ag-router/ag-sync/ag-vision）。ADE 需要本机 Git 和已登录的 agent CLI。项目处于 0.y.z 阶段，可能引入破坏性变更。
+面向 agentic 开发的 Rust 开源工具集，包含多个应用与库：终端内与模型对话的 Harness、经 MCP 记录 agent 任务的自托管 Sync 服务器、通过 GitHub Actions 运行的只读 PR 审查工具 Vision、终端应用端到端测试框架 Testty，以及统计 Claude Code 用量的 Usage 和打包 Cargo workspace 发布的 Release。另提供 ag-harness、ag-router 等库供嵌入自有应用。部分工具尚未发布需从源码安装，主终端应用 Agentty ADE 已弃用于 v0.26.0，0.y.z 版本可能引入破坏性变更。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 终端 ADE：每个 AI agent 会话运行在独立 Git worktree 分支，合并前审查输出与 diff
-- 内置 harness：对仓库的终端聊天，带 deny-by-default 工具与持久会话（库形式）
-- ag-router 提供跨模型提供商的结构化聊天、工具调用与 embeddings 的单一 Rust API
-- Sync 通过 MCP 记录 agent 承接、备注与完成的任务，支持本地或 Fly.io 部署
+- ag-router 提供跨模型提供商的结构化对话、工具调用与嵌入的统一 Rust API
+- Sync 经 MCP 记录 agent 任务，可本地或 Fly.io 运行
+- Vision 经 GitHub Actions 对 PR 做只读模型审查
+- Testty 经真实 PTY 做终端应用端到端测试
 
 ## 适用场景
 
-- 在终端并行运行多个 AI 编码 agent 会话并逐个审查合并
-- 用 Sync 服务器以任务/里程碑形式记录项目中 agent 的工作
-- 在 CI 中让模型对 pull request 做只读审查
-- 在自己应用中嵌入 agent harness、router 或任务记录库
+- 为仓库搭建终端内的模型对话与 agent 会话
+- 自托管跟踪 agent 在项目中认领与完成的任务
+- 在 CI 中对 PR 运行模型审查
+- 对终端应用做真实 PTY 的端到端测试
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `Agent 框架` · 领域:Agent 开发
+`代码审查` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: Agentty is a set of open-source tools for agentic development, built with Rust: a
-> L25:  terminal ADE (Agentic Development Environment). It runs AI coding agents in sessions,
-> L28:  CLI (Codex, Claude, or Antigravity) or a model for its built-in harness agent.
+> L12: Agentty is a set of open-source tools for agentic development, built with Rust: an agent
+> L46: - **`ag-harness`**: a Rust library for LLM agents with
+> L48: - **`ag-router`**: one Rust API for structured chat, tool
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `06dc318e47b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7923bef680d7` · [字段定义](../../DATASET.md)*

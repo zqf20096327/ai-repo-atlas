@@ -4,7 +4,7 @@
 
 **为任意代码库生成 wiki 文档的开源 CLI/Web 工具**
 
-以 `pip install repowiki` 安装的代码库文档生成工具：扫描目录树后做本地静态分析（导入图、PageRank 重要性排序、死代码/密钥/TODO 等审计），再将文件树与关键文件分 4 次结构化调用送入 LLM，生成项目概览、模块文档、架构图与阅读路径，结果缓存在 SQLite 并可导出为 Markdown/JSON/HTML 或 GitHub Pages。支持 `repowiki chat` 带行号引用的问答，可分析本地仓库，依赖 Python + SQLite。面向需要快速理解陌生代码库的开发者。
+通过 pip 安装的命令行工具，扫描本地或远程代码库后生成结构化 wiki：项目总览、模块文档、Mermaid 架构图、基于 PageRank 的阅读路径、符号索引，并支持带行号引用的问答与 Markdown/JSON/HTML/GitHub Pages 导出。分析管线分扫描、依赖图、LLM 四遍分析、SQLite 缓存、导出五步；大量静态分析功能（热点、死代码、密钥审计等）不依赖 LLM。扫描默认跳过 .env 等常见秘密文件，支持 .gitignore。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地静态分析无需 LLM：导入图、PageRank 排序、死代码/密钥/异常处理等审计
-- LLM 4 次结构化调用生成概览、模块文档、架构图与阅读路径
-- grounded 问答带行号引用，支持 Markdown/JSON/HTML/GitHub Pages 导出
-- SQLite 按内容哈希增量缓存，重新扫描跳过未变更文件
+- 本地代码库扫描生成含 PageRank 阅读路径的结构化 wiki
+- CLI 问答 chat 命令，带行号引用
+- 大量不依赖 LLM 的静态分析（死代码、循环依赖、密钥/TODO/异常审计等）
+- 内容哈希缓存的 SQLite 增量重扫描
 
 ## 适用场景
 
-- 接手陌生代码库时生成结构化 wiki 与阅读路径
-- CI 中检查类型注解覆盖率、TODO 与硬编码密钥
-- 用带行号引用的问答了解代码库细节
-- 为团队生成可部署到 GitHub Pages 的项目文档
+- 快速为陌生开源仓库生成阅读导览文档
+- 团队为新入职者准备项目架构说明页
+- 审计 Python 代码中的硬编码密钥与异常处理
 
 ## 场景标签
 
- · 领域:开发者工具/代码文档
+`文档问答` `AI 写作` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: **Open-source DeepWiki alternative** — generate comprehensive wiki documentation for any codebase from your termina
 > L40: - **Structured wiki**: project overview, per-module docs, architecture diagrams, a PageRank reading path, cross-lin
-> L90: 3. **Analyze** — Send file tree + key files to LLM in 4 structured passes (overview, modules, architecture, reading
+> L91: 3. **Analyze** — Send file tree + key files to LLM in 4 structured passes (overview, modules, architecture, reading
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `dd4901bac7c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d7c5607cee1b` · [字段定义](../../DATASET.md)*

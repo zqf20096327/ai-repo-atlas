@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Allessyer/awesome-kaz-datasets) · 组织维护
 
-**哈萨克语 NLP/语音/视觉公开数据集的经核验目录**
+**哈萨克语 NLP/语音/视觉公开数据集的核验目录**
 
-面向哈萨克语研究的公开数据集目录：按文本/NLP/LLM、语音、视觉/OCR 分类组织，每条记录发布时间、访问条款、许可与审核日期，并对照原始来源核验可下载性；不可独立验证的资源放入 Watchlist 而非主表，提供按任务、语言、访问方式、许可、标注来源的索引检索，并统计开放访问数据集中无许可声明的比例（18/99）。配套姊妹项目 awesome-kaz-models，收录与贡献流程由 CONTRIBUTING.md 与 CHANGELOG.md 约定。
+面向哈萨克语 NLP、LLM、语音与视觉研究的公开数据集策展目录。每条条目对照原始来源核验，记录发布日期、访问条款与许可信息；无法独立验证的资源列入 Watchlist 而非主表。提供按任务、语言、访问方式、许可或标注来源检索的索引，并标注许可缺失情况：100 个开放数据集中 18 个未报告许可，提示使用者复用前核查来源条款。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 99 个开放访问数据集，标注其中 18 个无许可声明
-- 每条数据集记录发布日期、访问条款、许可与审核日期
-- 不可验证资源单独列入 Watchlist
-- 提供按任务/语言/访问/许可/标注来源的索引检索
+- 每条数据集经原始来源核验并记录访问条款与许可
+- 按任务、语言、访问、许可、标注来源检索索引
+- 不可验证资源放入 Watchlist 分区
+- 附 18/100 许可未报告的复用提示
 
 ## 适用场景
 
-- 为哈萨克语 NLP 研究查找可下载的数据集
-- 评估某个数据集的许可与访问条件后再复用
-- 跟踪哈萨克语基础模型训练语料的最新发布
+- 查找哈萨克语 NLP/LLM 研究所需的公开数据集
+- 为低资源语言模型训练筛选语料
+- 核查数据集许可条款后再复用数据
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5:  A curated, verified catalog of public datasets for Kazakh-language NLP, LLM, speech, and vision research.
 > L28: Every entry below is checked against its primary source, with release date, access
-> L30: not yet independently verifiable go in the Watchlist
+> L42: ## Text, NLP, and LLM
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5145e91e86c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fbbc1573fefa` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **地理空间机器学习 Python 库：区域划分与空间嵌入**
 
-面向地理空间机器学习的 Python 工具库，聚焦矢量几何数据：提供 OSM/Overture Maps 数据下载、路网与 GTFS 特征提取、基于 H3/S2/Voronoi 等算法的区域划分，以及 Hex2Vec、GTFS2Vec、CountEmbedder 等多种嵌入方法（部分基于 PyTorch，API 仿 scikit-learn 估计器风格）。附带下游任务数据集与基准模块、预训练模型下载、可视化工具。以 pip 安装，可选依赖按功能拆分为 extras；README 注明库处于活跃开发中，次版本间可能有不兼容变更。
+srai 是面向地理空间机器学习的 Python 库，聚焦矢量几何数据，提供空间数据获取（OSM、Overture Maps、GTFS、路网）、区域划分（H3、S2、A5、Voronoi、行政边界）、区域嵌入（Hex2Vec、GTFS2Vec、CountEmbedder、Highway2Vec 等，可用 PyTorch 模型）以及下游任务数据集与基准模块，并附带可视化工具。嵌入器采用类似 scikit-learn 的 fit API，部分方法提供预训练模型下载。库处于快速开发期，次版本间可能有破坏性变更；安装为 pip，另有按功能拆分的可选依赖组。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多种区域划分算法：H3、S2、A5、Voronoi、行政边界
-- 多种空间嵌入方法（Hex2Vec/GTFS2Vec/Highway2Vec 等）统一 API
-- OSM/Overture Maps/GTFS 多源数据加载器
-- 提供预训练模型与下游任务数据集及基准模块
+- OSM / Overture Maps / GTFS 多源空间数据下载与处理
+- 5 种区域划分器（H3、S2、A5、Voronoi、行政边界）
+- 多种嵌入算法（hex2vec、GTFS2Vec、CountEmbedder、Highway2Vec 等），支持 PyTorch 模型
+- 提供下游任务数据集、基准模块与预训练模型
 
 ## 适用场景
 
-- 为城市区域生成空间嵌入向量用于下游机器学习任务
-- 下载并处理指定区域的 OpenStreetMap 或 Overture Maps 数据
-- 将城市划分成小区域并比较区域间的交通供给特征
-- 使用公开数据集和基准评估空间表示方法
+- 将城市区域嵌入为向量用于下游机器学习任务
+- 下载并处理指定区域的 OpenStreetMap / Overture Maps 数据
+- 把一个区域按 H3/Voronoi 等方法划分为微区域
+- 从 GTFS 数据提取公共交通特征
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `300bd4e8e1ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `db7d315f66e8` · [字段定义](../../DATASET.md)*

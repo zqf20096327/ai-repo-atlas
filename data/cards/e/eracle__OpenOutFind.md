@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/eracle/OpenOutFind) · [官网](https://openoutreach.app) · 个人维护
 
-**自托管 CLI：用 AI 从授权数据源找并筛选 B2B 销售线索**
+**自托管 CLI：按产品描述发现并合格化 B2B 线索，输出带理由的 CSV**
 
-自托管的开源命令行工具：用户输入产品描述与目标市场，工具调用 LLM 生成多组搜索式，从授权数据源（BetterContact Lead Finder）分页检索匹配的公司画像，再由 LLM 逐一对照 ICP 判定是否合适，并以自然语言写出每条入选理由。主动学习模块（画像嵌入上的高斯过程）根据判定结果挑选下一批待评估者，README 明确说明该学习环路尚属实验性质。运行结束输出 CSV/JSON Lines，列名兼容 Instantly、Smartlead 等群发工具的导入格式；本工具不发邮件，发送由外部工具完成。需要 LLM API key 与 BetterContact key。
+从 OpenOutreach 抽出的线索查找核心。用户提供产品描述与目标市场，LLM 生成搜索语句并从许可数据源（BetterContact Lead Finder）翻页发现候选，再由 LLM 逐人对照 ICP 判定并写出理由；嵌入模型上的高斯过程按判定学习并选择下一批判定对象（作者声明该主动学习回路尚未证明优于随机）。输出 CSV，列名对齐 Instantly/Smartlead 导入器；邮件查找为付费信用点消费并有置信度门控。运行需 LLM API key 与 BetterContact key，无浏览器、无社交账号、无抓取。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- LLM 对每条线索给出可读的入选理由（reason 列）
-- 高斯过程主动学习环路挑选待评估候选（自述为实验性）
-- CSV 列名兼容 Instantly/Smartlead 导入，无需列映射
-- 无浏览器、无社交账号、无爬虫的检索方式
+- LLM 逐条判定线索契合度并写出每人入选理由
+- best-first 主动搜索策略与高斯过程 ICP 学习回路（作者声明尚未验证优于随机）
+- CSV 列名与 Instantly/Smartlead 导入器对齐，免列映射
+- 无邮箱发送功能，导出为单向边界
 
 ## 适用场景
 
-- 为冷邮件campaign生成带理由的潜在客户名单
-- 把导出的 CSV 直接导入现有群发工具
-- 自托管方式管理线索筛选流程并自带供应商 key
+- 为冷邮件工具生成带理由的合格线索名单
+- 通过修改产品描述迭代修正线索判定
+- 只查地址时按置信度门控付费查找以控制花费
 
 ## 场景标签
 
- · 领域:销售/营销自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L20: OpenOutFind is a **self-hosted, open-source lead finder that qualifies for you**. You describe your product and you
 > L39: 4. **An LLM qualifies each candidate** against your ICP and **writes down why**. A model of your ICP (Gaussian Proc
-> L130: |1|**An LLM API key**|OpenAI, Anthropic, or any OpenAI-compatible endpoint|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7f5899b1e2fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b55adeca14a2` · [字段定义](../../DATASET.md)*

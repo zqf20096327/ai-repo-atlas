@@ -1,10 +1,10 @@
 # NeuroBrix/neurobrix
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NeuroBrix/neurobrix) · [官网](https://neurobrix.org) · 个人维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NeuroBrix/neurobrix) · [官网](https://neurobrix.org) · 组织维护
 
-**单引擎本地运行语言/语音/图像/视频模型的推理引擎**
+**在自有 GPU 上运行语言/语音/图像/视频模型的本地推理引擎**
 
-以 `.nbx` 容器格式打包模型计算图、权重与运行时默认值，通过通用执行流程（自回归解码、迭代去噪、编码器-解码器等）在同一引擎上运行语言、语音、图像与视频模型，hub 提供 54 个模型。提供 Triton 与 PyTorch 两条独立计算分支；依据机器硬件配置文件计算组件放置方案（单 GPU/多 GPU/流式/主机内存卸载），放不下时拒绝请求并给出数据。通过 pip 安装，`neurobrix serve/chat/run` 提供常驻服务、多轮对话与单次运行。
+NeuroBrix 是一个本地模型推理引擎：模型以 .nbx 容器格式打包（含计算图、权重与运行时默认值），单一引擎通过一组通用执行流运行混合专家语言模型、语音识别、语音合成与视频扩散等模型，Hub 提供 65 个模型。默认走 PyTorch 计算分支，也可用 `--triton` 走自研 nbxtensor 张量库（无需 PyTorch）；根据硬件画像自动计算组件放置方案（单卡/多卡/流式/卸载主存），放不下的请求会带数据报错。支持 NVIDIA/AMD/Intel/Apple GPU 与 CPU，覆盖 Linux、Windows、macOS。Apache 2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一种 `.nbx` 容器格式承载计算图、权重与运行时配置
-- Triton（无需 PyTorch）与 PyTorch 双计算分支运行同一容器
-- 基于硬件配置自动计算放置方案，`--explain-plan` 打印计划
-- 支持 NVIDIA/AMD/Intel/Apple GPU 与 CPU，覆盖 Linux/Windows/macOS
+- 单一引擎与 .nbx 容器格式运行语言、语音、图像、视频模型（Hub 65 个模型）
+- 两条独立计算分支：PyTorch 引擎与自研 Triton/nbxtensor 引擎，可互相校验
+- 放置方案由引擎自动计算，`--explain-plan` 输出方案与被拒备选
+- 支持 NVIDIA/AMD/Intel/Apple GPU 及 x86-64/ARM64 CPU
 
 ## 适用场景
 
-- 在自有 GPU 上本地运行 LLM、TTS、语音识别与扩散模型
-- 无 PyTorch 环境下用 Triton 引擎执行推理
-- 通过 serve/chat 提供常驻模型服务与多轮对话
+- 在本地 GPU 上运行 LLM 对话与语音/图像生成
+- 在没有 PyTorch 的机器上用 Triton 引擎推理
+- 多卡或显存受限环境下自动规划模型放置方案
 
 ## 场景标签
 
-`推理引擎` `多模态` · 领域:感知与多模态
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L65: - **One engine and one container format for every family it runs.** A model is shipped as
-> L72: - **Two independent compute branches over the same container.** The default branch runs
-> L90: NeuroBrix requires Python 3.10 or newer. See the
+> L31: - **No PyTorch underneath, if you want.** **NeuroBrix Engine 0.8** is the inference core of the
+> L66: - **One engine and one container format for every family it runs.** A model is shipped as
+> L73: - **Two independent compute branches over the same container.** The default branch runs
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e12e38d96e0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `88a0a830b2eb` · [字段定义](../../DATASET.md)*

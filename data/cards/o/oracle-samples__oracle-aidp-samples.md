@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · UPL-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/oracle-samples/oracle-aidp-samples) · [官网](https://docs.oracle.com/en/cloud/paas/ai-data-platform/index.html) · 组织维护
 
-**Oracle AI 数据平台 Workbench 的示例笔记本集：示范数据管道、ML 与 AI 集成**
+**Oracle AI 数据平台 Workbench 的示例笔记本集合**
 
-Oracle 维护的示例笔记本集合，演示如何使用 Oracle AI Data Platform (AIDP) Workbench 构建数据管道、运行机器学习负载和集成 AI 能力。内容按入门、私有工作区网络连通性、Delta Lake、迁移、数据摄取（多数据库连接器、Kafka、Excel、多云存储）、血缘追踪、转换模式（Medallion 架构、liquid clustering、Iceberg、SCD、流式处理）等类别组织，并提供 12 个行业变体。笔记本需导入 AIDP Workbench 环境运行，依赖用户提供资源。
+Oracle 官方维护的示例仓库，收录在 Oracle AI Data Platform Workbench 中运行的笔记本样例，覆盖 Delta Lake 表操作、Iceberg 表管理、从多种数据库与云存储的数据接入、血缘可视化、Medallion 架构模板、液体聚类以及私有工作区网络连通性验证等场景。笔记本需导入 AIDP Workbench 使用，使用用户自备的云资源，不代为开通基础设施。面向在 AIDP 上做数据工程与 AI/ML 开发的团队。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Oracle 维护的示例笔记本集合，演示如何使用 Oracle AI Data Platfo
 
 ## 能力要点
 
-- 覆盖入门、连通性、Delta Lake、摄取、血缘、转换等类别的笔记本目录
-- 多数据库摄取连接器：Oracle 系、SQL Server、PostgreSQL、BigQuery、Kafka 等，支持 SQL pushdown
-- Medallion 架构与 liquid clustering 提供教育、金融、医疗等 12 个行业变体
-- 通过 DataLineage API 获取并可视化表级与列级血缘，可输出 OpenLineage 事件
+- 覆盖数据接入、Delta/Iceberg 表操作、血缘、转换模板等类别的笔记本目录
+- 支持 Oracle 生态及 BigQuery、SQL Server、PostgreSQL、Kafka 等外部数据源连接器示例
+- 包含 12 个行业变体的 Medallion 架构与液体聚类模板
+- 提供 4 个私有工作区网络连通性验证笔记本
 
 ## 适用场景
 
-- 在 AIDP Workbench 上学习构建数据管道和运行 PySpark/SQL 分析
-- 从 Oracle 数据库、S3、ADLS、Kafka 等多种来源摄取数据
-- 从 Databricks 工作区迁移笔记本与文件到 AIDP
-- 排查私有工作区与云存储、数据库之间的网络连通性问题
+- 在 Oracle AIDP Workbench 上学习数据管道与表格式操作
+- 搭建从各类数据库和云存储到 lakehouse 的数据接入流程
+- 按行业参考 Bronze-Silver-Gold 转换管道模板
+- 验证私有工作区与 S3、OCI 对象存储、私有数据库的网络连通性
 
 ## 场景标签
 
- · 领域:数据工程/云平台示例
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This repository contains a curated collection of sample notebooks demonstrating how to build data pipelines, run mac
-> L22: ## Sample Catalog
 > L9: Oracle AI Data Platform Workbench is a unified, governed workspace for building, managing, and deploying AI and data
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e7ebc79451ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `162f34c50d71` · [字段定义](../../DATASET.md)*

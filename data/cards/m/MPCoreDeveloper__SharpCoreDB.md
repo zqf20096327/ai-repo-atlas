@@ -2,9 +2,9 @@
 
 ⭐ 47 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
 
-**.NET 单文件加密 SQL 数据库，含向量检索与 GraphRAG**
+**面向 .NET 开发者的加密单文件 SQL 数据库**
 
-面向 .NET 11/C# 15 的嵌入式 SQL 数据库，保持 SQLite 式单文件（.scdb）工作流，以纯托管代码实现页级 AES-256-GCM 加密，无需 SQLCipher 原生二进制。提供 SQLite 兼容 SQL 面（CTE、窗口函数、触发器等）、ACID/WAL，并可在同一引擎上切换嵌入与服务器模式（gRPC、PostgreSQL-wire 端点、TLS、RBAC）。可选扩展包覆盖 ADO.NET/EF Core/Dapper 接入、向量检索（FLAT/HNSW/DiskANN）、BM25 混合检索、GraphRAG 与分析。写事务按数据库串行化，README 明示不适合高并发写场景。MIT 许可。
+面向 .NET 11/C# 15 的嵌入式 SQL 数据库：单文件（.scdb）存储，页级 AES-256-GCM 加密全部由托管代码实现，无需 SQLCipher 原生二进制；SQL 接口兼容 SQLite，支持 ACID、WAL、CTE、窗口函数等，并可通过附加包启用 ADO.NET/EF Core/Dapper、gRPC 与 PostgreSQL-wire 服务端模式（写操作按库串行化）。检索部分提供 FLAT/HNSW/DiskANN 向量索引、BM25 混合检索与 GraphRAG 扩展。通过 NuGet 分发，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单文件 .scdb 加密存储，托管代码实现 AES-256-GCM，无原生 SQLCipher 依赖
-- 同一文件内提供 FLAT/HNSW/DiskANN 向量索引、BM25 秩融合混合检索与 GraphRAG
-- 嵌入与服务器双模式，支持 gRPC 与 PostgreSQL-wire 端点
-- 可调 SQL 方言 profile：Native、SQLite strict、PostgreSQL、T-SQL
+- 托管代码实现页级 AES-256-GCM 加密的单文件数据库
+- 嵌入式与 gRPC/PostgreSQL-wire 服务端模式共用同一引擎
+- 三种向量索引（FLAT/HNSW/DiskANN Vamana）与 BM25 秩融合混合检索
+- SQLite 兼容 SQL 及可调方言（PostgreSQL、T-SQL）
 
 ## 适用场景
 
-- 需要单文件加密数据库且不想分发 SQLCipher 原生库的 .NET 应用
-- 从单机嵌入逐步扩展到多服务共享的数据库服务器部署
-- 在同一加密文件内实现向量检索、关键词检索与 GraphRAG
-- 需要 SQLite 兼容 SQL 语法并迁移到 PostgreSQL/T-SQL 方言的项目
+- 为 .NET 应用提供加密的嵌入式本地存储
+- 应用跨进程后迁移到带 TLS/RBAC 的服务端模式
+- 在同一加密文件内做向量检索与 GraphRAG
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`RAG` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: SharpCoreDB is an embedded SQL database for .NET 11 / C# 15. It keeps an SQLite-like single-file workflow, protects 
+> L79: ## AI-ready search, in the same file
 > L81: Embeddings, vector search, keyword search and GraphRAG do not have to mean a second database. The same encrypted `.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6259dfe36179` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9180818b8ff6` · [字段定义](../../DATASET.md)*

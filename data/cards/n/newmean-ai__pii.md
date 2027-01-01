@@ -1,10 +1,10 @@
 # newmean-ai/pii
 
-⭐ 221 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/newmean-ai/pii) · [官网](https://pii.newmean.ai) · 组织维护
+⭐ 221 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/newmean-ai/pii) · [官网](https://pii.newmean.ai) · 组织维护 · 中文 README
 
-**在文本送入 LLM 前检测并遮蔽 PII 的多语言端侧 SDK**
+**开发者在文本送入 LLM 前检测并掩码 PII 的端侧库**
 
-提供 54 种语言、四种体积（2.6–15.5 MB）的 PII 检测模型，输出 11 类标签加 2 类二级标签的遮蔽文本与 span。SDK 覆盖 JavaScript/Python/Swift/Kotlin/Flutter/Rust 六种包，检测在浏览器 WebAssembly、移动端或服务器本地进程内运行，原始文本不出设备；模型文件从 Hugging Face 下载并经 SHA-256 校验，也可随应用打包。配合 vault 机制，模型回复中被允许的工具调用里可还原真实值。支持表格（CSV/TSV）遮蔽，并提供 Vercel AI SDK、LangChain、LiteLLM 等中间件集成。README 声明模型只降低外泄量，不保证匿名。
+一个多语言 PII 检测与掩码 SDK：在文本发送给 OpenAI、Anthropic 或任意 LLM 之前识别并替换个人信息为编号占位符，检测在浏览器、移动设备或服务器本地运行，原文不离开设备。提供 54 种语言、四档模型体积（2.6–15.5 MB），支持 vault 机制将占位符在模型回复与允许的工具调用中还原为真实值。以 JavaScript/TypeScript、Python、Swift、Kotlin、Flutter、Rust 包发布，Apache-2.0 许可含商用。README 注明无法检出全部 PII，不构成匿名保证。
 
 ## 筛选速览
 
@@ -15,22 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 54 种语言、11+2 类标签的端侧 PII 检测模型（2.6–15.5 MB 四档）
-- 浏览器 WebAssembly、iOS/Android 及服务器本地运行，文本不出设备
-- vault 机制在模型回复与工具调用参数中还原占位符对应的真实值
-- CSV/TSV 表格模式，保留分隔符与格式有效性
+- 54 种语言、11+2 个标签的端侧 PII 检测，模型 2.6–15.5 MB
+- vault 机制使掩码可逆，占位符可在回复与工具调用中还原
+- 表格模式（CSV/TSV）掩码后仍为合法表格，支持表头上下文
+- 提供 Vercel AI SDK、LangChain/LangChain.js、LiteLLM、Presidio、Langfuse 集成
 
 ## 适用场景
 
-- 在用户消息发给 OpenAI/Anthropic 等 LLM 前遮蔽个人隐私信息
-- 在浏览器或移动 App 内离线检测表单、日志中的 PII
-- 对调查问卷导出的 CSV/TSV 做整表隐私脱敏
-- 通过 LiteLLM 代理为多个应用统一加 PII 护栏
+- 在调用 LLM API 前掩码用户消息中的姓名、邮箱、电话等个人信息
+- 浏览器或移动应用中本地处理文本，原文不出设备
+- 对调查问卷、表单导出的 CSV 做批量 PII 掩码
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Mask PII before it reaches OpenAI, Anthropic or any LLM.** Detect and mask personal information (names, emails, ph
-> L10: - Runs in WebAssembly: the SDK's own built-in engine (default, about 13 KB) or onnxruntime-web
-> L122: Detection runs in your own process: in a web page or Node.js through WebAssembly, and in Python, iOS, Android, Flu
+> L15: - Used in your own code, before calls to the OpenAI and Anthropic APIs (GPT and Claude models) or any other LLM: it
+> L126: Detection runs in your own process: in a web page or Node.js through WebAssembly, and in Python, iOS, Android, Flu
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `35a02d824b7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a4ca8de85033` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 47 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/dixi-labs/dixi) · [官网](https://usedixi.com) · 个人维护
 
-**自托管发布层：发布 AI 生成的 HTML 报告并按行控权**
+**给企业团队用的自托管 BI：AI 生成 HTML 报表并按行控权分享**
 
-Dixi 是开源自托管的数据报告发布层：用户描述报表需求、由连接的 AI 通过 MCP 生成草稿，人工审核后发布为纯文本 HTML 报告；服务端按计划自动刷新查询，并在页面发送前做行级权限过滤，使同一链接对不同读者显示不同数据。支持从 Power BI/Tableau/Looker/Excel 迁移报表、从 dbt manifest 导入指标、Slack/Teams/Telegram 告警及 Python 客户端读取数据。限制：单服务器单容器、无集群，运行需 Docker 与 Compose v2。
+自托管的报表发布层：通过任一 MCP 客户端（如 Claude、ChatGPT）或手工构建 HTML 报表，报表由 spec.json、SQL 与 HTML 文本构成，可入 git。核心机制包括语义层与指标认证（计算不一致会被标记）、行级安全（服务端在发送前移除越权行）、发布前新旧数字并排对比的草稿审核、定时查询与邮件/Slack/Teams/Telegram 告警。单容器单 Node.js 进程，状态存文件，无集群。个人独立维护，AGPL-3.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@ Dixi 是开源自托管的数据报告发布层：用户描述报表需求、由
 
 ## 能力要点
 
-- AI 经 MCP 生成报告草稿，人工审核后发布并对比新旧数字
-- 服务端行级权限：页面发送前移除无权行
-- 定时自动执行 SQL 刷新，读取 BigQuery/Snowflake/PostgreSQL/MySQL 等 9 类数据源
-- 报告为文本（spec.json、SQL、HTML），可逐版本读取与恢复
+- 报表即文本：spec.json、SQL 与 HTML，可版本化与恢复
+- 行级安全在服务端执行，一份链接每人只看自己的行
+- 发布前草稿与线上数字并排对比，认证指标差异会被标记
+- 支持 BigQuery、Snowflake、PostgreSQL、ClickHouse 等多种数据源与 dbt 导入
 
 ## 适用场景
 
-- 让团队通过 AI 起草并发布带权限控制的数据报告
-- 同一报表链接按读者身份展示各自的数据行
-- 为数据分析师提供与报表同权限的 Notebook 数据接口
-- 把 Power BI/Tableau 报表连同数字对比迁移过来
+- 让 AI 帮我把数据库查询变成可分享的 HTML 报表
+- 不同部门经理打开同一链接只看到各自权限的数据
+- 定时生成报表并邮件/Slack 推送，无需每个读者装客户端
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L49: **AI proposes, a person publishes.** Connect Claude, ChatGPT or any MCP client, or paste a brief into any chat. A r
-> L54: **One link that stays up to date.** Dixi runs the queries on a schedule, without the AI. It reads BigQuery, Databri
-> L94:   AI["Claude, ChatGPT,<br>your notebook"] -->|"draft over MCP"| R{"A person<br>publishes"}
+> L7:  Open-source, self-hosted BI. Build reports with AI or by hand.
+> L42: - **Row-level security.** One table says who sees which rows, for every report and model that uses it. Add people a
+> L79: - **One container, no database to run.** One Node.js process that keeps its state in files. That also sets
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c563404df16b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a3d05f9cc34d` · [字段定义](../../DATASET.md)*

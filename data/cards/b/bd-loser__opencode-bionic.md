@@ -2,9 +2,9 @@
 
 ⭐ 65 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bd-loser/opencode-bionic) · [官网](https://github.com/bd-loser/opencode-bionic#install) · 个人维护
 
-**在 Android/Termux 上原生运行 opencode AI 编程 agent 的打包仓库**
+**opencode 编码代理的 Android/Termux 原生 aarch64 构建与 apt 仓库**
 
-将开源终端 AI 编程 agent opencode 移植到 Android Bionic (aarch64) 的分发项目：因上游仅提供 glibc 二进制，此仓库通过修补 Bun 运行时、重编 opentui 为 android-arm64 .so，组装成单个自包含 .deb，经签名 apt 仓库安装，无需 root/proot/chroot。提供 stable/v1/dev 三条渠道，每小时自动跟进上游发布；stable 与 v1 内嵌 Rune Web UI，可离线通过浏览器（PWA）访问。最低要求 Android 10，仅支持 arm64-v8a。
+将上游开源终端 AI 编码代理 opencode 移植到 Android Bionic（aarch64）的发行项目：因上游只发布 glibc 二进制而 Android 无法加载，该项目提供为 Bionic 修补的 Bun 运行时、android-arm64 重建的 opentui 库，并编译为单个自包含 .deb，通过签名 apt 仓库分发 stable/v1/dev 三个渠道，由上游发布自动触发的流水线构建（约每小时同步）。内嵌 Rune Web UI，支持浏览器 PWA 使用。用户为希望在 Android 手机 Termux 中本地运行 opencode 的开发者。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Bionic 原生单文件 .deb，无需 root/proot/chroot/glibc
-- stable/v1/dev 三渠道，每小时自动跟进上游发布
-- 内嵌 Rune Web UI（PWA），可离线使用
-- Bun 运行时与 opentui 针对 Bionic/16KiB 页重编
+- 无需 root/proot/chroot/glibc 的单个自包含二进制
+- 三渠道（stable/v1/dev）签名 apt 仓库，自动跟踪上游约一小时
+- 内嵌 Rune Web UI（PWA，可离线，opencode serve/pair）
+- 支持所有上游模型提供方：Anthropic、OpenAI 及任何 OpenAI 兼容端点
 
 ## 适用场景
 
-- 在 Android 手机 Termux 上运行终端 AI 编程 agent
-- 无桌面环境下通过浏览器 Web UI 使用 opencode
-- 需要 1.x 旧版或 dev 分支的 Android 用户
+- 在 Android 手机 Termux 中直接运行 opencode 编码代理
+- 通过手机浏览器以 PWA 方式使用 Web UI
+- 安装或固定特定历史版本的 opencode 构建
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: > opencode, the open-source AI coding agent, running
 > L137: An open-source, terminal-based AI coding agent — MIT-licensed and
-> L141: binaries for macOS, Linux, and Windows — **but none for Android**. This repo
+> L146: opencode's TUI runs on opentui, a native Zig library.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6f9fbef43b2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `04b4b18e14a7` · [字段定义](../../DATASET.md)*

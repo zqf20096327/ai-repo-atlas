@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/flowith-ai/canvas-cowork) · [官网](https://flowith.io/agent) · 组织维护
 
-**让 Claude Code 等 agent 接入 Flowith 画布的插件、技能与 CLI**
+**把 Flowith 生成画布接入 AI Agent 的插件、技能与 CLI**
 
-本仓库提供将 Flowith 生成能力接入各类 agent 的工作组件：面向 Claude Code、Codex、Cursor、Antigravity、WorkBuddy、DeepSeek Harness 的托管 MCP 插件（每宿主一份）、canvas-cowork 技能，以及零依赖 CLI（Node 18+ 或 Bun）。接入后 agent 可在 Flowith 画布上生成图片、视频、文字、配音、音乐，调用画布编辑工具，结果以卡片形式落位，按手工卡片同等计费，超限时先询问。提供托管 MCP（OAuth 登录、本地不运行）与 Skill+CLI 两种路径。
+该仓库提供将 Flowith 画布能力接入各类编码 Agent 的载体：按宿主适配的托管 MCP 插件（Claude Code、Codex、Cursor、Antigravity、WorkBuddy、DeepSeek Harness）、一个 SKILL.md 技能，以及一个零依赖 CLI（Node 18+/Bun）。接入后 Agent 可在 Flowith 画布上生成图片、视频、语音、音乐与文本，调用画布编辑工具，并按人工制卡同价计费、消费前报价。接入方式为托管 MCP（OAuth 登录，本机不运行服务）或 Skill+CLI 回退。MIT 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 六个宿主各配一份托管 MCP 插件，OAuth 单次授权，本地不运行
-- 零依赖 CLI（Node 18+/Bun）作为无法接入远程 MCP 的宿主的回退
-- 生成与编辑能力：图片/视频/文字/配音/音乐，含 upscale、relight、lip-sync、3D Director Stage
-- 按宿主输出具体安装命令（如 claude plugin marketplace add）
+- 为 6 个宿主 Agent 提供一行式安装与专属插件
+- 托管 MCP（OAuth）与 Skill+CLI 两条接入路径
+- Agent 可生成/编辑/组织画布卡片并查看生成结果
+- 零依赖 CLI 保留登录态，供无法直连远程 MCP 的宿主使用
 
 ## 适用场景
 
-- 在 Claude Code 对话中让 agent 生成海报并放到 Flowith 画布
-- 让 agent 批量生成多模型结果做对比
-- 远程/SSH 环境下通过 CLI 登录保持 agent 可用
+- 在 Claude Code/Codex 等 Agent 会话中直接生成海报、图片、视频
+- 让 Agent 在画布上编辑、扩展、重打光已生成的素材
+- 远程/无显示环境下通过 CLI 让 Agent 继续使用 Flowith
 
 ## 场景标签
 
-`图像生成` `视频生成` `AI 写作` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L18: This repository is how every agent gets it: the plugins for Flowith's hosted MCP server, one per host, the
+> L53: - **Make** pictures, clips, text, voice-overs and music, on any model Flowith offers, or on several at once to
 > L66: - **Hosted MCP**, recommended: the plugin points your agent at `https://agent.flowith.io/mcp`, and you sign in with
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `28a744e68f92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d8a4a61f7a71` · [字段定义](../../DATASET.md)*

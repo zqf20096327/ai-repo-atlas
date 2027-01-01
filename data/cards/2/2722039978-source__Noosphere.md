@@ -2,9 +2,9 @@
 
 ⭐ 54 · Go · 推送 2026-12-29 · [GitHub](https://github.com/2722039978-source/Noosphere) · [官网](https://github.com/2722039978-source/Noosphere/releases/latest) · 个人维护 · 中文 README
 
-**本地优先的 Windows AI 项目工作台，集成对话、任务与项目记忆**
+**面向 Windows/Linux 桌面的本地优先 AI 项目工作台**
 
-面向 Windows/Linux 桌面的本地优先 AI 项目工作台：每个项目目录绑定独立的对话、任务、记忆和资料。核心机制包括：本地 GGUF 模型导入与 llama-server/内置运行时启动验证、云端 API（DeepSeek/OpenAI/Claude/Gemini）接入与切换、附件建立索引并在回答中保留文件名/页码/行号出处、任务审批时间线与工作副本内授权的 Agent 执行、项目约定记忆的保存与编辑。附件每消息 3 份、总量上限 2 GiB；Agent 工作区隔离依赖 Windows AppContainer 或 Linux bubblewrap。
+本地优先的 AI 项目工作台：每个项目绑定目录，提供对话、任务、项目记忆和资料索引。本地模型可导入 GGUF 并在应用内启动 llama-server，云端支持 DeepSeek/OpenAI/Claude/Gemini 及 OpenAI 兼容 API；支持多模型协作分工、附件引文定位、Agent 在工作副本内改代码并在审批后写回。桌面安装包面向 Windows x64 与 Linux x64，数据可备份为快照恢复。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地 GGUF 模型导入、运行时安装与连接检查试聊
-- 回答附引文，检查器定位到附件源码行与页码
-- 任务审批制 Agent：工作副本修改、退出码与统一差异审阅
-- 项目记忆保存来源可查看、编辑、暂停或删除
+- 导入 GGUF 本地模型，应用内发现、启动和验证本地引擎
+- 多模型协作：同一对话中多个模型按角色分工
+- Agent 任务在独立工作副本内修改，支持审阅差异、审批与撤销本轮改动
+- 对话回答带引文，检查器显示附件节选与行号
 
 ## 适用场景
 
-- 接手陌生代码库时对话定位启动入口与配置加载位置
-- 同时拖入多版需求文档让模型逐条标出变更出处
-- 在有目录授权的工作区里让 Agent 修改并验证代码
-- 为项目沉淀构建命令等长期约定供后续会话使用
+- 接手陌生项目，用索引和对话找代码入口
+- 把需求文档、日志拖进对话提问并核对出处
+- 让 Agent 补回归用例、修 bug 后审阅差异再写回
+- 保存项目约定为长期记忆
 
 ## 场景标签
 
-`RAG` `AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` `Agent 记忆` `RAG` `模型量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Noosphere 是本地优先的 AI 项目工作台。每个项目有自己的对话、任务、记忆和资料。重新打开目录后，可以沿着原来的会话和任务继续工作。
-> L83: 本地模型可使用已安装的 Ollama、LM Studio 或受支持的便携 llama.cpp 环境。安装包提供桌面程序和内置服务，模型权重通过对应引擎获取。云端对话可接入 DeepSeek、OpenAI、Claude、Gemini
+> L9: Noosphere 是本地优先的 AI 项目工作台。每个项目有自己的对话、任务、记忆和资料。重新打开目录后，可以沿着原来的会话和任务继续工作。
+> L103: 本地模型可使用已安装的 Ollama、LM Studio 或受支持的便携 llama.cpp 环境。安装包提供桌面程序和内置服务，模型权重通过对应引擎获取。云端对话可接入 DeepSeek、OpenAI、Claude、Gemin
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `542bdb7d6f34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `443a978d38e0` · [字段定义](../../DATASET.md)*

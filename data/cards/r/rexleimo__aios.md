@@ -2,9 +2,9 @@
 
 ⭐ 64 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rexleimo/aios) · [官网](https://cli.rexai.top/) · 个人维护 · 中文 README
 
-**给 AI 编码 agent 加跨会话记忆与多 agent 协调的本地控制层**
+**给编程 agent 客户端加本地控制层的桌面控制台**
 
-AIOS 是本地运行的 agent 控制平面，构建在用户已有的编码 CLI（Codex CLI、Claude Code、Gemini CLI、OpenCode 等）之上，不替换 agent 本身。核心机制包括：ContextDB 跨会话项目记忆、自适应工作流路由、多 agent 并行分工、带检查点的可恢复长任务、以及以证据信封（命令、退出码、哈希、测试输出）记录每次运行。数据全部留在本机。安装提供 macOS/Linux 与 Windows 脚本，源码方式需额外构建 rex-harness 运行时。
+桌面端、本地优先的编程 agent 控制平面：在用户已有的编程客户端（Codex CLI、Claude Code、Gemini CLI 等十余种）之上叠加项目记忆（ContextDB）、工作流路由（direct/guarded/planned）、多 agent 团队与可中断续跑的任务编排，并记录命令、退出码、哈希与测试输出作为交付证据。所有配置写入需经预览与确认。依赖 Node.js 24 LTS、Git，macOS/Windows/Linux 提供安装包。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ AIOS 是本地运行的 agent 控制平面，构建在用户已有的编码 CLI�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@ AIOS 是本地运行的 agent 控制平面，构建在用户已有的编码 CLI�
 
 ## 能力要点
 
-- ContextDB 本地跨会话项目记忆，aios memo search 可检索
-- 多 agent 并行分工与带检查点的可恢复长任务
-- 每次运行生成证据信封（命令、退出码、哈希、测试输出）
-- 插件系统支持 GitHub 安装及 wasm/Node/LiteBox 运行时
+- ContextDB 本地拉取式项目记忆，跨会话保存决策与约束
+- 任务按 direct/guarded/planned 路由并匹配控制面
+- 多 agent 并行与可恢复的 overnight 长任务
+- 每次受控运行在 .aios/ 下留存验证证据
 
 ## 适用场景
 
-- 大型重构等跨多天会话的长任务延续
-- 夜间无人值守运行发布交接并在中断后恢复
-- 把一个任务拆给多个并行 agent 协作完成
-- 本地审计 agent 每次改动的可验证证据
+- 跨会话继续一个复杂编程项目而不丢上下文
+- 并行拆分独立子任务并保留断点续跑
+- 交付前收集命令与测试证据核验变更
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `浏览器自动化` `工作流自动化` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: > **The local-first control plane for long-horizon coding agents.**
-> L18: **It runs on top of the agent you already use** — Codex CLI, Claude Code, Gemini CLI, OpenCode, Hermes, Grok, WorkB
+> L10: > **AIOS is a desktop-first, local-first control plane for coding agents.**
+> L15: AIOS works with Codex CLI, Claude Code, Gemini CLI, OpenCode, Hermes, Grok Build, WorkBuddy, Pi, ZCode, and Qoder. 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f164eee44ebd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6e6e905f1847` · [字段定义](../../DATASET.md)*

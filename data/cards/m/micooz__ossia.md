@@ -2,9 +2,9 @@
 
 ⭐ 60 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/micooz/ossia) · [官网](https://ossia.apporz.com) · 个人维护 · 中文 README
 
-**AI 原生乐谱编辑器：通过 agent 创建、转写、编曲与练习乐谱**
+**AI 乐谱编辑器：用 agent 创建编配乐谱、转录音频与 PDF**
 
-基于 Rust 与 LilyPond 引擎的桌面乐谱软件，提供乐谱库、记谱、播放练习、批注与导入导出（MusicXML/MIDI/PDF/PNG/SVG/WAV）。核心机制是通过 MCP 与本地 AI agent 一键连接，用户在对话中以 $ossia 或 /ossia 指令驱动 agent 创建、编配、分析乐谱；乐谱图片/PDF 转写依赖可配置的本地或在线 OMR 模型服务（Audiveris、copista、homr 等），音频转写为实验性功能，多数转写模型不支持 Intel Mac。安装包未签名，macOS 未公证。
+开源（GPL-3.0）乐谱编辑软件，支持 macOS 与 Windows。核心工作流是通过 MCP 连接用户已有的 AI agent，以对话方式创建、编配、分析乐谱；本体内置乐谱库管理、记谱、播放练习（循环、变速、节拍器）、批注与绘制。提供本地 OMR 模型（Audiveris/copista/homr）识别印刷谱与 PDF 图片，实验性音频转录模型将录音转 MIDI 再转乐谱，并导出 MusicXML、MIDI、PDF、PNG、SVG、WAV。本地存储乐谱数据，模型服务为可选下载。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 通过 MCP 一键检测并连接 10 种 agent，其他 agent 可手动配置 MCP 与 Skill
-- 支持乐谱图片/PDF 的本地或在线 OMR 转写，以及实验性音频转 MIDI/乐谱
-- 导入 MusicXML、MIDI、PDF、图片，导出 PDF/PNG/SVG/MusicXML/MIDI/WAV
-- 乐谱库、版本历史与导入原件全部本地存储（~/.ossia）
+- 一键检测并连接多种 AI agent，其他 agent 可经 MCP 配置手动接入
+- 本地运行的乐谱识别与音频转录模型服务（可选启用）
+- 导入 MusicXML/MIDI/PDF/图片，导出 MusicXML/MIDI/PDF/PNG/SVG/WAV
+- 循环播放、变速、节拍器等乐谱练习功能
 
 ## 适用场景
 
-- 和 agent 对话创建或编配乐谱、转成简谱或吉他谱
-- 把乐谱图片或 PDF 导入后让 agent 校对修正
-- 把录音转成草稿乐谱再人工核对节奏与音高
-- 循环播放选段、调速开节拍器练习乐句
+- 让 agent 帮我创建或改编一首钢琴谱
+- 把 PDF 或图片乐谱导入并校对成可编辑乐谱
+- 把录音转成草稿乐谱再修整节奏与版面
+- 循环播放片段配合节拍器练习曲目
 
 ## 场景标签
 
- · 领域:音乐/乐谱软件
+ · 领域:音乐/桌面工具
 
 ## 证据(README 行号)
 
 > L11: Ossia is open-source AI music notation software. Create, arrange, and practice music with the AI agent you already 
-> L21: Ossia connects to popular AI agents with one click (see Connect an agent for the full list). It also lets you:
-> L123: Ossia can detect and connect these agents directly:
+> L24: - Import MusicXML, MIDI, PDF, and score images, with optional local OMR for transcription.
+> L25: - Turn any recording into a draft score with an audio transcription model enabled.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2a053f64d684` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `12a744b99932` · [字段定义](../../DATASET.md)*

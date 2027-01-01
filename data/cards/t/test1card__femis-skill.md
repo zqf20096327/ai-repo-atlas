@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
 
-**FEM/CAE 仿真治理的 Agent 技能：网格无关性与 V&V 规则**
+**给工程师和 AI agent 的 FEM/CAE 治理技能包：GCI 网格无关性与 V&V 检查**
 
-以 SKILL.md 为入口的 Agent Skill，为工程师与 AI agent 提供 FEM/CAE 工作手册：按三种情境（新装配体/改模型/审结果）路由到五步流程，包括求解前材料与边界条件核对表、冒烟测试与可视化检查点、依赖结果前的五项检查（单位/力平衡/GCI 网格无关性等）、运行记录与独立评审、DIAGNOSTIC/QUALIFIED 两态结论用语。附带零依赖 Python 3.10+ 计算器（gci.py、yplus.py、units_check.py 等 8 个脚本，128 个测试函数）、30 个按需加载的求解器领域笔记、40 条离线评测用例。技能本身不运行求解器，需配合 CLI/API/MCP 驱动 Ansys、Abaqus、OpenFOAM 等外部求解栈。
+以 SKILL.md 为路由的 agent 技能：面向新装配、改模、审查已有结果三种情形，提供材料/边界条件/简化审查表、冒烟测试、五项结果核验（单位与质量平衡、力矩平衡、GCI 离散化不确定度等）、DIAGNOSTIC/QUALIFIED 两态声明规范，配套 8 个零依赖 Python 计算器（gci.py、units_check.py 等）、30 个领域参考文件、40 个离线评测用例，覆盖 Ansys/Abaqus/Nastran/OpenFOAM/COMSOL 等求解器生态。自身不运行求解器，需搭配 CLI/API/MCP 驱动。安装走 npm skills CLI 或 GitHub Releases 解包到 agent 技能目录。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- GCI 网格无关性计算器：3/4 网格校验，PASS/INCONCLUSIVE/REJECT/WARN 由退出码 0-3 区分
-- 五步工作流：材料/BC 核对、冒烟测试、五项结果检查、运行记录与独立评审、两态结论用语
-- 8 个 Python 3.10+ stdlib 计算器与 40 条冻结离线评测用例（含 8 对 accept/withhold 对照）
-- 30 个按需加载的求解器领域笔记，经 references_index.json 索引
+- 8 个零依赖 Python 3.10+ 计算器，gci.py 输出 PASS/INCONCLUSIVE/REJECT/WARN 等退出码区分的判定
+- 五步流程含独立审查线程要求与 DIAGNOSTIC/QUALIFIED 两态声明语言
+- 30 个按需加载的求解器/领域参考文件与 references_index.json 索引
+- 40 个冻结离线评测用例，含 8 组 accept/withhold 对照
 
 ## 适用场景
 
-- 让编码 agent 按流程完成一次含辐射换热的稳态热仿真并核验屏蔽件温度
-- 对有限元结果做网格无关性 GCI 校验，决定结论可否标为 QUALIFIED
-- 在 Ansys/Abaqus/OpenFOAM 等求解栈上为新装配体建立材料与边界条件核对清单
+- 让 coding agent 在 Ansys/CalculiX 等求解中执行网格无关性 GCI 检查
+- 审查已有 CAE 结果是否满足 QUALIFIED 声明标准
+- 为 CAE 团队沉淀统一的 V&V 检查与运行记录模板
 
 ## 场景标签
 
- · 领域:工程仿真/知识技能
+ · 领域:工程仿真/CAE 治理
 
 ## 证据(README 行号)
 
 > L1: # FEMis — A practical CAE playbook for engineers and AI coding agents
-> L36: `SKILL.md` routes the agent by situation (*new assembly*, *modifying an existing model*, or
+> L81: Install into your agent's skill directory via the `skills` CLI (keeps `SKILL.md`, `references/`, `scripts/`,
 > L108: `femis` does not run solvers itself. Pair it with whichever CLI, API, or MCP server matches your stack
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `8bb3d2661a27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d5bc50a341b9` · [字段定义](../../DATASET.md)*

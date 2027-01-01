@@ -1,10 +1,10 @@
 # mnemosyne-systems/orangu
 
-⭐ 61 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mnemosyne-systems/orangu) · [官网](https://mnemosyne-systems.github.io/orangu/) · 个人维护
+⭐ 61 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mnemosyne-systems/orangu) · [官网](https://mnemosyne-systems.github.io/orangu/) · 组织维护
 
-**本地离线的终端 AI 编程环境：CLI+模型管理+纯 Rust 推理引擎**
+**终端内的本地离线 AI 编码环境：自带 Rust 推理引擎全栈**
 
-面向开发者的终端编码环境，由三层组成：终端 CLI（代码评审、Git 工具、知识图谱）、按需启停模型服务器的协调器、以及纯 Rust 实现的 GGUF 推理引擎，不依赖 llama.cpp 或 Python。各层通过 OpenAI 兼容 API 通信，另提供 /v1/messages 的 Anthropic API。下载服务器与模型后可完全离线运行，无遥测。通过 shell 脚本安装到本地 bin 目录，交互式向导完成配置，支持 CPU 与 Vulkan/Metal/CUDA 等多种加速后端。
+面向开发者的终端编码环境，由三层纯 Rust 组件组成：终端 UI（代码审查、Git 工具、知识图谱）、按需启停模型服务器的协调器、以及原生 GGUF 推理引擎。下载模型后可完全离线运行，无遥测。核心机制包括交互式双栏 diff 审查（/review）、LLM 置信度评分自动审查（/auto_review）、审查结论转补丁（/create_patch）、MCP 工具集成、子代理后台任务，以及跨机器模型分片路由。推理引擎支持 27 个模型家族与多种硬件加速后端。安装通过 curl 脚本进行，SHA256 校验与签名验证。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 端到端纯 Rust 技术栈：CLI、协调器、GGUF 推理引擎，无 Python/C++ 运行时
-- 100% 本地离线运行，零遥测，代码与提示不出本机
-- 支持 27 个模型家族的文本/图像/视频/语音服务与多种量化格式
-- 双模式代码评审：交互式 diff 评审与带置信度评分的 LLM 自动评审，可生成补丁
+- 三层纯 Rust 全栈：终端 UI、协调器代理、原生 GGUF 推理引擎（无 llama.cpp/ggml/Python）
+- 代码审查工作流：双栏交互审查、置信度评分自动审查、审查发现生成补丁
+- 推理引擎覆盖文本、图像、视频、语音生成与语音识别，提供 OpenAI/Anthropic 兼容 API
+- MCP 客户端、SKILL.md 技能发现、Claude Code 格式自定义代理与 AGENTS.md 跨会话记忆
 
 ## 适用场景
 
-- 在终端内对本地代码库做 AI 辅助评审与补丁生成
-- 内网/离线环境下运行编码助手，代码不出本机
-- 跨多台机器分摊过大模型的推理负载
-- 用本地嵌入与 Tree-sitter 符号图做语义代码检索
+- 在终端内对本地仓库做 AI 辅助代码审查与补丁生成
+- 无网络环境下运行本地模型进行编码与多模态推理
+- 多台机器分担单卡装不下的大模型推理
+- 用 Tree-sitter 知识图谱和语义检索理解代码库
 
 ## 场景标签
 
-`代码审查` `知识图谱` `推理引擎` · 领域:编码与开发
+`编码 Agent` `代码审查` `推理引擎` `知识图谱` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **orangu** is a local, workspace-aware, tool-driven coding environment for your terminal.
-> L10: 3. **`orangu-server`** - Native, pure-Rust GGUF inference engine (**no llama.cpp, no ggml, no Python**).
-> L123: - **Broad Architecture Coverage**: Runs 27 servable model families, including Llama, Mistral (3 and Large 4), Qwen
+> L104: |**`orangu-server`**|Native GGUF inference engine (CPU, Vulkan, Metal, DX12, CUDA, OpenCL, ROCm, Rockchip NPU), Op
+> L122: A high-performance inference engine built entirely in Rust:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `20dbc7d7f857` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `4c492d14d72f` · [字段定义](../../DATASET.md)*

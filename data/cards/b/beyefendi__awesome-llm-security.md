@@ -2,9 +2,9 @@
 
 ⭐ 62 · 推送 2026-12-31 · [GitHub](https://github.com/beyefendi/awesome-llm-security) · 个人维护
 
-**LLM 安全工具与研究资料聚合清单（扫描器/红队/渗透）**
+**面向安全从业者的 LLM/agentic 安全工具与研究清单**
 
-一个以 LLM 与智能体安全为主题的聚合清单，按类别收录条目：多用途模型扫描器（promptfoo、Garak、DeepTeam 等）、MCP 与 Agent 扫描器、RAG 安全、提示注入攻击与数据集，以及数量最多的自主渗透测试智能体（Strix、PentestGPT、hackingBuddyGPT 等）。条目为一句话描述加仓库链接，无安装说明或使用教程，目录部分未在可见内容中展开，属于资源索引型仓库而非工具本体。
+以分类清单形式收录 LLM 与 AI agent 安全相关资源：多用途模型扫描器、MCP/Agent 扫描器、RAG 安全、prompt injection、自主渗透测试 agent 等条目，每条附简短功能描述与仓库链接。给安全研究、红队与渗透测试人员检索工具与资料使用。可见部分仅列目录与条目，未含本清单自身的安装、运行或维护说明；部分条目描述中带有 misused 等标记词。
 
 ## 筛选速览
 
@@ -20,17 +20,15 @@
 
 ## 能力要点
 
-- 收录 LLM 漏洞扫描与红队框架（promptfoo/Garak/DeepTeam 等）
-- 单列 MCP 与 Agent 安全扫描类别
-- 收录 RAG 攻防资料与越狱技术数据集
-- 大篇幅收录自主渗透测试智能体条目
+- 按 Multi-Purpose Scanners、MCP & Agent Scanners、RAG Security、Prompt Injection、Autonomous Pentest Agents 等类别组织条目
+- 收录模型/agent 漏洞扫描、越狱数据集、威胁建模 CLI 等多种类型资源
+- 自主渗透测试 agent 类条目数量多，覆盖侦察到报告流程
 
 ## 适用场景
 
-- 为 LLM 应用选型漏洞扫描与红队测试工具
-- 查找提示注入与越狱攻击的研究资料和数据集
-- 调研智能体/MCP 生态的安全扫描方案
-- 了解自主渗透测试智能体工具的分布情况
+- 查找 LLM 红队测试与漏洞扫描工具
+- 为 MCP 服务器与 agent 工作流做安全评估选型
+- 收集 prompt injection 与 RAG 攻防研究资料
 
 ## 场景标签
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `86f7ff70a4f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `ebd495005360` · [字段定义](../../DATASET.md)*

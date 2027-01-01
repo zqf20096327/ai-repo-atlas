@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MAZHARMIK/python-ai-agent-ollama) · [官网](https://www.youtube.com/watch?v=f0HBW-47wwU&list=PLGSKQmIKK2zQ) · 个人维护
 
-**本地 AI agent 教学项目：Python 从零实现，接 Ollama 模型**
+**Python 从零实现的本地 AI agent：记忆、工具调用与 RAG**
 
-用 Python 从零构建的本地 AI agent，通过 OpenAI 兼容 API 连接 Ollama 上运行的模型，不依赖付费 API key 和现成框架。实现对话记忆、聊天落盘续接、系统提示词、流式输出、多步工具调用（本地函数与 FastMCP 服务器混合路由，步数上限 MAX_STEPS=5），并含 Agentic RAG：分块嵌入存入 vector_store.json，仅依据检索结果作答并标注来源。作为 codestorywithMIK「Advanced AI」视频系列的配套项目，随播放列表持续演进，行为在 Mac、Python 3.14、fastmcp 4.2.6 下测试。
+作者以教学配套项目形式从零编写的本地 AI agent：通过 OpenAI 兼容 API 连接 Ollama 上的 Qwen3 模型，无付费密钥、无 agent 框架。实现对话历史持久化（JSON 文件）、SQLite 长期记忆（模型经 remember_fact 工具自主决定保存）、流式输出、带步骤上限的多步工具调用、本地函数与 MCP 服务器工具的混合路由，以及带引用的 RAG 问答。面向跟随其 YouTube 课程学习的开发者，项目随课程连载持续演进。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 混合工具路由：本地 Python 函数与 MCP 服务器工具统一调度，模型无感知
-- Agentic RAG：分块携带 source/chunk_id 元数据，回答附来源引用
-- 聊天按轮次保存为 JSON 文件，支持断点续聊与临时文件安全写入
-- 流式输出中拼接分块到达的工具调用请求
+- 本地函数与 MCP 服务器工具的混合路由，模型无感知差异
+- SQLite 长期记忆由模型经工具自主决定保存内容
+- 带引用的 Agentic RAG，模型不直接接触向量库
+- 对话历史按轮次保存为 JSON，可跨重启续聊
 
 ## 适用场景
 
-- 跟着视频系列一步步学习 agent 的内部实现原理
-- 在本地无付费 key 环境下跑通带记忆和工具调用的对话 agent
-- 参考其 MCP 客户端与同步/异步桥接的写法
-- 复用其带来源引用的文档问答（RAG）实现
+- 跟随视频课程逐步学习 agent 的记忆、工具调用与 RAG 机制
+- 本地运行一个免 API 密钥的命令行 AI 助手
+- 参考其同步/异步桥接实现 MCP 客户端
+- 借鉴其 FastMCP 独立服务器示例构建自己的工具服务
 
 ## 场景标签
 
-`RAG` `文档问答` `教程课程` · 领域:知识与检索
+`RAG` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: A **local AI agent built from scratch in Python**. It talks to a model running on Ollama through the OpenAI-compati
 > L18: It remembers the conversation, **saves every chat to disk so you can resume it later**, follows a system prompt, st
+> L27: > 🌱 **Work in progress:** This project keeps evolving as the Advanced AI playlist moves ahead. RAG, saved chats, lo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `86ba2c27bcba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c3b161c59020` · [字段定义](../../DATASET.md)*

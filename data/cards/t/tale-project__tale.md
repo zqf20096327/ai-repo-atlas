@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tale-project/tale) · [官网](https://tale.dev) · 组织维护
 
-**面向团队与 AI agent 的自托管项目工作区与任务协作平台**
+**团队与 AI agent 共用的项目工作区：派任务、协调与评审**
 
-Tale 是一个开源（MIT）的项目工作区：团队在任务板上创建任务并分配给成员或 AI agent，agent 在持久沙箱中运行，产出报告与文件供团队审阅。可为每个 agent 选择运行时（Claude Code、Codex、Cursor、Gemini CLI、Hermes、OpenClaw、OpenCode、Pi、Qwen Code）、模型与工具，并可配置管理型 agent 分派任务。内置模型网关、知识检索、自动化工作流、连接器与治理策略。通过 CLI 脚本配合 Docker/Compose 自托管，或使用托管云服务；Enterprise 版在相同产品功能上增加运营与支持服务。
+Tale 为团队与 AI agent 提供共享项目工作区：任务看板支持指派给成员或 agent，agent 在持久沙箱中运行，可配置运行时、模型、技能与工具，并支持 manager agent 委派任务。产物包括报告与交付文件，支持 @mentions 引导、版本化自动化工作流、连接器集成、治理策略与模型对比。部署方式为 Docker 自托管或托管 Cloud，MIT 许可，Community 与 Enterprise 功能相同。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Tale 是一个开源（MIT）的项目工作区：团队在任务板上创建任
 
 ## 能力要点
 
-- 任务板分配工作给团队成员或 AI agent，含审阅与交付物管理
-- 支持 9 种 agent 运行时（Claude Code、Codex、Cursor、Gemini CLI 等）
-- agent 运行于持久沙箱工作区，并发受配置容量限制
-- 内置模型网关、自动化工作流、Arena 模型对比与治理策略
+- 任务看板可指派成员或 agent，agent 在持久沙箱运行
+- 可配置各 agent 的运行时、模型、技能与工具
+- 包含自动化工作流、连接器、治理策略与 Arena 模型对比
+- MIT 许可，支持 Docker 自托管或托管 Cloud
 
 ## 适用场景
 
-- 团队把任务分配给人和 AI agent 协同完成并审阅结果
-- 用管理型 agent 分派就绪任务并协调后续工作
-- 在自有基础设施上自托管带治理与审计的 AI 工作区
+- 把研究、文档评审、报告撰写类任务交给 agent 并人工验收
+- 团队协作跟踪 agent 产出并通过自动化重复流程
+- 自托管部署统一管理成员、模型凭据与用量
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Tale 是一个开源（MIT）的项目工作区：团队在任务板上创建任
 
 ## 证据(README 行号)
 
-> L13: Tale gives teammates and AI agents a shared project workspace. Add tasks to the board, assign people or agents, fol
-> L15: Choose each agent’s runtime, model, skills, and tools. Equip a manager agent to delegate ready tasks and coordinate
+> L9: # Tale — The open-source workspace for teams and AI agents
 > L58: **Which agent runtimes can I use?** Tale includes Claude Code, Codex, Cursor, Gemini CLI, Hermes, OpenClaw, OpenCod
+> L122: - **Project agents:** define an agent’s instructions, harness, model, and tools. Assign a task, start the agent, a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `b6419e22194d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7f76ae6c48a2` · [字段定义](../../DATASET.md)*

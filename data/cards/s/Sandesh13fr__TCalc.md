@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Sandesh13fr/TCalc) · [官网](https://tcalc.younix.xyz/) · 个人维护
 
-**为 coding agent 本地估算工作区 token 并推荐模型**
+**为编码 agent 生成仓库地图与令牌预算计算的本地工具**
 
-TCalc 扫描本地代码工作区，按文件、目录与语言估算 token，在预算内生成 repo map、目标感知的 agent 规则与报告，并针对实际上下文与任务目标给出最便宜够用、均衡、高置信三类模型推荐。全部计算本地运行，无遥测与源码上传；提供 local-first 与 cloud-ok 两种隐私模式控制推荐范围。以 CLI、VS Code 扩展、JetBrains 插件 MVP 及 stdio MCP 服务器形式提供，模型目录保持 provider 中立。
+TCalc 扫描本地工作区，在给定令牌预算内生成仓库地图（含结构与符号摘要，不含源文件全文），并按扫描结果、目标与目录数据做模型比较与推荐。提供 VS Code/Open VSX 扩展、Commander CLI、JetBrains 插件 MVP 及 stdio MCP 服务器（实验性，仅本地模式），可生成 Cursor、Claude Code 等的规则文件与客户端配置。全部扫描与估算在本地运行，无遥测与源码上传；推荐分为 local-first 与 cloud-ok 两种隐私模式。基准测试覆盖三个任务，样本量小。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ TCalc 扫描本地代码工作区，按文件、目录与语言估算 token，�
 
 ## 能力要点
 
-- 一次扫描回答三个问题：上下文去向、哪个模型够用、agent 应先读什么
-- 支持 local-first 隐私模式，无合格本地模型时明确报告而非回退云端
-- 生成预算内 repo map、AGENTS.md/.cursorrules 等 agent 规则与 MCP 配置
-- stdio MCP 服务器为实验性 MVP，仅支持 stdio 传输
+- 在令牌预算内生成仓库地图（repo-map.md）供编码 agent 作为起点
+- 本地令牌估算：按文件、目录与语言统计，支持多种 ignore 规则叠加
+- 模型比较与推荐，隐私模式保证 local-first 时仅推荐可本地运行的模型
+- 通过 stdio MCP 暴露扫描、推荐、地图与报告能力，并生成 agent 规则文件
 
 ## 适用场景
 
-- 接入 coding agent 前评估工作区 token 规模与上下文预算
-- 根据任务目标对比模型的上下文适配度与预估成本
-- 为 Cursor、Claude Code 等工具生成仓库级 agent 规则与 MCP 配置
+- 给编码 agent 提供令牌预算内的仓库地图，减少其上下文消耗
+- 在本地估算工作区各文件的令牌占用，找出令牌大户
+- 按目标与成本比较候选模型并生成客户端配置
+- 为 Cursor/Continue/Claude 等工具生成工作区规则文件
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 辅助编程
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L37: The scanner, recommender, report generator, and integrations share the same local-first core. Model catalogs stay p
-> L106: TCalc can expose the same scan, recommendation, repo-map, rules, and report capabilities over stdio MCP. It also g
+> L10:  Give your coding agent a map of the repository before it starts reading files. TCalc scans your workspace and uses
+> L141: ## Connect your coding agent
+> L143: TCalc can expose the same scan, recommendation, repo-map, rules, and report capabilities over stdio MCP. It also g
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `e479b8f12322` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `61b0a6b02d9f` · [字段定义](../../DATASET.md)*

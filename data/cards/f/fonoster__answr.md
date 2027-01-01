@@ -2,9 +2,9 @@
 
 ⭐ 58 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/fonoster/answr) · [官网](https://fonoster.com) · 组织维护
 
-**语音 AI Agent 的预编译器与运行时：通话前生成答案**
+**语音与聊天 agent 的预编译器和运行时：对话前准备好回复**
 
-面向语音 AI Agent 的 Ahead-of-Time 编译与运行工具：编译阶段将 YAML 形式的 prompt、首条消息、工具与评测转成单个 .answr 文件，预生成可能的回复录音；通话时由本地小模型判断来电者意图并播放对应录音，仅在对话超出规划范围时调用实时 LLM。运行时提供 OpenAI 风格的 Chat Completions 与 Realtime API，内置评测命令（answr eval）与脚本化模型的测试替身（answr-fake）。以二进制发布，当前为实验阶段，格式与命令可能变动。
+Answr 将对话准备工作提前：编译阶段把 YAML agent 定义（prompt、工具、evals）编译为单个 .answr 文件，预先生成并录制回复；运行时用小型本地模型判断意图并回放回复，仅当对话超出预设路径时调用在线 LLM。同一 agent 文件可同时服务聊天与电话语音，对外提供 OpenAI 风格 API（Chat Completions 与 Realtime）。内置 eval 回放脚本对话并报告失败项，提供 answr-fake 脚本模型测试引擎。README 标注项目为实验性，格式与命令可能变化。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 编译阶段预生成回复录音，通话时本地小模型做意图匹配，实时 LLM 仅兜底
-- YAML 定义 Agent（prompt、首条消息、工具、评测），编译为单个 .answr 文件
-- 运行时提供 OpenAI 风格 Chat Completions 与 Realtime API
-- 内置 answr eval 脚本化通话评测与 answr-fake 免费测试引擎
+- 编译时预生成回复，运行时仅超预设路径时调用在线 LLM
+- 一个 agent 文件同时支持聊天与电话语音
+- OpenAI 风格 API：Chat Completions 与 Realtime
+- 内置 eval 脚本回放测试与 answr-fake 脚本模型测试引擎
 
 ## 适用场景
 
-- 为诊所前台等场景搭建预规划回复的语音 Agent
-- 将语音 Agent 以 OpenAI 兼容 API 接入自有应用并由应用执行工具
-- 用脚本化模型快速免费地测试语音 Agent
+- 为客服/预约场景构建语音与聊天一体的 agent
+- 以 YAML 定义 agent，无需绘制流程图
+- 用本地免费语音（Whisper/Kokoro）离线运行演示
+- 用 eval 与 fake 引擎做 agent 回归测试
 
 ## 场景标签
 
-`语音 Agent` `模型评测` `Agent 框架` · 领域:Agent 开发
+`语音 Agent` `Agent 框架` `语音识别` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: Answr: Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before the call. 
-> L95: - **A server that fits your stack**, with OpenAI-style APIs: Chat Completions for text, and Realtime for speech.
-> L108: - **The compiler** runs once, before the call. It turns your prompt and tools into one `.answr` file: what callers
+> L3: Answr prepares your agent's replies before the conversation begins, so it answers fast, in a chat or in a call. An L
+> L127: - **The compiler** runs once, before any conversation. It turns your prompt and tools into one `.answr` file: what
+> L130:  text or played. A live LLM steps in only when the conversation leaves the map.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0ea346a1a5a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3f9c44dcbc4a` · [字段定义](../../DATASET.md)*

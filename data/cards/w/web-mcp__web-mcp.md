@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/web-mcp/web-mcp) · [官网](https://chromewebstore.google.com/detail/web-mcp-browser-mcp-servi/acdlpjcmkabbmhpibedepbfdankiagoc) · 组织维护 · 中文 README
 
-**一键为浏览器启用 MCP 服务，免配置免重登录**
+**浏览器中的远程 MCP 服务器测试与调试工具**
 
-由浏览器扩展与远程/本地 MCP 代理两部分组成：扩展提供浏览器与网页自动化工具集并与 MCP 代理服务器集成；代理按 SSE MCP 规范中继消息，负责会话管理与认证。宣传零配置、无需 Playwright 依赖、保留已有登录会话即插即用，支持远程/本地代理切换，并有部分移动端浏览器支持。README 可见部分未给出安装命令与许可证信息。
+将 MCP Inspector 带到网页与浏览器工具栏的工具：连接 Model Context Protocol 服务器，运行其工具并检查交互消息。无需安装本地服务器或扩展即可开始；Inspector 中可添加 Streamable HTTP 或 SSE 端点，走 OAuth 或 API key 鉴权，检查工具输入、资源与 prompts，并在 Protocol/Network 视图中比对 JSON-RPC 消息与 HTTP 状态定位失败调用。提供 Chrome/Edge 浏览器扩展；遗留的「浏览器作为 MCP 服务器」功能不再维护。构建需 Node.js 24、pnpm 与 Bun。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 一键激活浏览器原生 MCP 支持
-- 无需 Playwright 依赖、无需重复登录
-- 保留既有登录会话，零迁移成本
-- 远程/本地 MCP 代理双模式连接，支持 SSE MCP 与会话认证
+- 网页版 Inspector：连接远程 MCP 服务器、运行工具、查看 JSON-RPC 消息
+- 支持 Streamable HTTP 与 SSE 端点，OAuth 流程与请求头 API key 鉴权
+- 提供 Chrome/Edge 浏览器扩展，可经用户批准中继被 CORS 阻止的请求
+- 内置远程 MCP 服务器目录，按类别浏览，标注 No auth / No extension 徽章
 
 ## 适用场景
 
-- 让支持 MCP 的客户端直接操作我的浏览器和网页
-- 避免重复登录，复用浏览器已有会话
-- 简化 MCP 浏览器服务的部署与切换
+- 在浏览器里快速调用公开 MCP 服务器的工具进行验证
+- 调试自建的 MCP 服务器：检查鉴权、追踪失败调用
+- 按类别浏览并发现可用的远程 MCP 服务器
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+ · 领域:AI 生态/开发者工具
 
 ## 证据(README 行号)
 
-> L7: Activate MCP (Model Context Protocol) for your browser instantly -
-> L26: ▸ Relays MCP messages with SSE MCP compliance
+> L9: Web MCP brings MCP Inspector to the web and the browser toolbar. Connect to a Model Context Protocol (MCP) server, r
+> L30: In Inspector, choose **Add Servers**, paste the endpoint URL, select **Streamable HTTP** or **SSE**, and turn the s
+> L33: - **Explore capabilities.** Inspect tool inputs, read resources, try prompts, and preview interactive MCP Apps.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fcf2bc168b51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bbcbf2c48a07` · [字段定义](../../DATASET.md)*

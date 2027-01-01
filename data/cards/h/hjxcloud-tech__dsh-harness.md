@@ -1,16 +1,16 @@
 # hjxcloud-tech/dsh-harness
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/hjxcloud-tech/dsh-harness) · [官网](https://community.obsidian.md/plugins/dsh-harness) · 个人维护 · 中文 README
+⭐ 46 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/hjxcloud-tech/dsh-harness) · [官网](https://community.obsidian.md/plugins/dsh-harness) · 组织维护 · 中文 README
 
-**在 Obsidian 中嵌入并管理 DeepSeek Harness 的桌面插件**
+**在 Obsidian 内嵌并管理 DeepSeek Harness 的桌面插件**
 
-面向 Obsidian 桌面版的插件：内嵌原生 DSH（DeepSeek Harness）Web UI，提供 DSH 的安装、服务启停、更新、备份等管理功能，并支持多实例与外部实例接入；通过桥接层实现 Obsidian 与 DSH 之间的文字选区（仅路径/行列）、笔记文件、`[[wikilink]]` 与快捷键双向互通，不修改 DSH 源码。需 Obsidian v1.7.2+，DSH 支持版本范围 0.1.5-rc.1–0.3.0-rc.5；Linux 为预览状态且未经真实硬件验证。
+一个 Obsidian 桌面插件：将 DeepSeek Harness（DSH）Web UI 原生嵌入 Obsidian 面板，提供 DSH 安装、服务启停、更新与备份等管理功能，支持多实例控制（每 vault 独立 DSH_HOME 与端口）与外部实例接入。桥接层实现 Obsidian 与 DSH 的双向联动：选区与笔记路径发送、`@` 笔记推荐、文件卡片在 Obsidian 中打开、快捷键透传。不修改 DSH 源码；插件层无遥测、无第三方中继。仅支持桌面端，Linux 为预览状态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 内嵌原生 DSH Web UI，主题跟随，0.5×–2.0× 缩放
-- DSH 管理器：一键安装（自动准备 Node/git/pnpm）、服务控制、备份与修复
-- 双向桥接：选区/笔记/文件卡片/快捷键，带权限开关与会话级作用域
-- 支持外部 DSH 实例连接与按 vault 隔离的独立实例
+- 一键安装/检测 DSH 并自动准备匹配的 Node、git、pnpm
+- 多实例控制：每 vault 独立 DSH_HOME 与端口，支持外部 DSH 只读接入
+- 双向桥接：选区/笔记路径发送、`@` 笔记推荐、DSH 文件卡片在 Obsidian 打开、快捷键透传
+- 备份修复、更新渠道（stable/rc/beta/alpha）与启动诊断
 
 ## 适用场景
 
 - 在 Obsidian 笔记库中直接使用 DSH 对话界面
-- 一键安装并管理本机 DSH 服务与更新
-- 把 Obsidian 笔记作为上下文发给 DSH 处理
+- 为不同 vault 配置隔离的 DSH 实例与数据目录
+- 让 DSH 会话引用当前笔记并在 Obsidian 中打开 DSH 产出的文件
 
 ## 场景标签
 
-`知识库管理` `聊天机器人` · 领域:对话与助手
+ · 领域:笔记工具/开发工具集成
 
 ## 证据(README 行号)
 
-> L12: **DSH for Obsidian: embedded native DSH Web UI, integrated DSH management, multi-instance control, and two-way DSH–
 > L18: DSH for Obsidian is a desktop plugin that embeds the native DeepSeek Harness (DSH) Web UI in Obsidian, integrates D
 > L41: - A model API key for DSH (DeepSeek by default; any OpenAI/Anthropic-compatible endpoint or a local model also work
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4496311f7ae7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `20d401ffbeb0` · [字段定义](../../DATASET.md)*

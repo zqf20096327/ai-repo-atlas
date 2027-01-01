@@ -4,7 +4,7 @@
 
 **为 AI agent 提供本地持久化记忆的 MCP 服务器**
 
-本地优先的 MCP 服务器，通过 SQLite（FTS5 全文检索、可选 sqlite-vec 向量检索）与知识图谱为 AI agent 提供跨会话持久记忆，支持实体、关系、对话、任务与待办等结构化上下文。一个数据库可被多个 agent 共享；检索融合语义与关键词证据并支持自然语言时间段查询；记忆可强化、标记过期、恢复或遗忘。默认本地嵌入模型，可选 LLM 抽取走 Ollama 或 OpenAI 兼容端点。需 Node.js 22+，支持 stdio 与 Streamable HTTP 部署。
+本地优先的 MCP 记忆服务器，用 SQLite 存储文本记忆、实体、关系与知识图谱，供 Codex、Claude、IDE 等多个 MCP 客户端共享同一数据库。检索采用 sqlite-vec 语义向量与 FTS5 关键词混合召回，支持自然语言时间查询与自适应排序；记忆可强化、标记过时、恢复或遗忘。默认无 Docker、无云服务依赖；可选 LLM 功能（归档、聚类标签）通过 Ollama 或 OpenAI 兼容端点调用，支持 stdio 与 Streamable HTTP 两种传输。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 混合检索：语义向量 + SQLite FTS5 关键词合并排序
-- 知识图谱：实体、关系、观察与自动抽取、别名/合并管理
-- 记忆生命周期：强化、标记过期/错误、恢复、导出、遗忘
-- 支持 stdio 与带 Bearer 认证的 Streamable HTTP 部署
+- SQLite 单库多客户端共享，本地默认存储
+- 语义向量（all-MiniLM-L6-v2）与 FTS5 关键词混合召回
+- 实体/关系知识图谱，支持自动抽取与模糊匹配
+- 自然语言时间检索（MEMORY_LANGUAGE 多语言时态解析）
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住代码库理解结果
-- 多个 MCP 客户端共享同一份记忆数据库
-- 管理用户偏好与项目实体的长期知识
+- 让编码 agent 跨会话记住代码库结构与用户偏好
+- 多个 MCP 客户端共享同一份长期记忆库
+- 通过 Streamable HTTP 在多台工作站集中部署记忆服务
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A local-first MCP server that gives AI agents shared, durable memory through
-> L12:  desktop clients, IDE integrations, and custom MCP clients.
-> L226: |Memory|`remember_fact`, `remember_facts`, `recall`, `reinforce_memory`, `list_recent_memories`, `forget`, `export
+> L11: - **Shared across agents:** one SQLite database can serve Codex, Claude,
+> L26: - **Structured context:** entities, relations, observations, conversations,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `44c3a87771c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e8b6bdb77181` · [字段定义](../../DATASET.md)*

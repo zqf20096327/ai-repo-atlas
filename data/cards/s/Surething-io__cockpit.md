@@ -1,10 +1,10 @@
 # Surething-io/cockpit
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护
 
-**自托管开源 AI 编码驾驶舱，统一接入多种模型管理项目**
+**自托管 AI 编码驾驶舱：多模型多标签并行的编程 Agent 工作台**
 
-OpenCockpit 是一个开源、可自托管的 AI 编码驾驶舱，以 Web 服务形式在本地运行（npm 全局安装，默认端口 3457），通过标签页并排打开多个模型会话。每个标签页选择一个引擎（API key 或 coding-plan key 即用，无需逐家装 CLI），内置 Pi coding agent 可操作文件、Git、LSP、代码图谱、已登录的 Chrome 标签页（经浏览器扩展）与 PostgreSQL/MySQL/Redis/Neo4j 数据库；每次工具调用生成快照与 diff 供审查，7 天本地历史。支持子代理（Bots）、定时任务、手机 UI 与 Tailscale/LAN 远程访问。Windows 为实验性支持；默认引擎需安装 Claude Code。
+开源自托管的 AI 编码 Cockpit，以 npm 包与源码方式分发，支持每标签运行一个模型引擎（Claude/Codex/Grok/DeepSeek/GLM/Kimi/Ark/Bailian/Ollama）并排对比。内置 Pi 编码 Agent，可操作浏览器（Chrome 扩展）、数据库（PostgreSQL/MySQL/Redis/Neo4j）与代码图；每次工具调用生成快照，可按调用或按回合查看 diff。提供桌面应用（macOS/Windows）、手机 UI 与局域网/Tailscale 远程访问；无遥测、密钥留本地。默认引擎需安装 Claude Code。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OpenCockpit 是一个开源、可自托管的 AI 编码驾驶舱，以 Web 服�
 
 ## 能力要点
 
-- 9 种引擎原生接入：粘贴 API key 或 coding-plan key 即用，无需逐家安装 CLI
-- agent 可操作已登录 Chrome、四种数据库与代码图谱（CodeGraph/Code Map）
-- 每次工具调用（含 Bash）生成快照与 diff，含 7 天本地历史
-- 桌面应用、手机 UI 与 Tailscale/LAN 远程访问，密钥留在本机
+- 每标签运行一个模型引擎，支持双窗格对比回答
+- Agent 可驱动已登录 Chrome、PostgreSQL/MySQL/Redis/Neo4j 与 CodeGraph
+- 每次工具调用（含 Bash）自动快照，7 天本地历史与逐行评论
+- 桌面应用、手机 UI（/m）与带令牌认证的远程访问
 
 ## 适用场景
 
-- 在同一界面并排运行多个模型的编码会话并对比回答
-- 让 agent 查数据库、操作浏览器并逐变更审查其改动
-- 通过手机或远程网络接入本机的编码会话
-- 用 /task、Bots 与定时任务把重复工作流固化
+- 在自托管环境中并行运行多个模型的编码会话
+- 让 AI Agent 操作浏览器与数据库并逐项审查改动
+- 通过手机或局域网远程控制本机上的编码任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L19: > **OpenCockpit is an open-source, self-hosted AI coding Cockpit.** Run any model — Claude, Codex, Grok Build, Gemi
 > L40: **Claude** (default, official Agent SDK), **Codex**, **Grok Build**, **Antigravity** (Gemini, via Google's `agy` CL
+> L29: Claude Code and Codex now ship desktop apps with parallel sessions, terminals and diffs — built around one vendor's
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7473af7527d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4f3645c5d860` · [字段定义](../../DATASET.md)*

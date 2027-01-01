@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/everworld-games/EverWorld-Omni) · [官网](https://everworld.games/omni/) · 组织维护 · 中文 README
 
-**33B 统一音视频生成模型：文本/关键帧/多模态参考生成 24fps 视频与立体声**
+**面向创作者/开发者的 33B 音视频同生开源模型**
 
-从 MiniMax-H3 微调的单个 33B transformer，支持四种生成模式：文生视频（T2VA）、图生视频（I2VA）、首尾帧连接（FL2VA）与多模态参考生成（REF2VA），可同时输出 24 fps 视频与同步 32 kHz 立体声。Compose2VA 允许在同一请求中组合关键帧与图像/视频/音频参考，包括首帧加独立语音参考。提供推理 SDK、CLI、Gradio Studio、ComfyUI 单文件权重与 4 个工作流；权重公开下载，Base 为 50 步采样，Turbo 为 6 步采样。
+EverWorld-Omni-1.0 是从 MiniMax-H3 微调的单一 33B transformer，支持四种生成模式（T2VA/I2VA/FL2VA/REF2VA）以及组合关键帧与图像、视频、音频引用的 Compose2VA，同时输出 24 fps 视频与 32 kHz 立体声。提供 50-step Base、6-step Turbo 权重、ComfyUI 单文件、GGUF 量化（最低约 11.97 GiB，面向 16–24 GB 消费级 GPU）及 SDK/CLI/Gradio。推理侧支持 vllm-omni 服务，权重下载附带校验脚本。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个 33B 模型统一四种生成模式，含零样本 Compose2VA 关键帧+参考组合
-- 同步生成 32 kHz 立体声（对白、动作音、环境音）与 24 fps 视频
-- 提供 6 步 Turbo 权重与 ComfyUI 单文件（bf16/fp8_scaled/int8_convrot）及 4 个工作流
-- 提供权重校验脚本 verify_weights.py（配置、分片、SHA-256 校验）
+- 单一 33B 模型统一四种音视频生成模式与 Compose2VA
+- 同步生成 24 fps 视频与 32 kHz 立体声（含语音克隆引用）
+- 提供 ComfyUI 单文件、GGUF 量化与 16–24 GB 显存配方
+- 发布 6-step Turbo 与 50-step Base 双版本权重
 
 ## 适用场景
 
-- 从文本或单张图片生成带同步声音的视频
-- 用首帧加角色照片/语音参考生成人物出场镜头
-- 在 ComfyUI 工作流中做首尾帧补全与音频口型生成
+- 从文本或首帧生成带同步音频的视频
+- 用关键帧加独立语音/图像引用合成镜头
+- 在消费级 GPU 上用 GGUF 量化运行本地推理
+- 通过 ComfyUI 工作流 JSON 快速搭建生成管线
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L41: **EverWorld-Omni-1.0** is our first step in scaling video generation toward an open, real-time interactive world mo
-> L73: - **Four core modes, one model.** Start from text, animate a still, connect keyframes, or combine image, video and 
+> L3: **Compose2VA · Set the frame. Cast the scene.** Combine a first frame or a pair of keyframes with image, video or au
+> L44: **EverWorld-Omni-1.0** is our first step in scaling video generation toward an open, real-time interactive world mo
+> L61: - **2026-12-29** · **Official GGUF (`stable-diffusion.cpp` & `ComfyUI-GGUF`) + `vllm-omni` Serving**: Published **E
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `e314449fdfee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ea068a4208c5` · [字段定义](../../DATASET.md)*

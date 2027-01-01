@@ -2,9 +2,9 @@
 
 ⭐ 51 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Gabson0x/offsec-browser) · 个人维护
 
-**面向 AI agent 的渗透测试 Chrome MCP 服务器**
+**供 AI agent 驱动浏览器做渗透测试的 Chrome MCP 服务器**
 
-一个 Chrome/Chromium 的 MCP 服务器，为 Claude、OpenCode、Cursor 等 AI agent 提供浏览器操作原语：导航、执行 JS、抓取控制台/网络流量、拦截篡改请求、服务端重放、Cookie/localStorage 控制、XSS 反射探测与 DOM 污点追踪，并支持复用已登录浏览器配置文件（副本/attach 模式，声明不改动原配置）。通过 git clone 后 npm install 以 Node >= 18 运行，stdio 方式接入 MCP 客户端，支持 headless/headed 与 Xvfb。提供 OFFSEC_BROWSER_ALLOWED_HOSTS 限制目标主机。
+面向 Claude、OpenCode、Cursor 等 AI agent 的 Chrome/Chromium MCP 服务器，提供导航、JS 执行、控制台/网络捕获、请求拦截篡改、服务端重放、Cookie/localStorage 控制、XSS 反射探测等约 25 个工具，并支持复用真实浏览器配置文件（副本或 attach 模式，不写入原 profile）。通过 git clone 与 npm install 安装，以 stdio 运行 MCP 服务器；需 Node >= 18 与本地 Chrome/Chromium。README 强调仅用于授权测试，可通过环境变量限制可访问主机。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- auto_recon 一次性侦察并输出 markdown 证据报告
-- 特权对 IDOR/BOLA 测试流（隔离上下文、会话快照/恢复）
-- taint_scan 污点追踪发现 DOM-XSS（source→sink、带调用栈）
-- 请求拦截/篡改/延迟/服务端重放原语
+- 请求拦截与篡改、服务端重放、Cookie 注入等渗透测试原语以 MCP 工具形式提供
+- IDOR/BOLA 双上下文权限测试 harness 与 DOM-XSS 污点扫描（taint_scan）
+- auto_recon 一次调用生成指纹、安全头、CORS、敏感信息等结构的证据报告
+- 三种启动模式（ephemeral/profile copy/attach）保证原浏览器 profile 不被写入
 
 ## 适用场景
 
-- 给 AI agent 接入真实浏览器做授权渗透测试
-- 漏洞赏金项目中批量做 XSS 与越权（IDOR/BOLA）验证
-- 在隔离上下文中跨身份对比访问控制
-- 用 attach 模式在已登录会话上做运行时 PoC
+- 授权的 bug bounty 中让 agent 自动探测 XSS 与 IDOR
+- 对 Web 目标做请求篡改与重放等运行时 PoC 验证
+- 复用已登录 Chrome 会话做认证后的安全测试
+- 批量生成 HAR/JSON 证据文件与截图报告
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L3: > A **Chrome/Chromium Model Context Protocol (MCP) server** for offensive-security
 > L4: > runtime PoC testing — built for AI agents (Claude, OpenCode, Cursor, etc.) to
-> L94: node server.mjs        # starts the MCP server on stdio
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `832c0c0a5f17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ed3c5a6ade0a` · [字段定义](../../DATASET.md)*

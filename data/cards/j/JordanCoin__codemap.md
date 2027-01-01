@@ -2,9 +2,9 @@
 
 ⭐ 729 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JordanCoin/codemap) · 个人维护
 
-**为编码 agent 提供代码库结构上下文的 CLI 工具**
+**给编程 agent 提供代码架构上下文的 CLI/MCP 工具**
 
-codemap 是面向 coding agent 的代码库结构信息工具：解析各生态的真实导入规则生成依赖图，提供结构总览（orientation）、反向依赖查询（importers）与修改影响范围（blast radius），每个依赖答案附带 complete/partial/unavailable 覆盖状态以区分
+面向编程 agent 的命令行工具：解析各语言生态的真实导入规则，生成结构图、依赖图、改动影响范围（blast radius）与边界规则检查四类输出；每条依赖回答附带 complete/partial/unavailable 覆盖状态，区分「无依赖」与「无法判断」。通过 hooks、MCP（19 个工具，stdio）与 `codemap setup` 接入检测到的 agent（含 Codex）；提供 `codemap check` 规则检查并支持 CI 的 --diff 模式。macOS/Linux 经 brew、Windows 经 scoop 安装，静态二进制。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ codemap 是面向 coding agent 的代码库结构信息工具：解析各生态�
 
 ## 能力要点
 
-- 通过各生态真实导入规则（go.mod、package.json exports、tsconfig paths）解析依赖，非字符串匹配
-- MCP 服务器模式提供 19 个 stdio 工具，hooks 在会话开始与编辑前后自动注入上下文
-- 每个依赖答案报告覆盖状态，partial 图不会伪装成 complete
-- brew/scoop 单静态二进制分发
+- MCP 服务端提供 19 个工具，hooks 在会话开始/编辑前后自动注入上下文
+- 依赖解析基于各生态真实规则（go.mod、package.json exports、tsconfig aliases），非字符串匹配
+- 每条答案带覆盖状态（complete/partial/unavailable）并标明不可信来源
+- check --diff 只报本分支新增违规，可接入已有技术债的 CI
 
 ## 适用场景
 
-- 让 agent 在会话开始快速了解陌生代码库结构
-- 修改文件前查询哪些文件依赖它
-- 在 CI 中生成依赖分析
+- 让编程 agent 在改代码前知道改哪个文件会破坏哪些依赖
+- 用边界规则禁止 UI 层直接导入 DB 层并在 CI 检查
+- agent 冷启动时快速获得仓库结构与最热文件清单
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI 编程辅助
 
 ## 证据(README 行号)
 
 > L3: > **codemap — structural ground truth for coding agents.**
-> L90: ## Agent integration
-> L93: - **MCP**: `codemap mcp` serves 19 tools over stdio. docs/MCP.md
+> L112: - **MCP**: `codemap mcp` serves 19 tools over stdio. docs/MCP.md
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `1f8ef393bdf9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0f7da6fe7bf1` · [字段定义](../../DATASET.md)*

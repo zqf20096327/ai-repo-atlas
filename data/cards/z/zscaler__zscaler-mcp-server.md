@@ -2,15 +2,15 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zscaler/zscaler-mcp-server) · [官网](https://pypi.org/project/zscaler-mcp/) · 组织维护
 
-**连接 AI 代理与 Zscaler 零信任平台的 MCP 服务器**
+**面向 AI agent 的 Zscaler 零信任平台 MCP 管理服务器**
 
-由 Zscaler 官方维护的 Model Context Protocol 服务器，让 AI 代理（Claude Desktop、Cursor、GitHub Copilot 等）管理 Zscaler 多产品（ZPA/ZIA/ZDX/ZCC 等），暴露 402 个工具、按 63 个工具集分组加载。默认只读模式（110+ 个 list/get 工具），写操作需 --enable-write-tools 加 --write-tools 白名单双重开启；DELETE 操作走 MCP elicitation 人工确认或 HMAC 一次性令牌兜底。含输出净化、审计日志、OneAPI 权限过滤等多层安全机制。目前处于 Public Preview，官方提示勿用于生产。
+MCP 服务器，将 Zscaler Zero Trust Exchange 平台（ZPA/ZIA/ZDX/ZCC 等）暴露为 402 个工具供 AI agent 调用管理。默认只读模式（110+ list/get 工具），写操作需双重开关加显式白名单启用；工具按 63 个 toolsets 分组可按需加载，list 工具支持 JMESPath 投影；内置输出净化、审计日志、删除操作人机确认等多层安全机制。以 PyPI 包发布，公司团队维护，当前处于公开预览阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 402 个工具覆盖 ZPA/ZIA/ZDX/ZCC 等 Zscaler 服务，63 个工具集按需加载
-- 默认只读模式，写操作需双重开关与强制白名单
-- DELETE 走人工确认（MCP elicitation 或 HMAC-SHA256 一次性令牌）
-- 三段式输出净化防御资源描述中的提示注入
+- 402 个工具覆盖多个 Zscaler 服务，按 63 个 toolsets 分组加载
+- 默认只读；写操作需 --enable-write-tools 加 --write-tools 白名单双重启用
+- 三阶段输出净化器防御提示注入；删除操作经 MCP elicitation 人机确认
+- 所有 list 工具支持 JMESPath 查询参数控制返回字段
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 AI 助手查询和运维 Zscaler 零信任平台资源
-- 以白名单方式授权 AI 代理执行特定的创建/更新/删除操作
-- 通过 JMESPath query 控制工具返回字段以压缩上下文
+- 用自然语言通过 agent 查询 ZPA 应用段、ZIA 防火墙规则等资源
+- 在受控白名单下让 agent 执行 Zscaler 资源的创建/更新/删除
+- 按 toolset 裁剪工具面以降低 agent 上下文成本
 
 ## 场景标签
 
- · 领域:网络安全/零信任平台运维
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L12: **zscaler-mcp-server** is a Model Context Protocol (MCP) server that connects AI agents with the Zscaler Zero Trust
-> L37: > **Writing effective prompts**: This server exposes **402 tools** across multiple Zscaler services. Most MCP clien
+> L34: > **🔒 READ-ONLY BY DEFAULT**: For security, this MCP server operates in **read-only mode** by default. Only `list_*
+> L190: 1. **Read-Only Tools Always Enabled**: Safe `list_*` and `get_*` operations are always available (254 tools).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `762bd7baf8a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `ed34fb5fdea7` · [字段定义](../../DATASET.md)*

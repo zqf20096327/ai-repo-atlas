@@ -1,10 +1,10 @@
 # zerolovesea/Brevia
 
-⭐ 59 · JavaScript · ISC · 推送 2026-12-30 · [GitHub](https://github.com/zerolovesea/Brevia) · [官网](https://brevia.work) · 组织维护 · 中文 README
+⭐ 59 · JavaScript · ISC · 推送 2026-12-30 · [GitHub](https://github.com/zerolovesea/Brevia) · [官网](https://brevia.work) · 个人维护 · 中文 README
 
-**本地 AI 会议助手：手机录音、电脑转写生成纪要**
+**本地优先的 AI 会议助手：手机录音、电脑转写整理**
 
-本地优先的会议助手：手机端（iOS/Android）可作无线麦克风、查看实时字幕或独立录音，桌面端录制麦克风与系统声音进行实时转写与双语字幕，按说话人分段逐字稿并保存声纹；会后按业务议题生成纪要并可从纪要回跳原句、回听录音，附鱼骨图原因分析与 AI 建议的待办笔记。本地纪要由 llama.cpp 运行 Gemma 模型生成，下载模型后可离线使用，无需账号；也可配置在线 AI 服务商。通过 CLI 与 MCP 供本机 Agent 调用转写、翻译与检索。桌面端为 Tauri/Rust 构建，手机端为 Flutter。
+跨设备会议工具：手机可作无线麦克风或独立录音，电脑端做实时转写与双语字幕、说话人分段与声纹识别；会后通过本地 llama.cpp（macOS 用 MLX 运行 Fun-ASR-Nano、Qwen3-ASR 等模型）生成会议纪要、鱼骨图归因与 AI 笔记，并提供术语库积累修正误听词。提供 Agent/MCP 与 CLI 接口供本机 Agent 调用转写、翻译、检索。数据保存在本地，无账号，可选在线 AI 服务。桌面端 Tauri/Rust，手机端 Flutter。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 实时转写与双语字幕，逐字稿按说话人分段并支持声纹识别
-- 本地生成会议纪要（llama.cpp/Gemma），下载模型后可离线使用
-- 手机与电脑局域网配对，手机可作无线麦克风
-- CLI 与 MCP 接口供本机 Agent 调用转写、翻译与会议检索
+- 实时转写与双语字幕，导出 SRT，逐字稿按说话人分段
+- 本地生成会议纪要（llama.cpp / MLX），支持术语库修正误听词
+- 手机扫码配对作无线麦克风，局域网内同步字幕
+- 提供 CLI 与 MCP 接入，供本机 Agent 调用转写/翻译/检索
 
 ## 适用场景
 
-- 开会时看双语字幕、记录决定与待办
-- 导入已有访谈录音，生成纪要并导出 SRT 字幕
-- 无账号、离线环境下记录本地会议
-- 让本机 Agent 批量转写和翻译音视频文件
+- 开会时在电脑上看双语字幕并自动生成会议纪要
+- 外出用手机录音，回来传电脑转写整理
+- 把访谈录音转成 SRT 字幕并翻译成其他语言
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3:  Brevia 2.1 · 本地 AI 会议助手 会中看双语字幕、记下决定，会后从纪要回到每一句原话。
-> L60: 在同一局域网内，用手机扫描电脑 **设置 → 设备连接** 里的二维码。手机可以充当无线麦克风，也可以查看实时字幕。外出时用手机独立录音，回来后传给电脑继续转写、整理。
-> L99: - **本地 AI** 使用 sherpa-onnx 识别说话人，使用 llama.cpp 生成会议纪要。在 Apple Silicon Mac 上，Brevia 使用 MLX 运行 Fun-ASR-Nano、Qwen3-ASR 
+> L3:  Brevia 2.2 · 本地 AI 会议助手 会中看双语字幕、记下决定，会后从纪要回到每一句原话。
+> L111: - **本地 AI** 使用 sherpa-onnx 识别说话人，使用 llama.cpp 生成会议纪要。在 Apple Silicon Mac 上，Brevia 使用 MLX 运行 Fun-ASR-Nano、Qwen3-ASR
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `233920645eeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0535c8d3a5a4` · [字段定义](../../DATASET.md)*

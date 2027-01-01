@@ -2,15 +2,15 @@
 
 ⭐ 82 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
 
-**为 Java/Web 项目安装 AI 编码代理技能包的向导工具**
+**为 Java/Web 开发安装 AI Agent 技能与规范包的工具**
 
-airails 提供基于规范的 Java 25 与 Web 开发约定，以 SKILLS.md 形式打包为技能集（BCE 架构、SBCE 规范驱动流程、持久化、AWS CDK、静态 Web 等），并通过向导脚本一键安装到 claude/vibe/kiro/copilot/codex/goose 六个编码代理的全局或项目技能目录。支持按 bundle 组合安装、克隆仓库安装、免 JDK 的 zip 解压安装，技能按六层组合且项目级技能优先于全局。
+提供一套面向现代 Java 25 CLI、MicroProfile 服务、AWS CDK IaC 与无依赖静态 Web 开发的 Agent 技能包（SKILLS.md/AGENTS.md 约定），按 6 层组合组织（语言/语义/架构/技术/惯用法/判定）。自带安装向导可一次性选择、下载并安装到 claude、copilot、codex、goose、kiro、vibe 等支持的 Agent 技能目录，支持全局或项目级安装；无 JDK 时可下载预打包 zip 解压使用。安装向导需 JDK 25+ 运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ airails 提供基于规范的 Java 25 与 Web 开发约定，以 SKILLS.md 形�
 
 ## 能力要点
 
-- 向导脚本一条命令安装技能包到 6 种编码代理的技能目录
-- 技能按语言、语义、架构、技术、惯用、判定六层组合
-- 提供 java-server/java-cli/web/fullstack 等多个 bundle
-- 支持 curl 脚本、git clone、zip 解压三种安装途径
+- 安装向导一次选择并安装技能包，支持全局与项目级目录
+- 支持 claude/copilot/codex/goose/kiro/vibe 六种 Agent 的技能目录映射
+- 技能按 6 层组合（语言、语义、架构、技术、惯用法、判定）分层
+- 提供 java-server、web、fullstack、migrations 等多个 bundle 组合
 
 ## 适用场景
 
-- 为 Claude Code 等 AI 编码代理配置 Java 项目规范
-- 让代理按 SBCE 规范驱动流程分解能力并收敛代码
-- 迁移遗留企业系统到现代 Java/Web 技术栈
+- 为团队 AI Agent 统一配置 Java/Web 开发规范与技能
+- 将遗留企业系统按规范迁移到 Java 25 技术栈
+- 为静态 Web 项目安装标准优先、零依赖的开发约定
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ airails 提供基于规范的 Java 25 与 Web 开发约定，以 SKILLS.md 形�
 
 ## 证据(README 行号)
 
+> L3: Home of Spec-Driven BCE (**sbce.space**) — development conventions, SKILLS.md, and AGENTS.md for building modern Jav
 > L7: The `airails` wizard selects, downloads, and installs released skill bundles in one shot — globally into the home di
-> L18: `-list` lists the released bundles, `-help` the options; values take either form, `-project .` or `-project:.`. The
-> L20: |Agent|Global|Project-local|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `cfe55c7155b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `59e4e6fec569` · [字段定义](../../DATASET.md)*

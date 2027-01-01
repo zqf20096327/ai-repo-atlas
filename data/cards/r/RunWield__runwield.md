@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RunWield/runwield) · [官网](https://www.runwield.dev) · 个人维护
 
-**给开发者的 AI 编码工作流控制层：先审批计划再改代码**
+**给 AI 编码代理加人工审批、计划与验证流程的 CLI 工作流工具**
 
-RunWield 是一个本地运行的软件工程工作流工具：读取仓库后由 Planner 生成计划供用户在浏览器中审批，再由专项 agent 在隔离 git worktree 中执行，完成后须经 CI 机械验证与独立 Reviewer 多轮语义审查，并通过 Git 确认提交到达记录分支才标记 verified。请求按六种意图分流，只有高风险工作走完整计划流程。每个已完成的计划产出 Work Record，与项目记忆、PRD、ADR 一起作为持久知识层，以纯 markdown 存于仓库。核心 MIT 开源，v0.16 需一次性导入旧 Plan Store 数据。
+RunWield 是本地运行的工程工作流工具（MIT 开源 CLI/TUI，含 MCP server）：在 AI 代理改动代码前生成计划供用户在浏览器中审批，执行后运行项目 CI 并由独立审查代理逐轮比对 diff 与计划，产出 Work Record 与项目记忆供后续规划复用。请求按六类意图分级，仅高风险工作触发完整流程。可作为 Claude Code / Codex 的插件（Connect），也可独立运行；模型接入使用用户已有的订阅或 API，支持本地 OpenAI 兼容服务器（如 LM Studio）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ RunWield 是一个本地运行的软件工程工作流工具：读取仓库后�
 
 ## 能力要点
 
-- 计划先审后执行：Planner 写计划、用户浏览器内批注审批、批准前不动代码
-- 完成即证明：项目真实 CI + 独立 Reviewer 多轮审查 + Git 验证落地分支
-- 六种意图分流，ceremony 随风险伸缩（Inquiry/Quick fix/Planned Change/Project 等）
-- Work Record、PRD、ADR 以纯 markdown 存仓库，可 grep/diff/版本管理
+- 计划先审批后执行：Planner 代理写计划，用户在浏览器 UI 批注与批准
+- 机械验证 + 多轮语义审查 + git worktree 合并证明作为完成依据
+- 请求按六类意图分流，流程开销随风险扩展
+- Work Record 与项目记忆以纯 markdown 存于仓库
 
 ## 适用场景
 
-- 让 agent 改代码前先约定计划，避免事后逆向理解大 diff
-- 团队希望每次变更留下决策与验证记录，供后续规划复用
-- 小改动保持快速、高风险变更自动升级为完整计划流程
+- 在 AI 代理改代码前审批计划、约束改动范围
+- 为非平凡变更保留决策与验证记录，供后续会话复用
+- 在 Claude Code 或 Codex 中接入工程流程门禁
+- 用本地模型服务器离线运行工作流
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`工作流自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L13: they were building. RunWield fixes that. It's a senior tech lead in a box: it reads your repo, writes a plan you ap
-> L36: Claude Code, Codex, Pi, and OpenCode are general-purpose coding tools. RunWield is a specialized engineering workfl
-> L87: **RunWield Core** owns local workflow truth. **RunWield Connect** brings those gates into an external agent host.
+> L16: The core is free, runs locally, and it works with any model.
+> L98: **RunWield Core** owns local workflow truth. **RunWield Connect** brings those gates into an external agent host.
+> L101: Connect keeps the conversation and model calls in Claude Code or Codex. Both plugins use the same MCP server and C
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c0666d09b70e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a7f62b466192` · [字段定义](../../DATASET.md)*

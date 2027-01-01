@@ -2,9 +2,9 @@
 
 ⭐ 78 · 推送 2026-12-31 · [GitHub](https://github.com/AtlasOmnia/hermes-megathreads) · [官网](https://www.reddit.com/r/hermesagent/) · 组织维护
 
-**Hermes Agent 社区维护的 Reddit 超级帖 Markdown 参考汇编**
+**Hermes Agent 社区维护的参考指南与聚合帖文档集**
 
-将 r/hermesagent Reddit 超级帖转为可编辑的 Markdown 文档仓库，属 AtlasOmnia Hermes Agent 工具集的一部分。内容按板块组织：入门设置、信任边界、运行与架构（集成插件、看板、多 Agent、VPS 部署、成本优化）、模型与供应商（免费模型与 API、Mac MLX、Qwen 社区变体）、用例目录，各条目标注版本日期。更新通过 issue、在线编辑或 PR 提交，要求注明免费层、限额、OpenAI 兼容性与验证日期。
+r/hermesagent 子版聚合帖（megathread）的 Markdown 化社区知识库，按入门、运维架构、模型与提供商、用例等主题组织成多篇指南，涵盖从零搭建、信任边界、插件生态、多 Agent 配置、VPS 部署、成本优化及各家模型/API 的定价与限额信息。通过 issue 或 pull request 接受更新，要求条目附官网链接、免费额度、速率限制、是否 OpenAI 兼容及验证日期，禁止推广链接与未验证内容。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- Reddit 超级帖的可编辑 Markdown 化
-- 覆盖设置、部署、多 Agent、成本优化等板块的条目索引
-- 条目标注发布/复核日期，区分历史快照
-- 规定了模型/API 条目的更新字段要求
+- 聚合帖的 Markdown 化，便于持续编辑与评审
+- 模型/API 条目要求注明免费额度、限额、OpenAI 兼容性与验证日期
+- 按入门/运维/模型提供商/用例四类主题组织文档
 
 ## 适用场景
 
-- 查找 Hermes Agent 从零开始的设置与部署指引
-- 查找模型、供应商与免费 API 的社区整理信息
-- 通过 PR/issue 修正或补充条目
+- 初次配置 Hermes Agent 时查阅搭建步骤与信任边界说明
+- 为 Agent 挑选模型与 API 时查定价、限额与免费层信息
+- 部署多 Agent 或 VPS 方案时参考社区做法
 
 ## 场景标签
 
@@ -38,7 +37,8 @@
 ## 证据(README 行号)
 
 > L5: Community-maintained Markdown versions of r/hermesagent megathreads.
-> L13: - How to Set Up Hermes Agent from Scratch — July 2026
+> L9: ## Megathreads
+> L24: ### Models and providers
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0d13eef3a72d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b3d583b54143` · [字段定义](../../DATASET.md)*

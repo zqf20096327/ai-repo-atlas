@@ -2,15 +2,15 @@
 
 ⭐ 58 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
 
-**为 LaTeX 论文作者把论文数字与实验结果文件绑定核对的 CLI**
+**科研论文数字一致性校验 CLI：锁定正文数值与实验结果一致**
 
-Rust 编写的命令行工具，将论文 .tex 中来自实验的数字（通过 \pl 标记）绑定到 JSON/CSV 结果文件的字段，比对值并报告 stale-number、unknown-key、unverifiable 等规则违例，可执行 fix 自动更正。支持 check 跟踪 \input/\include 引用的文件、图表的 SHA-256 锁定记录、mean±std 多种子统计格式、读取 W&B/MLflow 导出、输出 SARIF 与 JSON，并提供 GitHub Action 用于 CI。纯确定性文本比对，不调用任何模型；数据源限制在项目目录内且不访问网络。
+Rust 编写的命令行工具，用于科研论文可复现性：将 LaTeX 论文中 `\pl{} 标记的数字绑定到 JSON/CSV 结果文件的路径，`check` 逐条比对并输出 stale-number 等规则结果（含文件与行号），`fix` 可自动更新。`bind` 自动发现可绑定的数字，`lock` 用 SHA-256 记录图表来源以检测过期图片，`import` 读取 Weights & Biases / MLflow 导出。支持 SARIF、JSON 输出与 GitHub Action，明确声明无模型参与判断。提供安装脚本、cargo 源码构建与 CI Action。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ Rust 编写的命令行工具，将论文 .tex 中来自实验的数字（通过
 
 ## 能力要点
 
-- \pl 标记 + paperlock.toml 绑定，check/fix 比对并更正论文数字
-- paperlock bind 自动发现结果文件中的匹配数字并生成绑定
-- 图表锁定：paperlock lock 记录 SHA-256，防止过期图表发布
-- 读取 W&B/MLflow 导出，支持 mean ± std 多种子格式
+- \pl{} 标记将论文数字绑定到 JSON/CSV 结果文件并逐一校验
+- figure lock 用 SHA-256 记录图表来源，检测数据变更后的过期图
+- paperlock bind 自动发现并写入绑定项，ambiguous 数字保留不动
+- 输出 SARIF/JSON，可集成 GitHub Action 与代码扫描
 
 ## 适用场景
 
-- 重跑实验后核对摘要与正文中的指标数字是否过期
-- CI 中以 GitHub Action + SARIF 检查论文数字一致性
-- rebuttal 阶段用 diff 对比两个版本间数字的变动
-- 校验论文图表是否由当前结果文件生成
+- 实验重跑后检查论文摘要与表格里的数字是否过期
+- 投稿前批量修复 LaTeX 中与结果文件不一致的数值
+- CI 中校验论文数字与图表，防止陈旧结果进入稿件
+- rebuttal 阶段对比不同版本论文中变动的数字
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Rust 编写的命令行工具，将论文 .tex 中来自实验的数字（通过
 
 ## 证据(README 行号)
 
+> L12: 91.2. paperlock finds every number in your `.tex` that no longer matches your results files,
 > L15: No model decides anything: it compares the text in your paper with the value in your JSON or
-> L137: Three tools take a paper from experiment to camera-ready: paperlock (numbers match results),
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `72f5a7ef0dcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1220b2fcf9b8` · [字段定义](../../DATASET.md)*

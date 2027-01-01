@@ -2,9 +2,9 @@
 
 ⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DA3M0/Cheetah) · 个人维护
 
-**本地 LLM 推理引擎与 OpenAI 兼容网关，面向 Agent 与边缘场景**
+**本地 LLM 推理引擎：CLI 与 OpenAI 兼容网关**
 
-用 Rust 与 C 编写的本地语言模型 CLI 和 OpenAI 兼容 API 网关，运行 Safetensors 解码器模型。核心机制包括 Ant 分层记忆（按 tensor 在 VRAM/RAM/Disk 间做页级驻留）、双后端（原生 CPU 后端 mmap 加载 BF16 权重、AVX2 内核；Vulkan 后端），以及声明式模型注册表。提供 /v1/chat/completions（SSE 流式、tool calls、API key）、双向 MCP 支持、JSON 结构化输出与图像输入（需 image feature）。不支持 GGUF，需先用 cheetah init 转换为 prepared 目录；Windows 暂无安装器。
+Rust/C 编写的本地语言模型推理工具，以 CLI 和 OpenAI 兼容 API 网关两种形态提供。运行 Safetensors 格式的 decoder 模型（不支持 GGUF），CPU 原生后端基于 mmap BF16 权重与 AVX2 SIMD，Vulkan 后端面向 GPU；核心机制为 Ant 分层内存——按张量在 VRAM/RAM/Disk 间分页驻留。提供 /v1/chat/completions（SSE 流式、工具调用、API key）、双向 MCP 集成、JSON 结构化输出与图像输入（LLaVA-OneVision，需 image feature）。安装走 shell 安装脚本或源码编译，Windows 尚无安装器。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Ant 分层记忆：按 tensor 的 VRAM/RAM/Disk 页级驻留控制
-- CPU 与 Vulkan 双后端，int8 KV cache 与分块 prefill
-- OpenAI 兼容 /v1/chat/completions：SSE 流式、tool calls、JSON mode
-- 双向 MCP：serve 内置 MCP server，CLI 可挂载 MCP 工具
+- Ant 分层内存：按张量控制 VRAM/RAM/Disk 驻留页
+- OpenAI 兼容 API：SSE 流式、工具调用、API key
+- 双向 MCP：serve 内置 MCP server，CLI 可作 MCP client 调用工具
+- 支持 JSON 结构化输出与图像输入（image feature）
 
 ## 适用场景
 
-- 在本地为 Agent 提供 OpenAI 兼容的推理端点
-- 在显存/内存有限的边缘设备上分层加载模型推理
-- 通过 MCP 协议把本地模型接入工具调用循环
+- 在没有外部 GPU 依赖的本地环境运行中小模型推理
+- 为本机 Agent 提供 OpenAI 兼容端点与 MCP 工具调用
+- 在低内存设备上通过分层内存策略加载较大模型
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4ba5c65cc301` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5992ad177e99` · [字段定义](../../DATASET.md)*

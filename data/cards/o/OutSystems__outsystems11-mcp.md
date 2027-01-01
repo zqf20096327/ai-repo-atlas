@@ -2,9 +2,9 @@
 
 ⭐ 48 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/OutSystems/outsystems11-mcp) · 组织维护
 
-**让编程 Agent 读取和演化 OutSystems 11 应用的 MCP 技能**
+**让编码 Agent 读取与演进 OutSystems 11 应用的 MCP 技能**
 
-该仓库分发 OutSystems 11 MCP 技能，内嵌于 Service Studio（11.55.91+）的本地 MCP 服务器使外部编程 Agent 可通过 OutSystems Model API 读取应用模型（读取能力 GA）并写入模型（写入 Beta，改动经 Service Studio 的 Compare-and-Merge 审查窗口）。技能以 SKILL.md 与 AGENTS.md 格式分发，安装脚本仅面向 Claude Code，其余 Agent 需按指南手动复制文件。所有数据在本地环境运行，支持本地与气隙部署。
+由 OutSystems 发布的 SKILL.md 技能与配套仓库，配合嵌入 Service Studio（11.55.91+）的本地 MCP 服务器使用，使编码 Agent 通过 OutSystems Model API 读取并写入 O11 应用模型。读取类工具为 GA，写入类工具为 Beta，所有变更经 Service Studio 的 Compare-and-Merge 窗口评审。全部在本地环境运行，含 air-gapped 部署。安装脚本仅面向 Claude Code，其他 Agent 需按各自指南手动复制。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 MCP 服务器内嵌于 Service Studio，无需单独构建或激活
-- 读取能力 GA（数据模型、界面、动作、查询等工具），写入能力 Beta（omlMerge/omlPublish 等工具）
-- 所有模型改动默认经 Service Studio 交互式 Compare-and-Merge 审查
-- 以 SKILL.md/AGENTS.md 跨工具标准分发，MCP 合同号机制处理版本兼容
+- 读取工具 GA（getDataModel/getScreen/searchApps 等），写入工具 Beta
+- 变更经 Service Studio Compare-and-Merge 窗口评审后才生效
+- 本地运行，支持 on-premises 与 air-gapped 部署
+- 同一技能适配 Claude Code、Copilot、Cursor、Kiro、Codex CLI、Antigravity
 
 ## 适用场景
 
-- 让 Claude Code 解读在 Service Studio 中打开的模块结构与依赖
-- 为既有 OutSystems 应用生成入门文档与流程说明
-- 通过 Model API 写入新增实体、界面和动作并经审查窗口确认
+- 让 Agent 解读现有 O11 模块结构与依赖关系
+- 为模块生成 onboarding 文档与流程说明
+- 通过 Agent 做死代码与测试覆盖缺口排查
+- 以受控写入方式新增实体、界面和动作
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/低代码平台集成
 
 ## 证据(README 行号)
 
-> L5: OutSystems 11 is the stable, trusted foundation your core operations run on. The OutSystems 11 MCP lets you moderniz
-> L51: This repo distributes the OutSystems 11 MCP skill — it teaches your agent how to read and evolve the OutSystems 11 
+> L3: **Maintain and evolve your OutSystems 11 estate with any coding agent — governed by the O11 lifecycle.**
 > L20: |**Tool**|A local MCP server, embedded in Service Studio (11.55.91 and later) — the entry point for your agent.|
+> L22: |**Reach**|Any MCP-compatible agent; optimized today for Claude Code, and packaged for GitHub Copilot (CLI and VS C
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `450d0c25fed6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `04e8350318e1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 72 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
 
-**管理 Hermes Agent 的 macOS 原生桌面客户端**
+**面向 Hermes Agent 用户的 macOS 原生桌面客户端**
 
-以 SwiftUI 编写的开源 macOS 菜单栏应用，为 Hermes Agent 提供本地图形客户端：通过语音或文字发起对话，多网关接入本地/远程/SSH/Cloud 后端，并排比较多个会话与代理群聊； notch 区域显示代理待审批事项与结果，支持 GitHub PR 审查、定时任务、时间线与子代理活动检查、生成图表交互、HTML/PDF 预览、语音模式与 Chromium 浏览器共享。需先安装 Hermes Agent 并在 Terminal 确认 hermes 可运行。
+以 SwiftUI 构建的菜单栏应用，为 Hermes Agent 提供原生 GUI：通过语音或文本发起聊天，从刘海（notch）区域查看代理的审批请求与结果通知，管理本地、远程、SSH 与 Cloud 网关连接。工作区支持并排比较聊天、时间线回溯对话（Time Machine）、Artifacts 地图导航、GitHub PR 审阅、循环任务排程、看板依赖、用量与配额查看，以及通过 Office 场景监控多个 bot。安装方式为下载 DMG；需先在 macOS 14+ 上安装并运行 Hermes Agent。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 菜单栏客户端：语音/文字对话，notch 显示待审批与结果
-- 多网关管理本地、远程、SSH、Cloud 连接与多个代理群聊
-- Timeline 检查工具调用、子代理活动、文件读写关系与 PR/commit
-- 语音模式支持打断、实时字幕；可与代理共享 Chromium 浏览器
+- 菜单栏语音/文本聊天，刘海区显示审批请求与未读回复
+- 管理本地、远程、SSH 与 Cloud 网关连接
+- Time Machine 对话回溯与 Artifacts 工作轨迹地图
+- Office 3D 场景监控多 bot 运行状态与配额
 
 ## 适用场景
 
-- 在 Mac 菜单栏随时与本地或远程的 Hermes Agent 对话
-- 同时监控多个网关上的代理任务与审批请求
-- 审查代理产生的 PR、commit 与测试结果
-- 用语音与多个代理群聊并交接任务
+- 在 macOS 上用菜单栏客户端管理多个 Hermes Agent 会话
+- 并行运行多个代理并在 Timeline 中对比其工作
+- 定时排程代理的循环任务并从刘海审批请求
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+ · 领域:开发者工具/agent 桌面客户端
 
 ## 证据(README 行号)
 
 > L9: **Herm is an open-source desktop client for Hermes Agent on Mac.** Start a chat by voice or text from the menu bar, 
-> L11: Built with SwiftUI, Herm gives you a native GUI for local and remote agents. Compare chats side by side, review Git
-> L23: 1. On **macOS 14 or later**, install Hermes Agent and check that `hermes` runs in Terminal for a local setup.
+> L25: 3. Open Herm and follow the welcome guide to check your connection, choose a bot and customize the notch. To connec
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `f5c156110afe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `be15e16a9655` · [字段定义](../../DATASET.md)*

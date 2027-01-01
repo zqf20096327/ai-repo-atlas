@@ -2,9 +2,9 @@
 
 ⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
 
-**把 MCP 服务器生成为 TypeScript SDK 的 CLI，节省模型上下文**
+**为 AI agent 把 MCP 服务器生成 TypeScript SDK 的 CLI 工具**
 
-Rust 编写的命令行与库集合：内省 MCP 服务器后按工具生成 TypeScript 文件、类型签名目录 catalog.ts 和运行时桥，模型只需读取签名并编写脚本调用工具，脚本内循环、联接与大数据留在代码中，仅输出进入模型上下文。提供 stats 命令估算各级文本的 token 开销，并生成 SKILL.md 供 Claude Code 加载；支持从 Claude Code 多级配置发现服务器，带定义摘要校验与项目服务器审批机制。生成文件需 Node.js 24.7.0+（或 Bun/Deno）运行。
+Rust 编写的 CLI/库：内省 MCP 服务器定义，生成每个工具一个的 TypeScript 文件、类型签名目录 catalog.ts 与运行时桥。模型读取签名后编写脚本调用工具，循环、联接与大结果留在代码中执行，仅脚本输出进入模型上下文，以降低上下文占用。支持从 crates.io 安装或预编译二进制，提供 stats 命令估算各级文本的 token 规模、配置多作用域服务器发现、调用审批与摘要校验、SKILL.md 生成。生成文件需 Node.js 24.7.0+（或 Bun/Deno）运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的命令行与库集合：内省 MCP 服务器后按工具生成 Typ
 
 ## 能力要点
 
-- 内省 MCP 服务器生成带类型的 TypeScript 工具文件与 catalog.ts 签名目录
-- stats 命令输出各级文本字节数与估算 token 数
-- 生成 SKILL.md 技能文件，支持加载时刷新 catalog 并预审批命令
-- 服务器定义摘要校验：定义变更时拒绝调用并要求重新生成
+- 内省 MCP 服务器并生成按工具拆分的 TypeScript SDK 与 catalog.ts
+- 渐进加载：模型先读紧凑签名，按需打开完整工具文件
+- stats 命令与场景基准输出各级文本的 token 估算
+- 服务器定义摘要校验与 .mcp.json 项目级审批机制
 
 ## 适用场景
 
-- 为 Claude Code 接入的 MCP 服务器生成可编程调用的工具 SDK
-- 用单个脚本批量调用工具、跨工具联接或过滤大结果以减少上下文占用
-- 为团队仓库分发带审批与凭据校验的 MCP 服务器配置
+- 让 Claude Code 中的 agent 以脚本方式批量调用 MCP 工具而少占上下文
+- 为多个 MCP 服务器生成统一类型的 SDK 供模型编程
+- 审计生成工具与服务器定义是否发生变更
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Rust 编写的命令行与库集合：内省 MCP 服务器后按工具生成 Typ
 
 > L10: Turn any MCP server into a typed TypeScript SDK that a model programs against. Loops, joins and large results stay 
 > L22: `mcp-execution-cli generate` introspects a server and writes one TypeScript file per tool, a type-only `catalog.ts`
-> L151: mcp-execution-cli generate --from-config github
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `306e2f4534b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `990dd7f5d033` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 78 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护 · 中文 README
 
-**在 Mac/iPhone 上以 SSD 流式读取方式本地运行超内存大模型的聊天应用**
+**在 Mac/iPhone 上流式运行超显存大模型的本地聊天应用**
 
-Minirun 是原生 macOS/iOS 应用，通过从外部 NVMe SSD 按层流式读取模型权重（仅读取 router 选中的专家）到固定缓冲区，使权重体积远超设备内存的模型也能运行；用户先设定内存预算，运行时拒绝无法兑现的预算。容器文件对照 Hugging Face 发布树做摘要校验后才打开，提示与遥测不出设备。提供解码速率、每 token 读取字节等实时仪表。分发方式为 Mac 的 DMG 安装包、iOS/iPadOS 的 TestFlight，也可用 Xcode 从源码构建。
+原生 macOS/iOS 应用，通过从外接 NVMe SSD 按层流式读取模型权重、经固定内存缓冲交给 MLX，运行参数量远超设备内存的开放模型；内存预算由用户设定，运行时拒绝无法兑现的预算。提供模型容器下载、对 Hugging Face 发布树的摘要校验、解码速率等实时仪表，数据不离开设备。Mac 提供 dmg 安装包，iPhone/iPad 走 TestFlight，也可用 Xcode 自行构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Minirun 是原生 macOS/iOS 应用，通过从外部 NVMe SSD 按层流式读取
 
 ## 能力要点
 
-- 从外部 NVMe SSD 流式读取权重，运行大于设备内存的模型（Kimi K3 1.56 TB 在 iPhone 16 Pro 上运行）
-- 运行前自定的内存预算，运行时拒绝无法兑现的预算
-- 容器文件对照 Hugging Face 发布树做一次摘要校验，提示与遥测不出设备
-- 实时显示解码速率、每 token 读取字节与预算占用
+- 从外接 SSD 流式读取权重，运行超过设备内存的模型（如 1.56 TB 的 Kimi K3）
+- 用户自设内存预算（Floor/Balanced/Generous 或自定义数值）
+- 容器文件对 Hugging Face 发布树做摘要校验后才可打开
+- 实时仪表：解码速率、每 token 读取字节、内存占用与存储流量
 
 ## 适用场景
 
-- 在外接 SSD 上存放大模型容器，在 iPhone 或 Mac 本地聊天
-- 按设备内存设定预算运行超出内存的 MoE 模型
-- 需要提示词与数据不离开设备的本地推理场景
+- 在没有大内存的 Mac 或 iPhone 上与超大 MoE 模型对话
+- 希望本地推理、数据不离开设备的隐私场景
+- 在内存预算内控制回复时长与对话长度
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Minirun 是原生 macOS/iOS 应用，通过从外部 NVMe SSD 按层流式读取
 
 ## 证据(README 行号)
 
+> L5:  Run models larger than memory.
 > L22: Minirun is a native macOS and iOS app that runs open models whose weights are
-> L6: Weights stream from your SSD through a memory budget you set. Free, local, on Mac, iPhone and iPad.
-> L129: 4. **Chat.** New chat, pick the model, pick a budget, send.
+> L30: - **Bigger than memory.** Kimi K3 (2.8 T parameters, 1.56 TB on disk) runs on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3512bd96733e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `799e75d976b3` · [字段定义](../../DATASET.md)*

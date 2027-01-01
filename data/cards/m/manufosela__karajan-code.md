@@ -2,9 +2,9 @@
 
 ⭐ 46 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/manufosela/karajan-code) · [官网](https://karajancode.com) · 个人维护
 
-**为 AI 编码 agent 提供流程治理的工具：TDD、跨 AI 审查与 git 门禁**
+**为 AI 编码代理提供 TDD 方法、跨 AI 审查与 git 门禁的治理环境**
 
-一个通过 npm/脚本安装的开发环境治理工具（Node.js CLI：kj），让用户的 AI agent（Claude Code、Codex、Copilot、Cursor 等）写代码，Karajan 负责执行方法：任务先建卡、先写失败测试、提交前由另一个 AI 审查 diff（结论绑定 diff 的 sha256），第三方 AI 仲裁分歧，git hooks 使未经批准的提交无法进入。支持 RAG 代码库问答（本地 Ollama 或内置 ONNX 嵌入器）、并行 worktree、隐私扫描与策略分层（工具时/提交时/合并时）。需 git 和至少一个 agent CLI；两个实现跨 AI 审查，三个实现仲裁。同步阻塞 hooks 目前仅 Claude Code 提供。AGPL-3.0 许可。
+面向使用 AI 编码代理的开发者，Karajan Code 在代理写代码的同时以方法与门禁约束流程：任务先建卡到看板（Linear/HU Board/Trello/Jira 等），先写失败测试再实现；提交前先跑 SonarQube 静态检查，再由另一个 AI 对 diff 的 sha256 绑定裁决，无批准裁决则提交被拒绝，第三方 AI 仲裁分歧。提供本地 RAG 索引（MCP 工具）、代理最小权限环境、隐私扫描、Sentinel 回合内监督与 Steward 保证过期检查。需 git 与至少一个 AI 代理 CLI；同步阻断钩子目前仅 Claude Code 支持。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- pre-commit 门禁：无已批准的跨 AI 审查结论则提交不进入
-- 八个内置审查 agent，配额耗尽时自动切换并列出候选
-- 确定性 Sentinel/监督器（零 LLM）阻止带违规的回合结束
-- kj rag query 本地代码库问答，经 MCP 作为原生工具接入
+- 跨 AI 审查：审查者与写代码者必须不同，裁决绑定 diff sha256，pre-commit 门禁强制执行
+- 八个内置审查代理（Claude Code、Codex、Copilot、Qwen、Aider 等），配额耗尽自动切换
+- 本地 RAG 索引作为 MCP 工具接入，支持本地 Ollama 或内置 ONNX 嵌入器
+- 三层策略执行（工具时/提交时/合并时），安全类规则不可豁免
 
 ## 适用场景
 
-- 让 AI agent 写代码的同时保证先写失败测试再实现
-- 要求每次提交都由另一个 AI 审查 diff 后才能进入
-- 对 agent 子进程做最小权限与敏感信息出站审计
+- 团队用 AI 代理写代码时强制 TDD 与跨 AI 审查流程
+- 阻止携带个人数据或硬编码令牌的提交进入仓库
+- 为无看板流程的项目引入任务卡片与 ADR 管理
+- CI 中以非交互模式运行带门禁的代理流水线
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L15: Your AI agent (Claude Code, Codex, Copilot, Antigravity, Cursor…) writes the code. **Karajan governs how it happens
 > L20: - **Deterministic first, then cross-AI review** — `kj review --staged` runs SonarQube on the changed files before a
+> L74: Requires git and at least one AI agent CLI — two enables cross-AI review; three enables arbitration. The npm route 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2bb70a44a448` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b1a71f9de8c8` · [字段定义](../../DATASET.md)*

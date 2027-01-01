@@ -2,9 +2,9 @@
 
 ⭐ 45 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/DhanushNehru/Ultimate-AI-Resources) · [官网](https://dhanushnehru.github.io/Ultimate-AI-Resources) · 个人维护
 
-**AI 学习与工具资源清单：课程、框架、数据集、工具分类收录**
+**AI 学习与工具资源清单：500+ 链接覆盖课程/框架/数据集**
 
-以清单形式收录 AI 领域资源：免费课程、书籍论文、深度学习/LLM/CV/音频/强化学习框架、MLOps 工具、数据集、AI 编码助手与内容工具、社区与会议，并附 30 分钟上手示例代码、30 天学习挑战、工具对比表（LLM 提供商、向量数据库）、学习路线图（从 Python 基础到 MLOps，约 10-15 个月）与提示词/成本/安全实践建议。面向从入门到进阶的 AI 学习者与开发者，作为资源索引使用。仓库本身不包含可运行的产品代码，收录条目以链接与简介为主。
+一份人工策展的 AI 资源聚合清单，按学习课程、书籍论文、框架库、MLOps、数据集、AI 工具应用、伦理治理、社区事件等类别组织链接；另含三份可运行的快速上手代码示例、30 天学习挑战、LLM 与向量数据库对比表、从零到就业的学习路线图及提示词与成本优化建议。面向希望系统学习 AI 或查找工具的学习者与开发者，本体不提供软件安装与运行方式。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 分类收录 500+ AI 资源链接：课程、论文、框架、数据集、工具、社区
-- 附 LangChain+OpenAI、Hugging Face、LlamaIndex 三个快速上手代码示例
-- 提供 LLM 提供商与向量数据库对比表
-- 零基础到 MLOps 的 5 级学习路线图与 30 天学习挑战
+- 500+ 分类整理的 AI 工具、框架、数据集与课程链接
+- 三个快速上手代码示例（LangChain 聊天、Hugging Face 图像分类、RAG）
+- LLM 提供商与向量数据库对比表
+- 分五级、约 10-15 个月的 AI 学习路线图
 
 ## 适用场景
 
-- 查找某一领域的课程、框架或数据集入门资源
-- 按路线图系统学习 AI 从基础到部署
-- 选型时参考 LLM 与向量数据库的对比表
+- 为零基础入门 AI 查找免费课程与学习路径
+- 选型时对比不同 LLM API 或向量数据库的特性
+- 查找视觉/NLP/音频领域的常用数据集链接
+- 按路线图规划从机器学习到 MLOps 的学习进度
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L3: A curated list of Artificial Intelligence Tools, Resources, References etc. for all of your needs
 > L5: > **The ultimate curated collection of AI tools, frameworks, datasets, papers, courses and communities** — everythin
+> L19: ## Contents
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `8df98d42885a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `81769132295f` · [字段定义](../../DATASET.md)*

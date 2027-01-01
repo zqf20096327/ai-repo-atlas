@@ -2,15 +2,15 @@
 
 ⭐ 45 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/elgorro/aiquila) · 个人维护
 
-**让 AI 助手安全读写自托管 Nextcloud 数据的 MCP 服务器与应用**
+**为自托管 Nextcloud 提供 MCP 接入与内置 AI 应用的工具**
 
-AIquila 由三个可独立使用的组件组成：MCP 服务器提供 402 个工具、覆盖 47 个类别，向任意 MCP 兼容客户端暴露 Nextcloud 的文件、日历、任务、联系人、Talk、Deck、Mail 等数据；原生 Nextcloud 应用在 Nextcloud UI 内提供聊天、文本摘要改写、可保存重复运行的 Coworkers 任务以及项目级会话范围控制；另附单命令 Hetzner 云部署工具（含 Traefik、CrowdSec、TLS）。服务器本身不带模型，由管理员选择允许的 AI 提供商并可按用户/组限制。
+AIquila 由三个可独立使用的组件组成：一个暴露 402 个工具、覆盖 47 类 Nextcloud 功能（文件、日历、任务、联系人、Talk、Deck、Mail 等）的 MCP 服务器；一个嵌入 Nextcloud UI 的原生应用，提供文档对话、文本改写、Coworkers 可复用 AI 任务与项目范围会话；以及一条命令在 Hetzner Cloud 部署完整服务器（含 Traefik、CrowdSec、TLS）的工具。数据留在用户自己的服务器上，管理员可按用户/组限制可用模型提供方。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ AIquila 由三个可独立使用的组件组成：MCP 服务器提供 402 个工
 
 ## 能力要点
 
-- MCP 服务器提供 402 个工具、47 个类别，覆盖 Nextcloud 文件/日历/任务/联系人/Talk/Deck/Mail
-- 原生 Nextcloud 应用内聊天、Coworkers 重复 AI 任务与项目范围会话
-- 支持托管 API 与本地模型（Ollama/LM Studio/llama.cpp）多种提供商
-- aiquila-hetzner 单命令部署生产环境（Traefik/CrowdSec/TLS/监控）
+- MCP 服务器提供 402 个工具、47 个类别，覆盖 Nextcloud 文件/日历/任务/邮件等
+- 原生 Nextcloud 应用支持聊天、Coworkers 与按 Project 限定可见文件夹
+- 支持多家 AI 提供方，管理员可按用户或组限制
+- aiquila-hetzner 单命令部署，含 Traefik、CrowdSec 与 TLS
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端直接读写我的 Nextcloud 文件、日历和任务
-- 在 Nextcloud 界面里对文档提问、摘要和改写文本
-- 用自有硬件上的本地模型处理 Nextcloud 数据，数据不出服务器
-- 在 Hetzner 云上一键部署带反向代理和防护的完整服务
+- 让 AI 助手直接读写自托管 Nextcloud 中的文件、任务与日历
+- 在 Nextcloud UI 内对文档进行对话与摘要改写
+- 在 Hetzner Cloud 一键部署私有 AI 服务器
+- 通过本地运行时让数据完全不离开自有基础设施
 
 ## 场景标签
 
-`AI 助手` `文档问答` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L10: AIquila brings AI to your self-hosted Nextcloud. Instead of keeping your files, notes, tasks and recipes locked ins
 > L16: **MCP Server** — A Model Context Protocol server that gives any MCP-compatible AI assistant secure access to your N
-> L24: The Nextcloud app supports these providers for chat. Each user can pick a provider and model per conversation, with
+> L18: **Nextcloud App** — A native Nextcloud application that brings AI directly into the Nextcloud UI. Chat about your d
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b941ef7bf5ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5e54a7e2895f` · [字段定义](../../DATASET.md)*

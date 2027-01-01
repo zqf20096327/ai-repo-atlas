@@ -2,9 +2,9 @@
 
 ⭐ 45 · TeX · MIT · 推送 2026-12-28 · [GitHub](https://github.com/yogeshhk/MidcurveNN) · 个人维护
 
-**研究者项目：用神经网络求 2D 闭合多边形的中线**
+**面向研究者：用神经网络计算 2D 闭合多边形中曲线**
 
-研究型仓库，探索用神经网络计算二维闭合多边形 midcurve 的问题，含三条独立并行路线：几何方法（Set Transformer、EquiCollapse）、图像编码-解码方法（UNet、pix2pix 等）、文本/LLM 方法。以 Claude Code 作为共同研究者的工作方式记录了思路提议与评估流程。README 明确列出各路线的局限（仅少量测试形状、单种子、历史数据存在 train/test 泄漏），并勘误了已发表论文中的损失表数值。运行需 conda 环境与 Python 3.10，MIT 许可，目前处于搁置状态。
+研究型项目，探索用三类方法（图像编码-解码、几何深度学习、文本/LLM）从 2D 闭合多边形计算其 midcurve（中曲线），输入为点集或连线集，输出可为开放或带分支的折线。仓库按 track 组织，每条 track 有独立 run.py，方法目录含 encoder-decoder、set transformer、QLoRA 微调等实现。作者以 Claude Code 协助推进研究，并诚实记录 legacy 数值存在 train/test 泄漏、已发布损失表无效等修正。项目自 2026 年 12 月起暂停，等待学生接手；环境依赖 conda（genai 环境）与 PyTorch。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三条并行方法路线：图像/GAN、图网络、文本/LLM
-- 几何深度学习模型 EquiCollapse 从轮廓图预测中线图
-- 公开勘误：历史精度数据存在 train/test 泄漏，损失表数值无效
-- 提供 viXra、CAD 会议/期刊、IEEE Xplore 等论文与报告链接
+- 三条独立研究路线：image_based、geometry_based、text_based（LLM）
+- 各方法目录含 run.py 与 metrics.json 等结果产物，每 track 有 analysis_report.md 记录已知问题
+- 公开论文与会议报告清单（viXra、CAD 会议/期刊、IEEE Xplore 等），并附对已发表数值的更正声明
+- 提供 conda 环境配方 environment_genai.yml，已在 Windows 验证
 
 ## 适用场景
 
-- 研究 2D 多边形中线/中轴的神经计算方法
-- 查找编码-解码与图网络在几何问题上实验失败的记录
-- 作为 MS/PhD 研究选题的起点材料
+- 作为 MS/PhD 研究课题接手或扩展 midcurve 计算方法
+- 对比图像、图几何与 LLM 三类表征在几何降维问题上的表现
+- 复现或检验已有 midcurve 数据集与基准
 
 ## 场景标签
 
- · 领域:计算几何/科研
+ · 领域:科研/计算几何与深度学习
 
 ## 证据(README 行号)
 
 > L14: MidcurveNN is a project aimed at solving the challenging problem of finding the midcurve of a 2D closed shape using
-> L28: > **Status (December 2026): three independent tracks, each with its own `run.py`; geometry comes first.**
-> L42: > **EquiCollapse** (`src/geometry_based/methods/equi_collapse/`) is a geometric deep learning model that predicts t
+> L22: - *Goal*: Given a 2D closed shape (closed polygon), find its midcurve (polyline, closed or open).
+> L103: |`image_based`|simple_encoder_decoder, dense_encoder_decoder, cnn_encoder_decoder, denoiser_encoder_decoder, unet,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1d0d7bfab189` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `160ebeef27cd` · [字段定义](../../DATASET.md)*

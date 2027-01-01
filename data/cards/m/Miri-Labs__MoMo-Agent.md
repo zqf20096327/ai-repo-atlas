@@ -2,9 +2,9 @@
 
 ⭐ 66 · Swift · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · [官网](https://momoagent.im) · 组织维护 · 中文 README
 
-**运行在 Mac 上的个人 Agent，从手表录音生成跟进邮件与任务**
+**自托管的个人 Agent：录对话、记决策、代跟进**
 
-开源个人 Agent，主体运行在 Mac 上：用 Apple Watch 或蓝牙耳机录对话，Mac 端用 Core ML 本地转写并区分说话人，将决定与承诺整理为 Markdown 记忆笔记，并主动弹出跟进邮件、日历邀请或 GitHub 草稿 PR 卡片，发送前需用户明确批准。iPhone 提供配对与查看界面。云端模型接入 Codex、Claude 或兼容 API，费用由服务商决定。限制：需 Apple silicon Mac（macOS 15+）、iOS 18+，初始语音模型下载约 1.41 GB，语音匹配可能出错需对照音频核对。
+运行于 Mac 的开源个人 Agent：通过 Apple Watch 或蓝牙耳机录下对话，Core ML 在本地完成转录与说话人区分（无按分钟费用），自动生成项目/人物的 Markdown 笔记，并在 Mac 端主动弹出跟进卡片（如待发送邮件、日历邀请、GitHub 草稿 PR），发送前需用户显式批准。数据经本地网络、Tailscale 或加密中继同步。需要 Apple silicon Mac（macOS 15+）、iOS 18+ iPhone，语音模型初始下载约 1.41 GB；云端模型接入按供应商计费。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- Core ML 本地转写与说话人区分，无按分钟计费
-- Apple Watch/蓝牙耳机录音，iPhone 本地网络/Tailscale 同步到 Mac
-- 主动弹出跟进卡片：邮件、日历邀请、草稿 PR，发送前需批准
-- Memories 中按项目/人浏览 Markdown 笔记，引用可回放原始音频
+- Core ML 本地转录与说话人区分，无按分钟费用
+- Apple Watch/蓝牙耳机录音，iPhone 经 Tailscale 或本地网络同步到 Mac
+- 主动弹出跟进卡片：邮件、日历邀请、GitHub 草稿 PR，发送前需批准
+- Obsidian 风格 Markdown 记忆库，附引用可回放原始音频
 
 ## 适用场景
 
-- 会后自动生成承诺事项的跟进邮件与日历邀请
-- 把与同事的 lunch chat 决定整理成草稿 PR
-- 按项目或人物回查过往对话与决定
-- 每日简报查看欠团队的待办事项并写入 Apple Reminders
+- 喝咖啡聊完天后自动准备好承诺过的邮件和日历邀请
+- 回顾我欠团队什么任务、为什么改期
+- 开发者在午餐聊天后自动获得待审的草稿 PR
 
 ## 场景标签
 
-`语音识别` `知识库管理` `AI 助手` · 领域:对话与助手
+`AI 助手` `知识库管理` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6c0966a06329` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `49bf89b6fc96` · [字段定义](../../DATASET.md)*

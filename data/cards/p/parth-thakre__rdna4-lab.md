@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/parth-thakre/rdna4-lab) · 个人维护
 
-**在 AMD RX 9070/9070 XT 上本地运行 LLM 的实验配置与基准集**
+**在 AMD RX 9070 XT 上本地运行 LLM 的容器化环境**
 
-面向 16 GB AMD Radeon RX 9070 XT 的本地 LLM 运行项目：以 ExLlamaV3 与 Radiance（含 Wave 3）为推理后端，给出 Muse-Glimmer 1.5、Qwen3.8/4、Inkling 2 Mini、NemoChonk Nano 等模型的量化位宽、KLD、生成/预填充速度、系统内存与显存占用（上下文/槽位）对照表，支持 Desktop 与 Full GPU 两种显存分配模式，大模型可 CPU offload。提供 Linux 下载包、容器与源码运行方式，并附编码代理接入与 Open WebUI 文档。
+面向持有 AMD Radeon RX 9070/9070 XT（16 GB 显存）的 Linux 用户，提供用 ExLlamaV3 或 Radiance 运行本地语言模型的预构建容器镜像与安装指引。支持 x86-64 Linux 的 Docker/Podman 与 Windows 11 WSL2，提供 Desktop（预留 2 GiB 显存）与 Full GPU 两种显存分配模式，附模型性能表（KLD、tokens/s、上下文与槽位）、CPU offload 调优、基准测试工具、OpenCode 实测评估及编码 Agent（Codex/Claude Code）接入文档。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按模型/位宽列出 KLD、tokens/s、Prefill 与内存占用对照表
-- Desktop 与 Full GPU 两种 16 GB 显存分配模式（上下文/槽位）
-- 支持 ExLlamaV3 与 Radiance/Wave 3 推理后端，CPU offload 面向 Intel/AMD 处理器调优
-- 提供容器、源码、Host build 多种运行方式及编码代理设置文档
+- 预构建容器镜像，支持 Docker 与 Podman
+- Desktop 模式为其他应用保留 2 GiB 显存，Full GPU 模式独占
+- 包含模型性能基准表与 250k prefill 测试工具
+- 提供 OpenCode 真实任务评估与编码 Agent 配置文档
 
 ## 适用场景
 
-- 在 RX 9070 XT 上按显存预算选择模型与量化配置
-- 对比不同推理后端在本机硬件上的速度与精度损失
-- 为本地模型接入编码代理与 Open WebUI
+- 在 RX 9070 XT 上本地推理大模型
+- 对比不同量化配置在 RDNA4 上的生成速度与质量
+- 为本地模型配置编码 Agent 工作流
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: **Run language models locally with ExLlamaV3 or Radiance on a 16 GB AMD Radeon RX 9070 XT.**
 > L8: x86-64 Linux with Docker or Podman · Windows 11 with WSL2
-> L18: ## Models
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fd8b4bd9f5c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `976732830a71` · [字段定义](../../DATASET.md)*

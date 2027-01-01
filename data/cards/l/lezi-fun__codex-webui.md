@@ -1,10 +1,10 @@
 # lezi-fun/codex-webui
 
-⭐ 68 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lezi-fun/codex-webui) · 个人维护 · 中文 README
+⭐ 68 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lezi-fun/codex-webui) · 组织维护 · 中文 README
 
-**给 Codex CLI 用户的本地/局域网浏览器界面**
+**连接 Codex app-server 的本地/局域网 WebUI 客户端**
 
-非官方社区项目，通过 stdio JSON-RPC 连接 OpenAI Codex app-server，将本地 Codex 体验暴露为响应式浏览器界面：保留真实线程、模型目录、流式输出、工具活动、审批请求（Allow once/Allow similar/session 级）、diff 审查（Git Undo/Reapply）与 token 用量。默认仅监听 localhost，局域网访问需首次运行密码设置（scrypt 存储）或环境变量注入。依赖 Bun 1.3+、Node.js 20、已认证的 Codex CLI；macOS/Linux 推荐运行，Windows 未完整测试。
+非官方的浏览器界面，通过 WebSocket 桥接 `codex app-server --stdio`，在浏览器中使用 Codex 的真实线程、模型目录、流式响应、工具活动、审批请求、diff 与 token 用量。支持命令/文件变更/网络/权限的分级审批、Review 面板的 Unified/Split diff 与 Git Undo/Reapply、内置 PTY 终端、移动端布局与局域网密码登录。需 Bun 1.3+、Node.js 20+、已认证的 OpenAI Codex CLI，默认仅监听 localhost，Windows 未充分测试。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- WebSocket 桥接真实 codex app-server，含审批、流式工具与 diff 审查
-- 局域网密码登录（scrypt 凭据存储）与访问令牌兼容 Basic/Bearer 客户端
-- xterm.js 驱动的真实 PTY 终端，支持 256 色 ANSI 与交互式 Vim
-- 提供 Docker Compose 本地容器部署方式
+- 桥接真实 codex app-server，展示真实线程/模型/流式响应/审批
+- 命令、文件变更、网络与权限的审批面板及分级授权（Allow once/Allow similar/session）
+- Review diff 面板支持 Git Undo/Reapply，限制在配置的仓库根目录
+- 内置 xterm.js PTY 终端与移动端响应式布局，局域网访问需密码认证
 
 ## 适用场景
 
-- 在浏览器中操作 Codex 并逐条审批命令与文件修改
-- 手机或平板上通过局域网访问本地编码会话
-- 用 Git Undo/Reapply 审查并回滚 Codex 的代码改动
+- 在浏览器或手机上访问本机 Codex 会话
+- 远程审批 Codex 执行的命令和文件修改并回看 diff
+- 局域网多设备访问需密码保护的 Codex 界面
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L3:  A local, LAN-accessible WebUI for the real Codex app-server.
 > L17: Codex WebUI connects directly to `codex app-server --stdio` and exposes the local Codex experience through a respon
-> L15: > This is an **unofficial community project**. It is not affiliated with, endorsed by, or maintained by OpenAI. Ope
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `06faf06f8e24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `4767e2a35577` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 128 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Weaxs/stock-analysis-plugin) · [官网](https://www.npmjs.com/package/stock-analysis-plugin) · 个人维护 · 中文 README
 
-**给 AI Agent 用的股票分析插件与 MCP Server，覆盖六个股票市场**
+**给 AI 助手提供股票分析工具的 MCP 插件，覆盖六个市场**
 
-为 Pi Agent、Hermes Agent、OpenClaw、DeepSeek Harness 等 Agent 宿主以及 Claude Desktop、Cursor、WorkBuddy（经 MCP）提供股票数据与分析工具：跟踪自选股、读取财报、按市值/PE/营收增速等条件筛选股票、用 YAML 定义策略回测，另含反向 DCF、持仓穿透、组合风险等 27 个 Skills 和 83 个工具。支持 A 股、港股、美股、日股、韩股、台股，各市场数据覆盖不同且行情可能延迟；查基础行情无需 API Key，需 Python 3.10+。
+为 AI 助手宿主提供股票数据与分析能力的插件和 MCP Server，覆盖 A 股、港股、美股、日股、韩股和台股，基础行情无需 API Key。内置 83 个分析工具与 27 个 Skills，功能包括自选股跟踪、财报读取（含反向 DCF）、股票筛选和策略回测（含滑点、佣金、印花税模拟）。提供多种宿主的插件安装方式、独立 CLI，以及 dsh/Pi Roam 的股票仪表盘。README 附实际分析示例并注明历史数据可能修订。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 支持 A 股、港股、美股、日股、韩股、台股六个市场
-- 27 个 Skills 与 83 个工具，含财报排雷、反向 DCF、持仓穿透
-- 策略回测支持从完整 YAML 示例开始，输出交易次数、最大回撤与扣费收益
-- dsh/Pi Roam 提供股票仪表盘，支持对比、估值分位与财报日历
+- 内置 83 个分析工具和 27 个 Skills，基础行情无需 API Key
+- 覆盖 A 股、港股、美股、日股、韩股、台股六个市场
+- 策略回测计入双边滑点、佣金和印花税
+- dsh/Pi Roam 提供自选股仪表盘与基本面对比
 
 ## 适用场景
 
-- 让 AI 助手每日复核自选股中最值得关注的变化
-- 核对财报数据并拆分事实与推断，跟踪投资逻辑是否仍成立
-- 按市值、PE、营收增速等条件筛选股票并回测策略
+- 让 AI 助手读取财报并复核此前关注一家公司的理由
+- 按 PE、市值、营收增速等条件筛选股票
+- 回测 RSI 等策略并与买入持有比较
+- 在仪表盘跟踪自选股涨跌和财报日历
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: 找出自选股里值得关注的变化，核对证据，复查当初关注一家公司的理由。支持 Pi、Hermes、OpenClaw 和 DeepSeek Harness。Claude Desktop、Cursor 和 WorkBuddy 可以通过 MCP
-> L15: 准备好 **Python 3.10 或更高版本**，然后选你正在用的客户端。查基础行情无需申请 API Key。
-> L24: |Claude Desktop / Cursor / WorkBuddy（MCP）|`python -m pip install stock-analysis-plugin`，运行 `stock-analysis-mcp`|MCP
+> L11: 让 AI 助手查行情、读财报、筛选股票、回测策略，再用新数据复查你当初关注一家公司的理由。
+> L13: 支持 A 股、港股、美股、日股、韩股和台股。基础行情无需 API Key。内置 83 个分析工具和 27 个 Skills。
+> L92: - 用 Claude Desktop、Cursor 或 WorkBuddy？直接看 MCP 配置。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `ee50a6e3834a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fd496d2544ec` · [字段定义](../../DATASET.md)*

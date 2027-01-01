@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/wandercom/kindex) · [官网](https://wandercom.github.io/kindex/) · 组织维护
 
-**为 MCP 编码 agent 提供跨工具共享的本地知识图谱记忆索引**
+**供多个编码 agent 共享读写的本地知识图谱**
 
-Kindex 以本地 SQLite 知识图谱存储用户与代码库知识，供 Claude Code、Codex、Gemini CLI、Cursor 等 MCP agent 共同读写，实现跨会话/跨厂商的连续性、交接与多 agent 并行协调。图结构为带类型节点、来源标注与衰减的加权图，并按 token 预算控制注入上下文；提供 87 个 MCP 工具与 kin CLI，Dream 后台任务合并重复节点并做 schema 迁移（v12，含快照回滚流程）。Anthropic 抽取与向量检索为可选 extras，数据默认留在本机。BSL 1.1 许可，v0.55.0 为开发预览。
+以本地 SQLite 知识图谱为核心的 CLI 与 MCP 服务器，供 Claude Code、Codex、Gemini CLI、Cursor 等 MCP agent 共同读写：跨会话与重启的记忆连续性、跨厂商交接、多 agent 并行时的协调。机制上采用带类型节点、来源与衰减的加权知识图谱，按 token 预算注入上下文，含后台 Dream 去重合并与 v11→v12 schema 迁移回滚流程。图数据存于 ~/.kindex/ 与仓库 .kin/，默认不上传数据；公司级 Kinbase 产品另在开发中。要求 Python 3.10+，以 BSL 1.1 许可发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kindex 以本地 SQLite 知识图谱存储用户与代码库知识，供 Claude 
 
 ## 能力要点
 
-- 跨 agent 共享的本地知识图谱（~/.kindex/ 与每仓库 .kin/，SQLite 存储）
-- 完整 MCP server 暴露 87 个工具（search/learn/context/graph_merge/coord 等）
-- 按可用 token 预算管理上下文注入；带 provenance 与 decay 的加权图
-- Claude Code 插件一键安装，Codex/Gemini/Antigravity/Muse 提供 setup 命令
+- MCP 服务器暴露 88 个工具（search/context/learn/graph_merge/dream 等）
+- 为 Claude Code/Codex/Gemini CLI/Antigravity/Muse 提供 setup 命令写入各自配置
+- 图数据全本地 SQLite（~/.kindex/ 与 .kin/），默认不外发
+- Dream 后台合并与事务安全的 schema 迁移快照回滚
 
 ## 适用场景
 
-- 多个 AI 编码 agent 之间共享决策与约束，跨会话保持上下文
-- 跨厂商交接：新会话自动读取此前沉淀的工程决策
-- 在 token 预算内精确控制注入给 agent 的知识量
+- 在 Claude Code 与 Codex 之间交接上下文与已定决策
+- 多个 agent 并行开发时共享约束与协调状态
+- 为个人与代码库维护带来源的长期知识图谱
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Kindex 以本地 SQLite 知识图谱存储用户与代码库知识，供 Claude 
 
 ## 证据(README 行号)
 
-> L15: Claude Code, Codex, Gemini CLI, Google Antigravity, OpenCode, Cursor, and other MCP-capable agents each remember fo
-> L159: The full MCP server exposes 87 tools, including `search`, `add`, `context`, `show`, `ask`, `learn`, `link`, `edit`
+> L15: Claude Code, Codex, Gemini CLI, Google Antigravity, OpenCode, Cursor, Grok Build, and other MCP-capable agents each
+> L17: > **Memory plugins capture what happened. Kindex captures what it means and how it connects.** Most memory tools ar
+> L159: The full MCP server exposes 88 tools, including `search`, `add`, `context`, `show`, `ask`, `learn`, `link`, `edit`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d5b11538a679` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9d5c9afbc220` · [字段定义](../../DATASET.md)*

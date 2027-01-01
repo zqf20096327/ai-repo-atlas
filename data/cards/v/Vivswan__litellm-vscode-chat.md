@@ -2,9 +2,9 @@
 
 ⭐ 77 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Vivswan/litellm-vscode-chat) · [官网](https://marketplace.visualstudio.com/items?itemName=vivswan.litellm-vscode-chat) · 个人维护 · 中文 README
 
-**VS Code 扩展：让 Copilot Chat 接入 LiteLLM 代理的 100+ 模型**
+**让 VS Code Copilot Chat 通过 LiteLLM 使用 100+ 模型的扩展**
 
-一个 VS Code 扩展，作为 GitHub Copilot Chat 的模型提供者，将 LiteLLM 代理接入 VS Code 聊天界面：支持聚合多个 LiteLLM 服务器、多模态输入与图像/音频输出、流式与函数调用、模型能力覆盖与手动登记、按语言范围的可选 FIM 行内补全、提交信息生成、以及通过 /litellm 命令修改扩展设置的 agent 工具。要求 VS Code 1.146+、已登录的 Copilot Chat 扩展和运行中的 LiteLLM 代理；从 Marketplace 安装，开发需 bun 编译。
+一个 VS Code 扩展，将 GitHub Copilot Chat 的模型选择接入 LiteLLM 代理：通过统一 API 使用 100+ 提供商的模型，支持多服务器聚合、多模态输入输出、流式与函数调用、能力覆盖与声明式模型注册，附带仪表盘面板、设置导入导出与隐私说明。要求 VS Code 1.150+ 并安装登录 Copilot Chat，且运行 LiteLLM proxy；可从 Marketplace 安装或从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一接入 OpenAI、Anthropic、Google、AWS、Azure 等 100+ LLM
-- 多服务器聚合与 cheapest/fastest 自动供应商选择
-- 多模态输入（视觉、PDF、文本/JSON）与图像/音频输出
-- 含服务器/模型/设置仪表盘与设置导入导出
+- 通过 LiteLLM 统一 API 接入 OpenAI/Anthropic/Google/AWS/Azure 等 100+ 模型
+- 多服务器同时连接与模型聚合，支持 cheapest/fastest 自动选路
+- 多模态输入（视觉/PDF/文本）与图像、音频输出，流式与 thinking tokens
+- 仪表盘面板管理服务器、模型与设置，支持设置导入导出
 
 ## 适用场景
 
-- 让 VS Code 的 Copilot Chat 使用我自己部署的 LiteLLM 代理上的模型
-- 同时在多个 LiteLLM 服务器间切换和聚合模型
-- 用自有代理跑行内补全和提交信息生成
+- 在 Copilot Chat 中使用自建 LiteLLM 代理背后的自有模型
+- 同时连接多个 LiteLLM 服务器并聚合其模型列表
+- 为团队配置统一网关并追踪用量与预算告警
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L11: Use 100+ LLMs in VS Code with GitHub Copilot Chat powered by LiteLLM.
+> L15: - Access 100+ LLMs (OpenAI, Anthropic, Google, AWS, Azure, and more) through a unified API
 > L31: - LiteLLM proxy running (self-hosted or cloud)
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8337dff7e69d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d101074f4603` · [字段定义](../../DATASET.md)*

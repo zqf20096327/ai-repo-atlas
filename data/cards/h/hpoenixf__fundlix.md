@@ -2,9 +2,9 @@
 
 ⭐ 60 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hpoenixf/fundlix) · [官网](https://hpoenixf.com/fundlix/) · 个人维护 · 中文 README
 
-**自托管个人理财研究工作台：报告结论可回查原始证据**
+**自托管个人财务研究工作台，报告结论可回查证据**
 
-面向个人与家庭财富管理场景的自托管研究工作台，核心是让投资研究报告中的结论可回溯到原始证据（如 PDF 页面）。由 CLI、数据读取、评测、DevOps 等模块组成；Agent 执行路径覆盖请求→上下文→执行→原始证据→保存→重开。离线 CLI 需 Node.js 22/24/26 特定版本，自托管需 Node 26 或 Docker（Engine 28+）与 PostgreSQL。不执行交易，可信插件本地 JavaScript 无沙箱。前身为 Open ETF Agent，作者自述有 10 年软件开发经验。
+自托管的财富管理与投资研究工作台，核心是让 agent 产出的研究报告链接回原始证据（PDF 页码、数据来源），支持家庭现金流、基金配置对比与定时研究任务。由 CLI、Data、Eval、Suite、DevOps 等模块组成生态：CLI 可离线生成合成示例报告，Data 读取带日期与来源的财务数据，Eval 对已存答案做模型或人工复评。无交易执行功能；可信插件在本地无沙箱运行 JavaScript，PDF 读取器非 OCR。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 报告结论可回查原始 PDF 页面证据，结果可重开复现
-- 提供离线合成示例，无需 API key、账户或数据库
-- 生态含 CLI/Data/Eval/Suite/DevOps 五类工具
-- 支持 docker compose 自托管与从源码构建运行
+- 研究报告回链原始证据，可重开同一条 Run 记录
+- 离线合成示例无需 API key、账号或数据库
+- npx 分发的 CLI 与 Docker Compose 自托管工作区两条使用路径
+- 模块化生态：Agent/CLI、Data、Eval、Suite、DevOps
 
 ## 适用场景
 
-- 对基金/ETF 做研究并核验报告引用的原始来源
-- 自托管一个个人财务与投资研究工作台
-- 评估已保存的研究回答而无需重复提问
-- 跟踪家庭现金流与储蓄缓冲测算
+- 对比基金或家庭财务决策并核查报告引用的原始出处
+- 让定时研究任务产出的报告不丢失、可回放
+- 对已保存的研究答案用模型或人工评审打分
 
 ## 场景标签
 
-`金融量化` `模型评测` · 领域:评测与运维
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: **A self-hosted personal finance workspace for comparing household decisions and tracing investment research back to
-> L62: |**Fundlix Agent / CLI**|Ask a research question, check the cited sources, and reopen the same report.|CLI guide|
-> L104: Request → authority and context → execution → original evidence → save → reopen or deliver. Execution path and exe
+> L64: |**Fundlix Eval**|Grade saved answers without asking the same question again. Use model or human review when a rule
+> L112: Choose the offline demo or real Research CLI. Real questions use your authorized provider and never fall back to a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `55a5de39ef83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a39522edf1ab` · [字段定义](../../DATASET.md)*

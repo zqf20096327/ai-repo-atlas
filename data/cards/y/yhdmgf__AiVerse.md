@@ -2,9 +2,9 @@
 
 ⭐ 58 · Kotlin · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/yhdmgf/AiVerse) · [官网](https://aivapp.cn) · 个人维护 · 中文 README
 
-**Android 手机上的 AI Coding Agent，内置 Linux 开发环境**
+**Android 上的通用 AI Coding Agent，内置 Linux 开发环境**
 
-面向 Android 设备的 AI 编程代理应用：通过 Termux+PRoot 运行 Alpine Linux 容器作为本地执行后端，也可切换远程 SSH 后端操作远端项目。Agent 具备文件读写、Shell 执行、代码与网页搜索、图片识别、子代理并行、检查点回滚、MCP 工具扩展等能力，并内置浏览器、Git 可视化、SFTP 同步与 Token 用量统计。不内置模型、不绑定供应商，需用户自行配置 OpenAI/Anthropic/Gemini 协议的模型、密钥与端点。提供 APK 安装包，支持插件系统扩展工具、技能与供应商。
+运行在 Android 的 AI Coding Agent：内置基于 Termux 与 PRoot 的 Alpine Linux 容器与终端，AI Agent 可读写文件、执行 Shell 命令、运行构建工具，在手机本地完成编码到构建；也可改用远程 SSH 服务器作为执行后端。不内置模型、不绑定供应商，用户自行配置 OpenAI/Anthropic/Gemini 协议的模型、密钥与端点。提供子代理并行、四种运行模式、检查点回滚、MCP 工具扩展、Git 可视化集成与插件系统。系统要求 Android 8.0+（API 26），通过官网或 GitHub Releases 下载 APK 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地 Alpine Linux 容器（Termux+PRoot）与远程 SSH 双执行后端
-- Agent 工具集：文件读写、Shell 执行、子代理并行、检查点回滚、MCP 扩展
-- 模型无关：兼容 OpenAI/Anthropic/Gemini 三类协议，多 Key 轮换
-- 插件系统支持第三方注册工具、技能、供应商与 MCP 服务器
+- 内置 Termux+PRoot 的 Alpine Linux 容器，本地完成编码到构建；支持远程 SSH 执行后端
+- 模型无关：兼容 OpenAI/Anthropic/Gemini 三类协议，支持多 Key 轮换与自定义供应商
+- 子代理并行、四种运行模式（BUILD/PLAN/AUTO/EXPERT）、检查点回滚与跨会话记忆
+- 插件系统：zip 安装或插件商店，可为 AI 扩展工具、技能、供应商与 MCP 服务器
 
 ## 适用场景
 
-- 在手机上完成写代码、调试到构建的完整开发流程
-- 把远程服务器项目当作移动工作站的执行后端
-- 按项目配置不同模型供应商并统计 Token 用量
-- 通过插件扩展 AI 工具与界面入口
+- 没有电脑时在手机上完成代码编写、调试与构建
+- 把远程服务器上的项目作为移动工作站在手机上操作
+- 通过插件和 MCP 为 AI 扩展自定义工具与流程
+- 在平板上并排查看对话与代码/终端进行开发
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L30: AiVerse 是运行在 Android 上的通用 AI Coding Agent，把一套完整的 Linux 开发环境装进手机：内置 Alpine Linux 容器与终端，AI Agent 能读写文件、执行 Shell 命令、运行
 > L32: 上手无需任何准备：装上 App、在「AI 供应商」配好模型即可直接开发，不用电脑，也不用自己搭建环境。AiVerse 不内置模型、不绑定供应商，支持 OpenAI / Anthropic / Gemini 三类协议与自定义供应商，
+> L38: - **AI Agent** — 内置文件读写与编辑、Shell 执行、后台终端、代码与网页搜索、图片识别、待办清单等工具；流式输出并实时渲染 Markdown，长对话自动压缩上下文
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2f72a358e6ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9cbc8f1f3ce1` · [字段定义](../../DATASET.md)*

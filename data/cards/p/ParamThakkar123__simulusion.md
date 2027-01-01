@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ParamThakkar123/simulusion) · [官网](https://www.simulusion.co/docs) · 个人维护
 
-**模块化 PyTorch 世界模型库：统一 API 训练与部署多种世界模型**
+**统一 API 训练多种世界模型的 PyTorch 研究库**
 
-将 Dreamer、PlaNet、JEPA、IRIS、DIAMOND、DiT、Genie 等世界模型算法族整合在同一 PyTorch 接口下，通过 create_config/create_model 工厂调用，也可拆用编码器、解码器与潜在动力学组件自行组合。内置 Gym/Gymnasium、DeepMind Control、MuJoCo、Brax、Atari、Unity ML-Agents 环境适配器与 ONNX/TorchScript/TensorRT 导出；支持 YAML 运行配置、从录制数据（含 LeRobot 机器人数据）离线训练世界模型，以及自托管的训练看板。模型可在笔记本 GPU 上从头训练演示。
+以单一 PyTorch API 收录多类世界模型算法（Dreamer 系列、PlaNet、IRIS、JEPA、DIAMOND、DiT、Genie 等），通过统一工厂函数创建模型，并提供可组合的编码器、解码器与 latent-dynamics 骨干。内置 Gym/Gymnasium、DeepMind Control、MuJoCo、Brax、Atari、Unity ML-Agents 环境适配器，支持 ONNX/TorchScript/TensorRT 导出、YAML 训练配置、LeRobot 数据读取与 checkpoint 复现记录。发布于 PyPI，每个算法附带 Colab 训练笔记本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一 WorldModel 协议与 Trainer，一套 YAML 配置覆盖各算法族
-- 支持从录制片段与 LeRobot 转换的机器人数据离线训练世界模型
-- 内置环境适配器与 ONNX/TorchScript/TensorRT 导出
-- 训练看板记录想象回放与真实片段的 PSNR 对比
+- 统一 WorldModel 协议与 Trainer，一个 YAML 配置管理所有算法的训练
+- 内置多环境适配器（Gym/Gymnasium、DMC、MuJoCo、Brax、Atari、Unity ML-Agents）
+- 支持 ONNX/TorchScript/TensorRT 导出
+- 可从 LeRobot 格式机器人数据训练无 agent 的世界模型
 
 ## 适用场景
 
-- 在同一套代码下切换与对比不同世界模型算法
-- 在 Atari、DMC、MuJoCo 等环境中训练 model-based RL 智能体
-- 用机器人录制数据离线训练世界模型后做目标图像规划
+- 在同一代码框架下对比多种 model-based RL 算法
+- 在自己的环境录制数据上训练世界模型
+- 在免费 Colab GPU 上复现各算法演示
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L9:  Modular PyTorch library for world models — many algorithms, one consistent API.
 > L14: **Simulusion brings the major world-model families together under a single PyTorch API.** Train Dreamer, PlaNet, JE
-> L168: |`dreamer`|**Dreamer**|Model-based RL with latent dynamics (alias for `dreamer-v1`)|Imagination, actor-critic|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4acb613f77dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `485f40f2c046` · [字段定义](../../DATASET.md)*

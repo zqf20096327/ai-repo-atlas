@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://metiu.xyz/projects/vedit/) · 个人维护
 
-**让 AI 按指令操作时间线的本地非线性视频编辑器**
+**让 AI agent 通过 MCP 操作的本地非线性视频编辑器**
 
-vedit 是一个本地运行的视频编辑器，具备时间线、轨道、剪切、变速、调色、转场等常规非线性编辑功能；其特点是鼠标可做的操作与 AI 可调用的操作是同一套接口（130 个 MCP 工具），agent 通过 preview_frame/preview_grid 查看真实渲染帧、按 music_beats 的 BPM 数据卡点剪切。项目文件为 JSON 文档，可脚本化生成与版本管理。渲染由确定性 ffmpeg 引擎完成，本地运行、无订阅与上传。通过 uv 安装 PyPI 包，可选接入 Claude Code/Cursor/Codex 作为操控 agent；语音转写、主体检测、HTML 片段等为可选 extras。
+vedit 是一个带时间线的非线性视频编辑器，安装后通过 uv 运行并在浏览器打开界面。核心机制是把 UI 按钮与 AI 可调用的操作统一为同一套 148 个 MCP 工具（剪辑、分割、变速、关键帧、转场、渲染），agent 可通过 preview_frame/preview_grid 看到真实渲染帧后自我检查，渲染结果确定性可复现，编辑由本地 ffmpeg 引擎执行。助手面板支持 Claude Code、Codex 等客户端接入，项目以 JSON 文档表示，可用 git 管理与脚本化。语音转写、目标检测、网页下载等能力为可选 extras。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ vedit 是一个本地运行的视频编辑器，具备时间线、轨道、剪�
 
 ## 能力要点
 
-- 130 个 MCP 工具与 UI 按钮调用相同操作，AI 编辑与手动编辑共享同一状态并可 Ctrl+Z 撤销
-- preview_frame/preview_grid 返回真实渲染帧，music_beats 提供 BPM 与节拍偏移用于卡点
-- 项目即 JSON 文档，支持脚本生成、diff 与版本控制
-- 本地确定性 ffmpeg 渲染，GPU（NVIDIA/Intel/AMD）可选自动启用
+- 148 个 MCP 工具与 UI 按钮调用相同操作，AI 与鼠标操作无隔离
+- preview_frame/preview_grid 返回真实渲染帧供 agent 自检
+- music_beats 返回 BPM 与节拍信息，支持按音乐节拍剪辑
+- 项目为 JSON 文档，可 diff、版本控制与脚本化
 
 ## 适用场景
 
-- 剪口播/教程/游戏视频时让 AI 完成去停顿、卡点、加字幕等重复操作
-- 已用 Claude Code/Cursor/Codex 的开发者一行配置接入视频编辑能力
-- 把视频项目作为 JSON 纳入脚本或流水线自动化处理
-- 本地离线剪辑，无需上传素材或订阅服务
+- 口播、教程、游戏视频的去静默与节拍剪辑
+- 把视频编辑接入脚本或 CI 流水线处理
+- 配合 Claude Code/Cursor/Codex 用对话驱动剪辑
 
 ## 场景标签
 
- · 领域:多媒体/视频工具
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L90: vedit is a video editor. The ordinary kind: a timeline, video and audio tracks, clips you
+> L5:  A normal video editor — timeline, clips, cuts, transitions — except an AI can use it for you.
 > L93: The difference is that **everything you can do with the mouse, an AI can also do on command** —
-> L134: |**An agent can actually edit**|130 MCP tools that are the *same* operations as the buttons: cut, split, speed, ke
+> L94: because the buttons and the AI call the exact same operations. Nothing is AI-only, nothing
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `35ac63b10321` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 low · 依据 README sha `c0dbcbabad26` · [字段定义](../../DATASET.md)*

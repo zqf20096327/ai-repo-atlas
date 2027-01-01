@@ -1,10 +1,10 @@
 # milvus-io/milvus-storage
 
-⭐ 58 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/milvus-io/milvus-storage) · 组织维护 · 中文 README
+⭐ 58 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/milvus-io/milvus-storage) · 组织维护
 
-**面向向量数据库的列式存储引擎，供开发者嵌入使用**
+**面向向量数据库的 Apache Arrow 列式存储引擎**
 
-基于 Apache Arrow 构建的列式存储引擎，面向向量数据库与分析型负载。核心机制包括按列组组织存储以优化 I/O 与压缩、基于 manifest 版本化的类 ACID 事务语义、多格式外部表读取（Parquet/Vortex 为主，只读支持 Lance/Iceberg/Paimon/Delta Lake）。提供 C++ 核心（CMake/Conan 从源码构建）及 Python FFI、Java JNI 绑定。内置 AWS S3、GCS、Azure、阿里云 OSS 等多家云存储支持，含静态密钥、IAM、跨账号访问与短时凭证代理等认证方式。
+以 C++ 为核心实现、通过 FFI/JNI 提供 Python、Java/Scala、Rust 绑定的列式存储引擎，基于 Apache Arrow 构建，面向向量数据库与分析型负载。提供列组存储、Parquet 与 Vortex 多格式、manifest 版本化的类 ACID 事务、静态加密与压缩，并可读写 Lance/Iceberg/Paimon/Delta Lake 外部表。支持 S3/GCS/Azure/OSS 等多云存储，含访问密钥、跨账号角色假定与短时凭证代理机制，以及 Talon 共享块缓存读路由。需从源码构建（CMake、C++20 编译器、Conan、Rust 工具链）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 Apache Arrow 的列组存储与类 ACID manifest 版本化事务
-- 多格式外部表只读支持：Lance、Iceberg、Paimon、Delta Lake
-- 支持 S3/GCS/Azure/OSS/COS/OBS/TOS 等云存储及 S3 兼容服务（MinIO、R2、RustFS）
-- C++ 核心 + Python/Java/Scala 绑定，静态密钥与 IAM 等多种云认证方式
+- 基于 Apache Arrow 的列组存储，支持 Parquet 与 Vortex 格式
+- 只读支持 Lance、Iceberg、Paimon、Delta Lake 外部表并可选快照
+- manifest 版本化提供类 ACID 事务与冲突解决
+- 多语言 SDK：Python FFI（PyArrow 集成）、Java/Scala JNI、Rust、C++
 
 ## 适用场景
 
-- 为向量数据库提供底层列式存储层
-- 在云对象存储上读写带事务语义的列式数据
-- 以外部表方式原位读取已有的 Parquet/Lance/Iceberg 等数据
+- 为向量数据库提供本地与云端对象存储的底层格式
+- 在多云对象存储上以统一属性配置读写数据
+- 以外部表方式就地读取已有的 Iceberg/Paimon/Delta Lake 数据
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `987f287b76cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `dd1b6083678c` · [字段定义](../../DATASET.md)*

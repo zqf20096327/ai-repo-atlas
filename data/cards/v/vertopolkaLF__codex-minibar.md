@@ -2,9 +2,9 @@
 
 ⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护
 
-**托盘工具：集中监控各家 AI 订阅额度与重置时间**
+**Windows/Linux 托盘工具：免登录监控 AI 订阅额度与重置时间**
 
-以 Rust 编写、GPUI 渲染的 Windows/Linux 通知区应用，从本地已登录的各家提供商会话中读取配额数据，将订阅上限与重置时间常驻托盘显示。支持 18 个提供商标签页独立启用、多账号管理、托盘图标与任务栏小组件定制、限额通知、本地使用成本图表与多语言界面。凭据经 DPAPI 加密或直接读取 CLI 本地会话，不复制到设置文件。要求本地已安装并登录对应提供商或提供 OpenRouter API key。
+用 Rust 编写的系统托盘应用，读取本地已认证的各家 AI 服务会话，把订阅额度、五小时/每周窗口、积分与重置倒计时集中显示在托盘弹窗与任务栏小组件中。支持每家服务独立启用、多账号添加、额度通知、用量与费用本地图表、10 种界面语言，以及输出 JSON/Waybar/Polybar 格式的状态命令。前提是本机已安装并登录对应服务的客户端/CLI 或持有 API key；数据保留在本地。声明为独立项目，与 OpenAI 无关联。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 聚合 18 个提供商的订阅额度、重置倒计时与用量节奏于托盘弹窗
-- 多账号管理，每账号独立刷新间隔与标签页
-- 本地用量扫描生成成本/Token 图表，数据不出本机
-- 10 种界面语言，含简繁中文自动跟随系统
+- 弹窗集中显示约 20 家服务的订阅额度、重置倒计时与用量节奏
+- 读取本地已认证会话或 API key，不复制凭据到普通设置文件
+- 本地用量历史扫描生成费用/令牌图表与按模型细分
+- 托盘图标与任务栏小组件可配置，支持多账号合并显示
 
 ## 适用场景
 
-- 在托盘一 glance 查看所有 AI 订阅的剩余额度和重置时间
-- 限额临近或重置时收到通知
-- 分析本地历史的使用成本与模型分布
+- 同时订阅多个 AI 编程服务时在一处查看各账户剩余额度
+- 额度临近用尽或重置时收到通知
+- 在状态栏/脚本中展示当前额度信息
 
 ## 场景标签
 
-`LLM 可观测性` `数据分析` · 领域:效率与自动化
+ · 领域:开发者工具/AI 用量监控
 
 ## 证据(README 行号)
 
 > L5:  Free, open-source Windows and Linux tray companion for AI subscription usage limits with configurable tray widgets,
 > L20: Codex Minibar reads quota data from locally authenticated provider sessions and keeps subscription limits and reset
-> L31: credits, reset countdowns and usage pace of every enabled provider: Codex, Claude, Cursor,
+> L22: > Codex Minibar is an independent project. It is not affiliated with, endorsed by, or sponsored by OpenAI.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `2faeacfdcb16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `be1572a18c6b` · [字段定义](../../DATASET.md)*

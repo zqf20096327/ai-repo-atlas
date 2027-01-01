@@ -1,16 +1,16 @@
 # caretive-ai/project-careti
 
-⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/caretive-ai/project-careti) · [官网](https://careti.ai) · 组织维护 · 中文 README
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/caretive-ai/project-careti) · [官网](https://careti.ai) · 组织维护
 
-**兼容 Cline 设置的 VS Code AI 编程 Agent 扩展**
+**兼容 Cline 配置的 VS Code AI 编码代理扩展**
 
-VS Code 扩展形式的 AI 编程代理，兼容 Cline 的设置与账号，用户可沿用原有配置，并可在 Cline 模式与 Careti 模式间切换。提供 31 个 provider 接入、266 个模型、账号月度免费额度、多种 Persona 定制、消息队列输入、CLI Agent/Chatbot 无头模式、图像生成与分析工具及 HWP/PDF/DOCX/PPTX 文档读取。桌面版基于 Tauri 可脱离 VS Code 独立运行，从源码以 npm 构建。
+基于 Cline 的 VS Code 编码代理扩展：直接沿用现有 Cline 设置与账号，支持 31 个 provider、315 个模型，并提供 Cline/Careti 双模式切换。新增消息队列、ESC 取消、CLI Agent/Chatbot 模式、角色（Persona）系统，以及 Cline 未覆盖的模型接入（GLM-4.7、HyperCLOVA X、Solar Pro/Mini、BizRouter）。提供 /init 上下文生成、.agents/.users 双目录镜像、图像/文档工具；桌面版基于 Tauri 可独立运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ VS Code 扩展形式的 AI 编程代理，兼容 Cline 的设置与账号，用�
 
 ## 能力要点
 
-- 兼容 Cline 设置与账号，支持 31 个 provider、266 个模型
-- 提供 Cline 模式与 Careti 模式双模式切换及 Persona 定制
-- 图像生成/分析工具与 HWP/PDF/DOCX/PPTX 文档读取
-- CLI Agent/Chatbot 模式与消息队列系统
+- 兼容 Cline 设置与账号，可随时切回 Cline 模式
+- 支持 31 个 provider、315 个模型，含 GLM-4.7/HyperCLOVA X/Solar 等扩展模型
+- 消息队列、CLI Agent/Chatbot 模式与角色系统
+- /init 自动生成上下文，.agents/.users 双目录 1:1 镜像
 
 ## 适用场景
 
-- 在 VS Code 中用 AI 代理进行编码协作（vibe coding）
-- Cline 用户迁移并保留原有设置
-- 接入 Z.AI、Naver Cloud 等模型用于代码任务
+- 已用 Cline 的开发者想保留原配置并尝试更多模型
+- 通过 VS Code 内的代理执行计划/执行工作流编写代码
+- 需要为纯文本模型补充图像生成与分析、文档读取能力
+- 在没有 VS Code 的环境下用 Tauri 桌面版独立运行代理
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ VS Code 扩展形式的 AI 编程代理，兼容 Cline 的设置与账号，用�
 
 ## 证据(README 行号)
 
-> L37:  Use your Cline settings as-is, with more features, 266 models, free monthly credits
-> L69: - 31 providers, 266 models supported
+> L37:  Use your Cline settings as-is, with more features, 315 models, free monthly credits
+> L64: ## 🔄 Cline Compatible + Extended
+> L69: - 31 providers, 315 models supported
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `f8ee6d8ea8ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `84a1a757f382` · [字段定义](../../DATASET.md)*

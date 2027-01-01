@@ -1,10 +1,10 @@
 # mantou132/browser4agent
 
-⭐ 61 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mantou132/browser4agent) · [官网](https://browser4agent.xianqiao.wang/) · 个人维护
+⭐ 61 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mantou132/browser4agent) · [官网](https://browser4agent.xianqiao.wang/) · 个人维护 · 中文 README
 
-**让 AI Agent 通过 MCP/CLI 使用本地已登录的真实浏览器**
+**让 AI agent 经 MCP/CLI 操作用户真实登录浏览器**
 
-由浏览器扩展与本地 Native Host 组成的桥接工具：Claude Code、Codex、Cursor 等支持 MCP 的客户端或无 MCP 的 Agent（通过 CLI Skill）连接 Chrome/Edge/Firefox，复用现有标签页与登录会话。Agent 可读取页面内容、Cookie、localStorage、报错与截图，执行脚本并发送 CDP 命令；站点级 Page Tools 以工具集市场形式分发，返回结构化数据减少长页面解析开销。通信仅限本机回环地址，无云端中继与遥测；README 提示提示注入为主要风险，支持敏感域名屏蔽与工具调用日志。
+由浏览器扩展与本地 Native Host 组成的桥接工具：Claude Code、Codex、Cursor、VS Code、Zed 等 agent 客户端通过 MCP 或 CLI Skill 连接到 Chrome、Edge、Firefox，复用用户已打开的标签页与登录会话。提供站点级 Page Tools（类 Tampermonkey 的工具集市场）、WebMCP 工具发现、页面内容/cookie/localStorage/截图/CDP 访问，通信仅限本地、无遥测。安装方式含浏览器商店扩展、Homebrew/WinGet/Scoop、手动加载与源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 MCP 与 CLI Skill 两种接入方式，兼容三大主流浏览器
-- Page Tools 按 URL 匹配返回结构化数据（如 YouTube 字幕、评论线程）
-- 复用用户已登录的浏览器会话，无需无头浏览器重新认证
-- 本地运行：仅监听 127.0.0.1，无遥测，敏感域名可屏蔽
+- 通过 MCP 或 CLI Skill 连接多款 agent 客户端与三款浏览器
+- Page Tools 返回结构化数据，Toolset Market 类 Tampermonkey 分发
+- 直接复用已登录会话，无需 headless 浏览器重新认证
+- 本地 Native Messaging 通信，无云中转、无遥测
 
 ## 适用场景
 
-- 让 Agent 直接操作我已登录的网站完成浏览任务
-- 用站点专属 Page Tools 让 AI 摘要 YouTube 视频或长评论串
-- Web 开发中让 Agent 检查页面报错、Cookie 与网络请求
+- 让 Claude Code 等编码 agent 直接操作我已登录的网页
+- 为特定站点订阅 Page Tools 让 agent 拿到结构化数据
+- 本地自动化场景下控制 agent 可访问的标签页数量
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L10: **Let any AI agent use your real browser.** Claude Code, Codex, Cursor, VS Code, Zed and Antigravity connect throug
+> L19: - **Any agent, any browser.** Works with MCP clients out of the box and via the CLI Skill for agents without MCP; s
 > L96: The MCP connection and CLI Skill reach the same local Native Host, which talks to the extension over Native Messagi
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `140901856664` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `3313554bcff5` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # AIStoryBuilders/AIStoryBuilders
 
-⭐ 73 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AIStoryBuilders/AIStoryBuilders) · [官网](https://aistorybuilders.com/) · 组织维护
+⭐ 73 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AIStoryBuilders/AIStoryBuilders) · [官网](https://aistorybuilders.com/) · 个人维护
 
-**帮助小说作者用 AI 辅助写作的 Windows/浏览器应用**
+**给小说作者用的 AI 写作应用：改写、续写与故事管理**
 
-AIStoryBuilders V2 是一个 .NET 11 小说写作应用，含 Windows MAUI Blazor Hybrid 桌面版与 Blazor WebAssembly 浏览器版。数据结构覆盖时间线、地点、角色、章节、知识库（Markdown 页）与写作声音（词法指纹 JSON）。用户自带 API key 接入 AI 供应商；5.0 新增图片、参考表、有声书与视频生成（Google AI/OpenAI/ElevenLabs）。模型须通过能力探测才可用；嵌入在本地 ONNX 运行。内置 MCP/WebMCP 本地服务器供 AI agent 操作全部功能。
+基于 .NET/MAUI Blazor 的写作应用，提供 Windows 桌面版与浏览器版，功能覆盖段落编辑、AI 改写、Story Chat、Knowledge Base 与 Writing Voice（词汇指纹风格档案）。5.0 新增配图、参考表、有声书与视频生成，均需用户自备 API key（Google AI/OpenAI/ElevenLabs）。模型接入前须通过能力探测（连接、工具调用、可解析 JSON）。支持 MCP/WebMCP 供 AI agent 操作全部功能，故事文件与 V1 格式互通，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AIStoryBuilders V2 是一个 .NET 11 小说写作应用，含 Windows MAUI Blazo
 
 ## 能力要点
 
-- AI 改写、Story Chat、知识库与写作声音（词法指纹）
-- 可选生成图片/有声书/视频，使用自有 key（Google AI/OpenAI/ElevenLabs）
-- 本地 MCP 与 WebMCP 让 AI agent 调用应用全部功能
-- 模型须经探测（工具调用+可解析 JSON）才进入模型列表
+- Windows MAUI 桌面版与 Blazor WASM 浏览器版共享同一 UI
+- 模型须经能力探测（工具调用+JSON 解析）方可使用
+- 本地 MCP 服务器与 WebMCP 让 agent 操作全部功能
+- 配图、有声书、视频生成依赖用户自有 API key
 
 ## 适用场景
 
-- 在 Windows 桌面或浏览器中管理长篇小说的时间线、角色与章节
-- 为故事添加知识库页和写作声音，辅助段落写作与改写
-- 将作品发布到 AIStoryBuilders Worlds 供读者互动
+- 用 AI 改写和续写小说章节
+- 为故事建立知识库与角色/地点参考表保持一致性
+- 将故事导出为带媒体的有声书或视频
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ AIStoryBuilders V2 是一个 .NET 11 小说写作应用，含 Windows MAUI Blazo
 ## 证据(README 行号)
 
 > L5: Write your next novel faster and easier.
-> L42: - **Images beside your text**, each with a guiding prompt you can edit, as storyboard sketches, cartoons or realist
-> L160: Both apps let an AI agent use every feature. It is off until you turn it on in **Settings**, and the app asks befo
+> L7: The V2 story workspace: the paragraph editor showing a section the AI rewrote
+> L55: AI StoryBuilders V2 on **.NET 11** (release candidate): a **Windows MAUI Blazor Hybrid** app and a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `aa7c068c84e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `228ffc7f633d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mavizao/napkin) · [官网](https://huggingface.co/maviga/napkin) · 个人维护
 
-**在 AMD Ryzen AI Max+ 395 上本地运行大模型的推理引擎**
+**在 AMD Ryzen AI APU 上本地运行大模型的推理引擎**
 
-NAPKIN 是针对 AMD Ryzen AI Max+ 395（gfx1151 GPU + XDNA 2 NPU，128 GB 共享内存）单芯片编写的原生推理引擎，提供 OpenAI 与 Anthropic 兼容 API、Web 聊天界面和实时仪表盘。自带 GPU kernel、权重加载器与调度器，不封装其他推理框架；支持推测解码、前缀缓存、常驻权重进程和最多四路并发请求。通过 git clone 源码安装，需要 64 GB 内存分配给 GPU 与 Python 3.12；模型权重许可归各作者所有。
+面向 AMD RDNA 3.5 GPU + XDNA 2 NPU APU 的原生推理引擎：下载模型、载入 GPU 内存并提供 OpenAI 与 Anthropic 兼容 API、网页聊天与实时仪表盘。GPU 内核、权重加载器与调度器为自研实现；NPU 与 GPU 协同执行推理，支持最多 1M 上下文、128 GB 内存上双模型共存、四个并发请求、图像与扫描 PDF 输入、微调/LoRA 模型导入。支持 Windows 11 与原生 Linux，需 Python 3.12、Git 与 ROCm。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ NAPKIN 是针对 AMD Ryzen AI Max+ 395（gfx1151 GPU + XDNA 2 NPU，128 GB 共�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 OpenAI 与 Anthropic 兼容 API 及 Web 聊天、实时仪表盘
-- 自研 HIP GPU kernel、权重加载器与调度器，不封装 llama.cpp/vLLM/PyTorch
-- 支持推测解码、前缀缓存与权重常驻进程，最多四路并发请求
-- 支持文本与图像输入、工具调用、thinking 档位，最长上下文 262,144
+- OpenAI 与 Anthropic 兼容 API，兼容 Claude Code 等客户端
+- GPU 与 XDNA 2 NPU 同提示协同推理，含 eco 模式功耗控制
+- 最长 1M token 上下文，128 GB 内存支持双模型同时服务
+- napkin import 支持 safetensors/GGUF/NVFP4/AWQ/MLX 格式导入微调与 LoRA
 
 ## 适用场景
 
-- 在 Ryzen AI Max+ 395 机器上本地部署并运行大模型
-- 用兼容 API 让现有 OpenAI/Anthropic 客户端对接本地模型
-- 通过包装脚本在本地模型上运行 Claude Code
+- 在 Ryzen AI Max+ 395 笔记本上本地运行 35B 级模型
+- 为 Claude Code 或 OpenAI 客户端提供本地模型后端
+- 离线处理带图像与扫描 PDF 的多模态请求
+- 导入并服务自己的微调或 LoRA 模型
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ NAPKIN 是针对 AMD Ryzen AI Max+ 395（gfx1151 GPU + XDNA 2 NPU，128 GB 共�
 
 ## 证据(README 行号)
 
-> L6:  A native inference engine written for one chip: its GPU, its NPU and its 128 GB of shared memory.
 > L20: NAPKIN downloads a model, loads it into GPU memory and serves it on your machine, with an **OpenAI and Anthropic co
 > L21: API**, a web chat and a live dashboard. It does not wrap llama.cpp, vLLM or PyTorch: the GPU kernels, the weight lo
+> L56: You need an **AMD Ryzen AI APU with RDNA 3.5 GPU + XDNA 2 NPU** — **Ryzen AI Max+ 395 / 390 / 385 (`gfx1151`, 128 G
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `64fda2b9fb6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8021b189ad75` · [字段定义](../../DATASET.md)*

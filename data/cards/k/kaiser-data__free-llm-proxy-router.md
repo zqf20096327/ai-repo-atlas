@@ -2,9 +2,9 @@
 
 ⭐ 51 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kaiser-data/free-llm-proxy-router) · 个人维护
 
-**把多个免费 LLM 额度聚合为一个 OpenAI 兼容本地端点的 Go 代理**
+**把多家免费 LLM 限频额度串成一个 OpenAI 兼容端点的轻量代理**
 
-单个静态 Go 二进制，将 Groq、Gemini、Cerebras、OpenRouter、NVIDIA 等 13 个提供商的免费推理额度合并为一个本地 OpenAI 兼容端点（localhost:8080/v1）。目录通过扫描各提供商模型 API 每周自动重建，覆盖约 370 个免费模型；按策略（coding/speed/long_context 等）排序并依次回退，依据 429/404/401 等错误类型决定冷却或换模型，流式响应透传 SSE。空闲内存约 11 MiB，提供 armv6/armv7/riscv64 等预编译包。仅支持官方免费 API key。
+Go 编写的本地 LLM 代理与网关：扫描 13 家提供商的模型 API 自动发现 376 个免费模型，暴露一个 OpenAI 兼容端点；请求按策略（coding/speed/long_context 等）排序免费模型并依次回退，按上游错误类型（429/404/401/5xx 等）执行冷却、换 key、换模型，向客户端只返回正常响应或 503。单个约 9 MB 静态二进制，空闲内存约 11 MiB，提供 armv6/riscv64 等多平台预编译包，可在树莓派 Zero 2 W 上运行。面向使用免费 LLM 额度的脚本与 agent 用户。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨 13 个提供商的免费模型自动发现目录，每周扫描更新
-- 按错误类型区分的回退机制：429 按重置时间冷却、404 冷却一小时、坏 key 换下一个 key
-- 单文件静态 Go 二进制（约 9 MB），预编译覆盖 Pi Zero 至 riscv64 多种架构
-- OpenAI 兼容端点与 SSE 流透传，支持 auto、策略名或指定模型
+- 自动发现 13 家提供商的 376 个免费模型，每周重扫
+- 按错误类型处理回退：429 等待重置、404 冷却一小时、坏 key 换下一个
+- 单个约 9 MB 静态 Go 二进制，空闲约 11 MiB 内存，无运行时无数据库
+- 支持 Pi Zero（armv6）到 riscv64 的多平台预编译包与 .deb/.rpm/.apk
 
 ## 适用场景
 
-- 让依赖单一免费额度的脚本或 agent 在触发限流后自动切换到其他免费模型
-- 在树莓派等低配板子上为本地 agent 提供统一模型端点
-- 给 Continue、Cline、Open WebUI 等工具接入多个免费 LLM 渠道
+- 让编码 agent 在单个免费额度用尽后自动切到下一个免费模型
+- 为多个本地工具统一提供 localhost:8080/v1 一个接入点
+- 在树莓派或 RISC-V 小板子上给本地 agent 提供模型 API
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **One Go binary turns every free LLM tier you have into a single OpenAI-compatible endpoint.**
-> L92: LiteLLM and OmniRoute are great when you want hundreds of providers, paid-key budgets and a web dashboard. Small Go
+> L5: **A free LLM router and proxy: one OpenAI-compatible API endpoint for Groq, Gemini, OpenRouter, Cerebras, NVIDIA and
+> L57: This proxy does that once, locally, for every tool you use.
+> L69: 1. **Your tool** sends a normal OpenAI chat request, with `model` set to `auto`, a strategy (`coding`, `speed`, `lo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f956688cbc29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ac6ad8ea5e8f` · [字段定义](../../DATASET.md)*

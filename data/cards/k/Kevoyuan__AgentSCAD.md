@@ -2,9 +2,9 @@
 
 ⭐ 51 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护
 
-**CAD agent：把自然语言或工程图转为经验证的 OpenSCAD/STEP 模型**
+**将自然语言与工程图纸转为经几何验证的 OpenSCAD 模型的 CAD agent**
 
-开源 CAD agent，接收自然语言描述或带尺寸的工程图（PNG/JPEG/WebP），在本地生成可编辑的 OpenSCAD、STL 网格与 STEP 实体，并支持离线用英文编辑已有 STEP 实体（孔径、孔距、孔删除、平面延伸）。每次改动后输出独立几何验证证据：正交与剖切 HLR 投影 diff、双向布尔材料证明、装配检查。提供浏览器工作区、CLI、MCP 服务器与 TypeScript SDK；本地运行需 Node.js 22.22+、OpenSCAD 及模型 provider，自带 CADGenBench 基准与装配验证器（离线验证器无需模型 key）。
+开源 CAD agent：从自然语言或带尺寸的工程图（PNG/JPEG/WebP）生成可编辑的 OpenSCAD 代码、STL/STEP 实体与 PNG 预览，并支持离线英语编辑已有 STEP 实体。每次修改后用独立几何证据验证输出，包括 HLR 投影绘图 diff、剖切叠加、双向布尔材料证明与装配检查。提供浏览器工作区、CLI、MCP 服务器与 TypeScript SDK；作者发布自建基准 CADGenBench 与装配验证基准，并声明基准运行为增量多提交运行而非盲测，结构有效不等于尺寸精度或可制造性。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 文本/工程图到参数化 OpenSCAD、STL 与 STEP 生成
-- 离线自然语言 STEP 编辑，附双向布尔材料证明
-- HLR 投影 diff 与剖切 diff 等独立几何验证
-- 浏览器工作区、CLI、MCP 服务器与 TypeScript SDK 多形态提供
+- 文本与工程图到参数化 CAD：生成 OpenSCAD、STL 与 STEP
+- 独立几何验证：HLR 绘图 diff、剖切 diff、双向布尔证明
+- 离线自然语言 STEP 编辑（孔径、孔距、去孔、平面延伸）
+- 浏览器工作区、CLI、MCP 服务器与 TypeScript SDK 多种使用方式
 
 ## 适用场景
 
-- 用一句话生成可编辑的参数化 CAD 零件并导出 STL/STEP
-- 对已有 STEP 实体做离线自然语言修改（如缩孔径、改孔距）
-- 导出前用 HLR diff 和装配检查核对几何证据
-- 把 CAD 建模与验证接入编码 agent（MCP 服务器/CLI）
+- 用自然语言描述零件并生成可编辑的参数化 CAD 模型
+- 导入带尺寸的工程图重建为 STEP 实体并核验投影一致性
+- 离线用英语修改现有 STEP 零件的孔与几何特征
+- 在编码 agent 中通过 MCP 服务器接入建模与验证工具
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L7:  An open-source CAD agent that designs, verifies, and iterates.
 > L15: Describe a part or import a dimensioned engineering drawing locally to generate editable OpenSCAD, an STL/STEP soli
 > L23: - **Text & drawing to parametric CAD** — Generate editable OpenSCAD, STL meshes and STEP solids from natural langua
-> L26: - **Built for both humans and coding agents** — Use the browser workspace, CLI, MCP server (`modeling`, `verificati
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `a35b5e2cdeb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `2fe176931924` · [字段定义](../../DATASET.md)*

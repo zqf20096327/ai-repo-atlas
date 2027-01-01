@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/guanyilun/agent-sh) · [官网](https://agent-sh.dev) · 个人维护
 
-**可组合 agent 运行时：终端里一键接入任意 agent 后端**
+**可组合 agent 运行时：任意前端搭配任意 agent 后端**
 
-以 shell 形式提供的前端运行时：基于 node-pty 的常规 shell（支持 rc 配置、别名、vim/tmux），行首键入 `>` 即可调用已看到 cwd、上一条命令及其输出的 agent。内置轻量 agent `ash`，可对接任意 OpenAI 兼容 API；通过 pi/claude-code/opencode 三个内建 bridge 可替换后端而保持前端不变。前端亦可替换为 ashi（chat TUI）或 asHub（第三方 Electron 桌面应用）。核心为事件总线内核加扩展层（工具、内容变换、斜杠命令、主题），以 npm 包分发，要求 Node.js 22+，交互 shell 仅支持 bash/zsh/fish，Windows 需经 WSL 运行。
+agent-sh 是以事件总线内核为中心的可组合 agent 运行时。自带基于 node-pty 的终端前端：普通 shell 行为不变，行首键入 `>` 即与 agent 对话，agent 可获取 cwd、上一条命令及其输出。内置轻量 agent `ash` 兼容任意 OpenAI-compatible API，也可通过三个内置桥接托管 pi、claude-code 或 opencode 作为后端。扩展机制支持注册工具、内容转换、slash 命令与主题；同一运行时还驱动独立 TUI 前端 ashi 与第三方桌面 GUI asHub。需 Node.js 22+，Windows 经 WSL 运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 终端 shell 中 `>` 一键切换到已感知 shell 上下文的 agent
-- 内置 `ash` agent 支持任意 OpenAI 兼容 API，内建 openrouter/openai/deepseek/ollama 等 provider
-- pi/claude-code/opencode 三个 bridge 可在运行时切换 agent 后端
-- 事件总线内核 + 扩展层，前端与后端均可替换组合
+- 前端与 agent 后端解耦，可自由组合，共享同一扩展层
+- 内置 ash 兼容任意 OpenAI-compatible API，注册 openrouter/openai/deepseek/ollama 等内置 provider
+- 提供 pi-bridge、claude-code-bridge、opencode-bridge 托管第三方编码 agent
+- createCore 提供无头内核，可嵌入自己的前端
 
 ## 适用场景
 
-- 在熟悉 shell 工作流中随时让 agent 解释报错、起草 commit message
-- 已在用 claude-code/opencode 等编码 agent，希望保留同一终端流程下换用后端
-- 通过 OPENAI_BASE_URL 接入本地模型服务驱动的编码 agent
-- 以库形式（createCore）把 agent 运行时嵌入自己的前端应用
+- 在常驻终端里一键唤起 agent 解释报错、起草 commit message
+- 保留现有 claude-code/pi/opencode 工作流，仅更换终端载体
+- 通过 OPENAI_BASE_URL 接本地模型服务驱动终端 agent
 
 ## 场景标签
 
@@ -39,6 +38,7 @@
 ## 证据(README 行号)
 
 > L6: A composable agent runtime — pair any frontend with any agent backend, over one shared extension layer.
+> L22: **The agent behind `>` is swappable — the terminal stays the same.** Out of the box it's **`ash`**, agent-sh's own 
 > L181: At agent-sh's center is a pure kernel — a typed event bus, a named-handler registry, and an extension loader — tha
 > L183: The frontend and the agent backend are both just components on the bus, so you **mix and match** them freely — wir
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `45cfba458a15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `37259bf91c35` · [字段定义](../../DATASET.md)*

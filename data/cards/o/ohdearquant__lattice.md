@@ -2,9 +2,9 @@
 
 ⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ohdearquant/lattice) · [官网](https://khive.ai) · 个人维护
 
-**为 Apple Silicon 用户提供本地 Rust 推理引擎与 macOS 模型工具**
+**纯 Rust 本地推理引擎：在本机运行 transformer 模型做生成与嵌入**
 
-纯 Rust 实现的 transformer 推理引擎，覆盖权重加载、分词、前向计算、量化（Q8/Q4/QuaRot）与 LoRA 训练，不依赖 ONNX、Python、CUDA 或外部 ML 运行时；通过手写 Metal shader 在 Apple Silicon 上加速，CPU 路径使用 AVX2/NEON SIMD 内核。提供两条使用路径：Rust crate 工作区（lattice-embed 等约 15 个 crate，可作库依赖）与 lattice CLI/HTTP 服务（OpenAI 兼容 /v1/chat/completions）；另附 SwiftUI 编写的 macOS 原生应用 Lattice Studio，经 CLI 子进程驱动引擎。支持约 10 个本地 embedding 模型与 Qwen 系列生成模型，权重从 HuggingFace 下载并本地缓存。
+用 Rust 从零实现的 transformer 推理引擎，在本机运行模型完成聊天、文本嵌入、重排序、文档 OCR 与时间序列预测；权重加载、tokenizer、前向传播、量化与 LoRA 训练均为 Rust 实现，不依赖 ONNX、Python 或外部 ML 运行时。Apple Silicon 上使用 Metal，CPU 路径用 AVX2/NEON SIMD。提供 HTTP 服务器（chat completions、Anthropic 风格 messages、embeddings 路由）、`lattice` 命令行工具与可独立使用的 crate 工作区，另附原生 macOS 应用 Lattice Studio。构建需 Rust 1.93+，支持预编译二进制与树莓派。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 计算图：SIMD 内核与 Metal MSL shader，无 ONNX/Python/CUDA 依赖
-- OpenAI 兼容 HTTP 服务（lattice serve）与交互式 chat CLI
-- QuaRot 旋转式 4-bit 量化与 Q4+LoRA 推理
-- 内置知识蒸馏管线与 Sinkhorn-Knopp 最优传输求解器
+- chat/embeddings/rerank/OCR/预测五类任务同一引擎，支持 Qwen、Gemma、BGE、E5、PaddleOCR-VL、Chronos-2 等模型
+- 纯 Rust 实现：含手写 Metal shader、SIMD kernel、4-bit 量化（QuaRot）与 LoRA 训练
+- HTTP 服务器提供 chat completions、Anthropic 风格 messages、embeddings 与 LoRA 路由，支持流式输出
+- JSON Schema/GBNF 约束解码、Sinkhorn 最优传输求解器、Lattice Studio 桌面应用
 
 ## 适用场景
 
-- 在 Mac 上本地运行文本生成与 embedding 模型
-- 用 Rust 库方式为应用嵌入本地向量生成能力
-- 对模型做 Q8/Q4/QuaRot 量化与 LoRA 微调
-- 通过 OpenAI 兼容接口对外提供本地模型服务
+- 在 Mac/Linux 本机起一个 OpenAI 兼容端点跑本地模型
+- 离线生成多语言文本嵌入用于索引与检索
+- 本地做图像 OCR 与时间序列分位数预测
+- 训练并按请求切换 LoRA 适配器而无需重载模型
 
 ## 场景标签
 
-`推理引擎` `模型量化` `微调` · 领域:训练与推理
+`推理引擎` `微调` `OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: Pure Rust inference engine for transformer models on Apple Silicon, with a
-> L14: No ONNX. No Python. No CUDA. No external ML runtime. Lattice implements the full
-> L28: OpenAI-compatible HTTP server.
+> L3: A pure Rust engine that runs transformer models on your own machine: chat, embeddings,
+> L14: No ONNX, no Python, no CUDA and no external ML runtime. Weight loading, tokenizers, the forward
+> L103: - **HTTP server.** Chat completions, Anthropic-style messages, embeddings, model list and LoRA
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `851facea3d0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fb59e3800455` · [字段定义](../../DATASET.md)*

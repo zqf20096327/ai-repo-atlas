@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/romene-dev/echo) · [官网](https://x.com/Romene_x) · 个人维护
 
-**为 AI 编码 agent 构建名人/他人类人格回声，审查代码与规划**
+**给 AI 编码代理安装名人/导师人格技能，审代码与规划**
 
-以 agent skill / Claude Code 插件形式分发：指定一位工程师、设计师、运动员或创始人，agent 基于其公开访谈与著述研究并生成带日期来源的
+Echo 是一个 agent skill：用户指定一位工程师、设计师、运动员或创始人（或自己团队的人），代理研究其访谈、写作与决策后构建一个带出处的「echo」人格，用于评审 PR、点评设计稿、制定计划、多角色讨论等。每条原则链接日期来源，echo 以纯 Markdown 文件夹存储在项目内，可导出 brief 到 CLAUDE.md/AGENTS.md。私人人物的 echo 仅基于用户提供的材料构建，不做网络搜索；音视频仅支持字幕/转写。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 生成含来源链接的 Markdown 人格回声，存储于项目内
-- 支持从用户提供的 Slack 导出、代码评审等材料构建私人回声
-- 原则可导出为 brief 写入 CLAUDE.md/AGENTS.md 或交给其他 agent
-- 多种安装途径：插件命令、git clone 脚本、npx skills、skill-installer
+- 基于公开材料构建带日期来源链接的原则档案，而非名人语录
+- 评审指向具体代码行/设计元素并给出修改建议
+- 支持从用户自有材料（Slack 导出、评审评论、会议记录）构建私人 echo
+- 原则可导出为 brief 供其他 agent 或 CLAUDE.md 使用
 
 ## 适用场景
 
-- 让某位工程师人格的回声按其原则审查我的 PR
-- 让设计人格回声点评产品界面并给出改进计划
-- 把某人的工作原则导出为 brief 给我的其他 AI agent 使用
-- 基于团队导师的聊天记录构建私人回声做咨询
+- 让模拟人格按其真实工作原则评审我的 pull request
+- 把某位导师的评审风格导出成 brief 交给我的 agent
+- 用多人 echo 面板获取同意与分歧并存的意见
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fa09857c06d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2d76d6f0934c` · [字段定义](../../DATASET.md)*

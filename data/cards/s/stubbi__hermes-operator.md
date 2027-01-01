@@ -2,9 +2,9 @@
 
 ⭐ 47 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/stubbi/hermes-operator) · [官网](https://paperclip.inc/hermes-agent) · 个人维护
 
-**在 Kubernetes 上声明式部署运维 hermes-agent 的 operator**
+**在 Kubernetes 上以声明式方式部署管理 hermes-agent 的运维工具**
 
-面向 NousResearch hermes-agent（Python 多平台自改进 AI agent）的 Kubernetes operator：单个 HermesInstance CR 驱动 StatefulSet、Service、PVC、NetworkPolicy、HPA、备份 CronJob 等全套资源的编排与调和。提供默认拒绝网络策略、容器安全上下文、webhook 校验、S3/restic 备份与一键恢复、OCI 仓库自动更新及失败回滚、基于 SSA 的 GitOps 共存、Prometheus/Grafana 可观测性，以及 Telegram/Discord/Slack/WhatsApp/Signal 网关与 OpenClaw 一键迁移。要求 Kubernetes 1.28–1.32，容器需允许 root 启动的 SCC。
+面向 Kubernetes 集群管理员的 operator：通过单个 HermesInstance CR 声明式驱动 StatefulSet、Service、PVC、NetworkPolicy、HPA、备份 CronJob 等全套资源，运行 nousresearch/hermes-agent（Python 多平台 AI agent）。关键机制包括 OCI 镜像自动更新与探测失败回滚、S3/restic 备份与一次性恢复、基于 SSA 的 GitOps 共存、per-CRD 校验 webhook、Tailscale Serve sidecar 暴露、Telegram/Discord/Slack/WhatsApp/Signal 网关声明。限制：容器需允许 root 启动的 SCC，与 OpenShift restricted 不兼容。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单 CR 声明式管理 agent 全套 K8s 资源，支持 FluxCD/Argo GitOps 共存
-- S3 兼容 restic 备份（定时/删除前/更新前）与声明式一键恢复
-- OCI 仓库通道化自动更新，探测失败自动回滚
-- 五大消息平台网关与 Tailscale Serve 私网暴露
+- 单个 HermesInstance CR 声明式管理 agent 全套 Kubernetes 资源
+- OCI 镜像自动更新，含更新前备份与探测失败回滚
+- S3 兼容备份（restic 快照）与声明式一次性恢复
+- 基于 Server-Side Apply 的 agent 自配置审计与 GitOps 共存
 
 ## 适用场景
 
-- 在 K8s 集群中以声明式方式长期运行 hermes-agent 实例
-- 通过 GitOps 流水线管理 agent 部署与自动更新
-- 为 agent 配置多平台消息网关并定期备份工作区
+- 在 Kubernetes 集群中用 GitOps 流程部署和维护 hermes-agent 实例
+- 为多平台聊天网关（Telegram/Slack 等）统一管理 agent 部署
+- 需要备份恢复与自动更新回滚的 agent 生产运维
+- 从 openclaw-operator 迁移到 hermes-agent
 
 ## 场景标签
 
- · 领域:AI 基础设施/云原生运维
+ · 领域:云原生/AI agent 部署运维
 
 ## 证据(README 行号)
 
 > L14: Kubernetes operator for nousresearch/hermes-agent: a Python-based self-improving multi-platform AI agent. Declarati
-> L30: # 1. Install the CRDs and operator via Helm (OCI chart; Helm 3.8+).
+> L92: |**Cloud-native**|Helm chart, OLM bundle, plain kustomize manifests|All three are first-class. CRDs templated under
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `5333ebd26c45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `917c2c85a258` · [字段定义](../../DATASET.md)*

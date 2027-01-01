@@ -2,15 +2,15 @@
 
 ⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mandarwagh9/botroster) · 个人维护
 
-**自托管持久 AI 队友：具名长驻 agent 共享一台可用浏览器/shell 的电脑**
+**自托管桌面端持久 AI 队友：命名 Bot 共享一台持久电脑**
 
-Rust + Tauri 桌面应用与 CLI：用户创建具名 Bot（有固定简报、持续对话与日程），多个 Bot 共享一个持久工作区，内含 CDP 驱动的浏览器、shell 与受限于工作区根的文件系统。策略审批在控制面（hub）执行而非 agent 内，凭证由 broker 持有并在外呼时注入；支持 MCP 连接器、Agent Client Protocol、内容寻址快照与 cron/事件例程。安装包内置 OpenRouter 免费模型可零配置运行，也可接入 Ollama/LM Studio 本地模型或自定义网关。状态为 pre-alpha，guest 目前是本机普通进程而非 VM/容器。
+BOTROSTER 是一个 Rust 编写的自托管桌面客户端与 CLI，提供命名、长驻的 AI 代理（Bots），各自具备持久会话、记忆与日程，共享一台带浏览器（CDP 驱动）、shell 和文件系统的工作区电脑。工具调用经 hub 的策略门控审批（允许一次/本会话/拒绝），凭证由 broker 托管、Bot 不可读取；支持 cron/事件触发例程、内容寻址快照恢复、MCP 连接器与 ACP 协议接入编辑器。目前为 Pre-alpha，guest 是本机普通进程而非 VM；构建需 Rust 1.89+，浏览器工具需本机 Chromium/Chrome。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,26 @@ Rust + Tauri 桌面应用与 CLI：用户创建具名 Bot（有固定简报、�
 
 ## 能力要点
 
-- 具名长驻 Bot，对话与记忆跨进程存活，可互相交接工作
-- 审批与审计写在控制面而非 agent 内，agent 无法移除审批门
-- 凭证 broker：Bot 自身不接触 token，连接器外呼时由 hub 注入
-- 安装包内置 OpenRouter 免费模型，demo 无需 API key；自动发现本机 Ollama/LM Studio
+- 命名长驻 Bot：持久会话、记忆、日程与相互交接
+- hub 强制审批门控，凭证 broker 使 Bot 永不接触 token
+- 持久工作区：内容寻址快照、CDP 浏览器、shell 与受限文件系统
+- 支持 MCP 连接器与 Agent Client Protocol（ACP）接入
 
 ## 适用场景
 
-- 让 AI 队友在真实浏览器、shell 和文件系统里代为完成工作并在关键操作前请示
-- 定时例程（cron/事件触发）跑 Bot 例行任务并留完整调用记录
-- 通过 MCP 连接器（如 Linear）让 Bot 操作外部服务
+- 让一个 Bot 持续负责简历初筛、发布说明或支出管理类事务
+- 在企业内网自托管代理，策略审批与凭证不出网
+- 用 cron/例程定时驱动 Bot 执行重复任务
+- 给支持 ACP 的编辑器接入可代理执行的 Bot
 
 ## 场景标签
 
-`浏览器自动化` `AI 助手` · 领域:效率与自动化
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: Most agent tooling gives you a chat box that resets. BOTROSTER gives you **teammates**: named,
-> L84: |**Bots**|Named teammates with a standing brief, a conversation that survives the process, and a schedule. Hand wor
+> L86: |**Approvals in the hub**|The policy gate runs in the control plane, not in the agent, so the thing being gated can
 > L88: |**Two ways in**|`botroster acp` speaks the Agent Client Protocol to any editor that does. The desktop client runs 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `31f32ca59f48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5c018d6f07e2` · [字段定义](../../DATASET.md)*

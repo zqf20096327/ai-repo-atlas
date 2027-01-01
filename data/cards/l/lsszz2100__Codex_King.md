@@ -1,10 +1,10 @@
 # lsszz2100/Codex_King
 
-⭐ 52 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lsszz2100/Codex_King) · 个人维护
+⭐ 52 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lsszz2100/Codex_King) · 组织维护
 
-**面向韩语读者的 Codex CLI 与一人 SaaS 开发教程书**
+**韩语 Codex CLI 教程：从安装到 1 人 SaaS 实战**
 
-一部 100 节、约 19 万字的韩语电子书/开源书稿仓库，讲解从安装 Codex CLI 到构建一人 SaaS（贯穿项目 TaskFlow，FastAPI 后端）的完整流程。内容按初级/中级/高级/实战/附录组织，覆盖 config.toml、AGENTS.md、沙箱与审批策略、MCP、Skills、Hooks、SDK 与子代理编排等配置与机制。正文在 Wikidocs 免费阅读，PDF/EPUB 电子书另售；每节为独立 Markdown 文件，仓库含合订本与 templates 样例。
+以 100 个独立 Markdown 章节组织的韩语教材（约 19 万字），覆盖 Codex CLI 安装、config.toml、AGENTS.md、沙箱与审批策略、MCP、Skills、Hooks、SDK（TS/Python）等主题，并贯穿一个 TaskFlow（AI 待办 SaaS）项目从规划到部署的全流程。正文在 Wikidocs 免费阅读，另有 PDF/EPUB 电子书付费销售。面向从终端初学者到想深入配置与 SDK 扩展的实务开发者，模板目录提供可直接使用的 AGENTS.md 与 config.toml 样例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 100 节 Markdown 教程，按初级到高级分 Part 组织，含贯穿项目 TaskFlow
-- 覆盖 Codex CLI 配置：config.toml、AGENTS.md、沙箱、审批策略、MCP、Skills、Hooks、SDK
-- 仓库提供 templates 目录（AGENTS.md、config.toml、hook 样例）与 100 节合订本
-- 正文在 Wikidocs 免费阅读，另提供 PDF/EPUB 付费电子书
+- 100 个独立 Markdown 章节，附合订本文件与 templates/ 配置样例
+- 贯穿项目 TaskFlow：规划、FastAPI 后端、前端、认证、测试到部署
+- 覆盖 Codex CLI 配置、MCP、Skills、Hooks、SDK 与内部机制（沙箱/execpolicy）
+- 正文在 Wikidocs 免费阅读，另有付费电子书版本
 
 ## 适用场景
 
-- 从零学习安装和使用 Codex CLI 进行 vibe coding
-- 查阅 Codex 配置项（config.toml、AGENTS.md、MCP）的实务设定
-- 按实战项目流程构建一个一人开发的 SaaS
+- 想在终端里从零学会用 Codex CLI 写代码的入门者
+- 已会使用 Codex、想系统掌握 MCP/配置/技能的实务开发者
+- 想跟一个完整流程独立做出一个 SaaS 项目的个人开发者
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # GPT & Codex 기초부터 고급까지 100
-> L5: AI 에이전트와 함께하는 바이브 코딩 — 코드 한 줄부터 1인 SaaS까지
-> L91: - 001_*.md … 100_*.md — 본문 100개 절(파일명은 절 번호와 제목)
+> L55: 분량: 100개 절, 본문 약 19만 자
+> L56: 구성: 초급, 중급, 고급, 실전 프로젝트, 부록
+> L99: - 001_*.md … 100_*.md — 본문 100개 절(파일명은 절 번호와 제목)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ac0384f3a1ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `51f2af8b32b1` · [字段定义](../../DATASET.md)*

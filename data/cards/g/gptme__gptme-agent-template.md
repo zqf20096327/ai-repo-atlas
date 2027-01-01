@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gptme/gptme-agent-template) · [官网](https://gptme.org) · 组织维护
 
-**gptme Agent 工作区模板：创建带持久记忆的自主 Agent**
+**为 gptme 创建持久化自主 Agent 的工作区模板**
 
-一个用于创建 gptme 持久化 Agent 的 git 仓库模板：仓库本身作为 Agent 的'大脑'，存放身份（ABOUT.md）、人格（SOUL.md）、架构说明、记忆、任务、日志与经验教训，全部纳入版本控制。通过 gptme CLI 的 gptme-agent create/fork 从模板生成工作区，gptme-agent doctor 做健康检查；默认以 gptme 为运行时，也内置 Claude Code 作为替代后端（共享同一 system prompt），并支持 systemd/launchd 定时自主运行。需先安装 git、python3、pipx、uv 与 gptme。
+基于 gptme 的 Agent 工作区模板：一个 git 仓库承载 Agent 的身份、记忆、任务、日志与经验教训（lessons），通过 fork 或 gptme-agent create 命令生成新 Agent。设计上将工作区与运行时分离，同一工作区可由 gptme 或 Claude Code 驱动；支持通过 systemd/launchd 定时自主运行，提供 doctor 健康检查命令验证配置。依赖 git、Python 3.11.5+、pipx、uv 与 gptme 框架，需配置模型提供商后方可运行。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Agent 身份/记忆/任务/教训以版本化仓库形式持久存在，'工作区即 Agent'
-- 一个工作区支持多个运行时：gptme 原生、Claude Code 一级替代、Codex 手动兼容
-- gptme-agent create/doctor 提供创建与工作区健康检查（22 项检查）
-- systemd/launchd/tmux 定时自主运行与登录失效备援检查
+- 工作区与运行时分层：身份/记忆/lessons 存于版本控制仓库
+- 同时支持 gptme（原生）与 Claude Code（附带启动器）两种后端
+- gptme-agent doctor 健康检查与 --fix 自动修复
+- 支持 systemd/launchd 定时自主运行与 tmux 回退方案
 
 ## 适用场景
 
-- 基于模板创建一个有独立身份与持久记忆的个人 AI Agent
-- 让 Agent 在服务器上按计划自主执行任务
-- 同一份 Agent 工作区在 gptme 与 Claude Code 之间切换运行
+- 为 gptme 框架快速创建有持久记忆的自主 Agent
+- 让同一 Agent 身份在不同运行时（gptme/Claude Code）间切换
+- 在 Linux/macOS 主机上以服务方式定时运行自主 Agent
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c2a491ce0f05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `57325ffb8885` · [字段定义](../../DATASET.md)*
