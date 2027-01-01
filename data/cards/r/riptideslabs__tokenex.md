@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "riptideslabs/tokenex 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "riptideslabs/tokenex 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 87 --> 90
-    line [89, 88]
+    line [89, 88, 88]
 ```
 
-2026-12-01 89 → 2026-12-31 88（-1）
+2026-12-02 89 → 2027-01-01 88（-1）
 
 
 ---

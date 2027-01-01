@@ -1,6 +1,6 @@
 # YeyingLab/nighttime_dehaze
 
-⭐ 186 · Python · 推送 2026-12-22 · [GitHub](https://github.com/YeyingLab/nighttime_dehaze) · [官网](https://arxiv.org/abs/2308.01738) · 组织维护 · 中文 README
+⭐ 185 · Python · 推送 2026-12-22 · [GitHub](https://github.com/YeyingLab/nighttime_dehaze) · [官网](https://arxiv.org/abs/2308.01738) · 组织维护 · 中文 README
 
 **夜间雾图增强模型：供研究者去除雾、光晕并还原可见度**
 
@@ -46,12 +46,12 @@ ACM MM 2023 论文《Enhancing Visibility in Nighttime Haze Images Using Guided 
 ```mermaid
 xychart-beta
     title "YeyingLab/nighttime_dehaze 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-31"]
-    y-axis "stars" 185 --> 187
-    line [186, 186]
+    x-axis ["2026-12-23", "2027-01-01"]
+    y-axis "stars" 184 --> 187
+    line [186, 185]
 ```
 
-2026-12-23 186 → 2026-12-31 186（+0）
+2026-12-23 186 → 2027-01-01 185（-1）
 
 
 ---

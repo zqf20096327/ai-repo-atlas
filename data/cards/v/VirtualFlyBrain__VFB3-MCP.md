@@ -42,6 +42,18 @@ Virtual Fly Brain 团队维护的 MCP 服务器，向 Claude、Copilot 及任意
 > L14: This server provides tools to query VFB data, run queries, and search for terms. In HTTP mode it runs statelessly (
 > L141: The MCP server exposes the following tools (available to assistants like Claude and Copilot):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VirtualFlyBrain/VFB3-MCP 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `5f17d8547d96` · [字段定义](../../DATASET.md)*

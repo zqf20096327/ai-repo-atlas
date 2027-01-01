@@ -1,6 +1,6 @@
 # jongyaoY/fignet
 
-⭐ 25 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/jongyaoY/fignet) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jongyaoY/fignet) · 个人维护
 
 **FIGNet 刚体动力学模拟器的 PyTorch 第三方复现实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jongyaoY/fignet 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-12-01 24 → 2026-12-31 25（+1）
+2026-12-02 24 → 2027-01-01 25（+1）
 
 
 ---

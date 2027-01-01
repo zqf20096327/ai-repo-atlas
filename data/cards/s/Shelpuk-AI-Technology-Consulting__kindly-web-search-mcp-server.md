@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 405 --> 410
-    line [406, 407, 408, 409, 408, 409, 409]
+    title "Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-25", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 406 --> 410
+    line [407, 408, 409, 408, 409, 409]
 ```
 
-2026-12-02 406 → 2026-12-31 409（+3）
+2026-12-03 407 → 2027-01-01 409（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sundial-org/sundial-desktop
 
-⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/sundial-org/sundial-desktop) · 组织维护
+⭐ 40 · TypeScript · Apache-2.0 · 推送 2026-09-03 · [GitHub](https://github.com/sundial-org/sundial-desktop) · 组织维护
 
 **人与 AI 共写的实时多人 Markdown 编辑器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sundial-org/sundial-desktop 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 39]
+    x-axis ["2026-12-03", "2026-12-15", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 39, 40]
 ```
 
-2026-12-02 37 → 2026-12-31 39（+2）
+2026-12-03 37 → 2027-01-01 40（+3）
 
 
 ---

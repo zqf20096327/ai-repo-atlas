@@ -1,6 +1,6 @@
 # deepikagandla7456/devfabric
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/deepikagandla7456/devfabric) · [官网](https://devfabric.vercel.app) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/deepikagandla7456/devfabric) · [官网](https://devfabric.vercel.app) · 个人维护
 
 **为开发者提供代码解释、潜在 bug 检测与测试片段生成的 Web 平台**
 
@@ -40,6 +40,18 @@
 > L21: DevFabric brings code explanation, potential bug detection, and test generation into one web application. The proje
 > L29: - Generate test snippets that developers can review and adapt.
 > L43: - Local analysis that works without an LLM API key.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deepikagandla7456/devfabric 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-31 3 → 2027-01-01 5（+2）
 
 
 ---

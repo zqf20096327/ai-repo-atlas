@@ -1,6 +1,6 @@
 # gfernandf/agent-skills
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/gfernandf/agent-skills) · [官网](https://gfernandf.github.io/agent-skills/) · 个人维护
+⭐ 90 · Python · Apache-2.0 · 推送 2026-09-08 · [GitHub](https://github.com/gfernandf/agent-skills) · [官网](https://gfernandf.github.io/agent-skills/) · 个人维护
 
 **把 agent 推理逻辑封装为可执行技能的运行时（ORCA 参考实现）**
 
@@ -47,12 +47,12 @@ Agent Skills Runtime 是 ORCA（Open Cognitive Runtime Architecture）的参考�
 ```mermaid
 xychart-beta
     title "gfernandf/agent-skills 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-13", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 87 --> 91
-    line [88, 89, 90, 89, 88, 89]
+    line [89, 90, 89, 88, 89, 90]
 ```
 
-2026-12-02 88 → 2026-12-31 89（+1）
+2026-12-03 89 → 2027-01-01 90（+1）
 
 
 ---

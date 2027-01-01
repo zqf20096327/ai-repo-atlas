@@ -1,6 +1,6 @@
 # Prime-Y01/AstrBot_plugin_companion
 
-⭐ 16 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Prime-Y01/AstrBot_plugin_companion) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Prime-Y01/AstrBot_plugin_companion) · 个人维护 · 中文 README
 
 **给 AstrBot AI 角色加连续日常生活状态的插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Prime-Y01/AstrBot_plugin_companion 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 7 --> 17
-    line [8, 9, 11, 14, 15, 16, 16]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 7 --> 18
+    line [8, 9, 11, 14, 15, 16, 17]
 ```
 
-2026-12-02 8 → 2026-12-31 16（+8）
+2026-12-03 8 → 2027-01-01 17（+9）
 
 
 ---

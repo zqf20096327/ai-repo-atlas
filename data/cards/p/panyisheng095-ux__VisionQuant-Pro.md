@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "panyisheng095-ux/VisionQuant-Pro 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 141 --> 144
-    line [142, 143, 143]
+    title "panyisheng095-ux/VisionQuant-Pro 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 142 --> 144
+    line [143, 143]
 ```
 
-2026-12-02 142 → 2026-12-31 143（+1）
+2026-12-03 143 → 2027-01-01 143（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # liveloveapp/hashbrown
 
-⭐ 740 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/liveloveapp/hashbrown) · [官网](https://www.hashbrown.dev) · 组织维护
+⭐ 740 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/liveloveapp/hashbrown) · [官网](https://www.hashbrown.dev) · 组织维护
 
 **为 Angular/React 应用构建浏览器端 AI 聊天与 agent 的框架**
 
@@ -45,12 +45,12 @@ Hashbrown 是一个无头 TypeScript 框架，用于在 React 与 Angular 应用
 ```mermaid
 xychart-beta
     title "liveloveapp/hashbrown 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-21", "2026-12-25", "2026-12-28", "2027-01-01"]
     y-axis "stars" 734 --> 741
     line [735, 736, 735, 736, 737, 738, 739, 740, 740]
 ```
 
-2026-12-02 735 → 2026-12-31 740（+5）
+2026-12-03 735 → 2027-01-01 740（+5）
 
 
 ---

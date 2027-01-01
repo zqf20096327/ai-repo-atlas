@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "alaradirik/sd-interior-design 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "alaradirik/sd-interior-design 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 110 --> 113
-    line [111, 112]
+    line [111, 112, 112]
 ```
 
-2026-12-01 111 → 2026-12-31 112（+1）
+2026-12-02 111 → 2027-01-01 112（+1）
 
 
 ---

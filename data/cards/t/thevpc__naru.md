@@ -1,6 +1,6 @@
 # thevpc/naru
 
-⭐ 20 · Java · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/thevpc/naru) · 个人维护
+⭐ 20 · Java · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/thevpc/naru) · 个人维护
 
 **JVM 上的持久化 actor 式 AI agent 运行时与微内核平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "thevpc/naru 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-12-02 19 → 2026-12-31 20（+1）
+2026-12-03 19 → 2027-01-01 20（+1）
 
 
 ---

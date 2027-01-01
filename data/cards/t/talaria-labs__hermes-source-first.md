@@ -1,6 +1,6 @@
 # talaria-labs/hermes-source-first
 
-⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/talaria-labs/hermes-source-first) · [官网](https://hermesagent.com/marketplace/source-first) · 组织维护
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/talaria-labs/hermes-source-first) · [官网](https://hermesagent.com/marketplace/source-first) · 组织维护
 
 **Hermes 代理插件：回答与写技能前先查权威来源，避免过时训练数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "talaria-labs/hermes-source-first 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-18", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-31 4（+0）
+2026-12-18 4 → 2027-01-01 4（+0）
 
 
 ---

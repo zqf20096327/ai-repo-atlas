@@ -1,6 +1,6 @@
 # mqcomplab/MDANCE
 
-⭐ 148 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mqcomplab/MDANCE) · [官网](https://mqcomplab.github.io/MDANCE/) · 组织维护
+⭐ 149 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mqcomplab/MDANCE) · [官网](https://mqcomplab.github.io/MDANCE/) · 组织维护
 
 **面向分子动力学研究者的轨迹聚类分析工具库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mqcomplab/MDANCE 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-15", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-15", "2027-01-01"]
     y-axis "stars" 147 --> 150
-    line [148, 149, 148, 148]
+    line [148, 149, 148, 149]
 ```
 
-2026-12-01 148 → 2026-12-31 148（+0）
+2026-12-02 148 → 2027-01-01 149（+1）
 
 
 ---

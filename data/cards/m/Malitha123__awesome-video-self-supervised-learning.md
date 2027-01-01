@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Malitha123/awesome-video-self-supervised-learning 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
+    title "Malitha123/awesome-video-self-supervised-learning 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-31", "2027-01-01"]
     y-axis "stars" 175 --> 179
-    line [176, 177, 178]
+    line [176, 177, 178, 178]
 ```
 
-2026-12-02 176 → 2026-12-31 178（+2）
+2026-12-03 176 → 2027-01-01 178（+2）
 
 
 ---

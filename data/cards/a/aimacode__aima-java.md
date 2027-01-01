@@ -1,6 +1,6 @@
 # aimacode/aima-java
 
-⭐ 1,623 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-java) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 1,624 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-java) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 Java 实现，配套教学学习使用**
 
@@ -45,13 +45,13 @@ Russell 与 Norvig 所著《人工智能：一种现代方法》书中算法的 
 
 ```mermaid
 xychart-beta
-    title "aimacode/aima-java 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1620 --> 1624
-    line [1621, 1622, 1623, 1621, 1622, 1623, 1623]
+    title "aimacode/aima-java 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-18", "2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 1620 --> 1625
+    line [1622, 1623, 1621, 1622, 1623, 1624]
 ```
 
-2026-12-02 1,621 → 2026-12-31 1,623（+2）
+2026-12-03 1,622 → 2027-01-01 1,624（+2）
 
 
 ---

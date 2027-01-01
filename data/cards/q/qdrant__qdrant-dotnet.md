@@ -1,6 +1,6 @@
 # qdrant/qdrant-dotnet
 
-⭐ 233 · C# · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/qdrant/qdrant-dotnet) · 组织维护
+⭐ 234 · C# · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/qdrant/qdrant-dotnet) · 组织维护
 
 **.NET 开发者接入 Qdrant 向量数据库的官方 SDK**
 
@@ -45,12 +45,12 @@ Qdrant 向量数据库的 .NET 客户端库，通过 NuGet 分发。高层客户
 ```mermaid
 xychart-beta
     title "qdrant/qdrant-dotnet 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 231 --> 234
-    line [232, 233, 232, 233]
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 231 --> 235
+    line [233, 232, 233, 234]
 ```
 
-2026-12-01 232 → 2026-12-31 233（+1）
+2026-12-02 233 → 2027-01-01 234（+1）
 
 
 ---

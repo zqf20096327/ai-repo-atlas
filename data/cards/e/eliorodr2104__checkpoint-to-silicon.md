@@ -46,12 +46,12 @@ c2si 读取本地 HuggingFace 检查点的配置与张量，按模型选择逐�
 ```mermaid
 xychart-beta
     title "eliorodr2104/checkpoint-to-silicon 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-30 5 → 2026-12-31 5（+0）
+2026-12-30 5 → 2027-01-01 5（+0）
 
 
 ---

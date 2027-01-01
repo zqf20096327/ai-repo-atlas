@@ -1,6 +1,6 @@
 # GBeurier/nirs4all
 
-⭐ 46 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/GBeurier/nirs4all) · 组织维护
+⭐ 46 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/GBeurier/nirs4all) · [官网](https://nirs4all.org/) · 组织维护
 
 **近红外光谱数据分析的 Python 库，供科研人员建模预测**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "GBeurier/nirs4all 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-31"]
-    y-axis "stars" 41 --> 47
-    line [42, 43, 44, 45, 46, 46]
+    title "GBeurier/nirs4all 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2027-01-01"]
+    y-axis "stars" 42 --> 47
+    line [43, 44, 45, 46, 46]
 ```
 
-2026-12-01 42 → 2026-12-31 46（+4）
+2026-12-02 43 → 2027-01-01 46（+3）
 
 
 ---

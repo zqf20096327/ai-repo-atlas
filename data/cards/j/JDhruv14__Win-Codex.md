@@ -1,6 +1,6 @@
 # JDhruv14/Win-Codex
 
-⭐ 22 · JavaScript · MIT · 推送 2026-03-02 · [GitHub](https://github.com/JDhruv14/Win-Codex) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-03-02 · [GitHub](https://github.com/JDhruv14/Win-Codex) · 个人维护
 
 **在 Windows 上运行 macOS 版 Codex 桌面应用的转换工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JDhruv14/Win-Codex 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-12-02 22 → 2026-12-31 22（+0）
+2026-12-03 22 → 2027-01-01 23（+1）
 
 
 ---

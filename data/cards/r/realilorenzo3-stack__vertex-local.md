@@ -1,6 +1,6 @@
 # realilorenzo3-stack/vertex-local
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/realilorenzo3-stack/vertex-local) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/realilorenzo3-stack/vertex-local) · 个人维护 · 中文 README
 
 **在普通 PC 和 Mac 上本地运行大模型并做编程代理**
 
@@ -39,6 +39,18 @@ Vertex 是自带推理引擎的本地 AI 代理与聊天应用：在 8 GB 显卡
 
 > L3: An AI agent and chat for the computer you already have. Vertex runs large open models on an ordinary 8 GB graphics c
 > L61: - **Works on a folder**: reads, searches, edits and runs commands. It asks first, shows every changed line, and can
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "realilorenzo3-stack/vertex-local 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

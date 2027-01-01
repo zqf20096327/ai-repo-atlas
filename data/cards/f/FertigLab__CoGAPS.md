@@ -1,6 +1,6 @@
 # FertigLab/CoGAPS
 
-⭐ 74 · C++ · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/FertigLab/CoGAPS) · [官网](https://www.bioconductor.org/packages/release/bioc/html/CoGAPS.html) · 组织维护
+⭐ 73 · C++ · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/FertigLab/CoGAPS) · [官网](https://www.bioconductor.org/packages/release/bioc/html/CoGAPS.html) · 组织维护
 
 **生物信息研究者的贝叶斯矩阵分解基因集分析 R 包**
 
@@ -46,12 +46,12 @@ CoGAPS（Coordinated Gene Activity in Pattern Sets）实现贝叶斯 MCMC 矩阵
 ```mermaid
 xychart-beta
     title "FertigLab/CoGAPS 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 72 --> 75
+    line [74, 73]
 ```
 
-2026-12-01 74 → 2026-12-31 74（+0）
+2026-12-02 74 → 2027-01-01 73（-1）
 
 
 ---

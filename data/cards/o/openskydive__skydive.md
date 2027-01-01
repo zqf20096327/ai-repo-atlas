@@ -1,6 +1,6 @@
 # openskydive/skydive
 
-⭐ 3 · 推送 2026-12-14 · [GitHub](https://github.com/openskydive/skydive) · 组织维护
+⭐ 4 · 推送 2026-12-14 · [GitHub](https://github.com/openskydive/skydive) · 组织维护
 
 **本地优先的开源语音控制电脑操作 agent（开发中）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openskydive/skydive 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-25", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-25 3 → 2026-12-31 3（+0）
+2026-12-25 3 → 2027-01-01 4（+1）
 
 
 ---

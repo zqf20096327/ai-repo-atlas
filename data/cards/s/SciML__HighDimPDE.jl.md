@@ -1,6 +1,6 @@
 # SciML/HighDimPDE.jl
 
-⭐ 90 · Julia · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/SciML/HighDimPDE.jl) · [官网](https://docs.sciml.ai/HighDimPDE/stable/) · 组织维护
+⭐ 90 · Julia · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/SciML/HighDimPDE.jl) · [官网](https://docs.sciml.ai/HighDimPDE/stable/) · 组织维护
 
 **用深度学习方法求解高维非线性 PDE 的 Julia 包**
 
@@ -45,12 +45,12 @@ HighDimPDE.jl 是一个 Julia 包，用于求解高维非局部、非线性偏�
 ```mermaid
 xychart-beta
     title "SciML/HighDimPDE.jl 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 87 --> 91
     line [88, 89, 90, 90]
 ```
 
-2026-12-01 88 → 2026-12-31 90（+2）
+2026-12-02 88 → 2027-01-01 90（+2）
 
 
 ---

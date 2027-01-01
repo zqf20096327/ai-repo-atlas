@@ -1,6 +1,6 @@
 # ntars/ondra
 
-⭐ 12 · Dart · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ntars/ondra) · [官网](https://ai.ntars.cn/) · 组织维护 · 中文 README
+⭐ 12 · Dart · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ntars/ondra) · [官网](https://ai.ntars.cn/) · 组织维护 · 中文 README
 
 **本地运行的 AI 长期陪伴桌面应用，面向孤独人群**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ntars/ondra 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-19", "2026-12-30", "2027-01-01"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-19 11 → 2026-12-31 12（+1）
+2026-12-19 11 → 2027-01-01 12（+1）
 
 
 ---

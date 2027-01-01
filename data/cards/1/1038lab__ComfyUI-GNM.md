@@ -1,6 +1,6 @@
 # 1038lab/ComfyUI-GNM
 
-⭐ 61 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/1038lab/ComfyUI-GNM) · 组织维护 · 中文 README
+⭐ 70 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/1038lab/ComfyUI-GNM) · 组织维护 · 中文 README
 
 **ComfyUI 节点套件：把 Google GNM v4 引入 3D 面部捕捉与动捕工作流**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "1038lab/ComfyUI-GNM 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 47 --> 62
-    line [48, 61]
+    title "1038lab/ComfyUI-GNM 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 46 --> 72
+    line [48, 61, 70]
 ```
 
-2026-12-30 48 → 2026-12-31 61（+13）
+2026-12-30 48 → 2027-01-01 70（+22）
 
 
 ---

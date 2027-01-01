@@ -1,6 +1,6 @@
 # laiguoji/anker-ai-pilot-trial-notes
 
-⭐ 30 · 推送 2026-06-27 · [GitHub](https://github.com/laiguoji/anker-ai-pilot-trial-notes) · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-06-27 · [GitHub](https://github.com/laiguoji/anker-ai-pilot-trial-notes) · 个人维护 · 中文 README
 
 **安克创新 AI 飞行员试炼面经：AI 协作测评复盘与对话模板**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "laiguoji/anker-ai-pilot-trial-notes 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-17", "2026-12-20", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 22 --> 31
-    line [23, 24, 25, 27, 29, 30, 30]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-17", "2026-12-20", "2026-12-26", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 22 --> 32
+    line [23, 24, 25, 27, 29, 30, 31]
 ```
 
-2026-12-02 23 → 2026-12-31 30（+7）
+2026-12-03 23 → 2027-01-01 31（+8）
 
 
 ---

@@ -1,10 +1,10 @@
 # Dpro-at/Girru
 
-⭐ 3,083 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
+⭐ 3,083 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
 
-**面向企业团队的本地优先多 Agent 协作工作区桌面应用**
+**面向团队的开源本地优先 AI Agent 工作台与多智能体操作系统**
 
-Girru 是一个开源、本地优先的 Agent 工作区桌面应用（macOS/Windows/Linux，iOS 伴侣应用在 App Store），将多个 AI Agent、项目、工具和联网计算机整合到一处。每个 Agent 具有独立角色、性格、模型与记忆；通过 Store 提供诊所、营销机构、技术支持等预置团队（Setup），支持 MCP 接入外部工具、定时任务看板、权限管理与多机配对。模型接入方式包括订阅登录（Claude Code/Codex/Google Antigravity）、本地模型（Ollama/LM Studio）与自备 API key。附带跨项目记忆检索的基准数据；诊所电话改约等工作流尚在路线图中。
+Girru 是一个开源、本地优先的桌面工作区，将多个 AI agent、项目、工具与连接的计算机集中到一处；每个 agent 有独立角色、人格、语音与记忆，通过 Store 安装面向诊所、营销机构、技术支持等场景的成套 Setup。模型接入支持三种方式：通过 Claude Code/Codex/Google Antigravity 订阅登录、用 Ollama/LM Studio 等本地模型、或填入自有 API key。带记忆检索基准数据、MCP 工具接入、权限审批流程；iPhone 有伴侣应用，Android 与手表端在路线图上。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Girru 是一个开源、本地优先的 Agent 工作区桌面应用（macOS/Wind
 
 ## 能力要点
 
-- 多 Agent 团队协作：每个 Agent 具独立角色、性格、模型与记忆
-- 三种模型接入：订阅登录、本地模型（Ollama/LM Studio）、自备 API key
-- Store 提供诊所/营销/技术支持三类预置 Setup 与应用生态
-- 跨 Agent 共享的项目记忆：100 万条检索 36–90 ms，本地测试数据
+- 每个 agent 具备独立角色、人格、语音与记忆，可组成团队协作
+- 三种模型接入：订阅登录、Ollama/LM Studio 本地模型、自有 API key
+- Store 提供 Clinic/Marketing/Tech Support 等成套 Setup 一键安装
+- 记忆检索基准：百万级记忆搜索 36–90 ms，10 百万级 0.27 s
 
 ## 适用场景
 
-- 给诊所部署前台接待 Agent 团队处理日程与提醒
-- 让营销团队 Agent 做内容规划与 SEO 审查
-- 通过 MCP 把现有业务系统接入 Agent 工作流
-- 多台电脑间共享同一个 Agent 工作区
+- 为诊所或客服团队一键部署多 agent 接待/支持小组
+- 让多个 agent 分工完成内容规划、回复起草与周报汇总
+- 在本地硬件上运行本地模型的私密 agent 工作区
+- 为多个客户搭建并定制 agent 工作区以收取实施费用
 
 ## 场景标签
 
-`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
+`多智能体` `AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: Girru is an open-source workspace that brings your AI agents, projects, tools, and connected computers into one pla
 > L21: **An open-source, local-first Agent Operating System** — Girru works with the AI you already use (Claude, ChatGPT, 
 > L164: |🏠 **Local models**|Use Ollama, LM Studio or a compatible local server on your hardware. Supported local workflows
+> L184: |🤖 **Agents and departments**|Give each agent a role, personality, specialty, model and tools. Use Girru Bot to ta
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Dpro-at/Girru 星数(近 25 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 0 --> 3378
-    line [124, 943, 1491, 1492, 1481, 1918, 2017, 2022, 2125, 2128, 2132, 2379, 2475, 2714, 2776, 2781, 2785, 2784, 3044, 3050, 3054, 3073, 3077, 3078, 3083]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 729 --> 3297
+    line [943, 1491, 1492, 1481, 1918, 2017, 2022, 2125, 2128, 2132, 2379, 2475, 2714, 2776, 2781, 2785, 2784, 3044, 3050, 3054, 3073, 3077, 3078, 3083, 3083]
 ```
 
-2026-12-01 124 → 2026-12-31 3,083（+2,959）
+2026-12-02 943 → 2027-01-01 3,083（+2,140）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0309ff097161` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8fd91acebe82` · [字段定义](../../DATASET.md)*

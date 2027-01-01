@@ -1,6 +1,6 @@
 # arturoabreuhd/pinescript-ai
 
-⭐ 379 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/arturoabreuhd/pinescript-ai) · [官网](https://emergence.augmentedjudgment.com) · 个人维护
+⭐ 380 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/arturoabreuhd/pinescript-ai) · [官网](https://emergence.augmentedjudgment.com) · 个人维护
 
 **自托管的 PineScript v6 代码生成器，RAG 检索文献与示例脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arturoabreuhd/pinescript-ai 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 375 --> 380
-    line [376, 377, 379, 379]
+    x-axis ["2026-12-03", "2026-12-20", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 375 --> 381
+    line [376, 377, 379, 380]
 ```
 
-2026-12-02 376 → 2026-12-31 379（+3）
+2026-12-03 376 → 2027-01-01 380（+4）
 
 
 ---

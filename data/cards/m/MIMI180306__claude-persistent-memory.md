@@ -41,6 +41,18 @@
 > L28: **4-Channel Retrieval** — Pull (MCP tools on demand) + Push (auto-inject via hooks on user prompt, pre-tool, post-t
 > L55: 2. Configures `.mcp.json` (MCP server registration)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MIMI180306/claude-persistent-memory 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f0772d1654a9` · [字段定义](../../DATASET.md)*

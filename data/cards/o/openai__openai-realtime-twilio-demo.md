@@ -1,6 +1,6 @@
 # openai/openai-realtime-twilio-demo
 
-⭐ 540 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-realtime-twilio-demo) · 组织维护
+⭐ 539 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/openai/openai-realtime-twilio-demo) · 组织维护
 
 **把 OpenAI 实时语音 API 接入 Twilio 电话的示例应用**
 
@@ -45,13 +45,13 @@ OpenAI 官方提供的快速入门示例，展示如何将 Twilio 电话通话�
 
 ```mermaid
 xychart-beta
-    title "openai/openai-realtime-twilio-demo 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
+    title "openai/openai-realtime-twilio-demo 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-31", "2027-01-01"]
     y-axis "stars" 538 --> 541
-    line [539, 540]
+    line [539, 540, 539]
 ```
 
-2026-12-21 539 → 2026-12-31 540（+1）
+2026-12-21 539 → 2027-01-01 539（+0）
 
 
 ---

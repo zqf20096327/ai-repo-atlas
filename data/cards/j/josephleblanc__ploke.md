@@ -1,6 +1,6 @@
 # josephleblanc/ploke
 
-⭐ 96 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/josephleblanc/ploke) · [官网](https://ploke.dev/) · 个人维护
+⭐ 96 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/josephleblanc/ploke) · [官网](https://ploke.dev/) · 个人维护
 
 **Rust 代码库的终端 LLM 协作工具：向量图索引+语义检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "josephleblanc/ploke 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-12-02 96 → 2026-12-31 96（+0）
+2026-12-03 96 → 2027-01-01 96（+0）
 
 
 ---

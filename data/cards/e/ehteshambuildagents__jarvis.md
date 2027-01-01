@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ehteshambuildagents/jarvis 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-14", "2026-12-31"]
+    title "ehteshambuildagents/jarvis 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-14", "2027-01-01"]
     y-axis "stars" 32 --> 35
-    line [33, 34, 33, 33]
+    line [34, 33, 33]
 ```
 
-2026-12-01 33 → 2026-12-31 33（+0）
+2026-12-02 34 → 2027-01-01 33（-1）
 
 
 ---

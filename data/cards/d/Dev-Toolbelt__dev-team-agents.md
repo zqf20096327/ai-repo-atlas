@@ -1,6 +1,6 @@
 # Dev-Toolbelt/dev-team-agents
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Dev-Toolbelt/dev-team-agents) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Dev-Toolbelt/dev-team-agents) · 组织维护
 
 **为 Claude Code/Codex/opencode 组织多 agent 软件开发流程的 harness**
 
@@ -40,6 +40,18 @@
 > L5: **Multi-agent development harness** — a harness for organizing AI agents in software development. Stack-agnostic, pr
 > L13: 18 agents cover the full development lifecycle: discovery, design, implementation, quality gates, and documentation
 > L21: 3. The app checks git, Python and your AI provider (Claude Code, Codex or opencode), and offers to fix what it can
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dev-Toolbelt/dev-team-agents 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

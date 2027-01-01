@@ -1,6 +1,6 @@
 # PSAL-POSTECH/PyTorchSim
 
-⭐ 157 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PSAL-POSTECH/PyTorchSim) · 组织维护
+⭐ 158 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PSAL-POSTECH/PyTorchSim) · 组织维护
 
 **给架构研究者的 NPU 仿真框架：在 PyTorch 上跑模型并测硬件性能**
 
@@ -46,12 +46,12 @@ PSAL（POSTECH）开发的 NPU 仿真框架：以 PyTorch2 编译器栈为前端
 ```mermaid
 xychart-beta
     title "PSAL-POSTECH/PyTorchSim 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 151 --> 158
-    line [152, 153, 155, 156, 157, 157]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 151 --> 159
+    line [152, 153, 155, 156, 157, 158]
 ```
 
-2026-12-01 152 → 2026-12-31 157（+5）
+2026-12-02 152 → 2027-01-01 158（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # MurthiNext/ScriptDirector
 
-⭐ 55 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MurthiNext/ScriptDirector) · [官网](https://www.bilibili.com/video/BV1mzXVBmE9J) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MurthiNext/ScriptDirector) · [官网](https://www.bilibili.com/video/BV1mzXVBmE9J) · 个人维护 · 中文 README
 
 **给需要台本校正 ASR 字幕的创作者：用参考台本生成带时间轴字幕**
 
@@ -46,12 +46,12 @@ Script Director 以参考台本校正 ASR 转录结果：台本提供正确文�
 ```mermaid
 xychart-beta
     title "MurthiNext/ScriptDirector 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-02 55 → 2026-12-31 55（+0）
+2026-12-03 55 → 2027-01-01 55（+0）
 
 
 ---

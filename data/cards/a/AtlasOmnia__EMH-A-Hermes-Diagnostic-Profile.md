@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AtlasOmnia/EMH-A-Hermes-Diagnostic-Profile 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 51 --> 63
-    line [52, 57, 60, 61, 62, 62]
+    title "AtlasOmnia/EMH-A-Hermes-Diagnostic-Profile 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 56 --> 63
+    line [57, 60, 61, 62, 62]
 ```
 
-2026-12-01 52 → 2026-12-31 62（+10）
+2026-12-02 57 → 2027-01-01 62（+5）
 
 
 ---

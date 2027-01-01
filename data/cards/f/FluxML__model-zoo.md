@@ -1,6 +1,6 @@
 # FluxML/model-zoo
 
-⭐ 935 · Julia · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/FluxML/model-zoo) · [官网](https://fluxml.ai/) · 组织维护
+⭐ 936 · Julia · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/FluxML/model-zoo) · [官网](https://fluxml.ai/) · 组织维护
 
 **Flux（Julia）机器学习库的模型示例集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FluxML/model-zoo 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-14", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-14", "2027-01-01"]
     y-axis "stars" 934 --> 938
-    line [937, 936, 935, 935]
+    line [937, 936, 935, 936]
 ```
 
-2026-12-01 937 → 2026-12-31 935（-2）
+2026-12-02 937 → 2027-01-01 936（-1）
 
 
 ---

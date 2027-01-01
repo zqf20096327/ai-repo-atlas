@@ -1,6 +1,6 @@
 # zhangke-0504/Fiction_Writer
 
-⭐ 8 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/zhangke-0504/Fiction_Writer) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/zhangke-0504/Fiction_Writer) · 个人维护 · 中文 README
 
 **本地小说写作 Markdown 编辑器，可选 AI 助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhangke-0504/Fiction_Writer 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-31"]
+    title "zhangke-0504/Fiction_Writer 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-13", "2026-12-31", "2027-01-01"]
     y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    line [5, 6, 7, 8, 8]
 ```
 
-2026-12-02 5 → 2026-12-31 8（+3）
+2026-12-03 5 → 2027-01-01 8（+3）
 
 
 ---

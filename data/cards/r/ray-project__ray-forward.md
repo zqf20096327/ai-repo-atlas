@@ -43,13 +43,13 @@ Ray Forward 社区活动的资料汇总仓库，收录 2020–2026 年间 42 套
 
 ```mermaid
 xychart-beta
-    title "ray-project/ray-forward 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-31"]
+    title "ray-project/ray-forward 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 41 --> 44
-    line [42, 43]
+    line [42, 43, 43]
 ```
 
-2026-12-23 42 → 2026-12-31 43（+1）
+2026-12-23 42 → 2027-01-01 43（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # iairu/notepadex
 
-⭐ 15 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/iairu/notepadex) · [官网](https://www.notepadex.com) · 个人维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/iairu/notepadex) · [官网](https://www.notepadex.com) · 个人维护
 
 **开源 Rust 代码编辑器，为 Notepad++ 用户提供跨平台替代**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "iairu/notepadex 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
-    y-axis "stars" 12 --> 16
-    line [13, 15]
+    title "iairu/notepadex 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 17
+    line [13, 15, 16]
 ```
 
-2026-12-25 13 → 2026-12-31 15（+2）
+2026-12-25 13 → 2027-01-01 16（+3）
 
 
 ---

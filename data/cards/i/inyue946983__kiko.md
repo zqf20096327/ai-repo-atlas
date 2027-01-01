@@ -1,6 +1,6 @@
 # inyue946983/kiko
 
-⭐ 4 · Python · 推送 2026-12-30 · [GitHub](https://github.com/inyue946983/kiko) · [官网](https://kiko.ainyue.com) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-31 · [GitHub](https://github.com/inyue946983/kiko) · [官网](https://kiko.ainyue.com) · 个人维护 · 中文 README
 
 **本地优先的原生 AI 编码 agent 协作工作台**
 
@@ -40,6 +40,18 @@
 > L24: Kiko doesn't try to reinvent those agents. It gives them a shared workbench—each native agent runs at full strength
 > L42: Kiko drives the native coding agents installed on your machine directly through their own protocols (JSON streams, 
 > L68: **Requirements**: macOS on Apple Silicon (`arm64`) and at least one supported native coding agent installed locally
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "inyue946983/kiko 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
 
 
 ---

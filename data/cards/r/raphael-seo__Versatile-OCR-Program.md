@@ -1,6 +1,6 @@
 # raphael-seo/Versatile-OCR-Program
 
-⭐ 675 · Python · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/raphael-seo/Versatile-OCR-Program) · 个人维护
+⭐ 676 · Python · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/raphael-seo/Versatile-OCR-Program) · 个人维护
 
 **面向 ML 训练数据制作的多模态 OCR 流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raphael-seo/Versatile-OCR-Program 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-18", "2027-01-01"]
     y-axis "stars" 674 --> 677
-    line [676, 675, 675]
+    line [676, 675, 676]
 ```
 
-2026-12-01 676 → 2026-12-31 675（-1）
+2026-12-02 676 → 2027-01-01 676（+0）
 
 
 ---

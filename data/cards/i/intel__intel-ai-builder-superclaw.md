@@ -45,13 +45,13 @@ SuperClaw 是一个 Windows 本地 AI 代理桌面应用，由 Tauri/SolidJS 桌
 
 ```mermaid
 xychart-beta
-    title "intel/intel-ai-builder-superclaw 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
+    title "intel/intel-ai-builder-superclaw 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 15
-    line [10, 11, 14]
+    line [10, 11, 14, 14]
 ```
 
-2026-12-02 10 → 2026-12-31 14（+4）
+2026-12-02 10 → 2027-01-01 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # zen-builds/DeskPincer
 
-⭐ 3 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zen-builds/DeskPincer) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zen-builds/DeskPincer) · 个人维护
 
 **开源桌面 computer-use agent：语音/文字让 AI 操作你的电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zen-builds/DeskPincer 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

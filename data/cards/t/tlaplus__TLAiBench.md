@@ -1,6 +1,6 @@
 # tlaplus/TLAiBench
 
-⭐ 39 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/tlaplus/TLAiBench) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/tlaplus/TLAiBench) · 组织维护
 
 **评估 LLM 在 TLA+ 形式规约任务上的数据集与基准套件**
 
@@ -45,12 +45,12 @@ TLA+ 社区维护的评测数据集：以逻辑谜题（过河、Die Hard）与�
 ```mermaid
 xychart-beta
     title "tlaplus/TLAiBench 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-12-03", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-12-02 38 → 2026-12-31 39（+1）
+2026-12-03 38 → 2027-01-01 40（+2）
 
 
 ---

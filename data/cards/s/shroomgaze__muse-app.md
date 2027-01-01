@@ -1,6 +1,6 @@
 # shroomgaze/muse-app
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/shroomgaze/muse-app) · [官网](https://www.npmjs.com/package/muse-app) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shroomgaze/muse-app) · [官网](https://www.npmjs.com/package/muse-app) · 个人维护
 
 **把 Muse 网页 agent 接入各开发环境的网关与前端**
 
@@ -46,13 +46,13 @@ muse-app 将个人 Muse 网页 agent 接入多种编程环境：提供 Pi 与 Op
 
 ```mermaid
 xychart-beta
-    title "shroomgaze/muse-app 星数(近 6 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 5 --> 36
-    line [7, 10, 13, 15, 23, 34]
+    title "shroomgaze/muse-app 星数(近 7 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 44
+    line [7, 10, 13, 15, 23, 34, 41]
 ```
 
-2026-12-25 7 → 2026-12-31 34（+27）
+2026-12-25 7 → 2027-01-01 41（+34）
 
 
 ---

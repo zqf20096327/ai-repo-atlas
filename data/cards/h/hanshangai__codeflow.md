@@ -1,6 +1,6 @@
 # hanshangai/codeflow
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hanshangai/codeflow) · [官网](https://codeflowai.cn) · 组织维护 · 中文 README
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hanshangai/codeflow) · [官网](https://codeflowai.cn) · 组织维护 · 中文 README
 
 **开发者可用的 AI 多智能体编码工作台，从需求推进到交付**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hanshangai/codeflow 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-30 13 → 2026-12-31 13（+0）
+2026-12-30 13 → 2027-01-01 14（+1）
 
 
 ---

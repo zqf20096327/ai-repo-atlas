@@ -1,6 +1,6 @@
 # thaolst/tara-bot
 
-⭐ 63 · Python · MIT · 推送 2026-06-14 · [GitHub](https://github.com/thaolst/tara-bot) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-06-14 · [GitHub](https://github.com/thaolst/tara-bot) · 个人维护 · 中文 README
 
 **个人 Telegram AI agent：查机票、比价、看出行吉日**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thaolst/tara-bot 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-12-01 63 → 2026-12-31 63（+0）
+2026-12-02 63 → 2027-01-01 64（+1）
 
 
 ---

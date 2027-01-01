@@ -1,6 +1,6 @@
 # byself-ae/awesome-private-ai
 
-⭐ 43 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/byself-ae/awesome-private-ai) · [官网](byself.ae) · 组织维护
+⭐ 50 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/byself-ae/awesome-private-ai) · [官网](byself.ae) · 组织维护
 
 **本地/零留存云私有 AI 工具清单：模型、应用、硬件与阿拉伯语资源**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "byself-ae/awesome-private-ai 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 47
-    line [3, 4, 31, 43]
+    title "byself-ae/awesome-private-ai 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-26", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 54
+    line [3, 4, 31, 43, 50]
 ```
 
-2026-12-24 3 → 2026-12-31 43（+40）
+2026-12-24 3 → 2027-01-01 50（+47）
 
 
 ---

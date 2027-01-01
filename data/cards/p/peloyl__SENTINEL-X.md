@@ -1,6 +1,6 @@
 # peloyl/SENTINEL-X
 
-⭐ 6 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/peloyl/SENTINEL-X) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/peloyl/SENTINEL-X) · 个人维护
 
 **金融欺诈检测与可解释风控平台：供分析师判别风险**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "peloyl/SENTINEL-X 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    title "peloyl/SENTINEL-X 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-12-02 3 → 2026-12-31 6（+3）
+2026-12-03 5 → 2027-01-01 6（+1）
 
 
 ---

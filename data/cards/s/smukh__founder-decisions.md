@@ -1,6 +1,6 @@
 # smukh/founder-decisions
 
-⭐ 15 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/smukh/founder-decisions) · [官网](https://oss.flowstacks.xyz/) · 个人维护
+⭐ 33 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/smukh/founder-decisions) · [官网](https://oss.flowstacks.xyz/) · 个人维护
 
 **给创始人的 17 个 AI 决策技能包：让 agent 用数字回答经营问题**
 
@@ -40,6 +40,18 @@
 > L3:  Skills: 17
 > L4:  Format: Agent Skills
 > L16: Each skill covers one decision. It asks for the evidence that matters, identifies what could change the answer, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "smukh/founder-decisions 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 34
+    line [15, 33]
+```
+
+2026-12-31 15 → 2027-01-01 33（+18）
 
 
 ---

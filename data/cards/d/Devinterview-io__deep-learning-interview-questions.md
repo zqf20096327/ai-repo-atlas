@@ -1,6 +1,6 @@
 # Devinterview-io/deep-learning-interview-questions
 
-⭐ 84 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/deep-learning-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向求职者的深度学习面试题与答案合集（80 题）**
 

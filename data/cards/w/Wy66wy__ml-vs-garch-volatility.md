@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wy66wy/ml-vs-garch-volatility 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "Wy66wy/ml-vs-garch-volatility 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 3 --> 7
-    line [4, 6]
+    line [4, 6, 6]
 ```
 
-2026-12-30 4 → 2026-12-31 6（+2）
+2026-12-30 4 → 2027-01-01 6（+2）
 
 
 ---

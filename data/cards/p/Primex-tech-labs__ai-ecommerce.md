@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Primex-tech-labs/ai-ecommerce 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 13 --> 30
-    line [14, 29, 29]
+    title "Primex-tech-labs/ai-ecommerce 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
 ```
 
-2026-12-02 14 → 2026-12-31 29（+15）
+2026-12-03 29 → 2027-01-01 29（+0）
 
 
 ---

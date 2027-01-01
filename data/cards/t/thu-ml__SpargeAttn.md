@@ -1,6 +1,6 @@
 # thu-ml/SpargeAttn
 
-⭐ 1,272 · Cuda · Apache-2.0 · 推送 2026-02-25 · [GitHub](https://github.com/thu-ml/SpargeAttn) · [官网](https://arxiv.org/abs/2502.18137) · 组织维护
+⭐ 1,273 · Cuda · Apache-2.0 · 推送 2026-02-25 · [GitHub](https://github.com/thu-ml/SpargeAttn) · [官网](https://arxiv.org/abs/2502.18137) · 组织维护
 
 **免训练稀疏注意力库：加速语言/图像/视频模型推理**
 
@@ -45,12 +45,12 @@ ICML 2025 论文 SpargeAttention 的官方实现，基于 SageAttention2 的免�
 ```mermaid
 xychart-beta
     title "thu-ml/SpargeAttn 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 1268 --> 1273
-    line [1269, 1270, 1272, 1271, 1272, 1272]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 1268 --> 1274
+    line [1269, 1270, 1272, 1271, 1272, 1273]
 ```
 
-2026-12-02 1,269 → 2026-12-31 1,272（+3）
+2026-12-03 1,269 → 2027-01-01 1,273（+4）
 
 
 ---

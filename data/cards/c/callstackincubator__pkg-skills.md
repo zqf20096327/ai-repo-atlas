@@ -1,6 +1,6 @@
 # callstackincubator/pkg-skills
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/callstackincubator/pkg-skills) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/callstackincubator/pkg-skills) · 组织维护
 
 **按项目依赖推荐并管理 React Native agent 技能的 CLI**
 
@@ -45,12 +45,12 @@ Callstack 维护的 npm CLI：递归扫描项目下所有 package.json，将发�
 ```mermaid
 xychart-beta
     title "callstackincubator/pkg-skills 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-12-02 21 → 2026-12-31 21（+0）
+2026-12-03 21 → 2027-01-01 22（+1）
 
 
 ---

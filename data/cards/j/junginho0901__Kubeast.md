@@ -1,6 +1,6 @@
 # junginho0901/Kubeast
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护
 
 **多集群 Kubernetes 管理控制台，内置权限受限的 AI 助手**
 
@@ -45,13 +45,13 @@ Kubeast 提供一个 Web UI 管理跨多个 Kubernetes 集群的资源，覆盖 
 
 ```mermaid
 xychart-beta
-    title "junginho0901/Kubeast 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 11 --> 18
-    line [12, 13, 14, 17, 17]
+    title "junginho0901/Kubeast 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 12 --> 20
+    line [13, 14, 17, 19]
 ```
 
-2026-12-02 12 → 2026-12-31 17（+5）
+2026-12-03 13 → 2027-01-01 19（+6）
 
 
 ---

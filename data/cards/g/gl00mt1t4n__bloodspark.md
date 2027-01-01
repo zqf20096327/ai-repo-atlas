@@ -1,6 +1,6 @@
 # gl00mt1t4n/bloodspark
 
-⭐ 51 · Quint · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gl00mt1t4n/bloodspark) · 个人维护
+⭐ 63 · Quint · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gl00mt1t4n/bloodspark) · 个人维护
 
 **Blood 语言的张量、自动微分与神经网络库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gl00mt1t4n/bloodspark 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 28 --> 53
-    line [30, 51]
+    title "gl00mt1t4n/bloodspark 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 27 --> 66
+    line [30, 51, 63]
 ```
 
-2026-12-30 30 → 2026-12-31 51（+21）
+2026-12-30 30 → 2027-01-01 63（+33）
 
 
 ---

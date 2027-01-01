@@ -47,12 +47,12 @@ ats 是一个 MCP 服务器和 CLI，把用户已维护的任务系统（TickTic
 ```mermaid
 xychart-beta
     title "renezander030/agentic-task-system 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-01 19 → 2026-12-31 19（+0）
+2026-12-02 19 → 2027-01-01 19（+0）
 
 
 ---

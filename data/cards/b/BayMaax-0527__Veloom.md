@@ -1,6 +1,6 @@
 # BayMaax-0527/Veloom
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/BayMaax-0527/Veloom) · [官网](https://baymaax-0527.github.io/Veloom/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/BayMaax-0527/Veloom) · [官网](https://baymaax-0527.github.io/Veloom/) · 个人维护 · 中文 README
 
 **面向个人用户的本地优先桌面 Agent 工作台与主动助理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "BayMaax-0527/Veloom 星数(近 6 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
+    title "BayMaax-0527/Veloom 星数(近 7 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 14
-    line [3, 9, 10, 11, 12, 13]
+    line [3, 9, 10, 11, 12, 13, 13]
 ```
 
-2026-12-19 3 → 2026-12-31 13（+10）
+2026-12-19 3 → 2027-01-01 13（+10）
 
 
 ---

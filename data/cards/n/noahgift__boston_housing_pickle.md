@@ -36,6 +36,18 @@ Coursera/Duke MIDS 机器学习课程相关的示例仓库，演示如何将训�
 
 > L2: An example repo that pickles out a sklearn model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "noahgift/boston_housing_pickle 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-31 19 → 2027-01-01 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d4728f52bfcf` · [字段定义](../../DATASET.md)*

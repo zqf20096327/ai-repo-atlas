@@ -46,12 +46,12 @@ starepo 是一个 Node.js CLI，用于同步用户的 GitHub 星标仓库到本�
 ```mermaid
 xychart-beta
     title "yangyang0507/starepo 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-02 35 → 2026-12-31 35（+0）
+2026-12-03 35 → 2027-01-01 35（+0）
 
 
 ---

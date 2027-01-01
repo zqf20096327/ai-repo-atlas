@@ -1,6 +1,6 @@
 # ripperhe/Bob
 
-⭐ 9,781 · 推送 2026-12-29 · [GitHub](https://github.com/ripperhe/Bob) · [官网](https://bobtranslate.com) · 个人维护 · 中文 README
+⭐ 9,782 · 推送 2026-12-29 · [GitHub](https://github.com/ripperhe/Bob) · [官网](https://bobtranslate.com) · 个人维护 · 中文 README
 
 **给 macOS 用户的菜单栏 AI 翻译与 OCR 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ripperhe/Bob 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 9778 --> 9782
-    line [9779, 9781]
+    title "ripperhe/Bob 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 9778 --> 9783
+    line [9779, 9781, 9782]
 ```
 
-2026-12-30 9,779 → 2026-12-31 9,781（+2）
+2026-12-30 9,779 → 2027-01-01 9,782（+3）
 
 
 ---

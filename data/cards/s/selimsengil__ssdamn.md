@@ -1,6 +1,6 @@
 # selimsengil/ssdamn
 
-⭐ 35 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/selimsengil/ssdamn) · 个人维护
+⭐ 38 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/selimsengil/ssdamn) · 个人维护
 
 **在单张 16GB 显卡+少量内存的 PC 上本地运行超大 MoE 模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "selimsengil/ssdamn 星数(近 5 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 20 --> 36
-    line [21, 23, 26, 34, 35]
+    title "selimsengil/ssdamn 星数(近 6 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 20 --> 39
+    line [21, 23, 26, 34, 35, 38]
 ```
 
-2026-12-26 21 → 2026-12-31 35（+14）
+2026-12-26 21 → 2027-01-01 38（+17）
 
 
 ---

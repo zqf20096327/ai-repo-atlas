@@ -1,6 +1,6 @@
 # openbotx/openbotx
 
-⭐ 105 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/openbotx/openbotx) · [官网](https://openbotx.ai) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/openbotx/openbotx) · [官网](https://openbotx.ai) · 个人维护
 
 **浏览器内编排 AI agent 的开源平台，一条命令启动**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openbotx/openbotx 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 102 --> 106
-    line [103, 104, 105, 105]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 102 --> 107
+    line [103, 104, 105, 106]
 ```
 
-2026-12-02 103 → 2026-12-31 105（+2）
+2026-12-03 103 → 2027-01-01 106（+3）
 
 
 ---

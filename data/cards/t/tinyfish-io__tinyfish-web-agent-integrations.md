@@ -1,6 +1,6 @@
 # tinyfish-io/tinyfish-web-agent-integrations
 
-⭐ 66 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tinyfish-io/tinyfish-web-agent-integrations) · [官网](https://docs.tinyfish.ai) · 组织维护
+⭐ 67 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tinyfish-io/tinyfish-web-agent-integrations) · [官网](https://docs.tinyfish.ai) · 组织维护
 
 **把 TinyFish 网页工具接入 AI agent 与自动化工作流的集成库**
 
@@ -46,12 +46,12 @@ TinyFish 官方维护的集成仓库：为 Claude、Grok、Kiro、OpenClaw 等 A
 ```mermaid
 xychart-beta
     title "tinyfish-io/tinyfish-web-agent-integrations 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 54 --> 67
-    line [55, 56, 57, 59, 60, 62, 64, 65, 66]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 55 --> 68
+    line [56, 57, 59, 60, 62, 64, 65, 66, 67]
 ```
 
-2026-12-02 55 → 2026-12-31 66（+11）
+2026-12-03 56 → 2027-01-01 67（+11）
 
 
 ---

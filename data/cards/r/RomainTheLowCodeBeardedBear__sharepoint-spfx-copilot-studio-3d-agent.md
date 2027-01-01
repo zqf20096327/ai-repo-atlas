@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RomainTheLowCodeBeardedBear/sharepoint-spfx-copilot-studio-3d-agent 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-24", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-24 4 → 2026-12-31 4（+0）
+2026-12-24 4 → 2027-01-01 4（+0）
 
 
 ---

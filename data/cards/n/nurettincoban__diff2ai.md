@@ -46,12 +46,12 @@ npm 分发的 Node.js CLI，读取 Git diff 并构建带行号、提交信息与
 ```mermaid
 xychart-beta
     title "nurettincoban/diff2ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-31 10（+0）
+2026-12-03 10 → 2027-01-01 10（+0）
 
 
 ---

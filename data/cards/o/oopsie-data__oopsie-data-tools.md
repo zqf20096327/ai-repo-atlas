@@ -44,12 +44,12 @@ OopsieData Tools 服务于 Oopsie Data 计划：该计划收集实验室真实�
 ```mermaid
 xychart-beta
     title "oopsie-data/oopsie-data-tools 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-01 26 → 2026-12-31 26（+0）
+2026-12-02 26 → 2027-01-01 26（+0）
 
 
 ---

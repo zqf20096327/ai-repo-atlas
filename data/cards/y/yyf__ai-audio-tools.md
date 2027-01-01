@@ -1,6 +1,6 @@
 # yyf/ai-audio-tools
 
-⭐ 10 · Python · 推送 2026-12-29 · [GitHub](https://github.com/yyf/ai-audio-tools) · 组织维护
+⭐ 10 · Python · 推送 2026-12-30 · [GitHub](https://github.com/yyf/ai-audio-tools) · 组织维护
 
 **音频/音乐/语音领域开源 AI 工具、模型与数据集社区清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yyf/ai-audio-tools 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-30 10 → 2026-12-31 10（+0）
+2026-12-30 10 → 2027-01-01 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # labsdigital95/cherry-audio-voltage-modular-ignite
 
-⭐ 577 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/labsdigital95/cherry-audio-voltage-modular-ignite) · [官网](https://labsdigital95.github.io/cherry-audio-voltage-modular-ignite/) · 个人维护
+⭐ 581 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/labsdigital95/cherry-audio-voltage-modular-ignite) · [官网](https://labsdigital95.github.io/cherry-audio-voltage-modular-ignite/) · 个人维护
 
 **面向模块合成器新手的 Windows 虚拟模块合成机架参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "labsdigital95/cherry-audio-voltage-modular-ignite 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 7 --> 628
-    line [58, 175, 265, 379, 438, 499, 577]
+    title "labsdigital95/cherry-audio-voltage-modular-ignite 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 633
+    line [58, 175, 265, 379, 438, 499, 577, 581]
 ```
 
-2026-12-24 58 → 2026-12-31 577（+519）
+2026-12-24 58 → 2027-01-01 581（+523）
 
 
 ---

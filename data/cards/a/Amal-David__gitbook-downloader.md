@@ -1,6 +1,6 @@
 # Amal-David/gitbook-downloader
 
-⭐ 161 · Python · 推送 2026-05-12 · [GitHub](https://github.com/Amal-David/gitbook-downloader) · [官网](https://docingest.com) · 个人维护
+⭐ 160 · Python · 推送 2026-05-12 · [GitHub](https://github.com/Amal-David/gitbook-downloader) · [官网](https://docingest.com) · 个人维护
 
 **把文档站点抓取转为 Markdown 供 LLM 与编程 agent 使用**
 
@@ -45,13 +45,13 @@ Python 编写的文档站点下载工具：通过插件式提取器（Mintlify/V
 
 ```mermaid
 xychart-beta
-    title "Amal-David/gitbook-downloader 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
+    title "Amal-David/gitbook-downloader 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 159 --> 162
-    line [160, 161, 161]
+    line [161, 160]
 ```
 
-2026-12-02 160 → 2026-12-31 161（+1）
+2026-12-03 161 → 2027-01-01 160（-1）
 
 
 ---

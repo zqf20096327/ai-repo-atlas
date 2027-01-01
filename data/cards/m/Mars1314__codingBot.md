@@ -1,6 +1,6 @@
 # Mars1314/codingBot
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Mars1314/codingBot) · [官网](https://maban.opengg.site/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Mars1314/codingBot) · [官网](https://maban.opengg.site/) · 个人维护 · 中文 README
 
 **本地 AI 编程桌面应用：班头拆解派工，工人在隔离 worktree 并行写码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mars1314/codingBot 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ganbo-gab/open-storyboard-canvas
 
-⭐ 425 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/ganbo-gab/open-storyboard-canvas) · [官网](https://ganbo-gab.github.io/open-storyboard-canvas/) · 个人维护 · 中文 README
+⭐ 424 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/ganbo-gab/open-storyboard-canvas) · [官网](https://ganbo-gab.github.io/open-storyboard-canvas/) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI 分镜节点画布，面向短片/漫画创作者**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "ganbo-gab/open-storyboard-canvas 星数(近 13 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 409 --> 426
-    line [410, 411, 412, 413, 414, 415, 416, 417, 419, 420, 421, 423, 425]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 410 --> 426
+    line [411, 412, 413, 414, 415, 416, 417, 419, 420, 421, 423, 425, 424]
 ```
 
-2026-12-01 410 → 2026-12-31 425（+15）
+2026-12-02 411 → 2027-01-01 424（+13）
 
 
 ---

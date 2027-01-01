@@ -1,6 +1,6 @@
 # GrayArashiAI/eku-pi
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/GrayArashiAI/eku-pi) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/GrayArashiAI/eku-pi) · 个人维护 · 中文 README
 
 **把 AI 角色变成 QQ 群友的自托管聊天机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GrayArashiAI/eku-pi 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

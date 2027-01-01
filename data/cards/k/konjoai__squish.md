@@ -1,6 +1,6 @@
 # konjoai/squish
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/konjoai/squish) · [官网](https://squish.run) · 组织维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/konjoai/squish) · [官网](https://squish.run) · 组织维护
 
 **Apple Silicon 上的本地 LLM 推理守护进程，兼容 OpenAI/Ollama API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "konjoai/squish 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-12-02 20 → 2026-12-31 21（+1）
+2026-12-03 20 → 2027-01-01 21（+1）
 
 
 ---

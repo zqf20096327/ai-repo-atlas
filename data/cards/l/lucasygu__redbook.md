@@ -1,6 +1,6 @@
 # lucasygu/redbook
 
-⭐ 561 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/lucasygu/redbook) · [官网](https://lucas.do/zh/projects/redbook) · 个人维护 · 中文 README
+⭐ 562 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/lucasygu/redbook) · [官网](https://lucas.do/zh/projects/redbook) · 个人维护 · 中文 README
 
 **面向 AI agent 的小红书命令行工具：搜索、分析与发布**
 
@@ -46,13 +46,13 @@ Node.js 实现的小红书 CLI，通过读取 Chrome 浏览器 Cookie 认证（�
 
 ```mermaid
 xychart-beta
-    title "lucasygu/redbook 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 551 --> 562
-    line [552, 553, 554, 553, 555, 554, 555, 558, 559, 561]
+    title "lucasygu/redbook 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 551 --> 563
+    line [552, 553, 554, 553, 555, 554, 555, 558, 559, 561, 562]
 ```
 
-2026-12-01 552 → 2026-12-31 561（+9）
+2026-12-02 552 → 2027-01-01 562（+10）
 
 
 ---

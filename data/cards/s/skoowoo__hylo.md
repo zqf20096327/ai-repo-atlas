@@ -1,6 +1,6 @@
 # skoowoo/hylo
 
-⭐ 114 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/skoowoo/hylo) · [官网](https://skoo.build/apps/hylo) · 个人维护 · 中文 README
+⭐ 114 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/skoowoo/hylo) · [官网](https://skoo.build/apps/hylo) · 个人维护 · 中文 README
 
 **内置个人 AI 的本地笔记应用：笔记自动编译为上下文**
 
@@ -46,12 +46,12 @@ Hylo 是一款带内置个人 AI 的笔记应用：笔记以 Markdown 文件存�
 ```mermaid
 xychart-beta
     title "skoowoo/hylo 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2027-01-01"]
     y-axis "stars" 108 --> 115
     line [109, 111, 112, 113, 114, 114]
 ```
 
-2026-12-01 109 → 2026-12-31 114（+5）
+2026-12-02 109 → 2027-01-01 114（+5）
 
 
 ---

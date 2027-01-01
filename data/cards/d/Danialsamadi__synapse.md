@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Danialsamadi/synapse 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    title "Danialsamadi/synapse 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-31", "2027-01-01"]
     y-axis "stars" 65 --> 68
-    line [66, 67]
+    line [66, 67, 67]
 ```
 
-2026-12-24 66 → 2026-12-31 67（+1）
+2026-12-24 66 → 2027-01-01 67（+1）
 
 
 ---

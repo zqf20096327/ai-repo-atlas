@@ -1,6 +1,6 @@
 # Android-PowerUser/ScreenOperator
 
-⭐ 17 · HTML · 推送 2026-12-17 · [GitHub](https://github.com/Android-PowerUser/ScreenOperator) · 个人维护
+⭐ 18 · HTML · 推送 2026-12-17 · [GitHub](https://github.com/Android-PowerUser/ScreenOperator) · 个人维护
 
 **Android 无屏操作 agent 应用：用视觉 LLM 执行屏幕操作**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Android-PowerUser/ScreenOperator 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 15 --> 18
-    line [16, 17]
+    title "Android-PowerUser/ScreenOperator 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-12-01 16 → 2026-12-31 17（+1）
+2026-12-02 16 → 2027-01-01 18（+2）
 
 
 ---

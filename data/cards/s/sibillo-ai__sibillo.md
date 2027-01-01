@@ -1,6 +1,6 @@
 # sibillo-ai/sibillo
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/sibillo-ai/sibillo) · [官网](https://sibillo.org/) · 个人维护
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/sibillo-ai/sibillo) · [官网](https://sibillo.org/) · 个人维护
 
 **自托管的个人 AI 助手：沙箱执行、本地数据不外泄**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sibillo-ai/sibillo 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-25", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-04", "2026-12-25", "2026-12-26", "2027-01-01"]
     y-axis "stars" 3 --> 13
     line [4, 10, 12, 12]
 ```
 
-2026-12-04 4 → 2026-12-31 12（+8）
+2026-12-04 4 → 2027-01-01 12（+8）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rocketgraph/rocketgraph 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 175 --> 178
-    line [177, 176, 176]
+    title "Rocketgraph/rocketgraph 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 175 --> 177
+    line [176, 176]
 ```
 
-2026-12-01 177 → 2026-12-31 176（-1）
+2026-12-02 176 → 2027-01-01 176（+0）
 
 
 ---

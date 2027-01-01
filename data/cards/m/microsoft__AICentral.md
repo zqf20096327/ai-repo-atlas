@@ -1,6 +1,6 @@
 # microsoft/AICentral
 
-⭐ 100 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/AICentral) · 组织维护
+⭐ 100 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/AICentral) · 组织维护
 
 **面向多 OpenAI 服务的 .NET AI 网关：代理、鉴权与监控**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/AICentral 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-05", "2027-01-01"]
     y-axis "stars" 98 --> 101
     line [99, 100, 100]
 ```
 
-2026-12-01 99 → 2026-12-31 100（+1）
+2026-12-02 99 → 2027-01-01 100（+1）
 
 
 ---

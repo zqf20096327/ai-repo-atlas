@@ -1,6 +1,6 @@
 # Dominion-Academy/RAG-Complete-Guide
 
-⭐ 14 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Dominion-Academy/RAG-Complete-Guide) · [官网](https://dominion-academy.github.io/RAG-Complete-Guide/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Dominion-Academy/RAG-Complete-Guide) · [官网](https://dominion-academy.github.io/RAG-Complete-Guide/) · 个人维护
 
 **面向开发者的 RAG 多路径实战教程课程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dominion-Academy/RAG-Complete-Guide 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2026-12-31 14（+0）
+2026-12-03 14 → 2027-01-01 14（+0）
 
 
 ---

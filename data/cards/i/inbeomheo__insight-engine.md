@@ -1,6 +1,6 @@
 # inbeomheo/insight-engine
 
-⭐ 22 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/inbeomheo/insight-engine) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/inbeomheo/insight-engine) · 个人维护
 
 **把 YouTube/文档/文本变成学习笔记与知识维基的 AI 学习引擎**
 
@@ -46,12 +46,12 @@ Flask + Next.js 全栈应用：读取 YouTube 视频、PDF/DOCX/PPTX 文档与�
 ```mermaid
 xychart-beta
     title "inbeomheo/insight-engine 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-02 22 → 2026-12-31 22（+0）
+2026-12-03 22 → 2027-01-01 22（+0）
 
 
 ---

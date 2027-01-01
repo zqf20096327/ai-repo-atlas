@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gpshead/cpython-skills 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "gpshead/cpython-skills 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 19 --> 22
-    line [21, 20]
+    line [21, 20, 20]
 ```
 
-2026-12-02 21 → 2026-12-31 20（-1）
+2026-12-03 21 → 2027-01-01 20（-1）
 
 
 ---

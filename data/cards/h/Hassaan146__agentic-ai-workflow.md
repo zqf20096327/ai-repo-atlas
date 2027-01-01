@@ -40,6 +40,18 @@
 > L7: Agentic AI Workflow is a cloud-first multi-agent orchestration product. It turns messy user requests into structured
 > L13: - Orchestration: LangGraph
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hassaan146/agentic-ai-workflow 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-31 17 → 2027-01-01 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e4554bdb9801` · [字段定义](../../DATASET.md)*

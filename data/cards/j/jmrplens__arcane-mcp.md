@@ -1,6 +1,6 @@
 # jmrplens/arcane-mcp
 
-⭐ 3 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jmrplens/arcane-mcp) · [官网](https://docs.jmrp.io/arcane-mcp/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 MCP 客户端封装 Arcane Docker 管理 API 的服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jasperan/agent-reasoning
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jasperan/agent-reasoning) · 个人维护
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jasperan/agent-reasoning) · 个人维护
 
 **为开源 LLM 提供 17 种推理架构的 Python 库与代理网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jasperan/agent-reasoning 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-30 18 → 2026-12-31 18（+0）
+2026-12-30 18 → 2027-01-01 18（+0）
 
 
 ---

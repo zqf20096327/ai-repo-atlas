@@ -1,10 +1,10 @@
 # CoderLuii/HolyClaude
 
-⭐ 2,703 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/CoderLuii/HolyClaude) · [官网](https://holyclaude.coderluii.dev) · 个人维护
+⭐ 2,705 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CoderLuii/HolyClaude) · [官网](https://holyclaude.coderluii.dev) · 个人维护
 
-**容器化 AI 编码工作站：Claude Code+Web UI+多 CLI 一键启动**
+**为开发者打包 Claude Code 等 AI 编码工具的 Docker 工作站镜像**
 
-以 Docker 镜像交付的 AI 开发环境：预装官方 Claude Code CLI、CloudCLI Web UI、无头浏览器（Chromium+Xvfb+Playwright）、8 个 AI 编码 CLI 与 50+ 开发工具，提供 Full/Slim 两种镜像变体和 AMD64/ARM64 架构。用户复用已有的 Anthropic 订阅或 API key，凭证由容器内工具直接对接各服务商，项目本身不做凭证中转。通过 docker compose 启动，Web UI 暴露在 3001 端口，支持 Linux/macOS/Windows WSL2 与 NAS 部署。
+一个将 Claude Code、Web UI、无头浏览器（Chromium/Xvfb/Playwright）、8 个 AI CLI 及 50+ 开发工具打包进单个 Docker 镜像的项目，通过 docker compose 一键启动。用户复用已有的 Anthropic 订阅（OAuth 登录或 API key），项目本身不中转凭证；提供 Full/Slim 两种镜像变体、AMD64/ARM64 双架构构建，使用 s6-overlay 管理进程，绑定挂载持久化配置与工作区。运行依赖已安装的 Docker 环境。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单条 docker compose up -d 启动完整 AI 编码工作站
-- 直接运行官方 Claude Code CLI，支持 Max/Pro 订阅 OAuth 或 API key
-- 捆绑 8 个 AI CLI（Codex、Gemini、Cursor、OpenCode 等）与无头浏览器环境
-- Full/Slim 双镜像变体，支持 AMD64/ARM64 多架构
+- 一键容器化部署 Claude Code 与 Web UI（默认端口 3001）
+- 捆绑 8 个 AI CLI：Gemini CLI、OpenAI Codex、Cursor、Junie、OpenCode、Pi 等
+- 内置无头浏览器环境：Chromium + Xvfb + Playwright（shm_size 2g）
+- 支持复用现有 Anthropic 订阅认证，不中转凭证
 
 ## 适用场景
 
-- 在浏览器里使用 Claude Code 而不装本地环境
-- 在 NAS/VPS 上部署一个随时可用的远程 AI 编码环境
-- 一次容器化获得多 AI CLI 和 Playwright 测试环境
+- 在浏览器中远程使用 Claude Code 进行编码
+- 在 VPS 或 NAS 上搭建随身 AI 开发环境
+- 免去手动配置 Chromium、Xvfb 与权限问题直接开箱开发
 
 ## 场景标签
 
-`编码 Agent` `浏览器自动化` · 领域:效率与自动化
+ · 领域:开发工具/AI 编码环境
 
 ## 证据(README 行号)
 
 > L25: One command. Full AI development workstation. Claude Code, web UI, headless browser, 8 AI CLIs, 50+ dev tools — con
-> L59: **This runs the real Claude Code CLI.** Not a wrapper. Not a proxy. Not a knock-off.
 > L121: HolyClaude bundles those tools in one Docker image.
+> L142: HolyClaude runs the **official Claude Code CLI** from Anthropic. Your existing account works out of the box.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "CoderLuii/HolyClaude 星数(近 18 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 2683 --> 2707
-    line [2685, 2687, 2686, 2687, 2689, 2691, 2688, 2690, 2692, 2697, 2698, 2699, 2700, 2701, 2704, 2705, 2704, 2703]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2685 --> 2706
+    line [2687, 2686, 2687, 2689, 2691, 2688, 2690, 2692, 2697, 2698, 2699, 2700, 2701, 2704, 2705, 2704, 2703, 2705]
 ```
 
-2026-12-02 2,685 → 2026-12-31 2,703（+18）
+2026-12-03 2,687 → 2027-01-01 2,705（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `4b4200416621` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `e403ab841131` · [字段定义](../../DATASET.md)*

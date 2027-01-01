@@ -1,6 +1,6 @@
 # luwrain/core
 
-⭐ 24 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/luwrain/core) · [官网](https://luwrain.org) · 组织维护 · 中文 README
+⭐ 24 · Java · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/luwrain/core) · [官网](https://luwrain.org) · 组织维护 · 中文 README
 
 **盲人无障碍平台内核：将应用操作暴露为 LLM 工具**
 
@@ -46,12 +46,12 @@ LUWRAIN 无障碍平台的 Java 内核仓库，包含 area 模型、事件、热
 ```mermaid
 xychart-beta
     title "luwrain/core 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-24", "2027-01-01"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-24 24 → 2026-12-31 24（+0）
+2026-12-24 24 → 2027-01-01 24（+0）
 
 
 ---

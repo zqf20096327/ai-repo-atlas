@@ -40,6 +40,18 @@ Scientific Data 2024 论文的配套代码库：在 BraTS 2020/2021 数据集上
 > L16: This repository contains the code for our paper *Brain tumor segmentation using synthetic MR images - A comparison 
 > L5: Paper
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muhamadusman/Assist 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a7064bf93c4d` · [字段定义](../../DATASET.md)*

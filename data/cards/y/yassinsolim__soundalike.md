@@ -1,6 +1,6 @@
 # yassinsolim/soundalike
 
-⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yassinsolim/soundalike) · [官网](https://soundalike.yassin.app) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yassinsolim/soundalike) · [官网](https://soundalike.yassin.app) · 个人维护
 
 **面向听众的音频相似歌曲发现工具，覆盖约 110 万首歌**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yassinsolim/soundalike 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 10 --> 21
-    line [11, 13, 14, 15, 16, 17, 18, 19, 20]
+    title "yassinsolim/soundalike 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 22
+    line [11, 13, 14, 15, 16, 17, 18, 19, 20, 21]
 ```
 
-2026-12-01 11 → 2026-12-31 20（+9）
+2026-12-02 11 → 2027-01-01 21（+10）
 
 
 ---

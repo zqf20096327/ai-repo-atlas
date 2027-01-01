@@ -1,6 +1,6 @@
 # bharinosha/voice-clone
 
-⭐ 331 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/bharinosha/voice-clone) · [官网](https://bharinosha.github.io/voice-clone/) · 个人维护
+⭐ 331 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/bharinosha/voice-clone) · [官网](https://bharinosha.github.io/voice-clone/) · 个人维护
 
 **本地运行的开源声音克隆工作室：短样本克隆语音并合成多语种 TTS**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bharinosha/voice-clone 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 330 --> 332
     line [331, 331]
 ```
 
-2026-12-30 331 → 2026-12-31 331（+0）
+2026-12-30 331 → 2027-01-01 331（+0）
 
 
 ---

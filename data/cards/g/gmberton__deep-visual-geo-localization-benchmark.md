@@ -44,13 +44,13 @@ CVPR 2022 Oral 论文 Deep Visual Geo-localization Benchmark 的官方代码库�
 
 ```mermaid
 xychart-beta
-    title "gmberton/deep-visual-geo-localization-benchmark 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 258 --> 261
-    line [260, 259, 259]
+    title "gmberton/deep-visual-geo-localization-benchmark 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 258 --> 260
+    line [259, 259]
 ```
 
-2026-12-01 260 → 2026-12-31 259（-1）
+2026-12-02 259 → 2027-01-01 259（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # DevXT-LLC/ezlocalai
 
-⭐ 100 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/DevXT-LLC/ezlocalai) · 组织维护
+⭐ 100 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DevXT-LLC/ezlocalai) · 组织维护
 
 **本地 AI 推理服务器：OpenAI 兼容接口跑多模态模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DevXT-LLC/ezlocalai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 99 --> 101
     line [100, 100]
 ```
 
-2026-12-02 100 → 2026-12-31 100（+0）
+2026-12-03 100 → 2027-01-01 100（+0）
 
 
 ---

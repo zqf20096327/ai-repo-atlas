@@ -1,6 +1,6 @@
 # getaero-io/gtm-eng-skills
 
-⭐ 93 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/getaero-io/gtm-eng-skills) · [官网](https://code.deepline.com) · 组织维护
+⭐ 93 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/getaero-io/gtm-eng-skills) · [官网](https://code.deepline.com) · 组织维护
 
 **为 Claude Code 提供 10 个 GTM 销售/拓客 agent 技能集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "getaero-io/gtm-eng-skills 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-28", "2027-01-01"]
     y-axis "stars" 89 --> 94
     line [90, 91, 92, 91, 93, 93]
 ```
 
-2026-12-01 90 → 2026-12-31 93（+3）
+2026-12-02 90 → 2027-01-01 93（+3）
 
 
 ---

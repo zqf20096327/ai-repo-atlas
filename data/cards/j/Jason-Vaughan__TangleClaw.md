@@ -1,6 +1,6 @@
 # Jason-Vaughan/TangleClaw
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jason-Vaughan/TangleClaw) · [官网](https://tangle-claw.vercel.app) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Jason-Vaughan/TangleClaw) · [官网](https://tangle-claw.vercel.app) · 个人维护
 
 **本机运行的多 AI 编码 agent 编排平台，供开发者管理 agent 舰队**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jason-Vaughan/TangleClaw 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2026-12-31 15（+0）
+2026-12-03 15 → 2027-01-01 15（+0）
 
 
 ---

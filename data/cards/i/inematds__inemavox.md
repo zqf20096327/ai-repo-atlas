@@ -42,6 +42,18 @@
 > L34: |Transcrever|⚙️ IA local (Whisper; opcional, Parakeet)|placa de vídeo; sem ela, processador|no terminal: `INEMA_TRA
 > L124: - **Modo Viral (IA)**: LLM analisa a transcricao e identifica os N melhores momentos
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "inematds/inemavox 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-31 19 → 2027-01-01 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `834d5fd1ddc2` · [字段定义](../../DATASET.md)*

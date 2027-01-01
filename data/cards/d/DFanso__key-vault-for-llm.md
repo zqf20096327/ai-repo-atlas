@@ -1,6 +1,6 @@
 # DFanso/key-vault-for-llm
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/DFanso/key-vault-for-llm) · 个人维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DFanso/key-vault-for-llm) · 个人维护
 
 **AI agent 的本地密钥代理：让模型用凭证而不见到凭证**
 
@@ -46,12 +46,12 @@ kv 是运行在本机的加密保险库与 MCP stdio 服务器：把 API token�
 ```mermaid
 xychart-beta
     title "DFanso/key-vault-for-llm 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-28", "2027-01-01"]
     y-axis "stars" 9 --> 17
     line [10, 11, 13, 14, 15, 16, 16]
 ```
 
-2026-12-12 10 → 2026-12-31 16（+6）
+2026-12-12 10 → 2027-01-01 16（+6）
 
 
 ---

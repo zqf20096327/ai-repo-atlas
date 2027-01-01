@@ -1,6 +1,6 @@
 # lilyzono-world/lilyzono
 
-⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/lilyzono-world/lilyzono) · 个人维护
+⭐ 59 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lilyzono-world/lilyzono) · 个人维护
 
 **开源 Windows 漫画翻译应用：语音或文字指令驱动的翻译工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lilyzono-world/lilyzono 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 28 --> 57
-    line [30, 31, 32, 52, 55]
+    title "lilyzono-world/lilyzono 星数(近 6 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 28 --> 61
+    line [30, 31, 32, 52, 55, 59]
 ```
 
-2026-12-24 30 → 2026-12-31 55（+25）
+2026-12-24 30 → 2027-01-01 59（+29）
 
 
 ---

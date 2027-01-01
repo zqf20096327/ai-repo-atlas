@@ -1,6 +1,6 @@
 # SenpaiSpide664/ai-visual-prompt-cookbook
 
-⭐ 162 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook) · 个人维护
+⭐ 162 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook) · 个人维护
 
 **给图像生成者的可复用 JSON 风格提示词数据集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SenpaiSpide664/ai-visual-prompt-cookbook 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 156 --> 212
-    line [208, 160, 161, 162, 162]
+    title "SenpaiSpide664/ai-visual-prompt-cookbook 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 159 --> 163
+    line [160, 161, 162, 162]
 ```
 
-2026-12-02 208 → 2026-12-31 162（-46）
+2026-12-03 160 → 2027-01-01 162（+2）
 
 
 ---

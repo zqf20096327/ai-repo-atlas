@@ -1,6 +1,6 @@
 # anmoln7/agent-standard-oss
 
-⭐ 19 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/anmoln7/agent-standard-oss) · [官网](https://anmoln7.github.io/agent-standard-oss/) · 个人维护
+⭐ 19 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/anmoln7/agent-standard-oss) · [官网](https://anmoln7.github.io/agent-standard-oss/) · 个人维护
 
 **让 AI 编码 agent 指令文件保持单一来源与准确性的规范+工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anmoln7/agent-standard-oss 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-02 19 → 2026-12-31 19（+0）
+2026-12-03 19 → 2027-01-01 19（+0）
 
 
 ---

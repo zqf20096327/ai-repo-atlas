@@ -42,6 +42,18 @@
 > L6: your own hardware, with optional cloud providers, agents, multi-model pipelines, plugins and
 > L7: an authenticated local OpenAI-compatible API. It opens a real Win32 + WebView2 window â€” not a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hopaa20/HopaaCode-UME 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bfc4fc006a56` · [字段定义](../../DATASET.md)*

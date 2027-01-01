@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "erikzeng2008-del/mcd-dual-budget-coach 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 107 --> 110
-    line [108, 109, 109]
+    title "erikzeng2008-del/mcd-dual-budget-coach 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 108 --> 110
+    line [109, 109]
 ```
 
-2026-12-01 108 → 2026-12-31 109（+1）
+2026-12-02 109 → 2027-01-01 109（+0）
 
 
 ---

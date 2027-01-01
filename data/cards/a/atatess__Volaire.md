@@ -1,6 +1,6 @@
 # atatess/Volaire
 
-⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/atatess/Volaire) · 个人维护
+⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/atatess/Volaire) · 个人维护
 
 **macOS 语音助手：说出指令，AI 操作鼠标键盘完成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "atatess/Volaire 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Next.js 构建的双语站点，自动从 arXiv、Hugging Face、Hacker News、R
 ```mermaid
 xychart-beta
     title "kangraemin/ai-paper-digest 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 13（+0）
 
 
 ---

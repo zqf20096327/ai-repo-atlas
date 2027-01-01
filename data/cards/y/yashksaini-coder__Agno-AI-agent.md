@@ -1,6 +1,6 @@
 # yashksaini-coder/Agno-AI-agent
 
-⭐ 11 · Python · 推送 2026-01-04 · [GitHub](https://github.com/yashksaini-coder/Agno-AI-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Agno 框架与 Groq 模型的多智能体应用**
 

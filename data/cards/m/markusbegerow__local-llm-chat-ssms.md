@@ -47,12 +47,12 @@ SQL Server Management Studio 的 VSIX 扩展，在 IDE 内提供本地 LLM 聊�
 ```mermaid
 xychart-beta
     title "markusbegerow/local-llm-chat-ssms 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-02 16 → 2026-12-31 16（+0）
+2026-12-03 16 → 2027-01-01 16（+0）
 
 
 ---

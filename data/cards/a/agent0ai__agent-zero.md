@@ -1,16 +1,16 @@
 # agent0ai/agent-zero
 
-⭐ 20,254 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/agent0ai/agent-zero) · [官网](https://agent-zero.ai) · 组织维护
+⭐ 20,257 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/agent0ai/agent-zero) · [官网](https://agent-zero.ai) · 组织维护
 
-**带完整 Linux 工作区的开源 AI 代理框架**
+**给用户一个带完整 Linux 沙盒工作环境的开源 AI Agent**
 
-开源 AI 代理框架，为每个代理实例提供独立的 Linux 沙箱工作区，通过终端、浏览器和桌面应用执行研究、编码、文档处理等任务。核心机制包括：Canvas 面板内嵌浏览器与 XFCE 桌面（可人工接管）、Markdown/LibreOffice 文档协同编辑、Plugin Hub 插件体系、Projects 工作区隔离、多代理任务委派、A2A 协议接入外部代理，以及工作区快照回滚的 Time Travel。依赖 Docker 运行，需配置云端供应商、AI 账号或本地模型方可对话。
+开源 AI Agent 框架，为 Agent 提供独立 Linux 工作空间：通过终端、浏览器和桌面应用执行研究、写代码、处理文档等任务。运行在 Docker 沙盒内，支持通过 Launcher Host access 或 A0 CLI 连接本地文件。提供 Web UI、Canvas 面板（内嵌浏览器/文档编辑器/XFCE 桌面）、Plugin Hub 扩展机制、多 Agent 协作、Time Travel 快照回滚。支持接入云厂商 API key、AI 账号登录或本地模型服务器，区分 Main model 与 Utility model。提供 A0 Launcher 桌面安装器与 A0 Install 脚本安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,40 +27,39 @@
 
 ## 能力要点
 
-- 每个实例自带 Linux 沙箱工作区，可用终端、浏览器与桌面应用（如 Blender）
-- Plugin Hub 支持社区插件，可通过 MCP 与 A2A 扩展工具和代理
-- Projects 隔离工作区、指令、记忆与密钥，支持克隆 Git 仓库作为项目上下文
-- Time Travel 工作区快照，支持对比与回滚
+- Agent 拥有完整 Linux 工作空间：终端、浏览器、XFCE 桌面应用（含 Blender/LibreOffice）
+- Canvas 面板支持网页元素标注、Markdown 实时协同编辑、LibreOffice 文档协作
+- Plugin Hub 社区插件体系，支持通过插件或 MCP 添加工具与集成
+- Time Travel 工作区快照对比与回滚，Multi-Agent 任务分派协作
 
 ## 适用场景
 
-- 让代理检查代码库、做局部修改并运行测试
-- 浏览网页并标注元素，迭代自己的 UI 设计
-- 在浏览器里协同编辑电子表格与文档并导出 ODT/ODS/ODP
-- 从 Pi、Hermes Agent 或 Claude Code 迁移既有对话继续使用
+- 让 AI 在沙盒中检查代码库、做局部修改并运行测试
+- 浏览网页并标注元素，迭代设计或本地 Web UI
+- 与 Agent 协同编辑文档、电子表格和演示文稿
+- 通过终端 A0 CLI 让 Agent 操作本地机器上的文件与浏览器
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`Agent 框架` `编码 Agent` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L119: |Add providers, tools, and integrations|Plugin Hub|
-> L211: Almost nothing is hidden. Prompts live in `prompts/`, tools live in `tools/` or plugins, and built-in behavior can
-> L213: You can add tools through plugins or MCP, connect other agents through A2A, and give each project its own instruct
+> L4: ### Give your agent a full Linux computer.
+> L6: Agent Zero is an open-source AI agent with its own Linux workspace. It can research, write code, create and work wit
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agent0ai/agent-zero 星数(近 27 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 20008 --> 20276
-    line [20030, 20042, 20045, 20055, 20062, 20071, 20082, 20093, 20098, 20103, 20109, 20116, 20135, 20148, 20168, 20180, 20187, 20192, 20208, 20211, 20212, 20226, 20232, 20240, 20241, 20252, 20254]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 20021 --> 20278
+    line [20042, 20045, 20055, 20062, 20071, 20082, 20093, 20098, 20103, 20109, 20116, 20135, 20148, 20168, 20180, 20187, 20192, 20208, 20211, 20212, 20226, 20232, 20240, 20241, 20252, 20254, 20257]
 ```
 
-2026-12-02 20,030 → 2026-12-31 20,254（+224）
+2026-12-03 20,042 → 2027-01-01 20,257（+215）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `54c3f502eea8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ec07dc046ecc` · [字段定义](../../DATASET.md)*

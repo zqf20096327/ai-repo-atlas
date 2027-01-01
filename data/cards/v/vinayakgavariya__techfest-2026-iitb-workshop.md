@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vinayakgavariya/techfest-2026-iitb-workshop 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-28", "2026-12-31"]
+    title "vinayakgavariya/techfest-2026-iitb-workshop 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 13 --> 19
-    line [14, 16, 17, 18]
+    line [14, 16, 17, 18, 18]
 ```
 
-2026-12-17 14 → 2026-12-31 18（+4）
+2026-12-17 14 → 2027-01-01 18（+4）
 
 
 ---

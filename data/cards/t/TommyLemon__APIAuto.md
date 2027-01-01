@@ -1,6 +1,6 @@
 # TommyLemon/APIAuto
 
-⭐ 2,224 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/TommyLemon/APIAuto) · [官网](http://apijson.cn/api) · 个人维护 · 中文 README
+⭐ 2,223 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/TommyLemon/APIAuto) · [官网](http://apijson.cn/api) · 个人维护 · 中文 README
 
 **HTTP 接口零代码测试与一站式开发管理工具，面向前后端开发者**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TommyLemon/APIAuto 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-22", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-22", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2220 --> 2225
-    line [2221, 2222, 2223, 2224, 2224]
+    line [2221, 2222, 2223, 2224, 2223]
 ```
 
-2026-12-02 2,221 → 2026-12-31 2,224（+3）
+2026-12-03 2,221 → 2027-01-01 2,223（+2）
 
 
 ---

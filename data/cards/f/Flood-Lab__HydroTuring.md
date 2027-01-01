@@ -1,6 +1,6 @@
 # Flood-Lab/HydroTuring
 
-⭐ 42 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Flood-Lab/HydroTuring) · [官网](https://flood-lab.github.io/HydroTuring/) · 组织维护 · 中文 README
+⭐ 42 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Flood-Lab/HydroTuring) · [官网](https://flood-lab.github.io/HydroTuring/) · 组织维护 · 中文 README
 
 **检验 AI 水文模型是否守恒质量/能量/动量的基准套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Flood-Lab/HydroTuring 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "Flood-Lab/HydroTuring 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 40 --> 43
-    line [41, 42]
+    line [41, 42, 42]
 ```
 
-2026-12-01 41 → 2026-12-31 42（+1）
+2026-12-02 41 → 2027-01-01 42（+1）
 
 
 ---

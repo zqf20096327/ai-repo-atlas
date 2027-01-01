@@ -1,6 +1,6 @@
 # nobodywho-ooo/acmdthat
 
-⭐ 4 · Rust · EUPL-1.2 · 推送 2026-11-20 · [GitHub](https://github.com/nobodywho-ooo/acmdthat) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
+⭐ 5 · Rust · EUPL-1.2 · 推送 2026-11-20 · [GitHub](https://github.com/nobodywho-ooo/acmdthat) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
 
 **本地 LLM 把自然语言转成 shell 命令的 CLI，执行前需人工批准**
 
@@ -46,12 +46,12 @@ Rust 编写的命令行工具：接收自然语言请求，由本地 LLM 生成�
 ```mermaid
 xychart-beta
     title "nobodywho-ooo/acmdthat 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-02 4 → 2026-12-31 4（+0）
+2026-12-03 4 → 2027-01-01 5（+1）
 
 
 ---

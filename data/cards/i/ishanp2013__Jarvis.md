@@ -1,6 +1,6 @@
 # ishanp2013/Jarvis
 
-⭐ 3 · Python · 推送 2026-12-30 · [GitHub](https://github.com/ishanp2013/Jarvis) · [官网](https://ishanp2013.github.io/Jarvis/) · 个人维护
+⭐ 3 · Python · 推送 2026-12-31 · [GitHub](https://github.com/ishanp2013/Jarvis) · [官网](https://ishanp2013.github.io/Jarvis/) · 个人维护
 
 **面向 Windows 11 学生与个人用户的语音 AI 助手**
 
@@ -37,6 +37,18 @@
 
 > L9: A personal AI assistant for Windows 11, in the spirit of Iron Man's Jarvis. Say **"Hey Jarvis"** and talk naturally.
 > L43: |**AI**|Your choice of Claude, ChatGPT, Gemini, OpenRouter, BazaarLink and OrcaRouter (free models), Groq, Mistral,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ishanp2013/Jarvis 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

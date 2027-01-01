@@ -1,6 +1,6 @@
 # ad-si/FastLint
 
-⭐ 131 · Rust · 推送 2026-05-12 · [GitHub](https://github.com/ad-si/FastLint) · [官网](https://fastlint.com) · 个人维护
+⭐ 132 · Rust · 推送 2026-05-12 · [GitHub](https://github.com/ad-si/FastLint) · [官网](https://fastlint.com) · 个人维护
 
 **多语言通用的文件检查 linter，让 vibe coding 更安全**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ad-si/FastLint 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-24", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 127 --> 132
-    line [128, 129, 130, 131, 131]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-24", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 127 --> 133
+    line [128, 129, 130, 131, 132]
 ```
 
-2026-12-02 128 → 2026-12-31 131（+3）
+2026-12-03 128 → 2027-01-01 132（+4）
 
 
 ---

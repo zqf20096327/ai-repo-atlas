@@ -1,6 +1,6 @@
 # KyokoTanaami/strata-relic
 
-⭐ 97 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KyokoTanaami/strata-relic) · 个人维护
+⭐ 108 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KyokoTanaami/strata-relic) · 个人维护
 
 **让 12 GB RTX 3060 在 Windows 上高吞吐运行 Qwen4-35B-A3B 的 Strata CUDA 补丁**
 
@@ -45,13 +45,13 @@ Strata 推理引擎的自定义 CUDA 分支，将 MoE 模型的专家与 Engram 
 
 ```mermaid
 xychart-beta
-    title "KyokoTanaami/strata-relic 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 89 --> 98
-    line [90, 97]
+    title "KyokoTanaami/strata-relic 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 89 --> 109
+    line [90, 97, 108]
 ```
 
-2026-12-30 90 → 2026-12-31 97（+7）
+2026-12-30 90 → 2027-01-01 108（+18）
 
 
 ---

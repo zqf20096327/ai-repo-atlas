@@ -1,6 +1,6 @@
 # aptdnfapt/qwen-code-oai-proxy
 
-⭐ 175 · TypeScript · 推送 2026-04-16 · [GitHub](https://github.com/aptdnfapt/qwen-code-oai-proxy) · 个人维护
+⭐ 176 · TypeScript · 推送 2026-04-16 · [GitHub](https://github.com/aptdnfapt/qwen-code-oai-proxy) · 个人维护
 
 **将 Qwen 模型转成 OpenAI 兼容 API 的本地代理服务器（已停止维护）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aptdnfapt/qwen-code-oai-proxy 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-16", "2026-12-24", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 172 --> 176
-    line [173, 174, 173, 174, 175, 175]
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-16", "2026-12-24", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 172 --> 177
+    line [173, 174, 173, 174, 175, 176]
 ```
 
-2026-12-02 173 → 2026-12-31 175（+2）
+2026-12-03 173 → 2027-01-01 176（+3）
 
 
 ---

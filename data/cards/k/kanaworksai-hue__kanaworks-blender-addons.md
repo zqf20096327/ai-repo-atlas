@@ -1,6 +1,6 @@
 # kanaworksai-hue/kanaworks-blender-addons
 
-⭐ 23 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kanaworksai-hue/kanaworks-blender-addons) · [官网](https://x.com/KanaWorks_AI) · 组织维护
+⭐ 25 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kanaworksai-hue/kanaworks-blender-addons) · [官网](https://x.com/KanaWorks_AI) · 组织维护
 
 **8 款 Blender 免费插件：一键将 3D 转为漫画/绘画/线画等风格**
 
@@ -40,6 +40,18 @@
 > L17: **KanaWorks Blender Add-ons** は、3D の見た目をボタンひとつで変える、無料の Blender アドオン集です。コミック、手描きの絵、ペン画、あみぐるみ、アニメ背景など、**全8種**。好きなものだけ
 > L59: ### 方法3：AI エージェントに頼む
 > L93: - **アドオン：** Copyright © 2026 東京AI映像合同会社。GPL-3.0-or-later で公開しています。再配布や改変をするときは、アドオンごとのクレジット表記を残してください（NOTICE.md）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kanaworksai-hue/kanaworks-blender-addons 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 22 --> 26
+    line [23, 25]
+```
+
+2026-12-31 23 → 2027-01-01 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # vertopolkaLF/codex-minibar
 
-⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护
+⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/vertopolkaLF/codex-minibar) · [官网](https://vertopolkalf.ru/codex-minibar/) · 个人维护
 
 **托盘工具：集中监控各家 AI 订阅额度与重置时间**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vertopolkaLF/codex-minibar 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "vertopolkaLF/codex-minibar 星数(近 10 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 54 --> 64
-    line [56, 55, 56, 57, 58, 59, 60, 61, 63]
+    line [56, 55, 56, 57, 58, 59, 60, 61, 63, 63]
 ```
 
-2026-12-02 56 → 2026-12-31 63（+7）
+2026-12-03 56 → 2027-01-01 63（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # seangalliher/ProbOS
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/seangalliher/ProbOS) · [官网](https://probos.dev) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/seangalliher/ProbOS) · [官网](https://probos.dev) · 个人维护
 
 **把操作系统内核重新设计为多智能体共识运行时**
 
@@ -45,12 +45,12 @@ ProbOS 用自然语言替代 syscall、用共识与信任机制替代 ACL 的 ag
 ```mermaid
 xychart-beta
     title "seangalliher/ProbOS 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-07", "2027-01-01"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-02 14 → 2026-12-31 15（+1）
+2026-12-03 14 → 2027-01-01 15（+1）
 
 
 ---

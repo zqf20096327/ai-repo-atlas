@@ -1,6 +1,6 @@
 # etodanik/deslop
 
-⭐ 71 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/etodanik/deslop) · 个人维护
+⭐ 72 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/etodanik/deslop) · 个人维护
 
 **用心理语言学规则去除 AI 文本痕迹的 Claude 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "etodanik/deslop 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 57 --> 72
-    line [58, 71, 71]
+    x-axis ["2026-12-23", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 57 --> 73
+    line [58, 71, 72]
 ```
 
-2026-12-23 58 → 2026-12-31 71（+13）
+2026-12-23 58 → 2027-01-01 72（+14）
 
 
 ---

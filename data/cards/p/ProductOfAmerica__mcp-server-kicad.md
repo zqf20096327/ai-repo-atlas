@@ -1,6 +1,6 @@
 # ProductOfAmerica/mcp-server-kicad
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ProductOfAmerica/mcp-server-kicad) · [官网](https://pypi.org/project/mcp-server-kicad) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ProductOfAmerica/mcp-server-kicad) · [官网](https://pypi.org/project/mcp-server-kicad) · 个人维护
 
 **让 AI 助手通过 MCP 工具编辑 KiCad 项目的服务器（109 工具）**
 
@@ -46,12 +46,12 @@ KiCad 的 Model Context Protocol 服务器：提供 109 个工具覆盖原理图
 ```mermaid
 xychart-beta
     title "ProductOfAmerica/mcp-server-kicad 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-24", "2027-01-01"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-02 15 → 2026-12-31 16（+1）
+2026-12-03 15 → 2027-01-01 16（+1）
 
 
 ---

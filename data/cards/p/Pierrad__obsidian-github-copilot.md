@@ -1,6 +1,6 @@
 # Pierrad/obsidian-github-copilot
 
-⭐ 494 · TypeScript · Apache-2.0 · 推送 2026-05-03 · [GitHub](https://github.com/Pierrad/obsidian-github-copilot) · 个人维护
+⭐ 493 · TypeScript · Apache-2.0 · 推送 2026-05-03 · [GitHub](https://github.com/Pierrad/obsidian-github-copilot) · 个人维护
 
 **在 Obsidian 编辑器中接入 GitHub Copilot 的插件（补全+聊天）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pierrad/obsidian-github-copilot 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-17", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 493 --> 497
-    line [495, 496, 494, 494]
+    x-axis ["2026-12-03", "2026-12-17", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 492 --> 497
+    line [495, 496, 494, 493]
 ```
 
-2026-12-02 495 → 2026-12-31 494（-1）
+2026-12-03 495 → 2027-01-01 493（-2）
 
 
 ---

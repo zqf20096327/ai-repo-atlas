@@ -1,6 +1,6 @@
 # cyanheads/mcp-reporter
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cyanheads/mcp-reporter) · [官网](https://www.npmjs.com/package/mcp-reporter) · 个人维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/cyanheads/mcp-reporter) · [官网](https://www.npmjs.com/package/mcp-reporter) · 个人维护
 
 **为 MCP 服务器生成 Markdown 能力报告的 CLI/库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyanheads/mcp-reporter 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 12（+0）
 
 
 ---

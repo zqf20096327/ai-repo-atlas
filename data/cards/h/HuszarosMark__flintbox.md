@@ -1,6 +1,6 @@
 # HuszarosMark/flintbox
 
-⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HuszarosMark/flintbox) · [官网](https://github.com/HuszarosMark/flintbox/releases/latest) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HuszarosMark/flintbox) · [官网](https://github.com/HuszarosMark/flintbox/releases/latest) · 个人维护
 
 **Windows 本地运行/微调/构建开源大模型的桌面套件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HuszarosMark/flintbox 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

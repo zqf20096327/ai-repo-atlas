@@ -1,6 +1,6 @@
 # Montimage/maip
 
-⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Montimage/maip) · 组织维护
+⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Montimage/maip) · 组织维护
 
 **给安全运维人员提供网络威胁检测与可解释 AI 服务的平台**
 
@@ -46,12 +46,12 @@ Montimage AI Platform 面向安全运维人员，提供基于规则与机器学�
 ```mermaid
 xychart-beta
     title "Montimage/maip 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-31 10（+0）
+2026-12-02 10 → 2027-01-01 10（+0）
 
 
 ---

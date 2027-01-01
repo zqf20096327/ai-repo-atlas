@@ -1,6 +1,6 @@
 # xhs-lab1327/tapkite
 
-⭐ 16 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/xhs-lab1327/tapkite) · [官网](https://xhs-lab1327.github.io/tapkite/) · 组织维护 · 中文 README
+⭐ 18 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/xhs-lab1327/tapkite) · [官网](https://xhs-lab1327.github.io/tapkite/) · 组织维护 · 中文 README
 
 **macOS 按住说话的 AI 桌面助手，复用本机 Claude Code/Codex 账号**
 
@@ -46,13 +46,13 @@ TapKite 是一款开源 macOS 应用：通过按住手势（单指/黑白胶囊�
 
 ```mermaid
 xychart-beta
-    title "xhs-lab1327/tapkite 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 14 --> 17
-    line [15, 16]
+    title "xhs-lab1327/tapkite 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 18]
 ```
 
-2026-12-30 15 → 2026-12-31 16（+1）
+2026-12-30 15 → 2027-01-01 18（+3）
 
 
 ---

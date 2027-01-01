@@ -1,6 +1,6 @@
 # matheusmongarde/pomboflow
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/matheusmongarde/pomboflow) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/matheusmongarde/pomboflow) · 个人维护
 
 **给个人与小型企业的开源邮件 CRM：收件箱、漏斗、群发与自动化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "matheusmongarde/pomboflow 星数(近 5 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 15
-    line [7, 9, 10, 12, 14]
+    title "matheusmongarde/pomboflow 星数(近 6 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 18
+    line [7, 9, 10, 12, 14, 17]
 ```
 
-2026-12-26 7 → 2026-12-31 14（+7）
+2026-12-26 7 → 2027-01-01 17（+10）
 
 
 ---

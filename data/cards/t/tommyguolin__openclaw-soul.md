@@ -1,6 +1,6 @@
 # tommyguolin/openclaw-soul
 
-⭐ 25 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/tommyguolin/openclaw-soul) · [官网](https://clawhub.ai/plugins/openclaw-soul-plugin) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/tommyguolin/openclaw-soul) · [官网](https://clawhub.ai/plugins/openclaw-soul-plugin) · 个人维护 · 中文 README
 
 **给 OpenClaw 助手加自主思考、长期记忆与自我改进的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tommyguolin/openclaw-soul 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-12-02 25 → 2026-12-31 25（+0）
+2026-12-03 25 → 2027-01-01 26（+1）
 
 
 ---

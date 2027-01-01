@@ -41,6 +41,18 @@ tuk-cua-4B/9B 计算机使用模型的完整复现工程：代码定义 108 个�
 > L85: Code for **tuk-cua-4B**, a 4B-parameter computer-use model built on
 > L102: |`eval/osworld/`|our OSWorld harness: the Holo function-calling agent (`holo/`), `run_multienv_holo.py`, `lib_run_
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NoahOksuz/tuk-cua 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0c3976b6e3df` · [字段定义](../../DATASET.md)*

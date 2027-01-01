@@ -1,6 +1,6 @@
 # 159159pzy-crypto/comfy-Image-Atelier
 
-⭐ 17 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/159159pzy-crypto/comfy-Image-Atelier) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/159159pzy-crypto/comfy-Image-Atelier) · 个人维护 · 中文 README
 
 **面向二次元创作者的 ComfyUI 本地生图工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "159159pzy-crypto/comfy-Image-Atelier 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 8 --> 18
-    line [9, 10, 11, 12, 13, 14, 15, 16, 17]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 18
+    line [10, 11, 12, 13, 14, 15, 16, 17, 17]
 ```
 
-2026-12-01 9 → 2026-12-31 17（+8）
+2026-12-02 10 → 2027-01-01 17（+7）
 
 
 ---

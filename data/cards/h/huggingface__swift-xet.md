@@ -46,12 +46,12 @@ Xet 协议的 Swift 实现，面向从 Hugging Face Hub 下载使用 Xet 存储�
 ```mermaid
 xychart-beta
     title "huggingface/swift-xet 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-01 32 → 2026-12-31 32（+0）
+2026-12-02 32 → 2027-01-01 32（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # google/cybernetic-agent-governance-engine
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
 
 **AI Agent 动作治理运行时：策略管道裁决每次工具调用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "google/cybernetic-agent-governance-engine 星数(近 14 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 56 --> 82
-    line [58, 59, 61, 60, 61, 62, 65, 66, 68, 72, 76, 77, 79, 80]
+    title "google/cybernetic-agent-governance-engine 星数(近 15 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 56 --> 83
+    line [58, 59, 61, 60, 61, 62, 65, 66, 68, 72, 76, 77, 79, 80, 81]
 ```
 
-2026-12-01 58 → 2026-12-31 80（+22）
+2026-12-02 58 → 2027-01-01 81（+23）
 
 
 ---

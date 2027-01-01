@@ -1,6 +1,6 @@
 # quotentiroler/mcp-generator-4.x
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/quotentiroler/mcp-generator-4.x) · [官网](https://quotentiroler.github.io/mcp-generator-4.x/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者从 OpenAPI 规格生成 FastMCP 4.x 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

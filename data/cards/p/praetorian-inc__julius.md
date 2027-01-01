@@ -1,6 +1,6 @@
 # praetorian-inc/julius
 
-⭐ 264 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/praetorian-inc/julius) · [官网](https://www.praetorian.com/blog/introducing-julius-open-source-llm-service-fingerprinting/) · 组织维护
+⭐ 270 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/praetorian-inc/julius) · [官网](https://www.praetorian.com/blog/introducing-julius-open-source-llm-service-fingerprinting/) · 组织维护
 
 **给安全从业者识别网络端点上运行的 LLM 服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "praetorian-inc/julius 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 255 --> 265
-    line [256, 257, 258, 259, 258, 259, 264]
+    title "praetorian-inc/julius 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 255 --> 271
+    line [256, 257, 258, 259, 258, 259, 264, 270]
 ```
 
-2026-12-01 256 → 2026-12-31 264（+8）
+2026-12-02 256 → 2027-01-01 270（+14）
 
 
 ---

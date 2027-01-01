@@ -1,6 +1,6 @@
 # helpovi/helpovi
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/helpovi/helpovi) · [官网](https://helpovi.ai) · 个人维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/helpovi/helpovi) · [官网](https://helpovi.ai) · 个人维护
 
 **自托管的多 Bot 协作工作区：让一队 AI 代理分担公司工作**
 
@@ -41,6 +41,18 @@
 > L5: **An AI team for your company, on your own machine**
 > L7: Every Bot has a role, a budget and a manager. They hand work to each other, keep a record of what they do and bring 
 > L216: The open source engine that runs the Bots. Helpovi is the workspace on top: the screens, the organization, goals, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "helpovi/helpovi 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 13
+    line [5, 12]
+```
+
+2026-12-31 5 → 2027-01-01 12（+7）
 
 
 ---

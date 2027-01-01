@@ -46,12 +46,12 @@ Couchbase 官方示例仓库，演示以 Couchbase 为后端数据库构建语�
 ```mermaid
 xychart-beta
     title "couchbase-examples/vector-search-cookbook 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-31 11（+0）
+2026-12-02 11 → 2027-01-01 11（+0）
 
 
 ---

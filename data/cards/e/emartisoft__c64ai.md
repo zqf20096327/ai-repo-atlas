@@ -1,6 +1,6 @@
 # emartisoft/c64ai
 
-⭐ 22 · C · MIT · 推送 2026-01-07 · [GitHub](https://github.com/emartisoft/c64ai) · 个人维护
+⭐ 23 · C · MIT · 推送 2026-01-07 · [GitHub](https://github.com/emartisoft/c64ai) · 个人维护
 
 **在 Commodore 64/128 上与 Gemini 聊天并同时播放 SID 音乐的应用**
 
@@ -45,12 +45,12 @@ C64AI 让 Commodore 64/128（或 VICE 模拟器）用户在真机上通过 User 
 ```mermaid
 xychart-beta
     title "emartisoft/c64ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-12-02 22 → 2026-12-31 22（+0）
+2026-12-03 22 → 2027-01-01 23（+1）
 
 
 ---

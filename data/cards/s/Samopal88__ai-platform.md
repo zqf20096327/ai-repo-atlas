@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Samopal88/ai-platform 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 70 --> 73
-    line [72, 71, 71]
+    title "Samopal88/ai-platform 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
 ```
 
-2026-12-02 72 → 2026-12-31 71（-1）
+2026-12-03 71 → 2027-01-01 71（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # dibstern/conduit
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dibstern/conduit) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dibstern/conduit) · 个人维护
 
 **在手机/桌面浏览器中运行与控制编码 agent 的 Web UI**
 
@@ -46,12 +46,12 @@ Conduit 是一个本地运行的 Node 服务端加 Web UI（PWA），用于在�
 ```mermaid
 xychart-beta
     title "dibstern/conduit 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-31 15（+0）
+2026-12-02 15 → 2027-01-01 15（+0）
 
 
 ---

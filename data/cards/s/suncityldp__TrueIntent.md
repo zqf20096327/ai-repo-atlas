@@ -1,6 +1,6 @@
 # suncityldp/TrueIntent
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/suncityldp/TrueIntent) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/suncityldp/TrueIntent) · 个人维护 · 中文 README
 
 **面向电商与内容运营的 AI 消费者模拟与转化校准工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "suncityldp/TrueIntent 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-17", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-31 3（+0）
+2026-12-17 3 → 2027-01-01 3（+0）
 
 
 ---

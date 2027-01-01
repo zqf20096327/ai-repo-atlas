@@ -45,12 +45,12 @@ Post-Cortex（现为 PCX）将 agent 的决策、修复与学习内容转为类�
 ```mermaid
 xychart-beta
     title "julymetodiev/post-cortex 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-02 23 → 2026-12-31 23（+0）
+2026-12-03 23 → 2027-01-01 23（+0）
 
 
 ---

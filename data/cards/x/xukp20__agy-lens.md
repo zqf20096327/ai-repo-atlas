@@ -1,6 +1,6 @@
 # xukp20/agy-lens
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xukp20/agy-lens) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xukp20/agy-lens) · 个人维护 · 中文 README
 
 **Antigravity Desktop 的本地遥测侧车：缓存/配额/成本观测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xukp20/agy-lens 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 14 --> 24
-    line [15, 17, 19, 20, 21, 23, 23]
+    title "xukp20/agy-lens 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 16 --> 25
+    line [17, 19, 20, 21, 23, 24]
 ```
 
-2026-12-02 15 → 2026-12-31 23（+8）
+2026-12-03 17 → 2027-01-01 24（+7）
 
 
 ---

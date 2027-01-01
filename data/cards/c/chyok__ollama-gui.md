@@ -1,6 +1,6 @@
 # chyok/ollama-gui
 
-⭐ 283 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/chyok/ollama-gui) · [官网](https://chyok.github.io/ollama-gui/) · 个人维护
+⭐ 284 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/chyok/ollama-gui) · [官网](https://chyok.github.io/ollama-gui/) · 个人维护
 
 **给本地 Ollama 用户的单文件 Tkinter 图形聊天界面**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chyok/ollama-gui 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-19", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 280 --> 284
-    line [281, 282, 283, 282, 283, 283]
+    title "chyok/ollama-gui 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-19", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 281 --> 285
+    line [282, 283, 282, 283, 284]
 ```
 
-2026-12-02 281 → 2026-12-31 283（+2）
+2026-12-03 282 → 2027-01-01 284（+2）
 
 
 ---

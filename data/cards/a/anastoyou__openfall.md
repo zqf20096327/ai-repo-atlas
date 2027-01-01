@@ -1,6 +1,6 @@
 # anastoyou/openfall
 
-⭐ 6 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/anastoyou/openfall) · [官网](https://anastoyou.github.io/openfall/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/anastoyou/openfall) · [官网](https://anastoyou.github.io/openfall/) · 个人维护
 
 **让 AI 替你操作电脑的开源助手：打字或语音即可，支持手机远程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anastoyou/openfall 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-30 6 → 2026-12-31 6（+0）
+2026-12-30 6 → 2027-01-01 6（+0）
 
 
 ---

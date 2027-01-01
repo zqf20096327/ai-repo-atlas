@@ -1,6 +1,6 @@
 # orbitnorth/lumind
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/orbitnorth/lumind) · [官网](https://lumind.si) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/orbitnorth/lumind) · [官网](https://lumind.si) · 个人维护
 
 **给 AI agent 提供可审计、带预算的记忆层：账本+上下文编译器**
 
@@ -46,12 +46,12 @@ TypeScript 编写的本地优先 agent 记忆控制层：以 append-only SQLite 
 ```mermaid
 xychart-beta
     title "orbitnorth/lumind 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-25", "2026-12-30", "2027-01-01"]
     y-axis "stars" 10 --> 14
     line [11, 13, 13]
 ```
 
-2026-12-25 11 → 2026-12-31 13（+2）
+2026-12-25 11 → 2027-01-01 13（+2）
 
 
 ---

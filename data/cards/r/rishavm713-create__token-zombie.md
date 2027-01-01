@@ -1,6 +1,6 @@
 # rishavm713-create/token-zombie
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/rishavm713-create/token-zombie) · [官网](https://rishavm713-create.github.io/token-zombie/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rishavm713-create/token-zombie) · [官网](https://rishavm713-create.github.io/token-zombie/) · 个人维护
 
 **Claude Code 本地插件：裁剪工具输出、成本预警与会话交接以省 token**
 
@@ -41,6 +41,18 @@
 > L5: A free, local Claude Code plugin that saves tokens: it trims noisy output and keeps the full text,
 > L61: - **Hook**: a small step Claude Code runs before or after a tool, which is how TOKEN ZOMBIE trims output.
 > L144:     A[Claude runs a tool] --> B{TOKEN ZOMBIE hook}
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rishavm713-create/token-zombie 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/open_asr_leaderboard
 
-⭐ 298 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/open_asr_leaderboard) · 组织维护
+⭐ 302 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/open_asr_leaderboard) · 组织维护
 
 **ASR 模型公开评测排行榜：跨数据集对比语音识别准确率**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/open_asr_leaderboard 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 289 --> 299
-    line [290, 291, 292, 294, 295, 296, 298]
+    title "huggingface/open_asr_leaderboard 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 289 --> 303
+    line [290, 291, 292, 294, 295, 296, 298, 302]
 ```
 
-2026-12-01 290 → 2026-12-31 298（+8）
+2026-12-02 290 → 2027-01-01 302（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # mianwtt/RealTyper-Agent
 
-⭐ 3 · Python · 推送 2026-11-15 · [GitHub](https://github.com/mianwtt/RealTyper-Agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 中文录入 agent：规划词组、真实敲拼音并纠错上屏**
 

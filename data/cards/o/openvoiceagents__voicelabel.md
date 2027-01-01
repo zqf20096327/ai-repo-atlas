@@ -1,6 +1,6 @@
 # openvoiceagents/voicelabel
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/openvoiceagents/voicelabel) · 组织维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/openvoiceagents/voicelabel) · 组织维护
 
 **给团队一键白标部署开源语音 AI 平台**
 
@@ -40,6 +40,18 @@ Voicelabel 是一个自托管部署工具：一条命令把 Dograh 或 LiveKit �
 > L1: # Voicelabel: white-label open-source voice AI platforms
 > L23: Voicelabel does that work for you, and keeps doing it on every upstream release. Run one command, fill in one setup
 > L140: |Dograh|Visual voice agent builder, calls, recordings, web widget|Working|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openvoiceagents/voicelabel 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # neurosymbolic-ai/open-medical-reasoning
 
-⭐ 19 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/neurosymbolic-ai/open-medical-reasoning) · [官网](https://ypipe.com/reasoning/open-medical-reasoning/) · 组织维护
+⭐ 19 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/neurosymbolic-ai/open-medical-reasoning) · [官网](https://ypipe.com/reasoning/open-medical-reasoning/) · 组织维护
 
 **面向临床研究者的确定性神经符号医学知识模块库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "neurosymbolic-ai/open-medical-reasoning 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
+    title "neurosymbolic-ai/open-medical-reasoning 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 20
-    line [3, 9, 11, 15, 17, 18, 19]
+    line [3, 9, 11, 15, 17, 18, 19, 19]
 ```
 
-2026-12-18 3 → 2026-12-31 19（+16）
+2026-12-18 3 → 2027-01-01 19（+16）
 
 
 ---

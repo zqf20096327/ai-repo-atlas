@@ -1,6 +1,6 @@
 # bybrooklyn/Zinc
 
-⭐ 41 · Zig · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/bybrooklyn/Zinc) · 个人维护
+⭐ 43 · Zig · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bybrooklyn/Zinc) · 个人维护
 
 **在 8 GB 显卡的个人电脑上本地运行 35B 模型的推理内核**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bybrooklyn/Zinc 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 39 --> 42
-    line [40, 41]
+    title "bybrooklyn/Zinc 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 39 --> 44
+    line [40, 41, 43]
 ```
 
-2026-12-30 40 → 2026-12-31 41（+1）
+2026-12-30 40 → 2027-01-01 43（+3）
 
 
 ---

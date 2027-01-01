@@ -1,6 +1,6 @@
 # nadeko-bot/nadekobot
 
-⭐ 84 · C# · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/nadeko-bot/nadekobot) · [官网](https://nadeko.bot) · 组织维护
+⭐ 84 · C# · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/nadeko-bot/nadekobot) · [官网](https://nadeko.bot) · 组织维护
 
 **多功能自托管 Discord 机器人：管理、等级、经济、游戏、音乐**
 
@@ -45,12 +45,12 @@ C#/.NET 9 编写的开源 Discord 机器人，功能覆盖审核处罚与防刷�
 ```mermaid
 xychart-beta
     title "nadeko-bot/nadekobot 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-16", "2027-01-01"]
     y-axis "stars" 81 --> 85
     line [82, 83, 84, 84]
 ```
 
-2026-12-01 82 → 2026-12-31 84（+2）
+2026-12-02 82 → 2027-01-01 84（+2）
 
 
 ---

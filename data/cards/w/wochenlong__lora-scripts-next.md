@@ -1,6 +1,6 @@
 # wochenlong/lora-scripts-next
 
-⭐ 309 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · [官网](https://wochenlong.github.io/lora-scripts-next/) · 组织维护 · 中文 README
+⭐ 310 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · [官网](https://wochenlong.github.io/lora-scripts-next/) · 组织维护 · 中文 README
 
 **Windows 中文 LoRA 训练 GUI：本地显卡训练角色/画风 LoRA**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wochenlong/lora-scripts-next 星数(近 14 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 289 --> 310
-    line [290, 292, 293, 294, 295, 296, 295, 297, 298, 301, 303, 304, 305, 309]
+    title "wochenlong/lora-scripts-next 星数(近 15 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 288 --> 312
+    line [290, 292, 293, 294, 295, 296, 295, 297, 298, 301, 303, 304, 305, 309, 310]
 ```
 
-2026-12-01 290 → 2026-12-31 309（+19）
+2026-12-02 290 → 2027-01-01 310（+20）
 
 
 ---

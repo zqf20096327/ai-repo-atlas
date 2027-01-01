@@ -1,6 +1,6 @@
 # Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt) · 个人维护 · 中文 README
 
 **为 MiniMax H3 视频模型生成结构化提示词的 ComfyUI 自定义节点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yamoon-jjang/comfyui-Ultra-MiniMax-H3-Prompt 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-12-01 17 → 2026-12-31 17（+0）
+2026-12-02 17 → 2027-01-01 18（+1）
 
 
 ---

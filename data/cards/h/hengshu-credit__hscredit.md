@@ -1,6 +1,6 @@
 # hengshu-credit/hscredit
 
-⭐ 30 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hengshu-credit/hscredit) · [官网](https://hscredit.hengshucredit.com/) · 组织维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hengshu-credit/hscredit) · [官网](https://hscredit.hengshucredit.com/) · 组织维护 · 中文 README
 
 **面向信贷风控人员的一站式评分卡建模与策略回测工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hengshu-credit/hscredit 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 23 --> 31
-    line [24, 25, 26, 27, 28, 29, 30, 30]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 23 --> 32
+    line [24, 25, 26, 27, 28, 29, 30, 31]
 ```
 
-2026-12-01 24 → 2026-12-31 30（+6）
+2026-12-02 24 → 2027-01-01 31（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # aws-samples/comfyui-on-eks
 
-⭐ 167 · Shell · MIT-0 · 推送 2026-12-29 · [GitHub](https://github.com/aws-samples/comfyui-on-eks) · 组织维护
+⭐ 168 · Shell · MIT-0 · 推送 2026-12-29 · [GitHub](https://github.com/aws-samples/comfyui-on-eks) · 组织维护
 
 **在 Amazon EKS 上用 CDK 部署带 GPU 自动扩缩的 ComfyUI**
 
@@ -40,6 +40,18 @@ AWS 官方示例仓库，提供一套基于 AWS CDK 与 EKS Blueprints 的基础
 > L3: A solution to deploy ComfyUI on Amazon EKS with GPU acceleration, auto-scaling, and secure external access via Cloud
 > L7: 1. **Infrastructure as Code (IaC) Deployment**: Using AWS CDK and Amazon EKS Blueprints to manage the Amazon EKS clu
 > L79: This solution includes custom ComfyUI nodes that connect to Amazon Bedrock foundation models, enabling cloud-powere
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aws-samples/comfyui-on-eks 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 166 --> 169
+    line [167, 168]
+```
+
+2026-12-31 167 → 2027-01-01 168（+1）
 
 
 ---

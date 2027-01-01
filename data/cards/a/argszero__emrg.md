@@ -1,6 +1,6 @@
 # argszero/emrg
 
-⭐ 16 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/argszero/emrg) · [官网](https://app.args.fun/emrg) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/argszero/emrg) · [官网](https://app.args.fun/emrg) · 组织维护 · 中文 README
 
 **本地运行的自我进化编码 Agent：用户反馈驱动自动改进**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "argszero/emrg 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-02 15 → 2026-12-31 16（+1）
+2026-12-03 15 → 2027-01-01 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # realMatthewhsu/folkbench-mcp
 
-⭐ 962 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/realMatthewhsu/folkbench-mcp) · [官网](https://folkbench.com) · 个人维护 · 中文 README
+⭐ 1,058 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/realMatthewhsu/folkbench-mcp) · [官网](https://folkbench.com) · 个人维护 · 中文 README
 
 **让编程助手实时查询 API 中转站实测榜单的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "realMatthewhsu/folkbench-mcp 星数(近 5 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 25 --> 1047
-    line [110, 240, 398, 767, 962]
+    title "realMatthewhsu/folkbench-mcp 星数(近 6 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 16 --> 1152
+    line [110, 240, 398, 767, 962, 1058]
 ```
 
-2026-12-26 110 → 2026-12-31 962（+852）
+2026-12-26 110 → 2027-01-01 1,058（+948）
 
 
 ---

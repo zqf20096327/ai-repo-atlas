@@ -1,6 +1,6 @@
 # Xinbo-Liu/LyraFlock
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Xinbo-Liu/LyraFlock) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Xinbo-Liu/LyraFlock) · 个人维护 · 中文 README
 
 **自托管多智能体协作工作台，支持并行任务与选择性重算**
 
@@ -40,6 +40,18 @@
 > L1: LyraFlock · 面向个人与团队的自托管智能体平台
 > L3: **在 LyraFlock 工作台，你可以创建、运行和管理智能体。** 你可以把一项工作交给一个智能体独立完成，也可以让多个智能体分工协作。任务开始后，你可以随时查看进度，在需要时补充信息或调整分工。
 > L66: 如果想先在自己的电脑上试用，可以选择 Linux amd64 单机包。包内已包含工作台、Python 和 PostgreSQL。安装和登录无需本机配备 GPU。要让智能体执行任务，还需自行准备模型权重和推理服务。单机包不启用知识库
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Xinbo-Liu/LyraFlock 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

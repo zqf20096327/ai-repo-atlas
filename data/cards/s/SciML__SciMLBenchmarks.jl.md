@@ -1,6 +1,6 @@
 # SciML/SciMLBenchmarks.jl
 
-⭐ 348 · Julia · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SciML/SciMLBenchmarks.jl) · [官网](https://docs.sciml.ai/SciMLBenchmarksOutput/stable/) · 组织维护
+⭐ 348 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SciML/SciMLBenchmarks.jl) · [官网](https://docs.sciml.ai/SciMLBenchmarksOutput/stable/) · 组织维护
 
 **科学机器学习与微分方程求解器的开源基准套件**
 
@@ -46,12 +46,12 @@ SciML 生态的基准项目，托管展示基准结果的网页、PDF 与 notebo
 ```mermaid
 xychart-beta
     title "SciML/SciMLBenchmarks.jl 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
     y-axis "stars" 347 --> 350
     line [349, 348, 348]
 ```
 
-2026-12-02 349 → 2026-12-31 348（-1）
+2026-12-03 349 → 2027-01-01 348（-1）
 
 
 ---

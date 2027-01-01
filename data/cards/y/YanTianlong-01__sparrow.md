@@ -1,6 +1,6 @@
 # YanTianlong-01/sparrow
 
-⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/YanTianlong-01/sparrow) · 个人维护 · 中文 README
+⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/YanTianlong-01/sparrow) · 个人维护 · 中文 README
 
 **低内存本地推理引擎，让 16GB Apple Silicon Mac 运行 35B MoE 模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YanTianlong-01/sparrow 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 11
-    line [5, 10]
+    title "YanTianlong-01/sparrow 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 32
+    line [5, 10, 30]
 ```
 
-2026-12-30 5 → 2026-12-31 10（+5）
+2026-12-30 5 → 2027-01-01 30（+25）
 
 
 ---

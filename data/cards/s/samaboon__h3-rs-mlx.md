@@ -1,6 +1,6 @@
 # samaboon/h3-rs-mlx
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/samaboon/h3-rs-mlx) · [官网](https://github.com/samaboon/h3-rs-mlx/releases/latest) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/samaboon/h3-rs-mlx) · [官网](https://github.com/samaboon/h3-rs-mlx/releases/latest) · 个人维护
 
 **给 Mac 用户在 Apple Silicon 上本地运行 MiniMax-H3 文生视频/音频引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "samaboon/h3-rs-mlx 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 4（+1）
 
 
 ---

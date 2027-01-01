@@ -1,6 +1,6 @@
 # aleck31/Kiro2Chat
 
-⭐ 10 · Python · 推送 2026-06-23 · [GitHub](https://github.com/aleck31/Kiro2Chat) · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-12-31 · [GitHub](https://github.com/aleck31/Kiro2Chat) · 个人维护 · 中文 README
 
 **把 kiro-cli 接入 Telegram/飞书/Discord/Web 的聊天桥接器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aleck31/Kiro2Chat 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-31 10（+0）
+2026-12-02 10 → 2027-01-01 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rumata-estor/modx3-mcp
 
-⭐ 10 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rumata-estor/modx3-mcp) · [官网](https://alex-palochkin.com/proektnaya-deyatelnost/modx-ai-agents/) · 组织维护
+⭐ 10 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rumata-estor/modx3-mcp) · [官网](https://alex-palochkin.com/proektnaya-deyatelnost/modx-ai-agents/) · 组织维护
 
 **给 MODX CMS 接入 AI agent 的 MCP 服务器与组件**
 
@@ -46,12 +46,12 @@ MCP server 与 MODX Revolution 2.8.x/3.x 组件，向 AI agent 提供以 MODX �
 ```mermaid
 xychart-beta
     title "rumata-estor/modx3-mcp 星数(近 6 点)"
-    x-axis ["2026-10-21", "2026-10-29", "2026-11-06", "2026-11-08", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-10-22", "2026-10-29", "2026-11-06", "2026-11-08", "2026-12-18", "2027-01-01"]
     y-axis "stars" 2 --> 11
     line [3, 4, 3, 5, 10, 10]
 ```
 
-2026-10-21 3 → 2026-12-31 10（+7）
+2026-10-22 3 → 2027-01-01 10（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # asaotomo/Hx0-HawkEye
 
-⭐ 106 · 推送 2026-12-13 · [GitHub](https://github.com/asaotomo/Hx0-HawkEye) · [官网](https://www.hx0.store/products/hawkeye) · 个人维护 · 中文 README
+⭐ 107 · 推送 2026-12-13 · [GitHub](https://github.com/asaotomo/Hx0-HawkEye) · [官网](https://www.hx0.store/products/hawkeye) · 个人维护 · 中文 README
 
 **面向安全测试者的浏览器抓包改包工作台，集成 Fuzz、MCP 与 AI Agent**
 
@@ -46,13 +46,13 @@ Chrome/Firefox 扩展形式的安全工作台，在真实浏览器标签页与�
 
 ```mermaid
 xychart-beta
-    title "asaotomo/Hx0-HawkEye 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 100 --> 108
-    line [101, 102, 103, 104, 106, 107, 106, 106]
+    title "asaotomo/Hx0-HawkEye 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 101 --> 108
+    line [102, 103, 104, 106, 107, 106, 107]
 ```
 
-2026-12-02 101 → 2026-12-31 106（+5）
+2026-12-03 102 → 2027-01-01 107（+5）
 
 
 ---

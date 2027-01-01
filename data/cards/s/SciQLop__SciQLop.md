@@ -1,6 +1,6 @@
 # SciQLop/SciQLop
 
-⭐ 30 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/SciQLop/SciQLop) · [官网](https://sciqlop.github.io/) · 组织维护
+⭐ 30 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/SciQLop/SciQLop) · [官网](https://sciqlop.github.io/) · 组织维护
 
 **面向空间物理研究者的卫星等离子体数据浏览与标注桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SciQLop/SciQLop 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-12-01 29 → 2026-12-31 30（+1）
+2026-12-02 29 → 2027-01-01 30（+1）
 
 
 ---

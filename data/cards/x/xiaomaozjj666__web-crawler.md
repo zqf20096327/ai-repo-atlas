@@ -1,6 +1,6 @@
 # xiaomaozjj666/web-crawler
 
-⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xiaomaozjj666/web-crawler) · [官网](https://xiaomaozjj666.github.io/web-crawler/) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xiaomaozjj666/web-crawler) · [官网](https://xiaomaozjj666.github.io/web-crawler/) · 个人维护 · 中文 README
 
 **给开发者的隐身网页采集库：自适应选择器、TLS 隐身与 JS 逆向**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiaomaozjj666/web-crawler 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-28", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-31 13（+1）
+2026-12-02 12 → 2027-01-01 13（+1）
 
 
 ---

@@ -44,13 +44,13 @@ SynthDa 是 NVIDIA 与新加坡理工学院合作的合成数据增强工具包�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/synthda 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 48 --> 52
-    line [49, 51, 51]
+    title "NVIDIA/synthda 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
 ```
 
-2026-12-01 49 → 2026-12-31 51（+2）
+2026-12-02 51 → 2027-01-01 51（+0）
 
 
 ---

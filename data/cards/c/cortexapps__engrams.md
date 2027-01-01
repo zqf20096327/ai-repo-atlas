@@ -1,6 +1,6 @@
 # cortexapps/engrams
 
-⭐ 82 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/cortexapps/engrams) · [官网](https://engramsfactory.com/) · 组织维护
+⭐ 82 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/cortexapps/engrams) · [官网](https://engramsfactory.com/) · 组织维护
 
 **企业自托管的 AI 软件工厂：在自己的云里运行编程 agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cortexapps/engrams 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 75 --> 83
-    line [76, 77, 78, 77, 78, 79, 80, 81, 82, 82]
+    title "cortexapps/engrams 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 76 --> 83
+    line [77, 78, 77, 78, 79, 80, 81, 82, 82]
 ```
 
-2026-12-01 76 → 2026-12-31 82（+6）
+2026-12-02 77 → 2027-01-01 82（+5）
 
 
 ---

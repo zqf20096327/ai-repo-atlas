@@ -1,6 +1,6 @@
 # Ayanlin1688/muse-Tiktok-Skill
 
-⭐ 78 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Ayanlin1688/muse-Tiktok-Skill) · 个人维护 · 中文 README
+⭐ 83 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Ayanlin1688/muse-Tiktok-Skill) · 个人维护 · 中文 README
 
 **给电商卖家把产品图+Listing 变成合规带货视频提示词的 Agent Skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ayanlin1688/muse-Tiktok-Skill 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 76 --> 79
-    line [77, 78]
+    title "Ayanlin1688/muse-Tiktok-Skill 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 76 --> 84
+    line [77, 78, 83]
 ```
 
-2026-12-30 77 → 2026-12-31 78（+1）
+2026-12-30 77 → 2027-01-01 83（+6）
 
 
 ---

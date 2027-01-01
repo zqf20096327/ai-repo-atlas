@@ -1,6 +1,6 @@
 # ojasgarg77/SLM-CREATOR
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ojasgarg77/SLM-CREATOR) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ojasgarg77/SLM-CREATOR) · 个人维护
 
 **在自有硬件上从零训练小型专用语言模型的本地训练器**
 
@@ -40,6 +40,18 @@
 > L5: This project trains a small text-only language model **from scratch** (random weight initialization, no fine-tuning 
 > L13: I do not own a GPU for my primary development environment. Real training and benchmarking run locally on a laptop w
 > L18: 2. **Sizing**: `sizer_core` (Rust) computes a feasible parameter count as the smallest of four limits:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ojasgarg77/SLM-CREATOR 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

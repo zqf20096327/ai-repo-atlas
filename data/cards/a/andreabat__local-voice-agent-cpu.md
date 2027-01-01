@@ -1,6 +1,6 @@
 # andreabat/local-voice-agent-cpu
 
-⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/andreabat/local-voice-agent-cpu) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/andreabat/local-voice-agent-cpu) · 个人维护
 
 **面向意大利语/多语言用户的纯 CPU 本地全双工语音助手**
 
@@ -41,6 +41,18 @@
 > L5: A local project built around `neuphonic/neutts-mini-1` (HN thread: item 51096134) that implements a **100% CPU local
 > L24: - **LLM**: Local Ollama in parallel streaming (`think: false`, `keep_alive: 15m`, default `qwen3:8b`, fast alternat
 > L126: A local web app (`FastAPI` + full-duplex audio WebSocket) featuring:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "andreabat/local-voice-agent-cpu 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-31 4 → 2027-01-01 5（+1）
 
 
 ---

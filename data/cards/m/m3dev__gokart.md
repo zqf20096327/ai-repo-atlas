@@ -1,6 +1,6 @@
 # m3dev/gokart
 
-⭐ 344 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/m3dev/gokart) · [官网](https://gokart.readthedocs.io/en/latest/) · 组织维护
+⭐ 345 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/m3dev/gokart) · [官网](https://gokart.readthedocs.io/en/latest/) · 组织维护
 
 **为 ML 流水线开发提供可复现性与任务依赖管理的 Luigi 封装库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m3dev/gokart 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 342 --> 345
-    line [343, 344, 344]
+    x-axis ["2026-12-02", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 342 --> 346
+    line [343, 344, 345]
 ```
 
-2026-12-01 343 → 2026-12-31 344（+1）
+2026-12-02 343 → 2027-01-01 345（+2）
 
 
 ---

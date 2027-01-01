@@ -1,6 +1,6 @@
 # pathologyDIVA/DIVA-app
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/pathologyDIVA/DIVA-app) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/pathologyDIVA/DIVA-app) · 个人维护
 
 **病理研究者的全切片图像查看分析工具：免代码训练 AI 模型**
 
@@ -41,6 +41,18 @@
 > L21: - **Train your own models** on your annotations: tissue areas, pixel-level segmentation and cell types. DIVA checks
 > L23: - **Explore tissue with AI embeddings:** color maps, clustering, finding similar tissue with one click, and classif
 > L6: annotate and measure tissue, and train your own AI models. It all runs on your own computer, with no coding and no c
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pathologyDIVA/DIVA-app 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 20
+    line [10, 19]
+```
+
+2026-12-31 10 → 2027-01-01 19（+9）
 
 
 ---

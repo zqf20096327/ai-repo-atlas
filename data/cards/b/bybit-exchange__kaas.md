@@ -1,6 +1,6 @@
 # bybit-exchange/kaas
 
-⭐ 154 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/bybit-exchange/kaas) · [官网](https://bybit-exchange.github.io/kaas-doc/) · 组织维护 · 中文 README
+⭐ 155 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/bybit-exchange/kaas) · [官网](https://bybit-exchange.github.io/kaas-doc/) · 组织维护 · 中文 README
 
 **自托管个人知识库编译器：把散落笔记文档编译成可问答的 Markdown wiki**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bybit-exchange/kaas 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-12", "2026-12-18", "2027-01-01"]
     y-axis "stars" 152 --> 156
-    line [153, 154, 155, 154, 154]
+    line [153, 154, 155, 154, 155]
 ```
 
-2026-12-02 153 → 2026-12-31 154（+1）
+2026-12-03 153 → 2027-01-01 155（+2）
 
 
 ---

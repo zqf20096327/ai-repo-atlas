@@ -1,6 +1,6 @@
 # TPECKA180/living-planet
 
-⭐ 10 · HTML · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/TPECKA180/living-planet) · [官网](https://tpecka180.github.io/living-planet/) · 个人维护
+⭐ 10 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/TPECKA180/living-planet) · [官网](https://tpecka180.github.io/living-planet/) · 个人维护
 
 **本地大模型驱动的国家模拟策略游戏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TPECKA180/living-planet 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-28", "2027-01-01"]
     y-axis "stars" 3 --> 11
     line [4, 5, 8, 10, 10]
 ```
 
-2026-11-23 4 → 2026-12-31 10（+6）
+2026-11-23 4 → 2027-01-01 10（+6）
 
 
 ---

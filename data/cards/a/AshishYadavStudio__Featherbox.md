@@ -1,6 +1,6 @@
 # AshishYadavStudio/Featherbox
 
-⭐ 5 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AshishYadavStudio/Featherbox) · [官网](https://ashishyadavstudio.github.io/Featherbox/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **低显存 PC 本地运行文本/图像/视频/语音 AI 的桌面应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |

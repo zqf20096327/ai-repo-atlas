@@ -1,10 +1,10 @@
 # MemPalace/mempalace
 
-⭐ 61,204 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
+⭐ 61,227 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
 
-**本地优先的 AI 记忆库：为 agent 存取对话历史**
+**给 AI 编码代理提供本地记忆存储与检索的 MCP 记忆系统**
 
-以逐字文本存储对话历史并通过语义检索取回的本地记忆系统，不做摘要或改写；索引按 people/projects（wings）、topics（rooms）分层可限定范围检索。默认后端 ChromaDB，另有 sqlite_exact、rust_exact、milvus、qdrant、pgvector 可插拔后端。以 CLI、MCP stdio 服务器与 Docker 镜像分发，可接入 Claude Code 等 MCP 客户端；提供四个 agent skills 引导安装。README 报告 LongMemEval R@5 原始检索 96.6%（无 LLM），并提供 LLM rerank 流水线。
+将对话历史以逐字文本存储并用语义检索读取，不做摘要或改写；索引按 people/projects→wings、topics→rooms、原文→drawers 的层级组织，支持范围化检索。检索后端可插拔，默认 ChromaDB，另有 sqlite_exact、rust_exact、milvus、qdrant、pgvector 等 opt-in 后端。以 Python CLI、MCP stdio 服务器和 Docker 镜像分发，可通过 skills 让编码代理引导安装；默认嵌入模型首次调用需下载约 80 MB。长_memEval 仓库内可复现。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 逐字存储+语义检索，原始模式无需 API key、云端或 LLM
-- 可插拔检索后端：chroma/sqlite_exact/rust_exact/milvus/qdrant/pgvector
-- MCP stdio 服务器与 Docker 多架构镜像（amd64+arm64），数据持久化于 /data
-- 提供四个 agent skills（安装、recall、task、logstream 协调）
+- 逐字存储会话历史，语义检索零 API 调用
+- wings/rooms/drawers 结构化索引，检索可按范围执行
+- 检索后端可插拔：ChromaDB 默认，Milvus/Qdrant/pgvector 等可选
+- 以 MCP stdio 服务器接入 Claude Code 等客户端，支持 Docker 多架构镜像
 
 ## 适用场景
 
-- 为 Claude Code 等 agent 提供可持久化的长期记忆
-- 本地化存储对话历史，数据不出机器
-- 团队通过共享 hub 集中管理 agent 记忆
-- 对检索结果用任意 LLM 做 rerank 提升召回
+- 让 Claude Code 会话历史可被语义检索与回顾
+- 团队通过 hub 服务器共享记忆库
+- 本地离线管理项目与对话知识，数据不出本机
 
 ## 场景标签
 
@@ -47,20 +46,19 @@
 
 > L22: MemPalace stores your conversation history as verbatim text and retrieves
 > L127: Wire it into an MCP client (e.g. Claude Code) as a stdio server. Mount
-> L246: For Claude Code, Gemini CLI, Antigravity,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MemPalace/mempalace 星数(近 27 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 60723 --> 61247
-    line [60766, 60793, 60802, 60813, 60831, 60849, 60870, 60892, 60904, 60915, 60927, 60931, 60945, 60953, 60982, 61013, 61036, 61049, 61065, 61085, 61119, 61132, 61145, 61151, 61162, 61189, 61204]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 60750 --> 61270
+    line [60793, 60802, 60813, 60831, 60849, 60870, 60892, 60904, 60915, 60927, 60931, 60945, 60953, 60982, 61013, 61036, 61049, 61065, 61085, 61119, 61132, 61145, 61151, 61162, 61189, 61204, 61227]
 ```
 
-2026-12-02 60,766 → 2026-12-31 61,204（+438）
+2026-12-03 60,793 → 2027-01-01 61,227（+434）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1df59db16bc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `dd0589310a8b` · [字段定义](../../DATASET.md)*

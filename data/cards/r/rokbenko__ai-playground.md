@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rokbenko/ai-playground 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "rokbenko/ai-playground 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 316 --> 319
-    line [317, 318]
+    line [317, 318, 318]
 ```
 
-2026-12-01 317 → 2026-12-31 318（+1）
+2026-12-02 317 → 2027-01-01 318（+1）
 
 
 ---

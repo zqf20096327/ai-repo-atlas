@@ -1,6 +1,6 @@
 # UpstageAI/korean-report-hwpx
 
-⭐ 28 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/UpstageAI/korean-report-hwpx) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/UpstageAI/korean-report-hwpx) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护
 
 **给韩国公务员用的公文 MCP 服务器：把备忘录生成为机构格式 HWPX 文档**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "UpstageAI/korean-report-hwpx 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-15", "2026-12-24", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-15", "2026-12-24", "2026-12-26", "2027-01-01"]
     y-axis "stars" 25 --> 29
     line [26, 27, 26, 27, 28, 28]
 ```
 
-2026-12-01 26 → 2026-12-31 28（+2）
+2026-12-02 26 → 2027-01-01 28（+2）
 
 
 ---

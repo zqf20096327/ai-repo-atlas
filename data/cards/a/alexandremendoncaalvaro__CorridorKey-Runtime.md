@@ -1,6 +1,6 @@
 # alexandremendoncaalvaro/CorridorKey-Runtime
 
-⭐ 796 · C++ · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/alexandremendoncaalvaro/CorridorKey-Runtime) · [官网](https://github.com/alexandremendoncaalvaro/CorridorKey-Runtime/releases/latest) · 个人维护
+⭐ 798 · C++ · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/alexandremendoncaalvaro/CorridorKey-Runtime) · [官网](https://github.com/alexandremendoncaalvaro/CorridorKey-Runtime/releases/latest) · 个人维护
 
 **AI 抠像/Keying 运行时与 OFX 插件，面向 DaVinci Resolve/Nuke 用户**
 
@@ -44,13 +44,13 @@ Corridor Digital 协作开发的本地 AI 抠像工具，提供三种产品面�
 
 ```mermaid
 xychart-beta
-    title "alexandremendoncaalvaro/CorridorKey-Runtime 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 789 --> 797
-    line [790, 792, 791, 792, 793, 794, 795, 796, 796]
+    title "alexandremendoncaalvaro/CorridorKey-Runtime 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 790 --> 799
+    line [792, 791, 792, 793, 794, 795, 796, 798]
 ```
 
-2026-12-02 790 → 2026-12-31 796（+6）
+2026-12-03 792 → 2027-01-01 798（+6）
 
 
 ---

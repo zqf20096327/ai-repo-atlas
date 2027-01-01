@@ -41,6 +41,18 @@
 > L3: Use Home Assistant Assist with local speech recognition, speech synthesis and wake-word detection. Each ARM64 speech
 > L52: Whisper accepts 99 language prompts, including English, Mandarin, Spanish and French. SenseVoice supports `en`, `zh
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hanzo-Huang/rk-home-assistant-voice 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-31 25 → 2027-01-01 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8c0311494b91` · [字段定义](../../DATASET.md)*

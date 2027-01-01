@@ -1,6 +1,6 @@
 # codename-zen/RustyStrata
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/codename-zen/RustyStrata) · 个人维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/codename-zen/RustyStrata) · 个人维护
 
 **在显存装不下时运行大 GGUF 模型的 Rust 推理引擎**
 
@@ -45,13 +45,13 @@ RustingStrata 的修改分支，用 Rust 实现的 GGUF 推理引擎，提供本
 
 ```mermaid
 xychart-beta
-    title "codename-zen/RustyStrata 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "codename-zen/RustyStrata 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-30 3 → 2026-12-31 4（+1）
+2026-12-30 3 → 2027-01-01 4（+1）
 
 
 ---

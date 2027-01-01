@@ -45,12 +45,12 @@ Hugging Face 维护的 Flux.1（Schnell/Dev/Kontext Dev）推理加速配方仓�
 ```mermaid
 xychart-beta
     title "huggingface/flux-fast 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 173 --> 175
     line [174, 174]
 ```
 
-2026-12-01 174 → 2026-12-31 174（+0）
+2026-12-02 174 → 2027-01-01 174（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wangyuahn/nori
 
-⭐ 6 · JavaScript · 推送 2026-12-28 · [GitHub](https://github.com/wangyuahn/nori) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/wangyuahn/nori) · 个人维护 · 中文 README
 
 **Rust 编写的编码 agent 运行框架：插件热加载+可编辑上下文+任务分派**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wangyuahn/nori 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-18", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 7
     line [3, 5, 6, 6]
 ```
 
-2026-12-18 3 → 2026-12-31 6（+3）
+2026-12-18 3 → 2027-01-01 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # HamiltonBongani35/qodo-gen
 
-⭐ 564 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/HamiltonBongani35/qodo-gen) · [官网](https://hamiltonbongani35.github.io/qodo-gen/) · 个人维护
+⭐ 577 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/HamiltonBongani35/qodo-gen) · [官网](https://hamiltonbongani35.github.io/qodo-gen/) · 个人维护
 
 **Qodo Gen IDE 扩展的 Windows 参考页：测试生成与 PR 审查用法**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HamiltonBongani35/qodo-gen 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 615
-    line [50, 181, 257, 365, 435, 491, 564]
+    title "HamiltonBongani35/qodo-gen 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 629
+    line [50, 181, 257, 365, 435, 491, 564, 577]
 ```
 
-2026-12-24 50 → 2026-12-31 564（+514）
+2026-12-24 50 → 2027-01-01 577（+527）
 
 
 ---

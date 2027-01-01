@@ -1,6 +1,6 @@
 # naftiko/ikanos-mcp-framework
 
-⭐ 39 · Java · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/naftiko/ikanos-mcp-framework) · [官网](https://ikanos.io) · 个人维护
+⭐ 39 · Java · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/naftiko/ikanos-mcp-framework) · [官网](https://ikanos.io) · 个人维护
 
 **用 YAML 声明式把已有 API 封装成 MCP 工具供 agent 使用**
 
@@ -45,12 +45,12 @@ Ikanos 是一个声明式 MCP 集成框架：用户以单个 YAML 文件声明�
 ```mermaid
 xychart-beta
     title "naftiko/ikanos-mcp-framework 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-12-30 39 → 2026-12-31 39（+0）
+2026-12-30 39 → 2027-01-01 39（+0）
 
 
 ---

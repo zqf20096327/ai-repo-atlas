@@ -46,12 +46,12 @@ Packt 出版的《Time Series Analysis with Python Cookbook, Second Edition》�
 ```mermaid
 xychart-beta
     title "PacktPublishing/Time-Series-Analysis-with-Python-Cookbook-Second-Edition 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-07", "2027-01-01"]
     y-axis "stars" 85 --> 88
     line [86, 87, 87]
 ```
 
-2026-12-01 86 → 2026-12-31 87（+1）
+2026-12-02 86 → 2027-01-01 87（+1）
 
 
 ---

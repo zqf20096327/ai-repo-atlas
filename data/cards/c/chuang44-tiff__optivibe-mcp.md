@@ -1,6 +1,6 @@
 # chuang44-tiff/optivibe-mcp
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/chuang44-tiff/optivibe-mcp) · [官网](https://github.com/chuang44-tiff/optivibe-mcp/blob/main/demos/demo-0-2-8/README.md) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/chuang44-tiff/optivibe-mcp) · [官网](https://github.com/chuang44-tiff/optivibe-mcp/blob/main/demos/demo-0-2-8/README.md) · 个人维护
 
 **给 Claude Code 接入 Zemax OpticStudio 镜头设计工具的 MCP 服务器**
 
@@ -45,13 +45,13 @@ optivibe-mcp 是一个 MCP 服务器与 Claude Code 插件，为编码 agent 提
 
 ```mermaid
 xychart-beta
-    title "chuang44-tiff/optivibe-mcp 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 22 --> 37
-    line [23, 28, 30, 31, 32, 35, 36]
+    title "chuang44-tiff/optivibe-mcp 星数(近 8 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 22 --> 40
+    line [23, 28, 30, 31, 32, 35, 36, 39]
 ```
 
-2026-12-10 23 → 2026-12-31 36（+13）
+2026-12-10 23 → 2027-01-01 39（+16）
 
 
 ---

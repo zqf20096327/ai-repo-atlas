@@ -1,6 +1,6 @@
 # aowang-ai/awesome-finance-agents
 
-⭐ 105 · JavaScript · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 组织维护 · 中文 README
+⭐ 106 · JavaScript · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 组织维护 · 中文 README
 
 **开源金融 LLM agent 策展清单：按职能分类的入门目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aowang-ai/awesome-finance-agents 星数(近 11 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-24", "2027-01-01"]
     y-axis "stars" 102 --> 119
-    line [111, 112, 113, 114, 116, 117, 118, 111, 103, 105, 105]
+    line [111, 112, 113, 114, 116, 117, 118, 111, 103, 105, 106]
 ```
 
-2026-12-02 111 → 2026-12-31 105（-6）
+2026-12-03 111 → 2027-01-01 106（-5）
 
 
 ---

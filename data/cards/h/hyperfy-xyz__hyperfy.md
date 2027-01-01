@@ -1,6 +1,6 @@
 # hyperfy-xyz/hyperfy
 
-⭐ 318 · JavaScript · GPL-3.0 · 推送 2026-04-21 · [GitHub](https://github.com/hyperfy-xyz/hyperfy) · 组织维护
+⭐ 319 · JavaScript · GPL-3.0 · 推送 2026-04-21 · [GitHub](https://github.com/hyperfy-xyz/hyperfy) · 组织维护
 
 **开发者用开源框架：构建可自托管的多人交互式 3D 虚拟世界**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hyperfy-xyz/hyperfy 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 312 --> 319
-    line [313, 314, 315, 316, 317, 318, 318]
+    title "hyperfy-xyz/hyperfy 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 313 --> 320
+    line [314, 315, 316, 317, 318, 319]
 ```
 
-2026-12-02 313 → 2026-12-31 318（+5）
+2026-12-03 314 → 2027-01-01 319（+5）
 
 
 ---

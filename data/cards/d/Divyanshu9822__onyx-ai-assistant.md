@@ -41,6 +41,18 @@ Python 编写的 AI 虚拟助手，通过持久化记忆存储记住历史交互
 > L22: - **Long-Term Memory**: Uses persistent memory storage to remember interactions over time.
 > L86: - **Gemini and OpenAI**: For graph-based memory and general AI processing.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Divyanshu9822/onyx-ai-assistant 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `25b6174cd589` · [字段定义](../../DATASET.md)*

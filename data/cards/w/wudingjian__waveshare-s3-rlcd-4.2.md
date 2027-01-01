@@ -1,6 +1,6 @@
 # wudingjian/waveshare-s3-rlcd-4.2
 
-⭐ 56 · C · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wudingjian/waveshare-s3-rlcd-4.2) · [官网](https://study.laowu.de) · 个人维护 · 中文 README
+⭐ 93 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wudingjian/waveshare-s3-rlcd-4.2) · [官网](https://study.laowu.de) · 个人维护 · 中文 README
 
 **基于微雪 ESP32-S3 开发板的学生 AI 伴学桌面终端固件**
 
@@ -40,6 +40,18 @@
 > L7: 本项目把“家庭教育一站式”思路，落到一块 400×300 的 1-bit 反射式 RLCD 开发板上：家长在 Memos 里写下文字作业，设备只读同步，自动拆成今日待办，按正文中的明确时间提醒；孩子打勾或到点自动完成，次日一次性任务
 > L24: - **会说话的桌面助手**：小智 AI 语音对话，MCP 工具可管理待办、番茄钟、天气和页面，也能查询设备状态。
 > L137: - 使用小智 AI 进行语音对话，需要联网并完成小智平台要求的设备激活。BOOT 单击可唤醒/停止对话。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wudingjian/waveshare-s3-rlcd-4.2 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 53 --> 96
+    line [56, 93]
+```
+
+2026-12-31 56 → 2027-01-01 93（+37）
 
 
 ---

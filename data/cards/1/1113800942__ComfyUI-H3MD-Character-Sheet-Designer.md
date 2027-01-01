@@ -1,6 +1,6 @@
 # 1113800942/ComfyUI-H3MD-Character-Sheet-Designer
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
 
 **ComfyUI 一键面板：用 Qwen Image 2.1 生成角色三视图/表情/特写参考表**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "1113800942/ComfyUI-H3MD-Character-Sheet-Designer 星数(近 9 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 10 --> 21
-    line [11, 13, 15, 16, 17, 18, 19, 20, 20]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-25", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 10 --> 22
+    line [11, 13, 15, 16, 17, 18, 19, 20, 21]
 ```
 
-2026-12-09 11 → 2026-12-31 20（+9）
+2026-12-09 11 → 2027-01-01 21（+10）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: A machine-readable JSON dataset of 270 clinical conditions extracted and structured from the **Nigeria Standard Trea
 > L68: - **Clinical AI/ML**: Structured ground truth for evaluating models on clinical reasoning tasks, differential diagn
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chisomrutherford/nigeria-clinical-guidelines-dataset 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-31 22 → 2027-01-01 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d0e903f58774` · [字段定义](../../DATASET.md)*

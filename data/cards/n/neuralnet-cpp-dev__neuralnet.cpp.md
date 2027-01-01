@@ -1,6 +1,6 @@
 # neuralnet-cpp-dev/neuralnet.cpp
 
-⭐ 18 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/neuralnet-cpp-dev/neuralnet.cpp) · 个人维护
+⭐ 18 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/neuralnet-cpp-dev/neuralnet.cpp) · 个人维护
 
 **从零实现的 C++26 神经网络库，CPU/Vulkan 双后端训练推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "neuralnet-cpp-dev/neuralnet.cpp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-24", "2027-01-01"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-12-01 16 → 2026-12-31 18（+2）
+2026-12-02 16 → 2027-01-01 18（+2）
 
 
 ---

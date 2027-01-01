@@ -1,6 +1,6 @@
 # krotname/dsh-opencode-go-usage
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/krotname/dsh-opencode-go-usage) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/krotname/dsh-opencode-go-usage) · 个人维护
 
 **DSH 插件：一栏集中显示各家 LLM 用量配额与本地 GPU 状态**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "krotname/dsh-opencode-go-usage 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-31 3（+0）
+2026-12-25 3 → 2027-01-01 3（+0）
 
 
 ---

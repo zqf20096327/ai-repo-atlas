@@ -1,6 +1,6 @@
 # zkai243/TransIME
 
-⭐ 3 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zkai243/TransIME) · 个人维护 · 中文 README
+⭐ 4 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zkai243/TransIME) · 个人维护 · 中文 README
 
 **Windows 双向中英翻译输入法与全局划词工具，支持离线与云端模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zkai243/TransIME 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-31 3（+0）
+2026-12-18 3 → 2027-01-01 4（+1）
 
 
 ---

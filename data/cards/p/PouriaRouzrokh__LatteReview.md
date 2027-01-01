@@ -46,12 +46,12 @@ LatteReview 是一个低代码 Python 包，通过多 AI reviewer agent 自动�
 ```mermaid
 xychart-beta
     title "PouriaRouzrokh/LatteReview 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-27", "2027-01-01"]
     y-axis "stars" 127 --> 130
     line [128, 129, 129]
 ```
 
-2026-12-02 128 → 2026-12-31 129（+1）
+2026-12-03 128 → 2027-01-01 129（+1）
 
 
 ---

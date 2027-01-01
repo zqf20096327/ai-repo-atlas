@@ -1,6 +1,6 @@
 # ahmedraza28/image-generation-skill
 
-⭐ 11 · MIT · 推送 2026-04-27 · [GitHub](https://github.com/ahmedraza28/image-generation-skill) · 个人维护
+⭐ 12 · MIT · 推送 2026-04-27 · [GitHub](https://github.com/ahmedraza28/image-generation-skill) · 个人维护
 
 **教 agent 正确撰写文生图提示词的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ahmedraza28/image-generation-skill 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-28 10 → 2026-12-31 11（+1）
+2026-12-28 10 → 2027-01-01 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # shahvatsalofficial/localsutra-ai
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/shahvatsalofficial/localsutra-ai) · [官网](https://shahvatsalofficial.github.io/localsutra-ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 AI 就绪度 CLI：检测硬件、估算模型适配、诊断本地运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # jaswon/osu-dreamer
 
-⭐ 147 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/jaswon/osu-dreamer) · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/jaswon/osu-dreamer) · 个人维护
 
 **从原始音频生成 osu! 谱面的扩散模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jaswon/osu-dreamer 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-04", "2027-01-01"]
     y-axis "stars" 145 --> 148
-    line [146, 147, 147]
+    line [146, 147, 146]
 ```
 
-2026-12-01 146 → 2026-12-31 147（+1）
+2026-12-02 146 → 2027-01-01 146（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mawady/awesome-computer-vision-resources
 
-⭐ 182 · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/mawady/awesome-computer-vision-resources) · 个人维护
+⭐ 183 · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/mawady/awesome-computer-vision-resources) · 个人维护
 
 **为 CV 学习者提供按学习路径组织的资源策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mawady/awesome-computer-vision-resources 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 178 --> 183
-    line [179, 180, 181, 182, 182]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-07", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 178 --> 184
+    line [179, 180, 181, 182, 183]
 ```
 
-2026-12-01 179 → 2026-12-31 182（+3）
+2026-12-02 179 → 2027-01-01 183（+4）
 
 
 ---

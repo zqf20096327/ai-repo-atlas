@@ -1,6 +1,6 @@
 # tensorflow/probability
 
-⭐ 4,455 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/tensorflow/probability) · [官网](https://www.tensorflow.org/probability/) · 组织维护
+⭐ 4,457 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/tensorflow/probability) · [官网](https://www.tensorflow.org/probability/) · 组织维护
 
 **TensorFlow 生态的概率推理与统计分析库**
 
@@ -45,13 +45,13 @@ TensorFlow Probability (TFP) 是一个用于概率推理与统计分析的 Pytho
 
 ```mermaid
 xychart-beta
-    title "tensorflow/probability 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 4447 --> 4456
-    line [4448, 4449, 4450, 4451, 4452, 4451, 4452, 4453, 4452, 4455]
+    title "tensorflow/probability 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4447 --> 4458
+    line [4448, 4449, 4450, 4451, 4452, 4451, 4452, 4453, 4452, 4455, 4457]
 ```
 
-2026-12-01 4,448 → 2026-12-31 4,455（+7）
+2026-12-02 4,448 → 2027-01-01 4,457（+9）
 
 
 ---

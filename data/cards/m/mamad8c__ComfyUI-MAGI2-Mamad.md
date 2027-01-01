@@ -1,6 +1,6 @@
 # mamad8c/ComfyUI-MAGI2-Mamad
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/mamad8c/ComfyUI-MAGI2-Mamad) · [官网](https://mamad8c.github.io/ComfyUI-MAGI2-Mamad/) · 个人维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/mamad8c/ComfyUI-MAGI2-Mamad) · [官网](https://mamad8c.github.io/ComfyUI-MAGI2-Mamad/) · 个人维护
 
 **在 24GB 显卡上运行 MAGI-2 文生视频（含声音）的 ComfyUI 节点**
 
@@ -40,6 +40,18 @@
 > L5: MAGI-2 turns a text into a video with sound. These ComfyUI nodes run the whole model on your PC, optimized for small
 > L13: - An RTX 30, 40 or 50, or a workstation card of these generations, with 8 GB or more. Or a rented one
 > L17: - ComfyUI 0.50 or newer, with PyTorch for CUDA 12.8 or newer
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mamad8c/ComfyUI-MAGI2-Mamad 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 32
+    line [13, 31]
+```
+
+2026-12-31 13 → 2027-01-01 31（+18）
 
 
 ---

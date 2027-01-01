@@ -1,6 +1,6 @@
 # diginno-net/opc-vn-business-law
 
-⭐ 121 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/diginno-net/opc-vn-business-law) · [官网](https://diginno.net) · 个人维护
+⭐ 122 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/diginno-net/opc-vn-business-law) · [官网](https://diginno.net) · 个人维护
 
 **越南一人公司法律-税务-会计参考技能包，供 AI agent 检索引用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "diginno-net/opc-vn-business-law 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 107 --> 122
-    line [108, 113, 116, 120, 121, 121]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 107 --> 123
+    line [108, 113, 116, 120, 121, 122]
 ```
 
-2026-12-01 108 → 2026-12-31 121（+13）
+2026-12-02 108 → 2027-01-01 122（+14）
 
 
 ---

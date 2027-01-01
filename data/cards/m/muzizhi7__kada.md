@@ -41,6 +41,18 @@ Kada 是一个跑在本机的 Memory 中枢，解决换 AI 编码工具时上下
 > L35: - **提问瞬间自动带入**：Claude Code 和 Codex 通过原生 **Hook** 在会话开始或发消息时自动注入相关上下文并留存投喂回执；Cursor、Antigravity、Gemini CLI 等工具通过本地 *
 > L84: 支持 **Codex、Claude Code、Antigravity、Cursor、Gemini CLI、Qwen Code、Qoder、Pi、Copilot、OpenCode**。在控制台打开开关即可接入（Hook 自动注入 /
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muzizhi7/kada 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-31 38 → 2027-01-01 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `98faa14985e1` · [字段定义](../../DATASET.md)*

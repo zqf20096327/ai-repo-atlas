@@ -1,6 +1,6 @@
 # wanaku-ai/wanaku-barn
 
-⭐ 49 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/wanaku-ai/wanaku-barn) · [官网](https://wanaku.ai) · 组织维护
+⭐ 49 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wanaku-ai/wanaku-barn) · [官网](https://wanaku.ai) · 组织维护
 
 **Wanaku 治理执行代理的企业工具集：CLI、K8s Operator、管理后端**
 
@@ -45,12 +45,12 @@ Wanaku Barn 是面向 Wanaku（AI agent 的治理动作代理）的企业工具�
 ```mermaid
 xychart-beta
     title "wanaku-ai/wanaku-barn 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-24", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-24", "2026-12-28", "2027-01-01"]
     y-axis "stars" 46 --> 50
     line [47, 48, 49, 49]
 ```
 
-2026-12-02 47 → 2026-12-31 49（+2）
+2026-12-03 47 → 2027-01-01 49（+2）
 
 
 ---

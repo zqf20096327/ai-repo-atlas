@@ -1,6 +1,6 @@
 # ivangorbov55-web/coregold-usdt-vcc-chatgpt-claude-gemini-payment-methods-comparison
 
-⭐ 48 · 推送 2026-12-21 · [GitHub](https://github.com/ivangorbov55-web/coregold-usdt-vcc-chatgpt-claude-gemini-payment-methods-comparison) · 个人维护 · 中文 README
+⭐ 54 · 推送 2026-12-21 · [GitHub](https://github.com/ivangorbov55-web/coregold-usdt-vcc-chatgpt-claude-gemini-payment-methods-comparison) · 个人维护 · 中文 README
 
 **ChatGPT/Claude/Gemini 订阅支付方式对比教程，介绍用虚拟卡付款**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "ivangorbov55-web/coregold-usdt-vcc-chatgpt-claude-gemini-payment-methods-comparison 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 52
-    line [6, 12, 28, 29, 43, 48]
+    title "ivangorbov55-web/coregold-usdt-vcc-chatgpt-claude-gemini-payment-methods-comparison 星数(近 7 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 58
+    line [6, 12, 28, 29, 43, 48, 54]
 ```
 
-2026-12-21 6 → 2026-12-31 48（+42）
+2026-12-21 6 → 2027-01-01 54（+48）
 
 
 ---

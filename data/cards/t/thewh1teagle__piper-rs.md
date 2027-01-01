@@ -1,6 +1,6 @@
 # thewh1teagle/piper-rs
 
-⭐ 67 · Rust · 推送 2026-05-21 · [GitHub](https://github.com/thewh1teagle/piper-rs) · [官网](https://crates.io/crates/piper-rs) · 个人维护
+⭐ 68 · Rust · 推送 2026-05-21 · [GitHub](https://github.com/thewh1teagle/piper-rs) · [官网](https://crates.io/crates/piper-rs) · 个人维护
 
 **Rust 库：在 Rust 中运行 Piper TTS 语音合成模型**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "thewh1teagle/piper-rs 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-12-02 67 → 2026-12-31 67（+0）
+2026-12-03 67 → 2027-01-01 68（+1）
 
 
 ---

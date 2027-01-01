@@ -1,6 +1,6 @@
 # nao1215/rosier
 
-⭐ 42 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nao1215/rosier) · [官网](https://rosierviewer.com/) · 个人维护 · 中文 README
+⭐ 43 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nao1215/rosier) · [官网](https://rosierviewer.com/) · 个人维护 · 中文 README
 
 **面向消费者的海量图片/视频/漫画四窗格查看器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nao1215/rosier 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 40 --> 43
-    line [41, 42]
+    title "nao1215/rosier 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43]
 ```
 
-2026-12-30 41 → 2026-12-31 42（+1）
+2026-12-30 41 → 2027-01-01 43（+2）
 
 
 ---

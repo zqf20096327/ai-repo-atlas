@@ -1,6 +1,6 @@
 # Cassiiopeia/gbrain-dock
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Cassiiopeia/gbrain-dock) · [官网](https://cassiiopeia.github.io/gbrain-dock/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Cassiiopeia/gbrain-dock) · [官网](https://cassiiopeia.github.io/gbrain-dock/) · 个人维护
 
 **一键部署本地 AI 记忆库，连接各编码工具共享记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Cassiiopeia/gbrain-dock 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-27", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-31 3（+0）
+2026-12-27 3 → 2027-01-01 3（+0）
 
 
 ---

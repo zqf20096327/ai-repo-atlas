@@ -1,6 +1,6 @@
 # tarsluna/autonomous-creative-factory
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tarsluna/autonomous-creative-factory) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tarsluna/autonomous-creative-factory) · 个人维护
 
 **本地运行的 Meta 广告素材生成工厂，面向广告营销人员**
 
@@ -39,6 +39,18 @@
 
 > L3: Une usine à publicités Meta qui tourne sur ton ordinateur. Tu charges une marque de A à Z (offre, cible, ton, style,
 > L7: > *A local Meta ads creative factory: load a brand (offer, audience, tone, style, documents, logo, product photos), 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tarsluna/autonomous-creative-factory 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

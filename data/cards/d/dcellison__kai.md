@@ -1,6 +1,6 @@
 # dcellison/kai
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/dcellison/kai) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/dcellison/kai) · 个人维护
 
 **自托管常驻编码 agent 服务：人与 agent 在本机长期协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dcellison/kai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 38 --> 41
+    line [40, 39]
 ```
 
-2026-12-01 40 → 2026-12-31 40（+0）
+2026-12-02 40 → 2027-01-01 39（-1）
 
 
 ---

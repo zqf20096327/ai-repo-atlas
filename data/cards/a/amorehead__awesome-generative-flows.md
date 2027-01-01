@@ -1,6 +1,6 @@
 # amorehead/awesome-generative-flows
 
-⭐ 53 · 推送 2026-10-20 · [GitHub](https://github.com/amorehead/awesome-generative-flows) · [官网](https://rdcu.be/ffgfF) · 个人维护
+⭐ 54 · 推送 2026-10-20 · [GitHub](https://github.com/amorehead/awesome-generative-flows) · [官网](https://rdcu.be/ffgfF) · 个人维护
 
 **生成式流匹配（flow matching）论文清单：方法与生物信息学应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "amorehead/awesome-generative-flows 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 52 --> 55
+    line [53, 54]
 ```
 
-2026-12-01 53 → 2026-12-31 53（+0）
+2026-12-02 53 → 2027-01-01 54（+1）
 
 
 ---

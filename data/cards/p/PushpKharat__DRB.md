@@ -1,6 +1,6 @@
 # PushpKharat/DRB
 
-⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PushpKharat/DRB) · [官网](https://pkboost.vercel.app/) · 个人维护
+⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PushpKharat/DRB) · [官网](https://pkboost.vercel.app/) · 个人维护
 
 **面向不平衡数据的 Rust 原生梯度提升库**
 
@@ -39,6 +39,18 @@ DRB（原名 PKBoost）是一个 Rust 原生的梯度提升项目，支持二分
 
 > L7: A Rust-native gradient boosting project for imbalanced data and changing distributions.
 > L18: DRB combines histogram-based gradient boosting with Shannon entropy guidance, class-imbalance tools, and experiment
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PushpKharat/DRB 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 82 --> 84
+    line [83, 83]
+```
+
+2026-12-31 83 → 2027-01-01 83（+0）
 
 
 ---

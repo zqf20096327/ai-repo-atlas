@@ -1,6 +1,6 @@
 # antonio-ivanovski/opencode-jb-proxy
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/antonio-ivanovski/opencode-jb-proxy) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/antonio-ivanovski/opencode-jb-proxy) · 个人维护
 
 **为 OpenCode 添加一个带拒绝重试代理的独立 opt-in 提供商**
 
@@ -40,6 +40,18 @@
 > L3: An OpenCode plugin that adds a separate, opt-in provider/model for models
 > L11: - **Selective**: registers provider `jb` (default model `jb/deepseek-v4.1-flash`); your existing
 > L30: - An OpenAI-compatible chat-completions upstream. The default is
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "antonio-ivanovski/opencode-jb-proxy 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
+```
+
+2026-12-31 15 → 2027-01-01 16（+1）
 
 
 ---

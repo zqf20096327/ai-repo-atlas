@@ -1,6 +1,6 @@
 # PerryLink/dsh-claude-move
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 组织维护 · 中文 README
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 组织维护 · 中文 README
 
 **DSH 插件：将四款代理历史会话安全导入 DSH 可续聊会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-claude-move 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-28", "2027-01-01"]
     y-axis "stars" 35 --> 39
     line [36, 38, 37, 38, 38]
 ```
 
-2026-12-01 36 → 2026-12-31 38（+2）
+2026-12-02 36 → 2027-01-01 38（+2）
 
 
 ---

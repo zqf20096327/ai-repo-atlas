@@ -1,6 +1,6 @@
 # YoMosa2009/Yardcat
 
-⭐ 28 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/YoMosa2009/Yardcat) · [官网](https://yomosa2009.github.io/Yardcat/) · 个人维护
+⭐ 29 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/YoMosa2009/Yardcat) · [官网](https://yomosa2009.github.io/Yardcat/) · 个人维护
 
 **跨平台桌面 AI 工作区：本地/服务器/云运行模型并带可撤销文件编辑 agent**
 
@@ -41,6 +41,18 @@
 > L22: - **Native, not a web wrapper.** C# on .NET 10 (WPF on Windows, Avalonia on Mac and Linux), with no
 > L26: - **Your model, your choice.** Use a local GGUF model, your own OpenAI-compatible server, or the
 > L54: An agent for work that takes more than one step. It plans, uses tools, checks its own result, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YoMosa2009/Yardcat 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
+```
+
+2026-12-31 28 → 2027-01-01 29（+1）
 
 
 ---

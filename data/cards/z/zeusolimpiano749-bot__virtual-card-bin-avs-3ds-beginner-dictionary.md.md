@@ -1,6 +1,6 @@
 # zeusolimpiano749-bot/virtual-card-bin-avs-3ds-beginner-dictionary.md
 
-⭐ 8 · 推送 2026-12-29 · [GitHub](https://github.com/zeusolimpiano749-bot/virtual-card-bin-avs-3ds-beginner-dictionary.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 16 · 推送 2026-12-29 · [GitHub](https://github.com/zeusolimpiano749-bot/virtual-card-bin-avs-3ds-beginner-dictionary.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **虚拟卡新手看的海外支付术语词典，讲透 BIN/AVS/3DS 等**
 
@@ -39,6 +39,18 @@
 > L2: 纯小白也能 5 分钟看懂的海外支付与虚拟卡核心术语词典：用网购类比一次讲透 BIN 卡段、AVS 账单地址、3DS 验证码、Pre-Auth 预授权和 TRC20 矿工费，并附带真实结账场景对照表。
 > L7: 其实不用死记硬背。把一次海外网站结账想象成**“进门安检”**，下面这 6 个词各自在哪个环节起作用，一下子就全明白了：
 > L9: ## 一、海外支付核心术语“大白话”对照表
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeusolimpiano749-bot/virtual-card-bin-avs-3ds-beginner-dictionary.md 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 17
+    line [8, 16]
+```
+
+2026-12-31 8 → 2027-01-01 16（+8）
 
 
 ---

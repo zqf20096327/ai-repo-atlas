@@ -44,12 +44,12 @@ Codex CLI Linker 是一个 CLI 工具，为用户自控的兼容模型服务器�
 ```mermaid
 xychart-beta
     title "supermarsx/codex-cli-linker 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 13（+0）
 
 
 ---

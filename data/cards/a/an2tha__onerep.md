@@ -44,13 +44,13 @@ OneRep 是开源个人健身应用，覆盖 Web、PWA、iOS 与 Android。核心
 
 ```mermaid
 xychart-beta
-    title "an2tha/onerep 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 78 --> 81
-    line [79, 80, 80]
+    title "an2tha/onerep 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
 ```
 
-2026-12-02 79 → 2026-12-31 80（+1）
+2026-12-03 80 → 2027-01-01 80（+0）
 
 
 ---

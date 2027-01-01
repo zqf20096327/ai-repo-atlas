@@ -1,6 +1,6 @@
 # DuongBaoNgocAI/youtube-machine
 
-⭐ 38 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/DuongBaoNgocAI/youtube-machine) · [官网](https://tool.aicong.vn/youtube-machine/) · 组织维护
+⭐ 39 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/DuongBaoNgocAI/youtube-machine) · [官网](https://tool.aicong.vn/youtube-machine/) · 组织维护
 
 **用本地 AI 助手（Claude Code/Codex）从零搭建 YouTube 频道的 29 个技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DuongBaoNgocAI/youtube-machine 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 9 --> 40
-    line [11, 13, 14, 15, 17, 18, 20, 30, 38]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 41
+    line [13, 14, 15, 17, 18, 20, 30, 38, 39]
 ```
 
-2026-12-02 11 → 2026-12-31 38（+27）
+2026-12-03 13 → 2027-01-01 39（+26）
 
 
 ---

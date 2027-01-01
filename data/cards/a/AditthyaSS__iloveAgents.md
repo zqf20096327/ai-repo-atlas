@@ -1,6 +1,6 @@
 # AditthyaSS/iloveAgents
 
-⭐ 154 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AditthyaSS/iloveAgents) · [官网](https://iloveagents.vercel.app/) · 个人维护
+⭐ 154 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AditthyaSS/iloveAgents) · [官网](https://iloveagents.vercel.app/) · 个人维护
 
 **浏览器内运行的 AI agents 开源平台：BYOK 即贴即用**
 
@@ -47,12 +47,12 @@ React + Vite 构建的 Web 平台，收录 160+ 配置驱动的 AI agents，覆�
 ```mermaid
 xychart-beta
     title "AditthyaSS/iloveAgents 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 153 --> 157
     line [156, 154, 154]
 ```
 
-2026-12-02 156 → 2026-12-31 154（-2）
+2026-12-03 156 → 2027-01-01 154（-2）
 
 
 ---

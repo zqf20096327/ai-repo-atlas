@@ -1,6 +1,6 @@
 # Qswhisper/PVF-Ai-Agent-Workbench
 
-⭐ 44 · JavaScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/Qswhisper/PVF-Ai-Agent-Workbench) · [官网](https://tieba.baidu.com/p/10812134872) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/Qswhisper/PVF-Ai-Agent-Workbench) · [官网](https://tieba.baidu.com/p/10812134872) · 个人维护 · 中文 README
 
 **让桌面 AI Agent 安全查看与修改 DNF Script.pvf 的便携工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Qswhisper/PVF-Ai-Agent-Workbench 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 34 --> 45
-    line [35, 36, 37, 38, 40, 41, 40, 42, 44, 44]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 34 --> 46
+    line [35, 36, 37, 38, 40, 41, 40, 42, 44, 45]
 ```
 
-2026-12-01 35 → 2026-12-31 44（+9）
+2026-12-02 35 → 2027-01-01 45（+10）
 
 
 ---

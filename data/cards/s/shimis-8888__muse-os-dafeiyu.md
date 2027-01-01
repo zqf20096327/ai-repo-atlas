@@ -1,6 +1,6 @@
 # shimis-8888/muse-os-dafeiyu
 
-⭐ 3 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/shimis-8888/muse-os-dafeiyu) · 个人维护 · 中文 README
+⭐ 9 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/shimis-8888/muse-os-dafeiyu) · 个人维护 · 中文 README
 
 **为 Muse 打造的桌面式虚拟空间：网盘+便签桌面+行情+通知+监控**
 
@@ -40,6 +40,18 @@
 > L5: 一个给 Muse 用的桌面式空间：文件柜网盘 + 便签桌面 + 菜单栏加密行情胶囊 + 苹果式通知中心 + 系统监控。基于 fuzionix/muse-os（MIT）深度优化，把实际打磨过的布局、UI 数值、动效规格、壁纸和图标全部
 > L52: > **Muse OS 大肥鱼桌面 is not a real operating system.** It is a desktop-style Muse Space that imitates an OS in a web p
 > L126: Based on fuzionix/muse-os (MIT, created 2026-12-27): a desktop-style Muse Space spec (BUILD/SPEC) whose core is th
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shimis-8888/muse-os-dafeiyu 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 10
+    line [3, 9]
+```
+
+2026-12-31 3 → 2027-01-01 9（+6）
 
 
 ---

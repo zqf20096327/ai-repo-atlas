@@ -1,6 +1,6 @@
 # CodeAlpCH/OfflineGPT-Standalone
 
-⭐ 3 · Kotlin · 推送 2026-12-27 · [GitHub](https://github.com/CodeAlpCH/OfflineGPT-Standalone) · [官网](https://offlinegpt.tech/) · 个人维护
+⭐ 3 · Kotlin · 推送 2026-12-31 · [GitHub](https://github.com/CodeAlpCH/OfflineGPT-Standalone) · [官网](https://offlinegpt.tech/) · 个人维护
 
 **本地离线运行的 Android AI 应用：模型在设备端完成推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CodeAlpCH/OfflineGPT-Standalone 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-23", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-31 3（+0）
+2026-12-23 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # buiducnhat/cobrew
 
-⭐ 49 · HTML · 推送 2026-07-06 · [GitHub](https://github.com/buiducnhat/cobrew) · [官网](https://github.com/buiducnhat/cobrew) · 个人维护 · 中文 README
+⭐ 48 · HTML · 推送 2026-07-06 · [GitHub](https://github.com/buiducnhat/cobrew) · [官网](https://github.com/buiducnhat/cobrew) · 个人维护 · 中文 README
 
 **面向编码 agent 的标准化工作流技能包，含 10 个技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "buiducnhat/cobrew 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 47 --> 50
+    line [49, 48]
 ```
 
-2026-12-02 49 → 2026-12-31 49（+0）
+2026-12-03 49 → 2027-01-01 48（-1）
 
 
 ---

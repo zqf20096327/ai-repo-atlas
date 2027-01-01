@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenSourceAGI/qwksearch-research-agent 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-26", "2026-12-31"]
+    title "OpenSourceAGI/qwksearch-research-agent 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 78 --> 84
-    line [79, 80, 81, 83]
+    line [79, 80, 81, 83, 83]
 ```
 
-2026-12-01 79 → 2026-12-31 83（+4）
+2026-12-02 79 → 2027-01-01 83（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # casoukmilert/chatgpt-prompts
 
-⭐ 333 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/casoukmilert/chatgpt-prompts) · [官网](https://casoukmilert.github.io/chatgpt-prompts/) · 个人维护 · 中文 README
+⭐ 333 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/chatgpt-prompts) · [官网](https://casoukmilert.github.io/chatgpt-prompts/) · 个人维护 · 中文 README
 
 **面向中文用户的 5000+ 中文 AI 提示词可检索库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "casoukmilert/chatgpt-prompts 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 332 --> 334
     line [333, 333]
 ```
 
-2026-12-30 333 → 2026-12-31 333（+0）
+2026-12-30 333 → 2027-01-01 333（+0）
 
 
 ---

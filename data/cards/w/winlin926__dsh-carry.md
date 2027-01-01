@@ -1,6 +1,6 @@
 # winlin926/dsh-carry
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
 
 **DSH 远程控制插件：手机扫码跨网络操控电脑上的 AI 会话**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "winlin926/dsh-carry 星数(近 7 点)"
-    x-axis ["2026-11-29", "2026-12-02", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-31"]
+    title "winlin926/dsh-carry 星数(近 8 点)"
+    x-axis ["2026-11-29", "2026-12-02", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1 --> 29
-    line [3, 5, 16, 21, 25, 26, 27]
+    line [3, 5, 16, 21, 25, 26, 27, 27]
 ```
 
-2026-11-29 3 → 2026-12-31 27（+24）
+2026-11-29 3 → 2027-01-01 27（+24）
 
 
 ---

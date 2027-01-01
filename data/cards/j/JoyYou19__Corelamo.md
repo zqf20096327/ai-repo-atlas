@@ -1,6 +1,6 @@
 # JoyYou19/Corelamo
 
-⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/JoyYou19/Corelamo) · [官网](https://cloudputer.com/corelamo) · 组织维护
+⭐ 18 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/JoyYou19/Corelamo) · [官网](https://cloudputer.com/corelamo) · 组织维护
 
 **面向开发者的 Rust 全文与向量搜索数据库，HTTP 存取 JSON 文档**
 
@@ -40,6 +40,18 @@
 > L3: Corelamo is a new-generation, document-oriented full-text database written entirely in Rust. You put JSON documents 
 > L5: Everything runs in one process: word search, vector search and the embedding models. You don't need a separate vecto
 > L76: If you mark a text field with `"$vector": true`, Corelamo embeds it in the background and you can search it by mean
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JoyYou19/Corelamo 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 19
+    line [15, 18]
+```
+
+2026-12-31 15 → 2027-01-01 18（+3）
 
 
 ---

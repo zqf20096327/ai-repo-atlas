@@ -46,12 +46,12 @@ ClauseSense 是一个全栈 RAG 应用：上传合同 PDF（≤25MB、≤200页�
 ```mermaid
 xychart-beta
     title "d1pankarmedhi/legal_summarizer 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-26 24 → 2026-12-31 24（+0）
+2026-12-26 24 → 2027-01-01 24（+0）
 
 
 ---

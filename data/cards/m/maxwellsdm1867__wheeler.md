@@ -46,12 +46,12 @@ Wheeler 是装载于 Claude Code 与 OpenAI Codex 的研究插件（v0.17.0，Be
 ```mermaid
 xychart-beta
     title "maxwellsdm1867/wheeler 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-31 15（+0）
+2026-12-02 15 → 2027-01-01 15（+0）
 
 
 ---

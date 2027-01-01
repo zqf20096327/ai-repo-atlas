@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "maciechen/zotero-mcp-workbuddy-guide 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-31"]
+    title "maciechen/zotero-mcp-workbuddy-guide 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2026-12-31", "2027-01-01"]
     y-axis "stars" 37 --> 42
-    line [38, 39, 40, 41]
+    line [38, 39, 40, 41, 41]
 ```
 
-2026-12-01 38 → 2026-12-31 41（+3）
+2026-12-02 38 → 2027-01-01 41（+3）
 
 
 ---

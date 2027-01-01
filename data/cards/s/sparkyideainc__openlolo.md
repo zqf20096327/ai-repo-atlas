@@ -44,13 +44,13 @@ OpenLolo 运行在名为 LoloBox 的口袋尺寸计算机上，与一台 iPhone 
 
 ```mermaid
 xychart-beta
-    title "sparkyideainc/openlolo 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 50 --> 54
-    line [51, 52, 53, 53]
+    title "sparkyideainc/openlolo 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 51 --> 54
+    line [52, 53, 53]
 ```
 
-2026-12-01 51 → 2026-12-31 53（+2）
+2026-12-02 52 → 2027-01-01 53（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # RL-MIND/LibRSI
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/RL-MIND/LibRSI) · 组织维护 · 中文 README
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/RL-MIND/LibRSI) · 组织维护 · 中文 README
 
 **给 RSI 研究者提供的递归自我改进方法统一评测框架**
 
@@ -45,13 +45,13 @@ LibRSI 在同一评测协议下比较 agent 递归自我改进（RSI）方法：
 
 ```mermaid
 xychart-beta
-    title "RL-MIND/LibRSI 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 31 --> 56
-    line [33, 54]
+    title "RL-MIND/LibRSI 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 31 --> 58
+    line [33, 54, 56]
 ```
 
-2026-12-30 33 → 2026-12-31 54（+21）
+2026-12-30 33 → 2027-01-01 56（+23）
 
 
 ---

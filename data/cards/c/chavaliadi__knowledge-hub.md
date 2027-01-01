@@ -1,6 +1,6 @@
 # chavaliadi/knowledge-hub
 
-⭐ 23 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/chavaliadi/knowledge-hub) · 个人维护
+⭐ 23 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/chavaliadi/knowledge-hub) · 个人维护
 
 **面向开发者的个人知识库：笔记/书签混合检索与 RAG 问答**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chavaliadi/knowledge-hub 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-23", "2026-12-24", "2026-12-31"]
+    title "chavaliadi/knowledge-hub 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-23", "2026-12-24", "2026-12-31", "2027-01-01"]
     y-axis "stars" 13 --> 24
-    line [14, 21, 22, 23]
+    line [14, 21, 22, 23, 23]
 ```
 
-2026-12-16 14 → 2026-12-31 23（+9）
+2026-12-16 14 → 2027-01-01 23（+9）
 
 
 ---

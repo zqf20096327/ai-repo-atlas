@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "syrin-labs/syrin-harness 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "syrin-labs/syrin-harness 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 62 --> 66
-    line [65, 63]
+    line [65, 63, 63]
 ```
 
-2026-12-01 65 → 2026-12-31 63（-2）
+2026-12-02 65 → 2027-01-01 63（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # binkljinokef/codex-prompts
 
-⭐ 219 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/binkljinokef/codex-prompts) · [官网](https://binkljinokef.github.io/codex-prompts/) · 个人维护 · 中文 README
+⭐ 219 · JavaScript · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/codex-prompts) · [官网](https://binkljinokef.github.io/codex-prompts/) · 个人维护 · 中文 README
 
 **为 Codex CLI 用户提供可粘贴的提示词与配置片段库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | CC0-1.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "binkljinokef/codex-prompts 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 218 --> 220
     line [219, 219]
 ```
 
-2026-12-30 219 → 2026-12-31 219（+0）
+2026-12-30 219 → 2027-01-01 219（+0）
 
 
 ---

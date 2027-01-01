@@ -1,6 +1,6 @@
 # Xe-Persistent/Akagi-NG
 
-⭐ 90 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Xe-Persistent/Akagi-NG) · 个人维护
+⭐ 90 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Xe-Persistent/Akagi-NG) · 个人维护
 
 **日本麻将在线对局的实时 AI 局势分析与出牌建议助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Xe-Persistent/Akagi-NG 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-26", "2027-01-01"]
     y-axis "stars" 84 --> 91
     line [86, 85, 86, 87, 89, 90, 90]
 ```
 
-2026-12-02 86 → 2026-12-31 90（+4）
+2026-12-03 86 → 2027-01-01 90（+4）
 
 
 ---

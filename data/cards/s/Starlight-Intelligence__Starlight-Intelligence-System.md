@@ -1,6 +1,6 @@
 # Starlight-Intelligence/Starlight-Intelligence-System
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Starlight-Intelligence/Starlight-Intelligence-System) · [官网](https://starlightintelligence.org/protocol) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Starlight-Intelligence/Starlight-Intelligence-System) · [官网](https://starlightintelligence.org/protocol) · 个人维护
 
 **为多个 AI 编码工具提供共享持久记忆与治理的 MCP 服务器**
 
@@ -46,12 +46,12 @@ SIS 是一个跨工具共享的 AI 代理记忆与治理基底，分两层：SIP
 ```mermaid
 xychart-beta
     title "Starlight-Intelligence/Starlight-Intelligence-System 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-12", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-02 12 → 2026-12-31 13（+1）
+2026-12-03 12 → 2027-01-01 13（+1）
 
 
 ---

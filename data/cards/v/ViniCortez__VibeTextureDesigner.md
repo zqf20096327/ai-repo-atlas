@@ -1,6 +1,6 @@
 # ViniCortez/VibeTextureDesigner
 
-⭐ 30 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ViniCortez/VibeTextureDesigner) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ViniCortez/VibeTextureDesigner) · 个人维护
 
 **为 3D 模型一句话生成游戏可用 PBR 贴图的工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ViniCortez/VibeTextureDesigner 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    title "ViniCortez/VibeTextureDesigner 星数(近 9 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 13 --> 31
-    line [14, 21, 22, 24, 26, 27, 29, 30]
+    line [14, 21, 22, 24, 26, 27, 29, 30, 30]
 ```
 
-2026-12-21 14 → 2026-12-31 30（+16）
+2026-12-21 14 → 2027-01-01 30（+16）
 
 
 ---

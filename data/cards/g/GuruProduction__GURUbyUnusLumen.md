@@ -1,6 +1,6 @@
 # GuruProduction/GURUbyUnusLumen
 
-⭐ 27 · Kotlin · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/GuruProduction/GURUbyUnusLumen) · [官网](https://www.unuslumen.com) · 个人维护
+⭐ 28 · Kotlin · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/GuruProduction/GURUbyUnusLumen) · [官网](https://www.unuslumen.com) · 个人维护
 
 **Android 本地 AI agent 应用：LLM 经 Linux shell 与 390 工具操控手机和网络**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GuruProduction/GURUbyUnusLumen 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 24 --> 28
-    line [26, 25, 26, 27, 27]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-12", "2026-12-13", "2027-01-01"]
+    y-axis "stars" 24 --> 29
+    line [26, 25, 26, 27, 28]
 ```
 
-2026-12-02 26 → 2026-12-31 27（+1）
+2026-12-03 26 → 2027-01-01 28（+2）
 
 
 ---

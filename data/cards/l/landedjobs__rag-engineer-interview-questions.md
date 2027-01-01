@@ -41,6 +41,18 @@
 > L53: 2. **Drill the question bank** by topic. Every question is multiple-choice with a *why* for each option, the wrong 
 > L63: The free Retrieval-Augmented Generation course on landed.jobs follows this repo's pipeline stage by stage. The ques
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "landedjobs/rag-engineer-interview-questions 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `181eb82d2a01` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # srose69/optiq
 
-⭐ 5 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/srose69/optiq) · 个人维护
+⭐ 9 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/srose69/optiq) · 个人维护
 
 **面向量化工作者的 GGUF 模型 GPU 逐行量化搜索工具**
 
@@ -40,6 +40,18 @@ OptiQ 是针对 GGUF 模型的量化器：在 GPU 上逐行搜索 ggml K/legacy/
 > L5: OptiQ is a quantizer for GGUF models. It searches the parameters of supported ggml K, legacy and IQ types (codes or 
 > L29: The tree is a trimmed llama.cpp (upstream commit `8e821c7`, CPU and CUDA backends only) plus the OptiQ tools in
 > L30: `tools/optiq`. It builds and runs natively on Linux and Windows (MSVC + CUDA); see Build and usage. The engine only
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "srose69/optiq 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
+```
+
+2026-12-31 5 → 2027-01-01 9（+4）
 
 
 ---

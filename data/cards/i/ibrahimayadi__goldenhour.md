@@ -1,6 +1,6 @@
 # ibrahimayadi/goldenhour
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ibrahimayadi/goldenhour) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ibrahimayadi/goldenhour) · 个人维护
 
 **英国道路碰撞致死概率预测研究原型，辅助救护车调度**
 
@@ -40,6 +40,18 @@
 > L11: **Predicting, at the moment a road collision is first reported, the probability that it is fatal
 > L14: > **Status: the work of milestone M3 (model and analysis) is done.** The model is trained and frozen, and it was
 > L156: |`params.yaml`, `dvc.yaml`|Pipeline parameters and DVC stages|M0, stages from M1|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ibrahimayadi/goldenhour 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

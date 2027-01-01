@@ -1,6 +1,6 @@
 # theanshsonkar/carto
 
-⭐ 81 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/theanshsonkar/carto) · [官网](https://trycarto.theanshsonkar.workers.dev/) · 个人维护
+⭐ 82 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/theanshsonkar/carto) · [官网](https://trycarto.theanshsonkar.workers.dev/) · 个人维护
 
 **将代码库打包为便携 AI 容器，供 AI 编码工具共享上下文与风险拦截**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "theanshsonkar/carto 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 79 --> 83
+    line [80, 81, 82]
 ```
 
-2026-12-02 80 → 2026-12-31 81（+1）
+2026-12-03 80 → 2027-01-01 82（+2）
 
 
 ---

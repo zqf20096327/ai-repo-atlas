@@ -1,6 +1,6 @@
 # microsoft/automated-brain-explanations
 
-⭐ 70 · Jupyter Notebook · MIT · 推送 2026-06-01 · [GitHub](https://github.com/microsoft/automated-brain-explanations) · [官网](https://microsoft.github.io/automated-brain-explanations/) · 组织维护
+⭐ 71 · Jupyter Notebook · MIT · 推送 2026-06-01 · [GitHub](https://github.com/microsoft/automated-brain-explanations) · [官网](https://microsoft.github.io/automated-brain-explanations/) · 组织维护
 
 **用 LLM 与 fMRI 数据生成并验证脑语言加工解释的科研代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/automated-brain-explanations 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-12-02 70 → 2026-12-31 70（+0）
+2026-12-03 70 → 2027-01-01 71（+1）
 
 
 ---

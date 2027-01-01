@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AndrewZhou924/Awesome-model-inversion-attack 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 224 --> 226
     line [225, 225]
 ```
 
-2026-12-01 225 → 2026-12-31 225（+0）
+2026-12-02 225 → 2027-01-01 225（+0）
 
 
 ---

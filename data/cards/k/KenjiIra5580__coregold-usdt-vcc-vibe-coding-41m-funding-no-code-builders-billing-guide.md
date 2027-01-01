@@ -1,6 +1,6 @@
 # KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide
 
-⭐ 84 · 推送 2026-12-14 · [GitHub](https://github.com/KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 85 · 推送 2026-12-14 · [GitHub](https://github.com/KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向非技术创作者的海外 AI 工具订阅虚拟卡使用指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide 星数(近 9 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 14 --> 90
-    line [20, 23, 50, 57, 66, 70, 74, 80, 84]
+    title "KenjiIra5580/coregold-usdt-vcc-vibe-coding-41m-funding-no-code-builders-billing-guide 星数(近 10 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 91
+    line [20, 23, 50, 57, 66, 70, 74, 80, 84, 85]
 ```
 
-2026-12-16 20 → 2026-12-31 84（+64）
+2026-12-16 20 → 2027-01-01 85（+65）
 
 
 ---

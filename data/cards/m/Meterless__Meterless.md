@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Meterless/Meterless 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 260 --> 263
-    line [261, 262, 262]
+    title "Meterless/Meterless 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 261 --> 263
+    line [262, 262]
 ```
 
-2026-12-01 261 → 2026-12-31 262（+1）
+2026-12-02 262 → 2027-01-01 262（+0）
 
 
 ---

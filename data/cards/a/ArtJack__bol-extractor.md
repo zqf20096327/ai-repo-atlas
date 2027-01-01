@@ -1,6 +1,6 @@
 # ArtJack/bol-extractor
 
-⭐ 80 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/ArtJack/bol-extractor) · [官网](https://artjeck.com) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/ArtJack/bol-extractor) · [官网](https://artjeck.com) · 个人维护
 
 **从提单 PDF 提取结构化货运数据的 Python 工具**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "ArtJack/bol-extractor 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-31"]
-    y-axis "stars" 78 --> 81
-    line [79, 80, 80]
+    x-axis ["2026-12-13", "2026-12-14", "2027-01-01"]
+    y-axis "stars" 43 --> 83
+    line [79, 80, 46]
 ```
 
-2026-12-13 79 → 2026-12-31 80（+1）
+2026-12-13 79 → 2027-01-01 46（-33）
 
 
 ---

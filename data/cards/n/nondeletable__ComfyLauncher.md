@@ -1,6 +1,6 @@
 # nondeletable/ComfyLauncher
 
-⭐ 64 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/nondeletable/ComfyLauncher) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/nondeletable/ComfyLauncher) · 个人维护 · 中文 README
 
 **便携版 ComfyUI 的桌面启动器与轻量浏览器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nondeletable/ComfyLauncher 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 62 --> 65
-    line [63, 64, 64]
+    title "nondeletable/ComfyLauncher 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 63 --> 67
+    line [64, 66]
 ```
 
-2026-12-01 63 → 2026-12-31 64（+1）
+2026-12-02 64 → 2027-01-01 66（+2）
 
 
 ---

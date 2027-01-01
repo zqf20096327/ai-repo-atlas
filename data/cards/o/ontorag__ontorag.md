@@ -1,6 +1,6 @@
 # ontorag/ontorag
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/ontorag/ontorag) · [官网](https://ontorag.github.io) · 组织维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/ontorag/ontorag) · [官网](https://ontorag.github.io) · 组织维护
 
 **本体优先的 RAG 框架：从文档构建可治理的 RDF 知识图谱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ontorag/ontorag 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-12-01 38 → 2026-12-31 38（+0）
+2026-12-02 38 → 2027-01-01 37（-1）
 
 
 ---

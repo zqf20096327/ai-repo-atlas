@@ -47,12 +47,12 @@ Enthusiast 是 Suvereo agentic AI 框架的电商领域定义，以一组 Python
 ```mermaid
 xychart-beta
     title "upsidelab/enthusiast 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 186 --> 189
     line [187, 188, 188]
 ```
 
-2026-12-02 187 → 2026-12-31 188（+1）
+2026-12-03 187 → 2027-01-01 188（+1）
 
 
 ---

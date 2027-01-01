@@ -1,6 +1,6 @@
 # bilimamaqiu/Drawork
 
-⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/bilimamaqiu/Drawork) · [官网](https://github.com/bilimamaqiu/Drawork/releases/latest) · 组织维护 · 中文 README
+⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bilimamaqiu/Drawork) · [官网](https://github.com/bilimamaqiu/Drawork/releases/latest) · 组织维护 · 中文 README
 
 **安卓端本地 AI 执行内核 + 三官方 CLI 编码代理宿主**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bilimamaqiu/Drawork 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    title "bilimamaqiu/Drawork 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-26 3 → 2026-12-31 4（+1）
+2026-12-26 3 → 2027-01-01 4（+1）
 
 
 ---

@@ -45,13 +45,13 @@ ClawRecipes 是一个 OpenClaw 插件，CLI 优先、不依赖 UI。用户安装
 
 ```mermaid
 xychart-beta
-    title "JIGGAI/ClawRecipes 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "JIGGAI/ClawRecipes 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 101 --> 104
-    line [103, 102]
+    line [103, 102, 102]
 ```
 
-2026-12-02 103 → 2026-12-31 102（-1）
+2026-12-03 103 → 2027-01-01 102（-1）
 
 
 ---

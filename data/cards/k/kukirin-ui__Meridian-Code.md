@@ -1,6 +1,6 @@
 # kukirin-ui/Meridian-Code
 
-⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/kukirin-ui/Meridian-Code) · [官网](https://kukirin-ui.github.io/meridian-site/) · 个人维护
+⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/kukirin-ui/Meridian-Code) · [官网](https://kukirin-ui.github.io/meridian-site/) · 个人维护
 
 **无 root 安卓端工程工作台：五套 APK 集成本地 LLM、调试与媒体引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kukirin-ui/Meridian-Code 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

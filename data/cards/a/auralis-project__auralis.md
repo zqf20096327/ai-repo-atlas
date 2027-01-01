@@ -1,6 +1,6 @@
 # auralis-project/auralis
 
-⭐ 195 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/auralis-project/auralis) · [官网](https://auralis.readthedocs.io) · 组织维护
+⭐ 212 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/auralis-project/auralis) · [官网](https://auralis.readthedocs.io) · 组织维护
 
 **把房间与户外3D模型转为脉冲响应与双耳音频的引擎**
 
@@ -44,13 +44,13 @@ Auralis 是一个声学可听化引擎：读取房间和户外空间的 3D 模�
 
 ```mermaid
 xychart-beta
-    title "auralis-project/auralis 星数(近 8 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 101 --> 203
-    line [109, 110, 111, 110, 127, 143, 176, 195]
+    title "auralis-project/auralis 星数(近 9 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 99 --> 222
+    line [109, 110, 111, 110, 127, 143, 176, 195, 212]
 ```
 
-2026-12-19 109 → 2026-12-31 195（+86）
+2026-12-19 109 → 2027-01-01 212（+103）
 
 
 ---

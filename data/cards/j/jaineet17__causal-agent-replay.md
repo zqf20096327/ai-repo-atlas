@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jaineet17/causal-agent-replay 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    title "jaineet17/causal-agent-replay 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 17 --> 20
+    line [18, 19, 19]
 ```
 
-2026-12-02 17 → 2026-12-31 19（+2）
+2026-12-03 18 → 2027-01-01 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # connorkapoor/Palmetto
 
-⭐ 30 · C++ · MIT · 推送 2026-01-19 · [GitHub](https://github.com/connorkapoor/Palmetto) · [官网](https://palmettocad.com) · 个人维护
+⭐ 29 · C++ · MIT · 推送 2026-01-19 · [GitHub](https://github.com/connorkapoor/Palmetto) · [官网](https://palmettocad.com) · 个人维护
 
 **面向制造服务的 CAD 特征识别与 DFM 检查 Web 工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "connorkapoor/Palmetto 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-12", "2026-12-31"]
+    title "connorkapoor/Palmetto 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-12", "2026-12-31", "2027-01-01"]
     y-axis "stars" 28 --> 32
-    line [29, 30, 31, 30]
+    line [29, 30, 31, 30, 29]
 ```
 
-2026-12-02 29 → 2026-12-31 30（+1）
+2026-12-03 29 → 2027-01-01 29（+0）
 
 
 ---

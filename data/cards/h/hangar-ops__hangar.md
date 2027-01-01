@@ -1,6 +1,6 @@
 # hangar-ops/hangar
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hangar-ops/hangar) · [官网](https://hangar-ops.github.io) · 组织维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hangar-ops/hangar) · [官网](https://hangar-ops.github.io) · 组织维护
 
 **为 Claude Code/Codex 等 AI agent 提供本地化定时自动化管控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hangar-ops/hangar 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-30 6 → 2026-12-31 6（+0）
+2026-12-30 6 → 2027-01-01 7（+1）
 
 
 ---

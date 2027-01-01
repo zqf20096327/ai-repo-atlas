@@ -1,6 +1,6 @@
 # ImmortalShubham/IPL-Intelligence-Engine
 
-⭐ 19 · Python · 推送 2026-05-07 · [GitHub](https://github.com/ImmortalShubham/IPL-Intelligence-Engine) · 个人维护
+⭐ 20 · Python · 推送 2026-05-07 · [GitHub](https://github.com/ImmortalShubham/IPL-Intelligence-Engine) · 个人维护
 
 **基于 26 万条 IPL 球数据的统计分析与机器学习教学项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ImmortalShubham/IPL-Intelligence-Engine 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-12-25", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-12-25 18 → 2026-12-31 19（+1）
+2026-12-25 18 → 2027-01-01 20（+2）
 
 
 ---

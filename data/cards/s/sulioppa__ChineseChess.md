@@ -44,13 +44,13 @@ iOS 平台的中国象棋应用（C & Obj-C & Swift），功能含人机对弈�
 
 ```mermaid
 xychart-beta
-    title "sulioppa/ChineseChess 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "sulioppa/ChineseChess 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 102 --> 105
-    line [104, 103]
+    line [104, 103, 103]
 ```
 
-2026-12-02 104 → 2026-12-31 103（-1）
+2026-12-03 104 → 2027-01-01 103（-1）
 
 
 ---

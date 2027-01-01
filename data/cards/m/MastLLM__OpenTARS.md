@@ -1,6 +1,6 @@
 # MastLLM/OpenTARS
 
-⭐ 10 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/MastLLM/OpenTARS) · [官网](https://mastllm.github.io/OpenTARS/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/MastLLM/OpenTARS) · [官网](https://mastllm.github.io/OpenTARS/) · 个人维护
 
 **本地桌面 AI 助手：自然语言操作 Linux/Windows/macOS 电脑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MastLLM/OpenTARS 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-31"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-19", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-19 10 → 2026-12-31 10（+0）
+2026-12-19 10 → 2027-01-01 11（+1）
 
 
 ---

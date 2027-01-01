@@ -1,6 +1,6 @@
 # soran-ghaderi/torchebm
 
-⭐ 122 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/soran-ghaderi/torchebm) · [官网](https://soran-ghaderi.github.io/torchebm/) · 个人维护
+⭐ 122 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/soran-ghaderi/torchebm) · [官网](https://soran-ghaderi.github.io/torchebm/) · 个人维护
 
 **科研用 PyTorch 生成建模库：训练 EBM/扩散/流匹配并从噪声采样**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "soran-ghaderi/torchebm 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-25", "2026-12-31"]
+    title "soran-ghaderi/torchebm 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 118 --> 123
-    line [119, 120, 121, 122]
+    line [119, 120, 121, 122, 122]
 ```
 
-2026-12-01 119 → 2026-12-31 122（+3）
+2026-12-02 119 → 2027-01-01 122（+3）
 
 
 ---

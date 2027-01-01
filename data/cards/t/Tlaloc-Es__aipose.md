@@ -1,6 +1,6 @@
 # Tlaloc-Es/aipose
 
-⭐ 10 · Jupyter Notebook · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/Tlaloc-Es/aipose) · [官网](https://pypi.org/project/aipose/) · 个人维护
+⭐ 11 · Jupyter Notebook · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/Tlaloc-Es/aipose) · [官网](https://pypi.org/project/aipose/) · 个人维护
 
 **面向计算机视觉项目的姿态估计 Python 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Tlaloc-Es/aipose 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-01 10 → 2026-12-31 10（+0）
+2026-12-02 10 → 2027-01-01 11（+1）
 
 
 ---

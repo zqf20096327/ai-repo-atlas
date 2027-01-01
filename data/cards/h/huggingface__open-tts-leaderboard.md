@@ -1,6 +1,6 @@
 # huggingface/open-tts-leaderboard
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/open-tts-leaderboard) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/open-tts-leaderboard) · 组织维护
 
 **TTS 模型评测脚本集：驱动 Open TTS Leaderboard 的可复现评测流程**
 
@@ -46,12 +46,12 @@ Hugging Face Open TTS Leaderboard 的评测代码仓库：通过 HF Jobs 在服�
 ```mermaid
 xychart-beta
     title "huggingface/open-tts-leaderboard 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 22 --> 28
-    line [23, 25, 24, 25, 26, 27, 27]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 22 --> 29
+    line [23, 25, 24, 25, 26, 27, 28]
 ```
 
-2026-12-01 23 → 2026-12-31 27（+4）
+2026-12-02 23 → 2027-01-01 28（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # anstapnever/astra-animation-styles
 
-⭐ 26 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/anstapnever/astra-animation-styles) · 个人维护
+⭐ 27 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/anstapnever/astra-animation-styles) · 个人维护
 
 **为 GPT-6.3 Astra 用户提供的 12 种动画风格提示词集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anstapnever/astra-animation-styles 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-12-24", "2026-12-26", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-12-24 24 → 2026-12-31 26（+2）
+2026-12-24 24 → 2027-01-01 27（+3）
 
 
 ---

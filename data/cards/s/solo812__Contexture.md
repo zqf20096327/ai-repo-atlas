@@ -1,6 +1,6 @@
 # solo812/Contexture
 
-⭐ 10 · HTML · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/solo812/Contexture) · [官网](https://github.com/solo812/Contexture#readme) · 个人维护
+⭐ 10 · HTML · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/solo812/Contexture) · [官网](https://github.com/solo812/Contexture#readme) · 个人维护
 
 **为团队与 AI 编码代理共享单一产品知识库的开发工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "solo812/Contexture 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-30", "2027-01-01"]
     y-axis "stars" 5 --> 11
     line [6, 7, 8, 9, 10, 10]
 ```
 
-2026-12-18 6 → 2026-12-31 10（+4）
+2026-12-18 6 → 2027-01-01 10（+4）
 
 
 ---

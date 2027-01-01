@@ -1,6 +1,6 @@
 # toantranct/vivut-tts
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/toantranct/vivut-tts) · [官网](https://vivut.org) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/toantranct/vivut-tts) · [官网](https://vivut.org) · 个人维护
 
 **在 CPU 上离线运行的越南语文本转语音库与服务**
 
@@ -47,12 +47,12 @@ ViVút 将越南语文本转成语音，提供 Python 包、JavaScript 包（含
 ```mermaid
 xychart-beta
     title "toantranct/vivut-tts 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 10
-    line [7, 8, 9, 9]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 9, 10]
 ```
 
-2026-12-26 7 → 2026-12-31 9（+2）
+2026-12-26 7 → 2027-01-01 10（+3）
 
 
 ---

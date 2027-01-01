@@ -1,6 +1,6 @@
 # tallslab/threeforge
 
-⭐ 20 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/tallslab/threeforge) · [官网](https://www.npmjs.com/package/threeforge) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/tallslab/threeforge) · [官网](https://www.npmjs.com/package/threeforge) · 个人维护
 
 **three.js 游戏的帧预算编译与诊断工具，含 CLI 与 MCP**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tallslab/threeforge 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 18 --> 21
-    line [19, 20]
+    title "tallslab/threeforge 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-12-02 19 → 2026-12-31 20（+1）
+2026-12-03 19 → 2027-01-01 21（+2）
 
 
 ---

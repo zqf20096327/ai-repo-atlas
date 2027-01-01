@@ -1,6 +1,6 @@
 # mikeOnBreeze/cc-crossbeam
 
-⭐ 302 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/mikeOnBreeze/cc-crossbeam) · [官网](https://www.crossbeam-permits.com) · 个人维护
+⭐ 303 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/mikeOnBreeze/cc-crossbeam) · [官网](https://www.crossbeam-permits.com) · 个人维护
 
 **面向城市与建造方的 AI 建筑许可图纸审查系统**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mikeOnBreeze/cc-crossbeam 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 298 --> 304
-    line [299, 300, 301, 302, 303, 302, 302]
+    title "mikeOnBreeze/cc-crossbeam 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 299 --> 304
+    line [300, 301, 302, 303, 302, 303]
 ```
 
-2026-12-02 299 → 2026-12-31 302（+3）
+2026-12-03 300 → 2027-01-01 303（+3）
 
 
 ---

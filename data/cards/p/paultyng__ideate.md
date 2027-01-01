@@ -1,6 +1,6 @@
 # paultyng/ideate
 
-⭐ 10 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/paultyng/ideate) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/paultyng/ideate) · 个人维护
 
 **给个人开发者的本地优先 macOS 创意/在途工作管理桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "paultyng/ideate 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-31 10（+0）
+2026-12-02 10 → 2027-01-01 10（+0）
 
 
 ---

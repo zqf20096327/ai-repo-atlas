@@ -1,6 +1,6 @@
 # UniqueDevJing/CareNexus
 
-⭐ 10 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/UniqueDevJing/CareNexus) · [官网](http://182.92.240.104/CareNexus/) · 个人维护 · 中文 README
+⭐ 10 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/UniqueDevJing/CareNexus) · [官网](http://182.92.240.104/CareNexus/) · 个人维护 · 中文 README
 
 **面向门诊场景的 AI 分诊与六角色临床协同系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UniqueDevJing/CareNexus 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-31 10（+0）
+2026-12-26 10 → 2027-01-01 10（+0）
 
 
 ---

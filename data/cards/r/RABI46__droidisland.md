@@ -1,6 +1,6 @@
 # RABI46/droidisland
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RABI46/droidisland) · [官网](https://github.com/RABI46/droidisland/releases/latest/download/Droidisland.apk) · 个人维护
+⭐ 5 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RABI46/droidisland) · [官网](https://github.com/RABI46/droidisland/releases/latest/download/Droidisland.apk) · 个人维护
 
 **Android 浮岛/侧边栏与系统快捷工具应用，APK 侧载安装**
 
@@ -40,6 +40,18 @@
 
 > L3: Un îlot flottant pour Android. Garde tes commandes de musique, d’appel et de minuteur à portée de main, au-dessus de
 > L48: Le code d’une version distribuée est disponible dans son tag GitHub. Pour compiler localement, utilise JDK 17 et le
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RABI46/droidisland 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-31 3 → 2027-01-01 5（+2）
 
 
 ---

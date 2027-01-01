@@ -1,6 +1,6 @@
 # dotoridot/korean-humanizer
 
-⭐ 21 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dotoridot/korean-humanizer) · [官网](https://github.com/dotoridot/korean-humanizer/wiki) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dotoridot/korean-humanizer) · [官网](https://github.com/dotoridot/korean-humanizer/wiki) · 个人维护
 
 **AI 生成韩文自然化编辑技能，供 Claude Code/Codex 使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dotoridot/korean-humanizer 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 19 --> 27
+    line [20, 21, 26]
 ```
 
-2026-12-02 20 → 2026-12-31 21（+1）
+2026-12-03 20 → 2027-01-01 26（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # damiandelmas/flex
 
-⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/damiandelmas/flex) · [官网](https://getflex.dev) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/damiandelmas/flex) · [官网](https://getflex.dev) · 个人维护
 
 **给 coding agent 的本地 SQL/语义检索知识库**
 
@@ -46,12 +46,12 @@ flex 将 coding agent 会话（Claude Code、Codex）、文件夹、仓库等数
 ```mermaid
 xychart-beta
     title "damiandelmas/flex 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-12-01 19 → 2026-12-31 20（+1）
+2026-12-02 19 → 2027-01-01 20（+1）
 
 
 ---

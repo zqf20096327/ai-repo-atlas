@@ -1,6 +1,6 @@
 # xiaoxiao150/vram-switcher
 
-⭐ 76 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/xiaoxiao150/vram-switcher) · [官网](https://github.com/xiaoxiao150/vram-switcher#readme) · 个人维护 · 中文 README
+⭐ 77 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/xiaoxiao150/vram-switcher) · [官网](https://github.com/xiaoxiao150/vram-switcher#readme) · 个人维护 · 中文 README
 
 **为 AstrBot/DSH 本地 AI 陪伴接入的 GPU 显存调度器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaoxiao150/vram-switcher 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-22", "2027-01-01"]
     y-axis "stars" 74 --> 78
-    line [75, 76, 77, 76, 76]
+    line [75, 76, 77, 76, 77]
 ```
 
-2026-12-01 75 → 2026-12-31 76（+1）
+2026-12-02 75 → 2027-01-01 77（+2）
 
 
 ---

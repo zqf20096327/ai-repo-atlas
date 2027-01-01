@@ -1,6 +1,6 @@
 # stepfun-ai/Step-3.7-Flash
 
-⭐ 350 · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/stepfun-ai/Step-3.7-Flash) · [官网](https://static.stepfun.com/blog/step-3.7-flash/) · 组织维护 · 中文 README
+⭐ 351 · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/stepfun-ai/Step-3.7-Flash) · [官网](https://static.stepfun.com/blog/step-3.7-flash/) · 组织维护 · 中文 README
 
 **面向开发者 Agent 工作流的 198B MoE 视觉语言模型**
 
@@ -44,13 +44,13 @@ Step 3.7 Flash 是阶跃星辰开源的 198B 参数稀疏 MoE 视觉语言模型
 
 ```mermaid
 xychart-beta
-    title "stepfun-ai/Step-3.7-Flash 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 347 --> 351
-    line [349, 348, 349, 350, 350]
+    title "stepfun-ai/Step-3.7-Flash 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 347 --> 352
+    line [348, 349, 350, 351]
 ```
 
-2026-12-01 349 → 2026-12-31 350（+1）
+2026-12-02 348 → 2027-01-01 351（+3）
 
 
 ---

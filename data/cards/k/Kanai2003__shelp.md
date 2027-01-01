@@ -1,6 +1,6 @@
 # Kanai2003/shelp
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Kanai2003/shelp) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Kanai2003/shelp) · 个人维护
 
 **离线自然语言转 shell 命令的本地 CLI 工具**
 
@@ -46,12 +46,12 @@ shelp 在终端中把英文请求转换为单条 shell 命令并附安全标签�
 ```mermaid
 xychart-beta
     title "Kanai2003/shelp 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-24 3 → 2026-12-31 5（+2）
+2026-12-24 3 → 2027-01-01 6（+3）
 
 
 ---

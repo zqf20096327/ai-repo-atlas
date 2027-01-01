@@ -46,13 +46,13 @@ OpenSpeech 是一款跨平台桌面端语音输入工具，支持 Windows/macOS/
 
 ```mermaid
 xychart-beta
-    title "OpenLoaf/OpenSpeech 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-31"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    title "OpenLoaf/OpenSpeech 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
+    y-axis "stars" 13 --> 16
+    line [14, 15, 15]
 ```
 
-2026-12-02 13 → 2026-12-31 15（+2）
+2026-12-03 14 → 2027-01-01 15（+1）
 
 
 ---

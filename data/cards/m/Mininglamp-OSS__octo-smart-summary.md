@@ -1,6 +1,6 @@
 # Mininglamp-OSS/octo-smart-summary
 
-⭐ 35 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Mininglamp-OSS/octo-smart-summary) · [官网](https://github.com/Mininglamp-OSS) · 组织维护 · 中文 README
+⭐ 35 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Mininglamp-OSS/octo-smart-summary) · [官网](https://github.com/Mininglamp-OSS) · 组织维护 · 中文 README
 
 **OCTO 协作平台的 LLM 对话摘要微服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mininglamp-OSS/octo-smart-summary 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-02 35 → 2026-12-31 35（+0）
+2026-12-03 35 → 2027-01-01 35（+0）
 
 
 ---

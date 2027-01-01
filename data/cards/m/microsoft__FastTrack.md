@@ -1,6 +1,6 @@
 # microsoft/FastTrack
 
-⭐ 241 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/FastTrack) · [官网](https://microsoft.github.io/FastTrack/) · 组织维护
+⭐ 241 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/FastTrack) · [官网](https://microsoft.github.io/FastTrack/) · 组织维护
 
 **微软 FastTrack 的 Microsoft 365 Copilot 部署治理资源目录**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/FastTrack 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-31"]
+    title "microsoft/FastTrack 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-31", "2027-01-01"]
     y-axis "stars" 233 --> 242
-    line [234, 235, 236, 237, 238, 239, 241]
+    line [234, 235, 236, 237, 238, 239, 241, 241]
 ```
 
-2026-12-01 234 → 2026-12-31 241（+7）
+2026-12-02 234 → 2027-01-01 241（+7）
 
 
 ---

@@ -46,12 +46,12 @@ Fastn Connect 的托管 MCP 网关：将多个 MCP server、应用连接器与�
 ```mermaid
 xychart-beta
     title "fastn-ai/fastn-mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-02 23 → 2026-12-31 23（+0）
+2026-12-03 23 → 2027-01-01 23（+0）
 
 
 ---

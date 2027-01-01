@@ -1,6 +1,6 @@
 # jonasporto/pwt
 
-⭐ 16 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jonasporto/pwt) · [官网](https://jonasporto.github.io/pwt/) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jonasporto/pwt) · [官网](https://jonasporto.github.io/pwt/) · 个人维护
 
 **给多项目/多 agent 开发者管理 Git worktree 的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jonasporto/pwt 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-02 16 → 2026-12-31 16（+0）
+2026-12-03 16 → 2027-01-01 16（+0）
 
 
 ---

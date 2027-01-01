@@ -1,6 +1,6 @@
 # halogass/Granary-ERP
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/halogass/Granary-ERP) · [官网](https://github.com/halogass/Granary-ERP/wiki) · 个人维护
+⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/halogass/Granary-ERP) · [官网](https://github.com/halogass/Granary-ERP/wiki) · 个人维护
 
 **面向中小企业的自托管开源 ERP，内置 AI 助手**
 
@@ -46,12 +46,12 @@ Granary 是自托管的免费 ERP，覆盖 CRM 与销售、财务与多币种、
 ```mermaid
 xychart-beta
     title "halogass/Granary-ERP 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 2 --> 9
-    line [3, 5, 6, 7, 8, 8]
+    x-axis ["2026-12-07", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 2 --> 10
+    line [3, 5, 6, 7, 8, 9]
 ```
 
-2026-12-07 3 → 2026-12-31 8（+5）
+2026-12-07 3 → 2027-01-01 9（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # LC-di-yan/Lincan-Travel-Assistant-Agent
 
-⭐ 17 · Python · 推送 2026-12-30 · [GitHub](https://github.com/LC-di-yan/Lincan-Travel-Assistant-Agent) · [官网](https://lc-di-yan.github.io/Lincan-Travel-Assistant-Agent/) · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-12-31 · [GitHub](https://github.com/LC-di-yan/Lincan-Travel-Assistant-Agent) · [官网](https://lc-di-yan.github.io/Lincan-Travel-Assistant-Agent/) · 个人维护 · 中文 README
 
 **面向差旅用户的对话式行程生成与对比的多智能体系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LC-di-yan/Lincan-Travel-Assistant-Agent 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-31 17（+0）
+2026-12-02 17 → 2027-01-01 17（+0）
 
 
 ---

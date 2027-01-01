@@ -1,6 +1,6 @@
 # uviapp/uvi
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/uviapp/uvi) · [官网](https://uviapp.ai) · 组织维护
+⭐ 60 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/uviapp/uvi) · [官网](https://uviapp.ai) · 组织维护
 
 **桌面 3D 虚拟 AI 伴侣：语音对话、长期记忆与自定义 VRM 形象**
 
@@ -40,6 +40,18 @@
 > L14: Uvi is a personal AI companion you can chat with by voice or text. You can shape
 > L25: - **Your own avatar.** Import a VRM model. Uvi syncs lip movements to speech,
 > L30: - **Your choice of providers.** Mix local and cloud models for speech recognition,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uviapp/uvi 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 65
+    line [10, 60]
+```
+
+2026-12-31 10 → 2027-01-01 60（+50）
 
 
 ---

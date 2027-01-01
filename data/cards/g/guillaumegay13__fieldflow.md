@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "guillaumegay13/fieldflow 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 109 --> 112
-    line [110, 111, 111]
+    title "guillaumegay13/fieldflow 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 110 --> 112
+    line [111, 111]
 ```
 
-2026-12-02 110 → 2026-12-31 111（+1）
+2026-12-03 111 → 2027-01-01 111（+0）
 
 
 ---

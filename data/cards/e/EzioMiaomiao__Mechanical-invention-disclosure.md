@@ -41,6 +41,18 @@
 > L13: 下载 Skill 安装包并解压，得到 mechanical-invention-disclosure 文件夹。需要指定版本时，可在版本发布页选择。
 > L76: 我用 GPT‑6.2 换过多次空白对话来试。就目前试过的项目而言，新对话只拿到图、项目说明和 Skill，第一轮已经能写出可以交给代理机构继续工作的底书。接下来半年，我计划再用三到四个专利项目继续打磨。欢迎大家拿自己的机构试，也欢
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EzioMiaomiao/Mechanical-invention-disclosure 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `476f0f3e5c79` · [字段定义](../../DATASET.md)*

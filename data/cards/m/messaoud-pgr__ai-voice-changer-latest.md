@@ -1,6 +1,6 @@
 # messaoud-pgr/ai-voice-changer-latest
 
-⭐ 54 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/messaoud-pgr/ai-voice-changer-latest) · 个人维护
+⭐ 54 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/messaoud-pgr/ai-voice-changer-latest) · 个人维护
 
 **Windows 便携版 AI 变声工具包，本地配置与实时语音管线**
 
@@ -39,6 +39,18 @@
 
 > L7: > 📁 **Portable Windows build** for clean installs, local profiles and side-by-side version folders.
 > L27: |GPU optional backends|Supported|Profile flag|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "messaoud-pgr/ai-voice-changer-latest 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
+```
+
+2026-12-31 54 → 2027-01-01 54（+0）
 
 
 ---

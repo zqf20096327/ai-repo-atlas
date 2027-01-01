@@ -1,6 +1,6 @@
 # pwillia7/sorant
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/pwillia7/sorant) · [官网](https://sorant.dev) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/pwillia7/sorant) · [官网](https://sorant.dev) · 个人维护
 
 **自有 ComfyUI 的视频/音乐/图片生成 Web 前端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pwillia7/sorant 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-31"]
-    y-axis "stars" 35 --> 50
-    line [36, 38, 39, 46, 47, 49]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 37 --> 50
+    line [38, 39, 46, 47, 49, 49]
 ```
 
-2026-12-01 36 → 2026-12-31 49（+13）
+2026-12-02 38 → 2027-01-01 49（+11）
 
 
 ---

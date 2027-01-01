@@ -1,6 +1,6 @@
 # steventsvik/Tellurion
 
-⭐ 153 · Zig · MIT · 推送 2026-12-30 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
+⭐ 153 · Zig · MIT · 推送 2026-12-31 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
 
 **macOS 上统一查看与管控多个编码 agent 的终端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "steventsvik/Tellurion 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-23", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-23", "2026-12-27", "2027-01-01"]
     y-axis "stars" 143 --> 154
     line [144, 151, 152, 153, 153]
 ```
 
-2026-12-01 144 → 2026-12-31 153（+9）
+2026-12-02 144 → 2027-01-01 153（+9）
 
 
 ---

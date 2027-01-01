@@ -1,6 +1,6 @@
 # iur33/daybites
 
-⭐ 49 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/iur33/daybites) · 个人维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/iur33/daybites) · 个人维护 · 中文 README
 
 **中文对话式饮食记录 Agent：拍照语音记餐，确认后入账**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iur33/daybites 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 53
-    line [8, 49]
+    title "iur33/daybites 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 74
+    line [8, 49, 68]
 ```
 
-2026-12-30 8 → 2026-12-31 49（+41）
+2026-12-30 8 → 2027-01-01 68（+60）
 
 
 ---

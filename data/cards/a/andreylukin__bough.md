@@ -46,12 +46,12 @@ Go 编写的终端编码 agent，核心机制为 code mode：模型在 JavaScrip
 ```mermaid
 xychart-beta
     title "andreylukin/bough 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-28 10 → 2026-12-31 10（+0）
+2026-12-28 10 → 2027-01-01 10（+0）
 
 
 ---

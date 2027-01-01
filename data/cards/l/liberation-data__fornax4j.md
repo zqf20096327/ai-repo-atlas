@@ -1,6 +1,6 @@
 # liberation-data/fornax4j
 
-⭐ 7 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/liberation-data/fornax4j) · [官网](https://fornax4j.org/) · 组织维护
+⭐ 7 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/liberation-data/fornax4j) · [官网](https://fornax4j.org/) · 组织维护
 
 **让 Java/JVM 开发者在本地 GPU 上直接调用开源生成式模型的绑定库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liberation-data/fornax4j 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-25", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 8
     line [3, 4, 5, 6, 7, 7]
 ```
 
-2026-12-02 3 → 2026-12-31 7（+4）
+2026-12-03 3 → 2027-01-01 7（+4）
 
 
 ---

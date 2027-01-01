@@ -1,6 +1,6 @@
 # YanWenKun/ComfyUI-Windows-Portable
 
-⭐ 641 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/YanWenKun/ComfyUI-Windows-Portable) · 个人维护 · 中文 README
+⭐ 642 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/YanWenKun/ComfyUI-Windows-Portable) · 个人维护 · 中文 README
 
 **ComfyUI 的 Windows 便携整合包：预装 40+ 自定义节点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YanWenKun/ComfyUI-Windows-Portable 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-24", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 632 --> 642
-    line [633, 635, 636, 637, 638, 639, 640, 639, 640, 641]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-24", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 634 --> 643
+    line [635, 636, 637, 638, 639, 640, 639, 640, 641, 642]
 ```
 
-2026-12-01 633 → 2026-12-31 641（+8）
+2026-12-02 635 → 2027-01-01 642（+7）
 
 
 ---

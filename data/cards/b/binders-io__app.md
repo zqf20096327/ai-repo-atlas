@@ -1,6 +1,6 @@
 # binders-io/app
 
-⭐ 25 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/binders-io/app) · [官网](https://binders.io) · 组织维护
+⭐ 26 · Swift · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/binders-io/app) · [官网](https://binders.io) · 组织维护
 
 **macOS 本地优先的听写、会议记录与知识记忆应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "binders-io/app 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-12-01 25 → 2026-12-31 25（+0）
+2026-12-02 25 → 2027-01-01 26（+1）
 
 
 ---

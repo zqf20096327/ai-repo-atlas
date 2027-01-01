@@ -1,6 +1,6 @@
 # motedb/motedb
 
-⭐ 53 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/motedb/motedb) · [官网](https://motedb.github.io) · 组织维护
+⭐ 53 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/motedb/motedb) · [官网](https://motedb.github.io) · 组织维护
 
 **面向具身智能与机器人的嵌入式多模态数据库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "motedb/motedb 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "motedb/motedb 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 51 --> 54
-    line [52, 53]
+    line [52, 53, 53]
 ```
 
-2026-12-01 52 → 2026-12-31 53（+1）
+2026-12-02 52 → 2027-01-01 53（+1）
 
 
 ---

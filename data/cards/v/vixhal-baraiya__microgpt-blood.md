@@ -1,6 +1,6 @@
 # vixhal-baraiya/microgpt-blood
 
-⭐ 143 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vixhal-baraiya/microgpt-blood) · 个人维护
+⭐ 146 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vixhal-baraiya/microgpt-blood) · 个人维护
 
 **纯 Blood 语言零依赖实现的字符级 GPT 训练与生成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vixhal-baraiya/microgpt-blood 星数(近 6 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 18 --> 154
-    line [29, 97, 116, 130, 140, 143]
+    title "vixhal-baraiya/microgpt-blood 星数(近 7 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 157
+    line [29, 97, 116, 130, 140, 143, 146]
 ```
 
-2026-12-25 29 → 2026-12-31 143（+114）
+2026-12-25 29 → 2027-01-01 146（+117）
 
 
 ---

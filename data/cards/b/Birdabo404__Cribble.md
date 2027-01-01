@@ -1,6 +1,6 @@
 # Birdabo404/Cribble
 
-⭐ 18 · TypeScript · 推送 2026-12-27 · [GitHub](https://github.com/Birdabo404/Cribble) · [官网](https://cribble.dev/leaderboard) · 组织维护
+⭐ 18 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/Birdabo404/Cribble) · [官网](https://cribble.dev/leaderboard) · 组织维护
 
 **统计各 AI 工具活跃使用时间并生成全球排行榜**
 
@@ -45,12 +45,12 @@ Cribble 是一个浏览器扩展加全球排行榜产品，统计用户在 ChatG
 ```mermaid
 xychart-beta
     title "Birdabo404/Cribble 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-12-02 17 → 2026-12-31 18（+1）
+2026-12-03 17 → 2027-01-01 18（+1）
 
 
 ---

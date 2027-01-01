@@ -1,6 +1,6 @@
 # theonlyamos/cognitrix
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/theonlyamos/cognitrix) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/theonlyamos/cognitrix) · 个人维护
 
 **个人 AI Agent 应用：对话中把任务交给带工具与沙盒电脑的 Agent**
 
@@ -46,12 +46,12 @@ Cognitrix 是一个构建 AI Agent 的开源应用，每个 Agent 配有独立�
 ```mermaid
 xychart-beta
     title "theonlyamos/cognitrix 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 13（+1）
 
 
 ---

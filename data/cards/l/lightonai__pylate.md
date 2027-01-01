@@ -1,6 +1,6 @@
 # lightonai/pylate
 
-⭐ 922 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/lightonai/pylate) · [官网](https://lightonai.github.io/pylate/) · 组织维护
+⭐ 923 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/lightonai/pylate) · [官网](https://lightonai.github.io/pylate/) · 组织维护
 
 **ColBERT 迟交互模型的微调、推理与检索库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lightonai/pylate 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 917 --> 923
-    line [918, 921, 922, 922]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 917 --> 924
+    line [918, 921, 922, 923]
 ```
 
-2026-12-01 918 → 2026-12-31 922（+4）
+2026-12-02 918 → 2027-01-01 923（+5）
 
 
 ---

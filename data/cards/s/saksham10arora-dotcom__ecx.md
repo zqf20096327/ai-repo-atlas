@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/ecx
 
-⭐ 218 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
+⭐ 217 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
 
 **为多个编码 agent 提供共享记忆、危险命令防护与手机访问的工具**
 
@@ -45,13 +45,13 @@ ECX 为 Claude Code、Codex、Cursor、Antigravity、OpenCode 等编码 agent �
 
 ```mermaid
 xychart-beta
-    title "saksham10arora-dotcom/ecx 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "saksham10arora-dotcom/ecx 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 147 --> 224
-    line [153, 155, 156, 172, 189, 197, 218]
+    line [153, 155, 156, 172, 189, 197, 218, 217]
 ```
 
-2026-12-21 153 → 2026-12-31 218（+65）
+2026-12-21 153 → 2027-01-01 217（+64）
 
 
 ---

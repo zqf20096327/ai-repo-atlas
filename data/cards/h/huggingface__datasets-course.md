@@ -45,12 +45,12 @@ Hugging Face 维护的实践课程，教授使用 🤗 Datasets 库与 Argilla �
 ```mermaid
 xychart-beta
     title "huggingface/datasets-course 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-31 15（+0）
+2026-12-02 15 → 2027-01-01 15（+0）
 
 
 ---

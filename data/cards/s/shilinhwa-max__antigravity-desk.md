@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shilinhwa-max/antigravity-desk 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-16", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-31 3（+0）
+2026-12-16 3 → 2027-01-01 3（+0）
 
 
 ---

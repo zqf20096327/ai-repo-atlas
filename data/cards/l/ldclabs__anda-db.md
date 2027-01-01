@@ -1,6 +1,6 @@
 # ldclabs/anda-db
 
-⭐ 35 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ldclabs/anda-db) · [官网](https://anda.ai) · 组织维护 · 中文 README
+⭐ 35 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ldclabs/anda-db) · [官网](https://anda.ai) · 组织维护 · 中文 README
 
 **为 AI Agent 构建持久化知识记忆的 Rust 嵌入式数据库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ldclabs/anda-db 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-15", "2027-01-01"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-12-01 34 → 2026-12-31 35（+1）
+2026-12-02 34 → 2027-01-01 35（+1）
 
 
 ---

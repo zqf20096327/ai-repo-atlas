@@ -1,6 +1,6 @@
 # laban254/insight-orchestra
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/laban254/insight-orchestra) · [官网](https://insight-orchestra.vercel.app/) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/laban254/insight-orchestra) · [官网](https://insight-orchestra.vercel.app/) · 个人维护
 
 **自托管的 AI 数据分析应用：自然语言查询数据并生成图表**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "laban254/insight-orchestra 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16", "2027-01-01"]
     y-axis "stars" 12 --> 15
     line [13, 14, 13, 14, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 14（+1）
+2026-12-03 13 → 2027-01-01 14（+1）
 
 
 ---

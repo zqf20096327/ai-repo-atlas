@@ -1,6 +1,6 @@
 # ThorstenBrach/TcAgent
 
-⭐ 29 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ThorstenBrach/TcAgent) · 个人维护
+⭐ 29 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ThorstenBrach/TcAgent) · 个人维护
 
 **面向 TwinCAT 3 开发者的 MCP server 与 VS 扩展，让 AI agent 编码、构建、测试和部署 PLC 项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThorstenBrach/TcAgent 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-31"]
+    title "ThorstenBrach/TcAgent 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 20 --> 30
-    line [21, 22, 23, 25, 27, 28, 29]
+    line [21, 22, 23, 25, 27, 28, 29, 29]
 ```
 
-2026-12-01 21 → 2026-12-31 29（+8）
+2026-12-02 21 → 2027-01-01 29（+8）
 
 
 ---

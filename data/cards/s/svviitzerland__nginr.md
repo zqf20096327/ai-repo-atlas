@@ -1,6 +1,6 @@
 # svviitzerland/nginr
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/svviitzerland/nginr) · [官网](https://svviitzerland.github.io/nginr/) · 组织维护
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/svviitzerland/nginr) · [官网](https://svviitzerland.github.io/nginr/) · 组织维护
 
 **为站点与应用提供网页服务、反向代理、负载均衡和 AI 网关的一体化服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "svviitzerland/nginr 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2027-01-01"]
     y-axis "stars" 47 --> 54
     line [48, 52, 53, 53]
 ```
 
-2026-12-26 48 → 2026-12-31 53（+5）
+2026-12-26 48 → 2027-01-01 53（+5）
 
 
 ---

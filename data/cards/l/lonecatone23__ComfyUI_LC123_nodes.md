@@ -1,6 +1,6 @@
 # lonecatone23/ComfyUI_LC123_nodes
 
-⭐ 86 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC123_nodes) · 个人维护
+⭐ 86 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC123_nodes) · 个人维护
 
 **ComfyUI 工作流自定义节点包：低显存优化、采样与区域提示等工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lonecatone23/ComfyUI_LC123_nodes 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    title "lonecatone23/ComfyUI_LC123_nodes 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 84 --> 87
-    line [85, 86]
+    line [85, 86, 86]
 ```
 
-2026-12-26 85 → 2026-12-31 86（+1）
+2026-12-26 85 → 2027-01-01 86（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bassrehab/triton-kernels
 
-⭐ 44 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bassrehab/triton-kernels) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bassrehab/triton-kernels) · 个人维护
 
 **面向 LLM 推理的 Triton GPU 算子集：融合/量化 kernel 与 roofline 分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bassrehab/triton-kernels 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
     y-axis "stars" 43 --> 46
     line [45, 44, 44]
 ```
 
-2026-12-02 45 → 2026-12-31 44（-1）
+2026-12-03 45 → 2027-01-01 44（-1）
 
 
 ---

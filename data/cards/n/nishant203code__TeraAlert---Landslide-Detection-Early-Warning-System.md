@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nishant203code/TeraAlert---Landslide-Detection-Early-Warning-System 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-31"]
+    title "nishant203code/TeraAlert---Landslide-Detection-Early-Warning-System 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-31", "2027-01-01"]
     y-axis "stars" 13 --> 18
-    line [14, 16, 17]
+    line [14, 16, 17, 17]
 ```
 
-2026-12-17 14 → 2026-12-31 17（+3）
+2026-12-17 14 → 2027-01-01 17（+3）
 
 
 ---

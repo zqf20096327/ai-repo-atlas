@@ -45,13 +45,13 @@ Rust 编写的命令行工具，在本地把 GitHub issue 交给 AI 编码 agent
 
 ```mermaid
 xychart-beta
-    title "fotoetienne/gru 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "fotoetienne/gru 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-02 11 → 2026-12-31 12（+1）
+2026-12-03 11 → 2027-01-01 12（+1）
 
 
 ---

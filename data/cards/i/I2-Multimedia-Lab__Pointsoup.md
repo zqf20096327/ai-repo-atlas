@@ -40,6 +40,18 @@ IJCAI 2024 论文的官方实现，提供基于深度学习的点云几何压缩
 > L9: > Despite considerable progress being achieved in point cloud geometry compression, there still remains a challenge 
 > L50: python ./compress.py \
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "I2-Multimedia-Lab/Pointsoup 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
+```
+
+2026-12-31 22 → 2027-01-01 22（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `281d489b4c03` · [字段定义](../../DATASET.md)*

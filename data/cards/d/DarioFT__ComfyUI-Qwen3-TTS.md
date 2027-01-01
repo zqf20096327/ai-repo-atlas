@@ -1,6 +1,6 @@
 # DarioFT/ComfyUI-Qwen3-TTS
 
-⭐ 323 · Python · 推送 2026-02-09 · [GitHub](https://github.com/DarioFT/ComfyUI-Qwen3-TTS) · [官网](https://github.com/QwenLM/Qwen3-TTS) · 个人维护
+⭐ 324 · Python · 推送 2026-02-09 · [GitHub](https://github.com/DarioFT/ComfyUI-Qwen3-TTS) · [官网](https://github.com/QwenLM/Qwen3-TTS) · 个人维护
 
 **ComfyUI 的 Qwen3-TTS 语音合成节点套件，支持音色克隆与微调**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DarioFT/ComfyUI-Qwen3-TTS 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 318 --> 324
-    line [319, 320, 321, 322, 323, 322, 323, 323]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-23", "2026-12-24", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 318 --> 325
+    line [319, 320, 321, 322, 323, 322, 323, 324]
 ```
 
-2026-12-02 319 → 2026-12-31 323（+4）
+2026-12-03 319 → 2027-01-01 324（+5）
 
 
 ---

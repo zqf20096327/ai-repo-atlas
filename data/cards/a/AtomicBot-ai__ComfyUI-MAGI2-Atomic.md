@@ -1,6 +1,6 @@
 # AtomicBot-ai/ComfyUI-MAGI2-Atomic
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AtomicBot-ai/ComfyUI-MAGI2-Atomic) · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AtomicBot-ai/ComfyUI-MAGI2-Atomic) · 组织维护
 
 **在 ComfyUI 中单卡本地运行 MAGI-2 482B 视频+立体声生成**
 
@@ -40,6 +40,18 @@ ComfyUI 自定义节点，为量化 MAGI-2 482B 模型提供原生 CUDA 采样�
 > L3: # Run MAGI-2 482B locally in ComfyUI on a single NVIDIA GPU
 > L5: **ComfyUI-MAGI2-Atomic** streams quantized weights from RAM and NVMe. We ran the same Linux CUDA build on each GPU s
 > L95: - The denoiser runs as a native process. The ComfyUI nodes handle text encoding, orchestration, decoding and export
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AtomicBot-ai/ComfyUI-MAGI2-Atomic 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 13
+    line [4, 12]
+```
+
+2026-12-31 4 → 2027-01-01 12（+8）
 
 
 ---

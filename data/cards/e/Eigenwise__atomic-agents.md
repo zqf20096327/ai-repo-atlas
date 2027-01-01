@@ -1,10 +1,10 @@
 # Eigenwise/atomic-agents
 
-⭐ 6,380 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Eigenwise/atomic-agents) · [官网](https://eigenwise.github.io/atomic-agents/) · 个人维护
+⭐ 6,385 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Eigenwise/atomic-agents) · [官网](https://eigenwise.github.io/atomic-agents/) · 个人维护
 
-**模块化 Python 框架：开发者用原子组件构建 Agentic AI 应用**
+**组件化构建 AI Agent 的 Python 框架：模型读写、代码决策**
 
-基于 Instructor 与 Pydantic 的轻量级 Agentic AI 构建框架，以原子性为核心：agent、tool、context provider 均为单一职责、可复用、可组合的组件，通过输入/输出 schema 对齐实现链式编排。强调可控与可预测输出，逻辑全部用 Python 编写。附 Atomic Assembler CLI 下载工具、OpenTelemetry 可观测性支持，并为 AI 编码助手提供 AGENTS.md 与技能包。需 Python 3.12+，MIT 许可。
+Python Agent 框架，将 Agent 组织为输入输出明确的可组合单元（agent 与 tool 接口一致），由用户自己的代码控制流程分支，支持流式对话、动态上下文提供者、多轮历史管理。模型输出通过 Instructor 约束到 Pydantic schema，不符 schema 时自动重试至多 3 次。附 Atomic Forge 预置工具库（复制进项目使用），支持 OpenTelemetry 可观测性（Grafana/Langfuse/Phoenix）。需 Python 3.12+，pip 安装，模型访问需 provider API key。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 原子化组件模型：agent/tool/context provider 单一职责、可组合
-- 基于 Instructor 与 Pydantic 的 schema 驱动输入输出校验
-- 每次 agent/tool 运行为 OpenTelemetry span，可接入多后端
-- CLI Atomic Assembler 按需下载工具，附各自 schema 与测试
+- Agent 与工具同为输入输出明确的 Python 组件，可互换组合
+- 基于 Instructor 的 schema 约束输出，失败自动重试
+- 动态上下文提供者每次调用读取数据库/文件/时钟
+- Atomic Forge 预置工具复制进项目后归用户所有
 
 ## 适用场景
 
-- 用 Python 工程实践搭建可控可预测的 agent 管道
-- 通过 schema 对齐串联 agent 与搜索/计算等工具
-- 为 agent 应用接入 OpenTelemetry 监控与追踪
+- 用 Python 代码编排多步骤 LLM 工作流
+- 构建文档问答、深度研究、客服台等示例类应用
+- 接入 Grafana/Langfuse/Phoenix 监控 Agent 行为
+- 在 Claude Code/Cursor 等编程助手中获得框架使用技能
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L21: The Atomic Agents framework is designed around the concept of atomicity to be an extremely lightweight and modular 
-> L29: Built on Instructor and Pydantic, it enables you to create AI applications with the same software engineering princ
+> L5: In Atomic Agents, an agent is a normal piece of Python: one thing in, one thing out. You snap the pieces together, a
+> L91: Atomic Agents talks to models through Instructor, which gets the model to fill in your class. The agents and tools 
+> L93: So Anthropic, Gemini, Groq, Mistral, Ollama and everything that speaks the OpenAI API work too. Install the provide
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Eigenwise/atomic-agents 星数(近 19 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6347 --> 6383
-    line [6350, 6352, 6353, 6354, 6353, 6356, 6357, 6361, 6363, 6365, 6364, 6368, 6370, 6372, 6374, 6375, 6378, 6379, 6380]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 6349 --> 6388
+    line [6352, 6353, 6354, 6353, 6356, 6357, 6361, 6363, 6365, 6364, 6368, 6370, 6372, 6374, 6375, 6378, 6379, 6380, 6385]
 ```
 
-2026-12-02 6,350 → 2026-12-31 6,380（+30）
+2026-12-03 6,352 → 2027-01-01 6,385（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8a78fe60c5b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `45133f5b9502` · [字段定义](../../DATASET.md)*

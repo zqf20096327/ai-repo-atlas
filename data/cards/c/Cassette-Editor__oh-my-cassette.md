@@ -1,6 +1,6 @@
 # Cassette-Editor/oh-my-cassette
 
-⭐ 211 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Cassette-Editor/oh-my-cassette) · [官网](https://cassette-editor.github.io/oh-my-cassette/) · 组织维护 · 中文 README
+⭐ 212 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Cassette-Editor/oh-my-cassette) · [官网](https://cassette-editor.github.io/oh-my-cassette/) · 组织维护 · 中文 README
 
 **给 AI 编程代理接入 Cassette 视频剪辑工具的 MCP 插件**
 
@@ -45,13 +45,13 @@ Cassette 桌面应用的配套插件：桌面应用在本机通过 cassette-mcp 
 
 ```mermaid
 xychart-beta
-    title "Cassette-Editor/oh-my-cassette 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 208 --> 222
-    line [221, 218, 217, 219, 218, 214, 213, 209, 211, 211]
+    title "Cassette-Editor/oh-my-cassette 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 208 --> 220
+    line [218, 217, 219, 218, 214, 213, 209, 211, 212]
 ```
 
-2026-12-02 221 → 2026-12-31 211（-10）
+2026-12-03 218 → 2027-01-01 212（-6）
 
 
 ---

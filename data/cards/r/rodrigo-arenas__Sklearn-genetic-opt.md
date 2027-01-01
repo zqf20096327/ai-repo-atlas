@@ -1,6 +1,6 @@
 # rodrigo-arenas/Sklearn-genetic-opt
 
-⭐ 398 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rodrigo-arenas/Sklearn-genetic-opt) · [官网](https://sklearngeneticopt.rodrigo-arenas.com) · 个人维护
+⭐ 399 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rodrigo-arenas/Sklearn-genetic-opt) · [官网](https://sklearngeneticopt.rodrigo-arenas.com) · 个人维护
 
 **为 scikit-learn 提供遗传算法超参调优与特征选择的库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rodrigo-arenas/Sklearn-genetic-opt 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 397 --> 399
-    line [398, 398]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 397 --> 400
+    line [398, 399]
 ```
 
-2026-12-01 398 → 2026-12-31 398（+0）
+2026-12-02 398 → 2027-01-01 399（+1）
 
 
 ---

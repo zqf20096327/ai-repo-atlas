@@ -1,6 +1,6 @@
 # kesha-antonov/react-native-chat
 
-⭐ 114 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kesha-antonov/react-native-chat) · [官网](https://kesha-antonov.com/react-native-chat) · 个人维护
+⭐ 114 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kesha-antonov/react-native-chat) · [官网](https://kesha-antonov.com/react-native-chat) · 个人维护
 
 **React Native/Expo/Web 聊天 UI 组件库，支持流式 AI 消息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kesha-antonov/react-native-chat 星数(近 14 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 97 --> 115
-    line [98, 99, 100, 101, 103, 104, 106, 107, 108, 109, 110, 111, 113, 114]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 98 --> 115
+    line [99, 100, 101, 103, 104, 106, 107, 108, 109, 110, 111, 113, 114, 114]
 ```
 
-2026-12-02 98 → 2026-12-31 114（+16）
+2026-12-03 99 → 2027-01-01 114（+15）
 
 
 ---

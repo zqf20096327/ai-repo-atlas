@@ -1,6 +1,6 @@
 # alexno10/mitchy
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alexno10/mitchy) · [官网](https://mitchy.qoderman.workers.dev) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alexno10/mitchy) · [官网](https://mitchy.qoderman.workers.dev) · 个人维护
 
 **本地 AI 模型兼容性检查站：按你的硬件匹配可运行的模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexno10/mitchy 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-31 3（+0）
+2026-12-25 3 → 2027-01-01 3（+0）
 
 
 ---

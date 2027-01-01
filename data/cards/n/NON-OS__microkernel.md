@@ -1,6 +1,6 @@
 # NON-OS/microkernel
 
-⭐ 221 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 个人维护
+⭐ 221 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 个人维护
 
 **面向 AI 的隐私操作系统：Rust 微内核+本地 LLM 推理**
 
@@ -45,13 +45,13 @@ NØNOS 是用 Rust 编写的能力微内核操作系统，定位为在自有硬�
 
 ```mermaid
 xychart-beta
-    title "NON-OS/microkernel 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31"]
+    title "NON-OS/microkernel 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 218 --> 222
-    line [221, 220, 221, 220, 219, 220, 221]
+    line [221, 220, 221, 220, 219, 220, 221, 221]
 ```
 
-2026-12-16 221 → 2026-12-31 221（+0）
+2026-12-16 221 → 2027-01-01 221（+0）
 
 
 ---

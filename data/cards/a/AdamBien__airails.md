@@ -1,6 +1,6 @@
 # AdamBien/airails
 
-⭐ 82 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
+⭐ 82 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
 
 **为 Java/Web 项目安装 AI 编码代理技能包的向导工具**
 
@@ -46,12 +46,12 @@ airails 提供基于规范的 Java 25 与 Web 开发约定，以 SKILLS.md 形�
 ```mermaid
 xychart-beta
     title "AdamBien/airails 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-24", "2027-01-01"]
     y-axis "stars" 75 --> 83
     line [76, 77, 78, 80, 81, 82, 82]
 ```
 
-2026-12-02 76 → 2026-12-31 82（+6）
+2026-12-03 76 → 2027-01-01 82（+6）
 
 
 ---

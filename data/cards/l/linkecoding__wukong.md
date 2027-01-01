@@ -1,6 +1,6 @@
 # linkecoding/wukong
 
-⭐ 3 · Kotlin · 推送 2026-11-16 · [GitHub](https://github.com/linkecoding/wukong) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **安卓个人 AI 代理：自然语言跨应用执行手机操作**
 

@@ -1,6 +1,6 @@
 # huggingface/open-defense
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/open-defense) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/open-defense) · 组织维护
 
 **开发环境安全自查手册与 CLI，可由编码 agent 执行**
 
@@ -39,6 +39,18 @@
 
 > L3: A simple playbook to audit and protect your own developer setup (machines, accounts, AI agents, network, code) with 
 > L35:  - **Optional local model:** pass `./tools/setup.sh --with-local-model` to also install `llama.cpp` (`b13331`). You
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huggingface/open-defense 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 23
+    line [11, 22]
+```
+
+2026-12-31 11 → 2027-01-01 22（+11）
 
 
 ---

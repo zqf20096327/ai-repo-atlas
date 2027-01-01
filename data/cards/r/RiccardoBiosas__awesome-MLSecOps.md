@@ -1,6 +1,6 @@
 # RiccardoBiosas/awesome-MLSecOps
 
-⭐ 505 · Astro · MIT · 推送 2026-12-28 · [GitHub](https://github.com/RiccardoBiosas/awesome-MLSecOps) · [官网](https://awesomemlsecops.com/) · 个人维护
+⭐ 505 · Astro · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RiccardoBiosas/awesome-MLSecOps) · [官网](https://awesomemlsecops.com/) · 个人维护
 
 **面向安全工程师与红队的 MLSecOps 开源工具与资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RiccardoBiosas/awesome-MLSecOps 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-23", "2026-12-24", "2026-12-25", "2027-01-01"]
     y-axis "stars" 497 --> 506
     line [498, 499, 501, 502, 503, 504, 505, 505]
 ```
 
-2026-12-01 498 → 2026-12-31 505（+7）
+2026-12-02 498 → 2027-01-01 505（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ztrimus/ResumeFlow
 
-⭐ 231 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/Ztrimus/ResumeFlow) · [官网](https://dl.acm.org/doi/10.1145/3626772.3657680) · 组织维护
+⭐ 232 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/Ztrimus/ResumeFlow) · [官网](https://dl.acm.org/doi/10.1145/3626772.3657680) · 组织维护
 
 **求职者用 LLM 自动生成岗位定制简历与求职信的流水线工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ztrimus/ResumeFlow 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2026-12-31"]
-    y-axis "stars" 229 --> 232
-    line [230, 231, 231]
+    x-axis ["2026-12-03", "2026-12-15", "2027-01-01"]
+    y-axis "stars" 229 --> 233
+    line [230, 231, 232]
 ```
 
-2026-12-02 230 → 2026-12-31 231（+1）
+2026-12-03 230 → 2027-01-01 232（+2）
 
 
 ---

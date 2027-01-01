@@ -1,6 +1,6 @@
 # NitroRCr/nyaai
 
-⭐ 180 · Vue · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/NitroRCr/nyaai) · [官网](https://docs.nyaai.cc) · 个人维护 · 中文 README
+⭐ 181 · Vue · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/NitroRCr/nyaai) · [官网](https://docs.nyaai.cc) · 个人维护 · 中文 README
 
 **一体化协作平台：AI 对话为核心，含笔记、网盘与频道**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NitroRCr/nyaai 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-16", "2026-12-22", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 178 --> 181
-    line [180, 179, 180, 179, 180, 180]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-16", "2026-12-22", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 178 --> 182
+    line [180, 179, 180, 179, 180, 181]
 ```
 
-2026-12-02 180 → 2026-12-31 180（+0）
+2026-12-03 180 → 2027-01-01 181（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # henjicc/henji-ai-ps
 
-⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/henjicc/henji-ai-ps) · [官网](https://henjicc.com/t/henji-ai-ps/) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/henjicc/henji-ai-ps) · [官网](https://henjicc.com/t/henji-ai-ps/) · 个人维护 · 中文 README
 
 **PS 的 AI 生图/精修插件：云端 API 或本地 ComfyUI 出图**
 
@@ -41,6 +41,18 @@
 > L24: **痕迹 AI · Photoshop 版** 是一款免费开源的 Adobe Photoshop AI 图像生成与修图工具。
 > L42:  - 自带 API Key 直连多家主流云端生图、修图与润色服务商，未配置密钥的服务商自动收纳；支持附带参考画面的流式 AI 提示词润色与一键撤回，无中间加价与抽成。
 > L44:  - 搭配开源配套节点 ComfyUI-Henjicc，在 ComfyUI 保存的工作流自动同步至 Photoshop，并按分类自动路由到对应「创作 / 扩图 / 消除 / 放大 / 图层拆分」面板。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "henjicc/henji-ai-ps 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 17 --> 44
+    line [19, 42]
+```
+
+2026-12-31 19 → 2027-01-01 42（+23）
 
 
 ---

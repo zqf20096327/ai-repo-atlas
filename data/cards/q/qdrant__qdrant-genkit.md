@@ -44,12 +44,12 @@ Genkit 框架的 Qdrant 插件，提供 JS 与 Go 两种实现的 indexer 和 re
 ```mermaid
 xychart-beta
     title "qdrant/qdrant-genkit 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-31 10（+0）
+2026-12-02 10 → 2027-01-01 10（+0）
 
 
 ---

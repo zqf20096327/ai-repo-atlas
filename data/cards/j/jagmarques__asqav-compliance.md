@@ -1,6 +1,6 @@
 # jagmarques/asqav-compliance
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jagmarques/asqav-compliance) · [官网](https://asqav.com) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jagmarques/asqav-compliance) · [官网](https://asqav.com) · 个人维护
 
 **扫描 AI agent 代码治理缺口的 CI/CD 合规 GitHub Action**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jagmarques/asqav-compliance 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-16", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-31 10（+0）
+2026-12-16 10 → 2027-01-01 10（+0）
 
 
 ---

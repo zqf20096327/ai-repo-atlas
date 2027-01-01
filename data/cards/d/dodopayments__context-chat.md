@@ -1,6 +1,6 @@
 # dodopayments/context-chat
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/dodopayments/context-chat) · [官网](https://contextmcp.ai) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dodopayments/context-chat) · [官网](https://contextmcp.ai) · 组织维护
 
 **可嵌入文档站的自托管 AI 问答组件，带引用与防滥用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dodopayments/context-chat 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-28", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-02 12 → 2026-12-31 13（+1）
+2026-12-03 12 → 2027-01-01 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # InterDigitalInc/CompressAI
 
-⭐ 1,674 · Python · BSD-3-Clause-Clear · 推送 2026-10-29 · [GitHub](https://github.com/InterDigitalInc/CompressAI) · [官网](https://interdigitalinc.github.io/CompressAI/) · 组织维护
+⭐ 1,673 · Python · BSD-3-Clause-Clear · 推送 2026-10-29 · [GitHub](https://github.com/InterDigitalInc/CompressAI) · [官网](https://interdigitalinc.github.io/CompressAI/) · 组织维护
 
 **基于 PyTorch 的端到端压缩研究库与评测平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InterDigitalInc/CompressAI 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 1665 --> 1675
-    line [1666, 1667, 1669, 1670, 1669, 1671, 1672, 1673, 1674, 1673, 1674]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1666 --> 1675
+    line [1667, 1669, 1670, 1669, 1671, 1672, 1673, 1674, 1673, 1674, 1673]
 ```
 
-2026-12-01 1,666 → 2026-12-31 1,674（+8）
+2026-12-02 1,667 → 2027-01-01 1,673（+6）
 
 
 ---

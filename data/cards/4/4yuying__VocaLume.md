@@ -1,6 +1,6 @@
 # 4yuying/VocaLume
 
-⭐ 153 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/4yuying/VocaLume) · [官网](https://vocalume.4yuying.tech) · 个人维护 · 中文 README
+⭐ 152 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/4yuying/VocaLume) · [官网](https://vocalume.4yuying.tech) · 个人维护 · 中文 README
 
 **给直播观众与主播的本地双语字幕与聊天翻译工具**
 
@@ -41,6 +41,18 @@ Windows/macOS 桌面应用加浏览器扩展：捕获电脑音频生成双语实
 > L27: VocaLume is a desktop app and browser extension. The app listens to your computer's audio and shows live captions i
 > L66: |**Listen**|Live bilingual captions from any audio on your computer, with one or four caption groups. YouTube **CC 
 > L75: |**Choose an engine**|On-device models (PLaMo 3 Translate, Hy-MT3 1.8B, SenseVoice, Haas-ja) or your own optional G
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "4yuying/VocaLume 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 151 --> 154
+    line [153, 152]
+```
+
+2026-12-31 153 → 2027-01-01 152（-1）
 
 
 ---

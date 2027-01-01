@@ -1,6 +1,6 @@
 # mariadb-operator/mariadb-operator
 
-⭐ 1,045 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mariadb-operator/mariadb-operator) · [官网](https://github.com/mariadb-operator/mariadb-operator/blob/main/docs/README.md) · 组织维护
+⭐ 1,045 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mariadb-operator/mariadb-operator) · [官网](https://github.com/mariadb-operator/mariadb-operator/blob/main/docs/README.md) · 组织维护
 
 **用 Kubernetes CRD 声明式部署与运维 MariaDB 的云原生 Operator**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mariadb-operator/mariadb-operator 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-21", "2027-01-01"]
     y-axis "stars" 1043 --> 1048
     line [1044, 1046, 1047, 1046, 1045, 1044, 1045, 1045]
 ```
 
-2026-12-02 1,044 → 2026-12-31 1,045（+1）
+2026-12-03 1,044 → 2027-01-01 1,045（+1）
 
 
 ---

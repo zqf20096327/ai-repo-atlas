@@ -1,6 +1,6 @@
 # opentiny/webmcp-sdk
 
-⭐ 131 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/opentiny/webmcp-sdk) · [官网](https://docs.opentiny.design/next-sdk/guide) · 组织维护 · 中文 README
+⭐ 132 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/opentiny/webmcp-sdk) · [官网](https://docs.opentiny.design/next-sdk/guide) · 组织维护 · 中文 README
 
 **前端 WebMCP 工具包：让网页可被 AI Agent 感知与控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opentiny/webmcp-sdk 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 126 --> 132
-    line [127, 128, 129, 130, 131, 131]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 126 --> 133
+    line [127, 128, 129, 130, 131, 132]
 ```
 
-2026-12-02 127 → 2026-12-31 131（+4）
+2026-12-03 127 → 2027-01-01 132（+5）
 
 
 ---

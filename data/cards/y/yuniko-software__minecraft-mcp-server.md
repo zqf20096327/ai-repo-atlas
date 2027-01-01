@@ -1,6 +1,6 @@
 # yuniko-software/minecraft-mcp-server
 
-⭐ 867 · TypeScript · Apache-2.0 · 推送 2026-04-04 · [GitHub](https://github.com/yuniko-software/minecraft-mcp-server) · [官网](https://yuniko.software/mcp-server/) · 组织维护
+⭐ 868 · TypeScript · Apache-2.0 · 推送 2026-04-04 · [GitHub](https://github.com/yuniko-software/minecraft-mcp-server) · [官网](https://yuniko.software/mcp-server/) · 组织维护
 
 **MCP 服务器：让 Claude 等 AI 通过自然语言控制 Minecraft 角色**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuniko-software/minecraft-mcp-server 星数(近 17 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 838 --> 869
-    line [840, 843, 847, 846, 849, 850, 851, 853, 854, 855, 856, 857, 860, 861, 863, 867, 867]
+    title "yuniko-software/minecraft-mcp-server 星数(近 16 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 841 --> 870
+    line [843, 847, 846, 849, 850, 851, 853, 854, 855, 856, 857, 860, 861, 863, 867, 868]
 ```
 
-2026-12-02 840 → 2026-12-31 867（+27）
+2026-12-03 843 → 2027-01-01 868（+25）
 
 
 ---

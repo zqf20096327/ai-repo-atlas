@@ -1,6 +1,6 @@
 # yukkcat/klong-studio
 
-⭐ 32 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yukkcat/klong-studio) · [官网](https://studio.klong.lat) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yukkcat/klong-studio) · [官网](https://studio.klong.lat) · 个人维护 · 中文 README
 
 **面向创作者与开发者的多智能体对话与图像视频生成一体化工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "yukkcat/klong-studio 星数(近 7 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 20 --> 33
-    line [21, 26, 27, 28, 29, 30, 32]
+    title "yukkcat/klong-studio 星数(近 8 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 20 --> 34
+    line [21, 26, 27, 28, 29, 30, 32, 33]
 ```
 
-2026-12-09 21 → 2026-12-31 32（+11）
+2026-12-09 21 → 2027-01-01 33（+12）
 
 
 ---

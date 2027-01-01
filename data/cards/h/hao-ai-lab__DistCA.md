@@ -1,6 +1,6 @@
 # hao-ai-lab/DistCA
 
-⭐ 108 · Python · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/hao-ai-lab/DistCA) · [官网](https://hao-ai-lab.github.io/blogs/distca) · 组织维护
+⭐ 109 · Python · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/hao-ai-lab/DistCA) · [官网](https://hao-ai-lab.github.io/blogs/distca) · 组织维护
 
 **面向长上下文 LLM 训练的核心注意力解耦分布式系统**
 
@@ -46,12 +46,12 @@ DistCA 是用于长上下文大模型训练的分布式训练系统，提出核�
 ```mermaid
 xychart-beta
     title "hao-ai-lab/DistCA 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 107 --> 109
-    line [108, 108]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 107 --> 110
+    line [108, 109]
 ```
 
-2026-12-02 108 → 2026-12-31 108（+0）
+2026-12-03 108 → 2027-01-01 109（+1）
 
 
 ---

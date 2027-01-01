@@ -1,6 +1,6 @@
 # atakann/dgx-spark-recipes
 
-⭐ 38 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/atakann/dgx-spark-recipes) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/atakann/dgx-spark-recipes) · 个人维护
 
 **为 NVIDIA DGX Spark 用户提供经实测的 LLM/图像/视频/语音运行配方**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "atakann/dgx-spark-recipes 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 25 --> 39
-    line [26, 28, 29, 30, 34, 37, 38, 38]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 25 --> 40
+    line [26, 28, 29, 30, 34, 37, 38, 39]
 ```
 
-2026-12-01 26 → 2026-12-31 38（+12）
+2026-12-02 26 → 2027-01-01 39（+13）
 
 
 ---

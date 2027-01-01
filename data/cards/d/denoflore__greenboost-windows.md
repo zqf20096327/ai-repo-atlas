@@ -1,6 +1,6 @@
 # denoflore/greenboost-windows
 
-⭐ 82 · C · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/denoflore/greenboost-windows) · 个人维护
+⭐ 83 · C · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/denoflore/greenboost-windows) · 个人维护
 
 **Windows 版 GPU VRAM 扩展：用系统 RAM/NVMe 承载 MoE 专家权重跑更大 LLM**
 
@@ -46,12 +46,12 @@ GreenBoost 的 Windows 移植：针对量化 MoE GGUF 模型，将选定专家�
 ```mermaid
 xychart-beta
     title "denoflore/greenboost-windows 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 77 --> 83
-    line [78, 79, 82, 82]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 77 --> 84
+    line [78, 79, 82, 83]
 ```
 
-2026-12-02 78 → 2026-12-31 82（+4）
+2026-12-03 78 → 2027-01-01 83（+5）
 
 
 ---

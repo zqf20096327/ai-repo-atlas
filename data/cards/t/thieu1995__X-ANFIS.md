@@ -42,6 +42,18 @@
 > L29: - **Scikit-Learn API:** `.fit()`, `.predict()`, `.score()` and compatible with `GridSearchCV`, `Pipeline`, etc.
 > L60: X-ANFIS 1.2 requires Python 3.8+, MEALPY 3.1.0+ and PerMetrics 2.2.0+.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thieu1995/X-ANFIS 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-31 18 → 2027-01-01 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `beb3d8bdf227` · [字段定义](../../DATASET.md)*

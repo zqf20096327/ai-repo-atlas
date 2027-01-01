@@ -1,6 +1,6 @@
 # Rannichan/Tavern-Harness
 
-⭐ 48 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Rannichan/Tavern-Harness) · [官网](https://rannichan.github.io/Tavern-Harness/) · 个人维护
+⭐ 51 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Rannichan/Tavern-Harness) · [官网](https://rannichan.github.io/Tavern-Harness/) · 个人维护
 
 **本地运行的 AI 角色扮演与跑团游戏环境，接入自有模型即玩**
 
@@ -45,12 +45,12 @@ Tavern Harness 是一个以角色扮演和桌面 RPG 游戏为核心的应用，
 ```mermaid
 xychart-beta
     title "Rannichan/Tavern-Harness 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 46 --> 52
+    line [47, 48, 51]
 ```
 
-2026-12-28 47 → 2026-12-31 48（+1）
+2026-12-28 47 → 2027-01-01 51（+4）
 
 
 ---

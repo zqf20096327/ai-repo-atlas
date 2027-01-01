@@ -1,6 +1,6 @@
 # cizekmilan/czech-asr-llm-pipeline
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cizekmilan/czech-asr-llm-pipeline) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cizekmilan/czech-asr-llm-pipeline) · 个人维护
 
 **捷克语语音转文字：双 ASR 集成 + LLM 裁决的自托管服务**
 
@@ -41,6 +41,18 @@
 > L10: No single ASR model gets Czech right everywhere: one is best on read speech, another on phone calls, and they make 
 > L23: - **`my_asr`**: an asynchronous REST service with a job queue, GPU workers, LLM refinement and optional speaker dia
 > L24: - **`asr_eval`**: a benchmark framework that evaluates local models, inference engines and cloud services on the sa
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cizekmilan/czech-asr-llm-pipeline 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tianyi-zhang-02/cooking-agi
 
-⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 个人维护 · 中文 README
+⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 个人维护 · 中文 README
 
 **面向 ML/LLM 学习者的双语免费学习笔记站（Core 75 计划）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tianyi-zhang-02/cooking-agi 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-12", "2027-01-01"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-12-02 36 → 2026-12-31 37（+1）
+2026-12-03 36 → 2027-01-01 37（+1）
 
 
 ---

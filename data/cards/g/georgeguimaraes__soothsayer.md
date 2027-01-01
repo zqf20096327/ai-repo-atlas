@@ -1,6 +1,6 @@
 # georgeguimaraes/soothsayer
 
-⭐ 143 · Elixir · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/georgeguimaraes/soothsayer) · [官网](https://hexdocs.pm/soothsayer) · 个人维护
+⭐ 143 · Elixir · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/georgeguimaraes/soothsayer) · [官网](https://hexdocs.pm/soothsayer) · 个人维护
 
 **Elixir 时间序列预测库：分解建模并用神经网络预测**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "georgeguimaraes/soothsayer 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "georgeguimaraes/soothsayer 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 141 --> 144
-    line [142, 143]
+    line [142, 143, 143]
 ```
 
-2026-12-01 142 → 2026-12-31 143（+1）
+2026-12-02 142 → 2027-01-01 143（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openaeon/OpenAEON
 
-⭐ 94 · TypeScript · MIT · 推送 2026-07-30 · [GitHub](https://github.com/openaeon/OpenAEON) · [官网](http://docs.openaeon.ai) · 组织维护 · 中文 README
+⭐ 95 · TypeScript · MIT · 推送 2026-07-30 · [GitHub](https://github.com/openaeon/OpenAEON) · [官网](http://docs.openaeon.ai) · 组织维护 · 中文 README
 
 **自研认知循环架构的自主 agent 运行时：推理、记忆蒸馏与可观测控制台**
 
@@ -46,12 +46,12 @@ AEON Protocol 的开源实现，围绕 FCA Core（多层认知架构）构建：
 ```mermaid
 xychart-beta
     title "openaeon/OpenAEON 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 89 --> 95
-    line [90, 91, 92, 93, 94, 94]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 89 --> 96
+    line [90, 91, 92, 93, 94, 95]
 ```
 
-2026-12-02 90 → 2026-12-31 94（+4）
+2026-12-03 90 → 2027-01-01 95（+5）
 
 
 ---

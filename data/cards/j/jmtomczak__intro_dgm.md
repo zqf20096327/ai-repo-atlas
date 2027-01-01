@@ -1,6 +1,6 @@
 # jmtomczak/intro_dgm
 
-⭐ 1,357 · Jupyter Notebook · MIT · 推送 2026-04-28 · [GitHub](https://github.com/jmtomczak/intro_dgm) · 个人维护
+⭐ 1,356 · Jupyter Notebook · MIT · 推送 2026-04-28 · [GitHub](https://github.com/jmtomczak/intro_dgm) · 个人维护
 
 **深度生成模型教材配套的入门示例代码集（Jupyter notebooks）**
 
@@ -45,12 +45,12 @@ Jakub M. Tomczak 所著 Springer 书籍《Deep Generative Modeling》的配套�
 ```mermaid
 xychart-beta
     title "jmtomczak/intro_dgm 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-27", "2027-01-01"]
     y-axis "stars" 1352 --> 1358
-    line [1354, 1353, 1354, 1355, 1356, 1357, 1357]
+    line [1354, 1353, 1354, 1355, 1356, 1357, 1356]
 ```
 
-2026-12-01 1,354 → 2026-12-31 1,357（+3）
+2026-12-02 1,354 → 2027-01-01 1,356（+2）
 
 
 ---

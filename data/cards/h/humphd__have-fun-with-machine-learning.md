@@ -1,6 +1,6 @@
 # humphd/have-fun-with-machine-learning
 
-⭐ 5,114 · Python · NOASSERTION · 推送 2026-09-04 · [GitHub](https://github.com/humphd/have-fun-with-machine-learning) · 个人维护
+⭐ 5,113 · Python · NOASSERTION · 推送 2026-09-04 · [GitHub](https://github.com/humphd/have-fun-with-machine-learning) · 个人维护
 
 **面向零基础程序员的图像分类神经网络入门教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "humphd/have-fun-with-machine-learning 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-17", "2026-12-31"]
-    y-axis "stars" 5113 --> 5118
-    line [5117, 5116, 5115, 5114]
+    title "humphd/have-fun-with-machine-learning 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-17", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5112 --> 5118
+    line [5117, 5116, 5115, 5114, 5113]
 ```
 
-2026-12-01 5,117 → 2026-12-31 5,114（-3）
+2026-12-02 5,117 → 2027-01-01 5,113（-4）
 
 
 ---

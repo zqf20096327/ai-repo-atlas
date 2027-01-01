@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tiheaven/Ps-Comfy-TiHeaveN-CustomNodes 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "tiheaven/Ps-Comfy-TiHeaveN-CustomNodes 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 46 --> 49
-    line [48, 47]
+    line [48, 47, 47]
 ```
 
-2026-12-01 48 → 2026-12-31 47（-1）
+2026-12-02 48 → 2027-01-01 47（-1）
 
 
 ---

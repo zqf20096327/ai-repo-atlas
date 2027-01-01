@@ -1,6 +1,6 @@
 # imtaqin/andropi
 
-⭐ 13 · Dart · BSD-3-Clause · 推送 2026-10-31 · [GitHub](https://github.com/imtaqin/andropi) · [官网](https://andropi.imtaqin.id) · 个人维护
+⭐ 14 · Dart · BSD-3-Clause · 推送 2026-10-31 · [GitHub](https://github.com/imtaqin/andropi) · [官网](https://andropi.imtaqin.id) · 个人维护
 
 **让 AI 编程 Agent 跑在 Android 手机上写码部署**
 
@@ -46,12 +46,12 @@ AndroPI 将 pi 编程 Agent 移植到 Android，Agent 运行于内置 Node.js �
 ```mermaid
 xychart-beta
     title "imtaqin/andropi 星数(近 11 点)"
-    x-axis ["2026-10-22", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 3 --> 14
-    line [4, 5, 6, 4, 6, 7, 10, 11, 12, 13, 13]
+    x-axis ["2026-10-23", "2026-10-29", "2026-10-31", "2026-11-06", "2026-11-08", "2026-11-10", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 3 --> 15
+    line [4, 5, 6, 4, 6, 7, 10, 11, 12, 13, 14]
 ```
 
-2026-10-22 4 → 2026-12-31 13（+9）
+2026-10-23 4 → 2027-01-01 14（+10）
 
 
 ---

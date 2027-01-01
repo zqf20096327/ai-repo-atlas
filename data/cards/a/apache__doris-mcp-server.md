@@ -1,6 +1,6 @@
 # apache/doris-mcp-server
 
-⭐ 364 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/apache/doris-mcp-server) · [官网](https://doris.apache.org) · 组织维护
+⭐ 364 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/apache/doris-mcp-server) · [官网](https://doris.apache.org) · 组织维护
 
 **向 AI agent 只读暴露 Apache Doris 能力的 MCP 服务器**
 
@@ -44,13 +44,13 @@ Apache Doris 官方的 MCP Server，通过 stdio 或 Streamable HTTP 向 MCP Hos
 
 ```mermaid
 xychart-beta
-    title "apache/doris-mcp-server 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 359 --> 365
-    line [360, 361, 362, 361, 363, 364, 364]
+    title "apache/doris-mcp-server 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 360 --> 365
+    line [361, 362, 361, 363, 364, 364]
 ```
 
-2026-12-02 360 → 2026-12-31 364（+4）
+2026-12-03 361 → 2027-01-01 364（+3）
 
 
 ---

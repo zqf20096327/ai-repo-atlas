@@ -1,6 +1,6 @@
 # reidjohnson/nn-field-guide
 
-⭐ 23 · Python · CC-BY-SA-4.0 · 推送 2026-10-31 · [GitHub](https://github.com/reidjohnson/nn-field-guide) · [官网](https://reidjohnson.github.io/nn-field-guide/) · 个人维护
+⭐ 24 · Python · CC-BY-SA-4.0 · 推送 2026-10-31 · [GitHub](https://github.com/reidjohnson/nn-field-guide) · [官网](https://reidjohnson.github.io/nn-field-guide/) · 个人维护
 
 **神经网络架构参考图表：从感知机到扩散 LLM 的海报与交互页**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "reidjohnson/nn-field-guide 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-12-01 23 → 2026-12-31 23（+0）
+2026-12-02 23 → 2027-01-01 24（+1）
 
 
 ---

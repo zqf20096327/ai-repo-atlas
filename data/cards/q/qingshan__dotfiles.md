@@ -1,6 +1,6 @@
 # qingshan/dotfiles
 
-⭐ 16 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/qingshan/dotfiles) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/qingshan/dotfiles) · 个人维护
 
 **macOS/Linux 开发环境 dotfiles 配置仓库，含 AI CLI 工具安装**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qingshan/dotfiles 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-02 16 → 2026-12-31 16（+0）
+2026-12-03 16 → 2027-01-01 16（+0）
 
 
 ---

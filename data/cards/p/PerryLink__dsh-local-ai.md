@@ -1,6 +1,6 @@
 # PerryLink/dsh-local-ai
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PerryLink/dsh-local-ai) · [官网](https://www.npmjs.com/package/dsh-local-ai) · 组织维护 · 中文 README
+⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-local-ai) · [官网](https://www.npmjs.com/package/dsh-local-ai) · 组织维护 · 中文 README
 
 **把 Ollama 等本地模型接入 DeepSeek Harness 并按规则路由、自动回退云端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-local-ai 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30, 30]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 30, 31]
 ```
 
-2026-12-01 28 → 2026-12-31 30（+2）
+2026-12-02 28 → 2027-01-01 31（+3）
 
 
 ---

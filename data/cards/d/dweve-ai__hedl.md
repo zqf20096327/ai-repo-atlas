@@ -47,12 +47,12 @@ HEDL（Hierarchical Entity Data Language）是一种为 LLM 应用设计的数�
 ```mermaid
 xychart-beta
     title "dweve-ai/hedl 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-12-02 81 → 2026-12-31 81（+0）
+2026-12-03 81 → 2027-01-01 81（+0）
 
 
 ---

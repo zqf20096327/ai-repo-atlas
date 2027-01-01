@@ -1,6 +1,6 @@
 # chsiang426/ML-2021-notes
 
-⭐ 613 · 推送 2026-08-16 · [GitHub](https://github.com/chsiang426/ML-2021-notes) · [官网](https://chsiang426.github.io/ML-2021-notes/) · 个人维护 · 中文 README
+⭐ 614 · 推送 2026-08-16 · [GitHub](https://github.com/chsiang426/ML-2021-notes) · [官网](https://chsiang426.github.io/ML-2021-notes/) · 个人维护 · 中文 README
 
 **李宏毅机器学习 2021 春季课程中文笔记合集（15 章）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chsiang426/ML-2021-notes 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-25", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 610 --> 614
-    line [612, 613, 612, 611, 613]
+    title "chsiang426/ML-2021-notes 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 610 --> 615
+    line [612, 613, 612, 611, 613, 614]
 ```
 
-2026-12-01 612 → 2026-12-31 613（+1）
+2026-12-02 612 → 2027-01-01 614（+2）
 
 
 ---

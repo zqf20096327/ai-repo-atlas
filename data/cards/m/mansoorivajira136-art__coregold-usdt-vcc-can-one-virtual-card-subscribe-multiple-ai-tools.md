@@ -1,6 +1,6 @@
 # mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools
 
-⭐ 41 · 推送 2026-12-21 · [GitHub](https://github.com/mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 49 · 推送 2026-12-21 · [GitHub](https://github.com/mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教新手用虚拟卡分开订阅多个 AI 服务的开卡方案文章**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1 --> 44
-    line [4, 10, 25, 26, 36, 41]
+    title "mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools 星数(近 7 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 53
+    line [4, 10, 25, 26, 36, 41, 49]
 ```
 
-2026-12-21 4 → 2026-12-31 41（+37）
+2026-12-21 4 → 2027-01-01 49（+45）
 
 
 ---

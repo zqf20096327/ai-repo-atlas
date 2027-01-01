@@ -1,6 +1,6 @@
 # google-deepmind/reaf-sim
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google-deepmind/reaf-sim) · [官网](https://reaf-sim.readthedocs.io/) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google-deepmind/reaf-sim) · [官网](https://reaf-sim.readthedocs.io/) · 组织维护
 
 **面向机器人 sim-to-real 工作流的 MuJoCo PyTorch 仿真框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/reaf-sim 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2027-01-01"]
     y-axis "stars" 29 --> 39
     line [30, 31, 32, 33, 34, 36, 37, 38, 38]
 ```
 
-2026-12-01 30 → 2026-12-31 38（+8）
+2026-12-02 30 → 2027-01-01 38（+8）
 
 
 ---

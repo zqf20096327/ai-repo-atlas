@@ -1,6 +1,6 @@
 # amitshekhariitbhu/ai-agents-tutorial
 
-⭐ 238 · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/amitshekhariitbhu/ai-agents-tutorial) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 237 · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/amitshekhariitbhu/ai-agents-tutorial) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **面向开发者的 AI Agent 逐步学习教程合集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "amitshekhariitbhu/ai-agents-tutorial 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-21", "2026-12-26", "2026-12-31"]
+    title "amitshekhariitbhu/ai-agents-tutorial 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-21", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 232 --> 239
-    line [233, 234, 235, 236, 237, 238]
+    line [233, 234, 235, 236, 237, 238, 237]
 ```
 
-2026-12-01 233 → 2026-12-31 238（+5）
+2026-12-02 233 → 2027-01-01 237（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ishaan-kumar0/circuitgen
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ishaan-kumar0/circuitgen) · [官网](https://ishaan-kumar0.github.io/circuitgen/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ishaan-kumar0/circuitgen) · [官网](https://ishaan-kumar0.github.io/circuitgen/) · 个人维护
 
 **从文本描述或网表生成电路原理图的 Python 库与 CLI**
 
@@ -41,6 +41,18 @@ CircuitGen 提供 Python 库与交互式终端命令：可从自然语言描述�
 > L13: CircuitGen is a Python library and CLI for generating circuit schematics from text descriptions or netlists.
 > L21:  > Generate a circuit from a description or ask an AI provider to propose edits to an existing netlist.
 > L119: This example works offline. To create a schematic from text, use `generate()` with a configured provider and model
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ishaan-kumar0/circuitgen 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

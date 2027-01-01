@@ -1,6 +1,6 @@
 # curiousily/AI-Bootcamp
 
-⭐ 960 · Jupyter Notebook · MIT · 推送 2026-10-11 · [GitHub](https://github.com/curiousily/AI-Bootcamp) · [官网](https://mlexpert.io) · 个人维护
+⭐ 962 · Jupyter Notebook · MIT · 推送 2026-10-11 · [GitHub](https://github.com/curiousily/AI-Bootcamp) · [官网](https://mlexpert.io) · 个人维护
 
 **生成式 AI 自学训练营：从 ML 基础到 RAG 与 Agent 的教程合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "curiousily/AI-Bootcamp 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 958 --> 961
-    line [960, 959, 960, 960]
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 958 --> 963
+    line [960, 959, 960, 962]
 ```
 
-2026-12-02 960 → 2026-12-31 960（+0）
+2026-12-03 960 → 2027-01-01 962（+2）
 
 
 ---

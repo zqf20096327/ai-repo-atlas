@@ -1,6 +1,6 @@
 # Carleslc/ImageToText
 
-⭐ 81 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Carleslc/ImageToText) · [官网](https://carleslc.me/ImageToText) · 个人维护
+⭐ 80 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Carleslc/ImageToText) · [官网](https://carleslc.me/ImageToText) · 个人维护
 
 **命令行图片文字识别（OCR）工具，调用 Google Cloud Vision API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Carleslc/ImageToText 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 79 --> 82
+    line [81, 80]
 ```
 
-2026-12-02 81 → 2026-12-31 81（+0）
+2026-12-03 81 → 2027-01-01 80（-1）
 
 
 ---

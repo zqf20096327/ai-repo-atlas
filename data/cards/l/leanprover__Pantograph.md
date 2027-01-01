@@ -1,6 +1,6 @@
 # leanprover/Pantograph
 
-⭐ 92 · Lean · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/leanprover/Pantograph) · [官网](https://git.leni.sh/aniva/Pantograph) · 组织维护
+⭐ 93 · Lean · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/leanprover/Pantograph) · [官网](https://git.leni.sh/aniva/Pantograph) · 组织维护
 
 **Lean 4 机器对机器交互系统：提供 REPL 与 FFI 接口**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "leanprover/Pantograph 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-19", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 87 --> 93
-    line [88, 90, 91, 90, 91, 92]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-19", "2026-12-20", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 89 --> 94
+    line [90, 91, 90, 91, 92, 93]
 ```
 
-2026-12-01 88 → 2026-12-31 92（+4）
+2026-12-02 90 → 2027-01-01 93（+3）
 
 
 ---

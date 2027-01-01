@@ -1,6 +1,6 @@
 # shriarul5273/depth_estimation
 
-⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shriarul5273/depth_estimation) · [官网](https://pypi.org/project/depth-estimation/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shriarul5273/depth_estimation) · [官网](https://pypi.org/project/depth-estimation/) · 个人维护
 
 **单目深度估计统一 Python 库：14 模型族一个 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shriarul5273/depth_estimation 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-12-01 11 → 2026-12-31 11（+0）
+2026-12-02 11 → 2027-01-01 10（-1）
 
 
 ---

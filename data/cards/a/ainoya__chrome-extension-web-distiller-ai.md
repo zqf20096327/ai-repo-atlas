@@ -1,6 +1,6 @@
 # ainoya/chrome-extension-web-distiller-ai
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ainoya/chrome-extension-web-distiller-ai) · [官网](https://chromewebstore.google.com/detail/web-distiller-ai/ooaogogbdciochplilffdihffdijakfk) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ainoya/chrome-extension-web-distiller-ai) · [官网](https://chromewebstore.google.com/detail/web-distiller-ai/ooaogogbdciochplilffdihffdijakfk) · 个人维护
 
 **用 Chrome 内置 Gemini Nano 网页摘要的浏览器扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ainoya/chrome-extension-web-distiller-ai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-12", "2027-01-01"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-12-01 20 → 2026-12-31 21（+1）
+2026-12-02 20 → 2027-01-01 21（+1）
 
 
 ---

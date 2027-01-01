@@ -1,6 +1,6 @@
 # tuned-org-uk/arrowspace-rs
 
-⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/tuned-org-uk/arrowspace-rs) · [官网](https://tuned-org-uk.github.io/) · 组织维护
+⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tuned-org-uk/arrowspace-rs) · [官网](https://tuned-org-uk.github.io/) · 组织维护
 
 **给 AI 搜索开发者的谱系向量检索与图分析库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tuned-org-uk/arrowspace-rs 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-01 43 → 2026-12-31 43（+0）
+2026-12-02 43 → 2027-01-01 43（+0）
 
 
 ---

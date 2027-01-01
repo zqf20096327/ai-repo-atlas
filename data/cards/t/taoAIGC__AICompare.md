@@ -44,13 +44,13 @@ Chrome/Edge 浏览器扩展（原名 AI Shortcuts）：在单页内以 iframe �
 
 ```mermaid
 xychart-beta
-    title "taoAIGC/AICompare 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 130 --> 134
-    line [131, 132, 133, 133]
+    title "taoAIGC/AICompare 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 131 --> 134
+    line [132, 133, 133]
 ```
 
-2026-12-02 131 → 2026-12-31 133（+2）
+2026-12-03 132 → 2027-01-01 133（+1）
 
 
 ---

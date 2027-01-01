@@ -1,6 +1,6 @@
 # agentkube/agentkube
 
-⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-03-01 · [GitHub](https://github.com/agentkube/agentkube) · [官网](https://agentkube.siddhant.pro/) · 组织维护
+⭐ 42 · TypeScript · Apache-2.0 · 推送 2026-03-01 · [GitHub](https://github.com/agentkube/agentkube) · [官网](https://agentkube.siddhant.pro/) · 组织维护
 
 **AI 驱动的 Kubernetes IDE，用自然语言管理集群**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentkube/agentkube 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-12-02 41 → 2026-12-31 41（+0）
+2026-12-03 41 → 2027-01-01 42（+1）
 
 
 ---

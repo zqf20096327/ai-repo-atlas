@@ -1,6 +1,6 @@
 # frefrik/comfyui-flux
 
-⭐ 55 · Shell · 推送 2026-01-07 · [GitHub](https://github.com/frefrik/comfyui-flux) · [官网](https://hub.docker.com/r/frefrik/comfyui-flux) · 个人维护
+⭐ 54 · Shell · 推送 2026-01-07 · [GitHub](https://github.com/frefrik/comfyui-flux) · [官网](https://hub.docker.com/r/frefrik/comfyui-flux) · 个人维护
 
 **用 Docker Compose 运行 ComfyUI 与 FLUX.1 模型的容器化部署方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "frefrik/comfyui-flux 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 53 --> 56
+    line [55, 54]
 ```
 
-2026-12-01 55 → 2026-12-31 55（+0）
+2026-12-02 55 → 2027-01-01 54（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ZreadAI/zread_cli
 
-⭐ 178 · 推送 2026-05-27 · [GitHub](https://github.com/ZreadAI/zread_cli) · [官网](https://zread.ai/cli) · 组织维护 · 中文 README
+⭐ 180 · 推送 2026-05-27 · [GitHub](https://github.com/ZreadAI/zread_cli) · [官网](https://zread.ai/cli) · 组织维护 · 中文 README
 
 **用 AI 把本地代码仓库生成 Wiki 文档的 CLI 工具**
 
@@ -44,13 +44,13 @@ Zread CLI 通过 AI 大模型分析本地代码仓库，生成结构化 Wiki 文
 
 ```mermaid
 xychart-beta
-    title "ZreadAI/zread_cli 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 173 --> 179
-    line [174, 175, 176, 177, 176, 177, 178]
+    title "ZreadAI/zread_cli 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-24", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 173 --> 181
+    line [174, 175, 176, 177, 176, 177, 178, 180]
 ```
 
-2026-12-02 174 → 2026-12-31 178（+4）
+2026-12-03 174 → 2027-01-01 180（+6）
 
 
 ---

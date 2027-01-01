@@ -1,6 +1,6 @@
 # langchain4j/langchain4j-spring
 
-⭐ 395 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/langchain4j/langchain4j-spring) · [官网](https://docs.langchain4j.dev/tutorials/spring-boot-integration) · 组织维护
+⭐ 395 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/langchain4j/langchain4j-spring) · [官网](https://docs.langchain4j.dev/tutorials/spring-boot-integration) · 组织维护
 
 **LangChain4j 的 Spring Boot starters：在 Spring 应用中接入 LLM**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain4j/langchain4j-spring 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-31"]
+    title "langchain4j/langchain4j-spring 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-31", "2027-01-01"]
     y-axis "stars" 390 --> 396
-    line [391, 392, 393, 394, 395]
+    line [391, 392, 393, 394, 395, 395]
 ```
 
-2026-12-03 391 → 2026-12-31 395（+4）
+2026-12-03 391 → 2027-01-01 395（+4）
 
 
 ---

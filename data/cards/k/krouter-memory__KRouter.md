@@ -1,6 +1,6 @@
 # krouter-memory/KRouter
 
-⭐ 83 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/krouter-memory/KRouter) · [官网](https://krouter-memory.github.io/KRouter/) · 个人维护 · 中文 README
+⭐ 84 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/krouter-memory/KRouter) · [官网](https://krouter-memory.github.io/KRouter/) · 个人维护 · 中文 README
 
 **为编码 agent 提供本地纯 Markdown 记忆的 MCP 服务器**
 
@@ -40,6 +40,18 @@ KRouter Memory v4.0 是一个完全离线、无需 API key 的持久化记忆与
 > L9: **KRouter v4.0** is a single-architecture, **100% offline, zero-API-key** persistent memory and MCP server for **Cla
 > L40: - **Hardware note:** `krouter gate enable-2b` downloads the `~2.9 GB` `gemma-4-E2B-it-Q4_K_M.gguf` base model + `92
 > L75: *SDKs & extensions:* Python (`pip install krouter-memory`), JS/TS SDK & 7 agent frameworks (`docs/FRAMEWORKS.md`) ·
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "krouter-memory/KRouter 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 82 --> 85
+    line [83, 84]
+```
+
+2026-12-31 83 → 2027-01-01 84（+1）
 
 
 ---

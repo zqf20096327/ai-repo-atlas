@@ -1,6 +1,6 @@
 # kingsoftcloud/agentkit-studio
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kingsoftcloud/agentkit-studio) · [官网](https://kingsoftcloud.github.io/agentkit-studio/) · 组织维护 · 中文 README
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kingsoftcloud/agentkit-studio) · [官网](https://kingsoftcloud.github.io/agentkit-studio/) · 组织维护 · 中文 README
 
 **面向开发者构建与管理 Agent 的 DSH 插件及桌面工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kingsoftcloud/agentkit-studio 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    title "kingsoftcloud/agentkit-studio 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15, 15]
 ```
 
-2026-12-02 12 → 2026-12-31 15（+3）
+2026-12-03 13 → 2027-01-01 15（+2）
 
 
 ---

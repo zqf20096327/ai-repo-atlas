@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MoJIeAIGC/comfyui-MJAPI-party 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "MoJIeAIGC/comfyui-MJAPI-party 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 53 --> 56
-    line [54, 55]
+    line [54, 55, 55]
 ```
 
-2026-12-01 54 → 2026-12-31 55（+1）
+2026-12-02 54 → 2027-01-01 55（+1）
 
 
 ---

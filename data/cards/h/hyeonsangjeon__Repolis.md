@@ -1,6 +1,6 @@
 # hyeonsangjeon/Repolis
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hyeonsangjeon/Repolis) · [官网](https://hyeonsangjeon.github.io/Repolis/) · 个人维护
+⭐ 47 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hyeonsangjeon/Repolis) · [官网](https://hyeonsangjeon.github.io/Repolis/) · 个人维护
 
 **把公开 GitHub 仓库变成可漫游 3D 小镇的展示模板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hyeonsangjeon/Repolis 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-02 47 → 2026-12-31 47（+0）
+2026-12-03 47 → 2027-01-01 47（+0）
 
 
 ---

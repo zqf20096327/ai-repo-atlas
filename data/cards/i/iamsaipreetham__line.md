@@ -1,6 +1,6 @@
 # iamsaipreetham/line
 
-⭐ 85 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iamsaipreetham/line) · [官网](https://iamsaipreetham.github.io/line/) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iamsaipreetham/line) · [官网](https://iamsaipreetham.github.io/line/) · 个人维护
 
 **开源语音代理：跨 Windows/Android 设备语音操控电脑**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iamsaipreetham/line 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 81 --> 86
-    line [82, 83, 84, 85]
+    title "iamsaipreetham/line 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 81 --> 89
+    line [82, 83, 84, 85, 88]
 ```
 
-2026-12-27 82 → 2026-12-31 85（+3）
+2026-12-27 82 → 2027-01-01 88（+6）
 
 
 ---

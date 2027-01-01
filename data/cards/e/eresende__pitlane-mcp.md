@@ -1,6 +1,6 @@
 # eresende/pitlane-mcp
 
-⭐ 73 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/eresende/pitlane-mcp) · 个人维护
+⭐ 73 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/eresende/pitlane-mcp) · 个人维护
 
 **面向 AI 编程代理的代码索引与符号级检索 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eresende/pitlane-mcp 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-22", "2027-01-01"]
     y-axis "stars" 72 --> 76
     line [75, 74, 73, 73]
 ```
 
-2026-12-02 75 → 2026-12-31 73（-2）
+2026-12-03 75 → 2027-01-01 73（-2）
 
 
 ---

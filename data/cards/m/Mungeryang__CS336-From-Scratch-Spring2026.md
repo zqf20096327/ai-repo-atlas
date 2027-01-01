@@ -1,6 +1,6 @@
 # Mungeryang/CS336-From-Scratch-Spring2026
 
-⭐ 80 · Jupyter Notebook · 推送 2026-09-20 · [GitHub](https://github.com/Mungeryang/CS336-From-Scratch-Spring2026) · 个人维护 · 中文 README
+⭐ 81 · Jupyter Notebook · 推送 2026-09-20 · [GitHub](https://github.com/Mungeryang/CS336-From-Scratch-Spring2026) · 个人维护 · 中文 README
 
 **斯坦福 CS336 课程的中文学习笔记与从零实现作业合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mungeryang/CS336-From-Scratch-Spring2026 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 78 --> 81
-    line [79, 80, 80]
+    x-axis ["2026-12-03", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 78 --> 82
+    line [79, 80, 81]
 ```
 
-2026-12-02 79 → 2026-12-31 80（+1）
+2026-12-03 79 → 2027-01-01 81（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Jgracier/ClikCode
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jgracier/ClikCode) · [官网](https://github.com/Jgracier/ClikCode) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Jgracier/ClikCode) · [官网](https://github.com/Jgracier/ClikCode) · 个人维护
 
 **为开发者在终端/VS Code 中统一管理多个 AI 编码工具的 harness**
 
@@ -46,12 +46,12 @@ ClikCode 位于多个 AI 编码工具之前，接入 29 个 provider（含 4 个
 ```mermaid
 xychart-beta
     title "Jgracier/ClikCode 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-10-18", "2026-12-26", "2027-01-01"]
     y-axis "stars" 7 --> 11
     line [8, 10, 10]
 ```
 
-2026-10-18 8 → 2026-12-31 10（+2）
+2026-10-18 8 → 2027-01-01 10（+2）
 
 
 ---

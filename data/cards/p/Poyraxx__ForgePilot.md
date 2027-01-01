@@ -42,6 +42,18 @@
 > L5: The core design goal is simple: even if a model does not support native tool calling, the app can still run tools th
 > L76: - Multi-provider runtime
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Poyraxx/ForgePilot 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `70032b2cf06f` · [字段定义](../../DATASET.md)*

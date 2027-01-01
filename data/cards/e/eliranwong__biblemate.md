@@ -1,6 +1,6 @@
 # eliranwong/biblemate
 
-⭐ 27 · 推送 2026-11-30 · [GitHub](https://github.com/eliranwong/biblemate) · [官网](https://biblemate.ai) · 个人维护 · 中文 README
+⭐ 28 · 推送 2026-11-30 · [GitHub](https://github.com/eliranwong/biblemate) · [官网](https://biblemate.ai) · 个人维护 · 中文 README
 
 **自主 AI agent 套件：多步骤完成圣经研读任务**
 
@@ -46,12 +46,12 @@ BibleMate AI 是一个圣经研读套件，核心为可制定计划并执行多�
 ```mermaid
 xychart-beta
     title "eliranwong/biblemate 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-31"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-12-03", "2026-12-06", "2027-01-01"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-12-02 26 → 2026-12-31 27（+1）
+2026-12-03 26 → 2027-01-01 28（+2）
 
 
 ---

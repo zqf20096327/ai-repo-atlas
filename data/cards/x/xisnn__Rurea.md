@@ -1,6 +1,6 @@
 # xisnn/Rurea
 
-⭐ 10 · Kotlin · MIT · 推送 2026-12-28 · [GitHub](https://github.com/xisnn/Rurea) · 个人维护 · 中文 README
+⭐ 10 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xisnn/Rurea) · 个人维护 · 中文 README
 
 **独立端侧 Android AI 助手与伴侣，免 Root 且不占用主屏**
 
@@ -41,6 +41,18 @@
 > L5: **An on-device Android AI Agent & companion that runs without a PC and doesn't hijack your main screen.**
 > L43: 2. Open **Settings → Models & search** and configure your preferred LLM API key (or OpenAI-compatible endpoint).
 > L67: - **Offline WebGL2 2.5D Portrait**: Real-time breathing, blinking, and scene lighting (`Courtyard veranda`, `Soft l
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xisnn/Rurea 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

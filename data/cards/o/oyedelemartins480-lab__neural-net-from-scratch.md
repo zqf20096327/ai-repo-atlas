@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oyedelemartins480-lab/neural-net-from-scratch 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-31"]
+    title "oyedelemartins480-lab/neural-net-from-scratch 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [4, 3]
+    line [4, 3, 3]
 ```
 
-2026-12-18 4 → 2026-12-31 3（-1）
+2026-12-18 4 → 2027-01-01 3（-1）
 
 
 ---

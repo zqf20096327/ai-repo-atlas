@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Moore-developers/moore-wechat-article-downloader 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "Moore-developers/moore-wechat-article-downloader 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 296 --> 299
-    line [297, 298]
+    line [297, 298, 298]
 ```
 
-2026-12-01 297 → 2026-12-31 298（+1）
+2026-12-02 297 → 2027-01-01 298（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall
 
-⭐ 19 · Python · 推送 2026-12-25 · [GitHub](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall) · [官网](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/) · 个人维护
+⭐ 20 · Python · 推送 2026-12-25 · [GitHub](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall) · [官网](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/) · 个人维护
 
 **面向自学者：14 讲免费 ComfyUI 生成式 AI 课程（含视频与工作流）**
 
@@ -46,13 +46,13 @@ SECourses 出品的 14 讲免费视频课程资料库，主讲人 Dr. Furkan Gö
 
 ```mermaid
 xychart-beta
-    title "FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
-    y-axis "stars" 17 --> 20
-    line [18, 19]
+    title "FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-12-25 18 → 2026-12-31 19（+1）
+2026-12-25 18 → 2027-01-01 20（+2）
 
 
 ---

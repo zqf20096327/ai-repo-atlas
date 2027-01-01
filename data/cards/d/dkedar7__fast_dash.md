@@ -1,6 +1,6 @@
 # dkedar7/fast_dash
 
-⭐ 130 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dkedar7/fast_dash) · [官网](https://docs.fastdash.app) · 个人维护
+⭐ 130 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dkedar7/fast_dash) · [官网](https://docs.fastdash.app) · 个人维护
 
 **一个装饰器把 Python 函数变为 Web 应用，支持聊天与 MCP**
 
@@ -45,12 +45,12 @@ Fast Dash 通过检查 Python 函数签名，按类型提示和默认值选择 U
 ```mermaid
 xychart-beta
     title "dkedar7/fast_dash 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 129 --> 131
     line [130, 130]
 ```
 
-2026-12-01 130 → 2026-12-31 130（+0）
+2026-12-02 130 → 2027-01-01 130（+0）
 
 
 ---

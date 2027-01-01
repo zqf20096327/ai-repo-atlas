@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shukur-alom/leaf-diseases-detect 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-26", "2026-12-31"]
+    title "shukur-alom/leaf-diseases-detect 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 151 --> 155
-    line [154, 153, 152]
+    line [154, 153, 152, 152]
 ```
 
-2026-12-02 154 → 2026-12-31 152（-2）
+2026-12-03 154 → 2027-01-01 152（-2）
 
 
 ---

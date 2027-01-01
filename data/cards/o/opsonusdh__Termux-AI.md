@@ -1,6 +1,6 @@
 # opsonusdh/Termux-AI
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/opsonusdh/Termux-AI) · 个人维护
+⭐ 31 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/opsonusdh/Termux-AI) · 个人维护
 
 **在 Termux 上运行的模块化自主 AI agent，提供终端聊天与工具执行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "opsonusdh/Termux-AI 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-31"]
+    title "opsonusdh/Termux-AI 星数(近 7 点)"
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-31", "2027-01-01"]
     y-axis "stars" 25 --> 32
-    line [26, 27, 28, 29, 30, 31]
+    line [26, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-12-05 26 → 2026-12-31 31（+5）
+2026-12-05 26 → 2027-01-01 31（+5）
 
 
 ---

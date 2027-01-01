@@ -1,6 +1,6 @@
 # Renato-4132/OrbitaCasa
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Renato-4132/OrbitaCasa) · [官网](https://renato-4132.github.io/OrbitaCasa/) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Renato-4132/OrbitaCasa) · [官网](https://renato-4132.github.io/OrbitaCasa/) · 个人维护
 
 **面向个人与家庭的本地优先财务与文档管理软件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Renato-4132/OrbitaCasa 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-31"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    title "Renato-4132/OrbitaCasa 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2027-01-01"]
+    y-axis "stars" 17 --> 20
+    line [18, 19, 19]
 ```
 
-2026-12-02 17 → 2026-12-31 19（+2）
+2026-12-03 18 → 2027-01-01 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jkmaina/LangGraphProjects
 
-⭐ 226 · Python · NOASSERTION · 推送 2026-01-10 · [GitHub](https://github.com/jkmaina/LangGraphProjects) · [官网](https://www.amazon.com/Complete-LangGraph-Blueprint-Business-Success-ebook/dp/B0DP69QV7K) · 个人维护
+⭐ 227 · Python · NOASSERTION · 推送 2026-01-10 · [GitHub](https://github.com/jkmaina/LangGraphProjects) · [官网](https://www.amazon.com/Complete-LangGraph-Blueprint-Business-Success-ebook/dp/B0DP69QV7K) · 个人维护
 
 **LangGraph 图书配套代码库：50+ AI agent 分章示例与教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jkmaina/LangGraphProjects 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-17", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 221 --> 227
-    line [222, 223, 224, 225, 226, 226]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-17", "2026-12-26", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 221 --> 228
+    line [222, 223, 224, 225, 226, 227]
 ```
 
-2026-12-01 222 → 2026-12-31 226（+4）
+2026-12-02 222 → 2027-01-01 227（+5）
 
 
 ---

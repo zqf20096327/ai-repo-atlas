@@ -41,6 +41,18 @@
 > L25: - **Assistant** drafts and formats scripts with a local Ollama model. It's experimental.
 > L105: 1. Open **Assistant** in the sidebar and follow the setup panel to install Ollama.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JanithaIllankoon/ghost-in-the-script 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c1d7c9f19983` · [字段定义](../../DATASET.md)*

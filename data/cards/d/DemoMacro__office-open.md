@@ -46,13 +46,13 @@ TypeScript/JavaScript 库，从纯 JSON 或类型化 API 生成、解析并修�
 
 ```mermaid
 xychart-beta
-    title "DemoMacro/office-open 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-27", "2026-12-31"]
+    title "DemoMacro/office-open 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-27", "2027-01-01"]
     y-axis "stars" 42 --> 45
-    line [43, 44, 43, 43]
+    line [44, 43, 43]
 ```
 
-2026-12-02 43 → 2026-12-31 43（+0）
+2026-12-03 44 → 2027-01-01 43（-1）
 
 
 ---

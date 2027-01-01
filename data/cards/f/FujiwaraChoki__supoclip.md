@@ -1,6 +1,6 @@
 # FujiwaraChoki/supoclip
 
-⭐ 4,669 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/FujiwaraChoki/supoclip) · [官网](https://www.supoclip.com/) · 组织维护
+⭐ 4,677 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/FujiwaraChoki/supoclip) · [官网](https://www.supoclip.com/) · 组织维护
 
 **自托管的 AI 长视频切条工具，生成带字幕短视频**
 
@@ -40,6 +40,18 @@
 > L22: SupoClip is a self-hostable alternative to OpusClip: an open-source, AI-powered video clipping tool. Give it a long
 > L53: - **AI highlights** — a local or hosted model picks highlights from the transcript. The limit scales with video len
 > L57: - **Word-synced subtitles** — word-level timestamps from AssemblyAI, Soniox or Whisper, custom fonts, caption templ
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FujiwaraChoki/supoclip 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4668 --> 4678
+    line [4669, 4677]
+```
+
+2026-12-31 4,669 → 2027-01-01 4,677（+8）
 
 
 ---

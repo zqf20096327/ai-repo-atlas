@@ -1,6 +1,6 @@
 # jquatier/squinch
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jquatier/squinch) · [官网](https://squinch.cc) · 个人维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jquatier/squinch) · [官网](https://squinch.cc) · 个人维护
 
 **给 AI 编码 agent 的架构图技能：从描述生成可缩放图**
 
@@ -45,12 +45,12 @@ Squinch 是一个面向 AI 编码 agent 的技能包：用户用一段文字描�
 ```mermaid
 xychart-beta
     title "jquatier/squinch 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-23", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-23 10 → 2026-12-31 11（+1）
+2026-12-23 10 → 2027-01-01 12（+2）
 
 
 ---

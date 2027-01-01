@@ -1,6 +1,6 @@
 # SgonnovDmGit/lensa-query-console
 
-⭐ 20 · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/SgonnovDmGit/lensa-query-console) · 个人维护
+⭐ 21 · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/SgonnovDmGit/lensa-query-console) · 个人维护
 
 **面向 1С 用户的查询控制台，AI 助手按元数据组装查询**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SgonnovDmGit/lensa-query-console 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    title "SgonnovDmGit/lensa-query-console 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-12-02 17 → 2026-12-31 20（+3）
+2026-12-03 18 → 2027-01-01 21（+3）
 
 
 ---

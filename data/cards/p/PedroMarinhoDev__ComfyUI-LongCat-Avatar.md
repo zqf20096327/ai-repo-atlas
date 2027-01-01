@@ -44,13 +44,13 @@ ComfyUI 自定义节点，接入美团 LongCat-Video-Avatar 1.6 模型：从起�
 
 ```mermaid
 xychart-beta
-    title "PedroMarinhoDev/ComfyUI-LongCat-Avatar 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 25 --> 33
-    line [26, 27, 29, 30, 31, 32, 32]
+    title "PedroMarinhoDev/ComfyUI-LongCat-Avatar 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 26 --> 33
+    line [27, 29, 30, 31, 32, 32]
 ```
 
-2026-12-02 26 → 2026-12-31 32（+6）
+2026-12-03 27 → 2027-01-01 32（+5）
 
 
 ---

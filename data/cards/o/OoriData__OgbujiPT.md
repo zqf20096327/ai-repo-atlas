@@ -44,13 +44,13 @@ Python 编写的通用知识库（knowledge bank）系统，为 LLM 应用提供
 
 ```mermaid
 xychart-beta
-    title "OoriData/OgbujiPT 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 114 --> 117
-    line [115, 116, 116]
+    title "OoriData/OgbujiPT 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 115 --> 117
+    line [116, 116]
 ```
 
-2026-12-02 115 → 2026-12-31 116（+1）
+2026-12-03 116 → 2027-01-01 116（+0）
 
 
 ---

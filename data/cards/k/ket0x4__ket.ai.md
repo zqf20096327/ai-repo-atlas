@@ -1,6 +1,6 @@
 # ket0x4/ket.ai
 
-⭐ 11 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/ket0x4/ket.ai) · [官网](https://t.me/Ketardgrambot) · 个人维护
+⭐ 11 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/ket0x4/ket.ai) · [官网](https://t.me/Ketardgrambot) · 个人维护
 
 **基于 Gemini 的 Telegram 群聊 AI 机器人，带向量记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ket0x4/ket.ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-02 11 → 2026-12-31 11（+0）
+2026-12-03 11 → 2027-01-01 11（+0）
 
 
 ---

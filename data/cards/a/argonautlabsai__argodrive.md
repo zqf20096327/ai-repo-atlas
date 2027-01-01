@@ -1,6 +1,6 @@
 # argonautlabsai/argodrive
 
-⭐ 12 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/argonautlabsai/argodrive) · [官网](https://argonautlabs.ai/#argodrive) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/argonautlabsai/argodrive) · [官网](https://argonautlabs.ai/#argodrive) · 组织维护
 
 **从 SSD 流式运行超大 MoE 模型的布局、调度与基准监测工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "argonautlabsai/argodrive 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-12-02 10 → 2026-12-31 12（+2）
+2026-12-03 10 → 2027-01-01 13（+3）
 
 
 ---

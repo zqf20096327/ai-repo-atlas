@@ -1,6 +1,6 @@
 # licyk/sd-webui-all-in-one
 
-⭐ 282 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/licyk/sd-webui-all-in-one) · [官网](https://licyk.github.io/sd-webui-all-in-one) · 个人维护 · 中文 README
+⭐ 283 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/licyk/sd-webui-all-in-one) · [官网](https://licyk.github.io/sd-webui-all-in-one) · 个人维护 · 中文 README
 
 **为 Stable Diffusion 用户一键安装管理多种 AI WebUI/训练工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "licyk/sd-webui-all-in-one 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 274 --> 283
-    line [275, 277, 278, 279, 280, 279, 280, 281, 282]
+    title "licyk/sd-webui-all-in-one 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 274 --> 284
+    line [275, 277, 278, 279, 280, 279, 280, 281, 282, 283]
 ```
 
-2026-12-01 275 → 2026-12-31 282（+7）
+2026-12-02 275 → 2027-01-01 283（+8）
 
 
 ---

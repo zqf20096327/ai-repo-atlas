@@ -1,6 +1,6 @@
 # calimsha/magi
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/calimsha/magi) · 个人维护
+⭐ 7 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/calimsha/magi) · 个人维护
 
 **用 AI 模型执行安全评估的编排框架（harness）**
 
@@ -40,6 +40,18 @@ MAGI 是一个在自有 Linux 机器上运行的安全测试 harness：用户给
 > L3: MAGI runs security tests with AI models. You give it a scope and a goal. It scans the targets, investigates what loo
 > L20: - Access to a model. MAGI runs its model sessions in pi, so you can use any of pi's providers, with an API key or a
 > L54: 2. It starts model sessions to test what the scans found. Each session works on one target, with a terminal in a co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "calimsha/magi 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-31 5 → 2027-01-01 7（+2）
 
 
 ---

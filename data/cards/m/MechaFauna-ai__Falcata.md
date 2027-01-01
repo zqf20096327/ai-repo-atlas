@@ -1,6 +1,6 @@
 # MechaFauna-ai/Falcata
 
-⭐ 46 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MechaFauna-ai/Falcata) · [官网](https://docs.mechafauna.ai/Falcata/) · 组织维护
+⭐ 46 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MechaFauna-ai/Falcata) · [官网](https://docs.mechafauna.ai/Falcata/) · 组织维护
 
 **面向数据科学者的 NVIDIA GPU 梯度提升树与随机森林库**
 
@@ -46,13 +46,13 @@ CUDA 原生的表格机器学习库，提供梯度提升决策树、随机森林
 
 ```mermaid
 xychart-beta
-    title "MechaFauna-ai/Falcata 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "MechaFauna-ai/Falcata 星数(近 5 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 41 --> 47
-    line [42, 44, 45, 46]
+    line [42, 44, 45, 46, 46]
 ```
 
-2026-12-26 42 → 2026-12-31 46（+4）
+2026-12-26 42 → 2027-01-01 46（+4）
 
 
 ---

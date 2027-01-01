@@ -1,6 +1,6 @@
 # yzwyo/StrataDeck
 
-⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yzwyo/StrataDeck) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yzwyo/StrataDeck) · 个人维护 · 中文 README
 
 **给 Strata 本地推理引擎做可视化管理与模型安装的桌面工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yzwyo/StrataDeck 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 3 --> 11
-    line [4, 7, 8, 9, 10, 10]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 3 --> 12
+    line [4, 7, 8, 9, 10, 11]
 ```
 
-2026-12-16 4 → 2026-12-31 10（+6）
+2026-12-16 4 → 2027-01-01 11（+7）
 
 
 ---

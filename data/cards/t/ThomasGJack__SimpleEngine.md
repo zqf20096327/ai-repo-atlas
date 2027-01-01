@@ -1,6 +1,6 @@
 # ThomasGJack/SimpleEngine
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ThomasGJack/SimpleEngine) · [官网](https://se.simplegames.fr) · 个人维护
+⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ThomasGJack/SimpleEngine) · [官网](https://se.simplegames.fr) · 个人维护
 
 **面向游戏开发者的免费开源 2D/3D Rust 游戏引擎，带 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ThomasGJack/SimpleEngine 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

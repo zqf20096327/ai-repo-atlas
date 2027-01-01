@@ -1,6 +1,6 @@
 # crstian19/llamit
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/crstian19/llamit) · [官网](https://llamit.crstian.me) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/crstian19/llamit) · [官网](https://llamit.crstian.me) · 个人维护
 
 **VS Code 扩展：用本地 Ollama 生成语义化 commit 消息**
 
@@ -45,12 +45,12 @@ VS Code 扩展 + Go CLI 后端组成的提交消息生成工具：在源代码�
 ```mermaid
 xychart-beta
     title "crstian19/llamit 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mithlesh04/kavach
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Mithlesh04/kavach) · [官网](https://kavachlang.com/) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Mithlesh04/kavach) · [官网](https://kavachlang.com/) · 个人维护
 
 **为 AI agent 场景设计的带能力检查的编程语言**
 
@@ -46,12 +46,12 @@ Kavach 是一门编译到本机代码的编程语言，定位为方便 AI 编写
 ```mermaid
 xychart-beta
     title "Mithlesh04/kavach 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-19", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-02 12 → 2026-12-31 13（+1）
+2026-12-03 12 → 2027-01-01 13（+1）
 
 
 ---

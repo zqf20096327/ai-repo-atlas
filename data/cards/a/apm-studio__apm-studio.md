@@ -1,6 +1,6 @@
 # apm-studio/apm-studio
 
-⭐ 443 · TypeScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/apm-studio/apm-studio) · [官网](https://discord.gg/amEHpsqwZP) · 组织维护
+⭐ 444 · TypeScript · MIT · 推送 2026-06-03 · [GitHub](https://github.com/apm-studio/apm-studio) · [官网](https://discord.gg/amEHpsqwZP) · 组织维护
 
 **本地 GUI：导入、管理与同步 APM agent 包到各编码助手**
 
@@ -46,12 +46,12 @@ Agent Package Manager（APM）生态的可视化层：从 GitHub 导入 agents�
 ```mermaid
 xychart-beta
     title "apm-studio/apm-studio 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 440 --> 444
-    line [441, 442, 443, 443]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 440 --> 445
+    line [441, 442, 443, 444]
 ```
 
-2026-12-02 441 → 2026-12-31 443（+2）
+2026-12-03 441 → 2027-01-01 444（+3）
 
 
 ---

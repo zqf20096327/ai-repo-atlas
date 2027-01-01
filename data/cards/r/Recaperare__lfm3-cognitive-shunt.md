@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Recaperare/lfm3-cognitive-shunt 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-31"]
+    title "Recaperare/lfm3-cognitive-shunt 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-16 3 → 2026-12-31 4（+1）
+2026-12-16 3 → 2027-01-01 4（+1）
 
 
 ---

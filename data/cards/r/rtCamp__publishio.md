@@ -1,6 +1,6 @@
 # rtCamp/publishio
 
-⭐ 14 · PHP · GPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/rtCamp/publishio) · [官网](https://wordpress.org/plugins/publishio) · 组织维护
+⭐ 14 · PHP · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rtCamp/publishio) · [官网](https://wordpress.org/plugins/publishio) · 组织维护
 
 **给 WordPress 站点加 MCP 服务器，让 Claude/ChatGPT 按站点设计系统建页面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rtCamp/publishio 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2026-12-31 14（+0）
+2026-12-03 14 → 2027-01-01 14（+0）
 
 
 ---

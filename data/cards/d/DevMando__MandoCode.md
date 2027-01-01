@@ -1,6 +1,6 @@
 # DevMando/MandoCode
 
-⭐ 19 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DevMando/MandoCode) · 个人维护
+⭐ 19 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DevMando/MandoCode) · 个人维护
 
 **.NET 终端工作台：并行运行本地 Ollama 与外部编程 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DevMando/MandoCode 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-21", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-18", "2026-12-21", "2027-01-01"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 19, 19]
 ```
 
-2026-12-01 18 → 2026-12-31 19（+1）
+2026-12-02 18 → 2027-01-01 19（+1）
 
 
 ---

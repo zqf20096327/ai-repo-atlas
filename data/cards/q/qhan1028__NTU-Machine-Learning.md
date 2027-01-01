@@ -39,6 +39,18 @@
 > L3: > **Archived Coursework:** This repository contains historical university coursework (NTU EE, Spring 2017) preserved
 > L5: ## Professor: NTUEE Hung-yi Lee
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qhan1028/NTU-Machine-Learning 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-31 17 → 2027-01-01 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9f35d49ae793` · [字段定义](../../DATASET.md)*

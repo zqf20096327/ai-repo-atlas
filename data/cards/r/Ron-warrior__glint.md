@@ -1,6 +1,6 @@
 # Ron-warrior/glint
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Ron-warrior/glint) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Ron-warrior/glint) · 个人维护
 
 **在 Poco F6 手机上本地运行 Muse Glimmer 1.5 30B 的 Rust 推理引擎与 Android 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ron-warrior/glint 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

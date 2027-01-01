@@ -1,6 +1,6 @@
 # kvmem/kvdive
 
-⭐ 3 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kvmem/kvdive) · [官网](https://kvmem.github.io/kvdive/) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kvmem/kvdive) · [官网](https://kvmem.github.io/kvdive/) · 个人维护 · 中文 README
 
 **Windows/Linux 本地语音桌面 agent，用自然语言操控电脑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kvmem/kvdive 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 5（+2）
 
 
 ---

@@ -45,13 +45,13 @@ Microsoft 在 GitHub 举办的 Agents League 开发者挑战赛仓库：2026 年
 
 ```mermaid
 xychart-beta
-    title "microsoft/agentsleague 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-13", "2026-12-31"]
+    title "microsoft/agentsleague 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2027-01-01"]
     y-axis "stars" 282 --> 285
-    line [283, 284, 283, 283]
+    line [284, 283, 283]
 ```
 
-2026-12-01 283 → 2026-12-31 283（+0）
+2026-12-02 284 → 2027-01-01 283（-1）
 
 
 ---

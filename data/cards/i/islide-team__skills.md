@@ -1,6 +1,6 @@
 # islide-team/skills
 
-⭐ 5 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/islide-team/skills) · [官网](https://www.islide.cc) · 组织维护 · 中文 README
+⭐ 5 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/islide-team/skills) · [官网](https://www.islide.cc) · 组织维护 · 中文 README
 
 **让 Agent 按 iSlide 模板规范生成可编辑 PPT 的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "islide-team/skills 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-25", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-25 3 → 2026-12-31 5（+2）
+2026-12-25 3 → 2027-01-01 5（+2）
 
 
 ---

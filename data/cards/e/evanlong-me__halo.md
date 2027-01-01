@@ -1,6 +1,6 @@
 # evanlong-me/halo
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/evanlong-me/halo) · [官网](https://halo.evanlong.me) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/evanlong-me/halo) · [官网](https://halo.evanlong.me) · 个人维护 · 中文 README
 
 **macOS 本地优先 AI 助手：看屏、离线对话并操作你的 Mac**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "evanlong-me/halo 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-27", "2026-12-28", "2027-01-01"]
     y-axis "stars" 4 --> 14
     line [5, 13, 13]
 ```
 
-2026-12-27 5 → 2026-12-31 13（+8）
+2026-12-27 5 → 2027-01-01 13（+8）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AuleTechnologies/Aule-Attention 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 161 --> 164
-    line [162, 163, 163]
+    title "AuleTechnologies/Aule-Attention 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 162 --> 164
+    line [163, 163]
 ```
 
-2026-12-02 162 → 2026-12-31 163（+1）
+2026-12-03 163 → 2027-01-01 163（+0）
 
 
 ---

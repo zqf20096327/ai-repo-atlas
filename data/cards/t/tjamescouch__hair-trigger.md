@@ -1,6 +1,6 @@
 # tjamescouch/hair-trigger
 
-⭐ 3 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tjamescouch/hair-trigger) · [官网](https://tjamescouch.github.io/hair-trigger/) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tjamescouch/hair-trigger) · [官网](https://tjamescouch.github.io/hair-trigger/) · 个人维护
 
 **浏览器岛屿火炮游戏：由小型视觉语言模型在 WebGPU 上客户端运行对战**
 
@@ -40,6 +40,18 @@ Hair Trigger 是一款双岛弹道导弹与资源策略游戏，包含 3D 风场
 
 > L7: Hair Trigger is a two-island ballistic missile and resource strategy game commanded by small vision-language models 
 > L15: - **Zero-PyTorch Browser VLM (`hf2sel`):** Defaults to Apache-2.0 `HuggingFaceTB/SmolVLM-256M-Instruct`, streaming 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tjamescouch/hair-trigger 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

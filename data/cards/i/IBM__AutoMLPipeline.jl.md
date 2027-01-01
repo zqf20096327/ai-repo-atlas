@@ -1,6 +1,6 @@
 # IBM/AutoMLPipeline.jl
 
-⭐ 370 · Julia · MIT · 推送 2026-12-29 · [GitHub](https://github.com/IBM/AutoMLPipeline.jl) · 组织维护
+⭐ 371 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/IBM/AutoMLPipeline.jl) · 组织维护
 
 **Julia 机器学习流水线构建与评估库：组合特征处理与学习器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IBM/AutoMLPipeline.jl 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-06", "2027-01-01"]
     y-axis "stars" 369 --> 372
-    line [371, 370, 370]
+    line [371, 370, 371]
 ```
 
-2026-12-01 371 → 2026-12-31 370（-1）
+2026-12-02 371 → 2027-01-01 371（+0）
 
 
 ---

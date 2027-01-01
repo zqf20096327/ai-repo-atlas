@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OuterSpacee/claude-emotion-prompting 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "OuterSpacee/claude-emotion-prompting 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 74 --> 77
-    line [75, 76]
+    line [75, 76, 76]
 ```
 
-2026-12-02 75 → 2026-12-31 76（+1）
+2026-12-03 75 → 2027-01-01 76（+1）
 
 
 ---

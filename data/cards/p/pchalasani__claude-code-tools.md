@@ -1,6 +1,6 @@
 # pchalasani/claude-code-tools
 
-⭐ 2,049 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/pchalasani/claude-code-tools) · 个人维护
+⭐ 2,050 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/pchalasani/claude-code-tools) · 个人维护
 
 **为 Claude Code 等 CLI 编码 agent 提供的生产力工具集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pchalasani/claude-code-tools 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2041 --> 2050
-    line [2042, 2043, 2044, 2045, 2047, 2046, 2045, 2046, 2049, 2049]
+    title "pchalasani/claude-code-tools 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2042 --> 2051
+    line [2043, 2044, 2045, 2047, 2046, 2045, 2046, 2049, 2050]
 ```
 
-2026-12-02 2,042 → 2026-12-31 2,049（+7）
+2026-12-03 2,043 → 2027-01-01 2,050（+7）
 
 
 ---

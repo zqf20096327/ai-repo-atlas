@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Frankcastleauditor/safe-solana-builder 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 150 --> 152
     line [151, 151]
 ```
 
-2026-12-02 151 → 2026-12-31 151（+0）
+2026-12-03 151 → 2027-01-01 151（+0）
 
 
 ---

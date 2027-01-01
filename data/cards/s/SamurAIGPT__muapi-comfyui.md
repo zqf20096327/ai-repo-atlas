@@ -1,6 +1,6 @@
 # SamurAIGPT/muapi-comfyui
 
-⭐ 89 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SamurAIGPT/muapi-comfyui) · [官网](https://muapi.ai/playground/nano-banana) · 组织维护
+⭐ 90 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SamurAIGPT/muapi-comfyui) · [官网](https://muapi.ai/playground/nano-banana) · 组织维护
 
 **在 ComfyUI 中通过 MuAPI 调用 Seedance/Wan 等视频生成模型的节点包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SamurAIGPT/muapi-comfyui 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 84 --> 90
-    line [85, 86, 87, 88, 89, 89]
+    title "SamurAIGPT/muapi-comfyui 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 85 --> 91
+    line [86, 87, 88, 89, 90]
 ```
 
-2026-12-01 85 → 2026-12-31 89（+4）
+2026-12-02 86 → 2027-01-01 90（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # peakroofline/palinex
 
-⭐ 4 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/peakroofline/palinex) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/peakroofline/palinex) · 个人维护
 
 **汇总本地编码 agent 会话日志的工具：统计用量成本并生成接续简报**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "peakroofline/palinex 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-28", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-28 4 → 2026-12-31 4（+0）
+2026-12-28 4 → 2027-01-01 5（+1）
 
 
 ---

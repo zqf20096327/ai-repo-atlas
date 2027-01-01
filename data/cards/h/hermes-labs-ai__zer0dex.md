@@ -1,6 +1,6 @@
 # hermes-labs-ai/zer0dex
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hermes-labs-ai/zer0dex) · [官网](https://hermes-labs.ai/zer0dex) · 组织维护
+⭐ 65 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hermes-labs-ai/zer0dex) · [官网](https://hermes-labs.ai/zer0dex) · 组织维护
 
 **给本地 AI agent 提供双层长期记忆：Markdown 索引+语义检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hermes-labs-ai/zer0dex 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
     y-axis "stars" 63 --> 66
     line [64, 65, 65]
 ```
 
-2026-12-01 64 → 2026-12-31 65（+1）
+2026-12-02 64 → 2027-01-01 65（+1）
 
 
 ---

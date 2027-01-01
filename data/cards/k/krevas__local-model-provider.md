@@ -46,12 +46,12 @@ VS Code 扩展，通过 OpenAI Chat Completions 兼容端点将编辑器连接�
 ```mermaid
 xychart-beta
     title "krevas/local-model-provider 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-20", "2027-01-01"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-02 11 → 2026-12-31 12（+1）
+2026-12-03 11 → 2027-01-01 12（+1）
 
 
 ---

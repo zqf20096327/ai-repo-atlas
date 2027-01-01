@@ -1,6 +1,6 @@
 # adhika26/skill-vidio-animation-roblox
 
-⭐ 14 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/adhika26/skill-vidio-animation-roblox) · 个人维护
+⭐ 15 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/adhika26/skill-vidio-animation-roblox) · 个人维护
 
 **给 coding agent 用的 Roblox 风 3D 方块动画视频制作技能**
 
@@ -45,13 +45,13 @@ Blok Cerita 是一个 agent skill 包，指导 Claude/Claude Code/OpenCode/Codex
 
 ```mermaid
 xychart-beta
-    title "adhika26/skill-vidio-animation-roblox 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 15
-    line [3, 4, 7, 8, 10, 13, 14]
+    title "adhika26/skill-vidio-animation-roblox 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 16
+    line [3, 4, 7, 8, 10, 13, 14, 15]
 ```
 
-2026-12-21 3 → 2026-12-31 14（+11）
+2026-12-21 3 → 2027-01-01 15（+12）
 
 
 ---

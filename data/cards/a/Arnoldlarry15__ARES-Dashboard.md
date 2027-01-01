@@ -1,6 +1,6 @@
 # Arnoldlarry15/ARES-Dashboard
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Arnoldlarry15/ARES-Dashboard) · [官网](https://ares-dashboard-mauve.vercel.app) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Arnoldlarry15/ARES-Dashboard) · [官网](https://ares-dashboard-mauve.vercel.app) · 个人维护
 
 **面向安全团队的 AI 红队对抗测试运营与审计控制台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Arnoldlarry15/ARES-Dashboard 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-02 19 → 2026-12-31 19（+0）
+2026-12-03 19 → 2027-01-01 19（+0）
 
 
 ---

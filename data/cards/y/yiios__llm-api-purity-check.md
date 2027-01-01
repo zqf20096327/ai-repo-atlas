@@ -1,6 +1,6 @@
 # yiios/llm-api-purity-check
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yiios/llm-api-purity-check) · [官网](https://www.aiapipk.com/detect/) · 组织维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yiios/llm-api-purity-check) · [官网](https://www.aiapipk.com/detect/) · 组织维护 · 中文 README
 
 **本地审计第三方 LLM API 中转的纯净度检测 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yiios/llm-api-purity-check 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-13 3 → 2026-12-31 5（+2）
+2026-12-13 3 → 2027-01-01 6（+3）
 
 
 ---

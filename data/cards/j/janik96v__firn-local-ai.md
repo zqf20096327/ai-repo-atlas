@@ -41,6 +41,18 @@
 > L11: firn runs GGUF models entirely on-device via llama.cpp with GPU acceleration. It provides a built-in chat UI, speec
 > L227: firn is the first **polished Android app** that turns your phone into a portable AI server — usable as an Ollama r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "janik96v/firn-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9721fed1b6c0` · [字段定义](../../DATASET.md)*

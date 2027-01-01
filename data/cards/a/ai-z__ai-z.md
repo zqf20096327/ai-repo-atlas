@@ -1,6 +1,6 @@
 # ai-z/ai-z
 
-⭐ 10 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ai-z/ai-z) · [官网](https://www.ai-z.org/) · 组织维护
+⭐ 11 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ai-z/ai-z) · [官网](https://www.ai-z.org/) · 组织维护
 
 **Linux/Windows 终端面板：实时监控 CPU/NPU/GPU 并跑 AI 基准测试**
 
@@ -39,6 +39,18 @@ AI-Z 提供 Linux 终端仪表盘和实验性 Windows 11 桌面应用，实时�
 
 > L7: AI-Z provides a Linux terminal dashboard and an experimental Windows 11 desktop app for real-time monitoring of CPU/
 > L61: - Portable on Windows 11 x64: extract the entire ZIP and run `ai-z.exe` to open the **experimental GUI**. Its inter
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ai-z/ai-z 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-31 10 → 2027-01-01 11（+1）
 
 
 ---

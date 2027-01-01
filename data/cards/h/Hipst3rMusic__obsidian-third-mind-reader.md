@@ -1,6 +1,6 @@
 # Hipst3rMusic/obsidian-third-mind-reader
 
-⭐ 135 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Hipst3rMusic/obsidian-third-mind-reader) · 个人维护
+⭐ 156 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Hipst3rMusic/obsidian-third-mind-reader) · 个人维护
 
 **Obsidian 的 EPUB/PDF 阅读器插件：标注入 vault，AI 可选**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hipst3rMusic/obsidian-third-mind-reader 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 127 --> 136
-    line [128, 130, 129, 131, 133, 134, 135, 135]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-25", "2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 126 --> 158
+    line [128, 130, 129, 131, 133, 134, 135, 156]
 ```
 
-2026-12-02 128 → 2026-12-31 135（+7）
+2026-12-03 128 → 2027-01-01 156（+28）
 
 
 ---

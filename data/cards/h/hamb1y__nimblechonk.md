@@ -1,6 +1,6 @@
 # hamb1y/nimblechonk
 
-⭐ 53 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/hamb1y/nimblechonk) · 个人维护
+⭐ 88 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hamb1y/nimblechonk) · 个人维护
 
 **面向 Blackwell GPU 的 Linux 原生 MXFP4 MoE 推理引擎与 OpenAI 兼容服务器**
 
@@ -44,13 +44,13 @@ C++20/CUDA/AVX-512/io_uring 编写的本地推理引擎，目标是让 95B-A7B �
 
 ```mermaid
 xychart-beta
-    title "hamb1y/nimblechonk 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 57
-    line [4, 53]
+    title "hamb1y/nimblechonk 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 96
+    line [4, 53, 88]
 ```
 
-2026-12-30 4 → 2026-12-31 53（+49）
+2026-12-30 4 → 2027-01-01 88（+84）
 
 
 ---

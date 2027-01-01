@@ -40,6 +40,18 @@ FastAPI 实现的检索增强生成服务：抓取 HTTP(S) 网页、抽取文本
 > L3: A local-first retrieval-augmented generation (RAG) API for indexing web documents and answering questions from their
 > L11: Embeddings are computed locally. Chat completions are sent to the configured OpenAI-compatible endpoint. The embedd
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ehsanghaffar/rag-deep-agent 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `effe4d56beb4` · [字段定义](../../DATASET.md)*

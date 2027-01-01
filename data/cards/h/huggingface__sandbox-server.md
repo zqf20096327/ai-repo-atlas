@@ -1,6 +1,6 @@
 # huggingface/sandbox-server
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/sandbox-server) · 组织维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/sandbox-server) · 组织维护
 
 **为 hf sandbox 提供沙箱内命令执行、文件传输与端口转发的服务端**
 
@@ -47,12 +47,12 @@ Hugging Face Jobs 之上构建的沙箱服务端，以单个约 671KB 的静态�
 ```mermaid
 xychart-beta
     title "huggingface/sandbox-server 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-18", "2027-01-01"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-01 16 → 2026-12-31 17（+1）
+2026-12-02 16 → 2027-01-01 17（+1）
 
 
 ---

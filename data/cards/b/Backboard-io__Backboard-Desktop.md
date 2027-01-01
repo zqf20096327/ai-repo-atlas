@@ -46,13 +46,13 @@ MIT 许可的桌面 AI agent 工作台，构建于 Code - OSS（VS Code 开源�
 
 ```mermaid
 xychart-beta
-    title "Backboard-io/Backboard-Desktop 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-30", "2026-12-31"]
+    title "Backboard-io/Backboard-Desktop 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 25 --> 28
-    line [27, 26, 27, 27]
+    line [26, 27, 27]
 ```
 
-2026-12-02 27 → 2026-12-31 27（+0）
+2026-12-03 26 → 2027-01-01 27（+1）
 
 
 ---

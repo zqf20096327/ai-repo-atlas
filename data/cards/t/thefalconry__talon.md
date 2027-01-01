@@ -1,6 +1,6 @@
 # thefalconry/talon
 
-⭐ 79 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/thefalconry/talon) · [官网](https://thefalconry.github.io) · 个人维护
+⭐ 79 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/thefalconry/talon) · [官网](https://thefalconry.github.io) · 个人维护
 
 **自托管多平台 agent 守护进程：接入 Telegram/Discord/Teams/终端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thefalconry/talon 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-21", "2026-12-22", "2027-01-01"]
     y-axis "stars" 74 --> 80
     line [75, 77, 78, 79, 79]
 ```
 
-2026-12-02 75 → 2026-12-31 79（+4）
+2026-12-03 75 → 2027-01-01 79（+4）
 
 
 ---

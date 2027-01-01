@@ -1,6 +1,6 @@
 # idlab-discover/aibomgen-cli
 
-⭐ 15 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/idlab-discover/aibomgen-cli) · [官网](https://pkg.go.dev/github.com/idlab-discover/aibomgen-cli) · 组织维护
+⭐ 15 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/idlab-discover/aibomgen-cli) · [官网](https://pkg.go.dev/github.com/idlab-discover/aibomgen-cli) · 组织维护
 
 **为开发/安全团队扫描仓库生成 Hugging Face 模型 CycloneDX AIBOM**
 
@@ -46,12 +46,12 @@ Go 编写的命令行工具，扫描代码仓库中的 Hugging Face 模型与数
 ```mermaid
 xychart-beta
     title "idlab-discover/aibomgen-cli 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-02 14 → 2026-12-31 15（+1）
+2026-12-03 14 → 2027-01-01 15（+1）
 
 
 ---

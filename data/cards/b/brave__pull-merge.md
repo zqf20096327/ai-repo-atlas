@@ -1,6 +1,6 @@
 # brave/pull-merge
 
-⭐ 25 · JavaScript · MPL-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/brave/pull-merge) · 组织维护
+⭐ 25 · JavaScript · MPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/brave/pull-merge) · 组织维护
 
 **为 GitHub pull request 添加 LLM 能力的 GitHub Action**
 
@@ -43,13 +43,13 @@ puLL-Merge 是一个 GitHub Action，在 pull request 工作流中调用 LLM 对
 
 ```mermaid
 xychart-beta
-    title "brave/pull-merge 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "brave/pull-merge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-12-02 24 → 2026-12-31 25（+1）
+2026-12-03 25 → 2027-01-01 25（+0）
 
 
 ---

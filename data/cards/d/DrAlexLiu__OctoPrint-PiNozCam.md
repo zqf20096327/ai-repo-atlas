@@ -1,6 +1,6 @@
 # DrAlexLiu/OctoPrint-PiNozCam
 
-⭐ 67 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/DrAlexLiu/OctoPrint-PiNozCam) · [官网](https://pinozcam.readthedocs.io/en/latest/) · 个人维护
+⭐ 67 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/DrAlexLiu/OctoPrint-PiNozCam) · [官网](https://pinozcam.readthedocs.io/en/latest/) · 个人维护
 
 **树莓派上本地运行 AI 检测 3D 打印失败的 OctoPrint 插件**
 
@@ -40,6 +40,18 @@ OctoPrint 插件：读取打印机摄像头画面，在本机运行目标检测�
 > L4:  AI failure detection + phone monitoring &amp; control for OctoPrint —
 > L15: PiNozCam watches your OctoPrint camera, spots failures, and alerts you —
 > L16: or pauses or stops the print for you. Detection runs on your own machine,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DrAlexLiu/OctoPrint-PiNozCam 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
+```
+
+2026-12-31 67 → 2027-01-01 67（+0）
 
 
 ---

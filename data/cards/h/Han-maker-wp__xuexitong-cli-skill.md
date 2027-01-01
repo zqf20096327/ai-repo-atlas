@@ -1,6 +1,6 @@
 # Han-maker-wp/xuexitong-cli-skill
 
-⭐ 12 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Han-maker-wp/xuexitong-cli-skill) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Han-maker-wp/xuexitong-cli-skill) · [官网](https://shiyehub.studio/xuexitong/) · 个人维护 · 中文 README
 
 **给 AI Agent 操作学习通的 CLI+技能包：查作业暂存答案**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Han-maker-wp/xuexitong-cli-skill 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-20", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 14]
 ```
 
-2026-12-20 11 → 2026-12-31 12（+1）
+2026-12-20 11 → 2027-01-01 14（+3）
 
 
 ---

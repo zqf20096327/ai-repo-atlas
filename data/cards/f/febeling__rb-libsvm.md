@@ -41,6 +41,18 @@
 > L7: is a machine learning and classification algorithm, and LIBSVM is a
 > L28: Currently this package includes libsvm version 3.37.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "febeling/rb-libsvm 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 278 --> 280
+    line [279, 279]
+```
+
+2026-12-31 279 → 2027-01-01 279（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a3a012b9f4fa` · [字段定义](../../DATASET.md)*

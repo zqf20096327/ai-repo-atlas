@@ -45,13 +45,13 @@ WilmerAI 是位于客户端应用与多个 LLM API 之间的语义路由与编�
 
 ```mermaid
 xychart-beta
-    title "SomeOddCodeGuy/WilmerAI 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 830 --> 835
-    line [831, 833, 834, 834]
+    title "SomeOddCodeGuy/WilmerAI 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 832 --> 835
+    line [833, 834, 834]
 ```
 
-2026-12-02 831 → 2026-12-31 834（+3）
+2026-12-03 833 → 2027-01-01 834（+1）
 
 
 ---

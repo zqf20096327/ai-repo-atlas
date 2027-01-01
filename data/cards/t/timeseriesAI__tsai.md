@@ -1,6 +1,6 @@
 # timeseriesAI/tsai
 
-⭐ 6,166 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/timeseriesAI/tsai) · [官网](https://timeseriesai.github.io/tsai/) · 组织维护
+⭐ 6,167 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/timeseriesAI/tsai) · [官网](https://timeseriesai.github.io/tsai/) · 组织维护
 
 **基于 PyTorch/fastai 的时间序列深度学习库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "timeseriesAI/tsai 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 6153 --> 6168
-    line [6154, 6155, 6159, 6160, 6161, 6162, 6163, 6165, 6167, 6166, 6166]
+    title "timeseriesAI/tsai 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 6154 --> 6168
+    line [6155, 6159, 6160, 6161, 6162, 6163, 6165, 6167, 6166, 6167]
 ```
 
-2026-12-01 6,154 → 2026-12-31 6,166（+12）
+2026-12-02 6,155 → 2027-01-01 6,167（+12）
 
 
 ---

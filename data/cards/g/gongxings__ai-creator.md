@@ -1,6 +1,6 @@
 # gongxings/ai-creator
 
-⭐ 94 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/gongxings/ai-creator) · [官网](http://ai-creator.biyebang.com.cn) · 个人维护 · 中文 README
+⭐ 93 · Python · MIT · 推送 2026-05-13 · [GitHub](https://github.com/gongxings/ai-creator) · [官网](http://ai-creator.biyebang.com.cn) · 个人维护 · 中文 README
 
 **面向内容创作者的 AI 创作 Web 平台：写作/图片/视频/PPT 生成与多平台发布**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gongxings/ai-creator 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-25", "2027-01-01"]
     y-axis "stars" 92 --> 95
-    line [94, 93, 94, 94]
+    line [94, 93, 94, 93]
 ```
 
-2026-12-02 94 → 2026-12-31 94（+0）
+2026-12-03 94 → 2027-01-01 93（-1）
 
 
 ---

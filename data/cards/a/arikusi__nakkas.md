@@ -1,6 +1,6 @@
 # arikusi/nakkas
 
-⭐ 32 · TypeScript · MIT · 推送 2026-07-14 · [GitHub](https://github.com/arikusi/nakkas) · [官网](https://www.npmjs.com/package/nakkas) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-07-14 · [GitHub](https://github.com/arikusi/nakkas) · [官网](https://www.npmjs.com/package/nakkas) · 个人维护
 
 **让 AI 助手通过 JSON 配置生成动画 SVG 的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arikusi/nakkas 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-12-02 32 → 2026-12-31 32（+0）
+2026-12-03 32 → 2027-01-01 33（+1）
 
 
 ---

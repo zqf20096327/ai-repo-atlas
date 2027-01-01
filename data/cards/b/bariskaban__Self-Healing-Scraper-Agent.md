@@ -1,6 +1,6 @@
 # bariskaban/Self-Healing-Scraper-Agent
 
-⭐ 7 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bariskaban/Self-Healing-Scraper-Agent) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bariskaban/Self-Healing-Scraper-Agent) · 个人维护
 
 **给采购门户做自愈式招标信息抓取的 agent 服务**
 
@@ -46,12 +46,12 @@ Watchtower 挂接到一个公共采购门户后，由模型带工具探索一次
 ```mermaid
 xychart-beta
     title "bariskaban/Self-Healing-Scraper-Agent 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-12-30 7 → 2026-12-31 7（+0）
+2026-12-30 7 → 2027-01-01 8（+1）
 
 
 ---

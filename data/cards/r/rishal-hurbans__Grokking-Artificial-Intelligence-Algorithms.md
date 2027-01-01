@@ -1,6 +1,6 @@
 # rishal-hurbans/Grokking-Artificial-Intelligence-Algorithms
 
-⭐ 443 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/rishal-hurbans/Grokking-Artificial-Intelligence-Algorithms) · [官网](https://www.manning.com/books/grokking-ai-algorithms-second-edition) · 个人维护
+⭐ 444 · Python · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/rishal-hurbans/Grokking-Artificial-Intelligence-Algorithms) · [官网](https://www.manning.com/books/grokking-ai-algorithms-second-edition) · 个人维护
 
 **《Grokking AI Algorithms》书籍配套示例代码仓库**
 
@@ -45,13 +45,13 @@ Manning 出版书籍《Grokking Artificial Intelligence Algorithms》（作者 R
 
 ```mermaid
 xychart-beta
-    title "rishal-hurbans/Grokking-Artificial-Intelligence-Algorithms 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 441 --> 444
-    line [442, 443, 442, 443]
+    title "rishal-hurbans/Grokking-Artificial-Intelligence-Algorithms 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-18", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 441 --> 445
+    line [442, 443, 442, 443, 444]
 ```
 
-2026-12-02 442 → 2026-12-31 443（+1）
+2026-12-03 442 → 2027-01-01 444（+2）
 
 
 ---

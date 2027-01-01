@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Erikote04/Swift-API-Design-Guidelines-Agent-Skill 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
+    title "Erikote04/Swift-API-Design-Guidelines-Agent-Skill 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-31", "2027-01-01"]
     y-axis "stars" 32 --> 36
-    line [33, 34, 35]
+    line [33, 34, 35, 35]
 ```
 
-2026-12-02 33 → 2026-12-31 35（+2）
+2026-12-03 33 → 2027-01-01 35（+2）
 
 
 ---

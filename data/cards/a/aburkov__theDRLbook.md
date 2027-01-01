@@ -40,13 +40,13 @@ Andriy Burkov 所著 The Hundred-Page Deep Reinforcement Learning Book 的官方
 
 ```mermaid
 xychart-beta
-    title "aburkov/theDRLbook 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 16, 17, 18, 18]
+    title "aburkov/theDRLbook 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2027-01-01"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18, 18]
 ```
 
-2026-12-01 14 → 2026-12-31 18（+4）
+2026-12-02 15 → 2027-01-01 18（+3）
 
 
 ---

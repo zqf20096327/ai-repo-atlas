@@ -1,6 +1,6 @@
 # zakiego/recall
 
-⭐ 5 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zakiego/recall) · [官网](https://recall.zakiego.com) · 个人维护
+⭐ 5 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zakiego/recall) · [官网](https://recall.zakiego.com) · 个人维护
 
 **自托管 AI agent 记忆引擎：事实提取、版本管理与检索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zakiego/recall 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-14", "2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-14 4 → 2026-12-31 5（+1）
+2026-12-14 4 → 2027-01-01 5（+1）
 
 
 ---

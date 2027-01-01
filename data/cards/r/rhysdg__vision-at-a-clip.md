@@ -1,6 +1,6 @@
 # rhysdg/vision-at-a-clip
 
-⭐ 51 · Jupyter Notebook · 推送 2026-05-20 · [GitHub](https://github.com/rhysdg/vision-at-a-clip) · 个人维护
+⭐ 52 · Jupyter Notebook · 推送 2026-05-20 · [GitHub](https://github.com/rhysdg/vision-at-a-clip) · 个人维护
 
 **面向开发者的 ONNX/TensorRT 版 CLIP/SigLIP/GroundingDINO/SAM 推理工具集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "rhysdg/vision-at-a-clip 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    x-axis ["2026-12-02", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 49 --> 53
+    line [50, 51, 52]
 ```
 
-2026-12-01 50 → 2026-12-31 51（+1）
+2026-12-02 50 → 2027-01-01 52（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # TokenRhythm/opensquilla
 
-⭐ 7,108 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/TokenRhythm/opensquilla) · [官网](https://opensquilla.ai) · 组织维护 · 中文 README
+⭐ 7,108 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/TokenRhythm/opensquilla) · [官网](https://opensquilla.ai) · 组织维护 · 中文 README
 
-**面向 CLI/Web/聊天渠道的省 token 微内核 AI Agent**
+**面向 CLI/Web/聊天渠道的微内核 AI agent，带本地模型路由**
 
-OpenSquilla 是一个微内核架构的 AI Agent，提供 CLI、Web UI 与聊天渠道三类入口，统一走同一个共享回合循环。本地模型路由器（SquillaRouter）按每轮对话把请求发给能胜任的最低成本模型；配套持久记忆、分层沙箱、内置网页搜索与端到端嵌入。可插拔 provider 层接 TokenRhythm、OpenRouter、OpenAI、Anthropic、Ollama、DeepSeek 等 20+ 模型服务。支持 Windows/macOS/Linux，桌面安装包、uv 终端安装与源码构建三条路径；Windows 路由器 ONNX 运行时需 Visual C++ 运行时，macOS 终端安装可能需 libomp。Apache 2.0 许可。
+OpenSquilla 是一个微内核架构的 AI agent，本地模型路由器（SquillaRouter）将每轮对话发送给能处理该任务的低成本模型；提供持久记忆、分层沙箱、内置网络搜索与端到端嵌入，所有入口（Web UI、CLI、聊天渠道）共用同一轮次循环。可插拔 provider 层对接 20+ LLM 供应商。安装方式包括 macOS/Windows 桌面安装包、uv 终端安装与源码构建（需 Git LFS、Node.js）；Windows 需 VC++ 运行库、macOS 终端安装可能需 libomp，缺失时以单模型直连路由降级运行。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ OpenSquilla 是一个微内核架构的 AI Agent，提供 CLI、Web UI 与聊天
 
 ## 能力要点
 
-- 本地模型路由器按轮次选择最低成本可用模型
-- CLI/Web UI/聊天渠道共用同一回合循环与决策日志
-- 可插拔 provider 层支持 20+ LLM 服务商且不改代码与配置
-- 多渠道接入：飞书、Telegram、钉钉、QQ、企业微信、Slack、Discord 等
+- 本地模型路由器 SquillaRouter，按轮次选择可处理任务的模型
+- Web UI、CLI 与聊天渠道共用同一轮次循环，工具分发与日志行为一致
+- 可插拔 provider 层，无需改动代码或配置即可切换 20+ 供应商
+- 支持 Feishu/Telegram/DingTalk/QQ/WeCom/Slack/Discord 等聊天渠道
 
 ## 适用场景
 
-- 在固定 token 预算下运行个人 AI Agent 日常任务
-- 把同一个 Agent 接入飞书/钉钉/Slack 等聊天渠道
-- 本地路由多模型服务以降低调用成本
+- 在 CLI 或聊天软件中运行个人 AI agent
+- 用本地路由降低多模型使用的 token 消耗
+- 通过 Feishu/QQ/Slack 等渠道接入 agent
 
 ## 场景标签
 
-`模型网关` `Agent 框架` `AI 助手` `聊天机器人` · 领域:Agent 开发
+`AI 助手` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6:  A microkernel AI agent for your CLI, Web UI, and chat channels.
-> L31: identically everywhere. A pluggable provider layer speaks to
 > L24: OpenSquilla is a token-efficient, microkernel AI agent. A local model
+> L32: TokenRhythm, OpenRouter, OpenAI, Anthropic, Ollama, DeepSeek, Gemini,
+> L79: The default `recommended` profile installs **SquillaRouter** —
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "TokenRhythm/opensquilla 星数(近 19 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-30", "2026-12-31"]
+    title "TokenRhythm/opensquilla 星数(近 18 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 7095 --> 7193
-    line [7171, 7176, 7175, 7176, 7177, 7183, 7185, 7182, 7183, 7109, 7110, 7109, 7110, 7103, 7104, 7106, 7109, 7108, 7108]
+    line [7176, 7175, 7176, 7177, 7183, 7185, 7182, 7183, 7109, 7110, 7109, 7110, 7103, 7104, 7106, 7109, 7108, 7108]
 ```
 
-2026-12-02 7,171 → 2026-12-31 7,108（-63）
+2026-12-03 7,176 → 2027-01-01 7,108（-68）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `c3c2f2d3d70e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `976afe52034b` · [字段定义](../../DATASET.md)*

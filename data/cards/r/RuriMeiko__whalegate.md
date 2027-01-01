@@ -1,6 +1,6 @@
 # RuriMeiko/whalegate
 
-⭐ 33 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/RuriMeiko/whalegate) · 个人维护 · 中文 README
+⭐ 34 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/RuriMeiko/whalegate) · 个人维护 · 中文 README
 
 **把 DeepSeek 网页会话转为 OpenAI 兼容 API 的自托管网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RuriMeiko/whalegate 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 33, 34]
 ```
 
-2026-12-02 31 → 2026-12-31 33（+2）
+2026-12-03 31 → 2027-01-01 34（+3）
 
 
 ---

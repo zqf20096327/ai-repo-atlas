@@ -1,6 +1,6 @@
 # IrtezaAsadRizvi/article-writing-skills
 
-⭐ 28 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/IrtezaAsadRizvi/article-writing-skills) · 个人维护
+⭐ 29 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/IrtezaAsadRizvi/article-writing-skills) · 个人维护
 
 **以知名工程师思维方式撰文/写博客的提示词技能集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "IrtezaAsadRizvi/article-writing-skills 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-12-02 27 → 2026-12-31 28（+1）
+2026-12-03 27 → 2027-01-01 29（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # 1tordroid/OmniTor-Releases
 
-⭐ 5 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/1tordroid/OmniTor-Releases) · [官网](https://omnitor.tordroid.com/) · 个人维护
+⭐ 5 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/1tordroid/OmniTor-Releases) · [官网](https://omnitor.tordroid.com/) · 个人维护
 
 **安卓上的 AI 网关应用：聚合 390+ AI 并带执行助理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "1tordroid/OmniTor-Releases 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-24", "2026-12-31"]
+    title "1tordroid/OmniTor-Releases 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-24", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-17 3 → 2026-12-31 5（+2）
+2026-12-17 3 → 2027-01-01 5（+2）
 
 
 ---

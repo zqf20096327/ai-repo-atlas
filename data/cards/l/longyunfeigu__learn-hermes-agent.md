@@ -1,6 +1,6 @@
 # longyunfeigu/learn-hermes-agent
 
-⭐ 245 · Python · MIT · 推送 2026-05-14 · [GitHub](https://github.com/longyunfeigu/learn-hermes-agent) · 个人维护 · 中文 README
+⭐ 246 · Python · MIT · 推送 2026-05-14 · [GitHub](https://github.com/longyunfeigu/learn-hermes-agent) · 个人维护 · 中文 README
 
 **从零构建自主 AI agent 的 27 章实践教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "longyunfeigu/learn-hermes-agent 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 239 --> 246
-    line [240, 241, 242, 243, 244, 245, 244, 245]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 240 --> 247
+    line [241, 242, 243, 244, 245, 244, 245, 246]
 ```
 
-2026-12-01 240 → 2026-12-31 245（+5）
+2026-12-02 241 → 2027-01-01 246（+5）
 
 
 ---

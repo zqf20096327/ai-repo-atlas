@@ -1,6 +1,6 @@
 # callstackincubator/evals
 
-⭐ 113 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/callstackincubator/evals) · [官网](https://rn-evals.vercel.app) · 组织维护
+⭐ 114 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/callstackincubator/evals) · [官网](https://rn-evals.vercel.app) · 组织维护
 
 **评测编码模型解决真实 React Native 任务的基准套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "callstackincubator/evals 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 113]
+    x-axis ["2026-12-03", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 111 --> 115
+    line [112, 113, 114]
 ```
 
-2026-12-02 112 → 2026-12-31 113（+1）
+2026-12-03 112 → 2027-01-01 114（+2）
 
 
 ---

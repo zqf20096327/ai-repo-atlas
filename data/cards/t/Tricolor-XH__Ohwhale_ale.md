@@ -46,13 +46,13 @@ Android 原生（Kotlin/Jetpack Compose）的 LLM 聊天客户端，BYOK 模式�
 
 ```mermaid
 xychart-beta
-    title "Tricolor-XH/Ohwhale_ale 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-31"]
+    title "Tricolor-XH/Ohwhale_ale 星数(近 3 点)"
+    x-axis ["2026-12-06", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-06 3 → 2026-12-31 4（+1）
+2026-12-06 3 → 2027-01-01 4（+1）
 
 
 ---

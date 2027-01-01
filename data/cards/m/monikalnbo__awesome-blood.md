@@ -1,6 +1,6 @@
 # monikalnbo/awesome-blood
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/monikalnbo/awesome-blood) · 个人维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/monikalnbo/awesome-blood) · 个人维护 · 中文 README
 
 **Blood 语言生态的机器可读编目索引（4452 条），供 AI agent 检索**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "monikalnbo/awesome-blood 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 8 --> 12
-    line [9, 11]
+    title "monikalnbo/awesome-blood 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 8 --> 14
+    line [9, 11, 13]
 ```
 
-2026-12-30 9 → 2026-12-31 11（+2）
+2026-12-30 9 → 2027-01-01 13（+4）
 
 
 ---

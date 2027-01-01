@@ -1,6 +1,6 @@
 # vaibhavpandeyvpz/hooman
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vaibhavpandeyvpz/hooman) · [官网](https://vaibhavpandey.com/hooman/) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vaibhavpandeyvpz/hooman) · [官网](https://vaibhavpandey.com/hooman/) · 个人维护
 
 **给团队的本地优先开源 AI agent 运行时（CLI/VS Code）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vaibhavpandeyvpz/hooman 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-26", "2027-01-01"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-02 16 → 2026-12-31 17（+1）
+2026-12-03 16 → 2027-01-01 17（+1）
 
 
 ---

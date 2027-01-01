@@ -1,6 +1,6 @@
 # lodge-data/lodge
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/lodge-data/lodge) · [官网](https://lodgelabs.ai) · 组织维护
+⭐ 115 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lodge-data/lodge) · [官网](https://lodgelabs.ai) · 组织维护
 
 **把公司数据建模为本体的开源业务基础设施，供员工与 AI agent 安全构建**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lodge-data/lodge 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 22
-    line [7, 16, 21, 21]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 0 --> 125
+    line [7, 16, 21, 115]
 ```
 
-2026-12-27 7 → 2026-12-31 21（+14）
+2026-12-27 7 → 2027-01-01 115（+108）
 
 
 ---

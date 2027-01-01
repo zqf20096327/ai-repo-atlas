@@ -1,6 +1,6 @@
 # gaecoli/pulsebar
 
-⭐ 5 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gaecoli/pulsebar) · 个人维护 · 中文 README
+⭐ 5 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gaecoli/pulsebar) · 个人维护 · 中文 README
 
 **macOS 菜单栏系统监控工具，含 AI 用量统计与配额追踪**
 
@@ -41,6 +41,18 @@
 > L3: **A native, single-process macOS menu bar cockpit for system health, disk hygiene, hardware control, and AI usage.**
 > L12: - **AI Usage & Quotas** — Local incremental ledger across **Claude, Codex, Antigravity, Copilot, DeepSeek, Muse, an
 > L18: - **100% Local & Private** — Zero telemetry, zero analytics, zero background reporting.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gaecoli/pulsebar 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-31 5 → 2027-01-01 5（+0）
 
 
 ---

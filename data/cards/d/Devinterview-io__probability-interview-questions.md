@@ -1,6 +1,6 @@
 # Devinterview-io/probability-interview-questions
 
-⭐ 33 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/probability-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **概率面试题解集：45 道题与答案助力 ML/数据科学面试准备**
 

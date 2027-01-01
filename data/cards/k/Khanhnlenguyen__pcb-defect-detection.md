@@ -41,6 +41,18 @@
 > L50: - **Ứng dụng web không cần máy chủ**: có phán định đạt hay loại, kiểm tra hàng loạt, in phiếu kiểm tra, xem 3D, trì
 > L147: YOLOv8n [2] kế thừa ý tưởng một giai đoạn của YOLO [1]: một lần chạy cho ra cả khung lẫn tên lớp. Mạng xương sống 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Khanhnlenguyen/pcb-defect-detection 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `3f029ce0bd7a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # francescopaolopassaro/Stabia
 
-⭐ 4 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/francescopaolopassaro/Stabia) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/francescopaolopassaro/Stabia) · 个人维护
 
 **本地优先的多模型群集编码 agent，数据不出机器**
 
@@ -46,13 +46,13 @@ Rust 编写的终端编码 agent，核心机制是任务分流：风险判定、
 
 ```mermaid
 xychart-beta
-    title "francescopaolopassaro/Stabia 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "francescopaolopassaro/Stabia 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-30 3 → 2026-12-31 4（+1）
+2026-12-30 3 → 2027-01-01 4（+1）
 
 
 ---

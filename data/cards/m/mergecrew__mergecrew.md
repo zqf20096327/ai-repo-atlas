@@ -1,6 +1,6 @@
 # mergecrew/mergecrew
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/mergecrew/mergecrew) · 组织维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mergecrew/mergecrew) · 组织维护
 
 **自托管 AI agent 团队平台：按计划为仓库写 PR，人工审批后才上生产**
 
@@ -45,12 +45,12 @@ Mergecrew 是一个可自托管的开源 agentic SDLC 平台：用户接入 GitH
 ```mermaid
 xychart-beta
     title "mergecrew/mergecrew 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2027-01-01"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-12-02 11 → 2026-12-31 14（+3）
+2026-12-03 11 → 2027-01-01 14（+3）
 
 
 ---

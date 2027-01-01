@@ -1,6 +1,6 @@
 # znjhahaha/Codex-Pocket
 
-⭐ 17 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/znjhahaha/Codex-Pocket) · [官网](https://codex-pocket.pages.dev) · 个人维护 · 中文 README
+⭐ 17 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/znjhahaha/Codex-Pocket) · [官网](https://codex-pocket.pages.dev) · 个人维护 · 中文 README
 
 **用 Android 手机远程查看进度、审 Diff 并审批 Codex 任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "znjhahaha/Codex-Pocket 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-22", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-24", "2027-01-01"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-12-20 15 → 2026-12-31 17（+2）
+2026-12-20 15 → 2027-01-01 17（+2）
 
 
 ---

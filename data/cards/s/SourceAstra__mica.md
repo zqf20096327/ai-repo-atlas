@@ -1,6 +1,6 @@
 # SourceAstra/mica
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SourceAstra/mica) · 组织维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SourceAstra/mica) · 组织维护 · 中文 README
 
 **自托管个人 AI 智库：订阅降噪、伴读溯源与知识产出**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SourceAstra/mica 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-31"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-13", "2026-12-15", "2027-01-01"]
     y-axis "stars" 4 --> 11
     line [5, 8, 9, 10, 10]
 ```
 
-2026-12-05 5 → 2026-12-31 10（+5）
+2026-12-05 5 → 2027-01-01 10（+5）
 
 
 ---

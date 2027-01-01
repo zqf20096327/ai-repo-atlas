@@ -41,6 +41,18 @@
 > L5: One pure-Rust binary (zero Python, zero Node): OpenAI-compatible gateway (`127.0.0.1:11435`), mutual-TLS QUIC tensor
 > L88: - **Models larger than your VRAM (`rustmesh-core`):** Automatically chooses between cooperative multi-PC `ggml-rpc`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joel-todd/RustMesh 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-31 8 → 2027-01-01 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bf07b1ae7b59` · [字段定义](../../DATASET.md)*

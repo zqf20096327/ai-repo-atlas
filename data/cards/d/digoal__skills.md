@@ -1,6 +1,6 @@
 # digoal/skills
 
-⭐ 42 · Python · GPL-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/digoal/skills) · 个人维护 · 中文 README
+⭐ 41 · Python · GPL-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/digoal/skills) · 个人维护 · 中文 README
 
 **个人维护的 Claude/Codex 技能（SKILL）合集：财经、写作、数据库等**
 
@@ -46,12 +46,12 @@ digoal（德哥）维护的 AI agent 技能仓库：以 submodule 方式聚合�
 ```mermaid
 xychart-beta
     title "digoal/skills 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 40 --> 43
+    line [42, 41]
 ```
 
-2026-12-02 42 → 2026-12-31 42（+0）
+2026-12-03 42 → 2027-01-01 41（-1）
 
 
 ---

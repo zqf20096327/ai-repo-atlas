@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JoseGalRe/opencode-plugin-antigravity-acp 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-28", "2026-12-30", "2026-12-31"]
+    title "JoseGalRe/opencode-plugin-antigravity-acp 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 5 --> 11
-    line [6, 7, 8, 9, 10]
+    line [6, 7, 8, 9, 10, 10]
 ```
 
-2026-12-21 6 → 2026-12-31 10（+4）
+2026-12-21 6 → 2027-01-01 10（+4）
 
 
 ---

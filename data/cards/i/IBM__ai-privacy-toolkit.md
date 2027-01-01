@@ -1,6 +1,6 @@
 # IBM/ai-privacy-toolkit
 
-⭐ 114 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/IBM/ai-privacy-toolkit) · [官网](https://aip360.res.ibm.com) · 组织维护
+⭐ 114 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/IBM/ai-privacy-toolkit) · [官网](https://aip360.res.ibm.com) · 组织维护
 
 **AI 模型隐私合规工具包：训练数据匿名化与数据最小化**
 
@@ -45,13 +45,13 @@ IBM 维护的 Python 工具包，围绕 AI 模型的隐私与合规提供三个�
 
 ```mermaid
 xychart-beta
-    title "IBM/ai-privacy-toolkit 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-31"]
+    title "IBM/ai-privacy-toolkit 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-31", "2027-01-01"]
     y-axis "stars" 112 --> 115
-    line [113, 114]
+    line [113, 114, 114]
 ```
 
-2026-11-23 113 → 2026-12-31 114（+1）
+2026-11-24 113 → 2027-01-01 114（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # study8677/clawdbot-webchat-lite
 
-⭐ 12 · TypeScript · 推送 2026-01-26 · [GitHub](https://github.com/study8677/clawdbot-webchat-lite) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/study8677/clawdbot-webchat-lite) · 个人维护 · 中文 README
 
 **轻量自部署的 Clawdbot 网页聊天客户端，直连 Gateway WebSocket**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "study8677/clawdbot-webchat-lite 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-27", "2027-01-01"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-02 11 → 2026-12-31 12（+1）
+2026-12-03 11 → 2027-01-01 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # D3-vin/Zcode2Api
 
-⭐ 68 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/D3-vin/Zcode2Api) · [官网](https://t.me/D3_vin) · 个人维护
+⭐ 67 · Go · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/D3-vin/Zcode2Api) · [官网](https://t.me/D3_vin) · 个人维护
 
 **为 Z.AI（ZCode）账号提供 OpenAI/Anthropic 兼容代理的网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "D3-vin/Zcode2Api 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 62 --> 69
-    line [63, 64, 65, 67, 66, 67, 68, 68]
+    title "D3-vin/Zcode2Api 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 63 --> 69
+    line [64, 65, 67, 66, 67, 68, 67]
 ```
 
-2026-12-02 63 → 2026-12-31 68（+5）
+2026-12-03 64 → 2027-01-01 67（+3）
 
 
 ---

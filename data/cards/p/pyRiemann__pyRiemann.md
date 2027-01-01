@@ -1,6 +1,6 @@
 # pyRiemann/pyRiemann
 
-⭐ 791 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/pyRiemann/pyRiemann) · [官网](https://pyriemann.readthedocs.io) · 组织维护
+⭐ 791 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/pyRiemann/pyRiemann) · [官网](https://pyriemann.readthedocs.io) · 组织维护
 
 **基于黎曼几何处理多元数据的 scikit-learn 风格 Python 机器学习库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pyRiemann/pyRiemann 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-25", "2026-12-31"]
+    title "pyRiemann/pyRiemann 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 785 --> 792
-    line [786, 788, 786, 787, 788, 789, 791]
+    line [786, 788, 786, 787, 788, 789, 791, 791]
 ```
 
-2026-12-01 786 → 2026-12-31 791（+5）
+2026-12-02 786 → 2027-01-01 791（+5）
 
 
 ---

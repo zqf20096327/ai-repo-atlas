@@ -1,6 +1,6 @@
 # BennettSchwartz/membrane
 
-⭐ 98 · Go · MIT · 推送 2026-11-05 · [GitHub](https://github.com/BennettSchwartz/membrane) · [官网](https://membrane.gustycube.com/) · 个人维护
+⭐ 99 · Go · MIT · 推送 2026-11-05 · [GitHub](https://github.com/BennettSchwartz/membrane) · [官网](https://membrane.gustycube.com/) · 个人维护
 
 **给 LLM agent 提供持久化、可修订结构化记忆的存储层**
 
@@ -47,12 +47,12 @@ Membrane 为 LLM agent 提供持久、结构化的记忆基底：以 Go 库嵌�
 ```mermaid
 xychart-beta
     title "BennettSchwartz/membrane 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 96 --> 99
-    line [97, 98, 98]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 96 --> 100
+    line [97, 98, 99]
 ```
 
-2026-12-02 97 → 2026-12-31 98（+1）
+2026-12-03 97 → 2027-01-01 99（+2）
 
 
 ---

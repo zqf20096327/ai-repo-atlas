@@ -1,6 +1,6 @@
 # OpenGHz/embodied-ai-paper-writer
 
-⭐ 22 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/OpenGHz/embodied-ai-paper-writer) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/OpenGHz/embodied-ai-paper-writer) · 个人维护 · 中文 README
 
 **具身智能顶会论文写作技能包：从63篇论文提炼写作范式**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenGHz/embodied-ai-paper-writer 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-31"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22]
+    title "OpenGHz/embodied-ai-paper-writer 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 24
+    line [19, 20, 21, 22, 23]
 ```
 
-2026-12-02 19 → 2026-12-31 22（+3）
+2026-12-03 19 → 2027-01-01 23（+4）
 
 
 ---

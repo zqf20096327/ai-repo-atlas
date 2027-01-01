@@ -1,6 +1,6 @@
 # rknightion/paperless-ngx-dedupe
 
-⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/rknightion/paperless-ngx-dedupe) · [官网](https://m7kni.io/paperless-ngx-dedupe/) · 个人维护
+⭐ 33 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/rknightion/paperless-ngx-dedupe) · [官网](https://m7kni.io/paperless-ngx-dedupe/) · 个人维护
 
 **为 Paperless-NGX 查找并清理近似重复文档的工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rknightion/paperless-ngx-dedupe 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31]
+    title "rknightion/paperless-ngx-dedupe 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-13", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 30, 31, 33]
 ```
 
-2026-12-02 28 → 2026-12-31 31（+3）
+2026-12-03 28 → 2027-01-01 33（+5）
 
 
 ---

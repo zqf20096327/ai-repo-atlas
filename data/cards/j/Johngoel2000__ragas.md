@@ -1,6 +1,6 @@
 # Johngoel2000/ragas
 
-⭐ 560 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Johngoel2000/ragas) · [官网](https://johngoel2000.github.io/ragas/) · 组织维护
+⭐ 572 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Johngoel2000/ragas) · [官网](https://johngoel2000.github.io/ragas/) · 组织维护
 
 **面向 RAG/LLM 应用的评估框架：量化检索与生成质量**
 
@@ -44,13 +44,13 @@ Ragas 是一个开源的 LLM 应用评估框架，围绕 EvaluationDataset 对�
 
 ```mermaid
 xychart-beta
-    title "Johngoel2000/ragas 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 611
-    line [43, 178, 256, 372, 434, 495, 560]
+    title "Johngoel2000/ragas 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 624
+    line [43, 178, 256, 372, 434, 495, 560, 572]
 ```
 
-2026-12-24 43 → 2026-12-31 560（+517）
+2026-12-24 43 → 2027-01-01 572（+529）
 
 
 ---

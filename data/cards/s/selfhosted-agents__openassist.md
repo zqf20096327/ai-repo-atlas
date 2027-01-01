@@ -1,6 +1,6 @@
 # selfhosted-agents/openassist
 
-⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/selfhosted-agents/openassist) · [官网](https://selfhosted-agents.github.io/openassist/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/selfhosted-agents/openassist) · [官网](https://selfhosted-agents.github.io/openassist/) · 个人维护
 
 **面向个人用户的自托管安全隔离型 AI 助手**
 
@@ -39,6 +39,18 @@
 
 > L5: A self-hosted assistant for one person that chats, reads your folders, searches the web, remembers, and runs communi
 > L59: - Chat in a web UI with the model you choose: OpenAI, Anthropic, Ollama, or an OpenAI-compatible endpoint you add.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "selfhosted-agents/openassist 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
 
 
 ---

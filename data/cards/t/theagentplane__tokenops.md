@@ -45,13 +45,13 @@ TokenOps 以插件形式嵌入九个编码 agent（Claude Code、Codex、Gemini 
 
 ```mermaid
 xychart-beta
-    title "theagentplane/tokenops 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 83 --> 87
-    line [84, 85, 86, 86]
+    title "theagentplane/tokenops 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 84 --> 87
+    line [85, 86, 86]
 ```
 
-2026-12-02 84 → 2026-12-31 86（+2）
+2026-12-03 85 → 2027-01-01 86（+1）
 
 
 ---

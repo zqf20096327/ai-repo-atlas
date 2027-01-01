@@ -1,6 +1,6 @@
 # anton-bushuiev/PPIRef
 
-⭐ 109 · Jupyter Notebook · MIT · 推送 2026-09-19 · [GitHub](https://github.com/anton-bushuiev/PPIRef) · [官网](https://ppiref.readthedocs.io) · 组织维护
+⭐ 110 · Jupyter Notebook · MIT · 推送 2026-09-19 · [GitHub](https://github.com/anton-bushuiev/PPIRef) · [官网](https://ppiref.readthedocs.io) · 组织维护
 
 **蛋白质相互作用三维结构的数据集与Python工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anton-bushuiev/PPIRef 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-24", "2027-01-01"]
     y-axis "stars" 107 --> 111
-    line [110, 108, 109, 109]
+    line [110, 108, 109, 110]
 ```
 
-2026-12-01 110 → 2026-12-31 109（-1）
+2026-12-02 110 → 2027-01-01 110（+0）
 
 
 ---

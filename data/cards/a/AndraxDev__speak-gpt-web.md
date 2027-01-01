@@ -1,6 +1,6 @@
 # AndraxDev/speak-gpt-web
 
-⭐ 33 · JavaScript · 推送 2026-10-14 · [GitHub](https://github.com/AndraxDev/speak-gpt-web) · [官网](https://assistant.teslasoft.org) · 个人维护
+⭐ 33 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/AndraxDev/speak-gpt-web) · [官网](https://assistant.teslasoft.org) · 个人维护
 
 **基于 ReactJS 的开源网页版 AI 聊天助手（SpeakGPT Web）**
 
@@ -46,12 +46,12 @@ SpeakGPT 的 Web/桌面版本，用 ReactJS 与 Material Design 3 构建，作�
 ```mermaid
 xychart-beta
     title "AndraxDev/speak-gpt-web 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-01 33 → 2026-12-31 33（+0）
+2026-12-02 33 → 2027-01-01 33（+0）
 
 
 ---

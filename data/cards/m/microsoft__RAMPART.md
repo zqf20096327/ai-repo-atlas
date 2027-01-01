@@ -1,6 +1,6 @@
 # microsoft/RAMPART
 
-⭐ 431 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/RAMPART) · [官网](https://microsoft.github.io/RAMPART/) · 组织维护
+⭐ 431 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/RAMPART) · [官网](https://microsoft.github.io/RAMPART/) · 组织维护
 
 **面向 AI agent 的安全红队测试框架（pytest 原生）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/RAMPART 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 426 --> 432
-    line [427, 428, 429, 430, 431, 431]
+    title "microsoft/RAMPART 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 427 --> 432
+    line [428, 429, 430, 431, 431]
 ```
 
-2026-12-01 427 → 2026-12-31 431（+4）
+2026-12-02 428 → 2027-01-01 431（+3）
 
 
 ---

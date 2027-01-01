@@ -1,6 +1,6 @@
 # spaceml-org/pyrocast
 
-⭐ 12 · Jupyter Notebook · 推送 2026-12-29 · [GitHub](https://github.com/spaceml-org/pyrocast) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/spaceml-org/pyrocast) · 组织维护
 
 **预测极端野火的端到端机器学习流水线（火积雨云预报）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "spaceml-org/pyrocast 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-01 12 → 2026-12-31 12（+0）
+2026-12-02 12 → 2027-01-01 12（+0）
 
 
 ---

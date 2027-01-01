@@ -45,13 +45,13 @@ Jina AI 的嵌入反演研究项目：给定一条文本嵌入向量，用条件
 
 ```mermaid
 xychart-beta
-    title "jina-ai/embedding-inversion-demo 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    title "jina-ai/embedding-inversion-demo 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31", "2027-01-01"]
     y-axis "stars" 60 --> 63
-    line [61, 62, 61]
+    line [61, 62, 61, 61]
 ```
 
-2026-12-01 61 → 2026-12-31 61（+0）
+2026-12-02 61 → 2027-01-01 61（+0）
 
 
 ---

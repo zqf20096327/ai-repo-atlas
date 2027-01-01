@@ -38,6 +38,18 @@
 > L6: This project hosts Mobile AI Compute Engine (MACE) models.
 > L9: Each `yml` deployment script describes a case of deployments, which will
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XiaoMi/mace-models 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 376 --> 378
+    line [377, 377]
+```
+
+2026-12-31 377 → 2027-01-01 377（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `33be2fb3dff8` · [字段定义](../../DATASET.md)*

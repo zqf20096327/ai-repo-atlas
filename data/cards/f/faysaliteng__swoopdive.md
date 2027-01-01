@@ -1,6 +1,6 @@
 # faysaliteng/swoopdive
 
-⭐ 4 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/faysaliteng/swoopdive) · [官网](https://swoopdive.com) · 组织维护
+⭐ 4 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/faysaliteng/swoopdive) · [官网](https://swoopdive.com) · 组织维护
 
 **让 AI 用真实鼠标键盘操控你的电脑的开源桌面自动化工具**
 
@@ -41,6 +41,18 @@ SwoopDive 是一个 MCP 服务器形式的桌面自动化程序，让用户选�
 > L10: SwoopDive gives your AI a real mouse and a real keyboard. It opens your apps, clicks, types, checks the result and 
 > L6: SwoopDive MCP server
 > L115: - **Your AI, your plan.** Claude, ChatGPT, Grok, Kimi, Cursor or Copilot with the plan you already pay for; any AP
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "faysaliteng/swoopdive 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
 
 
 ---

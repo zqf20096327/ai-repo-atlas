@@ -1,6 +1,6 @@
 # Haosen-Yang/latice
 
-⭐ 6 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/Haosen-Yang/latice) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/Haosen-Yang/latice) · 个人维护 · 中文 README
 
 **本地优先的 EPUB/PDF 阅读器，支持原页手写与跨设备续读**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Haosen-Yang/latice 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-30 6 → 2026-12-31 6（+0）
+2026-12-30 6 → 2027-01-01 6（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # khromalabs/ainara
 
-⭐ 35 · Python · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/khromalabs/ainara) · [官网](https://ainara.app) · 组织维护
+⭐ 35 · Python · LGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/khromalabs/ainara) · [官网](https://ainara.app) · 组织维护
 
 **本地优先的 AI 伴侣/Agent 编排框架：对话、技能与调度**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "khromalabs/ainara 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-12-02 34 → 2026-12-31 35（+1）
+2026-12-03 34 → 2027-01-01 35（+1）
 
 
 ---

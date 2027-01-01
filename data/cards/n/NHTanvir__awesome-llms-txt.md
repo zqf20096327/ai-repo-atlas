@@ -1,6 +1,6 @@
 # NHTanvir/awesome-llms-txt
 
-⭐ 3 · Python · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/NHTanvir/awesome-llms-txt) · 组织维护
+⭐ 3 · Python · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/NHTanvir/awesome-llms-txt) · 组织维护
 
 **面向 AI 开发者收录带有效 llms.txt 的站点清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NHTanvir/awesome-llms-txt 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

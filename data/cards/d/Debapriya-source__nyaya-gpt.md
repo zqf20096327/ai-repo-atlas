@@ -1,6 +1,6 @@
 # Debapriya-source/nyaya-gpt
 
-⭐ 83 · Python · 推送 2026-03-25 · [GitHub](https://github.com/Debapriya-source/nyaya-gpt) · [官网](https://nyaya-gpt.streamlit.app/) · 个人维护
+⭐ 83 · Python · 推送 2026-12-31 · [GitHub](https://github.com/Debapriya-source/nyaya-gpt) · [官网](https://nyaya-gpt.streamlit.app/) · 个人维护
 
 **面向印度宪法与 BNS 的 ReAct+RAG 法律问答聊天机器人**
 
@@ -45,12 +45,12 @@ Nyaya-GPT 是一个法律问答应用：用户通过 Streamlit 界面就印度�
 ```mermaid
 xychart-beta
     title "Debapriya-source/nyaya-gpt 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 82 --> 84
     line [83, 83]
 ```
 
-2026-12-02 83 → 2026-12-31 83（+0）
+2026-12-03 83 → 2027-01-01 83（+0）
 
 
 ---

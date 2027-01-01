@@ -1,6 +1,6 @@
 # deeplethe/lethe
 
-⭐ 21 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/deeplethe/lethe) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-06-16 · [GitHub](https://github.com/deeplethe/lethe) · 个人维护
 
 **面向 AI agent 的本地优先记忆系统：以单一 depth 轴实现记忆与遗忘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "deeplethe/lethe 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-12-01 21 → 2026-12-31 21（+0）
+2026-12-02 21 → 2027-01-01 22（+1）
 
 
 ---

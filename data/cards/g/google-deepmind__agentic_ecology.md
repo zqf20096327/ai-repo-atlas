@@ -1,6 +1,6 @@
 # google-deepmind/agentic_ecology
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google-deepmind/agentic_ecology) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google-deepmind/agentic_ecology) · 组织维护
 
 **生态学（生物声学）数据处理的开源 agent 技能包**
 
@@ -46,12 +46,12 @@ DeepMind 维护的 agentic ecology 项目：为 agentic 开发平台（如 Googl
 ```mermaid
 xychart-beta
     title "google-deepmind/agentic_ecology 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-12", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-12", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 12 --> 19
+    line [13, 14, 15, 16, 18]
 ```
 
-2026-12-01 13 → 2026-12-31 16（+3）
+2026-12-02 13 → 2027-01-01 18（+5）
 
 
 ---

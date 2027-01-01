@@ -1,6 +1,6 @@
 # farilyaz/Stardust
 
-⭐ 56 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
+⭐ 51 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
 
 **Rust 编写的国际象棋引擎，NNUE 评估输出走子决策**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "farilyaz/Stardust 星数(近 9 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "farilyaz/Stardust 星数(近 10 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 10 --> 60
-    line [14, 15, 16, 18, 19, 20, 21, 22, 56]
+    line [14, 15, 16, 18, 19, 20, 21, 22, 56, 51]
 ```
 
-2026-12-13 14 → 2026-12-31 56（+42）
+2026-12-13 14 → 2027-01-01 51（+37）
 
 
 ---

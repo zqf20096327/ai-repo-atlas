@@ -1,6 +1,6 @@
 # sleepinginsummer/agent-browser-cli
 
-⭐ 651 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sleepinginsummer/agent-browser-cli) · [官网](https://www.npmjs.com/package/@sleepinsummer/agent-browser-cli) · 个人维护 · 中文 README
+⭐ 655 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/sleepinginsummer/agent-browser-cli) · [官网](https://www.npmjs.com/package/@sleepinsummer/agent-browser-cli) · 个人维护 · 中文 README
 
 **让 AI Agent 接管真实 Chrome 登录态的 Rust 命令行工具集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sleepinginsummer/agent-browser-cli 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 648 --> 653
-    line [651, 650, 652, 651, 650, 651, 650, 649, 650, 651, 651]
+    title "sleepinginsummer/agent-browser-cli 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 648 --> 656
+    line [650, 652, 651, 650, 651, 650, 649, 650, 651, 655]
 ```
 
-2026-12-01 651 → 2026-12-31 651（+0）
+2026-12-02 650 → 2027-01-01 655（+5）
 
 
 ---

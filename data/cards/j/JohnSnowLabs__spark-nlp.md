@@ -1,10 +1,10 @@
 # JohnSnowLabs/spark-nlp
 
-⭐ 4,166 · Scala · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/JohnSnowLabs/spark-nlp) · [官网](https://sparknlp.org/) · 组织维护
+⭐ 4,166 · Scala · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/JohnSnowLabs/spark-nlp) · [官网](https://sparknlp.org/) · 组织维护
 
 **基于 Apache Spark 的分布式 NLP 与 LLM 处理库**
 
-构建在 Apache Spark 之上的 NLP 库，提供分布式环境下可扩展的文本标注与机器学习流水线。内置 100000+ 预训练流水线与模型，覆盖 200+ 语言的分词、词性标注、命名实体识别、机器翻译、摘要、问答、文本生成、图像分类与语音识别等任务。支持从 TensorFlow、ONNX、OpenVINO、Llama.cpp (GGUF) 导入模型，提供 Python、R 及 JVM（Java/Scala/Kotlin）接口，兼容 Databricks、EMR 等平台，可完全离线使用。
+构建在 Apache Spark 之上的 NLP 库，为机器学习流水线提供分布式环境下的文本标注能力。附带 100000+ 预训练流水线与模型，覆盖 200+ 种语言，任务包括分词、词性标注、命名实体识别、情感分析、机器翻译、摘要、问答、文本生成、语音识别等。支持从 TensorFlow、ONNX、OpenVINO、Llama.cpp (GGUF) 导入模型，面向 Python、R 及 JVM 生态（Java/Scala/Kotlin）。运行依赖 Java 8/11/17 与 Apache Spark，可在 Databricks、EMR 等平台使用，也支持完全离线运行。
 
 ## 筛选速览
 
@@ -21,20 +21,20 @@
 ## 能力要点
 
 - 100000+ 预训练流水线与模型，覆盖 200+ 种语言
-- 支持从 TensorFlow/ONNX/OpenVINO/Llama.cpp(GGUF) 导入模型
-- 提供 Python/R 与 JVM（Java/Scala/Kotlin）多语言接口
-- 提供 CPU、GPU、AArch64 与 Apple Silicon 多种发行包
+- 支持从 TensorFlow/ONNX/OpenVINO/Llama.cpp (GGUF) 导入模型
+- 同时面向 Python、R 与 JVM（Java/Scala/Kotlin）生态
+- 支持离线运行与 S3 集成
 
 ## 适用场景
 
-- 在 Spark 集群上分布式运行命名实体识别、情感分析等 NLP 流水线
-- 在 Databricks 或 Amazon EMR 环境中集成预训练 NLP 模型
-- 用 JVM 语言（Java/Scala/Kotlin）构建文本处理应用
-- 离线环境下使用预训练模型与流水线
+- 在 Spark 集群上分布式处理大规模文本标注任务
+- 在 Databricks 或 EMR 上运行 NLP 流水线
+- 在 JVM 项目中调用预训练 NLP 模型
+- 离线环境下使用预训练模型做推理
 
 ## 场景标签
 
- · 领域:自然语言处理/机器学习库
+`语音识别` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "JohnSnowLabs/spark-nlp 星数(近 11 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-26", "2027-01-01"]
     y-axis "stars" 4158 --> 4167
     line [4159, 4160, 4161, 4162, 4164, 4165, 4164, 4166, 4165, 4166, 4166]
 ```
 
-2026-12-02 4,159 → 2026-12-31 4,166（+7）
+2026-12-03 4,159 → 2027-01-01 4,166（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `7aeb7219021c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `dab7bfa06617` · [字段定义](../../DATASET.md)*

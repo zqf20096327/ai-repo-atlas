@@ -1,6 +1,6 @@
 # gravion-ux/mcp-shield
 
-⭐ 5 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gravion-ux/mcp-shield) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gravion-ux/mcp-shield) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **给 MCP 服务器做安全审计的 CLI：检测工具投毒与配置漂移**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gravion-ux/mcp-shield 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-23", "2026-12-31"]
+    title "gravion-ux/mcp-shield 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 3 --> 6
-    line [4, 5, 4, 5]
+    line [4, 5, 4, 5, 5]
 ```
 
-2026-12-02 4 → 2026-12-31 5（+1）
+2026-12-03 4 → 2027-01-01 5（+1）
 
 
 ---

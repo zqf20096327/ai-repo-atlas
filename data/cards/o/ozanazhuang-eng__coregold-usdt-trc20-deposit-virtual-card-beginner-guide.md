@@ -1,6 +1,6 @@
 # ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide
 
-⭐ 45 · 推送 2026-12-21 · [GitHub](https://github.com/ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 53 · 推送 2026-12-21 · [GitHub](https://github.com/ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教新手用 USDT(TRC20) 给 CoreGold 虚拟卡充值的教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 48
-    line [9, 23, 25, 39, 45]
+    title "ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 57
+    line [9, 23, 25, 39, 45, 53]
 ```
 
-2026-12-23 9 → 2026-12-31 45（+36）
+2026-12-23 9 → 2027-01-01 53（+44）
 
 
 ---

@@ -1,6 +1,6 @@
 # TahsinCr/siopechat
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/TahsinCr/siopechat) · [官网](https://pypi.org/project/siopechat/) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/TahsinCr/siopechat) · [官网](https://pypi.org/project/siopechat/) · 个人维护
 
 **键盘优先终端工作区：统一管理四家 AI 网页聊天账号**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TahsinCr/siopechat 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-25", "2026-12-27", "2027-01-01"]
     y-axis "stars" 9 --> 16
     line [10, 11, 12, 15, 15]
 ```
 
-2026-12-21 10 → 2026-12-31 15（+5）
+2026-12-21 10 → 2027-01-01 15（+5）
 
 
 ---

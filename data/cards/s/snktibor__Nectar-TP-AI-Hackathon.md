@@ -45,12 +45,12 @@ PwC Hungary AI Hackathon 2026 参赛项目（第 7 名），针对转让定价�
 ```mermaid
 xychart-beta
     title "snktibor/Nectar-TP-AI-Hackathon 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 13（+0）
 
 
 ---

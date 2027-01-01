@@ -1,6 +1,6 @@
 # banzhangcaptain/ComfyUI-Banzhang-All
 
-⭐ 295 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
+⭐ 298 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
 
 **中文用户的 ComfyUI 插件包：用 MiniMax H3 做视频生成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "banzhangcaptain/ComfyUI-Banzhang-All 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 237 --> 300
-    line [242, 275, 283, 284, 287, 289, 295]
+    title "banzhangcaptain/ComfyUI-Banzhang-All 星数(近 8 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 237 --> 303
+    line [242, 275, 283, 284, 287, 289, 295, 298]
 ```
 
-2026-12-23 242 → 2026-12-31 295（+53）
+2026-12-23 242 → 2027-01-01 298（+56）
 
 
 ---

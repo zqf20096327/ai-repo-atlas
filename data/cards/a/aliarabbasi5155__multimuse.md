@@ -1,6 +1,6 @@
 # aliarabbasi5155/multimuse
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aliarabbasi5155/multimuse) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aliarabbasi5155/multimuse) · 个人维护
 
 **多账号并排使用 Meta Muse AI 代理的桌面/移动客户端**
 
@@ -39,6 +39,18 @@
 
 > L6:  A light, friendly app for Muse, Meta's AI agent: every account signed in on its own,
 > L32: - **Muse as you know it.** Each pane is Muse's own web app, so it looks and works like it does in your browser.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aliarabbasi5155/multimuse 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-31 3 → 2027-01-01 7（+4）
 
 
 ---

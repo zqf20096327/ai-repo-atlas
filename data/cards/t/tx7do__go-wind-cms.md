@@ -1,6 +1,6 @@
 # tx7do/go-wind-cms
 
-⭐ 233 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tx7do/go-wind-cms) · [官网](https://www.gowind.cloud/cms/intro.html) · 组织维护 · 中文 README
+⭐ 233 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tx7do/go-wind-cms) · [官网](https://www.gowind.cloud/cms/intro.html) · 组织维护 · 中文 README
 
 **自托管 AI 内容中心：协作编辑、RAG 与 10 平台分发**
 
@@ -41,6 +41,18 @@
 > L6: One Go backend powering **Web**, **WeChat Mini Program**, and **Flutter App** — with built-in **real-time co-editing
 > L26: - **Built-in AI Workspace (cloud or local Ollama)** — Visual 5-node **AI Agent orchestration** canvas (`start / kno
 > L29: - **Production-ready Go foundation** — Built on `go-kratos`, `Ent`, and `Protobuf` with multi-tenancy, RBAC, AK/SK 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tx7do/go-wind-cms 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 232 --> 234
+    line [233, 233]
+```
+
+2026-12-31 233 → 2027-01-01 233（+0）
 
 
 ---

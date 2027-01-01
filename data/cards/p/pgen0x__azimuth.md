@@ -45,13 +45,13 @@ Go 编写的守护进程，持续轮询 Meteora 池发现 API 与 GeckoTerminal/
 
 ```mermaid
 xychart-beta
-    title "pgen0x/azimuth 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "pgen0x/azimuth 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 17 --> 20
-    line [19, 18]
+    line [19, 18, 18]
 ```
 
-2026-12-01 19 → 2026-12-31 18（-1）
+2026-12-02 19 → 2027-01-01 18（-1）
 
 
 ---

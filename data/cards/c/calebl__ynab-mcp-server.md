@@ -1,6 +1,6 @@
 # calebl/ynab-mcp-server
 
-⭐ 177 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/calebl/ynab-mcp-server) · [官网](https://www.npmjs.com/package/ynab-mcp-server) · 个人维护
+⭐ 177 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/calebl/ynab-mcp-server) · [官网](https://www.npmjs.com/package/ynab-mcp-server) · 个人维护
 
 **让 AI 助手通过 MCP 读取并分析 YNAB 预算数据的自托管服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "calebl/ynab-mcp-server 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 173 --> 179
     line [174, 175, 176, 177, 178, 177, 177]
 ```
 
-2026-12-16 174 → 2026-12-31 177（+3）
+2026-12-16 174 → 2027-01-01 177（+3）
 
 
 ---

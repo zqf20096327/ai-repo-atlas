@@ -1,6 +1,6 @@
 # CHSZLab/AgenticAlgorithmEngineering
 
-⭐ 191 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
+⭐ 191 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CHSZLab/AgenticAlgorithmEngineering) · [官网](https://chszlab.github.io/AgenticAlgorithmEngineering/) · 组织维护
 
 **把 AI agent 变成算法工程优化者的方法论插件**
 
@@ -44,13 +44,13 @@ Agentic Algorithm Engineering (AAE) 是一套以可证伪假设驱动的方法�
 
 ```mermaid
 xychart-beta
-    title "CHSZLab/AgenticAlgorithmEngineering 星数(近 11 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 177 --> 192
-    line [178, 179, 183, 184, 186, 187, 186, 187, 189, 191, 191]
+    title "CHSZLab/AgenticAlgorithmEngineering 星数(近 10 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 178 --> 192
+    line [179, 183, 184, 186, 187, 186, 187, 189, 191, 191]
 ```
 
-2026-12-02 178 → 2026-12-31 191（+13）
+2026-12-03 179 → 2027-01-01 191（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlr-org/mlr
 
-⭐ 1,684 · R · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/mlr-org/mlr) · [官网](https://mlr.mlr-org.com) · 组织维护
+⭐ 1,685 · R · NOASSERTION · 推送 2026-10-11 · [GitHub](https://github.com/mlr-org/mlr) · [官网](https://mlr.mlr-org.com) · 组织维护
 
 **R 语言机器学习实验框架（已退役），统一接口调用与评测算法**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlr-org/mlr 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-25", "2027-01-01"]
     y-axis "stars" 1683 --> 1687
-    line [1686, 1685, 1684, 1684]
+    line [1686, 1685, 1684, 1685]
 ```
 
-2026-12-01 1,686 → 2026-12-31 1,684（-2）
+2026-12-02 1,686 → 2027-01-01 1,685（-1）
 
 
 ---

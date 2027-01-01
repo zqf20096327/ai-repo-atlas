@@ -1,6 +1,6 @@
 # xingjunm/autoppt
 
-⭐ 73 · CSS · MIT · 推送 2026-11-02 · [GitHub](https://github.com/xingjunm/autoppt) · 个人维护 · 中文 README
+⭐ 74 · CSS · MIT · 推送 2026-11-02 · [GitHub](https://github.com/xingjunm/autoppt) · 个人维护 · 中文 README
 
 **给教师用的一句话生成交互式 HTML 课件工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xingjunm/autoppt 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 56 --> 74
-    line [57, 58, 72, 73, 73]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-18", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 56 --> 75
+    line [57, 58, 72, 73, 74]
 ```
 
-2026-12-02 57 → 2026-12-31 73（+16）
+2026-12-03 57 → 2027-01-01 74（+17）
 
 
 ---

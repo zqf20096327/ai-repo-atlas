@@ -1,6 +1,6 @@
 # ajayvnkt/agent-vcr
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ajayvnkt/agent-vcr) · [官网](https://www.npmjs.com/package/agent-vcr) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ajayvnkt/agent-vcr) · [官网](https://www.npmjs.com/package/agent-vcr) · 个人维护
 
 **为 LLM agent 工具调用录制/回放快照的 Node.js 测试库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ajayvnkt/agent-vcr 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-20", "2027-01-01"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-02 14 → 2026-12-31 15（+1）
+2026-12-03 14 → 2027-01-01 15（+1）
 
 
 ---

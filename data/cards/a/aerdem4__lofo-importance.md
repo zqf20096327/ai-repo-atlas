@@ -44,13 +44,13 @@ LOFO Importance 通过逐个移除特征、重训模型并在验证集上评估�
 
 ```mermaid
 xychart-beta
-    title "aerdem4/lofo-importance 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-31"]
+    title "aerdem4/lofo-importance 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 871 --> 874
-    line [872, 873]
+    line [872, 873, 873]
 ```
 
-2026-12-03 872 → 2026-12-31 873（+1）
+2026-12-03 872 → 2027-01-01 873（+1）
 
 
 ---

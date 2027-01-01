@@ -1,6 +1,6 @@
 # DevnorsAI/devnors-data-python
 
-⭐ 1,094 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-python) · [官网](https://data.devnors.com) · 组织维护 · 中文 README
+⭐ 1,097 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-python) · [官网](https://data.devnors.com) · 组织维护 · 中文 README
 
 **给 AI Agent 一个 API Key 调用中国法律/企业/海关等 8 类数据**
 
@@ -45,13 +45,13 @@ Devnors Data 的官方 Python SDK：统一 query() 方法通过单一 HTTPS 网�
 
 ```mermaid
 xychart-beta
-    title "DevnorsAI/devnors-data-python 星数(近 8 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1048 --> 1098
-    line [1052, 1061, 1066, 1070, 1071, 1074, 1088, 1094]
+    title "DevnorsAI/devnors-data-python 星数(近 9 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1048 --> 1101
+    line [1052, 1061, 1066, 1070, 1071, 1074, 1088, 1094, 1097]
 ```
 
-2026-12-23 1,052 → 2026-12-31 1,094（+42）
+2026-12-23 1,052 → 2027-01-01 1,097（+45）
 
 
 ---

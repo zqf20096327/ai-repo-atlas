@@ -1,6 +1,6 @@
 # Youka18/video-tab-to-guitar-pro
 
-⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Youka18/video-tab-to-guitar-pro) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Youka18/video-tab-to-guitar-pro) · 个人维护 · 中文 README
 
 **面向吉他手的 AI Agent 技能：视频 TAB 谱转 Guitar Pro 8 文件**
 
@@ -40,6 +40,18 @@
 > L3: > **一句话介绍**：给 AI Agent 发一条带画面 TAB 谱的 YouTube / B站 / 本地视频链接，自动把视频里的 TAB 谱做成原生 **Guitar Pro 8（`.gp`）** 文件，并且把**原曲音频内嵌进
 > L21: 3. **逐小节核对五线谱与 TAB 指法**，生成原生 `.gp5` 谱（保留推弦幅值、揉弦、三连音、滑音、击勾弦、倚音、鬼音与和弦标记，自动校验每小节时值满拍）。
 > L38: 本 Skill 采用开放的 `SKILL.md` 标准，**一次下载，各大支持本地工具调用的 AI Agent 全部通用**：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Youka18/video-tab-to-guitar-pro 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-31 4 → 2027-01-01 6（+2）
 
 
 ---

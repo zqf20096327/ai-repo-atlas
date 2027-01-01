@@ -1,6 +1,6 @@
 # Accenture/ContextEcho
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Accenture/ContextEcho) · [官网](https://accenture.github.io/ContextEcho/donate/) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/Accenture/ContextEcho) · [官网](https://accenture.github.io/ContextEcho/donate/) · 组织维护
 
 **评测长会话中 LLM 人格漂移的基准与测试框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Accenture/ContextEcho 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-12-02 20 → 2026-12-31 20（+0）
+2026-12-03 20 → 2027-01-01 19（-1）
 
 
 ---

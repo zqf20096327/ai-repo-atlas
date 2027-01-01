@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HyunjunJeon/Deepagent-research-context-engineering 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 52 --> 55
-    line [53, 54, 54]
+    title "HyunjunJeon/Deepagent-research-context-engineering 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
 ```
 
-2026-12-02 53 → 2026-12-31 54（+1）
+2026-12-03 54 → 2027-01-01 54（+0）
 
 
 ---

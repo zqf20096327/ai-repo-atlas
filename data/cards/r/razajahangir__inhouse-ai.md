@@ -1,6 +1,6 @@
 # razajahangir/inhouse-ai
 
-⭐ 51 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/razajahangir/inhouse-ai) · [官网](https://inhouse-ai.razajahangir.dev) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/razajahangir/inhouse-ai) · [官网](https://inhouse-ai.razajahangir.dev) · 个人维护
 
 **自托管私有 ChatGPT 式文档问答助手，一键 Docker 部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "razajahangir/inhouse-ai 星数(近 8 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 0 --> 55
-    line [3, 12, 44, 47, 49, 50, 51, 51]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-27", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 0 --> 56
+    line [3, 12, 44, 47, 49, 50, 51, 52]
 ```
 
-2026-12-13 3 → 2026-12-31 51（+48）
+2026-12-13 3 → 2027-01-01 52（+49）
 
 
 ---

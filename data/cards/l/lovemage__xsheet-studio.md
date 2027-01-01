@@ -1,6 +1,6 @@
 # lovemage/xsheet-studio
 
-⭐ 42 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lovemage/xsheet-studio) · 个人维护 · 中文 README
+⭐ 42 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lovemage/xsheet-studio) · 个人维护 · 中文 README
 
 **网页标注驱动的 AI Agent 人机协作审阅工具，附赛璐珞动画编辑器**
 
@@ -40,6 +40,18 @@ NoteBridge 提供一个本地网页看板：AI Agent 将图片、提示词、影
 > L3: **在一個網頁上看圖、寫註記，AI Agent 自己醒來修改。**
 > L48: 兩個 NoteBridge 只需要 Python 3.9 以上，不用安裝其他套件。影片版和遊戲版的網頁相同，差別在步驟和教 Agent 的說明。
 > L65: - Claude Code：放在 `.claude/skills/`（上面的指令已經放好），它會自動讀到。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lovemage/xsheet-studio 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-31 42 → 2027-01-01 42（+0）
 
 
 ---

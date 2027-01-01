@@ -1,6 +1,6 @@
 # DocRoms/Kronn
 
-⭐ 23 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/DocRoms/Kronn) · 个人维护 · 中文 README
+⭐ 23 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/DocRoms/Kronn) · 个人维护 · 中文 README
 
 **自托管控制平面：统一编排 AI 编码代理与确定性工作流**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DocRoms/Kronn 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    title "DocRoms/Kronn 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23, 23]
 ```
 
-2026-12-01 20 → 2026-12-31 23（+3）
+2026-12-02 21 → 2027-01-01 23（+2）
 
 
 ---

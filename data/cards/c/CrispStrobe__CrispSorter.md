@@ -46,13 +46,13 @@ Rust 桌面应用与 CLI：将 PDF、DOCX、EPUB、PPTX、邮件等文件批量�
 
 ```mermaid
 xychart-beta
-    title "CrispStrobe/CrispSorter 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    title "CrispStrobe/CrispSorter 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16, 16]
 ```
 
-2026-12-02 13 → 2026-12-31 16（+3）
+2026-12-03 14 → 2027-01-01 16（+2）
 
 
 ---

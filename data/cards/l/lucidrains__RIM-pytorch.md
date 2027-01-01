@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucidrains/RIM-pytorch 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 25 --> 28
-    line [27, 26, 26]
+    title "lucidrains/RIM-pytorch 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
 ```
 
-2026-12-02 27 → 2026-12-31 26（-1）
+2026-12-03 26 → 2027-01-01 26（+0）
 
 
 ---

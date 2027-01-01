@@ -1,6 +1,6 @@
 # teimakes/free-ai-campus
 
-⭐ 13 · Unlicense · 推送 2026-11-23 · [GitHub](https://github.com/teimakes/free-ai-campus) · 个人维护
+⭐ 13 · Unlicense · 推送 2026-12-31 · [GitHub](https://github.com/teimakes/free-ai-campus) · 个人维护
 
 **面向学习者的 ML/DL·LLM·Agent 免费公开课与资料韩英策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "teimakes/free-ai-campus 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-22", "2027-01-01"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-12-02 11 → 2026-12-31 13（+2）
+2026-12-03 11 → 2027-01-01 13（+2）
 
 
 ---

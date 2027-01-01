@@ -1,6 +1,6 @@
 # HeshamFS/materials-simulation-skills
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/HeshamFS/materials-simulation-skills) · [官网](https://heshamfs.github.io/materials-simulation-skills/) · 个人维护
+⭐ 100 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/HeshamFS/materials-simulation-skills) · [官网](https://heshamfs.github.io/materials-simulation-skills/) · 个人维护
 
 **为 AI 编码 agent 提供计算材料学数值仿真技能包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "HeshamFS/materials-simulation-skills 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 94 --> 101
-    line [95, 96, 97, 98, 99, 100, 100]
+    title "HeshamFS/materials-simulation-skills 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 95 --> 101
+    line [96, 97, 98, 99, 100, 100]
 ```
 
-2026-12-02 95 → 2026-12-31 100（+5）
+2026-12-03 96 → 2027-01-01 100（+4）
 
 
 ---

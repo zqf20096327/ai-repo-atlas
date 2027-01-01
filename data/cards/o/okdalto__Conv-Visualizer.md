@@ -1,6 +1,6 @@
 # okdalto/Conv-Visualizer
 
-⭐ 494 · Processing · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/Conv-Visualizer) · [官网](https://okdalto.github.io/en/neural-network-visualization/) · 个人维护
+⭐ 495 · Processing · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/Conv-Visualizer) · [官网](https://okdalto.github.io/en/neural-network-visualization/) · 个人维护
 
 **逐层 3D 动画演示 CNN 识别手写数字的教育可视化工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "okdalto/Conv-Visualizer 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
-    y-axis "stars" 492 --> 495
-    line [493, 494]
+    title "okdalto/Conv-Visualizer 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 492 --> 496
+    line [493, 494, 495]
 ```
 
-2026-12-25 493 → 2026-12-31 494（+1）
+2026-12-25 493 → 2027-01-01 495（+2）
 
 
 ---

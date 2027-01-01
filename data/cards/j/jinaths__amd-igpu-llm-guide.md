@@ -41,6 +41,18 @@
 > L15: that took it from a first 24 tok/s to that, with every number measured, the scripts used
 > L123: Assumes Ubuntu 24.04 (or Debian-based) on an AMD iGPU box with 32 GB RAM. Adjust sizes for
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jinaths/amd-igpu-llm-guide 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b6df09950553` · [字段定义](../../DATASET.md)*

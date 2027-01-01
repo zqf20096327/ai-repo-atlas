@@ -1,6 +1,6 @@
 # calchiwo/ExplainThisRepo
 
-⭐ 91 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/calchiwo/ExplainThisRepo) · [官网](https://explainthisrepo.com) · 个人维护
+⭐ 92 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/calchiwo/ExplainThisRepo) · [官网](https://explainthisrepo.com) · 个人维护
 
 **面向开发者的代码库解读 CLI：信号提取优先，LLM 生成 EXPLAIN.md**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "calchiwo/ExplainThisRepo 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 87 --> 92
-    line [88, 89, 90, 91]
+    title "calchiwo/ExplainThisRepo 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-16", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 87 --> 93
+    line [88, 89, 90, 91, 92]
 ```
 
-2026-12-04 88 → 2026-12-31 91（+3）
+2026-12-04 88 → 2027-01-01 92（+4）
 
 
 ---

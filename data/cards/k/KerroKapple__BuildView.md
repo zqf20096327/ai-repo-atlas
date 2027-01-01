@@ -1,6 +1,6 @@
 # KerroKapple/BuildView
 
-⭐ 26 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/KerroKapple/BuildView) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/KerroKapple/BuildView) · 个人维护 · 中文 README
 
 **建筑工程领域的私有化 RAG 问答与项目智能分析平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KerroKapple/BuildView 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-12-02 25 → 2026-12-31 26（+1）
+2026-12-03 25 → 2027-01-01 27（+2）
 
 
 ---

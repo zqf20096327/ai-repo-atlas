@@ -1,6 +1,6 @@
 # rcarmo/go-ai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rcarmo/go-ai) · 个人维护
 
 **Go 语言的统一推理 API 库：多模型提供商接入与流式调用**
 
@@ -11,7 +11,7 @@ earendil-works/pi-ai TypeScript 库的 Go 移植，对齐其 v1.4.0 基线并推
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ earendil-works/pi-ai TypeScript 库的 Go 移植，对齐其 v1.4.0 基线并推
 ```mermaid
 xychart-beta
     title "rcarmo/go-ai 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-07", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-07", "2027-01-01"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-23 11 → 2026-12-22 12（+1）
+2026-11-24 11 → 2027-01-01 12（+1）
 
 
 ---

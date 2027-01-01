@@ -45,13 +45,13 @@ UE5 纯插件，不改引擎源码：把引擎反射系统的原子能力（调�
 
 ```mermaid
 xychart-beta
-    title "Italink/UnrealClientProtocol 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "Italink/UnrealClientProtocol 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 130 --> 133
-    line [131, 132]
+    line [131, 132, 132]
 ```
 
-2026-12-01 131 → 2026-12-31 132（+1）
+2026-12-02 131 → 2027-01-01 132（+1）
 
 
 ---

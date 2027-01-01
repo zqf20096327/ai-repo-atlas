@@ -1,6 +1,6 @@
 # antonaios/anton
 
-⭐ 10 · Python · MIT · 推送 2026-07-05 · [GitHub](https://github.com/antonaios/anton) · [官网](https://antonaios.github.io/anton) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-07-05 · [GitHub](https://github.com/antonaios/anton) · [官网](https://antonaios.github.io/anton) · 个人维护
 
 **面向 M&A 与投资专业人士的本地优先 LLM 操作系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "antonaios/anton 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-12-02 10 → 2026-12-31 10（+0）
+2026-12-03 10 → 2027-01-01 12（+2）
 
 
 ---

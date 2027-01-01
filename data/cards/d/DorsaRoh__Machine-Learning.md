@@ -1,6 +1,6 @@
 # DorsaRoh/Machine-Learning
 
-⭐ 2,444 · Jupyter Notebook · MIT · 推送 2026-11-10 · [GitHub](https://github.com/DorsaRoh/Machine-Learning) · 个人维护
+⭐ 2,445 · Jupyter Notebook · MIT · 推送 2026-11-10 · [GitHub](https://github.com/DorsaRoh/Machine-Learning) · 个人维护
 
 **仅用 numpy 从零实现神经网络与 Transformer 的教学仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DorsaRoh/Machine-Learning 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-24", "2026-12-27", "2026-12-31"]
+    title "DorsaRoh/Machine-Learning 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-24", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2443 --> 2449
-    line [2446, 2447, 2446, 2447, 2448, 2447, 2445, 2444]
+    line [2446, 2447, 2446, 2447, 2448, 2447, 2445, 2444, 2445]
 ```
 
-2026-12-01 2,446 → 2026-12-31 2,444（-2）
+2026-12-02 2,446 → 2027-01-01 2,445（-1）
 
 
 ---

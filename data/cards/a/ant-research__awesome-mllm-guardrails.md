@@ -1,6 +1,6 @@
 # ant-research/awesome-mllm-guardrails
 
-⭐ 54 · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ant-research/awesome-mllm-guardrails) · 组织维护
+⭐ 56 · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ant-research/awesome-mllm-guardrails) · 组织维护
 
 **LLM/MLLM 安全护栏资源清单：基准、模型、攻击与评估工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ant-research/awesome-mllm-guardrails 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-24", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 42 --> 55
-    line [43, 44, 45, 47, 48, 51, 52, 54, 54]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-24", "2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 42 --> 57
+    line [43, 44, 45, 47, 48, 51, 52, 54, 56]
 ```
 
-2026-12-02 43 → 2026-12-31 54（+11）
+2026-12-03 43 → 2027-01-01 56（+13）
 
 
 ---

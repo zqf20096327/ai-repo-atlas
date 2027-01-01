@@ -1,6 +1,6 @@
 # trayders/trayd-mcp
 
-⭐ 44 · 推送 2026-06-26 · [GitHub](https://github.com/trayders/trayd-mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **通过 Claude 交易 Robinhood 的远程 MCP 服务器**
 

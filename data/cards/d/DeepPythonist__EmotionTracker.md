@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DeepPythonist/EmotionTracker 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-01 37 → 2026-12-31 37（+0）
+2026-12-02 37 → 2027-01-01 37（+0）
 
 
 ---

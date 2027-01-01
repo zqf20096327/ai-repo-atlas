@@ -1,6 +1,6 @@
 # MrBaoboer/FenCun
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/MrBaoboer/FenCun) · [官网](https://fencun.vercel.app) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/MrBaoboer/FenCun) · [官网](https://fencun.vercel.app) · 个人维护 · 中文 README
 
 **基于实时天气与场合的个人用香决策 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MrBaoboer/FenCun 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 13（+0）
 
 
 ---

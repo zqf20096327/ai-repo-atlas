@@ -1,6 +1,6 @@
 # affromero/flight-finder
 
-⭐ 202 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/affromero/flight-finder) · [官网](https://flight-finder.org) · 个人维护
+⭐ 203 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/affromero/flight-finder) · [官网](https://flight-finder.org) · 个人维护
 
 **自托管的机票酒店租车价格追踪应用，带提醒与历史**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "affromero/flight-finder 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 193 --> 203
-    line [194, 195, 196, 197, 198, 199, 200, 201, 202, 202]
+    title "affromero/flight-finder 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 194 --> 204
+    line [195, 196, 197, 198, 199, 200, 201, 202, 203]
 ```
 
-2026-12-02 194 → 2026-12-31 202（+8）
+2026-12-03 195 → 2027-01-01 203（+8）
 
 
 ---

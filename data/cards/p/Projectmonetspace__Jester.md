@@ -1,6 +1,6 @@
 # Projectmonetspace/Jester
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Projectmonetspace/Jester) · [官网](https://projectmonet.org/jester/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Projectmonetspace/Jester) · [官网](https://projectmonet.org/jester/) · 个人维护
 
 **看屏幕替你操作电脑与 Android 手机的开源 AI 助手**
 
@@ -41,6 +41,18 @@ Jester 是一个跨 Windows、macOS、Linux(X11) 与 Android 的桌面/手机自
 > L3: Jester is a free, open-source AI assistant that sees your screen and operates your computer or Android phone for you
 > L26: Jester is an app that does tasks on your screen the way you would: it looks, clicks, types and scrolls, in the apps
 > L132: Any model that you can reach through OpenRouter, OpenAI, Anthropic, Gemini, Groq, Mistral, xAI, DeepSeek, Ollama, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Projectmonetspace/Jester 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

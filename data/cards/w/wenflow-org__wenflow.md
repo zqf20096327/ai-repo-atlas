@@ -1,6 +1,6 @@
 # wenflow-org/wenflow
 
-⭐ 86 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wenflow-org/wenflow) · [官网](https://wenflow.org/) · 个人维护 · 中文 README
+⭐ 86 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wenflow-org/wenflow) · [官网](https://wenflow.org/) · 个人维护 · 中文 README
 
 **可自托管的 AI 原生个性化学习平台**
 
@@ -45,12 +45,12 @@ WenFlow（问流）是一款开源可自托管的学习平台，不设预置课�
 ```mermaid
 xychart-beta
     title "wenflow-org/wenflow 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2027-01-01"]
     y-axis "stars" 73 --> 87
     line [74, 75, 83, 85, 86, 86]
 ```
 
-2026-12-02 74 → 2026-12-31 86（+12）
+2026-12-03 74 → 2027-01-01 86（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # nguyenhoanrv/twinlex-pdf
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/nguyenhoanrv/twinlex-pdf) · 个人维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/nguyenhoanrv/twinlex-pdf) · 个人维护
 
 **供越南语读者将英日 PDF 排版保留式翻译阅读的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nguyenhoanrv/twinlex-pdf 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-26 5 → 2026-12-31 5（+0）
+2026-12-26 5 → 2027-01-01 5（+0）
 
 
 ---

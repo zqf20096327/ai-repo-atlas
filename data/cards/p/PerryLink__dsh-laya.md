@@ -1,6 +1,6 @@
 # PerryLink/dsh-laya
 
-⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/PerryLink/dsh-laya) · [官网](https://perrylink.github.io/plugins/dsh-laya/) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-laya) · [官网](https://perrylink.github.io/plugins/dsh-laya/) · 个人维护 · 中文 README
 
 **将 Laya 决策模型接入 DeepSeek Harness 的插件，state 不出本机**
 
@@ -46,12 +46,12 @@ DeepSeek Harness 的社区插件（0.1.9），把 Laya 有类型决策模型（n
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-laya 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-28", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-01 10 → 2026-12-31 11（+1）
+2026-12-02 10 → 2027-01-01 11（+1）
 
 
 ---

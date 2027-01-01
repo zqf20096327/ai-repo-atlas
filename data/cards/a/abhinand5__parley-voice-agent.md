@@ -1,6 +1,6 @@
 # abhinand5/parley-voice-agent
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/abhinand5/parley-voice-agent) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/abhinand5/parley-voice-agent) · 个人维护
 
 **单卡 32GB GPU 本地全双工语音代理与聊天应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abhinand5/parley-voice-agent 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-24", "2027-01-01"]
     y-axis "stars" 2 --> 11
     line [3, 7, 8, 10, 10]
 ```
 
-2026-12-18 3 → 2026-12-31 10（+7）
+2026-12-18 3 → 2027-01-01 10（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # jrush-vj/ada-rust-8g
 
-⭐ 6 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jrush-vj/ada-rust-8g) · 个人维护
+⭐ 7 · Rust · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/jrush-vj/ada-rust-8g) · 个人维护
 
 **面向 8GB 显存笔记本 GPU 的 Rust+CUDA Qwen4 本地推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jrush-vj/ada-rust-8g 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    title "jrush-vj/ada-rust-8g 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-12-25 4 → 2026-12-31 6（+2）
+2026-12-25 4 → 2027-01-01 7（+3）
 
 
 ---

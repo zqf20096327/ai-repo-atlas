@@ -1,6 +1,6 @@
 # iduyuhe/zhiyan-evolviq
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/iduyuhe/zhiyan-evolviq) · [官网](https://github.com/iduyuhe/zhiyan-evolviq) · 组织维护 · 中文 README
+⭐ 20 · Python · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/iduyuhe/zhiyan-evolviq) · [官网](https://github.com/iduyuhe/zhiyan-evolviq) · 组织维护 · 中文 README
 
 **面向电子制造与半导体的开源工业 Agent 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iduyuhe/zhiyan-evolviq 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19, 19]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-19", "2026-12-24", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 14 --> 21
+    line [15, 16, 17, 18, 19, 20]
 ```
 
-2026-12-02 15 → 2026-12-31 19（+4）
+2026-12-03 15 → 2027-01-01 20（+5）
 
 
 ---

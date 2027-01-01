@@ -1,6 +1,6 @@
 # qdrant/qdrant-js
 
-⭐ 475 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/qdrant/qdrant-js) · [官网](https://qdrant.tech) · 组织维护
+⭐ 475 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/qdrant/qdrant-js) · [官网](https://qdrant.tech) · 组织维护
 
 **Qdrant 向量数据库的 JavaScript/TypeScript 客户端 SDK**
 
@@ -44,13 +44,13 @@ Qdrant 向量搜索引擎的官方 JS SDK 仓库，发布三个 npm 包：主 SD
 
 ```mermaid
 xychart-beta
-    title "qdrant/qdrant-js 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-26", "2026-12-27", "2026-12-31"]
+    title "qdrant/qdrant-js 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-26", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 473 --> 476
-    line [474, 475, 474, 475]
+    line [474, 475, 474, 475, 475]
 ```
 
-2026-12-01 474 → 2026-12-31 475（+1）
+2026-12-02 474 → 2027-01-01 475（+1）
 
 
 ---

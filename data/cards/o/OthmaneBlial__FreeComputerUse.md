@@ -1,6 +1,6 @@
 # OthmaneBlial/FreeComputerUse
 
-⭐ 82 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OthmaneBlial/FreeComputerUse) · [官网](https://othmaneblial.github.io/FreeComputerUse/) · 个人维护
+⭐ 85 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OthmaneBlial/FreeComputerUse) · [官网](https://othmaneblial.github.io/FreeComputerUse/) · 个人维护
 
 **本地浏览器任务录制回放 agent：重复任务零模型调用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "OthmaneBlial/FreeComputerUse 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 4 --> 89
-    line [11, 43, 69, 70, 72, 73, 72, 74, 77, 78, 82]
+    title "OthmaneBlial/FreeComputerUse 星数(近 12 点)"
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 92
+    line [11, 43, 69, 70, 72, 73, 72, 74, 77, 78, 82, 85]
 ```
 
-2026-12-01 11 → 2026-12-31 82（+71）
+2026-12-02 11 → 2027-01-01 85（+74）
 
 
 ---

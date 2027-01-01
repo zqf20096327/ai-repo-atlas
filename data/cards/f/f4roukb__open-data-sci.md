@@ -1,6 +1,6 @@
 # f4roukb/open-data-sci
 
-⭐ 38 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/f4roukb/open-data-sci) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/f4roukb/open-data-sci) · 个人维护
 
 **自托管的数据科学 AI agent：输入数据与目标，产出可检查的 notebook**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "f4roukb/open-data-sci 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-28", "2027-01-01"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-12-01 37 → 2026-12-31 38（+1）
+2026-12-02 37 → 2027-01-01 38（+1）
 
 
 ---

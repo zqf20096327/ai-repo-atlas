@@ -1,10 +1,10 @@
 # thinkwee/AgentsMeetRL
 
-⭐ 1,925 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/thinkwee/AgentsMeetRL) · [官网](https://thinkwee.top/amr/) · 个人维护
+⭐ 1,927 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/thinkwee/AgentsMeetRL) · [官网](https://thinkwee.top/amr/) · 个人维护
 
-**训练 LLM Agent 的强化学习开源仓库清单（467 个项目）**
+**LLM 智能体强化学习开源项目策展清单（400+条）**
 
-以 awesome list 形式汇总用于强化学习训练 LLM Agent 的开源仓库，按 16 个类别组织（基础框架、工具调用、代码/SWE、多智能体、安全、环境等），收录标准为项目须具备多轮交互或工具使用。条目附带各项目依赖的 RL 框架、算法、奖励与环境的技术细节；另打包为 Claude Code Skill，基于 467 个项目的机器可读语料提供训练/评测问题解答与工程手册。收录项目需人工核验含真实训练代码，未开源代码的论文被排除。
+面向 LLM agents 的强化学习项目聚合清单：收录与多轮交互、工具调用、检索增强推理相关的开源 RL 仓库，按 Base Framework、Search & RAG、Web & GUI、Code & SWE、Memory 等 16 个类别组织成表格，标注算法、奖励类型、单/多轮、工具使用等字段。另打包为 Claude Code Skill，基于 467 个项目的机器可读语料，按症状路由到训练调参与框架选型建议，并附工程手册与实现卡。通过 plugin 市场或 git clone 手动安装。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 16 个类别的分类法，覆盖从框架、奖励到环境的 agentic RL 全流程
-- 打包为 Claude Code Skill（agents-meet-rl），基于 467 个项目的机器可读语料
-- 条目标注各项目依赖的 RL 框架、算法、奖励与环境的技术细节
-- 每月更新日志记录收录/排除原因，要求项目含真实 RL 训练代码
+- 按 16 类组织 400+ 条 agentic RL 仓库条目
+- 表格标注 RL 算法、奖励类型、单/多轮与工具使用
+- 打包为 Claude Code Skill，支持插件市场安装
+- 附工程手册与基于源码快照的实现卡
 
 ## 适用场景
 
-- 调研用于训练 LLM Agent 的强化学习开源项目与技术选型
-- 为多轮/工具使用 Agent 选择 RL 框架、环境与奖励方案
-- 在 Claude Code 中按需查询 agentic RL 训练问题（奖励、KL、长程信用分配等）
+- 为多轮工具调用智能体挑选 RL 训练框架
+- 排查 GRPO/PPO 训练中奖励不动、KL 爆炸等问题
+- 查找智能体训练与评测用的基准与沙盒环境
+- 调研智能体强化学习领域的最新进展
 
 ## 场景标签
 
-`精选清单` `强化学习` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L27: **AgentsMeetRL** is an awesome list that summarizes **open-source repositories** for training LLM Agents using rein
-> L35: Taxonomy:
-> L74: This list is also packaged as a **Claude Code Skill** — `agents-meet-rl` — that turns the corpus into an on-demand 
+> L27: **AgentsMeetRL** curates open-source RL projects for LLM agents that interact over multiple turns or use tools, inc
+> L33:  - **Base Framework**: General-purpose RL training frameworks for LLM agents (e.g., veRL, OpenRLHF, trl)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "thinkwee/AgentsMeetRL 星数(近 15 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 1906 --> 1926
-    line [1907, 1909, 1910, 1912, 1913, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1924, 1925, 1925]
+    title "thinkwee/AgentsMeetRL 星数(近 14 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 1908 --> 1928
+    line [1909, 1910, 1912, 1913, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1924, 1925, 1927]
 ```
 
-2026-12-02 1,907 → 2026-12-31 1,925（+18）
+2026-12-03 1,909 → 2027-01-01 1,927（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `99ca4b85a6ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `cdc5057b5390` · [字段定义](../../DATASET.md)*

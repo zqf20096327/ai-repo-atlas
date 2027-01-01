@@ -1,6 +1,6 @@
 # open-mmlab/mmpose
 
-⭐ 8,166 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-mmlab/mmpose) · [官网](https://mmpose.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ 8,167 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-mmlab/mmpose) · [官网](https://mmpose.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
 **基于 PyTorch 的开源姿态估计工具箱与基准**
 
@@ -45,13 +45,13 @@ MMPose 是 OpenMMLab 项目下的姿态估计开源工具箱，基于 PyTorch（
 
 ```mermaid
 xychart-beta
-    title "open-mmlab/mmpose 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 8135 --> 8168
-    line [8137, 8139, 8140, 8144, 8158, 8166]
+    title "open-mmlab/mmpose 星数(近 7 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 8134 --> 8170
+    line [8137, 8139, 8140, 8144, 8158, 8166, 8167]
 ```
 
-2026-12-23 8,137 → 2026-12-31 8,166（+29）
+2026-12-23 8,137 → 2027-01-01 8,167（+30）
 
 
 ---

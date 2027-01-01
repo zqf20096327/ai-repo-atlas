@@ -1,6 +1,6 @@
 # ekhodzitsky/polyvoice
 
-⭐ 24 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ekhodzitsky/polyvoice) · [官网](https://docs.rs/polyvoice) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ekhodzitsky/polyvoice) · [官网](https://docs.rs/polyvoice) · 个人维护
 
 **Rust 说话人分离库/CLI：CPU 上原生 INT8 内核输出说话人时间戳**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ekhodzitsky/polyvoice 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    title "ekhodzitsky/polyvoice 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-12-01 23 → 2026-12-31 24（+1）
+2026-12-02 24 → 2027-01-01 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # earthai-tech/watex
 
-⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/earthai-tech/watex) · [官网](https://watex.readthedocs.io) · 组织维护
+⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/earthai-tech/watex) · [官网](https://watex.readthedocs.io) · 组织维护
 
 **面向地下水勘探的 Python 机器学习工具包**
 
@@ -46,12 +46,12 @@ WATex 是用于地下水勘探的 Python 工具包：从电阻率测量数据成
 ```mermaid
 xychart-beta
     title "earthai-tech/watex 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-24", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-24 17 → 2026-12-31 17（+0）
+2026-12-24 17 → 2027-01-01 17（+0）
 
 
 ---

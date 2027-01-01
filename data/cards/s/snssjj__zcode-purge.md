@@ -1,6 +1,6 @@
 # snssjj/zcode-purge
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/snssjj/zcode-purge) · [官网](https://github.com/snssjj/zcode-purge#readme) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/snssjj/zcode-purge) · [官网](https://github.com/snssjj/zcode-purge#readme) · 个人维护 · 中文 README
 
 **给 ZCode/Claude Code 类 agent 加四层改写与拒绝修复的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "snssjj/zcode-purge 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-31 3（+0）
+2026-12-21 3 → 2027-01-01 4（+1）
 
 
 ---

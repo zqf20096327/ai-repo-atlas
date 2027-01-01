@@ -1,6 +1,6 @@
 # IHaBiS02/ComfyUI-FITQ
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/IHaBiS02/ComfyUI-FITQ) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/IHaBiS02/ComfyUI-FITQ) · 个人维护 · 中文 README
 
 **ComfyUI 自定义节点：为 DiT/文本编码器提供 FITQ 低比特量化**
 
@@ -40,6 +40,18 @@
 > L1: # ComfyUI-FITQ
 > L5: Standalone ComfyUI custom node, SM80/SM86+ CUDA inference kernels, GPU tail-biting trellis encoders, and Block LDLQ 
 > L12: - **Zero-`nvcc` Cross-Platform SM80/SM86+ CUDA Runtime (Linux & Windows)**: Compiles `.cu` kernels via PyTorch's bu
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IHaBiS02/ComfyUI-FITQ 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
+```
+
+2026-12-31 15 → 2027-01-01 16（+1）
 
 
 ---

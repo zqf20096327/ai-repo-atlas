@@ -1,6 +1,6 @@
 # Snazzie/omp-local-spotlight-ranking
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Snazzie/omp-local-spotlight-ranking) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Snazzie/omp-local-spotlight-ranking) · 个人维护
 
 **在本地 GPU 上为 omp 排序工具输出的隐私插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Snazzie/omp-local-spotlight-ranking 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

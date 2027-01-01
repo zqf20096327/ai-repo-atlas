@@ -1,6 +1,6 @@
 # JavierBaal/KairosFlow
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/JavierBaal/KairosFlow) · [官网](https://www.vanguardhive.com) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/JavierBaal/KairosFlow) · [官网](https://www.vanguardhive.com) · 个人维护
 
 **构建多智能体 LLM 流水线的 CLI 框架，步骤间校验 JSON**
 
@@ -45,12 +45,12 @@ TypeScript 命令行框架，用于编排多智能体 LLM 流水线：每个 age
 ```mermaid
 xychart-beta
     title "JavierBaal/KairosFlow 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-12-02 24 → 2026-12-31 24（+0）
+2026-12-03 24 → 2027-01-01 23（-1）
 
 
 ---

@@ -44,13 +44,13 @@ ADEPT 是用 JAX 编写、通过 diffrax 做时间积分的等离子体输运求
 
 ```mermaid
 xychart-beta
-    title "ergodicio/adept 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "ergodicio/adept 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 37 --> 41
-    line [38, 40]
+    line [38, 40, 40]
 ```
 
-2026-12-01 38 → 2026-12-31 40（+2）
+2026-12-02 38 → 2027-01-01 40（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sherawatkamal/Newcomer
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/sherawatkamal/Newcomer) · [官网](https://sherawatkamal.github.io/Newcomer/) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sherawatkamal/Newcomer) · [官网](https://sherawatkamal.github.io/Newcomer/) · 个人维护
 
 **面向开发者的本地 AI 调试 CLI：定位命令失败原因并验证修复**
 
@@ -46,12 +46,12 @@ Newcomer 是一个 Python CLI 与本地仪表盘，用于查明命令失败的�
 ```mermaid
 xychart-beta
     title "sherawatkamal/Newcomer 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-27", "2026-12-28", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-27 12 → 2026-12-31 13（+1）
+2026-12-27 12 → 2027-01-01 13（+1）
 
 
 ---

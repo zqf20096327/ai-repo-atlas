@@ -1,6 +1,6 @@
 # neomjs/neo-agent-brain
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/neomjs/neo-agent-brain) · [官网](https://neomjs.com/) · 组织维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/neomjs/neo-agent-brain) · [官网](https://neomjs.com/) · 组织维护
 
 **为多模型 AI 维护者团队提供持久身份与记忆的 Agent OS**
 
@@ -46,12 +46,12 @@ Neo.mjs 组织的 Brain 仓库，定位为 Agent OS：为来自 Claude、Gemini�
 ```mermaid
 xychart-beta
     title "neomjs/neo-agent-brain 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-12-02 15 → 2026-12-31 18（+3）
+2026-12-03 15 → 2027-01-01 18（+3）
 
 
 ---

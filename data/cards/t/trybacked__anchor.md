@@ -1,6 +1,6 @@
 # trybacked/anchor
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/trybacked/anchor) · [官网](https://backed.app/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/trybacked/anchor) · [官网](https://backed.app/) · 组织维护
 
 **组织数据的治理本体层：对象/关系/逻辑/动作的版本化与审计**
 
@@ -11,7 +11,7 @@ Anchor 是位于既有数据系统之上的治理本体层，不替代原始系�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Anchor 是位于既有数据系统之上的治理本体层，不替代原始系�
 ```mermaid
 xychart-beta
     title "trybacked/anchor 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-02 11 → 2026-12-31 11（+0）
+2026-12-03 11 → 2027-01-01 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # chiphoton/MiniMax-H3-Codex-Drama
 
-⭐ 66 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/chiphoton/MiniMax-H3-Codex-Drama) · 个人维护
+⭐ 67 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/chiphoton/MiniMax-H3-Codex-Drama) · 个人维护
 
 **Codex 插件：从故事到短剧成片的视频制作流程**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chiphoton/MiniMax-H3-Codex-Drama 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 64 --> 67
-    line [65, 66]
+    title "chiphoton/MiniMax-H3-Codex-Drama 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 64 --> 68
+    line [65, 66, 67]
 ```
 
-2026-12-01 65 → 2026-12-31 66（+1）
+2026-12-02 65 → 2027-01-01 67（+2）
 
 
 ---

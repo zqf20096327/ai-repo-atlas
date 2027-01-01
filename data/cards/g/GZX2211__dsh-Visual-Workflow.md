@@ -1,6 +1,6 @@
 # GZX2211/dsh-Visual-Workflow
 
-⭐ 86 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GZX2211/dsh-Visual-Workflow) · 个人维护 · 中文 README
+⭐ 87 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/GZX2211/dsh-Visual-Workflow) · 个人维护 · 中文 README
 
 **基于 DeepSeek Harness 的可视化 Agent 编排平台插件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "GZX2211/dsh-Visual-Workflow 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 81 --> 88
-    line [82, 83, 84, 86, 87, 86, 87, 86, 86]
+    title "GZX2211/dsh-Visual-Workflow 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 82 --> 88
+    line [83, 84, 86, 87, 86, 87, 86, 87]
 ```
 
-2026-12-02 82 → 2026-12-31 86（+4）
+2026-12-03 83 → 2027-01-01 87（+4）
 
 
 ---

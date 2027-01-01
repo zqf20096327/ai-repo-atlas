@@ -1,6 +1,6 @@
 # youngbryan97/aura
 
-⭐ 157 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/youngbryan97/aura) · 个人维护
+⭐ 157 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/youngbryan97/aura) · 个人维护
 
 **在一台 Mac 上运行的自主 AI 系统：自带记忆、目标与推理程序**
 
@@ -40,6 +40,18 @@ Aura 是运行在单台 Apple Silicon Mac 上的 AI 系统研究项目，采用�
 > L3: Aura is an AI system that runs on one Mac laptop. It has its own memory, its
 > L4: own goals, and its own programs for working things out. It uses a language
 > L8: it can pick up. In Aura, the system is in charge. When you ask a question,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youngbryan97/aura 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 156 --> 158
+    line [157, 157]
+```
+
+2026-12-31 157 → 2027-01-01 157（+0）
 
 
 ---

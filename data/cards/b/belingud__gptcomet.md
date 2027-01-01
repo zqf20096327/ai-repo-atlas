@@ -46,13 +46,13 @@ GPTComet 是面向开发者的命令行工具，读取代码变更/diff 后调�
 
 ```mermaid
 xychart-beta
-    title "belingud/gptcomet 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 28 --> 31
-    line [30, 29, 29]
+    title "belingud/gptcomet 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
 ```
 
-2026-12-02 30 → 2026-12-31 29（-1）
+2026-12-03 29 → 2027-01-01 29（+0）
 
 
 ---

@@ -46,12 +46,12 @@ GMEOW 是一个以 RDF 1.2 为原生逻辑的本体引擎，将每条事实建�
 ```mermaid
 xychart-beta
     title "Blackcat-Informatics/gmeow-ontology 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-02 18 → 2026-12-31 18（+0）
+2026-12-03 18 → 2027-01-01 18（+0）
 
 
 ---

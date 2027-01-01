@@ -1,6 +1,6 @@
 # Perry2004/project-alice
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Perry2004/project-alice) · [官网](https://alice.perryz.net) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Perry2004/project-alice) · [官网](https://alice.perryz.net) · 个人维护 · 中文 README
 
 **把 AI agent 放入可编排仿真世界进行评测的沙箱平台**
 
@@ -45,13 +45,13 @@ Project ALICE 提供基于 microVM 的隔离 Linux 客户机环境，其中所�
 
 ```mermaid
 xychart-beta
-    title "Perry2004/project-alice 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "Perry2004/project-alice 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 21
+    line [4, 6, 20]
 ```
 
-2026-12-30 4 → 2026-12-31 6（+2）
+2026-12-30 4 → 2027-01-01 20（+16）
 
 
 ---

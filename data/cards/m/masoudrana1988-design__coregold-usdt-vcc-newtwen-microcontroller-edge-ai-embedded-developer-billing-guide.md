@@ -1,6 +1,6 @@
 # masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide
 
-⭐ 96 · 推送 2026-12-11 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 97 · 推送 2026-12-11 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **嵌入式开发者用 CoreGold 虚拟卡管理海外 SaaS 与元件采购的指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide 星数(近 11 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 104
-    line [7, 16, 41, 43, 66, 71, 80, 85, 87, 92, 96]
+    title "masoudrana1988-design/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-embedded-developer-billing-guide 星数(近 12 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 106
+    line [7, 16, 41, 43, 66, 71, 80, 85, 87, 92, 96, 97]
 ```
 
-2026-12-13 7 → 2026-12-31 96（+89）
+2026-12-13 7 → 2027-01-01 97（+90）
 
 
 ---

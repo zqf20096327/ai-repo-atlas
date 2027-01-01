@@ -1,6 +1,6 @@
 # abn/opencode-lemonade
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/abn/opencode-lemonade) · [官网](https://abn.is/void/lemonade-models-in-opencode/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/abn/opencode-lemonade) · [官网](https://abn.is/void/lemonade-models-in-opencode/) · 个人维护
 
 **OpenCode 插件：自动发现 Lemonade 本地模型并注册 provider**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "abn/opencode-lemonade 星数(近 6 点)"
-    x-axis ["2026-10-23", "2026-10-29", "2026-11-06", "2026-12-21", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 2 --> 13
-    line [3, 4, 3, 10, 11, 12]
+    title "abn/opencode-lemonade 星数(近 7 点)"
+    x-axis ["2026-10-23", "2026-10-29", "2026-11-06", "2026-12-21", "2026-12-22", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 14
+    line [3, 4, 3, 10, 11, 12, 13]
 ```
 
-2026-10-23 3 → 2026-12-31 12（+9）
+2026-10-23 3 → 2027-01-01 13（+10）
 
 
 ---

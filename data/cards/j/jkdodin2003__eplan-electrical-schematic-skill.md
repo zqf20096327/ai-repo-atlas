@@ -1,6 +1,6 @@
 # jkdodin2003/eplan-electrical-schematic-skill
 
-⭐ 55 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/eplan-electrical-schematic-skill) · 个人维护 · 中文 README
+⭐ 56 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/eplan-electrical-schematic-skill) · 个人维护 · 中文 README
 
 **让 AI Agent 按专业标准生成与改造 EPLAN 电气图纸的技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jkdodin2003/eplan-electrical-schematic-skill 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 39 --> 56
-    line [40, 46, 52, 55]
+    title "jkdodin2003/eplan-electrical-schematic-skill 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 39 --> 57
+    line [40, 46, 52, 55, 56]
 ```
 
-2026-12-27 40 → 2026-12-31 55（+15）
+2026-12-27 40 → 2027-01-01 56（+16）
 
 
 ---

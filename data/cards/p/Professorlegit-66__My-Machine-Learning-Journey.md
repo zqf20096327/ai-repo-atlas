@@ -1,6 +1,6 @@
 # Professorlegit-66/My-Machine-Learning-Journey
 
-⭐ 16 · Jupyter Notebook · 推送 2026-12-30 · [GitHub](https://github.com/Professorlegit-66/My-Machine-Learning-Journey) · 个人维护
+⭐ 16 · Jupyter Notebook · 推送 2026-12-31 · [GitHub](https://github.com/Professorlegit-66/My-Machine-Learning-Journey) · 个人维护
 
 **机器学习个人学习笔记仓库：从数据到建模的实践记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Professorlegit-66/My-Machine-Learning-Journey 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-01 16 → 2026-12-31 16（+0）
+2026-12-02 16 → 2027-01-01 16（+0）
 
 
 ---

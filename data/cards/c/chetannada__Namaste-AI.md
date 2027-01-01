@@ -1,6 +1,6 @@
 # chetannada/Namaste-AI
 
-⭐ 48 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/chetannada/Namaste-AI) · [官网](https://namaste-ai-dev.vercel.app) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/chetannada/Namaste-AI) · [官网](https://namaste-ai-dev.vercel.app) · 个人维护
 
 **AI 课程学习笔记站：手写笔记覆盖 LLM/RAG/Agent 等概念**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chetannada/Namaste-AI 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 38 --> 49
-    line [39, 40, 41, 43, 44, 46, 47, 48, 48]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 38 --> 50
+    line [39, 40, 41, 43, 44, 46, 47, 48, 49]
 ```
 
-2026-12-02 39 → 2026-12-31 48（+9）
+2026-12-03 39 → 2027-01-01 49（+10）
 
 
 ---

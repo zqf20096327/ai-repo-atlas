@@ -1,6 +1,6 @@
 # djbielejeski/a-person-mask-generator
 
-⭐ 406 · Python · MIT · 推送 2026-02-10 · [GitHub](https://github.com/djbielejeski/a-person-mask-generator) · 个人维护
+⭐ 405 · Python · MIT · 推送 2026-02-10 · [GitHub](https://github.com/djbielejeski/a-person-mask-generator) · 个人维护
 
 **A1111/ComfyUI 扩展：自动生成人物部位分割掩码供 Img2Img 使用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "djbielejeski/a-person-mask-generator 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 405 --> 408
-    line [407, 406]
+    title "djbielejeski/a-person-mask-generator 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 404 --> 408
+    line [407, 406, 405]
 ```
 
-2026-12-01 407 → 2026-12-31 406（-1）
+2026-12-02 407 → 2027-01-01 405（-2）
 
 
 ---

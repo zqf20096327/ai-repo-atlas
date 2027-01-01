@@ -45,12 +45,12 @@ MONAI Deploy Informatics Gateway（MIG）处理临床数据管线中的第一和
 ```mermaid
 xychart-beta
     title "Project-MONAI/monai-deploy-informatics-gateway 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-02 31 → 2026-12-31 31（+0）
+2026-12-03 31 → 2027-01-01 31（+0）
 
 
 ---

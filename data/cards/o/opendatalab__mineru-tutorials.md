@@ -43,13 +43,13 @@ OpenDataLab 维护的 MinerU 训练营课程材料合集，内容覆盖 MinerU �
 
 ```mermaid
 xychart-beta
-    title "opendatalab/mineru-tutorials 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    title "opendatalab/mineru-tutorials 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-12-01 36 → 2026-12-31 37（+1）
+2026-12-02 37 → 2027-01-01 37（+0）
 
 
 ---

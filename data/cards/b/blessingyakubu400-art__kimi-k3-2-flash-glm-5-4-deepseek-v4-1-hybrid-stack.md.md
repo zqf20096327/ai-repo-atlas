@@ -1,6 +1,6 @@
 # blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md
 
-⭐ 13 · 推送 2026-12-29 · [GitHub](https://github.com/blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 22 · 推送 2026-12-29 · [GitHub](https://github.com/blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向小白的国内外 AI 模型混搭省钱工作流教程与预算账本**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 5 --> 14
-    line [6, 13]
+    title "blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 23
+    line [6, 13, 22]
 ```
 
-2026-12-30 6 → 2026-12-31 13（+7）
+2026-12-30 6 → 2027-01-01 22（+16）
 
 
 ---

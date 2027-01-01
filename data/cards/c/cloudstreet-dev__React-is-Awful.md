@@ -1,6 +1,6 @@
 # cloudstreet-dev/React-is-Awful
 
-⭐ 338 · CSS · CC0-1.0 · 推送 2026-04-20 · [GitHub](https://github.com/cloudstreet-dev/React-is-Awful) · [官网](https://cloudstreet-dev.github.io/React-is-Awful/) · 个人维护
+⭐ 339 · CSS · CC0-1.0 · 推送 2026-04-20 · [GitHub](https://github.com/cloudstreet-dev/React-is-Awful) · [官网](https://cloudstreet-dev.github.io/React-is-Awful/) · 个人维护
 
 **AI 撰写的 React 讽刺教学电子书（16 章 Markdown）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cloudstreet-dev/React-is-Awful 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 337 --> 339
-    line [338, 338]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 337 --> 340
+    line [338, 339]
 ```
 
-2026-12-02 338 → 2026-12-31 338（+0）
+2026-12-03 338 → 2027-01-01 339（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # groundgrounder/Yggdrasill
 
-⭐ 25 · JavaScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/groundgrounder/Yggdrasill) · [官网](https://groundgrounder.github.io/Yggdrasill/) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/groundgrounder/Yggdrasill) · [官网](https://groundgrounder.github.io/Yggdrasill/) · 个人维护 · 中文 README
 
 **基于纯文本世界书的 AI 写作与角色扮演工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "groundgrounder/Yggdrasill 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 9 --> 26
-    line [10, 12, 15, 22, 25]
+    title "groundgrounder/Yggdrasill 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 27
+    line [10, 12, 15, 22, 25, 26]
 ```
 
-2026-12-23 10 → 2026-12-31 25（+15）
+2026-12-23 10 → 2027-01-01 26（+16）
 
 
 ---

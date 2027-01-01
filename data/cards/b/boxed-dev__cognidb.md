@@ -1,6 +1,6 @@
 # boxed-dev/cognidb
 
-⭐ 215 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/boxed-dev/cognidb) · 组织维护
+⭐ 215 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/boxed-dev/cognidb) · 组织维护
 
 **面向应用的 NL2SQL 安全层：自然语言转受控 SELECT SQL**
 
@@ -46,12 +46,12 @@ Python 库（非聊天产品），将自然语言转为面向 SELECT 的 SQL，�
 ```mermaid
 xychart-beta
     title "boxed-dev/cognidb 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 214 --> 216
     line [215, 215]
 ```
 
-2026-12-02 215 → 2026-12-31 215（+0）
+2026-12-03 215 → 2027-01-01 215（+0）
 
 
 ---

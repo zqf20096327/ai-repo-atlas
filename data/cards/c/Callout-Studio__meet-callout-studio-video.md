@@ -1,6 +1,6 @@
 # Callout-Studio/meet-callout-studio-video
 
-⭐ 117 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Callout-Studio/meet-callout-studio-video) · [官网](https://youtu.be/_eY6uIqYdIQ?si=bTMRqtXEO6S1qTSV) · 个人维护
+⭐ 222 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Callout-Studio/meet-callout-studio-video) · [官网](https://youtu.be/_eY6uIqYdIQ?si=bTMRqtXEO6S1qTSV) · 个人维护
 
 **AI 辅助制作动效宣传视频的完整过程记录与 Remotion 素材库**
 
@@ -40,6 +40,18 @@
 > L3: # How I made this video
 > L22: > Whenever I write "the AI" here, I mean Claude Opus 5.6. That's the one I worked with, but nothing in the process 
 > L163: Remotion lets you make a video with code. You write what every frame looks like, and it turns the frames into a vi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Callout-Studio/meet-callout-studio-video 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 107 --> 232
+    line [117, 222]
+```
+
+2026-12-31 117 → 2027-01-01 222（+105）
 
 
 ---

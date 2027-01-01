@@ -1,6 +1,6 @@
 # asterisk-labs/rumi
 
-⭐ 63 · C · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
+⭐ 63 · C · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
 
 **面向 AI4EO 的无状态栅格存储格式与多语言库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "asterisk-labs/rumi 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-21", "2026-12-31"]
+    title "asterisk-labs/rumi 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-21", "2026-12-31", "2027-01-01"]
     y-axis "stars" 55 --> 64
-    line [56, 57, 60, 61, 62, 63]
+    line [56, 57, 60, 61, 62, 63, 63]
 ```
 
-2026-12-01 56 → 2026-12-31 63（+7）
+2026-12-02 56 → 2027-01-01 63（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # hawerjamon/claude-prompts
 
-⭐ 435 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/hawerjamon/claude-prompts) · [官网](https://hawerjamon.github.io/claude-prompts/) · 个人维护 · 中文 README
+⭐ 435 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hawerjamon/claude-prompts) · [官网](https://hawerjamon.github.io/claude-prompts/) · 个人维护 · 中文 README
 
 **为 Claude Code 用户提供手绘画风提示词配方的 skill 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hawerjamon/claude-prompts 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 434 --> 436
     line [435, 435]
 ```
 
-2026-12-30 435 → 2026-12-31 435（+0）
+2026-12-30 435 → 2027-01-01 435（+0）
 
 
 ---

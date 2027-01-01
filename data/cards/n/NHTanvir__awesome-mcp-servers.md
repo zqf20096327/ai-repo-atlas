@@ -1,6 +1,6 @@
 # NHTanvir/awesome-mcp-servers
 
-⭐ 7 · Python · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/NHTanvir/awesome-mcp-servers) · 组织维护
+⭐ 7 · Python · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/NHTanvir/awesome-mcp-servers) · 组织维护
 
 **每周核验的自托管 MCP 服务器精选清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NHTanvir/awesome-mcp-servers 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    title "NHTanvir/awesome-mcp-servers 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7]
+    line [3, 4, 6, 7, 7]
 ```
 
-2026-12-27 3 → 2026-12-31 7（+4）
+2026-12-27 3 → 2027-01-01 7（+4）
 
 
 ---

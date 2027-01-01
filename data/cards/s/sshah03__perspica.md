@@ -1,6 +1,6 @@
 # sshah03/perspica
 
-⭐ 47 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sshah03/perspica) · [官网](https://sshah03.github.io/perspica/) · 个人维护
+⭐ 47 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sshah03/perspica) · [官网](https://sshah03.github.io/perspica/) · 个人维护
 
 **本地 Git 代码变更审查工具：追踪调用影响并辅助理解**
 
@@ -47,12 +47,12 @@ perspica 是一个本地运行的 Git 代码审查工具，识别代码变更内
 ```mermaid
 xychart-beta
     title "sshah03/perspica 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-30", "2027-01-01"]
     y-axis "stars" 41 --> 48
     line [43, 42, 44, 46, 47, 47]
 ```
 
-2026-12-02 43 → 2026-12-31 47（+4）
+2026-12-03 43 → 2027-01-01 47（+4）
 
 
 ---

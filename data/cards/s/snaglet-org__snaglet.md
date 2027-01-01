@@ -1,6 +1,6 @@
 # snaglet-org/snaglet
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/snaglet-org/snaglet) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/snaglet-org/snaglet) · 组织维护
 
 **本地优先的桌面工作区：与 AI agent 共享文档、表格与线程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "snaglet-org/snaglet 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-23", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-23 4 → 2026-12-31 4（+0）
+2026-12-23 4 → 2027-01-01 4（+0）
 
 
 ---

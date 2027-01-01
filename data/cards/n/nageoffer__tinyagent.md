@@ -40,6 +40,18 @@
 > L3: TinyAgent 是一个用 Java 实现的轻量级 Agent 教学项目。它以“比特严选智能客服”为示例场景，演示大模型如何通过 Chat Completions `tools/tool_calls` 调用本地工具，并逐步扩展到 
 > L274: - 当前项目是教学和 demo 项目，内置业务工具返回的是 Mock 数据。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nageoffer/tinyagent 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2fdc3e1a4ec6` · [字段定义](../../DATASET.md)*

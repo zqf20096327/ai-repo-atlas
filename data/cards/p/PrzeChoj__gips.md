@@ -1,6 +1,6 @@
 # PrzeChoj/gips
 
-⭐ 10 · R · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/PrzeChoj/gips) · [官网](https://przechoj.github.io/gips/) · 组织维护
+⭐ 10 · R · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/PrzeChoj/gips) · [官网](https://przechoj.github.io/gips/) · 组织维护
 
 **高斯变量置换对称性发现与协方差估计的 R 包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PrzeChoj/gips 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-31 10（+0）
+2026-12-02 10 → 2027-01-01 10（+0）
 
 
 ---

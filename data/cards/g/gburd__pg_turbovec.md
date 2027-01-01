@@ -1,6 +1,6 @@
 # gburd/pg_turbovec
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/gburd/pg_turbovec) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/gburd/pg_turbovec) · 个人维护
 
 **Postgres 向量相似检索扩展：量化压缩存储与近邻搜索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gburd/pg_turbovec 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-20", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-20 10 → 2026-12-31 10（+0）
+2026-12-20 10 → 2027-01-01 10（+0）
 
 
 ---

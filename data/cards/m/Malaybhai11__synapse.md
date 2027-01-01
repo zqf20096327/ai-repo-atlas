@@ -1,6 +1,6 @@
 # Malaybhai11/synapse
 
-⭐ 80 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Malaybhai11/synapse) · 个人维护
+⭐ 82 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Malaybhai11/synapse) · 个人维护
 
 **自托管 AI 研究笔记本：对多来源检索、问答并生成笔记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Malaybhai11/synapse 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-18", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 72 --> 81
-    line [73, 74, 80, 80]
+    x-axis ["2026-12-07", "2026-12-18", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 72 --> 83
+    line [73, 74, 80, 82]
 ```
 
-2026-12-07 73 → 2026-12-31 80（+7）
+2026-12-07 73 → 2027-01-01 82（+9）
 
 
 ---

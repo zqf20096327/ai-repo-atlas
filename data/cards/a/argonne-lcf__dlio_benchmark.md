@@ -45,13 +45,13 @@ DLIO 以可执行程序形式模拟深度学习应用的 I/O 行为，运行分�
 
 ```mermaid
 xychart-beta
-    title "argonne-lcf/dlio_benchmark 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 112 --> 115
-    line [113, 114, 114]
+    title "argonne-lcf/dlio_benchmark 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 113 --> 115
+    line [114, 114]
 ```
 
-2026-12-02 113 → 2026-12-31 114（+1）
+2026-12-03 114 → 2027-01-01 114（+0）
 
 
 ---

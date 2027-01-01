@@ -1,6 +1,6 @@
 # vanderoost/net.c
 
-⭐ 4 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vanderoost/net.c) · [官网](https://vanderoost.com/articles/2026/11/30/coding-a-neural-network-in-c/) · 个人维护
+⭐ 5 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vanderoost/net.c) · [官网](https://vanderoost.com/articles/2026/11/30/coding-a-neural-network-in-c/) · 个人维护
 
 **纯 C 语言手写的神经网络实现库，含 MNIST 示例**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "vanderoost/net.c 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-21", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-21 3 → 2026-12-31 4（+1）
+2026-12-21 3 → 2027-01-01 5（+2）
 
 
 ---

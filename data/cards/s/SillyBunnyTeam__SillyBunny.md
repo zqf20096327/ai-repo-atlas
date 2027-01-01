@@ -1,6 +1,6 @@
 # SillyBunnyTeam/SillyBunny
 
-⭐ 174 · JavaScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/SillyBunnyTeam/SillyBunny) · 组织维护
+⭐ 174 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/SillyBunnyTeam/SillyBunny) · 组织维护
 
 **面向角色扮演 AI 聊天与故事写作的 SillyTavern 分支前端**
 
@@ -47,12 +47,12 @@ SillyBunny 是 SillyTavern 的非官方分支，运行 Bun，采用 libadwaita �
 ```mermaid
 xychart-beta
     title "SillyBunnyTeam/SillyBunny 星数(近 9 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-23", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-23", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 163 --> 175
     line [166, 167, 166, 164, 168, 170, 171, 174, 174]
 ```
 
-2026-12-07 166 → 2026-12-31 174（+8）
+2026-12-07 166 → 2027-01-01 174（+8）
 
 
 ---

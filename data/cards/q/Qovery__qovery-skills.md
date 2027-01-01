@@ -44,13 +44,13 @@ Qovery 官方发布的 Agent Skills 集合，共 13 个技能，覆盖应用部�
 
 ```mermaid
 xychart-beta
-    title "Qovery/qovery-skills 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    title "Qovery/qovery-skills 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 14 --> 17
+    line [15, 16, 16]
 ```
 
-2026-12-01 14 → 2026-12-31 16（+2）
+2026-12-02 15 → 2027-01-01 16（+1）
 
 
 ---

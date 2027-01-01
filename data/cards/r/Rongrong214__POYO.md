@@ -1,6 +1,6 @@
 # Rongrong214/POYO
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Rongrong214/POYO) · [官网](https://rongrong214.github.io/POYO/) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Rongrong214/POYO) · [官网](https://rongrong214.github.io/POYO/) · 个人维护 · 中文 README
 
 **给 Windows 用户的桌面 AI 语音/视觉伴侣，支持安全电脑操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Rongrong214/POYO 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

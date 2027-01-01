@@ -1,6 +1,6 @@
 # xuanyi0714/ClaudePet
 
-⭐ 4 · Python · 推送 2026-12-07 · [GitHub](https://github.com/xuanyi0714/ClaudePet) · 个人维护 · 中文 README
+⭐ 6 · Python · 推送 2026-12-07 · [GitHub](https://github.com/xuanyi0714/ClaudePet) · 个人维护 · 中文 README
 
 **Windows 桌面宠物：跟随 Claude Desktop 并动画显示 Claude Code 状态**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "xuanyi0714/ClaudePet 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 6（+2）
 
 
 ---

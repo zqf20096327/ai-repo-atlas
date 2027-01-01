@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hanyiaa/llm-agent-harness-roadmap 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-16", "2027-01-01"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-16 9 → 2026-12-31 9（+0）
+2026-12-16 9 → 2027-01-01 9（+0）
 
 
 ---

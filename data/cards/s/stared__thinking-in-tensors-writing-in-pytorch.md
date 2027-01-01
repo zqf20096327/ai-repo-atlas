@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stared/thinking-in-tensors-writing-in-pytorch 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
+    x-axis ["2026-12-21", "2027-01-01"]
     y-axis "stars" 397 --> 399
     line [398, 398]
 ```
 
-2026-12-21 398 → 2026-12-31 398（+0）
+2026-12-21 398 → 2027-01-01 398（+0）
 
 
 ---

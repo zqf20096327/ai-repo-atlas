@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Fancazista/colab-run-llm 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    title "Fancazista/colab-run-llm 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-25 3 → 2026-12-31 4（+1）
+2026-12-25 3 → 2027-01-01 4（+1）
 
 
 ---

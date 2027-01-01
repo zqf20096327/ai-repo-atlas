@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "underworldhistory1-ctrl/minimax-h3-interface 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    title "underworldhistory1-ctrl/minimax-h3-interface 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31", "2027-01-01"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41]
+    line [39, 40, 41, 41]
 ```
 
-2026-12-01 39 → 2026-12-31 41（+2）
+2026-12-02 39 → 2027-01-01 41（+2）
 
 
 ---

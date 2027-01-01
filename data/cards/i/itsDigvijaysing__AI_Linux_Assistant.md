@@ -1,6 +1,6 @@
 # itsDigvijaysing/AI_Linux_Assistant
 
-⭐ 22 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/itsDigvijaysing/AI_Linux_Assistant) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/itsDigvijaysing/AI_Linux_Assistant) · 个人维护
 
 **Ubuntu GNOME 全本地语音助手：语音控制桌面任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itsDigvijaysing/AI_Linux_Assistant 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 17 --> 23
-    line [18, 19, 20, 21, 22, 22]
+    title "itsDigvijaysing/AI_Linux_Assistant 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22, 22]
 ```
 
-2026-12-02 18 → 2026-12-31 22（+4）
+2026-12-03 19 → 2027-01-01 22（+3）
 
 
 ---

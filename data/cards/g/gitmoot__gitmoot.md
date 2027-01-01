@@ -1,6 +1,6 @@
 # gitmoot/gitmoot
 
-⭐ 24 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/gitmoot/gitmoot) · [官网](https://gitmoot.io/) · 个人维护
+⭐ 24 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/gitmoot/gitmoot) · [官网](https://gitmoot.io/) · 个人维护
 
 **本地运行多个 AI 编码代理的团队式编排工具**
 
@@ -46,12 +46,12 @@ gitmoot 以静态二进制在本地运行一组编码代理：为每个代理会
 ```mermaid
 xychart-beta
     title "gitmoot/gitmoot 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-02 24 → 2026-12-31 24（+0）
+2026-12-03 24 → 2027-01-01 24（+0）
 
 
 ---

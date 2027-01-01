@@ -1,6 +1,6 @@
 # DanielOu1208/ocb
 
-⭐ 21 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DanielOu1208/ocb) · 个人维护
+⭐ 35 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DanielOu1208/ocb) · 个人维护
 
 **OpenCode 终端编码代理的非官方 Blood 语言重写版**
 
@@ -39,6 +39,18 @@ ocb 将 OpenCode 的终端应用与服务器重写为单个 Blood 语言程序�
 
 > L14: ocb is a coding agent for your terminal: OpenCode's terminal app and server, rewritten as one small program in Bloo
 > L30: - **Your providers.** Anthropic, OpenAI, Google, OpenRouter, Z.AI and many more with an API key, or local models.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DanielOu1208/ocb 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 20 --> 36
+    line [21, 35]
+```
+
+2026-12-31 21 → 2027-01-01 35（+14）
 
 
 ---

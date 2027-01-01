@@ -1,6 +1,6 @@
 # chrisgleissner/c64bridge
 
-⭐ 54 · JavaScript · GPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/chrisgleissner/c64bridge) · 个人维护
+⭐ 55 · JavaScript · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/chrisgleissner/c64bridge) · 个人维护
 
 **让编码 agent 通过 MCP 控制和编程 C64 模拟器与硬件的服务器**
 
@@ -46,12 +46,12 @@ C64 Bridge 是一个 Model Context Protocol 服务器，把 Claude Code、Codex 
 ```mermaid
 xychart-beta
     title "chrisgleissner/c64bridge 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 50 --> 55
-    line [51, 52, 53, 54, 54]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 50 --> 56
+    line [51, 52, 53, 54, 55]
 ```
 
-2026-12-02 51 → 2026-12-31 54（+3）
+2026-12-03 51 → 2027-01-01 55（+4）
 
 
 ---

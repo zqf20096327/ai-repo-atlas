@@ -1,6 +1,6 @@
 # georgeguimaraes/alike
 
-⭐ 47 · Elixir · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/georgeguimaraes/alike) · [官网](http://hexdocs.pm/alike) · 个人维护
+⭐ 47 · Elixir · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/georgeguimaraes/alike) · [官网](http://hexdocs.pm/alike) · 个人维护
 
 **Elixir 语义相似度测试库：断言两句话含义相同**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georgeguimaraes/alike 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-02 47 → 2026-12-31 47（+0）
+2026-12-03 47 → 2027-01-01 47（+0）
 
 
 ---

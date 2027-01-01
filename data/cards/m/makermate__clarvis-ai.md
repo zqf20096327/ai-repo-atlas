@@ -1,6 +1,6 @@
 # makermate/clarvis-ai
 
-⭐ 213 · Shell · MIT · 推送 2026-03-12 · [GitHub](https://github.com/makermate/clarvis-ai) · [官网](https://www.clarv.is/) · 组织维护
+⭐ 214 · Shell · MIT · 推送 2026-03-12 · [GitHub](https://github.com/makermate/clarvis-ai) · [官网](https://www.clarv.is/) · 组织维护
 
 **聊天驱动的 3D 打印助手：对话生成/搜索/切片/打印模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "makermate/clarvis-ai 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 209 --> 214
-    line [210, 211, 212, 213, 213]
+    title "makermate/clarvis-ai 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 210 --> 215
+    line [211, 212, 213, 214]
 ```
 
-2026-12-02 210 → 2026-12-31 213（+3）
+2026-12-03 211 → 2027-01-01 214（+3）
 
 
 ---

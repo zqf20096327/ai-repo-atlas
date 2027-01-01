@@ -41,6 +41,18 @@
 > L29: This project applies a similar framework in two applications. In the first the idea is to use a NN model for the re
 > L30: The second application uses a OpenMV, which is a MCU equipped with a camera. The idea in this case is to train a CN
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlessandroAvi/Master_Thesis 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-31 13 → 2027-01-01 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `000b549705bf` · [字段定义](../../DATASET.md)*

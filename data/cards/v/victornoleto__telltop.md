@@ -1,6 +1,6 @@
 # victornoleto/telltop
 
-⭐ 14 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/victornoleto/telltop) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/victornoleto/telltop) · 个人维护
 
 **Linux 系统监视器：用平实语言解释程序是什么**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "victornoleto/telltop 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 10 --> 15
-    line [11, 14]
+    title "victornoleto/telltop 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 16
+    line [11, 14, 15]
 ```
 
-2026-12-30 11 → 2026-12-31 14（+3）
+2026-12-30 11 → 2027-01-01 15（+4）
 
 
 ---

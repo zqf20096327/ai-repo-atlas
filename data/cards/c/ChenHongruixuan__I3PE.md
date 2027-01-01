@@ -42,6 +42,18 @@
 > L18: * **Ready to use**: trained detectors for aerial and satellite images, which you can apply to your own images with 
 > L26:  change maps
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChenHongruixuan/I3PE 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
+```
+
+2026-12-31 45 → 2027-01-01 45（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `58f3be13c044` · [字段定义](../../DATASET.md)*

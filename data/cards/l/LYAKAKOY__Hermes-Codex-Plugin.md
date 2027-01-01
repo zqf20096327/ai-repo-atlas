@@ -1,6 +1,6 @@
 # LYAKAKOY/Hermes-Codex-Plugin
 
-⭐ 20 · Python · 推送 2026-06-05 · [GitHub](https://github.com/LYAKAKOY/Hermes-Codex-Plugin) · 个人维护
+⭐ 21 · Python · 推送 2026-06-05 · [GitHub](https://github.com/LYAKAKOY/Hermes-Codex-Plugin) · 个人维护
 
 **给 Codex 开发者的本地记忆与技能演化插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LYAKAKOY/Hermes-Codex-Plugin 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-12-01 20 → 2026-12-31 20（+0）
+2026-12-02 20 → 2027-01-01 21（+1）
 
 
 ---

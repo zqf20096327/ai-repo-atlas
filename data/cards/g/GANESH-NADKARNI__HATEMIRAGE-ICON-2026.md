@@ -1,6 +1,6 @@
 # GANESH-NADKARNI/HATEMIRAGE-ICON-2026
 
-⭐ 7 · Python · 推送 2026-11-16 · [GitHub](https://github.com/GANESH-NADKARNI/HATEMIRAGE-ICON-2026) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ICON 2026 共享任务的虚假仇恨言论检测系统代码**
 

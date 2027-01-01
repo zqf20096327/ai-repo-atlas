@@ -1,6 +1,6 @@
 # ashutoshsinghpr7/wikiskill
 
-⭐ 297 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/ashutoshsinghpr7/wikiskill) · [官网](https://ashutoshsinghpr7.github.io/wikiskill/) · 个人维护
+⭐ 298 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/ashutoshsinghpr7/wikiskill) · [官网](https://ashutoshsinghpr7.github.io/wikiskill/) · 个人维护
 
 **论文 WikiSkill 的实现：Agent 经验编译为持久 wiki 驱动技能自进化**
 
@@ -46,12 +46,12 @@ Python 实现的 agent 技能自进化框架，忠实复现 arXiv:2608.27454 的
 ```mermaid
 xychart-beta
     title "ashutoshsinghpr7/wikiskill 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-31"]
-    y-axis "stars" 293 --> 298
-    line [294, 295, 296, 297, 296, 297, 297]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2027-01-01"]
+    y-axis "stars" 293 --> 299
+    line [294, 295, 296, 297, 296, 297, 298]
 ```
 
-2026-12-02 294 → 2026-12-31 297（+3）
+2026-12-03 294 → 2027-01-01 298（+4）
 
 
 ---

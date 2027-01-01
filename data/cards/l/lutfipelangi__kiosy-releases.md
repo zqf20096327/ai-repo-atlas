@@ -46,12 +46,12 @@ Kiosy 是一款多 Agent AI 桌面应用：用户可将已使用的 AI 助手与
 ```mermaid
 xychart-beta
     title "lutfipelangi/kiosy-releases 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

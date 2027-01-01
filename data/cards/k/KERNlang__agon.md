@@ -1,6 +1,6 @@
 # KERNlang/agon
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KERNlang/agon) · [官网](https://kernlang.com/agon) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KERNlang/agon) · [官网](https://kernlang.com/agon) · 个人维护
 
 **多 AI 编码引擎竞争协作的终端编排 CLI**
 
@@ -47,12 +47,12 @@ TypeScript 编写的终端 REPL，将任务分发给多个 AI 编码引擎：竞
 ```mermaid
 xychart-beta
     title "KERNlang/agon 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 17（+0）
 
 
 ---

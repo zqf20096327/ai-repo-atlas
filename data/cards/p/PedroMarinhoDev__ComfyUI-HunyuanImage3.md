@@ -1,6 +1,6 @@
 # PedroMarinhoDev/ComfyUI-HunyuanImage3
 
-⭐ 44 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-HunyuanImage3) · 个人维护
+⭐ 45 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-HunyuanImage3) · 个人维护
 
 **在 ComfyUI 中原生运行腾讯 HunyuanImage-3.0 80B 图像模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PedroMarinhoDev/ComfyUI-HunyuanImage3 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "PedroMarinhoDev/ComfyUI-HunyuanImage3 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 43 --> 46
-    line [45, 44]
+    line [45, 44, 45]
 ```
 
-2026-12-01 45 → 2026-12-31 44（-1）
+2026-12-02 45 → 2027-01-01 45（+0）
 
 
 ---

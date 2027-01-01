@@ -1,6 +1,6 @@
 # Carasibana/NarrativeNode
 
-⭐ 19 · JavaScript · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/Carasibana/NarrativeNode) · [官网](https://carasibana.github.io/NarrativeNode/) · 个人维护
+⭐ 20 · JavaScript · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/Carasibana/NarrativeNode) · [官网](https://carasibana.github.io/NarrativeNode/) · 个人维护
 
 **面向写作者的节点式剧情可视化规划工具，AI 集成完全可选**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Carasibana/NarrativeNode 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-12-02 18 → 2026-12-31 19（+1）
+2026-12-03 18 → 2027-01-01 20（+2）
 
 
 ---

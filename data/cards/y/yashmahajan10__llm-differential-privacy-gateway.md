@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yashmahajan10/llm-differential-privacy-gateway 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "yashmahajan10/llm-differential-privacy-gateway 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 30 --> 33
-    line [31, 32]
+    line [31, 32, 32]
 ```
 
-2026-12-02 31 → 2026-12-31 32（+1）
+2026-12-03 31 → 2027-01-01 32（+1）
 
 
 ---

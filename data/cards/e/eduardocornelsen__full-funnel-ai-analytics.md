@@ -1,6 +1,6 @@
 # eduardocornelsen/full-funnel-ai-analytics
 
-⭐ 26 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/eduardocornelsen/full-funnel-ai-analytics) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/eduardocornelsen/full-funnel-ai-analytics) · 个人维护
 
 **全漏斗营销分析平台：自然语言查询 + 语义层治理 + ML 评分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eduardocornelsen/full-funnel-ai-analytics 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-12-02 26 → 2026-12-31 26（+0）
+2026-12-03 26 → 2027-01-01 27（+1）
 
 
 ---

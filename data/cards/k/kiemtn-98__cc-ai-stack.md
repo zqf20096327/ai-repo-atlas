@@ -1,6 +1,6 @@
 # kiemtn-98/cc-ai-stack
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kiemtn-98/cc-ai-stack) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kiemtn-98/cc-ai-stack) · 个人维护
 
 **为用 AI 编码代理做软件项目提供技能、工作流与模板的工具箱**
 
@@ -46,12 +46,12 @@ cc-ai-stack 提供一套 skills、工作流、sub-agents 与项目模板，围�
 ```mermaid
 xychart-beta
     title "kiemtn-98/cc-ai-stack 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-14", "2026-12-18", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-31 4（+1）
+2026-12-14 3 → 2027-01-01 4（+1）
 
 
 ---

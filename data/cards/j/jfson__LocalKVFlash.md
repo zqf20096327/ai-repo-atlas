@@ -1,6 +1,6 @@
 # jfson/LocalKVFlash
 
-⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jfson/LocalKVFlash) · [官网](https://jfson.github.io/LocalKVFlash/) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jfson/LocalKVFlash) · [官网](https://jfson.github.io/LocalKVFlash/) · 个人维护 · 中文 README
 
 **让 16-48GB 笔记本用 SSD 扩展统一内存跑本地 LLM 的 SDK/CLI/桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jfson/LocalKVFlash 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2027-01-01"]
     y-axis "stars" 2 --> 12
     line [3, 9, 10, 11, 11]
 ```
 
-2026-12-14 3 → 2026-12-31 11（+8）
+2026-12-14 3 → 2027-01-01 11（+8）
 
 
 ---

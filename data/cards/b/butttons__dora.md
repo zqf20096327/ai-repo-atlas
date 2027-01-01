@@ -1,6 +1,6 @@
 # butttons/dora
 
-⭐ 116 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
+⭐ 122 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
 
 **给 AI agent 用的零配置代码库图谱查询 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "butttons/dora 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 108 --> 117
-    line [109, 110, 111, 112, 116]
+    title "butttons/dora 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 108 --> 123
+    line [109, 110, 111, 112, 116, 122]
 ```
 
-2026-12-01 109 → 2026-12-31 116（+7）
+2026-12-02 109 → 2027-01-01 122（+13）
 
 
 ---

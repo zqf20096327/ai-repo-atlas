@@ -45,12 +45,12 @@ sklearndf 是 BCG（BCG GAMMA）维护的开源 Python 库，封装 scikit-learn
 ```mermaid
 xychart-beta
     title "BCG-X-Official/sklearndf 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-12-01 63 → 2026-12-31 63（+0）
+2026-12-02 63 → 2027-01-01 63（+0）
 
 
 ---

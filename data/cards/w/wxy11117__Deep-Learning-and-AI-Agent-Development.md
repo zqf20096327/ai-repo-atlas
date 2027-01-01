@@ -1,6 +1,6 @@
 # wxy11117/Deep-Learning-and-AI-Agent-Development
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/wxy11117/Deep-Learning-and-AI-Agent-Development) · [官网](https://wxy11117.github.io/Deep-Learning-and-AI-Agent-Development/) · 组织维护 · 中文 README
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/wxy11117/Deep-Learning-and-AI-Agent-Development) · [官网](https://wxy11117.github.io/Deep-Learning-and-AI-Agent-Development/) · 组织维护 · 中文 README
 
 **中文深度学习与 AI Agent 开发教材及其配套代码**
 
@@ -39,6 +39,18 @@
 
 > L13: 从模型怎样学习，到智能体怎样调用工具、维护状态并完成任务。本书以通俗小例子、数学推导、图示和项目实验串联机器学习、深度学习与 AI Agent 开发。
 > L15: - **274 页 · 44 章 · 68 组正文图示 · 8 个基础项目**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wxy11117/Deep-Learning-and-AI-Agent-Development 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 26
+    line [19, 25]
+```
+
+2026-12-31 19 → 2027-01-01 25（+6）
 
 
 ---

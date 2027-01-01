@@ -40,6 +40,18 @@
 > L5: Spherewright connects an external Agent to **Dyson Sphere Program** through a matching MCP server and BepInEx Plugin
 > L41: 1. Install the matching Plugin and MCP, register the executable, then confirm the connection with the read-only `sp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Arcueid77/Spherewright 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-31 13 → 2027-01-01 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `e01429189e4a` · [字段定义](../../DATASET.md)*

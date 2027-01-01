@@ -1,6 +1,6 @@
 # MrYungCEO/infinibot-os
 
-⭐ 19 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/MrYungCEO/infinibot-os) · [官网](https://infinibotos.com) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MrYungCEO/infinibot-os) · [官网](https://infinibotos.com) · 组织维护
 
 **个人 AI 操作系统：一组 agent 在本地或云端跨应用执行任务**
 
@@ -11,7 +11,7 @@ InfiniBot 以桌面应用（Windows/Linux）、npm 网关或 InfiniBot Cloud 三
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ InfiniBot 以桌面应用（Windows/Linux）、npm 网关或 InfiniBot Cloud 三
 ```mermaid
 xychart-beta
     title "MrYungCEO/infinibot-os 星数(近 10 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 4 --> 20
-    line [5, 6, 7, 13, 14, 16, 17, 18, 19, 19]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 4 --> 21
+    line [5, 6, 7, 13, 14, 16, 17, 18, 19, 20]
 ```
 
-2026-12-05 5 → 2026-12-31 19（+14）
+2026-12-05 5 → 2027-01-01 20（+15）
 
 
 ---

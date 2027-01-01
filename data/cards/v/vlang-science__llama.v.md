@@ -1,6 +1,6 @@
 # vlang-science/llama.v
 
-⭐ 24 · V · MIT · 推送 2026-12-28 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 组织维护
+⭐ 24 · V · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 组织维护
 
 **V 语言编写的 GGUF 本地推理工具：文本/图像/音频/嵌入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vlang-science/llama.v 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2027-01-01"]
     y-axis "stars" 20 --> 25
     line [21, 22, 23, 24, 24]
 ```
 
-2026-12-13 21 → 2026-12-31 24（+3）
+2026-12-13 21 → 2027-01-01 24（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide
 
-⭐ 98 · 推送 2026-11-28 · [GitHub](https://github.com/bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 99 · 推送 2026-11-28 · [GitHub](https://github.com/bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跨境电商卖家的 CoreGold USDT 虚拟卡注册使用指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide 星数(近 15 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 16 --> 105
-    line [23, 50, 63, 72, 83, 85, 87, 90, 85, 84, 93, 98, 97, 98, 98]
+    title "bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide 星数(近 14 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 46 --> 103
+    line [50, 63, 72, 83, 85, 87, 90, 85, 84, 93, 98, 97, 98, 99]
 ```
 
-2026-12-02 23 → 2026-12-31 98（+75）
+2026-12-03 50 → 2027-01-01 99（+49）
 
 
 ---

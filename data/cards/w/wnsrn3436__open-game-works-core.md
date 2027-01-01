@@ -45,13 +45,13 @@ open-game-works 是一个 harness：基础设施、运营、商店策略、元�
 
 ```mermaid
 xychart-beta
-    title "wnsrn3436/open-game-works-core 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    title "wnsrn3436/open-game-works-core 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-12-02 23 → 2026-12-31 24（+1）
+2026-12-03 24 → 2027-01-01 24（+0）
 
 
 ---

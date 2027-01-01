@@ -44,13 +44,13 @@ mistyR 是实现 MISTy 框架的 R/Bioconductor 包，面向单细胞高多重�
 
 ```mermaid
 xychart-beta
-    title "saezlab/mistyR 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "saezlab/mistyR 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 75 --> 78
-    line [76, 77]
+    line [76, 77, 77]
 ```
 
-2026-12-01 76 → 2026-12-31 77（+1）
+2026-12-02 76 → 2027-01-01 77（+1）
 
 
 ---

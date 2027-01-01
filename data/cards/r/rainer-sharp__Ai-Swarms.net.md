@@ -1,6 +1,6 @@
 # rainer-sharp/Ai-Swarms.net
 
-⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · [官网](https://www.sestig.de/projekte.html) · 个人维护
+⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · [官网](https://www.sestig.de/projekte.html) · 个人维护
 
 **跨设备 P2P 组网本地 LLM，提供 OpenAI 兼容端点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rainer-sharp/Ai-Swarms.net 星数(近 8 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 21
     line [3, 11, 15, 16, 17, 19, 20, 20]
 ```
 
-2026-12-20 3 → 2026-12-31 20（+17）
+2026-12-20 3 → 2027-01-01 20（+17）
 
 
 ---

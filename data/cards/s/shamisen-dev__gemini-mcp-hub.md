@@ -1,6 +1,6 @@
 # shamisen-dev/gemini-mcp-hub
 
-⭐ 16 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shamisen-dev/gemini-mcp-hub) · 个人维护 · 中文 README
+⭐ 19 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shamisen-dev/gemini-mcp-hub) · 个人维护 · 中文 README
 
 **让网页版/手机端 Gemini 通过 MCP 操控 Windows 本机的单文件 Hub**
 
@@ -40,6 +40,18 @@
 > L13: **零依赖 Go 原生单文件 · 让网页版 / 桌面端 / 手机端 Gemini 拥有本机全能开发与零打扰 Computer Use 能力**
 > L103: 2. 打开 **Gemini 网页版 / 桌面端 → 设置 → 关联应用（Connectors）→ `+ 自定义`**，粘贴地址保存（OAuth 两项留空），并把工具权限设为 **「允许」**。
 > L44: - **原生工具开关 & 自定义本机 MCP 工具**：34 个内置原生工具均可按需一键启用/停用；更可直接可视化创建 **PowerShell 脚本 / Windows CMD / 本机 HTTP 接口** 自定义 MCP 工具
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shamisen-dev/gemini-mcp-hub 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 20
+    line [16, 19]
+```
+
+2026-12-31 16 → 2027-01-01 19（+3）
 
 
 ---

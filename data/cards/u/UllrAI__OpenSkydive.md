@@ -1,6 +1,6 @@
 # UllrAI/OpenSkydive
 
-⭐ 69 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/UllrAI/OpenSkydive) · [官网](https://openskydive.run/) · 组织维护 · 中文 README
+⭐ 70 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/UllrAI/OpenSkydive) · [官网](https://openskydive.run/) · 组织维护 · 中文 README
 
 **macOS 上的开源屏幕语音/文字指引与可中断操作助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UllrAI/OpenSkydive 星数(近 9 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 5 --> 74
-    line [10, 42, 56, 63, 64, 65, 67, 69, 69]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 4 --> 76
+    line [10, 42, 56, 63, 64, 65, 67, 69, 70]
 ```
 
-2026-12-17 10 → 2026-12-31 69（+59）
+2026-12-17 10 → 2027-01-01 70（+60）
 
 
 ---

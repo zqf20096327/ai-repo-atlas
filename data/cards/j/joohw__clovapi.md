@@ -1,6 +1,6 @@
 # joohw/clovapi
 
-⭐ 13 · Go · 推送 2026-12-22 · [GitHub](https://github.com/joohw/clovapi) · [官网](https://clovapi.com) · 个人维护 · 中文 README
+⭐ 13 · Go · 推送 2026-12-31 · [GitHub](https://github.com/joohw/clovapi) · [官网](https://clovapi.com) · 个人维护 · 中文 README
 
 **本地 AI API 网关 CLI 与面板，统一管理多供应商接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joohw/clovapi 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 13（+0）
 
 
 ---

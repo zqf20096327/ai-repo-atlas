@@ -1,6 +1,6 @@
 # Lexus2016/claude-code-studio
 
-⭐ 148 · JavaScript · 推送 2026-12-27 · [GitHub](https://github.com/Lexus2016/claude-code-studio) · [官网](https://lexus2016.github.io/claude-code-studio/) · 个人维护 · 中文 README
+⭐ 148 · JavaScript · 推送 2026-12-30 · [GitHub](https://github.com/Lexus2016/claude-code-studio) · [官网](https://lexus2016.github.io/claude-code-studio/) · 个人维护 · 中文 README
 
 **Claude Code CLI 的自托管网页/桌面工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lexus2016/claude-code-studio 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 144 --> 149
-    line [145, 146, 147, 148, 148]
+    title "Lexus2016/claude-code-studio 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 145 --> 149
+    line [146, 147, 148, 148]
 ```
 
-2026-12-02 145 → 2026-12-31 148（+3）
+2026-12-03 146 → 2027-01-01 148（+2）
 
 
 ---

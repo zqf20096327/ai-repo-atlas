@@ -1,6 +1,6 @@
 # Mostafa3wad/llm-prod-lab
 
-⭐ 3 · Jupyter Notebook · 推送 2026-12-29 · [GitHub](https://github.com/Mostafa3wad/llm-prod-lab) · 个人维护
+⭐ 4 · Jupyter Notebook · 推送 2026-12-29 · [GitHub](https://github.com/Mostafa3wad/llm-prod-lab) · 个人维护
 
 **将 LLM 应用推向生产的免费实操课程**
 
@@ -40,6 +40,18 @@
 > L5:  A free, hands-on course in taking LLM apps to production, written as Python notebooks.
 > L9: This repository is a mirror of the course calmrocks/ai-engineer-notebooks. It covers evals, operations, RAG, AI agen
 > L15: The course is a sequence of Jupyter notebooks grouped into twelve sections. Each notebook is meant to be run from t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mostafa3wad/llm-prod-lab 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

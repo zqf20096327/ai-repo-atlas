@@ -1,6 +1,6 @@
 # Celiknaledi1987/phidata
 
-⭐ 571 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Celiknaledi1987/phidata) · [官网](https://celiknaledi1987.github.io/phidata/) · 个人维护
+⭐ 585 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Celiknaledi1987/phidata) · [官网](https://celiknaledi1987.github.io/phidata/) · 个人维护
 
 **Windows 10/11 上构建带记忆与知识的 AI Agent 的 Python 框架参考页**
 
@@ -45,13 +45,13 @@ Phidata 是用于构建 AI agent 的 Python 框架，支持通过 `Agent` 类配
 
 ```mermaid
 xychart-beta
-    title "Celiknaledi1987/phidata 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 622
-    line [57, 183, 267, 374, 437, 504, 571]
+    title "Celiknaledi1987/phidata 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 637
+    line [57, 183, 267, 374, 437, 504, 571, 585]
 ```
 
-2026-12-24 57 → 2026-12-31 571（+514）
+2026-12-24 57 → 2027-01-01 585（+528）
 
 
 ---

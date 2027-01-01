@@ -1,6 +1,6 @@
 # fabiogreter/selvadi
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/fabiogreter/selvadi) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/fabiogreter/selvadi) · 个人维护
 
 **为 Apple Silicon 提供 Qwen 模型本地 Metal 推理服务**
 
@@ -46,12 +46,12 @@ Rust 编写的 Metal 推理服务器，将 Perplexity 的 lily 引擎移植到 Q
 ```mermaid
 xychart-beta
     title "fabiogreter/selvadi 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-30 12 → 2026-12-31 12（+0）
+2026-12-30 12 → 2027-01-01 12（+0）
 
 
 ---

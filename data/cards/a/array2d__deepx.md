@@ -1,6 +1,6 @@
 # array2d/deepx
 
-⭐ 53 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/array2d/deepx) · [官网](https://deepx.array2d.com/) · 组织维护 · 中文 README
+⭐ 53 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/array2d/deepx) · [官网](https://deepx.array2d.com/) · 组织维护 · 中文 README
 
 **分布式深度学习训练/推理统一框架，存算控解耦架构**
 
@@ -46,12 +46,12 @@ deepx 是以'统一存算面'为底座的深度学习计算框架，面向算法
 ```mermaid
 xychart-beta
     title "array2d/deepx 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-14", "2027-01-01"]
     y-axis "stars" 52 --> 55
     line [54, 53, 53]
 ```
 
-2026-12-01 54 → 2026-12-31 53（-1）
+2026-12-02 54 → 2027-01-01 53（-1）
 
 
 ---

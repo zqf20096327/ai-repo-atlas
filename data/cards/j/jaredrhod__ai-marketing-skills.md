@@ -1,6 +1,6 @@
 # jaredrhod/ai-marketing-skills
 
-⭐ 323 · CC-BY-SA-4.0 · 推送 2026-08-31 · [GitHub](https://github.com/jaredrhod/ai-marketing-skills) · [官网](https://jaredrhod.com) · 个人维护
+⭐ 323 · CC-BY-SA-4.0 · 推送 2026-12-31 · [GitHub](https://github.com/jaredrhod/ai-marketing-skills) · [官网](https://jaredrhod.com) · 个人维护
 
 **给营销场景准备的 Claude 技能笔记包：让 AI 先读营销打法再产出**
 
@@ -40,6 +40,18 @@
 > L7: The marketing fundamentals that make AI actually make you money, written in my own voice, as a ready-to-install Clau
 > L15: That is what this repo gives you: the marketing notes to prime your AI with, already written. Full definition and e
 > L33: Both do the same job: make your AI read the right context before it writes a word. I call that AI Priming, and it i
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jaredrhod/ai-marketing-skills 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 322 --> 324
+    line [323, 323]
+```
+
+2026-12-31 323 → 2027-01-01 323（+0）
 
 
 ---

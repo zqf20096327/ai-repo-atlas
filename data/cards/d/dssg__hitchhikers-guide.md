@@ -1,6 +1,6 @@
 # dssg/hitchhikers-guide
 
-⭐ 1,053 · Jupyter Notebook · 推送 2026-07-16 · [GitHub](https://github.com/dssg/hitchhikers-guide) · [官网](https://dssg.github.io/hitchhikers-guide/) · 组织维护
+⭐ 1,054 · Jupyter Notebook · 推送 2026-07-16 · [GitHub](https://github.com/dssg/hitchhikers-guide) · [官网](https://dssg.github.io/hitchhikers-guide/) · 组织维护
 
 **面向社会公益的数据科学训练营课程与教程合集**
 
@@ -45,12 +45,12 @@ DSSG（Data Science for Social Good）项目的培训资料库：介绍该项目
 ```mermaid
 xychart-beta
     title "dssg/hitchhikers-guide 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-15", "2026-12-23", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-15", "2026-12-23", "2026-12-24", "2027-01-01"]
     y-axis "stars" 1051 --> 1055
-    line [1053, 1052, 1053, 1054, 1053, 1053]
+    line [1053, 1052, 1053, 1054, 1053, 1054]
 ```
 
-2026-12-01 1,053 → 2026-12-31 1,053（+0）
+2026-12-02 1,053 → 2027-01-01 1,054（+1）
 
 
 ---

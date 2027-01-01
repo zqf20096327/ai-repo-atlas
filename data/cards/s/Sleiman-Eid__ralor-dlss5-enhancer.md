@@ -1,6 +1,6 @@
 # Sleiman-Eid/ralor-dlss5-enhancer
 
-⭐ 169 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/Sleiman-Eid/ralor-dlss5-enhancer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向玩家的游戏 DLSS 升采样与帧生成调校工具**
 

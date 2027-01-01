@@ -43,13 +43,13 @@ CVPR 2019 论文 Expressive Body Capture 的官方推理代码：输入全身人
 
 ```mermaid
 xychart-beta
-    title "nghorbani/homogenus 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 133 --> 136
-    line [135, 134, 134]
+    title "nghorbani/homogenus 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 133 --> 135
+    line [134, 134]
 ```
 
-2026-12-01 135 → 2026-12-31 134（-1）
+2026-12-02 134 → 2027-01-01 134（+0）
 
 
 ---

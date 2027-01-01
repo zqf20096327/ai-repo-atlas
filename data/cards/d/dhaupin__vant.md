@@ -1,6 +1,6 @@
 # dhaupin/vant
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dhaupin/vant) · [官网](https://vant.creadev.org) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dhaupin/vant) · [官网](https://vant.creadev.org) · 个人维护
 
 **面向长期自主 agent 的记忆优先 OS：文件化记忆+MCP 接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dhaupin/vant 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-01 16 → 2026-12-31 16（+0）
+2026-12-02 16 → 2027-01-01 16（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Noval 提供 Python 编写的 Agent 执行内核：模型负责规划与策略�
 
 ```mermaid
 xychart-beta
-    title "kestiny18/Noval 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    title "kestiny18/Noval 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-12-02 14 → 2026-12-31 15（+1）
+2026-12-03 15 → 2027-01-01 15（+0）
 
 
 ---

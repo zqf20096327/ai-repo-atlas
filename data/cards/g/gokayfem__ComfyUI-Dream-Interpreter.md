@@ -1,6 +1,6 @@
 # gokayfem/ComfyUI-Dream-Interpreter
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/gokayfem/ComfyUI-Dream-Interpreter) · 个人维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/gokayfem/ComfyUI-Dream-Interpreter) · 个人维护
 
 **ComfyUI 节点包：全景图校验修复、相机视图与梦境创作日志工具**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点集合，围绕等距柱状全景图提供 2:1 几何校�
 ```mermaid
 xychart-beta
     title "gokayfem/ComfyUI-Dream-Interpreter 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 85 --> 87
     line [86, 86]
 ```
 
-2026-12-01 86 → 2026-12-31 86（+0）
+2026-12-02 86 → 2027-01-01 86（+0）
 
 
 ---

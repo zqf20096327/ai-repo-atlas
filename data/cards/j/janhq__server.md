@@ -1,6 +1,6 @@
 # janhq/server
 
-⭐ 82 · Go · 推送 2026-06-21 · [GitHub](https://github.com/janhq/server) · [官网](https://chat.jan.ai) · 组织维护
+⭐ 83 · Go · 推送 2026-06-21 · [GitHub](https://github.com/janhq/server) · [官网](https://chat.jan.ai) · 组织维护
 
 **自托管微服务 LLM API 平台，带 MCP 工具集成**
 
@@ -45,12 +45,12 @@ Jan Server 是以 Docker Compose 部署的微服务 LLM API 平台，面向需�
 ```mermaid
 xychart-beta
     title "janhq/server 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 80 --> 83
-    line [81, 82, 82]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 80 --> 84
+    line [81, 82, 83]
 ```
 
-2026-12-02 81 → 2026-12-31 82（+1）
+2026-12-03 81 → 2027-01-01 83（+2）
 
 
 ---

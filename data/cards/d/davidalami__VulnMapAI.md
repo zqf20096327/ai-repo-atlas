@@ -1,6 +1,6 @@
 # davidalami/VulnMapAI
 
-⭐ 33 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
 
 **给渗透测试者的 nmap+LLM 漏洞扫描与报告工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "davidalami/VulnMapAI 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
     y-axis "stars" 32 --> 35
     line [34, 33, 33]
 ```
 
-2026-12-01 34 → 2026-12-31 33（-1）
+2026-12-02 34 → 2027-01-01 33（-1）
 
 
 ---

@@ -41,6 +41,18 @@ MONOMI 收集目标域名的公开足迹：并行询问 crt.sh、Cert Spotter、
 > L3: **MONOMI: passive attack surface recon and IP threat-intel, with AI-written analysis and an MCP server, by Nullx33.*
 > L5: Most recon tools hand you a raw list of hostnames. MONOMI collects a domain's public footprint and then has Claude e
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nullx33/monomi 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8bec38e011b6` · [字段定义](../../DATASET.md)*

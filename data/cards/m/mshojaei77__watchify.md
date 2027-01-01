@@ -40,6 +40,18 @@
 > L83: Basic tracking and local catalog use do not require downloaded model weights. To enable local semantic embeddings, 
 > L38: Watchify keeps the recommendation path local. It combines structured catalog retrieval, a locally provisioned MiniL
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mshojaei77/watchify 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-31 18 → 2027-01-01 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `0e6f2810d542` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # anton-bushuiev/PPIformer
 
-⭐ 57 · Jupyter Notebook · MIT · 推送 2026-09-19 · [GitHub](https://github.com/anton-bushuiev/PPIformer) · [官网](https://arxiv.org/abs/2310.18515) · 组织维护
+⭐ 58 · Jupyter Notebook · MIT · 推送 2026-09-19 · [GitHub](https://github.com/anton-bushuiev/PPIformer) · [官网](https://arxiv.org/abs/2310.18515) · 组织维护
 
 **预测突变对蛋白质相互作用结合能影响（ddG）的模型**
 
@@ -45,12 +45,12 @@ PPIformer 是预测氨基酸突变对蛋白质-蛋白质相互作用（PPI）结
 ```mermaid
 xychart-beta
     title "anton-bushuiev/PPIformer 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 55 --> 58
-    line [57, 56, 57, 57]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 55 --> 59
+    line [57, 56, 57, 58]
 ```
 
-2026-12-01 57 → 2026-12-31 57（+0）
+2026-12-02 57 → 2027-01-01 58（+1）
 
 
 ---

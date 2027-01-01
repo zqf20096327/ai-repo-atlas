@@ -1,6 +1,6 @@
 # lonecatone23/ComfyUI_LC_Vision_nodes
 
-⭐ 25 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_Vision_nodes) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_Vision_nodes) · 个人维护
 
 **ComfyUI 视觉助手节点包：本地 Qwen-VL 打标/修工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lonecatone23/ComfyUI_LC_Vision_nodes 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-26 25 → 2026-12-31 25（+0）
+2026-12-26 25 → 2027-01-01 25（+0）
 
 
 ---

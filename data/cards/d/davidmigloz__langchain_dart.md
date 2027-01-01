@@ -1,6 +1,6 @@
 # davidmigloz/langchain_dart
 
-⭐ 687 · Dart · MIT · 推送 2026-12-04 · [GitHub](https://github.com/davidmigloz/langchain_dart) · [官网](http://davidmigloz.github.io/langchain_dart/) · 个人维护
+⭐ 688 · Dart · MIT · 推送 2026-12-04 · [GitHub](https://github.com/davidmigloz/langchain_dart) · [官网](http://davidmigloz.github.io/langchain_dart/) · 个人维护
 
 **LangChain 的 Dart/Flutter 移植版：构建 LLM 应用框架**
 
@@ -45,13 +45,13 @@ LangChain.dart 是 LangChain Python 框架的非官方 Dart 移植版，为 Dart
 
 ```mermaid
 xychart-beta
-    title "davidmigloz/langchain_dart 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-21", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 685 --> 688
-    line [686, 687, 686, 687, 687]
+    title "davidmigloz/langchain_dart 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-21", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 685 --> 689
+    line [687, 686, 687, 688]
 ```
 
-2026-12-02 686 → 2026-12-31 687（+1）
+2026-12-03 687 → 2027-01-01 688（+1）
 
 
 ---

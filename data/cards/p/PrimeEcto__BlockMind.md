@@ -45,12 +45,12 @@ BlockMind 提供 MCP（Model Context Protocol）连接器，使 Claude Code、Cu
 ```mermaid
 xychart-beta
     title "PrimeEcto/BlockMind 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-02 11 → 2026-12-31 11（+0）
+2026-12-03 11 → 2027-01-01 11（+0）
 
 
 ---

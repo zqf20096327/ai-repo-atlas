@@ -41,6 +41,18 @@ YAC 是一个本地运行的 Python 应用：扫描 PATH 中已安装并登录�
 > L13: > Put Claude, Gemini, GLM, Codex and local models in one room: they debate, review each other blindly or stress-tes
 > L26: Many developers already have AI subscriptions that come with an official command-line tool. **YAC drives the offici
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "balpars/yet-another-council 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3ddd96070a67` · [字段定义](../../DATASET.md)*

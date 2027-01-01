@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mkamranr/reelforge 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 69 --> 72
-    line [71, 70, 70]
+    title "mkamranr/reelforge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-12-02 71 → 2026-12-31 70（-1）
+2026-12-03 70 → 2027-01-01 70（+0）
 
 
 ---

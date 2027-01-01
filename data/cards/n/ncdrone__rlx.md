@@ -1,6 +1,6 @@
 # ncdrone/rlx
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/ncdrone/rlx) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ncdrone/rlx) · 个人维护
 
 **面向 DGX Spark 的 Rust+CUDA 微调与推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ncdrone/rlx 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-19", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-05", "2026-12-19", "2026-12-24", "2027-01-01"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-05 3 → 2026-12-31 5（+2）
+2026-12-05 3 → 2027-01-01 5（+2）
 
 
 ---

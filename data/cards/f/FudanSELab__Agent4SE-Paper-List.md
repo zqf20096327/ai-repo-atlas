@@ -39,6 +39,18 @@
 > L1: # Large Language Model-Based Agents for Software Engineering: A Survey
 > L3: The recent advance in Large Language Models (LLMs) has shaped a new paradigm of AI agents, i.e., LLM-based agents. C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FudanSELab/Agent4SE-Paper-List 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 561 --> 563
+    line [562, 562]
+```
+
+2026-12-31 562 → 2027-01-01 562（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ae04dd07b472` · [字段定义](../../DATASET.md)*

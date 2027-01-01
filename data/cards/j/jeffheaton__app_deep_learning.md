@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jeffheaton/app_deep_learning 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 493 --> 496
-    line [494, 495, 495]
+    title "jeffheaton/app_deep_learning 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 494 --> 496
+    line [495, 495]
 ```
 
-2026-12-01 494 → 2026-12-31 495（+1）
+2026-12-02 495 → 2027-01-01 495（+0）
 
 
 ---

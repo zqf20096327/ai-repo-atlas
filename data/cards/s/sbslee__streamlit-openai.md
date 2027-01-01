@@ -45,12 +45,12 @@ Python 包，提供 Streamlit 聊天组件封装 OpenAI Responses API：流式�
 ```mermaid
 xychart-beta
     title "sbslee/streamlit-openai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-01 20 → 2026-12-31 20（+0）
+2026-12-02 20 → 2027-01-01 20（+0）
 
 
 ---

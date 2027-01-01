@@ -41,6 +41,18 @@ LinaPro 官方第一方插件仓库，作为 Git 子模块挂载到主仓库的 
 > L3: `apps/lina-plugins/` is the first-party plugin workspace for LinaPro.
 > L5: LinaPro positions `apps/lina-core` as the stable full-stack framework host. The host keeps universal framework capab
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "linaproai/official-plugins 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `4cbeb7987aac` · [字段定义](../../DATASET.md)*

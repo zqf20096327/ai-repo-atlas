@@ -1,6 +1,6 @@
 # ghorbelhamdi/buddy-engine
 
-⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ghorbelhamdi/buddy-engine) · [官网](https://github.com/ghorbelhamdi/buddy-android) · 个人维护
+⭐ 11 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ghorbelhamdi/buddy-engine) · [官网](https://github.com/ghorbelhamdi/buddy-android) · 个人维护
 
 **在 Android 手机上离线运行 Qwen4-35B-A3B 的推理引擎**
 
@@ -46,12 +46,12 @@ C++20 从零编写的本地 LLM 推理引擎，在 Android 手机上离线运行
 ```mermaid
 xychart-beta
     title "ghorbelhamdi/buddy-engine 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 11
-    line [4, 5, 8, 10, 10]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 3 --> 12
+    line [4, 5, 8, 10, 11]
 ```
 
-2026-12-19 4 → 2026-12-31 10（+6）
+2026-12-19 4 → 2027-01-01 11（+7）
 
 
 ---

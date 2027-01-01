@@ -1,6 +1,6 @@
 # Sidiora-Labs/hyperfide-oss
 
-⭐ 584 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Sidiora-Labs/hyperfide-oss) · [官网](https://www.hyperfide.com) · 组织维护 · 中文 README
+⭐ 583 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Sidiora-Labs/hyperfide-oss) · [官网](https://www.hyperfide.com) · 组织维护 · 中文 README
 
 **面向人机协作的单二进制 agent 工作流引擎**
 
@@ -45,13 +45,13 @@ Hyperfide 是以单个二进制 `hyperfide` 分发的 agent 工作流引擎，�
 
 ```mermaid
 xychart-beta
-    title "Sidiora-Labs/hyperfide-oss 星数(近 13 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 580 --> 586
-    line [585, 584, 583, 582, 583, 582, 581, 582, 583, 584, 583, 584, 584]
+    title "Sidiora-Labs/hyperfide-oss 星数(近 12 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 580 --> 585
+    line [584, 583, 582, 583, 582, 581, 582, 583, 584, 583, 584, 583]
 ```
 
-2026-12-02 585 → 2026-12-31 584（-1）
+2026-12-03 584 → 2027-01-01 583（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ashford-A/UniVI
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Ashford-A/UniVI) · [官网](https://univi.readthedocs.io) · 组织维护
+⭐ 11 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Ashford-A/UniVI) · [官网](https://univi.readthedocs.io) · 组织维护
 
 **单细胞多模态 VAE 工具包：将异构单细胞数据对齐到共享潜空间**
 
@@ -46,12 +46,12 @@ UniVI 是面向单细胞组学的多模态变分自编码器 Python 工具包，
 ```mermaid
 xychart-beta
     title "Ashford-A/UniVI 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-31 11（+0）
+2026-12-02 11 → 2027-01-01 11（+0）
 
 
 ---

@@ -48,12 +48,12 @@ Python + FastAPI + Streamlit 构建的视频生产流水线：输入主题或利
 ```mermaid
 xychart-beta
     title "Zubair-eng-web/Faceless-Video-Youtube-AI-Automation- 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-20", "2026-12-30", "2027-01-01"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-12-20 7 → 2026-12-31 8（+1）
+2026-12-20 7 → 2027-01-01 8（+1）
 
 
 ---

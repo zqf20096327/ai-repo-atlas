@@ -45,12 +45,12 @@ Automation in Construction 论文的官方实现仓库：基于 SENet 的 squeez
 ```mermaid
 xychart-beta
     title "PointCloudYC/se-pseudogrid 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-31 10（+0）
+2026-12-26 10 → 2027-01-01 10（+0）
 
 
 ---

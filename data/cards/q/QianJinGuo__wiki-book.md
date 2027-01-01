@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "QianJinGuo/wiki-book 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 15 --> 19
-    line [16, 18, 18]
+    title "QianJinGuo/wiki-book 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-12-02 16 → 2026-12-31 18（+2）
+2026-12-03 18 → 2027-01-01 18（+0）
 
 
 ---

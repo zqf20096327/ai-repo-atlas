@@ -1,6 +1,6 @@
 # MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker
 
-⭐ 29 · 推送 2026-12-23 · [GitHub](https://github.com/MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 38 · 推送 2026-12-23 · [GitHub](https://github.com/MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教开发者用 CoreGold 预付虚拟卡限制 AI 智能体消费上限的教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 11 --> 30
-    line [12, 14, 23, 29]
+    title "MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 40
+    line [12, 14, 23, 29, 38]
 ```
 
-2026-12-24 12 → 2026-12-31 29（+17）
+2026-12-24 12 → 2027-01-01 38（+26）
 
 
 ---

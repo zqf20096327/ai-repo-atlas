@@ -1,6 +1,6 @@
 # codepawl/marrow
 
-⭐ 19 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/codepawl/marrow) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/codepawl/marrow) · 个人维护
 
 **Blood 语言编写的 PyTorch 兼容张量与推理运行时框架**
 
@@ -45,13 +45,13 @@ marrow 以 Blood 语言实现 PyTorch 兼容的张量、自动微分、神经网
 
 ```mermaid
 xychart-beta
-    title "codepawl/marrow 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 20
-    line [5, 16, 18, 19]
+    title "codepawl/marrow 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 21
+    line [5, 16, 18, 19, 20]
 ```
 
-2026-12-27 5 → 2026-12-31 19（+14）
+2026-12-27 5 → 2027-01-01 20（+15）
 
 
 ---

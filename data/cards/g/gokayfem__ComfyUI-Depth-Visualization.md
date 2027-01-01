@@ -1,6 +1,6 @@
 # gokayfem/ComfyUI-Depth-Visualization
 
-⭐ 74 · Python · GPL-3.0 · 推送 2026-08-01 · [GitHub](https://github.com/gokayfem/ComfyUI-Depth-Visualization) · 个人维护
+⭐ 74 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/gokayfem/ComfyUI-Depth-Visualization) · 个人维护
 
 **ComfyUI 深度图处理/诊断/3D 导出与可视化节点套件**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点集合：对任意深度图做归一化、修复、着色
 ```mermaid
 xychart-beta
     title "gokayfem/ComfyUI-Depth-Visualization 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-12-01 74 → 2026-12-31 74（+0）
+2026-12-02 74 → 2027-01-01 74（+0）
 
 
 ---

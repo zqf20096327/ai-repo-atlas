@@ -1,6 +1,6 @@
 # weaviate/weaviate-chaos-engineering
 
-⭐ 22 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/weaviate/weaviate-chaos-engineering) · 组织维护
+⭐ 22 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/weaviate/weaviate-chaos-engineering) · 组织维护
 
 **Weaviate 向量数据库的混沌工程 CI 测试管线**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/weaviate-chaos-engineering 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-31 22（+0）
+2026-12-02 22 → 2027-01-01 22（+0）
 
 
 ---

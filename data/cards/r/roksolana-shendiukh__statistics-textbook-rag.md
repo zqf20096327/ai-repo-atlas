@@ -1,6 +1,6 @@
 # roksolana-shendiukh/statistics-textbook-rag
 
-⭐ 3 · Python · 推送 2026-11-29 · [GitHub](https://github.com/roksolana-shendiukh/statistics-textbook-rag) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的教科书问答 RAG 系统：带页码引用与拒答机制**
 

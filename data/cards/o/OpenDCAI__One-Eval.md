@@ -1,6 +1,6 @@
 # OpenDCAI/One-Eval
 
-⭐ 168 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OpenDCAI/One-Eval) · [官网](https://wcny4qa9krto.feishu.cn/wiki/AJX6w5SbGiJxctkQQdfckVqKnYf) · 组织维护 · 中文 README
+⭐ 170 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OpenDCAI/One-Eval) · [官网](https://wcny4qa9krto.feishu.cn/wiki/AJX6w5SbGiJxctkQQdfckVqKnYf) · 组织维护 · 中文 README
 
 **基于 Agent 的 LLM 自动评测框架：自然语言到评测报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenDCAI/One-Eval 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-14", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 164 --> 169
-    line [165, 166, 167, 168, 168]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-14", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 164 --> 171
+    line [165, 166, 167, 168, 170]
 ```
 
-2026-12-02 165 → 2026-12-31 168（+3）
+2026-12-03 165 → 2027-01-01 170（+5）
 
 
 ---

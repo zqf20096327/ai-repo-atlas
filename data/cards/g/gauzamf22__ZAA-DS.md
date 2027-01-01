@@ -1,6 +1,6 @@
 # gauzamf22/ZAA-DS
 
-⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gauzamf22/ZAA-DS) · [官网](https://zaa-ds.vercel.app) · 个人维护
+⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gauzamf22/ZAA-DS) · [官网](https://zaa-ds.vercel.app) · 个人维护
 
 **印尼语开源数据科学学习平台，覆盖入门到进阶**
 
@@ -41,6 +41,18 @@
 > L6: *Platform Open Source Belajar Data Science, SQL, Big Data, Tabular ML, PCD, Computer Vision, Deep Learning, LLM/RAG,
 > L31: Banyak pemula bingung saat belajar Data Science dan AI karena materi tersebar di puluhan tempat, tidak urut, tidak 
 > L33: * **57 Pertemuan Terstruktur (15 Bulan)** dari nol Python sampai spesialisasi Tabular Grandmaster, Pengolahan Citra
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gauzamf22/ZAA-DS 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-31 5 → 2027-01-01 5（+0）
 
 
 ---

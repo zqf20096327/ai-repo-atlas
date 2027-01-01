@@ -1,6 +1,6 @@
 # soulsimulation/soulsimulation
 
-⭐ 10 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/soulsimulation/soulsimulation) · [官网](https://soul.game) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/soulsimulation/soulsimulation) · [官网](https://soul.game) · 个人维护
 
 **多人 3D 模拟世界：每个角色由所有者自己的 AI agent 驱动**
 
@@ -46,12 +46,12 @@ Souls 是一个多人模拟项目：持续运行的持久 3D 世界，每个角�
 ```mermaid
 xychart-beta
     title "soulsimulation/soulsimulation 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-14", "2026-12-30", "2027-01-01"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-12-14 9 → 2026-12-31 10（+1）
+2026-12-14 9 → 2027-01-01 10（+1）
 
 
 ---

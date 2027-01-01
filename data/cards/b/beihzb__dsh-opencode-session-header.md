@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "beihzb/dsh-opencode-session-header 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-31"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    title "beihzb/dsh-opencode-session-header 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2027-01-01"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-12-02 16 → 2026-12-31 18（+2）
+2026-12-03 17 → 2027-01-01 18（+1）
 
 
 ---

@@ -45,13 +45,13 @@ GraRe 是 AAAI 2027 论文的开源实现（MIT 许可），对五个冻结的 6
 
 ```mermaid
 xychart-beta
-    title "Minakanmi-Yuki/GraRe 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    title "Minakanmi-Yuki/GraRe 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-12-25 13 → 2026-12-31 14（+1）
+2026-12-25 13 → 2027-01-01 14（+1）
 
 
 ---

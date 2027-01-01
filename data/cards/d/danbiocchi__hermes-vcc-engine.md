@@ -1,6 +1,6 @@
 # danbiocchi/hermes-vcc-engine
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
 
 **为 Hermes Agent 提供无 LLM 调用的即时上下文压缩**
 
@@ -44,13 +44,13 @@ Hermes Agent 的插件：当会话填满上下文窗口时，用固定规则（�
 
 ```mermaid
 xychart-beta
-    title "danbiocchi/hermes-vcc-engine 星数(近 15 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 32 --> 64
-    line [34, 35, 36, 37, 38, 39, 41, 43, 45, 48, 50, 52, 55, 60, 62]
+    title "danbiocchi/hermes-vcc-engine 星数(近 16 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 31 --> 69
+    line [34, 35, 36, 37, 38, 39, 41, 43, 45, 48, 50, 52, 55, 60, 62, 66]
 ```
 
-2026-12-01 34 → 2026-12-31 62（+28）
+2026-12-02 34 → 2027-01-01 66（+32）
 
 
 ---

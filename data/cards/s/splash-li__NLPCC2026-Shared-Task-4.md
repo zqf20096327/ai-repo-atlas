@@ -45,12 +45,12 @@ NLPCC 2026 共享任务 4 的官方仓库：提供 CN-Buzz2Portfolio 基准的�
 ```mermaid
 xychart-beta
     title "splash-li/NLPCC2026-Shared-Task-4 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-30 11 → 2026-12-31 11（+0）
+2026-12-30 11 → 2027-01-01 11（+0）
 
 
 ---

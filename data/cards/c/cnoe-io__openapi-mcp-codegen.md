@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cnoe-io/openapi-mcp-codegen 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-31"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    title "cnoe-io/openapi-mcp-codegen 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
+    y-axis "stars" 43 --> 46
+    line [44, 45, 45]
 ```
 
-2026-12-02 43 → 2026-12-31 45（+2）
+2026-12-03 44 → 2027-01-01 45（+1）
 
 
 ---

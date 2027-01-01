@@ -1,6 +1,6 @@
 # imagine-art/OpenHiggsfield
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/imagine-art/OpenHiggsfield) · [官网](https://imagine-art.github.io/OpenHiggsfield/) · 组织维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/imagine-art/OpenHiggsfield) · [官网](https://imagine-art.github.io/OpenHiggsfield/) · 组织维护
 
 **浏览器开源影像工作室：分镜、运镜与时间线剪辑**
 
@@ -47,12 +47,12 @@ ImagineArt 开发的开源浏览器工作室，用于规划镜头、编辑图片
 ```mermaid
 xychart-beta
     title "imagine-art/OpenHiggsfield 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 22 --> 29
+    line [23, 28]
 ```
 
-2026-12-30 23 → 2026-12-31 23（+0）
+2026-12-30 23 → 2027-01-01 28（+5）
 
 
 ---

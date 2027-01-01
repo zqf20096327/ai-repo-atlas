@@ -1,16 +1,16 @@
 # wiltodelta/remove-ai-watermarks
 
-⭐ 6,938 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
+⭐ 6,966 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
-**检测并移除图片/视频/音频/文本中的 AI 水印与溯源元数据**
+**面向创作者检测并移除图像/音视频中 AI 水印与溯源元数据**
 
-以 Python 库、CLI 与 agent skill 形式提供的 AI 溯源信号处理工具：identify 读取文件输出溯源判定，metadata 子命令检查或剥离 C2PA/AIGC 等元数据，visible 子命令移除已注册的可见 AI 标记，另有音频水印检测（AudioSeal/WavMark 等）与基于扩散模型的隐形水印去除（需 CUDA GPU）。覆盖视频批量处理与多类可见标记识别。声明为研究项目，仅供用户自有内容使用，不面向第三方付费内容水印；本地不含 SynthID 像素检测器。
+Apache-2.0 许可的 CLI、Python 库、MCP 服务器与 agent skill，用于检查内容溯源信号、剥离 AI 元数据并移除可见与不可见水印，覆盖图像、视频、音频、文本与 SVG 五类媒体。核心机制包括元数据无损剥离、已知可见标记识别、失败即拒绝输出的原子发布，以及通过扩散重生成破坏不可见水印。默认元数据路径仅需 CPU；不可见水印移除需 CUDA GPU。另提供托管服务与 REST API。声明仅限对自己拥有内容作合法用途。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- identify 命令只读检测溯源信号，不改写文件
-- 覆盖图像、视频、音频、文本四类载体的元数据剥离
-- 支持 Wan 2.1 等扩散重生成路径去除隐形水印（CUDA/MPS）
-- 同一代码以 Python 库、CLI 与 agent skill 三种形态提供
+- 五类媒体一站式水印与溯源元数据处理
+- 失败即拒绝（fail-closed）：未检出信号报告 unknown 而非声称 clean
+- 支持 SynthID/C2PA/VideoSeal/AudioSeal 等多种方案检测与处理
+- 提供 CLI、Python API、MCP server、agent skill、ComfyUI 节点与 n8n 集成
 
 ## 适用场景
 
-- 检查自己生成图片的来源与嵌入的生成参数
-- 去除自有图片/视频上的可见 AI 标记与 AI 元数据
-- 批量清理视频目录中的可见标记与元数据
-- 把清理流程接入 n8n 表单或本地 agent 技能
+- 检查自己生成的图片或视频带了哪些 AI 溯源元数据
+- 剥离生成内容的 C2PA/EXIF 等 AI 标签元数据
+- 移除自己生成图像上的可见 Gemini 类水印
+- 本地重生成像素以破坏不可见水印（需 GPU）
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L5: Check provenance and remove AI watermarks from images, video, audio, and text you generated or edited.
-> L7: - Check where an image came from with `identify`. It reads the file without changing it.
-> L107: |Regenerate an image to disrupt invisible watermarks|`invisible`|Required (CUDA)|
+> L14: Open-source Apache-2.0 CLI, Python library, MCP server, and agent skill to inspect provenance, strip AI metadata, a
+> L103: |Regenerate an image to disrupt invisible watermarks|`invisible`|Required (CUDA)|
+> L191: There is no local SynthID pixel detector in the package. Research on a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wiltodelta/remove-ai-watermarks 星数(近 27 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 6549 --> 6973
-    line [6584, 6601, 6618, 6633, 6650, 6655, 6665, 6671, 6696, 6713, 6725, 6753, 6765, 6777, 6780, 6786, 6793, 6800, 6805, 6814, 6828, 6846, 6851, 6856, 6866, 6874, 6938]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 6565 --> 7002
+    line [6601, 6618, 6633, 6650, 6655, 6665, 6671, 6696, 6713, 6725, 6753, 6765, 6777, 6780, 6786, 6793, 6800, 6805, 6814, 6828, 6846, 6851, 6856, 6866, 6874, 6938, 6966]
 ```
 
-2026-12-01 6,584 → 2026-12-31 6,938（+354）
+2026-12-02 6,601 → 2027-01-01 6,966（+365）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `d82794e1b6e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `71a4db1155a6` · [字段定义](../../DATASET.md)*

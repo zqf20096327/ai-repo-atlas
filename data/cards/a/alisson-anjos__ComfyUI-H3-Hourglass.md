@@ -1,6 +1,6 @@
 # alisson-anjos/ComfyUI-H3-Hourglass
 
-⭐ 85 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/alisson-anjos/ComfyUI-H3-Hourglass) · 个人维护
+⭐ 93 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/alisson-anjos/ComfyUI-H3-Hourglass) · 个人维护
 
 **ComfyUI 插件：免训练加速 MiniMax-H3 视频采样**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alisson-anjos/ComfyUI-H3-Hourglass 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 92
-    line [9, 71, 85]
+    title "alisson-anjos/ComfyUI-H3-Hourglass 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1 --> 101
+    line [9, 71, 85, 93]
 ```
 
-2026-12-28 9 → 2026-12-31 85（+76）
+2026-12-28 9 → 2027-01-01 93（+84）
 
 
 ---

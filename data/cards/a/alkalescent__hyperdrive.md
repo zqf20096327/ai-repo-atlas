@@ -1,6 +1,6 @@
 # alkalescent/hyperdrive
 
-⭐ 161 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/alkalescent/hyperdrive) · [官网](https://Algotrade.io) · 组织维护
+⭐ 161 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alkalescent/hyperdrive) · [官网](https://Algotrade.io) · 组织维护
 
 **量化交易研究者：收集市场数据并做机器学习预测与回测**
 
@@ -45,13 +45,13 @@ Python 编写的算法交易库，为 Algotrade.io 量化研究提供支撑，�
 
 ```mermaid
 xychart-beta
-    title "alkalescent/hyperdrive 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 160 --> 163
-    line [162, 161, 161]
+    title "alkalescent/hyperdrive 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 160 --> 162
+    line [161, 161]
 ```
 
-2026-12-02 162 → 2026-12-31 161（-1）
+2026-12-03 161 → 2027-01-01 161（+0）
 
 
 ---

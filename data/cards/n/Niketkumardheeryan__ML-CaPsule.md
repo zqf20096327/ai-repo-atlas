@@ -1,6 +1,6 @@
 # Niketkumardheeryan/ML-CaPsule
 
-⭐ 686 · Jupyter Notebook · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Niketkumardheeryan/ML-CaPsule) · 组织维护
+⭐ 686 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Niketkumardheeryan/ML-CaPsule) · 组织维护
 
 **面向自学者的机器学习实践项目合集与学习资源库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Niketkumardheeryan/ML-CaPsule 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-17", "2026-12-31"]
+    title "Niketkumardheeryan/ML-CaPsule 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-17", "2026-12-31", "2027-01-01"]
     y-axis "stars" 684 --> 688
-    line [687, 686, 685, 686]
+    line [687, 686, 685, 686, 686]
 ```
 
-2026-12-01 687 → 2026-12-31 686（-1）
+2026-12-02 687 → 2027-01-01 686（-1）
 
 
 ---

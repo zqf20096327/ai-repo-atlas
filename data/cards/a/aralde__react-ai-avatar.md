@@ -41,6 +41,18 @@
 > L8:  One React component, no backend. Pass the <code>state</code> you already track,
 > L126: One thing, done well, embeddable in a few lines, no backend, Apache 2.0. The library handles exactly one step of y
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aralde/react-ai-avatar 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `853b1309945f` · [字段定义](../../DATASET.md)*

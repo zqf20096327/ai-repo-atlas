@@ -1,6 +1,6 @@
 # PlayzAe/arena.ai-desktop
 
-⭐ 64 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PlayzAe/arena.ai-desktop) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PlayzAe/arena.ai-desktop) · 个人维护
 
 **面向开发者的 arena.ai 非官方桌面客户端：聊天、模型对战与本地编码 Agent**
 
@@ -40,6 +40,18 @@ arena.ai 的非官方 Electron + React 桌面客户端，底层为 Python 引擎
 > L5:  An unofficial desktop app for arena.ai. Chat, battle models, build real projects on your own computer,
 > L52: - **The agent works on your PC again.** Press Agent and pick a folder. No GitHub account needed. This one uses the 
 > L121:     W["Window<br/>Electron + React"] <-->|"127.0.0.1, with a new key on every start"| E["Engine<br/>Python"]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PlayzAe/arena.ai-desktop 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
+```
+
+2026-12-31 64 → 2027-01-01 64（+0）
 
 
 ---

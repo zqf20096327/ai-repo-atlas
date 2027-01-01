@@ -1,6 +1,6 @@
 # rssr25/sys1bench
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/rssr25/sys1bench) · [官网](https://pypi.org/project/sys1bench/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/rssr25/sys1bench) · [官网](https://pypi.org/project/sys1bench/) · 个人维护
 
 **System One 决策模型的基准评测库**
 
@@ -45,13 +45,13 @@ sys1bench 面向 Jev、Laya、Kev 等 typed System One 决策模型的评测基�
 
 ```mermaid
 xychart-beta
-    title "rssr25/sys1bench 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-31"]
+    title "rssr25/sys1bench 星数(近 5 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 14, 13]
+    line [11, 12, 14, 13, 12]
 ```
 
-2026-12-20 11 → 2026-12-31 13（+2）
+2026-12-20 11 → 2027-01-01 12（+1）
 
 
 ---

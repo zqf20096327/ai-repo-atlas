@@ -1,6 +1,6 @@
 # 0xkernveil/BloodTriage
 
-⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/0xkernveil/BloodTriage) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/0xkernveil/BloodTriage) · 个人维护
 
 **AI 模型与发布二进制的零下载预检安全扫描器**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "0xkernveil/BloodTriage 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-26 3 → 2026-12-31 4（+1）
+2026-12-26 3 → 2027-01-01 4（+1）
 
 
 ---

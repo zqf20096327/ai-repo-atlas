@@ -1,6 +1,6 @@
 # Yomguithereal/talisman
 
-⭐ 736 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Yomguithereal/talisman) · [官网](https://yomguithereal.github.io/talisman/) · 个人维护
+⭐ 737 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Yomguithereal/talisman) · [官网](https://yomguithereal.github.io/talisman/) · 个人维护
 
 **JavaScript 的模糊匹配、信息检索与 NLP 算法库**
 
@@ -44,13 +44,13 @@ Talisman 是一个 JavaScript 库，收集模糊匹配、信息检索与自然�
 
 ```mermaid
 xychart-beta
-    title "Yomguithereal/talisman 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 732 --> 737
-    line [733, 734, 735, 734, 736]
+    title "Yomguithereal/talisman 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 732 --> 738
+    line [733, 734, 735, 734, 736, 737]
 ```
 
-2026-12-01 733 → 2026-12-31 736（+3）
+2026-12-02 733 → 2027-01-01 737（+4）
 
 
 ---

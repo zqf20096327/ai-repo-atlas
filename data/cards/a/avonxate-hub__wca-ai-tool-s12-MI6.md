@@ -1,6 +1,6 @@
 # avonxate-hub/wca-ai-tool-s12-MI6
 
-⭐ 3 · Python · 推送 2026-11-27 · [GitHub](https://github.com/avonxate-hub/wca-ai-tool-s12-MI6) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向小店主的 AI 库存管理与补货建议对话工具**
 

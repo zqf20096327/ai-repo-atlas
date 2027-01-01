@@ -1,6 +1,6 @@
 # HELPMEEADICE/TE-Speed-MiniMaxH3-OSS
 
-⭐ 351 · Python · LGPL-3.0 · 推送 2026-08-03 · [GitHub](https://github.com/HELPMEEADICE/TE-Speed-MiniMaxH3-OSS) · 个人维护 · 中文 README
+⭐ 350 · Python · LGPL-3.0 · 推送 2026-08-03 · [GitHub](https://github.com/HELPMEEADICE/TE-Speed-MiniMaxH3-OSS) · 个人维护 · 中文 README
 
 **ComfyUI 中 MiniMax H3 视频模型的残差缓存加速节点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HELPMEEADICE/TE-Speed-MiniMaxH3-OSS 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-31"]
+    title "HELPMEEADICE/TE-Speed-MiniMaxH3-OSS 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 346 --> 353
-    line [348, 347, 349, 352, 351]
+    line [348, 347, 349, 352, 351, 350]
 ```
 
-2026-12-02 348 → 2026-12-31 351（+3）
+2026-12-03 348 → 2027-01-01 350（+2）
 
 
 ---

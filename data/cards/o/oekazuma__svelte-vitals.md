@@ -1,6 +1,6 @@
 # oekazuma/svelte-vitals
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/oekazuma/svelte-vitals) · [官网](https://oekazuma.github.io/svelte-vitals/) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/oekazuma/svelte-vitals) · [官网](https://oekazuma.github.io/svelte-vitals/) · 个人维护
 
 **SvelteKit 应用的静态代码体检 CLI：上线前查六类问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oekazuma/svelte-vitals 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-27", "2027-01-01"]
     y-axis "stars" 24 --> 29
     line [25, 28, 28]
 ```
 
-2026-12-01 25 → 2026-12-31 28（+3）
+2026-12-02 25 → 2027-01-01 28（+3）
 
 
 ---

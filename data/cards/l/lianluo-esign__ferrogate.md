@@ -1,6 +1,6 @@
 # lianluo-esign/ferrogate
 
-⭐ 32 · TypeScript · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/lianluo-esign/ferrogate) · [官网](https://token4ai.cloud) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **运行在 Cloudflare Workers 上的开源 AI 网关，做多供应商路由与租户管控**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

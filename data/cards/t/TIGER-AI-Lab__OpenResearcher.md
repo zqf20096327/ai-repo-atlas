@@ -1,6 +1,6 @@
 # TIGER-AI-Lab/OpenResearcher
 
-⭐ 1,306 · Python · 推送 2026-06-10 · [GitHub](https://github.com/TIGER-AI-Lab/OpenResearcher) · [官网](https://github.com/TIGER-AI-Lab/OpenResearcher) · 组织维护 · 中文 README
+⭐ 1,307 · Python · 推送 2026-06-10 · [GitHub](https://github.com/TIGER-AI-Lab/OpenResearcher) · [官网](https://github.com/TIGER-AI-Lab/OpenResearcher) · 组织维护 · 中文 README
 
 **面向长程深度研究的开源 agentic LLM（30B-A3B）及全流程配方**
 
@@ -44,13 +44,13 @@ TIGER-AI-Lab 发布的深度研究智能体项目：开源 30B-A3B MoE 模型、
 
 ```mermaid
 xychart-beta
-    title "TIGER-AI-Lab/OpenResearcher 星数(近 12 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1296 --> 1307
-    line [1297, 1300, 1302, 1303, 1304, 1305, 1304, 1303, 1304, 1305, 1306, 1306]
+    title "TIGER-AI-Lab/OpenResearcher 星数(近 11 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 1299 --> 1308
+    line [1300, 1302, 1303, 1304, 1305, 1304, 1303, 1304, 1305, 1306, 1307]
 ```
 
-2026-12-02 1,297 → 2026-12-31 1,306（+9）
+2026-12-03 1,300 → 2027-01-01 1,307（+7）
 
 
 ---

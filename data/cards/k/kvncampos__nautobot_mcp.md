@@ -1,6 +1,6 @@
 # kvncampos/nautobot_mcp
 
-⭐ 16 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/kvncampos/nautobot_mcp) · [官网](https://kvncampos.github.io/nautobot_mcp/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/kvncampos/nautobot_mcp) · [官网](https://kvncampos.github.io/nautobot_mcp/) · 个人维护
 
 **面向 Nautobot 的 MCP 服务器：语义搜索 API 端点与知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kvncampos/nautobot_mcp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-01 16 → 2026-12-31 16（+0）
+2026-12-02 16 → 2027-01-01 17（+1）
 
 
 ---

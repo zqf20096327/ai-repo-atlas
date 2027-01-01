@@ -1,6 +1,6 @@
 # THUSI-Lab/Awesome-LFMs-Play-Games
 
-⭐ 64 · Python · 推送 2026-12-18 · [GitHub](https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games) · [官网](https://thusi-lab.github.io/Awesome-LFMs-Play-Games/) · 组织维护
+⭐ 64 · Python · 推送 2026-12-31 · [GitHub](https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games) · [官网](https://thusi-lab.github.io/Awesome-LFMs-Play-Games/) · 组织维护
 
 **面向游戏智能研究者的基础模型虚拟世界综述论文集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "THUSI-Lab/Awesome-LFMs-Play-Games 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-18", "2027-01-01"]
     y-axis "stars" 60 --> 65
     line [61, 62, 63, 64, 64]
 ```
 
-2026-12-02 61 → 2026-12-31 64（+3）
+2026-12-03 61 → 2027-01-01 64（+3）
 
 
 ---

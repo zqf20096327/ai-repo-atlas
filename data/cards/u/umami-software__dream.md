@@ -1,6 +1,6 @@
 # umami-software/dream
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/umami-software/dream) · [官网](https://dream.umami.is) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/umami-software/dream) · [官网](https://dream.umami.is) · 组织维护
 
 **面向使用多个 AI 编码代理的开发者的桌面 IDE**
 
@@ -45,12 +45,12 @@ Electron 桌面应用，为同时运行多个 AI 编码代理 CLI 提供统一�
 ```mermaid
 xychart-beta
     title "umami-software/dream 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 50 --> 56
+    line [51, 55]
 ```
 
-2026-12-30 51 → 2026-12-31 51（+0）
+2026-12-30 51 → 2027-01-01 55（+4）
 
 
 ---

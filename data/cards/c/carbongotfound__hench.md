@@ -1,6 +1,6 @@
 # carbongotfound/hench
 
-⭐ 4 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/carbongotfound/hench) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/carbongotfound/hench) · 个人维护
 
 **在本地电脑上执行实际任务的 AI bot 团队桌面应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "carbongotfound/hench 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "carbongotfound/hench 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-30 3 → 2026-12-31 4（+1）
+2026-12-30 3 → 2027-01-01 4（+1）
 
 
 ---

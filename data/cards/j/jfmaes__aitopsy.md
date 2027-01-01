@@ -1,6 +1,6 @@
 # jfmaes/aitopsy
 
-⭐ 7 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jfmaes/aitopsy) · [官网](https://jfmaes.me/blog/aitopsy-your-ai-chat-history-is-a-crime-scene) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jfmaes/aitopsy) · [官网](https://jfmaes.me/blog/aitopsy-your-ai-chat-history-is-a-crime-scene) · 个人维护
 
 **AI 编码 agent 会话记录的本地取证记录器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jfmaes/aitopsy 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2027-01-01"]
     y-axis "stars" 2 --> 8
     line [3, 4, 7, 7]
 ```
 
-2026-12-20 3 → 2026-12-31 7（+4）
+2026-12-20 3 → 2027-01-01 7（+4）
 
 
 ---

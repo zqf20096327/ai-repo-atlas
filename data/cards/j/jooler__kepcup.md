@@ -1,6 +1,6 @@
 # jooler/kepcup
 
-⭐ 15 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/jooler/kepcup) · [官网](https://kepcup.app) · 组织维护
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jooler/kepcup) · [官网](https://kepcup.app) · 组织维护
 
 **给个人/小团队提供本地运行的开源数字员工协作应用**
 
@@ -45,13 +45,13 @@ KepCup 是 Electron 桌面端的开源「数字员工」应用：用户创建多
 
 ```mermaid
 xychart-beta
-    title "jooler/kepcup 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 16
-    line [3, 10, 11, 12, 13, 15]
+    title "jooler/kepcup 星数(近 7 点)"
+    x-axis ["2026-10-26", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 18
+    line [3, 10, 11, 12, 13, 15, 17]
 ```
 
-2026-10-26 3 → 2026-12-31 15（+12）
+2026-10-26 3 → 2027-01-01 17（+14）
 
 
 ---

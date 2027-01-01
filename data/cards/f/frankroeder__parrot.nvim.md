@@ -1,6 +1,6 @@
 # frankroeder/parrot.nvim
 
-⭐ 793 · Lua · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/frankroeder/parrot.nvim) · 个人维护
+⭐ 794 · Lua · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/frankroeder/parrot.nvim) · 个人维护
 
 **在 Neovim 中接入多种 LLM API 的文本生成与会话插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "frankroeder/parrot.nvim 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2026-12-18", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-15", "2026-12-18", "2026-12-28", "2027-01-01"]
     y-axis "stars" 791 --> 795
-    line [792, 793, 794, 793, 793]
+    line [792, 793, 794, 793, 794]
 ```
 
-2026-12-02 792 → 2026-12-31 793（+1）
+2026-12-03 792 → 2027-01-01 794（+2）
 
 
 ---

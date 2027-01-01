@@ -1,6 +1,6 @@
 # pointsgame/oppai-rs
 
-⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/pointsgame/oppai-rs) · [官网](https://kropki.org) · 个人维护
+⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/pointsgame/oppai-rs) · [官网](https://kropki.org) · 个人维护
 
 **Points 棋盘游戏的 AI 对手，提供 UCT 与 Minimax 搜索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pointsgame/oppai-rs 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-02 14 → 2026-12-31 15（+1）
+2026-12-03 14 → 2027-01-01 15（+1）
 
 
 ---

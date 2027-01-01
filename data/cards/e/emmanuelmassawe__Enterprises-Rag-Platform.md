@@ -1,6 +1,6 @@
 # emmanuelmassawe/Enterprises-Rag-Platform
 
-⭐ 7 · Python · 推送 2026-12-27 · [GitHub](https://github.com/emmanuelmassawe/Enterprises-Rag-Platform) · [官网](https://enterprises-rag-platform.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向企业的多租户 RAG 问答与 LLMOps 网关平台**
 

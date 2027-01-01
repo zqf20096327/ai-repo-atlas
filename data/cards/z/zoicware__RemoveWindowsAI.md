@@ -1,10 +1,10 @@
 # zoicware/RemoveWindowsAI
 
-⭐ 13,718 · PowerShell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zoicware/RemoveWindowsAI) · 个人维护
+⭐ 13,723 · PowerShell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zoicware/RemoveWindowsAI) · 个人维护
 
-**给 Windows 11 用户移除 Copilot/Recall 等系统 AI 功能的 PowerShell 脚本**
+**强制移除 Windows 11 中 Copilot、Recall 等 AI 功能的脚本**
 
-面向 Windows 11 22H2 及之后版本的 PowerShell 脚本，用于移除或禁用系统内置 AI 组件：Copilot、Recall、Voice Access、Defender AI、NPU、Office/Edge/画图等应用中的 AI 功能，并通过自定义 Windows Update 包阻止 AI 包重装，清理 CBS 隐藏包与计划任务。提供 UI 与命令行两种运行方式，支持指定/排除选项的非交互模式、备份模式创建还原点以及整体回滚。需以管理员身份使用 Windows PowerShell 5.1，不再支持 PowerShell 7。
+面向 Windows 11 的 PowerShell 脚本，移除/禁用系统内 AI 组件：Copilot、Recall、AI Experiments、AI Fabric 服务、Voice Access、Defender AI、NPU 等，并通过自定义 Windows Update 包阻止 AI 包在 CBS 存储中重装、删除隐藏/锁定的 AI appx 包与计划任务。提供 UI、非交互模式与按选项运行，支持备份模式创建还原点并可 revert。要求 Windows PowerShell 5.1（不支持 PowerShell 7），需管理员权限；部分杀软可能误报。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 移除/禁用 Copilot、Recall、Voice Access、Defender AI、NPU 等系统 AI 组件
-- 安装自定义 Windows Update 包阻止 AI 包在 CBS 中重装
-- 备份模式创建还原点，提供 -revertMode 整体回滚
-- 提供 UI 启动与非交互命令行选项（指定/排除功能项）
+- 移除/禁用 Copilot、Recall、Voice Access、Defender AI 等多类 AI 组件
+- 安装自定义更新包防止 AI 包在 CBS 存储中重装
+- 提供备份模式（还原点）与 revert 模式可完整回退
+- 支持 UI、非交互与按选项/排除选项运行
 
 ## 适用场景
 
-- 移除 Windows 11 系统内的 Copilot 与 Recall
-- 阻止 Windows 更新后 AI 功能被重新安装
-- 用经典版应用替换 Notepad、Paint、截图工具等含 AI 的现代应用
+- 移除 Windows 11 中不想要的 AI 功能以减少数据收集
+- 清理系统内残留的隐藏 AI 包与计划任务
+- 用经典版应用替换含 AI 功能的现代应用
 
 ## 场景标签
 
@@ -43,22 +43,22 @@
 
 ## 证据(README 行号)
 
-> L1: # Remove Windows AI
 > L3: In Windows 11 22H2 Microsoft began adding AI features like Copilot and Recall. Since then, additional AI driven comp
-> L66:  > [!WARNING]
+> L9:  - Disable Copilot
+> L67:  > Running the script with PowerShell 7 is no longer supported and it WILL cause issues, to avoid this ensure you a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "zoicware/RemoveWindowsAI 星数(近 27 点)"
-    x-axis ["2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 13452 --> 13742
-    line [13511, 13521, 13530, 13538, 13544, 13553, 13476, 13594, 13599, 13604, 13605, 13617, 13620, 13624, 13635, 13637, 13640, 13642, 13644, 13649, 13655, 13665, 13671, 13675, 13697, 13718, 13718]
+    title "zoicware/RemoveWindowsAI 星数(近 26 点)"
+    x-axis ["2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 13452 --> 13747
+    line [13521, 13530, 13538, 13544, 13553, 13476, 13594, 13599, 13604, 13605, 13617, 13620, 13624, 13635, 13637, 13640, 13642, 13644, 13649, 13655, 13665, 13671, 13675, 13697, 13718, 13723]
 ```
 
-2026-10-28 13,511 → 2026-12-31 13,718（+207）
+2026-10-29 13,521 → 2027-01-01 13,723（+202）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ce7976ea7c8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8ea60f7de3f1` · [字段定义](../../DATASET.md)*

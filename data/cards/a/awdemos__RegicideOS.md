@@ -1,6 +1,6 @@
 # awdemos/RegicideOS
 
-⭐ 15 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/awdemos/RegicideOS) · [官网](https://vibecodingagency.com/resources/white-papers/regicide-os/) · 个人维护
+⭐ 15 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/awdemos/RegicideOS) · [官网](https://vibecodingagency.com/resources/white-papers/regicide-os/) · 个人维护
 
 **基于 Gentoo/Btrfs/COSMIC 的不可变 Linux 发行版**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awdemos/RegicideOS 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2026-12-31 15（+0）
+2026-12-03 15 → 2027-01-01 15（+0）
 
 
 ---

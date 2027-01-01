@@ -1,6 +1,6 @@
 # jailsonbronk21-sketch/google-pillowfort-indie-game-dev-domain-cloud-guide.md
 
-⭐ 3 · 推送 2026-12-30 · [GitHub](https://github.com/jailsonbronk21-sketch/google-pillowfort-indie-game-dev-domain-cloud-guide.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 12 · 推送 2026-12-30 · [GitHub](https://github.com/jailsonbronk21-sketch/google-pillowfort-indie-game-dev-domain-cloud-guide.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教独立开发者用 Pillowfort 做完游戏后上线采购域名云主机的指南**
 
@@ -39,6 +39,18 @@
 
 > L2: Google Labs 推出实验性游戏画布 Pillowfort（Gemini 搭底层代码，免代码 Playground 扩展至 30+ 国家），拆解独立项目上线时域名、云主机、托管的采购顺序与扣款避坑。
 > L7: 原型做完准备正式上线时，很多新手卡在了**买域名、租云主机和付海外素材费**这一步。整理了一份最精简的上线采购表：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jailsonbronk21-sketch/google-pillowfort-indie-game-dev-domain-cloud-guide.md 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 13
+    line [3, 12]
+```
+
+2026-12-31 3 → 2027-01-01 12（+9）
 
 
 ---

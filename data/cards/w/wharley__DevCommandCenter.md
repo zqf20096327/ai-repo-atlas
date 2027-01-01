@@ -1,6 +1,6 @@
 # wharley/DevCommandCenter
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/wharley/DevCommandCenter) · [官网](https://www.devcommandcenter.com/) · 个人维护
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wharley/DevCommandCenter) · [官网](https://www.devcommandcenter.com/) · 个人维护
 
 **本地优先桌面工作台：统一管理多提供商 AI 编码代理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wharley/DevCommandCenter 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    title "wharley/DevCommandCenter 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-12-02 20 → 2026-12-31 21（+1）
+2026-12-03 21 → 2027-01-01 22（+1）
 
 
 ---

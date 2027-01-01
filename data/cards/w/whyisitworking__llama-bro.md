@@ -1,6 +1,6 @@
 # whyisitworking/llama-bro
 
-⭐ 14 · Kotlin · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/whyisitworking/llama-bro) · [官网](https://whyisitworking.github.io/llama-bro/) · 个人维护
+⭐ 14 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/whyisitworking/llama-bro) · [官网](https://whyisitworking.github.io/llama-bro/) · 个人维护
 
 **给 Android 开发者的 Kotlin SDK：在手机端离线运行 GGUF 模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "whyisitworking/llama-bro 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2027-01-01"]
     y-axis "stars" 9 --> 15
     line [10, 11, 12, 13, 14, 14]
 ```
 
-2026-12-02 10 → 2026-12-31 14（+4）
+2026-12-03 10 → 2027-01-01 14（+4）
 
 
 ---

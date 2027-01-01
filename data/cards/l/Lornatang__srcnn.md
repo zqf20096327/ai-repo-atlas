@@ -1,6 +1,6 @@
 # Lornatang/srcnn
 
-⭐ 152 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Lornatang/srcnn) · 个人维护
+⭐ 152 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Lornatang/srcnn) · 个人维护
 
 **用 PyTorch 实现 SRCNN 算法进行图像超分辨率放大**
 
@@ -39,6 +39,18 @@
 
 > L3: Upscale images by 2×, 3× or 4× with SRCNN in PyTorch. The 9-5-5 network from [Dong et al.][paper] uses
 > L31: Prediction uses FP16 on CUDA and FP32 on CPU. Select a device with `--device cpu` or `--device cuda:1`.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lornatang/srcnn 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 151 --> 153
+    line [152, 152]
+```
+
+2026-12-31 152 → 2027-01-01 152（+0）
 
 
 ---

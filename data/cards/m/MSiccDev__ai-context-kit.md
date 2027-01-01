@@ -1,6 +1,6 @@
 # MSiccDev/ai-context-kit
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MSiccDev/ai-context-kit) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MSiccDev/ai-context-kit) · 个人维护
 
 **为开发者提供跨 LLM 平台的上下文文件与技能工作流框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MSiccDev/ai-context-kit 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 13（+0）
 
 
 ---

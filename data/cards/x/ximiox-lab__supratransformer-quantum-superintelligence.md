@@ -41,6 +41,18 @@ XIMIOX LAB 发布的双语（英/西）研究论文与独立源码包，主题�
 > L70: Use CPython 3.12.16 and the standard library from the unpacked directory. The programs generate all inputs locally.
 > L82: - The finite-model campaign covers 643,281 cases. The integrated quantum campaign records 382,616 exact checks. The
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ximiox-lab/supratransformer-quantum-superintelligence 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `f82b14d118e0` · [字段定义](../../DATASET.md)*

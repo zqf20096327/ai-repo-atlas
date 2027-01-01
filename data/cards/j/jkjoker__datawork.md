@@ -1,6 +1,6 @@
 # jkjoker/datawork
 
-⭐ 19 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/jkjoker/datawork) · [官网](https://publish.obsidian.md/xm/wiki/%E6%95%99%E7%A8%8B/datawork%EF%BC%9Aabout) · 个人维护 · 中文 README
+⭐ 19 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jkjoker/datawork) · [官网](https://publish.obsidian.md/xm/wiki/%E6%95%99%E7%A8%8B/datawork%EF%BC%9Aabout) · 个人维护 · 中文 README
 
 **本地优先的个人 AI Agent 工作台（Windows 桌面应用）**
 
@@ -48,12 +48,12 @@ datawork 是一个本地优先的个人 AI Agent 系统，以自研 Code Agent �
 ```mermaid
 xychart-beta
     title "jkjoker/datawork 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-02 19 → 2026-12-31 19（+0）
+2026-12-03 19 → 2027-01-01 19（+0）
 
 
 ---

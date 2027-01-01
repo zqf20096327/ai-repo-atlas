@@ -1,6 +1,6 @@
 # shivatmax/hey-mint
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/shivatmax/hey-mint) · [官网](https://hey-mint.pages.dev) · 个人维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/shivatmax/hey-mint) · [官网](https://hey-mint.pages.dev) · 个人维护
 
 **Mac 刘海 AI 语音助手：说句话即代你点击、打字、浏览**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "shivatmax/hey-mint 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
-    y-axis "stars" 12 --> 20
-    line [13, 19]
+    title "shivatmax/hey-mint 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 21
+    line [13, 19, 20]
 ```
 
-2026-12-27 13 → 2026-12-31 19（+6）
+2026-12-27 13 → 2027-01-01 20（+7）
 
 
 ---

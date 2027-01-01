@@ -44,13 +44,13 @@ Murem 通过 AI 人声分离模型（MDX-NET、RoFormer 等）从视频或音频
 
 ```mermaid
 xychart-beta
-    title "Ignema/youtube-music-remover 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2026-12-16", "2026-12-31"]
+    title "Ignema/youtube-music-remover 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-15", "2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 78 --> 83
-    line [79, 80, 81, 82]
+    line [79, 80, 81, 82, 82]
 ```
 
-2026-12-02 79 → 2026-12-31 82（+3）
+2026-12-03 79 → 2027-01-01 82（+3）
 
 
 ---

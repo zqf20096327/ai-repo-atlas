@@ -41,6 +41,18 @@
 > L16: **Live demo on Hugging Face**: upload a frontal chest X-ray and get calibrated probabilities for 14 findings with a
 > L18: **Paper (preprint)**: *Class Weights Miscalibrate Chest X-ray Classifiers by a Predictable Amount*, doi:10.5281/zen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/lung-disease-classification 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `701b94008056` · [字段定义](../../DATASET.md)*

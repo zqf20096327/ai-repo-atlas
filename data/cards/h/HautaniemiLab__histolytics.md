@@ -1,6 +1,6 @@
 # HautaniemiLab/histolytics
 
-⭐ 24 · Python · BSD-3-Clause · 推送 2026-10-20 · [GitHub](https://github.com/HautaniemiLab/histolytics) · [官网](https://hautaniemilab.github.io/histolytics/) · 组织维护
+⭐ 23 · Python · BSD-3-Clause · 推送 2026-10-20 · [GitHub](https://github.com/HautaniemiLab/histolytics) · [官网](https://hautaniemilab.github.io/histolytics/) · 组织维护
 
 **面向病理全切片图像的全景分割与空间分析 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HautaniemiLab/histolytics 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    line [23, 24, 23]
 ```
 
-2026-12-01 23 → 2026-12-31 24（+1）
+2026-12-02 23 → 2027-01-01 23（+0）
 
 
 ---

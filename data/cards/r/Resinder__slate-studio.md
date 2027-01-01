@@ -1,6 +1,6 @@
 # Resinder/slate-studio
 
-⭐ 4 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Resinder/slate-studio) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Resinder/slate-studio) · 个人维护
 
 **在本地电脑把几句话生成完整影片的 AI 工作室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Resinder/slate-studio 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-26 3 → 2026-12-31 4（+1）
+2026-12-26 3 → 2027-01-01 4（+1）
 
 
 ---

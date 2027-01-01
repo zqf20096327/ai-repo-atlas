@@ -1,6 +1,6 @@
 # FreezingMoon/AncientBeast
 
-⭐ 1,903 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/FreezingMoon/AncientBeast) · [官网](https://AncientBeast.com) · 组织维护
+⭐ 1,903 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/FreezingMoon/AncientBeast) · [官网](https://AncientBeast.com) · 组织维护
 
 **回合制策略对战网游：收集单位组建军团击败对手**
 
@@ -40,6 +40,18 @@ Ancient Beast 是一个回合制策略独立游戏项目，支持在线与其他
 > L12: **Ancient Beast** is a turn based strategy indie game project played online against other people featuring a wide v
 > L16: Create an army out of a variety of units, each with their own unique abilities and stats, and control them in 1v1 o
 > L61:  AGPL 3.0
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FreezingMoon/AncientBeast 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 1902 --> 1904
+    line [1903, 1903]
+```
+
+2026-12-31 1,903 → 2027-01-01 1,903（+0）
 
 
 ---

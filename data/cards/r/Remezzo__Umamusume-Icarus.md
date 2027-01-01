@@ -41,6 +41,18 @@
 > L45: |**Scenarios**|URA Finale · Unity Cup · Make a New Track (Trackblazer) · Grand Live · Grand Masters, each with its 
 > L107: - **Learned engine (Grand Live and Grand Masters).** A machine-learned model plays every turn: trainings, rest, ou
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Remezzo/Umamusume-Icarus 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
+```
+
+2026-12-31 51 → 2027-01-01 51（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bfa290b36c05` · [字段定义](../../DATASET.md)*

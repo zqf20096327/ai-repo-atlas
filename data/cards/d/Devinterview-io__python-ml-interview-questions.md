@@ -1,6 +1,6 @@
 # Devinterview-io/python-ml-interview-questions
 
-⭐ 60 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/python-ml-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向求职者的 Python/ML 面试问答清单（100 题）**
 

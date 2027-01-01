@@ -1,6 +1,6 @@
 # shell-nlp/openai_router
 
-⭐ 26 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/shell-nlp/openai_router) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/shell-nlp/openai_router) · 个人维护 · 中文 README
 
 **给 LLM 应用开发者：聚合多家推理后端的统一 OpenAI API 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shell-nlp/openai_router 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
 ```
 
-2026-12-02 26 → 2026-12-31 26（+0）
+2026-12-03 26 → 2027-01-01 25（-1）
 
 
 ---

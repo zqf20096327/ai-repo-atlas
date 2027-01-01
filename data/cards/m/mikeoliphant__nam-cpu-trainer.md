@@ -41,6 +41,18 @@
 > L6: It trains on the CPU or GPU using a high-performance, highly portable training implementation based on cpugrad.
 > L85: The builds train on the GPU by default, when there's a discrete GPU (a graphics card) whose driver supports Vulkan 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mikeoliphant/nam-cpu-trainer 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-31 23 → 2027-01-01 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `584baf19a816` · [字段定义](../../DATASET.md)*

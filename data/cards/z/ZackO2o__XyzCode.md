@@ -1,6 +1,6 @@
 # ZackO2o/XyzCode
 
-⭐ 59 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ZackO2o/XyzCode) · [官网](https://github.com/ZackO2o/dsh-focusdeck#readme) · 个人维护 · 中文 README
+⭐ 75 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZackO2o/XyzCode) · [官网](https://github.com/ZackO2o/dsh-focusdeck#readme) · 个人维护 · 中文 README
 
 **纯 Rust 原生 AI 编码工作台：后台代理在 Git Worktree 隔离执行并审批合并**
 
@@ -40,6 +40,18 @@
 > L5: ### One **9.5 MB** Pure-Rust Native AI Focus Workbench — Zero Electron, Zero Node, Zero Bloat.
 > L36: **XyzCode** is built from scratch in **100% Pure Rust (`egui` GPU + `tokio` + embedded SQLite WAL/FTS5 + pure-Rust 
 > L39: - **Focus Approval Cockpit (L2)**: Background Steward agents work silently inside isolated Git Worktrees and surfac
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZackO2o/XyzCode 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 58 --> 76
+    line [59, 75]
+```
+
+2026-12-31 59 → 2027-01-01 75（+16）
 
 
 ---

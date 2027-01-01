@@ -1,6 +1,6 @@
 # modelscope/sirchmunk
 
-⭐ 1,398 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/modelscope/sirchmunk) · [官网](https://modelscope.github.io/sirchmunk-web/) · 组织维护 · 中文 README
+⭐ 1,397 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/modelscope/sirchmunk) · [官网](https://modelscope.github.io/sirchmunk-web/) · 组织维护 · 中文 README
 
 **面向 AI Agent 的免索引实时智能检索服务**
 
@@ -46,12 +46,12 @@ Sirchmunk 以原始数据为检索对象，无需向量化与索引即可对本�
 ```mermaid
 xychart-beta
     title "modelscope/sirchmunk 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-27", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-27", "2026-12-28", "2027-01-01"]
     y-axis "stars" 1391 --> 1401
-    line [1392, 1393, 1392, 1397, 1398, 1399, 1400, 1398, 1398]
+    line [1392, 1393, 1392, 1397, 1398, 1399, 1400, 1398, 1397]
 ```
 
-2026-12-01 1,392 → 2026-12-31 1,398（+6）
+2026-12-02 1,392 → 2027-01-01 1,397（+5）
 
 
 ---

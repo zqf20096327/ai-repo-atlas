@@ -1,6 +1,6 @@
 # allenporter/home-assistant-datasets
 
-⭐ 292 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/allenporter/home-assistant-datasets) · [官网](https://allenporter.github.io/home-assistant-datasets) · 个人维护
+⭐ 294 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/allenporter/home-assistant-datasets) · [官网](https://allenporter.github.io/home-assistant-datasets) · 个人维护
 
 **面向 Home Assistant 场景的 AI 模型评测数据集集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "allenporter/home-assistant-datasets 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 285 --> 293
-    line [286, 287, 288, 289, 291, 292, 292]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-27", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 285 --> 295
+    line [286, 287, 288, 289, 291, 292, 294]
 ```
 
-2026-12-02 286 → 2026-12-31 292（+6）
+2026-12-03 286 → 2027-01-01 294（+8）
 
 
 ---

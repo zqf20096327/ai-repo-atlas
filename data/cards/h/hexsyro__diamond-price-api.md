@@ -1,6 +1,6 @@
 # hexsyro/diamond-price-api
 
-⭐ 72 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/diamond-price-api) · 个人维护
+⭐ 73 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/diamond-price-api) · 个人维护
 
 **面向开发学习者的钻石价格预测 REST API 服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hexsyro/diamond-price-api 星数(近 9 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 35 --> 75
-    line [38, 44, 47, 51, 55, 61, 65, 70, 72]
+    title "hexsyro/diamond-price-api 星数(近 10 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 35 --> 76
+    line [38, 44, 47, 51, 55, 61, 65, 70, 72, 73]
 ```
 
-2026-12-21 38 → 2026-12-31 72（+34）
+2026-12-21 38 → 2027-01-01 73（+35）
 
 
 ---

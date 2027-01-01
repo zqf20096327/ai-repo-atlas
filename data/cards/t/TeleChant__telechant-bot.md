@@ -1,6 +1,6 @@
 # TeleChant/telechant-bot
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TeleChant/telechant-bot) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TeleChant/telechant-bot) · 个人维护 · 中文 README
 
 **在 Telegram 话题群里运行本地 ComfyUI 出图流程的机器人**
 
@@ -39,6 +39,18 @@ TeleChant 将本地 ComfyUI 的图像生成工作流接入 Telegram：在开启 
 
 > L5: TeleChant runs your local ComfyUI image workflow from Telegram. Send a prompt in a topic, follow the job's progress,
 > L7: - Change the checkpoint, sampler, steps, CFG, resolution, and upscale factor from Telegram.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TeleChant/telechant-bot 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

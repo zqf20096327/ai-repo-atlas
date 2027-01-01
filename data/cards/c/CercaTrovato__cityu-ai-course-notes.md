@@ -44,13 +44,13 @@ Obsidian 风格 MOC 知识库，覆盖香港城市大学 MScAIB 项目五门课�
 
 ```mermaid
 xychart-beta
-    title "CercaTrovato/cityu-ai-course-notes 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-14", "2026-12-31"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 24, 24]
+    title "CercaTrovato/cityu-ai-course-notes 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-14", "2027-01-01"]
+    y-axis "stars" 23 --> 26
+    line [24, 25, 24, 24]
 ```
 
-2026-12-02 23 → 2026-12-31 24（+1）
+2026-12-03 24 → 2027-01-01 24（+0）
 
 
 ---

@@ -46,12 +46,12 @@ guessproof 提供 6 个 SKILL.md 格式的 agent 技能：wellasked 将粗略需
 ```mermaid
 xychart-beta
     title "shashikantdev3/guessproof 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

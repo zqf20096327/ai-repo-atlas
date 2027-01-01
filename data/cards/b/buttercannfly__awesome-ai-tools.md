@@ -1,6 +1,6 @@
 # buttercannfly/awesome-ai-tools
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/buttercannfly/awesome-ai-tools) · [官网](https://buttercannfly.github.io/awesome/ai-tools/) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/buttercannfly/awesome-ai-tools) · [官网](https://buttercannfly.github.io/awesome/ai-tools/) · 个人维护 · 中文 README
 
 **面向开发者的 AI 工具开源目录，AI agent 可自动化提交条目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "buttercannfly/awesome-ai-tools 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-26", "2026-12-30", "2026-12-31"]
+    title "buttercannfly/awesome-ai-tools 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-26", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    line [4, 5, 6, 7, 7]
 ```
 
-2026-12-21 4 → 2026-12-31 7（+3）
+2026-12-21 4 → 2027-01-01 7（+3）
 
 
 ---

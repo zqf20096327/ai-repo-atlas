@@ -1,6 +1,6 @@
 # kryptic-sh/infr
 
-⭐ 46 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kryptic-sh/infr) · 个人维护
+⭐ 47 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kryptic-sh/infr) · 个人维护
 
 **本地运行模型的推理引擎：为开发者和本地工具提供 OpenAI/Anthropic 兼容服务**
 
@@ -40,6 +40,18 @@
 > L5: Pure-Rust LLM inference engine — Vulkan-first, with a native Metal backend and a
 > L37: infr serve unsloth/Qwen3-1.7B-GGUF:Q4_K_M   # OpenAI-compatible HTTP, 127.0.0.1:8080
 > L62: - **Server:** OpenAI-compatible HTTP and Anthropic's Messages API, both with
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kryptic-sh/infr 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
+```
+
+2026-12-31 46 → 2027-01-01 47（+1）
 
 
 ---

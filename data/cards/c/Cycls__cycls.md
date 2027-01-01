@@ -1,6 +1,6 @@
 # Cycls/cycls
 
-⭐ 28 · Python · 推送 2026-12-30 · [GitHub](https://github.com/Cycls/cycls) · [官网](https://cycls.com) · 组织维护
+⭐ 28 · Python · 推送 2026-12-31 · [GitHub](https://github.com/Cycls/cycls) · [官网](https://cycls.com) · 组织维护
 
 **Python SDK：用可组合原语构建并一条命令部署 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cycls/cycls 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-12-02 27 → 2026-12-31 28（+1）
+2026-12-03 27 → 2027-01-01 28（+1）
 
 
 ---

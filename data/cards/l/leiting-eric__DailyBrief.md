@@ -1,6 +1,6 @@
 # leiting-eric/DailyBrief
 
-⭐ 397 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/leiting-eric/DailyBrief) · [官网](https://leiting-eric.github.io/DailyBrief/) · 个人维护 · 中文 README
+⭐ 397 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leiting-eric/DailyBrief) · [官网](https://leiting-eric.github.io/DailyBrief/) · 个人维护 · 中文 README
 
 **自托管 AI 每日新闻简报生成器：多源聚合 + LLM 中文摘要 + 行情分析**
 
@@ -45,13 +45,13 @@ TypeScript/Node 20+ 项目，聚合 53 个注册数据源（默认启用 26 个�
 
 ```mermaid
 xychart-beta
-    title "leiting-eric/DailyBrief 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-28", "2026-12-31"]
+    title "leiting-eric/DailyBrief 星数(近 11 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 391 --> 400
-    line [392, 393, 392, 395, 396, 397, 398, 399, 398, 397]
+    line [392, 393, 392, 395, 396, 397, 398, 399, 398, 397, 397]
 ```
 
-2026-12-02 392 → 2026-12-31 397（+5）
+2026-12-03 392 → 2027-01-01 397（+5）
 
 
 ---

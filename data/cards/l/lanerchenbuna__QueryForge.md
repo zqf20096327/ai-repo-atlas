@@ -1,6 +1,6 @@
 # lanerchenbuna/QueryForge
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/lanerchenbuna/QueryForge) · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lanerchenbuna/QueryForge) · 个人维护 · 中文 README
 
 **数据分析师用自然语言生成受治理可审计 SQL 的本地平台**
 
@@ -45,13 +45,13 @@ QueryForge 是本地优先的 AI 数据分析平台，将业务问题转为可�
 
 ```mermaid
 xychart-beta
-    title "lanerchenbuna/QueryForge 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "lanerchenbuna/QueryForge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 14（+1）
+2026-12-03 14 → 2027-01-01 14（+0）
 
 
 ---

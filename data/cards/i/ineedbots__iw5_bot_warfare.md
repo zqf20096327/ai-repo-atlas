@@ -1,6 +1,6 @@
 # ineedbots/iw5_bot_warfare
 
-⭐ 159 · GSC · 推送 2026-12-13 · [GitHub](https://github.com/ineedbots/iw5_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
+⭐ 160 · GSC · 推送 2026-12-13 · [GitHub](https://github.com/ineedbots/iw5_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
 
 **为 MW3 多人模式添加可玩 AI 机器人的 GSC 模组**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ineedbots/iw5_bot_warfare 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 156 --> 160
-    line [157, 158, 159, 159]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 156 --> 161
+    line [157, 158, 159, 160]
 ```
 
-2026-12-02 157 → 2026-12-31 159（+2）
+2026-12-03 157 → 2027-01-01 160（+3）
 
 
 ---

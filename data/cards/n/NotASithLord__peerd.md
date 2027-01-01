@@ -1,6 +1,6 @@
 # NotASithLord/peerd
 
-⭐ 439 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/NotASithLord/peerd) · [官网](https://peerd.ai) · 个人维护
+⭐ 439 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NotASithLord/peerd) · [官网](https://peerd.ai) · 个人维护
 
 **面向浏览器用户的浏览器内 AI agent 运行时（扩展）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NotASithLord/peerd 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 434 --> 440
-    line [435, 436, 437, 438, 439, 438, 439, 439]
+    title "NotASithLord/peerd 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 435 --> 440
+    line [436, 437, 438, 439, 438, 439, 439]
 ```
 
-2026-12-02 435 → 2026-12-31 439（+4）
+2026-12-03 436 → 2027-01-01 439（+3）
 
 
 ---

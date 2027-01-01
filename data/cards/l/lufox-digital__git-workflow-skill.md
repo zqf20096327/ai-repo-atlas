@@ -1,6 +1,6 @@
 # lufox-digital/git-workflow-skill
 
-⭐ 66 · Shell · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/lufox-digital/git-workflow-skill) · 组织维护
+⭐ 66 · Shell · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/lufox-digital/git-workflow-skill) · 组织维护
 
 **面向 AI Agent 的 Git 工作流最佳实践技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/git-workflow-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-31"]
+    x-axis ["2026-12-05", "2027-01-01"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-12-05 66 → 2026-12-31 66（+0）
+2026-12-05 66 → 2027-01-01 66（+0）
 
 
 ---

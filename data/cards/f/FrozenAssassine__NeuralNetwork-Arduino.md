@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FrozenAssassine/NeuralNetwork-Arduino 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    title "FrozenAssassine/NeuralNetwork-Arduino 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 17]
 ```
 
-2026-12-02 15 → 2026-12-31 17（+2）
+2026-12-03 16 → 2027-01-01 17（+1）
 
 
 ---

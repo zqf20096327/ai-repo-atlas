@@ -1,6 +1,6 @@
 # PaddlePaddle/PassNet
 
-⭐ 16 · 推送 2026-06-01 · [GitHub](https://github.com/PaddlePaddle/PassNet) · 组织维护 · 中文 README
+⭐ 17 · 推送 2026-06-01 · [GitHub](https://github.com/PaddlePaddle/PassNet) · 组织维护 · 中文 README
 
 **LLM Agent 自动生成 GPU 编译优化 Pass 的系统与评测基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PaddlePaddle/PassNet 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-01 16 → 2026-12-31 16（+0）
+2026-12-02 16 → 2027-01-01 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bethel-mark/ecom-listing-pro
 
-⭐ 13 · 推送 2026-12-05 · [GitHub](https://github.com/bethel-mark/ecom-listing-pro) · [官网](https://github.com/bethel-mark/ecom-listing-pro) · 个人维护 · 中文 README
+⭐ 17 · 推送 2026-12-05 · [GitHub](https://github.com/bethel-mark/ecom-listing-pro) · [官网](https://github.com/bethel-mark/ecom-listing-pro) · 个人维护 · 中文 README
 
 **跨境电商卖家的 AI 图片与标题优化 Codex Skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bethel-mark/ecom-listing-pro 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 12 --> 18
+    line [13, 17]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 17（+4）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Arvin-Mohammadi/Delta-Robot-Motion-Planning-Method-Comparison 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-23", "2026-12-26", "2027-01-01"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-23 15 → 2026-12-31 16（+1）
+2026-12-23 15 → 2027-01-01 16（+1）
 
 
 ---

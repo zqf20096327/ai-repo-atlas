@@ -1,6 +1,6 @@
 # antirez/gguf-tools
 
-⭐ 377 · C · MIT · 推送 2026-05-16 · [GitHub](https://github.com/antirez/gguf-tools) · 个人维护
+⭐ 378 · C · MIT · 推送 2026-05-16 · [GitHub](https://github.com/antirez/gguf-tools) · 个人维护
 
 **C 语言 GGUF 文件操作库与 CLI 工具：解析/比较/检查模型文件**
 
@@ -46,12 +46,12 @@ antirez 用 C 编写的 GGUF 文件操作库（gguflib）及配套 CLI（gguf-to
 ```mermaid
 xychart-beta
     title "antirez/gguf-tools 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 374 --> 378
-    line [375, 376, 377, 377]
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 374 --> 379
+    line [375, 376, 377, 378]
 ```
 
-2026-12-02 375 → 2026-12-31 377（+2）
+2026-12-03 375 → 2027-01-01 378（+3）
 
 
 ---

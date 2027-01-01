@@ -1,6 +1,6 @@
 # langgenius/graphon
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/langgenius/graphon) · 组织维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/langgenius/graphon) · 组织维护
 
 **面向 agentic AI 工作流的 Python 图执行引擎**
 
@@ -44,13 +44,13 @@ Graphon 是一个 Python 图执行引擎，用于编排 agentic AI 工作流。�
 
 ```mermaid
 xychart-beta
-    title "langgenius/graphon 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-30", "2026-12-31"]
+    title "langgenius/graphon 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 90 --> 96
-    line [91, 92, 93, 92, 94, 95]
+    line [91, 92, 93, 92, 94, 95, 95]
 ```
 
-2026-12-02 91 → 2026-12-31 95（+4）
+2026-12-03 91 → 2027-01-01 95（+4）
 
 
 ---

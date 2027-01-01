@@ -1,6 +1,6 @@
 # sumeshi/lia
 
-⭐ 15 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/sumeshi/lia) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sumeshi/lia) · 个人维护
 
 **给 DFIR 调查者的日志调查 AI Agent，可离线运行**
 
@@ -46,12 +46,12 @@ LIA 是一个调查日志文件并生成带原始记录引用报告的 AI Agent�
 ```mermaid
 xychart-beta
     title "sumeshi/lia 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-16", "2026-12-17", "2027-01-01"]
     y-axis "stars" 12 --> 16
     line [13, 15, 15]
 ```
 
-2026-12-16 13 → 2026-12-31 15（+2）
+2026-12-16 13 → 2027-01-01 15（+2）
 
 
 ---

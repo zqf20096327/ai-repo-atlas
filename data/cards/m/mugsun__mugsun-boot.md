@@ -1,6 +1,6 @@
 # mugsun/mugsun-boot
 
-⭐ 30 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mugsun/mugsun-boot) · [官网](https://docs.mugsun.com/boot/) · 组织维护 · 中文 README
+⭐ 31 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mugsun/mugsun-boot) · [官网](https://docs.mugsun.com/boot/) · 组织维护 · 中文 README
 
 **给企业开发者的 Spring Boot 4 模块化后端底座：权限、多租户、GIS、AI 一体**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mugsun/mugsun-boot 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 1 --> 32
-    line [3, 30]
+    title "mugsun/mugsun-boot 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1 --> 33
+    line [3, 30, 31]
 ```
 
-2026-12-30 3 → 2026-12-31 30（+27）
+2026-12-30 3 → 2027-01-01 31（+28）
 
 
 ---

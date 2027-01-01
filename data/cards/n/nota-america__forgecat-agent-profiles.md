@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nota-america/forgecat-agent-profiles 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
+    title "nota-america/forgecat-agent-profiles 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-31", "2027-01-01"]
     y-axis "stars" 92 --> 96
-    line [93, 94, 95]
+    line [93, 94, 95, 95]
 ```
 
-2026-12-01 93 → 2026-12-31 95（+2）
+2026-12-02 93 → 2027-01-01 95（+2）
 
 
 ---

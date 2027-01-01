@@ -1,6 +1,6 @@
 # TaoWangzj/Awesome-Image-Restoration
 
-⭐ 28 · 推送 2026-12-29 · [GitHub](https://github.com/TaoWangzj/Awesome-Image-Restoration) · 组织维护
+⭐ 28 · 推送 2026-12-31 · [GitHub](https://github.com/TaoWangzj/Awesome-Image-Restoration) · 组织维护
 
 **深度图像修复综述配套论文清单：1,500+ 篇方法分类编目**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "TaoWangzj/Awesome-Image-Restoration 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-10-23", "2026-12-31"]
+    title "TaoWangzj/Awesome-Image-Restoration 星数(近 4 点)"
+    x-axis ["2026-10-18", "2026-10-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 19 --> 29
-    line [20, 21, 28]
+    line [20, 21, 28, 28]
 ```
 
-2026-10-18 20 → 2026-12-31 28（+8）
+2026-10-18 20 → 2027-01-01 28（+8）
 
 
 ---

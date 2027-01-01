@@ -1,6 +1,6 @@
 # BOTCAHX/RTXZY-MD
 
-⭐ 475 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/BOTCAHX/RTXZY-MD) · [官网](https://api.botcahx.eu.org) · 组织维护
+⭐ 475 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BOTCAHX/RTXZY-MD) · [官网](https://api.botcahx.eu.org) · 组织维护
 
 **给 WhatsApp 用户的多设备机器人：自动收发消息与媒体处理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BOTCAHX/RTXZY-MD 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-24", "2027-01-01"]
     y-axis "stars" 470 --> 476
     line [472, 471, 472, 473, 474, 475, 475]
 ```
 
-2026-12-02 472 → 2026-12-31 475（+3）
+2026-12-03 472 → 2027-01-01 475（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # shawnxie94/portal
 
-⭐ 10 · Astro · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shawnxie94/portal) · [官网](http://shawnxie.top) · 个人维护 · 中文 README
+⭐ 10 · Astro · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shawnxie94/portal) · [官网](http://shawnxie.top) · 个人维护 · 中文 README
 
 **「肖恩聊技术」的个人门户站点**
 
@@ -42,12 +42,12 @@ README 仅说明这是一个名为「肖恩聊技术」的个人门户站点，�
 ```mermaid
 xychart-beta
     title "shawnxie94/portal 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-31 10（+0）
+2026-12-03 10 → 2027-01-01 10（+0）
 
 
 ---

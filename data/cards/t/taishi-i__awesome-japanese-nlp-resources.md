@@ -1,6 +1,6 @@
 # taishi-i/awesome-japanese-nlp-resources
 
-⭐ 1,045 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护
+⭐ 1,046 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护
 
 **日语 NLP 资源清单：931 个仓库与 Claude Code/Codex 检索技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "taishi-i/awesome-japanese-nlp-resources 星数(近 11 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1035 --> 1046
-    line [1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1042, 1044, 1045]
+    title "taishi-i/awesome-japanese-nlp-resources 星数(近 12 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1035 --> 1047
+    line [1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1042, 1044, 1045, 1046]
 ```
 
-2026-12-02 1,036 → 2026-12-31 1,045（+9）
+2026-12-03 1,036 → 2027-01-01 1,046（+10）
 
 
 ---

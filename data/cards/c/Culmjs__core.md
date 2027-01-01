@@ -1,6 +1,6 @@
 # Culmjs/core
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Culmjs/core) · [官网](https://culm.dev) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Culmjs/core) · [官网](https://culm.dev) · 个人维护
 
 **供 AI agent 构建网站的 JavaScript 框架：站点即 JSON**
 
@@ -44,13 +44,13 @@ Culm 是一个面向 agent 构建网站的 JavaScript 框架：站点表现为�
 
 ```mermaid
 xychart-beta
-    title "Culmjs/core 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-31"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "Culmjs/core 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-17 3 → 2026-12-31 4（+1）
+2026-12-17 3 → 2027-01-01 5（+2）
 
 
 ---

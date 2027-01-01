@@ -1,6 +1,6 @@
 # azakharo/quiz-factory
 
-⭐ 14 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/azakharo/quiz-factory) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/azakharo/quiz-factory) · 个人维护
 
 **面向编辑部的 LLM 测验生成 Web 应用：抓趋势、生成 5 种测验**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "azakharo/quiz-factory 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "azakharo/quiz-factory 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 13]
 ```
 
-2026-12-30 13 → 2026-12-31 14（+1）
+2026-12-30 13 → 2027-01-01 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # chris-ch/llama2.hs
 
-⭐ 4 · Haskell · MIT · 推送 2026-12-28 · [GitHub](https://github.com/chris-ch/llama2.hs) · 个人维护
+⭐ 5 · Haskell · MIT · 推送 2026-12-28 · [GitHub](https://github.com/chris-ch/llama2.hs) · 个人维护
 
 **单文件纯 Haskell 的 Llama 2 推理实现**
 
@@ -40,6 +40,18 @@ Andrej Karpathy 的 llama2.c 的 Haskell 移植：整个程序（tokenizer、tra
 > L7: Have you ever wanted to inference a baby Llama 2 model in pure Haskell? No? Well, now you can!
 > L11: - **One file.** The whole program is in Main.hs: tokenizer, transformer, sampling and threads.
 > L60: cabal run -- llama2 --model-file data/stories15M.bin --temperature 0.8 --steps 256 "In that little town"
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chris-ch/llama2.hs 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-31 4 → 2027-01-01 5（+1）
 
 
 ---

@@ -40,6 +40,18 @@ busterwood/shifter-780m 的 fork，为统一内存 AMD APU（HX 370/Radeon 890M�
 > L5: Pure-Vulkan fork of `busterwood/shifter-780m` for **Qwen4-35B-A3B coding agents** on unified-memory AMD APUs. No ROC
 > L67: Profiles: 32 GB → `--capacity 196608` + `CTX=196608` (4×192K); 24 GB cap-sim → `HX_MEM_BUDGET_MIB=20480`; 16 GB cap
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "noguerol/shifter-gfx11 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e63047b2dce8` · [字段定义](../../DATASET.md)*

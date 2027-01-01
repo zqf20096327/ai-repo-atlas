@@ -1,6 +1,6 @@
 # 2233admin/obsidian-llm-wiki
 
-⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/2233admin/obsidian-llm-wiki) · [官网](https://github.com/2233admin/obsidian-llm-wiki/wiki) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/2233admin/obsidian-llm-wiki) · [官网](https://github.com/2233admin/obsidian-llm-wiki/wiki) · 个人维护 · 中文 README
 
 **把 Markdown 知识库编译为 MCP 服务，供 agent 主机检索引用**
 
@@ -47,12 +47,12 @@ LLM Wiki 将团队原始资料目录（raw/）编译为 Obsidian wiki：生成�
 ```mermaid
 xychart-beta
     title "2233admin/obsidian-llm-wiki 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-12-01 39 → 2026-12-31 39（+0）
+2026-12-02 39 → 2027-01-01 39（+0）
 
 
 ---

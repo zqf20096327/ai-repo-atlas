@@ -1,6 +1,6 @@
 # kirandas-me/squaddive
 
-⭐ 19 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kirandas-me/squaddive) · [官网](https://squaddive.com) · 个人维护
+⭐ 22 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kirandas-me/squaddive) · [官网](https://squaddive.com) · 个人维护
 
 **macOS 上多 AI agent 并行操作应用的桌面工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kirandas-me/squaddive 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 20
-    line [5, 19]
+    title "kirandas-me/squaddive 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 23
+    line [5, 19, 22]
 ```
 
-2026-12-30 5 → 2026-12-31 19（+14）
+2026-12-30 5 → 2027-01-01 22（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit
 
-⭐ 33 · 推送 2026-12-23 · [GitHub](https://github.com/lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 41 · 推送 2026-12-23 · [GitHub](https://github.com/lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向个人与团队的 AI 订阅虚拟卡管理教程（CoreGold）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 9 --> 35
-    line [11, 15, 27, 33]
+    title "lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 8 --> 44
+    line [11, 15, 27, 33, 41]
 ```
 
-2026-12-24 11 → 2026-12-31 33（+22）
+2026-12-24 11 → 2027-01-01 41（+30）
 
 
 ---

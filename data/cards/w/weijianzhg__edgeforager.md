@@ -1,6 +1,6 @@
 # weijianzhg/edgeforager
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/weijianzhg/edgeforager) · [官网](https://tunedtensor.com/edgeforager) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/weijianzhg/edgeforager) · [官网](https://tunedtensor.com/edgeforager) · 个人维护
 
 **自托管 AI 市场研究分析工具：监控预测市场与金融资产**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weijianzhg/edgeforager 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-27", "2027-01-01"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-26 3 → 2026-12-31 5（+2）
+2026-12-26 3 → 2027-01-01 5（+2）
 
 
 ---

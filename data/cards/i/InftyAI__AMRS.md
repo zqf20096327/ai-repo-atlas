@@ -1,6 +1,6 @@
 # InftyAI/AMRS
 
-⭐ 24 · Rust · MIT · 推送 2026-01-04 · [GitHub](https://github.com/InftyAI/AMRS) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自适应模型路由系统：按策略在多模型间选择最优**
 
@@ -11,7 +11,7 @@ Rust 核心带 Python 绑定的模型路由框架，基于 async-openai 提供 A
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

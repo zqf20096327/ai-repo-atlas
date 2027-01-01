@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BrandeisPatrick/blankspace 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 113]
+    title "BrandeisPatrick/blankspace 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 112 --> 114
+    line [113, 113]
 ```
 
-2026-12-02 112 → 2026-12-31 113（+1）
+2026-12-03 113 → 2027-01-01 113（+0）
 
 
 ---

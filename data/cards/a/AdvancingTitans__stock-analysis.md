@@ -1,6 +1,6 @@
 # AdvancingTitans/stock-analysis
 
-⭐ 43 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/AdvancingTitans/stock-analysis) · [官网](https://github.com/AdvancingTitans/stock-analysis) · 组织维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/AdvancingTitans/stock-analysis) · [官网](https://github.com/AdvancingTitans/stock-analysis) · 组织维护 · 中文 README
 
 **面向投资者的证据驱动股票研究 CLI：一问进，一报告出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AdvancingTitans/stock-analysis 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 39 --> 44
-    line [40, 41, 42, 43, 43]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 39 --> 46
+    line [40, 41, 42, 43, 45]
 ```
 
-2026-12-01 40 → 2026-12-31 43（+3）
+2026-12-02 40 → 2027-01-01 45（+5）
 
 
 ---

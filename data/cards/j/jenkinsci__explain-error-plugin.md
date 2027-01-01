@@ -1,6 +1,6 @@
 # jenkinsci/explain-error-plugin
 
-⭐ 46 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jenkinsci/explain-error-plugin) · [官网](https://plugins.jenkins.io/explain-error/) · 组织维护
+⭐ 46 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jenkinsci/explain-error-plugin) · [官网](https://plugins.jenkins.io/explain-error/) · 组织维护
 
 **Jenkins 插件：用 AI 解释失败构建的原因与修法**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jenkinsci/explain-error-plugin 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-02 46 → 2026-12-31 46（+0）
+2026-12-03 46 → 2027-01-01 46（+0）
 
 
 ---

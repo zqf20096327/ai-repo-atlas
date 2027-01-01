@@ -1,6 +1,6 @@
 # study8677/architecture-copilot
 
-⭐ 92 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/study8677/architecture-copilot) · 个人维护 · 中文 README
+⭐ 93 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/study8677/architecture-copilot) · 个人维护 · 中文 README
 
 **给 Claude Code/Cursor/Codex 用户的架构引导 skill，写码前想清楚架构**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "study8677/architecture-copilot 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 89 --> 93
-    line [90, 91, 92]
+    title "study8677/architecture-copilot 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 89 --> 94
+    line [90, 91, 92, 93]
 ```
 
-2026-12-02 90 → 2026-12-31 92（+2）
+2026-12-03 90 → 2027-01-01 93（+3）
 
 
 ---

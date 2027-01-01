@@ -1,6 +1,6 @@
 # IbrahimSiddiqui007/moe-cache
 
-⭐ 30 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
 
 **在普通 PC 的 RAM+SSD 上运行超出内存的 MoE 大模型**
 
@@ -46,12 +46,12 @@ llama.cpp llama-server 的插件与启动器：将 MoE 模型实际用到的专�
 ```mermaid
 xychart-beta
     title "IbrahimSiddiqui007/moe-cache 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-26", "2026-12-27", "2026-12-28", "2027-01-01"]
     y-axis "stars" 21 --> 31
     line [23, 22, 23, 24, 25, 29, 30, 30]
 ```
 
-2026-12-01 23 → 2026-12-31 30（+7）
+2026-12-02 23 → 2027-01-01 30（+7）
 
 
 ---

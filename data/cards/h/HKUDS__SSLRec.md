@@ -41,6 +41,18 @@
 > L20: Our framework includes various self-supervised learning recommendation algorithms, covering five major categories:
 > L43: + 🌟 **Diverse Recommendation Scenarios.** The SSLRec framework is a versatile tool for researchers and practitioner
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HKUDS/SSLRec 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 571 --> 573
+    line [572, 572]
+```
+
+2026-12-31 572 → 2027-01-01 572（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8e7116cb2974` · [字段定义](../../DATASET.md)*

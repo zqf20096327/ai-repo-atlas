@@ -1,6 +1,6 @@
 # tomatoparkdao/tenova-midjourney-v9-director
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tomatoparkdao/tenova-midjourney-v9-director) · [官网](https://tenova.vorvi.cn) · 组织维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tomatoparkdao/tenova-midjourney-v9-director) · [官网](https://tenova.vorvi.cn) · 组织维护 · 中文 README
 
 **面向创作者的 Midjourney V9 Agent Skill，维护角色身份一致性**
 
@@ -40,6 +40,18 @@
 > L3:  A director-grade Midjourney V9 Agent Skill
 > L50: **It is a rules-and-knowledge skill, not a generator.** It does not call Midjourney's API, does not wrap a third-pa
 > L56: |A progressive-loading skill: `SKILL.md` routes, references hold the depth|A 100 KB prompt dump that loads everythi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tomatoparkdao/tenova-midjourney-v9-director 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-31 3 → 2027-01-01 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # beam-cloud/examples
 
-⭐ 25 · Python · 推送 2026-12-30 · [GitHub](https://github.com/beam-cloud/examples) · [官网](https://docs.beam.cloud) · 组织维护
+⭐ 25 · Python · 推送 2026-12-31 · [GitHub](https://github.com/beam-cloud/examples) · [官网](https://docs.beam.cloud) · 组织维护
 
 **Beam 云平台示例程序集合，供用户运行参考**
 
@@ -42,12 +42,12 @@ beam-cloud 维护的官方示例仓库，README 仅说明 examples 文件夹包�
 ```mermaid
 xychart-beta
     title "beam-cloud/examples 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-02 25 → 2026-12-31 25（+0）
+2026-12-03 25 → 2027-01-01 25（+0）
 
 
 ---

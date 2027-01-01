@@ -39,6 +39,18 @@
 > L8: ComfyUI custom nodes for the **Magi 2 API** via MuAPI: text-to-video, image-to-video and reference-to-video with no 
 > L15: |🌱 Magi 2 Text-to-Video|`magi-2-text-to-video`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Anil-matcha/magi-2-comfyui 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `cc2116f04231` · [字段定义](../../DATASET.md)*

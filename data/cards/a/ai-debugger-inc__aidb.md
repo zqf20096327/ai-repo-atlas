@@ -45,12 +45,12 @@ AI Debugger (AIDB) 通过 MCP 接口把 Debug Adapter Protocol 生态暴露给 A
 ```mermaid
 xychart-beta
     title "ai-debugger-inc/aidb 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-02 22 → 2026-12-31 22（+0）
+2026-12-03 22 → 2027-01-01 22（+0）
 
 
 ---

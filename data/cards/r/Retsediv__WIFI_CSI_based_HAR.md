@@ -45,13 +45,13 @@ Ukrainian Catholic University 学位论文及配套论文的源码仓库，实�
 
 ```mermaid
 xychart-beta
-    title "Retsediv/WIFI_CSI_based_HAR 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
+    title "Retsediv/WIFI_CSI_based_HAR 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 214 --> 217
-    line [216, 215, 216]
+    line [216, 215, 216, 216]
 ```
 
-2026-12-01 216 → 2026-12-31 216（+0）
+2026-12-02 216 → 2027-01-01 216（+0）
 
 
 ---

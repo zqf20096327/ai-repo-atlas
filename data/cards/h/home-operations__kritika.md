@@ -1,6 +1,6 @@
 # home-operations/kritika
 
-⭐ 58 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/home-operations/kritika) · [官网](https://kritika.home-operations.com/) · 组织维护
+⭐ 59 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/home-operations/kritika) · [官网](https://kritika.home-operations.com/) · 组织维护
 
 **面向多代码托管平台的仓库感知 AI PR 审查机器人**
 
@@ -46,12 +46,12 @@ kritika 在 GitHub、Forgejo、GitLab 和 Gitea 上审查拉取请求，读取�
 ```mermaid
 xychart-beta
     title "home-operations/kritika 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 44 --> 59
-    line [45, 48, 53, 54, 55, 56, 57, 58]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 47 --> 60
+    line [48, 53, 54, 55, 56, 57, 58, 59]
 ```
 
-2026-12-02 45 → 2026-12-31 58（+13）
+2026-12-03 48 → 2027-01-01 59（+11）
 
 
 ---

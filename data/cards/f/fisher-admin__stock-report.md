@@ -1,6 +1,6 @@
 # fisher-admin/stock-report
 
-⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/fisher-admin/stock-report) · [官网](https://fisher-admin.github.io/stock-report/) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/fisher-admin/stock-report) · [官网](https://fisher-admin.github.io/stock-report/) · 个人维护 · 中文 README
 
 **A股量化研究 AI 流水线的公开展示层与结果发布仓库**
 
@@ -45,12 +45,12 @@ FisherQuant 是一条自主 AI agent 选股流水线的公开代码与结果仓�
 ```mermaid
 xychart-beta
     title "fisher-admin/stock-report 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-16", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-31 13（+1）
+2026-12-02 12 → 2027-01-01 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wshowlyrics/wshowlyrics
 
-⭐ 16 · C · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/wshowlyrics/wshowlyrics) · [官网](https://wshowlyrics.github.io/wshowlyrics/) · 个人维护
+⭐ 16 · C · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/wshowlyrics/wshowlyrics) · [官网](https://wshowlyrics.github.io/wshowlyrics/) · 个人维护
 
 **Wayland 桌面歌词悬浮窗：跟随播放显示并翻译歌词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wshowlyrics/wshowlyrics 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-01 16 → 2026-12-31 16（+0）
+2026-12-02 16 → 2027-01-01 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Metaculus/forecasting-tools
 
-⭐ 96 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Metaculus/forecasting-tools) · 组织维护
+⭐ 96 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Metaculus/forecasting-tools) · 组织维护
 
 **面向 Metaculus 用户的 AI 预测机器人构建框架与预测工具库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Metaculus/forecasting-tools 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12", "2026-12-21", "2026-12-25", "2026-12-28", "2027-01-01"]
     y-axis "stars" 90 --> 97
     line [91, 92, 93, 94, 95, 96, 96]
 ```
 
-2026-12-02 91 → 2026-12-31 96（+5）
+2026-12-03 91 → 2027-01-01 96（+5）
 
 
 ---

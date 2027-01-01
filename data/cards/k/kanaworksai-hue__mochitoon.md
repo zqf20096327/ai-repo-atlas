@@ -1,6 +1,6 @@
 # kanaworksai-hue/mochitoon
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kanaworksai-hue/mochitoon) · 组织维护 · 中文 README
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kanaworksai-hue/mochitoon) · 组织维护 · 中文 README
 
 **让 AI 代理一键安装的 Blender 卡通渲染插件**
 
@@ -46,12 +46,12 @@ MochiToon 是一款面向 Blender 4.2+（EEVEE 渲染器）的免费开源插件
 ```mermaid
 xychart-beta
     title "kanaworksai-hue/mochitoon 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-18", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-18", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-12-01 12 → 2026-12-31 15（+3）
+2026-12-02 12 → 2027-01-01 16（+4）
 
 
 ---

@@ -41,6 +41,18 @@ Neuralis 是一个自托管的多人、多 Agent 平台：人与 Agent 在共享
 > L5: Build a campaign dashboard with an agent, then use it together in a shared project. Neuralis is a self-hosted, multi
 > L87: - **Agent core** runs agents across multiple model providers, with durable conversations, skills, delegation, appro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "neuralisapp/neuralis 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-31 14 → 2027-01-01 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `630ea9bba7ea` · [字段定义](../../DATASET.md)*

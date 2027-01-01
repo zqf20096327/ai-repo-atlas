@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "k3scat/ComfyUI-MOSS-Lite 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "k3scat/ComfyUI-MOSS-Lite 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 4 --> 8
-    line [5, 7]
+    line [5, 7, 7]
 ```
 
-2026-12-30 5 → 2026-12-31 7（+2）
+2026-12-30 5 → 2027-01-01 7（+2）
 
 
 ---

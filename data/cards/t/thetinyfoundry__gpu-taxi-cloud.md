@@ -1,6 +1,6 @@
 # thetinyfoundry/gpu-taxi-cloud
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/thetinyfoundry/gpu-taxi-cloud) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/thetinyfoundry/gpu-taxi-cloud) · 个人维护
 
 **为 Unsloth 等 OpenAI 兼容应用提供自账户 Colab GPU 的本地地址**
 
@@ -40,6 +40,18 @@
 > L13: You pick a model and a GPU. The app turns the GPU on in **your own Colab account**, loads the model and gives Unslo
 > L17: - Works with any OpenAI-compatible app, not only Unsloth
 > L63: **Other apps**: use the same address, model `GPU Taxi Cloud`, any API key. For Open WebUI in Docker Desktop replace
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thetinyfoundry/gpu-taxi-cloud 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-31 12 → 2027-01-01 14（+2）
 
 
 ---

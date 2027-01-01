@@ -1,6 +1,6 @@
 # datawhalechina/competition-baseline
 
-⭐ 4,773 · Jupyter Notebook · GPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/datawhalechina/competition-baseline) · [官网](http://coggle.club/) · 组织维护 · 中文 README
+⭐ 4,772 · Jupyter Notebook · GPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/datawhalechina/competition-baseline) · [官网](http://coggle.club/) · 组织维护 · 中文 README
 
 **数据竞赛 baseline 方案合集：面向竞赛初学者整理代码与思路**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/competition-baseline 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-23", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 4772 --> 4783
-    line [4781, 4782, 4780, 4779, 4777, 4776, 4777, 4775, 4774, 4773]
+    title "datawhalechina/competition-baseline 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-23", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4771 --> 4783
+    line [4781, 4782, 4780, 4779, 4777, 4776, 4777, 4775, 4774, 4773, 4772]
 ```
 
-2026-12-01 4,781 → 2026-12-31 4,773（-8）
+2026-12-02 4,781 → 2027-01-01 4,772（-9）
 
 
 ---

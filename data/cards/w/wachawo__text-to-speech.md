@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wachawo/text-to-speech 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-31"]
+    title "wachawo/text-to-speech 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 36 --> 39
-    line [37, 38]
+    line [37, 38, 38]
 ```
 
-2026-12-16 37 → 2026-12-31 38（+1）
+2026-12-16 37 → 2027-01-01 38（+1）
 
 
 ---

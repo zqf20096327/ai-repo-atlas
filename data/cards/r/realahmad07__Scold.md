@@ -1,6 +1,6 @@
 # realahmad07/Scold
 
-⭐ 41 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/realahmad07/Scold) · [官网](https://realahmad07.github.io/Scold/) · 个人维护
+⭐ 42 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/realahmad07/Scold) · [官网](https://realahmad07.github.io/Scold/) · 个人维护
 
 **Windows 桌面 AI 代理：用语音/文字代你操作应用、浏览器和文件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "realahmad07/Scold 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 34 --> 42
-    line [35, 41]
+    title "realahmad07/Scold 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 34 --> 43
+    line [35, 41, 42]
 ```
 
-2026-12-30 35 → 2026-12-31 41（+6）
+2026-12-30 35 → 2027-01-01 42（+7）
 
 
 ---

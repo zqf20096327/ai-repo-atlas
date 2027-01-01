@@ -45,12 +45,12 @@ CharacterMemory 为 AI 角色提供持久化记忆层：内置事实、情节、
 ```mermaid
 xychart-beta
     title "FrancescoCaracciolo/CharacterMemory 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-02 28 → 2026-12-31 28（+0）
+2026-12-03 28 → 2027-01-01 28（+0）
 
 
 ---

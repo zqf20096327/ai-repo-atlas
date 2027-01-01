@@ -1,10 +1,10 @@
 # lightgbm-org/LightGBM
 
-⭐ 19,146 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lightgbm-org/LightGBM) · [官网](https://lightgbm.readthedocs.io/en/latest/) · 组织维护
+⭐ 19,151 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lightgbm-org/LightGBM) · [官网](https://lightgbm.readthedocs.io/en/latest/) · 组织维护
 
-**梯度提升框架：为排序、分类等机器学习任务提供训练与预测**
+**梯度提升框架，用于排序、分类等机器学习任务**
 
-基于决策树算法的梯度提升（GBT/GBDT/GBRT/GBM/MART）框架，支持并行、分布式与 GPU 训练，可处理大规模数据，用于排序、分类等机器学习任务。提供 Python、R、C++ 等多语言包，经 PyPI、conda、CRAN、NuGet、Winget 等渠道分发。文档站点由本仓库生成；提供 FLAML 与 Optuna 自动调参的集成示例；维护者列出大量非官方外部仓库覆盖模型转换、推理加速、Spark/Kubernetes 集成等场景。项目 2026 年 3 月从 Microsoft/LightGBM 迁移至 lightgbm-org/LightGBM。
+基于决策树算法的梯度提升框架（GBT/GBDT/GBRT/GBM/MART），支持并行、分布式与 GPU 训练，可处理大规模数据，用于排序、分类等多种机器学习任务。提供 Python、R（CRAN）、.NET（NuGet）等多语言包分发，文档托管于 readthedocs，另有 FLAML/Optuna 等自动调参方案及 PMML 转换、Spark/Kubernetes/Ray 集成等第三方生态项目。2026 年 3 月由 Microsoft/LightGBM 迁移至 lightgbm-org，由原维护团队管理。
 
 ## 筛选速览
 
@@ -25,39 +25,40 @@
 
 ## 能力要点
 
-- 支持并行、分布式与 GPU 学习（L28）
-- 提供 Python/R/C# 等多语言发行包（PyPI/conda/CRAN/NuGet/Winget）
-- 文档站点由仓库生成并含示例与参数清单
-- 列出 PMML/ONNX 转换、GPU 推理等外部生态项目
+- 支持并行、分布式与 GPU 学习
+- 提供 Python/R/.NET 等多语言包（PyPI/CRAN/NuGet）
+- 第三方生态覆盖 PMML 转换、模型部署编译、Spark/Kubernetes/Ray 集成、时间序列预测
+- 引用 4 篇 NeurIPS/SysML 论文描述其算法
 
 ## 适用场景
 
-- 对表格数据训练分类或排序模型
+- 表格数据上的分类与回归任务
+- 搜索引擎/推荐场景中的排序任务
 - 多机分布式训练大规模数据集
-- 通过 FLAML/Optuna 做超参数自动调优
-- 将模型转换为 PMML/ONNX 或编译部署到其他语言
+- 机器学习竞赛中的梯度提升建模
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:机器学习框架
 
 ## 证据(README 行号)
 
 > L23: LightGBM is a gradient boosting framework that uses tree based learning algorithms. It is designed to be distribute
 > L28: - Support of parallel, distributed, and GPU learning.
+> L33: Benefiting from these advantages, LightGBM is being widely-used in many winning solutions of machine learning compe
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lightgbm-org/LightGBM 星数(近 27 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 19013 --> 19158
-    line [19025, 19034, 19044, 19048, 19049, 19048, 19052, 19060, 19065, 19067, 19072, 19074, 19075, 19085, 19088, 19090, 19097, 19098, 19097, 19109, 19112, 19117, 19122, 19124, 19129, 19130, 19146]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 19023 --> 19162
+    line [19034, 19044, 19048, 19049, 19048, 19052, 19060, 19065, 19067, 19072, 19074, 19075, 19085, 19088, 19090, 19097, 19098, 19097, 19109, 19112, 19117, 19122, 19124, 19129, 19130, 19146, 19151]
 ```
 
-2026-12-01 19,025 → 2026-12-31 19,146（+121）
+2026-12-02 19,034 → 2027-01-01 19,151（+117）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `dc3b89b16111` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `993b1557233d` · [字段定义](../../DATASET.md)*

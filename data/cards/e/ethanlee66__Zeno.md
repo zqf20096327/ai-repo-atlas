@@ -1,6 +1,6 @@
 # ethanlee66/Zeno
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ethanlee66/Zeno) · [官网](https://ethanlee66.github.io/Zeno/) · 个人维护 · 中文 README
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ethanlee66/Zeno) · [官网](https://ethanlee66.github.io/Zeno/) · 个人维护 · 中文 README
 
 **本地优先的个人 AI 待办工作台：在待办内完成工作**
 
@@ -39,6 +39,18 @@ Zeno 是本地优先的个人 agent 应用：把聊天、邮件、Git 等信号�
 
 > L5: **A local-first personal agent — don't just track todos, get the work done right inside them.**
 > L30: In most todo apps, capturing a task is where the tool stops — you still jump back into chat threads for context, sw
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ethanlee66/Zeno 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-31 11 → 2027-01-01 11（+0）
 
 
 ---

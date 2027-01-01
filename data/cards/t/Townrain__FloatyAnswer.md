@@ -1,6 +1,6 @@
 # Townrain/FloatyAnswer
 
-⭐ 24 · Kotlin · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Townrain/FloatyAnswer) · 个人维护 · 中文 README
+⭐ 24 · Kotlin · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Townrain/FloatyAnswer) · 个人维护 · 中文 README
 
 **安卓悬浮窗截图识题与学习辅助工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Townrain/FloatyAnswer 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 16 --> 25
     line [17, 18, 19, 18, 20, 22, 24, 24]
 ```
 
-2026-12-02 17 → 2026-12-31 24（+7）
+2026-12-03 17 → 2027-01-01 24（+7）
 
 
 ---

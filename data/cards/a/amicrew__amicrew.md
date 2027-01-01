@@ -1,6 +1,6 @@
 # amicrew/amicrew
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/amicrew/amicrew) · 组织维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/amicrew/amicrew) · 组织维护 · 中文 README
 
 **自托管的多 Bot AI Agent 平台，可接飞书等 IM**
 
@@ -40,6 +40,18 @@
 > L9: AmiCrew —— 以 Bot 为核心的 AI Agent 平台。易用、好用、高性价比。
 > L117: 本地配过 API key 的话，最快 **1 分钟开聊**：首次打开模型页（**配置 › 模型**，尚未接入模型时）会自动检测本机 **pi、Claude Code、Codex CLI、CodeBuddy CLI、Qwen Co
 > L136: AmiCrew 以 pi（`@earendil-works/pi-coding-agent`）为底座：提示词装配、工具协议、Agent Skills、会话管理都来自它。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amicrew/amicrew 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-31 3 → 2027-01-01 6（+3）
 
 
 ---

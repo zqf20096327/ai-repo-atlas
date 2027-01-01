@@ -1,6 +1,6 @@
 # ndnci/bragnan
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ndnci/bragnan) · [官网](https://www.bragnan.com) · 组织维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ndnci/bragnan) · [官网](https://www.bragnan.com) · 组织维护
 
 **自托管的私人 AI 助手：记忆、文件、任务、邮件、语音一站式**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ndnci/bragnan 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 6
-    line [3, 5]
+    title "ndnci/bragnan 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 13
+    line [3, 5, 12]
 ```
 
-2026-12-30 3 → 2026-12-31 5（+2）
+2026-12-30 3 → 2027-01-01 12（+9）
 
 
 ---

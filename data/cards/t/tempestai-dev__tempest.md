@@ -1,6 +1,6 @@
 # tempestai-dev/tempest
 
-⭐ 208 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tempestai-dev/tempest) · [官网](https://tempestai.dev) · 组织维护
+⭐ 209 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tempestai-dev/tempest) · [官网](https://tempestai.dev) · 组织维护
 
 **并行运行 Claude Code、Codex 等 CLI Agent 的桌面管理器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tempestai-dev/tempest 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 199 --> 209
-    line [200, 201, 202, 203, 204, 205, 206, 207, 208, 208]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 199 --> 210
+    line [200, 201, 202, 203, 204, 205, 206, 207, 208, 209]
 ```
 
-2026-12-02 200 → 2026-12-31 208（+8）
+2026-12-03 200 → 2027-01-01 209（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # asf0/libstrix
 
-⭐ 31 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/asf0/libstrix) · [官网](https://asf0.dev/libstrix/) · 个人维护
+⭐ 31 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/asf0/libstrix) · [官网](https://asf0.dev/libstrix/) · 个人维护
 
 **面向 AMD Strix Halo 的 vLLM 提速插件与 Docker 部署方案**
 
@@ -46,12 +46,12 @@ libstrix 通过 vLLM 的 general_plugins 机制为 gfx1151（AMD Strix Halo）�
 ```mermaid
 xychart-beta
     title "asf0/libstrix 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-22", "2027-01-01"]
     y-axis "stars" 23 --> 32
     line [24, 25, 27, 28, 29, 31, 31]
 ```
 
-2026-12-01 24 → 2026-12-31 31（+7）
+2026-12-02 24 → 2027-01-01 31（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # DictionLabs/Diction
 
-⭐ 270 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DictionLabs/Diction) · [官网](https://diction.one) · 组织维护
+⭐ 270 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DictionLabs/Diction) · [官网](https://diction.one) · 组织维护
 
 **自托管语音转写网关：为 iPhone 语音键盘提供本地语音识别**
 
@@ -46,12 +46,12 @@ Diction 是 iPhone 语音键盘应用，本仓库是其自托管网关部分：�
 ```mermaid
 xychart-beta
     title "DictionLabs/Diction 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-27", "2027-01-01"]
     y-axis "stars" 267 --> 271
     line [268, 269, 270, 270]
 ```
 
-2026-12-24 268 → 2026-12-31 270（+2）
+2026-12-24 268 → 2027-01-01 270（+2）
 
 
 ---

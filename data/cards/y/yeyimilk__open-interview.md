@@ -1,6 +1,6 @@
 # yeyimilk/open-interview
 
-⭐ 10 · Python · 推送 2026-05-09 · [GitHub](https://github.com/yeyimilk/open-interview) · 个人维护
+⭐ 11 · Python · 推送 2026-05-09 · [GitHub](https://github.com/yeyimilk/open-interview) · 个人维护
 
 **自托管多用户 AI 模拟面试助手，基于你自己的代码与简历**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yeyimilk/open-interview 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-31"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-10 10 → 2026-12-31 10（+0）
+2026-12-10 10 → 2027-01-01 11（+1）
 
 
 ---

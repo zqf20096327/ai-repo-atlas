@@ -44,13 +44,13 @@ Arm 维护的机器学习教程与示例源码汇编，覆盖 Ethos-U NPU（Cors
 
 ```mermaid
 xychart-beta
-    title "Arm-Examples/ML-examples 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "Arm-Examples/ML-examples 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 490 --> 493
-    line [491, 492]
+    line [491, 492, 492]
 ```
 
-2026-12-01 491 → 2026-12-31 492（+1）
+2026-12-02 491 → 2027-01-01 492（+1）
 
 
 ---

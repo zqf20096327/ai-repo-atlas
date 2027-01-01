@@ -1,6 +1,6 @@
 # Lutiancheng1/gemini-webapi-proxy
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Lutiancheng1/gemini-webapi-proxy) · [官网](https://github.com/Lutiancheng1/gemini-webapi-proxy/tree/main/docs) · 个人维护 · 中文 README
+⭐ 18 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Lutiancheng1/gemini-webapi-proxy) · [官网](https://github.com/Lutiancheng1/gemini-webapi-proxy/tree/main/docs) · 个人维护 · 中文 README
 
 **面向 OpenAI 客户端的 Gemini Web 反代网关，无需 API key**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Lutiancheng1/gemini-webapi-proxy 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 10 --> 18
-    line [11, 12, 13, 14, 15, 17, 17]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 10 --> 19
+    line [11, 12, 13, 14, 15, 17, 18]
 ```
 
-2026-12-02 11 → 2026-12-31 17（+6）
+2026-12-03 11 → 2027-01-01 18（+7）
 
 
 ---

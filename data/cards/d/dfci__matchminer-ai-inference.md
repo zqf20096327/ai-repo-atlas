@@ -45,12 +45,12 @@ matchminer-ai 提供 MatchMiner-AI 临床试验匹配推理流程的模块化函
 ```mermaid
 xychart-beta
     title "dfci/matchminer-ai-inference 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-02 29 → 2026-12-31 29（+0）
+2026-12-03 29 → 2027-01-01 29（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,261 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
+⭐ 2,261 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**面向 LLM 学习者的上下文学习与提示工程论文资源清单**
+**面向 LLM 学习者与开发者的提示工程与上下文学习论文资源清单**
 
-EgoAlpha Lab 维护的 Awesome 类资源清单，收录上下文学习、提示工程、Agent、基础模型等方向的论文链接，按 Survey、Prompt Design、Chain of Thought、In-context Learning、RAG、Evaluation、Agent、多模态提示等类别组织，并每日更新趋势论文栏目。清单同时提供提示实验 Playground 入口、ChatGPT 提示示例与基于 LangChain 的大模型使用指南。仓库本身为链接聚合，不包含可安装的软件组件。
+EgoAlpha Lab 维护的 Awesome 类资源清单：按 Survey、Prompt Engineering（Prompt Design、Chain of Thought、In-context Learning、RAG、Evaluation）、Agent、Multimodal Prompt、Prompt Application 等类别收录论文条目并附 arXiv/PDF 链接，另设每日更新的 Trending Research Papers 区块。内容还包括 prompt 实验 Playground、ChatGPT Prompt 示例集，以及基于 LangChain 的大语言模型快速上手使用指南。仓库为文档与链接组织形式，本身不含可安装的软件组件。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ EgoAlpha Lab 维护的 Awesome 类资源清单，收录上下文学习、提示�
 
 ## 能力要点
 
-- 按 Chain of Thought、In-context Learning、RAG、Agent 等类别组织的论文清单
-- 每日更新的 Trending Research Papers 栏目
-- 提供提示实验 Playground 与 ChatGPT 提示示例
-- 附 LangChain 上手使用指南
+- 按 In-context Learning、Prompt Engineering、Agent、Foundation Models 主题组织论文清单
+- 每日更新的 Trending Research Papers 区块（AI Spotlight）
+- 收录 ChatGPT Prompt 应用示例与基于 LangChain 的 LLM 使用指南
+- 提供 prompt 实验 Playground 资源入口
 
 ## 适用场景
 
-- 查找上下文学习与提示工程方向的最新论文
-- 为提示词设计收集技术与示例
-- 按类别浏览 RAG、Agent、多模态提示等主题的研究进展
+- 查找上下文学习与思维链方向的最新论文
+- 为提示工程学习挑选入门资料与示例
+- 了解 agent 与多模态提示方向的研究进展
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **An Open-Source Engineering Guide for Prompt-in-context-learning from EgoAlpha Lab.**
-> L18: *🎉Papers🎉*: The latest papers about *In-Context Learning*, *Prompt Engineering*, *Agent*, and *Foundation Models*.
+> L14: > **⭐️ Shining ⭐️:** This is fresh, daily-updated resources for in-context learning and prompt engineering. As Arti
+> L76: # 📜 Papers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EgoAlpha/prompt-in-context-learning 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-30", "2026-12-31"]
+    title "EgoAlpha/prompt-in-context-learning 星数(近 10 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2252 --> 2262
-    line [2253, 2254, 2255, 2256, 2257, 2258, 2259, 2260, 2261]
+    line [2253, 2254, 2255, 2256, 2257, 2258, 2259, 2260, 2261, 2261]
 ```
 
-2026-12-02 2,253 → 2026-12-31 2,261（+8）
+2026-12-03 2,253 → 2027-01-01 2,261（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `144b51e2223d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bcfe989fa8f8` · [字段定义](../../DATASET.md)*

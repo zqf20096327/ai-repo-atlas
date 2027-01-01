@@ -1,6 +1,6 @@
 # BareNative/LocalMind
 
-⭐ 4 · C++ · EUPL-1.2 · 推送 2026-12-30 · [GitHub](https://github.com/BareNative/LocalMind) · 个人维护
+⭐ 5 · C++ · EUPL-1.2 · 推送 2026-12-31 · [GitHub](https://github.com/BareNative/LocalMind) · 个人维护
 
 **在任意硬件上本地运行 Mistral 5 的 C++23 推理引擎**
 
@@ -47,12 +47,12 @@ C++23 编写的本地 LLM 推理引擎：通过实测机器的内存、PCIe 与 
 ```mermaid
 xychart-beta
     title "BareNative/LocalMind 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-28 3 → 2026-12-31 4（+1）
+2026-12-28 3 → 2027-01-01 5（+2）
 
 
 ---

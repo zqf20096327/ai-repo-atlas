@@ -46,12 +46,12 @@ Angular 开发的 agent 技能库，作为 Agentic Engineering 博客系列与 n
 ```mermaid
 xychart-beta
     title "L-X-T/ng-agentic-skills 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-25", "2027-01-01"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-02 15 → 2026-12-31 16（+1）
+2026-12-03 15 → 2027-01-01 16（+1）
 
 
 ---

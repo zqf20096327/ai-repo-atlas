@@ -1,6 +1,6 @@
 # kaanaksit/odak
 
-⭐ 221 · Python · MPL-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/kaanaksit/odak) · [官网](https://kaanaksit.com/odak) · 个人维护
+⭐ 222 · Python · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kaanaksit/odak) · [官网](https://kaanaksit.com/odak) · 个人维护
 
 **面向光学、图形学与视觉感知研究的科学计算库**
 
@@ -44,13 +44,13 @@ Odak 是用于光学科学、计算机图形学与视觉感知领域的 Python �
 
 ```mermaid
 xychart-beta
-    title "kaanaksit/odak 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-15", "2026-12-31"]
-    y-axis "stars" 217 --> 222
-    line [218, 219, 220, 221]
+    title "kaanaksit/odak 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-15", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 217 --> 223
+    line [218, 219, 220, 221, 222]
 ```
 
-2026-12-01 218 → 2026-12-31 221（+3）
+2026-12-02 218 → 2027-01-01 222（+4）
 
 
 ---

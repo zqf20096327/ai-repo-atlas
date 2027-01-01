@@ -1,6 +1,6 @@
 # Layout-Parser/layout-parser
 
-⭐ 5,781 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Layout-Parser/layout-parser) · [官网](https://layout-parser.github.io/) · 组织维护
+⭐ 5,782 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Layout-Parser/layout-parser) · [官网](https://layout-parser.github.io/) · 组织维护
 
 **文档图像分析的深度学习工具包：布局检测与 OCR**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Layout-Parser/layout-parser 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 5777 --> 5782
-    line [5778, 5780, 5781]
+    title "Layout-Parser/layout-parser 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5777 --> 5783
+    line [5778, 5780, 5781, 5782]
 ```
 
-2026-12-23 5,778 → 2026-12-31 5,781（+3）
+2026-12-23 5,778 → 2027-01-01 5,782（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # MeiXu6693/dsh-deck
 
-⭐ 7 · Kotlin · MPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/MeiXu6693/dsh-deck) · 个人维护 · 中文 README
+⭐ 7 · Kotlin · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MeiXu6693/dsh-deck) · 个人维护 · 中文 README
 
 **在 Android 手机沙箱中运行 DeepSeek agent 并操控应用的宿主**
 
@@ -44,13 +44,13 @@ DSH Deck 是一个 Android 应用，在手机的 Linux 沙箱中运行 DeepSeek 
 
 ```mermaid
 xychart-beta
-    title "MeiXu6693/dsh-deck 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    title "MeiXu6693/dsh-deck 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 7]
+    line [3, 4, 7, 7]
 ```
 
-2026-12-27 3 → 2026-12-31 7（+4）
+2026-12-27 3 → 2027-01-01 7（+4）
 
 
 ---

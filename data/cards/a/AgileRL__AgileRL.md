@@ -1,6 +1,6 @@
 # AgileRL/AgileRL
 
-⭐ 975 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AgileRL/AgileRL) · [官网](https://agilerl.com) · 组织维护
+⭐ 975 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/AgileRL/AgileRL) · [官网](https://agilerl.com) · 组织维护
 
 **在 Arena 平台上训练与部署 LLM agent 的 CLI 与 SDK**
 
@@ -45,12 +45,12 @@ agilerl 是 AgileRL 后训练平台 Arena 的命令行工具与 Python SDK。Are
 ```mermaid
 xychart-beta
     title "AgileRL/AgileRL 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-28", "2027-01-01"]
     y-axis "stars" 972 --> 977
     line [974, 973, 974, 975, 976, 975, 975]
 ```
 
-2026-12-02 974 → 2026-12-31 975（+1）
+2026-12-03 974 → 2027-01-01 975（+1）
 
 
 ---

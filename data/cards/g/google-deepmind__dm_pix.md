@@ -1,6 +1,6 @@
 # google-deepmind/dm_pix
 
-⭐ 455 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/google-deepmind/dm_pix) · [官网](https://dm-pix.readthedocs.io) · 组织维护
+⭐ 456 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google-deepmind/dm_pix) · [官网](https://dm-pix.readthedocs.io) · 组织维护
 
 **面向 JAX 用户的图像处理函数库，可被 JIT 编译与并行化**
 
@@ -46,12 +46,12 @@ PIX 是 DeepMind 维护的基于 JAX 的图像处理库，提供可在 JAX 中�
 ```mermaid
 xychart-beta
     title "google-deepmind/dm_pix 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-21", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 451 --> 456
-    line [453, 452, 453, 454, 455, 455]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-21", "2026-12-26", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 451 --> 457
+    line [453, 452, 453, 454, 455, 456]
 ```
 
-2026-12-01 453 → 2026-12-31 455（+2）
+2026-12-02 453 → 2027-01-01 456（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # tensorflow/text
 
-⭐ 1,297 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/tensorflow/text) · [官网](https://www.tensorflow.org/beta/tutorials/tensorflow_text/intro) · 组织维护
+⭐ 1,297 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tensorflow/text) · [官网](https://www.tensorflow.org/beta/tutorials/tensorflow_text/intro) · 组织维护
 
 **TensorFlow 官方文本预处理算子库，供 TF2 文本模型使用**
 
@@ -46,12 +46,12 @@ TensorFlow 团队维护的 Python 库，提供在 TensorFlow 图内执行的文�
 ```mermaid
 xychart-beta
     title "tensorflow/text 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-21", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-21", "2027-01-01"]
     y-axis "stars" 1296 --> 1301
     line [1300, 1298, 1299, 1298, 1297, 1297]
 ```
 
-2026-12-01 1,300 → 2026-12-31 1,297（-3）
+2026-12-02 1,300 → 2027-01-01 1,297（-3）
 
 
 ---

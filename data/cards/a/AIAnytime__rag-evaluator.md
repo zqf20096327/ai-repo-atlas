@@ -1,6 +1,6 @@
 # AIAnytime/rag-evaluator
 
-⭐ 45 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AIAnytime/rag-evaluator) · 组织维护
+⭐ 46 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/AIAnytime/rag-evaluator) · 组织维护
 
 **面向 RAG 开发者的传统指标文本评测 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIAnytime/rag-evaluator 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-31"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-12-03 45 → 2026-12-31 45（+0）
+2026-12-03 45 → 2027-01-01 46（+1）
 
 
 ---

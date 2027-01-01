@@ -1,6 +1,6 @@
 # lobehub/fluent-emoji
 
-⭐ 92 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lobehub/fluent-emoji) · [官网](https://fluent-emoji.lobehub.com) · 组织维护
+⭐ 92 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lobehub/fluent-emoji) · [官网](https://fluent-emoji.lobehub.com) · 组织维护
 
 **渲染微软 Fluent Emoji 的 React 组件，CDN 按需加载**
 
@@ -44,13 +44,13 @@ LobeHub 维护的 React 组件库：以单一组件渲染 Microsoft Fluent Emoji
 
 ```mermaid
 xychart-beta
-    title "lobehub/fluent-emoji 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-31"]
-    y-axis "stars" 86 --> 93
-    line [87, 88, 89, 90, 91, 92, 92]
+    title "lobehub/fluent-emoji 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-14", "2027-01-01"]
+    y-axis "stars" 87 --> 93
+    line [88, 89, 90, 91, 92, 92]
 ```
 
-2026-12-01 87 → 2026-12-31 92（+5）
+2026-12-02 88 → 2027-01-01 92（+4）
 
 
 ---

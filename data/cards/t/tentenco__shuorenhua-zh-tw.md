@@ -1,6 +1,6 @@
 # tentenco/shuorenhua-zh-tw
 
-⭐ 15 · MIT · 推送 2026-07-07 · [GitHub](https://github.com/tentenco/shuorenhua-zh-tw) · [官网](https://tenten.co/learning/) · 组织维护 · 中文 README
+⭐ 16 · MIT · 推送 2026-07-07 · [GitHub](https://github.com/tentenco/shuorenhua-zh-tw) · [官网](https://tenten.co/learning/) · 组织维护 · 中文 README
 
 **给臺灣繁中写作者的 AI 腔清理 Skill：去 AI 味、在地化用語**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tentenco/shuorenhua-zh-tw 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-19", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-19", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-12-02 12 → 2026-12-31 15（+3）
+2026-12-03 12 → 2027-01-01 16（+4）
 
 
 ---

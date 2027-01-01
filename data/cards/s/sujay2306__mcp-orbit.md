@@ -1,6 +1,6 @@
 # sujay2306/mcp-orbit
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sujay2306/mcp-orbit) · [官网](https://mcp-orbit-docs.vercel.app) · 个人维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sujay2306/mcp-orbit) · [官网](https://mcp-orbit-docs.vercel.app) · 个人维护
 
 **MCP 网关：把多个 MCP 服务器收敛到一个端点和 3 个工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sujay2306/mcp-orbit 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 5 --> 18
     line [6, 10, 14, 15, 17, 17]
 ```
 
-2026-12-23 6 → 2026-12-31 17（+11）
+2026-12-23 6 → 2027-01-01 17（+11）
 
 
 ---

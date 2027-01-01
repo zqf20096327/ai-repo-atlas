@@ -45,13 +45,13 @@ initMAX（Zabbix 高级合作伙伴）发布的 46 个 Agent Skills 集合：每
 
 ```mermaid
 xychart-beta
-    title "initMAX/zabbix-ai-skills 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-17", "2026-12-31"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35, 35]
+    title "initMAX/zabbix-ai-skills 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-17", "2027-01-01"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35, 35]
 ```
 
-2026-12-02 32 → 2026-12-31 35（+3）
+2026-12-03 33 → 2027-01-01 35（+2）
 
 
 ---

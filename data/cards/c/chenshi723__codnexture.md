@@ -1,6 +1,6 @@
 # chenshi723/codnexture
 
-⭐ 15 · HTML · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/chenshi723/codnexture) · [官网](https://chenshi723.github.io/codnexture/) · 个人维护 · 中文 README
+⭐ 15 · HTML · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/chenshi723/codnexture) · [官网](https://chenshi723.github.io/codnexture/) · 个人维护 · 中文 README
 
 **Android 手机免 Root 本地 AI 编程工作站（Codex 客户端）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chenshi723/codnexture 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 16
     line [3, 4, 6, 9, 11, 12, 15, 15]
 ```
 
-2026-12-21 3 → 2026-12-31 15（+12）
+2026-12-21 3 → 2027-01-01 15（+12）
 
 
 ---

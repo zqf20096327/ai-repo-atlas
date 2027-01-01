@@ -1,6 +1,6 @@
 # KazeKaze93/sd-comic-lettering
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/KazeKaze93/sd-comic-lettering) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/KazeKaze93/sd-comic-lettering) · 个人维护
 
 **为 AI 生成漫画图自动排入对白、旁白与音效的扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KazeKaze93/sd-comic-lettering 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
+    x-axis ["2026-12-21", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-31 3（+0）
+2026-12-21 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -45,13 +45,13 @@ EnvLogger 是 dm_env.Environment 的包装类，记录智能体与环境的交�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/envlogger 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-31"]
-    y-axis "stars" 135 --> 139
-    line [136, 137, 138, 138]
+    title "google-deepmind/envlogger 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2027-01-01"]
+    y-axis "stars" 136 --> 139
+    line [137, 138, 138]
 ```
 
-2026-12-01 136 → 2026-12-31 138（+2）
+2026-12-02 137 → 2027-01-01 138（+1）
 
 
 ---

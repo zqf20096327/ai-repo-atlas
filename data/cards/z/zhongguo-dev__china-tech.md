@@ -40,6 +40,18 @@
 > L11:  Explore software projects, AI model families, companies and developer platforms from China. Browse by topic or typ
 > L33: **167 entries** · Projects (123) · AI model families (16) · Companies (16) · Products & platforms (12)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhongguo-dev/china-tech 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3b339edfa569` · [字段定义](../../DATASET.md)*

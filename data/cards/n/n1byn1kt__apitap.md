@@ -1,6 +1,6 @@
 # n1byn1kt/apitap
 
-⭐ 132 · TypeScript · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/n1byn1kt/apitap) · [官网](https://www.apitap.io) · 个人维护
+⭐ 134 · TypeScript · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/n1byn1kt/apitap) · [官网](https://www.apitap.io) · 个人维护
 
 **把任意网站转为 API 供 AI agent 调用的 CLI/MCP/npm 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "n1byn1kt/apitap 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
-    y-axis "stars" 130 --> 133
-    line [131, 132, 132]
+    x-axis ["2026-12-02", "2026-12-09", "2027-01-01"]
+    y-axis "stars" 130 --> 135
+    line [131, 132, 134]
 ```
 
-2026-12-01 131 → 2026-12-31 132（+1）
+2026-12-02 131 → 2027-01-01 134（+3）
 
 
 ---

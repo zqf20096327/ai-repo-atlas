@@ -1,6 +1,6 @@
 # Rowe1104/Octact
 
-⭐ 40 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Rowe1104/Octact) · 个人维护 · 中文 README
+⭐ 41 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Rowe1104/Octact) · 个人维护 · 中文 README
 
 **让 AI agent 远程操控多台 Windows/Linux 主机的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rowe1104/Octact 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 28 --> 41
-    line [29, 40]
+    title "Rowe1104/Octact 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 28 --> 42
+    line [29, 40, 41]
 ```
 
-2026-12-30 29 → 2026-12-31 40（+11）
+2026-12-30 29 → 2027-01-01 41（+12）
 
 
 ---

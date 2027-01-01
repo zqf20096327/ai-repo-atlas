@@ -1,6 +1,6 @@
 # Coff0xc/sahara
 
-⭐ 8 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Coff0xc/sahara) · [官网](https://github.com/Coff0xc/sahara#poc) · 个人维护 · 中文 README
+⭐ 9 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Coff0xc/sahara) · [官网](https://github.com/Coff0xc/sahara#poc) · 个人维护 · 中文 README
 
 **安全团队的 AI-aware 蜜罐：观测自主 AI 代理与攻击者**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Coff0xc/sahara 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-24", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 7, 8]
+    title "Coff0xc/sahara 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-24", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 7, 8, 9]
 ```
 
-2026-12-19 4 → 2026-12-31 8（+4）
+2026-12-19 4 → 2027-01-01 9（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # xjyzs/Operator-on-Android
 
-⭐ 38 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xjyzs/Operator-on-Android) · [官网](https://self.xjyzs.tech/Operator-on-Android/) · 个人维护 · 中文 README
+⭐ 39 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xjyzs/Operator-on-Android) · [官网](https://self.xjyzs.tech/Operator-on-Android/) · 个人维护 · 中文 README
 
 **用 JS 代码操控 Android 手机的后台 AI Agent**
 
@@ -45,13 +45,13 @@ Android 端 GUI Agent 应用：AI 通过编写 JavaScript 调用 ui 对象（tap
 
 ```mermaid
 xychart-beta
-    title "xjyzs/Operator-on-Android 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38]
+    title "xjyzs/Operator-on-Android 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 34 --> 40
+    line [35, 36, 37, 38, 39]
 ```
 
-2026-12-01 35 → 2026-12-31 38（+3）
+2026-12-02 35 → 2027-01-01 39（+4）
 
 
 ---

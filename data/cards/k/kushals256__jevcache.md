@@ -1,6 +1,6 @@
 # kushals256/jevcache
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kushals256/jevcache) · [官网](https://morrowcache.vercel.app) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kushals256/jevcache) · [官网](https://morrowcache.com) · 个人维护
 
 **给 OpenAI 兼容 API 的本地语义缓存代理：改写问题直接复用答案**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kushals256/jevcache 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 13 --> 26
-    line [14, 16, 17, 19, 20, 21, 23, 24, 25, 25]
+    title "kushals256/jevcache 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 15 --> 27
+    line [16, 17, 19, 20, 21, 23, 24, 25, 26]
 ```
 
-2026-12-02 14 → 2026-12-31 25（+11）
+2026-12-03 16 → 2027-01-01 26（+10）
 
 
 ---

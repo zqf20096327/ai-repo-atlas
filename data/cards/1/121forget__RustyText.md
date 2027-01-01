@@ -1,6 +1,6 @@
 # 121forget/RustyText
 
-⭐ 8 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/121forget/RustyText) · 个人维护 · 中文 README
+⭐ 9 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/121forget/RustyText) · 个人维护 · 中文 README
 
 **Windows 原生划词工具栏：划选文字即翻译、搜索、处理与 AI 问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "121forget/RustyText 星数(近 6 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 5, 7, 8, 8]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 7, 8, 9]
 ```
 
-2026-12-25 3 → 2026-12-31 8（+5）
+2026-12-25 3 → 2027-01-01 9（+6）
 
 
 ---

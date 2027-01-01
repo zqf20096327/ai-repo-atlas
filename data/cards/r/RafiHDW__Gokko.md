@@ -1,6 +1,6 @@
 # RafiHDW/Gokko
 
-⭐ 6 · Dart · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/RafiHDW/Gokko) · [官网](https://rafihdw.github.io/Gokko/) · 个人维护
+⭐ 7 · Dart · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/RafiHDW/Gokko) · [官网](https://rafihdw.github.io/Gokko/) · 个人维护
 
 **面向角色扮演用户的本地 AI 聊天应用（Android/Windows）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "RafiHDW/Gokko 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "RafiHDW/Gokko 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-30 5 → 2026-12-31 6（+1）
+2026-12-30 5 → 2027-01-01 7（+2）
 
 
 ---

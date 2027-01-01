@@ -1,6 +1,6 @@
 # roadhero/claude-code-setup
 
-⭐ 38 · Markdown · MIT · 推送 2026-09-14 · [GitHub](https://github.com/roadhero/claude-code-setup) · [官网](https://eltexsoft.com) · 组织维护
+⭐ 39 · Markdown · MIT · 推送 2026-09-14 · [GitHub](https://github.com/roadhero/claude-code-setup) · [官网](https://eltexsoft.com) · 组织维护
 
 **面向 Claude Code 的工程化配置集：全局规则包、42 个子代理与安全钩子**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "roadhero/claude-code-setup 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-12-02 38 → 2026-12-31 38（+0）
+2026-12-03 38 → 2027-01-01 39（+1）
 
 
 ---

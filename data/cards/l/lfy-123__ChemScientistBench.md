@@ -1,6 +1,6 @@
 # lfy-123/ChemScientistBench
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lfy-123/ChemScientistBench) · [官网](https://lfy-123.github.io/ChemScientistBench/) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lfy-123/ChemScientistBench) · [官网](https://lfy-123.github.io/ChemScientistBench/) · 组织维护
 
 **面向计算化学的 AI agent 基准：40 道研究题评测**
 
@@ -40,6 +40,18 @@
 > L21: - **[Jul. 30, 2026]** We created the **ChemScientistBench** repository to develop a benchmark for evaluating AI age
 > L25: **ChemScientistBench** tests whether AI agents can use computation to explain experimental observations. Given a ch
 > L27: We evaluated **14 agents** on **40 research questions (T01–T40)** from 18 journals across 8 research themes. We als
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lfy-123/ChemScientistBench 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

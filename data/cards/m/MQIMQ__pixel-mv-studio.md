@@ -42,6 +42,18 @@
 > L16: > **English:** An open-source Agent Skill that lets coding agents (DeepSeek Harness + DeepSeek-V4.1-Flash, Claude C
 > L112: 工作原理：Node.js + `@napi-rs/canvas`（Skia）在低分辨率原生画布上逐帧绘制 → 整数倍放大 → 裸帧直接送进 FFmpeg。不启动浏览器，也不生成中间图片。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MQIMQ/pixel-mv-studio 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6955d6ee0cdc` · [字段定义](../../DATASET.md)*

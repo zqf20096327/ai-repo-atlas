@@ -47,12 +47,12 @@ React + Tailwind 前端配合 Python 后端与语言/视觉模型的本地提示
 ```mermaid
 xychart-beta
     title "Jolanoff/goated-prompter 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 13（+0）
 
 
 ---

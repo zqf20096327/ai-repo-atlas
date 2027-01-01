@@ -45,13 +45,13 @@ unstructured-inference 是 Unstructured 的版面解析模型托管推理代码�
 
 ```mermaid
 xychart-beta
-    title "Unstructured-IO/unstructured-inference 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-25", "2026-12-31"]
+    title "Unstructured-IO/unstructured-inference 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-25", "2027-01-01"]
     y-axis "stars" 209 --> 213
-    line [211, 210, 212, 211, 211]
+    line [210, 212, 211, 211]
 ```
 
-2026-12-01 211 → 2026-12-31 211（+0）
+2026-12-02 210 → 2027-01-01 211（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # xorbitsai/xagent
 
-⭐ 309 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/xorbitsai/xagent) · [官网](https://docs.xagent.co) · 组织维护
+⭐ 309 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/xorbitsai/xagent) · [官网](https://docs.xagent.co) · 组织维护
 
 **企业级 agent 平台：构建、部署并运营 AI teammates**
 
@@ -45,12 +45,12 @@ Xagent 是可自托管的 AI teammate 平台：teammate 是针对特定工作配
 ```mermaid
 xychart-beta
     title "xorbitsai/xagent 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 308 --> 311
     line [310, 309, 309]
 ```
 
-2026-12-02 310 → 2026-12-31 309（-1）
+2026-12-03 310 → 2027-01-01 309（-1）
 
 
 ---

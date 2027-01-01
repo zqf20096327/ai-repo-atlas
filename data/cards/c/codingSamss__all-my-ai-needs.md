@@ -1,6 +1,6 @@
 # codingSamss/all-my-ai-needs
 
-⭐ 15 · Python · 推送 2026-12-05 · [GitHub](https://github.com/codingSamss/all-my-ai-needs) · 个人维护 · 中文 README
+⭐ 15 · Python · 推送 2026-12-31 · [GitHub](https://github.com/codingSamss/all-my-ai-needs) · 个人维护 · 中文 README
 
 **为 Claude Code、Antigravity、Codex 维护多平台 agent skill 真源仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "codingSamss/all-my-ai-needs 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-13", "2027-01-01"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-01 14 → 2026-12-31 15（+1）
+2026-12-02 14 → 2027-01-01 15（+1）
 
 
 ---

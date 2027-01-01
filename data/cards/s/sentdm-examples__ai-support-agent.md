@@ -1,6 +1,6 @@
 # sentdm-examples/ai-support-agent
 
-⭐ 12 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sentdm-examples/ai-support-agent) · [官网](https://docs.sent.dm) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sentdm-examples/ai-support-agent) · [官网](https://docs.sent.dm) · 组织维护
 
 **短信/WhatsApp 客服 AI 代理示例：模型回答+人工转接+护栏**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sentdm-examples/ai-support-agent 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 4 --> 13
-    line [5, 6, 7, 12]
+    title "sentdm-examples/ai-support-agent 星数(近 5 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 15
+    line [5, 6, 7, 12, 14]
 ```
 
-2026-12-23 5 → 2026-12-31 12（+7）
+2026-12-23 5 → 2027-01-01 14（+9）
 
 
 ---

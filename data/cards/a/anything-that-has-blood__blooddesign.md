@@ -1,6 +1,6 @@
 # anything-that-has-blood/blooddesign
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/anything-that-has-blood/blooddesign) · [官网](https://anything-that-has-blood.github.io/blooddesign/) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/anything-that-has-blood/blooddesign) · [官网](https://anything-that-has-blood.github.io/blooddesign/) · 组织维护
 
 **自托管设计工具：人与 AI 模型在同一画布协作**
 
@@ -40,6 +40,18 @@ blooddesign 是一个自托管的设计编辑器，用户与任意 AI 模型在�
 > L7: A design tool where you and any AI model work on the same canvas. Ask for a page, then move a layer, change a colour
 > L53: - **Your coding agent**: Claude Code, Codex and Cursor read, draw and check designs over MCP.
 > L87: |`worker/`|Talks to models and takes pictures of designs|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anything-that-has-blood/blooddesign 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-31 4 → 2027-01-01 5（+1）
 
 
 ---

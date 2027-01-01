@@ -45,13 +45,13 @@ GeeFlow 是 Python 库，使用 Google Earth Engine 读取卫星与遥感数据�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/geeflow 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-31"]
-    y-axis "stars" 139 --> 143
-    line [140, 141, 142, 142]
+    title "google-deepmind/geeflow 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2027-01-01"]
+    y-axis "stars" 140 --> 143
+    line [141, 142, 142]
 ```
 
-2026-12-01 140 → 2026-12-31 142（+2）
+2026-12-02 141 → 2027-01-01 142（+1）
 
 
 ---

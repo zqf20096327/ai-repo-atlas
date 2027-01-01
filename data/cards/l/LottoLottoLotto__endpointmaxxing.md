@@ -1,6 +1,6 @@
 # LottoLottoLotto/endpointmaxxing
 
-⭐ 20 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/LottoLottoLotto/endpointmaxxing) · [官网](https://localmaxxing.com) · 个人维护
+⭐ 20 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/LottoLottoLotto/endpointmaxxing) · [官网](https://localmaxxing.com) · 个人维护
 
 **本地推理引擎的统一 CLI 与 OpenAI 兼容网关**
 
@@ -46,13 +46,13 @@ emx 是一个管理本地推理引擎的 CLI 与网关：通过 YAML manifest �
 
 ```mermaid
 xychart-beta
-    title "LottoLottoLotto/endpointmaxxing 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-16", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 14 --> 21
-    line [15, 16, 17, 19, 20, 20]
+    title "LottoLottoLotto/endpointmaxxing 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-16", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 19, 20, 20]
 ```
 
-2026-12-02 15 → 2026-12-31 20（+5）
+2026-12-03 16 → 2027-01-01 20（+4）
 
 
 ---

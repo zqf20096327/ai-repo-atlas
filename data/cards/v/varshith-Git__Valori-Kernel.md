@@ -42,6 +42,18 @@
 > L15: Valori stores vectors and their relationships in a single Rust database. Find a passage by similarity, follow a lin
 > L102: |Agent memory over MCP|`cargo build --release -p valori-mcp`|Client configuration|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "varshith-Git/Valori-Kernel 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-31 20 → 2027-01-01 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ecfe480dfdbd` · [字段定义](../../DATASET.md)*

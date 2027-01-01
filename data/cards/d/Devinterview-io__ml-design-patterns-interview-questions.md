@@ -1,6 +1,6 @@
 # Devinterview-io/ml-design-patterns-interview-questions
 
-⭐ 24 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/ml-design-patterns-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向求职者的 ML 设计模式面试题库（70 题，含答案）**
 

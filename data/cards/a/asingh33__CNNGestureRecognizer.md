@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "asingh33/CNNGestureRecognizer 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "asingh33/CNNGestureRecognizer 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1039 --> 1042
-    line [1041, 1040]
+    line [1041, 1040, 1040]
 ```
 
-2026-12-01 1,041 → 2026-12-31 1,040（-1）
+2026-12-02 1,041 → 2027-01-01 1,040（-1）
 
 
 ---

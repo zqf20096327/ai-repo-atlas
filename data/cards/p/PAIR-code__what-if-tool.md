@@ -1,6 +1,6 @@
 # PAIR-code/what-if-tool
 
-⭐ 1,031 · HTML · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/PAIR-code/what-if-tool) · [官网](https://pair-code.github.io/what-if-tool) · 组织维护
+⭐ 1,032 · HTML · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/PAIR-code/what-if-tool) · [官网](https://pair-code.github.io/what-if-tool) · 组织维护
 
 **黑盒 ML 模型的可视化理解与公平性分析工具**
 
@@ -45,13 +45,13 @@ Google PAIR 开发的 What-If Tool（WIT），为已训练的分类或回归模�
 
 ```mermaid
 xychart-beta
-    title "PAIR-code/what-if-tool 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-31"]
+    title "PAIR-code/what-if-tool 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1028 --> 1033
-    line [1029, 1031, 1032, 1031]
+    line [1029, 1031, 1032, 1031, 1032]
 ```
 
-2026-12-01 1,029 → 2026-12-31 1,031（+2）
+2026-12-02 1,029 → 2027-01-01 1,032（+3）
 
 
 ---

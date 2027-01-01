@@ -1,6 +1,6 @@
 # priyanshusta/ZEHEN
 
-⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/priyanshusta/ZEHEN) · [官网](https://priyanshusta.github.io/ZEHEN/) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/priyanshusta/ZEHEN) · [官网](https://priyanshusta.github.io/ZEHEN/) · 个人维护
 
 **Windows 语音控制桌面 AI agent，声控完成 PC 操作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "priyanshusta/ZEHEN 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 7 --> 15
-    line [8, 10, 11, 13, 14]
+    title "priyanshusta/ZEHEN 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 16
+    line [8, 10, 11, 13, 14, 15]
 ```
 
-2026-11-27 8 → 2026-12-31 14（+6）
+2026-11-27 8 → 2027-01-01 15（+7）
 
 
 ---

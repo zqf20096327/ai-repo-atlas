@@ -1,6 +1,6 @@
 # DumiFlex/ComfyUI-Wildcard-Pipeline
 
-⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/DumiFlex/ComfyUI-Wildcard-Pipeline) · [官网](https://wp.dumiflex.dev) · 组织维护
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/DumiFlex/ComfyUI-Wildcard-Pipeline) · [官网](https://wp.dumiflex.dev) · 组织维护
 
 **ComfyUI 智能通配符与提示词库扩展，批量生图可控组合**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "DumiFlex/ComfyUI-Wildcard-Pipeline 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
+    title "DumiFlex/ComfyUI-Wildcard-Pipeline 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-31", "2027-01-01"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-12-01 15 → 2026-12-31 17（+2）
+2026-12-02 15 → 2027-01-01 17（+2）
 
 
 ---

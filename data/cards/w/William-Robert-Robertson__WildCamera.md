@@ -1,6 +1,6 @@
 # William-Robert-Robertson/WildCamera
 
-⭐ 25 · HTML · AGPL-3.0 · 推送 2026-08-31 · [GitHub](https://github.com/William-Robert-Robertson/WildCamera) · [官网](https://new-homes-for-old-friends.cairnwater.com/wildcamera/) · 个人维护
+⭐ 26 · HTML · AGPL-3.0 · 推送 2026-08-31 · [GitHub](https://github.com/William-Robert-Robertson/WildCamera) · [官网](https://new-homes-for-old-friends.cairnwater.com/wildcamera/) · 个人维护
 
 **开源野生动物相机硬件项目：面向生态学家的可定制相机系统（规划阶段）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "William-Robert-Robertson/WildCamera 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-12-02 25 → 2026-12-31 25（+0）
+2026-12-03 25 → 2027-01-01 26（+1）
 
 
 ---

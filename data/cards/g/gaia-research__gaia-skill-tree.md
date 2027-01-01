@@ -1,6 +1,6 @@
 # gaia-research/gaia-skill-tree
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/gaia-research/gaia-skill-tree) · [官网](https://gaiaskilltree.com/) · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/gaia-research/gaia-skill-tree) · [官网](https://gaiaskilltree.com/) · 个人维护
 
 **AI agent 技能的开放登记册：验证、评级并按树状图归档技能**
 
@@ -47,12 +47,12 @@ Gaia 是一个开放的 AI agent 技能登记册，将社区提交的技能组�
 ```mermaid
 xychart-beta
     title "gaia-research/gaia-skill-tree 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-02 23 → 2026-12-31 23（+0）
+2026-12-03 23 → 2027-01-01 23（+0）
 
 
 ---

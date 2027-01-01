@@ -1,6 +1,6 @@
 # Devinterview-io/naive-bayes-interview-questions
 
-⭐ 16 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/naive-bayes-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **朴素贝叶斯面试题库：45 道题与答案的备考知识库**
 

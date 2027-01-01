@@ -1,6 +1,6 @@
 # Asaad-Siddiqui/corel-mcp
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Asaad-Siddiqui/corel-mcp) · [官网](https://coreldraw-mcp.vercel.app) · 个人维护 · 中文 README
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Asaad-Siddiqui/corel-mcp) · [官网](https://coreldraw-mcp.vercel.app) · 个人维护 · 中文 README
 
 **给 Windows CorelDRAW 加 MCP 服务，让 AI 客户端编辑 CDR 图稿**
 
@@ -40,6 +40,18 @@
 > L9: **Model Context Protocol (MCP) server for CorelDRAW on Windows**. It lets AI assistants in
 > L63: - Windows x64, .NET Framework 4.8 and a licensed CorelDRAW installation with COM automation. Discovery checks regis
 > L117: |desktop|WPF application, local transport, MCP catalog, CorelDRAW automation and proofing|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Asaad-Siddiqui/corel-mcp 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 19 --> 23
+    line [20, 22]
+```
+
+2026-12-31 20 → 2027-01-01 22（+2）
 
 
 ---

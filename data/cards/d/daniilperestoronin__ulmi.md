@@ -1,6 +1,6 @@
 # daniilperestoronin/ulmi
 
-⭐ 4 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/daniilperestoronin/ulmi) · [官网](https://daniilperestoronin.github.io/ulmi/) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/daniilperestoronin/ulmi) · [官网](https://daniilperestoronin.github.io/ulmi/) · 个人维护
 
 **终端里的开源 AI agent：用自然语言写代码与自动化任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daniilperestoronin/ulmi 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-31"]
+    x-axis ["2026-12-04", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-04 4 → 2026-12-31 4（+0）
+2026-12-04 4 → 2027-01-01 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # marcho78/offgrid-os
 
-⭐ 17 · C · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/marcho78/offgrid-os) · [官网](https://offgrid.devsecai.sh) · 组织维护
+⭐ 20 · C · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/marcho78/offgrid-os) · [官网](https://offgrid.devsecai.sh) · 组织维护
 
 **ESP32-S3 双协议 LoRa Mesh 固件与手持操作系统，含 AI Agent 模式**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "marcho78/offgrid-os 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 15 --> 18
-    line [16, 17]
+    title "marcho78/offgrid-os 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 20]
 ```
 
-2026-12-30 16 → 2026-12-31 17（+1）
+2026-12-30 16 → 2027-01-01 20（+4）
 
 
 ---

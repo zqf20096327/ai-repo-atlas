@@ -42,6 +42,18 @@
 > L37: - **Auto Tagger**: create local visual AI tags for Gallery images and search by
 > L111: Use **Settings → AI connection** to configure an OpenAI-compatible server such
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cyberdeliaAI/CyberHub 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-31 20 → 2027-01-01 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e9e15a05a0af` · [字段定义](../../DATASET.md)*

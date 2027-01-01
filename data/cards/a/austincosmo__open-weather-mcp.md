@@ -1,6 +1,6 @@
 # austincosmo/open-weather-mcp
 
-⭐ 3 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/austincosmo/open-weather-mcp) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/austincosmo/open-weather-mcp) · 个人维护 · 中文 README
 
 **为 AI agent 提供天气数据与 EPW 气象文件的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "austincosmo/open-weather-mcp 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-31 3（+0）
+2026-12-25 3 → 2027-01-01 3（+0）
 
 
 ---

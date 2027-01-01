@@ -1,6 +1,6 @@
 # anandanair/shortlisted
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/anandanair/shortlisted) · [官网](https://github.com/anandanair/shortlisted/releases/latest) · 个人维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/anandanair/shortlisted) · [官网](https://github.com/anandanair/shortlisted/releases/latest) · 个人维护
 
 **求职者的 AI 求职代理：抓职位、匹配简历、生成申请材料**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anandanair/shortlisted 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
+    x-axis ["2026-12-21", "2027-01-01"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-21 55 → 2026-12-31 55（+0）
+2026-12-21 55 → 2027-01-01 55（+0）
 
 
 ---

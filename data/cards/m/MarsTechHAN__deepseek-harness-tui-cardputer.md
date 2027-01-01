@@ -1,6 +1,6 @@
 # MarsTechHAN/deepseek-harness-tui-cardputer
 
-⭐ 8 · Rust · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/MarsTechHAN/deepseek-harness-tui-cardputer) · 个人维护
+⭐ 9 · Rust · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/MarsTechHAN/deepseek-harness-tui-cardputer) · 个人维护
 
 **在 M5Stack Cardputer 掌机上运行的 DeepSeek agent 终端界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MarsTechHAN/deepseek-harness-tui-cardputer 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-12-02 8 → 2026-12-31 8（+0）
+2026-12-03 8 → 2027-01-01 9（+1）
 
 
 ---

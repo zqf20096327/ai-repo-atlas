@@ -1,6 +1,6 @@
 # zoulux/Gecko
 
-⭐ 4 · Swift · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/zoulux/Gecko) · 个人维护 · 中文 README
+⭐ 4 · Swift · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/zoulux/Gecko) · 个人维护 · 中文 README
 
 **macOS 截图/贴图/录屏工具，内置双引擎 OCR 与翻译**
 
@@ -40,6 +40,18 @@
 
 > L3:  Native macOS Screenshot, Floating Pin, Scrolling Capture, Live Screen/GIF Recorder, and Dual-Engine OCR &amp; Trans
 > L78:  - **OpenAI-Compatible Multimodal LLM**: Connects to any `/v1/chat/completions` vision model (OpenAI, Qwen-VL, Gemi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zoulux/Gecko 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
 
 
 ---

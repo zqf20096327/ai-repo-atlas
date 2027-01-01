@@ -1,6 +1,6 @@
 # poisonxa16/pxa
 
-⭐ 149 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/poisonxa16/pxa) · [官网](https://pxanetwork.com) · 个人维护
+⭐ 151 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/poisonxa16/pxa) · [官网](https://pxanetwork.com) · 个人维护
 
 **在旧款 NVIDIA 显卡上本地运行大模型的推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "poisonxa16/pxa 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 143 --> 150
-    line [144, 146, 149]
+    title "poisonxa16/pxa 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 143 --> 152
+    line [144, 146, 149, 151]
 ```
 
-2026-12-28 144 → 2026-12-31 149（+5）
+2026-12-28 144 → 2027-01-01 151（+7）
 
 
 ---

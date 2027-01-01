@@ -1,6 +1,6 @@
 # sfumato-ai/seppia
 
-⭐ 1,328 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sfumato-ai/seppia) · [官网](https://sfumato-ai.com) · 组织维护
+⭐ 1,358 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/sfumato-ai/seppia) · [官网](https://sfumato-ai.com) · 组织维护
 
 **单二进制 C++20/CUDA LLM 推理引擎，单卡 24GB 本地运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sfumato-ai/seppia 星数(近 6 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1094 --> 1349
-    line [1115, 1167, 1205, 1237, 1295, 1328]
+    title "sfumato-ai/seppia 星数(近 7 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1091 --> 1382
+    line [1115, 1167, 1205, 1237, 1295, 1328, 1358]
 ```
 
-2026-12-25 1,115 → 2026-12-31 1,328（+213）
+2026-12-25 1,115 → 2027-01-01 1,358（+243）
 
 
 ---

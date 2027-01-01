@@ -1,16 +1,16 @@
 # Twigpine/zero
 
-⭐ 1,801 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护
+⭐ 1,800 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护
 
-**终端里的本地 AI 编码代理：自选模型与权限运行**
+**本地终端中的 AI 编码代理，用户自选模型与权限**
 
-运行于本地终端的 Go 编写编码代理，可检查仓库、编辑文件、执行命令、调用浏览器/终端辅助工具，并提供磁盘上的持久会话。用户可自选模型与权限级别，文件写入、shell 命令、网络访问等副作用经权限与沙箱策略管控。支持 TUI 交互与可脚本化的 zero exec（text/JSON/stream-JSON I/O、worktree 隔离、CI 退出码），并可经 MCP、skills、plugins、hooks、subagents 扩展。通过 npm、安装脚本或 Go 源码构建分发。
+Zero 是运行于本地终端的 AI 编码代理，用 Go 编写。它可检查仓库、编辑文件、运行命令，并支持浏览器/终端控制助手与可持久化的本地会话。关键机制包括：权限与沙箱策略（文件写入限于工作区、shell 与网络访问需授权）、支持 25+ 模型提供方及任意 OpenAI/Anthropic 兼容端点、TUI 与可脚本化的 headless exec 两种运行方式、会话存储在本地磁盘不上传遥测、通过 MCP 服务器/技能/插件/钩子/子代理扩展。安装途径为 npm 包、安装脚本或 Go 源码构建（需 Go 1.26.12+）；Linux 原生沙箱需 Bubblewrap。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 25+ 模型提供方，含 OpenAI/Anthropic 兼容端点与本地模型检测（Ollama、LM Studio）
-- 权限与沙箱策略：写入范围限定、命令/网络 permission-gated、--add-dir 授予额外写根
-- zero exec 无头模式支持 stream-JSON 协议、隔离 worktree 与 CI 退出码
-- 会话存储于本地磁盘，可搜索、可 resume/fork
+- 支持 25+ 模型提供方与任意 OpenAI/Anthropic 兼容端点
+- 权限与沙箱策略：写入范围、shell、网络均门控
+- TUI 与可脚本化的 zero exec（text/JSON/stream-JSON，适配 CI）
+- 通过 MCP、技能、插件、钩子与子代理扩展
 
 ## 适用场景
 
-- 在终端用自选模型让代理修复失败的测试或重构代码
-- 在 CI 中以脚本方式运行编码任务并按退出码判断结果
-- 在受限权限/沙箱下让代理执行文件编辑与 shell 命令
-- 通过 MCP、skills 与 subagents 扩展代理工具集
+- 在终端中让代理修改代码、修复失败的测试
+- 在 CI 中以 headless exec 与退出码自动化代码任务
+- 用本地模型（Ollama/LM Studio）在本地运行编码代理
+- 按会话管理上下文、恢复或回滚编辑过程
 
 ## 场景标签
 
@@ -40,20 +40,20 @@
 
 > L17: Zero is an AI coding agent for your local terminal. It can inspect a repository,
 > L84: - **Use the model you want.** Bring OpenAI, Anthropic, Gemini, Groq, OpenRouter,
-> L100: ## Install
+> L154: On Linux, native sandboxing needs Bubblewrap. The main `zero` binary re-executes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Twigpine/zero 星数(近 18 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1784 --> 1802
-    line [1785, 1787, 1790, 1791, 1792, 1793, 1794, 1793, 1792, 1793, 1794, 1795, 1796, 1797, 1796, 1797, 1799, 1801]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1786 --> 1802
+    line [1787, 1790, 1791, 1792, 1793, 1794, 1793, 1792, 1793, 1794, 1795, 1796, 1797, 1796, 1797, 1799, 1801, 1800]
 ```
 
-2026-12-02 1,785 → 2026-12-31 1,801（+16）
+2026-12-03 1,787 → 2027-01-01 1,800（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `655613b0fad0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1959bc6fafa9` · [字段定义](../../DATASET.md)*

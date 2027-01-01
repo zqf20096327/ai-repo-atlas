@@ -1,6 +1,6 @@
 # auroxion/rika-agent
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/auroxion/rika-agent) · [官网](https://deepwiki.com/auroxion/rika-agent) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/auroxion/rika-agent) · [官网](https://deepwiki.com/auroxion/rika-agent) · 个人维护
 
 **自托管 Telegram 代理式 AI 机器人：在你自己的服务器上运行代理任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "auroxion/rika-agent 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-02 10 → 2026-12-31 11（+1）
+2026-12-03 10 → 2027-01-01 11（+1）
 
 
 ---

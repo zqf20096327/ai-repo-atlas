@@ -1,6 +1,6 @@
 # liangdabiao/langgraph_multi-agent-rag-customer-support
 
-⭐ 360 · Python · 推送 2026-07-10 · [GitHub](https://github.com/liangdabiao/langgraph_multi-agent-rag-customer-support) · [官网](https://skillhub.cn/skills/user_8bb4b4f5/deep-research-agent-skill) · 个人维护 · 中文 README
+⭐ 359 · Python · 推送 2026-07-10 · [GitHub](https://github.com/liangdabiao/langgraph_multi-agent-rag-customer-support) · [官网](https://skillhub.cn/skills/user_8bb4b4f5/deep-research-agent-skill) · 个人维护 · 中文 README
 
 **多智能体 RAG 客服系统：处理旅行与商城查询并带安全审核**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liangdabiao/langgraph_multi-agent-rag-customer-support 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-24", "2027-01-01"]
     y-axis "stars" 358 --> 361
-    line [360, 359, 360, 360]
+    line [360, 359, 360, 359]
 ```
 
-2026-12-02 360 → 2026-12-31 360（+0）
+2026-12-03 360 → 2027-01-01 359（-1）
 
 
 ---

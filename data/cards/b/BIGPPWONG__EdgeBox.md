@@ -1,6 +1,6 @@
 # BIGPPWONG/EdgeBox
 
-⭐ 213 · TypeScript · GPL-3.0 · 推送 2026-04-22 · [GitHub](https://github.com/BIGPPWONG/EdgeBox) · 个人维护 · 中文 README
+⭐ 214 · TypeScript · GPL-3.0 · 推送 2026-04-22 · [GitHub](https://github.com/BIGPPWONG/EdgeBox) · 个人维护 · 中文 README
 
 **本地运行的 LLM Agent 桌面沙箱：GUI+CLI，MCP 协议全支持**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BIGPPWONG/EdgeBox 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 210 --> 214
-    line [211, 212, 213, 213]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 210 --> 215
+    line [211, 212, 213, 214]
 ```
 
-2026-12-01 211 → 2026-12-31 213（+2）
+2026-12-02 211 → 2027-01-01 214（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # SikandarJODD/ai-elements
 
-⭐ 329 · Svelte · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SikandarJODD/ai-elements) · [官网](https://svelte-ai-elements.vercel.app) · 个人维护
+⭐ 330 · Svelte · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SikandarJODD/ai-elements) · [官网](https://svelte-ai-elements.vercel.app) · 个人维护
 
 **Svelte 开发者的 AI 界面组件库：聊天/流式/推理 UI 组件**
 
@@ -46,12 +46,12 @@ Vercel AI Elements 的非官方 Svelte 移植版，基于 shadcn-svelte 构建�
 ```mermaid
 xychart-beta
     title "SikandarJODD/ai-elements 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 321 --> 330
-    line [322, 323, 324, 325, 327, 328, 329, 329]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-27", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 321 --> 331
+    line [322, 323, 324, 325, 327, 328, 329, 330]
 ```
 
-2026-12-02 322 → 2026-12-31 329（+7）
+2026-12-03 322 → 2027-01-01 330（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # preambleai/prompt-injector
 
-⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-02-14 · [GitHub](https://github.com/preambleai/prompt-injector) · [官网](https://preamble.com) · 组织维护
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-02-14 · [GitHub](https://github.com/preambleai/prompt-injector) · [官网](https://preamble.com) · 组织维护
 
 **面向安全研究者的 LLM 提示注入测试桌面应用**
 
@@ -46,12 +46,12 @@ Preamble 公司开源的 AI 安全测试 Electron 桌面应用，面向安全研
 ```mermaid
 xychart-beta
     title "preambleai/prompt-injector 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-12-01 35 → 2026-12-31 37（+2）
+2026-12-02 35 → 2027-01-01 38（+3）
 
 
 ---

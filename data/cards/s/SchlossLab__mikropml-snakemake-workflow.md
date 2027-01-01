@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SchlossLab/mikropml-snakemake-workflow 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-17", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-17 13 → 2026-12-31 13（+0）
+2026-12-17 13 → 2027-01-01 13（+0）
 
 
 ---

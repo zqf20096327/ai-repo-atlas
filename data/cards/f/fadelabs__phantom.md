@@ -1,6 +1,6 @@
 # fadelabs/phantom
 
-⭐ 61 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/fadelabs/phantom) · [官网](https://fadelab.net?utm_source=github&utm_medium=repo) · 组织维护
+⭐ 63 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/fadelabs/phantom) · [官网](https://fadelab.net?utm_source=github&utm_medium=repo) · 组织维护
 
 **给混音/母带工作流的音频测量工具，为 AI 助手提供证据**
 
@@ -47,12 +47,12 @@ Phantom 是一个音频测量工具：通过 CLI、Python 库或 MCP 服务器�
 ```mermaid
 xychart-beta
     title "fadelabs/phantom 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 53 --> 62
-    line [54, 55, 56, 58, 59, 61, 61]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 53 --> 64
+    line [54, 55, 56, 58, 59, 61, 63]
 ```
 
-2026-12-02 54 → 2026-12-31 61（+7）
+2026-12-03 54 → 2027-01-01 63（+9）
 
 
 ---

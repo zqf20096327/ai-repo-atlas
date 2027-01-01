@@ -1,6 +1,6 @@
 # hrygo/inferbench
 
-⭐ 15 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hrygo/inferbench) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hrygo/inferbench) · 个人维护 · 中文 README
 
 **分布式 LLM 推理压测编排与离线分析平台，供工程师与 AI Agent 使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hrygo/inferbench 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-23", "2026-12-24", "2027-01-01"]
     y-axis "stars" 11 --> 16
     line [12, 15, 15]
 ```
 
-2026-12-23 12 → 2026-12-31 15（+3）
+2026-12-23 12 → 2027-01-01 15（+3）
 
 
 ---

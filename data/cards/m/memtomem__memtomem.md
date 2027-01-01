@@ -1,6 +1,6 @@
 # memtomem/memtomem
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/memtomem/memtomem) · [官网](https://memtomem.com/ltm/) · 组织维护 · 中文 README
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/memtomem/memtomem) · [官网](https://memtomem.com/ltm/) · 组织维护 · 中文 README
 
 **为 AI 编码 agent 提供本地 Markdown 长期记忆库与跨工具共享检索**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "memtomem/memtomem 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "memtomem/memtomem 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 25 --> 28
-    line [26, 27]
+    line [26, 27, 27]
 ```
 
-2026-12-01 26 → 2026-12-31 27（+1）
+2026-12-02 26 → 2027-01-01 27（+1）
 
 
 ---

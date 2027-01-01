@@ -44,13 +44,13 @@ ASE 2026 论文的 artifact 仓库。ReCodeAgent 结合静态分析与 LLM 智�
 
 ```mermaid
 xychart-beta
-    title "Intelligent-CAT-Lab/ReCodeAgent 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
+    title "Intelligent-CAT-Lab/ReCodeAgent 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16]
+    line [14, 15, 16, 16]
 ```
 
-2026-12-01 14 → 2026-12-31 16（+2）
+2026-12-02 14 → 2027-01-01 16（+2）
 
 
 ---

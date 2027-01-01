@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "takashiishida/bibfixer 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 184 --> 187
-    line [185, 186, 186]
+    title "takashiishida/bibfixer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 185 --> 187
+    line [186, 186]
 ```
 
-2026-12-02 185 → 2026-12-31 186（+1）
+2026-12-03 186 → 2027-01-01 186（+0）
 
 
 ---

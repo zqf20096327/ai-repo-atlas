@@ -1,6 +1,6 @@
 # Cernanto/cernanto
 
-⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Cernanto/cernanto) · [官网](https://cernanto.com) · 个人维护
+⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Cernanto/cernanto) · [官网](https://cernanto.com) · 个人维护
 
 **用英文写 AI agent 逻辑，编译成 TypeScript 并持久运行的框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cernanto/cernanto 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-12-25 48 → 2026-12-31 48（+0）
+2026-12-25 48 → 2027-01-01 48（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # arcadeai-labs/agent-library
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/arcadeai-labs/agent-library) · [官网](https://arcadeai-labs.github.io/agent-library/) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/arcadeai-labs/agent-library) · [官网](https://arcadeai-labs.github.io/agent-library/) · 组织维护
 
 **给 AI agent 的个人知识库：MCP 服务器与 CLI，支持混合检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arcadeai-labs/agent-library 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 33 --> 36
+    line [35, 34]
 ```
 
-2026-12-02 35 → 2026-12-31 35（+0）
+2026-12-03 35 → 2027-01-01 34（-1）
 
 
 ---

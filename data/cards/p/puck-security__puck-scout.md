@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "puck-security/puck-scout 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "puck-security/puck-scout 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 22 --> 25
-    line [24, 23]
+    line [24, 23, 23]
 ```
 
-2026-12-02 24 → 2026-12-31 23（-1）
+2026-12-03 24 → 2027-01-01 23（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # calico/baskerville
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/calico/baskerville) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/calico/baskerville) · 组织维护
 
 **从 DNA 序列预测调控活性的 PyTorch 模型库**
 
@@ -46,13 +46,13 @@ Calico 维护的深度学习模型库，提供 Cerberus 及前代 Borzoi、Borzo
 
 ```mermaid
 xychart-beta
-    title "calico/baskerville 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "calico/baskerville 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-12-01 17 → 2026-12-31 18（+1）
+2026-12-02 18 → 2027-01-01 18（+0）
 
 
 ---

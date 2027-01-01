@@ -1,6 +1,6 @@
 # Beledarian/Beledarians_LM_Studio_Toolbox
 
-⭐ 132 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Beledarian/Beledarians_LM_Studio_Toolbox) · 个人维护 · 中文 README
+⭐ 133 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Beledarian/Beledarians_LM_Studio_Toolbox) · 个人维护 · 中文 README
 
 **LM Studio 插件：为本地 LLM 提供文件、代码执行与上网等工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Beledarian/Beledarians_LM_Studio_Toolbox 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-15", "2026-12-24", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 128 --> 133
-    line [129, 130, 131, 130, 131, 132, 132]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-15", "2026-12-24", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 128 --> 134
+    line [129, 130, 131, 130, 131, 132, 133]
 ```
 
-2026-12-02 129 → 2026-12-31 132（+3）
+2026-12-03 129 → 2027-01-01 133（+4）
 
 
 ---

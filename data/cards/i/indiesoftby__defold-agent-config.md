@@ -1,6 +1,6 @@
 # indiesoftby/defold-agent-config
 
-⭐ 113 · Python · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/indiesoftby/defold-agent-config) · 个人维护 · 中文 README
+⭐ 114 · Python · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/indiesoftby/defold-agent-config) · 个人维护 · 中文 README
 
 **Defold 引擎 AI 辅助游戏开发的 AGENTS.md 配置与技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "indiesoftby/defold-agent-config 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-17", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 109 --> 114
-    line [110, 111, 112, 113, 113]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-17", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 109 --> 115
+    line [110, 111, 112, 113, 114]
 ```
 
-2026-12-02 110 → 2026-12-31 113（+3）
+2026-12-03 110 → 2027-01-01 114（+4）
 
 
 ---

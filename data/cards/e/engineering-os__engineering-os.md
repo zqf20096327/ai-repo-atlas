@@ -1,6 +1,6 @@
 # engineering-os/engineering-os
 
-⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/engineering-os/engineering-os) · [官网](https://engineering-os.github.io/engineering-os/) · 组织维护
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/engineering-os/engineering-os) · [官网](https://engineering-os.github.io/engineering-os/) · 组织维护
 
 **给 AI 代码编辑器提供项目持久记忆的 MCP 知识引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "engineering-os/engineering-os 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-12-02 34 → 2026-12-31 34（+0）
+2026-12-03 34 → 2027-01-01 35（+1）
 
 
 ---

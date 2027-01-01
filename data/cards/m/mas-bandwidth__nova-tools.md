@@ -1,6 +1,6 @@
 # mas-bandwidth/nova-tools
 
-⭐ 24 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mas-bandwidth/nova-tools) · [官网](https://github.com/mas-bandwidth/nova-tools/blob/main/docs/README.md) · 个人维护
+⭐ 24 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mas-bandwidth/nova-tools) · [官网](https://github.com/mas-bandwidth/nova-tools/blob/main/docs/README.md) · 个人维护
 
 **让不同模型的多 AI 团队共享工具协作的套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mas-bandwidth/nova-tools 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-18", "2027-01-01"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-12-01 23 → 2026-12-31 24（+1）
+2026-12-02 23 → 2027-01-01 24（+1）
 
 
 ---

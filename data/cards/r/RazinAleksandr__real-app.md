@@ -1,6 +1,6 @@
 # RazinAleksandr/real-app
 
-⭐ 56 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给多会话编码 agent 用户统一管理 Claude Code/Codex 的桌面应用**
 
@@ -11,7 +11,7 @@ Real 是一款运行于 Mac 与 Windows 的开源桌面应用，将 Claude Code�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

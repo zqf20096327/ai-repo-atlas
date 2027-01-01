@@ -1,6 +1,6 @@
 # oxmumu3/dsh-incidental-learn
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/oxmumu3/dsh-incidental-learn) · [官网](https://www.npmjs.com/package/@oxmumu3/dsh-incidental-learn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：协作中顺手攒经验沉淀个人技能库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # KartikLabhshetwar/lazycommit
 
-⭐ 234 · TypeScript · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/KartikLabhshetwar/lazycommit) · [官网](https://www.npmjs.com/package/lazycommitt) · 个人维护
+⭐ 235 · TypeScript · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/KartikLabhshetwar/lazycommit) · [官网](https://www.npmjs.com/package/lazycommitt) · 个人维护
 
 **用 AI 从暂存改动生成 git 提交信息的命令行工具**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 CLI（命令 lazycommit / lzc）：读取 Git 暂存区的 
 ```mermaid
 xychart-beta
     title "KartikLabhshetwar/lazycommit 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
     y-axis "stars" 233 --> 236
-    line [235, 234, 234]
+    line [235, 234, 235]
 ```
 
-2026-12-02 235 → 2026-12-31 234（-1）
+2026-12-03 235 → 2027-01-01 235（+0）
 
 
 ---

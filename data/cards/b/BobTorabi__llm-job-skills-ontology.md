@@ -1,6 +1,6 @@
 # BobTorabi/llm-job-skills-ontology
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/BobTorabi/llm-job-skills-ontology) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BobTorabi/llm-job-skills-ontology) · 个人维护
 
 **从招聘文本抽取技能的微调 8B 模型与教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BobTorabi/llm-job-skills-ontology 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-19", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-31 3（+0）
+2026-12-19 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -42,6 +42,18 @@
 > L31: - **Private by design.** Speech, voice and AI run on your computer, and your data is stored encrypted there.
 > L56: 1. **Local AI (optional):** Ollama, which is free. The guide picks a model that fits your memory, 1 to 7 GB. 16 GB 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jubayer27/Asistoo 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0dd7fe99add4` · [字段定义](../../DATASET.md)*

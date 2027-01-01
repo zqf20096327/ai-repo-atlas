@@ -1,6 +1,6 @@
 # hwdsl2/speakcrate
 
-⭐ 35 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hwdsl2/speakcrate) · [官网](https://speakcrate.com) · 个人维护 · 中文 README
+⭐ 35 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hwdsl2/speakcrate) · [官网](https://speakcrate.com) · 个人维护 · 中文 README
 
 **自托管 TTS API 服务器：用 Kokoro 生成语音**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hwdsl2/speakcrate 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-19", "2026-12-24", "2026-12-31"]
+    title "hwdsl2/speakcrate 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-19", "2026-12-24", "2026-12-31", "2027-01-01"]
     y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35]
+    line [31, 32, 33, 34, 35, 35]
 ```
 
-2026-12-02 31 → 2026-12-31 35（+4）
+2026-12-03 31 → 2027-01-01 35（+4）
 
 
 ---

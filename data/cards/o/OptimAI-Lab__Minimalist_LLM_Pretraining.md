@@ -46,12 +46,12 @@ ICML 2026 论文 "Memory-Efficient LLM Pretraining via Minimalist Optimizer Desi
 ```mermaid
 xychart-beta
     title "OptimAI-Lab/Minimalist_LLM_Pretraining 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 22 --> 25
     line [24, 23, 23]
 ```
 
-2026-12-02 24 → 2026-12-31 23（-1）
+2026-12-03 24 → 2027-01-01 23（-1）
 
 
 ---

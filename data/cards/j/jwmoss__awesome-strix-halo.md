@@ -1,6 +1,6 @@
 # jwmoss/awesome-strix-halo
 
-⭐ 23 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/jwmoss/awesome-strix-halo) · [官网](https://jwmoss.github.io/awesome-strix-halo/) · 个人维护 · 中文 README
+⭐ 23 · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/jwmoss/awesome-strix-halo) · [官网](https://jwmoss.github.io/awesome-strix-halo/) · 个人维护 · 中文 README
 
 **AMD Strix Halo 平台的 LLM 推理引擎与工具资源清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jwmoss/awesome-strix-halo 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "jwmoss/awesome-strix-halo 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 19 --> 24
-    line [20, 23]
+    line [20, 23, 23]
 ```
 
-2026-12-30 20 → 2026-12-31 23（+3）
+2026-12-30 20 → 2027-01-01 23（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # verseles/codewalk
 
-⭐ 195 · Dart · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
+⭐ 195 · Dart · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
 
 **多端客户端：在手机/桌面/浏览器跟进并操控编码 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "verseles/codewalk 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2027-01-01"]
     y-axis "stars" 190 --> 196
     line [191, 192, 193, 194, 195, 195]
 ```
 
-2026-12-02 191 → 2026-12-31 195（+4）
+2026-12-03 191 → 2027-01-01 195（+4）
 
 
 ---

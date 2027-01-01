@@ -1,6 +1,6 @@
 # Devinterview-io/apache-spark-interview-questions
 
-⭐ 40 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/apache-spark-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Apache Spark 面试题与答案集合（55 题），面向 2026 年面试备考**
 

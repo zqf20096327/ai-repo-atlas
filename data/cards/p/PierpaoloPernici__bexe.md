@@ -1,6 +1,6 @@
 # PierpaoloPernici/bexe
 
-⭐ 11 · Rust · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/PierpaoloPernici/bexe) · 个人维护
+⭐ 13 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/PierpaoloPernici/bexe) · [官网](https://basaltllm.com/) · 个人维护
 
 **本地终端 TUI：启动并监控 Basalt 推理服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PierpaoloPernici/bexe 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 12
-    line [5, 6, 8, 10, 11, 11]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 4 --> 14
+    line [5, 6, 8, 10, 11, 13]
 ```
 
-2026-12-21 5 → 2026-12-31 11（+6）
+2026-12-21 5 → 2027-01-01 13（+8）
 
 
 ---

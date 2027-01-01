@@ -1,6 +1,6 @@
 # ChenHongruixuan/KPCAMNet
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ChenHongruixuan/KPCAMNet) · 组织维护
+⭐ 77 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ChenHongruixuan/KPCAMNet) · 组织维护
 
 **面向遥感研究者的无监督高分辨率影像变化检测方法库**
 
@@ -41,6 +41,18 @@
 > L16: * **Finds changes without any labels**: KPCA-MNet learns its convolution kernels from the two images themselves, wi
 > L17: * **Binary and multi-class change detection**: it shows where something has changed, and tells different classes of
 > L62: Tested on Linux with Python 3.12. GDAL and PyTorch are not needed.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChenHongruixuan/KPCAMNet 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
+```
+
+2026-12-31 77 → 2027-01-01 77（+0）
 
 
 ---

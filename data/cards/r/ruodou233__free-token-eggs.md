@@ -1,6 +1,6 @@
 # ruodou233/free-token-eggs
 
-⭐ 12 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ruodou233/free-token-eggs) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ruodou233/free-token-eggs) · 个人维护 · 中文 README
 
 **帮开发者筛选并领取值得领的免费 AI 模型额度**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruodou233/free-token-eggs 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-01 11 → 2026-12-31 12（+1）
+2026-12-02 11 → 2027-01-01 12（+1）
 
 
 ---

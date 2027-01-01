@@ -1,6 +1,6 @@
 # wjsghk7664/AmpereXceed
 
-⭐ 18 · Cuda · MIT · 推送 2026-12-29 · [GitHub](https://github.com/wjsghk7664/AmpereXceed) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护
+⭐ 18 · Cuda · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wjsghk7664/AmpereXceed) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护
 
 **面向 NVIDIA Ampere GPU 的 C++/CUDA LLM 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wjsghk7664/AmpereXceed 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2027-01-01"]
     y-axis "stars" 10 --> 19
     line [11, 13, 14, 16, 18, 18]
 ```
 
-2026-12-23 11 → 2026-12-31 18（+7）
+2026-12-23 11 → 2027-01-01 18（+7）
 
 
 ---

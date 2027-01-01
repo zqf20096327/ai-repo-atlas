@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dicklesworthstone/fast_vector_similarity 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-22", "2026-12-31"]
+    title "Dicklesworthstone/fast_vector_similarity 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 429 --> 433
-    line [430, 431, 432, 431]
+    line [430, 431, 432, 431, 431]
 ```
 
-2026-12-02 430 → 2026-12-31 431（+1）
+2026-12-03 430 → 2027-01-01 431（+1）
 
 
 ---

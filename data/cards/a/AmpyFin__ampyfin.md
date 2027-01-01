@@ -1,6 +1,6 @@
 # AmpyFin/ampyfin
 
-⭐ 430 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/AmpyFin/ampyfin) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 NASDAQ-100 的集成学习量化交易系统：训练、回测到实盘**
 
@@ -11,7 +11,7 @@ Python 实现的算法交易框架：用 yfinance 获取历史数据，内置均
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

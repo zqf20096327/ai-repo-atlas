@@ -1,6 +1,6 @@
 # Lng-ux/context-tomb-stone
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Lng-ux/context-tomb-stone) · [官网](https://www.npmjs.com/package/context-tomb-stone) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Lng-ux/context-tomb-stone) · [官网](https://www.npmjs.com/package/context-tomb-stone) · 个人维护 · 中文 README
 
 **编码 agent 的上下文无损过滤代理：大工具结果移出窗口留墓碑**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lng-ux/context-tomb-stone 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-23", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-13", "2026-12-23", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-12-13 3 → 2026-12-31 6（+3）
+2026-12-13 3 → 2027-01-01 6（+3）
 
 
 ---

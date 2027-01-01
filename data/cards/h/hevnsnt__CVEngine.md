@@ -1,10 +1,10 @@
 # hevnsnt/CVEngine
 
-⭐ 961 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/hevnsnt/CVEngine) · [官网](https://cvengine.live) · 个人维护
+⭐ 977 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hevnsnt/CVEngine) · [官网](https://cvengine.live) · 个人维护
 
-**自托管外部攻击面评估平台：持续发现资产并用证据验证漏洞**
+**自托管外部攻击面评估平台：持续发现资产并验证漏洞**
 
-cvENGINE 是一个自托管的外部攻击面与漏洞评估平台，通过 Docker Compose 部署。用户提交域名后，平台持续发现子域名、地址与证书，形成可搜索的 Shodan 风格主机清单，并用内置及远程 Sentinel 扫描器评估每个主机。其机制包括：每 30 分钟读取 CVE feed（CISA KEV、EPSS 等）、将 CVE 匹配到受影响版本的主机、用六种只读检查在 Sentinel 上复现证据、AI 辅助的误报复核与 Nuclei 模板起草（默认关闭，支持 Anthropic/OpenAI/OpenRouter 云模型或 Ollama/LM Studio/vLLM 本地模型，也可完全不用模型运行）。
+cvENGINE 是一个自托管的外部攻击面与漏洞评估平台：给定域名后持续发现暴露的子域名、地址与证书，形成 Shodan 风格的可搜索资产清单；对每个主机用开源扫描器评估，读取 CVE 喂源（CISA KEV、EPSS 等）并按产品版本匹配到主机，再用只读检查在 Sentinel 节点上复现取证。AI 部分（AI 检查草拟、AI reviewer、误报降级）默认关闭，需管理员自行接入 Anthropic、OpenAI、OpenRouter 云端模型或 Ollama、LM Studio、vLLM 本地模型；无模型时发现、扫描、匹配与验证功能照常运行。通过 Docker Compose 自托管，另有 cvengine.live 托管付费服务。
 
 ## 筛选速览
 
@@ -21,16 +21,15 @@ cvENGINE 是一个自托管的外部攻击面与漏洞评估平台，通过 Dock
 ## 能力要点
 
 - 持续资产发现与 Shodan 风格主机/端口/证书清单
-- CVE feed 每 30 分钟至每小时读取，并匹配到受影响主机
-- Sentinel 只读检查复现漏洞匹配并保留命令与结果证据
-- AI 审查员与 AI 起草检查默认关闭，硬证据设为模型不可推翻的下限
+- CVE 喂源匹配主机版本，Sentinel 只读检查复现取证
+- AI reviewer 与 AI 草拟检查默认关闭，硬证据设置模型无法逾越的置信下限
+- 密钥清点（Kingfisher/TruffleHog）与 SARIF/JSON 导出
 
 ## 适用场景
 
-- 企业安全团队持续监控自有域名暴露面并发现被遗忘资产
-- 新 CVE 公布后自动核验哪些主机真的受影响并保留复现证据
-- 用本地模型在不外发数据的前提下做误报复核
-- 检查暴露的密钥与 SSH 配置并导出 SARIF/JSON 报告
+- 管理企业对外暴露的域名与资产清单
+- 新 CVE 发布后核查自己的主机是否受影响
+- 对漏洞扫描结果做证据化分诊、压降误报
 
 ## 场景标签
 
@@ -40,19 +39,20 @@ cvENGINE 是一个自托管的外部攻击面与漏洞评估平台，通过 Dock
 
 > L31: **Bring your own AI:** Anthropic, OpenAI or OpenRouter on your own key, or fully local with Ollama, LM Studio or vL
 > L49: cvENGINE is a self-hosted external attack surface and vulnerability assessment platform. Give it your domains and i
+> L60: |**You hold the switches**|The AI reviewer, AI-written checks and anything else that costs money stay off until an 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hevnsnt/CVEngine 星数(近 24 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 815 --> 974
-    line [828, 833, 835, 839, 840, 842, 845, 846, 847, 849, 852, 862, 864, 865, 867, 877, 884, 890, 891, 895, 897, 899, 943, 961]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 819 --> 991
+    line [833, 835, 839, 840, 842, 845, 846, 847, 849, 852, 862, 864, 865, 867, 877, 884, 890, 891, 895, 897, 899, 943, 961, 977]
 ```
 
-2026-12-02 828 → 2026-12-31 961（+133）
+2026-12-03 833 → 2027-01-01 977（+144）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3a7810f7b4a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b7b7c0591be8` · [字段定义](../../DATASET.md)*

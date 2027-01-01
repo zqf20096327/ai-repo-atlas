@@ -41,6 +41,18 @@
 > L17: - **One-command coding agent setup:** Native `/v1/chat/completions`, `/v1/completions`, `/v1/responses`, `/v1/messa
 > L100: - **MCP-first allocation & pure-local CLI bridge:** Allocates G4 via Colab Remote MCP (`https://colaboratory.googl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HyacinthLo/basalt-colab 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3faaf80bc4c4` · [字段定义](../../DATASET.md)*

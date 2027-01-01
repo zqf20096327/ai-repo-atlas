@@ -1,6 +1,6 @@
 # yuxiaopeng/Github-Ranking-AI
 
-⭐ 639 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yuxiaopeng/Github-Ranking-AI) · [官网](https://yuxiaopeng.com/Github-Ranking-AI/) · 个人维护 · 中文 README
+⭐ 642 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yuxiaopeng/Github-Ranking-AI) · [官网](https://yuxiaopeng.com/Github-Ranking-AI/) · 个人维护 · 中文 README
 
 **AI 主题 GitHub 仓库星标排名清单，每日自动更新**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuxiaopeng/Github-Ranking-AI 星数(近 14 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 620 --> 640
-    line [621, 624, 627, 630, 629, 630, 631, 630, 631, 632, 634, 637, 639, 639]
+    title "yuxiaopeng/Github-Ranking-AI 星数(近 13 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 623 --> 643
+    line [624, 627, 630, 629, 630, 631, 630, 631, 632, 634, 637, 639, 642]
 ```
 
-2026-12-02 621 → 2026-12-31 639（+18）
+2026-12-03 624 → 2027-01-01 642（+18）
 
 
 ---

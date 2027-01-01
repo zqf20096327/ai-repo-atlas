@@ -1,6 +1,6 @@
 # sgl-project/rbg
 
-⭐ 326 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sgl-project/rbg) · [官网](https://rolebasedgroup.github.io/) · 组织维护 · 中文 README
+⭐ 326 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sgl-project/rbg) · [官网](https://rolebasedgroup.github.io/) · 组织维护 · 中文 README
 
 **在 Kubernetes 上编排多角色 LLM 推理服务的 CRD 工作负载**
 
@@ -45,13 +45,13 @@ RBG 是一个 Kubernetes 自定义 API，将 LLM 推理服务建模为按角色�
 
 ```mermaid
 xychart-beta
-    title "sgl-project/rbg 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-23", "2026-12-31"]
+    title "sgl-project/rbg 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 317 --> 327
-    line [318, 319, 320, 322, 323, 324, 325, 326]
+    line [318, 319, 320, 322, 323, 324, 325, 326, 326]
 ```
 
-2026-12-02 318 → 2026-12-31 326（+8）
+2026-12-03 318 → 2027-01-01 326（+8）
 
 
 ---

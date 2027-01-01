@@ -1,6 +1,6 @@
 # th1nhhdk/local_ai_ocr
 
-⭐ 892 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/th1nhhdk/local_ai_ocr) · 个人维护 · 中文 README
+⭐ 895 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/th1nhhdk/local_ai_ocr) · 个人维护 · 中文 README
 
 **本地离线 OCR 软件：用 DeepSeek-OCR-2 识别图片与 PDF**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "th1nhhdk/local_ai_ocr 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 890 --> 894
-    line [891, 892, 893, 892, 891, 892, 892]
+    title "th1nhhdk/local_ai_ocr 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-27", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 890 --> 896
+    line [892, 893, 892, 891, 892, 895]
 ```
 
-2026-12-02 891 → 2026-12-31 892（+1）
+2026-12-03 892 → 2027-01-01 895（+3）
 
 
 ---

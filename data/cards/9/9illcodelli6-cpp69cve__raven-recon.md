@@ -1,6 +1,6 @@
 # 9illcodelli6-cpp69cve/raven-recon
 
-⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/9illcodelli6-cpp69cve/raven-recon) · 个人维护
+⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/9illcodelli6-cpp69cve/raven-recon) · 个人维护
 
 **面向漏洞赏金与渗透测试者的范围感知侦察与 AI 辅助测试工作台**
 
@@ -46,12 +46,12 @@ RAVEN Recon 是一个安全测试工作台：按程序划分工作区并强制�
 ```mermaid
 xychart-beta
     title "9illcodelli6-cpp69cve/raven-recon 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-12-03", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9]
 ```
 
-2026-12-02 7 → 2026-12-31 8（+1）
+2026-12-03 7 → 2027-01-01 9（+2）
 
 
 ---

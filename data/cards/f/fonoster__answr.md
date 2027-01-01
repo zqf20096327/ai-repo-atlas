@@ -1,6 +1,6 @@
 # fonoster/answr
 
-⭐ 57 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/fonoster/answr) · [官网](https://fonoster.com) · 组织维护
+⭐ 58 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/fonoster/answr) · [官网](https://fonoster.com) · 组织维护
 
 **语音 AI Agent 的预编译器与运行时：通话前生成答案**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fonoster/answr 星数(近 5 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 8 --> 61
-    line [12, 14, 37, 53, 57]
+    title "fonoster/answr 星数(近 6 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 8 --> 62
+    line [12, 14, 37, 53, 57, 58]
 ```
 
-2026-12-26 12 → 2026-12-31 57（+45）
+2026-12-26 12 → 2027-01-01 58（+46）
 
 
 ---

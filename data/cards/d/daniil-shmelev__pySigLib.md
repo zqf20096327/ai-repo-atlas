@@ -1,6 +1,6 @@
 # daniil-shmelev/pySigLib
 
-⭐ 28 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/daniil-shmelev/pySigLib) · [官网](https://pysiglib.readthedocs.io) · 个人维护
+⭐ 28 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/daniil-shmelev/pySigLib) · [官网](https://pysiglib.readthedocs.io) · 个人维护
 
 **面向时间序列研究者的 rough path 特征计算工具库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "daniil-shmelev/pySigLib 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-01 28 → 2026-12-31 28（+0）
+2026-12-02 28 → 2027-01-01 28（+0）
 
 
 ---

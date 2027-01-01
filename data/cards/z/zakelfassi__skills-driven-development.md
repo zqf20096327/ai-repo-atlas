@@ -1,6 +1,6 @@
 # zakelfassi/skills-driven-development
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zakelfassi/skills-driven-development) · [官网](https://skdd.dev) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zakelfassi/skills-driven-development) · [官网](https://skdd.dev) · 个人维护
 
 **给 AI agent 的可复用技能方法论与 CLI：创建、演进、共享技能**
 
@@ -46,12 +46,12 @@ SkDD 是一套让 AI agent 在工作过程中创建、演进并共享可复用�
 ```mermaid
 xychart-beta
     title "zakelfassi/skills-driven-development 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-02 18 → 2026-12-31 18（+0）
+2026-12-03 18 → 2027-01-01 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # argonne-lcf/ChemGraph
 
-⭐ 185 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/argonne-lcf/ChemGraph) · [官网](https://argonne-lcf.github.io/ChemGraph/) · 组织维护
+⭐ 185 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/argonne-lcf/ChemGraph) · [官网](https://argonne-lcf.github.io/ChemGraph/) · 组织维护
 
 **面向计算化学与材料科学工作流的 agent 框架**
 
@@ -47,12 +47,12 @@ ChemGraph 是基于 LangGraph、ASE、RDKit 与 MCP 构建的 agent 框架，将
 ```mermaid
 xychart-beta
     title "argonne-lcf/ChemGraph 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-27", "2027-01-01"]
     y-axis "stars" 174 --> 186
     line [175, 176, 177, 181, 185, 185]
 ```
 
-2026-12-02 175 → 2026-12-31 185（+10）
+2026-12-03 175 → 2027-01-01 185（+10）
 
 
 ---

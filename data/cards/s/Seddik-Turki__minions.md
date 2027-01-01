@@ -1,6 +1,6 @@
 # Seddik-Turki/minions
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Seddik-Turki/minions) · [官网](https://github.com/Seddik-Turki/minions/releases/tag/ci-starter-2026-12-10) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Seddik-Turki/minions) · [官网](https://github.com/Seddik-Turki/minions/releases/tag/ci-starter-2026-12-10) · 个人维护
 
 **让 Claude Code/Codex 将任务委派给免费托管或本地模型并追踪 token 用量**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Seddik-Turki/minions 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-30", "2027-01-01"]
     y-axis "stars" 4 --> 12
     line [5, 7, 8, 9, 10, 11, 11]
 ```
 
-2026-12-12 5 → 2026-12-31 11（+6）
+2026-12-12 5 → 2027-01-01 11（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # SPEAR-UIC/LASSI
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/SPEAR-UIC/LASSI) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/SPEAR-UIC/LASSI) · 组织维护
 
 **用 LLM 在 CUDA/OpenMP 间翻译并行科学代码并自纠错的流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SPEAR-UIC/LASSI 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2026-12-31 14（+0）
+2026-12-03 14 → 2027-01-01 14（+0）
 
 
 ---

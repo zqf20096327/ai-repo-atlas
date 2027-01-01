@@ -1,6 +1,6 @@
 # King-of-Jimoto/Human-Slop-Papers
 
-⭐ 7 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/King-of-Jimoto/Human-Slop-Papers) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/King-of-Jimoto/Human-Slop-Papers) · 个人维护
 
 **AI 生成论文/实现/基准验证线索与最小复现脚本集（未经人工复核）**
 
@@ -40,6 +40,18 @@
 > L10: AI 論文の数式・掲載表や公開実装・評価ハーネスについて、AI が抽出した**確認候補と再現スクリプト**をまとめた検証ノートです。
 > L16: > Exploratory AI-generated leads and minimal reproducers for AI papers, reference implementations, numerical kernel
 > L29: |収録件数（優先／既知の区分）|全 **125 件** — 未確認・数理的性質 **81 件**（本文表示） / 既知・既報・修正済 **44 件**（ドロップダウン格納）|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "King-of-Jimoto/Human-Slop-Papers 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-31 7 → 2027-01-01 7（+0）
 
 
 ---

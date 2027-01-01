@@ -1,6 +1,6 @@
 # tuan3w/obsidian-template
 
-⭐ 1,149 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/tuan3w/obsidian-template) · 个人维护
+⭐ 1,150 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/tuan3w/obsidian-template) · 个人维护
 
 **Obsidian 第二大脑起步模板：笔记模板+插件+Zettelkasten 工作流**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tuan3w/obsidian-template 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-31"]
+    title "tuan3w/obsidian-template 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1143 --> 1151
-    line [1144, 1146, 1147, 1148, 1149, 1150, 1149]
+    line [1144, 1146, 1147, 1148, 1149, 1150, 1149, 1150]
 ```
 
-2026-12-02 1,144 → 2026-12-31 1,149（+5）
+2026-12-03 1,144 → 2027-01-01 1,150（+6）
 
 
 ---

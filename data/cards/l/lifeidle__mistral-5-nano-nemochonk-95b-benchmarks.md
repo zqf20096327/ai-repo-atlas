@@ -1,6 +1,6 @@
 # lifeidle/mistral-5-nano-nemochonk-95b-benchmarks
 
-⭐ 16 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/lifeidle/mistral-5-nano-nemochonk-95b-benchmarks) · [官网](https://lifeidle.github.io/mistral-5-nano-nemochonk-95b-benchmarks/) · 个人维护 · 中文 README
+⭐ 16 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/lifeidle/mistral-5-nano-nemochonk-95b-benchmarks) · [官网](https://lifeidle.github.io/mistral-5-nano-nemochonk-95b-benchmarks/) · 个人维护 · 中文 README
 
 **Mistral 5 Nano 95B 模型的本地推理基准数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lifeidle/mistral-5-nano-nemochonk-95b-benchmarks 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-23", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-20", "2026-12-23", "2026-12-28", "2027-01-01"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-12-20 14 → 2026-12-31 16（+2）
+2026-12-20 14 → 2027-01-01 16（+2）
 
 
 ---

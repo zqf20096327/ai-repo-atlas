@@ -1,6 +1,6 @@
 # minhqdao/fortran-mcp
 
-⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/minhqdao/fortran-mcp) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/minhqdao/fortran-mcp) · 个人维护
 
 **为 AI 辅助 Fortran 开发提供带引文文档检索的本地 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "minhqdao/fortran-mcp 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-05", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-31 13（+1）
+2026-12-02 12 → 2027-01-01 13（+1）
 
 
 ---

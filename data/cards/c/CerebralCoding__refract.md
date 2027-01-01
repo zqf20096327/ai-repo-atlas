@@ -1,6 +1,6 @@
 # CerebralCoding/refract
 
-⭐ 35 · Zig · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/CerebralCoding/refract) · 个人维护
+⭐ 35 · Zig · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/CerebralCoding/refract) · 个人维护
 
 **面向 Apple Silicon 的纯 Zig+Metal LLM 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CerebralCoding/refract 星数(近 9 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 21 --> 36
     line [22, 25, 26, 27, 29, 31, 34, 35, 35]
 ```
 
-2026-12-14 22 → 2026-12-31 35（+13）
+2026-12-14 22 → 2027-01-01 35（+13）
 
 
 ---

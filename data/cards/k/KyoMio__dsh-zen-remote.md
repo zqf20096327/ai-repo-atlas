@@ -1,6 +1,6 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
+⭐ 47 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
 **DSH 用户的手机 PWA 远程操控与多机加密互联插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KyoMio/dsh-zen-remote 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-31"]
+    title "KyoMio/dsh-zen-remote 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-31", "2027-01-01"]
     y-axis "stars" 30 --> 48
-    line [31, 32, 38, 40, 41, 42, 43, 44, 45, 47]
+    line [31, 32, 38, 40, 41, 42, 43, 44, 45, 47, 47]
 ```
 
-2026-12-01 31 → 2026-12-31 47（+16）
+2026-12-02 31 → 2027-01-01 47（+16）
 
 
 ---

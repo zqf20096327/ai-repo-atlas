@@ -1,6 +1,6 @@
 # datamoc/genesearch
 
-⭐ 16 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/datamoc/genesearch) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/datamoc/genesearch) · 个人维护
 
 **供 AI 助手使用的家谱研究技能与工具包**
 
@@ -39,6 +39,18 @@
 
 > L3: A genealogy-research skill and toolkit that works with **any AI assistant, or none**.
 > L19: **Start here:** `recherche-genealogique/` holds the skill, with an English README (français, Deutsch), instructions
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "datamoc/genesearch 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
+```
+
+2026-12-31 16 → 2027-01-01 17（+1）
 
 
 ---

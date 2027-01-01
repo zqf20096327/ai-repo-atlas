@@ -1,6 +1,6 @@
 # mdm309348-dotcom/ai-agent-subscription-cancellation-and-refund-guide.md
 
-⭐ 8 · 推送 2026-12-29 · [GitHub](https://github.com/mdm309348-dotcom/ai-agent-subscription-cancellation-and-refund-guide.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 17 · 推送 2026-12-29 · [GitHub](https://github.com/mdm309348-dotcom/ai-agent-subscription-cancellation-and-refund-guide.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **海外 AI 工具订阅退订与退款避坑指南文档**
 
@@ -40,6 +40,18 @@
 > L2: 测试完新 AI 工具或 7 天免费试用后，为什么点了“Cancel”下个月还在扣钱？整理了海外 SaaS 退订 4 大暗坑、双端取消路径对照表，以及申请退款期间“只冻结不注销”的标准决策。
 > L7: ## 一、明明点了“Cancel”，为什么下个月还在扣款？（4 个常见暗坑）
 > L33: ## 三、一劳永逸的防扣费习惯：用 CoreGold 建一张“试用专卡”
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mdm309348-dotcom/ai-agent-subscription-cancellation-and-refund-guide.md 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 18
+    line [8, 17]
+```
+
+2026-12-31 8 → 2027-01-01 17（+9）
 
 
 ---

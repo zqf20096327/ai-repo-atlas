@@ -1,6 +1,6 @@
 # OortCloudGroup/VLStream-Cloud
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/OortCloudGroup/VLStream-Cloud) · [官网](https://vlstream.oortcloudsmart.com:2443/bus/vls-ui/login) · 组织维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/OortCloudGroup/VLStream-Cloud) · [官网](https://vlstream.oortcloudsmart.com:2443/bus/vls-ui/login) · 组织维护 · 中文 README
 
 **企业视频物联网平台：设备接入、智能分析与算法全生命周期管理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OortCloudGroup/VLStream-Cloud 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-02 10 → 2026-12-31 11（+1）
+2026-12-03 10 → 2027-01-01 11（+1）
 
 
 ---

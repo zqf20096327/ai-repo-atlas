@@ -1,6 +1,6 @@
 # DaniSaFernandes/onyx
 
-⭐ 4 · PowerShell · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/DaniSaFernandes/onyx) · 个人维护 · 中文 README
+⭐ 4 · PowerShell · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/DaniSaFernandes/onyx) · 个人维护 · 中文 README
 
 **面向 Windows 用户的零 Docker 本地 AI 工作室，搭配 Ollama 使用**
 
@@ -44,13 +44,13 @@ Onyx 是一个在 Windows 10/11 上原生运行的本地 AI 工作室，仅需 P
 
 ```mermaid
 xychart-beta
-    title "DaniSaFernandes/onyx 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "DaniSaFernandes/onyx 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-30 3 → 2026-12-31 4（+1）
+2026-12-30 3 → 2027-01-01 4（+1）
 
 
 ---

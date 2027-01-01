@@ -1,6 +1,6 @@
 # yyexee/dsh-go
 
-⭐ 559 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
+⭐ 559 · Dart · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
 
 **在手机上运行并远程控制电脑上 DeepSeek Harness 会话的客户端**
 
@@ -11,7 +11,7 @@ dsh-go 提供面向移动终端的 DeepSeek Harness 运行方式：以 Go 编译
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ dsh-go 提供面向移动终端的 DeepSeek Harness 运行方式：以 Go 编译
 ```mermaid
 xychart-beta
     title "yyexee/dsh-go 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 454 --> 568
     line [463, 481, 485, 551, 552, 559, 559]
 ```
 
-2026-12-23 463 → 2026-12-31 559（+96）
+2026-12-23 463 → 2027-01-01 559（+96）
 
 
 ---

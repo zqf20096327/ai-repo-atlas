@@ -1,6 +1,6 @@
 # tomas-gajarsky/facetorch
 
-⭐ 615 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/tomas-gajarsky/facetorch) · 个人维护
+⭐ 615 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tomas-gajarsky/facetorch) · 个人维护
 
 **基于 PyTorch 的人脸检测与分析 Python 库**
 
@@ -45,12 +45,12 @@ facetorch 是一个用于人脸检测与分析的 Python 库，将社区开源�
 ```mermaid
 xychart-beta
     title "tomas-gajarsky/facetorch 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 614 --> 616
     line [615, 615]
 ```
 
-2026-12-01 615 → 2026-12-31 615（+0）
+2026-12-02 615 → 2027-01-01 615（+0）
 
 
 ---

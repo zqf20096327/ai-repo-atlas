@@ -1,6 +1,6 @@
 # thinksmart-systems/alan
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/thinksmart-systems/alan) · [官网](https://alanworks.app) · 组织维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/thinksmart-systems/alan) · [官网](https://alanworks.app) · 组织维护
 
 **把 agent 当作文件与进程的可编程个人计算环境**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thinksmart-systems/alan 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-27", "2026-12-31"]
+    title "thinksmart-systems/alan 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 17
-    line [10, 11, 12, 13, 14, 15, 16]
+    line [10, 11, 12, 13, 14, 15, 16, 16]
 ```
 
-2026-12-01 10 → 2026-12-31 16（+6）
+2026-12-02 10 → 2027-01-01 16（+6）
 
 
 ---

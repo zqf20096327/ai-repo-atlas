@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zguoxu/tiny-transformer-from-scratch 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 102 --> 104
     line [103, 103]
 ```
 
-2026-12-01 103 → 2026-12-31 103（+0）
+2026-12-02 103 → 2027-01-01 103（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CaptCanadaMan/pi-ollama
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CaptCanadaMan/pi-ollama) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/CaptCanadaMan/pi-ollama) · 个人维护
 
 **为 pi 编码代理提供 Ollama 本地模型的一等接入扩展**
 
@@ -49,12 +49,12 @@
 ```mermaid
 xychart-beta
     title "CaptCanadaMan/pi-ollama 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-12-01 14 → 2026-12-31 14（+0）
+2026-12-02 14 → 2027-01-01 15（+1）
 
 
 ---

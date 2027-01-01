@@ -1,6 +1,6 @@
 # shramanb113/ZENITH
 
-⭐ 35 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shramanb113/ZENITH) · [官网](https://shramanb113.github.io/ZENITH/) · 个人维护
+⭐ 36 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shramanb113/ZENITH) · [官网](https://shramanb113.github.io/ZENITH/) · 个人维护
 
 **面向 AI Agent 的本地混合检索库：带引用与拒答**
 
@@ -46,12 +46,12 @@ ZENITH 是嵌入应用进程内运行的本地检索库，对代码、文档、H
 ```mermaid
 xychart-beta
     title "shramanb113/ZENITH 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-12-26", "2027-01-01"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-12-26 35 → 2026-12-31 35（+0）
+2026-12-26 35 → 2027-01-01 36（+1）
 
 
 ---

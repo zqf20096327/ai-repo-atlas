@@ -1,6 +1,6 @@
 # ls186/quant.ai
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ls186/quant.ai) · [官网](https://github.com/ls186/quant.ai) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ls186/quant.ai) · [官网](https://github.com/ls186/quant.ai) · 个人维护 · 中文 README
 
 **给量化交易者的加密永续合约自动化交易系统，AI 决策可选**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ls186/quant.ai 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-23", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    x-axis ["2026-12-16", "2026-12-23", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11]
 ```
 
-2026-12-16 8 → 2026-12-31 10（+2）
+2026-12-16 8 → 2027-01-01 11（+3）
 
 
 ---

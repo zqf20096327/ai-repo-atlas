@@ -1,6 +1,6 @@
 # praxeic/sulla-desktop
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/praxeic/sulla-desktop) · [官网](https://sulladesktop.com) · 组织维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/praxeic/sulla-desktop) · [官网](https://sulladesktop.com) · 组织维护
 
 **给企业和个人用户的本地 AI 执行助理，用自然语言构建自动化工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "praxeic/sulla-desktop 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-30 15 → 2026-12-31 15（+0）
+2026-12-30 15 → 2027-01-01 15（+0）
 
 
 ---

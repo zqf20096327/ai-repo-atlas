@@ -1,6 +1,6 @@
 # zernio-dev/madison
 
-⭐ 222 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/zernio-dev/madison) · [官网](https://www.madison.sh) · 组织维护
+⭐ 222 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zernio-dev/madison) · [官网](https://www.madison.sh) · 组织维护
 
 **自托管开源 AI 代理：监控并管理 Google/Meta 广告账户**
 
@@ -45,13 +45,13 @@ Madison 通过 Zernio Ads API 连接 Google Ads 与 Meta Ads 账户，按小时/
 
 ```mermaid
 xychart-beta
-    title "zernio-dev/madison 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    title "zernio-dev/madison 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 56 --> 237
-    line [71, 168, 183, 189, 203, 220, 222]
+    line [71, 168, 183, 189, 203, 220, 222, 222]
 ```
 
-2026-12-24 71 → 2026-12-31 222（+151）
+2026-12-24 71 → 2027-01-01 222（+151）
 
 
 ---

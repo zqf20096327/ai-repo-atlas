@@ -1,6 +1,6 @@
 # Lichfa0405/cyrene-mind
 
-⭐ 3 · Python · 推送 2026-12-30 · [GitHub](https://github.com/Lichfa0405/cyrene-mind) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2026-12-31 · [GitHub](https://github.com/Lichfa0405/cyrene-mind) · 个人维护 · 中文 README
 
 **给长期陪伴 Agent 提供记忆召回与认知推理的框架**
 
@@ -45,12 +45,12 @@ Cyrene Mind 是一个面向长期陪伴与任务协作场景的认知框架，�
 ```mermaid
 xychart-beta
     title "Lichfa0405/cyrene-mind 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

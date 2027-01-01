@@ -1,6 +1,6 @@
 # xiaohui5206/let-ai-read-video
 
-⭐ 79 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/xiaohui5206/let-ai-read-video) · 个人维护 · 中文 README
+⭐ 80 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/xiaohui5206/let-ai-read-video) · 个人维护 · 中文 README
 
 **本地视频转文字稿+关键帧的 Web UI 工具，供 AI 与人阅读视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaohui5206/let-ai-read-video 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 70 --> 80
-    line [71, 72, 73, 74, 75, 76, 78, 79]
+    title "xiaohui5206/let-ai-read-video 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 70 --> 81
+    line [71, 72, 73, 74, 75, 76, 78, 79, 80]
 ```
 
-2026-12-02 71 → 2026-12-31 79（+8）
+2026-12-03 71 → 2027-01-01 80（+9）
 
 
 ---

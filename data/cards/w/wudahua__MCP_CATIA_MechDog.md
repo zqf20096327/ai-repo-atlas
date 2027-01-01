@@ -1,6 +1,6 @@
 # wudahua/MCP_CATIA_MechDog
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wudahua/MCP_CATIA_MechDog) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wudahua/MCP_CATIA_MechDog) · 个人维护 · 中文 README
 
 **让 AI 客户端通过 MCP 在 CATIA V5 中生成可编辑的 3D 模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wudahua/MCP_CATIA_MechDog 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-31"]
+    title "wudahua/MCP_CATIA_MechDog 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-11-19 3 → 2026-12-31 10（+7）
+2026-11-19 3 → 2027-01-01 10（+7）
 
 
 ---

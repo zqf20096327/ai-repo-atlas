@@ -1,6 +1,6 @@
 # mohdaffan01/knault
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mohdaffan01/knault) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mohdaffan01/knault) · 个人维护
 
 **把 PDF/讲义转为交互式知识图谱与笔记的本地优先学习工具**
 
@@ -41,6 +41,18 @@ knault（Knowledge Vault）是本地优先的知识管理桌面/Web 应用：上
 > L41:  **Works With or Without AI (No Forced Subscription)**
 > L118:  - **Offline Heading Parser Fallback:** Works without any API key or internet.
 > L113: - **Multi-Format Upload:** Supports `.pdf`, `.md`, `.markdown`, `.txt`, `.docx`, and `.pptx` grouped into subject 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mohdaffan01/knault 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

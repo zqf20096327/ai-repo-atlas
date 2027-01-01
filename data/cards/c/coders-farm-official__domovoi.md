@@ -1,6 +1,6 @@
 # coders-farm-official/domovoi
 
-⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/coders-farm-official/domovoi) · [官网](https://codersfarm.org/domovoi) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/coders-farm-official/domovoi) · [官网](https://codersfarm.org/domovoi) · 组织维护
 
 **自托管家庭服务器：本地语音助手、媒体与文件，全部留在家里**
 
@@ -47,12 +47,12 @@ Domovoi 把一台常开的电脑变成家庭自托管系统：集中管理音乐
 ```mermaid
 xychart-beta
     title "coders-farm-official/domovoi 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-25", "2027-01-01"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-12-01 11 → 2026-12-31 13（+2）
+2026-12-02 11 → 2027-01-01 13（+2）
 
 
 ---

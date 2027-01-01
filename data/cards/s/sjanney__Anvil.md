@@ -1,6 +1,6 @@
 # sjanney/Anvil
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sjanney/Anvil) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sjanney/Anvil) · 个人维护
 
 **用编码代理在本地训练开源模型的桌面工作台**
 
@@ -41,6 +41,18 @@ Anvil 是一个用于训练开源模型的桌面应用（macOS/Linux，Electron 
 > L12: Anvil is a desktop app for training open models, with a coding agent doing as much of the work as you like. You pic
 > L60: Pick an open model and a dataset and hit start. You can watch the loss curve as it trains. Anvil holds back some of
 > L154: It's a desktop app for training, fine-tuning and testing open models with your coding agent. Training happens on y
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sjanney/Anvil 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-31 6 → 2027-01-01 8（+2）
 
 
 ---

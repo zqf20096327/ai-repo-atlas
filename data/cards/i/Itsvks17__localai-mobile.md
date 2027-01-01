@@ -1,6 +1,6 @@
 # Itsvks17/localai-mobile
 
-⭐ 3 · 推送 2026-12-06 · [GitHub](https://github.com/Itsvks17/localai-mobile) · [官网](https://darkryoshin.gumroad.com/l/localai-mobile) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **React Native 离线 GGUF LLM 移动应用起步套件**
 

@@ -1,6 +1,6 @@
 # AppitStudio/awesome-jev
 
-⭐ 120 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 中文 README
+⭐ 120 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/AppitStudio/awesome-jev) · 中文 README
 
 **面向开发者的 Jev 类型化决策模型资源清单与示例集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AppitStudio/awesome-jev 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-14", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-14", "2026-12-18", "2027-01-01"]
     y-axis "stars" 116 --> 121
     line [117, 118, 119, 120, 120]
 ```
 
-2026-12-02 117 → 2026-12-31 120（+3）
+2026-12-03 117 → 2027-01-01 120（+3）
 
 
 ---

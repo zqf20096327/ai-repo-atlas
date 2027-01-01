@@ -1,6 +1,6 @@
 # Mil0s7/koordo
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Mil0s7/koordo) · [官网](https://koordo.dev) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Mil0s7/koordo) · [官网](https://koordo.dev) · 个人维护
 
 **Windows 桌面应用：把多个 AI 编码代理组成协作团队并自动质检**
 
@@ -40,6 +40,18 @@
 > L19: **Koordo is a Windows desktop app that runs Claude Code, Codex, OpenCode and Qwen Code as one team** in a Discord-l
 > L25: |Category|Desktop app that coordinates AI coding agents|
 > L26: |Agents|Claude Code, Codex CLI, OpenCode, Qwen Code, Antigravity, Cursor CLI, and local Ollama or llama.cpp models 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mil0s7/koordo 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

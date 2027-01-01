@@ -1,6 +1,6 @@
 # carlosfab/sigmoidal_ai
 
-⭐ 177 · Jupyter Notebook · 推送 2026-03-25 · [GitHub](https://github.com/carlosfab/sigmoidal_ai) · [官网](http://sigmoidal.ai) · 个人维护
+⭐ 176 · Jupyter Notebook · 推送 2026-03-25 · [GitHub](https://github.com/carlosfab/sigmoidal_ai) · [官网](http://sigmoidal.ai) · 个人维护
 
 **Sigmoidal 博客的 Python/Data Science/ML 教程 notebook 集合**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "carlosfab/sigmoidal_ai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "carlosfab/sigmoidal_ai 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 175 --> 178
-    line [176, 177]
+    line [176, 177, 176]
 ```
 
-2026-12-01 176 → 2026-12-31 177（+1）
+2026-12-02 176 → 2027-01-01 176（+0）
 
 
 ---

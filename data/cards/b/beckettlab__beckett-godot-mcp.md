@@ -1,6 +1,6 @@
 # beckettlab/beckett-godot-mcp
 
-⭐ 57 · GDScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/beckettlab/beckett-godot-mcp) · [官网](https://beckettlabs.itch.io/beckett-godot-mcp) · 组织维护
+⭐ 58 · GDScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/beckettlab/beckett-godot-mcp) · [官网](https://beckettlabs.itch.io/beckett-godot-mcp) · 组织维护
 
 **嵌入 Godot 编辑器的 MCP 服务器：让 AI agent 检查、编写、运行并观察游戏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "beckettlab/beckett-godot-mcp 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 53 --> 58
-    line [55, 54, 55, 56, 57, 57]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 53 --> 59
+    line [55, 54, 55, 56, 57, 58]
 ```
 
-2026-12-02 55 → 2026-12-31 57（+2）
+2026-12-03 55 → 2027-01-01 58（+3）
 
 
 ---

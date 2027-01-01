@@ -1,6 +1,6 @@
 # leofuxiaohui/agent-classroom
 
-⭐ 7 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/leofuxiaohui/agent-classroom) · [官网](https://agentclassroom.dev) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leofuxiaohui/agent-classroom) · [官网](https://agentclassroom.dev) · 个人维护
 
 **免费实操课程：用纯 Python 构建并验证一个 AI 客服 agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "leofuxiaohui/agent-classroom 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 8
-    line [3, 7]
+    title "leofuxiaohui/agent-classroom 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 9
+    line [3, 7, 8]
 ```
 
-2026-12-30 3 → 2026-12-31 7（+4）
+2026-12-30 3 → 2027-01-01 8（+5）
 
 
 ---

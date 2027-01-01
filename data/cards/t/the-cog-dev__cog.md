@@ -1,6 +1,6 @@
 # the-cog-dev/cog
 
-⭐ 23 · TypeScript · 推送 2026-07-29 · [GitHub](https://github.com/the-cog-dev/cog) · [官网](https://TheCog.dev) · 组织维护
+⭐ 24 · TypeScript · 推送 2026-07-29 · [GitHub](https://github.com/the-cog-dev/cog) · [官网](https://TheCog.dev) · 组织维护
 
 **面向开发者的多 AI 编程 agent 编排 IDE**
 
@@ -45,12 +45,12 @@ The Cog 是基于 Electron/TypeScript 的桌面 IDE，用于编排多个 AI 编�
 ```mermaid
 xychart-beta
     title "the-cog-dev/cog 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-12-02 22 → 2026-12-31 23（+1）
+2026-12-03 22 → 2027-01-01 24（+2）
 
 
 ---

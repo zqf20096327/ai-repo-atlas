@@ -41,6 +41,18 @@
 > L101: 2. 将 `pcb-art-keychain/` 放入你所使用的 AI Agent 工具（Claude Code / OpenAI Codex / Google Gemini CLI & Antigravity / DeepSe
 > L111: 请读取 pcb-art-keychain/SKILL.md，按工程工作流把我的参考图做成嘉立创 EDA 专业版双面装饰 PCB。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xxhhwtxx/pcb-art-keychain-skill 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-31 15 → 2027-01-01 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ce88f0e68aa2` · [字段定义](../../DATASET.md)*

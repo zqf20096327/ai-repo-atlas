@@ -1,6 +1,6 @@
 # decrypthub/AndroidDecryptHub
 
-⭐ 302 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/decrypthub/AndroidDecryptHub) · [官网](https://decrypthub.com/) · 组织维护 · 中文 README
+⭐ 309 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/decrypthub/AndroidDecryptHub) · [官网](https://decrypthub.com/) · 组织维护 · 中文 README
 
 **面向 AI Agent 的 Android 运行时分析与逆向平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "decrypthub/AndroidDecryptHub 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 134 --> 317
-    line [149, 302]
+    title "decrypthub/AndroidDecryptHub 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 133 --> 325
+    line [149, 302, 309]
 ```
 
-2026-12-28 149 → 2026-12-31 302（+153）
+2026-12-28 149 → 2027-01-01 309（+160）
 
 
 ---

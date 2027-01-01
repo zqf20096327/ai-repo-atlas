@@ -1,6 +1,6 @@
 # PensiveFei/deep-read-summarize
 
-⭐ 97 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PensiveFei/deep-read-summarize) · [官网](https://pensivefei.github.io/deep-read-summarize/) · 个人维护 · 中文 README
+⭐ 97 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PensiveFei/deep-read-summarize) · [官网](https://pensivefei.github.io/deep-read-summarize/) · 个人维护 · 中文 README
 
 **DSH 精读插件：把书、论文、视频、网页转成结构化笔记**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PensiveFei/deep-read-summarize 星数(近 17 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 57 --> 100
-    line [60, 62, 65, 68, 71, 74, 76, 81, 82, 84, 86, 89, 93, 94, 96, 97, 97]
+    title "PensiveFei/deep-read-summarize 星数(近 16 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 59 --> 100
+    line [62, 65, 68, 71, 74, 76, 81, 82, 84, 86, 89, 93, 94, 96, 97, 97]
 ```
 
-2026-12-01 60 → 2026-12-31 97（+37）
+2026-12-02 62 → 2027-01-01 97（+35）
 
 
 ---

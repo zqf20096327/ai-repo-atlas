@@ -1,6 +1,6 @@
 # ifocus9/PopTrans
 
-⭐ 215 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ifocus9/PopTrans) · 个人维护 · 中文 README
+⭐ 216 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ifocus9/PopTrans) · 个人维护 · 中文 README
 
 **Windows 本地离线划词/截图翻译工具，文本不出本机**
 
@@ -40,6 +40,18 @@
 > L13: **Windows 100% 本地离线 AI 翻译与截图 OCR 中枢**
 > L14: 基于 Go + Wails + llama.cpp 运行腾讯 **Hy-MT3-1.8B**，**免装 Python / Ollama、无 API 费用、GPU/CPU 双加速**，同时内置 **OpenAI 兼容本地接口**，可
 > L21: - **🚀 划词翻译 + 离线截图 OCR + 实时监控**：全局快捷键一键捕获选中文本、框选截图或**固定区域实时监控翻译**（字幕/游戏/漫画，双阶段画面+文本变化防抖），内置多倍率（1.0× / 1.5× / 2.0×）Ra
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ifocus9/PopTrans 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 214 --> 217
+    line [215, 216]
+```
+
+2026-12-31 215 → 2027-01-01 216（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # GaryChen21/unbloat
 
-⭐ 18 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/GaryChen21/unbloat) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/GaryChen21/unbloat) · [官网](https://pypi.org/project/unbloat/) · 个人维护
 
 **给 AI 编码 agent 压缩上下文的工具：无损折叠加按行取回**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GaryChen21/unbloat 星数(近 5 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2027-01-01"]
     y-axis "stars" 6 --> 19
     line [7, 10, 11, 18, 18]
 ```
 
-2026-12-20 7 → 2026-12-31 18（+11）
+2026-12-20 7 → 2027-01-01 18（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # wawo-123/freedive
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/wawo-123/freedive) · [官网](https://veryusefultools.com) · 个人维护 · 中文 README
+⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/wawo-123/freedive) · [官网](https://veryusefultools.com) · 个人维护 · 中文 README
 
 **Windows 原生桌面 AI 代理：语音+屏幕理解操控电脑**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wawo-123/freedive 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
+    title "wawo-123/freedive 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 5 --> 11
-    line [6, 8, 10]
+    line [6, 8, 10, 9]
 ```
 
-2026-12-26 6 → 2026-12-31 10（+4）
+2026-12-26 6 → 2027-01-01 9（+3）
 
 
 ---

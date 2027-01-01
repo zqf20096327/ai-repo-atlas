@@ -1,6 +1,6 @@
 # tarunlnmiit/autopilot-jobhunt
 
-⭐ 220 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/tarunlnmiit/autopilot-jobhunt) · [官网](https://pypi.org/project/autopilot-jobhunt/) · 个人维护
+⭐ 221 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/tarunlnmiit/autopilot-jobhunt) · [官网](https://pypi.org/project/autopilot-jobhunt/) · 个人维护
 
 **自动扫描招聘页并按简历打分的求职代理，Telegram 推送**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tarunlnmiit/autopilot-jobhunt 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-15", "2026-12-20", "2026-12-24", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-15", "2026-12-20", "2026-12-24", "2026-12-30", "2027-01-01"]
     y-axis "stars" 218 --> 222
-    line [219, 220, 221, 220, 219, 220, 220]
+    line [219, 220, 221, 220, 219, 220, 221]
 ```
 
-2026-12-02 219 → 2026-12-31 220（+1）
+2026-12-03 219 → 2027-01-01 221（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # JayLinton/loopline
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/JayLinton/loopline) · [官网](https://loopline.thelinai.com/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/JayLinton/loopline) · [官网](https://loopline.thelinai.com/) · 个人维护 · 中文 README
 
 **BYOK 跨平台 AI 聊天客户端，同一对话内切换多模型**
 
@@ -41,6 +41,18 @@
 > L6:  轻量、精致的跨平台 AI 客户端。用自己的 API Key，在同一段对话里自由切换模型。
 > L43: 1. 在 **设置 → 模型服务商** 选择 18 个官方预设之一，或填写自定义地址。
 > L45: 3. 在聊天顶部选择模型。支持 OpenAI Chat Completions、Responses、Anthropic 和 Gemini 原生接口。联网搜索和文件输入取决于模型、服务商及账户权限，费用由服务商收取。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JayLinton/loopline 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

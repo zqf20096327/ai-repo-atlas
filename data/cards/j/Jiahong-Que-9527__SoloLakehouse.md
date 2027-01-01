@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jiahong-Que-9527/SoloLakehouse 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    title "Jiahong-Que-9527/SoloLakehouse 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 69 --> 72
-    line [70, 71]
+    line [70, 71, 71]
 ```
 
-2026-12-26 70 → 2026-12-31 71（+1）
+2026-12-26 70 → 2027-01-01 71（+1）
 
 
 ---

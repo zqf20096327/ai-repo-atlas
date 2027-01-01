@@ -1,6 +1,6 @@
 # fangvv/RTFD-Dataset
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/fangvv/RTFD-Dataset) · [官网](https://fangvv.github.io/Homepage/Edgecomp/) · 组织维护 · 中文 README
+⭐ 28 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/fangvv/RTFD-Dataset) · [官网](https://fangvv.github.io/Homepage/Edgecomp/) · 组织维护 · 中文 README
 
 **面向钢轨表面缺陷检测的铁路轨道图像数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fangvv/RTFD-Dataset 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-01 28 → 2026-12-31 28（+0）
+2026-12-02 28 → 2027-01-01 28（+0）
 
 
 ---

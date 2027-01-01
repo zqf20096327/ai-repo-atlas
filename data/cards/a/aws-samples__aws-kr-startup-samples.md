@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "aws-samples/aws-kr-startup-samples 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
+    title "aws-samples/aws-kr-startup-samples 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 45 --> 48
-    line [46, 47, 46]
+    line [46, 47, 46, 46]
 ```
 
-2026-12-01 46 → 2026-12-31 46（+0）
+2026-12-02 46 → 2027-01-01 46（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Devinterview-io/transfer-learning-interview-questions
 
-⭐ 11 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/transfer-learning-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习求职者的迁移学习面试题与答案集（38 题）**
 

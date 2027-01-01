@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youssefHosni/Practical-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 944 --> 946
     line [945, 945]
 ```
 
-2026-12-26 945 → 2026-12-31 945（+0）
+2026-12-26 945 → 2027-01-01 945（+0）
 
 
 ---

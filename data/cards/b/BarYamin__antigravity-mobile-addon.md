@@ -1,6 +1,6 @@
 # BarYamin/antigravity-mobile-addon
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/BarYamin/antigravity-mobile-addon) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BarYamin/antigravity-mobile-addon) · 个人维护
 
 **在 Home Assistant 中以移动端聊天界面使用 Google Antigravity 智能体**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BarYamin/antigravity-mobile-addon 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-31"]
+    title "BarYamin/antigravity-mobile-addon 星数(近 6 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 5 --> 11
-    line [6, 7, 8, 9, 10]
+    line [6, 7, 8, 9, 10, 10]
 ```
 
-2026-12-14 6 → 2026-12-31 10（+4）
+2026-12-14 6 → 2027-01-01 10（+4）
 
 
 ---

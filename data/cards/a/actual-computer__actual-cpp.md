@@ -1,6 +1,6 @@
 # actual-computer/actual-cpp
 
-⭐ 79 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/actual-computer/actual-cpp) · [官网](https://actual.inc) · 组织维护
+⭐ 79 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/actual-computer/actual-cpp) · [官网](https://actual.inc) · 组织维护
 
 **为 Actual 客户端提供推理引擎的 llama.cpp 分支**
 
@@ -45,13 +45,13 @@ actual-cpp 是 Actual Computer 维护的 llama.cpp 分支，作为 Actual 客户
 
 ```mermaid
 xychart-beta
-    title "actual-computer/actual-cpp 星数(近 5 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-31"]
+    title "actual-computer/actual-cpp 星数(近 6 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 65 --> 80
-    line [66, 71, 72, 78, 79]
+    line [66, 71, 72, 78, 79, 79]
 ```
 
-2026-12-20 66 → 2026-12-31 79（+13）
+2026-12-20 66 → 2027-01-01 79（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # HaD0Yun/Doyunha-Gopeak
 
-⭐ 279 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/HaD0Yun/Doyunha-Gopeak) · [官网](https://had0yun.github.io/Doyunha-Gopeak/) · 个人维护 · 中文 README
+⭐ 280 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/HaD0Yun/Doyunha-Gopeak) · [官网](https://had0yun.github.io/Doyunha-Gopeak/) · 个人维护 · 中文 README
 
 **给 Godot 开发者的 MCP 服务器：让 AI 助手编辑、运行、调试游戏项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HaD0Yun/Doyunha-Gopeak 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 275 --> 280
-    line [276, 277, 278, 279, 279]
+    title "HaD0Yun/Doyunha-Gopeak 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 276 --> 281
+    line [277, 278, 279, 280]
 ```
 
-2026-12-02 276 → 2026-12-31 279（+3）
+2026-12-03 277 → 2027-01-01 280（+3）
 
 
 ---

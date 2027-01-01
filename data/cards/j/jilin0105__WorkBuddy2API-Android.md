@@ -1,6 +1,6 @@
 # jilin0105/WorkBuddy2API-Android
 
-⭐ 23 · Kotlin · MIT · 推送 2026-11-17 · [GitHub](https://github.com/jilin0105/WorkBuddy2API-Android) · 个人维护 · 中文 README
+⭐ 24 · Kotlin · MIT · 推送 2026-11-17 · [GitHub](https://github.com/jilin0105/WorkBuddy2API-Android) · 个人维护 · 中文 README
 
 **把 WorkBuddy 额度封装成手机本地 OpenAI/Anthropic 兼容 API 的 Android 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jilin0105/WorkBuddy2API-Android 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 12 --> 24
-    line [13, 14, 15, 17, 19, 18, 19, 20, 21, 23]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 13 --> 25
+    line [14, 15, 17, 19, 18, 19, 20, 21, 23, 24]
 ```
 
-2026-12-02 13 → 2026-12-31 23（+10）
+2026-12-03 14 → 2027-01-01 24（+10）
 
 
 ---

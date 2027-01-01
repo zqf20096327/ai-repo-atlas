@@ -1,6 +1,6 @@
 # Rogala/FrugalSDCPP
 
-⭐ 4 · Go · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Rogala/FrugalSDCPP) · 个人维护
+⭐ 5 · Go · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Rogala/FrugalSDCPP) · 个人维护
 
 **弱配置电脑（纯 CPU 或 2-4GB 显卡）的本地图像生成界面**
 
@@ -41,6 +41,18 @@
 > L5: **Pictures for weak PCs: a processor only, or a small graphics card (2–4 GB). Videos with sound from 8 GB.**
 > L6: A simple browser interface on top of stable-diffusion.cpp (sdcpp).
 > L44: - **Any hardware:** a processor alone (from old ones to the newest Intel and AMD Zen 4/5), NVIDIA (CUDA), AMD, Inte
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rogala/FrugalSDCPP 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-31 4 → 2027-01-01 5（+1）
 
 
 ---

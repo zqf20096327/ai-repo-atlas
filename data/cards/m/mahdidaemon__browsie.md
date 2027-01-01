@@ -1,6 +1,6 @@
 # mahdidaemon/browsie
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mahdidaemon/browsie) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mahdidaemon/browsie) · 个人维护
 
 **给 AI agent 提供登录态浏览器的自托管工具：登录验证时转手机确认**
 
@@ -40,6 +40,18 @@
 > L8: Browsie gives your AI its own browsers, signed in to the sites you choose, on your own computer. You ask in one sent
 > L66: ## How it works
 > L106: Browsie is for tasks you repeat on your own accounts, with you in control of the logins and the last click.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mahdidaemon/browsie 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

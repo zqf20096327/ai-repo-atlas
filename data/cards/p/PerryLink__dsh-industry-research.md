@@ -1,6 +1,6 @@
 # PerryLink/dsh-industry-research
 
-⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/PerryLink/dsh-industry-research) · [官网](https://www.npmjs.com/package/dsh-industry-research) · 个人维护 · 中文 README
+⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-industry-research) · [官网](https://www.npmjs.com/package/dsh-industry-research) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的行业与公司研究领域包，产出可溯源研究报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-industry-research 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-24", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-24", "2026-12-28", "2027-01-01"]
     y-axis "stars" 226 --> 234
     line [227, 228, 229, 230, 231, 232, 233, 233]
 ```
 
-2026-12-01 227 → 2026-12-31 233（+6）
+2026-12-02 227 → 2027-01-01 233（+6）
 
 
 ---

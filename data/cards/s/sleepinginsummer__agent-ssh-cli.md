@@ -1,6 +1,6 @@
 # sleepinginsummer/agent-ssh-cli
 
-⭐ 92 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sleepinginsummer/agent-ssh-cli) · [官网](https://www.npmjs.com/package/agent-ssh-cli) · 个人维护 · 中文 README
+⭐ 94 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/sleepinginsummer/agent-ssh-cli) · [官网](https://www.npmjs.com/package/agent-ssh-cli) · 个人维护 · 中文 README
 
 **给 AI Agent 调用的本地 SSH 运维 CLI：远程执行/传输/黑白名单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sleepinginsummer/agent-ssh-cli 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 89 --> 93
-    line [90, 91, 90, 91, 92]
+    title "sleepinginsummer/agent-ssh-cli 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 89 --> 95
+    line [90, 91, 90, 91, 92, 94]
 ```
 
-2026-12-01 90 → 2026-12-31 92（+2）
+2026-12-02 90 → 2027-01-01 94（+4）
 
 
 ---

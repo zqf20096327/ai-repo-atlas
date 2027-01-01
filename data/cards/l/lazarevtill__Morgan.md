@@ -1,6 +1,6 @@
 # lazarevtill/Morgan
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/lazarevtill/Morgan) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lazarevtill/Morgan) · 个人维护
 
 **自托管个人 agent 记忆内核：SQLite 本地优先存储，经 MCP/CLI 接入**
 
@@ -39,6 +39,18 @@ Morgan 为 AI 工具提供按项目隔离的记忆层：以单个 SQLite 数据�
 
 > L3: Project-scoped memory for AI tools, with a CLI and an MCP server.
 > L81: Morgan exposes seven tools over stdio or streamable HTTP: `remember`, `recall`, `facts`,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lazarevtill/Morgan 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

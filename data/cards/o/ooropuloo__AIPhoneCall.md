@@ -1,6 +1,6 @@
 # ooropuloo/AIPhoneCall
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ooropuloo/AIPhoneCall) · 个人维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ooropuloo/AIPhoneCall) · 个人维护 · 中文 README
 
 **给手机用户：让 AI 经蓝牙免持代打电话与代接来电**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ooropuloo/AIPhoneCall 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 12
-    line [5, 11]
+    title "ooropuloo/AIPhoneCall 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 16
+    line [5, 11, 15]
 ```
 
-2026-12-30 5 → 2026-12-31 11（+6）
+2026-12-30 5 → 2027-01-01 15（+10）
 
 
 ---

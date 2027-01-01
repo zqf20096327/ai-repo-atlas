@@ -1,6 +1,6 @@
 # amruthwo/Clamor
 
-⭐ 18 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/amruthwo/Clamor) · 个人维护
+⭐ 19 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/amruthwo/Clamor) · 个人维护
 
 **把局域网内闲置设备组成集群，合跑单机跑不动的 AI 模型**
 
@@ -45,13 +45,13 @@ Clamor 将网络中的闲置电脑和手机组成 swarm：把大语言模型的�
 
 ```mermaid
 xychart-beta
-    title "amruthwo/Clamor 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 17, 18, 18]
+    title "amruthwo/Clamor 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 14 --> 20
+    line [15, 17, 18, 19]
 ```
 
-2026-12-02 14 → 2026-12-31 18（+4）
+2026-12-03 15 → 2027-01-01 19（+4）
 
 
 ---

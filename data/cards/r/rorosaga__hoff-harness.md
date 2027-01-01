@@ -1,6 +1,6 @@
 # rorosaga/hoff-harness
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Shell · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rorosaga/hoff-harness) · [官网](https://hoff.rorosaga.com) · 个人维护
 
 **为编码 agent 提供的 macOS 指引光标：圈选讲解与代操作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rorosaga/hoff-harness 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-12"]
-    y-axis "stars" 7 --> 10
-    line [8, 9]
+    title "rorosaga/hoff-harness 星数(近 3 点)"
+    x-axis ["2026-11-14", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10]
 ```
 
-2026-11-13 8 → 2026-12-12 9（+1）
+2026-11-14 8 → 2027-01-01 10（+2）
 
 
 ---

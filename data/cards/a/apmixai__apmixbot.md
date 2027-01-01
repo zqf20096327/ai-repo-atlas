@@ -1,6 +1,6 @@
 # apmixai/apmixbot
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/apmixai/apmixbot) · [官网](https://bot.apmix.ai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管多 Bot 协作桌面应用：自定义 Bot 分工并用模型 API 驱动**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

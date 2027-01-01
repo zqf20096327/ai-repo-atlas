@@ -1,6 +1,6 @@
 # emanuelcasco/pi-mono-extensions
 
-⭐ 111 · TypeScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/emanuelcasco/pi-mono-extensions) · 个人维护
+⭐ 112 · TypeScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/emanuelcasco/pi-mono-extensions) · 个人维护
 
 **pi 编码代理的扩展集合：工具、斜杠命令、安全防护等**
 
@@ -46,12 +46,12 @@ pnpm workspace 形式的 pi coding agent 扩展合集，每个 extensions/ 下�
 ```mermaid
 xychart-beta
     title "emanuelcasco/pi-mono-extensions 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 109 --> 112
-    line [111, 110, 111, 111]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 109 --> 113
+    line [111, 110, 111, 112]
 ```
 
-2026-12-02 111 → 2026-12-31 111（+0）
+2026-12-03 111 → 2027-01-01 112（+1）
 
 
 ---

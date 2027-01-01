@@ -1,6 +1,6 @@
 # madhurimarawat/Developer-Resources-Hub
 
-⭐ 24 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/madhurimarawat/Developer-Resources-Hub) · [官网](https://madhurimarawat.github.io/Developer-Resources-Hub/) · 个人维护
+⭐ 24 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/madhurimarawat/Developer-Resources-Hub) · [官网](https://madhurimarawat.github.io/Developer-Resources-Hub/) · 个人维护
 
 **面向开发者的多领域资源聚合清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madhurimarawat/Developer-Resources-Hub 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-02 24 → 2026-12-31 24（+0）
+2026-12-03 24 → 2027-01-01 24（+0）
 
 
 ---

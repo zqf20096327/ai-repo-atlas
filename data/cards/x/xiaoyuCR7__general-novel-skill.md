@@ -1,6 +1,6 @@
 # xiaoyuCR7/general-novel-skill
 
-⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xiaoyuCR7/general-novel-skill) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xiaoyuCR7/general-novel-skill) · 个人维护 · 中文 README
 
 **给网文作者的 Claude Code 类 agent skill：事务化长篇写作与去 AI 味修订**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaoyuCR7/general-novel-skill 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 16 --> 27
-    line [17, 19, 20, 21, 22, 23, 25, 24, 23, 26]
+    title "xiaoyuCR7/general-novel-skill 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 16 --> 29
+    line [17, 19, 20, 21, 22, 23, 25, 24, 23, 26, 28]
 ```
 
-2026-12-01 17 → 2026-12-31 26（+9）
+2026-12-02 17 → 2027-01-01 28（+11）
 
 
 ---

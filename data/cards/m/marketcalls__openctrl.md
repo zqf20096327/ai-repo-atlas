@@ -1,6 +1,6 @@
 # marketcalls/openctrl
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/marketcalls/openctrl) · [官网](https://openctrl.in) · 组织维护
+⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/marketcalls/openctrl) · [官网](https://openctrl.in) · 组织维护
 
 **语音/指令驱动的桌面 AI 代理，替用户操作既有应用**
 
@@ -40,6 +40,18 @@
 > L8: Tell your computer what you want done, and openctrl does it in the apps you already use.
 > L33: - **Work your apps for you:** open, click, type, fill in forms, move files, arrange windows
 > L50: - **Your own Claude Code, Codex, Antigravity or OpenCode.** openctrl uses it with the sign-in that it has. You ente
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marketcalls/openctrl 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 10
+    line [4, 9]
+```
+
+2026-12-31 4 → 2027-01-01 9（+5）
 
 
 ---

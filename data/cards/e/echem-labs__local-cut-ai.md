@@ -1,6 +1,6 @@
 # echem-labs/local-cut-ai
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/echem-labs/local-cut-ai) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/echem-labs/local-cut-ai) · 组织维护
 
 **本地 GPU 上从提示词生成成片的桌面视频创作应用**
 
@@ -41,6 +41,18 @@ Electron 桌面应用，由界面与本地引擎两部分组成：输入一个�
 > L34: LocalCut AI is a desktop app that makes a short video from a prompt, or from a script you paste in. It writes the s
 > L146: The app is two parts: the window you see and the engine it starts, which holds your projects and runs the work. Bo
 > L149: - Ollama writes the script and makes the changes you ask for in plain words. Any OpenAI-compatible server works in
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "echem-labs/local-cut-ai 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # antinet-ai/gloamy
 
-⭐ 86 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/antinet-ai/gloamy) · [官网](https://gloamy.antinet.co) · 组织维护
+⭐ 86 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/antinet-ai/gloamy) · [官网](https://gloamy.antinet.co) · 组织维护
 
 **本地安全运行的 AI agent 工具，接受自然语言任务**
 
@@ -39,6 +39,18 @@ Gloamy 是一个面向真实工作的端侧 AI agent 命令行工具，宣称安
 
 > L5:  A secure, fast and low memory AI agent for real work
 > L32: gloamy agent -m "Summarize the log files in this folder"
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "antinet-ai/gloamy 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
+```
+
+2026-12-31 86 → 2027-01-01 86（+0）
 
 
 ---

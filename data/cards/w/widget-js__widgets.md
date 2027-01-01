@@ -1,6 +1,6 @@
 # widget-js/widgets
 
-⭐ 736 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/widget-js/widgets) · [官网](https://widget-js.github.io/widgets/#/) · 组织维护 · 中文 README
+⭐ 737 · TypeScript · 推送 2026-11-30 · [GitHub](https://github.com/widget-js/widgets) · [官网](https://widget-js.github.io/widgets/#/) · 组织维护 · 中文 README
 
 **Windows 桌面组件应用：内置多种小组件并支持 AI 生成新组件**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "widget-js/widgets 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-31"]
+    title "widget-js/widgets 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 734 --> 739
-    line [737, 736, 737, 738, 736, 735, 736]
+    line [737, 736, 737, 738, 736, 735, 736, 737]
 ```
 
-2026-12-02 737 → 2026-12-31 736（-1）
+2026-12-03 737 → 2027-01-01 737（+0）
 
 
 ---

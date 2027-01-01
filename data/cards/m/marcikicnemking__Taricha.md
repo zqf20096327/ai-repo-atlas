@@ -1,6 +1,6 @@
 # marcikicnemking/Taricha
 
-⭐ 31 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/marcikicnemking/Taricha) · 个人维护
+⭐ 33 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/marcikicnemking/Taricha) · 个人维护
 
 **本地工程/设计/媒体应用整合桌面工作室**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "marcikicnemking/Taricha 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1 --> 33
-    line [3, 14, 29, 31]
+    title "marcikicnemking/Taricha 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 36
+    line [3, 14, 29, 31, 33]
 ```
 
-2026-12-27 3 → 2026-12-31 31（+28）
+2026-12-27 3 → 2027-01-01 33（+30）
 
 
 ---

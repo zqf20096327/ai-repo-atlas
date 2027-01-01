@@ -1,6 +1,6 @@
 # slyfox1186/script-repo
 
-⭐ 139 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/slyfox1186/script-repo) · 个人维护
+⭐ 139 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/slyfox1186/script-repo) · 个人维护
 
 **个人维护的 Windows/Linux 自动化与软件构建脚本集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "slyfox1186/script-repo 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 138 --> 140
     line [139, 139]
 ```
 
-2026-12-02 139 → 2026-12-31 139（+0）
+2026-12-03 139 → 2027-01-01 139（+0）
 
 
 ---

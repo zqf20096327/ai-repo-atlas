@@ -1,6 +1,6 @@
 # aceintelligence-systems/kultura
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/aceintelligence-systems/kultura) · 组织维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/aceintelligence-systems/kultura) · 组织维护
 
 **自托管本地推理网关：统一 API 管理多个本地引擎的 GPU 占用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aceintelligence-systems/kultura 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-28 7 → 2026-12-31 7（+0）
+2026-12-28 7 → 2027-01-01 7（+0）
 
 
 ---

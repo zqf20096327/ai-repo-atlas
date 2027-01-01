@@ -1,6 +1,6 @@
 # VyomKulshrestha/Heliox-OS
 
-⭐ 70 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/VyomKulshrestha/Heliox-OS) · [官网](https://www.helioxos.dev/) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/VyomKulshrestha/Heliox-OS) · [官网](https://www.helioxos.dev/) · 个人维护
 
 **桌面 AI agent：自然语言驱动电脑执行并审批与回滚**
 
@@ -47,12 +47,12 @@ MIT 许可的本地优先桌面应用，覆盖 Windows、macOS 与 Linux。将�
 ```mermaid
 xychart-beta
     title "VyomKulshrestha/Heliox-OS 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
     y-axis "stars" 69 --> 72
-    line [71, 70, 70]
+    line [71, 70, 71]
 ```
 
-2026-12-01 71 → 2026-12-31 70（-1）
+2026-12-02 71 → 2027-01-01 71（+0）
 
 
 ---

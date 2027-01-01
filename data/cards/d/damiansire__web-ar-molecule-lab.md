@@ -1,6 +1,6 @@
 # damiansire/web-ar-molecule-lab
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/damiansire/web-ar-molecule-lab) · [官网](https://damiansire.github.io/web-ar-molecule-lab/) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/damiansire/web-ar-molecule-lab) · [官网](https://damiansire.github.io/web-ar-molecule-lab/) · 个人维护
 
 **浏览器里的语音+手势化学实验游戏：混合原子合成真实分子**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "damiansire/web-ar-molecule-lab 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-02 28 → 2026-12-31 28（+0）
+2026-12-03 28 → 2027-01-01 28（+0）
 
 
 ---

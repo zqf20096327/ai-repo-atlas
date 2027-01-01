@@ -1,6 +1,6 @@
 # ashlrai/spool
 
-⭐ 89 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ashlrai/spool) · [官网](https://spoolsf.com) · 个人维护
+⭐ 118 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ashlrai/spool) · [官网](https://spoolsf.com) · 个人维护
 
 **把已有编码 agent、模型与算力编排进一条验证循环的开发者工具**
 
@@ -45,13 +45,13 @@ Spool 是一个开源的"软件工厂"编排工具，将用户已接入的编码
 
 ```mermaid
 xychart-beta
-    title "ashlrai/spool 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 97
-    line [8, 22, 89]
+    title "ashlrai/spool 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 129
+    line [8, 22, 89, 118]
 ```
 
-2026-12-28 8 → 2026-12-31 89（+81）
+2026-12-28 8 → 2027-01-01 118（+110）
 
 
 ---

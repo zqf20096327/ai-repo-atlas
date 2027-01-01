@@ -1,6 +1,6 @@
 # Biohub/octopi
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Biohub/octopi) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Biohub/octopi) · 组织维护
 
 **Cryo-ET 断层扫描中蛋白质 3D 颗粒挑选的深度学习框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Biohub/octopi 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-01 20 → 2026-12-31 20（+0）
+2026-12-02 20 → 2027-01-01 20（+0）
 
 
 ---

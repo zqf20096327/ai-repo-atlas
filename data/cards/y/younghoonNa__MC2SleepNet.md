@@ -1,6 +1,6 @@
 # younghoonNa/MC2SleepNet
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/younghoonNa/MC2SleepNet) · [官网](https://huggingface.co/spaces/younghoonNa0223/MC2SleepNet) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/younghoonNa/MC2SleepNet) · [官网](https://huggingface.co/spaces/younghoonNa0223/MC2SleepNet) · 个人维护
 
 **单通道 EEG 睡眠分期工具：一条命令输出整夜分期与低幅等图**
 
@@ -46,12 +46,12 @@ MC2SleepNet 是从单导联 EEG 自动进行睡眠分期（W/N1/N2/N3/REM）的�
 ```mermaid
 xychart-beta
     title "younghoonNa/MC2SleepNet 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-28 11 → 2026-12-31 11（+0）
+2026-12-28 11 → 2027-01-01 11（+0）
 
 
 ---

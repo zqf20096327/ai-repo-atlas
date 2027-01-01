@@ -1,6 +1,6 @@
 # ReksarGames/RN_AI_cpp
 
-⭐ 39 · C++ · MIT · 推送 2026-02-24 · [GitHub](https://github.com/ReksarGames/RN_AI_cpp) · [官网](https://mega.nz/file/T8IFHS7I#70_WjY_-3rDZ82U3yKS3meS8mk3bV29_RFrSCQRlFhg) · 个人维护 · 中文 README
+⭐ 40 · C++ · MIT · 推送 2026-02-24 · [GitHub](https://github.com/ReksarGames/RN_AI_cpp) · [官网](https://mega.nz/file/T8IFHS7I#70_WjY_-3rDZ82U3yKS3meS8mk3bV29_RFrSCQRlFhg) · 个人维护 · 中文 README
 
 **基于 AI 目标检测的 FPS/TPS 游戏自瞄工具**
 
@@ -46,12 +46,12 @@ Windows 平台的 C++ 游戏瞄准辅助程序：通过 DirectX Duplication/WCRT
 ```mermaid
 xychart-beta
     title "ReksarGames/RN_AI_cpp 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39, 39]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 35 --> 41
+    line [36, 37, 38, 39, 40]
 ```
 
-2026-12-02 36 → 2026-12-31 39（+3）
+2026-12-03 36 → 2027-01-01 40（+4）
 
 
 ---

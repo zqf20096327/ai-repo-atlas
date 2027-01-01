@@ -46,12 +46,12 @@ MASOP 把目录扫描或实时 telemetry 轮询的输入转化为安全发现队
 ```mermaid
 xychart-beta
     title "tegridydev/multi-agent-secops-llm 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-31 10（+0）
+2026-12-03 10 → 2027-01-01 10（+0）
 
 
 ---

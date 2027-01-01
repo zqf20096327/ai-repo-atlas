@@ -1,6 +1,6 @@
 # lobehub/acceptance
 
-⭐ 112 · JavaScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/lobehub/acceptance) · [官网](https://lobehub.com/acceptance) · 组织维护
+⭐ 112 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lobehub/acceptance) · [官网](https://lobehub.com/acceptance) · 组织维护
 
 **为 AI Agent 产出做验收测试：生成检查项并附证据报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lobehub/acceptance 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-15", "2026-12-26", "2026-12-31"]
+    title "lobehub/acceptance 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-15", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 107 --> 113
-    line [108, 109, 110, 111, 112]
+    line [108, 109, 110, 111, 112, 112]
 ```
 
-2026-12-02 108 → 2026-12-31 112（+4）
+2026-12-03 108 → 2027-01-01 112（+4）
 
 
 ---

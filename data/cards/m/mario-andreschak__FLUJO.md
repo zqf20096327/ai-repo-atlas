@@ -1,6 +1,6 @@
 # mario-andreschak/FLUJO
 
-⭐ 678 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
+⭐ 678 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
 
 **给个人与团队的多 Agent 工作流与自动化编排桌面应用**
 
@@ -46,12 +46,12 @@ FLUJO 是一个 Next.js+React 的多 Agent 与自动化编排应用：用户通�
 ```mermaid
 xychart-beta
     title "mario-andreschak/FLUJO 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-26", "2027-01-01"]
     y-axis "stars" 676 --> 680
     line [677, 678, 677, 678, 679, 678, 677, 678, 678]
 ```
 
-2026-12-01 677 → 2026-12-31 678（+1）
+2026-12-02 677 → 2027-01-01 678（+1）
 
 
 ---

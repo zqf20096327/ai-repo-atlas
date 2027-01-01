@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nancheng58/Awesome-LLM4RS-Papers 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 764 --> 767
-    line [765, 766, 766]
+    title "nancheng58/Awesome-LLM4RS-Papers 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 765 --> 767
+    line [766, 766]
 ```
 
-2026-12-02 765 → 2026-12-31 766（+1）
+2026-12-03 766 → 2027-01-01 766（+0）
 
 
 ---

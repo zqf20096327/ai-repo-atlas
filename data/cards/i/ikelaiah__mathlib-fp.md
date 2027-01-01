@@ -1,6 +1,6 @@
 # ikelaiah/mathlib-fp
 
-⭐ 14 · Pascal · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ikelaiah/mathlib-fp) · [官网](https://ikelaiah.github.io/mathlib-fp/) · 个人维护
+⭐ 15 · Pascal · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ikelaiah/mathlib-fp) · [官网](https://ikelaiah.github.io/mathlib-fp/) · 个人维护
 
 **Free Pascal 的科学统计与工程数学函数库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ikelaiah/mathlib-fp 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-12-02", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-12-01 13 → 2026-12-31 14（+1）
+2026-12-02 13 → 2027-01-01 15（+2）
 
 
 ---

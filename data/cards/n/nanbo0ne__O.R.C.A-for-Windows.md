@@ -1,6 +1,6 @@
 # nanbo0ne/O.R.C.A-for-Windows
 
-⭐ 13 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nanbo0ne/O.R.C.A-for-Windows) · [官网](https://orca-agent.io) · 个人维护 · 中文 README
+⭐ 13 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nanbo0ne/O.R.C.A-for-Windows) · [官网](https://orca-agent.io) · 个人维护 · 中文 README
 
 **给 Windows 用户的本地 AI 工作区：对话、编程、自动化合一**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nanbo0ne/O.R.C.A-for-Windows 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "nanbo0ne/O.R.C.A-for-Windows 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 12 --> 15
-    line [14, 13]
+    line [14, 13, 13]
 ```
 
-2026-12-01 14 → 2026-12-31 13（-1）
+2026-12-02 14 → 2027-01-01 13（-1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L13: `pmxeditor-mcp` exposes PmxEditor to AI agents and command-line workflows without bloating LLM context:
 > L16: - **19 Domains / 200 Operations Folded into 8 MCP Tools**: All 200 PmxEditor operations are folded into 8 compact M
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AiMiDi/pmxeditor-mcp 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `62a857ae5a22` · [字段定义](../../DATASET.md)*

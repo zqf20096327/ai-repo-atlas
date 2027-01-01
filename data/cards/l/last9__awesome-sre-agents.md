@@ -1,6 +1,6 @@
 # last9/awesome-sre-agents
 
-⭐ 107 · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/last9/awesome-sre-agents) · [官网](https://last9.io) · 组织维护
+⭐ 108 · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/last9/awesome-sre-agents) · [官网](https://last9.io) · 组织维护
 
 **SRE/DevOps 场景的 AI agent 工具与资源策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "last9/awesome-sre-agents 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 105 --> 108
-    line [106, 107, 107]
+    x-axis ["2026-12-03", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 105 --> 109
+    line [106, 107, 108]
 ```
 
-2026-12-02 106 → 2026-12-31 107（+1）
+2026-12-03 106 → 2027-01-01 108（+2）
 
 
 ---

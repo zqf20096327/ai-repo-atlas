@@ -1,6 +1,6 @@
 # northgraindata/dsui
 
-⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/northgraindata/dsui) · [官网](https://dsui.northgraindata.com) · 组织维护
+⭐ 71 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/northgraindata/dsui) · [官网](https://dsui.northgraindata.com) · 组织维护
 
 **数据栈的统一控制面板：一处连接并运维多个数据工具**
 
@@ -45,13 +45,13 @@ DSUI 通过适配器把 Apache Airflow、dbt、PostgreSQL、ClickHouse、S3/MinI
 
 ```mermaid
 xychart-beta
-    title "northgraindata/dsui 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-21", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 43 --> 74
-    line [45, 57, 61, 66, 68, 69, 70, 71, 72, 72]
+    title "northgraindata/dsui 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-21", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 56 --> 73
+    line [57, 61, 66, 68, 69, 70, 71, 72, 71]
 ```
 
-2026-12-01 45 → 2026-12-31 72（+27）
+2026-12-02 57 → 2027-01-01 71（+14）
 
 
 ---

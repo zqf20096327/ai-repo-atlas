@@ -1,6 +1,6 @@
 # HXHakf/hardware-design-workflow
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HXHakf/hardware-design-workflow) · [官网](https://hxhakf.github.io/hardware-design-workflow/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/HXHakf/hardware-design-workflow) · [官网](https://hxhakf.github.io/hardware-design-workflow/) · 个人维护 · 中文 README
 
 **基于嘉立创 EDA 的 AI 硬件设计工作流：需求到打样**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HXHakf/hardware-design-workflow 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-31 3（+0）
+2026-12-26 3 → 2027-01-01 4（+1）
 
 
 ---

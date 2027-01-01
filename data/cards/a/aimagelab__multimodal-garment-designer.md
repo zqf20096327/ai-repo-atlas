@@ -1,6 +1,6 @@
 # aimagelab/multimodal-garment-designer
 
-⭐ 446 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/aimagelab/multimodal-garment-designer) · 组织维护
+⭐ 445 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/aimagelab/multimodal-garment-designer) · 组织维护
 
 **论文官方代码：潜扩散模型做多模态条件时装图像编辑**
 
@@ -46,12 +46,12 @@ ICCV 2023 论文 Multimodal Garment Designer 的官方仓库：基于 latent dif
 ```mermaid
 xychart-beta
     title "aimagelab/multimodal-garment-designer 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 445 --> 447
-    line [446, 446]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 444 --> 447
+    line [446, 445]
 ```
 
-2026-12-01 446 → 2026-12-31 446（+0）
+2026-12-02 446 → 2027-01-01 445（-1）
 
 
 ---

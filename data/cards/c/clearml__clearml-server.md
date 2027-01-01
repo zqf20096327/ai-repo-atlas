@@ -1,6 +1,6 @@
 # clearml/clearml-server
 
-⭐ 470 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/clearml/clearml-server) · [官网](https://clear.ml/docs) · 组织维护
+⭐ 470 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/clearml/clearml-server) · [官网](https://clear.ml/docs) · 组织维护
 
 **为团队自托管 ClearML 实验管理后端的服务**
 
@@ -46,12 +46,12 @@ ClearML Server 是 ClearML 平台的后端服务基础设施，包含实验管�
 ```mermaid
 xychart-beta
     title "clearml/clearml-server 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
     y-axis "stars" 468 --> 471
     line [469, 470, 470]
 ```
 
-2026-12-02 469 → 2026-12-31 470（+1）
+2026-12-03 469 → 2027-01-01 470（+1）
 
 
 ---

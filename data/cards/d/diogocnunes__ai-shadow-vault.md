@@ -1,6 +1,6 @@
 # diogocnunes/ai-shadow-vault
 
-⭐ 12 · Shell · MIT · 推送 2026-06-29 · [GitHub](https://github.com/diogocnunes/ai-shadow-vault) · 个人维护
+⭐ 12 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/diogocnunes/ai-shadow-vault) · 个人维护
 
 **让 CLAUDE.md/AGENTS.md 等 AI 适配文件不入 Git 的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diogocnunes/ai-shadow-vault 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 12（+0）
 
 
 ---

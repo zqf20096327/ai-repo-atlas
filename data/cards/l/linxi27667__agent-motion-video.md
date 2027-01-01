@@ -1,6 +1,6 @@
 # linxi27667/agent-motion-video
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/linxi27667/agent-motion-video) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/linxi27667/agent-motion-video) · 个人维护 · 中文 README
 
 **AI 编写的旁白与镜头脚本编译成 MP4 的视频引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linxi27667/agent-motion-video 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-31 3（+0）
+2026-12-25 3 → 2027-01-01 3（+0）
 
 
 ---

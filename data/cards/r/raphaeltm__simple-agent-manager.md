@@ -1,6 +1,6 @@
 # raphaeltm/simple-agent-manager
 
-⭐ 76 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/raphaeltm/simple-agent-manager) · [官网](https://www.simple-agent-manager.org/) · 个人维护
+⭐ 76 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/raphaeltm/simple-agent-manager) · [官网](https://www.simple-agent-manager.org/) · 个人维护
 
 **在自有云 VM 上并行管理多个编码 agent 的编排平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raphaeltm/simple-agent-manager 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-19", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-19", "2026-12-28", "2027-01-01"]
     y-axis "stars" 72 --> 77
     line [73, 74, 75, 76, 76]
 ```
 
-2026-12-02 73 → 2026-12-31 76（+3）
+2026-12-03 73 → 2027-01-01 76（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects
 
-⭐ 300 · HTML · 推送 2026-11-16 · [GitHub](https://github.com/AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects) · [官网](https://adilshamim8.github.io/100-AI-Machine-Learning-Deep-Learnin-Projects/) · 个人维护
+⭐ 301 · HTML · 推送 2026-11-16 · [GitHub](https://github.com/AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects) · [官网](https://adilshamim8.github.io/100-AI-Machine-Learning-Deep-Learnin-Projects/) · 个人维护
 
 **AI/ML/深度学习项目合集：为学习者提供100个项目参考**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdilShamim8/100-AI-Machine-Learning-Deep-Learnin-Projects 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 295 --> 301
-    line [296, 297, 298, 299, 300, 300]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 295 --> 302
+    line [296, 297, 298, 299, 300, 301]
 ```
 
-2026-12-02 296 → 2026-12-31 300（+4）
+2026-12-03 296 → 2027-01-01 301（+5）
 
 
 ---

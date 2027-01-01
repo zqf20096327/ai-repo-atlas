@@ -1,6 +1,6 @@
 # langchain-ai/new-langgraphjs-project
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/new-langgraphjs-project) · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/langchain-ai/new-langgraphjs-project) · 组织维护
 
 **LangGraph.js 聊天机器人项目模板，供快速起步开发**
 
@@ -45,12 +45,12 @@ LangGraph.js 的空项目模板：核心逻辑在 src/agent/graph.ts 中实现�
 ```mermaid
 xychart-beta
     title "langchain-ai/new-langgraphjs-project 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2027-01-01"]
     y-axis "stars" 76 --> 79
     line [78, 77, 78, 78]
 ```
 
-2026-12-01 78 → 2026-12-31 78（+0）
+2026-12-02 78 → 2027-01-01 78（+0）
 
 
 ---

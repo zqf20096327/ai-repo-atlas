@@ -1,6 +1,6 @@
 # SergeyKhval/OpenApply
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SergeyKhval/OpenApply) · [官网](https://openapply.app) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SergeyKhval/OpenApply) · [官网](https://openapply.app) · 个人维护
 
 **可自托管的开源求职申请追踪器，带 AI 简历评审与求职信生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SergeyKhval/OpenApply 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-12-02 34 → 2026-12-31 35（+1）
+2026-12-03 34 → 2027-01-01 35（+1）
 
 
 ---

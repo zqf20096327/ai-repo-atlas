@@ -1,6 +1,6 @@
 # DioNanos/termux-ai
 
-⭐ 13 · Java · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/DioNanos/termux-ai) · 个人维护
+⭐ 14 · Java · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/DioNanos/termux-ai) · 个人维护
 
 **面向 AI CLI 工作流优化的 Android Termux 终端构建**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DioNanos/termux-ai 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-12-03", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-12-02 12 → 2026-12-31 13（+1）
+2026-12-03 12 → 2027-01-01 14（+2）
 
 
 ---

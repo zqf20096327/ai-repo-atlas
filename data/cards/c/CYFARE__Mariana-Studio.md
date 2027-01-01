@@ -1,6 +1,6 @@
 # CYFARE/Mariana-Studio
 
-⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 组织维护
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 组织维护
 
 **面向 LLM 研究者的一站式本地训练/微调/Agent/IDE 工作室**
 
@@ -47,12 +47,12 @@ Mariana Studio 将语言模型研究流程整合进一个本地 UI：七个工�
 ```mermaid
 xychart-beta
     title "CYFARE/Mariana-Studio 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-25", "2027-01-01"]
     y-axis "stars" 61 --> 66
-    line [63, 65, 64, 63, 62, 62]
+    line [63, 65, 64, 63, 62, 63]
 ```
 
-2026-12-02 63 → 2026-12-31 62（-1）
+2026-12-03 63 → 2027-01-01 63（+0）
 
 
 ---

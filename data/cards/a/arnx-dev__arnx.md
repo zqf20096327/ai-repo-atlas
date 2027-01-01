@@ -1,6 +1,6 @@
 # arnx-dev/arnx
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/arnx-dev/arnx) · [官网](https://arnx.dev) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/arnx-dev/arnx) · [官网](https://arnx.dev) · 组织维护
 
 **为 coding agent 的改动生成可执行测试证据的代码审查 CLI**
 
@@ -46,12 +46,12 @@ arnx 是一个命令行工具：模型读取代码改动并列出可能被破坏
 ```mermaid
 xychart-beta
     title "arnx-dev/arnx 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-24", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-24", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 15]
 ```
 
-2026-12-02 10 → 2026-12-31 13（+3）
+2026-12-03 10 → 2027-01-01 15（+5）
 
 
 ---

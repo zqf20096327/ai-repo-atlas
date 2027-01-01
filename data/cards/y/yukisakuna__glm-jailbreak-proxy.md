@@ -41,6 +41,18 @@ deepseek-jailbreak-proxy 的 fork，以本地代理形式在 GLM 与客户端之
 > L29: |OpenAI-compatible API|Serves both `/v1/chat/completions` and `/v1/responses`|
 > L126: |`upstream.base_url`|string|OpenCode Zen Go|Upstream API base URL (`/chat/completions` is appended). Any OpenAI-co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yukisakuna/glm-jailbreak-proxy 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c6de3f1c2c38` · [字段定义](../../DATASET.md)*

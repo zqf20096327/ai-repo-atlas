@@ -1,6 +1,6 @@
 # heider-x/vela
 
-⭐ 594 · TypeScript · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/heider-x/vela) · [官网](https://github.com/heider-x/vela) · 个人维护 · 中文 README
+⭐ 595 · TypeScript · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/heider-x/vela) · [官网](https://github.com/heider-x/vela) · 个人维护 · 中文 README
 
 **面向网文与小说作者的本地优先 AI 写作 IDE**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "heider-x/vela 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 591 --> 595
-    line [594, 592, 594, 593, 594, 594]
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 591 --> 596
+    line [594, 592, 594, 593, 594, 595]
 ```
 
-2026-12-01 594 → 2026-12-31 594（+0）
+2026-12-02 594 → 2027-01-01 595（+1）
 
 
 ---

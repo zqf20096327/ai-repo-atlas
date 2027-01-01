@@ -44,13 +44,13 @@ Microsoft 365 Agent SDK 的 C#/.NET 实现，用于构建覆盖 M365、Teams、C
 
 ```mermaid
 xychart-beta
-    title "microsoft/Agents-for-net 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 185 --> 188
-    line [186, 187, 187]
+    title "microsoft/Agents-for-net 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 186 --> 188
+    line [187, 187]
 ```
 
-2026-12-01 186 → 2026-12-31 187（+1）
+2026-12-02 187 → 2027-01-01 187（+0）
 
 
 ---

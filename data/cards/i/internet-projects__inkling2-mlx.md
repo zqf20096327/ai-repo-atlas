@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "internet-projects/inkling2-mlx 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 6 --> 11
-    line [7, 9, 10, 10]
+    title "internet-projects/inkling2-mlx 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-12-02 7 → 2026-12-31 10（+3）
+2026-12-03 9 → 2027-01-01 10（+1）
 
 
 ---

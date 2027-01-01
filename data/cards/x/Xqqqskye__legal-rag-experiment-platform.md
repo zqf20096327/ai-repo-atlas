@@ -1,6 +1,6 @@
 # Xqqqskye/legal-rag-experiment-platform
 
-⭐ 78 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Xqqqskye/legal-rag-experiment-platform) · 个人维护 · 中文 README
+⭐ 78 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Xqqqskye/legal-rag-experiment-platform) · 个人维护 · 中文 README
 
 **法律多轮咨询 Agent 平台：图谱驱动追问补全案件要件**
 
@@ -41,6 +41,18 @@
 > L3: **基于四层法律知识图谱驱动的多轮主动追问、要件缺口收敛与生产级 Agent 运行时平台**
 > L7: 本项目打通了从**“图谱驱动主动反问（Agent → User）”**、**“多轮连续追问双通道检索（User → Agent）”**到**“长程办案独立 Agent Runtime”**的完整工程闭环：
 > L24: 系统**不把“解析、追问、检索、审核”拆成冗余的高延迟串行多角色流水线**，而是采用**单主控状态化 Legal Agent + 显式图谱拒答/追问决策模块（Graph-Guided Abstention & Clarificat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Xqqqskye/legal-rag-experiment-platform 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 77 --> 79
+    line [78, 78]
+```
+
+2026-12-31 78 → 2027-01-01 78（+0）
 
 
 ---

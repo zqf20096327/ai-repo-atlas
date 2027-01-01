@@ -1,6 +1,6 @@
 # rios0rios0/code-guru
 
-⭐ 15 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rios0rios0/code-guru) · 个人维护
+⭐ 15 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rios0rios0/code-guru) · 个人维护
 
 **面向开发团队的 AI 自动 PR 代码审查 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rios0rios0/code-guru 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2026-12-31 15（+0）
+2026-12-03 15 → 2027-01-01 15（+0）
 
 
 ---

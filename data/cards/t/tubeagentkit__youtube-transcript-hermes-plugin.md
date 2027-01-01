@@ -1,6 +1,6 @@
 # tubeagentkit/youtube-transcript-hermes-plugin
 
-⭐ 10 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tubeagentkit/youtube-transcript-hermes-plugin) · [官网](https://getyoutubetranscript.com/youtube-mcp-server) · 组织维护
+⭐ 10 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tubeagentkit/youtube-transcript-hermes-plugin) · [官网](https://getyoutubetranscript.com/youtube-mcp-server) · 组织维护
 
 **给 Hermes Agent 接入 YouTube 转录与检索的 MCP 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tubeagentkit/youtube-transcript-hermes-plugin 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-11-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-26 9 → 2026-12-31 10（+1）
+2026-11-27 9 → 2027-01-01 10（+1）
 
 
 ---

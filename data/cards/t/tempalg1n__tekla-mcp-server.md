@@ -41,6 +41,18 @@
 > L48:     A["AI assistant<br/>Claude · Codex · Cursor"] -- "MCP over stdio" --> S["Tekla MCP Server<br/>150 tools"]
 > L122: 150 tools in seven toolsets. `TEKLA_MCP_TOOLSETS` can serve fewer of them, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tempalg1n/tekla-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-31 12 → 2027-01-01 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f6eb69a4b200` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Prism-Shadow/context9
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-01-30 · [GitHub](https://github.com/Prism-Shadow/context9) · 组织维护 · 中文 README
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-01-30 · [GitHub](https://github.com/Prism-Shadow/context9) · 组织维护 · 中文 README
 
 **本地优先的 MCP 服务器：为 AI agent 实时供给最新代码文档**
 
@@ -45,12 +45,12 @@ Context9 是一个可自部署的 MCP（Model Context Protocol）服务器，从
 ```mermaid
 xychart-beta
     title "Prism-Shadow/context9 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 29 --> 32
+    line [31, 30]
 ```
 
-2026-12-02 31 → 2026-12-31 31（+0）
+2026-12-03 31 → 2027-01-01 30（-1）
 
 
 ---

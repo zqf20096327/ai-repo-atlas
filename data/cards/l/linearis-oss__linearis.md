@@ -1,6 +1,6 @@
 # linearis-oss/linearis
 
-⭐ 270 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/linearis-oss/linearis) · [官网](https://npmjs.com/package/linearis) · 组织维护
+⭐ 270 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/linearis-oss/linearis) · [官网](https://npmjs.com/package/linearis) · 组织维护
 
 **面向 AI agent 的 Linear.app JSON CLI：省 token 地操作工单**
 
@@ -46,12 +46,12 @@ Linear 的命令行接口，仅输出 JSON，为 LLM agent 与偏好结构化数
 ```mermaid
 xychart-beta
     title "linearis-oss/linearis 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-25", "2027-01-01"]
     y-axis "stars" 267 --> 271
     line [268, 269, 270, 270]
 ```
 
-2026-12-02 268 → 2026-12-31 270（+2）
+2026-12-03 268 → 2027-01-01 270（+2）
 
 
 ---

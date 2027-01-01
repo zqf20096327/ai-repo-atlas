@@ -1,6 +1,6 @@
 # jostrm/azure-enterprise-scale-ml
 
-⭐ 53 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jostrm/azure-enterprise-scale-ml) · 组织维护
+⭐ 53 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jostrm/azure-enterprise-scale-ml) · 组织维护
 
 **面向企业团队的 Azure AI 着陆区与 MLOps/GenAIOps 工厂模板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jostrm/azure-enterprise-scale-ml 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-12-01 53 → 2026-12-31 53（+0）
+2026-12-02 53 → 2027-01-01 53（+0）
 
 
 ---

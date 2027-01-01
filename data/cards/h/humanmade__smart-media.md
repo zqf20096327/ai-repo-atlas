@@ -1,6 +1,6 @@
 # humanmade/smart-media
 
-⭐ 89 · PHP · 推送 2026-12-27 · [GitHub](https://github.com/humanmade/smart-media) · 组织维护
+⭐ 89 · PHP · 推送 2026-12-31 · [GitHub](https://github.com/humanmade/smart-media) · 组织维护
 
 **WordPress 媒体库增强插件：改进图片浏览与裁剪编辑体验**
 
@@ -44,12 +44,12 @@ Human Made 维护的 WordPress 插件，为媒体库提供增强功能：保持�
 ```mermaid
 xychart-beta
     title "humanmade/smart-media 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-12-01 89 → 2026-12-31 89（+0）
+2026-12-02 89 → 2027-01-01 89（+0）
 
 
 ---

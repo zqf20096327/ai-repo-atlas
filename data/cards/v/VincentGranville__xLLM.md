@@ -46,12 +46,12 @@ BondingAI 开发的 xLLM 2.0，以纯 Python 从零实现、不依赖 PyTorch/Te
 ```mermaid
 xychart-beta
     title "VincentGranville/xLLM 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-02 33 → 2026-12-31 33（+0）
+2026-12-03 33 → 2027-01-01 33（+0）
 
 
 ---

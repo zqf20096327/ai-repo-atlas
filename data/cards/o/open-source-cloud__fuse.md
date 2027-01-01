@@ -1,6 +1,6 @@
 # open-source-cloud/fuse
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/open-source-cloud/fuse) · [官网](https://docs.uranus.com.br/fuse/) · 组织维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/open-source-cloud/fuse) · [官网](https://docs.uranus.com.br/fuse/) · 组织维护
 
 **开源 Go 工作流引擎：步骤编排、重试、人工审批与 AI 代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "open-source-cloud/fuse 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-31 10（+0）
+2026-12-26 10 → 2027-01-01 10（+0）
 
 
 ---

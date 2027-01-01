@@ -1,6 +1,6 @@
 # token03/bobert
 
-⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/token03/bobert) · [官网](https://bobert.hiyu.dev/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/token03/bobert) · [官网](https://bobert.hiyu.dev/) · 个人维护
 
 **为 osu! 玩家生成谱面嵌入向量的模型，用于相似搜索与推荐**
 
@@ -44,13 +44,13 @@ BoBERT 将 osu! 四个模式（std/taiko/catch/mania）的谱面 hit object 编�
 
 ```mermaid
 xychart-beta
-    title "token03/bobert 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19]
+    title "token03/bobert 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 19, 20]
 ```
 
-2026-12-01 16 → 2026-12-31 19（+3）
+2026-12-02 16 → 2027-01-01 20（+4）
 
 
 ---

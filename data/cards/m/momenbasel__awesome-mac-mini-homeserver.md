@@ -1,6 +1,6 @@
 # momenbasel/awesome-mac-mini-homeserver
 
-⭐ 44 · Shell · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/momenbasel/awesome-mac-mini-homeserver) · [官网](https://momenbasel.github.io/awesome-mac-mini-homeserver/) · 个人维护
+⭐ 46 · Shell · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/momenbasel/awesome-mac-mini-homeserver) · [官网](https://momenbasel.github.io/awesome-mac-mini-homeserver/) · 个人维护
 
 **Mac mini 家庭服务器与本地 agentic AI 工具策展清单（260+ 条）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "momenbasel/awesome-mac-mini-homeserver 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-21", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 33 --> 45
-    line [34, 35, 36, 38, 39, 41, 44]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-07", "2026-12-21", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 34 --> 47
+    line [35, 36, 38, 39, 41, 44, 46]
 ```
 
-2026-12-01 34 → 2026-12-31 44（+10）
+2026-12-02 35 → 2027-01-01 46（+11）
 
 
 ---

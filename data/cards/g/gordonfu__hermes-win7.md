@@ -1,6 +1,6 @@
 # gordonfu/hermes-win7
 
-⭐ 6 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gordonfu/hermes-win7) · [官网](https://gordonfu.github.io/hermes-win7/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gordonfu/hermes-win7) · [官网](https://gordonfu.github.io/hermes-win7/) · 个人维护
 
 **把 Hermes Agent 便携移植到 Windows 7 SP1 x64 的非官方打包**
 
@@ -46,12 +46,12 @@ Hermes Agent（NousResearch，MIT 许可）的非官方便携移植版，面向�
 ```mermaid
 xychart-beta
     title "gordonfu/hermes-win7 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-10", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-10 5 → 2026-12-31 6（+1）
+2026-12-10 5 → 2027-01-01 7（+2）
 
 
 ---

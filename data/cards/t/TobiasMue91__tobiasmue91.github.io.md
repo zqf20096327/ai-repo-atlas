@@ -1,6 +1,6 @@
 # TobiasMue91/tobiasmue91.github.io
 
-⭐ 58 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TobiasMue91/tobiasmue91.github.io) · [官网](https://www.gptgames.dev/) · 个人维护
+⭐ 58 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TobiasMue91/tobiasmue91.github.io) · [官网](https://www.gptgames.dev/) · 个人维护
 
 **面向玩家的纯前端浏览器游戏与工具集，绝大多数由 LLM 编写**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TobiasMue91/tobiasmue91.github.io 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-13", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-13", "2026-12-30", "2027-01-01"]
     y-axis "stars" 57 --> 60
     line [59, 58, 59, 58, 58]
 ```
 
-2026-12-02 59 → 2026-12-31 58（-1）
+2026-12-03 59 → 2027-01-01 58（-1）
 
 
 ---

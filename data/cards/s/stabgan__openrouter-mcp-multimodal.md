@@ -1,6 +1,6 @@
 # stabgan/openrouter-mcp-multimodal
 
-⭐ 106 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/stabgan/openrouter-mcp-multimodal) · [官网](https://www.npmjs.com/package/@stabgan/openrouter-mcp-multimodal) · 个人维护
+⭐ 107 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/stabgan/openrouter-mcp-multimodal) · [官网](https://www.npmjs.com/package/@stabgan/openrouter-mcp-multimodal) · 个人维护
 
 **给 MCP 客户端用户接入 OpenRouter 多模态能力的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stabgan/openrouter-mcp-multimodal 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-23", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 105, 106, 106]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-23", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 104 --> 108
+    line [105, 106, 105, 106, 107]
 ```
 
-2026-12-02 105 → 2026-12-31 106（+1）
+2026-12-03 105 → 2027-01-01 107（+2）
 
 
 ---

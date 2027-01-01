@@ -1,6 +1,6 @@
 # joshungpv/Zero-gpu-trainer
 
-⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/joshungpv/Zero-gpu-trainer) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/joshungpv/Zero-gpu-trainer) · 个人维护
 
 **让编程代理在 Colab/SSH GPU 上训练模型的 CLI 桥接工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "joshungpv/Zero-gpu-trainer 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

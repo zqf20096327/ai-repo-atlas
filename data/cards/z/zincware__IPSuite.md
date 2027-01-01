@@ -45,12 +45,12 @@ IPSuite 提供生成 Machine Learned Interatomic Potentials（机器学习原子
 ```mermaid
 xychart-beta
     title "zincware/IPSuite 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-01 25 → 2026-12-31 25（+0）
+2026-12-02 25 → 2027-01-01 25（+0）
 
 
 ---

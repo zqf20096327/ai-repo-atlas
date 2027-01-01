@@ -1,6 +1,6 @@
 # Giamme/forge
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Giamme/forge) · [官网](https://giamme.github.io/forge/) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Giamme/forge) · [官网](https://giamme.github.io/forge/) · 个人维护
 
 **多模型编码编排工具：一个模型实现、另一个模型审查真实 diff**
 
@@ -45,13 +45,13 @@ forge 是一个可装进多种 agent CLI 的技能与命令行工具：接收编
 
 ```mermaid
 xychart-beta
-    title "Giamme/forge 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 9 --> 15
-    line [10, 14]
+    title "Giamme/forge 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 18
+    line [10, 14, 17]
 ```
 
-2026-12-30 10 → 2026-12-31 14（+4）
+2026-12-30 10 → 2027-01-01 17（+7）
 
 
 ---

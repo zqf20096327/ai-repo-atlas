@@ -1,6 +1,6 @@
 # GANESH-NADKARNI/HASTIKA-ICON-2026
 
-⭐ 7 · Python · 推送 2026-11-15 · [GitHub](https://github.com/GANESH-NADKARNI/HASTIKA-ICON-2026) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **卡纳达语-英语混码仇恨言论检测的竞赛参赛系统复现代码**
 

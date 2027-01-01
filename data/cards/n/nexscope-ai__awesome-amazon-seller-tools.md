@@ -1,6 +1,6 @@
 # nexscope-ai/awesome-amazon-seller-tools
 
-⭐ 54 · 推送 2026-11-11 · [GitHub](https://github.com/nexscope-ai/awesome-amazon-seller-tools) · 组织维护
+⭐ 55 · 推送 2026-11-11 · [GitHub](https://github.com/nexscope-ai/awesome-amazon-seller-tools) · 组织维护
 
 **面向 Amazon 卖家的电商工具与 AI agent 策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nexscope-ai/awesome-amazon-seller-tools 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 51 --> 55
-    line [52, 53, 52, 53, 54, 54]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 51 --> 56
+    line [52, 53, 52, 53, 54, 55]
 ```
 
-2026-12-02 52 → 2026-12-31 54（+2）
+2026-12-03 52 → 2027-01-01 55（+3）
 
 
 ---

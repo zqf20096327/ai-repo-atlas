@@ -1,6 +1,6 @@
 # Mason1035/dongruan-his
 
-⭐ 3 · Vue · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Mason1035/dongruan-his) · 组织维护 · 中文 README
+⭐ 3 · Vue · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Mason1035/dongruan-his) · 组织维护 · 中文 README
 
 **软件工程课程实训用的医院管理系统，覆盖门诊全流程与RAG导诊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mason1035/dongruan-his 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L10: experts in card memory (7,449 in the model's own 4-bit format, 7,911 in EXL3 at 2.4 bits a weight on average), four
 > L11: OpenAI-compatible API. It writes code at about 320 tokens a second and prose at about 180, and reads a 128,000-toke
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
+```
+
+2026-12-31 48 → 2027-01-01 48（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `cc78f49a32ce` · [字段定义](../../DATASET.md)*

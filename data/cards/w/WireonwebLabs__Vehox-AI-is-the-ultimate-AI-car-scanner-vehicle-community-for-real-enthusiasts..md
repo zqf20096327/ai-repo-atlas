@@ -46,12 +46,12 @@ Vehox AI 是一个 Android 应用：用户拍摄车辆照片后，应用输出 A
 ```mermaid
 xychart-beta
     title "WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts. 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-18", "2026-12-19", "2027-01-01"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-18 14 → 2026-12-31 15（+1）
+2026-12-18 14 → 2027-01-01 15（+1）
 
 
 ---

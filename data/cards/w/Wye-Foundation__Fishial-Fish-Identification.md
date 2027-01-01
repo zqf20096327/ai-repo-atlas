@@ -44,13 +44,13 @@ Fishial.ai 鱼类识别平台的官方仓库，提供基于 Detectron2 的分割
 
 ```mermaid
 xychart-beta
-    title "Wye-Foundation/Fishial-Fish-Identification 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 129 --> 133
-    line [130, 131, 132, 131, 132, 132]
+    title "Wye-Foundation/Fishial-Fish-Identification 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-22", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 130 --> 133
+    line [131, 132, 131, 132, 132]
 ```
 
-2026-12-02 130 → 2026-12-31 132（+2）
+2026-12-03 131 → 2027-01-01 132（+1）
 
 
 ---

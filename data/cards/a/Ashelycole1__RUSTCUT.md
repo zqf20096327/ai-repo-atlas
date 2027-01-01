@@ -41,6 +41,18 @@ RustCut 是一个桌面视频编辑器，内置 AI 导演（Director）：读取
 > L69: 2. **Wake up the Director.** Press the gear, pick your AI provider and paste your key. It stays on your computer. N
 > L154: RustCut speaks MCP, so any AI agent that does can edit video with it: **Claude Code, Codex, Gemini CLI, Antigravit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ashelycole1/RUSTCUT 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `1a532acbb3c5` · [字段定义](../../DATASET.md)*

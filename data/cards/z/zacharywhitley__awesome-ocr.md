@@ -1,6 +1,6 @@
 # zacharywhitley/awesome-ocr
 
-⭐ 1,037 · 推送 2026-08-13 · [GitHub](https://github.com/zacharywhitley/awesome-ocr) · 个人维护
+⭐ 1,038 · 推送 2026-08-13 · [GitHub](https://github.com/zacharywhitley/awesome-ocr) · 个人维护
 
 **OCR 相关算法与工具的策展清单（检测/矫正/分割等）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zacharywhitley/awesome-ocr 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 1033 --> 1038
-    line [1034, 1035, 1036, 1037]
+    title "zacharywhitley/awesome-ocr 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1033 --> 1039
+    line [1034, 1035, 1036, 1037, 1038]
 ```
 
-2026-12-01 1,034 → 2026-12-31 1,037（+3）
+2026-12-02 1,034 → 2027-01-01 1,038（+4）
 
 
 ---

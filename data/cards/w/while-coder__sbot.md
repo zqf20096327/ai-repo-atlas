@@ -1,6 +1,6 @@
 # while-coder/sbot
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/while-coder/sbot) · [官网](https://while-coder.github.io/sbot/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/while-coder/sbot) · [官网](https://while-coder.github.io/sbot/) · 个人维护 · 中文 README
 
 **自托管 AI agent 服务器：多模型、MCP 工具、多渠道接入**
 
@@ -41,6 +41,18 @@
 > L10: **Open-source, self-hosted AI agent framework.** Modular by design: models, memory, tools, and channels are indepen
 > L103: - **Multiple LLM providers** — OpenAI, Anthropic Claude, Google Gemini, Ollama, and any OpenAI-compatible API (Azu
 > L112: - **MCP tools** — Standard MCP protocol (stdio/SSE), connect to any MCP tool ecosystem; per-agent and global serve
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "while-coder/sbot 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

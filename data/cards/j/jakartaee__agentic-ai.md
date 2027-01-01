@@ -1,6 +1,6 @@
 # jakartaee/agentic-ai
 
-⭐ 45 · Java · EPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jakartaee/agentic-ai) · [官网](https://jakartaee.github.io/agentic-ai/) · 组织维护
+⭐ 45 · Java · EPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jakartaee/agentic-ai) · [官网](https://jakartaee.github.io/agentic-ai/) · 组织维护
 
 **面向 Jakarta EE 开发者构建与运行 AI 代理的规范 API**
 
@@ -47,13 +47,13 @@ Jakarta EE 生态下的厂商中立 Agentic AI 规范项目，提供 @Agent、@T
 
 ```mermaid
 xychart-beta
-    title "jakartaee/agentic-ai 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 41 --> 46
-    line [42, 44, 45, 45]
+    title "jakartaee/agentic-ai 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 43 --> 46
+    line [44, 45, 45]
 ```
 
-2026-12-02 42 → 2026-12-31 45（+3）
+2026-12-03 44 → 2027-01-01 45（+1）
 
 
 ---

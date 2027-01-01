@@ -1,6 +1,6 @@
 # New1Direction/OntologyEX
 
-⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/New1Direction/OntologyEX) · [官网](https://new1direction.github.io/OntologyEX/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/New1Direction/OntologyEX) · [官网](https://new1direction.github.io/OntologyEX/) · 个人维护
 
 **让 AI 代理理解代码背后业务的可移植本体提取工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "New1Direction/OntologyEX 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 13（+1）
 
 
 ---

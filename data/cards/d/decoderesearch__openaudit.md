@@ -1,6 +1,6 @@
 # decoderesearch/openaudit
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/decoderesearch/openaudit) · [官网](https://openaudit.com) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/decoderesearch/openaudit) · [官网](https://openaudit.com) · 组织维护
 
 **AI 模型安全的公开评测记录平台：汇总发布物并自跑评测**
 
@@ -40,6 +40,18 @@ OpenAudit 将实验室发布的 system card、安全报告、承诺与事件汇�
 > L3: OpenAudit is an open record of AI model safety. It collects what labs
 > L14: |`apps/runner`|The eval runner (Python, Inspect). It takes runs from the queue, runs them, and imports the results,
 > L18: |`evals`|Harnesses that run our evals of safety methods (lenses, probes, sparse autoencoders).|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "decoderesearch/openaudit 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

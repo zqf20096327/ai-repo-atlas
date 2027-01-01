@@ -1,6 +1,6 @@
 # oaze-aigc/wechat-official-account-ops-skill
 
-⭐ 128 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/oaze-aigc/wechat-official-account-ops-skill) · 个人维护 · 中文 README
+⭐ 132 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/oaze-aigc/wechat-official-account-ops-skill) · 个人维护 · 中文 README
 
 **让自媒体运营者用 agent 全链路自动托管微信公众号**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oaze-aigc/wechat-official-account-ops-skill 星数(近 11 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 139
-    line [9, 10, 16, 42, 64, 74, 79, 89, 102, 125, 128]
+    title "oaze-aigc/wechat-official-account-ops-skill 星数(近 12 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 144
+    line [9, 10, 16, 42, 64, 74, 79, 89, 102, 125, 128, 132]
 ```
 
-2026-12-18 9 → 2026-12-31 128（+119）
+2026-12-18 9 → 2027-01-01 132（+123）
 
 
 ---

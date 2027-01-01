@@ -1,6 +1,6 @@
 # phareworks/ComfyUI-Photoshoot
 
-⭐ 316 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/phareworks/ComfyUI-Photoshoot) · 个人维护
+⭐ 318 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/phareworks/ComfyUI-Photoshoot) · 个人维护
 
 **ComfyUI 节点套件：一次定义人物，批量生成系列提示词**
 
@@ -45,13 +45,13 @@ ComfyUI 自定义节点集，将人物定义（Person/Wardrobe，38 个字段）
 
 ```mermaid
 xychart-beta
-    title "phareworks/ComfyUI-Photoshoot 星数(近 9 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-23", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 304 --> 317
-    line [305, 306, 308, 309, 310, 312, 313, 315, 316]
+    title "phareworks/ComfyUI-Photoshoot 星数(近 10 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-23", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 304 --> 319
+    line [305, 306, 308, 309, 310, 312, 313, 315, 316, 318]
 ```
 
-2026-12-13 305 → 2026-12-31 316（+11）
+2026-12-13 305 → 2027-01-01 318（+13）
 
 
 ---

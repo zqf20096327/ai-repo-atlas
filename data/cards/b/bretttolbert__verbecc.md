@@ -1,6 +1,6 @@
 # bretttolbert/verbecc
 
-⭐ 109 · Python · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/bretttolbert/verbecc) · [官网](http://verbe.cc) · 个人维护
+⭐ 109 · Python · LGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/bretttolbert/verbecc) · [官网](http://verbe.cc) · 个人维护
 
 **支持6种罗曼语动词变位的Python库，ML预测未知动词变位**
 
@@ -45,12 +45,12 @@ verbecc 是一个 Python 库，对法语、西班牙语、加泰罗尼亚语、�
 ```mermaid
 xychart-beta
     title "bretttolbert/verbecc 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-27", "2027-01-01"]
     y-axis "stars" 106 --> 110
     line [107, 108, 109, 109]
 ```
 
-2026-12-01 107 → 2026-12-31 109（+2）
+2026-12-02 107 → 2027-01-01 109（+2）
 
 
 ---

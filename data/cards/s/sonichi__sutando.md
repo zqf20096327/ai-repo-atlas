@@ -1,6 +1,6 @@
 # sonichi/sutando
 
-⭐ 413 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sonichi/sutando) · [官网](https://sutando.ai) · 个人维护
+⭐ 413 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sonichi/sutando) · [官网](https://sutando.ai) · 个人维护
 
 **个人自托管 AI 助手：语音会议通话自动化与自改进**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sonichi/sutando 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2027-01-01"]
     y-axis "stars" 411 --> 415
     line [413, 412, 413, 414, 413, 413]
 ```
 
-2026-12-01 413 → 2026-12-31 413（+0）
+2026-12-02 413 → 2027-01-01 413（+0）
 
 
 ---

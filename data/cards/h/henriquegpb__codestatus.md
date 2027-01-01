@@ -45,12 +45,12 @@ macOS 原生 Swift 应用与 Windows/Linux 的 Electron 应用（同仓库两套
 ```mermaid
 xychart-beta
     title "henriquegpb/codestatus 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-12-02 12 → 2026-12-31 11（-1）
+2026-12-03 12 → 2027-01-01 11（-1）
 
 
 ---

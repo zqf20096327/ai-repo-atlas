@@ -1,6 +1,6 @@
 # dsdred/1c-naparnik-admin
 
-⭐ 21 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
+⭐ 22 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
 
 **1С:Напарник API 的多协议网关与团队管理后台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dsdred/1c-naparnik-admin 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 14 --> 22
-    line [15, 17, 18, 19, 20, 21, 21]
+    title "dsdred/1c-naparnik-admin 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-19", "2026-12-22", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 19, 20, 21, 22]
 ```
 
-2026-12-02 15 → 2026-12-31 21（+6）
+2026-12-03 17 → 2027-01-01 22（+5）
 
 
 ---

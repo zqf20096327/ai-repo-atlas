@@ -40,6 +40,18 @@
 > L5: 一个本地运行的 AI 学习工具：把 `.pptx` / `.ppt` 课件变成可以复习、可以练、可以测的三件套，并形成「学 → 练 → 测 → 补」的闭环。
 > L12: - **公式识别** — 课件里的 MathType / OLE 公式文字提取不到时，自动把每页渲染成图片，用 `qwen-vl-ocr` 转成 LaTeX（保留下标、上标）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lindesey/course2exam 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bee06c7368f3` · [字段定义](../../DATASET.md)*

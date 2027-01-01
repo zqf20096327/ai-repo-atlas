@@ -1,6 +1,6 @@
 # microsoft/SPARROW
 
-⭐ 84 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/SPARROW) · [官网](https://unlocked.microsoft.com/project-sparrow/) · 组织维护
+⭐ 84 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/SPARROW) · [官网](https://unlocked.microsoft.com/project-sparrow/) · 组织维护
 
 **面向野外生物多样性监测的太阳能边缘 AI 采集设备**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/SPARROW 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 72 --> 85
-    line [73, 75, 76, 79, 80, 81, 82, 84]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-24", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 74 --> 85
+    line [75, 76, 79, 80, 81, 82, 84, 84]
 ```
 
-2026-12-01 73 → 2026-12-31 84（+11）
+2026-12-02 75 → 2027-01-01 84（+9）
 
 
 ---

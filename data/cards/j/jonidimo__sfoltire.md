@@ -1,6 +1,6 @@
 # jonidimo/sfoltire
 
-⭐ 43 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护 · 中文 README
+⭐ 43 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护 · 中文 README
 
 **本地运行的上下文网关：为编码 Agent 提供离线记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jonidimo/sfoltire 星数(近 7 点)"
-    x-axis ["2026-12-19", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-19", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 0 --> 48
     line [4, 27, 35, 41, 44, 43, 43]
 ```
 
-2026-12-19 4 → 2026-12-31 43（+39）
+2026-12-19 4 → 2027-01-01 43（+39）
 
 
 ---

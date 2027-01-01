@@ -1,6 +1,6 @@
 # thisis-Blake/gguf-cassette
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/thisis-Blake/gguf-cassette) · [官网](https://doi.org/10.5281/zenodo.25690885) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/thisis-Blake/gguf-cassette) · [官网](https://doi.org/10.5281/zenodo.25690885) · 个人维护
 
 **为量化 MoE GGUF 模型提供 34MB 可逆专家槽位补丁与实时路由调节**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thisis-Blake/gguf-cassette 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 15 --> 18
-    line [16, 17]
+    title "thisis-Blake/gguf-cassette 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 22
+    line [16, 17, 21]
 ```
 
-2026-12-30 16 → 2026-12-31 17（+1）
+2026-12-30 16 → 2027-01-01 21（+5）
 
 
 ---

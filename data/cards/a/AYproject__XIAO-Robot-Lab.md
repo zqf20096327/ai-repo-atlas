@@ -1,6 +1,6 @@
 # AYproject/XIAO-Robot-Lab
 
-⭐ 170 · Kotlin · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AYproject/XIAO-Robot-Lab) · [官网](https://github.com/AYproject/XIAO-Robot-Lab#start) · 组织维护 · 中文 README
+⭐ 172 · Kotlin · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AYproject/XIAO-Robot-Lab) · [官网](https://github.com/AYproject/XIAO-Robot-Lab#start) · 组织维护 · 中文 README
 
 **把闲置 Android 手机变成会看会说的桌面机器人**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AYproject/XIAO-Robot-Lab 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 159 --> 171
-    line [160, 170]
+    title "AYproject/XIAO-Robot-Lab 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 159 --> 173
+    line [160, 170, 172]
 ```
 
-2026-12-30 160 → 2026-12-31 170（+10）
+2026-12-30 160 → 2027-01-01 172（+12）
 
 
 ---

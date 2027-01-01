@@ -1,6 +1,6 @@
 # aryanbrite/openrabbit
 
-⭐ 70 · TypeScript · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/aryanbrite/openrabbit) · [官网](http://aryan.my/posts/open-rabbit) · 个人维护
+⭐ 71 · TypeScript · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/aryanbrite/openrabbit) · [官网](http://aryan.my/posts/open-rabbit) · 个人维护
 
 **在 GitHub Actions 内自托管的 AI PR 审查工具，免服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aryanbrite/openrabbit 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 61 --> 71
-    line [62, 63, 64, 66, 67, 68, 69, 70, 70]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 61 --> 72
+    line [62, 63, 64, 66, 67, 68, 69, 70, 71]
 ```
 
-2026-12-02 62 → 2026-12-31 70（+8）
+2026-12-03 62 → 2027-01-01 71（+9）
 
 
 ---

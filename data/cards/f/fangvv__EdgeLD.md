@@ -1,6 +1,6 @@
 # fangvv/EdgeLD
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/fangvv/EdgeLD) · [官网](https://fangvv.github.io/EdgeLD/) · 个人维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/fangvv/EdgeLD) · [官网](https://fangvv.github.io/EdgeLD/) · 个人维护 · 中文 README
 
 **在边缘设备集群上分布式执行 DNN 推理的研究框架代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fangvv/EdgeLD 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-31 17（+0）
+2026-12-02 17 → 2027-01-01 17（+0）
 
 
 ---

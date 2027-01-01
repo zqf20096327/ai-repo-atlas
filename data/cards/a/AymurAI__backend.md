@@ -1,6 +1,6 @@
 # AymurAI/backend
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-09-12 · [GitHub](https://github.com/AymurAI/backend) · [官网](https://www.aymurai.info) · 组织维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-09-12 · [GitHub](https://github.com/AymurAI/backend) · [官网](https://www.aymurai.info) · 组织维护
 
 **面向拉丁美洲性别暴力案件的司法文书匿名化与结构化数据处理平台后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AymurAI/backend 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 14（+1）
 
 
 ---

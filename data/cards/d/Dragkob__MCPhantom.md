@@ -1,6 +1,6 @@
 # Dragkob/MCPhantom
 
-⭐ 14 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/Dragkob/MCPhantom) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Dragkob/MCPhantom) · 个人维护
 
 **MCP 端点安全侦察与测试的本地 Web 控制台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dragkob/MCPhantom 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-16", "2027-01-01"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 14（+1）
+2026-12-03 13 → 2027-01-01 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # N-T-Raghava/ml-vern
 
-⭐ 17 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/N-T-Raghava/ml-vern) · [官网](https://ml-vern.readthedocs.io/en/stable/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/N-T-Raghava/ml-vern) · [官网](https://ml-vern.readthedocs.io/en/stable/) · 个人维护
 
 **给 ML 开发者的实验跟踪与数据版本管理库**
 
@@ -45,13 +45,13 @@ mlvern 是一个用于组织机器学习工作流的 Python 库，提供数据�
 
 ```mermaid
 xychart-beta
-    title "N-T-Raghava/ml-vern 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    title "N-T-Raghava/ml-vern 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 14 --> 18
-    line [15, 17]
+    line [15, 17, 16]
 ```
 
-2026-12-28 15 → 2026-12-31 17（+2）
+2026-12-28 15 → 2027-01-01 16（+1）
 
 
 ---

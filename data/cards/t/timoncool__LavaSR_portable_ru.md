@@ -46,12 +46,12 @@ LavaSR 语音增强模型的 Windows 便携封装，基于 Gradio 网页界面�
 ```mermaid
 xychart-beta
     title "timoncool/LavaSR_portable_ru 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-02 19 → 2026-12-31 19（+0）
+2026-12-03 19 → 2027-01-01 19（+0）
 
 
 ---

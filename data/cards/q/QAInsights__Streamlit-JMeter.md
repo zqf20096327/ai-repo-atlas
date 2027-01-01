@@ -1,6 +1,6 @@
 # QAInsights/Streamlit-JMeter
 
-⭐ 22 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/QAInsights/Streamlit-JMeter) · [官网](https://github.com/QAInsights/Streamlit-JMeter) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/QAInsights/Streamlit-JMeter) · [官网](https://github.com/QAInsights/Streamlit-JMeter) · 个人维护
 
 **用 Streamlit 执行 JMeter 测试并交互式可视化结果**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QAInsights/Streamlit-JMeter 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-12-01 22 → 2026-12-31 22（+0）
+2026-12-02 22 → 2027-01-01 21（-1）
 
 
 ---

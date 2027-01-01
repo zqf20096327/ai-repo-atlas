@@ -1,6 +1,6 @@
 # Popcornnnnnnnn/chatvault-mcp
 
-⭐ 559 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Popcornnnnnnnn/chatvault-mcp) · 个人维护 · 中文 README
+⭐ 578 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Popcornnnnnnnn/chatvault-mcp) · 个人维护 · 中文 README
 
 **本地索引微信桌面 4.x 聊天记录，经 MCP 供 AI 客户端检索**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Popcornnnnnnnn/chatvault-mcp 星数(近 5 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 41 --> 606
-    line [88, 102, 175, 535, 559]
+    title "Popcornnnnnnnn/chatvault-mcp 星数(近 6 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 39 --> 627
+    line [88, 102, 175, 535, 559, 578]
 ```
 
-2026-12-26 88 → 2026-12-31 559（+471）
+2026-12-26 88 → 2027-01-01 578（+490）
 
 
 ---

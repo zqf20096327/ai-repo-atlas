@@ -1,6 +1,6 @@
 # bsorrentino/PlantUML4iPad
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bsorrentino/PlantUML4iPad) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bsorrentino/PlantUML4iPad) · 个人维护
 
 **iPad 原生 PlantUML 图表编辑器，AI 辅助手绘识别与提示生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bsorrentino/PlantUML4iPad 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-02 18 → 2026-12-31 18（+0）
+2026-12-03 18 → 2027-01-01 18（+0）
 
 
 ---

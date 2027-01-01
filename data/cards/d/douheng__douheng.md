@@ -1,6 +1,6 @@
 # douheng/douheng
 
-⭐ 8 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/douheng/douheng) · [官网](https://douheng.cn) · 组织维护 · 中文 README
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/douheng/douheng) · [官网](https://douheng.cn) · 组织维护 · 中文 README
 
 **给运维与模型团队的 Kubernetes 多集群与 GPU/NPU 一体化管理平台**
 
@@ -41,6 +41,18 @@
 > L12: 斗衡在一个控制台里管理 Kubernetes 集群、容器应用和 GPU、NPU 资源。运维人员可以从集群概览定位到节点、设备和占用资源的容器。模型团队可以选择项目存储和推理运行时，部署模型并验证服务接口。
 > L14: 本仓库提供斗衡 **v1.0.0** 的 API 服务、控制器和算力采集组件。控制台和安装器分别维护在独立仓库中。
 > L43: |模型推理|导入模型权重、部署推理服务，验证对话和 API 调用|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "douheng/douheng 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
+```
+
+2026-12-31 8 → 2027-01-01 10（+2）
 
 
 ---

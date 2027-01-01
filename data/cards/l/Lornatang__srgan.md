@@ -1,6 +1,6 @@
 # Lornatang/srgan
 
-⭐ 484 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Lornatang/srgan) · [官网](https://arxiv.org/abs/1609.04802) · 个人维护
+⭐ 484 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Lornatang/srgan) · [官网](https://arxiv.org/abs/1609.04802) · 个人维护
 
 **PyTorch 实现的 SRGAN/SRResNet 图像超分辨率训练与推理工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lornatang/srgan 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    title "Lornatang/srgan 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 482 --> 485
-    line [483, 484]
+    line [483, 484, 484]
 ```
 
-2026-12-27 483 → 2026-12-31 484（+1）
+2026-12-27 483 → 2027-01-01 484（+1）
 
 
 ---

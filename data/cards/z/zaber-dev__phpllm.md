@@ -1,6 +1,6 @@
 # zaber-dev/phpllm
 
-⭐ 27 · PHP · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zaber-dev/phpllm) · [官网](https://phpllm.zaber.dev) · 组织维护
+⭐ 28 · PHP · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zaber-dev/phpllm) · [官网](https://phpllm.zaber.dev) · 组织维护
 
 **在 PHP 应用内运行开源 LLM 的推理库，支持共享主机**
 
@@ -46,13 +46,13 @@ PHP-LLM 是一个 Composer 包，用于在 PHP 应用内直接运行 Qwen、Llam
 
 ```mermaid
 xychart-beta
-    title "zaber-dev/phpllm 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 25 --> 28
-    line [26, 27]
+    title "zaber-dev/phpllm 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-12-30 26 → 2026-12-31 27（+1）
+2026-12-30 26 → 2027-01-01 28（+2）
 
 
 ---

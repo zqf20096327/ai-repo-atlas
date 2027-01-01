@@ -41,6 +41,18 @@
 > L21: Every message goes through five steps. Prices, dates and promises in the draft are checked by code first, then by a
 > L53: You need a Telegram bot token and an API gateway that accepts both the Anthropic format (`/v1/messages`) and the Op
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "risujkrugi/DRUG 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a1c985099581` · [字段定义](../../DATASET.md)*

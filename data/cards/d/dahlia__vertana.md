@@ -45,12 +45,12 @@ TypeScript/JavaScript 翻译库，通过自主 agent 工作流在翻译前采集
 ```mermaid
 xychart-beta
     title "dahlia/vertana 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-02 33 → 2026-12-31 33（+0）
+2026-12-03 33 → 2027-01-01 33（+0）
 
 
 ---

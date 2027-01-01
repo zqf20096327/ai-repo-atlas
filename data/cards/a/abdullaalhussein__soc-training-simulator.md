@@ -1,6 +1,6 @@
 # abdullaalhussein/soc-training-simulator
 
-⭐ 12 · TypeScript · MIT · 推送 2026-04-09 · [GitHub](https://github.com/abdullaalhussein/soc-training-simulator) · [官网](https://github.com/abdullaalhussein/soc-training-simulator) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-04-09 · [GitHub](https://github.com/abdullaalhussein/soc-training-simulator) · [官网](https://github.com/abdullaalhussein/soc-training-simulator) · 个人维护 · 中文 README
 
 **自托管 SOC 分析师培训平台，含 13 个内置场景**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abdullaalhussein/soc-training-simulator 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-03", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-12-02 11 → 2026-12-31 12（+1）
+2026-12-03 11 → 2027-01-01 13（+2）
 
 
 ---

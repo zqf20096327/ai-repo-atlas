@@ -40,6 +40,18 @@
 > L25: RFWhisper is a **fully local, open-source, real-time ML-powered noise-reduction tool** built specifically for amate
 > L80: - [x] **Real-time denoising with DeepFilterNet3**: rig / mic audio → denoiser → headphones or virtual cable (`rfwhi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JakenHerman/RFWhisper 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a7ad7a0a8b59` · [字段定义](../../DATASET.md)*

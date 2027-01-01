@@ -1,6 +1,6 @@
 # initMAX/Zabbix-UI-Widgets-chataiMAX
 
-⭐ 13 · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/initMAX/Zabbix-UI-Widgets-chataiMAX) · [官网](https://www.initmax.com/product/chataimax/) · 组织维护
+⭐ 13 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/initMAX/Zabbix-UI-Widgets-chataiMAX) · [官网](https://www.initmax.com/product/chataimax/) · 组织维护
 
 **Zabbix 仪表盘 AI 聊天小部件，带监控上下文**
 
@@ -46,12 +46,12 @@ chataiMAX 是 Zabbix 前端的 AI 聊天小部件，让运维人员在仪表盘�
 ```mermaid
 xychart-beta
     title "initMAX/Zabbix-UI-Widgets-chataiMAX 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-30 13 → 2026-12-31 13（+0）
+2026-12-30 13 → 2027-01-01 13（+0）
 
 
 ---

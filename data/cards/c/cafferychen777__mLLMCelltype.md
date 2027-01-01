@@ -1,6 +1,6 @@
 # cafferychen777/mLLMCelltype
 
-⭐ 663 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/cafferychen777/mLLMCelltype) · [官网](https://www.mllmcelltype.com/) · 个人维护 · 中文 README
+⭐ 662 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/cafferychen777/mLLMCelltype) · [官网](https://www.mllmcelltype.com/) · 个人维护 · 中文 README
 
 **多 LLM 共识的单细胞 RNA 测序细胞类型注释工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cafferychen777/mLLMCelltype 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-17", "2027-01-01"]
     y-axis "stars" 661 --> 665
-    line [663, 664, 663, 662, 663, 663]
+    line [663, 664, 663, 662, 663, 662]
 ```
 
-2026-12-02 663 → 2026-12-31 663（+0）
+2026-12-03 663 → 2027-01-01 662（-1）
 
 
 ---

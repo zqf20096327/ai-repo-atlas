@@ -1,6 +1,6 @@
 # gsthong/Followthrough
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gsthong/Followthrough) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gsthong/Followthrough) · 个人维护
 
 **越南语优先的 AI 承诺执行工作台：会话转可核验任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gsthong/Followthrough 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-17", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-31 3（+0）
+2026-12-17 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # TypeTale/TypeTale
 
-⭐ 953 · 推送 2026-12-17 · [GitHub](https://github.com/TypeTale/TypeTale) · [官网](https://typetale.top) · 组织维护 · 中文 README
+⭐ 952 · 推送 2026-12-17 · [GitHub](https://github.com/TypeTale/TypeTale) · [官网](https://typetale.top) · 组织维护 · 中文 README
 
 **给小说/剧本创作者做 AI 漫剧、短剧、小说推文视频的桌面工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TypeTale/TypeTale 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-31"]
+    title "TypeTale/TypeTale 星数(近 7 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 941 --> 954
-    line [942, 944, 945, 947, 948, 953]
+    line [942, 944, 945, 947, 948, 953, 952]
 ```
 
-2026-12-18 942 → 2026-12-31 953（+11）
+2026-12-18 942 → 2027-01-01 952（+10）
 
 
 ---

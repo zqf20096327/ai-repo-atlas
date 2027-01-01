@@ -1,6 +1,6 @@
 # umutyesildal/berlin-job-search
 
-⭐ 78 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/umutyesildal/berlin-job-search) · [官网](https://github.com/umutyesildal/berlin-job-search) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/umutyesildal/berlin-job-search) · [官网](https://github.com/umutyesildal/berlin-job-search) · 个人维护
 
 **面向德国求职者的 AI 求职教练 skill：找职位、查德语/签证/薪资、写 CV、模拟面试**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "umutyesildal/berlin-job-search 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 70 --> 79
-    line [71, 72, 73, 74, 75, 76, 77, 78]
+    title "umutyesildal/berlin-job-search 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 70 --> 80
+    line [71, 72, 73, 74, 75, 76, 77, 78, 79]
 ```
 
-2026-12-01 71 → 2026-12-31 78（+7）
+2026-12-02 71 → 2027-01-01 79（+8）
 
 
 ---

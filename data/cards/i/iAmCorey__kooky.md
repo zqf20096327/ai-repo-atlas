@@ -1,6 +1,6 @@
 # iAmCorey/kooky
 
-⭐ 657 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/iAmCorey/kooky) · 个人维护 · 中文 README
+⭐ 658 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/iAmCorey/kooky) · 个人维护 · 中文 README
 
 **macOS 上为运行 AI 编码 agent 设计的极简终端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iAmCorey/kooky 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-20", "2026-12-30", "2026-12-31"]
+    title "iAmCorey/kooky 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-20", "2026-12-30", "2027-01-01"]
     y-axis "stars" 655 --> 659
-    line [656, 657, 656, 657, 658, 657, 657]
+    line [657, 656, 657, 658, 657, 658]
 ```
 
-2026-12-02 656 → 2026-12-31 657（+1）
+2026-12-03 657 → 2027-01-01 658（+1）
 
 
 ---

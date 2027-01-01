@@ -1,6 +1,6 @@
 # receptron/MulmoChat
 
-⭐ 181 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/receptron/MulmoChat) · 组织维护 · 中文 README
+⭐ 181 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/receptron/MulmoChat) · 组织维护 · 中文 README
 
 **多模态语音聊天研究原型：对话时画布上生成图像/地图/游戏**
 
@@ -45,12 +45,12 @@ TypeScript + Vue 构建的多模态 AI 聊天研究原型，探索非纯文本�
 ```mermaid
 xychart-beta
     title "receptron/MulmoChat 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 180 --> 182
     line [181, 181]
 ```
 
-2026-12-02 181 → 2026-12-31 181（+0）
+2026-12-03 181 → 2027-01-01 181（+0）
 
 
 ---

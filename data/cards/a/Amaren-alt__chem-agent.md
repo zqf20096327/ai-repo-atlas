@@ -1,6 +1,6 @@
 # Amaren-alt/chem-agent
 
-⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Amaren-alt/chem-agent) · [官网](https://chem-agent-fmwcwv7qypbjctjdk3ran3.streamlit.app/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Amaren-alt/chem-agent) · [官网](https://chem-agent-fmwcwv7qypbjctjdk3ran3.streamlit.app/) · 个人维护 · 中文 README
 
 **化学问答 AI Agent 与三层确定性评测基准，面向化学/药物研发者**
 
@@ -41,6 +41,18 @@
 > L3: **面向药物化学与实验安全的垂类 AI Agent 及三层确定性评测闭环**
 > L20: 仓库交付 **8 个确定性化学工具**、**92 题零 `InChIKey-14` 重合评测集**（另含 6 个离线故障注入场景）、**双分制统计评测底座（`rubric_v1.0`）**、**5 个只读校验原语驱动的工具增强型裁
 > L117: - **工具直测（免 Key）**：分子体检（Lipinski / QED / PAINS / 盐型预警）、互变异构相似度对照、4 位小数反应产率与 PubChem GHS 安全检索。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Amaren-alt/chem-agent 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-31 5 → 2027-01-01 6（+1）
 
 
 ---

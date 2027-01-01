@@ -1,6 +1,6 @@
 # rudra496/devroadmaps
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rudra496/devroadmaps) · [官网](https://rudra496.github.io/devroadmaps) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rudra496/devroadmaps) · [官网](https://rudrasarker.is-a.dev/devroadmaps/) · 个人维护
 
 **面向开发者的 20 条职业路线图与免费学习资源站**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rudra496/devroadmaps 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-22", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-22", "2026-12-26", "2027-01-01"]
     y-axis "stars" 19 --> 24
     line [20, 21, 22, 23, 23]
 ```
 
-2026-12-02 20 → 2026-12-31 23（+3）
+2026-12-03 20 → 2027-01-01 23（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # CursedPrograms/Image-Generator
 
-⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/CursedPrograms/Image-Generator) · [官网](https://cursedprograms.github.io/Image-Generator/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/CursedPrograms/Image-Generator) · [官网](https://cursedprograms.github.io/Image-Generator/) · 个人维护
 
 **基于 SDXL-Turbo 的命令行文生图与图生图工具**
 
@@ -45,12 +45,12 @@ Python 命令行工具，通过 SDXL-Turbo 模型提供文生图与图生图两�
 ```mermaid
 xychart-beta
     title "CursedPrograms/Image-Generator 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-31 10（+0）
+2026-12-03 10 → 2027-01-01 10（+0）
 
 
 ---

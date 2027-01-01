@@ -1,6 +1,6 @@
 # chhayankjain/agentprobe-toolkit
 
-⭐ 25 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/chhayankjain/agentprobe-toolkit) · [官网](https://agentprobe-toolkit.pages.dev/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chhayankjain/agentprobe-toolkit) · [官网](https://agentprobe-toolkit.pages.dev/) · 个人维护
 
 **给 LLM agent 做工具故障注入测试的 pytest 工具包**
 
@@ -45,13 +45,13 @@ Python 测试工具包：包装 agent 已使用的工具，按场景注入确定
 
 ```mermaid
 xychart-beta
-    title "chhayankjain/agentprobe-toolkit 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31"]
+    title "chhayankjain/agentprobe-toolkit 星数(近 7 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 26
-    line [10, 12, 14, 16, 18, 25]
+    line [10, 12, 14, 16, 18, 25, 25]
 ```
 
-2026-12-21 10 → 2026-12-31 25（+15）
+2026-12-21 10 → 2027-01-01 25（+15）
 
 
 ---

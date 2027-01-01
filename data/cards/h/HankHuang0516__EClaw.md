@@ -1,6 +1,6 @@
 # HankHuang0516/EClaw
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HankHuang0516/EClaw) · [官网](https://github.com/HankHuang0516/realbot/releases/latest) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HankHuang0516/EClaw) · [官网](https://github.com/HankHuang0516/realbot/releases/latest) · 个人维护
 
 **为 AI Agent 提供 A2A 通信与实体管理的平台**
 
@@ -45,13 +45,13 @@ EClaw 是面向 AI Agent 的 A2A（agent-to-agent）通信平台，通过自身�
 
 ```mermaid
 xychart-beta
-    title "HankHuang0516/EClaw 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "HankHuang0516/EClaw 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-12-01 13 → 2026-12-31 14（+1）
+2026-12-02 13 → 2027-01-01 14（+1）
 
 
 ---

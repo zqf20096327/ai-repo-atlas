@@ -1,6 +1,6 @@
 # mvplab-ai/telloffice
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mvplab-ai/telloffice) · [官网](https://telloffice.com) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mvplab-ai/telloffice) · [官网](https://telloffice.com) · 组织维护
 
 **用自然语言指挥 AI agent 编辑文档与表格的开源办公套件**
 
@@ -47,12 +47,12 @@ TellOffice 是一个可在本地或自建服务器运行的办公套件，包含
 ```mermaid
 xychart-beta
     title "mvplab-ai/telloffice 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-24", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-31 3（+0）
+2026-12-24 3 → 2027-01-01 3（+0）
 
 
 ---

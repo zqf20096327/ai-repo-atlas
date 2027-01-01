@@ -42,6 +42,18 @@ Etica Build 维护的开源 agent 模板库，收录 52 个覆盖单一职能的
 > L18: npx skills add eticastudio/agents-in-production --skill bookkeeper -a claude-code -y
 > L22: Line 1 puts the agent in the folder you are in. Line 2 gives it the job from the animation. You need Node and Claud
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eticastudio/agents-in-production 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `11dd5594e324` · [字段定义](../../DATASET.md)*

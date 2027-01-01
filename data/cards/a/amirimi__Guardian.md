@@ -1,6 +1,6 @@
 # amirimi/Guardian
 
-⭐ 10 · Go · 推送 2026-10-16 · [GitHub](https://github.com/amirimi/Guardian) · 个人维护
+⭐ 10 · Go · 推送 2026-12-31 · [GitHub](https://github.com/amirimi/Guardian) · 个人维护
 
 **LLM 护栏微内核：分流安全插件并限流配额**
 
@@ -46,12 +46,12 @@ Go 编写的 LLM 守护微内核，将用户请求分发给已连接的安全插
 ```mermaid
 xychart-beta
     title "amirimi/Guardian 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-31 10（+0）
+2026-12-03 10 → 2027-01-01 10（+0）
 
 
 ---

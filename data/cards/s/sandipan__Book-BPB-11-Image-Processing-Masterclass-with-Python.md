@@ -44,12 +44,12 @@ BPB 出版图书《Image Processing Masterclass with Python》的代码仓库，
 ```mermaid
 xychart-beta
     title "sandipan/Book-BPB-11-Image-Processing-Masterclass-with-Python 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-27", "2027-01-01"]
     y-axis "stars" 27 --> 30
     line [29, 28, 28]
 ```
 
-2026-12-01 29 → 2026-12-31 28（-1）
+2026-12-02 29 → 2027-01-01 28（-1）
 
 
 ---

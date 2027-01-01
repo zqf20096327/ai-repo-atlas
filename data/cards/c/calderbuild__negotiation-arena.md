@@ -1,6 +1,6 @@
 # calderbuild/negotiation-arena
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/negotiation-arena) · [官网](https://negotiation-table.vercel.app) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/calderbuild/negotiation-arena) · [官网](https://negotiation-table.vercel.app) · 个人维护 · 中文 README
 
 **两个 LLM Agent 代用户进行三轮自动谈判并生成共识报告**
 
@@ -46,12 +46,12 @@ A2A 谈判应用：用户经 SecondMe OAuth 登录后，其 AI 分身作为甲�
 ```mermaid
 xychart-beta
     title "calderbuild/negotiation-arena 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-16", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-31 10（+0）
+2026-12-16 10 → 2027-01-01 10（+0）
 
 
 ---

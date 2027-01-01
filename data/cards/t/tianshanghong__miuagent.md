@@ -47,12 +47,12 @@ miuAgent 在浏览器 Web Worker 中完整运行 DeepSeek Harness（dsh）agent 
 ```mermaid
 xychart-beta
     title "tianshanghong/miuagent 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 11
     line [4, 7, 10, 10]
 ```
 
-2026-12-27 4 → 2026-12-31 10（+6）
+2026-12-27 4 → 2027-01-01 10（+6）
 
 
 ---

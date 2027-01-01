@@ -1,6 +1,6 @@
 # Lumio-Research/hermes-agent-rs
 
-⭐ 116 · Rust · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Lumio-Research/hermes-agent-rs) · [官网](https://github.com/Lumio-Research/hermes-agent-rust#readme) · 组织维护 · 中文 README
+⭐ 118 · Rust · MIT · 推送 2026-07-08 · [GitHub](https://github.com/Lumio-Research/hermes-agent-rs) · [官网](https://github.com/Lumio-Research/hermes-agent-rust#readme) · 组织维护 · 中文 README
 
 **Rust 单二进制自进化 AI agent，接 10 家 LLM、30+ 工具**
 
@@ -45,13 +45,13 @@ Nous Research Hermes Agent 的 Rust 重写版：以单一静态二进制（约 1
 
 ```mermaid
 xychart-beta
-    title "Lumio-Research/hermes-agent-rs 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 104 --> 117
-    line [105, 106, 109, 110, 111, 112, 114, 115, 116]
+    title "Lumio-Research/hermes-agent-rs 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 104 --> 119
+    line [105, 106, 109, 110, 111, 112, 114, 115, 116, 118]
 ```
 
-2026-12-01 105 → 2026-12-31 116（+11）
+2026-12-02 105 → 2027-01-01 118（+13）
 
 
 ---

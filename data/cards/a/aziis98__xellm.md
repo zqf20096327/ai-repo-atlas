@@ -1,6 +1,6 @@
 # aziis98/xellm
 
-⭐ 7 · C · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/aziis98/xellm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **C 语言编写的独立 LLM 推理引擎，支持 CPU+Intel Arc iGPU 共享执行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

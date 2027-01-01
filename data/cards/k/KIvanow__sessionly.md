@@ -1,6 +1,6 @@
 # KIvanow/sessionly
 
-⭐ 274 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/KIvanow/sessionly) · [官网](https://sessionly.dev) · 组织维护
+⭐ 274 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/KIvanow/sessionly) · [官网](https://sessionly.dev) · 组织维护
 
 **本地记账 Claude Code/Codex/Cursor/Grok 会话的成本与留存率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KIvanow/sessionly 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-25", "2027-01-01"]
     y-axis "stars" 179 --> 288
     line [189, 188, 277, 279, 278, 277, 276, 275, 274, 274]
 ```
 
-2026-12-02 189 → 2026-12-31 274（+85）
+2026-12-03 189 → 2027-01-01 274（+85）
 
 
 ---

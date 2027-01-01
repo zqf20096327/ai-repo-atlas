@@ -1,6 +1,6 @@
 # aaronjmars/openroutercli
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/aaronjmars/openroutercli) · [官网](https://www.npmjs.com/package/@aaronjmars/openroutercli) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aaronjmars/openroutercli) · [官网](https://www.npmjs.com/package/@aaronjmars/openroutercli) · 个人维护
 
 **面向人类与 LLM agent 的 OpenRouter 全端点命令行客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aaronjmars/openroutercli 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-26", "2026-12-30", "2027-01-01"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-12-02 15 → 2026-12-31 18（+3）
+2026-12-03 15 → 2027-01-01 18（+3）
 
 
 ---

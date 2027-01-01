@@ -1,6 +1,6 @@
 # saadnvd1/agent-os
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/saadnvd1/agent-os) · [官网](https://runagentos.com) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saadnvd1/agent-os) · [官网](https://runagentos.com) · 个人维护
 
 **自托管的 AI 编码会话管理面板，手机上编排多个编码 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "saadnvd1/agent-os 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-22", "2026-12-24", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 16 --> 23
-    line [17, 18, 19, 20, 22, 22]
+    title "saadnvd1/agent-os 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-22", "2026-12-24", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 22, 22]
 ```
 
-2026-12-02 17 → 2026-12-31 22（+5）
+2026-12-03 18 → 2027-01-01 22（+4）
 
 
 ---

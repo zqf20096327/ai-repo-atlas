@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ColeFang35/yunqiao-customer-service-agent 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    title "ColeFang35/yunqiao-customer-service-agent 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31", "2027-01-01"]
     y-axis "stars" 19 --> 22
-    line [20, 21, 20]
+    line [20, 21, 20, 20]
 ```
 
-2026-12-01 20 → 2026-12-31 20（+0）
+2026-12-02 20 → 2027-01-01 20（+0）
 
 
 ---

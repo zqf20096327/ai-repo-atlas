@@ -1,6 +1,6 @@
 # rudra496/worldsim-ai
 
-⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rudra496/worldsim-ai) · [官网](https://rudra496.github.io/worldsim-ai/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rudra496/worldsim-ai) · [官网](https://rudrasarker.is-a.dev/worldsim-ai/) · 个人维护
 
 **AI 驱动的世界/系统仿真平台：建模、预测并优化真实系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rudra496/worldsim-ai 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-15", "2027-01-01"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-02 16 → 2026-12-31 17（+1）
+2026-12-03 16 → 2027-01-01 17（+1）
 
 
 ---

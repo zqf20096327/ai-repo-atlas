@@ -1,6 +1,6 @@
 # zbndev/tidemark
 
-⭐ 64 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zbndev/tidemark) · [官网](https://tidemark.zbndev.com) · 个人维护
+⭐ 64 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zbndev/tidemark) · [官网](https://tidemark.zbndev.com) · 个人维护
 
 **Linux/Windows 桌面应用：追踪 AI 订阅与 API 配额余量**
 
@@ -47,12 +47,12 @@ Tidemark 是基于 Rust 与 Slint 的桌面应用，追踪 59 个 AI 服务商�
 ```mermaid
 xychart-beta
     title "zbndev/tidemark 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-12-02 63 → 2026-12-31 64（+1）
+2026-12-03 63 → 2027-01-01 64（+1）
 
 
 ---

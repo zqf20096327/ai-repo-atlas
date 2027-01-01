@@ -1,6 +1,6 @@
 # supervaize/supervaizer
 
-⭐ 15 · Python · MPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/supervaize/supervaizer) · [官网](https://runwaize.com) · 组织维护
+⭐ 15 · Python · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/supervaize/supervaizer) · [官网](https://runwaize.com) · 组织维护
 
 **向 Supervaize Studio 暴露 AI agent 的 Python 控制器 SDK**
 
@@ -46,12 +46,12 @@ Python 控制器 SDK，实现 Google 的 Agent-to-Agent（A2A）协议，供开�
 ```mermaid
 xychart-beta
     title "supervaize/supervaizer 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-31 15（+0）
+2026-12-02 15 → 2027-01-01 15（+0）
 
 
 ---

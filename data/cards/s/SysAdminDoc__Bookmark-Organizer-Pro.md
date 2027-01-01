@@ -1,6 +1,6 @@
 # SysAdminDoc/Bookmark-Organizer-Pro
 
-⭐ 12 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SysAdminDoc/Bookmark-Organizer-Pro) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SysAdminDoc/Bookmark-Organizer-Pro) · 个人维护
 
 **本地优先的书签与研究资料管理桌面工具，AI 分类可选启用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SysAdminDoc/Bookmark-Organizer-Pro 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 12（+0）
 
 
 ---

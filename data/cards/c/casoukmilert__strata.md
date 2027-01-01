@@ -1,6 +1,6 @@
 # casoukmilert/strata
 
-⭐ 375 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护
+⭐ 375 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护
 
 **在消费级硬件上一键运行大模型的本地推理工具**
 
@@ -11,7 +11,7 @@ Strata 面向想在本地运行高参数模型的桌面用户，提供 Windows/L
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Strata 面向想在本地运行高参数模型的桌面用户，提供 Windows/L
 ```mermaid
 xychart-beta
     title "casoukmilert/strata 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2027-01-01"]
     y-axis "stars" 192 --> 391
     line [208, 294, 293, 373, 375, 375]
 ```
 
-2026-12-23 208 → 2026-12-31 375（+167）
+2026-12-23 208 → 2027-01-01 375（+167）
 
 
 ---

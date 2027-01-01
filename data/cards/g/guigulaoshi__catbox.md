@@ -1,6 +1,6 @@
 # guigulaoshi/catbox
 
-⭐ 128 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/guigulaoshi/catbox) · 个人维护 · 中文 README
+⭐ 134 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/guigulaoshi/catbox) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI 工作台：同一会话切换多个 CLI agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "guigulaoshi/catbox 星数(近 8 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 15 --> 138
-    line [25, 59, 68, 77, 94, 103, 120, 128]
+    title "guigulaoshi/catbox 星数(近 9 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 144
+    line [25, 59, 68, 77, 94, 103, 120, 128, 134]
 ```
 
-2026-12-23 25 → 2026-12-31 128（+103）
+2026-12-23 25 → 2027-01-01 134（+109）
 
 
 ---

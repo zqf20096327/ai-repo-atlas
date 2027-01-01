@@ -1,6 +1,6 @@
 # fangvv/ILMIL
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/fangvv/ILMIL) · [官网](https://fangvv.github.io/ILMIL/) · 组织维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/fangvv/ILMIL) · [官网](https://fangvv.github.io/ILMIL/) · 组织维护 · 中文 README
 
 **目标检测增量学习的知识蒸馏论文代码，面向科研复现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fangvv/ILMIL 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-31 17（+0）
+2026-12-02 17 → 2027-01-01 17（+0）
 
 
 ---

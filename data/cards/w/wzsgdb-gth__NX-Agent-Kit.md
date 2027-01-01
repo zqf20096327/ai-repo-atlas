@@ -1,6 +1,6 @@
 # wzsgdb-gth/NX-Agent-Kit
 
-⭐ 12 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wzsgdb-gth/NX-Agent-Kit) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wzsgdb-gth/NX-Agent-Kit) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 接入 Siemens NX 进行机械建模的框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wzsgdb-gth/NX-Agent-Kit 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 13
-    line [3, 12]
+    title "wzsgdb-gth/NX-Agent-Kit 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 14
+    line [3, 12, 13]
 ```
 
-2026-12-30 3 → 2026-12-31 12（+9）
+2026-12-30 3 → 2027-01-01 13（+10）
 
 
 ---

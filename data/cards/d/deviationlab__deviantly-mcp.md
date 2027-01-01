@@ -46,12 +46,12 @@ Deviantly 的官方托管远程 MCP 服务器（streamable-http），无需本�
 ```mermaid
 xychart-beta
     title "deviationlab/deviantly-mcp 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-18", "2026-12-27", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-18 3 → 2026-12-31 4（+1）
+2026-12-18 3 → 2027-01-01 4（+1）
 
 
 ---

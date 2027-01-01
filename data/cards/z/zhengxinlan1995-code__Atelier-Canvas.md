@@ -1,6 +1,6 @@
 # zhengxinlan1995-code/Atelier-Canvas
 
-⭐ 140 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zhengxinlan1995-code/Atelier-Canvas) · 个人维护 · 中文 README
+⭐ 170 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zhengxinlan1995-code/Atelier-Canvas) · 个人维护 · 中文 README
 
 **给设计师/创作者的 AI 多模态无限画布桌面工作室**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhengxinlan1995-code/Atelier-Canvas 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 68 --> 146
-    line [74, 140]
+    title "zhengxinlan1995-code/Atelier-Canvas 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 65 --> 179
+    line [74, 140, 170]
 ```
 
-2026-12-30 74 → 2026-12-31 140（+66）
+2026-12-30 74 → 2027-01-01 170（+96）
 
 
 ---

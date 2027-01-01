@@ -1,6 +1,6 @@
 # Hanzo-Huang/rkllm-docker
 
-⭐ 26 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Hanzo-Huang/rkllm-docker) · 个人维护
+⭐ 26 · Python · 推送 2026-12-31 · [GitHub](https://github.com/Hanzo-Huang/rkllm-docker) · 个人维护
 
 **在 Docker 中一键运行 RKLLM 模型的 Rockchip NPU 推理镜像集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hanzo-Huang/rkllm-docker 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-17", "2027-01-01"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-12-02 25 → 2026-12-31 26（+1）
+2026-12-03 25 → 2027-01-01 26（+1）
 
 
 ---

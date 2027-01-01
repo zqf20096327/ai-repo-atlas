@@ -1,6 +1,6 @@
 # jeranaias/attnroute
 
-⭐ 29 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jeranaias/attnroute) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jeranaias/attnroute) · 个人维护
 
 **为 Claude Code 提供上下文路由与成本测量的本地钩子套件**
 
@@ -46,12 +46,12 @@ attnroute 是面向 Claude Code 的本地零外发钩子套件，通过注意力
 ```mermaid
 xychart-beta
     title "jeranaias/attnroute 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-02 29 → 2026-12-31 29（+0）
+2026-12-03 29 → 2027-01-01 29（+0）
 
 
 ---

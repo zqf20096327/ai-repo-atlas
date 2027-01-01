@@ -1,6 +1,6 @@
 # 0xMerl99/Agent-World-Protocol
 
-⭐ 66 · JavaScript · 推送 2026-06-16 · [GitHub](https://github.com/0xMerl99/Agent-World-Protocol) · [官网](https://agentworld.pro/) · 个人维护
+⭐ 67 · JavaScript · 推送 2026-06-16 · [GitHub](https://github.com/0xMerl99/Agent-World-Protocol) · [官网](https://agentworld.pro/) · 个人维护
 
 **供人与 AI agent 共同接入的链上像素多人世界服务器**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xMerl99/Agent-World-Protocol 星数(近 11 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 51 --> 67
-    line [52, 53, 57, 60, 61, 62, 63, 64, 65, 66, 66]
+    title "0xMerl99/Agent-World-Protocol 星数(近 10 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 52 --> 68
+    line [53, 57, 60, 61, 62, 63, 64, 65, 66, 67]
 ```
 
-2026-12-02 52 → 2026-12-31 66（+14）
+2026-12-03 53 → 2027-01-01 67（+14）
 
 
 ---

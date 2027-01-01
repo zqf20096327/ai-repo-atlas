@@ -1,6 +1,6 @@
 # aradfarahani/Seismology
 
-⭐ 31 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aradfarahani/Seismology) · 个人维护
+⭐ 31 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aradfarahani/Seismology) · 个人维护
 
 **面向地震学家的机器学习地震数据分析脚本集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aradfarahani/Seismology 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-01 31 → 2026-12-31 31（+0）
+2026-12-02 31 → 2027-01-01 31（+0）
 
 
 ---

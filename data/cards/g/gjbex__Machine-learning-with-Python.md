@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gjbex/Machine-learning-with-Python 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 20 --> 25
-    line [21, 24, 24]
+    title "gjbex/Machine-learning-with-Python 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-12-01 21 → 2026-12-31 24（+3）
+2026-12-02 24 → 2027-01-01 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # VisionAIx/agentrypoint
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/VisionAIx/agentrypoint) · [官网](https://agentrypoint.com) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/VisionAIx/agentrypoint) · [官网](https://agentrypoint.com) · 组织维护
 
 **用真实浏览器测试 AI agent 能否在你的电商店完成购买流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "VisionAIx/agentrypoint 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 11 --> 21
     line [12, 16, 20, 20]
 ```
 
-2026-12-27 12 → 2026-12-31 20（+8）
+2026-12-27 12 → 2027-01-01 20（+8）
 
 
 ---

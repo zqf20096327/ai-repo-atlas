@@ -1,6 +1,6 @@
 # codedpro/mt5-trade-split-manager
 
-⭐ 99 · MQL5 · NOASSERTION · 推送 2026-07-06 · [GitHub](https://github.com/codedpro/mt5-trade-split-manager) · 组织维护
+⭐ 100 · MQL5 · NOASSERTION · 推送 2026-07-06 · [GitHub](https://github.com/codedpro/mt5-trade-split-manager) · 组织维护
 
 **MT5 智能下单 EA：拆分订单+移动止损，配 REST API 与 MCP 供 AI Agent 调用**
 
@@ -45,12 +45,12 @@ MetaTrader 5 Expert Advisor，将单笔订单拆分为 1-10 个仓位（默认 5
 ```mermaid
 xychart-beta
     title "codedpro/mt5-trade-split-manager 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-31"]
-    y-axis "stars" 92 --> 100
-    line [93, 94, 95, 96, 95, 96, 97, 98, 99]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 93 --> 101
+    line [94, 95, 96, 95, 96, 97, 98, 99, 100]
 ```
 
-2026-12-01 93 → 2026-12-31 99（+6）
+2026-12-02 94 → 2027-01-01 100（+6）
 
 
 ---

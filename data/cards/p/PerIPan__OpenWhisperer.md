@@ -1,6 +1,6 @@
 # PerIPan/OpenWhisperer
 
-⭐ 10 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/PerIPan/OpenWhisperer) · [官网](https://www.openwhisperer.com) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PerIPan/OpenWhisperer) · [官网](https://www.openwhisperer.com) · 个人维护
 
 **给 Mac 上的 AI 编码 CLI 加上本地语音输入与朗读的语音层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerIPan/OpenWhisperer 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-30 10 → 2026-12-31 10（+0）
+2026-12-30 10 → 2027-01-01 10（+0）
 
 
 ---

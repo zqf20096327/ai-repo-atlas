@@ -1,6 +1,6 @@
 # Kzggzk/sleep-is-all-you-need
 
-⭐ 20 · TeX · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Kzggzk/sleep-is-all-you-need) · [官网](https://github.com/Kzggzk/sleep-is-all-you-need) · 个人维护 · 中文 README
+⭐ 21 · TeX · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Kzggzk/sleep-is-all-you-need) · [官网](https://github.com/Kzggzk/sleep-is-all-you-need) · 个人维护 · 中文 README
 
 **睡眠—AI 生产力理论的开源书与论文包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kzggzk/sleep-is-all-you-need 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 17 --> 21
-    line [18, 20]
+    title "Kzggzk/sleep-is-all-you-need 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 17 --> 22
+    line [18, 20, 21]
 ```
 
-2026-12-30 18 → 2026-12-31 20（+2）
+2026-12-30 18 → 2027-01-01 21（+3）
 
 
 ---

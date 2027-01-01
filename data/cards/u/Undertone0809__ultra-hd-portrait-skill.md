@@ -1,6 +1,6 @@
 # Undertone0809/ultra-hd-portrait-skill
 
-⭐ 23 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Undertone0809/ultra-hd-portrait-skill) · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Undertone0809/ultra-hd-portrait-skill) · 个人维护 · 中文 README
 
 **供 Claude Code 等 agent 使用的人像超高清修复技能包**
 
@@ -41,6 +41,18 @@
 > L5: An agent skill for Claude Code, OpenAI Codex, Cursor, Gemini CLI, and web image models that breaks past single-pass 
 > L64:    └─► 4. 100% Pixel Self-Review   Slice 1:1 native-pixel PNG crops locally via scripts/inspect_hd.py and auto-rewo
 > L172: `scripts/inspect_hd.py` requires **Python 3.9+** and **`ffmpeg` / `ffprobe`** in `PATH`, with zero third-party Pyt
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Undertone0809/ultra-hd-portrait-skill 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 22 --> 41
+    line [23, 40]
+```
+
+2026-12-31 23 → 2027-01-01 40（+17）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PedroJVDV/antigravity-ai-video-studio 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-21", "2026-12-30", "2026-12-31"]
+    title "PedroJVDV/antigravity-ai-video-studio 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-21", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-12-17 3 → 2026-12-31 6（+3）
+2026-12-17 3 → 2027-01-01 6（+3）
 
 
 ---

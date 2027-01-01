@@ -1,6 +1,6 @@
 # monarch-initiative/ontogpt
 
-⭐ 1,141 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-23 · [GitHub](https://github.com/monarch-initiative/ontogpt) · [官网](https://monarch-initiative.github.io/ontogpt/) · 组织维护
+⭐ 1,145 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-23 · [GitHub](https://github.com/monarch-initiative/ontogpt) · [官网](https://monarch-initiative.github.io/ontogpt/) · 组织维护
 
 **用 LLM 与本体从文本抽取结构化信息的 Python 工具（SPIRES）**
 
@@ -46,13 +46,13 @@ Monarch Initiative 维护的 Python 包：基于 LinkML schema 的 SPIRES 方法
 
 ```mermaid
 xychart-beta
-    title "monarch-initiative/ontogpt 星数(近 15 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1111 --> 1143
-    line [1113, 1116, 1118, 1119, 1118, 1124, 1126, 1128, 1132, 1133, 1134, 1137, 1139, 1141, 1141]
+    title "monarch-initiative/ontogpt 星数(近 14 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 1114 --> 1147
+    line [1116, 1118, 1119, 1118, 1124, 1126, 1128, 1132, 1133, 1134, 1137, 1139, 1141, 1145]
 ```
 
-2026-12-02 1,113 → 2026-12-31 1,141（+28）
+2026-12-03 1,116 → 2027-01-01 1,145（+29）
 
 
 ---

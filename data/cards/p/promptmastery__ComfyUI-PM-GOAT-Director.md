@@ -1,6 +1,6 @@
 # promptmastery/ComfyUI-PM-GOAT-Director
 
-⭐ 65 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) · 组织维护
+⭐ 67 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) · 组织维护
 
 **ComfyUI 分镜台：逐段生成无限长 MiniMax H3 一镜到底视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "promptmastery/ComfyUI-PM-GOAT-Director 星数(近 6 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 14 --> 69
-    line [18, 41, 50, 54, 64, 65]
+    title "promptmastery/ComfyUI-PM-GOAT-Director 星数(近 7 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 71
+    line [18, 41, 50, 54, 64, 65, 67]
 ```
 
-2026-12-25 18 → 2026-12-31 65（+47）
+2026-12-25 18 → 2027-01-01 67（+49）
 
 
 ---

@@ -1,10 +1,10 @@
 # sjjian/openhare
 
-⭐ 824 · Dart · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sjjian/openhare) · [官网](https://sjjian.github.io/openhare/) · 个人维护 · 中文 README
+⭐ 827 · Dart · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sjjian/openhare) · [官网](https://sjjian.github.io/openhare/) · 个人维护 · 中文 README
 
-**带 AI 辅助的跨平台开源桌面 SQL 客户端**
+**面向开发者与 DBA 的 AI 驱动跨平台桌面 SQL 客户端**
 
-用 Flutter 构建的跨平台桌面 SQL 客户端，面向日常开发、数据分析与 DBA 管理流程。支持连接 MySQL、PostgreSQL、SQL Server、SQLite、DuckDB、ClickHouse、Oracle、MongoDB、Redis 等多种数据库，驱动以 Go 实现并通过 Dart FFI 从 Flutter 客户端调用。内置 AI 辅助功能用于编写、优化和理解 SQL，高风险语句执行前需用户确认。无 WebView，采用原生桌面 UI，Apache 2.0 许可证发布。
+基于 Flutter 构建的跨平台桌面 SQL 客户端，覆盖 Windows/macOS/Linux，支持 MySQL、PostgreSQL、SQL Server、SQLite、DuckDB、ClickHouse、Oracle、MongoDB、Redis 等多数据库连接。AI 功能包括 SQL 编写/优化/理解辅助、查询结果转图表与 BI 组件；AI 运行在隔离沙箱中，并提供 SQL 查询、修改、高危语句与平台操作的细粒度权限控制。数据库驱动以 Go 实现于 pkg/db_driver/go_impl，经 Dart FFI 由 Flutter 客户端调用；采用 Apache License 2.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 MySQL/PostgreSQL/SQL Server/SQLite/DuckDB/ClickHouse/Oracle/MongoDB/Redis 等
-- AI 辅助编写、优化与解释 SQL，高风险语句执行前需确认
-- Go 数据库驱动经 Dart FFI 调用，无 WebView 的原生桌面 UI
-- Apache 2.0 许可证开源
+- 多数据库连接：MySQL/PostgreSQL/SQL Server/SQLite/DuckDB/ClickHouse/Oracle/MongoDB/Redis
+- AI 辅助编写、优化与理解 SQL，查询结果生成图表与 BI 组件
+- AI 隔离沙箱运行与细粒度 SQL 权限控制（allow/ask/deny）
+- Flutter 原生桌面 UI，无 WebView 或内置浏览器引擎
 
 ## 适用场景
 
-- 在 Windows/macOS/Linux 上连接多种数据库执行日常查询
-- 借助 AI 辅助生成或优化 SQL 语句
-- 开发与 DBA 管理流程中使用轻量桌面客户端
+- 日常开发中跨多种数据库编写与执行 SQL
+- 将查询结果转为图表做数据分析
+- DBA 管理工作流中对高危语句做权限管控
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 ## 证据(README 行号)
 
 > L3: openhare is an AI-powered, cross-platform desktop SQL client with multi-database support, built for everyday develop
-> L21: - **AI-Powered Assistance**: Write, optimize, and understand SQL with built-in AI — high-risk statements are flagge
+> L22: - **Lightweight & Native**: Download, install, and run in seconds — no WebView or bundled browser engine. Built wit
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sjjian/openhare 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-17", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 821 --> 825
-    line [822, 823, 822, 823, 824, 824]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-17", "2026-12-26", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 821 --> 828
+    line [822, 823, 822, 823, 824, 827]
 ```
 
-2026-12-02 822 → 2026-12-31 824（+2）
+2026-12-03 822 → 2027-01-01 827（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `aad988fa80e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a553d5c18aa2` · [字段定义](../../DATASET.md)*

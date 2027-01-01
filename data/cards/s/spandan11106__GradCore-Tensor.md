@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "spandan11106/GradCore-Tensor 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "spandan11106/GradCore-Tensor 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 15 --> 18
-    line [17, 16]
+    line [17, 16, 16]
 ```
 
-2026-12-01 17 → 2026-12-31 16（-1）
+2026-12-02 17 → 2027-01-01 16（-1）
 
 
 ---

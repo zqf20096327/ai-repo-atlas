@@ -1,6 +1,6 @@
 # joshsegatt/FramesUI
 
-⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/joshsegatt/FramesUI) · [官网](https://framesui.org/) · 个人维护
+⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/joshsegatt/FramesUI) · [官网](https://framesui.org/) · 个人维护
 
 **本地生成 AI 图像与视频的桌面应用，用户无需云端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "joshsegatt/FramesUI 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-31 3（+0）
+2026-12-28 3 → 2027-01-01 3（+0）
 
 
 ---

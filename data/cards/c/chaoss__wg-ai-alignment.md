@@ -1,6 +1,6 @@
 # chaoss/wg-ai-alignment
 
-⭐ 26 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/chaoss/wg-ai-alignment) · 组织维护
+⭐ 26 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chaoss/wg-ai-alignment) · 组织维护
 
 **CHAOSS 开源社区 AI 对齐工作组的协作与规划仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chaoss/wg-ai-alignment 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-02 26 → 2026-12-31 26（+0）
+2026-12-03 26 → 2027-01-01 26（+0）
 
 
 ---

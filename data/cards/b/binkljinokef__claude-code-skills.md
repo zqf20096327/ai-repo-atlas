@@ -1,6 +1,6 @@
 # binkljinokef/claude-code-skills
 
-⭐ 330 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/binkljinokef/claude-code-skills) · [官网](https://binkljinokef.github.io/claude-code-skills/) · 个人维护 · 中文 README
+⭐ 330 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/claude-code-skills) · [官网](https://binkljinokef.github.io/claude-code-skills/) · 个人维护 · 中文 README
 
 **面向 AI 剧集与漫画创作的 Claude Code 技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "binkljinokef/claude-code-skills 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 329 --> 331
     line [330, 330]
 ```
 
-2026-12-30 330 → 2026-12-31 330（+0）
+2026-12-30 330 → 2027-01-01 330（+0）
 
 
 ---

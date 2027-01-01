@@ -1,6 +1,6 @@
 # apehex/awesome-poker
 
-⭐ 432 · 推送 2026-12-26 · [GitHub](https://github.com/apehex/awesome-poker) · 个人维护
+⭐ 433 · 推送 2026-12-26 · [GitHub](https://github.com/apehex/awesome-poker) · 个人维护
 
 **面向玩家/研究者/开发者的德扑资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "apehex/awesome-poker 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-31"]
-    y-axis "stars" 431 --> 433
-    line [432, 432]
+    x-axis ["2026-12-20", "2027-01-01"]
+    y-axis "stars" 431 --> 434
+    line [432, 433]
 ```
 
-2026-12-20 432 → 2026-12-31 432（+0）
+2026-12-20 432 → 2027-01-01 433（+1）
 
 
 ---

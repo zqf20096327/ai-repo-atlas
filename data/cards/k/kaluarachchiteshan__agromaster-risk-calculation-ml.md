@@ -40,6 +40,18 @@ University of Ruhuna 的机器学习课程项目：基于 AGMARKNET 公开批发
 > L15: This project classifies the price-decline risk of a commodity in an Indian wholesale market (mandi) as **Low**, **M
 > L17: Five supervised algorithms are tuned and compared against two simple baselines under a strictly chronological evalu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaluarachchiteshan/agromaster-risk-calculation-ml 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f6a7af7926ad` · [字段定义](../../DATASET.md)*

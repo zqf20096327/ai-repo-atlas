@@ -1,6 +1,6 @@
 # saforem2/ezpz
 
-⭐ 43 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/saforem2/ezpz) · [官网](http://ezpz.cool/) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saforem2/ezpz) · [官网](http://ezpz.cool/) · 个人维护
 
 **面向 PyTorch 用户的跨硬件分布式训练启动器**
 
@@ -47,12 +47,12 @@ ezpz 提供 `ezpz launch` 等 CLI 工具，自动检测设备（NVIDIA/AMD/Intel
 ```mermaid
 xychart-beta
     title "saforem2/ezpz 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-02 43 → 2026-12-31 43（+0）
+2026-12-03 43 → 2027-01-01 43（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jsboige/CoursIA
 
-⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jsboige/CoursIA) · 个人维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jsboige/CoursIA) · 个人维护
 
 **多语言 Jupyter 教程课程：动手实践学习 AI**
 
@@ -47,12 +47,12 @@ CoursIA 是一套以 Jupyter 交互笔记本组织的 AI 课程，内容覆盖�
 ```mermaid
 xychart-beta
     title "jsboige/CoursIA 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-12-03", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-12-02 20 → 2026-12-31 21（+1）
+2026-12-03 20 → 2027-01-01 22（+2）
 
 
 ---

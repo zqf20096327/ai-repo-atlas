@@ -1,6 +1,6 @@
 # moellere/WireStudio
 
-⭐ 30 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/moellere/WireStudio) · [官网](https://wirestudio.io) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/moellere/WireStudio) · [官网](https://wirestudio.io) · 个人维护
 
 **为 ESP32/ESP8266 设备提供 AI Agent 驱动的硬件设计工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "moellere/WireStudio 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
+    title "moellere/WireStudio 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-31", "2027-01-01"]
     y-axis "stars" 27 --> 31
-    line [28, 29, 30]
+    line [28, 29, 30, 30]
 ```
 
-2026-12-01 28 → 2026-12-31 30（+2）
+2026-12-02 28 → 2027-01-01 30（+2）
 
 
 ---

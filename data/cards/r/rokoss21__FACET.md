@@ -42,6 +42,18 @@ FACET 是一种面向 AI 提示编写、管理与执行的标记语言：作者�
 > L34: Every FACET document compiles to a **single canonical JSON** — no YAML-style ambiguity, no hidden magic. Version **
 > L72: > FACET combines the **readability of config** with the **guarantees of a DSL** that’s purpose-built for AI orchest
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rokoss21/FACET 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 114 --> 116
+    line [115, 115]
+```
+
+2026-12-31 115 → 2027-01-01 115（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8aad1f70ba82` · [字段定义](../../DATASET.md)*

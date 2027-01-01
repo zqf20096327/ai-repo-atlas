@@ -1,6 +1,6 @@
 # ashishpatel26/knowledge-graphs-at-enterprise-scale
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/ashishpatel26/knowledge-graphs-at-enterprise-scale) · [官网](https://ashishpatel26.github.io/knowledge-graphs-at-enterprise-scale/) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/ashishpatel26/knowledge-graphs-at-enterprise-scale) · [官网](https://ashishpatel26.github.io/knowledge-graphs-at-enterprise-scale/) · 个人维护
 
 **企业文档到知识图谱的 Python 管道与配套书籍**
 
@@ -47,12 +47,12 @@ stratakg 是书籍《Knowledge Graphs at Enterprise Scale》的配套代码包�
 ```mermaid
 xychart-beta
     title "ashishpatel26/knowledge-graphs-at-enterprise-scale 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # duruoxian/webai2api
 
-⭐ 22 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/duruoxian/webai2api) · [官网](https://github.com/duruoxian/webai2api/releases/latest) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/duruoxian/webai2api) · [官网](https://github.com/duruoxian/webai2api/releases/latest) · 个人维护 · 中文 README
 
 **把 DeepSeek/智谱/Kimi/通义网页版转成 OpenAI 兼容 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "duruoxian/webai2api 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 10 --> 23
-    line [11, 12, 13, 14, 15, 16, 17, 18, 20, 22]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 24
+    line [12, 13, 14, 15, 16, 17, 18, 20, 22, 23]
 ```
 
-2026-12-01 11 → 2026-12-31 22（+11）
+2026-12-02 12 → 2027-01-01 23（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # CL0UD6LOCK/open-skydive-for-windows
 
-⭐ 6 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/CL0UD6LOCK/open-skydive-for-windows) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **用语音/文字指挥 AI 第二光标操作 Windows 桌面的 Computer Use agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

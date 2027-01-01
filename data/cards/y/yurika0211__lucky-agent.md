@@ -1,6 +1,6 @@
 # yurika0211/lucky-agent
 
-⭐ 17 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yurika0211/lucky-agent) · [官网](https://yurika0211.github.io/lucky-agent/) · 个人维护 · 中文 README
+⭐ 18 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yurika0211/lucky-agent) · [官网](https://yurika0211.github.io/lucky-agent/) · 个人维护 · 中文 README
 
 **Go 语言的 Agent 框架：长任务规划与记忆基础设施**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yurika0211/lucky-agent 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-12-01 17 → 2026-12-31 17（+0）
+2026-12-02 17 → 2027-01-01 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # JacobJandon/OnionClaw
 
-⭐ 137 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/JacobJandon/OnionClaw) · [官网](https://github.com/JacobJandon/OnionClaw) · 个人维护
+⭐ 137 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/JacobJandon/OnionClaw) · [官网](https://github.com/JacobJandon/OnionClaw) · 个人维护
 
 **给 AI agent 提供 Tor 暗网访问能力的 OpenClaw 技能**
 
@@ -44,13 +44,13 @@ OnionClaw 以 OpenClaw 技能和独立命令行两种形式提供 Tor 网络与 
 
 ```mermaid
 xychart-beta
-    title "JacobJandon/OnionClaw 星数(近 15 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 120 --> 138
-    line [121, 123, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 137]
+    title "JacobJandon/OnionClaw 星数(近 14 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 122 --> 138
+    line [123, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 137]
 ```
 
-2026-12-02 121 → 2026-12-31 137（+16）
+2026-12-03 123 → 2027-01-01 137（+14）
 
 
 ---

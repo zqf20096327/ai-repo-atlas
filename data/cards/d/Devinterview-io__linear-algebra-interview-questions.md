@@ -1,6 +1,6 @@
 # Devinterview-io/linear-algebra-interview-questions
 
-⭐ 25 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/linear-algebra-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向机器学习面试的线性代数问答题集（70 题）**
 

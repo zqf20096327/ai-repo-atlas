@@ -1,6 +1,6 @@
 # vansh-121/Multi-Agent-AI-Finance-Assistant
 
-⭐ 30 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/vansh-121/Multi-Agent-AI-Finance-Assistant) · [官网](https://multi-agents-finance-assistant.streamlit.app) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/vansh-121/Multi-Agent-AI-Finance-Assistant) · [官网](https://multi-agents-finance-assistant.streamlit.app) · 个人维护
 
 **多 Agent 金融分析助手：LLM 驱动的股票研究与市场简报生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vansh-121/Multi-Agent-AI-Finance-Assistant 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-06", "2027-01-01"]
     y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    line [29, 30, 29]
 ```
 
-2026-12-01 29 → 2026-12-31 30（+1）
+2026-12-02 29 → 2027-01-01 29（+0）
 
 
 ---

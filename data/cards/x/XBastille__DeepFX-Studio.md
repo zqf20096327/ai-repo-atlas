@@ -1,6 +1,6 @@
 # XBastille/DeepFX-Studio
 
-⭐ 20 · Python · 推送 2026-01-04 · [GitHub](https://github.com/XBastille/DeepFX-Studio) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **多模型图像处理 Web 平台：上色/超分/抠图/修复等七类 AI 工具**
 

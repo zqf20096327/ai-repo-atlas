@@ -1,6 +1,6 @@
 # shubhxtech/AutoShorts
 
-⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shubhxtech/AutoShorts) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shubhxtech/AutoShorts) · 个人维护
 
 **本地运行的开源工具：把长视频剪成可直接发布的短视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shubhxtech/AutoShorts 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13, 13]
 ```
 
-2026-12-01 10 → 2026-12-31 13（+3）
+2026-12-02 11 → 2027-01-01 13（+2）
 
 
 ---

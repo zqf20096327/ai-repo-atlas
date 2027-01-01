@@ -1,6 +1,6 @@
 # scrutifai/scrutifai
 
-⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/scrutifai/scrutifai) · [官网](https://scrutifai.com) · 组织维护
+⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/scrutifai/scrutifai) · [官网](https://scrutifai.com) · 组织维护
 
 **给 AI agent 各配 Linux 桌面的多 agent 编排与观察平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "scrutifai/scrutifai 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-30 7 → 2026-12-31 7（+0）
+2026-12-30 7 → 2027-01-01 7（+0）
 
 
 ---

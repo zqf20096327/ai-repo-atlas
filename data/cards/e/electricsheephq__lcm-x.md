@@ -1,10 +1,10 @@
 # electricsheephq/lcm-x
 
-⭐ 931 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/electricsheephq/lcm-x) · [官网](https://losslesscontext.com/) · 组织维护
+⭐ 935 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/electricsheephq/lcm-x) · [官网](https://losslesscontext.com/) · 组织维护
 
-**为 Hermes Agent 提供无损本地记忆的上下文引擎插件**
+**为 Hermes Agent 提供无损本地记忆与上下文引擎的插件**
 
-以 Hermes Agent 插件形式运行的上下文引擎，用 SQLite+FTS 本地存储保留每轮原始消息，替代一次性压缩：旧上下文压缩为深度感知的摘要节点并构建层次 DAG，活动提示由系统提示、高价值摘要与受保护的最近消息尾部组装；提供 13 个召回工具（lcm_recall、lcm_grep、lcm_status 等）供 agent 搜索与展开被压缩的内容。支持敏感信息脱敏、大负载外化、时间聚合与语义检索（FastEmbed 本地嵌入，可选 Voyage/OpenAI 兼容/Ollama）。默认无需 API key；另提供 macOS/Linux 下供 Claude Code 使用的独立版本。
+以 Hermes Agent 插件形式安装（hermes plugins install），将一次性上下文压缩替换为基于 SQLite 与 FTS 的 DAG 上下文引擎：原始消息持久保存于本地存储，旧上下文压缩为层次化摘要节点，并提供 13 个召回工具（lcm_grep、lcm_recall、lcm_status 等）供 agent 搜索与展开被压缩内容。默认本地运行无需 API key，语义检索可选用 FastEmbed/Voyage/OpenAI 兼容/Ollama 后端。要求 Hermes >= 1.0.3。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- SQLite+FTS 本地存储保留全部原始消息，摘要 DAG 分层压缩
-- 13 个 agent 召回工具：搜索、展开、取证、诊断（/lcm doctor）
-- 敏感模式脱敏、消息忽略模式等隐私控制（默认关闭、可配置）
-- 本地 FastEmbed 语义检索，可选 Voyage/OpenAI 兼容/Ollama 后端
+- SQLite + FTS 本地消息存储，原始消息可分页恢复
+- 层次化摘要 DAG 与 source-aware 检索
+- 13 个 agent 召回工具（含 lcm_grep/lcm_recall/lcm_status）
+- 另提供面向 Claude Code 的发行版与只读访问服务
 
 ## 适用场景
 
-- 长对话场景下保持 Hermes Agent 完整历史可检索
-- 为 Claude Code 会话建立本地无损记忆库
-- 需要在压缩前脱敏 API key 等敏感信息
-- 对被压缩内容做证据级溯源与展开
+- 长会话中让 agent 保留并检索全部历史轮次
+- 敏感信息（API key 等）入库前的可选脱敏控制
+- 管理超大工具输出，避免挤占主提示词
 
 ## 场景标签
 
@@ -41,19 +40,20 @@
 > L3: Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent
 > L16: hermes plugins install hermes-lcm-x --enable
 > L84: LCM-X replaces one-shot active-context compression with a SQLite-backed,
+> L91: The project name is **LCM-X**. From v0.24.0 the plugin is named
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "electricsheephq/lcm-x 星数(近 25 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 652 --> 956
-    line [677, 794, 829, 859, 870, 872, 874, 880, 883, 889, 895, 898, 901, 904, 905, 908, 909, 910, 914, 916, 918, 920, 924, 923, 931]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 780 --> 949
+    line [794, 829, 859, 870, 872, 874, 880, 883, 889, 895, 898, 901, 904, 905, 908, 909, 910, 914, 916, 918, 920, 924, 923, 931, 935]
 ```
 
-2026-12-01 677 → 2026-12-31 931（+254）
+2026-12-02 794 → 2027-01-01 935（+141）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `12e7206cfcb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `309ac2211f08` · [字段定义](../../DATASET.md)*

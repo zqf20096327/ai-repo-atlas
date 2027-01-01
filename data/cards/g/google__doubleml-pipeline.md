@@ -1,6 +1,6 @@
 # google/doubleml-pipeline
 
-⭐ 143 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/google/doubleml-pipeline) · [官网](https://pypi.org/project/doubleml-pipeline/) · 组织维护
+⭐ 145 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/google/doubleml-pipeline) · [官网](https://pypi.org/project/doubleml-pipeline/) · 组织维护
 
 **营销因果推断 Python 库：估计促销/定价/媒体的增量效果与 ROI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "google/doubleml-pipeline 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-25", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 124 --> 144
-    line [125, 127, 128, 131, 132, 138, 140, 141, 143, 143]
+    title "google/doubleml-pipeline 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-25", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 126 --> 146
+    line [127, 128, 131, 132, 138, 140, 141, 143, 145]
 ```
 
-2026-12-01 125 → 2026-12-31 143（+18）
+2026-12-02 127 → 2027-01-01 145（+18）
 
 
 ---

@@ -1,6 +1,6 @@
 # alexw5702-afk/krea2-anypaint
 
-⭐ 66 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/alexw5702-afk/krea2-anypaint) · [官网](https://huggingface.co/yijunwang2/krea2-anypaint) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/alexw5702-afk/krea2-anypaint) · [官网](https://huggingface.co/yijunwang2/krea2-anypaint) · 个人维护
 
 **给 ComfyUI 用户的 Krea 2 AnyPaint 任意蒙版局部重绘/扩图节点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexw5702-afk/krea2-anypaint 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 59 --> 67
-    line [60, 62, 63, 64, 65, 66, 66]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 59 --> 68
+    line [60, 62, 63, 64, 65, 66, 67]
 ```
 
-2026-12-01 60 → 2026-12-31 66（+6）
+2026-12-02 60 → 2027-01-01 67（+7）
 
 
 ---

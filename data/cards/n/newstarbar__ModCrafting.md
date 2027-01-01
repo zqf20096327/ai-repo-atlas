@@ -1,6 +1,6 @@
 # newstarbar/ModCrafting
 
-⭐ 23 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/newstarbar/ModCrafting) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/newstarbar/ModCrafting) · 个人维护 · 中文 README
 
 **给 AI 编码 Agent 提供 Minecraft Fabric 等模组开发的 MCP 工具集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "newstarbar/ModCrafting 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-27", "2027-01-01"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-12-01 22 → 2026-12-31 23（+1）
+2026-12-02 22 → 2027-01-01 23（+1）
 
 
 ---

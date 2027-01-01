@@ -1,6 +1,6 @@
 # EvannZhongg/Nosis
 
-⭐ 124 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/EvannZhongg/Nosis) · 个人维护 · 中文 README
+⭐ 124 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/EvannZhongg/Nosis) · 个人维护 · 中文 README
 
 **本地自主运行的长期个人 agent 运行时，支持记忆与自动化**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EvannZhongg/Nosis 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    title "EvannZhongg/Nosis 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 122 --> 130
-    line [129, 123, 124]
+    line [129, 123, 124, 124]
 ```
 
-2026-12-01 129 → 2026-12-31 124（-5）
+2026-12-02 129 → 2027-01-01 124（-5）
 
 
 ---

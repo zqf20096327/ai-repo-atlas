@@ -41,6 +41,18 @@
 > L7: Reproduction
 > L63: From the repository root with Python 3.12+ and NumPy, verify the main findings, file provenance and supplementary e
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Scottt-booot/teacher-ranking-under-composed-corruptions 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-31 6 → 2027-01-01 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `470c6d383b55` · [字段定义](../../DATASET.md)*

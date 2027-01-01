@@ -1,6 +1,6 @@
 # PNGTRID/AnvilWiki
 
-⭐ 247 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PNGTRID/AnvilWiki) · [官网](http://anvil.wiki/zh/landing/) · 个人维护 · 中文 README
+⭐ 247 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PNGTRID/AnvilWiki) · [官网](http://anvil.wiki/zh/landing/) · 个人维护 · 中文 README
 
 **给非程序员的游戏 wiki 模板：AI 对话产页、SEO 变现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PNGTRID/AnvilWiki 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-25", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 239 --> 248
     line [240, 243, 242, 243, 246, 247, 246, 245, 247, 247]
 ```
 
-2026-12-02 240 → 2026-12-31 247（+7）
+2026-12-03 240 → 2027-01-01 247（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # JuliaAI/MLJTuning.jl
 
-⭐ 70 · Julia · MIT · 推送 2026-12-29 · [GitHub](https://github.com/JuliaAI/MLJTuning.jl) · 组织维护
+⭐ 70 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JuliaAI/MLJTuning.jl) · 组织维护
 
 **MLJ 机器学习框架的超参数优化组件**
 
@@ -46,12 +46,12 @@ MLJTuning 是 Julia MLJ 机器学习平台的超参数优化组件，不面向�
 ```mermaid
 xychart-beta
     title "JuliaAI/MLJTuning.jl 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-05", "2027-01-01"]
     y-axis "stars" 69 --> 72
     line [71, 70, 70]
 ```
 
-2026-12-01 71 → 2026-12-31 70（-1）
+2026-12-02 71 → 2027-01-01 70（-1）
 
 
 ---

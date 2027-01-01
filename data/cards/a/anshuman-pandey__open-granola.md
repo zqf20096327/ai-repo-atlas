@@ -1,6 +1,6 @@
 # anshuman-pandey/open-granola
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/anshuman-pandey/open-granola) · [官网](https://github.com/anshuman-pandey/open-granola) · 个人维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/anshuman-pandey/open-granola) · [官网](https://github.com/anshuman-pandey/open-granola) · 个人维护
 
 **本地会议笔记本：Whisper 转写 + 可选本地/云端模型生成纪要**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "anshuman-pandey/open-granola 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
+    title "anshuman-pandey/open-granola 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18]
+    line [16, 17, 18, 18]
 ```
 
-2026-12-01 16 → 2026-12-31 18（+2）
+2026-12-02 16 → 2027-01-01 18（+2）
 
 
 ---

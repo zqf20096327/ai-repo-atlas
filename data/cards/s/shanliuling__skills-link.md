@@ -45,12 +45,12 @@ Node.js 命令行工具，将各 AI 编码代理（Claude Code、Cursor、Windsu
 ```mermaid
 xychart-beta
     title "shanliuling/skills-link 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
     y-axis "stars" 184 --> 188
     line [187, 185, 185]
 ```
 
-2026-12-02 187 → 2026-12-31 185（-2）
+2026-12-03 187 → 2027-01-01 185（-2）
 
 
 ---

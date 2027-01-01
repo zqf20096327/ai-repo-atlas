@@ -1,6 +1,6 @@
 # Fanghua-Yu/SUPIR
 
-⭐ 5,718 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Fanghua-Yu/SUPIR) · [官网](http://supir.xpixel.group/) · 组织维护 · 中文 README
+⭐ 5,716 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Fanghua-Yu/SUPIR) · [官网](http://supir.xpixel.group/) · 组织维护 · 中文 README
 
 **基于扩散模型的照片级真实感图像修复工具，面向研究者与开发者**
 
@@ -40,6 +40,18 @@ CVPR2024 论文《Scaling Up to Excellence》的配套实现，通过模型放�
 > L1: ## (CVPR2024) Scaling Up to Excellence: Practicing Model Scaling for Photo-Realistic Image Restoration In the Wild
 > L36: * LLaVA v1.5 13B
 > L64: -- python test.py [options]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fanghua-Yu/SUPIR 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 5715 --> 5719
+    line [5718, 5716]
+```
+
+2026-12-31 5,718 → 2027-01-01 5,716（-2）
 
 
 ---

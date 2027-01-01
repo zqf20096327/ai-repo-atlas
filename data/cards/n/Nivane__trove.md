@@ -1,6 +1,6 @@
 # Nivane/trove
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Nivane/trove) · [官网](https://nivane.github.io/trove/) · 个人维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Nivane/trove) · [官网](https://nivane.github.io/trove/) · 个人维护 · 中文 README
 
 **面向业务方的自托管 AI 数据决策智能体：问数、分析、决策、行动**
 
@@ -47,12 +47,12 @@ Trove 是开源、自托管的 AI 原生数据决策智能体：自然语言提�
 ```mermaid
 xychart-beta
     title "Nivane/trove 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-31 10（+0）
+2026-12-03 10 → 2027-01-01 10（+0）
 
 
 ---

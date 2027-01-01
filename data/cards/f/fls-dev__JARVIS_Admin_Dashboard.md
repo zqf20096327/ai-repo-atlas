@@ -1,6 +1,6 @@
 # fls-dev/JARVIS_Admin_Dashboard
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/fls-dev/JARVIS_Admin_Dashboard) · [官网](https://fls-dev.github.io/JARVIS_Admin_Dashboard/) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/fls-dev/JARVIS_Admin_Dashboard) · [官网](https://fls-dev.github.io/JARVIS_Admin_Dashboard/) · 个人维护
 
 **面向 AI agent 运维面板的开源管理台 HTML 模板（两套）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fls-dev/JARVIS_Admin_Dashboard 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    title "fls-dev/JARVIS_Admin_Dashboard 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-12-02 4 → 2026-12-31 7（+3）
+2026-12-03 4 → 2027-01-01 8（+4）
 
 
 ---

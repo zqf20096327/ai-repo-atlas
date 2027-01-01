@@ -1,6 +1,6 @@
 # PNMnasa/ForFuture
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/PNMnasa/ForFuture) · [官网](https://pnmnasa.github.io/ForFuture/) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/PNMnasa/ForFuture) · [官网](https://pnmnasa.github.io/ForFuture/) · 个人维护
 
 **本地 LLM 驱动的 AI Vtuber 编程 ASMR 模拟器**
 
@@ -39,6 +39,18 @@
 
 > L3: A fake IDE where two local LLMs pair-program in real time while the app types their code, plays mechanical-keyboard 
 > L30: - code: `qwen2.5-coder-1.5b-instruct-q4_k_m.gguf`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PNMnasa/ForFuture 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

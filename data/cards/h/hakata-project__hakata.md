@@ -1,6 +1,6 @@
 # hakata-project/hakata
 
-⭐ 4 · C# · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/hakata-project/hakata) · [官网](https://gethakata.com) · 个人维护
+⭐ 4 · C# · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hakata-project/hakata) · [官网](https://gethakata.com) · 个人维护
 
 **使用自带 OpenAI 兼容 API Key 的开源跨平台桌面翻译器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hakata-project/hakata 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-23", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-31 4（+1）
+2026-12-23 3 → 2027-01-01 4（+1）
 
 
 ---

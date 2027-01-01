@@ -1,6 +1,6 @@
 # shravan606756/ASTra
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/shravan606756/ASTra) · 个人维护
+⭐ 14 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/shravan606756/ASTra) · 个人维护
 
 **为大规模 Java 代码库提供内存受限 AST 索引与混合图检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shravan606756/ASTra 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-09", "2027-01-01"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-01 13 → 2026-12-31 14（+1）
+2026-12-02 13 → 2027-01-01 14（+1）
 
 
 ---

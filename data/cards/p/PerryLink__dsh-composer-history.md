@@ -1,6 +1,6 @@
 # PerryLink/dsh-composer-history
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/PerryLink/dsh-composer-history) · [官网](https://www.npmjs.com/package/dsh-composer-history) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-composer-history) · [官网](https://www.npmjs.com/package/dsh-composer-history) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness Web 作曲器加终端式输入历史管理的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-composer-history 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-28", "2027-01-01"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-12-01 22 → 2026-12-31 23（+1）
+2026-12-02 22 → 2027-01-01 23（+1）
 
 
 ---

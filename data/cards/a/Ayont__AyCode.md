@@ -1,6 +1,6 @@
 # Ayont/AyCode
 
-⭐ 10 · 推送 2026-12-30 · [GitHub](https://github.com/Ayont/AyCode) · [官网](https://aycode.app) · 组织维护
+⭐ 10 · 推送 2026-12-31 · [GitHub](https://github.com/Ayont/AyCode) · [官网](https://aycode.app) · 组织维护
 
 **多 AI 编码 agent 的统一桌面客户端，Obsidian 笔记作长期记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ayont/AyCode 星数(近 5 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-12-09", "2026-12-31"]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-12-09", "2027-01-01"]
     y-axis "stars" 5 --> 11
     line [7, 6, 7, 10, 10]
 ```
 
-2026-10-31 7 → 2026-12-31 10（+3）
+2026-11-01 7 → 2027-01-01 10（+3）
 
 
 ---

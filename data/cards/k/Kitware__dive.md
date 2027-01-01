@@ -1,6 +1,6 @@
 # Kitware/dive
 
-⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Kitware/dive) · [官网](https://kitware.github.io/dive) · 组织维护
+⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Kitware/dive) · [官网](https://kitware.github.io/dive) · 组织维护
 
 **给研究人员提供视频/图像标注与 CV 算法运行的数据管理平台**
 
@@ -46,12 +46,12 @@ DIVE 是一个 Web 界面，用于数据管理、视频与静态图像标注，�
 ```mermaid
 xychart-beta
     title "Kitware/dive 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-12-01 111 → 2026-12-31 111（+0）
+2026-12-02 111 → 2027-01-01 111（+0）
 
 
 ---

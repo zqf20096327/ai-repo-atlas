@@ -1,6 +1,6 @@
 # vul-os/basin
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/vul-os/basin) · [官网](https://vulos.org/projects/basin) · 组织维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/vul-os/basin) · [官网](https://vulos.org/projects/basin) · 组织维护
 
 **面向开发者的自托管 serverless Postgres：S3 桶上的列式多租户数据库**
 
@@ -46,12 +46,12 @@ Rust 编写的自托管数据库：pgwire 协议接入、Vortex 压缩列式文�
 ```mermaid
 xychart-beta
     title "vul-os/basin 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 14（+1）
 
 
 ---

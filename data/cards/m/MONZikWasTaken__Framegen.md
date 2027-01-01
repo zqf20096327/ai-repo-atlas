@@ -1,6 +1,6 @@
 # MONZikWasTaken/Framegen
 
-⭐ 278 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MONZikWasTaken/Framegen) · [官网](https://chromewebstore.google.com/detail/framegen-frame-interpolat/hpdpcjakhclhljfdkpjolonjlopbdhfk) · 个人维护
+⭐ 279 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MONZikWasTaken/Framegen) · [官网](https://chromewebstore.google.com/detail/framegen-frame-interpolat/hpdpcjakhclhljfdkpjolonjlopbdhfk) · 个人维护
 
 **浏览器插件：为视频实时插帧，本地 WebGPU 运行**
 
@@ -46,12 +46,12 @@ Chrome/Firefox 浏览器扩展，在本地显卡上用 WebGPU 与手写 WGSL 实
 ```mermaid
 xychart-beta
     title "MONZikWasTaken/Framegen 星数(近 19 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 240 --> 281
-    line [243, 246, 247, 249, 250, 252, 255, 258, 260, 262, 265, 266, 269, 270, 271, 272, 273, 272, 278]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 243 --> 282
+    line [246, 247, 249, 250, 252, 255, 258, 260, 262, 265, 266, 269, 270, 271, 272, 273, 272, 278, 279]
 ```
 
-2026-12-01 243 → 2026-12-31 278（+35）
+2026-12-02 246 → 2027-01-01 279（+33）
 
 
 ---

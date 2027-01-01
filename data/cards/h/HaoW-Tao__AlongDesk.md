@@ -1,6 +1,6 @@
 # HaoW-Tao/AlongDesk
 
-⭐ 84 · C# · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/HaoW-Tao/AlongDesk) · 个人维护 · 中文 README
+⭐ 87 · C# · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/HaoW-Tao/AlongDesk) · 个人维护 · 中文 README
 
 **给开发者/AI agent 提供后台运行的 Windows 第二桌面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HaoW-Tao/AlongDesk 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 3 --> 91
-    line [10, 36, 84]
+    title "HaoW-Tao/AlongDesk 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 94
+    line [10, 36, 84, 87]
 ```
 
-2026-12-27 10 → 2026-12-31 84（+74）
+2026-12-27 10 → 2027-01-01 87（+77）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/vscode-websearchforcopilot 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    title "microsoft/vscode-websearchforcopilot 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-31", "2027-01-01"]
     y-axis "stars" 64 --> 67
-    line [65, 66, 65]
+    line [65, 66, 65, 65]
 ```
 
-2026-12-01 65 → 2026-12-31 65（+0）
+2026-12-02 65 → 2027-01-01 65（+0）
 
 
 ---

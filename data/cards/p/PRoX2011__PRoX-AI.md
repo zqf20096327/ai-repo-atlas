@@ -1,6 +1,6 @@
 # PRoX2011/PRoX-AI
 
-⭐ 185 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PRoX2011/PRoX-AI) · 个人维护
+⭐ 196 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PRoX2011/PRoX-AI) · 个人维护
 
 **在单张消费级 GPU 上从零训练小型 LLM 的训练与推理代码库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PRoX2011/PRoX-AI 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 158 --> 187
-    line [160, 185]
+    title "PRoX2011/PRoX-AI 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 157 --> 199
+    line [160, 185, 196]
 ```
 
-2026-12-30 160 → 2026-12-31 185（+25）
+2026-12-30 160 → 2027-01-01 196（+36）
 
 
 ---

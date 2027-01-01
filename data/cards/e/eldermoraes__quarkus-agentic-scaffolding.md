@@ -1,6 +1,6 @@
 # eldermoraes/quarkus-agentic-scaffolding
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/eldermoraes/quarkus-agentic-scaffolding) · [官网](https://www.skills.sh/eldermoraes/quarkus-agentic-scaffolding) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/eldermoraes/quarkus-agentic-scaffolding) · [官网](https://www.skills.sh/eldermoraes/quarkus-agentic-scaffolding) · 个人维护
 
 **为 Quarkus+LangChain4j 智能体应用提供脚手架技能与编码规范**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eldermoraes/quarkus-agentic-scaffolding 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-02 28 → 2026-12-31 28（+0）
+2026-12-03 28 → 2027-01-01 28（+0）
 
 
 ---

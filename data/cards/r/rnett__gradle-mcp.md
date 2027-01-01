@@ -1,6 +1,6 @@
 # rnett/gradle-mcp
 
-⭐ 71 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rnett/gradle-mcp) · [官网](https://gradle-mcp.rnett.dev/) · 个人维护
+⭐ 71 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rnett/gradle-mcp) · [官网](https://gradle-mcp.rnett.dev/) · 个人维护
 
 **给 AI agent 提供 Gradle 工具的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rnett/gradle-mcp 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-23", "2027-01-01"]
     y-axis "stars" 69 --> 72
     line [70, 71, 71]
 ```
 
-2026-12-02 70 → 2026-12-31 71（+1）
+2026-12-03 70 → 2027-01-01 71（+1）
 
 
 ---

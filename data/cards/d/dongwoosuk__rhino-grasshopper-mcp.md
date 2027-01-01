@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dongwoosuk/rhino-grasshopper-mcp 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    title "dongwoosuk/rhino-grasshopper-mcp 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 18 --> 21
+    line [19, 20, 20]
 ```
 
-2026-12-01 18 → 2026-12-31 20（+2）
+2026-12-02 19 → 2027-01-01 20（+1）
 
 
 ---

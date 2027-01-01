@@ -1,6 +1,6 @@
 # AlibabaResearch/SparkDiffusion
 
-⭐ 594 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AlibabaResearch/SparkDiffusion) · [官网](https://sparkdiffusion.github.io/) · 组织维护 · 中文 README
+⭐ 605 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/AlibabaResearch/SparkDiffusion) · [官网](https://sparkdiffusion.github.io/) · 组织维护 · 中文 README
 
 **视频与流式音视频生成加速框架，含训练蒸馏与推理算子**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlibabaResearch/SparkDiffusion 星数(近 9 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 362 --> 615
-    line [383, 449, 464, 489, 510, 525, 544, 582, 594]
+    title "AlibabaResearch/SparkDiffusion 星数(近 10 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 361 --> 627
+    line [383, 449, 464, 489, 510, 525, 544, 582, 594, 605]
 ```
 
-2026-12-21 383 → 2026-12-31 594（+211）
+2026-12-21 383 → 2027-01-01 605（+222）
 
 
 ---

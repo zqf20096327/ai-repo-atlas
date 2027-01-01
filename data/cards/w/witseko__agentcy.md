@@ -1,6 +1,6 @@
 # witseko/agentcy
 
-⭐ 3 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/witseko/agentcy) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/witseko/agentcy) · 个人维护
 
 **让桌面 AI 应用与 CLI agent 加入同一本地会话的 MCP 桥**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "witseko/agentcy 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-31 3（+0）
+2026-12-28 3 → 2027-01-01 3（+0）
 
 
 ---

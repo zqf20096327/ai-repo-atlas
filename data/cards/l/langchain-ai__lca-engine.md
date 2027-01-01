@@ -46,12 +46,12 @@ LangChain Academy 课程配套仓库，实现一个招聘助理 agent（职位�
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-engine 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-01 22 → 2026-12-31 22（+0）
+2026-12-02 22 → 2027-01-01 22（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/AutoSaddler
 
-⭐ 266 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/AutoSaddler) · 组织维护
+⭐ 289 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/AutoSaddler) · 组织维护
 
 **从执行轨迹自动优化 LLM agent harness 的工具**
 
@@ -40,6 +40,18 @@
 > L8: **AutoSaddler automatically improves LLM-agent harnesses by diagnosing execution traces, applying structured updates
 > L96: - **V3 (current):** separates the optimization method (AutoSaddler, ActiveSaddler, or ParetoSaddler) from
 > L145: can use the built-in fake provider, Anthropic Claude Agent SDK, GitHub Copilot SDK, or Codex CLI transport.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/AutoSaddler 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 264 --> 291
+    line [266, 289]
+```
+
+2026-12-31 266 → 2027-01-01 289（+23）
 
 
 ---

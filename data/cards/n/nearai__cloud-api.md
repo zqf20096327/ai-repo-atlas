@@ -1,6 +1,6 @@
 # nearai/cloud-api
 
-⭐ 21 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/nearai/cloud-api) · [官网](https://cloud.near.ai) · 组织维护
+⭐ 21 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/nearai/cloud-api) · [官网](https://cloud.near.ai) · 组织维护
 
 **TEE 可验证私有 AI 推理的 OpenAI 兼容云 API**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nearai/cloud-api 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-13", "2026-12-24", "2026-12-31"]
+    title "nearai/cloud-api 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-13", "2026-12-24", "2026-12-31", "2027-01-01"]
     y-axis "stars" 16 --> 22
-    line [17, 18, 19, 20, 21]
+    line [17, 18, 19, 20, 21, 21]
 ```
 
-2026-12-02 17 → 2026-12-31 21（+4）
+2026-12-03 17 → 2027-01-01 21（+4）
 
 
 ---

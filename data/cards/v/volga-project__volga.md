@@ -1,6 +1,6 @@
 # volga-project/volga
 
-⭐ 166 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/volga-project/volga) · [官网](https://volgaai.substack.com) · 组织维护
+⭐ 167 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/volga-project/volga) · [官网](https://volgaai.substack.com) · 组织维护
 
 **统一实时数据引擎：一条 SQL 同时支持流式、批式与请求三种执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "volga-project/volga 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 163 --> 167
-    line [164, 165, 166, 166]
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 163 --> 168
+    line [164, 165, 166, 167]
 ```
 
-2026-12-02 164 → 2026-12-31 166（+2）
+2026-12-03 164 → 2027-01-01 167（+3）
 
 
 ---

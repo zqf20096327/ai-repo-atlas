@@ -1,6 +1,6 @@
 # morhimi/ha-antigravity-app
 
-⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/morhimi/ha-antigravity-app) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/morhimi/ha-antigravity-app) · 个人维护
 
 **在 Home Assistant 内 24/7 运行 Antigravity CLI 与 Gemini 的插件**
 
@@ -45,12 +45,12 @@ Home Assistant OS/Supervised 环境的 Add-on，将 Google Antigravity CLI（agy
 ```mermaid
 xychart-beta
     title "morhimi/ha-antigravity-app 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-25", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-04", "2026-12-25", "2026-12-27", "2027-01-01"]
     y-axis "stars" 2 --> 12
     line [3, 10, 11, 11]
 ```
 
-2026-12-04 3 → 2026-12-31 11（+8）
+2026-12-04 3 → 2027-01-01 11（+8）
 
 
 ---

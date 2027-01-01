@@ -1,6 +1,6 @@
 # ziyingzhishang/resido
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ziyingzhishang/resido) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ziyingzhishang/resido) · 个人维护 · 中文 README
 
 **给长会话 AI 清理上下文噪声的 DeepSeek Harness 插件**
 
@@ -46,12 +46,12 @@ Resido 是 DeepSeek Harness（DSH）的上下文插件：自动折叠低信号�
 ```mermaid
 xychart-beta
     title "ziyingzhishang/resido 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

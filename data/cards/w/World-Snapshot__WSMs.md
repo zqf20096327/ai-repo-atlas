@@ -1,6 +1,6 @@
 # World-Snapshot/WSMs
 
-⭐ 36 · Jupyter Notebook · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/World-Snapshot/WSMs) · [官网](https://world-snapshot.github.io/WSMs/) · 组织维护
+⭐ 37 · Jupyter Notebook · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/World-Snapshot/WSMs) · [官网](https://world-snapshot.github.io/WSMs/) · 组织维护
 
 **统一上千视觉任务的生成式世界模型 WSM 及训练/推理代码**
 
@@ -45,13 +45,13 @@ World Snapshot Models 的官方实现仓库：以图像生成形式统一视觉�
 
 ```mermaid
 xychart-beta
-    title "World-Snapshot/WSMs 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 26 --> 37
-    line [27, 31, 32, 33, 35, 36, 36]
+    title "World-Snapshot/WSMs 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 30 --> 38
+    line [31, 32, 33, 35, 36, 37]
 ```
 
-2026-12-02 27 → 2026-12-31 36（+9）
+2026-12-03 31 → 2027-01-01 37（+6）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    title "drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 16 --> 83
-    line [21, 27, 36, 43, 60, 61, 75, 78]
+    line [21, 27, 36, 43, 60, 61, 75, 78, 78]
 ```
 
-2026-12-18 21 → 2026-12-31 78（+57）
+2026-12-18 21 → 2027-01-01 78（+57）
 
 
 ---

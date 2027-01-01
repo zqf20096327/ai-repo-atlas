@@ -41,6 +41,18 @@
 > L3: SKILL.md files for cancer bioinformatics. Drop one into your project and your AI coding agent handles TCGA data, nor
 > L138: A file that gives AI coding agents domain knowledge for a specific field. The agent reads it before generating cod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zamushwani/biomedical-ai-skills 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9f8aa50ca5f5` · [字段定义](../../DATASET.md)*

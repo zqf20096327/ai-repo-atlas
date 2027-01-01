@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "biomedical-signal-processing/sleepyland 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-26", "2026-12-31"]
+    title "biomedical-signal-processing/sleepyland 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 53 --> 58
-    line [54, 55, 56, 57]
+    line [54, 55, 56, 57, 57]
 ```
 
-2026-12-01 54 → 2026-12-31 57（+3）
+2026-12-02 54 → 2027-01-01 57（+3）
 
 
 ---

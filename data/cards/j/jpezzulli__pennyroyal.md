@@ -1,6 +1,6 @@
 # jpezzulli/pennyroyal
 
-⭐ 242 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
+⭐ 241 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
 
 **面向 RTX PRO 6000 GPU 的双模型本地推理引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jpezzulli/pennyroyal 星数(近 8 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "jpezzulli/pennyroyal 星数(近 9 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 219 --> 244
-    line [221, 226, 230, 231, 230, 236, 241, 242]
+    line [221, 226, 230, 231, 230, 236, 241, 242, 241]
 ```
 
-2026-12-20 221 → 2026-12-31 242（+21）
+2026-12-20 221 → 2027-01-01 241（+20）
 
 
 ---

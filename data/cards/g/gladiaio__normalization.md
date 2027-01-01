@@ -1,6 +1,6 @@
 # gladiaio/normalization
 
-⭐ 29 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gladiaio/normalization) · [官网](https://www.gladia.io/competitors/benchmarks) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gladiaio/normalization) · [官网](https://www.gladia.io/competitors/benchmarks) · 组织维护
 
 **为开发者提供语音转写归一化库，在计算 WER 前统一文本格式**
 
@@ -46,12 +46,12 @@ Python 库与 CLI：在计算词错误率（WER）之前，将参考转写与 ST
 ```mermaid
 xychart-beta
     title "gladiaio/normalization 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-12-02 29 → 2026-12-31 29（+0）
+2026-12-03 29 → 2027-01-01 30（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # StablEdge/StablEdge
 
-⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/StablEdge/StablEdge) · 组织维护 · 中文 README
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/StablEdge/StablEdge) · 组织维护 · 中文 README
 
 **本地运行的桌面 AI Agent：直连模型 API 完成编码与办公任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "StablEdge/StablEdge 星数(近 8 点)"
-    x-axis ["2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 28 --> 41
     line [29, 30, 32, 34, 36, 38, 40, 40]
 ```
 
-2026-12-19 29 → 2026-12-31 40（+11）
+2026-12-19 29 → 2027-01-01 40（+11）
 
 
 ---

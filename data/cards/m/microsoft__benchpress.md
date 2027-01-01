@@ -1,6 +1,6 @@
 # microsoft/benchpress
 
-⭐ 43 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/benchpress) · 组织维护
+⭐ 43 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/benchpress) · 组织维护
 
 **为 LLM 补全未跑评测分数的基准成绩预测工具与数据集**
 
@@ -46,12 +46,12 @@ Microsoft Research 发布的基准分数补全工具：整理 84 个前沿模型
 ```mermaid
 xychart-beta
     title "microsoft/benchpress 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-24", "2027-01-01"]
     y-axis "stars" 42 --> 45
     line [43, 44, 43, 43]
 ```
 
-2026-12-01 43 → 2026-12-31 43（+0）
+2026-12-02 43 → 2027-01-01 43（+0）
 
 
 ---

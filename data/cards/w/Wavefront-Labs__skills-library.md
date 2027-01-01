@@ -41,6 +41,18 @@
 > L12: **Review status:** 2,686 verified · 31,149 docs-checked · 1,738 gated · 15,947 draft of 51,520 skills . Drafts are 
 > L31: |**Claude Code, or any MCP client**|Run the MCP server: `claude mcp add -e WAVEFRONT_SKILLS_LOCAL=<path to the clon
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wavefront-Labs/skills-library 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8b41f4c0d6bf` · [字段定义](../../DATASET.md)*

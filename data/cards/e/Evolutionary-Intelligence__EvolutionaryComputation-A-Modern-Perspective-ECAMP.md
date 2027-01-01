@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
+    title "Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-31", "2027-01-01"]
     y-axis "stars" 62 --> 66
-    line [63, 64, 65]
+    line [63, 64, 65, 65]
 ```
 
-2026-12-02 63 → 2026-12-31 65（+2）
+2026-12-03 63 → 2027-01-01 65（+2）
 
 
 ---

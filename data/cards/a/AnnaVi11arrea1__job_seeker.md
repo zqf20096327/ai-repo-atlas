@@ -44,13 +44,13 @@ Chrome 浏览器扩展（Manifest V3），用于求职过程管理：手动添�
 
 ```mermaid
 xychart-beta
-    title "AnnaVi11arrea1/job_seeker 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "AnnaVi11arrea1/job_seeker 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 79 --> 82
-    line [80, 81]
+    line [80, 81, 81]
 ```
 
-2026-12-01 80 → 2026-12-31 81（+1）
+2026-12-02 80 → 2027-01-01 81（+1）
 
 
 ---

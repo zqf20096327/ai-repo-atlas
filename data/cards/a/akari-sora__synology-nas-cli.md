@@ -1,6 +1,6 @@
 # akari-sora/synology-nas-cli
 
-⭐ 162 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/akari-sora/synology-nas-cli) · [官网](https://gitlab.com/aa22396584/synology-nas-cli) · 个人维护 · 中文 README
+⭐ 162 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/akari-sora/synology-nas-cli) · [官网](https://gitlab.com/aa22396584/synology-nas-cli) · 个人维护 · 中文 README
 
 **面向 AI agent 的 Synology DSM 7 审计修复 CLI 与 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "akari-sora/synology-nas-cli 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-31"]
+    title "akari-sora/synology-nas-cli 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 101 --> 167
-    line [106, 107, 108, 151, 155, 156, 159, 160, 161, 162]
+    line [106, 107, 108, 151, 155, 156, 159, 160, 161, 162, 162]
 ```
 
-2026-12-01 106 → 2026-12-31 162（+56）
+2026-12-02 106 → 2027-01-01 162（+56）
 
 
 ---

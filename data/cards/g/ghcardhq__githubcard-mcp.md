@@ -46,12 +46,12 @@ GitHubCard 提供 MCP 服务器，使 Claude、Cursor、VS Code、Windsurf、Cod
 ```mermaid
 xychart-beta
     title "ghcardhq/githubcard-mcp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-31 15（+0）
+2026-12-02 15 → 2027-01-01 15（+0）
 
 
 ---

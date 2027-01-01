@@ -1,6 +1,6 @@
 # akash07k/goldfinch
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/akash07k/goldfinch) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/akash07k/goldfinch) · 个人维护
 
 **面向屏幕阅读器用户的 AI Agent 无障碍桌面界面**
 
@@ -41,6 +41,18 @@
 > L5: Goldfinch is a full-featured, accessibility-focused desktop interface for AI
 > L92: packages. Pi does the agent's work, and Goldfinch is how you drive it.
 > L260: Accessibility is the starting point of Goldfinch, not something extra or an
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "akash07k/goldfinch 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

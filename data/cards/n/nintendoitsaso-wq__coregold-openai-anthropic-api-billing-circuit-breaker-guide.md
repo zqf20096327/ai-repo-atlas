@@ -1,6 +1,6 @@
 # nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide
 
-⭐ 26 · 推送 2026-12-28 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 34 · 推送 2026-12-28 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用预付虚拟卡控制 OpenAI/Anthropic API 支出的绑卡教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 19 --> 27
-    line [20, 26]
+    title "nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 19 --> 35
+    line [20, 26, 34]
 ```
 
-2026-12-30 20 → 2026-12-31 26（+6）
+2026-12-30 20 → 2027-01-01 34（+14）
 
 
 ---

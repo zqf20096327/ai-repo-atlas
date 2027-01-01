@@ -1,6 +1,6 @@
 # Jonghwan-dev/Awesome-Segmentation-in-Medical
 
-⭐ 12 · Python · MIT · 推送 2026-01-23 · [GitHub](https://github.com/Jonghwan-dev/Awesome-Segmentation-in-Medical) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-01-23 · [GitHub](https://github.com/Jonghwan-dev/Awesome-Segmentation-in-Medical) · 个人维护
 
 **乳腺超声图像分割的公平评测基准框架：11 模型×5 数据集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jonghwan-dev/Awesome-Segmentation-in-Medical 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "Jonghwan-dev/Awesome-Segmentation-in-Medical 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 11]
 ```
 
-2026-12-01 11 → 2026-12-31 12（+1）
+2026-12-02 11 → 2027-01-01 11（+0）
 
 
 ---

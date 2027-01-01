@@ -1,6 +1,6 @@
 # JettHu/ComfyUI-TCD
 
-⭐ 141 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/JettHu/ComfyUI-TCD) · 个人维护 · 中文 README
+⭐ 140 · Python · Apache-2.0 · 推送 2026-01-06 · [GitHub](https://github.com/JettHu/ComfyUI-TCD) · 个人维护 · 中文 README
 
 **ComfyUI 的 TCD 采样器自定义节点，实现少步数图像生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JettHu/ComfyUI-TCD 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-13", "2027-01-01"]
     y-axis "stars" 139 --> 142
-    line [140, 141, 141]
+    line [140, 141, 140]
 ```
 
-2026-12-01 140 → 2026-12-31 141（+1）
+2026-12-02 140 → 2027-01-01 140（+0）
 
 
 ---

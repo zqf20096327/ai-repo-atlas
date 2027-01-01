@@ -1,6 +1,6 @@
 # datawhalechina/deep-learning-notes
 
-⭐ 771 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/datawhalechina/deep-learning-notes) · [官网](https://datawhalechina.github.io/deep-learning-notes/) · 个人维护 · 中文 README
+⭐ 771 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/datawhalechina/deep-learning-notes) · [官网](https://datawhalechina.github.io/deep-learning-notes/) · 个人维护 · 中文 README
 
 **个人深度学习自学笔记教程：从神经网络基础到 LLM 工程与推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datawhalechina/deep-learning-notes 星数(近 15 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 735 --> 774
-    line [738, 739, 738, 739, 738, 745, 751, 756, 759, 763, 765, 766, 767, 769, 771]
+    line [739, 738, 739, 738, 745, 751, 756, 759, 763, 765, 766, 767, 769, 771, 771]
 ```
 
-2026-12-01 738 → 2026-12-31 771（+33）
+2026-12-02 739 → 2027-01-01 771（+32）
 
 
 ---

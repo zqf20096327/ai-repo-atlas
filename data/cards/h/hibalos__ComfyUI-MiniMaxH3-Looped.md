@@ -1,6 +1,6 @@
 # hibalos/ComfyUI-MiniMaxH3-Looped
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/hibalos/ComfyUI-MiniMaxH3-Looped) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/hibalos/ComfyUI-MiniMaxH3-Looped) · 个人维护
 
 **给 ComfyUI 用户提供 MiniMax-H3 视频音频生成的低显存自定义节点与工作流**
 
@@ -39,6 +39,18 @@
 
 > L14: Zero-dependency, low-VRAM ComfyUI custom nodes, ready-to-import workflows, and a Colab notebook for **ModelsLab/Min
 > L20: - **Zero external dependencies**: Uses only stock ComfyUI + PyTorch + `safetensors` + `numpy`. No `ComfyUI-piFlow`,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hibalos/ComfyUI-MiniMaxH3-Looped 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-31 10 → 2027-01-01 12（+2）
 
 
 ---

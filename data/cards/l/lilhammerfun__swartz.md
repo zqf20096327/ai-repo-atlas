@@ -1,6 +1,6 @@
 # lilhammerfun/swartz
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/lilhammerfun/swartz) · [官网](https://openswartz.dev/) · 个人维护 · 中文 README
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/lilhammerfun/swartz) · [官网](https://openswartz.dev/) · 个人维护 · 中文 README
 
 **面向学习者的 AI 学习平台：分支对话与私有教科书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lilhammerfun/swartz 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-27 10 → 2026-12-31 11（+1）
+2026-12-27 10 → 2027-01-01 11（+1）
 
 
 ---

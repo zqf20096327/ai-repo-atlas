@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Zain-ul-din/whatsapp-agents 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 249 --> 252
-    line [250, 251, 251]
+    title "Zain-ul-din/whatsapp-agents 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 250 --> 252
+    line [251, 251]
 ```
 
-2026-12-01 250 → 2026-12-31 251（+1）
+2026-12-02 251 → 2027-01-01 251（+0）
 
 
 ---

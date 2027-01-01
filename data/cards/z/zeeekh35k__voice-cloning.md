@@ -1,6 +1,6 @@
 # zeeekh35k/voice-cloning
 
-⭐ 277 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/zeeekh35k/voice-cloning) · [官网](https://zeeekh35k.github.io/voice-cloning/) · 个人维护 · 中文 README
+⭐ 277 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/voice-cloning) · [官网](https://zeeekh35k.github.io/voice-cloning/) · 个人维护 · 中文 README
 
 **开源 AI 语音克隆工具：克隆、听写、生成语音**
 
@@ -11,7 +11,7 @@ README 自述为开源 AI 语音工作室，提供克隆、听写与生成语音
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ README 自述为开源 AI 语音工作室，提供克隆、听写与生成语音
 ```mermaid
 xychart-beta
     title "zeeekh35k/voice-cloning 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 276 --> 278
     line [277, 277]
 ```
 
-2026-12-30 277 → 2026-12-31 277（+0）
+2026-12-30 277 → 2027-01-01 277（+0）
 
 
 ---

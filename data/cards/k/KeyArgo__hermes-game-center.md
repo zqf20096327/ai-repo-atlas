@@ -46,13 +46,13 @@ Hermes Agent 插件，提供 11 种 Play 棋牌游戏（国际象棋、围棋、
 
 ```mermaid
 xychart-beta
-    title "KeyArgo/hermes-game-center 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    title "KeyArgo/hermes-game-center 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-12-02 8 → 2026-12-31 10（+2）
+2026-12-03 9 → 2027-01-01 10（+1）
 
 
 ---

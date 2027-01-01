@@ -1,6 +1,6 @@
 # ai-hpc/ai-hardware-engineer-roadmap
 
-⭐ 330 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ai-hpc/ai-hardware-engineer-roadmap) · [官网](https://ai-hpc.github.io/ai-hardware-engineer-roadmap/) · 组织维护
+⭐ 331 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ai-hpc/ai-hardware-engineer-roadmap) · [官网](https://ai-hpc.github.io/ai-hardware-engineer-roadmap/) · 组织维护
 
 **面向工程师的 AI 硬件全栈学习路线图与课程集合**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-hpc/ai-hardware-engineer-roadmap 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 311 --> 331
-    line [312, 313, 319, 321, 320, 324, 325, 326, 327, 328, 330]
+    title "ai-hpc/ai-hardware-engineer-roadmap 星数(近 12 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 311 --> 332
+    line [312, 313, 319, 321, 320, 324, 325, 326, 327, 328, 330, 331]
 ```
 
-2026-12-01 312 → 2026-12-31 330（+18）
+2026-12-02 312 → 2027-01-01 331（+19）
 
 
 ---

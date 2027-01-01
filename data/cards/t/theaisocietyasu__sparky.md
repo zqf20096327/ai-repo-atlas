@@ -1,6 +1,6 @@
 # theaisocietyasu/sparky
 
-⭐ 11 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/theaisocietyasu/sparky) · [官网](https://sparky.ais-asu.com) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/theaisocietyasu/sparky) · [官网](https://sparky.ais-asu.com) · 组织维护
 
 **面向 ASU 学生的 Discord/Web 校园问答助手**
 
@@ -45,12 +45,12 @@ SparkyAI 是亚利桑那州立大学学生的开源非官方助手，提供 Disc
 ```mermaid
 xychart-beta
     title "theaisocietyasu/sparky 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-02 11 → 2026-12-31 11（+0）
+2026-12-03 11 → 2027-01-01 11（+0）
 
 
 ---

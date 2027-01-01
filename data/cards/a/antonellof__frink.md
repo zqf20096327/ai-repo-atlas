@@ -1,6 +1,6 @@
 # antonellof/frink
 
-⭐ 80 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/frink/) · 个人维护
+⭐ 81 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/frink/) · 个人维护
 
 **纯 Rust 的 GGUF 推理引擎，本地运行大模型并兼容 OpenAI API**
 
@@ -46,12 +46,12 @@ Frink 用纯 Rust 实现加载器、内核、注意力与专家路由，从命�
 ```mermaid
 xychart-beta
     title "antonellof/frink 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 71 --> 81
-    line [72, 73, 74, 75, 77, 78, 79, 80, 80]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 71 --> 82
+    line [72, 73, 74, 75, 77, 78, 79, 80, 81]
 ```
 
-2026-12-02 72 → 2026-12-31 80（+8）
+2026-12-03 72 → 2027-01-01 81（+9）
 
 
 ---

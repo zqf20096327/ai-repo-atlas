@@ -1,6 +1,6 @@
 # parth-thakre/rdna4-lab
 
-⭐ 54 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/parth-thakre/rdna4-lab) · 个人维护
+⭐ 64 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/parth-thakre/rdna4-lab) · 个人维护
 
 **在 AMD RX 9070/9070 XT 上本地运行 LLM 的实验配置与基准集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "parth-thakre/rdna4-lab 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 36 --> 55
-    line [37, 44, 54]
+    title "parth-thakre/rdna4-lab 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 35 --> 66
+    line [37, 44, 54, 64]
 ```
 
-2026-12-28 37 → 2026-12-31 54（+17）
+2026-12-28 37 → 2027-01-01 64（+27）
 
 
 ---

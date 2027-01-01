@@ -1,6 +1,6 @@
 # skye-harris/hass_local_openai_llm
 
-⭐ 333 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/skye-harris/hass_local_openai_llm) · 个人维护
+⭐ 334 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/skye-harris/hass_local_openai_llm) · 个人维护
 
 **让 Home Assistant 接入本地 OpenAI 兼容 LLM 服务的集成**
 
@@ -46,12 +46,12 @@ Home Assistant 自定义集成，从 OpenRouter 官方集成 fork 而来，通�
 ```mermaid
 xychart-beta
     title "skye-harris/hass_local_openai_llm 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 321 --> 334
-    line [322, 323, 324, 325, 328, 329, 330, 331, 333]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 322 --> 335
+    line [323, 324, 325, 328, 329, 330, 331, 333, 334]
 ```
 
-2026-12-01 322 → 2026-12-31 333（+11）
+2026-12-02 323 → 2027-01-01 334（+11）
 
 
 ---

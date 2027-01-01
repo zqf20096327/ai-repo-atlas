@@ -1,6 +1,6 @@
 # wbw20000/gold-vm-manager
 
-⭐ 18 · Python · 推送 2026-12-30 · [GitHub](https://github.com/wbw20000/gold-vm-manager) · [官网](https://goldvmmanager.com) · 个人维护 · 中文 README
+⭐ 18 · Python · 推送 2026-12-31 · [GitHub](https://github.com/wbw20000/gold-vm-manager) · [官网](https://goldvmmanager.com) · 个人维护 · 中文 README
 
 **为 Claude Code 等 AI 编程代理提供隔离 Debian/macOS 虚拟机的管理器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wbw20000/gold-vm-manager 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-17", "2026-12-18", "2027-01-01"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-12-17 17 → 2026-12-31 18（+1）
+2026-12-17 17 → 2027-01-01 18（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # Gradiated/grad
 
-⭐ 1,746 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
+⭐ 1,751 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
-**开发者后训练工具链：把生产数据训练成小型专用模型**
+**面向开发者的开源后训练栈：训练、评测并交付任务专用小模型**
 
-面向开发者的开源 post-training 工具链：通过 CLI 管理 LoRA 微调任务，提供路由器、决策模型、SFT、嵌入等预定义 recipe，支持从 Hugging Face、Langfuse、Braintrust、PostHog 等来源导入数据。训练前可预估成本，产物可部署到托管服务或下载 LoRA 权重用 vLLM/SGLang 自行推理。另提供 Python/TypeScript/Go/Rust 四种 SDK 和 Trainer API 自定义训练循环（GRPO、DAPO、GKD 等方法）。可本地运行、Kubernetes 自托管或使用 Gradiated 云服务；产品处于 Beta，API 可能变动。
+`grad` 提供一套 CLI 与多语言 SDK（Python/TypeScript/Go/Rust），将生产 trace 数据经预定义 recipe（Router/SFT/Decision/Embedding 等）训练为 100M-27B 参数的任务专用模型，支持 LoRA 微调、超参数网格扫描、成本预估（--plan/--max-cost-usd）与部署或下载适配器权重本地服务。可本地运行 `grad ui`、自托管于 Kubernetes（依赖 Postgres+S3），或使用 Gradiated 托管服务。当前处于 beta 阶段，API、CLI 参数与 recipe 可能随版本变化。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- CLI 管理训练任务并支持 --plan 预估成本
-- 预定义 recipe：Router、Decision、SFT、Embedding 等 8 种
-- 四语言 SDK 与 Trainer API 自定义训练循环
-- 训练产物可下载 LoRA 权重用 vLLM/SGLang 自托管推理
+- 预定义 recipe：RouterRecipe、DecisionModelRecipe、SFTRecipe、EmbeddingRecipe 等，含 coming soon 的 DPO/GRPO/Distill
+- 支持多 seed 超参数网格扫描，--plan 离线预估成本，--wait 汇报跨 seed 均值与标准差
+- 数据导入支持 .jsonl/.parquet、Hugging Face 及 Langfuse/LangSmith/Braintrust/PostHog 等 trace 源
+- 训练产物可部署或下载 LoRA 权重，用 vLLM/SGLang 自行服务
 
 ## 适用场景
 
-- 把生产环境 trace 数据训练成路由或分类小模型
-- 用低成本的专用小模型替代大模型跑线上高频任务
-- 在 CI 中用 SDK 自动化模型训练流程
+- 把生产环境 trace 数据训练成模型路由或安全分类器
+- 用网格扫描做多 seed 超参数实验并控制预算上限
+- 训练后下载 LoRA 适配器在自己的 GPU 上用 vLLM 服务
+- 通过 Python SDK 在 CI 或后台任务中自动化训练流程
 
 ## 场景标签
 
-`微调` `强化学习` · 领域:训练与推理
+`微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L24: `grad` is an open-source post-training stack for building task-specific models.
 > L28: `grad` makes training and deploying these models easy. It does that by providing a CLI to manage training jobs, and
-> L30: You can run it locally (`grad ui`), self-host on Kubernetes, or use Gradiated. You keep your data and own your mode
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Gradiated/grad 星数(近 17 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 1919
-    line [8, 9, 829, 1128, 1394, 1480, 1509, 1531, 1571, 1607, 1658, 1680, 1684, 1696, 1719, 1742, 1746]
+    title "Gradiated/grad 星数(近 18 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 1925
+    line [8, 9, 829, 1128, 1394, 1480, 1509, 1531, 1571, 1607, 1658, 1680, 1684, 1696, 1719, 1742, 1746, 1751]
 ```
 
-2026-12-10 8 → 2026-12-31 1,746（+1,738）
+2026-12-10 8 → 2027-01-01 1,751（+1,743）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `9c2680aaae13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `06828f554093` · [字段定义](../../DATASET.md)*

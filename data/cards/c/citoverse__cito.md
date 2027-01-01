@@ -1,6 +1,6 @@
 # citoverse/cito
 
-⭐ 55 · HTML · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/citoverse/cito) · [官网](https://citoverse.github.io/cito/) · 组织维护
+⭐ 55 · HTML · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/citoverse/cito) · [官网](https://citoverse.github.io/cito/) · 组织维护
 
 **R 用户的 DNN 训练与解释接口包**
 
@@ -46,12 +46,12 @@ cito 是一个 R 包，基于公式语法训练和解释深度神经网络，内
 ```mermaid
 xychart-beta
     title "citoverse/cito 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-01 55 → 2026-12-31 55（+0）
+2026-12-02 55 → 2027-01-01 55（+0）
 
 
 ---

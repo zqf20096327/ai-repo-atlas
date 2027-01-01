@@ -1,6 +1,6 @@
 # branespaceai/branespace
 
-⭐ 73 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/branespaceai/branespace) · [官网](https://branespace.ai) · 组织维护
+⭐ 73 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/branespaceai/branespace) · [官网](https://branespace.ai) · 组织维护
 
 **模块化个人 AI 操作空间：统一接入模型、插件与代理工作流**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "branespaceai/branespace 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31"]
+    title "branespaceai/branespace 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 6 --> 79
-    line [12, 45, 47, 70, 71, 72, 73]
+    line [12, 45, 47, 70, 71, 72, 73, 73]
 ```
 
-2026-12-21 12 → 2026-12-31 73（+61）
+2026-12-21 12 → 2027-01-01 73（+61）
 
 
 ---

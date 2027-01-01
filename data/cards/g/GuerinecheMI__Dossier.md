@@ -1,6 +1,6 @@
 # GuerinecheMI/Dossier
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/GuerinecheMI/Dossier) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/GuerinecheMI/Dossier) · 个人维护
 
 **本地运行的求职助手：匹配职位、定制简历并自动填写申请表**
 
@@ -41,6 +41,18 @@
 > L16: Dossier runs on your own computer, as an app with a browser window of its own or as an extension in the browser you
 > L30: - **Works without AI.** AI is optional, and you choose which one.
 > L100: Computers differ, so every AI is optional and all of them are off at first. Without one, Dossier still finds jobs,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GuerinecheMI/Dossier 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

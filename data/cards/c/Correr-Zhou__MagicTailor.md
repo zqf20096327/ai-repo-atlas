@@ -43,13 +43,13 @@ MagicTailor 是 IJCAI 2025 (Oral) 论文的官方实现，针对文生图扩散�
 
 ```mermaid
 xychart-beta
-    title "Correr-Zhou/MagicTailor 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 100 --> 103
-    line [101, 102, 102]
+    title "Correr-Zhou/MagicTailor 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 101 --> 103
+    line [102, 102]
 ```
 
-2026-12-02 101 → 2026-12-31 102（+1）
+2026-12-03 102 → 2027-01-01 102（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # vincemakes/kiso
 
-⭐ 100 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
+⭐ 100 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
 
 **可崩溃恢复的多端 agent 运行环境与终端编码 agent**
 
@@ -46,12 +46,12 @@ kiso 是一个 TypeScript 编写的 agent harness，核心约束是持久性：�
 ```mermaid
 xychart-beta
     title "vincemakes/kiso 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-26", "2027-01-01"]
     y-axis "stars" 97 --> 101
     line [98, 99, 100, 100]
 ```
 
-2026-12-02 98 → 2026-12-31 100（+2）
+2026-12-03 98 → 2027-01-01 100（+2）
 
 
 ---

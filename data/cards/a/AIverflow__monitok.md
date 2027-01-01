@@ -1,6 +1,6 @@
 # AIverflow/monitok
 
-⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AIverflow/monitok) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/AIverflow/monitok) · 个人维护
 
 **给 LLM API 开发者的本地 token 用量与成本监控工具**
 
@@ -47,12 +47,12 @@ Monitok 由本地 mitmproxy 代理捕获应用发出的 LLM API 调用，仅记�
 ```mermaid
 xychart-beta
     title "AIverflow/monitok 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-21", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-21 4 → 2026-12-31 4（+0）
+2026-12-21 4 → 2027-01-01 5（+1）
 
 
 ---

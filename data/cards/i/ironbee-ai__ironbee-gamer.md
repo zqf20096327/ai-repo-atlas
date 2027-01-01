@@ -1,6 +1,6 @@
 # ironbee-ai/ironbee-gamer
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ironbee-ai/ironbee-gamer) · [官网](https://ironbee.ai) · 组织维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ironbee-ai/ironbee-gamer) · [官网](https://ironbee.ai) · 组织维护
 
 **让 LLM 训练的决策引擎自动玩浏览器小游戏**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ironbee-ai/ironbee-gamer 星数(近 4 点)"
-    x-axis ["2026-10-30", "2026-11-08", "2026-12-09", "2026-12-31"]
+    x-axis ["2026-10-31", "2026-11-08", "2026-12-09", "2027-01-01"]
     y-axis "stars" 6 --> 11
     line [7, 8, 10, 10]
 ```
 
-2026-10-30 7 → 2026-12-31 10（+3）
+2026-10-31 7 → 2027-01-01 10（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # serengil/deepface
 
-⭐ 23,843 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/serengil/deepface) · [官网](https://www.youtube.com/watch?v=WnUVYQP4h44&list=PLsS_1RYmYQQFdWqxQggXHynP1rqaYXv_E) · 个人维护
+⭐ 23,846 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/serengil/deepface) · [官网](https://www.youtube.com/watch?v=WnUVYQP4h44&list=PLsS_1RYmYQQFdWqxQggXHynP1rqaYXv_E) · 个人维护
 
-**Python 人脸识别与属性分析库，一行代码完成验证与分析**
+**Python 人脸识别与人脸属性分析库：一行代码完成验证与检测**
 
-面向 Python 开发者的人脸识别与属性分析框架，封装 VGG-Face、FaceNet、ArcFace、Buffalo_L 等多种识别模型，后台处理检测、对齐、归一化、表示与验证流程。提供验证、搜索、属性分析（年龄/性别/表情/种族）、嵌入向量提取、实时视频流和反欺骗检测功能，支持 PostgreSQL/Milvus/Qdrant 等多种数据库后端做规模化检索。可通过 PyPI 安装，附 REST/gRPC API、MCP server、Docker 部署脚本及托管 API 服务。
+封装多个人脸识别模型（VGG-Face、FaceNet、ArcFace、Buffalo_L 等）的混合框架，覆盖检测、对齐、表示、验证全流程；提供 verify/find/analyze/represent 等函数，支持年龄、性别、表情、种族属性预测与反欺骗检测。可在 ONNX Runtime、TensorFlow 或 PyTorch 后端上运行，支持数据库后端（pgvector、milvus、pinecone 等）的大规模检索，并提供 REST/gRPC API、Docker 部署与 MCP Server。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 封装 10 种人脸识别模型与 10 种人脸检测器，可切换配置
-- 一行代码调用 verify/find/analyze，处理检测、对齐、归一化等流水线
-- 支持 postgres、milvus、qdrant、pinecone 等多种数据库后端的人脸注册与检索
-- 提供 REST API、gRPC、MCP server、Docker 部署及实时视频流分析
+- 封装 10 个人脸识别模型与 10 种检测对齐后端，单行函数调用
+- 数据库后端人脸检索（postgres、milvus、qdrant、pinecone 等）与近似最近邻
+- REST/gRPC API 与 Docker 脚本部署，支持实时视频流分析
+- 可作 MCP Server 供 Claude 等 AI 助手调用
 
 ## 适用场景
 
-- 判断两张人脸图片是否为同一人，或从图库中检索身份
-- 从图片提取年龄、性别、表情、种族等属性
-- 通过摄像头做实时人脸识别与属性分析
-- 为外部系统（移动/Web 应用）提供人脸识别 REST/gRPC 服务
+- 两张照片判断是否为同一人
+- 在图库中检索输入人脸的身份
+- 从图像或摄像头流中分析年龄、性别、表情属性
+- 通过 Claude Desktop 用自然语言调用验证/分析人脸
 
 ## 场景标签
 
@@ -47,19 +47,20 @@
 
 > L11: DeepFace is a lightweight face recognition and facial attribute analysis (age, gender, emotion and race) framework 
 > L13: A modern face recognition pipeline consists of 5 common stages: detect, align, normalize, represent and verify. Whi
+> L76: **Facial Attribute Analysis** - `Demo`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "serengil/deepface 星数(近 23 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 23739 --> 23852
-    line [23748, 23758, 23764, 23768, 23771, 23773, 23780, 23784, 23789, 23791, 23796, 23799, 23802, 23815, 23821, 23817, 23819, 23820, 23821, 23827, 23831, 23834, 23843]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 23750 --> 23854
+    line [23758, 23764, 23768, 23771, 23773, 23780, 23784, 23789, 23791, 23796, 23799, 23802, 23815, 23821, 23817, 23819, 23820, 23821, 23827, 23831, 23834, 23843, 23846]
 ```
 
-2026-12-01 23,748 → 2026-12-31 23,843（+95）
+2026-12-02 23,758 → 2027-01-01 23,846（+88）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `679fdc2d7e74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1636726217de` · [字段定义](../../DATASET.md)*

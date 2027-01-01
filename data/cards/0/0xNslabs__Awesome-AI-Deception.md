@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xNslabs/Awesome-AI-Deception 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
+    title "0xNslabs/Awesome-AI-Deception 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 14
-    line [10, 12, 13]
+    line [10, 12, 13, 13]
 ```
 
-2026-12-27 10 → 2026-12-31 13（+3）
+2026-12-27 10 → 2027-01-01 13（+3）
 
 
 ---

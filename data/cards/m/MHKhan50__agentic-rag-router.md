@@ -41,6 +41,18 @@
 > L16: > **Status:** the oracle dataset (2,000 questions, five agents), router training and answer-level
 > L122: **Kaggle (recommended).** Import `notebooks/01_build_oracle_dataset.ipynb`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/agentic-rag-router 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `c94366f69932` · [字段定义](../../DATASET.md)*

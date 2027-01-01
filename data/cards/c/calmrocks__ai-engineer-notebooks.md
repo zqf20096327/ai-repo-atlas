@@ -1,6 +1,6 @@
 # calmrocks/ai-engineer-notebooks
 
-⭐ 807 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/calmrocks/ai-engineer-notebooks) · [官网](https://www.calm.rocks/resources/career-development/transition-fde-ai-engineer/?utm_source=github&utm_medium=about) · 个人维护 · 中文 README
+⭐ 808 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/calmrocks/ai-engineer-notebooks) · [官网](https://www.calm.rocks/resources/career-development/transition-fde-ai-engineer/?utm_source=github&utm_medium=about) · 个人维护 · 中文 README
 
 **面向工程师的 LLM 应用上生产实践课程（Python 笔记本）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "calmrocks/ai-engineer-notebooks 星数(近 19 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 760 --> 811
-    line [764, 765, 767, 773, 776, 780, 782, 783, 785, 787, 786, 788, 795, 796, 797, 801, 802, 805, 807]
+    title "calmrocks/ai-engineer-notebooks 星数(近 20 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 760 --> 812
+    line [764, 765, 767, 773, 776, 780, 782, 783, 785, 787, 786, 788, 795, 796, 797, 801, 802, 805, 807, 808]
 ```
 
-2026-12-02 764 → 2026-12-31 807（+43）
+2026-12-03 764 → 2027-01-01 808（+44）
 
 
 ---

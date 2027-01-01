@@ -1,6 +1,6 @@
 # alestanalves/TokenMeter
 
-⭐ 10 · C · 推送 2026-06-30 · [GitHub](https://github.com/alestanalves/TokenMeter) · 个人维护
+⭐ 11 · C · 推送 2026-06-30 · [GitHub](https://github.com/alestanalves/TokenMeter) · 个人维护
 
 **用 ESP32 触摸屏实时显示 Claude Code 与 Codex 用量的本地仪表盘**
 
@@ -45,12 +45,12 @@ ESP32 固件 + 本地 Python HTTP 桥：ESP32 不直接调用厂商 API，而是
 ```mermaid
 xychart-beta
     title "alestanalves/TokenMeter 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-31"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-18", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-18 10 → 2026-12-31 10（+0）
+2026-12-18 10 → 2027-01-01 11（+1）
 
 
 ---

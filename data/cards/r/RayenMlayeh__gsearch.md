@@ -1,6 +1,6 @@
 # RayenMlayeh/gsearch
 
-⭐ 12 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/RayenMlayeh/gsearch) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/RayenMlayeh/gsearch) · 个人维护
 
 **给 AI agent 提供真实 Google 搜索结果的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RayenMlayeh/gsearch 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 11（-1）
 
 
 ---

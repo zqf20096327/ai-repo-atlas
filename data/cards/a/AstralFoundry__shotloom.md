@@ -1,6 +1,6 @@
 # AstralFoundry/shotloom
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AstralFoundry/shotloom) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AstralFoundry/shotloom) · 组织维护 · 中文 README
 
 **给影像创作者的 AI 桌面工作台：画布+生成+3D 预演+剪辑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AstralFoundry/shotloom 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-02 11 → 2026-12-31 11（+0）
+2026-12-03 11 → 2027-01-01 11（+0）
 
 
 ---

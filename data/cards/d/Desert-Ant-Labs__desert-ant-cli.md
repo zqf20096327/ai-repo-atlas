@@ -1,6 +1,6 @@
 # Desert-Ant-Labs/desert-ant-cli
 
-⭐ 89 · Swift · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Desert-Ant-Labs/desert-ant-cli) · [官网](https://desertant.com) · 组织维护
+⭐ 89 · Swift · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Desert-Ant-Labs/desert-ant-cli) · [官网](https://desertant.com) · 组织维护
 
 **本地运行 LLM 与音频/视觉/文本模型的终端 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Desert-Ant-Labs/desert-ant-cli 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-27", "2026-12-31"]
+    title "Desert-Ant-Labs/desert-ant-cli 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 82 --> 90
-    line [83, 86, 87, 89]
+    line [83, 86, 87, 89, 89]
 ```
 
-2026-12-21 83 → 2026-12-31 89（+6）
+2026-12-21 83 → 2027-01-01 89（+6）
 
 
 ---

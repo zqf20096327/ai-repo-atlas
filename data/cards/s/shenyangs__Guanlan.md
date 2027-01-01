@@ -1,6 +1,6 @@
 # shenyangs/Guanlan
 
-⭐ 54 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shenyangs/Guanlan) · [官网](https://Guanlan.xin) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shenyangs/Guanlan) · [官网](https://Guanlan.xin) · 个人维护 · 中文 README
 
 **给 AI Agent 用的中文互联网信源路由与网页研究 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shenyangs/Guanlan 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-27", "2027-01-01"]
     y-axis "stars" 52 --> 58
     line [57, 53, 54, 54]
 ```
 
-2026-12-01 57 → 2026-12-31 54（-3）
+2026-12-02 57 → 2027-01-01 54（-3）
 
 
 ---

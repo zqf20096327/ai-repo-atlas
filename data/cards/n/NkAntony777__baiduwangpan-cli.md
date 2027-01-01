@@ -1,6 +1,6 @@
 # NkAntony777/baiduwangpan-cli
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/NkAntony777/baiduwangpan-cli) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/NkAntony777/baiduwangpan-cli) · 个人维护 · 中文 README
 
 **面向 AI Agent 的百度网盘命令行工具，全盘读写免下载**
 
@@ -47,12 +47,12 @@ Node.js 编写的百度网盘 CLI（npm 包 baiduwangpan-cli），提供全盘�
 ```mermaid
 xychart-beta
     title "NkAntony777/baiduwangpan-cli 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-12", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 9 --> 16
-    line [10, 11, 12, 13, 14, 15, 15]
+    x-axis ["2026-12-05", "2026-12-12", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 12, 13, 14, 15, 16]
 ```
 
-2026-12-05 10 → 2026-12-31 15（+5）
+2026-12-05 10 → 2027-01-01 16（+6）
 
 
 ---

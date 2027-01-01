@@ -46,12 +46,12 @@ PULSE 是 mmWave 雷达人体姿态估计模型的官方实现，随 ICML 2026 �
 ```mermaid
 xychart-beta
     title "DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2027-01-01"]
     y-axis "stars" 37 --> 42
     line [38, 40, 41, 41]
 ```
 
-2026-12-24 38 → 2026-12-31 41（+3）
+2026-12-24 38 → 2027-01-01 41（+3）
 
 
 ---

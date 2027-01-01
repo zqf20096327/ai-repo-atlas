@@ -1,6 +1,6 @@
 # eladser/mtop
 
-⭐ 14 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/eladser/mtop) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/eladser/mtop) · 个人维护
 
 **本地 LLM 终端监控器：显示模型、VRAM 与实时请求吞吐**
 
@@ -47,12 +47,12 @@ Go 编写的 TUI 工具，聚合本地推理服务器（Ollama、llama.cpp、LM 
 ```mermaid
 xychart-beta
     title "eladser/mtop 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 14（+1）
+2026-12-03 13 → 2027-01-01 14（+1）
 
 
 ---

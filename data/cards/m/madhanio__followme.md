@@ -1,6 +1,6 @@
 # madhanio/followme
 
-⭐ 22 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/madhanio/followme) · [官网](https://followme-landing.vercel.app) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/madhanio/followme) · [官网](https://followme-landing.vercel.app) · 个人维护
 
 **开发者自动化 GitHub 仓库发现、LLM 评估与互关管理工具**
 
@@ -45,12 +45,12 @@ FollowMe 持续搜索用户新建的技术栈仓库，用 NVIDIA NIM 与 Groq �
 ```mermaid
 xychart-beta
     title "madhanio/followme 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-12-03", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-12-02 21 → 2026-12-31 22（+1）
+2026-12-03 21 → 2027-01-01 23（+2）
 
 
 ---

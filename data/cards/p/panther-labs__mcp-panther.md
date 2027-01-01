@@ -45,12 +45,12 @@ Panther 官方提供的 Model Context Protocol 服务器，将 Panther 安全运
 ```mermaid
 xychart-beta
     title "panther-labs/mcp-panther 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-12-02 50 → 2026-12-31 50（+0）
+2026-12-03 50 → 2027-01-01 50（+0）
 
 
 ---

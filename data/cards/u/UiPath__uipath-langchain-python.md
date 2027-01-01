@@ -44,12 +44,12 @@ UiPath 官方 Python SDK，作为 UiPath Python SDK 的扩展，实现 UiPath Ru
 ```mermaid
 xychart-beta
     title "UiPath/uipath-langchain-python 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-12-01 74 → 2026-12-31 74（+0）
+2026-12-02 74 → 2027-01-01 74（+0）
 
 
 ---

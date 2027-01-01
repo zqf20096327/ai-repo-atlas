@@ -1,6 +1,6 @@
 # nkopylov/hindsight-go-port
 
-⭐ 3 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/nkopylov/hindsight-go-port) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nkopylov/hindsight-go-port) · 个人维护
 
 **Hindsight agent 记忆服务器的非官方 Go 移植版**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nkopylov/hindsight-go-port 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

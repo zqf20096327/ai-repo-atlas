@@ -1,6 +1,6 @@
 # Rodert/copyright-forge-skill
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/Rodert/copyright-forge-skill) · [官网](https://rodert.github.io/copyright-forge-skill/) · 个人维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/Rodert/copyright-forge-skill) · [官网](https://rodert.github.io/copyright-forge-skill/) · 个人维护 · 中文 README
 
 **面向开发者的软著材料生成 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rodert/copyright-forge-skill 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 17 --> 24
-    line [18, 19, 20, 21, 22, 23, 23]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 17 --> 25
+    line [18, 19, 20, 21, 22, 23, 24]
 ```
 
-2026-12-01 18 → 2026-12-31 23（+5）
+2026-12-02 18 → 2027-01-01 24（+6）
 
 
 ---

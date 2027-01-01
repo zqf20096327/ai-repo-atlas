@@ -41,6 +41,18 @@ monday.com 官方发布的 Agent Skills 集合，包含任务管理、项目状�
 > L50: ## Skills
 > L52: |Skill|Useful for|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mondaycom/skills 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fb8f9a078c00` · [字段定义](../../DATASET.md)*

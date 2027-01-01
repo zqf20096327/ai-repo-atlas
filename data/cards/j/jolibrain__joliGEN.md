@@ -1,6 +1,6 @@
 # jolibrain/joliGEN
 
-⭐ 292 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/jolibrain/joliGEN) · [官网](https://www.joligen.com) · 组织维护
+⭐ 291 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/jolibrain/joliGEN) · [官网](https://www.joligen.com) · 组织维护
 
 **面向真实应用的图像到图像生成模型训练框架（GAN/扩散/一致性模型）**
 
@@ -46,12 +46,12 @@ Jolibrain 维护的生成式 AI 图像与视频工具集：集成 GAN、Diffusio
 ```mermaid
 xychart-beta
     title "jolibrain/joliGEN 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
     y-axis "stars" 290 --> 293
-    line [291, 292, 292]
+    line [291, 292, 291]
 ```
 
-2026-12-01 291 → 2026-12-31 292（+1）
+2026-12-02 291 → 2027-01-01 291（+0）
 
 
 ---

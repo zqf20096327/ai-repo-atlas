@@ -1,6 +1,6 @@
 # PAIR-code/autonotes
 
-⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/PAIR-code/autonotes) · [官网](https://pair-code.github.io/autonotes/) · 组织维护
+⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-06-19 · [GitHub](https://github.com/PAIR-code/autonotes) · [官网](https://pair-code.github.io/autonotes/) · 组织维护
 
 **AI 笔记应用原型：自动打标签、摘要与对话式问答**
 
@@ -46,12 +46,12 @@ PAIR-code（Google）发布的实验性 AI 笔记应用原型：支持导入/新
 ```mermaid
 xychart-beta
     title "PAIR-code/autonotes 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-12-02 46 → 2026-12-31 46（+0）
+2026-12-03 46 → 2027-01-01 47（+1）
 
 
 ---

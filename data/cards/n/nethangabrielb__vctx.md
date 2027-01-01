@@ -1,6 +1,6 @@
 # nethangabrielb/vctx
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nethangabrielb/vctx) · [官网](https://vctx.nethangabrielb.dev/) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nethangabrielb/vctx) · [官网](https://vctx.nethangabrielb.dev/) · 个人维护
 
 **为 Pi/OpenCode 等编码 agent 提供本地虚拟内存与上下文归档**
 
@@ -44,13 +44,13 @@ VCTX 是一个面向编码 agent 的上下文管理插件：将较早的对话�
 
 ```mermaid
 xychart-beta
-    title "nethangabrielb/vctx 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 36 --> 44
-    line [37, 39, 42, 43]
+    title "nethangabrielb/vctx 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 36 --> 45
+    line [37, 39, 42, 43, 44]
 ```
 
-2026-12-27 37 → 2026-12-31 43（+6）
+2026-12-27 37 → 2027-01-01 44（+7）
 
 
 ---

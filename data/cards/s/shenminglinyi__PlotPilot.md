@@ -1,6 +1,6 @@
 # shenminglinyi/PlotPilot
 
-⭐ 1,504 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/shenminglinyi/PlotPilot) · 个人维护 · 中文 README
+⭐ 1,504 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/shenminglinyi/PlotPilot) · 个人维护 · 中文 README
 
 **本地运行的 AI 长篇小说创作工具，作者与爱好者用**
 
@@ -45,13 +45,13 @@ PlotPilot（墨枢）是一款本地优先的 AI 小说创作工具，提供 Win
 
 ```mermaid
 xychart-beta
-    title "shenminglinyi/PlotPilot 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    title "shenminglinyi/PlotPilot 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1497 --> 1505
-    line [1498, 1502, 1504]
+    line [1498, 1502, 1504, 1504]
 ```
 
-2026-12-28 1,498 → 2026-12-31 1,504（+6）
+2026-12-28 1,498 → 2027-01-01 1,504（+6）
 
 
 ---

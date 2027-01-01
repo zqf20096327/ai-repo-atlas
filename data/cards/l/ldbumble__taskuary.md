@@ -1,6 +1,6 @@
 # ldbumble/taskuary
 
-⭐ 162 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
+⭐ 162 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
 
 **把邮件/聊天/工单整合为任务清单并交 AI agent 处理的本地应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ldbumble/taskuary 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-19", "2026-12-27", "2026-12-31"]
+    title "ldbumble/taskuary 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-19", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 154 --> 163
-    line [155, 156, 157, 159, 160, 162]
+    line [155, 156, 157, 159, 160, 162, 162]
 ```
 
-2026-12-01 155 → 2026-12-31 162（+7）
+2026-12-02 155 → 2027-01-01 162（+7）
 
 
 ---

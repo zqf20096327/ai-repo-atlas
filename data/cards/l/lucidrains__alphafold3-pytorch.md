@@ -1,10 +1,10 @@
 # lucidrains/alphafold3-pytorch
 
-⭐ 1,702 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/lucidrains/alphafold3-pytorch) · 个人维护
+⭐ 1,701 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lucidrains/alphafold3-pytorch) · 个人维护
 
-**PyTorch 实现的 AlphaFold 3 蛋白质结构预测模型**
+**科研人员：用 PyTorch 实现 AlphaFold 3 做生物分子结构预测**
 
-将 Google DeepMind 的 AlphaFold 3 论文以 PyTorch 复现的开源实现，覆盖从 PDB 数据下载、mmCIF 过滤、聚类到训练输入构建的完整数据流水线，支持分子级输入处理、置信度度量与样本排序，并提供含 GPU 依赖的 Dockerfile 用于训练与推理。面向希望自行训练、复现或研究该模型结构的科研人员与开发者；README 未提供官方预训练权重，使用者需自备数据集与算力。
+Google DeepMind AlphaFold 3 论文的 PyTorch 独立实现，支持蛋白质等生物分子复合物的结构预测与训练。提供 pip 安装、PDB 数据集下载/过滤/聚类的完整脚本流程、分子级输入处理、置信度计算与样本排序，并附带含 GPU 依赖的 Docker 镜像用于训练与推理。面向研究人员社区（Discord 讨论），另有第三方维护的 Lightning+Hydra 分支与 Triton 优化版本 MegaFold。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AlphaFold 3 的 PyTorch 实现，支持分子级输入（Alphafold3Input）处理
-- 提供 PDB 数据下载、过滤、聚类全流程脚本与预处理数据缓存下载
-- 提供含 CUDA 基础镜像的 Dockerfile，支持 GPU 训练与推理
-- 包含置信度度量、clash penalty 排序与样本排序逻辑
+- 提供 pip 安装的 AlphaFold 3 PyTorch 实现库
+- 包含 PDB 数据集下载、过滤、聚类的数据准备脚本
+- 提供含 CUDA/PyTorch 依赖的 Docker 镜像
+- 支持分子级输入处理、置信度度量与样本排序
 
 ## 适用场景
 
-- 复现 AlphaFold 3 的训练流程并自建 PDB 数据集
-- 在自有蛋白质复合物数据上训练结构预测模型
-- 研究论文中的注意力与扩散模块实现细节
+- 训练自己的 AlphaFold 3 模型做结构预测
+- 复现并研究 AlphaFold 3 论文算法
+- 准备与聚类 PDB mmCIF 训练数据
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: Implementation of Alphafold 3 in Pytorch
-> L72: $ pip install alphafold3-pytorch
-> L176: The included `Dockerfile` contains the required dependencies to run the package and to train/inference using PyTor
+> L74: $ pip install alphafold3-pytorch
+> L99: To acquire the AlphaFold 3 PDB dataset, first download all first-assembly (and asymmetric unit) complexes in the Pr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lucidrains/alphafold3-pytorch 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-31"]
+    title "lucidrains/alphafold3-pytorch 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1697 --> 1703
-    line [1698, 1699, 1700, 1699, 1701, 1702]
+    line [1698, 1699, 1700, 1699, 1701, 1702, 1701]
 ```
 
-2026-12-02 1,698 → 2026-12-31 1,702（+4）
+2026-12-03 1,698 → 2027-01-01 1,701（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7907cf17b216` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d687332e167b` · [字段定义](../../DATASET.md)*

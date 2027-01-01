@@ -1,6 +1,6 @@
 # PERSIMUNE/explainer
 
-⭐ 21 · HTML · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/PERSIMUNE/explainer) · [官网](https://persimune.github.io/explainer/) · 个人维护
+⭐ 20 · HTML · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/PERSIMUNE/explainer) · [官网](https://persimune.github.io/explainer/) · 个人维护
 
 **R 包：用 SHAP 解释分类与回归模型并交互可视化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PERSIMUNE/explainer 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-12-02 21 → 2026-12-31 21（+0）
+2026-12-03 21 → 2027-01-01 20（-1）
 
 
 ---

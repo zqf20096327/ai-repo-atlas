@@ -1,6 +1,6 @@
 # microsoft/Agent365-devTools
 
-⭐ 61 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/Agent365-devTools) · 组织维护
+⭐ 61 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/Agent365-devTools) · 组织维护
 
 **面向开发者的 Microsoft Agent 365 应用开发、部署与管理 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Agent365-devTools 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-12-01 61 → 2026-12-31 61（+0）
+2026-12-02 61 → 2027-01-01 61（+0）
 
 
 ---

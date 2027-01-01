@@ -44,13 +44,13 @@ annotateai 是基于 txtai 的论文标注工具：读取 PDF 后自动提取标
 
 ```mermaid
 xychart-beta
-    title "neuml/annotateai 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 432 --> 435
-    line [433, 434, 434]
+    title "neuml/annotateai 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 433 --> 435
+    line [434, 434]
 ```
 
-2026-12-02 433 → 2026-12-31 434（+1）
+2026-12-03 434 → 2027-01-01 434（+0）
 
 
 ---

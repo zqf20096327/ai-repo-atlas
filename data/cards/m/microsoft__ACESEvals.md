@@ -44,13 +44,13 @@ ACESEvals（内部代号 SABER）是基于 inspect_ai 框架的轻量 Python 评
 
 ```mermaid
 xychart-beta
-    title "microsoft/ACESEvals 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
+    title "microsoft/ACESEvals 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24]
+    line [22, 23, 24, 24]
 ```
 
-2026-12-01 22 → 2026-12-31 24（+2）
+2026-12-02 22 → 2027-01-01 24（+2）
 
 
 ---

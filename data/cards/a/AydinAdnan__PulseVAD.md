@@ -1,6 +1,6 @@
 # AydinAdnan/PulseVAD
 
-⭐ 65 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/AydinAdnan/PulseVAD) · [官网](https://pypi.org/project/pulsevad/) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/AydinAdnan/PulseVAD) · [官网](https://pypi.org/project/pulsevad/) · 个人维护
 
 **面向微控制器的超小流式语音活动检测模型（2,118 参数）**
 
@@ -45,12 +45,12 @@ PulseVAD 是一个 2,118 参数的严格因果流式语音活动检测器（VAD�
 ```mermaid
 xychart-beta
     title "AydinAdnan/PulseVAD 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-12-01 65 → 2026-12-31 65（+0）
+2026-12-02 65 → 2027-01-01 66（+1）
 
 
 ---

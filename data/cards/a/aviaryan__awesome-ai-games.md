@@ -1,6 +1,6 @@
 # aviaryan/awesome-ai-games
 
-⭐ 56 · 推送 2026-11-29 · [GitHub](https://github.com/aviaryan/awesome-ai-games) · 个人维护
+⭐ 57 · 推送 2026-11-29 · [GitHub](https://github.com/aviaryan/awesome-ai-games) · 个人维护
 
 **浏览器可玩的 AI 制作游戏清单（复刻与原创）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aviaryan/awesome-ai-games 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 51 --> 57
-    line [52, 53, 54, 56, 56]
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-18", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 51 --> 58
+    line [52, 53, 54, 56, 57]
 ```
 
-2026-12-02 52 → 2026-12-31 56（+4）
+2026-12-03 52 → 2027-01-01 57（+5）
 
 
 ---

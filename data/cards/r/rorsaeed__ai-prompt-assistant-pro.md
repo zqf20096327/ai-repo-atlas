@@ -1,6 +1,6 @@
 # rorsaeed/ai-prompt-assistant-pro
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/rorsaeed/ai-prompt-assistant-pro) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/rorsaeed/ai-prompt-assistant-pro) · 个人维护
 
 **Windows 桌面应用：为图像/视频模型编写、改进和管理提示词**
 
@@ -41,6 +41,18 @@
 > L3: A desktop app for Windows that writes, improves and organises prompts for image and video models. Use the AI you alr
 > L99: |On your computer|Built-in AI (llama.cpp, set up by the app), Ollama, LM Studio, KoboldCpp, Unsloth Studio, OmniRou
 > L100: |With your API key|Google Gemini, Vertex AI, OpenAI, Anthropic, Mistral, OpenRouter, Groq, Together, SwiftRouter, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rorsaeed/ai-prompt-assistant-pro 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-31 15 → 2027-01-01 15（+0）
 
 
 ---

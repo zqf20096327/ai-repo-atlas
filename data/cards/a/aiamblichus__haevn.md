@@ -47,12 +47,12 @@ HAEVN 是一个 Chrome Manifest V3 扩展（附 CLI），把 Claude、ChatGPT、
 ```mermaid
 xychart-beta
     title "aiamblichus/haevn 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-24", "2027-01-01"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-12-02 19 → 2026-12-31 20（+1）
+2026-12-03 19 → 2027-01-01 20（+1）
 
 
 ---

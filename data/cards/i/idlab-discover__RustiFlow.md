@@ -45,13 +45,13 @@ Rust 编写、使用 eBPF 的双向网络流特征提取工具，可离线读取
 
 ```mermaid
 xychart-beta
-    title "idlab-discover/RustiFlow 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    title "idlab-discover/RustiFlow 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
 ```
 
-2026-12-01 28 → 2026-12-31 29（+1）
+2026-12-02 29 → 2027-01-01 29（+0）
 
 
 ---

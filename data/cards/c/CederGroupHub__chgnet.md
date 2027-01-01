@@ -1,6 +1,6 @@
 # CederGroupHub/chgnet
 
-⭐ 417 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/CederGroupHub/chgnet) · [官网](https://doi.org/10.1038/s42256-023-00716-3) · 组织维护
+⭐ 418 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/CederGroupHub/chgnet) · [官网](https://doi.org/10.1038/s42256-023-00716-3) · 组织维护
 
 **带电荷推断的通用神经网络势，用于原子级材料模拟**
 
@@ -44,13 +44,13 @@ CHGNet 是在 Materials Project 超过 150 万结构（146k 化合物）的 GGA/
 
 ```mermaid
 xychart-beta
-    title "CederGroupHub/chgnet 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 413 --> 418
-    line [414, 415, 416, 417, 416, 417]
+    title "CederGroupHub/chgnet 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 413 --> 419
+    line [414, 415, 416, 417, 416, 417, 418]
 ```
 
-2026-12-01 414 → 2026-12-31 417（+3）
+2026-12-02 414 → 2027-01-01 418（+4）
 
 
 ---

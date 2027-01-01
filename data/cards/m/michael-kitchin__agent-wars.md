@@ -1,6 +1,6 @@
 # michael-kitchin/agent-wars
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/michael-kitchin/agent-wars) · [官网](https://standingorders.substack.com) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/michael-kitchin/agent-wars) · [官网](https://standingorders.substack.com) · 个人维护
 
 **真实地球六边形地图上的回合制大战略游戏，对手为自选 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "michael-kitchin/agent-wars 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-22", "2027-01-01"]
     y-axis "stars" 3 --> 12
     line [4, 10, 11, 11]
 ```
 
-2026-11-22 4 → 2026-12-31 11（+7）
+2026-11-23 4 → 2027-01-01 11（+7）
 
 
 ---

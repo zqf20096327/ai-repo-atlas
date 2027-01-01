@@ -1,6 +1,6 @@
 # dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md
 
-⭐ 22 · 推送 2026-12-28 · [GitHub](https://github.com/dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-12-28 · [GitHub](https://github.com/dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **美国免税州账单地址参考与 AI 订阅提币成本测算文档**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 14 --> 23
-    line [15, 22]
+    title "dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 32
+    line [15, 22, 31]
 ```
 
-2026-12-30 15 → 2026-12-31 22（+7）
+2026-12-30 15 → 2027-01-01 31（+16）
 
 
 ---

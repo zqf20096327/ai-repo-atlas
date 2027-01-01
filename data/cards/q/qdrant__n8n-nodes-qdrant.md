@@ -1,6 +1,6 @@
 # qdrant/n8n-nodes-qdrant
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/qdrant/n8n-nodes-qdrant) · [官网](https://qdrant.tech) · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/qdrant/n8n-nodes-qdrant) · [官网](https://qdrant.tech) · 组织维护
 
 **在 n8n 工作流中操作 Qdrant 向量数据库的官方节点**
 
@@ -44,12 +44,12 @@ Qdrant 官方发布的 n8n 社区节点，用于在工作流中通过 REST API �
 ```mermaid
 xychart-beta
     title "qdrant/n8n-nodes-qdrant 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-12-01 78 → 2026-12-31 78（+0）
+2026-12-02 78 → 2027-01-01 78（+0）
 
 
 ---

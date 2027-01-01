@@ -1,6 +1,6 @@
 # MFaiqKhan/OpenView
 
-⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MFaiqKhan/OpenView) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MFaiqKhan/OpenView) · 个人维护
 
 **开源语音桌面操作 agent，Linux/Windows 可用本地模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MFaiqKhan/OpenView 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 3, 4, 4]
 ```
 
-2026-12-21 3 → 2026-12-31 4（+1）
+2026-12-21 3 → 2027-01-01 4（+1）
 
 
 ---

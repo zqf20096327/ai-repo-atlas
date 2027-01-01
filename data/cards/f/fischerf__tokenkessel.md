@@ -41,6 +41,18 @@ Windows 托盘应用，在本地启动 OpenAI 兼容 API 的 LLM 推理服务器
 > L5: - **Qwen4 Engine** (default): a bespoke HIP engine for **Qwen4-35B-A3B** (unsloth `UD-IQ4_XS`) on AMD RDNA3 (`gfx110
 > L16: llama.cpp/Ollama** on the same card, OpenAI-compatible API at `http://127.0.0.1:8085/v1`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fischerf/tokenkessel 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `51875f488dcc` · [字段定义](../../DATASET.md)*

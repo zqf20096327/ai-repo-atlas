@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "awelist/awesome-data-science 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 16 --> 19
-    line [18, 17, 17]
+    title "awelist/awesome-data-science 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
 ```
 
-2026-12-01 18 → 2026-12-31 17（-1）
+2026-12-02 17 → 2027-01-01 17（+0）
 
 
 ---

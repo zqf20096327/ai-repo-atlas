@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-Embodied-RoboFusion
 
-⭐ 37 · C · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-RoboFusion) · 组织维护 · 中文 README
+⭐ 37 · C · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-RoboFusion) · 组织维护 · 中文 README
 
 **面向机器人控制系统的 UDP 通信协议规范文档**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Hy-Embodied-RoboFusion 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-01 37 → 2026-12-31 37（+0）
+2026-12-02 37 → 2027-01-01 37（+0）
 
 
 ---

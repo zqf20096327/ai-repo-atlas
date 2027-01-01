@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gsaini/financial-research-analyst-agent 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-31"]
+    title "gsaini/financial-research-analyst-agent 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-31", "2027-01-01"]
     y-axis "stars" 67 --> 71
-    line [68, 69, 70]
+    line [68, 69, 70, 70]
 ```
 
-2026-12-01 68 → 2026-12-31 70（+2）
+2026-12-02 68 → 2027-01-01 70（+2）
 
 
 ---

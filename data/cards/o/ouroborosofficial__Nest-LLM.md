@@ -1,6 +1,6 @@
 # ouroborosofficial/Nest-LLM
 
-⭐ 12 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ouroborosofficial/Nest-LLM) · 组织维护
+⭐ 12 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ouroborosofficial/Nest-LLM) · 组织维护
 
 **面向 Blackwell 16 GB GPU 的本地 LLM 推理引擎与配比分支集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ouroborosofficial/Nest-LLM 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "ouroborosofficial/Nest-LLM 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-30 11 → 2026-12-31 12（+1）
+2026-12-30 11 → 2027-01-01 12（+1）
 
 
 ---

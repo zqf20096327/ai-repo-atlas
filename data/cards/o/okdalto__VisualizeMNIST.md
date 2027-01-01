@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "okdalto/VisualizeMNIST 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    title "okdalto/VisualizeMNIST 星数(近 3 点)"
+    x-axis ["2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 598 --> 601
-    line [599, 600]
+    line [599, 600, 600]
 ```
 
-2026-12-25 599 → 2026-12-31 600（+1）
+2026-12-25 599 → 2027-01-01 600（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Aero-by-AI/live-weights
 
-⭐ 299 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Aero-by-AI/live-weights) · [官网](https://aero-by-ai.github.io/live-weights/demo/) · 个人维护 · 中文 README
+⭐ 323 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Aero-by-AI/live-weights) · [官网](https://aero-by-ai.github.io/live-weights/demo/) · 个人维护 · 中文 README
 
 **运行中本地 LLM 的实时权重编辑与调试工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aero-by-AI/live-weights 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 328
-    line [6, 9, 12, 120, 163, 266, 299]
+    title "Aero-by-AI/live-weights 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 354
+    line [6, 9, 12, 120, 163, 266, 299, 323]
 ```
 
-2026-12-24 6 → 2026-12-31 299（+293）
+2026-12-24 6 → 2027-01-01 323（+317）
 
 
 ---

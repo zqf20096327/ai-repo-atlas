@@ -40,6 +40,18 @@
 > L28: TeamSpeakClaw 是一个基于 LLM (大语言模型) 的 TeamSpeak 智能助手。
 > L30: 它通过无头客户端连接到您的 TeamSpeak 服务器，允许用户使用自然语言与服务器进行交互。无论是播放音乐、管理成员还是查询信息，您只需在频道中说出来，TSClaw 就会理解您的意图并自动执行相应的操作。它不仅能直接管理服务器，
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dr1mH4X/TeamSpeakClaw 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-31 11 → 2027-01-01 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bc959461a8ff` · [字段定义](../../DATASET.md)*

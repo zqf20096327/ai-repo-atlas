@@ -46,13 +46,13 @@ Alchemy Furnace 是一个 Wails 桌面应用，用于将语言风格、思维习
 
 ```mermaid
 xychart-beta
-    title "mindaxis-ai/alchemy-furnace 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
+    title "mindaxis-ai/alchemy-furnace 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 59 --> 65
-    line [60, 63, 64]
+    line [60, 63, 64, 64]
 ```
 
-2026-12-02 60 → 2026-12-31 64（+4）
+2026-12-03 60 → 2027-01-01 64（+4）
 
 
 ---

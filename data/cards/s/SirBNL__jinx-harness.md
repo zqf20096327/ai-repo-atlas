@@ -1,6 +1,6 @@
 # SirBNL/jinx-harness
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SirBNL/jinx-harness) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SirBNL/jinx-harness) · 个人维护 · 中文 README
 
 **自托管 24/7 Telegram AI agent 运行时，带 32 技能与沙箱工作区**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SirBNL/jinx-harness 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
+    x-axis ["2026-12-21", "2027-01-01"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-21 5 → 2026-12-31 5（+0）
+2026-12-21 5 → 2027-01-01 5（+0）
 
 
 ---

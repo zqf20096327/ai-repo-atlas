@@ -1,6 +1,6 @@
 # MehmetGoekce/llm-wiki
 
-⭐ 176 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/MehmetGoekce/llm-wiki) · 个人维护
+⭐ 177 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/MehmetGoekce/llm-wiki) · 个人维护
 
 **用 Claude Code 搭建并维护个人知识 Wiki 的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MehmetGoekce/llm-wiki 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-31"]
-    y-axis "stars" 173 --> 177
-    line [174, 175, 176]
+    title "MehmetGoekce/llm-wiki 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 173 --> 178
+    line [174, 175, 176, 177]
 ```
 
-2026-12-02 174 → 2026-12-31 176（+2）
+2026-12-03 174 → 2027-01-01 177（+3）
 
 
 ---

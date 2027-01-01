@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "matthewdcage/llm-swarm-router 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-31"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    title "matthewdcage/llm-swarm-router 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2027-01-01"]
+    y-axis "stars" 27 --> 30
+    line [28, 29, 29]
 ```
 
-2026-12-02 27 → 2026-12-31 29（+2）
+2026-12-03 28 → 2027-01-01 29（+1）
 
 
 ---

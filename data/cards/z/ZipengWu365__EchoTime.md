@@ -1,6 +1,6 @@
 # ZipengWu365/EchoTime
 
-⭐ 23 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ZipengWu365/EchoTime) · [官网](https://timeinfra.tech/echotime/) · 个人维护 · 中文 README
+⭐ 23 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZipengWu365/EchoTime) · [官网](https://timeinfra.tech/echotime/) · 个人维护 · 中文 README
 
 **时间序列可解释相似性比较库，输出人类可读与 agent 可用报告**
 
@@ -47,12 +47,12 @@ EchoTime（PyPI 包名 echotime）提供时间序列与时间序列数据集的�
 ```mermaid
 xychart-beta
     title "ZipengWu365/EchoTime 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-24", "2027-01-01"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-12-01 22 → 2026-12-31 23（+1）
+2026-12-02 22 → 2027-01-01 23（+1）
 
 
 ---

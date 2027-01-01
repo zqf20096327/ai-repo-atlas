@@ -1,6 +1,6 @@
 # ericwang915/agent-hive
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ericwang915/agent-hive) · [官网](https://ericwang915.github.io/agent-hive/) · 个人维护 · 中文 README
+⭐ 34 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ericwang915/agent-hive) · [官网](https://ericwang915.github.io/agent-hive/) · 个人维护 · 中文 README
 
 **把多个编程 agent CLI 组队调度的 macOS 应用**
 
@@ -45,13 +45,13 @@ Agent Hive 是一款开源 macOS 应用，把 Claude Code、Codex、Gemini CLI�
 
 ```mermaid
 xychart-beta
-    title "ericwang915/agent-hive 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-18", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 34, 34]
+    title "ericwang915/agent-hive 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34, 34]
 ```
 
-2026-12-02 31 → 2026-12-31 34（+3）
+2026-12-03 32 → 2027-01-01 34（+2）
 
 
 ---

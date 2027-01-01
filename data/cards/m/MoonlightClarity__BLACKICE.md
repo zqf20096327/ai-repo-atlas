@@ -1,6 +1,6 @@
 # MoonlightClarity/BLACKICE
 
-⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/MoonlightClarity/BLACKICE) · [官网](https://moonlightclarity.github.io/BLACKICE/) · 个人维护
+⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MoonlightClarity/BLACKICE) · [官网](https://moonlightclarity.github.io/BLACKICE/) · 个人维护
 
 **Windows 桌面 AI agent：让各模型经 MCP 操控浏览器/文件/shell**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MoonlightClarity/BLACKICE 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 10 --> 20
-    line [11, 13, 18, 19, 19]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 10 --> 22
+    line [11, 13, 18, 19, 21]
 ```
 
-2026-12-18 11 → 2026-12-31 19（+8）
+2026-12-18 11 → 2027-01-01 21（+10）
 
 
 ---

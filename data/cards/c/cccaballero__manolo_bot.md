@@ -1,6 +1,6 @@
 # cccaballero/manolo_bot
 
-⭐ 11 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cccaballero/manolo_bot) · [官网](https://manolo-bot.readthedocs.io/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cccaballero/manolo_bot) · [官网](https://manolo-bot.readthedocs.io/) · 个人维护
 
 **自托管 Telegram AI agent：LLM推理+工具+RAG+记忆**
 
@@ -47,12 +47,12 @@ manolo-bot 是一个可自托管的 Telegram AI agent，同时是可复用的 Py
 ```mermaid
 xychart-beta
     title "cccaballero/manolo_bot 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-12-02 12 → 2026-12-31 11（-1）
+2026-12-03 12 → 2027-01-01 11（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MHKhan50/clinical-trial-prescreening-agents
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/MHKhan50/clinical-trial-prescreening-agents) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MHKhan50/clinical-trial-prescreening-agents) · 个人维护
 
 **临床试验预筛查多智能体原型：逐条可审计的资格评估**
 
@@ -44,13 +44,13 @@ ClinMatch 是一个面向临床试验预筛查的多智能体研究原型，将�
 
 ```mermaid
 xychart-beta
-    title "MHKhan50/clinical-trial-prescreening-agents 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
+    title "MHKhan50/clinical-trial-prescreening-agents 星数(近 4 点)"
+    x-axis ["2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 5 --> 10
-    line [6, 8, 9]
+    line [6, 8, 9, 9]
 ```
 
-2026-12-26 6 → 2026-12-31 9（+3）
+2026-12-26 6 → 2027-01-01 9（+3）
 
 
 ---

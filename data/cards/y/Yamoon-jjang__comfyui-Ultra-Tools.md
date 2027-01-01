@@ -1,6 +1,6 @@
 # Yamoon-jjang/comfyui-Ultra-Tools
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Yamoon-jjang/comfyui-Ultra-Tools) · 个人维护
 
 **给 ComfyUI 用户的 12 个实用自定义节点合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Yamoon-jjang/comfyui-Ultra-Tools 星数(近 6 点)"
-    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-27", "2026-12-01"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 7, 8, 9, 9]
+    x-axis ["2026-11-02", "2026-11-08", "2026-11-12", "2026-11-20", "2026-11-27", "2027-01-01"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 8, 9, 10]
 ```
 
-2026-11-02 5 → 2026-12-01 9（+4）
+2026-11-02 5 → 2027-01-01 10（+5）
 
 
 ---

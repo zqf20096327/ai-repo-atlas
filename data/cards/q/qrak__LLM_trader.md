@@ -1,6 +1,6 @@
 # qrak/LLM_trader
 
-⭐ 145 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/qrak/LLM_trader) · [官网](https://semanticsignal.qrak.org) · 个人维护 · 中文 README
+⭐ 145 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/qrak/LLM_trader) · [官网](https://semanticsignal.qrak.org) · 个人维护 · 中文 README
 
 **公开实盘模拟账本的 LLM 加密货币交易 agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "qrak/LLM_trader 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 140 --> 146
-    line [141, 143, 145, 145]
+    title "qrak/LLM_trader 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 142 --> 146
+    line [143, 145, 145]
 ```
 
-2026-12-02 141 → 2026-12-31 145（+4）
+2026-12-03 143 → 2027-01-01 145（+2）
 
 
 ---

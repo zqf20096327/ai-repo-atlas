@@ -1,6 +1,6 @@
 # amitshekhariitbhu/transformers-explained
 
-⭐ 248 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amitshekhariitbhu/transformers-explained) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 249 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amitshekhariitbhu/transformers-explained) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **逐步讲解 Transformer 架构的博客/视频系列合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amitshekhariitbhu/transformers-explained 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 231 --> 249
-    line [232, 233, 239, 244, 245, 246, 247, 248, 247, 248]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 232 --> 250
+    line [233, 239, 244, 245, 246, 247, 248, 247, 248, 249]
 ```
 
-2026-12-02 232 → 2026-12-31 248（+16）
+2026-12-03 233 → 2027-01-01 249（+16）
 
 
 ---

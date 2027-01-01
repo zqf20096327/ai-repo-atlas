@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenEnvision/BlogrXiv 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 165 --> 168
-    line [166, 167, 167]
+    title "OpenEnvision/BlogrXiv 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 166 --> 168
+    line [167, 167]
 ```
 
-2026-12-02 166 → 2026-12-31 167（+1）
+2026-12-03 167 → 2027-01-01 167（+0）
 
 
 ---

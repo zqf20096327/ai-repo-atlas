@@ -1,6 +1,6 @@
 # Lvyizhuo/MyProject-SDAgent
 
-⭐ 155 · Java · 推送 2026-12-17 · [GitHub](https://github.com/Lvyizhuo/MyProject-SDAgent) · [官网](http://mmgg.dpdns.org/login) · 个人维护 · 中文 README
+⭐ 156 · Java · 推送 2026-12-17 · [GitHub](https://github.com/Lvyizhuo/MyProject-SDAgent) · [官网](http://mmgg.dpdns.org/login) · 个人维护 · 中文 README
 
 **面向山东政策咨询场景的 RAG 多智能体问答系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lvyizhuo/MyProject-SDAgent 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 150 --> 156
-    line [151, 152, 153, 151, 152, 153, 154, 155, 155]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 150 --> 157
+    line [151, 152, 153, 151, 152, 153, 154, 155, 156]
 ```
 
-2026-12-01 151 → 2026-12-31 155（+4）
+2026-12-02 151 → 2027-01-01 156（+5）
 
 
 ---

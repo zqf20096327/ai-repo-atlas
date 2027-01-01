@@ -1,6 +1,6 @@
 # belaytzev/Telebrief
 
-⭐ 29 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/belaytzev/Telebrief) · [官网](https://telebrief.ti1orn.com) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/belaytzev/Telebrief) · [官网](https://telebrief.ti1orn.com) · 个人维护
 
 **自托管 bot 读取 Telegram 频道并生成 AI 摘要日报**
 
@@ -44,13 +44,13 @@ Telebrief 读取用户的 Telegram 频道（含私聊），用 OpenAI、Anthropi
 
 ```mermaid
 xychart-beta
-    title "belaytzev/Telebrief 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-14", "2026-12-20", "2026-12-27", "2026-12-31"]
+    title "belaytzev/Telebrief 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-14", "2026-12-20", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 25 --> 30
-    line [26, 27, 28, 29, 28, 29]
+    line [26, 27, 28, 29, 28, 29, 29]
 ```
 
-2026-12-02 26 → 2026-12-31 29（+3）
+2026-12-03 26 → 2027-01-01 29（+3）
 
 
 ---

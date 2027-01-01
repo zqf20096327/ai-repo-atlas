@@ -1,6 +1,6 @@
 # tierwyn/tierwyn
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tierwyn/tierwyn) · [官网](https://tierwyn.dev) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tierwyn/tierwyn) · [官网](https://tierwyn.dev) · 个人维护
 
 **自托管的 coding agent 编排面板：一个网页驱动多个 agent CLI**
 
@@ -47,12 +47,12 @@ Tierwyn 是一个面向个人的自托管 Web UI，驱动用户已安装并登�
 ```mermaid
 xychart-beta
     title "tierwyn/tierwyn 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-31 3（+0）
+2026-12-28 3 → 2027-01-01 3（+0）
 
 
 ---

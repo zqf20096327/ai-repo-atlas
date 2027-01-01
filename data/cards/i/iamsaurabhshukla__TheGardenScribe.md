@@ -1,6 +1,6 @@
 # iamsaurabhshukla/TheGardenScribe
 
-⭐ 3 · Rust · 推送 2026-12-30 · [GitHub](https://github.com/iamsaurabhshukla/TheGardenScribe) · 个人维护
+⭐ 3 · Rust · 推送 2026-12-31 · [GitHub](https://github.com/iamsaurabhshukla/TheGardenScribe) · 个人维护
 
 **Windows 本地离线语音听写工具，印地语/英语转文字**
 
@@ -39,6 +39,18 @@
 
 > L3: Offline Windows dictation in Hindi and English. Speech is recognized locally on your PC, and committed words are typ
 > L24: - **Languages:** Hindi and English models run together. List English terms to keep inside Hindi speech in `%APPDATA
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iamsaurabhshukla/TheGardenScribe 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

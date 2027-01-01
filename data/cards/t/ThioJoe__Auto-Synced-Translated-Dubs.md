@@ -1,6 +1,6 @@
 # ThioJoe/Auto-Synced-Translated-Dubs
 
-⭐ 1,755 · Python · AGPL-3.0 · 推送 2026-05-11 · [GitHub](https://github.com/ThioJoe/Auto-Synced-Translated-Dubs) · 组织维护
+⭐ 1,756 · Python · AGPL-3.0 · 推送 2026-05-11 · [GitHub](https://github.com/ThioJoe/Auto-Synced-Translated-Dubs) · 组织维护
 
 **基于字幕文件自动翻译配音的 Python 工具，语音与原视频同步**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThioJoe/Auto-Synced-Translated-Dubs 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-16", "2026-12-24", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-16", "2026-12-24", "2026-12-30", "2027-01-01"]
     y-axis "stars" 1754 --> 1758
-    line [1756, 1757, 1756, 1757, 1755, 1755]
+    line [1756, 1757, 1756, 1757, 1755, 1756]
 ```
 
-2026-12-02 1,756 → 2026-12-31 1,755（-1）
+2026-12-03 1,756 → 2027-01-01 1,756（+0）
 
 
 ---

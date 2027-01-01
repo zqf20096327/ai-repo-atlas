@@ -46,12 +46,12 @@ Penance 针对 Heretic 式消融（abliteration）导致模型降低对工具调
 ```mermaid
 xychart-beta
     title "soumyarupsarkar/penance 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-16", "2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-16 3 → 2026-12-31 5（+2）
+2026-12-16 3 → 2027-01-01 5（+2）
 
 
 ---

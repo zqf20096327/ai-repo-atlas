@@ -1,6 +1,6 @@
 # luizsdev/mindsurf
 
-⭐ 24 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/luizsdev/mindsurf) · 个人维护
+⭐ 24 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/luizsdev/mindsurf) · 个人维护
 
 **macOS 开源语音助手：语音指令让 AI 操作你的 Mac**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luizsdev/mindsurf 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2027-01-01"]
     y-axis "stars" 19 --> 25
     line [20, 21, 23, 24, 24]
 ```
 
-2026-12-21 20 → 2026-12-31 24（+4）
+2026-12-21 20 → 2027-01-01 24（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # hwdsl2/gatewaycrate
 
-⭐ 11 · Shell · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/gatewaycrate) · [官网](https://gatewaycrate.com) · 个人维护
+⭐ 11 · Shell · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hwdsl2/gatewaycrate) · [官网](https://gatewaycrate.com) · 个人维护
 
 **自托管 AI 网关：统一 OpenAI 兼容 API 接入 100+ 模型提供商**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hwdsl2/gatewaycrate 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-02 11 → 2026-12-31 11（+0）
+2026-12-03 11 → 2027-01-01 11（+0）
 
 
 ---

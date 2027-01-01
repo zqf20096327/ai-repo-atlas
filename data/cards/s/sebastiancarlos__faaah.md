@@ -48,12 +48,12 @@ FAAAH 是一个 OpenAI 兼容的本地代理服务器：接收 OpenAI 格式请�
 ```mermaid
 xychart-beta
     title "sebastiancarlos/faaah 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 13（+0）
 
 
 ---

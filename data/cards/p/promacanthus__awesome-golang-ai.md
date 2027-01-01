@@ -1,6 +1,6 @@
 # promacanthus/awesome-golang-ai
 
-⭐ 124 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/promacanthus/awesome-golang-ai) · [官网](https://promacanthus.github.io/awesome-golang-ai/) · 个人维护 · 中文 README
+⭐ 124 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/promacanthus/awesome-golang-ai) · [官网](https://promacanthus.github.io/awesome-golang-ai/) · 个人维护 · 中文 README
 
 **为 Go 开发者收录 AI/机器学习库与工具的清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "promacanthus/awesome-golang-ai 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-13", "2026-12-18", "2027-01-01"]
     y-axis "stars" 123 --> 127
     line [125, 126, 125, 124, 124]
 ```
 
-2026-12-02 125 → 2026-12-31 124（-1）
+2026-12-03 125 → 2027-01-01 124（-1）
 
 
 ---

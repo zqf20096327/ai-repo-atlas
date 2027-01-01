@@ -1,6 +1,6 @@
 # gabrielkoo/bedrock-access-gateway-function-url
 
-⭐ 19 · Shell · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/gabrielkoo/bedrock-access-gateway-function-url) · [官网](https://dev.to/aws-builders/use-amazon-bedrock-models-via-an-openai-api-compatible-serverless-endpoint-now-without-fixed-cost-5hf5) · 个人维护
+⭐ 19 · Shell · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/gabrielkoo/bedrock-access-gateway-function-url) · [官网](https://dev.to/aws-builders/use-amazon-bedrock-models-via-an-openai-api-compatible-serverless-endpoint-now-without-fixed-cost-5hf5) · 个人维护
 
 **给开发者的 Amazon Bedrock OpenAI 兼容 API 网关（Lambda 无固定成本）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gabrielkoo/bedrock-access-gateway-function-url 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-01 19 → 2026-12-31 19（+0）
+2026-12-02 19 → 2027-01-01 19（+0）
 
 
 ---

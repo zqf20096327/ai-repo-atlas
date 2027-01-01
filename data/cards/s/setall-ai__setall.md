@@ -1,6 +1,6 @@
 # setall-ai/setall
 
-⭐ 313 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/setall-ai/setall) · [官网](https://go.openwaka.com/github) · 组织维护 · 中文 README
+⭐ 314 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/setall-ai/setall) · [官网](https://go.openwaka.com/github) · 组织维护 · 中文 README
 
 **开源 AI 员工：接入 Slack/WhatsApp/Telegram 完成团队任务**
 
@@ -41,6 +41,18 @@ Setall 是面向团队的 AI 员工应用：用户在 Slack 线程、WhatsApp、
 > L3: Hi, I’m Setall, your team’s AI employee. Hire me where your team works and connect your apps.
 > L40: Mention Setall in a Slack thread or send a direct message on WhatsApp, Telegram or iMessage. Setall brings the resu
 > L99: - **Models** — Any model on Vercel AI Gateway, set with `WAKA_MODEL`. The default is Claude Sonnet 5.6. Optionally 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "setall-ai/setall 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 312 --> 315
+    line [313, 314]
+```
+
+2026-12-31 313 → 2027-01-01 314（+1）
 
 
 ---

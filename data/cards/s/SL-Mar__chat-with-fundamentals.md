@@ -1,6 +1,6 @@
 # SL-Mar/chat-with-fundamentals
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/SL-Mar/chat-with-fundamentals) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/SL-Mar/chat-with-fundamentals) · 个人维护
 
 **本地 Rust 量化筛选工作台，可选 LLM 点评**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SL-Mar/chat-with-fundamentals 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-30 19 → 2026-12-31 19（+0）
+2026-12-30 19 → 2027-01-01 19（+0）
 
 
 ---

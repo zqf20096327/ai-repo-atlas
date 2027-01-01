@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wanying-He/awesome-llm-social-simulation 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    title "Wanying-He/awesome-llm-social-simulation 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-12-02 15 → 2026-12-31 16（+1）
+2026-12-03 16 → 2027-01-01 16（+0）
 
 
 ---

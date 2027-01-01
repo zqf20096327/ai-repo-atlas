@@ -1,6 +1,6 @@
 # hwdsl2/parsecrate
 
-⭐ 16 · Jupyter Notebook · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/parsecrate) · [官网](https://parsecrate.com) · 个人维护 · 中文 README
+⭐ 16 · Jupyter Notebook · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hwdsl2/parsecrate) · [官网](https://parsecrate.com) · 个人维护 · 中文 README
 
 **自托管的文档处理 API：将 PDF/DOCX 等转为 Markdown/JSON**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hwdsl2/parsecrate 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-31"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    title "hwdsl2/parsecrate 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2027-01-01"]
+    y-axis "stars" 14 --> 17
+    line [15, 16, 16]
 ```
 
-2026-12-02 14 → 2026-12-31 16（+2）
+2026-12-03 15 → 2027-01-01 16（+1）
 
 
 ---

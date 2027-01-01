@@ -1,6 +1,6 @@
 # YunyiFlux/ScrapeClaw
 
-⭐ 55 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/YunyiFlux/ScrapeClaw) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-09-20 · [GitHub](https://github.com/YunyiFlux/ScrapeClaw) · 个人维护 · 中文 README
 
 **自动逆向 SPA 并生成独立 Python 爬虫的 AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YunyiFlux/ScrapeClaw 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 53 --> 56
+    line [55, 54]
 ```
 
-2026-12-02 55 → 2026-12-31 55（+0）
+2026-12-03 55 → 2027-01-01 54（-1）
 
 
 ---

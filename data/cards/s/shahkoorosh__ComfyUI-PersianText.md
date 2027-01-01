@@ -1,6 +1,6 @@
 # shahkoorosh/ComfyUI-PersianText
 
-⭐ 32 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shahkoorosh/ComfyUI-PersianText) · [官网](https://kooroshghotb.dev) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shahkoorosh/ComfyUI-PersianText) · [官网](https://kooroshghotb.dev) · 个人维护
 
 **ComfyUI 文本渲染节点：支持波斯语/阿拉伯语排版样式**
 
@@ -40,6 +40,18 @@
 > L10: **PersianText Node** is a ComfyUI tool for creating styled text in **Persian/Farsi**, **Arabic**, and **English/Lat
 > L44: - **Multilingual Support**: Renders Persian, Arabic, and English text with proper RTL/LTR and glyph shaping.
 > L64: 1. Go to comfyUI custom_nodes folder, `ComfyUI/custom_nodes/`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shahkoorosh/ComfyUI-PersianText 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
+```
+
+2026-12-31 32 → 2027-01-01 33（+1）
 
 
 ---

@@ -41,6 +41,18 @@ protr 是发布于 CRAN 的 R 包，为蛋白质序列计算多种数值描述�
 > L7: Comprehensive toolkit for generating various numerical features of protein sequences described in Xiao et al. (2015)
 > L46: ## List of supported descriptors
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nanxstats/protr 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
+```
+
+2026-12-31 53 → 2027-01-01 53（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `2d4d6c93c430` · [字段定义](../../DATASET.md)*

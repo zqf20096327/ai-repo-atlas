@@ -1,6 +1,6 @@
 # Kohulan/DECIMER-Image_Transformer
 
-⭐ 425 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Kohulan/DECIMER-Image_Transformer) · 组织维护
+⭐ 426 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Kohulan/DECIMER-Image_Transformer) · 组织维护
 
 **给化学研究者：从化学结构图片识别生成 SMILES 字符串**
 
@@ -46,13 +46,13 @@ DECIMER 是基于深度学习的化学结构图像识别工具，将印刷或手
 
 ```mermaid
 xychart-beta
-    title "Kohulan/DECIMER-Image_Transformer 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-24", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 419 --> 426
-    line [420, 421, 422, 423, 424, 425]
+    title "Kohulan/DECIMER-Image_Transformer 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-18", "2026-12-24", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 419 --> 427
+    line [420, 421, 422, 423, 424, 425, 426]
 ```
 
-2026-12-01 420 → 2026-12-31 425（+5）
+2026-12-02 420 → 2027-01-01 426（+6）
 
 
 ---

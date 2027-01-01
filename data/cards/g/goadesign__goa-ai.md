@@ -1,6 +1,6 @@
 # goadesign/goa-ai
 
-⭐ 17 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/goadesign/goa-ai) · [官网](https://goa.design/docs/2-goa-ai/) · 组织维护
+⭐ 18 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/goadesign/goa-ai) · [官网](https://goa.design/docs/2-goa-ai/) · 组织维护
 
 **Go 设计优先的 agent 开发框架：声明式生成 agent、MCP 与工具契约**
 
@@ -46,12 +46,12 @@ Goa-AI 是 Goa 框架的扩展，用 Go 编写设计声明后生成类型化代�
 ```mermaid
 xychart-beta
     title "goadesign/goa-ai 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-12-02 15 → 2026-12-31 17（+2）
+2026-12-03 15 → 2027-01-01 18（+3）
 
 
 ---

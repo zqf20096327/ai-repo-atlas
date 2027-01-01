@@ -1,6 +1,6 @@
 # rraahh133/Worse
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rraahh133/Worse) · [官网](https://rraahh133.github.io/Worse/) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rraahh133/Worse) · [官网](https://rraahh133.github.io/Worse/) · 个人维护
 
 **在一个 Rust 桌面应用中并排运行多家 AI 编码 agent，配额耗尽自动切换**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rraahh133/Worse 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-17", "2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-17", "2026-12-23", "2027-01-01"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-12-02 10 → 2026-12-31 13（+3）
+2026-12-03 10 → 2027-01-01 13（+3）
 
 
 ---

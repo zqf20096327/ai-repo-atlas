@@ -45,13 +45,13 @@ google-antigravity/antigravity-cli 的 fork，提供针对 AGY.EXE 的二进制�
 
 ```mermaid
 xychart-beta
-    title "ana-joker/antigravity-uncensored 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-31"]
+    title "ana-joker/antigravity-uncensored 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 16
-    line [10, 11, 12, 13, 15]
+    line [10, 11, 12, 13, 15, 15]
 ```
 
-2026-12-01 10 → 2026-12-31 15（+5）
+2026-12-02 10 → 2027-01-01 15（+5）
 
 
 ---

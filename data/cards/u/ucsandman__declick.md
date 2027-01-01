@@ -47,12 +47,12 @@ declick 将 OpenAPI、Postman、HAR、GraphQL、MCP server、SQLite、CLI 二进
 ```mermaid
 xychart-beta
     title "ucsandman/declick 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-16", "2027-01-01"]
     y-axis "stars" 25 --> 28
     line [27, 26, 27, 27]
 ```
 
-2026-12-02 27 → 2026-12-31 27（+0）
+2026-12-03 27 → 2027-01-01 27（+0）
 
 
 ---

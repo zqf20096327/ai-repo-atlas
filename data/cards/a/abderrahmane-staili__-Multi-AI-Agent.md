@@ -41,6 +41,18 @@
 > L16: The Supervisor Agent acts as the orchestrator, routing each customer request to the appropriate specialized AI agen
 > L22: - 📚 RAG-powered Support Agent
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abderrahmane-staili/-Multi-AI-Agent 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-31 29 → 2027-01-01 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `af322a53e815` · [字段定义](../../DATASET.md)*

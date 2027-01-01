@@ -1,6 +1,6 @@
 # TizenryA/drawing-studio-release
 
-⭐ 197 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/TizenryA/drawing-studio-release) · [官网](https://tizenrya.github.io/drawing-studio-release/) · 个人维护 · 中文 README
+⭐ 200 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/TizenryA/drawing-studio-release) · [官网](https://tizenrya.github.io/drawing-studio-release/) · 个人维护 · 中文 README
 
 **自托管控制面：按需调度 Colab GPU 跑 ComfyUI 生图与私有 LLM**
 
@@ -41,6 +41,18 @@
 > L24: **让轻量化控制面常驻你自己的设备，让资产和权重留在你自己的 Google Drive，只在真正推理时向 Google Colab 按需借用一块 GPU。**
 > L29: |**100% 保留原生 ComfyUI + 双推理引擎**|常驻表单映射高频参数（支持 API Format & LiteGraph JSON 导入），魔改连线一键直达 `/comfy/`；同时内建 **LLM Studio**
 > L31: |**极简私有、人机共用一队列**|无 PostgreSQL/Redis 依赖，单库 `studio.sqlite3` 持久化；网页 UI 与 OpenAI 兼容 `/v1/*`（生图 + 对话 + Responses API）共
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TizenryA/drawing-studio-release 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 196 --> 201
+    line [197, 200]
+```
+
+2026-12-31 197 → 2027-01-01 200（+3）
 
 
 ---

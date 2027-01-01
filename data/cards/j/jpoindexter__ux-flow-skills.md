@@ -1,6 +1,6 @@
 # jpoindexter/ux-flow-skills
 
-⭐ 10 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jpoindexter/ux-flow-skills) · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jpoindexter/ux-flow-skills) · 个人维护
 
 **为编码 agent 提供 15 个 UX 流程与布局模式的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jpoindexter/ux-flow-skills 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-27", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-27 10 → 2026-12-31 10（+0）
+2026-12-27 10 → 2027-01-01 11（+1）
 
 
 ---

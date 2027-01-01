@@ -1,6 +1,6 @@
 # iamsamyiok/freehand-rs
 
-⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iamsamyiok/freehand-rs) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/iamsamyiok/freehand-rs) · 个人维护 · 中文 README
 
 **极简 Rust 编程智能体：单工具+模型自管理上下文，免费 API 可用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iamsamyiok/freehand-rs 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

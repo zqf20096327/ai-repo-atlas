@@ -1,6 +1,6 @@
 # yinnho/baize
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/yinnho/baize) · [官网](https://aginx.net) · 个人维护 · 中文 README
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/yinnho/baize) · [官网](https://aginx.net) · 个人维护 · 中文 README
 
 **纯 Rust 的 Agent 原生个人操作系统，让旧手机变成 AI 设备**
 
@@ -41,6 +41,18 @@
 > L3: > **Pure-Rust Agent-Native Personal OS + `agent://` Protocol + Merchant Gateway (`aginx`).**
 > L11: **机器是它的身体（可换），大模型是它的算力（可换），`/home` 里的记忆、能力与为你长出的界面是它（不可换）。**
 > L34: - **一句话自造应用，桌面即数据（`/home/ui/`）**：对白泽说一句话即可现场生成并上线全新微应用（如数独、飞车、个人工具），桌面像真实手机一样左右滑屏、点击打开、长按卸载、**扫码分享安装**。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yinnho/baize 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 30
+    line [15, 29]
+```
+
+2026-12-31 15 → 2027-01-01 29（+14）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "optuna/optuna-mcp 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 93 --> 96
-    line [94, 95, 95]
+    title "optuna/optuna-mcp 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
 ```
 
-2026-12-02 94 → 2026-12-31 95（+1）
+2026-12-03 95 → 2027-01-01 95（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Isaac ROS Image Segmentation 提供 ROS 2 软件包，对输入图像逐像素�
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-25", "2027-01-01"]
     y-axis "stars" 127 --> 130
     line [128, 129, 129]
 ```
 
-2026-12-02 128 → 2026-12-31 129（+1）
+2026-12-03 128 → 2027-01-01 129（+1）
 
 
 ---

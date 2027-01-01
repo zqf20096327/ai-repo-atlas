@@ -1,6 +1,6 @@
 # avatsaev/pi-studio
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/avatsaev/pi-studio) · [官网](molagent.ai) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/avatsaev/pi-studio) · [官网](molagent.ai) · 个人维护
 
 **后台运行 Pi 编码 agent 的桌面/CLI 客户端，可随处附加会话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "avatsaev/pi-studio 星数(近 7 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25", "2027-01-01"]
     y-axis "stars" 15 --> 22
     line [18, 17, 16, 18, 19, 21, 21]
 ```
 
-2026-12-17 18 → 2026-12-31 21（+3）
+2026-12-17 18 → 2027-01-01 21（+3）
 
 
 ---

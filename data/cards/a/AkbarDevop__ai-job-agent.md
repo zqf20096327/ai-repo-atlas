@@ -1,6 +1,6 @@
 # AkbarDevop/ai-job-agent
 
-⭐ 79 · JavaScript · MIT · 推送 2026-04-26 · [GitHub](https://github.com/AkbarDevop/ai-job-agent) · 个人维护
+⭐ 80 · JavaScript · MIT · 推送 2026-04-26 · [GitHub](https://github.com/AkbarDevop/ai-job-agent) · 个人维护
 
 **运行在 Claude Code 内的求职申请自动化 agent 技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AkbarDevop/ai-job-agent 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-22", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 71 --> 80
-    line [72, 73, 74, 76, 77, 79]
+    title "AkbarDevop/ai-job-agent 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-22", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 71 --> 81
+    line [72, 73, 74, 76, 77, 79, 80]
 ```
 
-2026-12-01 72 → 2026-12-31 79（+7）
+2026-12-02 72 → 2027-01-01 80（+8）
 
 
 ---

@@ -45,13 +45,13 @@ AID 是一个开放协议与配套工具集：通过在 `_agent.<domain>` 发布
 
 ```mermaid
 xychart-beta
-    title "agentcommunity/agent-identity-discovery 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    title "agentcommunity/agent-identity-discovery 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 47 --> 51
-    line [48, 49, 50]
+    line [48, 49, 50, 50]
 ```
 
-2026-12-02 48 → 2026-12-31 50（+2）
+2026-12-03 48 → 2027-01-01 50（+2）
 
 
 ---

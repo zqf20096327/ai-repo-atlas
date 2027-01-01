@@ -1,6 +1,6 @@
 # ShriD5/godspeed-code
 
-⭐ 15 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ShriD5/godspeed-code) · [官网](https://godspeed-code.pages.dev) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ShriD5/godspeed-code) · [官网](https://godspeed-code.pages.dev) · 个人维护
 
 **统一运行多种 AI 编码 agent CLI 的原生 macOS 桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShriD5/godspeed-code 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    title "ShriD5/godspeed-code 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-12-02 14 → 2026-12-31 15（+1）
+2026-12-03 15 → 2027-01-01 15（+0）
 
 
 ---

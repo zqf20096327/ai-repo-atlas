@@ -1,6 +1,6 @@
 # channprj/kmsg
 
-⭐ 301 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/channprj/kmsg) · [官网](https://channprj.github.io/kmsg/) · 个人维护
+⭐ 302 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/channprj/kmsg) · [官网](https://channprj.github.io/kmsg/) · 个人维护
 
 **macOS 非官方 KakaoTalk CLI 与原生 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "channprj/kmsg 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 290 --> 302
-    line [291, 292, 293, 295, 296, 298, 300, 301, 301]
+    title "channprj/kmsg 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 291 --> 303
+    line [292, 293, 295, 296, 298, 300, 301, 302]
 ```
 
-2026-12-01 291 → 2026-12-31 301（+10）
+2026-12-02 292 → 2027-01-01 302（+10）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Resource-Hacker/obsidience 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "Resource-Hacker/obsidience 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 20 --> 24
-    line [21, 23]
+    line [21, 23, 23]
 ```
 
-2026-12-02 21 → 2026-12-31 23（+2）
+2026-12-03 21 → 2027-01-01 23（+2）
 
 
 ---

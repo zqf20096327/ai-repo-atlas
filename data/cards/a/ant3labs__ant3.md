@@ -1,6 +1,6 @@
 # ant3labs/ant3
 
-⭐ 16 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ant3labs/ant3) · [官网](https://github.com/ant3labs/ant3#quick-start) · 组织维护 · 中文 README
+⭐ 16 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ant3labs/ant3) · [官网](https://github.com/ant3labs/ant3#quick-start) · 组织维护 · 中文 README
 
 **本地优先的多智能体平台：agent 通过共享任务板协作**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ant3labs/ant3 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-16", "2026-12-24", "2026-12-25", "2026-12-31"]
+    title "ant3labs/ant3 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-16", "2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 17
-    line [10, 11, 13, 14, 15, 16]
+    line [10, 11, 13, 14, 15, 16, 16]
 ```
 
-2026-12-02 10 → 2026-12-31 16（+6）
+2026-12-03 10 → 2027-01-01 16（+6）
 
 
 ---

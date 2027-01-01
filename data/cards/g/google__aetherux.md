@@ -1,6 +1,6 @@
 # google/aetherux
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google/aetherux) · [官网](https://aetherux.dev/) · 组织维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google/aetherux) · [官网](https://aetherux.dev/) · 组织维护
 
 **验证与修复 AI 生成 UI 并嵌入原生沙盒的 Rust 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "google/aetherux 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 11 --> 30
-    line [12, 14, 15, 17, 18, 24, 29]
+    title "google/aetherux 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 32
+    line [12, 14, 15, 17, 18, 24, 29, 31]
 ```
 
-2026-12-21 12 → 2026-12-31 29（+17）
+2026-12-21 12 → 2027-01-01 31（+19）
 
 
 ---

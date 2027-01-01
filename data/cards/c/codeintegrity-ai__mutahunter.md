@@ -1,6 +1,6 @@
 # codeintegrity-ai/mutahunter
 
-⭐ 306 · Python · AGPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/codeintegrity-ai/mutahunter) · 组织维护
+⭐ 307 · Python · AGPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/codeintegrity-ai/mutahunter) · 组织维护
 
 **语言无关的 LLM 驱动变异测试工具**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "codeintegrity-ai/mutahunter 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 304 --> 307
-    line [305, 306, 306]
+    x-axis ["2026-12-03", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 304 --> 308
+    line [305, 306, 307]
 ```
 
-2026-12-02 305 → 2026-12-31 306（+1）
+2026-12-03 305 → 2027-01-01 307（+2）
 
 
 ---

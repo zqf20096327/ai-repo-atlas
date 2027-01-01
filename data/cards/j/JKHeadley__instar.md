@@ -1,6 +1,6 @@
 # JKHeadley/instar
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
+⭐ 88 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
 
 **把 Claude Code/Codex 会话变成带记忆与调度的持久个人 agent**
 
@@ -46,12 +46,12 @@ Instar 是一个 agent 运行时：将已有的 Claude Code 或 Codex 订阅包�
 ```mermaid
 xychart-beta
     title "JKHeadley/instar 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-20", "2026-12-30", "2027-01-01"]
     y-axis "stars" 85 --> 89
     line [86, 87, 88, 88]
 ```
 
-2026-12-02 86 → 2026-12-31 88（+2）
+2026-12-03 86 → 2027-01-01 88（+2）
 
 
 ---

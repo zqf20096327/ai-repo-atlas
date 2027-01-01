@@ -47,12 +47,12 @@ GitHub 维护的代理驱动桌面应用：在一个控制中心内跨 GitHub �
 ```mermaid
 xychart-beta
     title "TarantulaCorrect/GitHub-Copilot-app 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 216 --> 218
     line [217, 217]
 ```
 
-2026-12-02 217 → 2026-12-31 217（+0）
+2026-12-03 217 → 2027-01-01 217（+0）
 
 
 ---

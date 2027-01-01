@@ -1,6 +1,6 @@
 # RhinoLink-Tech/data-fabric
 
-⭐ 56 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/RhinoLink-Tech/data-fabric) · [官网](https://datafabric.semovix.com) · 组织维护 · 中文 README
+⭐ 58 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/RhinoLink-Tech/data-fabric) · [官网](https://datafabric.semovix.com) · 组织维护 · 中文 README
 
 **给 AI Agent 的自托管只读数据网关，按权限查询数据库**
 
@@ -41,6 +41,18 @@
 > L7: Data Fabric 是可自托管的只读数据网关。多个 Agent 可通过 **MCP 或 REST** 查询同一数据源，各自只能读取获准的数据，无需持有数据库密码。
 > L59:  Agent 或应用经 MCP 或 REST 发起查询。Data Fabric 校验身份和权限，向数据源提交获准的只读 SQL，再把允许读取的结果返回给调用者。
 > L17: **连接其他 AI 助手**　将 Codex、Claude Code 或其他 MCP 客户端连接到你的 Data Fabric 服务。授权后，先让助手列出可用的数据源，再查看一张表的字段。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RhinoLink-Tech/data-fabric 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 55 --> 59
+    line [56, 58]
+```
+
+2026-12-31 56 → 2027-01-01 58（+2）
 
 
 ---

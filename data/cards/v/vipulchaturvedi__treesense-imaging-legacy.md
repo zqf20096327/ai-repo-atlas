@@ -46,12 +46,12 @@ Smart India Hackathon 2023 的大学原型项目，面向林业伐移地块评�
 ```mermaid
 xychart-beta
     title "vipulchaturvedi/treesense-imaging-legacy 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
     y-axis "stars" 39 --> 42
     line [41, 40, 40]
 ```
 
-2026-12-01 41 → 2026-12-31 40（-1）
+2026-12-02 41 → 2027-01-01 40（-1）
 
 
 ---

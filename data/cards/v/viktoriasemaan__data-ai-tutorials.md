@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "viktoriasemaan/data-ai-tutorials 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 126 --> 130
-    line [127, 128, 129, 129]
+    title "viktoriasemaan/data-ai-tutorials 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 127 --> 130
+    line [128, 129, 129]
 ```
 
-2026-12-02 127 → 2026-12-31 129（+2）
+2026-12-03 128 → 2027-01-01 129（+1）
 
 
 ---

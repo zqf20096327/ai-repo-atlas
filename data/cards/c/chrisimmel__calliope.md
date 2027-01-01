@@ -1,6 +1,6 @@
 # chrisimmel/calliope
 
-⭐ 11 · Python · 推送 2026-11-25 · [GitHub](https://github.com/chrisimmel/calliope) · 个人维护
+⭐ 12 · Python · 推送 2026-11-25 · [GitHub](https://github.com/chrisimmel/calliope) · 个人维护
 
 **面向艺术家的 agentic 框架：生成动态多模态互动艺术作品**
 
@@ -40,6 +40,18 @@
 > L15: Calliope is an experimental agentic framework that brings modern AI tools like generative AI (large language models
 > L19: * Processing is driven by pluggable modules called _story strategies_ (or "storytellers" in Clio parlance), meant t
 > L21: * AI models can be any commercial or open source models accessible by API. Example providers include OpenAI, Anthro
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chrisimmel/calliope 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-31 11 → 2027-01-01 12（+1）
 
 
 ---

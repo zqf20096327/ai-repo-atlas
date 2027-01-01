@@ -1,6 +1,6 @@
 # Devinterview-io/recommendation-systems-interview-questions
 
-⭐ 71 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/recommendation-systems-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **推荐系统面试题与答案合集（50 题），面向机器学习求职者**
 

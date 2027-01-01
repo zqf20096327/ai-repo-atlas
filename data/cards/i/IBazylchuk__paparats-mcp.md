@@ -1,6 +1,6 @@
 # IBazylchuk/paparats-mcp
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/IBazylchuk/paparats-mcp) · [官网](https://www.npmjs.com/package/@paparats/cli) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/IBazylchuk/paparats-mcp) · [官网](https://www.npmjs.com/package/@paparats/cli) · 个人维护
 
 **自托管语义代码搜索 MCP 服务器：让 AI 编码 agent 跨仓库按含义查代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IBazylchuk/paparats-mcp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-01 36 → 2026-12-31 36（+0）
+2026-12-02 36 → 2027-01-01 36（+0）
 
 
 ---

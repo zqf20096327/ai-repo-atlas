@@ -41,6 +41,18 @@ Bing-su/adetailer 的非官方分支，作为 AUTOMATIC1111、Forge、Forge Neo 
 > L9: > **Unofficial fork of Bing-su/adetailer, the extension that finds faces, hands and other parts in your pictures and
 > L61: 1. 🟢 **Class filter** — detail only the classes you pick from a multi-class detector, for example only face and han
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xXIlRizzoXx/adetailer-ultimate 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-31 16 → 2027-01-01 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `88e99918ce36` · [字段定义](../../DATASET.md)*

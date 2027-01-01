@@ -1,6 +1,6 @@
 # Rowtion/hi0-computer
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Rowtion/hi0-computer) · [官网](https://hi0.app) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Rowtion/hi0-computer) · [官网](https://hi0.app) · 个人维护 · 中文 README
 
 **为 MCP agent 提供本地隔离 Linux 桌面沙箱**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rowtion/hi0-computer 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-31"]
+    title "Rowtion/hi0-computer 星数(近 6 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 5 --> 11
-    line [6, 7, 8, 9, 10]
+    line [6, 7, 8, 9, 10, 10]
 ```
 
-2026-12-10 6 → 2026-12-31 10（+4）
+2026-12-10 6 → 2027-01-01 10（+4）
 
 
 ---

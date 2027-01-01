@@ -1,6 +1,6 @@
 # SciML/NeuralPDE.jl
 
-⭐ 1,245 · Julia · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/SciML/NeuralPDE.jl) · [官网](https://docs.sciml.ai/NeuralPDE/stable/) · 组织维护
+⭐ 1,245 · Julia · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/SciML/NeuralPDE.jl) · [官网](https://docs.sciml.ai/NeuralPDE/stable/) · 组织维护
 
 **科研计算开发者用 PINN 神经网络求解微分方程的 Julia 库**
 
@@ -44,13 +44,13 @@ NeuralPDE.jl 是 SciML 生态下的 Julia 求解器包，用物理信息神经�
 
 ```mermaid
 xychart-beta
-    title "SciML/NeuralPDE.jl 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-25", "2026-12-31"]
+    title "SciML/NeuralPDE.jl 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1241 --> 1246
-    line [1242, 1243, 1244, 1243, 1244, 1245]
+    line [1242, 1243, 1244, 1243, 1244, 1245, 1245]
 ```
 
-2026-12-01 1,242 → 2026-12-31 1,245（+3）
+2026-12-02 1,242 → 2027-01-01 1,245（+3）
 
 
 ---

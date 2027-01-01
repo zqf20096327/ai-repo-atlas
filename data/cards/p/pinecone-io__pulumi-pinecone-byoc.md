@@ -1,6 +1,6 @@
 # pinecone-io/pulumi-pinecone-byoc
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/pinecone-io/pulumi-pinecone-byoc) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/pinecone-io/pulumi-pinecone-byoc) · 组织维护
 
 **在企业自有云账号中部署 Pinecone 向量数据库的 Pulumi 工具**
 
@@ -45,12 +45,12 @@ Pinecone 官方 BYOC（Bring Your Own Cloud）部署工具：通过 bootstrap �
 ```mermaid
 xychart-beta
     title "pinecone-io/pulumi-pinecone-byoc 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-01 15 → 2026-12-31 15（+0）
+2026-12-02 15 → 2027-01-01 15（+0）
 
 
 ---

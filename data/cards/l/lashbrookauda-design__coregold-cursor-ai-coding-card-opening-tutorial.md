@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial
 
-⭐ 24 · 推送 2026-12-28 · [GitHub](https://github.com/lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 32 · 推送 2026-12-28 · [GitHub](https://github.com/lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold 虚拟卡为 AI 编程工具订阅与 API 付费的教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 18 --> 25
-    line [19, 24]
+    title "lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 33
+    line [19, 24, 32]
 ```
 
-2026-12-30 19 → 2026-12-31 24（+5）
+2026-12-30 19 → 2027-01-01 32（+13）
 
 
 ---

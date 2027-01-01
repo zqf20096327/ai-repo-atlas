@@ -1,6 +1,6 @@
 # aibox22/readmeX
 
-⭐ 660 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/aibox22/readmeX) · 组织维护 · 中文 README
+⭐ 659 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/aibox22/readmeX) · 组织维护 · 中文 README
 
 **给 coding agent 用的 README 编写/评审 Agent Skill**
 
@@ -46,12 +46,12 @@ readmex 是一个以 Agent Skill 形式分发的技能包，需运行在支持 A
 ```mermaid
 xychart-beta
     title "aibox22/readmeX 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-19", "2027-01-01"]
     y-axis "stars" 658 --> 666
-    line [665, 662, 660, 659, 660, 660]
+    line [665, 662, 660, 659, 660, 659]
 ```
 
-2026-12-02 665 → 2026-12-31 660（-5）
+2026-12-03 665 → 2027-01-01 659（-6）
 
 
 ---

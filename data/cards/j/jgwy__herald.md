@@ -1,6 +1,6 @@
 # jgwy/herald
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/jgwy/herald) · [官网](https://herald.astrollect.com) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jgwy/herald) · [官网](https://herald.astrollect.com) · 个人维护 · 中文 README
 
 **自托管 AI 智能体平台：接入团队聊天渠道运行容器化任务**
 
@@ -39,6 +39,18 @@
 
 > L5: Herald is a self-hosted agent platform. One kernel connects chat channels (Feishu/Lark, QQ, WeChat), a command-line 
 > L14: - **Model routing.** Configure the order of harnesses in the dashboard. Use execution profiles to assign providers 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jgwy/herald 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

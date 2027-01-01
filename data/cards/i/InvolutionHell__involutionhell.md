@@ -1,6 +1,6 @@
 # InvolutionHell/involutionhell
 
-⭐ 168 · MDX · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/InvolutionHell/involutionhell) · [官网](https://involutionhell.com) · 组织维护 · 中文 README
+⭐ 168 · MDX · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/InvolutionHell/involutionhell) · [官网](https://involutionhell.com) · 组织维护 · 中文 README
 
 **学生共享学习资料与课程笔记的开源网站**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "InvolutionHell/involutionhell 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 167 --> 169
     line [168, 168]
 ```
 
-2026-12-02 168 → 2026-12-31 168（+0）
+2026-12-03 168 → 2027-01-01 168（+0）
 
 
 ---

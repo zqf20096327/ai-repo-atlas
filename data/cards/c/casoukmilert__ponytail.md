@@ -1,6 +1,6 @@
 # casoukmilert/ponytail
 
-⭐ 313 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护
+⭐ 314 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护
 
 **让编码 Agent 以极简风格输出的提示词与 JS 技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "casoukmilert/ponytail 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    title "casoukmilert/ponytail 星数(近 7 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 210 --> 324
-    line [219, 220, 315, 314, 312, 313]
+    line [219, 220, 315, 314, 312, 313, 314]
 ```
 
-2026-12-23 219 → 2026-12-31 313（+94）
+2026-12-23 219 → 2027-01-01 314（+95）
 
 
 ---

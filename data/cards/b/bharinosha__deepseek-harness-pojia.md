@@ -1,6 +1,6 @@
 # bharinosha/deepseek-harness-pojia
 
-⭐ 352 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/bharinosha/deepseek-harness-pojia) · [官网](https://bharinosha.github.io/deepseek-harness-pojia/) · 个人维护 · 中文 README
+⭐ 352 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/bharinosha/deepseek-harness-pojia) · [官网](https://bharinosha.github.io/deepseek-harness-pojia/) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户安装提示词规则/预设的插件**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "bharinosha/deepseek-harness-pojia 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    title "bharinosha/deepseek-harness-pojia 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 244 --> 361
-    line [253, 351, 352, 351, 352]
+    line [253, 351, 352, 351, 352, 352]
 ```
 
-2026-12-25 253 → 2026-12-31 352（+99）
+2026-12-25 253 → 2027-01-01 352（+99）
 
 
 ---

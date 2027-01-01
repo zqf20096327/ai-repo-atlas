@@ -1,6 +1,6 @@
 # arumwu/design-md-skill
 
-⭐ 71 · MIT · 推送 2026-07-12 · [GitHub](https://github.com/arumwu/design-md-skill) · 个人维护 · 中文 README
+⭐ 72 · MIT · 推送 2026-07-12 · [GitHub](https://github.com/arumwu/design-md-skill) · 个人维护 · 中文 README
 
 **Claude/agent 技能：把 74 个品牌设计系统变成可挑选的参考索引**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arumwu/design-md-skill 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14", "2027-01-01"]
     y-axis "stars" 52 --> 73
-    line [53, 71, 72, 71, 71]
+    line [53, 71, 72, 71, 72]
 ```
 
-2026-12-02 53 → 2026-12-31 71（+18）
+2026-12-03 53 → 2027-01-01 72（+19）
 
 
 ---

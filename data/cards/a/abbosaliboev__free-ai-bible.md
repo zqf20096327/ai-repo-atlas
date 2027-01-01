@@ -1,6 +1,6 @@
 # abbosaliboev/free-ai-bible
 
-⭐ 258 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/abbosaliboev/free-ai-bible) · [官网](https://github.com/abbosaliboev/free-ai-bible) · 个人维护 · 中文 README
+⭐ 259 · JavaScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/abbosaliboev/free-ai-bible) · [官网](https://github.com/abbosaliboev/free-ai-bible) · 个人维护 · 中文 README
 
 **面向开发者的免费 AI API 与本地 AI 工具目录（72 条资源）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abbosaliboev/free-ai-bible 星数(近 12 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 243 --> 259
-    line [244, 245, 246, 248, 251, 252, 253, 254, 256, 257, 258, 258]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 243 --> 260
+    line [244, 245, 246, 248, 251, 252, 253, 254, 256, 257, 258, 259]
 ```
 
-2026-12-02 244 → 2026-12-31 258（+14）
+2026-12-03 244 → 2027-01-01 259（+15）
 
 
 ---

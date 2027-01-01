@@ -1,6 +1,6 @@
 # audeering/opensmile
 
-⭐ 869 · C++ · NOASSERTION · 推送 2026-01-26 · [GitHub](https://github.com/audeering/opensmile) · [官网](https://audeering.github.io/opensmile/) · 组织维护
+⭐ 870 · C++ · NOASSERTION · 推送 2026-01-26 · [GitHub](https://github.com/audeering/opensmile) · [官网](https://audeering.github.io/opensmile/) · 组织维护
 
 **面向语音与音乐的 C++ 音频特征提取工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "audeering/opensmile 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-21", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 860 --> 870
-    line [861, 864, 865, 866, 867, 868, 869, 869]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-21", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 860 --> 871
+    line [861, 864, 865, 866, 867, 868, 869, 870]
 ```
 
-2026-12-01 861 → 2026-12-31 869（+8）
+2026-12-02 861 → 2027-01-01 870（+9）
 
 
 ---

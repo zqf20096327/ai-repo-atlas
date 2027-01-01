@@ -1,6 +1,6 @@
 # qdrant/qdrant-web-ui
 
-⭐ 445 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/qdrant/qdrant-web-ui) · 组织维护
+⭐ 445 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/qdrant/qdrant-web-ui) · 组织维护
 
 **Qdrant 向量检索引擎的自托管 Web 管理界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/qdrant-web-ui 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-16", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-16", "2026-12-24", "2027-01-01"]
     y-axis "stars" 440 --> 446
     line [441, 442, 444, 445, 445]
 ```
 
-2026-12-01 441 → 2026-12-31 445（+4）
+2026-12-02 441 → 2027-01-01 445（+4）
 
 
 ---

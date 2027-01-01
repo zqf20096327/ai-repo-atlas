@@ -1,6 +1,6 @@
 # lawrencesystems/llamacpp-top
 
-⭐ 26 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lawrencesystems/llamacpp-top) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lawrencesystems/llamacpp-top) · 组织维护
 
 **llama.cpp 服务器的终端 top 式监控仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lawrencesystems/llamacpp-top 星数(近 6 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1 --> 28
-    line [3, 6, 13, 21, 26, 26]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 1 --> 29
+    line [3, 6, 13, 21, 26, 27]
 ```
 
-2026-12-25 3 → 2026-12-31 26（+23）
+2026-12-25 3 → 2027-01-01 27（+24）
 
 
 ---

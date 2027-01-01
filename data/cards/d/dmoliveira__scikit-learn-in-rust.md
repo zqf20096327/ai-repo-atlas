@@ -1,6 +1,6 @@
 # dmoliveira/scikit-learn-in-rust
 
-⭐ 110 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dmoliveira/scikit-learn-in-rust) · [官网](https://dmoliveira.github.io/scikit-learn-in-rust/) · 个人维护
+⭐ 111 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dmoliveira/scikit-learn-in-rust) · [官网](https://dmoliveira.github.io/scikit-learn-in-rust/) · 个人维护
 
 **Rust 实现 scikit-learn 算法的机器学习教育实验项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dmoliveira/scikit-learn-in-rust 星数(近 10 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 33 --> 117
-    line [40, 91, 102, 105, 106, 107, 108, 109, 110, 110]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 33 --> 118
+    line [40, 91, 102, 105, 106, 107, 108, 109, 110, 111]
 ```
 
-2026-12-14 40 → 2026-12-31 110（+70）
+2026-12-14 40 → 2027-01-01 111（+71）
 
 
 ---

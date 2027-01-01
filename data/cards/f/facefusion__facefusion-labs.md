@@ -1,6 +1,6 @@
 # facefusion/facefusion-labs
 
-⭐ 153 · Python · 推送 2026-12-16 · [GitHub](https://github.com/facefusion/facefusion-labs) · [官网](https://facefusion.io) · 组织维护
+⭐ 154 · Python · 推送 2026-12-16 · [GitHub](https://github.com/facefusion/facefusion-labs) · [官网](https://facefusion.io) · 组织维护
 
 **人脸替换/操纵平台 FaceFusion Labs**
 
@@ -42,12 +42,12 @@ FaceFusion Labs 是一个人脸操纵（face manipulation）平台，为人脸�
 ```mermaid
 xychart-beta
     title "facefusion/facefusion-labs 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 152 --> 154
-    line [153, 153]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 152 --> 155
+    line [153, 154]
 ```
 
-2026-12-02 153 → 2026-12-31 153（+0）
+2026-12-03 153 → 2027-01-01 154（+1）
 
 
 ---

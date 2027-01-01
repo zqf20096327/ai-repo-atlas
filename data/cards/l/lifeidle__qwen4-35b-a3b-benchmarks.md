@@ -1,6 +1,6 @@
 # lifeidle/qwen4-35b-a3b-benchmarks
 
-⭐ 40 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/lifeidle/qwen4-35b-a3b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
+⭐ 41 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/lifeidle/qwen4-35b-a3b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
 **本地用户查询 Qwen4-35B-A3B 在不同量化/硬件/引擎下的实测数据集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lifeidle/qwen4-35b-a3b-benchmarks 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 33 --> 41
-    line [34, 37, 38, 39, 40]
+    title "lifeidle/qwen4-35b-a3b-benchmarks 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 33 --> 42
+    line [34, 37, 38, 39, 40, 41]
 ```
 
-2026-12-21 34 → 2026-12-31 40（+6）
+2026-12-21 34 → 2027-01-01 41（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # puppyone-ai/puppyone-cloud
 
-⭐ 1,270 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/puppyone-ai/puppyone-cloud) · [官网](https://www.puppyone.ai) · 组织维护
+⭐ 1,270 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/puppyone-ai/puppyone-cloud) · [官网](https://www.puppyone.ai) · 组织维护
 
 **为团队与 agent 托管 Git 项目的基础设施**
 
@@ -46,12 +46,12 @@ puppyone 的云端基础设施仓库：把项目托管为真实 Git 仓库，Web
 ```mermaid
 xychart-beta
     title "puppyone-ai/puppyone-cloud 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 1258 --> 1306
     line [1302, 1301, 1262, 1266, 1267, 1268, 1270, 1270]
 ```
 
-2026-12-02 1,302 → 2026-12-31 1,270（-32）
+2026-12-03 1,302 → 2027-01-01 1,270（-32）
 
 
 ---

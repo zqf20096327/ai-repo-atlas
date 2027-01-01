@@ -1,6 +1,6 @@
 # nalbakri/hookreel
 
-⭐ 10 · Python · MIT · 推送 2026-05-03 · [GitHub](https://github.com/nalbakri/hookreel) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-05-03 · [GitHub](https://github.com/nalbakri/hookreel) · 个人维护
 
 **自托管 AI 媒体自动化 Agent：用自然语言替代 arr 套件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nalbakri/hookreel 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-28", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-28 10 → 2026-12-31 10（+0）
+2026-12-28 10 → 2027-01-01 11（+1）
 
 
 ---

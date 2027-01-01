@@ -1,6 +1,6 @@
 # JustVugg/mnem
 
-⭐ 74 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/JustVugg/mnem) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/JustVugg/mnem) · 个人维护
 
 **面向 AI agent 的零依赖记忆库：状态化 Markdown 文件存储**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JustVugg/mnem 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-14", "2026-12-31"]
-    y-axis "stars" 69 --> 75
-    line [70, 72, 73, 74, 74]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-13", "2026-12-14", "2027-01-01"]
+    y-axis "stars" 69 --> 76
+    line [70, 72, 73, 74, 75]
 ```
 
-2026-12-02 70 → 2026-12-31 74（+4）
+2026-12-03 70 → 2027-01-01 75（+5）
 
 
 ---

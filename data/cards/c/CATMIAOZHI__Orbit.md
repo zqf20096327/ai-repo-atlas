@@ -1,6 +1,6 @@
 # CATMIAOZHI/Orbit
 
-⭐ 4 · Kotlin · LGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/CATMIAOZHI/Orbit) · [官网](https://orbit.waterraincat.com) · 个人维护 · 中文 README
+⭐ 5 · Kotlin · LGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/CATMIAOZHI/Orbit) · [官网](https://orbit.waterraincat.com) · 个人维护 · 中文 README
 
 **Android 本地优先的个人 AI 伴侣：记忆在你手机上并随日常成长**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "CATMIAOZHI/Orbit 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-31"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "CATMIAOZHI/Orbit 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-19 3 → 2026-12-31 4（+1）
+2026-12-19 3 → 2027-01-01 5（+2）
 
 
 ---

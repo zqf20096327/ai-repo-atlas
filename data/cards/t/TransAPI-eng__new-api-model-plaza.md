@@ -1,6 +1,6 @@
 # TransAPI-eng/new-api-model-plaza
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TransAPI-eng/new-api-model-plaza) · [官网](https://transapi-eng.github.io/new-api-model-plaza/) · 组织维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TransAPI-eng/new-api-model-plaza) · [官网](https://transapi-eng.github.io/new-api-model-plaza/) · 组织维护 · 中文 README
 
 **给 New API / One API 中转站定价页换树状卡片界面的前端组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TransAPI-eng/new-api-model-plaza 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-12-02 14 → 2026-12-31 16（+2）
+2026-12-03 14 → 2027-01-01 17（+3）
 
 
 ---

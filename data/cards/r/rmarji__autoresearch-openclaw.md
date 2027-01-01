@@ -1,6 +1,6 @@
 # rmarji/autoresearch-openclaw
 
-⭐ 29 · JavaScript · MIT · 推送 2026-04-01 · [GitHub](https://github.com/rmarji/autoresearch-openclaw) · [官网](https://www.npmjs.com/package/autoresearch-openclaw) · 个人维护
+⭐ 30 · JavaScript · MIT · 推送 2026-04-01 · [GitHub](https://github.com/rmarji/autoresearch-openclaw) · [官网](https://www.npmjs.com/package/autoresearch-openclaw) · 个人维护
 
 **用 AI agent 迭代优化带评分指标的文本文件的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rmarji/autoresearch-openclaw 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-12-03", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-12-02 28 → 2026-12-31 29（+1）
+2026-12-03 28 → 2027-01-01 30（+2）
 
 
 ---

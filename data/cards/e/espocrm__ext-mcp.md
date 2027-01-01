@@ -1,6 +1,6 @@
 # espocrm/ext-mcp
 
-⭐ 14 · PHP · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/espocrm/ext-mcp) · 组织维护
+⭐ 14 · PHP · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/espocrm/ext-mcp) · 组织维护
 
 **让 EspoCRM 成为 MCP 服务器的官方扩展**
 
@@ -46,12 +46,12 @@ EspoCRM 官方发布的 MCP 扩展，安装后使 EspoCRM 实例作为 MCP 服�
 ```mermaid
 xychart-beta
     title "espocrm/ext-mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2026-12-31 14（+0）
+2026-12-03 14 → 2027-01-01 14（+0）
 
 
 ---

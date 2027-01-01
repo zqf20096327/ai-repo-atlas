@@ -1,6 +1,6 @@
 # skillhub-club/skillhub-desktop
 
-⭐ 602 · TypeScript · 推送 2026-03-07 · [GitHub](https://github.com/skillhub-club/skillhub-desktop) · 组织维护 · 中文 README
+⭐ 601 · TypeScript · 推送 2026-03-07 · [GitHub](https://github.com/skillhub-club/skillhub-desktop) · 组织维护 · 中文 README
 
 **管理 AI 编程工具技能的桌面应用：浏览、安装与多工具同步**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "skillhub-club/skillhub-desktop 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-31"]
+    title "skillhub-club/skillhub-desktop 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-18", "2027-01-01"]
     y-axis "stars" 596 --> 603
-    line [599, 598, 597, 599, 600, 601, 602, 602]
+    line [598, 597, 599, 600, 601, 602, 601]
 ```
 
-2026-12-02 599 → 2026-12-31 602（+3）
+2026-12-03 598 → 2027-01-01 601（+3）
 
 
 ---

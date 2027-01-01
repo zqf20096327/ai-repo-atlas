@@ -1,6 +1,6 @@
 # travisdrake/context-engineering
 
-⭐ 13 · NOASSERTION · 推送 2026-04-10 · [GitHub](https://github.com/travisdrake/context-engineering) · 个人维护
+⭐ 12 · NOASSERTION · 推送 2026-04-10 · [GitHub](https://github.com/travisdrake/context-engineering) · 个人维护
 
 **AI agent 行为治理规则与反模式目录，供开发者直接复用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "travisdrake/context-engineering 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 12（-1）
 
 
 ---

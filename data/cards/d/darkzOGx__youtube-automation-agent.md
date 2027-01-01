@@ -1,6 +1,6 @@
 # darkzOGx/youtube-automation-agent
 
-⭐ 5,925 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/darkzOGx/youtube-automation-agent) · [官网](https://github.com/darkzOGx/youtube-automation-agent#readme) · 个人维护
+⭐ 5,938 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/darkzOGx/youtube-automation-agent) · [官网](https://github.com/darkzOGx/youtube-automation-agent#readme) · 个人维护
 
 **自托管 AI 视频生成器：从主题/文章生成带配音的 YouTube 视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "darkzOGx/youtube-automation-agent 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 5740 --> 5941
-    line [5756, 5777, 5801, 5812, 5826, 5841, 5860, 5925]
+    title "darkzOGx/youtube-automation-agent 星数(近 9 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5738 --> 5956
+    line [5756, 5777, 5801, 5812, 5826, 5841, 5860, 5925, 5938]
 ```
 
-2026-12-21 5,756 → 2026-12-31 5,925（+169）
+2026-12-21 5,756 → 2027-01-01 5,938（+182）
 
 
 ---

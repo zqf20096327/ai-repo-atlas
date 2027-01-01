@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jinjiaqi1998/Awesome-Deep-Multi-View-Clustering 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 26 --> 32
-    line [27, 28, 29, 31, 31]
+    title "jinjiaqi1998/Awesome-Deep-Multi-View-Clustering 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 31, 31]
 ```
 
-2026-12-01 27 → 2026-12-31 31（+4）
+2026-12-02 28 → 2027-01-01 31（+3）
 
 
 ---

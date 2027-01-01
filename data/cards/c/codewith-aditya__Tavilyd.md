@@ -1,6 +1,6 @@
 # codewith-aditya/Tavilyd
 
-⭐ 17 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/codewith-aditya/Tavilyd) · [官网](https://codewith-aditya.github.io/Tavilyd/) · 个人维护
+⭐ 45 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/codewith-aditya/Tavilyd) · [官网](https://codewith-aditya.github.io/Tavilyd/) · 个人维护
 
 **自托管的 Tavily 兼容搜索/提取 API，供 AI agent 使用**
 
@@ -40,6 +40,18 @@
 > L5:  Self-hosted, Tavily-compatible search, extract, crawl and research for AI agents.
 > L37: - **Same wire format.** `POST /search`, `/extract`, `/map`, `/crawl`, `/research` plus an Exa-compatible facade — t
 > L72:  MCP server `cmd/mcp`: stdio and `-http :8090`, exposing search/extract/map/crawl/research
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "codewith-aditya/Tavilyd 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 47
+    line [17, 45]
+```
+
+2026-12-31 17 → 2027-01-01 45（+28）
 
 
 ---

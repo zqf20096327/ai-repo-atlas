@@ -1,6 +1,6 @@
 # fanhuayishiy/ai-crew-pass
 
-⭐ 203 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/fanhuayishiy/ai-crew-pass) · [官网](https://badge.fhysy.com/) · 个人维护 · 中文 README
+⭐ 204 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/fanhuayishiy/ai-crew-pass) · [官网](https://badge.fhysy.com/) · 个人维护 · 中文 README
 
 **给 AI 角色和自定义形象生成可拖拽翻面的 3D 工牌**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fanhuayishiy/ai-crew-pass 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 198 --> 204
-    line [199, 201, 202, 203, 203]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 198 --> 205
+    line [199, 201, 202, 203, 204]
 ```
 
-2026-12-02 199 → 2026-12-31 203（+4）
+2026-12-03 199 → 2027-01-01 204（+5）
 
 
 ---

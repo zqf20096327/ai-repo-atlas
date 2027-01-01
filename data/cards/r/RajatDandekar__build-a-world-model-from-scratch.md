@@ -1,6 +1,6 @@
 # RajatDandekar/build-a-world-model-from-scratch
 
-⭐ 65 · Jupyter Notebook · 推送 2026-10-06 · [GitHub](https://github.com/RajatDandekar/build-a-world-model-from-scratch) · 组织维护
+⭐ 66 · Jupyter Notebook · 推送 2026-10-06 · [GitHub](https://github.com/RajatDandekar/build-a-world-model-from-scratch) · 组织维护
 
 **世界模型从零构建讲授课件、源码与 Colab 笔记本系列**
 
@@ -44,13 +44,13 @@ Vizuara AI 出品的世界模型系列课程：按 0–15 讲组织，每讲含�
 
 ```mermaid
 xychart-beta
-    title "RajatDandekar/build-a-world-model-from-scratch 星数(近 14 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 49 --> 66
-    line [50, 51, 52, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65]
+    title "RajatDandekar/build-a-world-model-from-scratch 星数(近 15 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 49 --> 67
+    line [50, 51, 52, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66]
 ```
 
-2026-12-01 50 → 2026-12-31 65（+15）
+2026-12-02 50 → 2027-01-01 66（+16）
 
 
 ---

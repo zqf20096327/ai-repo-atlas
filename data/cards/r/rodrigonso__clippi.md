@@ -1,6 +1,6 @@
 # rodrigonso/clippi
 
-⭐ 4 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rodrigonso/clippi) · 个人维护
+⭐ 5 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rodrigonso/clippi) · 个人维护
 
 **单二进制原生编码 agent：终端内 shell 优先的代码任务执行器**
 
@@ -40,6 +40,18 @@
 > L5:  A tiny, native C++23 coding agent for Windows, macOS, and Linux with a shell-first harness, OS sandboxing, and zero
 > L32: - **Multi-provider, four wire protocols:** OpenAI, Anthropic, Gemini,
 > L37: - **TUI, headless JSON, sessions & SDK:** full-screen TUI, `--mode json` NDJSON
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rodrigonso/clippi 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-31 4 → 2027-01-01 5（+1）
 
 
 ---

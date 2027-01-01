@@ -1,6 +1,6 @@
 # gofenix/miao
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gofenix/miao) · [官网](https://community.obsidian.md/plugins/miao) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gofenix/miao) · [官网](https://community.obsidian.md/plugins/miao) · 组织维护 · 中文 README
 
 **Obsidian 开源 AI 写作插件：行内改写、边栏评论与库内聊天**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gofenix/miao 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

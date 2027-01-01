@@ -1,6 +1,6 @@
 # RUBRIC2013/FewerOC
 
-⭐ 22 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/RUBRIC2013/FewerOC) · 个人维护
+⭐ 36 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/RUBRIC2013/FewerOC) · 个人维护
 
 **OpenCode 上下文压缩插件：裁剪旧工具输出以减少 token 消耗**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RUBRIC2013/FewerOC 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 11 --> 23
-    line [12, 22, 22]
+    x-axis ["2026-12-25", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 10 --> 38
+    line [12, 22, 36]
 ```
 
-2026-12-25 12 → 2026-12-31 22（+10）
+2026-12-25 12 → 2027-01-01 36（+24）
 
 
 ---

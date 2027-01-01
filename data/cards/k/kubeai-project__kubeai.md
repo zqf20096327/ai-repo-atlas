@@ -1,6 +1,6 @@
 # kubeai-project/kubeai
 
-⭐ 1,298 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kubeai-project/kubeai) · [官网](https://www.kubeai.org) · 组织维护
+⭐ 1,298 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kubeai-project/kubeai) · [官网](https://www.kubeai.org) · 组织维护
 
 **Kubernetes 上的 AI 推理 Operator：运行/扩缩 LLM 等模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kubeai-project/kubeai 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 1293 --> 1299
-    line [1294, 1296, 1297, 1296, 1295, 1296, 1297, 1298, 1298]
+    title "kubeai-project/kubeai 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 1294 --> 1299
+    line [1296, 1297, 1296, 1295, 1296, 1297, 1298, 1298]
 ```
 
-2026-12-02 1,294 → 2026-12-31 1,298（+4）
+2026-12-03 1,296 → 2027-01-01 1,298（+2）
 
 
 ---

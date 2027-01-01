@@ -1,6 +1,6 @@
 # zerovane/gemini-gravity
 
-⭐ 3 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zerovane/gemini-gravity) · [官网](https://zerovane.github.io/gemini-gravity/) · 个人维护 · 中文 README
+⭐ 3 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zerovane/gemini-gravity) · [官网](https://zerovane.github.io/gemini-gravity/) · 个人维护 · 中文 README
 
 **为 macOS 版 Gemini 提供本地 MCP 工具层的 Go 单二进制**
 
@@ -41,6 +41,18 @@
 > L5: > **Give Gemini for macOS real local gravity** — hash-verified atomic file patching, persistent PTY sessions past th
 > L11: **`gemini-gravity`** solves all five with one lightweight binary and a user-level `launchd` host-bridge daemon — no
 > L37: 1. **Gemini Settings → Connectors → Custom Apps → Local MCP**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zerovane/gemini-gravity 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

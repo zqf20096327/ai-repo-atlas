@@ -1,6 +1,6 @@
 # Zfinix/aster
 
-⭐ 146 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Zfinix/aster) · [官网](https://withaster.dev) · 个人维护
+⭐ 148 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Zfinix/aster) · [官网](https://withaster.dev) · 个人维护
 
 **可自托管的开源终端编程 agent，自带模型与密钥**
 
@@ -46,12 +46,12 @@ Rust 编写的终端编程代理（agent）：读取代码、回答问题、编�
 ```mermaid
 xychart-beta
     title "Zfinix/aster 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-12", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 142 --> 147
-    line [143, 144, 145, 146, 146]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-12", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 142 --> 149
+    line [143, 144, 145, 146, 148]
 ```
 
-2026-12-02 143 → 2026-12-31 146（+3）
+2026-12-03 143 → 2027-01-01 148（+5）
 
 
 ---

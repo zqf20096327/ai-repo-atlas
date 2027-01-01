@@ -1,6 +1,6 @@
 # tornado-doc/tdoc
 
-⭐ 115 · JavaScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/tornado-doc/tdoc) · [官网](https://tdoc.dev/) · 组织维护
+⭐ 115 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/tornado-doc/tdoc) · [官网](https://tdoc.dev/) · 组织维护
 
 **让 AI agent 起草、人评论、agent 修订的文档工作区**
 
@@ -46,12 +46,12 @@ tdoc 是面向人与 agent 协作的文档工作区：用户用提示词让 Clau
 ```mermaid
 xychart-beta
     title "tornado-doc/tdoc 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 114 --> 116
     line [115, 115]
 ```
 
-2026-12-30 115 → 2026-12-31 115（+0）
+2026-12-30 115 → 2027-01-01 115（+0）
 
 
 ---

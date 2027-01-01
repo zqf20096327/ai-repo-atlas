@@ -41,6 +41,18 @@
 > L13: 它不绑定 Codex。WorkBuddy、DeepSeek、Tree/Trae、豆包、通义千问、Codex、Claude Code 等平台都可以使用同一套 Skill；真正的限制只有平台能否读取用户授权的数据并执行本仓库脚本。
 > L113: 5. 渲染 8 套模板，并为每套自动生成公众号自动增长版、单屏循环版、手动滚动版、定时叙事版与静态版。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nexsjournal/AISummary-longSVG 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1c8b5811d9c6` · [字段定义](../../DATASET.md)*

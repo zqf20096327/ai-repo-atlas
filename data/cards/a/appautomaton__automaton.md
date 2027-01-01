@@ -1,6 +1,6 @@
 # appautomaton/automaton
 
-⭐ 26 · JavaScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/appautomaton/automaton) · [官网](https://appautomaton.com/automaton/) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-09-13 · [GitHub](https://github.com/appautomaton/automaton) · [官网](https://appautomaton.com/automaton/) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex/OpenCode 装上阶段化工作流的 AI 编码 harness**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "appautomaton/automaton 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 25 --> 28
-    line [27, 26, 26]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 25 --> 30
+    line [27, 26, 29]
 ```
 
-2026-12-02 27 → 2026-12-31 26（-1）
+2026-12-03 27 → 2027-01-01 29（+2）
 
 
 ---

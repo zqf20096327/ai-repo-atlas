@@ -45,12 +45,12 @@ Open Design 是 nexu 推出的 chat-native、agent-native 产品设计工作空�
 ```mermaid
 xychart-beta
     title "nexu-io/agentic-design 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-02 23 → 2026-12-31 23（+0）
+2026-12-03 23 → 2027-01-01 23（+0）
 
 
 ---

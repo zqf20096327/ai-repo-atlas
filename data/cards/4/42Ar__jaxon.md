@@ -46,12 +46,12 @@ Python 库，提供 save/load 两个 API，把任意嵌套的 pytree（dict/list
 ```mermaid
 xychart-beta
     title "42Ar/jaxon 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-01 16 → 2026-12-31 16（+0）
+2026-12-02 16 → 2027-01-01 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # miunasu/IDA-Skill
 
-⭐ 245 · Python · AGPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/miunasu/IDA-Skill) · 个人维护 · 中文 README
+⭐ 246 · Python · AGPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/miunasu/IDA-Skill) · 个人维护 · 中文 README
 
 **让 AI Agent 用 IDA Pro 自动逆向分析恶意样本的技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "miunasu/IDA-Skill 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 241 --> 246
-    line [242, 243, 242, 243, 244, 245]
+    title "miunasu/IDA-Skill 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 241 --> 247
+    line [242, 243, 242, 243, 244, 245, 246]
 ```
 
-2026-12-01 242 → 2026-12-31 245（+3）
+2026-12-02 242 → 2027-01-01 246（+4）
 
 
 ---

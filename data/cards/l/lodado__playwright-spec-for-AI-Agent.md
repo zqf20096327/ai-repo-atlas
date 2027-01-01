@@ -1,6 +1,6 @@
 # lodado/playwright-spec-for-AI-Agent
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/lodado/playwright-spec-for-AI-Agent) · 个人维护
 
 **把已有 Playwright spec 转为 AI 判定的线上 staging 验证 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lodado/playwright-spec-for-AI-Agent 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-19"]
+    x-axis ["2026-10-18", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-10-18 11 → 2026-11-19 11（+0）
+2026-10-18 11 → 2027-01-01 11（+0）
 
 
 ---

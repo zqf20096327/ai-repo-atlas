@@ -1,6 +1,6 @@
 # momaek/tolato
 
-⭐ 22 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/momaek/tolato) · 个人维护 · 中文 README
+⭐ 22 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/momaek/tolato) · 个人维护 · 中文 README
 
 **自托管服务器管理平台：AI agent 经 CLI/技能安全运维服务器集群**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "momaek/tolato 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-12-02 21 → 2026-12-31 22（+1）
+2026-12-03 21 → 2027-01-01 22（+1）
 
 
 ---

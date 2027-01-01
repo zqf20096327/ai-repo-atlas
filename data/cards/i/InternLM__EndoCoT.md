@@ -45,13 +45,13 @@ ECCV 2026 论文 EndoCoT 的官方实现：在扩散模型中引入内生的链�
 
 ```mermaid
 xychart-beta
-    title "InternLM/EndoCoT 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 48 --> 51
-    line [50, 49, 49]
+    title "InternLM/EndoCoT 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
 ```
 
-2026-12-01 50 → 2026-12-31 49（-1）
+2026-12-02 49 → 2027-01-01 49（+0）
 
 
 ---

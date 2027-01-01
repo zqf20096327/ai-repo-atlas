@@ -46,12 +46,12 @@ Python 项目，用于研究 Temperature、Top-p（核采样）与 Top-k 如何�
 ```mermaid
 xychart-beta
     title "Burakkylmz/llm-sampling-lab 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-12-02 24 → 2026-12-31 25（+1）
+2026-12-03 24 → 2027-01-01 25（+1）
 
 
 ---

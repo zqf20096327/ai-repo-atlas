@@ -1,10 +1,10 @@
 # openai/openai-live-esp32
 
-⭐ 1,295 · C · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-live-esp32) · 组织维护
+⭐ 1,345 · C · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/openai/openai-live-esp32) · 组织维护
 
-**为 ESP32-S3 开发者提供的 OpenAI Live API 语音助手 SDK**
+**面向嵌入式开发者的 ESP32 OpenAI Live API 语音 SDK**
 
-由两个部分组成：核心 SDK 提供 C 协议库与 ESP-IDF WebRTC/Opus 适配层，处理 Live 会话、SRTP/Opus 音频传输、可选摄像头输入、转写缓冲与用量统计；另一部分是针对 Waveshare、M5Stack CoreS3、StackChan、ESP-Mosaico、Sonatino 等开发板的示例应用。通过 `live_esp32_config_t` 配置系统提示词、问候语、语音唤醒、待机超时、模型名与函数工具回调。README 标明为实验性概念验证项目，OpenAI 不提供官方支持承诺，仓库内不含预构建固件与凭据。
+在支持的 ESP32 开发板上构建语音助手的实验性 SDK（自述为概念验证，非 OpenAI 官方支持）。包含便携 C 协议库与 ESP-IDF WebRTC/Opus 适配器，处理 Live 会话、SRTP 传输、音频流与可选摄像头输入；为 Waveshare ESP32-S3、M5Stack CoreS3、StackChan、ESP-Mosaico、Sonatino 等设备提供示例应用。支持系统提示、Instant Connect、语音唤醒、函数工具、托管 web search 与中日字幕。需自备 API key 与 Wi-Fi 配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 核心 SDK 为便携 C 库 + ESP-IDF WebRTC/Opus 适配器，支持 QEMU/esp-emu 无硬件协议测试
-- 示例支持语音唤醒、待机超时、Instant Connect 预连接与 H.264 摄像头输入
-- 支持函数工具回调与托管 web search，板端调用结果回传 Responses
-- Waveshare/CoreS3/StackChan/Mosaico 默认启用中日文字幕
+- 便携 C 协议库 + ESP-IDF WebRTC/Opus 适配器的两层结构
+- 支持 Instant Connect、语音唤醒、待机超时与函数工具回调
+- 多设备示例：Waveshare/M5Stack/StackChan/Mosaico/Sonatino
+- 支持系统提示定制、托管 web search 与中日语字幕
 
 ## 适用场景
 
-- 在支持的 ESP32-S3 开发板上搭建连接 OpenAI Live API 的语音助手
-- 参考板级示例为自己的硬件适配网络与音频驱动
-- 通过函数工具让语音助手调用板上摄像头、舵机与传感器
+- 在 ESP32-S3 开发板上搭建 OpenAI Live API 语音助手
+- 为自制机器人（如 StackChan）加入语音与摄像头交互
+- 适配自有 ESP32 板的语音应用开发
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L6: Build a voice assistant with the OpenAI Live API
 > L9: 1. **Core SDK:** a portable C protocol library and an ESP-IDF WebRTC/Opus adapter.
-> L34: |`components/live_esp32`|ESP-IDF adapter: HTTPS signaling, portable peer connection, Opus audio, transcript buffers
-> L164: The ESP-IDF adapter targets dual-core **ESP32-S3 boards with PSRAM** and
+> L46: The SDK uses the public Live WebRTC JSON offer/answer protocol at
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openai/openai-live-esp32 星数(近 14 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 0 --> 1420
-    line [36, 37, 39, 41, 42, 43, 44, 49, 50, 51, 128, 801, 1096, 1295]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 1475
+    line [37, 39, 41, 42, 43, 44, 49, 50, 51, 128, 801, 1096, 1295, 1345]
 ```
 
-2026-12-01 36 → 2026-12-31 1,295（+1,259）
+2026-12-02 37 → 2027-01-01 1,345（+1,308）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f1b0f2761463` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0a39da452952` · [字段定义](../../DATASET.md)*

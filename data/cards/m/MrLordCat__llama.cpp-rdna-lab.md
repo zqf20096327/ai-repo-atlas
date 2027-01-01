@@ -1,6 +1,6 @@
 # MrLordCat/llama.cpp-rdna-lab
 
-⭐ 11 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MrLordCat/llama.cpp-rdna-lab) · 个人维护
+⭐ 11 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MrLordCat/llama.cpp-rdna-lab) · 个人维护
 
 **面向 AMD RDNA4 显卡的 llama.cpp 分支：在 16GB 显存上跑长上下文 LLM**
 
@@ -40,6 +40,18 @@ llama.cpp 的一个分支，针对配备 16 GB 显存的 AMD Radeon RX 9000（RD
 > L3: A fork of llama.cpp for **AMD Radeon RX 9000 (RDNA4) cards with 16 GB**, on ROCm and Vulkan.
 > L19: - **Contexts far larger than the VRAM.** The KV cache and the experts of MoE models can live in RAM or come from th
 > L40: LM Studio, Ollama and upstream llama.cpp run these cards too and are easier to install. This fork is for long conte
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrLordCat/llama.cpp-rdna-lab 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-31 11 → 2027-01-01 11（+0）
 
 
 ---

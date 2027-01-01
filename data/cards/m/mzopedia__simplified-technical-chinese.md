@@ -1,6 +1,6 @@
 # mzopedia/simplified-technical-chinese
 
-⭐ 98 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mzopedia/simplified-technical-chinese) · 个人维护 · 中文 README
+⭐ 99 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mzopedia/simplified-technical-chinese) · 个人维护 · 中文 README
 
 **中文技术写作受控语言规范：40条规则+词表+零依赖检查脚本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mzopedia/simplified-technical-chinese 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 94 --> 100
-    line [95, 96, 97, 98, 97, 98, 99, 98, 98]
+    title "mzopedia/simplified-technical-chinese 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-22", "2026-12-25", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 95 --> 100
+    line [96, 97, 98, 97, 98, 99, 98, 99]
 ```
 
-2026-12-02 95 → 2026-12-31 98（+3）
+2026-12-03 96 → 2027-01-01 99（+3）
 
 
 ---

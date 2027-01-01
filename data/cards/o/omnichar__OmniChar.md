@@ -1,6 +1,6 @@
 # omnichar/OmniChar
 
-⭐ 642 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 个人维护
+⭐ 642 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 个人维护
 
 **给图像/视频创作者的角色一致性 LoRA 训练与生成工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "omnichar/OmniChar 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "omnichar/OmniChar 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 632 --> 643
-    line [633, 634, 637, 640, 642]
+    line [633, 634, 637, 640, 642, 642]
 ```
 
-2026-12-23 633 → 2026-12-31 642（+9）
+2026-12-23 633 → 2027-01-01 642（+9）
 
 
 ---

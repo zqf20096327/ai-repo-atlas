@@ -1,6 +1,6 @@
 # ai-action/setup-ollama
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ai-action/setup-ollama) · [官网](https://github.com/marketplace/actions/setup-ollama) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ai-action/setup-ollama) · [官网](https://github.com/marketplace/actions/setup-ollama) · 组织维护
 
 **在 GitHub Actions 工作流中安装 Ollama CLI 的 Action**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ai-action/setup-ollama 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-12-02 17 → 2026-12-31 18（+1）
+2026-12-03 17 → 2027-01-01 19（+2）
 
 
 ---

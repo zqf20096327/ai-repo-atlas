@@ -1,6 +1,6 @@
 # ItzYourHacker/no-slop
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ItzYourHacker/no-slop) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ItzYourHacker/no-slop) · 个人维护
 
 **给 AI 编程 agent 装的规则技能：压缩回复、限制改动范围**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ItzYourHacker/no-slop 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 10
-    line [7, 9]
+    title "ItzYourHacker/no-slop 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 11
+    line [7, 9, 10]
 ```
 
-2026-12-30 7 → 2026-12-31 9（+2）
+2026-12-30 7 → 2027-01-01 10（+3）
 
 
 ---

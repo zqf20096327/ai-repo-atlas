@@ -41,6 +41,18 @@ SwinSite 读取蛋白质三维结构（PDB 等 Open Babel 支持格式），将�
 > L13: SwinSite predicts ligand binding sites from the 3D structure of a protein. It voxelizes the protein into a grid of
 > L65: follows the order of segmentation. The run uses a GPU when one is available (`--cpu` forces the CPU), and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ding-oh/SwinSite 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-31 14 → 2027-01-01 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7f5c8d916a35` · [字段定义](../../DATASET.md)*

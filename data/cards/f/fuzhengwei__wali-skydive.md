@@ -1,6 +1,6 @@
 # fuzhengwei/wali-skydive
 
-⭐ 5 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fuzhengwei/wali-skydive) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/fuzhengwei/wali-skydive) · 个人维护
 
 **macOS 桌面智能体：语音与一句话驱动电脑操作，本地优先**
 
@@ -44,13 +44,13 @@ Rust 单进程实现的 macOS 原生 AI 桌面智能体：悬浮岛常驻交互�
 
 ```mermaid
 xychart-beta
-    title "fuzhengwei/wali-skydive 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 6
-    line [4, 5]
+    title "fuzhengwei/wali-skydive 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-30 4 → 2026-12-31 5（+1）
+2026-12-30 4 → 2027-01-01 6（+2）
 
 
 ---

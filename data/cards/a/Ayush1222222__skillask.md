@@ -40,6 +40,18 @@ SkillAsk 以 MCP 服务器或 Windows 应用的形式接入编码 agent：在 ag
 > L45: ## Add it to your coding agent
 > L31: A **skill** is a page of instructions that an agent reads before it starts. SkillAsk needs no key, but you can use 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ayush1222222/skillask 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3719ef254f01` · [字段定义](../../DATASET.md)*

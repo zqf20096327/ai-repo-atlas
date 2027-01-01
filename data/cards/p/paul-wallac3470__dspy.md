@@ -1,6 +1,6 @@
 # paul-wallac3470/dspy
 
-⭐ 560 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/paul-wallac3470/dspy) · [官网](https://paul-wallac3470.github.io/dspy/) · 个人维护
+⭐ 575 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/paul-wallac3470/dspy) · [官网](https://paul-wallac3470.github.io/dspy/) · 个人维护
 
 **Windows 平台的 DSPy 提示优化框架参考页面**
 
@@ -45,13 +45,13 @@ DSPy 框架的 Windows 10/11 参考页面与安装入口：面向在法律科技
 
 ```mermaid
 xychart-beta
-    title "paul-wallac3470/dspy 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 611
-    line [49, 185, 264, 369, 434, 498, 560]
+    title "paul-wallac3470/dspy 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 627
+    line [49, 185, 264, 369, 434, 498, 560, 575]
 ```
 
-2026-12-24 49 → 2026-12-31 560（+511）
+2026-12-24 49 → 2027-01-01 575（+526）
 
 
 ---

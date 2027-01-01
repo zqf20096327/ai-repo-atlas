@@ -1,6 +1,6 @@
 # open-spaced-repetition/srs-benchmark
 
-⭐ 315 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/open-spaced-repetition/srs-benchmark) · [官网](https://github.com/open-spaced-repetition/fsrs4anki/wiki) · 组织维护 · 中文 README
+⭐ 315 · Jupyter Notebook · 推送 2026-12-31 · [GitHub](https://github.com/open-spaced-repetition/srs-benchmark) · [官网](https://github.com/open-spaced-repetition/fsrs4anki/wiki) · 组织维护 · 中文 README
 
 **评估间隔重复调度算法预测准确性的基准测试集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "open-spaced-repetition/srs-benchmark 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 304 --> 316
-    line [305, 306, 309, 310, 312, 313, 314, 313, 315]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 305 --> 316
+    line [306, 309, 310, 312, 313, 314, 313, 315, 315]
 ```
 
-2026-12-01 305 → 2026-12-31 315（+10）
+2026-12-02 306 → 2027-01-01 315（+9）
 
 
 ---

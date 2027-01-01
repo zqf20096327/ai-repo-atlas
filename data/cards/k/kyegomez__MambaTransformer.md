@@ -1,6 +1,6 @@
 # kyegomez/MambaTransformer
 
-⭐ 232 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MambaTransformer) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 233 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MambaTransformer) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **融合 Mamba 与 Transformer 的序列建模 PyTorch 架构库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/MambaTransformer 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 230 --> 233
-    line [231, 232, 232]
+    x-axis ["2026-12-03", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 230 --> 234
+    line [231, 232, 233]
 ```
 
-2026-12-02 231 → 2026-12-31 232（+1）
+2026-12-03 231 → 2027-01-01 233（+2）
 
 
 ---

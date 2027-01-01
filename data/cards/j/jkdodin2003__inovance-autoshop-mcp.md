@@ -1,6 +1,6 @@
 # jkdodin2003/inovance-autoshop-mcp
 
-⭐ 79 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/inovance-autoshop-mcp) · 个人维护 · 中文 README
+⭐ 82 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/inovance-autoshop-mcp) · 个人维护 · 中文 README
 
 **给汇川 AutoShop PLC 工程提供无头 MCP 服务与 AI 编程技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jkdodin2003/inovance-autoshop-mcp 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 69 --> 80
-    line [70, 71, 79, 79]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 69 --> 83
+    line [70, 71, 79, 82]
 ```
 
-2026-12-27 70 → 2026-12-31 79（+9）
+2026-12-27 70 → 2027-01-01 82（+12）
 
 
 ---

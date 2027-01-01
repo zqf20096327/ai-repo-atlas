@@ -42,6 +42,18 @@
 > L42:  - **Two-Layer Voice Architecture**: Full-duplex realtime voice (`gpt-live-1.2` / `gpt-realtime-2.1` over WebSocket
 > L16: > **VoxPilot has ONLY been tested end-to-end with official OpenAI GPT models** (`gpt-6.1-terra`, `gpt-live-1.2`, an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mmlong818/voxpilot 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ee72c5a8d912` · [字段定义](../../DATASET.md)*

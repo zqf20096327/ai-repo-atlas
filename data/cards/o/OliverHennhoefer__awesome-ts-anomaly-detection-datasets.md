@@ -1,6 +1,6 @@
 # OliverHennhoefer/awesome-ts-anomaly-detection-datasets
 
-⭐ 15 · Python · CC0-1.0 · 推送 2026-12-11 · [GitHub](https://github.com/OliverHennhoefer/awesome-ts-anomaly-detection-datasets) · [官网](https://oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets/) · 个人维护
+⭐ 15 · Python · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/OliverHennhoefer/awesome-ts-anomaly-detection-datasets) · [官网](https://oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets/) · 个人维护
 
 **时间序列异常检测数据集策展清单（65 条，含基准缺陷标注）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OliverHennhoefer/awesome-ts-anomaly-detection-datasets 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "OliverHennhoefer/awesome-ts-anomaly-detection-datasets 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-12-01 14 → 2026-12-31 15（+1）
+2026-12-02 14 → 2027-01-01 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # koed-labs/koed
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/koed-labs/koed) · [官网](https://koed.ai/) · 组织维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/koed-labs/koed) · [官网](https://koed.ai/) · 组织维护
 
 **给 AI 编码 agent 提供本地长期记忆层：跨会话记住决策与上下文**
 
@@ -46,12 +46,12 @@ Koed 在后台捕获 Codex、Claude Code 等 AI 编码客户端的会话记录�
 ```mermaid
 xychart-beta
     title "koed-labs/koed 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-12", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-12", "2027-01-01"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 26]
 ```
 
-2026-12-02 24 → 2026-12-31 26（+2）
+2026-12-03 24 → 2027-01-01 26（+2）
 
 
 ---

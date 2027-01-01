@@ -46,12 +46,12 @@ folktexts 提供 ACS（美国社区调查）任务问答数据集与评测框架
 ```mermaid
 xychart-beta
     title "socialfoundations/folktexts 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-01 30 → 2026-12-31 30（+0）
+2026-12-02 30 → 2027-01-01 30（+0）
 
 
 ---

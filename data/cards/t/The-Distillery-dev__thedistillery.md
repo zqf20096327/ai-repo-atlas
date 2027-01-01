@@ -1,6 +1,6 @@
 # The-Distillery-dev/thedistillery
 
-⭐ 120 · TypeScript · NOASSERTION · 推送 2026-07-12 · [GitHub](https://github.com/The-Distillery-dev/thedistillery) · [官网](https://thedistillery.dev) · 组织维护
+⭐ 121 · TypeScript · NOASSERTION · 推送 2026-07-12 · [GitHub](https://github.com/The-Distillery-dev/thedistillery) · [官网](https://thedistillery.dev) · 组织维护
 
 **本地 token 优化代理：削减 AI 编码工具发往模型的输入 token**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Distillery-dev/thedistillery 星数(近 12 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 110 --> 121
-    line [112, 111, 113, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+    title "The-Distillery-dev/thedistillery 星数(近 13 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 110 --> 122
+    line [112, 111, 113, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121]
 ```
 
-2026-12-02 112 → 2026-12-31 120（+8）
+2026-12-03 112 → 2027-01-01 121（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # octrow/ollama-rename-files
 
-⭐ 48 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/octrow/ollama-rename-files) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/octrow/ollama-rename-files) · 组织维护
 
 **用本地 Ollama 模型按文件内容重命名混乱文件的 CLI/GUI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "octrow/ollama-rename-files 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-12-02 48 → 2026-12-31 48（+0）
+2026-12-03 48 → 2027-01-01 48（+0）
 
 
 ---

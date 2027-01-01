@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liangjianshu/multimodal-image-retrieval 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 128 --> 130
     line [129, 129]
 ```
 
-2026-12-01 129 → 2026-12-31 129（+0）
+2026-12-02 129 → 2027-01-01 129（+0）
 
 
 ---

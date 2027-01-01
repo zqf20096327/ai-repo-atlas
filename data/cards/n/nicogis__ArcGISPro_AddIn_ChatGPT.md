@@ -1,6 +1,6 @@
 # nicogis/ArcGISPro_AddIn_ChatGPT
 
-⭐ 13 · C# · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/nicogis/ArcGISPro_AddIn_ChatGPT) · 个人维护
+⭐ 14 · C# · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/nicogis/ArcGISPro_AddIn_ChatGPT) · 个人维护
 
 **ArcGIS Pro 内调用 ChatGPT 的基础 AddIn 插件**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "nicogis/ArcGISPro_AddIn_ChatGPT 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 14（+1）
 
 
 ---

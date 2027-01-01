@@ -1,6 +1,6 @@
 # ganapativs/microcharts
 
-⭐ 209 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ganapativs/microcharts) · [官网](https://microcharts.dev) · 个人维护
+⭐ 209 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ganapativs/microcharts) · [官网](https://microcharts.dev) · 个人维护
 
 **给 React 开发者的词级内嵌图表库，含 106 种图表类型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ganapativs/microcharts 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-31"]
+    title "ganapativs/microcharts 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2027-01-01"]
     y-axis "stars" 208 --> 211
-    line [209, 210, 209, 209]
+    line [210, 209, 209]
 ```
 
-2026-12-02 209 → 2026-12-31 209（+0）
+2026-12-03 210 → 2027-01-01 209（-1）
 
 
 ---

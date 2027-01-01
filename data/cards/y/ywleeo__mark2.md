@@ -1,6 +1,6 @@
 # ywleeo/mark2
 
-⭐ 77 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ywleeo/mark2) · [官网](https://mark2app.com) · 个人维护 · 中文 README
+⭐ 77 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ywleeo/mark2) · [官网](https://mark2app.com) · 个人维护 · 中文 README
 
 **30 MB 的 Mac Markdown 编辑器，AI 续写融入写作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ywleeo/mark2 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2027-01-01"]
     y-axis "stars" 70 --> 79
     line [71, 72, 76, 77, 78, 77, 77]
 ```
 
-2026-12-02 71 → 2026-12-31 77（+6）
+2026-12-03 71 → 2027-01-01 77（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # nhdzTVlxb/ai-contest-hub
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nhdzTVlxb/ai-contest-hub) · [官网](https://nhdzTVlxb.github.io/ai-contest-hub/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nhdzTVlxb/ai-contest-hub) · [官网](https://nhdzTVlxb.github.io/ai-contest-hub/) · 个人维护 · 中文 README
 
 **面向参赛者的 AI 赛事聚合观测台：聚合奖金与算力信息**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nhdzTVlxb/ai-contest-hub 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-23", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-23 10 → 2026-12-31 10（+0）
+2026-12-23 10 → 2027-01-01 10（+0）
 
 
 ---

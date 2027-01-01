@@ -1,6 +1,6 @@
 # modelstudioai/cli
 
-⭐ 393 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/modelstudioai/cli) · [官网](https://bailian.console.aliyun.com/cli) · 组织维护 · 中文 README
+⭐ 393 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/modelstudioai/cli) · [官网](https://bailian.console.aliyun.com/cli) · 组织维护 · 中文 README
 
 **面向 AI Agent 的阿里云百炼官方 CLI，一条命令调用模型能力**
 
@@ -47,12 +47,12 @@ Aliyun Model Studio（百炼/DashScope）的官方命令行工具，以结构化
 ```mermaid
 xychart-beta
     title "modelstudioai/cli 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24", "2027-01-01"]
     y-axis "stars" 375 --> 394
     line [376, 378, 379, 380, 383, 385, 387, 389, 391, 393, 393]
 ```
 
-2026-12-01 376 → 2026-12-31 393（+17）
+2026-12-02 376 → 2027-01-01 393（+17）
 
 
 ---

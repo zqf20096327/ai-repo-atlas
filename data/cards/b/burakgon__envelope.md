@@ -1,6 +1,6 @@
 # burakgon/envelope
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/burakgon/envelope) · [官网](https://burakgon.github.io/envelope/) · 个人维护 · 中文 README
 
 **Linux 邮件与日历桌面客户端，带可选 AI 功能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "burakgon/envelope 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-09", "2026-12-13"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-15", "2026-11-26", "2026-12-09", "2027-01-01"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 10]
 ```
 
-2026-11-14 3 → 2026-12-13 5（+2）
+2026-11-15 3 → 2027-01-01 10（+7）
 
 
 ---

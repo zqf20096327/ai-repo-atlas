@@ -1,6 +1,6 @@
 # sys-dissect/meta-muse-sandbox-architecture
 
-⭐ 13 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sys-dissect/meta-muse-sandbox-architecture) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sys-dissect/meta-muse-sandbox-architecture) · 个人维护
 
 **对 Meta Muse agent 沙箱运行时的黑盒实测研究集合**
 
@@ -44,13 +44,13 @@ sys-dissect 系列研究之一：对 Meta 公布的 Muse Secure VM 架构（htch
 
 ```mermaid
 xychart-beta
-    title "sys-dissect/meta-muse-sandbox-architecture 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 13]
+    title "sys-dissect/meta-muse-sandbox-architecture 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 13, 15]
 ```
 
-2026-12-21 10 → 2026-12-31 13（+3）
+2026-12-21 10 → 2027-01-01 15（+5）
 
 
 ---

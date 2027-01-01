@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "satellite-image-deep-learning/model-training-and-deployment 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-20", "2027-01-01"]
     y-axis "stars" 74 --> 77
     line [75, 76, 76]
 ```
 
-2026-12-01 75 → 2026-12-31 76（+1）
+2026-12-02 75 → 2027-01-01 76（+1）
 
 
 ---

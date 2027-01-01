@@ -1,6 +1,6 @@
 # nickytonline/clawcut
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nickytonline/clawcut) · [官网](https://www.nickyt.co/blog/i-built-an-agentic-video-editor-without-reading-the-code/) · 个人维护
+⭐ 9 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nickytonline/clawcut) · [官网](https://www.nickyt.co/blog/i-built-an-agentic-video-editor-without-reading-the-code/) · 个人维护
 
 **本地优先的录屏解说视频编辑器，可接入 agent 协助剪辑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nickytonline/clawcut 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 10
     line [4, 5, 9, 9]
 ```
 
-2026-12-26 4 → 2026-12-31 9（+5）
+2026-12-26 4 → 2027-01-01 9（+5）
 
 
 ---

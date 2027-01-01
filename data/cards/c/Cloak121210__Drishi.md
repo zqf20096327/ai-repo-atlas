@@ -41,6 +41,18 @@ Drishi 是从零构建的端侧推理架构：用冻结正交化 Rademacher SimH
 > L7: `Drishiシ` replaces dense quadratic MLP stacks with **frozen orthogonalized Rademacher SimHash compasses** routing in
 > L9: Zero learned router weights. Zero MoE load-balancing bias hacks. Zero runtime pip/BLAS dependencies — just a single 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Cloak121210/Drishi 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bd25b531acf4` · [字段定义](../../DATASET.md)*

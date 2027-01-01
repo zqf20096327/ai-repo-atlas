@@ -1,6 +1,6 @@
 # fantasyxxj/aibutler
 
-⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
+⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
 
 **给长期运行的 AI 人格提供持久记忆与身份的桌面运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fantasyxxj/aibutler 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-05", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2027-01-01"]
     y-axis "stars" 9 --> 24
     line [10, 18, 20, 22, 23, 23]
 ```
 
-2026-12-05 10 → 2026-12-31 23（+13）
+2026-12-05 10 → 2027-01-01 23（+13）
 
 
 ---

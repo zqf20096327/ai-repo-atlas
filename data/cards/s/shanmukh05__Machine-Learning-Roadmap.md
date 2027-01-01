@@ -1,6 +1,6 @@
 # shanmukh05/Machine-Learning-Roadmap
 
-⭐ 532 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/shanmukh05/Machine-Learning-Roadmap) · [官网](https://shanmukh05.github.io/Machine-Learning-Roadmap/) · 个人维护
+⭐ 533 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/shanmukh05/Machine-Learning-Roadmap) · [官网](https://shanmukh05.github.io/Machine-Learning-Roadmap/) · 个人维护
 
 **机器学习入门者的课程/书籍/工具学习路线图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shanmukh05/Machine-Learning-Roadmap 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-17", "2027-01-01"]
     y-axis "stars" 531 --> 535
-    line [534, 533, 532, 532]
+    line [534, 533, 532, 533]
 ```
 
-2026-12-01 534 → 2026-12-31 532（-2）
+2026-12-02 534 → 2027-01-01 533（-1）
 
 
 ---

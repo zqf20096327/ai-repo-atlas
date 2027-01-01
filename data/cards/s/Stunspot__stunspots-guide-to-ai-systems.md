@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Stunspot/stunspots-guide-to-ai-systems 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-22", "2026-12-31"]
+    title "Stunspot/stunspots-guide-to-ai-systems 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 49 --> 53
-    line [50, 51, 52, 51]
+    line [50, 51, 52, 51, 51]
 ```
 
-2026-12-01 50 → 2026-12-31 51（+1）
+2026-12-02 50 → 2027-01-01 51（+1）
 
 
 ---

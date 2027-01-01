@@ -1,6 +1,6 @@
 # huggingface/transformers.js-examples
 
-⭐ 2,128 · JavaScript · Apache-2.0 · 推送 2026-02-17 · [GitHub](https://github.com/huggingface/transformers.js-examples) · 组织维护
+⭐ 2,129 · JavaScript · Apache-2.0 · 推送 2026-02-17 · [GitHub](https://github.com/huggingface/transformers.js-examples) · 组织维护
 
 **Transformers.js 官方示例与演示应用合集**
 
@@ -43,13 +43,13 @@ HuggingFace 维护的 Transformers.js 演示与示例应用集合，覆盖 WebGP
 
 ```mermaid
 xychart-beta
-    title "huggingface/transformers.js-examples 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 2121 --> 2129
-    line [2122, 2123, 2122, 2123, 2124, 2125, 2126, 2127, 2128]
+    title "huggingface/transformers.js-examples 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2121 --> 2130
+    line [2122, 2123, 2122, 2123, 2124, 2125, 2126, 2127, 2128, 2129]
 ```
 
-2026-12-01 2,122 → 2026-12-31 2,128（+6）
+2026-12-02 2,122 → 2027-01-01 2,129（+7）
 
 
 ---

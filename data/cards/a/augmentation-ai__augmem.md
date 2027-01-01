@@ -42,6 +42,18 @@
 > L61: > **Designed to pair with an agent IDE:** `augmem` is the standalone memory engine and zero-LLM operating layer - p
 > L115: This repository is the **complete local memory engine and zero-LLM self-maintaining operating layer**: the native 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "augmentation-ai/augmem 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `7b2d81da3937` · [字段定义](../../DATASET.md)*

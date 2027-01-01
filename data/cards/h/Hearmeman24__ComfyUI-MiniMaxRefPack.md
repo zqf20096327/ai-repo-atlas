@@ -1,6 +1,6 @@
 # Hearmeman24/ComfyUI-MiniMaxRefPack
 
-⭐ 56 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Hearmeman24/ComfyUI-MiniMaxRefPack) · [官网](https://hearmemanai.com/runpod-templates/minimax-h3/) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Hearmeman24/ComfyUI-MiniMaxRefPack) · [官网](https://hearmemanai.com/runpod-templates/minimax-h3/) · 个人维护
 
 **ComfyUI 节点包：管理 MiniMax H3 参考素材并自动写提示词**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hearmeman24/ComfyUI-MiniMaxRefPack 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 46 --> 57
-    line [47, 48, 49, 51, 56]
+    title "Hearmeman24/ComfyUI-MiniMaxRefPack 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 46 --> 58
+    line [47, 48, 49, 51, 56, 57]
 ```
 
-2026-12-18 47 → 2026-12-31 56（+9）
+2026-12-18 47 → 2027-01-01 57（+10）
 
 
 ---

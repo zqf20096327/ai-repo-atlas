@@ -1,6 +1,6 @@
 # echo1097/routerchat
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/echo1097/routerchat) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/echo1097/routerchat) · 个人维护
 
 **本地运行的聊天与长文写作界面，自带 OpenRouter/Anthropic 密钥**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "echo1097/routerchat 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-31"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-22", "2027-01-01"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-21 20 → 2026-12-31 20（+0）
+2026-11-22 20 → 2027-01-01 21（+1）
 
 
 ---

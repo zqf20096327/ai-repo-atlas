@@ -1,6 +1,6 @@
 # legionfoxcode/sillytavern-free-download-2026
 
-⭐ 5 · C · MPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/legionfoxcode/sillytavern-free-download-2026) · 个人维护
+⭐ 8 · C · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/legionfoxcode/sillytavern-free-download-2026) · [官网](https://legionfoxcode.github.io/sillytavern-free-download-2026/) · 个人维护
 
 **本地 LLM 角色扮演聊天前端：角色卡、世界书与多后端接入**
 
@@ -41,6 +41,18 @@ SillyTavern 是本地安装的文本生成模型聊天前端，由 Node.js 在�
 > L13: SillyTavern is a locally installed chat frontend for text generation models, image generators and TTS backends. It 
 > L34: - **Model backends:** Chat Completion sources cover OpenAI, Anthropic, Google Gemini and Vertex, OpenRouter, NanoGP
 > L49: 1. Install Node.js 20 or newer, then clone the release branch into a folder of your own such as C:\MySpecialFolder:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "legionfoxcode/sillytavern-free-download-2026 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-31 5 → 2027-01-01 8（+3）
 
 
 ---

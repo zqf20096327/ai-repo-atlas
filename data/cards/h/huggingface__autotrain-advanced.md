@@ -1,6 +1,6 @@
 # huggingface/autotrain-advanced
 
-⭐ 4,623 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/huggingface/autotrain-advanced) · [官网](https://huggingface.co/autotrain) · 组织维护
+⭐ 4,622 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/huggingface/autotrain-advanced) · [官网](https://huggingface.co/autotrain) · 组织维护
 
 **无代码训练部署机器学习模型的工具，已停止维护**
 
@@ -43,13 +43,13 @@ HuggingFace 维护的无代码（no-code）模型训练工具：通过 UI 或 CL
 
 ```mermaid
 xychart-beta
-    title "huggingface/autotrain-advanced 星数(近 12 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-31"]
+    title "huggingface/autotrain-advanced 星数(近 11 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2027-01-01"]
     y-axis "stars" 4617 --> 4624
-    line [4621, 4619, 4620, 4619, 4618, 4619, 4620, 4622, 4623, 4622, 4623, 4623]
+    line [4619, 4620, 4619, 4618, 4619, 4620, 4622, 4623, 4622, 4623, 4622]
 ```
 
-2026-12-01 4,621 → 2026-12-31 4,623（+2）
+2026-12-02 4,619 → 2027-01-01 4,622（+3）
 
 
 ---

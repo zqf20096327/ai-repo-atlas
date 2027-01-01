@@ -1,6 +1,6 @@
 # HatsuneMiku3939/hermes-waltz
 
-⭐ 32 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HatsuneMiku3939/hermes-waltz) · [官网](https://hatsunemiku3939.github.io/hermes-waltz/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HatsuneMiku3939/hermes-waltz) · [官网](https://hatsunemiku3939.github.io/hermes-waltz/) · 个人维护
 
 **Hermes Agent 的静默默认个人助理轮询插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HatsuneMiku3939/hermes-waltz 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 27 --> 33
-    line [28, 32]
+    title "HatsuneMiku3939/hermes-waltz 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 27 --> 36
+    line [28, 32, 35]
 ```
 
-2026-12-28 28 → 2026-12-31 32（+4）
+2026-12-28 28 → 2027-01-01 35（+7）
 
 
 ---

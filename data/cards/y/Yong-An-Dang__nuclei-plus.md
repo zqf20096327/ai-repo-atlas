@@ -1,6 +1,6 @@
 # Yong-An-Dang/nuclei-plus
 
-⭐ 395 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Yong-An-Dang/nuclei-plus) · [官网](https://yong-an-dang.github.io/nuclei-plus/) · 个人维护 · 中文 README
+⭐ 395 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Yong-An-Dang/nuclei-plus) · [官网](https://yong-an-dang.github.io/nuclei-plus/) · 个人维护 · 中文 README
 
 **给 nuclei 扫描器加 Swing 图形界面与功能增强的渗透测试工具**
 
@@ -38,6 +38,18 @@
 
 > L14: #### Support
 > L15: （略）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yong-An-Dang/nuclei-plus 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 394 --> 396
+    line [395, 395]
+```
+
+2026-12-31 395 → 2027-01-01 395（+0）
 
 
 ---

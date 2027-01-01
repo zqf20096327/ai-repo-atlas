@@ -1,6 +1,6 @@
 # che626/competition-ppt-template-first-skill
 
-⭐ 23 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/che626/competition-ppt-template-first-skill) · [官网](https://github.com/che626/competition-ppt-template-first-skill) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-07-13 · [GitHub](https://github.com/che626/competition-ppt-template-first-skill) · [官网](https://github.com/che626/competition-ppt-template-first-skill) · 个人维护 · 中文 README
 
 **面向竞赛/答辩 PPT 的模板优先 Agent Skill**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "che626/competition-ppt-template-first-skill 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-21", "2026-12-23", "2026-12-27", "2026-12-31"]
+    title "che626/competition-ppt-template-first-skill 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-21", "2026-12-23", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 17 --> 24
-    line [18, 19, 20, 21, 22, 23]
+    line [18, 19, 20, 21, 22, 23, 22]
 ```
 
-2026-12-02 18 → 2026-12-31 23（+5）
+2026-12-03 18 → 2027-01-01 22（+4）
 
 
 ---

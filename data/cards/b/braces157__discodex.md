@@ -1,6 +1,6 @@
 # braces157/discodex
 
-⭐ 10 · Rust · 推送 2026-12-26 · [GitHub](https://github.com/braces157/discodex) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 托盘工具：跟踪 AI 编码代理的运行状态、通知与用量分析**
 

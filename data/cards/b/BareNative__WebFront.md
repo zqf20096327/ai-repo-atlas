@@ -1,6 +1,6 @@
 # BareNative/WebFront
 
-⭐ 59 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
+⭐ 59 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
 
 **为 C++23 程序提供 TypeScript/React 界面的 header-only GUI 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BareNative/WebFront 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-26", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 48 --> 60
     line [49, 50, 53, 54, 55, 56, 57, 59, 59]
 ```
 
-2026-12-02 49 → 2026-12-31 59（+10）
+2026-12-03 49 → 2027-01-01 59（+10）
 
 
 ---

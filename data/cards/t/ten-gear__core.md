@@ -1,6 +1,6 @@
 # ten-gear/core
 
-⭐ 53 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ten-gear/core) · [官网](https://tengear.ca) · 个人维护
+⭐ 60 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ten-gear/core) · [官网](https://tengear.ca) · 个人维护
 
 **TypeScript 从零实现的机器学习框架，含 CUDA/WebGPU 后端**
 
@@ -40,6 +40,18 @@ TenGear 是一个以 TypeScript 为主、C++/CUDA 为底层加速、从零编写
 > L5: TenGear is a small from-scratch machine learning framework for TypeScript.
 > L7: It includes tensors, autograd, backpropagation, layers, optimizers, custom CUDA Kernels, and custom WebGPU Shaders.
 > L78: - Backends: TypeScript CPU, native CPU, CUDA 12, and WebGPU
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ten-gear/core 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 52 --> 61
+    line [53, 60]
+```
+
+2026-12-31 53 → 2027-01-01 60（+7）
 
 
 ---

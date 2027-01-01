@@ -1,6 +1,6 @@
 # hanhuark/machine-learning-for-engineers
 
-⭐ 59 · Jupyter Notebook · BSD-3-Clause · 推送 2026-10-18 · [GitHub](https://github.com/hanhuark/machine-learning-for-engineers) · [官网](https://hanhuark.github.io/machine-learning-for-engineers/) · 组织维护
+⭐ 58 · Jupyter Notebook · BSD-3-Clause · 推送 2026-10-18 · [GitHub](https://github.com/hanhuark/machine-learning-for-engineers) · [官网](https://hanhuark.github.io/machine-learning-for-engineers/) · 组织维护
 
 **面向工程师的开源 AI/ML 与 AI 素养课程体系**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hanhuark/machine-learning-for-engineers 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
+    title "hanhuark/machine-learning-for-engineers 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 56 --> 60
-    line [57, 58, 59]
+    line [57, 58, 59, 58]
 ```
 
-2026-12-02 57 → 2026-12-31 59（+2）
+2026-12-03 57 → 2027-01-01 58（+1）
 
 
 ---

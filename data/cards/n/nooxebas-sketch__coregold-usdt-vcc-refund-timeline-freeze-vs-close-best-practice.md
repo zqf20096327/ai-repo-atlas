@@ -1,6 +1,6 @@
 # nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice
 
-⭐ 42 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 47 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **虚拟卡用户的海淘退款到账时间线与冻结/注销操作指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 7 --> 45
-    line [10, 26, 27, 37, 42]
+    title "nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 50
+    line [10, 26, 27, 37, 42, 47]
 ```
 
-2026-12-23 10 → 2026-12-31 42（+32）
+2026-12-23 10 → 2027-01-01 47（+37）
 
 
 ---

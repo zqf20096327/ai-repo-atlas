@@ -1,6 +1,6 @@
 # XXm222/ecommerce-batch-listing
 
-⭐ 63 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/XXm222/ecommerce-batch-listing) · 个人维护 · 中文 README
+⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/XXm222/ecommerce-batch-listing) · 个人维护 · 中文 README
 
 **给电商卖家在本地批量整理商品资料并按店保存草稿的桌面工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "XXm222/ecommerce-batch-listing 星数(近 9 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 40 --> 65
-    line [42, 44, 45, 46, 47, 51, 53, 55, 63]
+    title "XXm222/ecommerce-batch-listing 星数(近 10 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 40 --> 66
+    line [42, 44, 45, 46, 47, 51, 53, 55, 63, 64]
 ```
 
-2026-12-16 42 → 2026-12-31 63（+21）
+2026-12-16 42 → 2027-01-01 64（+22）
 
 
 ---

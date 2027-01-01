@@ -1,6 +1,6 @@
 # OatruDev/muse-hard-lessons-skills
 
-⭐ 21 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/OatruDev/muse-hard-lessons-skills) · 个人维护
+⭐ 22 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/OatruDev/muse-hard-lessons-skills) · 个人维护
 
 **源自真实 agent 失败案例的 Muse 技能规则集（8 个 SKILL.md）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "OatruDev/muse-hard-lessons-skills 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 22
-    line [3, 19, 21]
+    title "OatruDev/muse-hard-lessons-skills 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 23
+    line [3, 19, 21, 22]
 ```
 
-2026-12-27 3 → 2026-12-31 21（+18）
+2026-12-27 3 → 2027-01-01 22（+19）
 
 
 ---

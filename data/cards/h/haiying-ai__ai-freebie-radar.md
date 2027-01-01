@@ -1,6 +1,6 @@
 # haiying-ai/ai-freebie-radar
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/haiying-ai/ai-freebie-radar) · [官网](https://ai-credit-hub-44763.app.workbuddy.host/?sharecode=RIOZLFZCRN) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/haiying-ai/ai-freebie-radar) · [官网](https://ai-credit-hub-44763.app.workbuddy.host/?sharecode=RIOZLFZCRN) · 个人维护 · 中文 README
 
 **给 AI 用户聚合各平台免费额度并每日核验的雷达站**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "haiying-ai/ai-freebie-radar 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 6 --> 17
-    line [7, 9, 10, 11, 12, 16]
+    title "haiying-ai/ai-freebie-radar 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 20
+    line [7, 9, 10, 11, 12, 16, 19]
 ```
 
-2026-12-02 7 → 2026-12-31 16（+9）
+2026-12-03 7 → 2027-01-01 19（+12）
 
 
 ---

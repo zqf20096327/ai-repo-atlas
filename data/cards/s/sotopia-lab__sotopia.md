@@ -1,6 +1,6 @@
 # sotopia-lab/sotopia
 
-⭐ 354 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/sotopia-lab/sotopia) · [官网](https://docs.sotopia.world) · 组织维护
+⭐ 355 · Python · MIT · 推送 2026-06-05 · [GitHub](https://github.com/sotopia-lab/sotopia) · [官网](https://docs.sotopia.world) · 组织维护
 
 **开放社交学习环境：评测语言 agent 的社交智能**
 
@@ -45,12 +45,12 @@ Sotopia 是一个开放式社交学习环境，让语言 agent 在环境中相�
 ```mermaid
 xychart-beta
     title "sotopia-lab/sotopia 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 347 --> 355
-    line [348, 349, 351, 352, 353, 354, 354]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 347 --> 356
+    line [348, 349, 351, 352, 353, 354, 355]
 ```
 
-2026-12-01 348 → 2026-12-31 354（+6）
+2026-12-02 348 → 2027-01-01 355（+7）
 
 
 ---

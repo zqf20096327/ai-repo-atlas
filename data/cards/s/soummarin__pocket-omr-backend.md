@@ -45,12 +45,12 @@ Pocket OMR 的核心服务，提供 REST API：生成带二维码与对齐标记
 ```mermaid
 xychart-beta
     title "soummarin/pocket-omr-backend 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

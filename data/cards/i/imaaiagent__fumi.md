@@ -1,6 +1,6 @@
 # imaaiagent/fumi
 
-⭐ 22 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/imaaiagent/fumi) · [官网](https://fumi.codes/) · 个人维护
+⭐ 23 · C++ · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/imaaiagent/fumi) · [官网](https://fumi.codes/) · 个人维护
 
 **桌搭开源 AI 伙伴：ESP32-S3 实体电子宠物，可对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "imaaiagent/fumi 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 17 --> 23
-    line [18, 19, 20, 21, 22, 22]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 17 --> 24
+    line [18, 19, 20, 21, 22, 23]
 ```
 
-2026-12-01 18 → 2026-12-31 22（+4）
+2026-12-02 18 → 2027-01-01 23（+5）
 
 
 ---

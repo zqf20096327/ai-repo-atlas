@@ -1,6 +1,6 @@
 # ohdearquant/lionagi
 
-⭐ 412 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
+⭐ 412 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
 
 **面向与语言模型协作程序的 Python 编排库**
 
@@ -46,12 +46,12 @@ lionagi 提供 Branch 与 Session 两层结构：Branch 保存一段会话、向
 ```mermaid
 xychart-beta
     title "ohdearquant/lionagi 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 411 --> 414
     line [413, 412, 412]
 ```
 
-2026-12-02 413 → 2026-12-31 412（-1）
+2026-12-03 413 → 2027-01-01 412（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # leonardochalhoub/agent-observatory
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/leonardochalhoub/agent-observatory) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leonardochalhoub/agent-observatory) · 个人维护 · 中文 README
 
 **本地仪表盘：查看 Claude Code/Codex agent 的运行、任务、耗时与成本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "leonardochalhoub/agent-observatory 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "leonardochalhoub/agent-observatory 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-30 3 → 2026-12-31 4（+1）
+2026-12-30 3 → 2027-01-01 6（+3）
 
 
 ---

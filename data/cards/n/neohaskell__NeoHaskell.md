@@ -1,6 +1,6 @@
 # neohaskell/NeoHaskell
 
-⭐ 350 · Haskell · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/neohaskell/NeoHaskell) · [官网](https://neohaskell.org) · 组织维护
+⭐ 350 · Haskell · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/neohaskell/NeoHaskell) · [官网](https://neohaskell.org) · 组织维护
 
 **面向新手的 Haskell 方言与应用框架，简化应用开发**
 
@@ -43,12 +43,12 @@ NeoHaskell 是 Haskell 的方言及应用框架，保留 Haskell 类型安全，
 ```mermaid
 xychart-beta
     title "neohaskell/NeoHaskell 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
     y-axis "stars" 348 --> 351
     line [349, 350, 350]
 ```
 
-2026-12-02 349 → 2026-12-31 350（+1）
+2026-12-03 349 → 2027-01-01 350（+1）
 
 
 ---

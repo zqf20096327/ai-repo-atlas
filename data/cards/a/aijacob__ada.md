@@ -1,6 +1,6 @@
 # aijacob/ada
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aijacob/ada) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aijacob/ada) · 个人维护
 
 **面向个人用户的桌面 AI 伴侣：光形态化身+语音助手+电脑操作代理**
 
@@ -47,12 +47,12 @@ ADA 是一个 Electron 桌面应用，以 Three.js 渲染的光形态化身呈�
 ```mermaid
 xychart-beta
     title "aijacob/ada 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-20", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-20 3 → 2026-12-31 5（+2）
+2026-12-20 3 → 2027-01-01 6（+3）
 
 
 ---

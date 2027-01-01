@@ -46,13 +46,13 @@ pi 编辑器的扩展：对本地文本/markdown 目录建立向量嵌入与 SQL
 
 ```mermaid
 xychart-beta
-    title "samfoy/pi-knowledge-search 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-31"]
+    title "samfoy/pi-knowledge-search 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-09 10 → 2026-12-31 11（+1）
+2026-12-09 10 → 2027-01-01 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # 3257/verdi-public
 
-⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/3257/verdi-public) · 个人维护
+⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/3257/verdi-public) · 个人维护
 
 **用 AI 审查 GitHub PR 的原生 macOS 应用**
 
@@ -40,6 +40,18 @@ Verdi 是一款原生 macOS 应用，用于协助审查 GitHub 拉取请求：�
 > L5:  AI-assisted GitHub PR reviews, with you in control.
 > L89: - **Your provider.** Claude Code, Codex CLI, or a custom command, app-wide or per repository.
 > L216: Verdi has no packaged download yet. You build it from source, which takes a few minutes.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "3257/verdi-public 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

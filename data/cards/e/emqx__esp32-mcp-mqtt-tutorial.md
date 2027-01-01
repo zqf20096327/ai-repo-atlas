@@ -41,6 +41,18 @@ EMQX 博客系列《ESP32 + MCP over MQTT：从 0 到 1 构建情感陪伴 Agent
 > L22:  - ESP32: Runs MCP Server Tools developed based on ESP32 MCP over MQTT, encapsulating hardware capabilities
 > L28:  - ASR (Automatic Speech Recognition), TTS (Text-to-Speech), large model inference, multimodal large model photo re
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "emqx/esp32-mcp-mqtt-tutorial 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-31 26 → 2027-01-01 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3f0d304956a7` · [字段定义](../../DATASET.md)*

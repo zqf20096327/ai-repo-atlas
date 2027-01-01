@@ -43,13 +43,13 @@ OpenAI 论文《Improved Long Gaps Between Primes》结果的 Lean 4 形式化�
 
 ```mermaid
 xychart-beta
-    title "openai/LongGapsBetweenPrimes 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
+    title "openai/LongGapsBetweenPrimes 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-31", "2027-01-01"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 49]
+    line [49, 50, 49, 49]
 ```
 
-2026-12-01 49 → 2026-12-31 49（+0）
+2026-12-02 49 → 2027-01-01 49（+0）
 
 
 ---

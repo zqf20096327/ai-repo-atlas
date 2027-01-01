@@ -40,6 +40,18 @@ Rust 编写的命令行工具与库：将仓库裁剪为确定性的 Markdown/JS
 > L19: Coding agents are only as good as the context they get. Feed them a whole repository and
 > L36: - **MCP ready** — run `repotrim --mcp` as a stdio tool server for OpenCode and other MCP clients.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kylenguyen-cs30/repotrim 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `9234f3cfe79c` · [字段定义](../../DATASET.md)*

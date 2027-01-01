@@ -1,6 +1,6 @@
 # youbai1995/ai-agent-mirrors
 
-⭐ 3 · 推送 2026-12-30 · [GitHub](https://github.com/youbai1995/ai-agent-mirrors) · [官网](https://github.com/youbai1995/wireloom) · 个人维护 · 中文 README
+⭐ 3 · 推送 2026-12-31 · [GitHub](https://github.com/youbai1995/ai-agent-mirrors) · [官网](https://github.com/youbai1995/wireloom) · 个人维护 · 中文 README
 
 **面向国内用户的 AI 编码工具官方安装包镜像与校验源**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youbai1995/ai-agent-mirrors 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

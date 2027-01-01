@@ -1,6 +1,6 @@
 # lzehrung/codegraph
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lzehrung/codegraph) · [官网](https://lzehrung.github.io/codegraph/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lzehrung/codegraph) · [官网](https://lzehrung.github.io/codegraph/) · 个人维护
 
 **给编码 agent 提供仓库结构地图的本地 CLI/TS 库/MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lzehrung/codegraph 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-16", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-16", "2026-12-26", "2027-01-01"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-12-02 11 → 2026-12-31 14（+3）
+2026-12-03 11 → 2027-01-01 14（+3）
 
 
 ---

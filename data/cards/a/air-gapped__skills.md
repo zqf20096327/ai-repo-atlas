@@ -1,6 +1,6 @@
 # air-gapped/skills
 
-⭐ 11 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/air-gapped/skills) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/air-gapped/skills) · 组织维护
 
 **面向 Claude Code 用户的 79 个参考技能插件市场**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "air-gapped/skills 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-30", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-26 10 → 2026-12-31 11（+1）
+2026-12-26 10 → 2027-01-01 11（+1）
 
 
 ---

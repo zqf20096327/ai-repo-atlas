@@ -1,6 +1,6 @@
 # openops-cloud/openops
 
-⭐ 1,089 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/openops-cloud/openops) · [官网](https://www.openops.com) · 组织维护
+⭐ 1,089 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/openops-cloud/openops) · [官网](https://www.openops.com) · 组织维护
 
 **无代码 FinOps 自动化平台：帮组织降低云成本并自动化财务运营流程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "openops-cloud/openops 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 1083 --> 1090
-    line [1084, 1085, 1086, 1087, 1088, 1089, 1089]
+    title "openops-cloud/openops 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 1084 --> 1090
+    line [1085, 1086, 1087, 1088, 1089, 1089]
 ```
 
-2026-12-01 1,084 → 2026-12-31 1,089（+5）
+2026-12-02 1,085 → 2027-01-01 1,089（+4）
 
 
 ---

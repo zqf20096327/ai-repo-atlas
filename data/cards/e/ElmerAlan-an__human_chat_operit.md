@@ -1,6 +1,6 @@
 # ElmerAlan-an/human_chat_operit
 
-⭐ 19 · MIT · 推送 2026-05-13 · [GitHub](https://github.com/ElmerAlan-an/human_chat_operit) · 个人维护 · 中文 README
+⭐ 20 · MIT · 推送 2026-05-13 · [GitHub](https://github.com/ElmerAlan-an/human_chat_operit) · 个人维护 · 中文 README
 
 **Operit AI 助手的真人化聊天插件，提供人格与情绪切换**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ElmerAlan-an/human_chat_operit 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 19, 19]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 19, 20]
 ```
 
-2026-12-02 16 → 2026-12-31 19（+3）
+2026-12-03 16 → 2027-01-01 20（+4）
 
 
 ---

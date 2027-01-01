@@ -1,6 +1,6 @@
 # Devinterview-io/data-scientist-interview-questions
 
-⭐ 217 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/data-scientist-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **数据科学家面试题与答案清单（100 题，2026 版）**
 

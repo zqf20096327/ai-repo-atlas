@@ -1,6 +1,6 @@
 # EmmittPajerski7779/coregold-usdt-vcc-grok-4-8-microsoft-copilot-auto-renewal-guide
 
-⭐ 35 · 推送 2026-12-22 · [GitHub](https://github.com/EmmittPajerski7779/coregold-usdt-vcc-grok-4-8-microsoft-copilot-auto-renewal-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 43 · 推送 2026-12-22 · [GitHub](https://github.com/EmmittPajerski7779/coregold-usdt-vcc-grok-4-8-microsoft-copilot-auto-renewal-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手管理 AI 订阅自动续费与用量计费的虚拟卡使用指南**
 
@@ -43,13 +43,13 @@ README 以新闻事件（Grok 4.8 预告、Microsoft 365 Copilot 计划默认启
 
 ```mermaid
 xychart-beta
-    title "EmmittPajerski7779/coregold-usdt-vcc-grok-4-8-microsoft-copilot-auto-renewal-guide 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 17 --> 36
-    line [18, 19, 29, 35]
+    title "EmmittPajerski7779/coregold-usdt-vcc-grok-4-8-microsoft-copilot-auto-renewal-guide 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 16 --> 45
+    line [18, 19, 29, 35, 43]
 ```
 
-2026-12-24 18 → 2026-12-31 35（+17）
+2026-12-24 18 → 2027-01-01 43（+25）
 
 
 ---

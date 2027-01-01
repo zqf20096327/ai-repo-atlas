@@ -1,6 +1,6 @@
 # yogsgehlot/Chatbot-Song-Recommender-System
 
-⭐ 17 · Python · 推送 2026-12-29 · [GitHub](https://github.com/yogsgehlot/Chatbot-Song-Recommender-System) · [官网](https://musicmind-opal.vercel.app) · 个人维护
+⭐ 18 · Python · 推送 2026-12-29 · [GitHub](https://github.com/yogsgehlot/Chatbot-Song-Recommender-System) · [官网](https://musicmind-opal.vercel.app) · 个人维护
 
 **对话式 AI 音乐推荐系统：多轮聊天提取偏好并推荐歌曲**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yogsgehlot/Chatbot-Song-Recommender-System 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    title "yogsgehlot/Chatbot-Song-Recommender-System 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-24", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-12-01 15 → 2026-12-31 17（+2）
+2026-12-02 15 → 2027-01-01 18（+3）
 
 
 ---

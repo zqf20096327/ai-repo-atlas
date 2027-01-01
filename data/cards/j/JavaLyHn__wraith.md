@@ -1,6 +1,6 @@
 # JavaLyHn/wraith
 
-⭐ 14 · Java · GPL-3.0 · 推送 2026-09-01 · [GitHub](https://github.com/JavaLyHn/wraith) · [官网](https://github.com/JavaLyHn/wraith/releases/latest) · 个人维护 · 中文 README
+⭐ 14 · Java · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/JavaLyHn/wraith) · [官网](https://github.com/JavaLyHn/wraith/releases/latest) · 个人维护 · 中文 README
 
 **运行在本机的 AI 编程 Agent，终端/桌面/IM 网关三形态**
 
@@ -46,12 +46,12 @@ Java 内核的编程 Agent，同一套配置、会话、记忆与工具支持三
 ```mermaid
 xychart-beta
     title "JavaLyHn/wraith 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2026-12-31 14（+0）
+2026-12-03 14 → 2027-01-01 14（+0）
 
 
 ---

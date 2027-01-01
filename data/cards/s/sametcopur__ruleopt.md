@@ -44,13 +44,13 @@ Python 库 ruleopt，用线性规划做规则生成与规则提取：既可作�
 
 ```mermaid
 xychart-beta
-    title "sametcopur/ruleopt 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "sametcopur/ruleopt 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 48 --> 51
-    line [50, 49]
+    line [50, 49, 49]
 ```
 
-2026-12-01 50 → 2026-12-31 49（-1）
+2026-12-02 50 → 2027-01-01 49（-1）
 
 
 ---

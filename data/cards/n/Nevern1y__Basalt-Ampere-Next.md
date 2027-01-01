@@ -1,6 +1,6 @@
 # Nevern1y/Basalt-Ampere-Next
 
-⭐ 36 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Nevern1y/Basalt-Ampere-Next) · 个人维护
+⭐ 40 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Nevern1y/Basalt-Ampere-Next) · 个人维护
 
 **消费级 GPU 上运行大模型的 Basalt 独立分支推理引擎**
 
@@ -45,13 +45,13 @@ Basalt 的独立分支，面向显存不足以容纳完整权重的消费级 NVI
 
 ```mermaid
 xychart-beta
-    title "Nevern1y/Basalt-Ampere-Next 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 38
-    line [8, 15, 20, 22, 26, 34, 36]
+    title "Nevern1y/Basalt-Ampere-Next 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 43
+    line [8, 15, 20, 22, 26, 34, 36, 40]
 ```
 
-2026-12-24 8 → 2026-12-31 36（+28）
+2026-12-24 8 → 2027-01-01 40（+32）
 
 
 ---

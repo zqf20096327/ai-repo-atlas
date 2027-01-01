@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tropoklad/tropoklad-os 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "tropoklad/tropoklad-os 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 7 --> 10
-    line [8, 9]
+    line [8, 9, 9]
 ```
 
-2026-12-30 8 → 2026-12-31 9（+1）
+2026-12-30 8 → 2027-01-01 9（+1）
 
 
 ---

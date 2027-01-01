@@ -1,6 +1,6 @@
 # mikhashev/dpc-messenger
 
-⭐ 63 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/mikhashev/dpc-messenger) · 个人维护
+⭐ 63 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mikhashev/dpc-messenger) · 个人维护
 
 **本地优先 P2P 加密通讯工具，供人机团队协作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mikhashev/dpc-messenger 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-19", "2026-12-26", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-19", "2026-12-26", "2026-12-27", "2027-01-01"]
     y-axis "stars" 57 --> 64
     line [58, 60, 61, 62, 63, 63]
 ```
 
-2026-12-01 58 → 2026-12-31 63（+5）
+2026-12-02 58 → 2027-01-01 63（+5）
 
 
 ---

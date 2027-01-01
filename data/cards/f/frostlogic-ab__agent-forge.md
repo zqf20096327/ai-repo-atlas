@@ -1,6 +1,6 @@
 # frostlogic-ab/agent-forge
 
-⭐ 15 · TypeScript · MIT · 推送 2026-06-24 · [GitHub](https://github.com/frostlogic-ab/agent-forge) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-06-24 · [GitHub](https://github.com/frostlogic-ab/agent-forge) · 组织维护
 
 **TypeScript AI agent 编排框架：构建、组队与运行 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "frostlogic-ab/agent-forge 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-12-02 15 → 2026-12-31 15（+0）
+2026-12-03 15 → 2027-01-01 14（-1）
 
 
 ---

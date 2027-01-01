@@ -1,6 +1,6 @@
 # Carla-de-Beer/p5js-projects
 
-⭐ 19 · JavaScript · 推送 2026-01-21 · [GitHub](https://github.com/Carla-de-Beer/p5js-projects) · 个人维护
+⭐ 17 · JavaScript · 推送 2026-01-21 · [GitHub](https://github.com/Carla-de-Beer/p5js-projects) · 个人维护
 
 **P5.js 创意编程草图集合：算法演示与简单神经网络示例**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Carla-de-Beer/p5js-projects 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 16 --> 20
+    line [19, 17]
 ```
 
-2026-12-01 19 → 2026-12-31 19（+0）
+2026-12-02 19 → 2027-01-01 17（-2）
 
 
 ---

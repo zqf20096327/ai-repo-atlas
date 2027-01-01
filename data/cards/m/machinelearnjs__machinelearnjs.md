@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "machinelearnjs/machinelearnjs 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
+    title "machinelearnjs/machinelearnjs 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31", "2027-01-01"]
     y-axis "stars" 539 --> 542
-    line [541, 540, 541]
+    line [541, 540, 541, 541]
 ```
 
-2026-12-01 541 → 2026-12-31 541（+0）
+2026-12-02 541 → 2027-01-01 541（+0）
 
 
 ---

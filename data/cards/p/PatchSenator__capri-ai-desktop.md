@@ -1,6 +1,6 @@
 # PatchSenator/capri-ai-desktop
 
-⭐ 942 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/PatchSenator/capri-ai-desktop) · 个人维护
+⭐ 924 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/PatchSenator/capri-ai-desktop) · 个人维护
 
 **给 Windows 用户的桌面 AI 宠物：语音+桌面自动化+游戏伴侣**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PatchSenator/capri-ai-desktop 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "PatchSenator/capri-ai-desktop 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 249 --> 1005
-    line [312, 313, 315, 758, 942]
+    line [312, 313, 315, 758, 942, 924]
 ```
 
-2026-12-25 312 → 2026-12-31 942（+630）
+2026-12-25 312 → 2027-01-01 924（+612）
 
 
 ---

@@ -1,6 +1,6 @@
 # leohearts/fcitx5-agy-voice
 
-⭐ 20 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/leohearts/fcitx5-agy-voice) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leohearts/fcitx5-agy-voice) · 个人维护
 
 **Linux/Windows/macOS 系统级语音输入工具，复用 Antigravity 语音转写**
 
@@ -40,6 +40,18 @@
 > L11: Antigravity's built-in voice input is by far the most accurate speech-to-text I've used—mostly because it feeds sur
 > L19: - Optional Gemini Cloud API fallback if Antigravity isn't running
 > L142: - **Shared streaming engine (`voice_engine.py`, `daemon_discovery.py`, `audio_capture.py`)**: When you hit the hot
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leohearts/fcitx5-agy-voice 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-31 20 → 2027-01-01 20（+0）
 
 
 ---

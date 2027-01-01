@@ -1,6 +1,6 @@
 # karailker/awesome-docker-compose
 
-⭐ 13 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/karailker/awesome-docker-compose) · 个人维护
+⭐ 13 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/karailker/awesome-docker-compose) · 个人维护
 
 **面向开发者的常用服务 Docker Compose 配置集合**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "karailker/awesome-docker-compose 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-22", "2026-12-24", "2026-12-31"]
+    title "karailker/awesome-docker-compose 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-22", "2026-12-24", "2026-12-31", "2027-01-01"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 11, 12, 13]
+    line [11, 12, 11, 12, 13, 13]
 ```
 
-2026-12-01 11 → 2026-12-31 13（+2）
+2026-12-02 11 → 2027-01-01 13（+2）
 
 
 ---

@@ -46,12 +46,12 @@ Tangible 是一个开源课程制作工具包，课程由 TypeScript 交互场�
 ```mermaid
 xychart-beta
     title "scienceetonnante/tangible 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-10", "2027-01-01"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-10 37 → 2026-12-31 37（+0）
+2026-12-10 37 → 2027-01-01 37（+0）
 
 
 ---

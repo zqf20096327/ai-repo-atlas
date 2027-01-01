@@ -40,6 +40,18 @@
 > L20: KochuKunj lets you run the coding agents you already use (Claude Code, Codex, OpenCode, GitHub Copilot CLI and more
 > L30: - **Bring your own CLI.** Any agent that speaks the Agent Client Protocol (ACP), plus a Claude Agent SDK backend th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KERALACODERSCAFE/kochukunj 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-31 9 → 2027-01-01 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `5d5e594b9d1c` · [字段定义](../../DATASET.md)*

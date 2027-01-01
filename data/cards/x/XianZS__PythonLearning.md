@@ -1,6 +1,6 @@
 # XianZS/PythonLearning
 
-⭐ 142 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/XianZS/PythonLearning) · [官网](https://xianzs.github.io/) · 个人维护 · 中文 README
+⭐ 143 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/XianZS/PythonLearning) · [官网](https://xianzs.github.io/) · 个人维护 · 中文 README
 
 **面向初学者的 Python 分阶段学习文档与代码仓库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "XianZS/PythonLearning 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 131 --> 143
-    line [132, 133, 134, 135, 137, 138, 139, 140, 142]
+    title "XianZS/PythonLearning 星数(近 10 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-21", "2026-12-22", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 131 --> 144
+    line [132, 133, 134, 135, 137, 138, 139, 140, 142, 143]
 ```
 
-2026-11-23 132 → 2026-12-31 142（+10）
+2026-11-24 132 → 2027-01-01 143（+11）
 
 
 ---

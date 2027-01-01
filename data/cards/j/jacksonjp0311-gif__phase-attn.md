@@ -1,6 +1,6 @@
 # jacksonjp0311-gif/phase-attn
 
-⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jacksonjp0311-gif/phase-attn) · [官网](https://jacksonjp0311-gif.github.io/phase-attn/) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jacksonjp0311-gif/phase-attn) · [官网](https://jacksonjp0311-gif.github.io/phase-attn/) · 个人维护
 
 **降低 LLM 长上下文 KV 显存占用的 llama.cpp 补丁与量化工具集**
 
@@ -40,6 +40,18 @@ PhaseAttn 是一套围绕 KV 缓存压缩的项目：提供 phase_q2/phase_e8 �
 > L1: PhaseAttn v4.0: PhaseLoRA 1-Bit E8 + Hippocampal Swarm .phasepkt + Native llama.cpp Vulkan
 > L13: **Universal Biphasic Working-Memory Frontier + MMSE Key Temperature Equalization, Gemma 4 Algebraic `K=V` Fusion (`
 > L32: - **Native `llama.cpp` Vulkan Patch (`v7` + `v6` + `v5` + `v4`):** llamacpp/README.md (v7 33-file patch)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jacksonjp0311-gif/phase-attn 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 33
+    line [13, 32]
+```
+
+2026-12-31 13 → 2027-01-01 32（+19）
 
 
 ---

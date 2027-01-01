@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Maxrio9/glm-5.3-flash-maya-dflash-recipe 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    title "Maxrio9/glm-5.3-flash-maya-dflash-recipe 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
 ```
 
-2026-12-02 4 → 2026-12-31 6（+2）
+2026-12-03 6 → 2027-01-01 6（+0）
 
 
 ---

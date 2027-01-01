@@ -1,6 +1,6 @@
 # navadeep0508/Kryth
 
-⭐ 121 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/navadeep0508/Kryth) · [官网](https://kryth.vercel.app) · 个人维护
+⭐ 122 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/navadeep0508/Kryth) · [官网](https://kryth.vercel.app) · 个人维护
 
 **Windows 桌面 AI agent：编码、终端、浏览器自动化一站式**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "navadeep0508/Kryth 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
-    y-axis "stars" 120 --> 122
-    line [121, 121]
+    x-axis ["2026-12-25", "2027-01-01"]
+    y-axis "stars" 120 --> 123
+    line [121, 122]
 ```
 
-2026-12-25 121 → 2026-12-31 121（+0）
+2026-12-25 121 → 2027-01-01 122（+1）
 
 
 ---

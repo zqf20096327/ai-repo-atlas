@@ -1,6 +1,6 @@
 # sXdeha/affixary
 
-⭐ 4 · C# · 推送 2026-12-29 · [GitHub](https://github.com/sXdeha/affixary) · [官网](https://github.com/sXdeha/affixary/releases/latest) · 个人维护
+⭐ 4 · C# · 推送 2026-12-31 · [GitHub](https://github.com/sXdeha/affixary) · [官网](https://github.com/sXdeha/affixary/releases/latest) · 个人维护
 
 **Path of Exile 2 玩家的物品判定悬浮窗：粘贴即知穿/分解/卖**
 
@@ -46,12 +46,12 @@ Windows 悬浮窗工具：在游戏内对物品按 Ctrl+C，应用读取剪贴�
 ```mermaid
 xychart-beta
     title "sXdeha/affixary 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

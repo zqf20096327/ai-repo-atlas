@@ -1,6 +1,6 @@
 # paulrobello/parllama
 
-⭐ 502 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/paulrobello/parllama) · 个人维护
+⭐ 503 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/paulrobello/parllama) · 个人维护
 
 **管理 Ollama 及多家云 LLM 的终端 TUI 客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "paulrobello/parllama 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 497 --> 503
-    line [498, 500, 501, 502, 502]
+    title "paulrobello/parllama 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 499 --> 504
+    line [500, 501, 502, 503]
 ```
 
-2026-12-02 498 → 2026-12-31 502（+4）
+2026-12-03 500 → 2027-01-01 503（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # CoplayDev/unity-mcp
 
-⭐ 17,221 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/CoplayDev/unity-mcp) · [官网](https://coplaydev.github.io/unity-mcp/) · 组织维护
+⭐ 17,262 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CoplayDev/unity-mcp) · [官网](https://coplaydev.github.io/unity-mcp/) · 组织维护 · 中文 README
 
-**让 AI 助手通过 MCP 控制Unity编辑器的桥接工具**
+**让 AI 助手通过 MCP 操作 Unity 编辑器完成开发任务**
 
-MCP for Unity 通过 Model Context Protocol 在 AI 助手与 Unity 编辑器之间建立桥接：提供 50 个 MCP 工具入口，支持用自然语言创建场景与 GameObject、编辑 C# 脚本、管理资产、运行测试、性能分析与构建。兼容任意 MCP 客户端，支持多 Unity 实例路由、工具分组、Roslyn 脚本校验与带鉴权的远程服务器，MIT 许可开源，Aura 团队维护并另有付费的 Aura for Unity 产品。
+MCP for Unity 通过 Model Context Protocol 在 AI 助手与 Unity 编辑器之间建立桥接：提供 50 个 MCP 工具入口，支持以自然语言创建场景与 GameObject、编辑 C# 脚本、管理资源、运行测试、性能分析与构建。兼容任意 MCP 客户端（Claude Desktop/Code、Cursor、VS Code、Windsurf、Cline、Gemini CLI 等），支持多 Unity 实例路由、工具分组、远程服务器与 Roslyn 脚本校验。要求 Unity 2021.3 LTS 至 6.x 与 Python 3.10+（经 uv），MIT 许可，由 Aura 维护。
 
 ## 筛选速览
 
@@ -27,38 +27,39 @@ MCP for Unity 通过 Model Context Protocol 在 AI 助手与 Unity 编辑器之�
 
 ## 能力要点
 
-- 50 个聚焦的 MCP 工具入口，覆盖场景/脚本/资产/测试/构建
-- 兼容任意 MCP 客户端（Claude Desktop/Code、Cursor、VS Code、Gemini CLI 等）
-- 支持多 Unity 实例路由与 vfx/animation/ui/testing 等工具分组
-- Roslyn 脚本校验与带鉴权的远程托管服务器
+- 提供 50 个 MCP 工具入口控制 Unity 编辑器
+- 支持任意 MCP 客户端连接（Claude、Cursor、VS Code 等）
+- 支持多 Unity 实例路由与工具分组
+- 支持远程托管服务器与鉴权
 
 ## 适用场景
 
-- 在 Unity 编辑器中用自然语言创建场景和 GameObject
-- 让 AI 助手批量管理资产与编辑 C# 脚本
-- 自动化游戏测试与构建流程
+- 用自然语言让 AI 在 Unity 中创建场景和 GameObject
+- 让 AI 助手编辑 C# 脚本并运行测试
+- 自动化游戏开发中的资源管理与构建流程
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8:  Create your Unity apps with LLMs. MCP for Unity bridges AI assistants — Claude, Codex, VS Code, local LLMs, and mor
 > L24: Control the Unity Editor in natural language from any MCP client — create scenes & GameObjects, edit C# scripts, ma
+> L30: **Requirements:** Unity **2021.3 LTS → 6.x** · Python **3.10+** (via `uv`). Works with **any MCP client** — Claude 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "CoplayDev/unity-mcp 星数(近 27 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 16229 --> 17311
-    line [16319, 16362, 16399, 16427, 16459, 16483, 16510, 16566, 16594, 16616, 16641, 16662, 16693, 16722, 16772, 16798, 16817, 16847, 16874, 16895, 16932, 16954, 16981, 17030, 17066, 17180, 17221]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 16272 --> 17352
+    line [16362, 16399, 16427, 16459, 16483, 16510, 16566, 16594, 16616, 16641, 16662, 16693, 16722, 16772, 16798, 16817, 16847, 16874, 16895, 16932, 16954, 16981, 17030, 17066, 17180, 17221, 17262]
 ```
 
-2026-12-02 16,319 → 2026-12-31 17,221（+902）
+2026-12-03 16,362 → 2027-01-01 17,262（+900）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6fb29aac39d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d20592fe6c46` · [字段定义](../../DATASET.md)*

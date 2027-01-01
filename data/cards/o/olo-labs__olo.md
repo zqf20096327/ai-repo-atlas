@@ -1,6 +1,6 @@
 # olo-labs/olo
 
-⭐ 13 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/olo-labs/olo) · [官网](https://ololabs.org/) · 组织维护
+⭐ 13 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/olo-labs/olo) · [官网](https://ololabs.org/) · 组织维护
 
 **自托管 AI agent 编排与受治理的工具执行平台**
 
@@ -46,13 +46,13 @@ OLO 由编排与工具治理两部分组成：Orchestration 运行配置了 agen
 
 ```mermaid
 xychart-beta
-    title "olo-labs/olo 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-31"]
+    title "olo-labs/olo 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-31", "2027-01-01"]
     y-axis "stars" 10 --> 14
-    line [11, 13]
+    line [11, 13, 13]
 ```
 
-2026-12-14 11 → 2026-12-31 13（+2）
+2026-12-14 11 → 2027-01-01 13（+2）
 
 
 ---

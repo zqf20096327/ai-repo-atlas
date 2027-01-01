@@ -1,6 +1,6 @@
 # ivostoykov/localAI
 
-⭐ 33 · JavaScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ivostoykov/localAI) · 个人维护
+⭐ 33 · JavaScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ivostoykov/localAI) · 个人维护
 
 **Chrome/Firefox 浏览器扩展：侧边栏接入 Ollama 本地模型对话**
 
@@ -39,6 +39,18 @@
 
 > L9: localAI is a browser extension for Chrome and Firefox that adds a chat sidebar for Ollama. Ask about the page you're
 > L54: > The extension uses Ollama’s own API format. LM Studio and llamafile do not work with it.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ivostoykov/localAI 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-31 33 → 2027-01-01 33（+0）
 
 
 ---

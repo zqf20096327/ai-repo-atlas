@@ -1,6 +1,6 @@
 # labboy0276/OPlang
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/labboy0276/OPlang) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/labboy0276/OPlang) · 个人维护
 
 **为 AI 编写而设计的编程语言与 Web 框架，编译器审查 AI 代码**
 
@@ -46,12 +46,12 @@ OPlang 同时提供编程语言与 Web 框架：用户描述应用需求（含�
 ```mermaid
 xychart-beta
     title "labboy0276/OPlang 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

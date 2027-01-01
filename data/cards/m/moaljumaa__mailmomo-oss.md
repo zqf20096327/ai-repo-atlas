@@ -1,6 +1,6 @@
 # moaljumaa/mailmomo-oss
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/moaljumaa/mailmomo-oss) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/moaljumaa/mailmomo-oss) · 个人维护
 
 **自托管、键盘优先的 AI 邮件客户端，支持任意 IMAP/SMTP 账户**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "moaljumaa/mailmomo-oss 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 13（+1）
 
 
 ---

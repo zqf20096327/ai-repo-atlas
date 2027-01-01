@@ -1,6 +1,6 @@
 # zayokami/labunbun-code
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zayokami/labunbun-code) · 个人维护 · 中文 README
 
 **终端 AI 编码代理：读改文件与执行命令并接入多家模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -41,6 +41,18 @@
 > L8: LaBunbun Code is a terminal coding agent.
 > L17: LaBunbun Code reads files, changes files, and runs commands. It sends your requests to one language model. The mode
 > L53: LaBunbun Code supports these providers:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zayokami/labunbun-code 星数(近 2 点)"
+    x-axis ["2026-12-13", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-13 10 → 2027-01-01 10（+0）
 
 
 ---

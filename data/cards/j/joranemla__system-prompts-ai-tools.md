@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "joranemla/system-prompts-ai-tools 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    title "joranemla/system-prompts-ai-tools 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 0 --> 224
-    line [11, 205, 204]
+    line [11, 205, 204, 204]
 ```
 
-2026-12-28 11 → 2026-12-31 204（+193）
+2026-12-28 11 → 2027-01-01 204（+193）
 
 
 ---

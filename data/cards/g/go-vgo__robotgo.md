@@ -1,10 +1,10 @@
 # go-vgo/robotgo
 
-⭐ 10,920 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/go-vgo/robotgo) · [官网](https://atomai.cc) · 个人维护
+⭐ 10,918 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/go-vgo/robotgo) · [官网](https://atomai.cc) · 个人维护 · 中文 README
 
-**Go 跨平台桌面自动化库：控制鼠标键盘、读屏与图像处理**
+**Go 跨平台桌面自动化/RPA 库，支持 AI computer use**
 
-RobotGo 是 Golang 桌面自动化库，提供鼠标/键盘控制、屏幕读取、窗口句柄管理、位图与图像处理、全局事件监听等能力，定位为 RPA、自动化测试与 AI Computer Use 的基础库。支持 Mac/Windows/Linux 及 arm64/x86-amd64。默认经 Cgo 构建，需 C 工具链与平台库；另提供纯 Go 后端（win/mac/x11/wayland/libei 构建标签），无需 C 工具链但部分 API 不可用。另有商业版 RobotGo-Pro（含多语言绑定与技术支持，未开源）。
+RobotGo 是 Golang 桌面自动化库：控制鼠标与键盘、读取屏幕、管理进程与窗口句柄、处理图像与位图、监听全局事件，定位为 RPA、自动化测试与 AI computer use 场景。支持 Mac、Windows、Linux，覆盖 arm64 与 x86-amd64。默认走 Cgo（需 C 编译器与平台库），另提供 tested 纯 Go 后端（build tag 选择 win/mac/x11/wayland/libei），各后端有功能限制（如纯 Go 无 CaptureScreen，Wayland 无全局光标位置协议）。安装通过 go get，另有 Pro 闭源版本提供多语言绑定与商业支持。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ RobotGo 是 Golang 桌面自动化库，提供鼠标/键盘控制、屏幕读取
 
 ## 能力要点
 
-- 鼠标、键盘、屏幕读取、窗口管理、位图、全局事件监听等桌面自动化 API
-- 双构建路径：Cgo 默认后端与纯 Go 后端（构建标签选择）
-- 支持 Wayland（wlroots）与 libei（GNOME/KDE portal）后端
-- macOS/Windows/Linux 跨平台，支持 arm64 与 x86-amd64
+- 控制鼠标、键盘、读取屏幕、窗口句柄与全局事件监听
+- 跨平台支持 Mac/Windows/Linux，含 arm64 与 x86-amd64
+- 提供 Cgo 与纯 Go（CGO_ENABLED=0）两套构建后端
+- 含 Bitmap 与 OpenCV 示例及位图/图像处理能力
 
 ## 适用场景
 
-- 用 Go 编写跨平台的 RPA 与 GUI 自动化脚本
-- 桌面应用自动化测试
-- 为 AI agent 提供 Computer Use 类的屏幕与输入控制底层能力
+- 编写 Go 语言的桌面 RPA 流程
+- 对 GUI 应用做自动化测试
+- 为 AI computer use/agent 提供底层输入与屏幕操作能力
+- 图像查找与位图处理的桌面脚本
 
 ## 场景标签
 
-`GUI 自动化` `图像视频处理` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L15: > Golang Desktop Automation, auto test and AI Computer Use.
-> L16: > Control the mouse, keyboard, read the screen, process, Window Handle, image and bitmap and global event listener.
 > L18: RobotGo supports Mac, Windows, and Linux; and robotgo supports arm64 and x86-amd64.
+> L56: - **Default (Cgo):** `CGO_ENABLED=1`, a C compiler and the platform libraries below.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "go-vgo/robotgo 星数(近 19 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 10911 --> 10924
-    line [10912, 10913, 10914, 10915, 10914, 10917, 10916, 10917, 10918, 10920, 10921, 10920, 10921, 10922, 10923, 10922, 10921, 10919, 10920]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10912 --> 10924
+    line [10913, 10914, 10915, 10914, 10917, 10916, 10917, 10918, 10920, 10921, 10920, 10921, 10922, 10923, 10922, 10921, 10919, 10920, 10918]
 ```
 
-2026-12-02 10,912 → 2026-12-31 10,920（+8）
+2026-12-03 10,913 → 2027-01-01 10,918（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `39c3aa808da4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7f4ce2ff855a` · [字段定义](../../DATASET.md)*

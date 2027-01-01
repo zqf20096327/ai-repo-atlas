@@ -1,6 +1,6 @@
 # leeguooooo/mail-use
 
-⭐ 48 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/leeguooooo/mail-use) · 个人维护 · 中文 README
+⭐ 48 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leeguooooo/mail-use) · 个人维护 · 中文 README
 
 **让 AI agent 通过 CLI/MCP 读写、搜索、整理多账号邮箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leeguooooo/mail-use 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-12-01 48 → 2026-12-31 48（+0）
+2026-12-02 48 → 2027-01-01 48（+0）
 
 
 ---

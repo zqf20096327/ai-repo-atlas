@@ -1,6 +1,6 @@
 # RustingStudio/RustingBrain
 
-⭐ 11 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/RustingStudio/RustingBrain) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/RustingStudio/RustingBrain) · 个人维护
 
 **Rust 深度学习库：训练与运行 CPU/CUDA 神经网络**
 
@@ -41,6 +41,18 @@ Rust 编写的神经网络构建、训练与推理库：提供 Network 回归/�
 > L3: Build, train and run neural networks in Rust. RustingBrain provides a
 > L5: decoder-only language models, and pipelines for image and video generation.
 > L61: |CUDA|NVIDIA GPU training and inference with the `cuda` feature.|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RustingStudio/RustingBrain 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-31 11 → 2027-01-01 12（+1）
 
 
 ---

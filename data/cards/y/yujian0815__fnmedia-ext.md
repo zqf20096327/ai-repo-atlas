@@ -1,6 +1,6 @@
 # yujian0815/fnmedia-ext
 
-⭐ 778 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yujian0815/fnmedia-ext) · 个人维护 · 中文 README
+⭐ 781 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yujian0815/fnmedia-ext) · 个人维护 · 中文 README
 
 **给飞牛影视 NAS 添加在线片源聚合、AI 找片与多引擎解析的 FPK 插件**
 
@@ -41,6 +41,18 @@
 > L10: 给飞牛影视（trim.media）增加一层**可逆的在线内容、AI 找片与多引擎解析能力**：在官方影视里直接发现媒体库与订阅片源，用原生搜索聚合资源站，也可以在搜索框里输入一整句剧情描述，让懂片帝 AI 帮你找片并直接进入播放。
 > L83: - **多引擎解析**：纯 CMS、T4、CatVod/JVM、Guard 原生、DRPY/Node、Python Spider 按源选择，尽量不依赖 Android 容器。
 > L93: |**AI 找片**|**懂片帝语义找片、原生搜索整句找片、独立懂片帝页、官方账号/额度、独立媒体库、线路与集数、直接播放懂片帝线路、内置懂片帝引擎**|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yujian0815/fnmedia-ext 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 777 --> 782
+    line [778, 781]
+```
+
+2026-12-31 778 → 2027-01-01 781（+3）
 
 
 ---

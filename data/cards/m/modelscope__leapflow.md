@@ -1,6 +1,6 @@
 # modelscope/leapflow
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/modelscope/leapflow) · 组织维护 · 中文 README
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/modelscope/leapflow) · 组织维护 · 中文 README
 
 **连接 LLM 与物理设备/桌面的实时信号 agent 运行时**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "modelscope/leapflow 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-24", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 10 --> 39
-    line [12, 14, 15, 36, 37]
+    title "modelscope/leapflow 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 41
+    line [12, 14, 15, 36, 37, 39]
 ```
 
-2026-12-01 12 → 2026-12-31 37（+25）
+2026-12-02 12 → 2027-01-01 39（+27）
 
 
 ---

@@ -1,6 +1,6 @@
 # Eliasdevai/bloodrig
 
-⭐ 3 · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Eliasdevai/bloodrig) · 个人维护
+⭐ 5 · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Eliasdevai/bloodrig) · [官网](https://eliasdevai.github.io/bloodrig/) · 个人维护
 
 **AI 写配方、秒级生成带骨骼动画的游戏 3D 模型的工具**
 
@@ -40,6 +40,18 @@ bloodrig 接收 JSON 格式的模型配方，校验后构建出带网格、骨�
 > L10: An AI writes a small recipe in JSON, bloodrig checks it and builds the model: mesh, bones, eight animations, materi
 > L91: `make` uses Claude Code when it is installed. Another AI: `--ai "ollama run qwen3"` or `BLOODRIG_AI`; it gets the q
 > L16: One program without dependencies. No Blender, no Python, no GPU farm.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Eliasdevai/bloodrig 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-31 3 → 2027-01-01 5（+2）
 
 
 ---

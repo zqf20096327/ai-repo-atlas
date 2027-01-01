@@ -1,6 +1,6 @@
 # sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide
 
-⭐ 50 · 推送 2026-12-18 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 57 · 推送 2026-12-18 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教企业用 CoreGold 虚拟卡管理 Copilot 按量计费的指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 54
-    line [10, 17, 32, 33, 45, 50]
+    title "sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide 星数(近 7 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 61
+    line [10, 17, 32, 33, 45, 50, 57]
 ```
 
-2026-12-21 10 → 2026-12-31 50（+40）
+2026-12-21 10 → 2027-01-01 57（+47）
 
 
 ---

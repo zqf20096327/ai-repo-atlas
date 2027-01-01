@@ -1,6 +1,6 @@
 # mxsm/iEvolve
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mxsm/iEvolve) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mxsm/iEvolve) · 个人维护
 
 **本地优先、带持久记忆与自演化的 AI 编码 agent harness**
 
@@ -45,12 +45,12 @@ iEvolve 是一个本地优先的 agent harness，自带执行内核，可读取�
 ```mermaid
 xychart-beta
     title "mxsm/iEvolve 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

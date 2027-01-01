@@ -1,6 +1,6 @@
 # jhljx/RecSys-Industrial-Book
 
-⭐ 516 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jhljx/RecSys-Industrial-Book) · [官网](https://jhljx.github.io/RecSys-Industrial-Book/) · 个人维护 · 中文 README
+⭐ 516 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jhljx/RecSys-Industrial-Book) · [官网](https://jhljx.github.io/RecSys-Industrial-Book/) · 个人维护 · 中文 README
 
 **工业推荐系统开源书稿，配套本地学习 Agent 检索答疑**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jhljx/RecSys-Industrial-Book 星数(近 12 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    title "jhljx/RecSys-Industrial-Book 星数(近 13 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 507 --> 517
-    line [508, 509, 510, 512, 510, 511, 512, 511, 512, 513, 515, 516]
+    line [508, 509, 510, 512, 510, 511, 512, 511, 512, 513, 515, 516, 516]
 ```
 
-2026-12-02 508 → 2026-12-31 516（+8）
+2026-12-03 508 → 2027-01-01 516（+8）
 
 
 ---

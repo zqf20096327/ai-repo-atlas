@@ -1,6 +1,6 @@
 # unforgound/Ethical-Uncensored-AI
 
-⭐ 9 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/unforgound/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
+⭐ 10 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/unforgound/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
 
 **面向研究/开发/教育者的无过滤 AI 平台与模型资源目录**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "unforgound/Ethical-Uncensored-AI 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 7, 8, 9]
+    title "unforgound/Ethical-Uncensored-AI 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 8, 9, 10]
 ```
 
-2026-12-17 5 → 2026-12-31 9（+4）
+2026-12-17 5 → 2027-01-01 10（+5）
 
 
 ---

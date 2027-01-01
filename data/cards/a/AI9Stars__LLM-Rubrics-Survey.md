@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AI9Stars/LLM-Rubrics-Survey 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 72 --> 76
-    line [73, 75, 75]
+    title "AI9Stars/LLM-Rubrics-Survey 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 74 --> 76
+    line [75, 75]
 ```
 
-2026-12-02 73 → 2026-12-31 75（+2）
+2026-12-03 75 → 2027-01-01 75（+0）
 
 
 ---

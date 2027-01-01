@@ -1,6 +1,6 @@
 # matthewyjiang/rho
 
-⭐ 19 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
 
 **在自有机器上用任意模型运行编码 agent 的 Rust 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matthewyjiang/rho 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-30", "2027-01-01"]
     y-axis "stars" 15 --> 20
     line [17, 16, 17, 18, 19, 19]
 ```
 
-2026-12-02 17 → 2026-12-31 19（+2）
+2026-12-03 17 → 2027-01-01 19（+2）
 
 
 ---

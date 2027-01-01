@@ -1,6 +1,6 @@
 # seehiong/anything-acp
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/seehiong/anything-acp) · [官网](https://seehiong.github.io/anything-acp/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/seehiong/anything-acp) · [官网](https://seehiong.github.io/anything-acp/) · 个人维护
 
 **给 UE/Zed 等 ACP 客户端接入任意 LLM 的零依赖桥接器**
 
@@ -39,6 +39,18 @@
 
 > L5: A zero-dependency, provider-agnostic **Agent Client Protocol (ACP)** bridge that connects ACP-compatible application
 > L13: - **Zero external dependencies** — pure Python 3.10+ standard library
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seehiong/anything-acp 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 14
+    line [3, 13]
+```
+
+2026-12-31 3 → 2027-01-01 13（+10）
 
 
 ---

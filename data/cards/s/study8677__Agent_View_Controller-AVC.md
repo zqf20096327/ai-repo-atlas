@@ -1,6 +1,6 @@
 # study8677/Agent_View_Controller-AVC
 
-⭐ 70 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
+⭐ 70 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
 
 **为 CLI 编码 agent 提供计划的可视化人工审阅层**
 
@@ -45,12 +45,12 @@ AVC 是一个命令行管道工具：从 stdin 读取 agent 输出的 JSON（执
 ```mermaid
 xychart-beta
     title "study8677/Agent_View_Controller-AVC 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-24", "2027-01-01"]
     y-axis "stars" 68 --> 71
     line [69, 70, 70]
 ```
 
-2026-12-02 69 → 2026-12-31 70（+1）
+2026-12-03 69 → 2027-01-01 70（+1）
 
 
 ---

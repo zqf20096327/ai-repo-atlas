@@ -1,6 +1,6 @@
 # RoDesignerAI/roblox-skills
 
-⭐ 60 · Luau · MIT · 推送 2026-12-29 · [GitHub](https://github.com/RoDesignerAI/roblox-skills) · [官网](https://rodesigner.com/?utm_source=roblox-skills&utm_medium=readme&utm_campaign=github) · 组织维护
+⭐ 62 · Luau · MIT · 推送 2026-12-29 · [GitHub](https://github.com/RoDesignerAI/roblox-skills) · [官网](https://rodesigner.com/?utm_source=roblox-skills&utm_medium=readme&utm_campaign=github) · 组织维护
 
 **给 Roblox 游戏开发者的一套 27 个 AI agent 技能包**
 
@@ -45,13 +45,13 @@ RoDesigner 出品的 27 个 SKILL.md 格式 agent 技能，覆盖从规划访谈
 
 ```mermaid
 xychart-beta
-    title "RoDesignerAI/roblox-skills 星数(近 5 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 43 --> 61
-    line [44, 49, 52, 59, 60]
+    title "RoDesignerAI/roblox-skills 星数(近 6 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 43 --> 63
+    line [44, 49, 52, 59, 60, 62]
 ```
 
-2026-12-26 44 → 2026-12-31 60（+16）
+2026-12-26 44 → 2027-01-01 62（+18）
 
 
 ---

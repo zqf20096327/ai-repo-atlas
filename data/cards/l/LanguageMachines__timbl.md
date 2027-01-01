@@ -1,6 +1,6 @@
 # LanguageMachines/timbl
 
-⭐ 59 · C++ · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/LanguageMachines/timbl) · [官网](https://languagemachines.github.io/timbl) · 组织维护
+⭐ 59 · C++ · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/LanguageMachines/timbl) · [官网](https://languagemachines.github.io/timbl) · 组织维护
 
 **记忆学习算法软件包：提供 kNN 与决策树分类器**
 
@@ -44,12 +44,12 @@ TiMBL 是实现多种基于记忆的学习算法的开源 C++ 软件包，核心
 ```mermaid
 xychart-beta
     title "LanguageMachines/timbl 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-20", "2027-01-01"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-12-01 58 → 2026-12-31 59（+1）
+2026-12-02 58 → 2027-01-01 59（+1）
 
 
 ---

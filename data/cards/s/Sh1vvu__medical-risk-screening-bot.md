@@ -1,6 +1,6 @@
 # Sh1vvu/medical-risk-screening-bot
 
-⭐ 163 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/Sh1vvu/medical-risk-screening-bot) · 个人维护
+⭐ 163 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/Sh1vvu/medical-risk-screening-bot) · 个人维护
 
 **面向普通用户的 Telegram 糖尿病/心脏病早期风险筛查机器人**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sh1vvu/medical-risk-screening-bot 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 158 --> 214
-    line [210, 162, 163, 163]
+    title "Sh1vvu/medical-risk-screening-bot 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 161 --> 164
+    line [162, 163, 163]
 ```
 
-2026-12-02 210 → 2026-12-31 163（-47）
+2026-12-03 162 → 2027-01-01 163（+1）
 
 
 ---

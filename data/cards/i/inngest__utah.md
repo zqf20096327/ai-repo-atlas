@@ -45,12 +45,12 @@ TypeScript 实现的个人 AI agent：think/act/observe 循环中每次 LLM 调�
 ```mermaid
 xychart-beta
     title "inngest/utah 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 138 --> 140
     line [139, 139]
 ```
 
-2026-12-01 139 → 2026-12-31 139（+0）
+2026-12-02 139 → 2027-01-01 139（+0）
 
 
 ---

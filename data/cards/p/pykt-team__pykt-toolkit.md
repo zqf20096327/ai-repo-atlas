@@ -1,6 +1,6 @@
 # pykt-team/pykt-toolkit
 
-⭐ 469 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/pykt-team/pykt-toolkit) · [官网](https://pykt.org) · 组织维护
+⭐ 471 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/pykt-team/pykt-toolkit) · [官网](https://pykt.org) · 组织维护
 
 **基于 PyTorch 的深度知识追踪模型基准测试库**
 
@@ -43,13 +43,13 @@ pyKT 是基于 PyTorch 构建的 Python 库，用于训练深度学习知识追�
 
 ```mermaid
 xychart-beta
-    title "pykt-team/pykt-toolkit 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 464 --> 470
-    line [465, 466, 467, 468, 469]
+    title "pykt-team/pykt-toolkit 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 464 --> 472
+    line [465, 466, 467, 468, 469, 471]
 ```
 
-2026-12-01 465 → 2026-12-31 469（+4）
+2026-12-02 465 → 2027-01-01 471（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ultra1985/NeuralPeriod
 
-⭐ 6 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Ultra1985/NeuralPeriod) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Ultra1985/NeuralPeriod) · [官网](https://neural-period.vercel.app) · 个人维护
 
 **研究神经网络学习并外推周期模式的开放实验项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ultra1985/NeuralPeriod 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-14", "2026-12-17", "2027-01-01"]
     y-axis "stars" 2 --> 7
     line [3, 6, 6]
 ```
 
-2026-12-14 3 → 2026-12-31 6（+3）
+2026-12-14 3 → 2027-01-01 6（+3）
 
 
 ---

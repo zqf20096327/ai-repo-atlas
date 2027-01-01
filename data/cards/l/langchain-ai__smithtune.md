@@ -1,6 +1,6 @@
 # langchain-ai/smithtune
 
-⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/langchain-ai/smithtune) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/langchain-ai/smithtune) · 组织维护
 
 **从 LangSmith 轨迹微调模型的 CLI 工具**
 
@@ -46,12 +46,12 @@ LangSmith 微调命令行工具：读取 LangSmith 中记录的 agent 轨迹，�
 ```mermaid
 xychart-beta
     title "langchain-ai/smithtune 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-23", "2027-01-01"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-12-01 35 → 2026-12-31 37（+2）
+2026-12-02 35 → 2027-01-01 37（+2）
 
 
 ---

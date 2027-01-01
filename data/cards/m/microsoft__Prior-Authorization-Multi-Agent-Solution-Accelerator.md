@@ -1,6 +1,6 @@
 # microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator
 
-⭐ 24 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator) · 组织维护
 
 **面向医保支付方的 AI 预授权审查多智能体方案加速器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24]
+    x-axis ["2026-12-02", "2026-12-24", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-12-01 21 → 2026-12-31 24（+3）
+2026-12-02 22 → 2027-01-01 25（+3）
 
 
 ---

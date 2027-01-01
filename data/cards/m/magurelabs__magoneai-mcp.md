@@ -1,6 +1,6 @@
 # magurelabs/magoneai-mcp
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/magurelabs/magoneai-mcp) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/magurelabs/magoneai-mcp) · 组织维护
 
 **为 AI agent 提供第三方 API 的 MCP 连接器集合（27 个连接器、283 个工具）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "magurelabs/magoneai-mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # singjc/redeem
 
-⭐ 18 · Rust · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/singjc/redeem) · 个人维护
+⭐ 18 · Rust · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/singjc/redeem) · 个人维护
 
 **质谱蛋白质组学的深度学习预测与重打分 Rust 工作区**
 
@@ -46,12 +46,12 @@ ReDeeM 是面向质谱蛋白质组学的 Rust workspace，包含多个 crate：�
 ```mermaid
 xychart-beta
     title "singjc/redeem 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-31 18（+0）
+2026-12-02 18 → 2027-01-01 18（+0）
 
 
 ---

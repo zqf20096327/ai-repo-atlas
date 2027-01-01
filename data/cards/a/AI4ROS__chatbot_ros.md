@@ -1,6 +1,6 @@
 # AI4ROS/chatbot_ros
 
-⭐ 21 · C++ · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/AI4ROS/chatbot_ros) · 个人维护
+⭐ 21 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/AI4ROS/chatbot_ros) · 个人维护
 
 **ROS 2 机器人的语音对话系统：语音识别+LLM+语音合成**
 
@@ -39,6 +39,18 @@
 
 > L44: Launches TinyASR (STT), llama_ros (LLM), Piper (TTS), the AEC node and the
 > L74: - **Short-term memory:** the most recent turns (`history.max_turns`) are sent back to the LLM with every request, s
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AI4ROS/chatbot_ros 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-31 21 → 2027-01-01 21（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Meta-Agent Challenge（MAC）是一个基准：让元代理（如 Claude Code、
 ```mermaid
 xychart-beta
     title "ant-research/meta-agent-challenge 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-12-02 25 → 2026-12-31 26（+1）
+2026-12-03 25 → 2027-01-01 26（+1）
 
 
 ---

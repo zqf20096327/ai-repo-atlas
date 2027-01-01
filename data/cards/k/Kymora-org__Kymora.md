@@ -1,6 +1,6 @@
 # Kymora-org/Kymora
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Kymora-org/Kymora) · [官网](https://landing-drab-six-14.vercel.app) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Kymora-org/Kymora) · [官网](https://landing-drab-six-14.vercel.app) · 个人维护
 
 **面向数据科学者的 Rust 加速时序特征提取库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kymora-org/Kymora 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-24", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-24 10 → 2026-12-31 10（+0）
+2026-12-24 10 → 2027-01-01 10（+0）
 
 
 ---

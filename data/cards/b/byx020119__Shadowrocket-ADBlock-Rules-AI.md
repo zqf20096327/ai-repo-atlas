@@ -1,6 +1,6 @@
 # byx020119/Shadowrocket-ADBlock-Rules-AI
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/byx020119/Shadowrocket-ADBlock-Rules-AI) · 个人维护 · 中文 README
+⭐ 36 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/byx020119/Shadowrocket-ADBlock-Rules-AI) · 个人维护 · 中文 README
 
 **中国大陆环境的 Shadowrocket 分流去广告配置，保障 AI 服务走代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "byx020119/Shadowrocket-ADBlock-Rules-AI 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 24 --> 35
-    line [25, 26, 28, 29, 34]
+    title "byx020119/Shadowrocket-ADBlock-Rules-AI 星数(近 6 点)"
+    x-axis ["2026-12-19", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 24 --> 37
+    line [25, 26, 28, 29, 34, 36]
 ```
 
-2026-12-19 25 → 2026-12-31 34（+9）
+2026-12-19 25 → 2027-01-01 36（+11）
 
 
 ---

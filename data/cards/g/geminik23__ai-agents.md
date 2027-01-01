@@ -1,6 +1,6 @@
 # geminik23/ai-agents
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/geminik23/ai-agents) · [官网](https://ai-agents.rs) · 个人维护
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/geminik23/ai-agents) · [官网](https://ai-agents.rs) · 个人维护
 
 **开发者用 YAML 声明式定义并运行 AI agent 的 Rust 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geminik23/ai-agents 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
     y-axis "stars" 37 --> 40
     line [39, 38, 38]
 ```
 
-2026-12-02 39 → 2026-12-31 38（-1）
+2026-12-03 39 → 2027-01-01 38（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # nas200-timmy/HDSL-WEB
 
-⭐ 12 · Java · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/nas200-timmy/HDSL-WEB) · 个人维护 · 中文 README
+⭐ 18 · Java · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/nas200-timmy/HDSL-WEB) · 个人维护 · 中文 README
 
 **自托管者的多 Agent 网页面板：单容器统一管理十余种 AI agent**
 
@@ -40,6 +40,18 @@
 > L12: 打开网页 → 登录 → 建实例 → 点「启动」，在同一个域名、端口与证书下用 agent 自己的界面。除 dsh 外，
 > L87: |多 Agent 品牌|十几种 Agent 与创作工具同面板管理，装一次多实例共用|品牌|
 > L58: - **一个 JVM、一个端口**（默认 3080）：面板、REST、WebSocket、每个实例的反代全在同一个端口后面，同一张证书；外面再套 nginx/Caddy 也好配。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nas200-timmy/HDSL-WEB 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 19
+    line [12, 18]
+```
+
+2026-12-31 12 → 2027-01-01 18（+6）
 
 
 ---

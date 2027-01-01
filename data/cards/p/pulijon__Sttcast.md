@@ -1,6 +1,6 @@
 # pulijon/Sttcast
 
-⭐ 29 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/pulijon/Sttcast) · 个人维护
+⭐ 29 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/pulijon/Sttcast) · 个人维护
 
 **播客转写与语义检索套件：转写、说话人识别、RAG 搜索**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "pulijon/Sttcast 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-02 29 → 2026-12-31 29（+0）
+2026-12-03 29 → 2027-01-01 29（+0）
 
 
 ---

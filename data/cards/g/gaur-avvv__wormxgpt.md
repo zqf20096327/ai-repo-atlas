@@ -1,6 +1,6 @@
 # gaur-avvv/wormxgpt
 
-⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/gaur-avvv/wormxgpt) · [官网](https://xgpt-snowy.vercel.app/) · 个人维护
+⭐ 91 · TypeScript · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/gaur-avvv/wormxgpt) · [官网](https://xgpt-snowy.vercel.app/) · 个人维护
 
 **多提供商 AI 终端与 agent 套件：Web 仪表盘 + CLI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gaur-avvv/wormxgpt 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-27", "2026-12-28", "2027-01-01"]
     y-axis "stars" 84 --> 94
-    line [86, 85, 86, 87, 88, 89, 91, 92, 93, 93]
+    line [86, 85, 86, 87, 88, 89, 91, 92, 93, 91]
 ```
 
-2026-12-02 86 → 2026-12-31 93（+7）
+2026-12-03 86 → 2027-01-01 91（+5）
 
 
 ---

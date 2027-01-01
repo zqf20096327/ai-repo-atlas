@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mostafaSataki/ProvenanceHub 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-10", "2027-01-01"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-31 6（+0）
+2026-12-10 6 → 2027-01-01 6（+0）
 
 
 ---

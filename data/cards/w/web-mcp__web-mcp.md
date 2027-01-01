@@ -1,6 +1,6 @@
 # web-mcp/web-mcp
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/web-mcp/web-mcp) · [官网](https://chromewebstore.google.com/detail/web-mcp-browser-mcp-servi/acdlpjcmkabbmhpibedepbfdankiagoc) · 组织维护 · 中文 README
+⭐ 53 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/web-mcp/web-mcp) · [官网](https://chromewebstore.google.com/detail/web-mcp-browser-mcp-servi/acdlpjcmkabbmhpibedepbfdankiagoc) · 组织维护 · 中文 README
 
 **一键为浏览器启用 MCP 服务，免配置免重登录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "web-mcp/web-mcp 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-12-28", "2027-01-01"]
+    y-axis "stars" 52 --> 55
+    line [54, 53]
 ```
 
-2026-12-28 54 → 2026-12-31 54（+0）
+2026-12-28 54 → 2027-01-01 53（-1）
 
 
 ---

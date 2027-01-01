@@ -1,6 +1,6 @@
 # JulianCodespoti/omp-pulse
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/JulianCodespoti/omp-pulse) · [官网](https://juliancodespoti.github.io/omp-pulse/) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JulianCodespoti/omp-pulse) · [官网](https://juliancodespoti.github.io/omp-pulse/) · 个人维护
 
 **在手机上远程查看与操控 omp 编码 agent 的移动应用**
 
@@ -46,12 +46,12 @@ OMP Pulse 是 Oh My Pi (omp) AI 编码 agent 的移动客户端与 PWA，支持�
 ```mermaid
 xychart-beta
     title "JulianCodespoti/omp-pulse 星数(近 14 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 9 --> 23
-    line [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 22]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 9 --> 24
+    line [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
 ```
 
-2026-12-01 10 → 2026-12-31 22（+12）
+2026-12-02 10 → 2027-01-01 23（+13）
 
 
 ---

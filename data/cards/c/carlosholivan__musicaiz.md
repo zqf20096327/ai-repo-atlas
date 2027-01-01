@@ -47,12 +47,12 @@ musicaiz 是一个 Python 库，读取与写入 MIDI、MusicXML、MEI、Humdrum�
 ```mermaid
 xychart-beta
     title "carlosholivan/musicaiz 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 193 --> 195
     line [194, 194]
 ```
 
-2026-12-26 194 → 2026-12-31 194（+0）
+2026-12-26 194 → 2027-01-01 194（+0）
 
 
 ---

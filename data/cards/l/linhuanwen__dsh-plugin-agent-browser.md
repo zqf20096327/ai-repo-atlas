@@ -1,6 +1,6 @@
 # linhuanwen/dsh-plugin-agent-browser
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/linhuanwen/dsh-plugin-agent-browser) · [官网](https://github.com/linhuanwen/dsh-plugin-agent-browser/releases/latest) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/linhuanwen/dsh-plugin-agent-browser) · [官网](https://github.com/linhuanwen/dsh-plugin-agent-browser/releases/latest) · 个人维护 · 中文 README
 
 **给 DSH Agent 用的侧栏真浏览器插件：看得见、点得动、可接管**
 
@@ -46,12 +46,12 @@ DSH Desktop（Electron）侧边栏插件，提供 20 个 browser_* 工具让 age
 ```mermaid
 xychart-beta
     title "linhuanwen/dsh-plugin-agent-browser 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-14", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-02 12 → 2026-12-31 13（+1）
+2026-12-03 12 → 2027-01-01 13（+1）
 
 
 ---

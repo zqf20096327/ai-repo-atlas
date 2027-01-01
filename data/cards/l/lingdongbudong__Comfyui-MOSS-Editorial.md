@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-MOSS-Editorial
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lingdongbudong/Comfyui-MOSS-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lingdongbudong/Comfyui-MOSS-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
 
 **ComfyUI 节点：MOSS-Image 中文提示词与画框深度图自动装配**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lingdongbudong/Comfyui-MOSS-Editorial 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 7 --> 16
-    line [8, 15]
+    title "lingdongbudong/Comfyui-MOSS-Editorial 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 22
+    line [8, 15, 21]
 ```
 
-2026-12-30 8 → 2026-12-31 15（+7）
+2026-12-30 8 → 2027-01-01 21（+13）
 
 
 ---

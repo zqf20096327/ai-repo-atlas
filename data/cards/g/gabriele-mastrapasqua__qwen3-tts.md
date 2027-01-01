@@ -1,6 +1,6 @@
 # gabriele-mastrapasqua/qwen3-tts
 
-⭐ 148 · C · MIT · 推送 2026-09-25 · [GitHub](https://github.com/gabriele-mastrapasqua/qwen3-tts) · 个人维护
+⭐ 149 · C · MIT · 推送 2026-09-25 · [GitHub](https://github.com/gabriele-mastrapasqua/qwen3-tts) · 个人维护
 
 **纯 C 实现的 Qwen3-TTS 推理引擎，CPU 上跑文本转语音**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gabriele-mastrapasqua/qwen3-tts 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 141 --> 149
-    line [143, 142, 143, 144, 145, 146, 147, 148]
+    title "gabriele-mastrapasqua/qwen3-tts 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 141 --> 150
+    line [143, 142, 143, 144, 145, 146, 147, 148, 149]
 ```
 
-2026-12-01 143 → 2026-12-31 148（+5）
+2026-12-02 143 → 2027-01-01 149（+6）
 
 
 ---

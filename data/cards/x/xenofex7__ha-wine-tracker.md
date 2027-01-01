@@ -1,6 +1,6 @@
 # xenofex7/ha-wine-tracker
 
-⭐ 24 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xenofex7/ha-wine-tracker) · [官网](https://xenofex7.github.io/ha-wine-tracker/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xenofex7/ha-wine-tracker) · [官网](https://xenofex7.github.io/ha-wine-tracker/) · 个人维护
 
 **酒窖管理器：AI 标签识别、Vivino 检索、适饮期与统计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xenofex7/ha-wine-tracker 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-25", "2027-01-01"]
     y-axis "stars" 20 --> 25
     line [21, 23, 24, 24]
 ```
 
-2026-12-02 21 → 2026-12-31 24（+3）
+2026-12-03 21 → 2027-01-01 24（+3）
 
 
 ---

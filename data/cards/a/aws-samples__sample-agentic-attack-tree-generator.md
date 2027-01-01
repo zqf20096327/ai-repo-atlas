@@ -44,13 +44,13 @@ ThreatForest 是构建在 Strands agent 框架之上的威胁建模平台：指�
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sample-agentic-attack-tree-generator 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-15", "2026-12-22", "2026-12-23", "2026-12-31"]
+    title "aws-samples/sample-agentic-attack-tree-generator 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-15", "2026-12-22", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 82 --> 89
-    line [83, 84, 85, 86, 87, 88]
+    line [83, 84, 85, 86, 87, 88, 88]
 ```
 
-2026-12-02 83 → 2026-12-31 88（+5）
+2026-12-03 83 → 2027-01-01 88（+5）
 
 
 ---

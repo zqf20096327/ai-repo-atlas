@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "langfuse/langfuse-terraform-azure 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
+    title "langfuse/langfuse-terraform-azure 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 36 --> 39
-    line [38, 37, 38]
+    line [38, 37, 38, 38]
 ```
 
-2026-12-01 38 → 2026-12-31 38（+0）
+2026-12-02 38 → 2027-01-01 38（+0）
 
 
 ---

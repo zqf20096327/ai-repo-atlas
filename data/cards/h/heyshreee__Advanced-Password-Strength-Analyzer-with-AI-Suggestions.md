@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "heyshreee/Advanced-Password-Strength-Analyzer-with-AI-Suggestions 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-31"]
+    x-axis ["2026-12-04", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-31 10（+0）
+2026-12-04 10 → 2027-01-01 10（+0）
 
 
 ---

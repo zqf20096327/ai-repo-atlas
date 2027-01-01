@@ -1,6 +1,6 @@
 # IsThatYou/auto-bench-audit
 
-⭐ 17 · HTML · MIT · 推送 2026-11-23 · [GitHub](https://github.com/IsThatYou/auto-bench-audit) · [官网](https://autobenchaudit.com) · 个人维护
+⭐ 18 · HTML · MIT · 推送 2026-11-23 · [GitHub](https://github.com/IsThatYou/auto-bench-audit) · [官网](https://autobenchaudit.com) · 个人维护
 
 **给 LLM/Agent 基准做自动审计的 pipeline，找出题目与评测缺陷**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IsThatYou/auto-bench-audit 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 18（+1）
 
 
 ---

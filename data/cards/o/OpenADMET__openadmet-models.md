@@ -44,12 +44,12 @@ openadmet-models 提供 OpenADMET 项目中机器学习架构与训练流程的�
 ```mermaid
 xychart-beta
     title "OpenADMET/openadmet-models 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-12-01 63 → 2026-12-31 63（+0）
+2026-12-02 63 → 2027-01-01 63（+0）
 
 
 ---

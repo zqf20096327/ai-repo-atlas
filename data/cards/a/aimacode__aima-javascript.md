@@ -43,13 +43,13 @@ aimacode 官方子项目之一，为 Russell 与 Norvig《人工智能：一种�
 
 ```mermaid
 xychart-beta
-    title "aimacode/aima-javascript 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 574 --> 578
-    line [577, 576, 575, 575]
+    title "aimacode/aima-javascript 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
+    y-axis "stars" 574 --> 577
+    line [576, 575, 575]
 ```
 
-2026-12-02 577 → 2026-12-31 575（-2）
+2026-12-03 576 → 2027-01-01 575（-1）
 
 
 ---

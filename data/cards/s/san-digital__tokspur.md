@@ -1,6 +1,6 @@
 # san-digital/tokspur
 
-⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
+⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
 
 **在 Apple silicon Mac 上本地运行 Qwen 的推理服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "san-digital/tokspur 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-02 30 → 2026-12-31 30（+0）
+2026-12-03 30 → 2027-01-01 30（+0）
 
 
 ---

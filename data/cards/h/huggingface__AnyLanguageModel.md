@@ -1,6 +1,6 @@
 # huggingface/AnyLanguageModel
 
-⭐ 1,004 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
+⭐ 1,005 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
 
 **Apple Foundation Models 的 Swift 平替包，可接入自定义模型提供商**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/AnyLanguageModel 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 993 --> 1005
-    line [994, 995, 996, 997, 998, 1001, 1002, 1004]
+    title "huggingface/AnyLanguageModel 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 993 --> 1006
+    line [994, 995, 996, 997, 998, 1001, 1002, 1004, 1005]
 ```
 
-2026-12-01 994 → 2026-12-31 1,004（+10）
+2026-12-02 994 → 2027-01-01 1,005（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # Tbench-AI/zero
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Tbench-AI/zero) · [官网](https://tbench.in/zero) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Tbench-AI/zero) · [官网](https://tbench.in/zero) · 组织维护
 
 **多后端 GPU kernel 编译器：一次编写，Z3 验证后编译到 CUDA/HIP/Metal 等**
 
@@ -47,12 +47,12 @@ Tbench Zero 是一个面向 AI/GPU 计算的源到源 AOT 编译器与语言：�
 ```mermaid
 xychart-beta
     title "Tbench-AI/zero 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hsd221/android-phone-bridge
 
-⭐ 68 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hsd221/android-phone-bridge) · 个人维护
+⭐ 69 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hsd221/android-phone-bridge) · 个人维护
 
 **让 AI agent 通过 MCP 免 Root 控制安卓手机的自托管桥**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hsd221/android-phone-bridge 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 51 --> 69
-    line [52, 53, 56, 59, 68]
+    title "hsd221/android-phone-bridge 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 51 --> 70
+    line [52, 53, 56, 59, 68, 69]
 ```
 
-2026-12-25 52 → 2026-12-31 68（+16）
+2026-12-25 52 → 2027-01-01 69（+17）
 
 
 ---

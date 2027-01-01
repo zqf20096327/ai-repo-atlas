@@ -1,6 +1,6 @@
 # YosefLab/scib-metrics
 
-⭐ 101 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/YosefLab/scib-metrics) · [官网](https://scib-metrics.readthedocs.io/) · 组织维护
+⭐ 102 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/YosefLab/scib-metrics) · [官网](https://scib-metrics.readthedocs.io/) · 组织维护
 
 **单细胞数据整合方法的基准评测指标库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "YosefLab/scib-metrics 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-17", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 98 --> 103
-    line [99, 100, 102, 101, 101]
+    title "YosefLab/scib-metrics 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 99 --> 103
+    line [100, 102, 101, 102]
 ```
 
-2026-12-01 99 → 2026-12-31 101（+2）
+2026-12-02 100 → 2027-01-01 102（+2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HeliosDatabase/HeliosDB-Nano 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-28", "2026-12-31"]
+    title "HeliosDatabase/HeliosDB-Nano 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 11 --> 14
-    line [13, 12, 13]
+    line [13, 12, 13, 13]
 ```
 
-2026-12-17 13 → 2026-12-31 13（+0）
+2026-12-17 13 → 2027-01-01 13（+0）
 
 
 ---

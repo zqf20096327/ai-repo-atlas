@@ -1,6 +1,6 @@
 # ThreatRecall/zettelforge
 
-⭐ 74 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ThreatRecall/zettelforge) · [官网](https://docs.threatrecall.ai/) · 组织维护
+⭐ 74 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ThreatRecall/zettelforge) · [官网](https://docs.threatrecall.ai/) · 组织维护
 
 **给 CTI 分析师提供本地可溯源威胁情报记忆库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThreatRecall/zettelforge 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 67 --> 75
-    line [68, 69, 70, 71, 72, 73, 74, 73, 74, 74]
+    title "ThreatRecall/zettelforge 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 68 --> 75
+    line [69, 70, 71, 72, 73, 74, 73, 74, 74]
 ```
 
-2026-12-02 68 → 2026-12-31 74（+6）
+2026-12-03 69 → 2027-01-01 74（+5）
 
 
 ---

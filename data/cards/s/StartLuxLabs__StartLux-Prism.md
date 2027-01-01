@@ -1,6 +1,6 @@
 # StartLuxLabs/StartLux-Prism
 
-⭐ 509 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/StartLuxLabs/StartLux-Prism) · [官网](https://huggingface.co/startlux-models) · 组织维护
+⭐ 510 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/StartLuxLabs/StartLux-Prism) · [官网](https://huggingface.co/startlux-models) · 组织维护
 
 **面向 StartLux-Decision 模型的 NVIDIA GPU 精确推理服务引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "StartLuxLabs/StartLux-Prism 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "StartLuxLabs/StartLux-Prism 星数(近 12 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 486 --> 570
-    line [562, 563, 520, 519, 493, 495, 494, 496, 503, 506, 509]
+    line [562, 563, 520, 519, 493, 495, 494, 496, 503, 506, 509, 510]
 ```
 
-2026-12-01 562 → 2026-12-31 509（-53）
+2026-12-02 562 → 2027-01-01 510（-52）
 
 
 ---

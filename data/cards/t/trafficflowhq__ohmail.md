@@ -1,6 +1,6 @@
 # trafficflowhq/ohmail
 
-⭐ 100 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
+⭐ 99 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
 **面向已有邮箱的同意优先邮件客户端，AI 助筛可选**
 
@@ -45,12 +45,12 @@ ohmail 是一个运行在用户已有邮箱上的邮件与日历客户端：首�
 ```mermaid
 xychart-beta
     title "trafficflowhq/ohmail 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-24", "2027-01-01"]
     y-axis "stars" 95 --> 101
-    line [96, 97, 98, 99, 100, 100]
+    line [96, 97, 98, 99, 100, 99]
 ```
 
-2026-12-02 96 → 2026-12-31 100（+4）
+2026-12-03 96 → 2027-01-01 99（+3）
 
 
 ---

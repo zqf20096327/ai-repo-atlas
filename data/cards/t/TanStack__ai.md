@@ -1,10 +1,10 @@
 # TanStack/ai
 
-⭐ 3,458 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TanStack/ai) · [官网](https://tanstack.com/ai/latest) · 组织维护
+⭐ 3,459 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TanStack/ai) · [官网](https://tanstack.com/ai/latest) · 组织维护
 
-**面向 TypeScript 开发者的多提供商流式 AI 应用 SDK**
+**TypeScript 类型安全多供应商 AI SDK：构建流式聊天/工具调用应用**
 
-TanStack AI 是一个类型安全、provider 无关的 TypeScript SDK，用于构建流式聊天、工具调用 agent、结构化输出、实时语音、媒体生成与多模态应用。架构由可组合活动与 provider 适配器组成，可只用聊天或按需引入图像、音频、视频、语音、转录、Code Mode、devtools 与框架绑定；官方适配器覆盖 OpenRouter、OpenAI、Anthropic、Gemini、Vertex、Ollama、xAI、Groq 等，框架包提供 React/Solid/Vue/Svelte/Preact 的 hooks 与 headless UI。通过 pnpm/npm 安装核心包与所需适配器包，文档在线提供。
+TanStack AI 是面向 TypeScript 的 provider-agnostic SDK，覆盖流式聊天、工具调用 agent、结构化输出、实时语音、媒体生成与多模态应用。架构由可组合的 activity 与 provider adapter 组成，按 activity tree-shake 引入；官方适配器覆盖 OpenRouter、OpenAI、Anthropic、Gemini、Vertex、Ollama、Grok、Groq、ElevenLabs 等，并随提供 React/Solid/Vue/Svelte/Preact 框架包与 headless 客户端。附 OpenTelemetry 追踪、middleware、devtools 与面向 coding agent 的技能安装入口。通过 pnpm/npm 安装各包。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ TanStack AI 是一个类型安全、provider 无关的 TypeScript SDK，用于�
 
 ## 能力要点
 
-- 类型安全工具定义：一处声明 toolDefinition()，服务端/客户端共享输入输出类型
-- 官方 provider 适配器表覆盖 OpenRouter/OpenAI/Anthropic/Gemini/Vertex/Ollama/xAI/Groq 等 16 个包
-- 适配器按活动 tree-shakeable，支持运行时切换 provider
-- React/Solid/Vue/Svelte/Preact hooks 与 headless 聊天/实时/生成客户端
+- 类型安全 toolDefinition() 契约，同一工具可挂服务端或客户端实现
+- 17 个官方 provider 适配器，支持运行时切换与按 activity tree-shaking
+- 结构化输出支持 JSON Schema/Zod/ArkType/Valibot
+- Code Mode：模型在隔离沙箱内写并执行 TypeScript 编排工具
 
 ## 适用场景
 
-- 在 React/Vue/Svelte 应用里加流式聊天与工具调用
-- 用一个 OpenRouter API key 接入 300+ 模型并按请求追踪成本
-- 本地用 Ollama 模型开发聊天应用
-- 构建带 OpenTelemetry 追踪与 devtools 的可观测 AI 应用
+- 在 React/Vue/Svelte 应用中接入流式聊天与工具调用
+- 通过 OpenRouter 单一 API key 调用 300+ 模型并按请求跟踪成本
+- 构建实时语音对话或多模态生成工作流
+- 为团队项目安装 agent skills 让编码代理使用该 SDK
 
 ## 场景标签
 
@@ -47,13 +47,13 @@ TanStack AI 是一个类型安全、provider 无关的 TypeScript SDK，用于�
 ```mermaid
 xychart-beta
     title "TanStack/ai 星数(近 25 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 3391 --> 3464
-    line [3397, 3399, 3404, 3408, 3411, 3412, 3415, 3423, 3424, 3426, 3427, 3430, 3432, 3435, 3436, 3438, 3439, 3443, 3445, 3447, 3449, 3450, 3451, 3457, 3458]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3393 --> 3465
+    line [3399, 3404, 3408, 3411, 3412, 3415, 3423, 3424, 3426, 3427, 3430, 3432, 3435, 3436, 3438, 3439, 3443, 3445, 3447, 3449, 3450, 3451, 3457, 3458, 3459]
 ```
 
-2026-12-02 3,397 → 2026-12-31 3,458（+61）
+2026-12-03 3,399 → 2027-01-01 3,459（+60）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `db6588664fe1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f5947993b7d1` · [字段定义](../../DATASET.md)*

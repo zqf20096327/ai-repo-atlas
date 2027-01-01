@@ -1,6 +1,6 @@
 # clyote/clyote
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/clyote/clyote) · [官网](https://clyote.com) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/clyote/clyote) · [官网](https://clyote.com) · 个人维护
 
 **给开发者用 YAML 声明式 ETL：加载 API/数据库/文件并进行 CDC 与 LLM 富化**
 
@@ -47,12 +47,12 @@ Rust 编写的命令行数据加载工具：从 API、数据库和文件读取�
 ```mermaid
 xychart-beta
     title "clyote/clyote 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

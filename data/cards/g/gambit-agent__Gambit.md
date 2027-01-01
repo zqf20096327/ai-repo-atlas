@@ -1,6 +1,6 @@
 # gambit-agent/Gambit
 
-⭐ 41 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gambit-agent/Gambit) · [官网](https://gambit-docs.vercel.app) · 组织维护
+⭐ 43 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gambit-agent/Gambit) · [官网](https://gambit-docs.vercel.app) · 组织维护
 
 **终端里的编码 agent harness：任意模型、多 agent 协作与文件级撤销**
 
@@ -46,13 +46,13 @@ Gambit 是一个不到 20 MB 的终端程序，读取并编辑代码、运行命
 
 ```mermaid
 xychart-beta
-    title "gambit-agent/Gambit 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 11 --> 43
-    line [13, 41]
+    title "gambit-agent/Gambit 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 46
+    line [13, 41, 43]
 ```
 
-2026-12-30 13 → 2026-12-31 41（+28）
+2026-12-30 13 → 2027-01-01 43（+30）
 
 
 ---

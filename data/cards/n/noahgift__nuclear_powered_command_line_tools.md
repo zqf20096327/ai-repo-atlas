@@ -40,6 +40,18 @@
 > L22: These cli tools, notebooks and tutorials were produced by Pragmatic AI Labs. You can continue learning about these 
 > L11: * Machine Learning (Kmeans Clustering)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "noahgift/nuclear_powered_command_line_tools 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-31 12 → 2027-01-01 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `2be7a4d95088` · [字段定义](../../DATASET.md)*

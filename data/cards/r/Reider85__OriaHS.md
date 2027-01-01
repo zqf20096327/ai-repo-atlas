@@ -1,6 +1,6 @@
 # Reider85/OriaHS
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Reider85/OriaHS) · [官网](https://reider85.github.io/OriaAI/) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Reider85/OriaHS) · [官网](https://reider85.github.io/OriaAI/) · 个人维护
 
 **给后端开发者的混合搜索服务：词法+向量双通道检索**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Reider85/OriaHS 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-28", "2026-12-31"]
+    title "Reider85/OriaHS 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 18
-    line [10, 16, 17]
+    line [10, 16, 17, 17]
 ```
 
-2026-12-23 10 → 2026-12-31 17（+7）
+2026-12-23 10 → 2027-01-01 17（+7）
 
 
 ---

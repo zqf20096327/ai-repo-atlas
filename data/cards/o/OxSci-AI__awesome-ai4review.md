@@ -1,6 +1,6 @@
 # OxSci-AI/awesome-ai4review
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/OxSci-AI/awesome-ai4review) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OxSci-AI/awesome-ai4review) · 组织维护
 
 **学术同行评审 AI 研究资源的策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OxSci-AI/awesome-ai4review 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-17", "2026-12-19", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-17 3 → 2026-12-31 4（+1）
+2026-12-17 3 → 2027-01-01 4（+1）
 
 
 ---

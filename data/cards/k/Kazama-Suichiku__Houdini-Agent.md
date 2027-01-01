@@ -1,6 +1,6 @@
 # Kazama-Suichiku/Houdini-Agent
 
-⭐ 391 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent) · [官网](https://houdini-agent.com/) · 个人维护 · 中文 README
+⭐ 392 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent) · [官网](https://houdini-agent.com/) · 个人维护 · 中文 README
 
 **在 Houdini/UE/Unity/Blender 中按描述搭建场景的 AI agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kazama-Suichiku/Houdini-Agent 星数(近 12 点)"
-    x-axis ["2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 375 --> 392
-    line [376, 377, 378, 379, 381, 382, 383, 386, 387, 389, 390, 391]
+    title "Kazama-Suichiku/Houdini-Agent 星数(近 13 点)"
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 375 --> 393
+    line [376, 377, 378, 379, 381, 382, 383, 386, 387, 389, 390, 391, 392]
 ```
 
-2026-12-09 376 → 2026-12-31 391（+15）
+2026-12-09 376 → 2027-01-01 392（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # mohammed97ashraf/LLM_Agri_Bot
 
-⭐ 59 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/mohammed97ashraf/LLM_Agri_Bot) · [官网](https://llm-agri-bot.onrender.com/) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/mohammed97ashraf/LLM_Agri_Bot) · [官网](https://llm-agri-bot.onrender.com/) · 个人维护
 
 **面向印度农民的农业问答聊天机器人（文本/语音/图像）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohammed97ashraf/LLM_Agri_Bot 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 58, 59, 59]
+    title "mohammed97ashraf/LLM_Agri_Bot 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-26", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 57 --> 60
+    line [58, 59, 58, 59, 58]
 ```
 
-2026-12-01 57 → 2026-12-31 59（+2）
+2026-12-02 58 → 2027-01-01 58（+0）
 
 
 ---

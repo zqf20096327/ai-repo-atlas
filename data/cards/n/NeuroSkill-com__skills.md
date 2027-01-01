@@ -45,12 +45,12 @@ NeuroSkill-com 发布的 npm 技能包，收录面向 NeuroLoop™ 生物识别 
 ```mermaid
 xychart-beta
     title "NeuroSkill-com/skills 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2026-12-31 14（+0）
+2026-12-03 14 → 2027-01-01 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # langchain-ai/memory-agent-js
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/memory-agent-js) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/langchain-ai/memory-agent-js) · 组织维护
 
 **LangGraph.js 记忆型 ReAct Agent 示例：跨会话保存用户偏好**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/memory-agent-js 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-15", "2027-01-01"]
     y-axis "stars" 53 --> 56
     line [54, 55, 55]
 ```
 
-2026-12-01 54 → 2026-12-31 55（+1）
+2026-12-02 54 → 2027-01-01 55（+1）
 
 
 ---

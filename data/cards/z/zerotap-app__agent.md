@@ -41,6 +41,18 @@
 > L70: In zerotap agent, turn on **MCP server**. You get an address and a token, ready to copy. The phone and the computer
 > L162: There is no AI inside. The agent describes the screen, the AI picks a tool, the agent carries it out, and the AI l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zerotap-app/agent 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-31 16 → 2027-01-01 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `507a6f0d45e2` · [字段定义](../../DATASET.md)*

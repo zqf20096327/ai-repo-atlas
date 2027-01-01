@@ -1,6 +1,6 @@
 # Team-Volt/codex-lcm
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Team-Volt/codex-lcm) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Team-Volt/codex-lcm) · 组织维护
 
 **为 Codex 提供跨会话本地上下文记忆的 MCP 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Team-Volt/codex-lcm 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-28", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-28 10 → 2026-12-31 10（+0）
+2026-12-28 10 → 2027-01-01 11（+1）
 
 
 ---

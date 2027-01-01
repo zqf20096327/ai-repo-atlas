@@ -1,6 +1,6 @@
 # panda-z519/colab-gpu-console
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/panda-z519/colab-gpu-console) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/panda-z519/colab-gpu-console) · 个人维护 · 中文 README
 
 **调度 Colab GPU 并以 OpenAI 网关统一部署 LLM 的控制台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "panda-z519/colab-gpu-console 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 11
-    line [5, 10]
+    title "panda-z519/colab-gpu-console 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 13
+    line [5, 10, 12]
 ```
 
-2026-12-30 5 → 2026-12-31 10（+5）
+2026-12-30 5 → 2027-01-01 12（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # sidleo/fanruan-v11
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sidleo/fanruan-v11) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sidleo/fanruan-v11) · 个人维护 · 中文 README
 
 **用 CLI 与 AI Agent 操作帆软报表 FineReport V11 的工具集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sidleo/fanruan-v11 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-31 3（+0）
+2026-12-28 3 → 2027-01-01 3（+0）
 
 
 ---

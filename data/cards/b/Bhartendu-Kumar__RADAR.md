@@ -1,6 +1,6 @@
 # Bhartendu-Kumar/RADAR
 
-⭐ 12 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Bhartendu-Kumar/RADAR) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Bhartendu-Kumar/RADAR) · 组织维护
 
 **给 LLM 置信度做校准与审计的研究工作流，应对分布偏移**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bhartendu-Kumar/RADAR 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 10 --> 13
-    line [11, 12]
+    title "Bhartendu-Kumar/RADAR 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 24
+    line [11, 12, 23]
 ```
 
-2026-12-30 11 → 2026-12-31 12（+1）
+2026-12-30 11 → 2027-01-01 23（+12）
 
 
 ---

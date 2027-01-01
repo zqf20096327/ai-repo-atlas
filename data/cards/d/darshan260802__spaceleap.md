@@ -1,6 +1,6 @@
 # darshan260802/spaceleap
 
-⭐ 4 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/darshan260802/spaceleap) · [官网](https://spaceleap.darshanpatel.app) · 个人维护
+⭐ 6 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/darshan260802/spaceleap) · [官网](https://spaceleap.darshanpatel.app) · 个人维护
 
 **语音驱动的 macOS 桌面操作 agent：动口让 Mac 应用替你干活**
 
@@ -41,6 +41,18 @@
 > L2:  Say what you need, and Spaceleap does it in your Mac's apps while you watch.
 > L14: Press **Control-Space** and talk, hold **right ⌘**, or say **"Hey buddy"**. Spaceleap reads your screen, moves the 
 > L126: Spaceleap needs a model that can read images. Open **Settings > Model** and pick a connection:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darshan260802/spaceleap 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-31 4 → 2027-01-01 6（+2）
 
 
 ---

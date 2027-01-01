@@ -1,6 +1,6 @@
 # davidleitw/fdem
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/davidleitw/fdem) · [官网](https://davidleitw.github.io/fdem/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **从文档按字段抽取结构化数据的微调模型与 Python 包**
 
@@ -11,7 +11,7 @@ fdem 包含两个从 Qwen3.5 微调的模型（fdem-4b、fdem-9b）和一个 Pyt
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

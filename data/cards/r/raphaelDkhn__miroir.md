@@ -1,6 +1,6 @@
 # raphaelDkhn/miroir
 
-⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/raphaelDkhn/miroir) · [官网](miroir.mintlify.site) · 个人维护
+⭐ 45 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/raphaelDkhn/miroir) · [官网](miroir.mintlify.site) · 个人维护
 
 **把产品 Docker 镜像封装成 agent RL 环境的工具**
 
@@ -46,12 +46,12 @@ Miroir 将产品的 Docker 镜像转换为 Harbor RL 环境：通过 bake 在构
 ```mermaid
 xychart-beta
     title "raphaelDkhn/miroir 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45]
 ```
 
-2026-12-02 43 → 2026-12-31 44（+1）
+2026-12-03 43 → 2027-01-01 45（+2）
 
 
 ---

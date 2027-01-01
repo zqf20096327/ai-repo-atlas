@@ -1,6 +1,6 @@
 # smithersai/smithers
 
-⭐ 472 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
+⭐ 472 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
 
 **为开发者构建可持久化、带构建缓存机制的 coding-agent 工作流引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "smithersai/smithers 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 450 --> 474
-    line [452, 454, 460, 468, 469, 470, 471, 472, 472]
+    title "smithersai/smithers 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 453 --> 473
+    line [454, 460, 468, 469, 470, 471, 472, 472]
 ```
 
-2026-12-02 452 → 2026-12-31 472（+20）
+2026-12-03 454 → 2027-01-01 472（+18）
 
 
 ---

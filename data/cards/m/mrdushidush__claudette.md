@@ -1,6 +1,6 @@
 # mrdushidush/claudette
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mrdushidush/claudette) · [官网](https://mrdushidush.github.io/claudette/) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mrdushidush/claudette) · [官网](https://mrdushidush.github.io/claudette/) · 个人维护
 
 **单文件 Rust 离线 AI 编程代理，驱动本地模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrdushidush/claudette 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-26", "2027-01-01"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-12-02 20 → 2026-12-31 21（+1）
+2026-12-03 20 → 2027-01-01 21（+1）
 
 
 ---

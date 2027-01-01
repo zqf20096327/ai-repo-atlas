@@ -1,6 +1,6 @@
 # hamzafarooq/multi-agent-course
 
-⭐ 102 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/hamzafarooq/multi-agent-course) · [官网](https://maven.com/boring-bot/ai-system-design) · 个人维护
+⭐ 104 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/hamzafarooq/multi-agent-course) · [官网](https://maven.com/boring-bot/ai-system-design) · 个人维护
 
 **面向 AI 工程师的六周 Forward Deployed Engineering 课程仓库**
 
@@ -46,12 +46,12 @@ Forward Deployed Engineering Bootcamp 的官方课程仓库（Maven 平台 cohor
 ```mermaid
 xychart-beta
     title "hamzafarooq/multi-agent-course 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 100 --> 103
-    line [102, 101, 102, 102]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 100 --> 105
+    line [102, 101, 102, 104]
 ```
 
-2026-12-19 102 → 2026-12-31 102（+0）
+2026-12-19 102 → 2027-01-01 104（+2）
 
 
 ---

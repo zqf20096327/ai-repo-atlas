@@ -1,6 +1,6 @@
 # southerncoder/my-Trading-Agents
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/southerncoder/my-Trading-Agents) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/southerncoder/my-Trading-Agents) · 个人维护
 
 **多智能体 LLM 股票分析工具，输出纸面交易建议**
 
@@ -40,6 +40,18 @@
 > L9: A multi-agent LLM pipeline that gathers stock data, debates it and writes a paper call with reasoning, trigger and
 > L20: - **Analyses it.** A LangGraph pipeline runs the analysts, Bull and Bear researchers, a Research Manager, a Trader,
 > L33: PowerShell), and either a local model server (Ollama or LM Studio) or an API key for OpenAI, Anthropic or Google.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "southerncoder/my-Trading-Agents 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
+```
+
+2026-12-31 41 → 2027-01-01 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # EuniAI/awesome-code-agents
 
-⭐ 176 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/EuniAI/awesome-code-agents) · [官网](https://euniai.github.io/awesome-code-agents/) · 组织维护
+⭐ 176 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/EuniAI/awesome-code-agents) · [官网](https://euniai.github.io/awesome-code-agents/) · 组织维护
 
 **自主代码 agent 前沿研究论文策展清单（470 篇）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EuniAI/awesome-code-agents 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-26", "2027-01-01"]
     y-axis "stars" 171 --> 177
     line [172, 175, 176, 176]
 ```
 
-2026-12-02 172 → 2026-12-31 176（+4）
+2026-12-03 172 → 2027-01-01 176（+4）
 
 
 ---

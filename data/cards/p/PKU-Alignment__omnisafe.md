@@ -40,6 +40,18 @@ OmniSafe 是面向安全强化学习（SafeRL）研究的框架，发表于 JMLR
 > L18: OmniSafe is an infrastructural framework designed to accelerate safe reinforcement learning (RL) research.
 > L25: - **Highly Modular Framework.** OmniSafe presents a highly modular framework, incorporating an extensive collection
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PKU-Alignment/omnisafe 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 1177 --> 1179
+    line [1178, 1178]
+```
+
+2026-12-31 1,178 → 2027-01-01 1,178（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5dc33629d312` · [字段定义](../../DATASET.md)*

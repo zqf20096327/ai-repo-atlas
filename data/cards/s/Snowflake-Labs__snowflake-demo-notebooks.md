@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Snowflake-Labs/snowflake-demo-notebooks 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 381 --> 383
     line [382, 382]
 ```
 
-2026-12-01 382 → 2026-12-31 382（+0）
+2026-12-02 382 → 2027-01-01 382（+0）
 
 
 ---

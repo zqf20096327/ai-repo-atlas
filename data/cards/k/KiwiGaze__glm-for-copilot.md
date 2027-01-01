@@ -46,12 +46,12 @@ VS Code 扩展，通过用户自备的 GLM API key 将 GLM-5.4、GLM-5.3、GLM-5
 ```mermaid
 xychart-beta
     title "KiwiGaze/glm-for-copilot 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 17（+0）
 
 
 ---

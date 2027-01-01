@@ -1,6 +1,6 @@
 # BobPotat0/MrGoose
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/BobPotat0/MrGoose) · 个人维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/BobPotat0/MrGoose) · 个人维护
 
 **Gray Swan Arena 越狱红队桌面辅助工具：AI 代写代填尝试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BobPotat0/MrGoose 星数(近 6 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 20 --> 28
-    line [21, 22, 23, 24, 27, 27]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 20 --> 29
+    line [21, 22, 23, 24, 27, 28]
 ```
 
-2026-12-25 21 → 2026-12-31 27（+6）
+2026-12-25 21 → 2027-01-01 28（+7）
 
 
 ---

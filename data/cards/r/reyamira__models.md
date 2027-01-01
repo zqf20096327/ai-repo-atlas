@@ -1,6 +1,6 @@
 # reyamira/models
 
-⭐ 528 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/reyamira/models) · [官网](https://reyamira.github.io/models/) · 个人维护
+⭐ 528 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/reyamira/models) · [官网](https://reyamira.github.io/models/) · 个人维护
 
 **浏览 AI 模型、基准、编程 agent 与厂商状态的 TUI/CLI**
 
@@ -45,13 +45,13 @@ Rust（ratatui）编写的终端工具，聚合 models.dev 约 4,000+ 模型（8
 
 ```mermaid
 xychart-beta
-    title "reyamira/models 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-28", "2026-12-31"]
+    title "reyamira/models 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 522 --> 529
-    line [523, 524, 525, 526, 527, 528]
+    line [523, 524, 525, 526, 527, 528, 528]
 ```
 
-2026-12-02 523 → 2026-12-31 528（+5）
+2026-12-03 523 → 2027-01-01 528（+5）
 
 
 ---

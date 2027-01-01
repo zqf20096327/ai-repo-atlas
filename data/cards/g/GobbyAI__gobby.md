@@ -1,6 +1,6 @@
 # GobbyAI/gobby
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/GobbyAI/gobby) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/GobbyAI/gobby) · 个人维护
 
 **本地守护进程：把任务交给多个 AI 编码 CLI，自主跑完产出 PR**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "GobbyAI/gobby 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-24", "2027-01-01"]
     y-axis "stars" 21 --> 24
     line [22, 23, 22, 22]
 ```
 
-2026-12-02 22 → 2026-12-31 22（+0）
+2026-12-03 22 → 2027-01-01 22（+0）
 
 
 ---

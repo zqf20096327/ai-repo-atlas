@@ -1,6 +1,6 @@
 # eugenepyvovarov/CodeAgentsMobile
 
-⭐ 161 · Swift · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/eugenepyvovarov/CodeAgentsMobile) · [官网](https://x.com/code_agents) · 个人维护
+⭐ 162 · Swift · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/eugenepyvovarov/CodeAgentsMobile) · [官网](https://x.com/code_agents) · 个人维护
 
 **iOS 客户端：通过 SSH 连接服务器使用 OpenCode 编码 agent**
 
@@ -45,12 +45,12 @@ OpenCode 的 iOS 移动客户端：用户连接任意 Linux SSH 服务器，在�
 ```mermaid
 xychart-beta
     title "eugenepyvovarov/CodeAgentsMobile 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 159 --> 162
-    line [160, 161, 161]
+    x-axis ["2026-12-03", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 159 --> 163
+    line [160, 161, 162]
 ```
 
-2026-12-02 160 → 2026-12-31 161（+1）
+2026-12-03 160 → 2027-01-01 162（+2）
 
 
 ---

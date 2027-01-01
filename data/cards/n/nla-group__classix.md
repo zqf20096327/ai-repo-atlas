@@ -1,6 +1,6 @@
 # nla-group/classix
 
-⭐ 133 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nla-group/classix) · [官网](https://classix.readthedocs.io/) · 组织维护
+⭐ 133 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nla-group/classix) · [官网](https://classix.readthedocs.io/) · 组织维护
 
 **Python 快速可解释聚类库，输出带解释的聚类结果**
 
@@ -44,13 +44,13 @@ CLASSIX（CLustering by Aggregation with Sorting-based Indexing）是一个 Pyth
 
 ```mermaid
 xychart-beta
-    title "nla-group/classix 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "nla-group/classix 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 131 --> 134
-    line [132, 133]
+    line [132, 133, 133]
 ```
 
-2026-12-01 132 → 2026-12-31 133（+1）
+2026-12-02 132 → 2027-01-01 133（+1）
 
 
 ---

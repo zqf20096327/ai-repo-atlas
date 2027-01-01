@@ -1,6 +1,6 @@
 # opencacheslow1987/anythingllm
 
-⭐ 565 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/opencacheslow1987/anythingllm) · [官网](https://opencacheslow1987.github.io/anythingllm/) · 个人维护
+⭐ 579 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/opencacheslow1987/anythingllm) · [官网](https://opencacheslow1987.github.io/anythingllm/) · 个人维护
 
 **给部署私有 AI 助手的团队：文档问答工作台参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "opencacheslow1987/anythingllm 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 616
-    line [55, 176, 266, 375, 437, 505, 565]
+    title "opencacheslow1987/anythingllm 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 631
+    line [55, 176, 266, 375, 437, 505, 565, 579]
 ```
 
-2026-12-24 55 → 2026-12-31 565（+510）
+2026-12-24 55 → 2027-01-01 579（+524）
 
 
 ---

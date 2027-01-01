@@ -1,6 +1,6 @@
 # Sets88/sets88_telegram_bot
 
-⭐ 119 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/Sets88/sets88_telegram_bot) · 个人维护
+⭐ 118 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/Sets88/sets88_telegram_bot) · 个人维护
 
 **个人 Telegram 机器人：接入多模型 AI 助手与媒体生成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sets88/sets88_telegram_bot 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 118 --> 120
-    line [119, 119]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 117 --> 120
+    line [119, 118]
 ```
 
-2026-12-02 119 → 2026-12-31 119（+0）
+2026-12-03 119 → 2027-01-01 118（-1）
 
 
 ---

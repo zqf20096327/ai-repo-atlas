@@ -1,6 +1,6 @@
 # VideoBeeYT/BeeFast
 
-⭐ 4 · Cuda · MIT · 推送 2026-12-30 · [GitHub](https://github.com/VideoBeeYT/BeeFast) · [官网](https://github.com/VideoBeeYT/UnderVolta) · 个人维护
+⭐ 4 · Cuda · MIT · 推送 2026-12-31 · [GitHub](https://github.com/VideoBeeYT/BeeFast) · [官网](https://github.com/VideoBeeYT/UnderVolta) · 个人维护
 
 **面向 Tesla V100 的 Qwen4-35B-A3B 推理引擎**
 
@@ -40,6 +40,18 @@ BeeFast 是基于 VoltaXceed 的实验性分支，为 sm_70 架构的 Tesla V100
 > L1: BeeFast - Qwen4-35B-A3B inference for Tesla V100 / V100S (sm_70)
 > L117: 3. Serve the local OpenAI-compatible API (default `http://127.0.0.1:8094/v1`)
 > L157: BeeFast keeps the VoltaXceed codebase and CLI and adds V100-specific
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VideoBeeYT/BeeFast 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
 
 
 ---

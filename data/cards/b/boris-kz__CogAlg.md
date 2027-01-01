@@ -1,6 +1,6 @@
 # boris-kz/CogAlg
 
-⭐ 101 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/boris-kz/CogAlg) · [官网](https://boris-kz.github.io/CogAlg/) · 个人维护
+⭐ 101 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/boris-kz/CogAlg) · [官网](https://boris-kz.github.io/CogAlg/) · 个人维护
 
 **自下而上层次模式发现算法的实验性 CV 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "boris-kz/CogAlg 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 100 --> 102
     line [101, 101]
 ```
 
-2026-12-01 101 → 2026-12-31 101（+0）
+2026-12-02 101 → 2027-01-01 101（+0）
 
 
 ---

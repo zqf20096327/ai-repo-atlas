@@ -1,6 +1,6 @@
 # MikkoParkkola/mcp-gateway
 
-⭐ 102 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/MikkoParkkola/mcp-gateway) · [官网](https://mikkoparkkola.github.io/mcp-gateway/) · 个人维护
+⭐ 102 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MikkoParkkola/mcp-gateway) · [官网](https://mikkoparkkola.github.io/mcp-gateway/) · 个人维护
 
 **MCP 网关：聚合多后端工具为固定小工具集，控制上下文开销**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MikkoParkkola/mcp-gateway 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-31"]
+    title "MikkoParkkola/mcp-gateway 星数(近 11 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 90 --> 103
-    line [92, 91, 92, 94, 95, 96, 97, 99, 101, 102]
+    line [92, 91, 92, 94, 95, 96, 97, 99, 101, 102, 102]
 ```
 
-2026-12-02 92 → 2026-12-31 102（+10）
+2026-12-03 92 → 2027-01-01 102（+10）
 
 
 ---

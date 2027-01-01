@@ -1,6 +1,6 @@
 # jieyefriic/rp-engine
 
-⭐ 1,204 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/jieyefriic/rp-engine) · [官网](https://crates.io/crates/riceprompt-engine) · 个人维护 · 中文 README
+⭐ 1,203 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/jieyefriic/rp-engine) · [官网](https://crates.io/crates/riceprompt-engine) · 个人维护 · 中文 README
 
 **Rust 编写的 YAML agent 工作流执行引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jieyefriic/rp-engine 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-12", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-12", "2026-12-24", "2026-12-25", "2026-12-27", "2027-01-01"]
     y-axis "stars" 1201 --> 1208
-    line [1206, 1207, 1205, 1202, 1203, 1204, 1204]
+    line [1206, 1207, 1205, 1202, 1203, 1204, 1203]
 ```
 
-2026-12-02 1,206 → 2026-12-31 1,204（-2）
+2026-12-03 1,206 → 2027-01-01 1,203（-3）
 
 
 ---

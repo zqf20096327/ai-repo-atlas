@@ -1,10 +1,10 @@
 # nicobailon/pi-mcp-adapter
 
-⭐ 1,691 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/nicobailon/pi-mcp-adapter) · 个人维护
+⭐ 1,691 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nicobailon/pi-mcp-adapter) · 个人维护
 
-**Pi 编码代理的 MCP 适配器：按需加载工具以节省上下文**
+**给 Pi 编码代理的 MCP 适配器，按需加载服务器省上下文**
 
-为 Pi 编码代理提供的 MCP 适配器扩展，以单个代理工具（约 200 token）替代全部工具定义常驻上下文；服务器默认懒启动、空闲 10 分钟后停止，工具可通过文字或语义搜索按需调用，`extract` 从长结果中只返回指定字段。安装时自动替换 Pi 内置 MCP，支持 stdio/streamable HTTP/SSE 传输、OAuth 凭据存入系统钥匙串，并可导入 Cursor、Claude Code、Codex、VS Code 的既有配置。
+为 Pi 编码代理提供的 MCP 适配器扩展：以单个代理工具替代逐个加载的 MCP 工具定义，降低上下文占用；服务器默认惰性启动、空闲 10 分钟后停止，支持按语义排序的工具搜索、长结果抽取、OAuth 凭据存入系统钥匙串、后台任务运行与交互式 UI。安装时会关闭 Pi 内置 MCP 扩展，提供 /mcp-adapter setup 导入其他客户端配置。通过 pi install npm 安装，安装后需重启 Pi。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单个代理工具替代全部 MCP 工具定义，服务器懒启动并按空闲超时停止
-- 工具搜索支持文字、正则与语义排序（借助 Pi 中可用的分类器模型）
-- 导入 Cursor/Claude Code/Codex/VS Code 配置，OAuth 令牌存入 OS 钥匙串
-- 支持 MCP Tasks 后台运行、elicitation、sampling、prompt 模板与 UI 应用
+- 单代理工具替代数百工具定义，服务器按需启动、空闲 10 分钟自动停止
+- 工具搜索支持按语义排序，长结果可用 extract 只返回指定字段
+- OAuth 令牌默认存入操作系统钥匙串
+- /mcp-adapter setup 可导入 Cursor、Claude Code、Codex、VS Code 的已有配置
 
 ## 适用场景
 
-- 在 Pi 会话中接入大量 MCP 服务器而不占用闲置上下文
-- 把 Cursor/Claude Code 等工具中已配置的 MCP 服务器迁移到 Pi
-- 让长任务在后台运行、代理继续工作
-- 为常用 MCP 调用序列保存为固定输入的工具
+- 在 Pi 里接入多个 MCP 服务器但不占用上下文窗口
+- 把 Cursor/Claude Code 里配置好的服务器迁移到 Pi
+- 让长时间运行的 MCP 工具在后台执行而不阻塞代理
 
 ## 场景标签
 
@@ -40,20 +39,20 @@
 
 > L5: Use MCP servers with Pi without burning your context window.
 > L21: But the MCP ecosystem has useful stuff - databases, browsers, APIs. This adapter gives you access without the bloat
-> L25: Since then, Pi 0.99 added MCP support of its own, which also keeps tool definitions out of context. Installing the 
+> L27: - **Install many servers without paying for idle ones.** The built-in starts every enabled server in every Pi sessi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nicobailon/pi-mcp-adapter 星数(近 18 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 1667 --> 1693
-    line [1669, 1671, 1672, 1673, 1672, 1674, 1675, 1676, 1673, 1676, 1677, 1679, 1682, 1683, 1685, 1687, 1688, 1691]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1669 --> 1693
+    line [1671, 1672, 1673, 1672, 1674, 1675, 1676, 1673, 1676, 1677, 1679, 1682, 1683, 1685, 1687, 1688, 1691, 1691]
 ```
 
-2026-12-02 1,669 → 2026-12-31 1,691（+22）
+2026-12-03 1,671 → 2027-01-01 1,691（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `5229a5a5edca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `edca9e754937` · [字段定义](../../DATASET.md)*

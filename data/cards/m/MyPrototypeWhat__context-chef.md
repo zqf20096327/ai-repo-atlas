@@ -47,12 +47,12 @@ TypeScript/JavaScript 库，在每次 LLM 调用前将 agent 状态编译为适�
 ```mermaid
 xychart-beta
     title "MyPrototypeWhat/context-chef 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-02 32 → 2026-12-31 32（+0）
+2026-12-03 32 → 2027-01-01 32（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L15: Built for the HappyCapy AI Gateway. Works with Gemini, Veo, Sora, and any OpenAI-compatible model.
 > L49: > **Key innovation:** The two-stage image-then-video approach (Stage 5 + 6) locks face identity by generating an ac
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ndpvt-web/capy-video-gen-skill 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4418e8867cea` · [字段定义](../../DATASET.md)*

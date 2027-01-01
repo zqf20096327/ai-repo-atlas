@@ -44,13 +44,13 @@ Pi 编码工具的扩展：将一个 Pi 会话作为 orchestrator，把任务委
 
 ```mermaid
 xychart-beta
-    title "KristjanPikhof/Pi-Agents-Team 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "KristjanPikhof/Pi-Agents-Team 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-12-02 18 → 2026-12-31 19（+1）
+2026-12-03 18 → 2027-01-01 19（+1）
 
 
 ---

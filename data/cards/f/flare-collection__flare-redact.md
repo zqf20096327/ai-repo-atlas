@@ -47,12 +47,12 @@ flare-redact 是 Node.js/TypeScript 脱敏库，按值而非字段名识别 API 
 ```mermaid
 xychart-beta
     title "flare-collection/flare-redact 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-12-02 56 → 2026-12-31 57（+1）
+2026-12-03 56 → 2027-01-01 57（+1）
 
 
 ---

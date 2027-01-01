@@ -1,6 +1,6 @@
 # lqhl/rabitq-rs
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-02-26 · [GitHub](https://github.com/lqhl/rabitq-rs) · [官网](https://crates.io/crates/rabitq-rs) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-02-26 · [GitHub](https://github.com/lqhl/rabitq-rs) · [官网](https://crates.io/crates/rabitq-rs) · 个人维护
 
 **RaBitQ 量化与 IVF/MSTG 向量索引的纯 Rust 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lqhl/rabitq-rs 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-12-01 20 → 2026-12-31 20（+0）
+2026-12-02 20 → 2027-01-01 21（+1）
 
 
 ---

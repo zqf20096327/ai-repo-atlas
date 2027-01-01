@@ -1,6 +1,6 @@
 # nimbusxr/axx
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/nimbusxr/axx) · [官网](https://axx.nimbusxr.us) · 个人维护
+⭐ 18 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/nimbusxr/axx) · [官网](https://axx.nimbusxr.us) · 个人维护
 
 **面向 agentic 软件的黑盒验收测试框架**
 
@@ -45,12 +45,12 @@ axx 定位为 agentic 软件工厂的行为验证层：一个验收测试框架�
 ```mermaid
 xychart-beta
     title "nimbusxr/axx 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-30", "2027-01-01"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-12-02 15 → 2026-12-31 18（+3）
+2026-12-03 15 → 2027-01-01 18（+3）
 
 
 ---

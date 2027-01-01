@@ -1,6 +1,6 @@
 # simeronAI/marlin
 
-⭐ 396 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/simeronAI/marlin) · [官网](https://arxiv.org/abs/2612.39723) · 组织维护
+⭐ 448 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/simeronAI/marlin) · [官网](https://arxiv.org/abs/2612.39723) · 组织维护
 
 **为循环语言模型提供无参数循环 KV 记忆的 PyTorch 库与开源模型族**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "simeronAI/marlin 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 134 --> 419
-    line [157, 396]
+    title "simeronAI/marlin 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 128 --> 477
+    line [157, 396, 448]
 ```
 
-2026-12-30 157 → 2026-12-31 396（+239）
+2026-12-30 157 → 2027-01-01 448（+291）
 
 
 ---

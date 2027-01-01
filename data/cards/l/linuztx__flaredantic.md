@@ -41,6 +41,18 @@
 > L29: Agents build web apps, APIs and webhook handlers on `localhost`, where nobody else can reach them. Tunnel programs 
 > L31: Flaredantic puts one command in front of seven tunnel services, and it works the way agents do. It returns as soon 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "linuztx/flaredantic 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-31 37 → 2027-01-01 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1481ace1663f` · [字段定义](../../DATASET.md)*

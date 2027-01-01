@@ -1,6 +1,6 @@
 # VapiAI/mcp-server
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/VapiAI/mcp-server) · [官网](https://vapi.ai/) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/VapiAI/mcp-server) · [官网](https://vapi.ai/) · 组织维护
 
 **让任意 MCP 客户端通过 Vapi 构建与管理语音助手**
 
@@ -46,12 +46,12 @@ Vapi 官方提供的 Model Context Protocol 服务器，将 Vapi 平台能力以
 ```mermaid
 xychart-beta
     title "VapiAI/mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-02 58 → 2026-12-31 58（+0）
+2026-12-03 58 → 2027-01-01 58（+0）
 
 
 ---

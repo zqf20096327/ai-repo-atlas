@@ -1,6 +1,6 @@
 # ethen8181/machine-learning
 
-⭐ 3,499 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ethen8181/machine-learning) · 个人维护
+⭐ 3,500 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ethen8181/machine-learning) · 个人维护
 
 **面向数据科学学习者的机器学习 Jupyter 教程集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ethen8181/machine-learning 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 3497 --> 3500
-    line [3499, 3498, 3499, 3498, 3499]
+    title "ethen8181/machine-learning 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3497 --> 3501
+    line [3499, 3498, 3499, 3498, 3499, 3500]
 ```
 
-2026-12-01 3,499 → 2026-12-31 3,499（+0）
+2026-12-02 3,499 → 2027-01-01 3,500（+1）
 
 
 ---

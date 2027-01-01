@@ -44,13 +44,13 @@ OpenAI 官方提供的三个 Next.js 示例应用，演示 Structured Outputs �
 
 ```mermaid
 xychart-beta
-    title "openai/openai-structured-outputs-samples 星数(近 4 点)"
-    x-axis ["2026-11-13", "2026-11-26", "2026-12-10", "2026-12-31"]
+    title "openai/openai-structured-outputs-samples 星数(近 5 点)"
+    x-axis ["2026-11-14", "2026-11-26", "2026-12-10", "2026-12-31", "2027-01-01"]
     y-axis "stars" 688 --> 691
-    line [689, 690, 689, 690]
+    line [689, 690, 689, 690, 690]
 ```
 
-2026-11-13 689 → 2026-12-31 690（+1）
+2026-11-14 689 → 2027-01-01 690（+1）
 
 
 ---

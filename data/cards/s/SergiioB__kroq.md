@@ -1,6 +1,6 @@
 # SergiioB/kroq
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/SergiioB/kroq) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/SergiioB/kroq) · 个人维护
 
 **面向开发者的亚4-bit LLM 权重量化格式与参考实现**
 
@@ -41,6 +41,18 @@ KroQ 是一个独立的开放规范权重压缩格式与参考实现，将大语
 > L5: KroQ is a standalone, open-specification weight quantization format and reference implementation for Large Language 
 > L22: ## 5-Minute Quick Start (CPU-Only, Zero GPU Required)
 > L42: |`python/kroq/`|Pip-installable pure-Python/NumPy codec, quantizer, MCKP allocator, Forward-KL healer, and CLIs (`k
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SergiioB/kroq 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-31 5 → 2027-01-01 6（+1）
 
 
 ---

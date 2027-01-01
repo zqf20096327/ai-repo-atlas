@@ -1,6 +1,6 @@
 # NANDHAKRISHNANNK/gmi
 
-⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NANDHAKRISHNANNK/gmi) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NANDHAKRISHNANNK/gmi) · 个人维护
 
 **为 AI agent 提供可审计、可回滚的记忆治理层**
 
@@ -39,6 +39,18 @@ GMI 是面向 AI agent 的记忆治理层：为每条事实提供逻辑键哈希
 
 > L8: > **Audit-grade, bitemporal, reversible memory governance for AI agents.**
 > L116: `gmi.api.mcp.create_mcp_server(service)` exposes the same eight governed tools over MCP (`memory_commit`, `memory_
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NANDHAKRISHNANNK/gmi 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 21
+    line [5, 20]
+```
+
+2026-12-31 5 → 2027-01-01 20（+15）
 
 
 ---

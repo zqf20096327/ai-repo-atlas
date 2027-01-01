@@ -41,6 +41,18 @@
 > L11: Gondola pairs two front ends over one agent core. The terminal harness is a coding agent that reads, writes, edits,
 > L13: What makes Gondola more than a chat app is the loop around the agent. An inner loop runs the task, and a supervisor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sabrinaaquino/gondola 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1ca61d3c033a` · [字段定义](../../DATASET.md)*

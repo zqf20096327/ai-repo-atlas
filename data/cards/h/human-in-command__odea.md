@@ -1,6 +1,6 @@
 # human-in-command/odea
 
-⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/human-in-command/odea) · [官网](https://human-in-command.github.io/odea/) · 组织维护 · 中文 README
+⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/human-in-command/odea) · [官网](https://human-in-command.github.io/odea/) · 组织维护 · 中文 README
 
 **自托管的协作工作区：让人类与 AI agent 共享线程协作**
 
@@ -46,13 +46,13 @@ Odea 定位为编排器（orchestrator）而非 agent：运行用户机器上已
 
 ```mermaid
 xychart-beta
-    title "human-in-command/odea 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "human-in-command/odea 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-30 5 → 2026-12-31 6（+1）
+2026-12-30 5 → 2027-01-01 6（+1）
 
 
 ---

@@ -45,12 +45,12 @@ UMass Amherst 的探索性量化金融研究项目：研究股票被纳入 S&P �
 ```mermaid
 xychart-beta
     title "lukegeel101/Index-Rebalancing 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 13（+0）
 
 
 ---

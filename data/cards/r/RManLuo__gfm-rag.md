@@ -1,6 +1,6 @@
 # RManLuo/gfm-rag
 
-⭐ 315 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/RManLuo/gfm-rag) · [官网](https://rmanluo.github.io/gfm-rag/) · 组织维护 · 中文 README
+⭐ 316 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/RManLuo/gfm-rag) · [官网](https://rmanluo.github.io/gfm-rag/) · 组织维护 · 中文 README
 
 **面向 RAG 的图基础模型检索器：从知识图谱检索相关文档**
 
@@ -46,12 +46,12 @@ GFM-RAG 是基于图神经网络的 RAG 检索流水线：先从文档构建图�
 ```mermaid
 xychart-beta
     title "RManLuo/gfm-rag 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 313 --> 316
-    line [314, 315, 315]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 313 --> 317
+    line [314, 315, 316]
 ```
 
-2026-12-02 314 → 2026-12-31 315（+1）
+2026-12-03 314 → 2027-01-01 316（+2）
 
 
 ---

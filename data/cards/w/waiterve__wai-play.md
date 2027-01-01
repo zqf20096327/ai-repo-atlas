@@ -1,6 +1,6 @@
 # waiterve/wai-play
 
-⭐ 261 · Python · 推送 2026-08-31 · [GitHub](https://github.com/waiterve/wai-play) · 个人维护 · 中文 README
+⭐ 262 · Python · 推送 2026-08-31 · [GitHub](https://github.com/waiterve/wai-play) · 个人维护 · 中文 README
 
 **AI 自动试玩网页游戏并产出评分与优化建议的 Agent 平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "waiterve/wai-play 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 256 --> 262
-    line [257, 258, 259, 260, 261, 261]
+    title "waiterve/wai-play 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-14", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 257 --> 263
+    line [258, 259, 260, 261, 262]
 ```
 
-2026-12-02 257 → 2026-12-31 261（+4）
+2026-12-03 258 → 2027-01-01 262（+4）
 
 
 ---

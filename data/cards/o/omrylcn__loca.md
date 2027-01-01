@@ -1,6 +1,6 @@
 # omrylcn/loca
 
-⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/omrylcn/loca) · [官网](https://locaroom.dev) · 个人维护
+⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/omrylcn/loca) · [官网](https://locaroom.dev) · 个人维护
 
 **供人与编码 agent 共处一室协作的自托管聊天室**
 
@@ -46,12 +46,12 @@ Loca 是一个服务器（Building）加客户端的系统：将人与编码 age
 ```mermaid
 xychart-beta
     title "omrylcn/loca 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-27", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-27 13 → 2026-12-31 13（+0）
+2026-12-27 13 → 2027-01-01 13（+0）
 
 
 ---

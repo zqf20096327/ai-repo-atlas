@@ -1,6 +1,6 @@
 # ailsonjrf/trato-fino
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ailsonjrf/trato-fino) · [官网](https://ailsonjrf.github.io/trato-fino/) · 个人维护
+⭐ 29 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ailsonjrf/trato-fino) · [官网](https://ailsonjrf.github.io/trato-fino/) · 个人维护
 
 **为 AI 编码工具提供 2,452 份即用设计指南的开源目录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ailsonjrf/trato-fino 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 25 --> 28
-    line [26, 27]
+    title "ailsonjrf/trato-fino 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 29]
 ```
 
-2026-12-30 26 → 2026-12-31 27（+1）
+2026-12-30 26 → 2027-01-01 29（+3）
 
 
 ---

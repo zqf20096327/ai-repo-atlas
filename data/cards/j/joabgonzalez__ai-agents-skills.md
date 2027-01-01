@@ -45,12 +45,12 @@ npm 分发的 CLI 工具，用于将 50+ 可复用的 AI agent 技能（覆盖 R
 ```mermaid
 xychart-beta
     title "joabgonzalez/ai-agents-skills 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-30 10 → 2026-12-31 10（+0）
+2026-12-30 10 → 2027-01-01 10（+0）
 
 
 ---

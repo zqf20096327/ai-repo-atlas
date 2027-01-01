@@ -46,12 +46,12 @@ PyTorch 原生库，将标准 torch.nn.Module 网络提升为闭式、可自动�
 ```mermaid
 xychart-beta
     title "deoliveirajoshua/torchtangents 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-31 17（+0）
+2026-12-02 17 → 2027-01-01 17（+0）
 
 
 ---

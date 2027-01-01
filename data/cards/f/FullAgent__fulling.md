@@ -1,18 +1,18 @@
 # FullAgent/fulling
 
-⭐ 2,451 · TypeScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/FullAgent/fulling) · [官网](https://fulling.ai) · 组织维护
+⭐ 2,451 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FullAgent/fulling) · [官网](https://fulling.ai) · 组织维护 · 中文 README
 
-**AI 工作区平台基础：管理用户身份与 Kubernetes 凭据边界**
+**面向文档与关系型数据的 AI 数据服务：问数、溯源、生成看板**
 
-Fulling 定位为提供持久化 AI 工作区（技能、文件、记忆、脚本与运行时组合的环境），当前 v3 版本仅为基础层：通过 Better Auth 实现 GitHub 登录、PostgreSQL 存储用户/会话、每用户一份 kubeconfig，并通过 Kubernetes SelfSubjectReview 验证凭据，建立用户级 Kubernetes 客户端边界。凭据校验拒绝可执行插件、非 HTTPS API server 等；kubeconfig 以明文存于数据库。README 明确不含旧版兼容层，且不迁移 v2 数据。面向需要自建部署的开发者。
+Fulling 定位为 API 优先的 AI 数据服务，覆盖合同等文档与 PostgreSQL 关系表：自然语言提问后追溯每条答案到原始页面/单元格，支持在授权全集上计算总量、保存为看板与定时工作流。核心机制包括版本化原件与证据分离、语义目录统一指标定义、Rust 权限引擎按交集约束 agent 行为。注意：当前处于设计阶段，HTTP 服务器尚未实现，仅提供 Rust 合成示例。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,39 +20,39 @@ Fulling 定位为提供持久化 AI 工作区（技能、文件、记忆、脚�
 
 ## 能力要点
 
-- GitHub 登录 + PostgreSQL 会话与用户存储
-- kubeconfig 经 SelfSubjectReview 验证，设用户级 Kubernetes 客户端边界
-- 凭据校验拒绝可执行插件、非 HTTPS API server、匿名身份等
-- 支持 Vercel 原生 Next.js 部署，公开应用无需环境变量
+- 答案可溯源到原始页面、单元格或行，证据与解释分离
+- 检索采用关键词与语义并行搜索及倒数排名融合，可加 reranker
+- 总量计算覆盖完整授权人群并报告未解决行
+- 数据、流程、视图三部分独立版本化的可复用工作流
 
 ## 适用场景
 
-- 搭建 AI agent 的持久化工作区平台的身份与凭据基础
-- 管理多用户的 Kubernetes 凭据并做边界控制
-- 在 Vercel 或本地 Next.js 环境部署该基础层
+- 从合同文档与客户表中问答并生成区域看板
+- 定时刷新指标并保留每次运行的输入版本
+- 在字段级权限约束下与 agent 共享数据分析
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/云原生
+`数据分析` `工作流自动化` `文档问答` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: Fulling is building dedicated AI workspaces: persistent environments that combine
-> L4: skills, files, memory, scripts, and runtime. The current v3 foundation provides
-> L19: Read docs/architecture.md for the target Workspace model.
+> L3: **An API-first, AI-native data service for documents and relational data.**
+> L7: Bring your own agent client. Use the HTTP API to retrieve evidence for your
+> L15: > **Design stage.** The API is a draft. The HTTP server is not implemented yet.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "FullAgent/fulling 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-23", "2026-12-30", "2026-12-31"]
+    title "FullAgent/fulling 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-23", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2444 --> 2452
-    line [2445, 2446, 2447, 2450, 2451]
+    line [2445, 2446, 2447, 2450, 2451, 2451]
 ```
 
-2026-12-02 2,445 → 2026-12-31 2,451（+6）
+2026-12-03 2,445 → 2027-01-01 2,451（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `2dff6666a576` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `339779f60a68` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # nikolai-vysotskyi/trace-mcp
 
-⭐ 223 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nikolai-vysotskyi/trace-mcp) · [官网](https://trace-mcp.com) · 个人维护
+⭐ 224 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nikolai-vysotskyi/trace-mcp) · [官网](https://trace-mcp.com) · 个人维护
 
 **给 AI 编码代理建代码图谱的 MCP 服务器，降低 token 消耗**
 
@@ -46,13 +46,13 @@ trace-mcp 一次性为代码库建立框架感知的依赖图谱，通过 MCP �
 
 ```mermaid
 xychart-beta
-    title "nikolai-vysotskyi/trace-mcp 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-17", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 203 --> 224
-    line [204, 206, 205, 209, 210, 211, 216, 218, 219, 223]
+    title "nikolai-vysotskyi/trace-mcp 星数(近 11 点)"
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-17", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 202 --> 226
+    line [204, 206, 205, 209, 210, 211, 216, 218, 219, 223, 224]
 ```
 
-2026-11-23 204 → 2026-12-31 223（+19）
+2026-11-24 204 → 2027-01-01 224（+20）
 
 
 ---

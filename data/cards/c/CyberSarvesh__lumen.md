@@ -1,6 +1,6 @@
 # CyberSarvesh/lumen
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/CyberSarvesh/lumen) · [官网](https://lumen.sarveshmohite.me) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CyberSarvesh/lumen) · [官网](https://lumen.sarveshmohite.me) · 个人维护
 
 **把你的知识画成星空的免费 AI 家教，定位卡住你的概念**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CyberSarvesh/lumen 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-31 3（+0）
+2026-12-28 3 → 2027-01-01 3（+0）
 
 
 ---

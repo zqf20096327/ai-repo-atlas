@@ -1,6 +1,6 @@
 # mofan6/Yilan
 
-⭐ 12 · JavaScript · 推送 2026-09-30 · [GitHub](https://github.com/mofan6/Yilan) · [官网](https://github.com/mofan6/Yilan/releases/latest) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · 推送 2026-09-30 · [GitHub](https://github.com/mofan6/Yilan) · [官网](https://github.com/mofan6/Yilan/releases/latest) · 个人维护 · 中文 README
 
 **Windows 离线翻译器：38 语言文本/截图 OCR/文档本地互译**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mofan6/Yilan 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-26", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-12-26 11 → 2026-12-31 12（+1）
+2026-12-26 11 → 2027-01-01 13（+2）
 
 
 ---

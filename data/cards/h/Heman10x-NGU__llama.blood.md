@@ -1,6 +1,6 @@
 # Heman10x-NGU/llama.blood
 
-⭐ 294 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Heman10x-NGU/llama.blood) · [官网](https://heman10x-ngu.github.io/llama.blood/) · 个人维护
+⭐ 308 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Heman10x-NGU/llama.blood) · [官网](https://heman10x-ngu.github.io/llama.blood/) · 个人维护
 
 **为多 Agent 共享前缀场景重写的本地 LLM 推理引擎（Metal/CUDA）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Heman10x-NGU/llama.blood 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 111 --> 310
-    line [127, 218, 274, 294]
+    title "Heman10x-NGU/llama.blood 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 109 --> 326
+    line [127, 218, 274, 294, 308]
 ```
 
-2026-12-27 127 → 2026-12-31 294（+167）
+2026-12-27 127 → 2027-01-01 308（+181）
 
 
 ---

@@ -1,6 +1,6 @@
 # thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide
 
-⭐ 35 · 推送 2026-12-23 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 42 · 推送 2026-12-23 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **虚拟卡冻结与注销对退款到账影响的操作教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 37
-    line [6, 10, 28, 35]
+    title "thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 45
+    line [6, 10, 28, 35, 42]
 ```
 
-2026-12-24 6 → 2026-12-31 35（+29）
+2026-12-24 6 → 2027-01-01 42（+36）
 
 
 ---

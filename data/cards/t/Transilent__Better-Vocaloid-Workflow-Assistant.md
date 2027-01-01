@@ -1,6 +1,6 @@
 # Transilent/Better-Vocaloid-Workflow-Assistant
 
-⭐ 44 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) · [官网](https://vwa.transilent.dev) · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) · [官网](https://vwa.transilent.dev) · 个人维护 · 中文 README
 
 **歌声合成本地工作台与 MCP 服务器，服务 AI agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Transilent/Better-Vocaloid-Workflow-Assistant 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "Transilent/Better-Vocaloid-Workflow-Assistant 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 39 --> 45
-    line [40, 41, 42, 43, 44]
+    line [40, 41, 42, 43, 44, 44]
 ```
 
-2026-12-23 40 → 2026-12-31 44（+4）
+2026-12-23 40 → 2027-01-01 44（+4）
 
 
 ---

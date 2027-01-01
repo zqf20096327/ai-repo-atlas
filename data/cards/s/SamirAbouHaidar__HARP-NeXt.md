@@ -44,13 +44,13 @@ HARP-NeXt 是一个用于 3D LiDAR 点云语义分割的深度学习网络，IRO
 
 ```mermaid
 xychart-beta
-    title "SamirAbouHaidar/HARP-NeXt 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-31"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    title "SamirAbouHaidar/HARP-NeXt 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
+    y-axis "stars" 23 --> 26
+    line [24, 25, 25]
 ```
 
-2026-12-02 23 → 2026-12-31 25（+2）
+2026-12-03 24 → 2027-01-01 25（+1）
 
 
 ---

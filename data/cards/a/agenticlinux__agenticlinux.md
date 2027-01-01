@@ -1,6 +1,6 @@
 # agenticlinux/agenticlinux
 
-⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/agenticlinux/agenticlinux) · [官网](https://agenticlinux.github.io/) · 个人维护
+⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/agenticlinux/agenticlinux) · [官网](https://agenticlinux.github.io/) · 个人维护
 
 **为运行 AI agent 预装工具的 Linux 桌面发行版**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agenticlinux/agenticlinux 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-12-30 64 → 2026-12-31 64（+0）
+2026-12-30 64 → 2027-01-01 64（+0）
 
 
 ---

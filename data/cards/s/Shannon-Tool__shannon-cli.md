@@ -1,6 +1,6 @@
 # Shannon-Tool/shannon-cli
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Shannon-Tool/shannon-cli) · [官网](https://shannon-ai.com) · 组织维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Shannon-Tool/shannon-cli) · [官网](https://shannon-ai.com) · 组织维护
 
 **终端里的 AI 编程助手：读项目、改文件、跑测试**
 
@@ -39,6 +39,18 @@ SHANNON 是一个运行于终端的 AI 编码代理 CLI：读取并搜索项目�
 
 > L5:  The coding agent for your terminal.
 > L77: - **Works in your project.** Reads, searches and edits files, runs your commands and tests, and keeps going until t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shannon-Tool/shannon-cli 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-31 3 → 2027-01-01 7（+4）
 
 
 ---

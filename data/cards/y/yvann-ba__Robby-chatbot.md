@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yvann-ba/Robby-chatbot 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 811 --> 814
-    line [812, 813, 813]
+    title "yvann-ba/Robby-chatbot 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 812 --> 814
+    line [813, 813]
 ```
 
-2026-12-02 812 → 2026-12-31 813（+1）
+2026-12-03 813 → 2027-01-01 813（+0）
 
 
 ---

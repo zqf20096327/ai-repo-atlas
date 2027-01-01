@@ -1,6 +1,6 @@
 # GavinHacker/recsys_core
 
-⭐ 295 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/GavinHacker/recsys_core) · [官网](http://www.technologyx.cn) · 个人维护 · 中文 README
+⭐ 294 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/GavinHacker/recsys_core) · [官网](http://www.technologyx.cn) · 个人维护 · 中文 README
 
 **基于评分数据构建 FM+LR 推荐系统的模块**
 
@@ -40,6 +40,18 @@
 > L12: ##### 5.推荐模块recsys_core会拉取用户的打分消息，并且并行的做以下操作：
 > L17:  d.使用FM，LR模型对Item based所召回的数据进行精排
 > L44: 对样本集中的打分做0，1标记，根据正负样本平衡，>3 分为喜欢即1， <=3为0 即不喜欢，使用LR做是否喜欢的点击概率预估，根据概率排序
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GavinHacker/recsys_core 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 293 --> 296
+    line [295, 294]
+```
+
+2026-12-31 295 → 2027-01-01 294（-1）
 
 
 ---

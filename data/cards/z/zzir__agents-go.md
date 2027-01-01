@@ -1,6 +1,6 @@
 # zzir/agents-go
 
-⭐ 14 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zzir/agents-go) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zzir/agents-go) · 个人维护
 
 **本地单二进制的 Agent 运行与调试工作台（Go）**
 
@@ -47,12 +47,12 @@ Go 编写的 agent 工作台与运行时：以单个二进制本地运行，无�
 ```mermaid
 xychart-beta
     title "zzir/agents-go 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 14（+1）
+2026-12-03 13 → 2027-01-01 14（+1）
 
 
 ---

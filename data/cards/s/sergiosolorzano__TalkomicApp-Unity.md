@@ -41,6 +41,18 @@ Unity 原型项目，将三个 AI 模型组合处理播客音频：本地通过 
 > L13: We run two of the AI models locally, Whisper-Tiny and stable diffusion in U-Net architecture; we access a third, Ch
 > L66: * The AI models in the Unity project of this repo are powered by Microsoft's cross-platform OnnxRuntime.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sergiosolorzano/TalkomicApp-Unity 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-31 27 → 2027-01-01 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5952d93ec040` · [字段定义](../../DATASET.md)*

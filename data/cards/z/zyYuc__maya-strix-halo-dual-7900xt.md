@@ -1,6 +1,6 @@
 # zyYuc/maya-strix-halo-dual-7900xt
 
-⭐ 3 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zyYuc/maya-strix-halo-dual-7900xt) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zyYuc/maya-strix-halo-dual-7900xt) · 个人维护 · 中文 README
 
 **在 Strix Halo+双 7900 XT 上运行 DeepSeek 的配置配方与基准**
 
@@ -40,6 +40,18 @@
 > L14: 本仓库基于 **Project Maya**（`ROCm 10.2.0`），记录 **FEVM FAEX1（Ryzen AI Max+ 395 / 128 GB LPDDR5x）+ 2 × RX 7900 XT 20 GB（OCu
 > L22: 使用带递增编号的循环工程模板（token 8-gram 唯一度 `0.038–0.179`），强制 `reused=0`，每档在 `5% / 25% / 50% / 75% / 95%` 埋入 5 个随机暗号。测试环境：`maya
 > L66: 完整阶段 B 长文原始数据及复现方法见 `docs/BENCHMARKS.md`。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zyYuc/maya-strix-halo-dual-7900xt 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

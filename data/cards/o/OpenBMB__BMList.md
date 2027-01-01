@@ -1,6 +1,6 @@
 # OpenBMB/BMList
 
-⭐ 344 · Python · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/OpenBMB/BMList) · 组织维护 · 中文 README
+⭐ 345 · Python · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/OpenBMB/BMList) · 组织维护 · 中文 README
 
 **十亿参数以上大模型清单：收录公开发布的模型及统计图表**
 
@@ -45,12 +45,12 @@ OpenBMB 维护的大模型聚合清单：收录参数量达 10 亿以上、且�
 ```mermaid
 xychart-beta
     title "OpenBMB/BMList 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 343 --> 345
-    line [344, 344]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 343 --> 346
+    line [344, 345]
 ```
 
-2026-12-02 344 → 2026-12-31 344（+0）
+2026-12-03 344 → 2027-01-01 345（+1）
 
 
 ---

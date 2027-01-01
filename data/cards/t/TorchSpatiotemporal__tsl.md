@@ -45,12 +45,12 @@ Torch Spatiotemporal（tsl）是基于 PyTorch、PyG 与 PyTorch Lightning 构�
 ```mermaid
 xychart-beta
     title "TorchSpatiotemporal/tsl 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-24", "2027-01-01"]
     y-axis "stars" 393 --> 397
     line [394, 395, 396, 396]
 ```
 
-2026-12-01 394 → 2026-12-31 396（+2）
+2026-12-02 394 → 2027-01-01 396（+2）
 
 
 ---

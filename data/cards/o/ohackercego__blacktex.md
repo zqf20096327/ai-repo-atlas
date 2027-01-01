@@ -1,6 +1,6 @@
 # ohackercego/blacktex
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/ohackercego/blacktex) · [官网](https://juanmathewsrebellosantos.com/) · 个人维护
+⭐ 34 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ohackercego/blacktex) · [官网](https://juanmathewsrebellosantos.com/) · 个人维护
 
 **面向红队人员的自主渗透测试 Agent**
 
@@ -40,6 +40,18 @@
 > L1: Blacktex — an autonomous pentesting agent.
 > L5: Give it a target and an objective. It plans the work, executes it through specialist agents, records every exchange 
 > L7: It is built on three projects. The Hermes Agent provides the runtime: agent loop, memory, skills, a web surface and 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ohackercego/blacktex 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 1 --> 37
+    line [4, 34]
+```
+
+2026-12-31 4 → 2027-01-01 34（+30）
 
 
 ---

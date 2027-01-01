@@ -1,6 +1,6 @@
 # Bitterbot-AI/bitterbot-desktop
 
-⭐ 2,489 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Bitterbot-AI/bitterbot-desktop) · [官网](https://bitterbot.ai) · 组织维护
+⭐ 2,489 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Bitterbot-AI/bitterbot-desktop) · [官网](https://bitterbot.ai) · 组织维护
 
 **本地运行的个人 AI agent：持久记忆、Dream Engine 与技能学习管线**
 
@@ -45,13 +45,13 @@ MIT 许可的桌面/服务器端个人 agent：在本机运行，通过文件与
 
 ```mermaid
 xychart-beta
-    title "Bitterbot-AI/bitterbot-desktop 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-31"]
+    title "Bitterbot-AI/bitterbot-desktop 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-25", "2027-01-01"]
     y-axis "stars" 2479 --> 2490
-    line [2481, 2482, 2481, 2480, 2481, 2483, 2485, 2486, 2488, 2489, 2489]
+    line [2482, 2481, 2480, 2481, 2483, 2485, 2486, 2488, 2489, 2489]
 ```
 
-2026-12-01 2,481 → 2026-12-31 2,489（+8）
+2026-12-02 2,482 → 2027-01-01 2,489（+7）
 
 
 ---

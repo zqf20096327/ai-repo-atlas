@@ -1,6 +1,6 @@
 # awslabs/graphstorm
 
-⭐ 462 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/awslabs/graphstorm) · 组织维护
+⭐ 462 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/awslabs/graphstorm) · 组织维护
 
 **面向ML科学家的十亿级图机器学习框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "awslabs/graphstorm 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 459 --> 463
-    line [460, 461, 462, 462]
+    title "awslabs/graphstorm 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 460 --> 463
+    line [461, 462, 462]
 ```
 
-2026-12-01 460 → 2026-12-31 462（+2）
+2026-12-02 461 → 2027-01-01 462（+1）
 
 
 ---

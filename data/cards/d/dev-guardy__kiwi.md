@@ -1,6 +1,6 @@
 # dev-guardy/kiwi
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dev-guardy/kiwi) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dev-guardy/kiwi) · 组织维护 · 中文 README
 
 **为组织的文档生成并持续维护带逐行引用的自托管 AI wiki**
 
@@ -47,12 +47,12 @@ KiWi 是自托管的开源 AI wiki 与检索引擎：agent 读取法规、标准
 ```mermaid
 xychart-beta
     title "dev-guardy/kiwi 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-24", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-31 3（+0）
+2026-12-24 3 → 2027-01-01 3（+0）
 
 
 ---

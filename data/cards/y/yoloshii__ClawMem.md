@@ -1,6 +1,6 @@
 # yoloshii/ClawMem
 
-⭐ 216 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yoloshii/ClawMem) · 个人维护
+⭐ 216 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yoloshii/ClawMem) · 个人维护
 
 **给 AI 编码代理提供的本地记忆层，无需云服务与 API key**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yoloshii/ClawMem 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-15", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-15", "2026-12-28", "2027-01-01"]
     y-axis "stars" 211 --> 217
     line [212, 214, 215, 216, 216]
 ```
 
-2026-11-23 212 → 2026-12-31 216（+4）
+2026-11-24 212 → 2027-01-01 216（+4）
 
 
 ---

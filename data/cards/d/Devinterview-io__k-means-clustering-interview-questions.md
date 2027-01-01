@@ -1,6 +1,6 @@
 # Devinterview-io/k-means-clustering-interview-questions
 
-⭐ 22 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/k-means-clustering-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **K-Means 聚类面试题集（50 题含答案）**
 

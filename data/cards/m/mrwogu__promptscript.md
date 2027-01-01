@@ -1,6 +1,6 @@
 # mrwogu/promptscript
 
-⭐ 327 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mrwogu/promptscript) · [官网](https://getpromptscript.dev/) · 个人维护
+⭐ 327 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mrwogu/promptscript) · [官网](https://getpromptscript.dev/) · 个人维护
 
 **企业 AI 编码助手的 Prompt-as-Code 编译器与规则管理工具**
 
@@ -46,13 +46,13 @@ PromptScript 是一个针对 AI 编码代理规则的开源编译器：用 .prs 
 
 ```mermaid
 xychart-beta
-    title "mrwogu/promptscript 星数(近 12 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 323 --> 329
-    line [324, 325, 326, 327, 326, 327, 326, 325, 327, 328, 327, 327]
+    title "mrwogu/promptscript 星数(近 11 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 324 --> 329
+    line [325, 326, 327, 326, 327, 326, 325, 327, 328, 327, 327]
 ```
 
-2026-12-02 324 → 2026-12-31 327（+3）
+2026-12-03 325 → 2027-01-01 327（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # gokayfem/awesome-vlm-architectures
 
-⭐ 1,395 · Markdown · CC0-1.0 · 推送 2026-10-27 · [GitHub](https://github.com/gokayfem/awesome-vlm-architectures) · 个人维护
+⭐ 1,397 · Markdown · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/gokayfem/awesome-vlm-architectures) · [官网](https://gokayfem.github.io/awesome-vlm-architectures/) · 个人维护
 
-**200+ 视觉语言模型架构的策展目录：论文、图示与时间线**
+**200+ 视觉语言模型架构的可视化策展目录**
 
-以引用为先的视觉语言模型（VLM/MLLM）架构目录，收录 200 条架构条目，覆盖对比编码器、多模态 LLM、原生多模态模型、统一理解与生成、视频、OCR、GUI agent 与具身 AI。每条条目链接原始论文，概述模型架构、模态对齐或融合方式、训练阶段、数据集与设计取舍，并尽可能附架构图。目录按发布日期倒序组织，提供带来源链接的发布时间线，审核更新至 2026 年 10 月。
+以引用为先的 VLM/MLLM 架构策展目录，收录 200 条架构条目，覆盖对比编码器、多模态 LLM、原生多模态、统一理解与生成、视频、OCR、GUI agent 与具身 AI。每条条目链接原始论文，概述模型架构、模态对齐/融合、训练阶段、数据集与设计要点，并附架构图与按发布日期排列的时间线。面向研究与 AI agent 工作流的多模态模型族对比与文献溯源；声明为策展目录而非穷举索引，不包含模型运行或安装内容。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 200 条 VLM/MLLM 架构条目，每条链接一手来源
-- 按发布日期倒序的编年模型索引与发布时间线
-- 条目概述架构、模态融合、训练阶段与数据集
-- 附 BibTeX 引用信息
+- 收录 200 条 VLM/MLLM 架构条目并链接一手文献
+- 按首次发布日期排列的来源时间线（回顾至 2026 年 10 月）
+- 每条目概述架构、模态融合、训练阶段与数据集
+- 提供可引用的 BibTeX
 
 ## 适用场景
 
 - 对比不同多模态模型家族的架构设计
-- 追溯视觉语言模型架构思想的演进脉络
-- 为研究写作或 agent 工作流检索有出处的文献参考
+- 为论文写作检索有出处支持的 VLM 参考文献
+- 梳理多模态架构思想的演进脉络
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5: **Awesome VLM Architectures** is a citation-first visual catalog of **200 Vision-Language Model (VLM/MLLM) architect
-> L7: Use this repository to compare multimodal model families, trace architectural ideas over time, or retrieve grounded 
-> L13: October 2026 review: additions since the August 1 review, earlier omissions, family updates, date evidence, and ava
+> L7: **Awesome VLM Architectures** is a citation-first visual catalog of **200 Vision-Language Model (VLM/MLLM) architect
+> L9: Use this repository to compare multimodal model families, trace architectural ideas over time, or retrieve grounded 
+> L15: October 2026 review: additions since the August 1 review, earlier omissions, family updates, date evidence, and ava
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gokayfem/awesome-vlm-architectures 星数(近 19 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 1368 --> 1397
-    line [1370, 1371, 1372, 1373, 1375, 1376, 1377, 1378, 1380, 1383, 1384, 1387, 1388, 1390, 1391, 1392, 1393, 1394, 1395]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1369 --> 1399
+    line [1371, 1372, 1373, 1375, 1376, 1377, 1378, 1380, 1383, 1384, 1387, 1388, 1390, 1391, 1392, 1393, 1394, 1395, 1397]
 ```
 
-2026-12-01 1,370 → 2026-12-31 1,395（+25）
+2026-12-02 1,371 → 2027-01-01 1,397（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `76f6b71f138b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `680ce7261072` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Rapace7/RapaceGo
 
-⭐ 28 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/Rapace7/RapaceGo) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/Rapace7/RapaceGo) · 个人维护 · 中文 README
 
 **本地 AI 围棋对弈与复盘讲解的 Windows 桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rapace7/RapaceGo 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 28, 29]
 ```
 
-2026-12-02 26 → 2026-12-31 28（+2）
+2026-12-03 26 → 2027-01-01 29（+3）
 
 
 ---

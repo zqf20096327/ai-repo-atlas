@@ -1,6 +1,6 @@
 # gorgonia/tensor
 
-⭐ 378 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/gorgonia/tensor) · 组织维护
+⭐ 378 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/gorgonia/tensor) · 组织维护
 
 **为 Go 提供面向机器学习的通用 n 维张量运算库**
 
@@ -45,12 +45,12 @@ Go 语言的 n 维数组（张量）库，提供算术、比较与线性代数�
 ```mermaid
 xychart-beta
     title "gorgonia/tensor 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-24", "2027-01-01"]
     y-axis "stars" 377 --> 379
     line [378, 378]
 ```
 
-2026-12-24 378 → 2026-12-31 378（+0）
+2026-12-24 378 → 2027-01-01 378（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Trooper-code/rocm-windows-rdna2
 
-⭐ 3 · PowerShell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Trooper-code/rocm-windows-rdna2) · 个人维护
+⭐ 4 · PowerShell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Trooper-code/rocm-windows-rdna2) · 个人维护
 
 **帮 RX 6000 显卡用户在原生 Windows 上跑 PyTorch/llama.cpp ROCm**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Trooper-code/rocm-windows-rdna2 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-31 3（+0）
+2026-12-18 3 → 2027-01-01 4（+1）
 
 
 ---

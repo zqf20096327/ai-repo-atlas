@@ -1,6 +1,6 @@
 # tschnorpfeil/pippa
 
-⭐ 13 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tschnorpfeil/pippa) · [官网](https://heypippa.app) · 个人维护
+⭐ 13 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tschnorpfeil/pippa) · [官网](https://heypippa.app) · 个人维护
 
 **Mac 上的开源离线 AI 智能体：本地执行文件、邮件、日历等任务**
 
@@ -41,6 +41,18 @@
 > L3:  A free, open-source AI agent that gets things done on your Mac.
 > L11: Pippa needs an M1 Mac or later with macOS 26.2 or newer. With at least 16 GB of memory, her AI works offline withou
 > L29: |Tidy up my Downloads.|Files sorted into folders. Moving a file never overwrites another one.|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tschnorpfeil/pippa 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-31 13 → 2027-01-01 13（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/Employee-Self-Service-Agent-Developer-Kit 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    title "microsoft/Employee-Self-Service-Agent-Developer-Kit 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 32 --> 35
+    line [33, 34, 34]
 ```
 
-2026-12-01 32 → 2026-12-31 34（+2）
+2026-12-02 33 → 2027-01-01 34（+1）
 
 
 ---

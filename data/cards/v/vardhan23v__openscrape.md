@@ -1,6 +1,6 @@
 # vardhan23v/openscrape
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vardhan23v/openscrape) · [官网](https://openscrape-two.vercel.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vardhan23v/openscrape) · [官网](https://openscrape-two.vercel.app) · 个人维护
 
 **给 AI agent 提供本地网页抓取的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vardhan23v/openscrape 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 11
     line [3, 6, 9, 10, 10]
 ```
 
-2026-12-14 3 → 2026-12-31 10（+7）
+2026-12-14 3 → 2027-01-01 10（+7）
 
 
 ---

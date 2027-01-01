@@ -1,6 +1,6 @@
 # YuanchenBei/Awesome-Graphs-Meet-Agents
 
-⭐ 212 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/YuanchenBei/Awesome-Graphs-Meet-Agents) · [官网](https://arxiv.org/pdf/2506.18019) · 个人维护
+⭐ 211 · MIT · 推送 2026-07-28 · [GitHub](https://github.com/YuanchenBei/Awesome-Graphs-Meet-Agents) · [官网](https://arxiv.org/pdf/2506.18019) · 个人维护
 
 **图与智能体交叉领域的论文资源清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YuanchenBei/Awesome-Graphs-Meet-Agents 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 211 --> 214
-    line [213, 212, 213, 212, 212]
+    title "YuanchenBei/Awesome-Graphs-Meet-Agents 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 210 --> 214
+    line [212, 213, 212, 211]
 ```
 
-2026-12-01 213 → 2026-12-31 212（-1）
+2026-12-02 212 → 2027-01-01 211（-1）
 
 
 ---

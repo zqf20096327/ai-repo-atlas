@@ -1,6 +1,6 @@
 # Blacksujit/DataViz-AI
 
-⭐ 14 · Jupyter Notebook · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Blacksujit/DataViz-AI) · [官网](https://dataviz-ai-sujit.fly.dev) · 个人维护
+⭐ 14 · Jupyter Notebook · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Blacksujit/DataViz-AI) · [官网](https://dataviz.sujit.top) · 个人维护
 
 **把销售 CSV/Excel 转成带旁白的视频的浏览器端工具**
 
@@ -40,6 +40,18 @@
 > L3:  Turn a sales export into a narrated video. Every number comes from your file.
 > L45: - **Music made from your numbers**, plus an AI voice-over that runs in your browser.
 > L90: The app is a static Next.js export served by nginx. Only the scene description leaves the browser, and only if you
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Blacksujit/DataViz-AI 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-31 14 → 2027-01-01 14（+0）
 
 
 ---

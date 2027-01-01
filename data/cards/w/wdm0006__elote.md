@@ -1,6 +1,6 @@
 # wdm0006/elote
 
-⭐ 40 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wdm0006/elote) · [官网](https://wdm0006.github.io/elote/) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wdm0006/elote) · [官网](https://wdm0006.github.io/elote/) · 个人维护
 
 **统一接口下对比多种评分算法的 Python 库**
 
@@ -46,12 +46,12 @@ Elote 将成对的胜负平记录转换为期望得分与排行榜，提供 Elo�
 ```mermaid
 xychart-beta
     title "wdm0006/elote 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-19", "2027-01-01"]
     y-axis "stars" 34 --> 41
     line [35, 36, 40, 40]
 ```
 
-2026-12-01 35 → 2026-12-31 40（+5）
+2026-12-02 35 → 2027-01-01 40（+5）
 
 
 ---

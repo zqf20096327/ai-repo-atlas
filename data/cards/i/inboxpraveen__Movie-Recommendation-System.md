@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "inboxpraveen/Movie-Recommendation-System 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-31"]
+    title "inboxpraveen/Movie-Recommendation-System 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2027-01-01"]
     y-axis "stars" 247 --> 250
-    line [249, 248, 249, 249]
+    line [248, 249, 249]
 ```
 
-2026-12-01 249 → 2026-12-31 249（+0）
+2026-12-02 248 → 2027-01-01 249（+1）
 
 
 ---

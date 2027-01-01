@@ -46,12 +46,12 @@ DeepSeek Harness 的插件，在提示词层为 DeepSeek、GLM、ChatGPT、Gemin
 ```mermaid
 xychart-beta
     title "tomcat8615/dsh-jailbreak-lite 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-26 3 → 2026-12-31 4（+1）
+2026-12-26 3 → 2027-01-01 4（+1）
 
 
 ---

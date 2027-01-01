@@ -1,6 +1,6 @@
 # gameswu/NyaDeskPet
 
-⭐ 21 · TypeScript · MIT · 推送 2026-02-27 · [GitHub](https://github.com/gameswu/NyaDeskPet) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-02-27 · [GitHub](https://github.com/gameswu/NyaDeskPet) · 个人维护 · 中文 README
 
 **基于 Live2D 与内置 AI Agent 的跨平台桌面宠物应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gameswu/NyaDeskPet 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-12-01 19 → 2026-12-31 21（+2）
+2026-12-02 19 → 2027-01-01 22（+3）
 
 
 ---

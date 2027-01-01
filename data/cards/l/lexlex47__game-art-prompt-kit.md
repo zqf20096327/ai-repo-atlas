@@ -1,6 +1,6 @@
 # lexlex47/game-art-prompt-kit
 
-⭐ 68 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/lexlex47/game-art-prompt-kit) · 个人维护 · 中文 README
+⭐ 69 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/lexlex47/game-art-prompt-kit) · 个人维护 · 中文 README
 
 **游戏美术提示词模板库：像素精灵图/角色概念/2D 环境生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lexlex47/game-art-prompt-kit 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 64 --> 69
-    line [65, 66, 67, 68, 68]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 64 --> 70
+    line [65, 66, 67, 68, 69]
 ```
 
-2026-12-01 65 → 2026-12-31 68（+3）
+2026-12-02 65 → 2027-01-01 69（+4）
 
 
 ---

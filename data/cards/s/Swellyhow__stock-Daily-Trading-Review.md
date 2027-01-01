@@ -41,6 +41,18 @@
 > L3: **English:** A local-first Node.js decision-support system for A-share short-term sentiment trading — it turns publi
 > L84: 3. **LLM 层是可选增强**：未配置 `SILICONFLOW_API_KEY` 时自动降级为本地规则解释，结论仍然可用，但语义催化与自然语言解释质量下降。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Swellyhow/stock-Daily-Trading-Review 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `745f367d0940` · [字段定义](../../DATASET.md)*

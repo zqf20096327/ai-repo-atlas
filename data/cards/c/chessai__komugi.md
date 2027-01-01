@@ -1,6 +1,6 @@
 # chessai/komugi
 
-⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/chessai/komugi) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/chessai/komugi) · 个人维护
 
 **《猎人》军棋 Gungi 的 AlphaZero 式开源引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chessai/komugi 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-26", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-26 3 → 2026-12-31 3（+0）
+2026-12-26 3 → 2027-01-01 4（+1）
 
 
 ---

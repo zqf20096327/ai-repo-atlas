@@ -1,6 +1,6 @@
 # leviathofnoesia/blood-rain
 
-⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/leviathofnoesia/blood-rain) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leviathofnoesia/blood-rain) · 个人维护
 
 **给 Windows 用户的屏幕视觉操作 Agent 应用：看屏幕、点、打字替你用电脑**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leviathofnoesia/blood-rain 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-28 3 → 2026-12-31 4（+1）
+2026-12-28 3 → 2027-01-01 4（+1）
 
 
 ---

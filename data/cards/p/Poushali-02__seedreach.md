@@ -1,6 +1,6 @@
 # Poushali-02/seedreach
 
-⭐ 21 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Poushali-02/seedreach) · [官网](https://seedreach.space) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Poushali-02/seedreach) · [官网](https://seedreach.space) · 个人维护
 
 **为求职者自动起草个性化创业公司冷邮件并存入 Gmail 草稿箱的 CLI**
 
@@ -46,12 +46,12 @@ SeedReach 是一个 Python 命令行工具：从 YC、Hacker News、Product Hunt
 ```mermaid
 xychart-beta
     title "Poushali-02/seedreach 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 15 --> 22
-    line [16, 17, 18, 19, 21, 21]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 15 --> 23
+    line [16, 17, 18, 19, 21, 22]
 ```
 
-2026-12-02 16 → 2026-12-31 21（+5）
+2026-12-03 16 → 2027-01-01 22（+6）
 
 
 ---

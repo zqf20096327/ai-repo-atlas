@@ -1,6 +1,6 @@
 # gabe-santana/corollary
 
-⭐ 20 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/gabe-santana/corollary) · [官网](https://pypi.org/project/corollary) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/gabe-santana/corollary) · [官网](https://pypi.org/project/corollary) · 个人维护
 
 **以信念为状态单元的 LLM agent 运行时：事实修正自动级联更新结论**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gabe-santana/corollary 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-12-03", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-12-02 19 → 2026-12-31 20（+1）
+2026-12-03 19 → 2027-01-01 21（+2）
 
 
 ---

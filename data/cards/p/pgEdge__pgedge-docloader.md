@@ -1,6 +1,6 @@
 # pgEdge/pgedge-docloader
 
-⭐ 12 · Go · PostgreSQL · 推送 2026-12-22 · [GitHub](https://github.com/pgEdge/pgedge-docloader) · [官网](https://docs.pgedge.com/pgedge-docloader) · 组织维护
+⭐ 13 · Go · PostgreSQL · 推送 2026-12-22 · [GitHub](https://github.com/pgEdge/pgedge-docloader) · [官网](https://docs.pgedge.com/pgedge-docloader) · 组织维护
 
 **命令行工具：将 HTML/RST 等文档转为 Markdown 并载入 PostgreSQL**
 
@@ -45,12 +45,12 @@ pgEdge 维护的 Go 命令行工具，把 HTML、Markdown、reStructuredText 与
 ```mermaid
 xychart-beta
     title "pgEdge/pgedge-docloader 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 13（+1）
 
 
 ---

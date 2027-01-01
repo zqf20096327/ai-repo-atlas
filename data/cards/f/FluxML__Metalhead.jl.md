@@ -45,13 +45,13 @@ Metalhead.jl 将 Hugging Face Hub 上的预训练模型移植到 Flux.jl，覆�
 
 ```mermaid
 xychart-beta
-    title "FluxML/Metalhead.jl 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
+    title "FluxML/Metalhead.jl 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-31", "2027-01-01"]
     y-axis "stars" 354 --> 358
-    line [355, 356, 357]
+    line [355, 356, 357, 357]
 ```
 
-2026-12-01 355 → 2026-12-31 357（+2）
+2026-12-02 355 → 2027-01-01 357（+2）
 
 
 ---

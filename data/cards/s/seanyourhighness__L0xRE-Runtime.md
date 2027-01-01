@@ -1,6 +1,6 @@
 # seanyourhighness/L0xRE-Runtime
 
-⭐ 82 · Cuda · 推送 2026-12-30 · [GitHub](https://github.com/seanyourhighness/L0xRE-Runtime) · [官网](https://github.com/seanyourhighness/L0xRE-Runtime/releases/latest) · 个人维护
+⭐ 86 · Cuda · 推送 2026-12-30 · [GitHub](https://github.com/seanyourhighness/L0xRE-Runtime) · [官网](https://github.com/seanyourhighness/L0xRE-Runtime/releases/latest) · 个人维护
 
 **在 NVIDIA RTX GPU 上本地运行 Qwen/Inkling 等模型并开放兼容 API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "seanyourhighness/L0xRE-Runtime 星数(近 9 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 45 --> 85
-    line [48, 51, 52, 53, 54, 64, 70, 73, 82]
+    title "seanyourhighness/L0xRE-Runtime 星数(近 10 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 45 --> 89
+    line [48, 51, 52, 53, 54, 64, 70, 73, 82, 86]
 ```
 
-2026-12-14 48 → 2026-12-31 82（+34）
+2026-12-14 48 → 2027-01-01 86（+38）
 
 
 ---

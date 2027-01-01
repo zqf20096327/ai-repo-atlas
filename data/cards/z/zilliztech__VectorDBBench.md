@@ -1,6 +1,6 @@
 # zilliztech/VectorDBBench
 
-⭐ 1,214 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zilliztech/VectorDBBench) · [官网](https://zilliz.com/vector-database-benchmark-tool) · 组织维护
+⭐ 1,217 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zilliztech/VectorDBBench) · [官网](https://zilliz.com/vector-database-benchmark-tool) · 组织维护
 
 **面向开发者的向量数据库性能与性价比基准测试工具**
 
@@ -47,12 +47,12 @@ VectorDBBench 是一个向量数据库基准测试工具，除展示主流向量
 ```mermaid
 xychart-beta
     title "zilliztech/VectorDBBench 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 1204 --> 1215
-    line [1205, 1206, 1207, 1208, 1209, 1208, 1210, 1211, 1213, 1214]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1205 --> 1218
+    line [1206, 1207, 1208, 1209, 1208, 1210, 1211, 1213, 1214, 1217]
 ```
 
-2026-12-01 1,205 → 2026-12-31 1,214（+9）
+2026-12-02 1,206 → 2027-01-01 1,217（+11）
 
 
 ---

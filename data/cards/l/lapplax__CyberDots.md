@@ -1,6 +1,6 @@
 # lapplax/CyberDots
 
-⭐ 3 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/lapplax/CyberDots) · [官网](https://cyberdots.lapplax.com) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lapplax/CyberDots) · [官网](https://cyberdots.lapplax.com) · 个人维护 · 中文 README
 
 **Next.js/React 赛博点阵设计系统与全栈模块化源码套件，内置 LingGo AI Agent 套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@
 > L1: # CyberDots（原 LingGo Kit · 赛博点阵设计系统 & 灵构 AI 助手套件）
 > L5: 按 **UI（跨框架视觉令牌 `ui-tokens`、`CyberDotsMark`、`BrandDotLogo`、零依赖点阵图表 `ui-charts`、Mantine 壳层 `ui-base` 与后台控件 `ui-control
 > L53: - **装配路线**：`starter-full`（全栈开箱：UI + Mantine 控件 + LingGo 抽屉与服务端）、`starter-lite`（零 Mantine 轻量设计系统：`ui-tokens` + `Cybe
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lapplax/CyberDots 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

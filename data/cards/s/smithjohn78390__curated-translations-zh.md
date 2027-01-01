@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "smithjohn78390/curated-translations-zh 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 151 --> 154
-    line [152, 153, 153]
+    title "smithjohn78390/curated-translations-zh 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 152 --> 154
+    line [153, 153]
 ```
 
-2026-12-02 152 → 2026-12-31 153（+1）
+2026-12-03 153 → 2027-01-01 153（+0）
 
 
 ---

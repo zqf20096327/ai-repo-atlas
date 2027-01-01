@@ -1,6 +1,6 @@
 # yeufonic/yeufonic
 
-⭐ 92 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/yeufonic/yeufonic) · [官网](https://yeufonic.com) · 个人维护
+⭐ 92 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/yeufonic/yeufonic) · [官网](https://yeufonic.com) · 个人维护
 
 **本地运行 YuE2 的音乐创作 Web 界面：写歌、翻唱、训练声线**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "yeufonic/yeufonic 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    title "yeufonic/yeufonic 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 83 --> 93
-    line [84, 88, 92]
+    line [84, 88, 92, 92]
 ```
 
-2026-12-27 84 → 2026-12-31 92（+8）
+2026-12-27 84 → 2027-01-01 92（+8）
 
 
 ---

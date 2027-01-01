@@ -42,6 +42,18 @@
 > L12: - **From idea to trade.** Describe an idea in plain words. Your agent writes it, tests it, runs
 > L25: Install the plugin and your agent gives you this dashboard, running locally on your own
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FortellFi/opentradingagents 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `b608c6700755` · [字段定义](../../DATASET.md)*

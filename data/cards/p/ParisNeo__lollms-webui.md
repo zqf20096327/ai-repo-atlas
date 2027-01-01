@@ -1,6 +1,6 @@
 # ParisNeo/lollms-webui
 
-⭐ 4,789 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ParisNeo/lollms-webui) · [官网](https://lollms.com) · 个人维护
+⭐ 4,788 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ParisNeo/lollms-webui) · [官网](https://lollms.com) · 个人维护
 
 **本地单用户多模型多模态 LLM Web 界面**
 
@@ -45,13 +45,13 @@ LoLLMs WebUI 是面向单用户的本地 LLM/多模态使用界面：通过选�
 
 ```mermaid
 xychart-beta
-    title "ParisNeo/lollms-webui 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 4788 --> 4795
-    line [4793, 4794, 4793, 4794, 4792, 4791, 4790, 4789, 4789]
+    title "ParisNeo/lollms-webui 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 4787 --> 4795
+    line [4794, 4793, 4794, 4792, 4791, 4790, 4789, 4788]
 ```
 
-2026-12-02 4,793 → 2026-12-31 4,789（-4）
+2026-12-03 4,794 → 2027-01-01 4,788（-6）
 
 
 ---

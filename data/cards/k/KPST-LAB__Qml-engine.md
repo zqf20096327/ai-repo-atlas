@@ -1,6 +1,6 @@
 # KPST-LAB/Qml-engine
 
-⭐ 16 · C++ · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/KPST-LAB/Qml-engine) · [官网](https://kpst-lab.github.io/Qml-engine/) · 组织维护
+⭐ 16 · C++ · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/KPST-LAB/Qml-engine) · [官网](https://kpst-lab.github.io/Qml-engine/) · 组织维护
 
 **面向企业长会话与多租户负载的有状态多模态模型推理服务引擎**
 
@@ -44,13 +44,13 @@ C++17 与 CUDA 实现的有状态推理服务引擎，通过 OpenAI 兼容 HTTP 
 
 ```mermaid
 xychart-beta
-    title "KPST-LAB/Qml-engine 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-27", "2026-12-31"]
+    title "KPST-LAB/Qml-engine 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 11 --> 17
-    line [12, 13, 15, 16]
+    line [12, 13, 15, 16, 16]
 ```
 
-2026-12-21 12 → 2026-12-31 16（+4）
+2026-12-21 12 → 2027-01-01 16（+4）
 
 
 ---

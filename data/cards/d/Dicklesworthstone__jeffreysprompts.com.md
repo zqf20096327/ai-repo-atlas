@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dicklesworthstone/jeffreysprompts.com 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-22", "2026-12-31"]
+    title "Dicklesworthstone/jeffreysprompts.com 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
     y-axis "stars" 119 --> 122
-    line [120, 121, 120, 120]
+    line [121, 120, 120]
 ```
 
-2026-12-02 120 → 2026-12-31 120（+0）
+2026-12-03 121 → 2027-01-01 120（-1）
 
 
 ---

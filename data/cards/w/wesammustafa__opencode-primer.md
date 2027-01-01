@@ -1,6 +1,6 @@
 # wesammustafa/opencode-primer
 
-⭐ 425 · JavaScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/wesammustafa/opencode-primer) · 个人维护
+⭐ 424 · JavaScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/wesammustafa/opencode-primer) · 个人维护
 
 **社区维护的 OpenCode（开源 AI 编程 agent）使用指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wesammustafa/opencode-primer 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 420 --> 426
-    line [421, 422, 423, 424, 425, 424, 423, 424, 425, 425]
+    title "wesammustafa/opencode-primer 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 421 --> 426
+    line [422, 423, 424, 425, 424, 423, 424, 425, 424]
 ```
 
-2026-12-02 421 → 2026-12-31 425（+4）
+2026-12-03 422 → 2027-01-01 424（+2）
 
 
 ---

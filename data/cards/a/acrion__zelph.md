@@ -1,6 +1,6 @@
 # acrion/zelph
 
-⭐ 23 · C++ · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/acrion/zelph) · [官网](https://zelph.org) · 组织维护
+⭐ 23 · C++ · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/acrion/zelph) · [官网](https://zelph.org) · 组织维护
 
 **C++ 语义网络与推理引擎：规则、事实与数均为图中节点**
 
@@ -45,12 +45,12 @@ zelph 是以 C++ 编写、内嵌 Janet 脚本层的语义网络系统与推理�
 ```mermaid
 xychart-beta
     title "acrion/zelph 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-31 23（+0）
+2026-12-02 23 → 2027-01-01 23（+0）
 
 
 ---

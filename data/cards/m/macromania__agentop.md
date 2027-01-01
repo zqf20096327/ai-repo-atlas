@@ -46,12 +46,12 @@ Electron 桌面应用（Bun + React），以目标（goal）而非对话驱动 A
 ```mermaid
 xychart-beta
     title "macromania/agentop 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 12（+0）
 
 
 ---

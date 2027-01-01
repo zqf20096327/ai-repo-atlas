@@ -45,12 +45,12 @@ SustainBench 收录跨 7 个 SDG 的 15 个基准任务，覆盖贫困、农业�
 ```mermaid
 xychart-beta
     title "sustainlab-group/sustainbench 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 122 --> 124
     line [123, 123]
 ```
 
-2026-12-26 123 → 2026-12-31 123（+0）
+2026-12-26 123 → 2027-01-01 123（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ishanoshada/Lottery-Predict
 
-⭐ 13 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Ishanoshada/Lottery-Predict) · [官网](https://lottery-predict.vercel.app) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Ishanoshada/Lottery-Predict) · [官网](https://lottery-predict.vercel.app) · 个人维护
 
 **上传历史彩票数据、用机器学习预测下一期号码的 Flask 网页应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ishanoshada/Lottery-Predict 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 14（+1）
 
 
 ---

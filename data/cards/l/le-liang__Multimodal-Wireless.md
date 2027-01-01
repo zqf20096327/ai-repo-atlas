@@ -45,13 +45,13 @@ Multimodal-Wireless 数据集的配套工具包，提供环境配置脚本与流
 
 ```mermaid
 xychart-beta
-    title "le-liang/Multimodal-Wireless 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-16", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 38, 37, 37]
+    title "le-liang/Multimodal-Wireless 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 36 --> 39
+    line [37, 38, 37, 37]
 ```
 
-2026-12-01 36 → 2026-12-31 37（+1）
+2026-12-02 37 → 2027-01-01 37（+0）
 
 
 ---

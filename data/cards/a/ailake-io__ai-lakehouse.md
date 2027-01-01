@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ailake-io/ai-lakehouse 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "ailake-io/ai-lakehouse 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 45 --> 48
-    line [46, 47]
+    line [46, 47, 47]
 ```
 
-2026-12-01 46 → 2026-12-31 47（+1）
+2026-12-02 46 → 2027-01-01 47（+1）
 
 
 ---

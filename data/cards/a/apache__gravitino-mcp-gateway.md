@@ -46,12 +46,12 @@ Apache Gravitino 项目下的 MCP 网关：用户通过 Okta/Keycloak/Microsoft 
 ```mermaid
 xychart-beta
     title "apache/gravitino-mcp-gateway 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-31 4（+0）
+2026-12-03 4 → 2027-01-01 4（+0）
 
 
 ---

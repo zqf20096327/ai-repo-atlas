@@ -1,6 +1,6 @@
 # sourceblender/musubi
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sourceblender/musubi) · [官网](https://github.com/sourceblender/musubi) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sourceblender/musubi) · [官网](https://github.com/sourceblender/musubi) · 个人维护
 
 **多 AI Agent 共享记忆服务器：三层记忆与生命周期引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sourceblender/musubi 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-31 11（+0）
+2026-12-02 11 → 2027-01-01 11（+0）
 
 
 ---

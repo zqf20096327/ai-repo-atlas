@@ -1,6 +1,6 @@
 # fresh-stack/freshstack
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/fresh-stack/freshstack) · [官网](https://fresh-stack.github.io) · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/fresh-stack/freshstack) · [官网](https://fresh-stack.github.io) · 个人维护
 
 **从社区技术内容自动构建 IR/RAG 基准并评测检索模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fresh-stack/freshstack 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-12-01 34 → 2026-12-31 34（+0）
+2026-12-02 34 → 2027-01-01 35（+1）
 
 
 ---

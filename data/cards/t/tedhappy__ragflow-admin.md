@@ -1,6 +1,6 @@
 # tedhappy/ragflow-admin
 
-⭐ 272 · TypeScript · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/tedhappy/ragflow-admin) · 个人维护 · 中文 README
+⭐ 273 · TypeScript · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/tedhappy/ragflow-admin) · 个人维护 · 中文 README
 
 **RAGFlow 的独立后台管理控制台，批量管理知识库与用户**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tedhappy/ragflow-admin 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 271 --> 274
-    line [273, 272, 272]
+    line [273, 272, 273]
 ```
 
-2026-12-02 273 → 2026-12-31 272（-1）
+2026-12-03 273 → 2027-01-01 273（+0）
 
 
 ---

@@ -43,13 +43,13 @@ qtqp 是用纯 Python 实现的原始-对偶内点法求解器，用于求解凸
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/qtqp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "google-deepmind/qtqp 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 37 --> 40
-    line [39, 38]
+    line [39, 38, 38]
 ```
 
-2026-12-01 39 → 2026-12-31 38（-1）
+2026-12-02 39 → 2027-01-01 38（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # massive-com/mcp_massive
 
-⭐ 405 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/massive-com/mcp_massive) · 组织维护
+⭐ 406 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/massive-com/mcp_massive) · 组织维护
 
 **面向 LLM 的 Massive.com 金融市场数据 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "massive-com/mcp_massive 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 403 --> 406
-    line [405, 404, 405, 405]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 403 --> 407
+    line [405, 404, 405, 406]
 ```
 
-2026-12-02 405 → 2026-12-31 405（+0）
+2026-12-03 405 → 2027-01-01 406（+1）
 
 
 ---

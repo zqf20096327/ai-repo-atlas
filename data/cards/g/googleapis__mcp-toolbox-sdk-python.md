@@ -1,6 +1,6 @@
 # googleapis/mcp-toolbox-sdk-python
 
-⭐ 194 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-python) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
+⭐ 194 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/googleapis/mcp-toolbox-sdk-python) · [官网](https://mcp-toolbox.dev/documentation/introduction/) · 组织维护
 
 **与 MCP Toolbox 数据库工具集成的 Python SDK**
 
@@ -44,12 +44,12 @@ Google 维护的 Python SDK 集合，用于将 MCP Toolbox（数据库工具服�
 ```mermaid
 xychart-beta
     title "googleapis/mcp-toolbox-sdk-python 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-24", "2027-01-01"]
     y-axis "stars" 192 --> 195
     line [193, 194, 194]
 ```
 
-2026-12-01 193 → 2026-12-31 194（+1）
+2026-12-02 193 → 2027-01-01 194（+1）
 
 
 ---

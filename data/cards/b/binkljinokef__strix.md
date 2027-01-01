@@ -1,6 +1,6 @@
 # binkljinokef/strix
 
-⭐ 573 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/binkljinokef/strix) · [官网](https://binkljinokef.github.io/strix/) · 个人维护
+⭐ 573 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/strix) · [官网](https://binkljinokef.github.io/strix/) · 个人维护
 
 **AI 渗透测试 CLI：对应用做漏洞检测并生成修复补丁**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "binkljinokef/strix 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 556 --> 574
     line [557, 558, 573, 573]
 ```
 
-2026-12-26 557 → 2026-12-31 573（+16）
+2026-12-26 557 → 2027-01-01 573（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # shisa-ai/hipEngine
 
-⭐ 110 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/shisa-ai/hipEngine) · 组织维护
+⭐ 110 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/shisa-ai/hipEngine) · 组织维护
 
 **面向 AMD Radeon GPU 的 ROCm 原生本地 LLM 推理引擎**
 
@@ -46,13 +46,13 @@ hipEngine 是一个 ROCm 原生的本地推理引擎，主要由 Python 宿主�
 
 ```mermaid
 xychart-beta
-    title "shisa-ai/hipEngine 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    title "shisa-ai/hipEngine 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 104 --> 111
-    line [105, 106, 110]
+    line [105, 106, 110, 110]
 ```
 
-2026-12-27 105 → 2026-12-31 110（+5）
+2026-12-27 105 → 2027-01-01 110（+5）
 
 
 ---

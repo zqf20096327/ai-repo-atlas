@@ -1,6 +1,6 @@
 # AftabIbrahimKazi/ai-dev-kit
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AftabIbrahimKazi/ai-dev-kit) · [官网](https://ai-dev-kit-docs.vercel.app) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AftabIbrahimKazi/ai-dev-kit) · [官网](https://ai-dev-kit-docs.vercel.app) · 个人维护
 
 **为 AI 编码 agent 提供技能文件与分层编码规范的工具包**
 
@@ -46,12 +46,12 @@ MIT 许可的免费工具包，用于让 AI 编码 agent 在多次会话间保�
 ```mermaid
 xychart-beta
     title "AftabIbrahimKazi/ai-dev-kit 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-02 15 → 2026-12-31 16（+1）
+2026-12-03 15 → 2027-01-01 16（+1）
 
 
 ---

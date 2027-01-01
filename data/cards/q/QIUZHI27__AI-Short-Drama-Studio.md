@@ -1,6 +1,6 @@
 # QIUZHI27/AI-Short-Drama-Studio
 
-⭐ 12 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/QIUZHI27/AI-Short-Drama-Studio) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/QIUZHI27/AI-Short-Drama-Studio) · 个人维护 · 中文 README
 
 **面向 AI Agent 的短剧/短视频创作技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QIUZHI27/AI-Short-Drama-Studio 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-22", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-16", "2026-12-22", "2026-12-27", "2027-01-01"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-16 10 → 2026-12-31 12（+2）
+2026-12-16 10 → 2027-01-01 12（+2）
 
 
 ---

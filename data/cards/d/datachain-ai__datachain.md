@@ -1,6 +1,6 @@
 # datachain-ai/datachain
 
-⭐ 2,834 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/datachain-ai/datachain) · [官网](https://docs.datachain.ai) · 组织维护
+⭐ 2,834 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/datachain-ai/datachain) · [官网](https://docs.datachain.ai) · 组织维护
 
 **给 AI 团队处理 S3/GCS/Azure 非结构化数据并生成版本化数据集**
 
@@ -47,12 +47,12 @@ DataChain 是一个 Python 库，用于处理 S3、GCS、Azure 与本地存储�
 ```mermaid
 xychart-beta
     title "datachain-ai/datachain 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-24", "2027-01-01"]
     y-axis "stars" 2831 --> 2836
     line [2832, 2833, 2832, 2833, 2835, 2834, 2835, 2834, 2834]
 ```
 
-2026-12-01 2,832 → 2026-12-31 2,834（+2）
+2026-12-02 2,832 → 2027-01-01 2,834（+2）
 
 
 ---

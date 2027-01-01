@@ -40,6 +40,18 @@
 > L12: > **定位说明**：这是一个**纯文本提示词编译器与 Agent 工作流**。它不生成图片、不调用任何图像生成 API，只负责把用户的视觉想法解析为**结构化中间表示（IR）**，再按目标模型的提示词方言渲染为可复制的英文 Pr
 > L36: - **9+ 模型方言路由**：内置 Flux、Z-Image / Krea / Qwen-Image、SDXL 写实、Pony、Illustrious / NoobAI、NovelAI、SD1.5、Wan 视频以及 Midjou
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "haremank/image-prompt-compiler 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 83 --> 85
+    line [84, 84]
+```
+
+2026-12-31 84 → 2027-01-01 84（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2de6eb3bdc6d` · [字段定义](../../DATASET.md)*

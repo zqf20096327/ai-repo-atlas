@@ -1,6 +1,6 @@
 # not-sekiun/Consortium
 
-⭐ 336 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/not-sekiun/Consortium) · [官网](https://not-sekiun.github.io/Consortium/) · 个人维护
+⭐ 337 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/not-sekiun/Consortium) · [官网](https://not-sekiun.github.io/Consortium/) · 个人维护
 
 **为操作者提供多端协作 C2 框架与 agentic 控制工具**
 
@@ -40,6 +40,18 @@ Consortium 是一个语言与网络协议均不绑定的命令与控制（C2）�
 > L3:  Collaborative, extensible, language-and-protocol agnostic C2 framework built for the agentic era.
 > L32: Consortium is a _programming language agnostic_ and _networking protocol agnostic_
 > L44: - **Agentic harness with human-in-the-loop control**: Drive operations through the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "not-sekiun/Consortium 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 335 --> 338
+    line [336, 337]
+```
+
+2026-12-31 336 → 2027-01-01 337（+1）
 
 
 ---

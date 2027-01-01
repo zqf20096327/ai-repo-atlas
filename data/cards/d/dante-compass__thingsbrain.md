@@ -1,6 +1,6 @@
 # dante-compass/thingsbrain
 
-⭐ 18 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dante-compass/thingsbrain) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
+⭐ 18 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dante-compass/thingsbrain) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
 
 **兼容阿里云物联网平台标准的企业级物联网应用基座**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dante-compass/thingsbrain 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-31 18（+0）
+2026-12-02 18 → 2027-01-01 18（+0）
 
 
 ---

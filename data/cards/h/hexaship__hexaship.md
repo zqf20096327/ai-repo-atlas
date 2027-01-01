@@ -1,6 +1,6 @@
 # hexaship/hexaship
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hexaship/hexaship) · [官网](https://hexaship.dev) · 组织维护
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hexaship/hexaship) · [官网](https://hexaship.dev) · 组织维护
 
 **给编码 Agent 配的交付流水线：容器内构建测试并开 PR**
 
@@ -40,6 +40,18 @@ Hexaship 以 CLI 和 MCP server 形式运行，为 Claude Code、Codex、Grok �
 > L5: A small delivery team for your coding agent. CLI and MCP server for Claude Code and Codex: plans, builds in a locked
 > L44: Agents, builds and tests run in rootless podman containers with no GitHub or AI login and none of your home folder.
 > L54: Agents: see docs/agents.md to drive Hexaship over MCP (`hexaship mcp`) or the commands with `--json`.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hexaship/hexaship 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

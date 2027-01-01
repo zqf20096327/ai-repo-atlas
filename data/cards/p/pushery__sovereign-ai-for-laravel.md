@@ -40,6 +40,18 @@
 > L18: IONOS AI Model Hub, OVHcloud AI Endpoints, Melious and the Hetzner Inference API as providers for the Laravel AI SD
 > L71: The package registers four providers of the Laravel AI SDK, `ionos` (IONOS AI Model Hub),
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pushery/sovereign-ai-for-laravel 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `196cf1e1cdb4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # surajaswal29/dispatch-t
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/surajaswal29/dispatch-t) · [官网](https://surajaswal29.github.io/dispatch-t/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/surajaswal29/dispatch-t) · [官网](https://surajaswal29.github.io/dispatch-t/) · 个人维护
 
 **让开发者并行管理多个 Claude Code 会话的 macOS 终端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "surajaswal29/dispatch-t 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

@@ -1,16 +1,16 @@
 # screenpipe/screenpipe
 
-⭐ 22,913 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/screenpipe/screenpipe) · [官网](https://screenpipe.com) · 组织维护
+⭐ 22,927 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/screenpipe/screenpipe) · [官网](https://screenpipe.com) · 组织维护
 
-**本地录屏+转写构建可审查工作流，交给任意 agent 自动化**
+**本地持续录屏工具，把屏幕/音频历史交给 AI agent 使用**
 
-本地持续记录屏幕与音频：事件驱动截图（可访问性树优先、OCR 兜底）、本地 Whisper 转写与说话人识别，历史存于 SQLite 支持自然语言搜索与时间线回放。在上层发现重复工作流并生成带证据的发现报告，用户审查后可通过 MCP、REST API、SDK 或 pipes 交给现有 agent/自动化工具运行。桌面应用支持 macOS/Windows/Linux，提供 npx CLI；个人非商业使用免费，商业使用需购买许可。
+源代码可见的桌面应用与 CLI：以事件驱动方式捕获屏幕截图与无障碍树（OCR 兜底）、系统音频与麦克风输入（本地 Whisper Large-V3-Turbo 或云端 Deepgram 转写），支持说话人识别。历史数据默认存于本机，可通过自然语言搜索（SQLite FTS5）、时间线回放、REST API（默认端口 3030）与 JS/TS SDK 访问。通过 MCP server 接入 Claude Desktop、Cursor 等客户端；Pipes 插件以 markdown 定义定时 AI agent，并带 YAML 权限控制。商业使用需购买许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -27,40 +27,40 @@
 
 ## 能力要点
 
-- 事件驱动捕获：可访问性树+OCR 兜底+键盘/应用切换记录
-- 本地 Whisper (Large-V3-Turbo) 实时转写，Deepgram 云端可选
-- 工作流发现报告：步骤、决策、异常与源捕获证据回链
-- 经 MCP/REST API/SDK/pipes 交接给任意 agent
+- 事件驱动捕获：截图+无障碍树，OCR 兜底，本地 Whisper 转写
+- MCP server 接入 Claude Desktop、Cursor、Cline、Continue 等客户端
+- Pipes 插件：markdown 定义的定时 AI agent，含确定性三层权限控制
+- 本地 REST API + JS/TS SDK + 原始 SQL 访问
 
 ## 适用场景
 
-- 找出我每周重复执行的工作并整理成可自动化的流程
-- 自然语言搜索我看过/听过的所有屏幕与会议内容
-- 给 Cursor/Claude Code 等编码助手提供工作上下文
-- 远程办公自动生成会议转写与笔记
+- 记录并检索曾看过的屏幕内容与会议对话
+- 发现重复工作流并交给现有 AI agent 自动化
+- 为 AI 编程助手提供工作上下文
+- 开发者用 REST API/SDK 构建基于屏幕历史的应用
 
 ## 场景标签
 
-`工作流自动化` `知识库管理` `语音识别` `OCR` · 领域:效率与自动化
+`工作流自动化` `语音识别` `OCR` `多模态` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L41: screenpipe records computer work locally and turns it into workflows you can review and hand off.
-> L74: - **Any harness**: Screenpipe Cloud, Zapier, n8n, Claude Code, Codex, or an agent you run yourself
-> L185: screenpipe is a source-available application that records screen and audio locally and turns that history into sea
+> L9:  24/7 screen recording for AI
+> L62: - captures full accessibility tree, OCR as fallback, transcription, speakers, keyboard inputs, app switches
+> L149: Pipes are scheduled AI agents defined as markdown files. Each pipe is a `pipe.md` with a prompt and schedule — scr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "screenpipe/screenpipe 星数(近 27 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 22586 --> 22942
-    line [22615, 22636, 22647, 22658, 22664, 22682, 22701, 22722, 22730, 22743, 22759, 22771, 22780, 22784, 22799, 22803, 22813, 22820, 22830, 22839, 22842, 22850, 22860, 22866, 22874, 22900, 22913]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 22607 --> 22956
+    line [22636, 22647, 22658, 22664, 22682, 22701, 22722, 22730, 22743, 22759, 22771, 22780, 22784, 22799, 22803, 22813, 22820, 22830, 22839, 22842, 22850, 22860, 22866, 22874, 22900, 22913, 22927]
 ```
 
-2026-12-02 22,615 → 2026-12-31 22,913（+298）
+2026-12-03 22,636 → 2027-01-01 22,927（+291）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `965b5a02e306` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8341b64c3f72` · [字段定义](../../DATASET.md)*

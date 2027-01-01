@@ -1,6 +1,6 @@
 # MentionNetwork/awesome-agentic-commerce
 
-⭐ 54 · CC0-1.0 · 推送 2026-07-20 · [GitHub](https://github.com/MentionNetwork/awesome-agentic-commerce) · [官网](https://mention.network) · 组织维护
+⭐ 55 · CC0-1.0 · 推送 2026-07-20 · [GitHub](https://github.com/MentionNetwork/awesome-agentic-commerce) · [官网](https://mention.network) · 组织维护
 
 **AI 代理电商资源策展清单：协议、MCP 服务与平台工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MentionNetwork/awesome-agentic-commerce 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 52 --> 55
-    line [53, 54]
+    title "MentionNetwork/awesome-agentic-commerce 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 52 --> 56
+    line [53, 54, 55]
 ```
 
-2026-12-02 53 → 2026-12-31 54（+1）
+2026-12-03 53 → 2027-01-01 55（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # soneylegal/artex-devsecops
 
-⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/soneylegal/artex-devsecops) · 个人维护
+⭐ 7 · Python · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/soneylegal/artex-devsecops) · 个人维护
 
 **给 DevSecOps 团队的受监督自主渗透测试控制平面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soneylegal/artex-devsecops 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 6 --> 9
+    line [8, 7]
 ```
 
-2026-12-30 8 → 2026-12-31 8（+0）
+2026-12-30 8 → 2027-01-01 7（-1）
 
 
 ---

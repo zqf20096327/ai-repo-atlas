@@ -1,6 +1,6 @@
 # Gourav-Desetty/SentryChain-AI
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-08-23 · [GitHub](https://github.com/Gourav-Desetty/SentryChain-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 SLA 审计的混合 RAG 合规检测系统，自动识别违约并生成索赔依据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

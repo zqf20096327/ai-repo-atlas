@@ -1,6 +1,6 @@
 # thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide
 
-⭐ 20 · 推送 2026-12-28 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 28 · 推送 2026-12-28 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 工作室/跨境团队的 CoreGold 团队计划多卡管理教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 13 --> 21
-    line [14, 20]
+    title "thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 13 --> 29
+    line [14, 20, 28]
 ```
 
-2026-12-30 14 → 2026-12-31 20（+6）
+2026-12-30 14 → 2027-01-01 28（+14）
 
 
 ---

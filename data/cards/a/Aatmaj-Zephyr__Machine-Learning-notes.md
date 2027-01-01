@@ -1,6 +1,6 @@
 # Aatmaj-Zephyr/Machine-Learning-notes
 
-⭐ 13 · Python · 推送 2026-01-04 · [GitHub](https://github.com/Aatmaj-Zephyr/Machine-Learning-notes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **手写机器学习学习笔记及配套课程资源清单**
 

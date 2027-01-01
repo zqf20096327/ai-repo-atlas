@@ -46,12 +46,12 @@ NVIDIA Redtail 研究项目的历史快照与策展仓库：TrailNet Caffe S-Res
 ```mermaid
 xychart-beta
     title "khlaifiabilel/autonomous-uav-visual-navigation 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-31 23（+0）
+2026-12-02 23 → 2027-01-01 23（+0）
 
 
 ---

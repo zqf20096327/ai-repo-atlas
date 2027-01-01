@@ -1,6 +1,6 @@
 # Kickass-Labs/openpersist
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Kickass-Labs/openpersist) · [官网](https://openpersist.dev) · 组织维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Kickass-Labs/openpersist) · [官网](https://openpersist.dev) · 组织维护
 
 **面向 agent 开发者的实时视频/语音/文本流基础设施**
 
@@ -46,12 +46,12 @@ openpersist 为实时 agent 提供基础设施：应用通过一条持久连接�
 ```mermaid
 xychart-beta
     title "Kickass-Labs/openpersist 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-30 9 → 2026-12-31 9（+0）
+2026-12-30 9 → 2027-01-01 9（+0）
 
 
 ---

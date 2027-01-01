@@ -1,6 +1,6 @@
 # kubeara/core
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kubeara/core) · [官网](https://kubeara.dev/) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/kubeara/core) · [官网](https://kubeara.dev/) · 个人维护
 
 **自托管 PaaS：在自有服务器上一键部署 200+ 服务与 AI 模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kubeara/core 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-28", "2027-01-01"]
     y-axis "stars" 42 --> 45
-    line [44, 43, 43]
+    line [44, 43, 44]
 ```
 
-2026-12-02 44 → 2026-12-31 43（-1）
+2026-12-03 44 → 2027-01-01 44（+0）
 
 
 ---

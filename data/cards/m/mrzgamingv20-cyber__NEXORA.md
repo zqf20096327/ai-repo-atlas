@@ -45,12 +45,12 @@ Kotlin + WebView 架构的 Android 聊天应用：消息从手机直连所选服
 ```mermaid
 xychart-beta
     title "mrzgamingv20-cyber/NEXORA 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

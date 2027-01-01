@@ -1,6 +1,6 @@
 # makermods-robotics/makermods-llm-harness
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/makermods-robotics/makermods-llm-harness) · [官网](https://www.makermods.ai/) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/makermods-robotics/makermods-llm-harness) · [官网](https://www.makermods.ai/) · 组织维护
 
 **让编码代理在硬件或仿真中驱动 MakerMods 机械臂的 harness**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "makermods-robotics/makermods-llm-harness 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-31"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-03 15 → 2026-12-31 15（+0）
+2026-12-03 15 → 2027-01-01 16（+1）
 
 
 ---

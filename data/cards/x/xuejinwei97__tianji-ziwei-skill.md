@@ -1,6 +1,6 @@
 # xuejinwei97/tianji-ziwei-skill
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xuejinwei97/tianji-ziwei-skill) · [官网](https://tianji-ziwei-a26.pages.dev) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xuejinwei97/tianji-ziwei-skill) · [官网](https://tianji-ziwei-a26.pages.dev) · 个人维护 · 中文 README
 
 **给 AI Agent 提供确定性紫微斗数排盘与阳宅 64 卦计算的 MCP/Skill**
 
@@ -41,6 +41,18 @@ TypeScript 编写的紫微斗数三层叠宫排盘与《天纪》阳宅 64 卦�
 > L15: 面向 AI Agent 与开发者的**确定性紫微斗数三层叠宫排盘 + 《天纪》阳宅 64 卦起卦** TypeScript CLI、SDK、**443 端口零安装远程 Streamable HTTP MCP Server**、**
 > L41: 无需安装 Node.js、无需克隆仓库、免 API Key、免登录，直接填入标准 443 端口 HTTPS Streamable HTTP 端点即可接入（零 LLM 纯确定性计算，暴露 `analyze_ziwei_chart`、
 > L213: 或作为 TypeScript SDK 在你自己的 Agent / MCP / 工作流中直接调用：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xuejinwei97/tianji-ziwei-skill 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-31 5 → 2027-01-01 6（+1）
 
 
 ---

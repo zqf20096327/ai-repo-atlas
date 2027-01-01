@@ -1,6 +1,6 @@
 # onelpawarai-X/ZYRAXON-AI
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/onelpawarai-X/ZYRAXON-AI) · [官网](https://zyraxonaix.lovable.app/) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/onelpawarai-X/ZYRAXON-AI) · [官网](https://zyraxonaix.lovable.app/) · 个人维护
 
 **跨平台桌面 AI Agent，读写代码、执行命令、控制浏览器与设备**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "onelpawarai-X/ZYRAXON-AI 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-23", "2026-12-31"]
+    x-axis ["2026-10-18", "2026-12-23", "2027-01-01"]
     y-axis "stars" 7 --> 11
     line [8, 10, 10]
 ```
 
-2026-10-18 8 → 2026-12-31 10（+2）
+2026-10-18 8 → 2027-01-01 10（+2）
 
 
 ---

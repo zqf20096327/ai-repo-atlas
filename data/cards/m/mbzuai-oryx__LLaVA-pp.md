@@ -1,6 +1,6 @@
 # mbzuai-oryx/LLaVA-pp
 
-⭐ 842 · Python · 推送 2026-09-05 · [GitHub](https://github.com/mbzuai-oryx/LLaVA-pp) · 组织维护
+⭐ 841 · Python · 推送 2026-09-05 · [GitHub](https://github.com/mbzuai-oryx/LLaVA-pp) · 组织维护
 
 **为 LLaVA 1.5 接入 Phi-3 与 LLaMA-3 的多模态模型训练代码库**
 
@@ -45,12 +45,12 @@ MBZUAI Oryx 团队发布的视觉语言模型扩展工作：将 LLaVA 1.5 的语
 ```mermaid
 xychart-beta
     title "mbzuai-oryx/LLaVA-pp 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-19", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-19", "2026-12-28", "2027-01-01"]
     y-axis "stars" 840 --> 844
-    line [843, 842, 841, 842, 842]
+    line [843, 842, 841, 842, 841]
 ```
 
-2026-12-02 843 → 2026-12-31 842（-1）
+2026-12-03 843 → 2027-01-01 841（-2）
 
 
 ---

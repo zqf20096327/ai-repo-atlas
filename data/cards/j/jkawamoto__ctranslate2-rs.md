@@ -1,6 +1,6 @@
 # jkawamoto/ctranslate2-rs
 
-⭐ 66 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jkawamoto/ctranslate2-rs) · [官网](https://docs.rs/ct2rs) · 个人维护
+⭐ 67 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jkawamoto/ctranslate2-rs) · [官网](https://docs.rs/ct2rs) · 个人维护
 
 **给 Rust 开发者的 CTranslate2 推理库绑定**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jkawamoto/ctranslate2-rs 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 64 --> 67
-    line [65, 66, 66]
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
+    y-axis "stars" 64 --> 68
+    line [65, 66, 67]
 ```
 
-2026-12-02 65 → 2026-12-31 66（+1）
+2026-12-03 65 → 2027-01-01 67（+2）
 
 
 ---

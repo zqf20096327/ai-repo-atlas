@@ -1,6 +1,6 @@
 # Ssen-ai1/codegate-leader
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/Ssen-ai1/codegate-leader) · [官网](https://github.com/Ssen-ai1/codegate-leader#readme) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地技术负责人工作台：为 Coding Agent 管理需求、计划与证据审查**
 
@@ -11,7 +11,7 @@ Electron 桌面应用与 CLI，在用户与 Codex、Claude Code 等 Coding Agent
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

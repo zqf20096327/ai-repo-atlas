@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "asapdiscovery/asapdiscovery 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "asapdiscovery/asapdiscovery 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 50 --> 53
-    line [51, 52]
+    line [51, 52, 52]
 ```
 
-2026-12-01 51 → 2026-12-31 52（+1）
+2026-12-02 51 → 2027-01-01 52（+1）
 
 
 ---

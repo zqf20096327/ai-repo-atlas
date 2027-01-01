@@ -1,6 +1,6 @@
 # ljxpython/ai-agent-platform
 
-⭐ 186 · Python · 推送 2026-12-27 · [GitHub](https://github.com/ljxpython/ai-agent-platform) · [官网](https://ljxpython.github.io/ai-agent-platform-docs/) · 个人维护 · 中文 README
+⭐ 187 · Python · 推送 2026-12-27 · [GitHub](https://github.com/ljxpython/ai-agent-platform) · [官网](https://ljxpython.github.io/ai-agent-platform-docs/) · 个人维护 · 中文 README
 
 **给企业团队基于 LangGraph 二次开发私有 AI Agent 平台的工程底座**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ljxpython/ai-agent-platform 星数(近 14 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 168 --> 187
-    line [169, 170, 172, 174, 175, 176, 178, 179, 180, 181, 182, 183, 184, 186]
+    title "ljxpython/ai-agent-platform 星数(近 15 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 168 --> 188
+    line [169, 170, 172, 174, 175, 176, 178, 179, 180, 181, 182, 183, 184, 186, 187]
 ```
 
-2026-12-01 169 → 2026-12-31 186（+17）
+2026-12-02 169 → 2027-01-01 187（+18）
 
 
 ---

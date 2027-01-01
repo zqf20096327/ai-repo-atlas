@@ -1,6 +1,6 @@
 # EdAn-EdAn/bioheat-thermography-research
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/EdAn-EdAn/bioheat-thermography-research) · 个人维护
+⭐ 47 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/EdAn-EdAn/bioheat-thermography-research) · 个人维护
 
 **物理信息混合模型的乳腺癌热成像分诊研究展示仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EdAn-EdAn/bioheat-thermography-research 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 30 --> 41
-    line [31, 40]
+    title "EdAn-EdAn/bioheat-thermography-research 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 30 --> 48
+    line [31, 40, 47]
 ```
 
-2026-12-30 31 → 2026-12-31 40（+9）
+2026-12-30 31 → 2027-01-01 47（+16）
 
 
 ---

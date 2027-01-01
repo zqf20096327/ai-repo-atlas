@@ -1,6 +1,6 @@
 # Atypical-Consulting/Cronlyn
 
-⭐ 3 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Atypical-Consulting/Cronlyn) · [官网](https://atypical-consulting.github.io/Cronlyn/) · 组织维护
+⭐ 3 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Atypical-Consulting/Cronlyn) · [官网](https://atypical-consulting.github.io/Cronlyn/) · 组织维护
 
 **.NET 的任务调度器：定时/后台任务、LLM 任务与 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Atypical-Consulting/Cronlyn 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-23", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-31 3（+0）
+2026-12-23 3 → 2027-01-01 3（+0）
 
 
 ---

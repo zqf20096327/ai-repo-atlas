@@ -1,6 +1,6 @@
 # withpompom/pompom
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/withpompom/pompom) · [官网](https://withpompom.com) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/withpompom/pompom) · [官网](https://withpompom.com) · 组织维护
 
 **本地优先的 Markdown 笔记本，内置语义搜索、AI 问答与任务管理**
 
@@ -47,12 +47,12 @@ Pompom 是一个运行在本机的 Markdown 笔记应用：每日笔记（Today�
 ```mermaid
 xychart-beta
     title "withpompom/pompom 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-26 3 → 2026-12-31 4（+1）
+2026-12-26 3 → 2027-01-01 4（+1）
 
 
 ---

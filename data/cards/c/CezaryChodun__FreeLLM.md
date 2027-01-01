@@ -1,6 +1,6 @@
 # CezaryChodun/FreeLLM
 
-⭐ 35 · Go · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/CezaryChodun/FreeLLM) · 个人维护
+⭐ 35 · Go · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/CezaryChodun/FreeLLM) · 个人维护
 
 **在多家 LLM 免费额度间自动路由请求的 LiteLLM 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CezaryChodun/FreeLLM 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-30 35 → 2026-12-31 35（+0）
+2026-12-30 35 → 2027-01-01 35（+0）
 
 
 ---

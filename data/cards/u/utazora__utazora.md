@@ -1,6 +1,6 @@
 # utazora/utazora
 
-⭐ 253 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/utazora/utazora) · [官网](https://utazora.com) · 组织维护 · 中文 README
+⭐ 254 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/utazora/utazora) · [官网](https://utazora.com) · 组织维护 · 中文 README
 
 **让多个 AI 编码代理在同一聊天室互相协作的本地桌面应用**
 
@@ -46,12 +46,12 @@ Utazora 在本机运行一个聊天室，把 Claude Code、Codex、Gemini CLI、
 ```mermaid
 xychart-beta
     title "utazora/utazora 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 252 --> 254
-    line [253, 253]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 252 --> 255
+    line [253, 254]
 ```
 
-2026-12-30 253 → 2026-12-31 253（+0）
+2026-12-30 253 → 2027-01-01 254（+1）
 
 
 ---

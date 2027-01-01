@@ -1,6 +1,6 @@
 # neo4j/neo4j-graphrag-python
 
-⭐ 1,360 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/neo4j/neo4j-graphrag-python) · [官网](https://neo4j.com/docs/neo4j-graphrag-python/current/) · 组织维护
+⭐ 1,360 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/neo4j/neo4j-graphrag-python) · [官网](https://neo4j.com/docs/neo4j-graphrag-python/current/) · 组织维护
 
 **Neo4j 官方 Python 库：构建 GraphRAG 应用与知识图谱**
 
@@ -44,13 +44,13 @@ Neo4j 第一方 Python 包，供开发者在 Neo4j 图数据库之上构建图�
 
 ```mermaid
 xychart-beta
-    title "neo4j/neo4j-graphrag-python 星数(近 14 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 1343 --> 1361
-    line [1344, 1345, 1347, 1346, 1348, 1349, 1351, 1353, 1354, 1355, 1358, 1359, 1360, 1360]
+    title "neo4j/neo4j-graphrag-python 星数(近 13 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 1344 --> 1361
+    line [1345, 1347, 1346, 1348, 1349, 1351, 1353, 1354, 1355, 1358, 1359, 1360, 1360]
 ```
 
-2026-12-02 1,344 → 2026-12-31 1,360（+16）
+2026-12-03 1,345 → 2027-01-01 1,360（+15）
 
 
 ---

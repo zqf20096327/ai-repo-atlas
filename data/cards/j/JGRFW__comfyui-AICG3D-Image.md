@@ -1,6 +1,6 @@
 # JGRFW/comfyui-AICG3D-Image
 
-⭐ 21 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-Image) · [官网](https://github.com/JGRFW/comfyui-AICG3D-Image) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-Image) · [官网](https://github.com/JGRFW/comfyui-AICG3D-Image) · 个人维护 · 中文 README
 
 **ComfyUI 三节点文生图工作台插件，新手直接出图**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JGRFW/comfyui-AICG3D-Image 星数(近 9 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 22
-    line [3, 5, 8, 11, 12, 14, 15, 18, 21]
+    title "JGRFW/comfyui-AICG3D-Image 星数(近 10 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 23
+    line [3, 5, 8, 11, 12, 14, 15, 18, 21, 22]
 ```
 
-2026-12-19 3 → 2026-12-31 21（+18）
+2026-12-19 3 → 2027-01-01 22（+19）
 
 
 ---

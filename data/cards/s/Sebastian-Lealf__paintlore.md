@@ -46,12 +46,12 @@ Paintlore 是一个 MCP 服务器，供 Claude、Codex 等编程 AI 调用 `pain
 ```mermaid
 xychart-beta
     title "Sebastian-Lealf/paintlore 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-27", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-31 3（+0）
+2026-12-27 3 → 2027-01-01 3（+0）
 
 
 ---

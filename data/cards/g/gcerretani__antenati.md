@@ -41,6 +41,18 @@ antenati 从意大利 Portale Antenati 州档案馆以 IIIF 方式下载登记�
 > L12: - **Search** for one or more surnames. Flagged pages are read again by a model that is not told the surnames, and e
 > L167: `antenati search` looks for surnames in the pages you downloaded, using AI models that read old handwriting:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gcerretani/antenati 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 74 --> 76
+    line [75, 75]
+```
+
+2026-12-31 75 → 2027-01-01 75（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0e42cf6dcfbb` · [字段定义](../../DATASET.md)*

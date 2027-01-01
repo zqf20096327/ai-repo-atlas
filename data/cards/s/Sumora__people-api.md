@@ -1,6 +1,6 @@
 # Sumora/people-api
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Sumora/people-api) · [官网](https://trysumora.com/people-api) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Sumora/people-api) · [官网](https://trysumora.com/people-api) · 个人维护
 
 **给开发者查公司信息的 API/MCP/CLI：回答附出处链接**
 
@@ -40,6 +40,18 @@
 > L3: **Give it a company's website. It tells you who runs it, what it does, what happened there lately and who may buy fr
 > L22: |**People:** who runs this company?|`GET /v1/who?website=acme.com`|name, job, how sure, the page that says so|
 > L46: **For an agent**, paste this: `Read https://freeapi.trysumora.com/llms.txt and set it up for me`. **In Claude, Chat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sumora/people-api 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-31 10 → 2027-01-01 11（+1）
 
 
 ---

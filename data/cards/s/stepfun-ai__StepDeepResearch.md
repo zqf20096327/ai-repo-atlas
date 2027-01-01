@@ -44,13 +44,13 @@ StepFun（阶跃星辰）发布的深度研究 agent 模型，基于 ReAct 单 a
 
 ```mermaid
 xychart-beta
-    title "stepfun-ai/StepDeepResearch 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-31"]
+    title "stepfun-ai/StepDeepResearch 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
     y-axis "stars" 573 --> 576
-    line [575, 574, 575, 575]
+    line [574, 575, 575]
 ```
 
-2026-12-01 575 → 2026-12-31 575（+0）
+2026-12-02 574 → 2027-01-01 575（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # IHaBiS02/ComfyUI-MAGI2-FITQ
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/IHaBiS02/ComfyUI-MAGI2-FITQ) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/IHaBiS02/ComfyUI-MAGI2-FITQ) · 个人维护
 
 **ComfyUI 节点：低显存本地量化运行 MAGI-2 生成音视频**
 
@@ -40,6 +40,18 @@
 > L3: Standalone ComfyUI custom nodes, high-performance inference runtime (4 GB VRAM to multi-GPU), and offline **FITQ 2.0
 > L16: - **482B MAGI-2 on 4 GB VRAM + 32 GB RAM + NVMe SSD**:
 > L46: |`MAGI2ModelLoader`|`MAGI-2 FITQ2 Model Loader (Resident / NVMe)`|Load sharded directory or unified `.safetensors` 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IHaBiS02/ComfyUI-MAGI2-FITQ 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-31 4 → 2027-01-01 6（+2）
 
 
 ---

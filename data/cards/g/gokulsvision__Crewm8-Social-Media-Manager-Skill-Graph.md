@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-31"]
+    title "gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-31", "2027-01-01"]
     y-axis "stars" 28 --> 36
-    line [29, 30, 31, 33, 35]
+    line [29, 30, 31, 33, 35, 35]
 ```
 
-2026-12-01 29 → 2026-12-31 35（+6）
+2026-12-02 29 → 2027-01-01 35（+6）
 
 
 ---

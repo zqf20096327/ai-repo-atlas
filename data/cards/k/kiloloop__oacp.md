@@ -1,6 +1,6 @@
 # kiloloop/oacp
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/kiloloop/oacp) · [官网](https://oacp.dev) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kiloloop/oacp) · [官网](https://oacp.dev) · 个人维护
 
 **基于文件的多 AI agent 协调协议与 CLI，无需服务器**
 
@@ -46,12 +46,12 @@ OACP 是一个用纯文件（YAML）实现的多 AI agent 协调协议与配套 
 ```mermaid
 xychart-beta
     title "kiloloop/oacp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-02 16 → 2026-12-31 16（+0）
+2026-12-03 16 → 2027-01-01 16（+0）
 
 
 ---

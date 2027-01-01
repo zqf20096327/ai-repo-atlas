@@ -1,6 +1,6 @@
 # hooosberg/WitNote
 
-⭐ 572 · TypeScript · 推送 2026-12-28 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
+⭐ 572 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
 
 **本地优先的 Markdown 笔记编辑器，内置离线 AI 写作能力**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hooosberg/WitNote 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-28", "2027-01-01"]
     y-axis "stars" 570 --> 573
     line [572, 571, 572, 571, 572, 572]
 ```
 
-2026-12-01 572 → 2026-12-31 572（+0）
+2026-12-02 572 → 2027-01-01 572（+0）
 
 
 ---

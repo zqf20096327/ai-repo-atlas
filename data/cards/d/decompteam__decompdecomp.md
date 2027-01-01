@@ -1,6 +1,6 @@
 # decompteam/decompdecomp
 
-⭐ 304 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/decompteam/decompdecomp) · [官网](https://decompdecomp.xyz) · 组织维护
+⭐ 306 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/decompteam/decompdecomp) · [官网](https://decompdecomp.xyz) · 组织维护
 
 **AI agent 将你拥有的游戏反编译为可逐字节重建的 C/C++**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "decompteam/decompdecomp 星数(近 8 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 293 --> 305
-    line [294, 296, 297, 298, 300, 301, 304, 304]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 293 --> 307
+    line [294, 296, 297, 298, 300, 301, 304, 306]
 ```
 
-2026-12-23 294 → 2026-12-31 304（+10）
+2026-12-23 294 → 2027-01-01 306（+12）
 
 
 ---

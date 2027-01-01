@@ -1,6 +1,6 @@
 # DarK-ram/ZeroDRAM
 
-⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/DarK-ram/ZeroDRAM) · [官网](https://github.com/zerodram/zerodram) · 个人维护
+⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DarK-ram/ZeroDRAM) · [官网](https://github.com/zerodram/zerodram) · 个人维护
 
 **低内存运行大语言模型的本地推理程序，附带 Mac 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DarK-ram/ZeroDRAM 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "DarK-ram/ZeroDRAM 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-30 3 → 2026-12-31 4（+1）
+2026-12-30 3 → 2027-01-01 4（+1）
 
 
 ---

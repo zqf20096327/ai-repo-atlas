@@ -1,6 +1,6 @@
 # sh1ranY/jarvis
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sh1ranY/jarvis) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sh1ranY/jarvis) · 个人维护 · 中文 README
 
 **从个人文件库回答问题的语音助手，带来源核验**
 
@@ -40,6 +40,18 @@
 > L7: I talk to my Mac, and it answers from 18,902 of my own files. Ask what a colleague last wrote or where a project sta
 > L33: |Archive|SQLite FTS5, QMD, Qwen3-Embedding 0.6B|Finds the right files by word and by meaning|
 > L31: |Voice engine|Python, MLX, Silero VAD, Whisper small, Breeze TTS 2|Hears, transcribes and speaks on the Mac, with n
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sh1ranY/jarvis 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

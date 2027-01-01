@@ -1,6 +1,6 @@
 # assalas/pcb-designer-ai-agent
 
-⭐ 168 · Python · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/assalas/pcb-designer-ai-agent) · [官网](https://github.com/assalas/pcb-designer-ai-agent) · 个人维护
+⭐ 169 · Python · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/assalas/pcb-designer-ai-agent) · [官网](https://github.com/assalas/pcb-designer-ai-agent) · 个人维护
 
 **LLM 驱动的 PCB 设计助手：自然语言生成原理图与版图**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "assalas/pcb-designer-ai-agent 星数(近 14 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 154 --> 169
-    line [155, 159, 160, 161, 162, 161, 162, 163, 164, 165, 166, 167, 168, 168]
+    title "assalas/pcb-designer-ai-agent 星数(近 13 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 158 --> 170
+    line [159, 160, 161, 162, 161, 162, 163, 164, 165, 166, 167, 168, 169]
 ```
 
-2026-12-02 155 → 2026-12-31 168（+13）
+2026-12-03 159 → 2027-01-01 169（+10）
 
 
 ---

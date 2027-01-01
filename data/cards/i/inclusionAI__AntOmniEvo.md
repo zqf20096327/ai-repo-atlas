@@ -1,6 +1,6 @@
 # inclusionAI/AntOmniEvo
 
-⭐ 1,236 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/inclusionAI/AntOmniEvo) · 组织维护 · 中文 README
+⭐ 1,236 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/inclusionAI/AntOmniEvo) · 组织维护 · 中文 README
 
 **面向 AI agent 系统的可调工件自动进化优化框架**
 
@@ -46,13 +46,13 @@ AntOmniEvo 将系统中可调部分（agent 技能目录、workflow 配置、单
 
 ```mermaid
 xychart-beta
-    title "inclusionAI/AntOmniEvo 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-31"]
+    title "inclusionAI/AntOmniEvo 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1231 --> 1237
-    line [1232, 1233, 1236]
+    line [1232, 1233, 1236, 1236]
 ```
 
-2026-12-25 1,232 → 2026-12-31 1,236（+4）
+2026-12-25 1,232 → 2027-01-01 1,236（+4）
 
 
 ---

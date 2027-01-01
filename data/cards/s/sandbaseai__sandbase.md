@@ -1,6 +1,6 @@
 # sandbaseai/sandbase
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sandbaseai/sandbase) · [官网](https://www.sandbase.ai) · 组织维护 · 中文 README
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sandbaseai/sandbase) · [官网](https://www.sandbase.ai) · 组织维护 · 中文 README
 
 **给开发者提供 4500+ 模型与数据 API 的聚合目录、SDK 与 Agent 运行环境**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sandbaseai/sandbase 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 42
-    line [6, 7, 13, 20, 28, 39]
+    title "sandbaseai/sandbase 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 52
+    line [6, 7, 13, 20, 28, 39, 48]
 ```
 
-2026-11-23 6 → 2026-12-31 39（+33）
+2026-11-24 6 → 2027-01-01 48（+42）
 
 
 ---

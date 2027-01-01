@@ -1,6 +1,6 @@
 # YeyingLab/night-enhancement
 
-⭐ 468 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/YeyingLab/night-enhancement) · [官网](https://arxiv.org/abs/2207.10564) · 个人维护 · 中文 README
+⭐ 467 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/YeyingLab/night-enhancement) · [官网](https://arxiv.org/abs/2207.10564) · 个人维护 · 中文 README
 
 **夜间图像增强模型实现：低光增强与光效抑制（ECCV 2022）**
 
@@ -46,12 +46,12 @@ ECCV 2022 论文《Unsupervised Night Image Enhancement: When Layer Decompositio
 ```mermaid
 xychart-beta
     title "YeyingLab/night-enhancement 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-31"]
-    y-axis "stars" 467 --> 469
-    line [468, 468]
+    x-axis ["2026-12-23", "2027-01-01"]
+    y-axis "stars" 466 --> 469
+    line [468, 467]
 ```
 
-2026-12-23 468 → 2026-12-31 468（+0）
+2026-12-23 468 → 2027-01-01 467（-1）
 
 
 ---

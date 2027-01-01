@@ -1,6 +1,6 @@
 # cjboy007/super-sales-agent
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/cjboy007/super-sales-agent) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/cjboy007/super-sales-agent) · 个人维护 · 中文 README
 
 **面向外贸业务员的审批门控 AI 销售助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cjboy007/super-sales-agent 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-31"]
+    x-axis ["2026-12-14", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-14 23 → 2026-12-31 23（+0）
+2026-12-14 23 → 2027-01-01 23（+0）
 
 
 ---

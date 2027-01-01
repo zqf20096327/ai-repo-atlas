@@ -46,12 +46,12 @@ noeta 是一个以 Claude Code 形态出现的编码 agent：对模型呈现 Cla
 ```mermaid
 xychart-beta
     title "sota-yang/noeta 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-26 11 → 2026-12-31 11（+0）
+2026-12-26 11 → 2027-01-01 11（+0）
 
 
 ---

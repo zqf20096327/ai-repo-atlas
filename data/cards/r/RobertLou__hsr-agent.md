@@ -1,6 +1,6 @@
 # RobertLou/hsr-agent
 
-⭐ 7 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/RobertLou/hsr-agent) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RobertLou/hsr-agent) · 个人维护 · 中文 README
 
 **面向 AI 助手的星穹铁道自动化与攻略工具箱**
 
@@ -41,6 +41,18 @@
 > L3: 面向 AI 助手的《崩坏：星穹铁道》全功能自动化与攻略工具箱，覆盖成就查漏补缺、大世界寻箱、书籍图鉴收集、模拟宇宙、货币战争、活动小游戏与日常托管。
 > L5: 本项目把个人进度、公开攻略、游戏操控和 AI 调度分成四块独立管理，互不干扰。实机跑图时优先用轻量文字状态替代频繁看高清截图，既省流量又大幅提速，单步响应可达毫秒级。
 > L23: - **不靠离线地图的自动寻箱**：通过 `scripts/tools/minimap_planner.py` 与 `scripts/tools/chest_hunter.py`，直接从游戏左上角小地图识别墙壁和可走路线，支持大地
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RobertLou/hsr-agent 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-31 7 → 2027-01-01 7（+0）
 
 
 ---

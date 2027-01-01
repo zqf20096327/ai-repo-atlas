@@ -1,6 +1,6 @@
 # lllq-123/phone-for-ai
 
-⭐ 34 · Java · MIT · 推送 2026-11-21 · [GitHub](https://github.com/lllq-123/phone-for-ai) · 个人维护 · 中文 README
+⭐ 35 · Java · MIT · 推送 2026-11-21 · [GitHub](https://github.com/lllq-123/phone-for-ai) · 个人维护 · 中文 README
 
 **把闲置安卓手机变成 AI agent 可远程操作的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lllq-123/phone-for-ai 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35]
 ```
 
-2026-12-01 32 → 2026-12-31 34（+2）
+2026-12-02 32 → 2027-01-01 35（+3）
 
 
 ---

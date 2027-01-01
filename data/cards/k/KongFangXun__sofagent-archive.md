@@ -1,6 +1,6 @@
 # KongFangXun/sofagent-archive
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KongFangXun/sofagent-archive) · [官网](https://www.npmjs.com/package/@sofagent/audit) · 个人维护 · 中文 README
+⭐ 59 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KongFangXun/sofagent-archive) · [官网](https://www.npmjs.com/package/@sofagent/audit) · 个人维护 · 中文 README
 
 **给 AI coding agent 加治理层的 FDE Harness：审计每次变更**
 
@@ -41,6 +41,18 @@ sofagent 定位为嵌在成熟 Agent（DSH/OpenClaw/WorkBuddy）与模型层之�
 > L31: **开源 FDE Harness 层**（Harness = 「缰绳」，套住 Agent 的治理层；FDE = Forward Deployed Engineer 前线部署工程师，详见〈什么是 FDE Harness〉）——嵌在成
 > L107: - 🔧 **工具与能力面：104 个 MCP tool + 证据分档**——28 条规则中 22 条基于 git diff（本地生效、零 token）、4 条 hybrid（diff + Agent 日志）、1 条 filesy
 > L139: |**深度结合**|DeepSeek Harness|✅ **逐工具调用可拦**|7 款原子 `cordis-plugin-sofagent-*` 挂进运行时（另有 1 款聚合可选）——`tools/pre-execute` 等
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KongFangXun/sofagent-archive 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
+```
+
+2026-12-31 58 → 2027-01-01 59（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Zh1yuShen/MemBuilder
 
-⭐ 17 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Zh1yuShen/MemBuilder) · [官网](https://arxiv.org/abs/2601.05488) · 组织维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Zh1yuShen/MemBuilder) · [官网](https://arxiv.org/abs/2601.05488) · 组织维护 · 中文 README
 
 **训练 LLM 构建多维长期对话记忆的 RL 框架（ACL 2026 论文代码）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zh1yuShen/MemBuilder 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-12-02 16 → 2026-12-31 17（+1）
+2026-12-03 16 → 2027-01-01 18（+2）
 
 
 ---

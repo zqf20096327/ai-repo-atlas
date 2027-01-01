@@ -1,6 +1,6 @@
 # inikolax/remiqora-video
 
-⭐ 25 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/inikolax/remiqora-video) · [官网](https://remiqora.com/video/) · 个人维护 · 中文 README
+⭐ 25 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/inikolax/remiqora-video) · [官网](https://remiqora.com/video/) · 个人维护 · 中文 README
 
 **本地 AI 视频工作室：一句想法由本地 LLM 写分镜并逐场景生成成片**
 
@@ -46,13 +46,13 @@ Windows + NVIDIA 平台上的本地视频生成应用：本地语言模型（lla
 
 ```mermaid
 xychart-beta
-    title "inikolax/remiqora-video 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 17 --> 26
-    line [18, 20, 21, 22, 23, 24, 25, 25]
+    title "inikolax/remiqora-video 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 19 --> 26
+    line [20, 21, 22, 23, 24, 25, 25]
 ```
 
-2026-12-01 18 → 2026-12-31 25（+7）
+2026-12-02 20 → 2027-01-01 25（+5）
 
 
 ---

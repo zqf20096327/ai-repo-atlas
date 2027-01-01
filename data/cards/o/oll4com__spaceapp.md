@@ -1,6 +1,6 @@
 # oll4com/spaceapp
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/oll4com/spaceapp) · [官网](https://spaceapp.dev) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/oll4com/spaceapp) · [官网](https://spaceapp.dev) · 组织维护
 
 **自托管工作区：并排持久运行多个 AI 编码 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oll4com/spaceapp 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-16", "2027-01-01"]
     y-axis "stars" 26 --> 32
     line [30, 31, 27, 27]
 ```
 
-2026-12-02 30 → 2026-12-31 27（-3）
+2026-12-03 30 → 2027-01-01 27（-3）
 
 
 ---

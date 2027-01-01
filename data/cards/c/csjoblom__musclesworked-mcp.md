@@ -1,6 +1,6 @@
 # csjoblom/musclesworked-mcp
 
-⭐ 26 · TypeScript · MIT · 推送 2026-02-17 · [GitHub](https://github.com/csjoblom/musclesworked-mcp) · [官网](https://musclesworked.com) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-02-17 · [GitHub](https://github.com/csjoblom/musclesworked-mcp) · [官网](https://musclesworked.com) · 个人维护
 
 **连接 MCP 客户端查询 856 种动作肌肉映射数据的 MCP server**
 
@@ -45,13 +45,13 @@ musclesworked.com 动作-肌肉映射 API 的 MCP server 封装：接入 Claude 
 
 ```mermaid
 xychart-beta
-    title "csjoblom/musclesworked-mcp 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 12 --> 27
-    line [13, 26]
+    title "csjoblom/musclesworked-mcp 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 30
+    line [13, 26, 29]
 ```
 
-2026-12-30 13 → 2026-12-31 26（+13）
+2026-12-30 13 → 2027-01-01 29（+16）
 
 
 ---

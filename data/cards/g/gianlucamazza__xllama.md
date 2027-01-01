@@ -1,6 +1,6 @@
 # gianlucamazza/xllama
 
-⭐ 168 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 个人维护
+⭐ 172 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 个人维护
 
 **在 Xbox Series X|S 开发者模式上本地运行语言模型**
 
@@ -45,12 +45,12 @@ MIT 许可的独立开源项目，将 llama.cpp（GGUF）推理带到 Xbox Serie
 ```mermaid
 xychart-beta
     title "gianlucamazza/xllama 星数(近 17 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 90 --> 175
-    line [97, 98, 99, 100, 101, 102, 104, 107, 110, 112, 113, 114, 132, 146, 157, 166, 168]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 91 --> 179
+    line [98, 99, 100, 101, 102, 104, 107, 110, 112, 113, 114, 132, 146, 157, 166, 168, 172]
 ```
 
-2026-12-02 97 → 2026-12-31 168（+71）
+2026-12-03 98 → 2027-01-01 172（+74）
 
 
 ---

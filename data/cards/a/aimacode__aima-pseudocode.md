@@ -1,6 +1,6 @@
 # aimacode/aima-pseudocode
 
-⭐ 926 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-pseudocode) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 927 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-pseudocode) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法伪代码的 Markdown 编目，链接各语言实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aimacode/aima-pseudocode 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-20", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 922 --> 927
-    line [923, 924, 925, 926, 926]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-20", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 922 --> 928
+    line [923, 924, 925, 926, 927]
 ```
 
-2026-12-02 923 → 2026-12-31 926（+3）
+2026-12-03 923 → 2027-01-01 927（+4）
 
 
 ---

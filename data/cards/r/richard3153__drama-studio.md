@@ -1,6 +1,6 @@
 # richard3153/drama-studio
 
-⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/richard3153/drama-studio) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/richard3153/drama-studio) · 个人维护 · 中文 README
 
 **短剧创作者的单机 AI 短剧全流程生产工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "richard3153/drama-studio 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-07", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-07 3 → 2026-12-31 4（+1）
+2026-12-07 3 → 2027-01-01 4（+1）
 
 
 ---

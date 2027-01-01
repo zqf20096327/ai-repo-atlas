@@ -1,6 +1,6 @@
 # phoityne/pty-mcp-server
 
-⭐ 44 · Haskell · Apache-2.0 · 推送 2026-07-13 · [GitHub](https://github.com/phoityne/pty-mcp-server) · [官网](https://hackage.haskell.org/package/pty-mcp-server) · 个人维护
+⭐ 44 · Haskell · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/phoityne/pty-mcp-server) · [官网](https://hackage.haskell.org/package/pty-mcp-server) · 个人维护
 
 **让 AI agent 控制 PTY/进程/文件系统/套接字/串口的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phoityne/pty-mcp-server 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-30", "2027-01-01"]
     y-axis "stars" 41 --> 45
     line [42, 43, 44, 44]
 ```
 
-2026-12-02 42 → 2026-12-31 44（+2）
+2026-12-03 42 → 2027-01-01 44（+2）
 
 
 ---

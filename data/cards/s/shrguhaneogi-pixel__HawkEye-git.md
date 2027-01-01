@@ -42,6 +42,18 @@
 > L13: - **Intelligent Issue Classification:** Classifies incoming GitHub issues using a calibrated machine-learning pipel
 > L70: |Modeling|TF-IDF + calibrated LinearSVC, TF-IDF cosine duplicate index|CPU only|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shrguhaneogi-pixel/HawkEye-git 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2026-12-31 32 → 2027-01-01 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `52c03c531e9d` · [字段定义](../../DATASET.md)*

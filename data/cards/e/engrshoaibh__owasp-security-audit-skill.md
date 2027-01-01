@@ -1,6 +1,6 @@
 # engrshoaibh/owasp-security-audit-skill
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/engrshoaibh/owasp-security-audit-skill) · [官网](https://engrshoaibh.github.io/owasp-security-audit-skill/) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/engrshoaibh/owasp-security-audit-skill) · [官网](https://engrshoaibh.github.io/owasp-security-audit-skill/) · 个人维护
 
 **给 AI 编码代理装的安全审计技能包，自动化 OWASP 扫描**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "engrshoaibh/owasp-security-audit-skill 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 21
-    line [5, 19, 20, 20]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 4 --> 22
+    line [5, 19, 20, 21]
 ```
 
-2026-12-02 5 → 2026-12-31 20（+15）
+2026-12-03 5 → 2027-01-01 21（+16）
 
 
 ---

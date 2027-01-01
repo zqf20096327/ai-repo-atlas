@@ -1,6 +1,6 @@
 # Jrgil20/contextreel
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Jrgil20/contextreel) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Jrgil20/contextreel) · 个人维护
 
 **本地运行的 audio-first 视频生成器：一个 brief 产出 MP4**
 
@@ -40,6 +40,18 @@
 > L5: ContextReel es un **creador de videos ligero, local y *audio-first***: escribes el contexto una sola vez (tema, audi
 > L7: No es un wrapper de una API de video generativo: es un pipeline transparente y auditable que usa **HyperFrames** (co
 > L94: - **LLM opcional** (compatible con OpenAI: DeepSeek, OpenAI, Ollama local…): se activa con `CONTEXTREEL_LLM_BASE_UR
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jrgil20/contextreel 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # egnake/OffSploit
 
-⭐ 15 · Python · MIT · 推送 2026-06-14 · [GitHub](https://github.com/egnake/OffSploit) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-06-14 · [GitHub](https://github.com/egnake/OffSploit) · 个人维护
 
 **本地 LLM 驱动的自主红队渗透框架：检索改写 Exploit 并编译**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "egnake/OffSploit 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-02 15 → 2026-12-31 15（+0）
+2026-12-03 15 → 2027-01-01 16（+1）
 
 
 ---

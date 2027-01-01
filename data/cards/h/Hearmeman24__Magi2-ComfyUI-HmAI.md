@@ -1,6 +1,6 @@
 # Hearmeman24/Magi2-ComfyUI-HmAI
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Hearmeman24/Magi2-ComfyUI-HmAI) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Hearmeman24/Magi2-ComfyUI-HmAI) · 个人维护
 
 **单卡运行 482B 音视频模型 MAGI-2 的 ComfyUI 节点包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hearmeman24/Magi2-ComfyUI-HmAI 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 7
-    line [3, 6]
+    title "Hearmeman24/Magi2-ComfyUI-HmAI 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 10
+    line [3, 6, 9]
 ```
 
-2026-12-30 3 → 2026-12-31 6（+3）
+2026-12-30 3 → 2027-01-01 9（+6）
 
 
 ---

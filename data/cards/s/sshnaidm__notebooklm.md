@@ -1,6 +1,6 @@
 # sshnaidm/notebooklm
 
-⭐ 27 · Shell · Apache-2.0 · 推送 2026-02-23 · [GitHub](https://github.com/sshnaidm/notebooklm) · 个人维护
+⭐ 28 · Shell · Apache-2.0 · 推送 2026-02-23 · [GitHub](https://github.com/sshnaidm/notebooklm) · 个人维护
 
 **为 NotebookLM 准备文档的转换/OCR/分块脚本集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sshnaidm/notebooklm 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-12-02 27 → 2026-12-31 27（+0）
+2026-12-03 27 → 2027-01-01 28（+1）
 
 
 ---

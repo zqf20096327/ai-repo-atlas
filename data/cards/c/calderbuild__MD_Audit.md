@@ -1,6 +1,6 @@
 # calderbuild/MD_Audit
 
-⭐ 22 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/MD_Audit) · [官网](https://calderbuild.github.io/projects/) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/calderbuild/MD_Audit) · [官网](https://calderbuild.github.io/projects/) · 个人维护 · 中文 README
 
 **Markdown SEO 诊断 agent：规则引擎加 LLM 语义分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "calderbuild/MD_Audit 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-16", "2027-01-01"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-16 22 → 2026-12-31 22（+0）
+2026-12-16 22 → 2027-01-01 22（+0）
 
 
 ---

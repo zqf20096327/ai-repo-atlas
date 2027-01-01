@@ -1,6 +1,6 @@
 # cohere-ai/cohere-compass-sdk
 
-⭐ 13 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cohere-ai/cohere-compass-sdk) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cohere-ai/cohere-compass-sdk) · 组织维护
 
 **操作 Compass 索引与文档解析服务的 Python SDK**
 
@@ -46,12 +46,12 @@ Compass SDK 是一个 Python 库，通过 CompassParserClient 调用 Compass Par
 ```mermaid
 xychart-beta
     title "cohere-ai/cohere-compass-sdk 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-18", "2027-01-01"]
     y-axis "stars" 12 --> 15
     line [14, 13, 13]
 ```
 
-2026-12-01 14 → 2026-12-31 13（-1）
+2026-12-02 14 → 2027-01-01 13（-1）
 
 
 ---

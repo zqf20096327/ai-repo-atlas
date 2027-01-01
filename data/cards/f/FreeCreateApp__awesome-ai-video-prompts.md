@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FreeCreateApp/awesome-ai-video-prompts 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "FreeCreateApp/awesome-ai-video-prompts 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 15 --> 24
-    line [16, 23]
+    line [16, 23, 23]
 ```
 
-2026-12-30 16 → 2026-12-31 23（+7）
+2026-12-30 16 → 2027-01-01 23（+7）
 
 
 ---

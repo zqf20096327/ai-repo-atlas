@@ -1,6 +1,6 @@
 # ai4s-research/awesome-vision-language-action
 
-⭐ 33 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ai4s-research/awesome-vision-language-action) · 个人维护
+⭐ 33 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ai4s-research/awesome-vision-language-action) · 个人维护
 
 **机器人与具身智能的 VLA 模型/基准/数据集策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai4s-research/awesome-vision-language-action 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-28", "2027-01-01"]
     y-axis "stars" 24 --> 34
     line [25, 26, 27, 28, 29, 30, 31, 33, 33]
 ```
 
-2026-12-01 25 → 2026-12-31 33（+8）
+2026-12-02 25 → 2027-01-01 33（+8）
 
 
 ---

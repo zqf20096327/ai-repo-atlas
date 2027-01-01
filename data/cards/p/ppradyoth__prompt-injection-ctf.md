@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ppradyoth/prompt-injection-ctf 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    title "ppradyoth/prompt-injection-ctf 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 103 --> 106
-    line [104, 105]
+    line [104, 105, 105]
 ```
 
-2026-12-28 104 → 2026-12-31 105（+1）
+2026-12-28 104 → 2027-01-01 105（+1）
 
 
 ---

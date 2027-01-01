@@ -1,6 +1,6 @@
 # landrix/mORMot2-ai
 
-⭐ 14 · Pascal · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/landrix/mORMot2-ai) · 个人维护
+⭐ 15 · Pascal · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/landrix/mORMot2-ai) · 个人维护
 
 **面向 Free Pascal/Delphi 开发者的 mORMot2 AI 扩展：MCP、LLM 客户端、RAG**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "landrix/mORMot2-ai 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-28", "2027-01-01"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-12-28 14 → 2026-12-31 14（+0）
+2026-12-28 14 → 2027-01-01 15（+1）
 
 
 ---

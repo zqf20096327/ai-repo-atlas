@@ -41,6 +41,18 @@
 > L4: I've collected the data with the help of Python and Scrapy running on a cloud vm.The data was collected on June 2021
 > L6: For latest dataset updates. Download from Kaggle: https://www.kaggle.com/gauthamp10/google-playstore-apps/
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gauthamp10/Google-Playstore-Dataset 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 60 --> 62
+    line [61, 61]
+```
+
+2026-12-31 61 → 2027-01-01 61（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `74194b14025a` · [字段定义](../../DATASET.md)*

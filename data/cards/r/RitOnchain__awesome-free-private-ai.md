@@ -1,6 +1,6 @@
 # RitOnchain/awesome-free-private-ai
 
-⭐ 85 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/RitOnchain/awesome-free-private-ai) · [官网](https://x.com/RitOnchain) · 个人维护
+⭐ 86 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/RitOnchain/awesome-free-private-ai) · [官网](https://x.com/RitOnchain) · 个人维护
 
 **在笔记本本地离线运行 6GB 压缩版大模型的图文安装指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RitOnchain/awesome-free-private-ai 星数(近 11 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 15 --> 91
-    line [21, 69, 71, 77, 78, 79, 80, 81, 84, 85, 85]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 15 --> 92
+    line [21, 69, 71, 77, 78, 79, 80, 81, 84, 85, 86]
 ```
 
-2026-12-18 21 → 2026-12-31 85（+64）
+2026-12-18 21 → 2027-01-01 86（+65）
 
 
 ---

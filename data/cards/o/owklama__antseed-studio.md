@@ -1,6 +1,6 @@
 # owklama/antseed-studio
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/owklama/antseed-studio) · 个人维护
+⭐ 6 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/owklama/antseed-studio) · 个人维护
 
 **浏览器内 AI 图像视频生成与剪辑工作室，按秒向卖家付费**
 
@@ -40,6 +40,18 @@
 > L13: **Antseed Studio** is an AI image and video studio that runs on the Antseed peer-to-peer
 > L14: network. Connect a wallet and generate in the browser, paying each seller directly in USDC on
 > L116: client) can list models and prices, make images and video, edit a video, and finish it:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "owklama/antseed-studio 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-31 3 → 2027-01-01 6（+3）
 
 
 ---

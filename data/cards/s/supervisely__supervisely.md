@@ -44,13 +44,13 @@ Supervisely 计算机视觉平台的官方 Python SDK，供开发者通过脚本
 
 ```mermaid
 xychart-beta
-    title "supervisely/supervisely 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 548 --> 552
-    line [549, 550, 551, 551]
+    title "supervisely/supervisely 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 549 --> 552
+    line [550, 551, 551]
 ```
 
-2026-12-02 549 → 2026-12-31 551（+2）
+2026-12-03 550 → 2027-01-01 551（+1）
 
 
 ---

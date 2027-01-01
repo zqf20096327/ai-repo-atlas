@@ -1,6 +1,6 @@
 # calderbuild/VibeDoc
 
-⭐ 380 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/calderbuild/VibeDoc) · [官网](https://vibedoc-seven.vercel.app) · 个人维护 · 中文 README
+⭐ 380 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/calderbuild/VibeDoc) · [官网](https://vibedoc-seven.vercel.app) · 个人维护 · 中文 README
 
 **面向开发者的 PRD/架构图生成与后端代码缺口审计工具**
 
@@ -47,12 +47,12 @@ VibeDoc v2.0 是一个双向工具：其一，将现有后端代码（Python Fas
 ```mermaid
 xychart-beta
     title "calderbuild/VibeDoc 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-16", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-30", "2027-01-01"]
     y-axis "stars" 374 --> 381
     line [375, 376, 377, 378, 380, 380]
 ```
 
-2026-12-16 375 → 2026-12-31 380（+5）
+2026-12-16 375 → 2027-01-01 380（+5）
 
 
 ---

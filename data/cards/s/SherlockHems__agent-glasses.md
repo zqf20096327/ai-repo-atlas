@@ -1,6 +1,6 @@
 # SherlockHems/agent-glasses
 
-⭐ 34 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SherlockHems/agent-glasses) · 个人维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SherlockHems/agent-glasses) · 个人维护 · 中文 README
 
 **以智能眼镜为感知与显示的自主唤醒开源 AI agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SherlockHems/agent-glasses 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 37
-    line [3, 19, 34]
+    title "SherlockHems/agent-glasses 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 49
+    line [3, 19, 34, 45]
 ```
 
-2026-12-28 3 → 2026-12-31 34（+31）
+2026-12-28 3 → 2027-01-01 45（+42）
 
 
 ---

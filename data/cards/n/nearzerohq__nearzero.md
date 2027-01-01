@@ -1,6 +1,6 @@
 # nearzerohq/nearzero
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/nearzerohq/nearzero) · [官网](https://nearzero.dev) · 组织维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/nearzerohq/nearzero) · [官网](https://nearzero.dev) · 组织维护
 
 **自托管 PaaS：Git 部署应用并以自然语言 Agent 完成服务器操作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nearzerohq/nearzero 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 14
-    line [3, 11, 13]
+    title "nearzerohq/nearzero 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 15
+    line [3, 11, 13, 14]
 ```
 
-2026-12-28 3 → 2026-12-31 13（+10）
+2026-12-28 3 → 2027-01-01 14（+11）
 
 
 ---

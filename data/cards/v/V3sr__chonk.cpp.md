@@ -1,6 +1,6 @@
 # V3sr/chonk.cpp
 
-⭐ 392 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/V3sr/chonk.cpp) · [官网](https://huggingface.co/collections/V3sr/chonkcpp-verified-single-gpu-moe-packs-6b2c3c4862fe30a887bae8be) · 个人维护
+⭐ 397 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/V3sr/chonk.cpp) · [官网](https://huggingface.co/collections/V3sr/chonkcpp-verified-single-gpu-moe-packs-6b2c3c4862fe30a887bae8be) · 个人维护
 
 **单 GPU 稀疏 MoE 推理引擎：本地运行 95B-754B 级 GGUF 模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "V3sr/chonk.cpp 星数(近 5 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 363 --> 394
-    line [365, 375, 382, 387, 392]
+    title "V3sr/chonk.cpp 星数(近 6 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 362 --> 400
+    line [365, 375, 382, 387, 392, 397]
 ```
 
-2026-12-26 365 → 2026-12-31 392（+27）
+2026-12-26 365 → 2027-01-01 397（+32）
 
 
 ---

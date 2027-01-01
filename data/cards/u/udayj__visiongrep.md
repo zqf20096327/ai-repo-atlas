@@ -1,6 +1,6 @@
 # udayj/visiongrep
 
-⭐ 24 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/udayj/visiongrep) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/udayj/visiongrep) · 个人维护
 
 **给编码 Agent 用的本地 CLIP 语义图片搜索 CLI**
 
@@ -45,13 +45,13 @@ Rust 编写的单二进制命令行工具，用 CLIP 模型按内容搜图片：
 
 ```mermaid
 xychart-beta
-    title "udayj/visiongrep 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 20 --> 25
-    line [21, 24]
+    title "udayj/visiongrep 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 20 --> 28
+    line [21, 24, 27]
 ```
 
-2026-12-30 21 → 2026-12-31 24（+3）
+2026-12-30 21 → 2027-01-01 27（+6）
 
 
 ---

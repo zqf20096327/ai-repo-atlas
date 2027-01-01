@@ -40,6 +40,18 @@
 > L3: FLEX Roblox MCP (FLEX MCP for short) is a free, open-source MCP server for Windows that connects AI apps to Roblox S
 > L19: It sets up Claude Code and Desktop, Codex, Cursor, VS Code, Antigravity, Gemini CLI, Windsurf, Copilot CLI, OpenCod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "syedayeshulhassanbukhari/FLEX-MCP 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e865082304f3` · [字段定义](../../DATASET.md)*

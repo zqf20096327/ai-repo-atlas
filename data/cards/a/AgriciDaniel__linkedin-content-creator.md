@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/linkedin-content-creator 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 107 --> 112
-    line [108, 109, 110, 111, 111]
+    title "AgriciDaniel/linkedin-content-creator 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 108 --> 112
+    line [109, 110, 111, 111]
 ```
 
-2026-12-02 108 → 2026-12-31 111（+3）
+2026-12-03 109 → 2027-01-01 111（+2）
 
 
 ---

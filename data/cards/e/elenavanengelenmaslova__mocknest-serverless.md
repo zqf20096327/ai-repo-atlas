@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elenavanengelenmaslova/mocknest-serverless 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-14", "2027-01-01"]
     y-axis "stars" 18 --> 21
     line [20, 19, 19]
 ```
 
-2026-12-02 20 → 2026-12-31 19（-1）
+2026-12-03 20 → 2027-01-01 19（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wmentor/go-magnetar
 
-⭐ 34 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/wmentor/go-magnetar) · 个人维护
+⭐ 34 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wmentor/go-magnetar) · 个人维护
 
 **终端 AI 开发环境：单二进制含 RAG、技能与多 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wmentor/go-magnetar 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-19", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 30 --> 35
     line [31, 32, 33, 34, 34]
 ```
 
-2026-12-02 31 → 2026-12-31 34（+3）
+2026-12-03 31 → 2027-01-01 34（+3）
 
 
 ---

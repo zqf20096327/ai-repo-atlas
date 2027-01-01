@@ -1,6 +1,6 @@
 # CLUEbenchmark/CLUE
 
-⭐ 4,281 · Python · 推送 2026-02-06 · [GitHub](https://github.com/CLUEbenchmark/CLUE) · [官网](http://www.CLUEbenchmarks.com) · 组织维护 · 中文 README
+⭐ 4,280 · Python · 推送 2026-02-06 · [GitHub](https://github.com/CLUEbenchmark/CLUE) · [官网](http://www.CLUEbenchmarks.com) · 组织维护 · 中文 README
 
 **中文语言理解测评基准：数据集、基线模型、语料库与排行榜**
 
@@ -45,12 +45,12 @@ CLUE（Chinese Language Understanding Evaluation benchmark）提供中文 NLU �
 ```mermaid
 xychart-beta
     title "CLUEbenchmark/CLUE 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 4280 --> 4289
-    line [4286, 4287, 4288, 4287, 4286, 4285, 4283, 4282, 4281, 4281]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 4279 --> 4289
+    line [4286, 4287, 4288, 4287, 4286, 4285, 4283, 4282, 4281, 4280]
 ```
 
-2026-12-01 4,286 → 2026-12-31 4,281（-5）
+2026-12-02 4,286 → 2027-01-01 4,280（-6）
 
 
 ---

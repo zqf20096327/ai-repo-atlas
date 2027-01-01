@@ -1,6 +1,6 @@
 # open-webui/portal
 
-⭐ 76 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/open-webui/portal) · 组织维护
+⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/open-webui/portal) · 组织维护
 
 **把家中任意屏幕设备变为 AI agent 的物理显示界面**
 
@@ -40,6 +40,18 @@ Portal 由 Open WebUI 维护，是一个将已有屏幕（手机、平板、笔�
 > L3: **Turn any device into a physical interface for your AI agents.**
 > L45: If your agent can make HTTP requests, just point it at your Portal URL and give it an agent API key. Try this with 
 > L52: **MCP** is also available by default. In Open WebUI or another MCP client, choose **Streamable HTTP**, append `/mcp
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "open-webui/portal 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 75 --> 85
+    line [76, 84]
+```
+
+2026-12-31 76 → 2027-01-01 84（+8）
 
 
 ---

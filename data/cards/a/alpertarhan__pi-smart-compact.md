@@ -1,6 +1,6 @@
 # alpertarhan/pi-smart-compact
 
-⭐ 42 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
+⭐ 42 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
 
 **Pi Coding Agent 的有状态上下文压缩扩展：跨长会话追踪决策与未完成工作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alpertarhan/pi-smart-compact 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-22", "2026-12-27", "2027-01-01"]
     y-axis "stars" 39 --> 43
     line [40, 41, 42, 42]
 ```
 
-2026-12-02 40 → 2026-12-31 42（+2）
+2026-12-03 40 → 2027-01-01 42（+2）
 
 
 ---

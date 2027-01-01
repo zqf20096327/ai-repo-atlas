@@ -1,10 +1,10 @@
 # mnfst/manifest
 
-⭐ 7,737 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mnfst/manifest) · [官网](https://manifest.build) · 组织维护
+⭐ 7,741 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mnfst/manifest) · [官网](https://manifest.build) · 组织维护
 
-**面向 AI agent 和应用的开源 LLM 网关，统一接入多模型**
+**面向 agent 与应用的开源 LLM 网关：统一端点路由多提供商**
 
-开源 LLM 网关，将 API key、订阅与本地模型接入统一的 OpenAI 兼容端点，按请求路由到对应模型。提供成功与错误请求的全量日志、按标签拆分费用与预算上限、成本追踪与通知限额、请求失败时跨模型回退。提供 34 个内置 provider 连接和 17 种订阅接入方式，支持自定义 OpenAI/Anthropic 兼容端点。通过 Docker 镜像自托管（免费），另有 $19/月的 Manifest Cloud；旧的 npm 自托管路径不再支持。
+Manifest 是一个开源 LLM 网关，将用户的 API 密钥、订阅和本地模型接入统一的 OpenAI 兼容端点，按请求路由到合适模型。提供自定义路由（API key/订阅/本地模型/自定义 provider）、成功与错误的完整请求日志、费用追踪与预算上限、按标签拆分支出，以及查询失败时跨模型 fallback。通过 Docker 镜像自托管运行在本机或服务器，支持 Railway/Render/AWS/GCP 等一键部署模板；旧的 npm 自托管路径不再支持，Manifest Cloud 不再接受新账号。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一 OpenAI 兼容端点路由 API key、订阅与本地模型
-- 成本追踪、按标签预算与限额通知
-- 请求失败时的跨模型回退机制
-- 34 个内置 provider 连接，含 Ollama/LM Studio/llama.cpp 本地接入
+- 统一 OpenAI 兼容端点，"model": "auto" 自动选模型
+- 700+ 模型经 34 个内置 provider 连接，另支持自定义端点
+- 完整请求日志、费用追踪与按标签预算上限
+- 查询失败时跨模型 fallback
 
 ## 适用场景
 
-- 为多个 AI 应用集中管理各家模型 API key 和订阅
-- 追踪并拆分团队各项目、各客户端的模型开销
-- 在本地运行模型并通过同一端点供 agent 调用
+- 为 AI agent 和应用统一接入多个模型提供商
+- 追踪并控制团队在 LLM 上的支出与预算
+- 自托管管理 API key、订阅与本地模型的混合路由
 
 ## 场景标签
 
@@ -38,8 +38,21 @@
 ## 证据(README 行号)
 
 > L30: Manifest is an open-source LLM gateway for AI agents and apps. Connect your API keys, subscriptions, and local mode
-> L72: Manifest connects to **700+ models through 34 built-in provider connections** plus any custom OpenAI/Anthropic-comp
+> L32: - 🔀 Custom Routing: API keys, Subscriptions, Local models, Custom providers
+> L40: Manifest runs on your own machine or server, and ships as a Docker image. One command:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mnfst/manifest 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 7736 --> 7742
+    line [7737, 7741]
+```
+
+2026-12-31 7,737 → 2027-01-01 7,741（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c3168a31d9f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c332be0845a1` · [字段定义](../../DATASET.md)*

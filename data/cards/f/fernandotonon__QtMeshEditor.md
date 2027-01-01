@@ -1,6 +1,6 @@
 # fernandotonon/QtMeshEditor
 
-⭐ 81 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/fernandotonon/QtMeshEditor) · [官网](http://editor.qtmesh.dev/) · 个人维护
+⭐ 81 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/fernandotonon/QtMeshEditor) · [官网](http://editor.qtmesh.dev/) · 个人维护
 
 **为独立游戏开发者提供 3D 资产生成、编辑与导出的桌面工具**
 
@@ -46,12 +46,12 @@ MIT 许可的本地优先桌面平台，含三个工作区：Editor 提供网格
 ```mermaid
 xychart-beta
     title "fernandotonon/QtMeshEditor 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-21", "2026-12-24", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 70 --> 82
-    line [71, 73, 74, 75, 76, 78, 79, 80, 81]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-12", "2026-12-21", "2026-12-24", "2026-12-26", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 72 --> 82
+    line [73, 74, 75, 76, 78, 79, 80, 81, 81]
 ```
 
-2026-12-02 71 → 2026-12-31 81（+10）
+2026-12-03 73 → 2027-01-01 81（+8）
 
 
 ---

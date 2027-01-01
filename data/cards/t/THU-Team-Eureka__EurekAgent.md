@@ -1,6 +1,6 @@
 # THU-Team-Eureka/EurekAgent
 
-⭐ 90 · Python · AGPL-3.0 · 推送 2026-08-10 · [GitHub](https://github.com/THU-Team-Eureka/EurekAgent) · 组织维护 · 中文 README
+⭐ 91 · Python · AGPL-3.0 · 推送 2026-08-10 · [GitHub](https://github.com/THU-Team-Eureka/EurekAgent) · 组织维护 · 中文 README
 
 **驱动 Claude Code 做指标驱动自主科学发现的 agent 系统**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "THU-Team-Eureka/EurekAgent 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-31"]
-    y-axis "stars" 85 --> 91
-    line [86, 87, 88, 89, 90, 90]
+    title "THU-Team-Eureka/EurekAgent 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15", "2027-01-01"]
+    y-axis "stars" 86 --> 92
+    line [87, 88, 89, 90, 91]
 ```
 
-2026-12-02 86 → 2026-12-31 90（+4）
+2026-12-03 87 → 2027-01-01 91（+4）
 
 
 ---

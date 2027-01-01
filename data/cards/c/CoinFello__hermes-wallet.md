@@ -46,13 +46,13 @@ Hermes Agent 的 CoinFello 插件：通过 27 个 coinfello_* 工具让 agent �
 
 ```mermaid
 xychart-beta
-    title "CoinFello/hermes-wallet 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-21", "2026-12-22", "2026-12-31"]
+    title "CoinFello/hermes-wallet 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-21", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 15 --> 21
-    line [16, 18, 19, 20]
+    line [16, 18, 19, 20, 20]
 ```
 
-2026-12-19 16 → 2026-12-31 20（+4）
+2026-12-19 16 → 2027-01-01 20（+4）
 
 
 ---

@@ -45,12 +45,12 @@ GloViTa 是一个基于 PyTorch 的视觉训练栈，覆盖图像分类、图像
 ```mermaid
 xychart-beta
     title "MIC-DKFZ/image_classification 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-12-01 67 → 2026-12-31 67（+0）
+2026-12-02 67 → 2027-01-01 67（+0）
 
 
 ---

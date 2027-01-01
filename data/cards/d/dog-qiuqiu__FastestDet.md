@@ -1,6 +1,6 @@
 # dog-qiuqiu/FastestDet
 
-⭐ 862 · Python · BSD-3-Clause · 推送 2026-05-12 · [GitHub](https://github.com/dog-qiuqiu/FastestDet) · 个人维护 · 中文 README
+⭐ 864 · Python · BSD-3-Clause · 推送 2026-05-12 · [GitHub](https://github.com/dog-qiuqiu/FastestDet) · 个人维护 · 中文 README
 
 **超轻量 anchor-free 目标检测算法（仅 0.24M 参数）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dog-qiuqiu/FastestDet 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 860 --> 863
-    line [862, 861, 862, 862]
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 860 --> 865
+    line [862, 861, 862, 864]
 ```
 
-2026-12-01 862 → 2026-12-31 862（+0）
+2026-12-02 862 → 2027-01-01 864（+2）
 
 
 ---

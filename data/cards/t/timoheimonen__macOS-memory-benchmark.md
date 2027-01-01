@@ -1,6 +1,6 @@
 # timoheimonen/macOS-memory-benchmark
 
-⭐ 27 · C++ · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/timoheimonen/macOS-memory-benchmark) · 个人维护
+⭐ 28 · C++ · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/timoheimonen/macOS-memory-benchmark) · 个人维护
 
 **Apple Silicon 内存带宽/延迟微基准 CLI（含合成 LLM 内存负载）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "timoheimonen/macOS-memory-benchmark 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27, 27]
+    title "timoheimonen/macOS-memory-benchmark 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-12-02 24 → 2026-12-31 27（+3）
+2026-12-03 25 → 2027-01-01 28（+3）
 
 
 ---

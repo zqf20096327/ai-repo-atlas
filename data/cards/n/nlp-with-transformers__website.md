@@ -42,12 +42,12 @@ O'Reilly 图书 Natural Language Processing with Transformers 的配套网站仓
 ```mermaid
 xychart-beta
     title "nlp-with-transformers/website 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-01 29 → 2026-12-31 29（+0）
+2026-12-02 29 → 2027-01-01 29（+0）
 
 
 ---

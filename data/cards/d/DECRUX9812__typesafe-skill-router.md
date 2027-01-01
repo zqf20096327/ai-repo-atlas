@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DECRUX9812/typesafe-skill-router 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-17", "2026-12-31"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    title "DECRUX9812/typesafe-skill-router 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-17", "2027-01-01"]
+    y-axis "stars" 22 --> 25
+    line [23, 24, 24]
 ```
 
-2026-12-02 22 → 2026-12-31 24（+2）
+2026-12-03 23 → 2027-01-01 24（+1）
 
 
 ---

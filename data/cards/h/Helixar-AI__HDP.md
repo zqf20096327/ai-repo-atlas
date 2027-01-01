@@ -1,6 +1,6 @@
 # Helixar-AI/HDP
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Helixar-AI/HDP) · [官网](https://helixar.ai/about/labs/hdp/) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Helixar-AI/HDP) · [官网](https://helixar.ai/about/labs/hdp/) · 组织维护
 
 **为 agentic AI 系统提供人类委托的密码学审计链协议**
 
@@ -46,12 +46,12 @@ HDP 是一个开放协议与 SDK 集合：当人把任务委托给 AI agent、ag
 ```mermaid
 xychart-beta
     title "Helixar-AI/HDP 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-21", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-21", "2027-01-01"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-12-02 18 → 2026-12-31 19（+1）
+2026-12-03 18 → 2027-01-01 19（+1）
 
 
 ---

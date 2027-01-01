@@ -1,6 +1,6 @@
 # KenKaiii/skynoob
 
-⭐ 5 · Swift · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/KenKaiii/skynoob) · [官网](https://www.kenkais.com) · 个人维护
+⭐ 6 · Swift · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/KenKaiii/skynoob) · [官网](https://www.kenkais.com) · 个人维护
 
 **面向 Mac 用户的开源桌面 AI agent，代你点击操作应用**
 
@@ -39,6 +39,18 @@ macOS 桌面 agent：用户说出或输入需求后，agent 以自己的光标�
 
 > L6:  Say or type what you need. Skynoob clicks, types and scrolls in your apps with its own cursor.
 > L70: 2. **We recommend connecting both ChatGPT and OpenRouter.** ChatGPT handles writing and reasoning on your plan. An 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KenKaiii/skynoob 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-31 5 → 2027-01-01 6（+1）
 
 
 ---

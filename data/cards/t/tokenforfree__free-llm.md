@@ -1,6 +1,6 @@
 # tokenforfree/free-llm
 
-⭐ 11 · HTML · MIT · 推送 2026-11-02 · [GitHub](https://github.com/tokenforfree/free-llm) · [官网](https://tokenforfree.github.io/free-llm/) · 个人维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-11-02 · [GitHub](https://github.com/tokenforfree/free-llm) · [官网](https://tokenforfree.github.io/free-llm/) · 个人维护 · 中文 README
 
 **面向开发者的免费 LLM API/额度站点实测合集清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tokenforfree/free-llm 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 2 --> 12
-    line [3, 4, 5, 6, 10, 11, 11]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-27", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 2 --> 13
+    line [3, 4, 5, 6, 10, 11, 12]
 ```
 
-2026-11-23 3 → 2026-12-31 11（+8）
+2026-11-24 3 → 2027-01-01 12（+9）
 
 
 ---

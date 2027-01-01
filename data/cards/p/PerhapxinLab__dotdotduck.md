@@ -1,6 +1,6 @@
 # PerhapxinLab/dotdotduck
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-10-17 · [GitHub](https://github.com/PerhapxinLab/dotdotduck) · [官网](https://dddk.perhapxin.com) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-10-17 · [GitHub](https://github.com/PerhapxinLab/dotdotduck) · [官网](https://dddk.perhapxin.com) · 组织维护 · 中文 README
 
 **把现有网站嵌入 AI 能力的 SDK：命令面板+DOM Agent+语音+内联 AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerhapxinLab/dotdotduck 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-01 11 → 2026-12-31 11（+0）
+2026-12-02 11 → 2027-01-01 12（+1）
 
 
 ---

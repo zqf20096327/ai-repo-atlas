@@ -1,6 +1,6 @@
 # jo-inc/pi-reflect
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jo-inc/pi-reflect) · [官网](https://www.npmjs.com/package/@jo-inc/pi-reflect) · 组织维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jo-inc/pi-reflect) · [官网](https://www.npmjs.com/package/@jo-inc/pi-reflect) · 组织维护
 
 **为 pi coding agent 迭代改进行为文件的工具**
 
@@ -46,12 +46,12 @@ pi 编码代理的扩展插件：用户定义目标行为文件（如 AGENTS.md�
 ```mermaid
 xychart-beta
     title "jo-inc/pi-reflect 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-20", "2026-12-21", "2026-12-24", "2027-01-01"]
     y-axis "stars" 57 --> 61
     line [58, 59, 60, 59, 59]
 ```
 
-2026-12-02 58 → 2026-12-31 59（+1）
+2026-12-03 58 → 2027-01-01 59（+1）
 
 
 ---

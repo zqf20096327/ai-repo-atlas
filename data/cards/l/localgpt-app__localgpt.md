@@ -1,6 +1,6 @@
 # localgpt-app/localgpt
 
-⭐ 1,138 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/localgpt-app/localgpt) · [官网](https://localgpt.app/) · 个人维护
+⭐ 1,138 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/localgpt-app/localgpt) · [官网](https://localgpt.app/) · 个人维护
 
 **把文档/歌曲/剧本变成可行走 3D 世界、供 coding agent 协同编辑的桌面应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "localgpt-app/localgpt 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-24", "2026-12-26", "2026-12-31"]
+    title "localgpt-app/localgpt 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-24", "2026-12-26", "2027-01-01"]
     y-axis "stars" 1132 --> 1139
-    line [1133, 1134, 1133, 1135, 1136, 1137, 1138, 1138]
+    line [1134, 1133, 1135, 1136, 1137, 1138, 1138]
 ```
 
-2026-12-02 1,133 → 2026-12-31 1,138（+5）
+2026-12-03 1,134 → 2027-01-01 1,138（+4）
 
 
 ---

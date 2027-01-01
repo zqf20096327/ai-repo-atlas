@@ -1,6 +1,6 @@
 # jackmpcollins/magentic
 
-⭐ 2,430 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/jackmpcollins/magentic) · [官网](https://magentic.dev/) · 个人维护
+⭐ 2,429 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/jackmpcollins/magentic) · [官网](https://magentic.dev/) · 个人维护
 
 **将 LLM 集成为 Python 函数的装饰器框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jackmpcollins/magentic 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-28", "2027-01-01"]
     y-axis "stars" 2428 --> 2432
-    line [2430, 2431, 2430, 2429, 2430, 2430]
+    line [2430, 2431, 2430, 2429, 2430, 2429]
 ```
 
-2026-12-02 2,430 → 2026-12-31 2,430（+0）
+2026-12-03 2,430 → 2027-01-01 2,429（-1）
 
 
 ---

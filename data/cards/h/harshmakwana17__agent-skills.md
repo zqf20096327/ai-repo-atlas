@@ -1,6 +1,6 @@
 # harshmakwana17/agent-skills
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/harshmakwana17/agent-skills) · [官网](https://harshmakwana17.github.io/agent-skills/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/harshmakwana17/agent-skills) · [官网](https://harshmakwana17.github.io/agent-skills/) · 个人维护
 
 **给 AI 编码 agent 用的 39 个可复用技能包与 82 个项目模板库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "harshmakwana17/agent-skills 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

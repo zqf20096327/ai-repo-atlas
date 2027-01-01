@@ -41,6 +41,18 @@
 > L21: - **Engine** `dsv41-serve:v7` = v6 + the plugin's expert pool (`csrc/expert_disk.cpp`, `expert_disk.py`, `onebox.py
 > L24: - **To run it:** One DGX Spark in the quickstart. On two Sparks nothing changes except the image: `git pull` and `.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sudoingX/dgx-spark-deepseek-v41 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 59 --> 61
+    line [60, 60]
+```
+
+2026-12-31 60 → 2027-01-01 60（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `94aa248378ed` · [字段定义](../../DATASET.md)*

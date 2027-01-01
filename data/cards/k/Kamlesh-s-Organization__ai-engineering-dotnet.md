@@ -40,6 +40,18 @@
 > L3: A free 12 week course to learn AI engineering in C#: RAG, evals, context engineering and agent orchestration. It use
 > L5: - 47 lessons in 7 chapters, one lesson per study evening.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kamlesh-s-Organization/ai-engineering-dotnet 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-31 7 → 2027-01-01 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c116c74a00a7` · [字段定义](../../DATASET.md)*

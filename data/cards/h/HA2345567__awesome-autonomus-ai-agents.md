@@ -1,6 +1,6 @@
 # HA2345567/awesome-autonomus-ai-agents
 
-⭐ 19 · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/HA2345567/awesome-autonomus-ai-agents) · [官网](https://github.com/HA2345567/awesome-autonomus-ai-agents) · 个人维护
+⭐ 19 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/HA2345567/awesome-autonomus-ai-agents) · [官网](https://github.com/HA2345567/awesome-autonomus-ai-agents) · 个人维护
 
 **自主 AI Agent 生态的开源目录清单：1,200+ 条目按架构分层组织**
 
@@ -45,12 +45,12 @@ NEXUM 是一份 awesome 型自主 AI 系统目录，收录 1,200+ 条带许可�
 ```mermaid
 xychart-beta
     title "HA2345567/awesome-autonomus-ai-agents 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-22", "2027-01-01"]
     y-axis "stars" 14 --> 20
     line [15, 16, 17, 18, 19, 19]
 ```
 
-2026-12-02 15 → 2026-12-31 19（+4）
+2026-12-03 15 → 2027-01-01 19（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # KyuRish/patreon-mcp-server
 
-⭐ 11 · Python · MIT · 推送 2026-03-07 · [GitHub](https://github.com/KyuRish/patreon-mcp-server) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-03-07 · [GitHub](https://github.com/KyuRish/patreon-mcp-server) · 个人维护
 
 **让 AI 助手读取 Patreon 创作者数据的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KyuRish/patreon-mcp-server 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-31"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-03", "2026-12-14", "2027-01-01"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-02 10 → 2026-12-31 11（+1）
+2026-12-03 10 → 2027-01-01 12（+2）
 
 
 ---

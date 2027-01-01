@@ -1,6 +1,6 @@
 # erusev/Dive
 
-⭐ 26 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/erusev/Dive) · 个人维护
+⭐ 27 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/erusev/Dive) · 个人维护
 
 **macOS 全本地语音控制 agent，开源模型执行操作**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "erusev/Dive 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 28
-    line [5, 10, 18, 26]
+    title "erusev/Dive 星数(近 5 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 29
+    line [5, 10, 18, 26, 27]
 ```
 
-2026-12-24 5 → 2026-12-31 26（+21）
+2026-12-24 5 → 2027-01-01 27（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # AMAP-ML/ASM
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AMAP-ML/ASM) · [官网](https://huggingface.co/papers/2612.34357) · 组织维护 · 中文 README
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AMAP-ML/ASM) · [官网](https://huggingface.co/papers/2612.34357) · 组织维护 · 中文 README
 
 **面向大模型训练的 Muon 优化器步长调度实现**
 
@@ -46,12 +46,12 @@ ASM 在 Muon 优化器上用显式角度调度控制每个权重矩阵的相对�
 ```mermaid
 xychart-beta
     title "AMAP-ML/ASM 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-12-30 65 → 2026-12-31 65（+0）
+2026-12-30 65 → 2027-01-01 66（+1）
 
 
 ---

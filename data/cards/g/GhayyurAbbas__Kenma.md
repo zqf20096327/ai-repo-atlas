@@ -1,6 +1,6 @@
 # GhayyurAbbas/Kenma
 
-⭐ 3 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/GhayyurAbbas/Kenma) · [官网](https://github.com/GhayyurAbbas/Kenma/releases/latest) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/GhayyurAbbas/Kenma) · [官网](https://github.com/GhayyurAbbas/Kenma/releases/latest) · 个人维护
 
 **Windows 托盘应用：把粗糙提示词改写成结构化提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GhayyurAbbas/Kenma 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-31"]
+    x-axis ["2026-12-12", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-31 3（+0）
+2026-12-12 3 → 2027-01-01 3（+0）
 
 
 ---

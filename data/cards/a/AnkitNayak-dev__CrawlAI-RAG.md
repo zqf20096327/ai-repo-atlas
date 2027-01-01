@@ -1,6 +1,6 @@
 # AnkitNayak-dev/CrawlAI-RAG
 
-⭐ 159 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/AnkitNayak-dev/CrawlAI-RAG) · 个人维护
+⭐ 160 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/AnkitNayak-dev/CrawlAI-RAG) · 个人维护
 
 **把网站爬取并索引成可用自然语言提问的知识库的 RAG 平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnkitNayak-dev/CrawlAI-RAG 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-22", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 154 --> 160
-    line [155, 156, 157, 158, 159]
+    title "AnkitNayak-dev/CrawlAI-RAG 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-22", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 154 --> 161
+    line [155, 156, 157, 158, 159, 160]
 ```
 
-2026-11-23 155 → 2026-12-31 159（+4）
+2026-11-24 155 → 2027-01-01 160（+5）
 
 
 ---

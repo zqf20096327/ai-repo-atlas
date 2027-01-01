@@ -46,12 +46,12 @@ TypeScript 编写的 CLI 与库，将提示词片段、技能、MCP 配置、子
 ```mermaid
 xychart-beta
     title "madebywild/agent-harness 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-02 16 → 2026-12-31 16（+0）
+2026-12-03 16 → 2027-01-01 16（+0）
 
 
 ---

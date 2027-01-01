@@ -44,13 +44,13 @@ TypeScript 编写的 Agent Client Protocol（ACP）agent，通过 stdio 连接 A
 
 ```mermaid
 xychart-beta
-    title "natchster/glm-acp-agent 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "natchster/glm-acp-agent 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 95 --> 99
-    line [96, 97, 96, 97, 98]
+    line [96, 97, 96, 97, 98, 98]
 ```
 
-2026-12-18 96 → 2026-12-31 98（+2）
+2026-12-18 96 → 2027-01-01 98（+2）
 
 
 ---

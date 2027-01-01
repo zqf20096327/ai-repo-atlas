@@ -1,6 +1,6 @@
 # Muhammad-Iqbal-Latif/muninn
 
-⭐ 37 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Muhammad-Iqbal-Latif/muninn) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Muhammad-Iqbal-Latif/muninn) · 个人维护
 
 **面向网络安全求职者的 24/7 AI 职位 scout，推送 Discord 提醒**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Muhammad-Iqbal-Latif/muninn 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 29 --> 38
-    line [30, 37]
+    title "Muhammad-Iqbal-Latif/muninn 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 29 --> 41
+    line [30, 37, 40]
 ```
 
-2026-12-30 30 → 2026-12-31 37（+7）
+2026-12-30 30 → 2027-01-01 40（+10）
 
 
 ---

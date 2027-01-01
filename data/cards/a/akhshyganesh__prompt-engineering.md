@@ -40,6 +40,18 @@
 > L6: **Write better prompts, then prove they're better.** A practical guide, copy-paste templates, and a one-file tool th
 > L66: 1. Introduction
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "akhshyganesh/prompt-engineering 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-31 27 → 2027-01-01 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `137d13141b0c` · [字段定义](../../DATASET.md)*

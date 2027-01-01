@@ -1,6 +1,6 @@
 # Verlintas/BetterAIChat
 
-⭐ 125 · Kotlin · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Verlintas/BetterAIChat) · 个人维护 · 中文 README
+⭐ 126 · Kotlin · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Verlintas/BetterAIChat) · 个人维护 · 中文 README
 
 **本地优先的 Android AI 助手：自带 API key，AI 可操作手机**
 
@@ -45,13 +45,13 @@ Kotlin/Jetpack Compose 构建的原生 Android 应用，用户填入自己的 AP
 
 ```mermaid
 xychart-beta
-    title "Verlintas/BetterAIChat 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-31"]
+    title "Verlintas/BetterAIChat 星数(近 11 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 120 --> 145
-    line [139, 138, 140, 142, 143, 128, 122, 123, 124, 125]
+    line [139, 138, 140, 142, 143, 128, 122, 123, 124, 125, 126]
 ```
 
-2026-12-02 139 → 2026-12-31 125（-14）
+2026-12-03 139 → 2027-01-01 126（-13）
 
 
 ---

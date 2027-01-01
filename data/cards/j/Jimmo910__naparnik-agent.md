@@ -1,6 +1,6 @@
 # Jimmo910/naparnik-agent
 
-⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Jimmo910/naparnik-agent) · 个人维护
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Jimmo910/naparnik-agent) · 个人维护
 
 **跨平台终端 AI 编码代理，1С:Напарник 服务的独立 CLI 客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jimmo910/naparnik-agent 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-25 4 → 2026-12-31 4（+0）
+2026-12-25 4 → 2027-01-01 4（+0）
 
 
 ---

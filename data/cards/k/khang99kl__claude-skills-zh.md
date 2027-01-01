@@ -1,6 +1,6 @@
 # khang99kl/claude-skills-zh
 
-⭐ 334 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/khang99kl/claude-skills-zh) · [官网](https://khang99kl.github.io/claude-skills-zh/) · 个人维护 · 中文 README
+⭐ 334 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/khang99kl/claude-skills-zh) · [官网](https://khang99kl.github.io/claude-skills-zh/) · 个人维护 · 中文 README
 
 **面向中文开发者的 Claude Code/Codex/Cursor skills 合集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "khang99kl/claude-skills-zh 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 333 --> 335
     line [334, 334]
 ```
 
-2026-12-30 334 → 2026-12-31 334（+0）
+2026-12-30 334 → 2027-01-01 334（+0）
 
 
 ---

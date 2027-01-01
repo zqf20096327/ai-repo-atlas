@@ -1,6 +1,6 @@
 # kenz1117/dsh-ui-usage-billing
 
-⭐ 120 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kenz1117/dsh-ui-usage-billing) · [官网](https://www.npmjs.com/package/@kenz1117/dsh-ui-usage-billing) · 个人维护 · 中文 README
+⭐ 120 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kenz1117/dsh-ui-usage-billing) · [官网](https://www.npmjs.com/package/@kenz1117/dsh-ui-usage-billing) · 个人维护 · 中文 README
 
 **DSH 宿主的用量计费仪表盘插件：账本化统计模型开销**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kenz1117/dsh-ui-usage-billing 星数(近 11 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 109 --> 121
     line [110, 111, 112, 111, 114, 115, 116, 117, 118, 120, 120]
 ```
 
-2026-12-02 110 → 2026-12-31 120（+10）
+2026-12-03 110 → 2027-01-01 120（+10）
 
 
 ---

@@ -44,12 +44,12 @@ CrewAI 官方维护的 quickstart 与功能演示合集：每个示例独立可�
 ```mermaid
 xychart-beta
     title "crewAIInc/crewAI-quickstarts 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-02 70 → 2026-12-31 70（+0）
+2026-12-03 70 → 2027-01-01 70（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L7: Semantic segmentation of flood water (water / not water) from **Sentinel-1 radar** (optionally plus
 > L8: **Sentinel-2 optical**) with a U-Net in PyTorch, trained on **Sen1Floods11**. It is built to run on
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "The-Kind-Sage/VARUNASTRA 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ea4d56b82ad8` · [字段定义](../../DATASET.md)*

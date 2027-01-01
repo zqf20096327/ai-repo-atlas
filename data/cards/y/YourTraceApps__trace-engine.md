@@ -1,6 +1,6 @@
 # YourTraceApps/trace-engine
 
-⭐ 7 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/YourTraceApps/trace-engine) · [官网](https://www.yourtraceapp.com/engine/) · 个人维护
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/YourTraceApps/trace-engine) · [官网](https://www.yourtraceapp.com/engine/) · 个人维护
 
 **把多台自有电脑连成一体，跨机运行应用与本地 AI 模型**
 
@@ -41,6 +41,18 @@
 > L3: **Connect the computers you own, and use them as one.**
 > L35: **AI Models** Use a model on any of your computers as if it were on this one. A model too big for one can be split 
 > L105: AI models run through Ollama, which has its own local port
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YourTraceApps/trace-engine 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 14
+    line [7, 13]
+```
+
+2026-12-31 7 → 2027-01-01 13（+6）
 
 
 ---

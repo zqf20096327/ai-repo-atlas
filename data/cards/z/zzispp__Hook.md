@@ -1,6 +1,6 @@
 # zzispp/Hook
 
-⭐ 21 · Rust · MIT · 推送 2026-08-10 · [GitHub](https://github.com/zzispp/Hook) · [官网](https://zzispp.github.io/Hook) · 个人维护 · 中文 README
+⭐ 22 · Rust · MIT · 推送 2026-08-10 · [GitHub](https://github.com/zzispp/Hook) · [官网](https://zzispp.github.io/Hook) · 个人维护 · 中文 README
 
 **AI API 网关与运营平台：统一模型路由、计费与权限管理**
 
@@ -46,12 +46,12 @@ Rust + Next.js monorepo 实现的 AI API 网关：后端用 Axum/SeaORM/Redis/Po
 ```mermaid
 xychart-beta
     title "zzispp/Hook 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-12-02 21 → 2026-12-31 21（+0）
+2026-12-03 21 → 2027-01-01 22（+1）
 
 
 ---

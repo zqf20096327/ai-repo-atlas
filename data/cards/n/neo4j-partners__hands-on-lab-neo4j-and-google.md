@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "neo4j-partners/hands-on-lab-neo4j-and-google 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 125 --> 127
     line [126, 126]
 ```
 
-2026-12-02 126 → 2026-12-31 126（+0）
+2026-12-03 126 → 2027-01-01 126（+0）
 
 
 ---

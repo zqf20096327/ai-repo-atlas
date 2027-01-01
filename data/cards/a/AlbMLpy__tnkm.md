@@ -41,6 +41,18 @@ TNKM 是一个基于 JAX 的机器学习库，将核方法与低秩张量分解�
 > L14: It combines kernel methods with low-rank tensor decompositions to build scalable models with explicit rank control.
 > L16: TNKM is intended for research in machine learning, system identification, and time-series modeling.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlbMLpy/tnkm 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `af3cc6b4bfe1` · [字段定义](../../DATASET.md)*

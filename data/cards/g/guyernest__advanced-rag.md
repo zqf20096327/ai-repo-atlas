@@ -39,6 +39,18 @@ edX 课程《Mastering LLM with RAG》的配套资源仓库：8 个 Jupyter 笔�
 > L3: This repository includes a set of assets that are used in the above course, which dives
 > L16: 1. Simple RAG: This notebook introduces the fundamental concepts and implementation of Retrieval Augmented Generati
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guyernest/advanced-rag 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 399 --> 401
+    line [400, 400]
+```
+
+2026-12-31 400 → 2027-01-01 400（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `793724d3b9ed` · [字段定义](../../DATASET.md)*

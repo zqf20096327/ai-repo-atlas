@@ -1,6 +1,6 @@
 # guadalupemary48528-gif/coregold-perplexity-pro-research-ai-card-tutorial
 
-⭐ 22 · 推送 2026-12-28 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-perplexity-pro-research-ai-card-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 30 · 推送 2026-12-28 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-perplexity-pro-research-ai-card-tutorial) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **无外币卡学生开通 Perplexity Pro 等海外研究工具的虚拟卡教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "guadalupemary48528-gif/coregold-perplexity-pro-research-ai-card-tutorial 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 15 --> 23
-    line [16, 22]
+    title "guadalupemary48528-gif/coregold-perplexity-pro-research-ai-card-tutorial 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 15 --> 31
+    line [16, 22, 30]
 ```
 
-2026-12-30 16 → 2026-12-31 22（+6）
+2026-12-30 16 → 2027-01-01 30（+14）
 
 
 ---

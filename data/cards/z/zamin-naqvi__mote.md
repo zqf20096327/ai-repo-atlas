@@ -1,6 +1,6 @@
 # zamin-naqvi/mote
 
-⭐ 9 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zamin-naqvi/mote) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zamin-naqvi/mote) · 个人维护
 
 **Windows/Linux 离线本地 AI 应用：聊天、语音、图像全在本机**
 
@@ -47,12 +47,12 @@ Mote 是在 Windows 10/11 与 Linux x64 上全离线运行的桌面应用，单�
 ```mermaid
 xychart-beta
     title "zamin-naqvi/mote 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 10
-    line [3, 9, 9]
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 12
+    line [3, 9, 11]
 ```
 
-2026-12-28 3 → 2026-12-31 9（+6）
+2026-12-28 3 → 2027-01-01 11（+8）
 
 
 ---

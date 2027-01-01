@@ -1,6 +1,6 @@
 # shawnxie94/lumina
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 104 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shawnxie94/lumina) · [官网](https://lumina.shawnxie.top) · 个人维护 · 中文 README
 
 **个人阅读与信息管理工作台：网页采集+AI 摘要+知识库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shawnxie94/lumina 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-18", "2026-12-24"]
+    title "shawnxie94/lumina 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-18", "2026-12-24", "2027-01-01"]
     y-axis "stars" 100 --> 105
-    line [101, 102, 103, 104]
+    line [101, 102, 103, 104, 104]
 ```
 
-2026-11-25 101 → 2026-12-24 104（+3）
+2026-11-26 101 → 2027-01-01 104（+3）
 
 
 ---

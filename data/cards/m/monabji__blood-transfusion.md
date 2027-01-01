@@ -1,6 +1,6 @@
 # monabji/blood-transfusion
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/monabji/blood-transfusion) · [官网](https://monabji.github.io/blood-transfusion/) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/monabji/blood-transfusion) · [官网](https://monabji.github.io/blood-transfusion/) · 个人维护
 
 **本地代理：为编码 agent 裁剪冗余上下文以降低 token 开销**
 
@@ -40,6 +40,18 @@
 > L12: Every time you message a coding agent, it resends the whole conversation to the AI. That includes old test logs, re
 > L14: Blood Transfusion runs on your computer and strips that clutter before the message leaves. It keeps your prompt cac
 > L16: It is a free, 11 MB native program written in Blood. It works with Claude Code, Codex, OpenCode, and Gemini.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "monabji/blood-transfusion 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 27
+    line [5, 25]
+```
+
+2026-12-31 5 → 2027-01-01 25（+20）
 
 
 ---

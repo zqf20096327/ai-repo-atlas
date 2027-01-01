@@ -1,6 +1,6 @@
 # Ulmium/ulmium
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Ulmium/ulmium) · [官网](https://pypi.org/project/ulmium/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Ulmium/ulmium) · [官网](https://pypi.org/project/ulmium/) · 个人维护
 
 **面向开发者的 Apple 芯片本地 LLM 推理引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ulmium/ulmium 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 8
-    line [5, 7]
+    title "Ulmium/ulmium 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 11
+    line [5, 7, 10]
 ```
 
-2026-12-30 5 → 2026-12-31 7（+2）
+2026-12-30 5 → 2027-01-01 10（+5）
 
 
 ---

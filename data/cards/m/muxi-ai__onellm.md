@@ -47,12 +47,12 @@ Provider 无关的 Python 库，仿照 OpenAI 客户端 API 设计，开发者�
 ```mermaid
 xychart-beta
     title "muxi-ai/onellm 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-12-02 52 → 2026-12-31 52（+0）
+2026-12-03 52 → 2027-01-01 52（+0）
 
 
 ---

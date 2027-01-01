@@ -1,6 +1,6 @@
 # existed-name/Personal-Blogs
 
-⭐ 12 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/existed-name/Personal-Blogs) · [官网](https://github.com/existed-name/Personal-Blogs) · 个人维护 · 中文 README
+⭐ 13 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/existed-name/Personal-Blogs) · [官网](https://github.com/existed-name/Personal-Blogs) · 个人维护 · 中文 README
 
 **个人技术博客仓库：记录AI注册使用与项目部署经验**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "existed-name/Personal-Blogs 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 10 --> 13
-    line [11, 12]
+    title "existed-name/Personal-Blogs 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-12-28 11 → 2026-12-31 12（+1）
+2026-12-28 11 → 2027-01-01 13（+2）
 
 
 ---

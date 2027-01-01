@@ -1,6 +1,6 @@
 # WebWalker3D/Emergent-Worlds
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/WebWalker3D/Emergent-Worlds) · [官网](https://civ.kairo.icu/) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/WebWalker3D/Emergent-Worlds) · [官网](https://civ.kairo.icu/) · 个人维护
 
 **观看 100 个 LLM 居民自主演化文明并记录每次决策**
 
@@ -39,6 +39,18 @@
 
 > L5: **Watch 100 people build a civilization, one decision at a time.** A grower can leave the orchard to finish a waterm
 > L77: - **One shared model, one decision per living person.** Qwen3-4B-Instruct-2507, Q4_K_M runs locally through llama.c
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WebWalker3D/Emergent-Worlds 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-31 7 → 2027-01-01 8（+1）
 
 
 ---

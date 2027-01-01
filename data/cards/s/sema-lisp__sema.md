@@ -1,6 +1,6 @@
 # sema-lisp/sema
 
-⭐ 75 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sema-lisp/sema) · [官网](https://sema-lang.com/) · 组织维护
+⭐ 75 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sema-lisp/sema) · [官网](https://sema-lang.com/) · 组织维护
 
 **内置 LLM 原语的 Lisp 语言，供开发者构建 agent 脚本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sema-lisp/sema 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-30", "2026-12-31"]
+    title "sema-lisp/sema 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-30", "2027-01-01"]
     y-axis "stars" 70 --> 76
-    line [71, 73, 71, 72, 74, 75, 75]
+    line [73, 71, 72, 74, 75, 75]
 ```
 
-2026-12-02 71 → 2026-12-31 75（+4）
+2026-12-03 73 → 2027-01-01 75（+2）
 
 
 ---

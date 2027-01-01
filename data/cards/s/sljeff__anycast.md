@@ -47,12 +47,12 @@ Anycast 是一款 iOS 原生播客应用（iOS 18+，Swift/UIKit/GRDB），在�
 ```mermaid
 xychart-beta
     title "sljeff/anycast 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-12-02 64 → 2026-12-31 64（+0）
+2026-12-03 64 → 2027-01-01 64（+0）
 
 
 ---

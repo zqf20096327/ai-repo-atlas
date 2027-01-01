@@ -1,6 +1,6 @@
 # emrullah-enis-ctnky/DiskRadarwithAI
 
-⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/emrullah-enis-ctnky/DiskRadarwithAI) · [官网](https://emrullah-enis-ctnky.github.io/DiskRadarwithAI/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/emrullah-enis-ctnky/DiskRadarwithAI) · [官网](https://emrullah-enis-ctnky.github.io/DiskRadarwithAI/) · 个人维护
 
 **跨平台磁盘空间分析与重复文件查找工具，AI 辅助清理建议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emrullah-enis-ctnky/DiskRadarwithAI 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-27", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-27 3 → 2026-12-31 3（+0）
+2026-12-27 3 → 2027-01-01 4（+1）
 
 
 ---

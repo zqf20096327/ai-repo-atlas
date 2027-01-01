@@ -1,6 +1,6 @@
 # pathetic777/irodori-character-asmr-sop
 
-⭐ 28 · 推送 2026-12-26 · [GitHub](https://github.com/pathetic777/irodori-character-asmr-sop) · 个人维护 · 中文 README
+⭐ 29 · 推送 2026-12-26 · [GitHub](https://github.com/pathetic777/irodori-character-asmr-sop) · 个人维护 · 中文 README
 
 **喂给 AI 编程 Agent 的 Irodori-TTS 角色 ASMR 生产 SOP**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pathetic777/irodori-character-asmr-sop 星数(近 11 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 5 --> 30
-    line [7, 12, 14, 16, 18, 20, 24, 25, 26, 28, 28]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 5 --> 31
+    line [7, 12, 14, 16, 18, 20, 24, 25, 26, 28, 29]
 ```
 
-2026-12-19 7 → 2026-12-31 28（+21）
+2026-12-19 7 → 2027-01-01 29（+22）
 
 
 ---

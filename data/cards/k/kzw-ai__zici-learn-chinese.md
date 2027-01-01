@@ -1,6 +1,6 @@
 # kzw-ai/zici-learn-chinese
 
-⭐ 25 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kzw-ai/zici-learn-chinese) · [官网](https://learnchinese.kzwbelieve.top) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kzw-ai/zici-learn-chinese) · [官网](https://learnchinese.kzwbelieve.top) · 个人维护 · 中文 README
 
 **面向中文学习者的 HSK 1-4 自适应词汇学习网站**
 
@@ -40,6 +40,18 @@ Web 应用，教授 HSK 1-4（2025 大纲）共 1,989 个词：汉字结构、�
 > L7: Zici (字词, *zìcí*, “characters and words”) teaches the 1,989 words of HSK 1 to 4 (the 2025 syllabus) one at a time: h
 > L61: - The word lists, collocations, example sentences and the wrong options in multiple-choice questions were produced 
 > L126: The NLP pipeline that prepares the learning materials (jieba segmentation, corpus word frequency, collocations cho
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kzw-ai/zici-learn-chinese 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-31 25 → 2027-01-01 25（+0）
 
 
 ---

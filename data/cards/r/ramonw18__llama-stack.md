@@ -1,6 +1,6 @@
 # ramonw18/llama-stack
 
-⭐ 568 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ramonw18/llama-stack) · [官网](https://ramonw18.github.io/llama-stack/) · 个人维护
+⭐ 585 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ramonw18/llama-stack) · [官网](https://ramonw18.github.io/llama-stack/) · 个人维护
 
 **面向 ML 工程师的本地/托管推理统一 API 层**
 
@@ -45,13 +45,13 @@ Llama Stack 定位为运行开源模型推理与 agent 的统一 API 层，提�
 
 ```mermaid
 xychart-beta
-    title "ramonw18/llama-stack 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 619
-    line [49, 185, 259, 372, 436, 507, 568]
+    title "ramonw18/llama-stack 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 638
+    line [49, 185, 259, 372, 436, 507, 568, 585]
 ```
 
-2026-12-24 49 → 2026-12-31 568（+519）
+2026-12-24 49 → 2027-01-01 585（+536）
 
 
 ---

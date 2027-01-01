@@ -45,12 +45,12 @@ aimacode 项目发布的 Google Summer of Code 选题页面，列出为 Russell 
 ```mermaid
 xychart-beta
     title "aimacode/aima-gsoc 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 122 --> 124
     line [123, 123]
 ```
 
-2026-12-02 123 → 2026-12-31 123（+0）
+2026-12-03 123 → 2027-01-01 123（+0）
 
 
 ---

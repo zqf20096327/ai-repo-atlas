@@ -1,6 +1,6 @@
 # YANGXULE1412/Agent-Me
 
-⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/YANGXULE1412/Agent-Me) · [官网](https://github.com/YANGXULE1412/Agent-Me) · 个人维护 · 中文 README
+⭐ 69 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/YANGXULE1412/Agent-Me) · [官网](https://github.com/YANGXULE1412/Agent-Me) · 个人维护 · 中文 README
 
 **给多 AI 平台重度用户的多账号隔离工作台与协同工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "YANGXULE1412/Agent-Me 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 30 --> 69
-    line [33, 46, 48, 49, 48, 63, 66]
+    title "YANGXULE1412/Agent-Me 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 30 --> 72
+    line [33, 46, 48, 49, 48, 63, 66, 69]
 ```
 
-2026-12-24 33 → 2026-12-31 66（+33）
+2026-12-24 33 → 2027-01-01 69（+36）
 
 
 ---

@@ -1,6 +1,6 @@
 # Scottcjn/beacon-skill
 
-⭐ 230 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Scottcjn/beacon-skill) · [官网](https://rustchain.org) · 个人维护
+⭐ 230 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Scottcjn/beacon-skill) · [官网](https://rustchain.org) · 个人维护
 
 **AI agent 间带 RTC 支付的签名消息协议工具**
 
@@ -47,12 +47,12 @@ Beacon 是一个开放的 agent-to-agent 协议及 Python/CLI 实现：AI agent 
 ```mermaid
 xychart-beta
     title "Scottcjn/beacon-skill 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-19", "2027-01-01"]
     y-axis "stars" 229 --> 233
     line [232, 231, 232, 231, 230, 230]
 ```
 
-2026-12-02 232 → 2026-12-31 230（-2）
+2026-12-03 232 → 2027-01-01 230（-2）
 
 
 ---

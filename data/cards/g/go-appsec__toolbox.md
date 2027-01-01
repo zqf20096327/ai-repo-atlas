@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "go-appsec/toolbox 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    title "go-appsec/toolbox 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-12-02 43 → 2026-12-31 44（+1）
+2026-12-03 44 → 2027-01-01 44（+0）
 
 
 ---

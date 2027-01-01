@@ -1,6 +1,6 @@
 # nucket/NekoAI
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nucket/NekoAI) · [官网](https://nekoai.dev/) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nucket/NekoAI) · [官网](https://nekoai.dev/) · 个人维护
 
 **面向桌面用户的 AI 桌宠：陪伴、跟随光标并对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nucket/NekoAI 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-31"]
-    y-axis "stars" 25 --> 31
-    line [26, 27, 29, 30, 30]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2027-01-01"]
+    y-axis "stars" 25 --> 32
+    line [26, 27, 29, 30, 31]
 ```
 
-2026-12-02 26 → 2026-12-31 30（+4）
+2026-12-03 26 → 2027-01-01 31（+5）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/CoworkDashboard 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    title "microsoft/CoworkDashboard 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 14 --> 17
+    line [15, 16, 16]
 ```
 
-2026-12-01 14 → 2026-12-31 16（+2）
+2026-12-02 15 → 2027-01-01 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # widefleet/widefleet
 
-⭐ 112 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/widefleet/widefleet) · [官网](https://widefleet.com/) · 组织维护
+⭐ 113 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/widefleet/widefleet) · [官网](https://widefleet.com/) · 组织维护
 
 **供团队用 AI 生成内部应用并托管的开源 MCP 网关平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "widefleet/widefleet 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-14", "2026-12-16", "2026-12-22", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 101 --> 113
-    line [102, 104, 106, 109, 111, 112]
+    title "widefleet/widefleet 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-14", "2026-12-16", "2026-12-22", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 101 --> 114
+    line [102, 104, 106, 109, 111, 112, 113]
 ```
 
-2026-12-09 102 → 2026-12-31 112（+10）
+2026-12-09 102 → 2027-01-01 113（+11）
 
 
 ---

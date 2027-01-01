@@ -1,6 +1,6 @@
 # SciML/ReservoirComputing.jl
 
-⭐ 234 · Julia · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SciML/ReservoirComputing.jl) · [官网](https://docs.sciml.ai/ReservoirComputing/stable/) · 组织维护
+⭐ 234 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SciML/ReservoirComputing.jl) · [官网](https://docs.sciml.ai/ReservoirComputing/stable/) · 组织维护
 
 **面向科研用户的储层计算模型 Julia 库：构建与训练 ESN 等模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SciML/ReservoirComputing.jl 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 233 --> 235
     line [234, 234]
 ```
 
-2026-12-01 234 → 2026-12-31 234（+0）
+2026-12-02 234 → 2027-01-01 234（+0）
 
 
 ---

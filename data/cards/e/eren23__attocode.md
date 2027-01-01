@@ -1,6 +1,6 @@
 # eren23/attocode
 
-⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/eren23/attocode) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/eren23/attocode) · 个人维护
 
 **为 Codex/Claude Code/Cursor 等 MCP 客户端提供代码库理解的服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eren23/attocode 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 17（+0）
 
 
 ---

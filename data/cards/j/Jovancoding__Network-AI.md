@@ -1,6 +1,6 @@
 # Jovancoding/Network-AI
 
-⭐ 95 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
+⭐ 96 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
 
 **给多智能体系统加共享状态、护栏与预算的编排库**
 
@@ -45,12 +45,12 @@ TypeScript/Node.js 编写的多智能体编排器，以共享黑板（propose→
 ```mermaid
 xychart-beta
     title "Jovancoding/Network-AI 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-23", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 90 --> 96
-    line [91, 92, 93, 95, 95]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-23", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 90 --> 97
+    line [91, 92, 93, 95, 96]
 ```
 
-2026-12-02 91 → 2026-12-31 95（+4）
+2026-12-03 91 → 2027-01-01 96（+5）
 
 
 ---

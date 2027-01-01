@@ -1,6 +1,6 @@
 # FrederikHasecke/diffused-texture-addon
 
-⭐ 267 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/FrederikHasecke/diffused-texture-addon) · 个人维护
+⭐ 268 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/FrederikHasecke/diffused-texture-addon) · 个人维护
 
 **Blender 插件：在网格上直接生成 Stable Diffusion 贴图**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FrederikHasecke/diffused-texture-addon 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 261 --> 268
-    line [262, 264, 265, 266, 265, 264, 265, 267]
+    title "FrederikHasecke/diffused-texture-addon 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 261 --> 269
+    line [262, 264, 265, 266, 265, 264, 265, 267, 268]
 ```
 
-2026-12-01 262 → 2026-12-31 267（+5）
+2026-12-02 262 → 2027-01-01 268（+6）
 
 
 ---

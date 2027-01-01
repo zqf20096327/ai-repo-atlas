@@ -46,12 +46,12 @@ Optimum for Intel Gaudi（optimum-habana）是 Hugging Face Optimum 系列中面
 ```mermaid
 xychart-beta
     title "huggingface/optimum-habana 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 212 --> 214
     line [213, 213]
 ```
 
-2026-12-01 213 → 2026-12-31 213（+0）
+2026-12-02 213 → 2027-01-01 213（+0）
 
 
 ---

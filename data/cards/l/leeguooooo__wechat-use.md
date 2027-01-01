@@ -1,6 +1,6 @@
 # leeguooooo/wechat-use
 
-⭐ 248 · Shell · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/leeguooooo/wechat-use) · 个人维护 · 中文 README
+⭐ 250 · Shell · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/leeguooooo/wechat-use) · 个人维护 · 中文 README
 
 **给 AI 助手的本机微信读写 CLI/MCP：查记录、收消息、发消息**
 
@@ -40,6 +40,18 @@
 > L16: wechat-use 让 Claude Code、Codex、Cursor 这类 agent 和你自己的脚本读写本机微信：查会话、联系人和聊天记录，全文搜索，实时收消息，在后台发消息。只读写你本人登录的微信账号里的数据，全部在本机
 > L103: |MCP|支持 MCP 的客户端|stdio server：`wechat-mcp`（只读，历史、搜索、图片）；需要发送时另配 `wechat-send-mcp`|
 > L64:     A["Claude Code / Codex / Cursor<br/>(skill · MCP)"]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leeguooooo/wechat-use 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 247 --> 251
+    line [248, 250]
+```
+
+2026-12-31 248 → 2027-01-01 250（+2）
 
 
 ---

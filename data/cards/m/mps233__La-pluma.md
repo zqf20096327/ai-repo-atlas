@@ -1,6 +1,6 @@
 # mps233/La-pluma
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mps233/La-pluma) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mps233/La-pluma) · 个人维护 · 中文 README
 
 **明日方舟自托管自动化控制台，支持 AI 助手经 MCP 接管操作**
 
@@ -40,6 +40,18 @@
 > L21: La Pluma 是一个自托管的《明日方舟》自动化控制台，使用纯 Go 常驻 Worker 直连原生 `MaaCore`（无需安装 `maa-cli`），提供 macOS 原生客户端、Web / PWA 与 iOS 原生客户端，所
 > L33: - **AI 原生接入（MCP · Skill · Agent API）** — `/api/agent` 与 `/api/mcp` 共享 40 个带安全注解的语义化动作，支持 `dryRun` 预演、`Idempotency-K
 > L7:  《明日方舟》自托管自动化控制台（macOS 原生桌面端 · Web / PWA · iOS 原生客户端 · MCP / Skill）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mps233/La-pluma 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-31 21 → 2027-01-01 21（+0）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "callousedtank/digital-payment-fraud-detection 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-31"]
-    y-axis "stars" 23 --> 39
-    line [24, 26, 28, 30, 38, 38]
+    title "callousedtank/digital-payment-fraud-detection 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2027-01-01"]
+    y-axis "stars" 25 --> 39
+    line [26, 28, 30, 38, 38]
 ```
 
-2026-12-01 24 → 2026-12-31 38（+14）
+2026-12-02 26 → 2027-01-01 38（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # AbdelStark/awesome-typesafe-jev
 
-⭐ 625 · HTML · MIT · 推送 2026-11-01 · [GitHub](https://github.com/AbdelStark/awesome-typesafe-jev) · [官网](https://abdelstark.github.io/awesome-typesafe-jev/) · 个人维护
+⭐ 626 · HTML · MIT · 推送 2026-11-01 · [GitHub](https://github.com/AbdelStark/awesome-typesafe-jev) · [官网](https://abdelstark.github.io/awesome-typesafe-jev/) · 个人维护
 
 **TypeSafe Jev 模型的社区策展指南：接入路径与独立评测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AbdelStark/awesome-typesafe-jev 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-22", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-22", "2026-12-27", "2027-01-01"]
     y-axis "stars" 620 --> 627
-    line [621, 622, 621, 623, 624, 625, 626, 625, 625]
+    line [621, 622, 621, 623, 624, 625, 626, 625, 626]
 ```
 
-2026-12-02 621 → 2026-12-31 625（+4）
+2026-12-03 621 → 2027-01-01 626（+5）
 
 
 ---

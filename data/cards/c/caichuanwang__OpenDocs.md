@@ -46,12 +46,12 @@ OpenDocs 是一个 Python 库（opendocs-sdk），把 TXT、Markdown、PDF、DOC
 ```mermaid
 xychart-beta
     title "caichuanwang/OpenDocs 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2026-12-31 15（+0）
+2026-12-03 15 → 2027-01-01 15（+0）
 
 
 ---

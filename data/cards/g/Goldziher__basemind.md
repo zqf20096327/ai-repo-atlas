@@ -1,6 +1,6 @@
 # Goldziher/basemind
 
-⭐ 128 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Goldziher/basemind) · [官网](https://basemind.ai) · 个人维护
+⭐ 128 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Goldziher/basemind) · [官网](https://basemind.ai) · 个人维护
 
 **为编码 agent 提供代码/文档/记忆上下文的 MCP 服务器与 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Goldziher/basemind 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-31"]
+    title "Goldziher/basemind 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-31", "2027-01-01"]
     y-axis "stars" 123 --> 129
-    line [124, 125, 126, 127, 128]
+    line [124, 125, 126, 127, 128, 128]
 ```
 
-2026-11-23 124 → 2026-12-31 128（+4）
+2026-11-24 124 → 2027-01-01 128（+4）
 
 
 ---

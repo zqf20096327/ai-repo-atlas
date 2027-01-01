@@ -1,6 +1,6 @@
 # sentdm-examples/ai-voice-receptionist
 
-⭐ 12 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/sentdm-examples/ai-voice-receptionist) · [官网](https://docs.sent.dm) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sentdm-examples/ai-voice-receptionist) · [官网](https://docs.sent.dm) · 组织维护
 
 **小商户的 AI 电话前台：接听来电、预约并短信确认**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sentdm-examples/ai-voice-receptionist 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 2 --> 13
-    line [3, 4, 6, 5, 8, 12]
+    title "sentdm-examples/ai-voice-receptionist 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 20
+    line [3, 4, 6, 5, 8, 12, 19]
 ```
 
-2026-12-09 3 → 2026-12-31 12（+9）
+2026-12-09 3 → 2027-01-01 19（+16）
 
 
 ---

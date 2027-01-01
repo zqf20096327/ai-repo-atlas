@@ -1,6 +1,6 @@
 # zj895168-SHEEP/geminidock-win
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zj895168-SHEEP/geminidock-win) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zj895168-SHEEP/geminidock-win) · 个人维护 · 中文 README
 
 **把 Gemini 网页版变成 Windows 后台 MCP 子代理服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zj895168-SHEEP/geminidock-win 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7]
+    title "zj895168-SHEEP/geminidock-win 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 5, 6, 7, 9]
 ```
 
-2026-12-16 3 → 2026-12-31 7（+4）
+2026-12-16 3 → 2027-01-01 9（+6）
 
 
 ---

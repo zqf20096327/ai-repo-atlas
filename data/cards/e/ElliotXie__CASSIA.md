@@ -1,6 +1,6 @@
 # ElliotXie/CASSIA
 
-⭐ 114 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ElliotXie/CASSIA) · [官网](https://elliotxie.github.io/CASSIA/) · 组织维护
+⭐ 113 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ElliotXie/CASSIA) · [官网](https://elliotxie.github.io/CASSIA/) · 组织维护
 
 **给生信研究者的单细胞 RNA 数据细胞类型注释工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ElliotXie/CASSIA 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-19", "2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-19", "2026-12-23", "2027-01-01"]
     y-axis "stars" 110 --> 115
-    line [111, 112, 113, 114, 114]
+    line [111, 112, 113, 114, 113]
 ```
 
-2026-12-02 111 → 2026-12-31 114（+3）
+2026-12-03 111 → 2027-01-01 113（+2）
 
 
 ---

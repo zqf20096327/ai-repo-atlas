@@ -1,6 +1,6 @@
 # lswlc33/zeeho-dashboard-next
 
-⭐ 44 · Kotlin · 推送 2026-12-30 · [GitHub](https://github.com/lswlc33/zeeho-dashboard-next) · [官网](https://ZHB.雪中明月.TOP) · 个人维护 · 中文 README
+⭐ 45 · Kotlin · 推送 2026-12-31 · [GitHub](https://github.com/lswlc33/zeeho-dashboard-next) · [官网](https://ZHB.雪中明月.TOP) · 个人维护 · 中文 README
 
 **ZEEHO/极核车主的第三方跨平台原生车辆客户端**
 
@@ -40,6 +40,18 @@
 
 > L3: 面向 ZEEHO / 极核车主的第三方原生客户端，基于 Kotlin、Compose Multiplatform 与 COUI 构建。
 > L12: - **骑行与电池**：行程统计、充电与胎压记录；Android 支持基于历史记录估算电池健康/容量，查看周期历史与 OCV。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lswlc33/zeeho-dashboard-next 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
+```
+
+2026-12-31 44 → 2027-01-01 45（+1）
 
 
 ---

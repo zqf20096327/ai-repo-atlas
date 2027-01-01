@@ -1,6 +1,6 @@
 # maks-sh/scikit-uplift
 
-⭐ 825 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护 · 中文 README
+⭐ 824 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/maks-sh/scikit-uplift) · [官网](https://www.uplift-modeling.com) · 组织维护 · 中文 README
 
 **scikit-learn 风格的 Python uplift 建模库**
 
@@ -45,13 +45,13 @@ scikit-uplift (sklift) 是做 uplift 建模的 Python 包：估计处理（如�
 
 ```mermaid
 xychart-beta
-    title "maks-sh/scikit-uplift 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-31"]
+    title "maks-sh/scikit-uplift 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-31", "2027-01-01"]
     y-axis "stars" 819 --> 826
-    line [821, 820, 821, 823, 825]
+    line [821, 820, 821, 823, 825, 824]
 ```
 
-2026-12-05 821 → 2026-12-31 825（+4）
+2026-12-05 821 → 2027-01-01 824（+3）
 
 
 ---

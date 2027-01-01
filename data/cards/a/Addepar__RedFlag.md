@@ -1,6 +1,6 @@
 # Addepar/RedFlag
 
-⭐ 165 · Jinja · MIT · 推送 2026-05-22 · [GitHub](https://github.com/Addepar/RedFlag) · 组织维护
+⭐ 166 · Jinja · MIT · 推送 2026-05-22 · [GitHub](https://github.com/Addepar/RedFlag) · 组织维护
 
 **用 AI 识别高风险代码变更的安全审计工具，支持批量与 CI 模式**
 
@@ -46,12 +46,12 @@ Addepar 开发的代码安全审查工具：调用 LLM（默认经 AWS Bedrock �
 ```mermaid
 xychart-beta
     title "Addepar/RedFlag 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 163 --> 166
-    line [164, 165, 165]
+    x-axis ["2026-12-03", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 163 --> 167
+    line [164, 165, 166]
 ```
 
-2026-12-02 164 → 2026-12-31 165（+1）
+2026-12-03 164 → 2027-01-01 166（+2）
 
 
 ---

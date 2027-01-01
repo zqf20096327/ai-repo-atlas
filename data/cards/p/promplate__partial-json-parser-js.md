@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "promplate/partial-json-parser-js 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 247 --> 250
-    line [248, 249, 249]
+    title "promplate/partial-json-parser-js 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 248 --> 250
+    line [249, 249]
 ```
 
-2026-12-02 248 → 2026-12-31 249（+1）
+2026-12-03 249 → 2027-01-01 249（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Scottcjn/llama-cpp-power8
 
-⭐ 123 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Scottcjn/llama-cpp-power8) · [官网](https://rustchain.org) · 个人维护
+⭐ 123 · C · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Scottcjn/llama-cpp-power8) · [官网](https://rustchain.org) · 个人维护
 
 **为 IBM POWER8 优化的 llama.cpp 推理补丁集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/llama-cpp-power8 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-19", "2027-01-01"]
     y-axis "stars" 122 --> 125
     line [123, 124, 123, 123]
 ```
 
-2026-12-02 123 → 2026-12-31 123（+0）
+2026-12-03 123 → 2027-01-01 123（+0）
 
 
 ---

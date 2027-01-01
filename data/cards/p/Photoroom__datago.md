@@ -1,6 +1,6 @@
 # Photoroom/datago
 
-⭐ 129 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Photoroom/datago) · 组织维护
+⭐ 129 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Photoroom/datago) · 组织维护
 
 **面向图像 ML 训练的 Rust 实现高性能 Python 数据加载器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Photoroom/datago 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 128 --> 130
     line [129, 129]
 ```
 
-2026-12-01 129 → 2026-12-31 129（+0）
+2026-12-02 129 → 2027-01-01 129（+0）
 
 
 ---

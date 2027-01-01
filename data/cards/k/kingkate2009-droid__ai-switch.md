@@ -1,6 +1,6 @@
 # kingkate2009-droid/ai-switch
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/kingkate2009-droid/ai-switch) · [官网](https://github.com/kingkate2009-droid/ai-switch/releases) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kingkate2009-droid/ai-switch) · [官网](https://github.com/kingkate2009-droid/ai-switch/releases) · 个人维护 · 中文 README
 
 **本地 AI Key 中枢：改一处 Key，多个 CLI 工具同步生效**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kingkate2009-droid/ai-switch 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-23", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [13, 12, 12]
 ```
 
-2026-12-02 13 → 2026-12-31 12（-1）
+2026-12-03 13 → 2027-01-01 12（-1）
 
 
 ---

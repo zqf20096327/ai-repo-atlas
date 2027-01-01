@@ -1,6 +1,6 @@
 # pugport/pugport
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/pugport/pugport) · [官网](https://pugport.com) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/pugport/pugport) · [官网](https://pugport.com) · 个人维护 · 中文 README
 
 **把多个 AI 订阅账号聚合在一个聊天里，自动按用量路由任务**
 
@@ -46,12 +46,12 @@ PugPort 是一款桌面应用（Electron），面向付费了多个 AI 订阅的
 ```mermaid
 xychart-beta
     title "pugport/pugport 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-17", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-02 3 → 2026-12-31 4（+1）
+2026-12-03 3 → 2027-01-01 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # metravod/zori
 
-⭐ 6 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/metravod/zori) · 个人维护
+⭐ 7 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/metravod/zori) · 个人维护
 
 **本地可视化 DAG 控制台：编排、运行与比较 CLI 编码 Agent**
 
@@ -41,6 +41,18 @@
 > L22: zori is a local-first Rust CLI and embedded web console for orchestrating the CLI coding agents you already use — *
 > L34: Running several agents in tmux panes works until they need to coordinate. With plain terminals you end up creating 
 > L90: For coding tasks, wire the competing arms to a **derby** husky and give it a test or check command. Each arm works 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "metravod/zori 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-31 6 → 2027-01-01 7（+1）
 
 
 ---

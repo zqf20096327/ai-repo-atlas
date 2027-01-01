@@ -1,6 +1,6 @@
 # MChatzakis/DARTH
 
-⭐ 33 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/MChatzakis/DARTH) · [官网](https://mchatzakis.github.io/declarative-recall/) · 个人维护
+⭐ 34 · C++ · MIT · 推送 2026-11-16 · [GitHub](https://github.com/MChatzakis/DARTH) · [官网](https://mchatzakis.github.io/declarative-recall/) · 个人维护
 
 **向量检索研究代码：声明式召回目标下的学习型提前终止**
 
@@ -44,13 +44,13 @@ SIGMOD 2026 论文 DARTH 及扩展版 DARTH+ 的研究代码：在近似最近�
 
 ```mermaid
 xychart-beta
-    title "MChatzakis/DARTH 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 31 --> 34
-    line [32, 33]
+    title "MChatzakis/DARTH 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-12-01 32 → 2026-12-31 33（+1）
+2026-12-02 32 → 2027-01-01 34（+2）
 
 
 ---

@@ -42,6 +42,18 @@
 > L5: Each entry says who the book is for, why it is worth your time, and where to start if you won't read it cover to cov
 > L7: **Contents:** Learning paths · Software engineering · Python · Machine learning · Trading · Free resources · Contrib
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abhishakegupta91/Books 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 454 --> 456
+    line [455, 455]
+```
+
+2026-12-31 455 → 2027-01-01 455（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `facb8d261cd1` · [字段定义](../../DATASET.md)*

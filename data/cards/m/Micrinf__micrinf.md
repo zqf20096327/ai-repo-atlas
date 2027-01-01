@@ -1,6 +1,6 @@
 # Micrinf/micrinf
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Micrinf/micrinf) · [官网](https://micrinf.github.io) · 组织维护 · 中文 README
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Micrinf/micrinf) · [官网](https://micrinf.github.io) · 组织维护 · 中文 README
 
 **在 Apple M5 Mac 上本地运行 Qwen 模型的 Rust+Metal 轻量推理运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Micrinf/micrinf 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-23", "2027-01-01"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-16 3 → 2026-12-31 5（+2）
+2026-12-16 3 → 2027-01-01 5（+2）
 
 
 ---

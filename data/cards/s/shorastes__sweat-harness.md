@@ -1,6 +1,6 @@
 # shorastes/sweat-harness
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/shorastes/sweat-harness) · 个人维护
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/shorastes/sweat-harness) · 个人维护
 
 **本地优先的多 AI 编码 agent 编排器与故障转移代理**
 
@@ -40,6 +40,18 @@
 
 > L21: **Sweat Harness** is a standalone, local-first, zero-server **Meta-Harness** engineered to orchestrate hybrid AI co
 > L46: |**Sweat Harness (`shorastes/sweat-harness`)** *(this repo)*|**Standalone Meta-Harness & Multi-Agent Orchestrator**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shorastes/sweat-harness 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

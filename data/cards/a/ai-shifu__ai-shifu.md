@@ -1,6 +1,6 @@
 # ai-shifu/ai-shifu
 
-⭐ 335 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ai-shifu/ai-shifu) · [官网](https://ai-shifu.com) · 组织维护 · 中文 README
+⭐ 335 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ai-shifu/ai-shifu) · [官网](https://ai-shifu.com) · 组织维护 · 中文 README
 
 **面向创作者与教育团队的可扩展一对一 AI 教学 agent 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-shifu/ai-shifu 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-13", "2026-12-19", "2026-12-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-13", "2026-12-19", "2026-12-26", "2026-12-30", "2027-01-01"]
     y-axis "stars" 331 --> 336
     line [332, 333, 332, 333, 334, 335, 335]
 ```
 
-2026-12-02 332 → 2026-12-31 335（+3）
+2026-12-03 332 → 2027-01-01 335（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # lvdaxianer/nexum-AI
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lvdaxianer/nexum-AI) · [官网](https://www.npmjs.com/package/nexum-ai) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lvdaxianer/nexum-AI) · [官网](https://www.npmjs.com/package/nexum-ai) · 个人维护 · 中文 README
 
 **给构建 agent 产品的团队提供可嵌入的 Agent 运行时**
 
@@ -41,6 +41,18 @@ Nexum 是一个 UI 无关、协议优先的可组合 Agent 运行时，将运行
 > L12: Nexum is a UI-agnostic, protocol-first, composable Agent Runtime. It separates
 > L160: use out of the box. Nexum is an **embeddable, protocol-first Agent Runtime**
 > L171: |Model providers|9 official adapters and 50 built-in presets for OpenAI (Responses), Anthropic (Messages), DeepSee
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lvdaxianer/nexum-AI 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

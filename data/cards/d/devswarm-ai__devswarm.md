@@ -1,6 +1,6 @@
 # devswarm-ai/devswarm
 
-⭐ 148 · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/devswarm-ai/devswarm) · [官网](https://devswarm.ai) · 组织维护
+⭐ 149 · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/devswarm-ai/devswarm) · [官网](https://devswarm.ai) · 组织维护
 
 **桌面端并行运行多个 AI 编码助手的 AI 开发环境（ADE）**
 
@@ -44,13 +44,13 @@ DevSwarm 是一个 macOS/Windows 桌面应用：以 Git worktree 为每个工作
 
 ```mermaid
 xychart-beta
-    title "devswarm-ai/devswarm 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-31"]
+    title "devswarm-ai/devswarm 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 145 --> 150
-    line [149, 148, 147, 146, 147, 148]
+    line [149, 148, 147, 146, 147, 148, 149]
 ```
 
-2026-12-01 149 → 2026-12-31 148（-1）
+2026-12-02 149 → 2027-01-01 149（+0）
 
 
 ---

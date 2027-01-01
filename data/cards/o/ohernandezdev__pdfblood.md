@@ -1,6 +1,6 @@
 # ohernandezdev/pdfblood
 
-⭐ 61 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ohernandezdev/pdfblood) · [官网](https://pdfblood.com) · 个人维护
+⭐ 64 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ohernandezdev/pdfblood) · [官网](https://pdfblood.com) · 个人维护
 
 **给开发者与 AI agent 的单二进制 PDF 读取、编辑、生成 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ohernandezdev/pdfblood 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 49 --> 62
-    line [50, 61]
+    title "ohernandezdev/pdfblood 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 49 --> 65
+    line [50, 61, 64]
 ```
 
-2026-12-30 50 → 2026-12-31 61（+11）
+2026-12-30 50 → 2027-01-01 64（+14）
 
 
 ---

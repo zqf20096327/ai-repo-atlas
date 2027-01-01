@@ -41,6 +41,18 @@
 > L212: Mọi thứ chạy trong trình duyệt bằng ONNX Runtime Web, ảnh không gửi đi đâu. Mở một lần rồi thì dùng được cả khi mấ
 > L224: python -m pcbyolo.detector web/samples/bo-thieu-lo.jpg --out ket_qua.jpg
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Khanhnlenguyen/pcb-multi-dataset-yolo 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `7a26a4dda9f5` · [字段定义](../../DATASET.md)*

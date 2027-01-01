@@ -1,6 +1,6 @@
 # EtheaDev/Delphi-HelpChatAI
 
-⭐ 15 · Pascal · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/EtheaDev/Delphi-HelpChatAI) · [官网](https://ethea.it/docs/helpchatai/) · 组织维护
+⭐ 15 · Pascal · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/EtheaDev/Delphi-HelpChatAI) · [官网](https://ethea.it/docs/helpchatai/) · 组织维护
 
 **给 Delphi 应用加应用内 AI 帮助助手的组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EtheaDev/Delphi-HelpChatAI 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-23", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-23 15 → 2026-12-31 15（+0）
+2026-12-23 15 → 2027-01-01 15（+0）
 
 
 ---

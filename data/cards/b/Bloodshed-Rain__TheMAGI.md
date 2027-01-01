@@ -1,6 +1,6 @@
 # Bloodshed-Rain/TheMAGI
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Bloodshed-Rain/TheMAGI) · [官网](https://themagi.gg) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Bloodshed-Rain/TheMAGI) · [官网](https://themagi.gg) · 个人维护
 
 **Smash Bros. Melee 玩家的本地回放统计与 AI 教练工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Bloodshed-Rain/TheMAGI 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-31"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2027-01-01"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-12-02 12 → 2026-12-31 15（+3）
+2026-12-03 12 → 2027-01-01 16（+4）
 
 
 ---

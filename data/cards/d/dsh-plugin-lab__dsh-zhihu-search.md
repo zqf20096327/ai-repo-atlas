@@ -1,6 +1,6 @@
 # dsh-plugin-lab/dsh-zhihu-search
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dsh-plugin-lab/dsh-zhihu-search) · [官网](https://zl-vertex.feishu.cn/wiki/VDGtwUOzIiWNEUkXiGHcvzYDnLc) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dsh-plugin-lab/dsh-zhihu-search) · [官网](https://zl-vertex.feishu.cn/wiki/VDGtwUOzIiWNEUkXiGHcvzYDnLc) · 组织维护 · 中文 README
 
 **给 DSH 接入知乎站内/全网搜索与直答的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dsh-plugin-lab/dsh-zhihu-search 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-22", "2026-12-27", "2027-01-01"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-12-02 21 → 2026-12-31 23（+2）
+2026-12-03 21 → 2027-01-01 23（+2）
 
 
 ---

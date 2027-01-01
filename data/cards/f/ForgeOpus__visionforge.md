@@ -1,6 +1,6 @@
 # ForgeOpus/visionforge
 
-⭐ 15 · TypeScript · BSD-3-Clause · 推送 2026-04-28 · [GitHub](https://github.com/ForgeOpus/visionforge) · [官网](https://visionforge.forgeopus.org) · 个人维护
+⭐ 16 · TypeScript · BSD-3-Clause · 推送 2026-04-28 · [GitHub](https://github.com/ForgeOpus/visionforge) · [官网](https://visionforge.forgeopus.org) · 个人维护
 
 **拖拽式可视化神经网络搭建器，导出 PyTorch/TensorFlow 代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ForgeOpus/visionforge 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-01 15 → 2026-12-31 15（+0）
+2026-12-02 15 → 2027-01-01 16（+1）
 
 
 ---

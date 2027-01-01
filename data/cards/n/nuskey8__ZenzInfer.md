@@ -1,6 +1,6 @@
 # nuskey8/ZenzInfer
 
-⭐ 10 · Zig · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nuskey8/ZenzInfer) · 个人维护
+⭐ 11 · Zig · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nuskey8/ZenzInfer) · 个人维护
 
 **面向日语 IME zenz 模型的专用推理引擎，多语言绑定**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nuskey8/ZenzInfer 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 11
-    line [7, 10]
+    title "nuskey8/ZenzInfer 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 12
+    line [7, 10, 11]
 ```
 
-2026-12-30 7 → 2026-12-31 10（+3）
+2026-12-30 7 → 2027-01-01 11（+4）
 
 
 ---

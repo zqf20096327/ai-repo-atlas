@@ -1,6 +1,6 @@
 # clay-good/anvilate
 
-⭐ 13 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/clay-good/anvilate) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/clay-good/anvilate) · 个人维护
 
 **本地机械工程检查工具：经 MCP 供 AI agent 调用出 STEP/DXF**
 
@@ -47,12 +47,12 @@ Anvilate 是本地运行的机械工程筛查与绘图工具：对板、支架�
 ```mermaid
 xychart-beta
     title "clay-good/anvilate 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-01 12 → 2026-12-31 13（+1）
+2026-12-02 12 → 2027-01-01 13（+1）
 
 
 ---

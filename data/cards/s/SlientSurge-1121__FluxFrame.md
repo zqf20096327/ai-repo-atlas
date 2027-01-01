@@ -41,6 +41,18 @@
 > L8: - **完整对接 MiniMax-H3 官方 ComfyUI API**：
 > L16:  - 内置 **双栏 AI 提示词优化器**（兼容 OpenAI 格式接口与原生 Gemini API，内置 5 套影视/漫改/换人配方）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SlientSurge-1121/FluxFrame 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fd5fe512168f` · [字段定义](../../DATASET.md)*

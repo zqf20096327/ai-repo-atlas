@@ -45,13 +45,13 @@ scikit-learn 兼容的 Python 库，提供多种用 LLM 解释和预测文本数
 
 ```mermaid
 xychart-beta
-    title "csinva/imodelsX 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "csinva/imodelsX 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 176 --> 179
-    line [177, 178]
+    line [177, 178, 178]
 ```
 
-2026-12-02 177 → 2026-12-31 178（+1）
+2026-12-03 177 → 2027-01-01 178（+1）
 
 
 ---

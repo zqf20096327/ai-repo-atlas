@@ -1,6 +1,6 @@
 # Nbill27/muse-opencode
 
-⭐ 21 · Python · 推送 2026-11-04 · [GitHub](https://github.com/Nbill27/muse-opencode) · 个人维护
+⭐ 22 · Python · 推送 2026-11-04 · [GitHub](https://github.com/Nbill27/muse-opencode) · 个人维护
 
 **把 muse.ai 网页聊天封装成 OpenAI 兼容 API 的本地中继**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nbill27/muse-opencode 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 21, 20, 21, 21]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 21, 20, 21, 22]
 ```
 
-2026-12-02 18 → 2026-12-31 21（+3）
+2026-12-03 18 → 2027-01-01 22（+4）
 
 
 ---

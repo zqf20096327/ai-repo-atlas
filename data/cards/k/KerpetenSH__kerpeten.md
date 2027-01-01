@@ -1,6 +1,6 @@
 # KerpetenSH/kerpeten
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/KerpetenSH/kerpeten) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KerpetenSH/kerpeten) · 组织维护
 
 **终端里的 AI 代码审查 CLI：双模型互相质证减少误报**
 
@@ -45,13 +45,13 @@ Kerpeten 是命令行代码审查工具：读取当前分支相对基线的 diff
 
 ```mermaid
 xychart-beta
-    title "KerpetenSH/kerpeten 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-15", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 9, 10, 10]
+    title "KerpetenSH/kerpeten 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-15", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10, 10]
 ```
 
-2026-12-02 7 → 2026-12-31 10（+3）
+2026-12-03 8 → 2027-01-01 10（+2）
 
 
 ---

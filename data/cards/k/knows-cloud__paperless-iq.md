@@ -1,6 +1,6 @@
 # knows-cloud/paperless-iq
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/knows-cloud/paperless-iq) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/knows-cloud/paperless-iq) · 个人维护
 
 **为 Paperless-NGX 加装 LLM 元数据标注与 RAG 文档问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "knows-cloud/paperless-iq 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-02 16 → 2026-12-31 16（+0）
+2026-12-03 16 → 2027-01-01 16（+0）
 
 
 ---

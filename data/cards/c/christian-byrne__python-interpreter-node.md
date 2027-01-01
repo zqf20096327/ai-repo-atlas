@@ -40,6 +40,18 @@
 > L21: - Write Python code that executes when the workflow is queued
 > L32: 1. `cd` into `ComfyUI/custom_nodes` directory
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "christian-byrne/python-interpreter-node 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 75 --> 77
+    line [76, 76]
+```
+
+2026-12-31 76 → 2027-01-01 76（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a09d8c3ae084` · [字段定义](../../DATASET.md)*

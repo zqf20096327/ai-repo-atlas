@@ -1,6 +1,6 @@
 # tbrunoh/african-context-engine
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/tbrunoh/african-context-engine) · [官网](https://tbrunoh.github.io/ace/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tbrunoh/african-context-engine) · [官网](https://tbrunoh.github.io/ace/) · 个人维护
 
 **为无法装 App 的非洲用户提供 USSD/SMS 可溯源问答与应急号码**
 
@@ -47,12 +47,12 @@ ACE 是一个面向非洲用户的本地知识问答引擎：无需语言模型�
 ```mermaid
 xychart-beta
     title "tbrunoh/african-context-engine 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-31 3（+0）
+2026-12-26 3 → 2027-01-01 3（+0）
 
 
 ---

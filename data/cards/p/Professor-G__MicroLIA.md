@@ -1,6 +1,6 @@
 # Professor-G/MicroLIA
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-01-26 · [GitHub](https://github.com/Professor-G/MicroLIA) · 组织维护
+⭐ 18 · Python · GPL-3.0 · 推送 2026-01-26 · [GitHub](https://github.com/Professor-G/MicroLIA) · 组织维护
 
 **用机器学习检测广域巡天数据中微引力透镜事件的分类引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Professor-G/MicroLIA 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-12-01 17 → 2026-12-31 17（+0）
+2026-12-02 17 → 2027-01-01 18（+1）
 
 
 ---

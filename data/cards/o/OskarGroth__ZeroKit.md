@@ -1,6 +1,6 @@
 # OskarGroth/ZeroKit
 
-⭐ 395 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/OskarGroth/ZeroKit) · [官网](https://oskargroth.com/blog/zerokit-metal-ui) · 个人维护
+⭐ 410 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/OskarGroth/ZeroKit) · [官网](https://oskargroth.com/blog/zerokit-metal-ui) · 个人维护
 
 **macOS/iOS 直绘 Metal 的 UI 框架，支持 AI 可验证测试**
 
@@ -44,13 +44,13 @@ ZeroKit 是面向 macOS 14+ 与 iOS 17+ 的 direct-to-Metal UI 框架：在单�
 
 ```mermaid
 xychart-beta
-    title "OskarGroth/ZeroKit 星数(近 10 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 67 --> 424
-    line [96, 194, 211, 223, 270, 290, 295, 325, 378, 395]
+    title "OskarGroth/ZeroKit 星数(近 11 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 65 --> 441
+    line [96, 194, 211, 223, 270, 290, 295, 325, 378, 395, 410]
 ```
 
-2026-12-21 96 → 2026-12-31 395（+299）
+2026-12-21 96 → 2027-01-01 410（+314）
 
 
 ---

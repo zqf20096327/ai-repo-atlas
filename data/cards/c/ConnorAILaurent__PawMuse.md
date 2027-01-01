@@ -1,6 +1,6 @@
 # ConnorAILaurent/PawMuse
 
-⭐ 812 · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ConnorAILaurent/PawMuse) · [官网](https://pawmuse.feixucoffee.xyz) · 组织维护 · 中文 README
+⭐ 815 · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ConnorAILaurent/PawMuse) · [官网](https://pawmuse.feixucoffee.xyz) · 组织维护 · 中文 README
 
 **桌面 3D 陪伴宠物应用：键鼠联动互动与日程语音提醒**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ConnorAILaurent/PawMuse 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 78 --> 878
-    line [144, 300, 688, 802, 811, 812]
+    title "ConnorAILaurent/PawMuse 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 77 --> 882
+    line [144, 300, 688, 802, 811, 812, 815]
 ```
 
-2026-12-24 144 → 2026-12-31 812（+668）
+2026-12-24 144 → 2027-01-01 815（+671）
 
 
 ---

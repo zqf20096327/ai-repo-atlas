@@ -1,6 +1,6 @@
 # fengyungithub/dsh-short-video-studio
 
-⭐ 59 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/fengyungithub/dsh-short-video-studio) · 个人维护 · 中文 README
+⭐ 60 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/fengyungithub/dsh-short-video-studio) · 个人维护 · 中文 README
 
 **本地 ComfyUI 上的 AI 短剧/动画画布创作工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fengyungithub/dsh-short-video-studio 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 48 --> 60
-    line [49, 50, 51, 53, 54, 55, 56, 57, 58, 59]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 49 --> 61
+    line [50, 51, 53, 54, 55, 56, 57, 58, 59, 60]
 ```
 
-2026-12-01 49 → 2026-12-31 59（+10）
+2026-12-02 50 → 2027-01-01 60（+10）
 
 
 ---

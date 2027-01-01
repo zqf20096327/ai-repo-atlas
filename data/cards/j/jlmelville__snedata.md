@@ -1,6 +1,6 @@
 # jlmelville/snedata
 
-⭐ 13 · R · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/jlmelville/snedata) · [官网](http://jlmelville.github.io/snedata/) · 个人维护
+⭐ 13 · R · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jlmelville/snedata) · [官网](http://jlmelville.github.io/snedata/) · 个人维护
 
 **为 t-SNE 等降维方法生成仿真与常用示例数据的 R 包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jlmelville/snedata 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 13（+0）
 
 
 ---

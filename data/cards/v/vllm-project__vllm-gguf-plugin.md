@@ -1,6 +1,6 @@
 # vllm-project/vllm-gguf-plugin
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/vllm-project/vllm-gguf-plugin) · 组织维护
+⭐ 65 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/vllm-project/vllm-gguf-plugin) · 组织维护
 
 **为 vLLM 提供树外 GGUF 量化支持的插件**
 
@@ -44,12 +44,12 @@ vLLM 官方项目下的树外量化插件：在 vLLM 移除树内 GGUF 支持后
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-gguf-plugin 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 61 --> 65
-    line [62, 63, 64, 64]
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 61 --> 66
+    line [62, 63, 64, 65]
 ```
 
-2026-12-01 62 → 2026-12-31 64（+2）
+2026-12-02 62 → 2027-01-01 65（+3）
 
 
 ---

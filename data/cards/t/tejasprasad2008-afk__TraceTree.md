@@ -1,6 +1,6 @@
 # tejasprasad2008-afk/TraceTree
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree.tejasprasad.me/) · 个人维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree.tejasprasad.me/) · 个人维护
 
 **运行时行为沙箱：审计不可信 MCP 服务器与 PyPI/npm 包的供应链攻击**
 
@@ -45,12 +45,12 @@ TraceTree（twig）是一个运行时行为审计沙箱：将目标（MCP 服务
 ```mermaid
 xychart-beta
     title "tejasprasad2008-afk/TraceTree 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-24", "2027-01-01"]
     y-axis "stars" 42 --> 47
     line [43, 44, 45, 44, 45, 46, 46]
 ```
 
-2026-12-01 43 → 2026-12-31 46（+3）
+2026-12-02 43 → 2027-01-01 46（+3）
 
 
 ---

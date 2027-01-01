@@ -1,6 +1,6 @@
 # WcpDDD/dario-desktop-pet
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/WcpDDD/dario-desktop-pet) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/WcpDDD/dario-desktop-pet) · 个人维护 · 中文 README
 
 **macOS/Windows Live2D 桌宠：可视化监听本机 AI Coding Agent 任务并秒切会话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WcpDDD/dario-desktop-pet 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "WcpDDD/dario-desktop-pet 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-30 3 → 2026-12-31 4（+1）
+2026-12-30 3 → 2027-01-01 4（+1）
 
 
 ---

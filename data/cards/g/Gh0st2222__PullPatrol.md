@@ -41,6 +41,18 @@
 > L3: A Windows app that looks after the pull requests and issues of your GitHub repositories. AI reviewers read every cha
 > L86: PullPatrol stays free with your own key. **PullPatrol Pro** is the same app with the AI included: pick a plan, and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gh0st2222/PullPatrol 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e27e5bef8cc3` · [字段定义](../../DATASET.md)*

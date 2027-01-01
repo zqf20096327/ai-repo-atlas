@@ -1,6 +1,6 @@
 # the-sentinel-ai/sentinel-ai
 
-⭐ 3 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/the-sentinel-ai/sentinel-ai) · 组织维护
+⭐ 4 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/the-sentinel-ai/sentinel-ai) · 组织维护
 
 **给安全测试人员的桌面自主侦察与漏洞审计 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "the-sentinel-ai/sentinel-ai 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-31 3（+0）
+2026-12-21 3 → 2027-01-01 4（+1）
 
 
 ---

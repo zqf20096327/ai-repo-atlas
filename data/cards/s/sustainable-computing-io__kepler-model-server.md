@@ -44,12 +44,12 @@ Kepler 项目的模型服务器组件，包含模型服务器、estimator、离�
 ```mermaid
 xychart-beta
     title "sustainable-computing-io/kepler-model-server 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-20", "2027-01-01"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-12-01 31 → 2026-12-31 32（+1）
+2026-12-02 31 → 2027-01-01 32（+1）
 
 
 ---

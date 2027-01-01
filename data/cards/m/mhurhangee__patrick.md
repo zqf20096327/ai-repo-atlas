@@ -45,12 +45,12 @@ Windows 桌面应用，AI agent 在用户自己的 .docx 文件中以 Word 原�
 ```mermaid
 xychart-beta
     title "mhurhangee/patrick 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-02 25 → 2026-12-31 25（+0）
+2026-12-03 25 → 2027-01-01 25（+0）
 
 
 ---

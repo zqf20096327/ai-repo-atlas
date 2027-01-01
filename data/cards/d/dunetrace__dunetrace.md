@@ -1,6 +1,6 @@
 # dunetrace/dunetrace
 
-⭐ 75 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/dunetrace/dunetrace) · [官网](https://dunetrace.com/) · 组织维护
+⭐ 75 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/dunetrace/dunetrace) · [官网](https://dunetrace.com/) · 组织维护
 
 **AI agent 运行时可靠性层：实时捕获并阻断故障**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dunetrace/dunetrace 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-17", "2027-01-01"]
     y-axis "stars" 71 --> 76
     line [72, 73, 75, 75]
 ```
 
-2026-12-01 72 → 2026-12-31 75（+3）
+2026-12-02 72 → 2027-01-01 75（+3）
 
 
 ---

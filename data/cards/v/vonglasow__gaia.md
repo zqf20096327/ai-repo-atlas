@@ -1,6 +1,6 @@
 # vonglasow/gaia
 
-⭐ 12 · Go · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/vonglasow/gaia) · 个人维护
+⭐ 13 · Go · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/vonglasow/gaia) · 个人维护
 
 **Go 编写的本地模型 CLI：问答、代理、调查、聊天与 MCP 服务**
 
@@ -46,12 +46,12 @@ Gaia 是用 Go 编写的命令行工具，通过本地 API 与语言模型交互
 ```mermaid
 xychart-beta
     title "vonglasow/gaia 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-02 12 → 2026-12-31 12（+0）
+2026-12-03 12 → 2027-01-01 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # master5d/claude-design-skills
 
-⭐ 47 · 推送 2026-03-28 · [GitHub](https://github.com/master5d/claude-design-skills) · 个人维护
+⭐ 47 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/master5d/claude-design-skills) · 个人维护
 
 **给 Claude Code 工程师的三层 UI/UX 设计技能工具集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "master5d/claude-design-skills 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-21", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-20", "2026-12-21", "2026-12-30", "2027-01-01"]
     y-axis "stars" 43 --> 48
     line [44, 45, 46, 47, 47]
 ```
 
-2026-12-02 44 → 2026-12-31 47（+3）
+2026-12-03 44 → 2027-01-01 47（+3）
 
 
 ---

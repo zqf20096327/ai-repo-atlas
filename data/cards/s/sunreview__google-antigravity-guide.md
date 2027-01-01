@@ -1,6 +1,6 @@
 # sunreview/google-antigravity-guide
 
-⭐ 9 · 推送 2026-12-29 · [GitHub](https://github.com/sunreview/google-antigravity-guide) · [官网](https://oksub.net/gemini) · 组织维护 · 中文 README
+⭐ 13 · 推送 2026-12-29 · [GitHub](https://github.com/sunreview/google-antigravity-guide) · [官网](https://oksub.net/gemini) · 组织维护 · 中文 README
 
 **国内用户使用与充值 Gemini / Antigravity 的图文教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sunreview/google-antigravity-guide 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 10
-    line [3, 9]
+    title "sunreview/google-antigravity-guide 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 14
+    line [3, 9, 13]
 ```
 
-2026-12-30 3 → 2026-12-31 9（+6）
+2026-12-30 3 → 2027-01-01 13（+10）
 
 
 ---

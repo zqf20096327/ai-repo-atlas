@@ -1,6 +1,6 @@
 # geraldtrure-create/individual-vs-team-plan-ai-studio-setup.md
 
-⭐ 7 · 推送 2026-12-30 · [GitHub](https://github.com/geraldtrure-create/individual-vs-team-plan-ai-studio-setup.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 15 · 推送 2026-12-30 · [GitHub](https://github.com/geraldtrure-create/individual-vs-team-plan-ai-studio-setup.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **CoreGold 虚拟卡个人/团队计划选型教程与台账模板**
 
@@ -39,6 +39,18 @@
 
 > L2: 从单人 AI 效率玩家到 3–10 人小工作室或跨境电商团队，对比 CoreGold 个人计划与团队计划的适用场景，附内部台账模板、研发/设计/投放分卡策略与月底 5 分钟对账 SOP。
 > L9: ## 一、个人计划 vs 团队计划怎么选？
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "geraldtrure-create/individual-vs-team-plan-ai-studio-setup.md 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 16
+    line [7, 15]
+```
+
+2026-12-31 7 → 2027-01-01 15（+8）
 
 
 ---

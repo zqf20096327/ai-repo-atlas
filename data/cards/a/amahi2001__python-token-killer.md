@@ -45,13 +45,13 @@ ptk 接收任意 Python 对象，自动检测内容类型（dict/list/code/log/d
 
 ```mermaid
 xychart-beta
-    title "amahi2001/python-token-killer 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    title "amahi2001/python-token-killer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-12-02 14 → 2026-12-31 15（+1）
+2026-12-03 15 → 2027-01-01 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BigCactusLabs/dead-letter
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/BigCactusLabs/dead-letter) · [官网](https://pypi.org/project/dead-letter/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/BigCactusLabs/dead-letter) · [官网](https://pypi.org/project/dead-letter/) · 组织维护
 
 **将 .eml/.mbox 邮件（含 Gmail Takeout）转为 LLM 就绪 Markdown 的转换器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BigCactusLabs/dead-letter 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-16", "2026-12-30", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-16 10 → 2026-12-31 11（+1）
+2026-12-16 10 → 2027-01-01 11（+1）
 
 
 ---

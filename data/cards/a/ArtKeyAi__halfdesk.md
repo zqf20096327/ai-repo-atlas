@@ -1,6 +1,6 @@
 # ArtKeyAi/halfdesk
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ArtKeyAi/halfdesk) · [官网](https://halfdesk.io) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/ArtKeyAi/halfdesk) · [官网](https://halfdesk.io) · 组织维护
 
 **把 AI 工作流打包成桌面业务应用，由你自己的 agent 运行**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArtKeyAi/halfdesk 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 15
-    line [7, 9, 10, 13, 14]
+    title "ArtKeyAi/halfdesk 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 6 --> 16
+    line [7, 9, 10, 13, 14, 15]
 ```
 
-2026-12-23 7 → 2026-12-31 14（+7）
+2026-12-23 7 → 2027-01-01 15（+8）
 
 
 ---

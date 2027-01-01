@@ -1,6 +1,6 @@
 # msmarkgu/RelayFreeLLM
 
-⭐ 179 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/msmarkgu/RelayFreeLLM) · [官网](https://gemlight.42web.io) · 个人维护
+⭐ 180 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/msmarkgu/RelayFreeLLM) · [官网](https://gemlight.42web.io) · 个人维护
 
 **开源 API 网关：将免费 AI 提供商聚合为单一 OpenAI 兼容端点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "msmarkgu/RelayFreeLLM 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-31"]
-    y-axis "stars" 177 --> 180
-    line [178, 179, 179]
+    x-axis ["2026-12-03", "2026-12-14", "2027-01-01"]
+    y-axis "stars" 177 --> 181
+    line [178, 179, 180]
 ```
 
-2026-12-02 178 → 2026-12-31 179（+1）
+2026-12-03 178 → 2027-01-01 180（+2）
 
 
 ---

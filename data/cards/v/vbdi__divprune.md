@@ -1,6 +1,6 @@
 # vbdi/divprune
 
-⭐ 98 · Python · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/vbdi/divprune) · 个人维护
+⭐ 99 · Python · NOASSERTION · 推送 2026-04-16 · [GitHub](https://github.com/vbdi/divprune) · 个人维护
 
 **面向大型多模态模型的多样性视觉 token 剪枝方法（CVPR 2025）**
 
@@ -46,12 +46,12 @@ CVPR 2025 论文 DivPrune 的官方代码库：基于多样性的视觉 token �
 ```mermaid
 xychart-beta
     title "vbdi/divprune 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 93 --> 99
-    line [94, 95, 96, 97, 98, 98]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 93 --> 100
+    line [94, 95, 96, 97, 98, 99]
 ```
 
-2026-12-02 94 → 2026-12-31 98（+4）
+2026-12-03 94 → 2027-01-01 99（+5）
 
 
 ---

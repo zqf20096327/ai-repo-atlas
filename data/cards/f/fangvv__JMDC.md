@@ -1,6 +1,6 @@
 # fangvv/JMDC
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/fangvv/JMDC) · [官网](https://fangvv.github.io/JMDC/) · 组织维护 · 中文 README
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/fangvv/JMDC) · [官网](https://fangvv.github.io/JMDC/) · 组织维护 · 中文 README
 
 **论文源码：边缘-云协同的 DNN 模型与数据联合压缩推理系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fangvv/JMDC 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-01 26 → 2026-12-31 26（+0）
+2026-12-02 26 → 2027-01-01 26（+0）
 
 
 ---

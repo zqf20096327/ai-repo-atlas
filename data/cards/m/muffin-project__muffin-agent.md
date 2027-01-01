@@ -1,6 +1,6 @@
 # muffin-project/muffin-agent
 
-⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/muffin-project/muffin-agent) · 个人维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/muffin-project/muffin-agent) · 个人维护
 
 **单人运营的持久记忆个人 agent，跨模型/工具/界面保持连续性**
 
@@ -46,12 +46,12 @@ Muffin 是一个由所有者自托管运行的长期个人 agent：将持久语�
 ```mermaid
 xychart-beta
     title "muffin-project/muffin-agent 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-01 34 → 2026-12-31 34（+0）
+2026-12-02 34 → 2027-01-01 34（+0）
 
 
 ---

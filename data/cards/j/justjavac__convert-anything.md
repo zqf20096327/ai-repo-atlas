@@ -1,6 +1,6 @@
 # justjavac/convert-anything
 
-⭐ 14 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/justjavac/convert-anything) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/justjavac/convert-anything) · 个人维护 · 中文 README
 
 **给 AI Agent 用的本地文件格式转换技能：98 类格式互转、不上传**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "justjavac/convert-anything 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-10", "2027-01-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-10 14 → 2026-12-31 14（+0）
+2026-12-10 14 → 2027-01-01 14（+0）
 
 
 ---

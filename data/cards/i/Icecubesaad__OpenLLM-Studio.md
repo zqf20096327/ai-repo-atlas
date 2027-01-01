@@ -1,6 +1,6 @@
 # Icecubesaad/OpenLLM-Studio
 
-⭐ 71 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Icecubesaad/OpenLLM-Studio) · [官网](https://openllm-studio.vercel.app/) · 个人维护
+⭐ 72 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Icecubesaad/OpenLLM-Studio) · [官网](https://openllm-studio.vercel.app/) · 个人维护
 
 **给合规场景用户的本地模型桌面端：链式签名的调用凭证与验证**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Icecubesaad/OpenLLM-Studio 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
-    y-axis "stars" 62 --> 72
-    line [63, 71, 71]
+    x-axis ["2026-12-02", "2026-12-15", "2027-01-01"]
+    y-axis "stars" 62 --> 73
+    line [63, 71, 72]
 ```
 
-2026-12-01 63 → 2026-12-31 71（+8）
+2026-12-02 63 → 2027-01-01 72（+9）
 
 
 ---

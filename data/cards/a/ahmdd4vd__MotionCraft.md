@@ -1,6 +1,6 @@
 # ahmdd4vd/MotionCraft
 
-⭐ 38 · JavaScript · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ahmdd4vd/MotionCraft) · 个人维护
+⭐ 39 · JavaScript · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ahmdd4vd/MotionCraft) · 个人维护
 
 **让 AI agent 用 Remotion 生成动效解说视频的 Agent Skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahmdd4vd/MotionCraft 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 32 --> 39
-    line [33, 34, 33, 34, 35, 36, 37, 38]
+    title "ahmdd4vd/MotionCraft 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 32 --> 40
+    line [33, 34, 33, 34, 35, 36, 37, 38, 39]
 ```
 
-2026-12-01 33 → 2026-12-31 38（+5）
+2026-12-02 33 → 2027-01-01 39（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # matematicsolutions/mcp-isap
 
-⭐ 11 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/matematicsolutions/mcp-isap) · [官网](https://matematicsolutions.com) · 组织维护
+⭐ 12 · JavaScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/matematicsolutions/mcp-isap) · [官网](https://matematicsolutions.com) · 组织维护
 
 **面向 AI agent 的波兰法律条文 MCP 服务器，接入官方 Sejm ELI API**
 
@@ -40,6 +40,18 @@
 > L21: MCP server for **Polish legislation** - Dziennik Ustaw (Journal of Laws, DU) + Monitor Polski (MP)
 > L64: Patron reads this field automatically and renders it in the UI panel as the section
 > L115: This connector queries its source live. It is one of the Polish and EU source connectors bundled in PATRON and wor
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "matematicsolutions/mcp-isap 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-31 11 → 2027-01-01 12（+1）
 
 
 ---

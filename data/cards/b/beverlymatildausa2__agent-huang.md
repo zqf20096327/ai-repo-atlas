@@ -46,12 +46,12 @@ Chrome (Manifest V3) 扩展形式的浏览器 agent，驻留侧栏，可点击�
 ```mermaid
 xychart-beta
     title "beverlymatildausa2/agent-huang 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-27", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-27 13 → 2026-12-31 13（+0）
+2026-12-27 13 → 2027-01-01 13（+0）
 
 
 ---

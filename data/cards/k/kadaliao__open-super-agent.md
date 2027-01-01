@@ -1,6 +1,6 @@
 # kadaliao/open-super-agent
 
-⭐ 20 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kadaliao/open-super-agent) · [官网](https://kadaliao.github.io/open-super-agent/) · 个人维护 · 中文 README
+⭐ 21 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kadaliao/open-super-agent) · [官网](https://kadaliao.github.io/open-super-agent/) · 个人维护 · 中文 README
 
 **自部署的常驻 AI 队友：带自己的电脑执行任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kadaliao/open-super-agent 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-31"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    title "kadaliao/open-super-agent 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2027-01-01"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-12-02 17 → 2026-12-31 20（+3）
+2026-12-03 18 → 2027-01-01 21（+3）
 
 
 ---

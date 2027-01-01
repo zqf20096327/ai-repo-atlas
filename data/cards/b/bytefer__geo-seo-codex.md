@@ -1,6 +1,6 @@
 # bytefer/geo-seo-codex
 
-⭐ 13 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/bytefer/geo-seo-codex) · [官网](https://www.bestalternative.dev/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-07-01 · [GitHub](https://github.com/bytefer/geo-seo-codex) · [官网](https://www.bestalternative.dev/) · 组织维护
 
 **面向 Codex 的 GEO/SEO 审计技能包：评估网站在 AI 搜索中的可见性**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bytefer/geo-seo-codex 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 14（+1）
 
 
 ---

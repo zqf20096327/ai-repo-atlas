@@ -1,6 +1,6 @@
 # IxMxAMAR/SageAttention-RDNA4
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IxMxAMAR/SageAttention-RDNA4) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IxMxAMAR/SageAttention-RDNA4) · 个人维护
 
 **AMD RX 9070/9070 XT 专用量化 attention 内核，加速 ComfyUI 出图**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IxMxAMAR/SageAttention-RDNA4 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 14 --> 24
-    line [15, 16, 17, 18, 19, 20, 21, 22, 23]
+    title "IxMxAMAR/SageAttention-RDNA4 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 26
+    line [15, 16, 17, 18, 19, 20, 21, 22, 23, 25]
 ```
 
-2026-12-01 15 → 2026-12-31 23（+8）
+2026-12-02 15 → 2027-01-01 25（+10）
 
 
 ---

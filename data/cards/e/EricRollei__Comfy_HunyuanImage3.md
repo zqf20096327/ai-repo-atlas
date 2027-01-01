@@ -1,6 +1,6 @@
 # EricRollei/Comfy_HunyuanImage3
 
-⭐ 67 · Python · NOASSERTION · 推送 2026-04-30 · [GitHub](https://github.com/EricRollei/Comfy_HunyuanImage3) · 个人维护
+⭐ 68 · Python · NOASSERTION · 推送 2026-04-30 · [GitHub](https://github.com/EricRollei/Comfy_HunyuanImage3) · 个人维护
 
 **在 ComfyUI 中本地运行腾讯混元 Image 3.0 的自定义节点集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EricRollei/Comfy_HunyuanImage3 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-12-01 67 → 2026-12-31 67（+0）
+2026-12-02 67 → 2027-01-01 68（+1）
 
 
 ---

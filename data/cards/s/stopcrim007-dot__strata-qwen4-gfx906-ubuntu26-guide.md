@@ -1,6 +1,6 @@
 # stopcrim007-dot/strata-qwen4-gfx906-ubuntu26-guide
 
-⭐ 6 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/stopcrim007-dot/strata-qwen4-gfx906-ubuntu26-guide) · [官网](https://strata-manager.cosfoc.com/docs/community-gfx906.en) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/stopcrim007-dot/strata-qwen4-gfx906-ubuntu26-guide) · [官网](https://strata-manager.cosfoc.com/docs/community-gfx906.en) · 个人维护
 
 **在双 MI50 (gfx906) 上运行 Strata+Qwen4-35B-A3B 的实操手册**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stopcrim007-dot/strata-qwen4-gfx906-ubuntu26-guide 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-12-12 3 → 2026-12-31 6（+3）
+2026-12-12 3 → 2027-01-01 7（+4）
 
 
 ---

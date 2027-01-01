@@ -47,12 +47,12 @@ qaechi 框架的抽取层：读取 PDF/PPTX/XLSX/CSV/DOCX/HWPX/HTML 等文档，
 ```mermaid
 xychart-beta
     title "qaechi/qaechi-parser 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-31 3（+0）
+2026-12-25 3 → 2027-01-01 3（+0）
 
 
 ---

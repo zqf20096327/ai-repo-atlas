@@ -1,6 +1,6 @@
 # kenjiknk/magi
 
-⭐ 5 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/kenjiknk/magi) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/kenjiknk/magi) · 个人维护 · 中文 README
 
 **三模型辩论投票的 Linux 决策应用，EVA MAGI 主题**
 
@@ -40,6 +40,18 @@
 > L5: A Linux app where three AI models argue over your question and vote on it, like the MAGI in Evangelion.
 > L35:  Model interfaces Ollama, local servers, Claude CLI, Codex CLI, OpenCode, OpenRouter
 > L62: > **[OOC]** The answers are real and unedited, but each unit is a language model playing a character.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kenjiknk/magi 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-31 5 → 2027-01-01 6（+1）
 
 
 ---

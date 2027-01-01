@@ -46,12 +46,12 @@ TypeScript 实现的 MCP server，供 Claude Code（或其他 MCP 客户端）�
 ```mermaid
 xychart-beta
     title "aplaceforallmystuff/mcp-local-llm 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-28", "2027-01-01"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-01 15 → 2026-12-31 16（+1）
+2026-12-02 15 → 2027-01-01 16（+1）
 
 
 ---

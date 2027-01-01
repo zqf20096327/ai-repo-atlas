@@ -1,6 +1,6 @@
 # sowork-dev/SoWork-Brainstorm-Kit
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/sowork-dev/SoWork-Brainstorm-Kit) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/sowork-dev/SoWork-Brainstorm-Kit) · 个人维护 · 中文 README
 
 **面向营销者与创作者的多角色 AI 头脑风暴文本包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sowork-dev/SoWork-Brainstorm-Kit 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 9 --> 18
-    line [10, 11, 12, 15, 16, 17, 17]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 9 --> 19
+    line [10, 11, 12, 15, 16, 17, 18]
 ```
 
-2026-12-02 10 → 2026-12-31 17（+7）
+2026-12-03 10 → 2027-01-01 18（+8）
 
 
 ---

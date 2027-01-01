@@ -46,12 +46,12 @@ GitHub 官方维护的 agent 桌面应用，用于管理从想法到拉取请求
 ```mermaid
 xychart-beta
     title "TurquoiseConsultant/GitHub-Copilot-app 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 218 --> 220
     line [219, 219]
 ```
 
-2026-12-02 219 → 2026-12-31 219（+0）
+2026-12-03 219 → 2027-01-01 219（+0）
 
 
 ---

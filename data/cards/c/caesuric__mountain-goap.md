@@ -1,6 +1,6 @@
 # caesuric/mountain-goap
 
-⭐ 129 · C# · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/caesuric/mountain-goap) · 个人维护
+⭐ 130 · C# · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/caesuric/mountain-goap) · 个人维护
 
 **C# 游戏开发的 GOAP 行为规划 AI 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "caesuric/mountain-goap 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 128 --> 130
-    line [129, 129]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 128 --> 131
+    line [129, 130]
 ```
 
-2026-12-30 129 → 2026-12-31 129（+0）
+2026-12-30 129 → 2027-01-01 130（+1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tryopendata/openchart 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
+    title "tryopendata/openchart 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-31", "2027-01-01"]
     y-axis "stars" 67 --> 70
-    line [68, 69]
+    line [68, 69, 69]
 ```
 
-2026-12-21 68 → 2026-12-31 69（+1）
+2026-12-21 68 → 2027-01-01 69（+1）
 
 
 ---

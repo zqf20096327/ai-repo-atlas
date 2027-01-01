@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-ffmpeg
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/STARDUSTLC666/dsh-ffmpeg) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/STARDUSTLC666/dsh-ffmpeg) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 添加 FFmpeg 音视频剪辑工具的插件**
 
@@ -45,13 +45,13 @@ DSH（DeepSeek Harness）插件，将本机 FFmpeg/FFprobe 封装为可被助手
 
 ```mermaid
 xychart-beta
-    title "STARDUSTLC666/dsh-ffmpeg 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 20, 21, 21]
+    title "STARDUSTLC666/dsh-ffmpeg 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-15", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 20, 21, 22]
 ```
 
-2026-12-01 19 → 2026-12-31 21（+2）
+2026-12-02 20 → 2027-01-01 22（+2）
 
 
 ---

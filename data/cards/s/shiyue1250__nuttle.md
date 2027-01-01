@@ -1,6 +1,6 @@
 # shiyue1250/nuttle
 
-⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/shiyue1250/nuttle) · [官网](https://nuttle.dev/en/) · 个人维护 · 中文 README
+⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/shiyue1250/nuttle) · [官网](https://nuttle.dev/en/) · 个人维护 · 中文 README
 
 **把群聊与浏览内容存成本地知识库并经 MCP 供 AI 客户端使用的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shiyue1250/nuttle 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 10 --> 15
-    line [11, 14, 12, 14, 14]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 10 --> 16
+    line [11, 14, 12, 14, 15]
 ```
 
-2026-12-16 11 → 2026-12-31 14（+3）
+2026-12-16 11 → 2027-01-01 15（+4）
 
 
 ---

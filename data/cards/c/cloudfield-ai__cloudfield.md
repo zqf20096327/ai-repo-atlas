@@ -1,6 +1,6 @@
 # cloudfield-ai/cloudfield
 
-⭐ 21 · Go · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/cloudfield-ai/cloudfield) · [官网](https://cloudfield.ai) · 组织维护
+⭐ 21 · Go · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/cloudfield-ai/cloudfield) · [官网](https://cloudfield.ai) · 组织维护
 
 **团队自托管的云端编码 Agent 运行时与多人协作控制器**
 
@@ -40,6 +40,18 @@
 > L12: Cloudfield is a self-hostable development environment for long-running AI coding agents. Your team can work togethe
 > L35: Cloudfield runs your agents on hardware you own,
 > L43: - Each **session**, one agent working on one task, has its own virtual
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cloudfield-ai/cloudfield 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-31 21 → 2027-01-01 21（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Youhai020616/xiaohongshu 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "Youhai020616/xiaohongshu 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-12-01 32 → 2026-12-31 33（+1）
+2026-12-02 33 → 2027-01-01 33（+0）
 
 
 ---

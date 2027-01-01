@@ -1,6 +1,6 @@
 # benjaminzwhite/reasoning-models
 
-⭐ 30 · 推送 2026-12-29 · [GitHub](https://github.com/benjaminzwhite/reasoning-models) · 个人维护
+⭐ 30 · 推送 2026-12-31 · [GitHub](https://github.com/benjaminzwhite/reasoning-models) · 个人维护
 
 **推理模型论文阅读清单：整理 RL 训练与测试时扩展文献**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "benjaminzwhite/reasoning-models 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-02 30 → 2026-12-31 30（+0）
+2026-12-03 30 → 2027-01-01 30（+0）
 
 
 ---

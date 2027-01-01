@@ -1,6 +1,6 @@
 # XimilalaXiang/DeLive
 
-⭐ 263 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/XimilalaXiang/DeLive) · [官网](https://delive.me) · 个人维护 · 中文 README
+⭐ 264 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/XimilalaXiang/DeLive) · [官网](https://delive.me) · 个人维护 · 中文 README
 
 **系统音频实时转录与 AI 复核的本地优先桌面工作区**
 
@@ -46,13 +46,13 @@ Electron 桌面应用，捕获计算机正在播放的系统音频，经 14 个 
 
 ```mermaid
 xychart-beta
-    title "XimilalaXiang/DeLive 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-18", "2026-12-25", "2026-12-31"]
+    title "XimilalaXiang/DeLive 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-25", "2027-01-01"]
     y-axis "stars" 261 --> 265
-    line [264, 263, 262, 263, 263]
+    line [263, 262, 263, 264]
 ```
 
-2026-12-02 264 → 2026-12-31 263（-1）
+2026-12-03 263 → 2027-01-01 264（+1）
 
 
 ---

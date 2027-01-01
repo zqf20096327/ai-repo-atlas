@@ -45,13 +45,13 @@ Python MCP 服务器，为设备本地 agent 提供 Entra Agent ID 与 Agent Use
 
 ```mermaid
 xychart-beta
-    title "microsoft/entrabot 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-31"]
+    title "microsoft/entrabot 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-31", "2027-01-01"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-12-01 12 → 2026-12-31 14（+2）
+2026-12-02 12 → 2027-01-01 14（+2）
 
 
 ---

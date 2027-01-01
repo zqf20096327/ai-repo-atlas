@@ -1,6 +1,6 @@
 # xmindflow/LHUNet
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-01-30 · [GitHub](https://github.com/xmindflow/LHUNet) · [官网](https://arxiv.org/abs/2404.05102) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-01-30 · [GitHub](https://github.com/xmindflow/LHUNet) · [官网](https://arxiv.org/abs/2404.05102) · 组织维护
 
 **三维医学图像分割的混合 CNN-Transformer U-Net 模型实现**
 
@@ -46,12 +46,12 @@ MICCAI 2025 论文 LHU-Net 的官方实现：基于层级 U-Net 编码器-解码
 ```mermaid
 xychart-beta
     title "xmindflow/LHUNet 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 70 --> 73
+    line [71, 72]
 ```
 
-2026-12-01 71 → 2026-12-31 71（+0）
+2026-12-02 71 → 2027-01-01 72（+1）
 
 
 ---

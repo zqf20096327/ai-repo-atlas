@@ -1,6 +1,6 @@
 # MugdhoAI/ai-agents-guide
 
-⭐ 18 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MugdhoAI/ai-agents-guide) · [官网](https://mugdhoai.github.io/ai-agents-guide/) · 个人维护
+⭐ 19 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MugdhoAI/ai-agents-guide) · [官网](https://mugdhoai.github.io/ai-agents-guide/) · 个人维护
 
 **面向开发者的 AI 编码 agent 使用指南（Codex/Claude Code 等 4 个）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MugdhoAI/ai-agents-guide 星数(近 4 点)"
-    x-axis ["2026-11-08", "2026-11-14", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 19
-    line [5, 6, 16, 18]
+    title "MugdhoAI/ai-agents-guide 星数(近 5 点)"
+    x-axis ["2026-11-08", "2026-11-14", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 20
+    line [5, 6, 16, 18, 19]
 ```
 
-2026-11-08 5 → 2026-12-31 18（+13）
+2026-11-08 5 → 2027-01-01 19（+14）
 
 
 ---

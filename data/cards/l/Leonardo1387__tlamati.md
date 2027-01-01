@@ -1,6 +1,6 @@
 # Leonardo1387/tlamati
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Leonardo1387/tlamati) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向终端的本地优先 agent 运行框架：以更低 token 成本跑代理任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

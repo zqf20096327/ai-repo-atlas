@@ -1,6 +1,6 @@
 # nunesrodrigo572/instructor-ai
 
-⭐ 556 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/nunesrodrigo572/instructor-ai) · [官网](https://nunesrodrigo572.github.io/instructor-ai/) · 个人维护
+⭐ 564 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/nunesrodrigo572/instructor-ai) · [官网](https://nunesrodrigo572.github.io/instructor-ai/) · 个人维护
 
 **面向培训师的 Windows 课程制作与题库构建桌面工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nunesrodrigo572/instructor-ai 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 607
-    line [42, 181, 251, 372, 428, 488, 556]
+    title "nunesrodrigo572/instructor-ai 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 616
+    line [42, 181, 251, 372, 428, 488, 556, 564]
 ```
 
-2026-12-24 42 → 2026-12-31 556（+514）
+2026-12-24 42 → 2027-01-01 564（+522）
 
 
 ---

@@ -47,12 +47,12 @@ ComfyUI 自定义节点插件，接入 WearAct-480p（Wan2.2-TI2V-5B 蒸馏）�
 ```mermaid
 xychart-beta
     title "xm6018924/BSAI-ComfyUI-RealtimeTryOn 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

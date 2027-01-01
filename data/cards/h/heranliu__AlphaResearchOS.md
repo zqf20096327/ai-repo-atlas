@@ -1,6 +1,6 @@
 # heranliu/AlphaResearchOS
 
-⭐ 98 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/heranliu/AlphaResearchOS) · 个人维护 · 中文 README
+⭐ 99 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/heranliu/AlphaResearchOS) · 个人维护 · 中文 README
 
 **本地量化研究工作台：接入模型 API 从 CSV 生成可审计策略**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "heranliu/AlphaResearchOS 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-20", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-20", "2026-12-25", "2027-01-01"]
     y-axis "stars" 97 --> 113
-    line [112, 103, 99, 98, 98]
+    line [112, 103, 99, 98, 99]
 ```
 
-2026-12-02 112 → 2026-12-31 98（-14）
+2026-12-03 112 → 2027-01-01 99（-13）
 
 
 ---

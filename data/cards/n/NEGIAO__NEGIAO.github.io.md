@@ -1,6 +1,6 @@
 # NEGIAO/NEGIAO.github.io
 
-⭐ 12 · HTML · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/NEGIAO/NEGIAO.github.io) · [官网](http://www.negiao.cn/) · 个人维护 · 中文 README
+⭐ 15 · HTML · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NEGIAO/NEGIAO.github.io) · [官网](http://www.negiao.cn/) · 个人维护 · 中文 README
 
 **个人主页与作品集：WebGIS 可视化、笔记系统与边缘 API**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NEGIAO/NEGIAO.github.io 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    title "NEGIAO/NEGIAO.github.io 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 15]
 ```
 
-2026-12-24 10 → 2026-12-31 12（+2）
+2026-12-24 10 → 2027-01-01 15（+5）
 
 
 ---

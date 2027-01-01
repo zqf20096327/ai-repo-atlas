@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "coltonjosephdean-rgb/talk-to-anyone 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 71 --> 76
-    line [72, 73, 74, 75, 75]
+    title "coltonjosephdean-rgb/talk-to-anyone 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75, 75]
 ```
 
-2026-12-02 72 → 2026-12-31 75（+3）
+2026-12-03 73 → 2027-01-01 75（+2）
 
 
 ---

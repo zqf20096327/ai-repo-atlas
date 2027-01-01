@@ -1,6 +1,6 @@
 # nczz/kiro-discord-bot
 
-⭐ 46 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nczz/kiro-discord-bot) · [官网](https://nczz.github.io/kiro-discord-bot/) · 个人维护
+⭐ 46 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nczz/kiro-discord-bot) · [官网](https://nczz.github.io/kiro-discord-bot/) · 个人维护
 
 **把 Discord 频道接入项目绑定 ACP 编程代理的控制平面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nczz/kiro-discord-bot 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-28", "2027-01-01"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-12-01 45 → 2026-12-31 46（+1）
+2026-12-02 45 → 2027-01-01 46（+1）
 
 
 ---

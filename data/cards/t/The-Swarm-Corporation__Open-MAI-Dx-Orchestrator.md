@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Swarm-Corporation/Open-MAI-Dx-Orchestrator 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    title "The-Swarm-Corporation/Open-MAI-Dx-Orchestrator 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
 ```
 
-2026-12-02 85 → 2026-12-31 86（+1）
+2026-12-03 86 → 2027-01-01 86（+0）
 
 
 ---

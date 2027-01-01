@@ -40,6 +40,18 @@
 > L3: Vecgo is an embedded vector database for Go. Run vector, BM25 and hybrid search in your application. Filter by typed
 > L33: |Combine semantic and keyword ranks|`db.HybridSearch(ctx, vector, text, k, 60)`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hupe1980/vecgo 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-31 25 → 2027-01-01 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2df14ec37ea1` · [字段定义](../../DATASET.md)*

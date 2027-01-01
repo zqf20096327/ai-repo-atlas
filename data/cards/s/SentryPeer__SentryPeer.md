@@ -1,6 +1,6 @@
 # SentryPeer/SentryPeer
 
-⭐ 215 · C · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/SentryPeer/SentryPeer) · [官网](https://sentrypeer.org) · 个人维护
+⭐ 215 · C · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/SentryPeer/SentryPeer) · [官网](https://sentrypeer.org) · 个人维护
 
 **SIP 蜜罐欺诈检测工具：收集恶意 IP 与号码并 P2P 共享**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "SentryPeer/SentryPeer 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-31"]
+    title "SentryPeer/SentryPeer 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-31", "2027-01-01"]
     y-axis "stars" 212 --> 216
-    line [213, 214, 215]
+    line [213, 214, 215, 215]
 ```
 
-2026-12-01 213 → 2026-12-31 215（+2）
+2026-12-02 213 → 2027-01-01 215（+2）
 
 
 ---

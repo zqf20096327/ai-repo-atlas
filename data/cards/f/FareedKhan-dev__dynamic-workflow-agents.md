@@ -1,6 +1,6 @@
 # FareedKhan-dev/dynamic-workflow-agents
 
-⭐ 13 · Jupyter Notebook · 推送 2026-10-16 · [GitHub](https://github.com/FareedKhan-dev/dynamic-workflow-agents) · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2026-10-16 · [GitHub](https://github.com/FareedKhan-dev/dynamic-workflow-agents) · 个人维护
 
 **从零构建多智能体工作流运行时的教程笔记本（Claude/Qwen 双版本）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/dynamic-workflow-agents 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 14（+1）
 
 
 ---

@@ -47,12 +47,12 @@ anxiaobei 是装入支持 skills 的 AI 助手即可使用的合规申报 Skill�
 ```mermaid
 xychart-beta
     title "BeiAnBang/anxiaobei 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-31 3（+0）
+2026-12-25 3 → 2027-01-01 3（+0）
 
 
 ---

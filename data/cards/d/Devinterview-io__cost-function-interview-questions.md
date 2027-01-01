@@ -1,6 +1,6 @@
 # Devinterview-io/cost-function-interview-questions
 
-⭐ 12 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/cost-function-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **机器学习代价函数面试题集合（43 题，2026）**
 

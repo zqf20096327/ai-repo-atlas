@@ -1,6 +1,6 @@
 # iiinno/YARIMASUNE
 
-⭐ 3 · Zig · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/iiinno/YARIMASUNE) · [官网](https://iiinno.github.io/YARIMASUNE/) · 个人维护
+⭐ 4 · Zig · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/iiinno/YARIMASUNE) · [官网](https://iiinno.github.io/YARIMASUNE/) · 个人维护
 
 **在消费级 GPU 上运行 ZONOS3-Small 语音合成模型的推理引擎**
 
@@ -40,6 +40,18 @@
 > L3: Fast inference engines for the text-to-speech model ZONOS3-Small. The official runtime targets H100 GPUs (40–73 GiB 
 > L13: |`python/`|NVIDIA GPUs (2× Tesla T4, L4, RTX 24 GB, A100)|PyTorch, Triton|Custom NVFP4 MoE kernels (`dp4a` on `sm_7
 > L14: |`zig/`|x86-64 Linux CPU (AVX2 + FMA) and optional Vulkan 1.2 GPU|Zig, GLSL|No PyTorch or ONNX Runtime required; 8-
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iiinno/YARIMASUNE 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

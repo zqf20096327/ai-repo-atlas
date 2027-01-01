@@ -1,6 +1,6 @@
 # OnestarQQ/amazon-visual-architect-skill
 
-⭐ 17 · Python · 推送 2026-03-17 · [GitHub](https://github.com/OnestarQQ/amazon-visual-architect-skill) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-03-17 · [GitHub](https://github.com/OnestarQQ/amazon-visual-architect-skill) · 个人维护 · 中文 README
 
 **亚马逊商品套图 Prompt 生成的 AI 技能包，面向电商卖家**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OnestarQQ/amazon-visual-architect-skill 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    title "OnestarQQ/amazon-visual-architect-skill 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 16]
 ```
 
-2026-12-02 15 → 2026-12-31 17（+2）
+2026-12-03 16 → 2027-01-01 16（+0）
 
 
 ---

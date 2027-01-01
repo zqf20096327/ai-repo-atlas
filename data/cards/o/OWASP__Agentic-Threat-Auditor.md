@@ -1,6 +1,6 @@
 # OWASP/Agentic-Threat-Auditor
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OWASP/Agentic-Threat-Auditor) · [官网](https://owasp.org/projects/agentic-threat-auditor) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/OWASP/Agentic-Threat-Auditor) · [官网](https://owasp.org/projects/agentic-threat-auditor) · 组织维护
 
 **多跳 AI Agent 的动态渗透测试与越权审计工具**
 
@@ -45,12 +45,12 @@ OWASP 孵化器项目，面向 LangChain/LangGraph/CrewAI/AutoGen/MCP 生态的�
 ```mermaid
 xychart-beta
     title "OWASP/Agentic-Threat-Auditor 星数(近 7 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 3 --> 14
-    line [4, 5, 6, 10, 11, 12, 13]
+    x-axis ["2026-11-16", "2026-11-18", "2026-12-21", "2026-12-22", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 15
+    line [5, 6, 10, 11, 12, 13, 14]
 ```
 
-2026-11-15 4 → 2026-12-31 13（+9）
+2026-11-16 5 → 2027-01-01 14（+9）
 
 
 ---

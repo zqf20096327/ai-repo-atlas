@@ -1,6 +1,6 @@
 # uanu2002/DAPD
 
-⭐ 84 · Python · 推送 2026-12-06 · [GitHub](https://github.com/uanu2002/DAPD) · [官网](https://arxiv.org/abs/2608.01735) · 个人维护
+⭐ 83 · Python · 推送 2026-12-06 · [GitHub](https://github.com/uanu2002/DAPD) · [官网](https://arxiv.org/abs/2608.01735) · 个人维护
 
 **AAAI 2027 论文 DAPD 的官方训练实现库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "uanu2002/DAPD 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-14", "2026-12-31"]
-    y-axis "stars" 83 --> 86
-    line [85, 84, 84]
+    x-axis ["2026-12-07", "2026-12-14", "2027-01-01"]
+    y-axis "stars" 82 --> 86
+    line [85, 84, 83]
 ```
 
-2026-12-07 85 → 2026-12-31 84（-1）
+2026-12-07 85 → 2027-01-01 83（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ftooling/freverse
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ftooling/freverse) · [官网](https://ftooling.dev/) · 组织维护
+⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ftooling/freverse) · [官网](https://ftooling.dev/freverse/) · 组织维护
 
 **fcode 的二进制分析垂直插件包：只读沙箱 MCP 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ftooling/freverse 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-27", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-12-26 11 → 2026-12-31 10（-1）
+2026-12-26 11 → 2027-01-01 10（-1）
 
 
 ---

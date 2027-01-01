@@ -1,6 +1,6 @@
 # NotSoSeriouss/BetterCompaction
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/NotSoSeriouss/BetterCompaction) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/NotSoSeriouss/BetterCompaction) · 个人维护
 
 **为 pi Agent 提供复用 prompt cache 的上下文压缩扩展**
 
@@ -46,12 +46,12 @@ pi 编码代理的扩展，改变上下文压缩方式：不另起一次性总�
 ```mermaid
 xychart-beta
     title "NotSoSeriouss/BetterCompaction 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-10-25", "2026-12-21", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 3 --> 12
-    line [5, 4, 10, 11, 11]
+    x-axis ["2026-10-18", "2026-10-25", "2026-12-21", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 3 --> 13
+    line [5, 4, 10, 11, 12]
 ```
 
-2026-10-18 5 → 2026-12-31 11（+6）
+2026-10-18 5 → 2027-01-01 12（+7）
 
 
 ---

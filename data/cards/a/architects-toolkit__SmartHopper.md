@@ -1,6 +1,6 @@
 # architects-toolkit/SmartHopper
 
-⭐ 36 · C# · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/architects-toolkit/SmartHopper) · [官网](https://smarthopper.xyz) · 组织维护
+⭐ 36 · C# · LGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/architects-toolkit/SmartHopper) · [官网](https://smarthopper.xyz) · 组织维护
 
 **给 Grasshopper3D 用户的 AI 参数化组件与画布助手插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "architects-toolkit/SmartHopper 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-02 36 → 2026-12-31 36（+0）
+2026-12-03 36 → 2027-01-01 36（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L50: 4. **Ask locally** for a second look. Keep **Automatic**, pick a local Ollama model or use **Rules only**. Selectin
 > L97: Open **Agents → Local model** (⌘,) or use the menu at the top of **Ask locally**. Your choice is saved on this Mac 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ethanplusai/open-supervision 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e507e58074a9` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L20: A PyTorch Lightning pipeline for the Kaggle diabetic retinopathy (EyePACS) dataset. It downloads and preprocesses t
 > L31: - **Demo.** A Gradio app shows a confidence for each grade.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bhimrazy/diabetic-retinopathy-detection 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-31 21 → 2027-01-01 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `af1a967e90db` · [字段定义](../../DATASET.md)*

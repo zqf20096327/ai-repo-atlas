@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "laxmimerit/Multi-Agent-Deep-RAG 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 61 --> 67
-    line [62, 64, 66, 66]
+    title "laxmimerit/Multi-Agent-Deep-RAG 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
+    y-axis "stars" 63 --> 67
+    line [64, 66, 66]
 ```
 
-2026-12-01 62 → 2026-12-31 66（+4）
+2026-12-02 64 → 2027-01-01 66（+2）
 
 
 ---

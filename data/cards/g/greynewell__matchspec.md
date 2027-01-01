@@ -46,12 +46,12 @@ Go 编写的 eval 框架，属于 MIST 栈的组成部分。用户以 SuiteRegis
 ```mermaid
 xychart-beta
     title "greynewell/matchspec 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-31 23（+0）
+2026-12-02 23 → 2027-01-01 23（+0）
 
 
 ---

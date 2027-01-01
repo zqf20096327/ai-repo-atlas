@@ -1,6 +1,6 @@
 # erkamyaman/ionic-capacitor-skills
 
-⭐ 22 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/erkamyaman/ionic-capacitor-skills) · [官网](https://www.skills.sh/erkamyaman/ionic-capacitor-skills) · 个人维护
+⭐ 22 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/erkamyaman/ionic-capacitor-skills) · [官网](https://www.skills.sh/erkamyaman/ionic-capacitor-skills) · 个人维护
 
 **为 AI 编码 agent 提供 Ionic/Capacitor 移动开发技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "erkamyaman/ionic-capacitor-skills 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-12", "2026-12-25", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-12", "2026-12-25", "2026-12-26", "2027-01-01"]
     y-axis "stars" 16 --> 23
     line [17, 18, 20, 21, 22, 22]
 ```
 
-2026-12-02 17 → 2026-12-31 22（+5）
+2026-12-03 17 → 2027-01-01 22（+5）
 
 
 ---

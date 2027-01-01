@@ -44,13 +44,13 @@ README 以上海电气 AI 数据中心电力方案的新闻作为引子，主体
 
 ```mermaid
 xychart-beta
-    title "awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 10 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31"]
+    title "awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 11 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 85
-    line [15, 18, 47, 53, 61, 69, 75, 76, 78, 79]
+    line [15, 18, 47, 53, 61, 69, 75, 76, 78, 79, 79]
 ```
 
-2026-12-16 15 → 2026-12-31 79（+64）
+2026-12-16 15 → 2027-01-01 79（+64）
 
 
 ---

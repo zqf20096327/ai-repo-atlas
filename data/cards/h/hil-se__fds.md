@@ -45,12 +45,12 @@ RIT 课程 DSCI-633（Foundations of Data Science）的教学资料仓库，存�
 ```mermaid
 xychart-beta
     title "hil-se/fds 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-01 29 → 2026-12-31 29（+0）
+2026-12-02 29 → 2027-01-01 29（+0）
 
 
 ---

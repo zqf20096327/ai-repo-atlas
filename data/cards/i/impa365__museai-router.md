@@ -1,6 +1,6 @@
 # impa365/museai-router
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/impa365/museai-router) · 个人维护
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/impa365/museai-router) · 个人维护
 
 **为开发者提供 muse.ai 的 OpenAI 兼容本地 API 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "impa365/museai-router 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-12", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-12 3 → 2026-12-31 4（+1）
+2026-12-12 3 → 2027-01-01 5（+2）
 
 
 ---

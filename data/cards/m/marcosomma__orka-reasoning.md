@@ -44,13 +44,13 @@ OrKa 是开源的、本地优先的 agent 编排系统：用 YAML 声明式配�
 
 ```mermaid
 xychart-beta
-    title "marcosomma/orka-reasoning 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "marcosomma/orka-reasoning 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 95 --> 98
-    line [96, 97]
+    line [96, 97, 97]
 ```
 
-2026-12-02 96 → 2026-12-31 97（+1）
+2026-12-03 96 → 2027-01-01 97（+1）
 
 
 ---

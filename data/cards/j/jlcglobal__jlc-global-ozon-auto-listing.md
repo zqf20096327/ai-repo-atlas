@@ -1,6 +1,6 @@
 # jlcglobal/jlc-global-ozon-auto-listing
 
-⭐ 146 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jlcglobal/jlc-global-ozon-auto-listing) · [官网](https://jlcglobal.me) · 组织维护 · 中文 README
+⭐ 147 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jlcglobal/jlc-global-ozon-auto-listing) · [官网](https://jlcglobal.me) · 组织维护 · 中文 README
 
 **俄区跨境卖家的 OZON/WB/Yandex 自动上架流水线与离线核价 MCP 工具集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jlcglobal/jlc-global-ozon-auto-listing 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 138 --> 147
-    line [139, 146]
+    title "jlcglobal/jlc-global-ozon-auto-listing 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 138 --> 148
+    line [139, 146, 147]
 ```
 
-2026-12-28 139 → 2026-12-31 146（+7）
+2026-12-28 139 → 2027-01-01 147（+8）
 
 
 ---

@@ -45,13 +45,13 @@ ModelScope Hub 的官方 Python 客户端，通过统一 HubApi 类与 ms-hub CL
 
 ```mermaid
 xychart-beta
-    title "modelscope/modelscope_hub 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
+    title "modelscope/modelscope_hub 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31", "2027-01-01"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18]
+    line [16, 17, 18, 18]
 ```
 
-2026-12-01 16 → 2026-12-31 18（+2）
+2026-12-02 16 → 2027-01-01 18（+2）
 
 
 ---

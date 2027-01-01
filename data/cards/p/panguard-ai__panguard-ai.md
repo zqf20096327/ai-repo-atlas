@@ -46,13 +46,13 @@ PanGuard 是运行在用户机器上的 AI agent 安全防护工具：pga up 检
 
 ```mermaid
 xychart-beta
-    title "panguard-ai/panguard-ai 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-31"]
+    title "panguard-ai/panguard-ai 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-31", "2027-01-01"]
     y-axis "stars" 68 --> 72
-    line [69, 70, 71]
+    line [69, 70, 71, 71]
 ```
 
-2026-12-01 69 → 2026-12-31 71（+2）
+2026-12-02 69 → 2027-01-01 71（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Keven-Crick/hardwire
 
-⭐ 247 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Keven-Crick/hardwire) · [官网](https://kevencrick.com/p/hardwire/) · 个人维护 · 中文 README
+⭐ 284 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Keven-Crick/hardwire) · [官网](https://kevencrick.com/p/hardwire/) · 个人维护 · 中文 README
 
 **面向嵌入式开发者的本地 AI agent 硬件工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Keven-Crick/hardwire 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 269
-    line [19, 247]
+    title "Keven-Crick/hardwire 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 310
+    line [19, 247, 284]
 ```
 
-2026-12-30 19 → 2026-12-31 247（+228）
+2026-12-30 19 → 2027-01-01 284（+265）
 
 
 ---

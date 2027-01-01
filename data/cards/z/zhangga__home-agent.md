@@ -1,6 +1,6 @@
 # zhangga/home-agent
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/zhangga/home-agent) · [官网](https://zhangga.github.io/home-agent/) · 个人维护 · 中文 README
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/zhangga/home-agent) · [官网](https://zhangga.github.io/home-agent/) · 个人维护 · 中文 README
 
 **家庭语音+微信协同助理：免唤醒记忆、双向传话与到点提醒**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhangga/home-agent 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "zhangga/home-agent 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-30 5 → 2026-12-31 6（+1）
+2026-12-30 5 → 2027-01-01 7（+2）
 
 
 ---

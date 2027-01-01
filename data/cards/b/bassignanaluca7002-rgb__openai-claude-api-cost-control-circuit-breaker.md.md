@@ -1,6 +1,6 @@
 # bassignanaluca7002-rgb/openai-claude-api-cost-control-circuit-breaker.md
 
-⭐ 18 · 推送 2026-12-28 · [GitHub](https://github.com/bassignanaluca7002-rgb/openai-claude-api-cost-control-circuit-breaker.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 27 · 推送 2026-12-28 · [GitHub](https://github.com/bassignanaluca7002-rgb/openai-claude-api-cost-control-circuit-breaker.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向接入 OpenAI/Claude API 的开发者的防爆仓熔断指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bassignanaluca7002-rgb/openai-claude-api-cost-control-circuit-breaker.md 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 12 --> 19
-    line [13, 18]
+    title "bassignanaluca7002-rgb/openai-claude-api-cost-control-circuit-breaker.md 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 28
+    line [13, 18, 27]
 ```
 
-2026-12-30 13 → 2026-12-31 18（+5）
+2026-12-30 13 → 2027-01-01 27（+14）
 
 
 ---

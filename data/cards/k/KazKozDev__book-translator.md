@@ -1,6 +1,6 @@
 # KazKozDev/book-translator
 
-⭐ 148 · Python · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/KazKozDev/book-translator) · 个人维护
+⭐ 148 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/KazKozDev/book-translator) · 个人维护
 
 **本地整书 AI 翻译应用：用 Ollama 把 EPUB/PDF/DOCX 译成完整书**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KazKozDev/book-translator 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 136 --> 149
-    line [137, 139, 140, 141, 142, 143, 144, 146, 148, 148]
+    title "KazKozDev/book-translator 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 138 --> 149
+    line [139, 140, 141, 142, 143, 144, 146, 148, 148]
 ```
 
-2026-12-01 137 → 2026-12-31 148（+11）
+2026-12-02 139 → 2027-01-01 148（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # McReaper/t7_companion
 
-⭐ 11 · Go · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/McReaper/t7_companion) · 个人维护
+⭐ 11 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/McReaper/t7_companion) · 个人维护
 
 **给 AI agent 提供 BO3 模组知识、技能与工具链的 MCP 伴侣**
 
@@ -40,6 +40,18 @@
 
 > L27: - **A knowledge base it searches before answering** — wikis, forums, Discord, Treyarch's scripts, tutorials and the
 > L71: > subgraph SRV["t7kb MCP server"]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "McReaper/t7_companion 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-31 11 → 2027-01-01 11（+0）
 
 
 ---

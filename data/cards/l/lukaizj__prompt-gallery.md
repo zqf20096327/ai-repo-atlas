@@ -1,6 +1,6 @@
 # lukaizj/prompt-gallery
 
-⭐ 568 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lukaizj/prompt-gallery) · [官网](https://lukaizj.github.io/prompt-gallery/) · 个人维护 · 中文 README
+⭐ 679 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lukaizj/prompt-gallery) · [官网](https://lukaizj.github.io/prompt-gallery/) · 个人维护 · 中文 README
 
 **给创作者提供 27,036 条带预览的 AI 图像提示词画廊**
 
@@ -40,6 +40,18 @@
 > L36:  收录 27,036 条 AI 图像与完整可复制提示词，统一按 14 个内容大类、100 种小类整理，支持按模型筛选、首屏随机漫游与一键复制。
 > L70: ## 开放数据
 > L85: git clone https://github.com/lukaizj/prompt-gallery.git
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lukaizj/prompt-gallery 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 557 --> 690
+    line [568, 679]
+```
+
+2026-12-31 568 → 2027-01-01 679（+111）
 
 
 ---

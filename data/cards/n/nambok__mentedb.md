@@ -1,6 +1,6 @@
 # nambok/mentedb
 
-⭐ 129 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/nambok/mentedb) · [官网](https://mentedb.com) · 个人维护
+⭐ 129 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/nambok/mentedb) · [官网](https://mentedb.com) · 个人维护
 
 **为 AI agent 提供持久记忆的 Rust 数据库引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nambok/mentedb 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-26", "2027-01-01"]
     y-axis "stars" 125 --> 130
     line [126, 128, 127, 128, 129, 129]
 ```
 
-2026-12-02 126 → 2026-12-31 129（+3）
+2026-12-03 126 → 2027-01-01 129（+3）
 
 
 ---

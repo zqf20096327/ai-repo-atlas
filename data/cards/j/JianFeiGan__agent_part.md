@@ -1,6 +1,6 @@
 # JianFeiGan/agent_part
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/JianFeiGan/agent_part) · 个人维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/JianFeiGan/agent_part) · 个人维护 · 中文 README
 
 **跨境电商多 Agent 系统：商品分析到 AI 文案/图/视频生成并刊登**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JianFeiGan/agent_part 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 25 --> 31
-    line [26, 28, 30]
+    title "JianFeiGan/agent_part 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-20", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 25 --> 32
+    line [26, 28, 30, 31]
 ```
 
-2026-12-01 26 → 2026-12-31 30（+4）
+2026-12-02 26 → 2027-01-01 31（+5）
 
 
 ---

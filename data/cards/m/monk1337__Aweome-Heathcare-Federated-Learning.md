@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "monk1337/Aweome-Heathcare-Federated-Learning 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
+    title "monk1337/Aweome-Heathcare-Federated-Learning 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 105 --> 109
-    line [106, 107, 108]
+    line [106, 107, 108, 108]
 ```
 
-2026-12-01 106 → 2026-12-31 108（+2）
+2026-12-02 106 → 2027-01-01 108（+2）
 
 
 ---

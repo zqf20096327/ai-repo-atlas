@@ -1,6 +1,6 @@
 # badhope/augur
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/badhope/augur) · [官网](https://augur.badhope.top) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/badhope/augur) · [官网](https://augur.badhope.top) · 个人维护 · 中文 README
 
 **面向传统文化研究者的八字/紫微/梅花排盘与问事会诊 Web 平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "badhope/augur 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-25 12 → 2026-12-31 12（+0）
+2026-12-25 12 → 2027-01-01 12（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Obsidian 插件，通过 @qoder-ai/qoder-agent-sdk 驱动 qodercli 子进程，�
 
 ```mermaid
 xychart-beta
-    title "QoderAI/Qoderian 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    title "QoderAI/Qoderian 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-12-02 33 → 2026-12-31 35（+2）
+2026-12-03 34 → 2027-01-01 35（+1）
 
 
 ---

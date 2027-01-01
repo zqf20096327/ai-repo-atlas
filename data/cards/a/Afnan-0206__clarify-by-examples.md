@@ -1,6 +1,6 @@
 # Afnan-0206/clarify-by-examples
 
-⭐ 8 · JavaScript · 推送 2026-12-30 · [GitHub](https://github.com/Afnan-0206/clarify-by-examples) · [官网](https://afnan-0206.github.io/clarify-by-examples/) · 个人维护
+⭐ 8 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/Afnan-0206/clarify-by-examples) · [官网](https://afnan-0206.github.io/clarify-by-examples/) · 个人维护
 
 **AI 编码助手的技能：用具体示例澄清模糊需求并生成回归测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Afnan-0206/clarify-by-examples 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 9
     line [3, 4, 8, 8]
 ```
 
-2026-12-21 3 → 2026-12-31 8（+5）
+2026-12-21 3 → 2027-01-01 8（+5）
 
 
 ---

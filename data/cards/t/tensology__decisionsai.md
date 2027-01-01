@@ -1,6 +1,6 @@
 # tensology/decisionsai
 
-⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tensology/decisionsai) · [官网](https://decisions.tensology.com) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tensology/decisionsai) · [官网](https://decisions.tensology.com) · 组织维护
 
 **本地优先桌面 AI 指挥中心：统一调度编码代理与模型**
 
@@ -40,6 +40,18 @@
 > L22: **Current version: 2.12.1.** DecisionsAI is a free, open-source, local-first command center for your AI tools, codi
 > L28: DecisionsAI puts your whole stack under one roof with **zero vendor lock-in**. Keep the coding tools and models you
 > L74: Quick questions stay in **Agents**. Larger software and media projects belong in **Development**, where your coding
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tensology/decisionsai 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-31 17 → 2027-01-01 17（+0）
 
 
 ---

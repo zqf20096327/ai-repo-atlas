@@ -1,6 +1,6 @@
 # Jozkah/flint
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Jozkah/flint) · 个人维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Jozkah/flint) · 个人维护
 
 **本地优先的桌面 AI 工作区：本地模型对话与沙箱 Agent 协作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jozkah/flint 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "Jozkah/flint 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 23
-    line [10, 11, 19, 21, 22]
+    line [10, 11, 19, 21, 22, 22]
 ```
 
-2026-12-01 10 → 2026-12-31 22（+12）
+2026-12-02 10 → 2027-01-01 22（+12）
 
 
 ---

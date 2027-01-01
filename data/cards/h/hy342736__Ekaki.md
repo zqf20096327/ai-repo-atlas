@@ -1,6 +1,6 @@
 # hy342736/Ekaki
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/hy342736/Ekaki) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hy342736/Ekaki) · 个人维护 · 中文 README
 
 **给本地 ComfyUI 二次元创作者的桌面 AI 出图工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hy342736/Ekaki 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-24", "2026-12-26", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-24 3 → 2026-12-31 4（+1）
+2026-12-24 3 → 2027-01-01 4（+1）
 
 
 ---

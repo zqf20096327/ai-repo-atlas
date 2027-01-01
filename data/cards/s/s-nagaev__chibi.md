@@ -1,6 +1,6 @@
 # s-nagaev/chibi
 
-⭐ 56 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/s-nagaev/chibi) · [官网](https://chibi.bot) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/s-nagaev/chibi) · [官网](https://chibi.bot) · 个人维护
 
 **自托管 Telegram AI 伴侣机器人，编排多家 AI 提供商完成任务**
 
@@ -47,12 +47,12 @@ Chibi 是一个自托管的异步 Telegram 机器人，将多个 AI 提供商、
 ```mermaid
 xychart-beta
     title "s-nagaev/chibi 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-12-02 56 → 2026-12-31 56（+0）
+2026-12-03 56 → 2027-01-01 56（+0）
 
 
 ---

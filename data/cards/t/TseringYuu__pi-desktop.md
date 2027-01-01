@@ -1,6 +1,6 @@
 # TseringYuu/pi-desktop
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TseringYuu/pi-desktop) · [官网](https://pi-desktop.aiware.store) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TseringYuu/pi-desktop) · [官网](https://pi-desktop.aiware.store) · 个人维护 · 中文 README
 
 **Pi CLI 的原生桌面客户端，带开放桌面扩展 SDK**
 
@@ -40,6 +40,18 @@
 > L3: **Pure, lightweight, native desktop client for Pi CLI**
 > L12: `pi desktop` maps and reuses 100% of your local Pi CLI capabilities — configuration, sessions, models, MCP, Skills,
 > L64: `pi desktop` is an independent, unofficial community open-source project and is not affiliated with Mario Zechner o
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TseringYuu/pi-desktop 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
 
 
 ---

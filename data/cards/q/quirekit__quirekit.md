@@ -1,6 +1,6 @@
 # quirekit/quirekit
 
-⭐ 205 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/quirekit/quirekit) · [官网](https://quirekit.com) · 组织维护 · 中文 README
+⭐ 206 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/quirekit/quirekit) · [官网](https://quirekit.com) · 组织维护 · 中文 README
 
 **面向开发者的 AI 原生文档编辑器组件生态，供嵌入自有产品**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "quirekit/quirekit 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 202 --> 206
-    line [203, 204, 205, 205]
+    x-axis ["2026-12-21", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 202 --> 207
+    line [203, 204, 205, 206]
 ```
 
-2026-12-21 203 → 2026-12-31 205（+2）
+2026-12-21 203 → 2027-01-01 206（+3）
 
 
 ---

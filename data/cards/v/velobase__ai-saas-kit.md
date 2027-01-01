@@ -42,6 +42,18 @@ Velobase Harness 是面向 AI SaaS 开发者的开源样板与应用框架，将
 > L63: affiliate/referral systems, anti-abuse controls, admin tools, and deployment
 > L66: **Category:** open-source AI SaaS framework, AI SaaS boilerplate, Next.js SaaS
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "velobase/ai-saas-kit 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 616 --> 618
+    line [617, 617]
+```
+
+2026-12-31 617 → 2027-01-01 617（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `0da536a426dc` · [字段定义](../../DATASET.md)*

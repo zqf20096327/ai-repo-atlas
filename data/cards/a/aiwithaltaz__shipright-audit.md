@@ -1,6 +1,6 @@
 # aiwithaltaz/shipright-audit
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aiwithaltaz/shipright-audit) · [官网](https://www.instagram.com/ai.with.altaz/) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aiwithaltaz/shipright-audit) · [官网](https://www.instagram.com/ai.with.altaz/) · 个人维护
 
 **审计 AI 生成应用的可用性问题，产出可粘贴给编码工具的修复清单**
 
@@ -40,6 +40,18 @@
 > L7: Open **Claude Code** and send these 3 messages, one at a time. Put your own link in the last one.
 > L19: **Using Cursor, Codex or another AI coding tool?** Send this one message instead:
 > L108: More than 100 things, in one list: can people finish the job, is the most important thing first, do buttons and me
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aiwithaltaz/shipright-audit 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
+```
+
+2026-12-31 13 → 2027-01-01 14（+1）
 
 
 ---

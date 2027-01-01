@@ -1,6 +1,6 @@
 # jnotsknab/mux-swarm
 
-⭐ 11 · C# · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/jnotsknab/mux-swarm) · [官网](https://www.muxswarm.dev) · 个人维护
+⭐ 11 · C# · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jnotsknab/mux-swarm) · [官网](https://www.muxswarm.dev) · 个人维护
 
 **面向 .NET 开发者的单二进制多智能体编排运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jnotsknab/mux-swarm 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-31"]
+    x-axis ["2026-12-10", "2026-12-14", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-10 10 → 2026-12-31 11（+1）
+2026-12-10 10 → 2027-01-01 11（+1）
 
 
 ---

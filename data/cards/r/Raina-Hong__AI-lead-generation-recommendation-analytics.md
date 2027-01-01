@@ -1,6 +1,6 @@
 # Raina-Hong/AI-lead-generation-recommendation-analytics
 
-⭐ 31 · Jupyter Notebook · 推送 2026-08-25 · [GitHub](https://github.com/Raina-Hong/AI-lead-generation-recommendation-analytics) · [官网](https://public.tableau.com/views/AI-lead-generation-recommendation-analytics/Dashboard1ExecutiveOverviewDashboard?:language=zh-CN&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) · 个人维护
+⭐ 56 · Jupyter Notebook · 推送 2026-08-25 · [GitHub](https://github.com/Raina-Hong/AI-lead-generation-recommendation-analytics) · [官网](https://public.tableau.com/views/AI-lead-generation-recommendation-analytics/Dashboard1ExecutiveOverviewDashboard?:language=zh-CN&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) · 个人维护
 
 **面向 SMB 卖家的电商线索生成与推荐策略分析项目**
 
@@ -40,6 +40,18 @@
 > L10: > **TL;DR:** Engineered an end-to-end AI-assisted lead generation and recommendation platform on **96K+ Olist e-com
 > L152: Builds an inspectable intent classification layer across major user intent categories, including `ready_to_purchas
 > L158: Creates a lead scoring framework and trains proxy machine learning models to validate rule consistency and identif
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Raina-Hong/AI-lead-generation-recommendation-analytics 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 29 --> 58
+    line [31, 56]
+```
+
+2026-12-31 31 → 2027-01-01 56（+25）
 
 
 ---

@@ -46,13 +46,13 @@ lonecatone23 开发的 ComfyUI 自定义节点包，与其 LC123/LC_AV 节点包
 
 ```mermaid
 xychart-beta
-    title "lonecatone23/ComfyUI_LC_ModelBuilder_nodes 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    title "lonecatone23/ComfyUI_LC_ModelBuilder_nodes 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 21 --> 24
-    line [22, 23]
+    line [22, 23, 23]
 ```
 
-2026-12-26 22 → 2026-12-31 23（+1）
+2026-12-26 22 → 2027-01-01 23（+1）
 
 
 ---

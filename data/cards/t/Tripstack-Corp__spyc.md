@@ -1,6 +1,6 @@
 # Tripstack-Corp/spyc
 
-⭐ 24 · Rust · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/Tripstack-Corp/spyc) · 组织维护
+⭐ 24 · Rust · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/Tripstack-Corp/spyc) · 组织维护
 
 **面向编码 agent 的终端工作区：文件管理器与 agent 共享视图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tripstack-Corp/spyc 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2027-01-01"]
     y-axis "stars" 20 --> 25
     line [21, 22, 24, 24]
 ```
 
-2026-12-01 21 → 2026-12-31 24（+3）
+2026-12-02 21 → 2027-01-01 24（+3）
 
 
 ---

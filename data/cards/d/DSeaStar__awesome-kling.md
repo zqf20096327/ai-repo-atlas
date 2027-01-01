@@ -1,6 +1,6 @@
 # DSeaStar/awesome-kling
 
-⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DSeaStar/awesome-kling) · [官网](https://dseastar.github.io/awesome-kling/) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DSeaStar/awesome-kling) · [官网](https://dseastar.github.io/awesome-kling/) · 个人维护 · 中文 README
 
 **快手可灵视频模型的提示词与工作流资源合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DSeaStar/awesome-kling 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-19", "2026-12-27", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-19 10 → 2026-12-31 11（+1）
+2026-12-19 10 → 2027-01-01 11（+1）
 
 
 ---

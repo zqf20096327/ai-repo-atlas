@@ -1,6 +1,6 @@
 # kbdevs/font-exploration
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kbdevs/font-exploration) · [官网](https://kbdevs.github.io/font-exploration/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kbdevs/font-exploration) · [官网](https://kbdevs.github.io/font-exploration/) · 个人维护
 
 **内置检查规则与模型的字体：输入时标出错误，无 JS**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kbdevs/font-exploration 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-28", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-28 3 → 2026-12-31 3（+0）
+2026-12-28 3 → 2027-01-01 4（+1）
 
 
 ---

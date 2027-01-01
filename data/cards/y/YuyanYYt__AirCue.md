@@ -1,6 +1,6 @@
 # YuyanYYt/AirCue
 
-⭐ 55 · Swift · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/YuyanYYt/AirCue) · 个人维护 · 中文 README
+⭐ 66 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/YuyanYYt/AirCue) · 个人维护 · 中文 README
 
 **macOS 菜单栏实时语音视觉桌面助手：看屏替你操作**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "YuyanYYt/AirCue 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 25 --> 57
-    line [27, 33, 34, 53, 55]
+    title "YuyanYYt/AirCue 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 24 --> 69
+    line [27, 33, 34, 53, 55, 66]
 ```
 
-2026-12-25 27 → 2026-12-31 55（+28）
+2026-12-25 27 → 2027-01-01 66（+39）
 
 
 ---

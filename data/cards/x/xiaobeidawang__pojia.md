@@ -1,6 +1,6 @@
 # xiaobeidawang/pojia
 
-⭐ 5 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xiaobeidawang/pojia) · 个人维护 · 中文 README
+⭐ 6 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xiaobeidawang/pojia) · 个人维护 · 中文 README
 
 **大模型越狱提示词分享项目，附图文使用文档**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaobeidawang/pojia 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 3, 5]
+    title "xiaobeidawang/pojia 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 3, 5, 6]
 ```
 
-2026-12-19 3 → 2026-12-31 5（+2）
+2026-12-19 3 → 2027-01-01 6（+3）
 
 
 ---

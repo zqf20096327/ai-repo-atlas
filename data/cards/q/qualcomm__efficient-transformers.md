@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qualcomm/efficient-transformers 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-31"]
+    title "qualcomm/efficient-transformers 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
     y-axis "stars" 102 --> 105
-    line [103, 104, 103, 103]
+    line [104, 103, 103]
 ```
 
-2026-12-02 103 → 2026-12-31 103（+0）
+2026-12-03 104 → 2027-01-01 103（-1）
 
 
 ---

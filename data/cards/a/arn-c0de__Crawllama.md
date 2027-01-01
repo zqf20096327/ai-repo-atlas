@@ -1,6 +1,6 @@
 # arn-c0de/Crawllama
 
-⭐ 108 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/arn-c0de/Crawllama) · 个人维护
+⭐ 109 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/arn-c0de/Crawllama) · 个人维护
 
 **本地优先 AI 研究代理：本地 LLM + 网络搜索与 RAG 回答问题**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "arn-c0de/Crawllama 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-31"]
+    title "arn-c0de/Crawllama 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-31", "2027-01-01"]
     y-axis "stars" 105 --> 111
-    line [110, 108, 107, 106, 107, 108]
+    line [110, 108, 107, 106, 107, 108, 109]
 ```
 
-2026-12-01 110 → 2026-12-31 108（-2）
+2026-12-02 110 → 2027-01-01 109（-1）
 
 
 ---

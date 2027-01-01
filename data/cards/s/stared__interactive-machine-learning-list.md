@@ -1,6 +1,6 @@
 # stared/interactive-machine-learning-list
 
-⭐ 460 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/stared/interactive-machine-learning-list) · [官网](https://p.migdal.pl/interactive-machine-learning-list/) · 个人维护
+⭐ 461 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/stared/interactive-machine-learning-list) · [官网](https://p.migdal.pl/interactive-machine-learning-list/) · 个人维护
 
 **交互式机器学习/深度学习/统计网站协作清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stared/interactive-machine-learning-list 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-19", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 456 --> 461
-    line [457, 458, 459, 460, 460]
+    x-axis ["2026-12-02", "2026-12-14", "2026-12-19", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 456 --> 462
+    line [457, 458, 459, 460, 461]
 ```
 
-2026-12-01 457 → 2026-12-31 460（+3）
+2026-12-02 457 → 2027-01-01 461（+4）
 
 
 ---

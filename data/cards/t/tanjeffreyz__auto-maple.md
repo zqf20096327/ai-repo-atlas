@@ -1,6 +1,6 @@
 # tanjeffreyz/auto-maple
 
-⭐ 740 · Python · 推送 2026-12-27 · [GitHub](https://github.com/tanjeffreyz/auto-maple) · 个人维护
+⭐ 742 · Python · 推送 2026-12-27 · [GitHub](https://github.com/tanjeffreyz/auto-maple) · 个人维护
 
 **用机器学习与计算机视觉自动玩 MapleStory 的 AI 机器人**
 
@@ -44,13 +44,13 @@ Auto Maple 通过模拟按键操控 2D 横版 MMORPG MapleStory：用 OpenCV 模
 
 ```mermaid
 xychart-beta
-    title "tanjeffreyz/auto-maple 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-31"]
-    y-axis "stars" 734 --> 741
-    line [735, 736, 737, 738, 737, 738, 740, 740]
+    title "tanjeffreyz/auto-maple 星数(近 7 点)"
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-21", "2027-01-01"]
+    y-axis "stars" 735 --> 743
+    line [736, 737, 738, 737, 738, 740, 742]
 ```
 
-2026-11-27 735 → 2026-12-31 740（+5）
+2026-11-28 736 → 2027-01-01 742（+6）
 
 
 ---

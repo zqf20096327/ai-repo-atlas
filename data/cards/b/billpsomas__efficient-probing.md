@@ -1,6 +1,6 @@
 # billpsomas/efficient-probing
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/billpsomas/efficient-probing) · [官网](https://arxiv.org/abs/2506.10178) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/billpsomas/efficient-probing) · [官网](https://arxiv.org/abs/2506.10178) · 组织维护
 
 **冻结视觉编码器探测基准：k-NN/线性/高效探测对比评测**
 
@@ -45,13 +45,13 @@ ICLR 2026 论文 Attention, Please! 的官方 PyTorch 实现，并发展为持�
 
 ```mermaid
 xychart-beta
-    title "billpsomas/efficient-probing 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46]
+    title "billpsomas/efficient-probing 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-12-01 43 → 2026-12-31 46（+3）
+2026-12-02 43 → 2027-01-01 47（+4）
 
 
 ---

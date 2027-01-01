@@ -1,6 +1,6 @@
 # webneco/echo-dot-2-ai-assistant
 
-⭐ 4 · PowerShell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/webneco/echo-dot-2-ai-assistant) · 个人维护
+⭐ 5 · PowerShell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/webneco/echo-dot-2-ai-assistant) · 个人维护
 
 **把旧 Echo Dot 2 改造成接 Gemini/Claude 的家庭语音助手**
 
@@ -40,6 +40,18 @@
 > L5: Turn an old **Echo Dot 2nd gen (RS03QR)** into an **Alexa replacement**: a **Home Assistant** voice assistant that a
 > L94: |**Home Assistant**|A free program that controls smart homes. Here it is the centre: it connects the Echo with the 
 > L99: |**Assistant** (or **pipeline**)|The chain in Home Assistant: voice to text, answer, text to voice.|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "webneco/echo-dot-2-ai-assistant 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-31 4 → 2027-01-01 5（+1）
 
 
 ---

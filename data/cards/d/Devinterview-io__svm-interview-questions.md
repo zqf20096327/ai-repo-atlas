@@ -1,6 +1,6 @@
 # Devinterview-io/svm-interview-questions
 
-⭐ 20 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/svm-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向求职者的 SVM 面试题与答案知识清单（70 题）**
 

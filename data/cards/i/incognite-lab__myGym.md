@@ -1,6 +1,6 @@
 # incognite-lab/myGym
 
-⭐ 55 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/incognite-lab/myGym) · [官网](https://mygym.readthedocs.io/en/latest/) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/incognite-lab/myGym) · [官网](https://mygym.readthedocs.io/en/latest/) · 组织维护
 
 **机器人操作/导航任务的强化学习仿真与训练工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "incognite-lab/myGym 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-01 55 → 2026-12-31 55（+0）
+2026-12-02 55 → 2027-01-01 55（+0）
 
 
 ---

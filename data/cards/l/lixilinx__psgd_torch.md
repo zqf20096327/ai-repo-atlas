@@ -46,12 +46,12 @@ PSGD（Preconditioned SGD）的 PyTorch 实现，是一个通用的二阶优化�
 ```mermaid
 xychart-beta
     title "lixilinx/psgd_torch 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 208 --> 210
     line [209, 209]
 ```
 
-2026-12-01 209 → 2026-12-31 209（+0）
+2026-12-02 209 → 2027-01-01 209（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # andretheile/tilee
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/andretheile/tilee) · [官网](https://tilee.app) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/andretheile/tilee) · [官网](https://tilee.app) · 个人维护
 
 **AI 编码代理为家庭搭建与维护可共享的个人小应用**
 
@@ -40,6 +40,18 @@ Tilee 是一块由 tiles（应用）组成的面板：用户用自己的 AI 编�
 > L15: Tilee is a board of **tiles**. A tile is an app made for one situation in your life: a shopping list your household
 > L94: - **Without a workspace** the hub keeps a board by itself: tiles from the gallery that need no script, sharing, the
 > L126: - **Agents:** Claude Code, Codex, GitHub Copilot CLI, Grok Build and the Antigravity CLI connect from the page, wh
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "andretheile/tilee 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

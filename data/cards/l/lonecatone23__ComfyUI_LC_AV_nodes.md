@@ -1,6 +1,6 @@
 # lonecatone23/ComfyUI_LC_AV_nodes
 
-⭐ 24 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_AV_nodes) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_AV_nodes) · 个人维护
 
 **ComfyUI 音视频节点套件：分镜到 AI 电影与音频处理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lonecatone23/ComfyUI_LC_AV_nodes 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    title "lonecatone23/ComfyUI_LC_AV_nodes 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 22 --> 25
-    line [23, 24]
+    line [23, 24, 24]
 ```
 
-2026-12-26 23 → 2026-12-31 24（+1）
+2026-12-26 23 → 2027-01-01 24（+1）
 
 
 ---

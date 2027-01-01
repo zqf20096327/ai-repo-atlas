@@ -1,6 +1,6 @@
 # alp82/aistack
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/alp82/aistack) · [官网](https://aistack.to) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/alp82/aistack) · [官网](https://aistack.to) · 个人维护
 
 **给开发者和团队的 AI 技术栈发现、比较与分享平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alp82/aistack 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2026-12-23", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-15", "2026-12-23", "2026-12-26", "2027-01-01"]
     y-axis "stars" 48 --> 51
     line [50, 49, 50, 49, 49]
 ```
 
-2026-12-02 50 → 2026-12-31 49（-1）
+2026-12-03 50 → 2027-01-01 49（-1）
 
 
 ---

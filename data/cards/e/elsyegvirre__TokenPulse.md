@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "elsyegvirre/TokenPulse 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "elsyegvirre/TokenPulse 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 136 --> 289
-    line [148, 277]
+    line [148, 277, 277]
 ```
 
-2026-12-30 148 → 2026-12-31 277（+129）
+2026-12-30 148 → 2027-01-01 277（+129）
 
 
 ---

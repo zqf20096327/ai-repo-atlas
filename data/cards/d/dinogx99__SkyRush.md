@@ -42,6 +42,18 @@ Rust 编写的 Windows 桌面自动化 agent：通过 Windows UI Automation 读�
 > L23: |Speech and reasoning|Local speech uses Cohere Transcribe Nano. Local reasoning reads Qwen3-VL files from Ollama’s 
 > L49: Use **This computer** for local reasoning. You need a compatible NVIDIA driver with NVML, enough free GPU memory, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dinogx99/SkyRush 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0e07d420dba9` · [字段定义](../../DATASET.md)*

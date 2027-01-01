@@ -41,6 +41,18 @@
 > L11: Both gateways read the same `config.yaml` (litellm-rust's format) and serve the same routes.
 > L45: ## Build and run
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BerriAI/litellm-blood 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-31 12 → 2027-01-01 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `07ce809ce88a` · [字段定义](../../DATASET.md)*

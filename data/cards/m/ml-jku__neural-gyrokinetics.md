@@ -1,6 +1,6 @@
 # ml-jku/neural-gyrokinetics
 
-⭐ 42 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ml-jku/neural-gyrokinetics) · [官网](https://ml-jku.github.io/blog/2025/gyroswin/) · 组织维护
+⭐ 43 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ml-jku/neural-gyrokinetics) · [官网](https://ml-jku.github.io/blog/2025/gyroswin/) · 组织维护
 
 **为等离子体湍流模拟研究者提供 ML 加速与压缩工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ml-jku/neural-gyrokinetics 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 38 --> 43
-    line [39, 41, 42, 42]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 38 --> 44
+    line [39, 41, 42, 43]
 ```
 
-2026-12-01 39 → 2026-12-31 42（+3）
+2026-12-02 39 → 2027-01-01 43（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/ais-etl
 
-⭐ 23 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NVIDIA/ais-etl) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NVIDIA/ais-etl) · 组织维护
 
 **在 AIStore 集群上部署自定义 ETL 容器的组件与示例**
 
@@ -43,13 +43,13 @@ NVIDIA 维护的 AIStore ETL 仓库：提供可部署到 AIStore 集群的现成
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/ais-etl 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-15", "2026-12-31"]
+    title "NVIDIA/ais-etl 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-15", "2026-12-31", "2027-01-01"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 23]
+    line [23, 24, 23, 23]
 ```
 
-2026-12-01 23 → 2026-12-31 23（+0）
+2026-12-02 23 → 2027-01-01 23（+0）
 
 
 ---

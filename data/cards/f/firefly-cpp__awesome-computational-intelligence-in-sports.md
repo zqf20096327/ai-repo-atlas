@@ -1,6 +1,6 @@
 # firefly-cpp/awesome-computational-intelligence-in-sports
 
-⭐ 30 · CC-BY-SA-4.0 · 推送 2026-12-04 · [GitHub](https://github.com/firefly-cpp/awesome-computational-intelligence-in-sports) · 个人维护
+⭐ 30 · CC-BY-SA-4.0 · 推送 2026-12-31 · [GitHub](https://github.com/firefly-cpp/awesome-computational-intelligence-in-sports) · 个人维护
 
 **体育计算智能研究文献清单：为科研人员聚合文献**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "firefly-cpp/awesome-computational-intelligence-in-sports 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-02 30 → 2026-12-31 30（+0）
+2026-12-03 30 → 2027-01-01 30（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nutshell-dev/chestnut
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nutshell-dev/chestnut) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nutshell-dev/chestnut) · 组织维护
 
 **给个人用户的单一 AI 助手：按意图派发工作并验证完成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nutshell-dev/chestnut 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-26", "2026-12-30", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-26 10 → 2026-12-31 11（+1）
+2026-12-26 10 → 2027-01-01 11（+1）
 
 
 ---

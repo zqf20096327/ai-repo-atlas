@@ -1,6 +1,6 @@
 # SXP-Simon/astrbot_plugin_qq_group_daily_analysis
 
-⭐ 572 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SXP-Simon/astrbot_plugin_qq_group_daily_analysis) · [官网](http://heliannuits.me/astrbot_plugin_qq_group_daily_analysis/) · 个人维护 · 中文 README
+⭐ 573 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SXP-Simon/astrbot_plugin_qq_group_daily_analysis) · [官网](http://heliannuits.me/astrbot_plugin_qq_group_daily_analysis/) · 个人维护 · 中文 README
 
 **AstrBot 群聊分析插件：每日自动总结聊天并生成报告海报与漫画**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SXP-Simon/astrbot_plugin_qq_group_daily_analysis 星数(近 16 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 558 --> 573
-    line [559, 561, 562, 564, 565, 566, 567, 568, 569, 570, 569, 570, 572, 571, 572, 572]
+    title "SXP-Simon/astrbot_plugin_qq_group_daily_analysis 星数(近 15 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 560 --> 574
+    line [561, 562, 564, 565, 566, 567, 568, 569, 570, 569, 570, 572, 571, 572, 573]
 ```
 
-2026-12-02 559 → 2026-12-31 572（+13）
+2026-12-03 561 → 2027-01-01 573（+12）
 
 
 ---

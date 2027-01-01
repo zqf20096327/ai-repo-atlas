@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yolilin642-byte/screen-handoff 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    title "yolilin642-byte/screen-handoff 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 21 --> 24
+    line [22, 23, 23]
 ```
 
-2026-12-01 21 → 2026-12-31 23（+2）
+2026-12-02 22 → 2027-01-01 23（+1）
 
 
 ---

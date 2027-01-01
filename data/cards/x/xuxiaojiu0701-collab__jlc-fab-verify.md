@@ -1,6 +1,6 @@
 # xuxiaojiu0701-collab/jlc-fab-verify
 
-⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xuxiaojiu0701-collab/jlc-fab-verify) · [官网](https://xuxiaojiu0701-collab.github.io/jlc-fab-verify/) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xuxiaojiu0701-collab/jlc-fab-verify) · [官网](https://xuxiaojiu0701-collab.github.io/jlc-fab-verify/) · 个人维护 · 中文 README
 
 **给嘉立创 EDA 用户的 PCB 交付验真插件，可被 AI 遥控**
 
@@ -40,6 +40,18 @@
 
 > L1: # jlc-fab-verify (`FabVerify`) — 给嘉立创 EDA 装上 AI 遥控器 + 打样前最后一道防翻车门禁
 > L50: > **工作原理（100% 本地离线）**：由 **「嘉立创 EDA 扩展（界面与导出）」+「本地校验引擎 `jlc-verify-bridge.exe`（本地铜皮光栅算力 + 内置 `/mcp`）」** 组成。所有图纸与生产包只
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xuxiaojiu0701-collab/jlc-fab-verify 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-31 13 → 2027-01-01 13（+0）
 
 
 ---

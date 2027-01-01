@@ -1,6 +1,6 @@
 # czyt1988/data-workbench
 
-⭐ 112 · C++ · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/czyt1988/data-workbench) · 个人维护 · 中文 README
+⭐ 112 · C++ · LGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/czyt1988/data-workbench) · 个人维护 · 中文 README
 
 **给科研/数据分析者的 AI Agent 驱动桌面数据分析工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "czyt1988/data-workbench 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-17", "2026-12-18", "2027-01-01"]
     y-axis "stars" 108 --> 113
     line [109, 110, 111, 112, 112]
 ```
 
-2026-12-02 109 → 2026-12-31 112（+3）
+2026-12-03 109 → 2027-01-01 112（+3）
 
 
 ---

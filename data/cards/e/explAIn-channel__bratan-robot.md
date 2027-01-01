@@ -1,6 +1,6 @@
 # explAIn-channel/bratan-robot
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/explAIn-channel/bratan-robot) · [官网](https://www.youtube.com/@explAIn_ru) · 个人维护
 
 **用二手扫地机+安卓手机+3D打印柯基外壳做的自主家庭机器人**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "explAIn-channel/bratan-robot 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-08"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-27", "2027-01-01"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
 ```
 
-2026-11-27 3 → 2026-12-08 3（+0）
+2026-11-27 3 → 2027-01-01 10（+7）
 
 
 ---

@@ -1,10 +1,10 @@
 # ix-infrastructure/Ix
 
-⭐ 1,371 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ix-infrastructure/Ix) · [官网](https://ix-infra.com/) · 组织维护
+⭐ 1,371 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ix-infrastructure/Ix) · [官网](https://ix-infra.com/) · 组织维护
 
-**代码库系统图构建与查询 CLI：供人类与 AI 编码代理读取代码结构**
+**代码仓库结构图谱 CLI：为人和 AI 提供可查询的代码库记忆**
 
-Ix 用 tree-sitter 将仓库解析为包含符号、调用、导入关系的持久图，本地以 Docker 后端（ArangoDB + memory 层）存储。用户通过 CLI（ix map/explain/trace/impact 等）、MCP 服务器和 Compass 可视化工具读取图结构，代理以有界结构切片替代整文件输入。`ix mcp install` 可检测并注册 Claude Code、Codex、Cursor 等客户端，另提供按 Claude Code skill 格式的 agent 技能安装器。支持 27 种语言符号提取，提供 macOS/Linux/Windows 安装脚本。
+用 tree-sitter 解析仓库，把符号、调用、导入关系持久化为本地图数据库（ArangoDB，经 Docker 运行），提供 ix map/explain/trace/impact 等查询命令与 Compass 可视化。AI 客户端通过 stdio MCP server 访问同一图谱，安装器可向 Claude Code、Codex、Cursor、VS Code、Gem CLI、OpenClaw、opencode 注册；另提供 Claude Code skill 格式的 agent 技能安装器。支持 27 种语言的符号抽取。预编译包覆盖 Apple Silicon、Linux 与 Windows x86-64，Intel Mac 需 Homebrew 源码构建。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Ix 用 tree-sitter 将仓库解析为包含符号、调用、导入关系的持�
 
 ## 能力要点
 
-- 用 tree-sitter 将仓库解析为持久符号/调用/导入图，本地存储跨会话保留
-- stdio MCP 服务器 + 自动检测注册 7 种 AI 客户端（Claude Code、Codex、Cursor 等）
-- 27 种语言符号提取，含 CUDA 与配置/数据格式解析
-- 查询输出支持 text/json/llm 三种格式，llm 格式为 token 最小化输出
+- tree-sitter 解析 27 种语言，生成持久化符号/调用/导入图谱
+- stdio MCP server 供任意 MCP 客户端共享图谱工具
+- 查询输出支持 --format llm 的 token 极简格式
+- 本地运行，图谱跨会话保留在用户机器上
 
 ## 适用场景
 
-- 让编码代理通过 MCP 查询代码结构而非反复搜索文件
-- 追溯某个符号的调用链与修改影响范围
-- 多会话间保持代码库架构记忆
+- 让 coding agent 通过 MCP 查询代码结构而非整文件粘贴
+- 追踪函数调用链与评估改动影响面
+- 跨会话保留仓库架构理解，避免每次重读代码
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+ · 领域:开发者工具/代码理解
 
 ## 证据(README 行号)
 
-> L65: `ix map` parses your repository with tree-sitter, extracts symbols, calls and
+> L6:  Ix parses your repository into a persistent system graph of symbols, calls, imports and relationships
+> L66: imports, and persists them as a graph in a local backend: ArangoDB plus the memory
 > L86: Ix ships a stdio MCP server, so any MCP-capable client can use the same graph tools.
 
 ## 星数曲线
@@ -45,13 +46,13 @@ Ix 用 tree-sitter 将仓库解析为包含符号、调用、导入关系的持�
 ```mermaid
 xychart-beta
     title "ix-infrastructure/Ix 星数(近 17 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1337 --> 1374
-    line [1340, 1345, 1347, 1349, 1353, 1356, 1357, 1358, 1360, 1363, 1364, 1365, 1366, 1367, 1368, 1369, 1371]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1343 --> 1373
+    line [1345, 1347, 1349, 1353, 1356, 1357, 1358, 1360, 1363, 1364, 1365, 1366, 1367, 1368, 1369, 1371, 1371]
 ```
 
-2026-12-02 1,340 → 2026-12-31 1,371（+31）
+2026-12-03 1,345 → 2027-01-01 1,371（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `03c4af9ee319` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `51ce35a7e153` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # DandongExpress/RadarHPE-Toolbox
 
-⭐ 40 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DandongExpress/RadarHPE-Toolbox) · [官网](https://dandongexpress.github.io/RadarHPE-Toolbox/) · 个人维护
+⭐ 44 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DandongExpress/RadarHPE-Toolbox) · [官网](https://dandongexpress.github.io/RadarHPE-Toolbox/) · 个人维护
 
 **毫米波雷达 3D 人体姿态估计的一体化教程工具箱**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DandongExpress/RadarHPE-Toolbox 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 30 --> 41
-    line [31, 32, 40]
+    title "DandongExpress/RadarHPE-Toolbox 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 30 --> 45
+    line [31, 32, 40, 44]
 ```
 
-2026-12-24 31 → 2026-12-31 40（+9）
+2026-12-24 31 → 2027-01-01 44（+13）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sluminositys/dsh-nested-followups 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 52 --> 56
-    line [53, 54, 55, 54, 54]
+    title "sluminositys/dsh-nested-followups 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 53 --> 56
+    line [54, 55, 54, 54]
 ```
 
-2026-12-01 53 → 2026-12-31 54（+1）
+2026-12-02 54 → 2027-01-01 54（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MnemeHQ/mneme
 
-⭐ 36 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/MnemeHQ/mneme) · [官网](https://mnemehq.com) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MnemeHQ/mneme) · [官网](https://mnemehq.com) · 组织维护
 
 **面向 agentic 软件开发的决策与控制层：防止架构漂移**
 
@@ -45,13 +45,13 @@ Mneme 将架构决策与 ADR 转化为结构化治理记录，在 AI 编码代�
 
 ```mermaid
 xychart-beta
-    title "MnemeHQ/mneme 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    title "MnemeHQ/mneme 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 35 --> 39
+    line [36, 38]
 ```
 
-2026-12-02 35 → 2026-12-31 36（+1）
+2026-12-03 36 → 2027-01-01 38（+2）
 
 
 ---

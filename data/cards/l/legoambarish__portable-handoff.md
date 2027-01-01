@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "legoambarish/portable-handoff 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
+    title "legoambarish/portable-handoff 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 22 --> 26
-    line [23, 24, 25]
+    line [23, 24, 25, 25]
 ```
 
-2026-12-02 23 → 2026-12-31 25（+2）
+2026-12-03 23 → 2027-01-01 25（+2）
 
 
 ---

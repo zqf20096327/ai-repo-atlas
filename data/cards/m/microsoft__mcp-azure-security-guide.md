@@ -1,6 +1,6 @@
 # microsoft/mcp-azure-security-guide
 
-⭐ 15 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/mcp-azure-security-guide) · [官网](https://microsoft.github.io/mcp-azure-security-guide/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/mcp-azure-security-guide) · [官网](https://microsoft.github.io/mcp-azure-security-guide/) · 组织维护
 
 **给 Azure 上构建 MCP 系统的团队提供 OWASP Top 10 安全指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/mcp-azure-security-guide 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-15", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-15", "2027-01-01"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-12-01 13 → 2026-12-31 15（+2）
+2026-12-02 13 → 2027-01-01 15（+2）
 
 
 ---

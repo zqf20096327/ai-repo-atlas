@@ -1,6 +1,6 @@
 # Cinderella-Man/ComfyUI-GPU-Offload
 
-⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Cinderella-Man/ComfyUI-GPU-Offload) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Cinderella-Man/ComfyUI-GPU-Offload) · 个人维护
 
 **ComfyUI 多卡显存卸载插件：把装不下的权重放到第二张卡**
 
@@ -47,12 +47,12 @@ ComfyUI 的自定义节点包：当模型超出主卡显存且系统 RAM 不足�
 ```mermaid
 xychart-beta
     title "Cinderella-Man/ComfyUI-GPU-Offload 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-31"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-20", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-20 4 → 2026-12-31 4（+0）
+2026-12-20 4 → 2027-01-01 5（+1）
 
 
 ---

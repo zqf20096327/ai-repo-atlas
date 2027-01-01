@@ -42,6 +42,18 @@
 > L25: A browser demo (below) takes a short audio clip and returns a three-way verdict (likely real / uncertain / likely
 > L71: line with 15 dB noise, Opus at 16 kbps) and normalised. Hidden states 3, 6, 9 and 12 of frozen WavLM Base+ are
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MHKhan50/voiceguard-crosslingual-audio-deepfake-detection 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `428dddee1c09` · [字段定义](../../DATASET.md)*

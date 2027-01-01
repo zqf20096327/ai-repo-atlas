@@ -1,6 +1,6 @@
 # wangzibiao/manju-aigc
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wangzibiao/manju-aigc) · [官网](https://manju.shenge777.com/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wangzibiao/manju-aigc) · [官网](https://manju.shenge777.com/) · 个人维护 · 中文 README
 
 **面向短剧/漫剧带货与电商内容生产的 AI 创作平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wangzibiao/manju-aigc 星数(近 3 点)"
-    x-axis ["2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-26 3 → 2026-12-31 4（+1）
+2026-12-26 3 → 2027-01-01 6（+3）
 
 
 ---

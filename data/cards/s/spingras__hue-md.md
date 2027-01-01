@@ -1,6 +1,6 @@
 # spingras/hue-md
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/spingras/hue-md) · [官网](https://spingras.github.io/hue-md/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **供开发者的 Markdown 状态扩展语法，AI 代理输出可读**
 
@@ -11,7 +11,7 @@ Hue MD 在 Markdown 中加入颜色跨度、diff 跨度、按键帽、进度条�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

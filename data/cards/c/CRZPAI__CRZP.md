@@ -1,6 +1,6 @@
 # CRZPAI/CRZP
 
-⭐ 10 · TypeScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/CRZPAI/CRZP) · [官网](https://crzp.vercel.app/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/CRZPAI/CRZP) · [官网](https://crzp.vercel.app/) · 个人维护
 
 **为分析师提供任意城市/国家的实时地缘政治风险评分平台**
 
@@ -46,12 +46,12 @@ CRZP APEX 是一个全栈地缘政治情报平台，对任意城市、国家或�
 ```mermaid
 xychart-beta
     title "CRZPAI/CRZP 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-19", "2026-12-28", "2027-01-01"]
     y-axis "stars" 9 --> 12
-    line [11, 10, 10]
+    line [11, 10, 11]
 ```
 
-2026-12-19 11 → 2026-12-31 10（-1）
+2026-12-19 11 → 2027-01-01 11（+0）
 
 
 ---

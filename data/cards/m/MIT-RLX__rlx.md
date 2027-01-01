@@ -1,6 +1,6 @@
 # MIT-RLX/rlx
 
-⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/MIT-RLX/rlx) · [官网](https://mit-rlx.github.io/rlx/) · 组织维护
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MIT-RLX/rlx) · [官网](https://mit-rlx.github.io/rlx/) · 组织维护
 
 **Rust 编写的 ML 编译器与运行时：一套 IR 多后端推理与训练**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MIT-RLX/rlx 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    title "MIT-RLX/rlx 星数(近 3 点)"
+    x-axis ["2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 53 --> 56
-    line [54, 55]
+    line [54, 55, 55]
 ```
 
-2026-12-26 54 → 2026-12-31 55（+1）
+2026-12-26 54 → 2027-01-01 55（+1）
 
 
 ---

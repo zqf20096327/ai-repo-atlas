@@ -1,6 +1,6 @@
 # AnivataAI/Myriad
 
-⭐ 149 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AnivataAI/Myriad) · [官网](https://myriad.you) · 组织维护 · 中文 README
+⭐ 150 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AnivataAI/Myriad) · [官网](https://myriad.you) · 组织维护 · 中文 README
 
 **自托管个人主页与创作工作室：聚合平台数据并运行站点人格角色**
 
@@ -40,6 +40,18 @@
 > L32: **Myriad is a self-hosted personal homepage.** It gathers what you leave on other platforms into one site, and give
 > L55: - **Moves in the browser**: the layered upper-body portrait is played live in the browser (Anime2.5DRig); the serve
 > L140: Plan, confirm, execute. Memory, skills, scheduled jobs, MCP. Scope is granted permissions.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AnivataAI/Myriad 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 148 --> 151
+    line [149, 150]
+```
+
+2026-12-31 149 → 2027-01-01 150（+1）
 
 
 ---

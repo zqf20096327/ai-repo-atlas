@@ -1,6 +1,6 @@
 # jungtaekkim/bayeso
 
-⭐ 97 · Python · MIT · 推送 2026-01-12 · [GitHub](https://github.com/jungtaekkim/bayeso) · [官网](https://bayeso.org) · 个人维护
+⭐ 98 · Python · MIT · 推送 2026-01-12 · [GitHub](https://github.com/jungtaekkim/bayeso) · [官网](https://bayeso.org) · 个人维护
 
 **Python 贝叶斯优化库：用于黑盒函数与超参数优化**
 
@@ -44,12 +44,12 @@ BayesO 是一个用 Python 编写的贝叶斯优化软件包，定位为 Simple,
 ```mermaid
 xychart-beta
     title "jungtaekkim/bayeso 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 96 --> 98
-    line [97, 97]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 96 --> 99
+    line [97, 98]
 ```
 
-2026-12-01 97 → 2026-12-31 97（+0）
+2026-12-02 97 → 2027-01-01 98（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # KLR-Pattern/nexusx
 
-⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KLR-Pattern/nexusx) · [官网](https://klr-pattern.github.io/nexusx/) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KLR-Pattern/nexusx) · [官网](https://klr-pattern.github.io/nexusx/) · 个人维护 · 中文 README
 
 **为开发者从单一 SQLModel 模型生成 MCP/GraphQL/REST/CLI 的 Python 框架**
 
@@ -47,12 +47,12 @@ Python 框架，用于构建 MCP-first、Agent-first 应用：开发者声明 SQ
 ```mermaid
 xychart-beta
     title "KLR-Pattern/nexusx 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-02 11 → 2026-12-31 11（+0）
+2026-12-03 11 → 2027-01-01 11（+0）
 
 
 ---

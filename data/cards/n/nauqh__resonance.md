@@ -41,6 +41,18 @@
 > L30: - The engine converts audio features to percentiles, averages the selected songs, then applies manual overrides. It
 > L36: - Standard checkup settings, including song IDs, appear in the results URL. Optional written consultations use `POS
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nauqh/resonance 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-31 11 → 2027-01-01 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `8f69460877a6` · [字段定义](../../DATASET.md)*

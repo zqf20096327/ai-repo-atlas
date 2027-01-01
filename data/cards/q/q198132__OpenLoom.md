@@ -1,6 +1,6 @@
 # q198132/OpenLoom
 
-⭐ 10 · TypeScript · MIT · 推送 2026-05-19 · [GitHub](https://github.com/q198132/OpenLoom) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-05-19 · [GitHub](https://github.com/q198132/OpenLoom) · 个人维护 · 中文 README
 
 **轻量桌面代码编辑器：看代码管 Git，写码交给终端 AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "q198132/OpenLoom 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-02 10 → 2026-12-31 10（+0）
+2026-12-03 10 → 2027-01-01 11（+1）
 
 
 ---

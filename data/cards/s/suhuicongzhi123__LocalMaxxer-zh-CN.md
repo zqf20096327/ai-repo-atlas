@@ -1,6 +1,6 @@
 # suhuicongzhi123/LocalMaxxer-zh-CN
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/suhuicongzhi123/LocalMaxxer-zh-CN) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/suhuicongzhi123/LocalMaxxer-zh-CN) · 个人维护 · 中文 README
 
 **为 LocalMaxxer 0.3.0 桌面应用提供简体中文界面汉化补丁**
 
@@ -40,6 +40,18 @@
 > L7: 为 **LocalMaxxer 0.3.0** 制作的第三方简体中文界面补丁 / 中文语言包。
 > L9: LocalMaxxer 是由 Rust + Vulkan 引擎驱动的本地大模型桌面应用（官方仓库），0.3.0 版官方界面只有英文、没有 i18n 语言包机制。本补丁在不修改模型、推理引擎和业务逻辑的前提下，通过界面层翻译器实现简体
 > L150: - 本仓库为**非官方第三方汉化补丁**，与 LocalMaxxer 作者及 contributors 无关联；LocalMaxxer 名称、图标及相关权利归其原作者所有。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "suhuicongzhi123/LocalMaxxer-zh-CN 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 8 --> 15
+    line [9, 14]
+```
+
+2026-12-31 9 → 2027-01-01 14（+5）
 
 
 ---

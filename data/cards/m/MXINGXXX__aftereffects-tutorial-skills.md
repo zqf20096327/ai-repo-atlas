@@ -1,6 +1,6 @@
 # MXINGXXX/aftereffects-tutorial-skills
 
-⭐ 166 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/MXINGXXX/aftereffects-tutorial-skills) · 个人维护 · 中文 README
+⭐ 172 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MXINGXXX/aftereffects-tutorial-skills) · 个人维护 · 中文 README
 
 **教 AI Agent 操作 AE 制作动效的教程技能库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MXINGXXX/aftereffects-tutorial-skills 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 144 --> 168
-    line [146, 166]
+    title "MXINGXXX/aftereffects-tutorial-skills 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 144 --> 174
+    line [146, 166, 172]
 ```
 
-2026-12-30 146 → 2026-12-31 166（+20）
+2026-12-30 146 → 2027-01-01 172（+26）
 
 
 ---

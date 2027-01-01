@@ -1,6 +1,6 @@
 # ZIB-IOL/The-Agentic-Researcher
 
-⭐ 124 · Shell · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ZIB-IOL/The-Agentic-Researcher) · 组织维护
+⭐ 125 · Shell · MIT · 推送 2026-11-14 · [GitHub](https://github.com/ZIB-IOL/The-Agentic-Researcher) · 组织维护
 
 **在沙箱容器中运行 AI 编码 agent 的科研框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZIB-IOL/The-Agentic-Researcher 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-31"]
-    y-axis "stars" 116 --> 125
-    line [117, 119, 120, 121, 122, 123, 124]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 118 --> 126
+    line [119, 120, 121, 122, 123, 124, 125]
 ```
 
-2026-12-01 117 → 2026-12-31 124（+7）
+2026-12-02 119 → 2027-01-01 125（+6）
 
 
 ---

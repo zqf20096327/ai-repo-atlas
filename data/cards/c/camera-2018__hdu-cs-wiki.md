@@ -1,6 +1,6 @@
 # camera-2018/hdu-cs-wiki
 
-⭐ 268 · Vue · MIT · 推送 2026-11-29 · [GitHub](https://github.com/camera-2018/hdu-cs-wiki) · [官网](https://hdu-cs.wiki) · 组织维护 · 中文 README
+⭐ 269 · Vue · MIT · 推送 2026-11-29 · [GitHub](https://github.com/camera-2018/hdu-cs-wiki) · [官网](https://hdu-cs.wiki) · 组织维护 · 中文 README
 
 **杭州电子科技大学计算机科学学习讲义 Wiki**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "camera-2018/hdu-cs-wiki 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 264 --> 269
-    line [265, 266, 267, 268, 268]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-25", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 264 --> 270
+    line [265, 266, 267, 268, 269]
 ```
 
-2026-12-02 265 → 2026-12-31 268（+3）
+2026-12-03 265 → 2027-01-01 269（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # seko121/oktobot-releases
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · 推送 2026-12-28 · [GitHub](https://github.com/seko121/oktobot-releases) · 个人维护
 
 **安卓端 AI agent：代用户操作手机完成任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "seko121/oktobot-releases 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 7 --> 10
-    line [8, 9, 9]
+    x-axis ["2026-11-22", "2026-11-26", "2027-01-01"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10]
 ```
 
-2026-11-21 8 → 2026-12-20 9（+1）
+2026-11-22 8 → 2027-01-01 10（+2）
 
 
 ---

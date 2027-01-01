@@ -1,6 +1,6 @@
 # hasz2k/SiloWhisper
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/hasz2k/SiloWhisper) · [官网](https://silowhisper.com) · 个人维护
+⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/hasz2k/SiloWhisper) · [官网](https://silowhisper.com) · 个人维护
 
 **本地离线转录与会议纪要桌面应用：录音/系统音频转文字并用本地 LLM 总结**
 
@@ -41,6 +41,18 @@
 > L37: SiloWhisper is an open-source desktop app for **offline transcription** and **meeting notes**. It turns recordings,
 > L39: Most transcription tools send your recordings to someone else's server. SiloWhisper runs **whisper.cpp** (via `whis
 > L62: |🤖 **Offline AI assistant**|**Summary**, **Decisions & action items** and **Text cleanup** for any transcript, stre
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hasz2k/SiloWhisper 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-31 4 → 2027-01-01 6（+2）
 
 
 ---

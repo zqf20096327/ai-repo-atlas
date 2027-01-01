@@ -1,6 +1,6 @@
 # symfony/ai-agent
 
-⭐ 36 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/symfony/ai-agent) · [官网](https://symfony.com/packages/ai-agent) · 组织维护
+⭐ 36 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/symfony/ai-agent) · [官网](https://symfony.com/packages/ai-agent) · 组织维护
 
 **PHP 库：为 Symfony 生态构建 AI agent 应用**
 
@@ -45,12 +45,12 @@ Symfony AI 的 Agent 组件，是一个构建 AI agent 应用的 PHP 框架层�
 ```mermaid
 xychart-beta
     title "symfony/ai-agent 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-02 36 → 2026-12-31 36（+0）
+2026-12-03 36 → 2027-01-01 36（+0）
 
 
 ---

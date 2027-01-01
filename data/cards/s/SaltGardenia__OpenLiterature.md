@@ -1,6 +1,6 @@
 # SaltGardenia/OpenLiterature
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/SaltGardenia/OpenLiterature) · [官网](https://saltgardenia.github.io/OpenLiterature/) · 个人维护 · 中文 README
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/SaltGardenia/OpenLiterature) · [官网](https://saltgardenia.github.io/OpenLiterature/) · 个人维护 · 中文 README
 
 **融合 AI Agent 的开源文献管理器与科研工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SaltGardenia/OpenLiterature 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "SaltGardenia/OpenLiterature 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-12-30 18 → 2026-12-31 19（+1）
+2026-12-30 18 → 2027-01-01 19（+1）
 
 
 ---

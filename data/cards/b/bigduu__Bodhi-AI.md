@@ -1,6 +1,6 @@
 # bigduu/Bodhi-AI
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
 **与本地 AI agent 协作的桌面应用：读改文件、审查命令**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bigduu/Bodhi-AI 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-21", "2026-12-23", "2026-12-25", "2027-01-01"]
     y-axis "stars" 19 --> 22
     line [20, 21, 20, 21, 21]
 ```
 
-2026-12-01 20 → 2026-12-31 21（+1）
+2026-12-02 20 → 2027-01-01 21（+1）
 
 
 ---

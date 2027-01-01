@@ -1,6 +1,6 @@
 # ragmoss/ragmoss
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ragmoss/ragmoss) · [官网](https://ragmoss.github.io/ragmoss/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ragmoss/ragmoss) · [官网](https://ragmoss.github.io/ragmoss/) · 个人维护
 
 **自托管 RAG MCP 服务：供本地 AI agent 存取与检索知识**
 
@@ -46,12 +46,12 @@ Ragmoss 是一个面向本地运行 LLM 的自托管 RAG 服务，通过 MCP 协
 ```mermaid
 xychart-beta
     title "ragmoss/ragmoss 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-25 3 → 2026-12-31 3（+0）
+2026-12-25 3 → 2027-01-01 3（+0）
 
 
 ---

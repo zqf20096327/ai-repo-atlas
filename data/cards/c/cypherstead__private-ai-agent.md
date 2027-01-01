@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cypherstead/private-ai-agent 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-30 6 → 2026-12-31 6（+0）
+2026-12-30 6 → 2027-01-01 6（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L5: A Model Context Protocol (MCP) server for Magic: The Gathering: card data, rulings, prices, deck importing,
 > L27: claude mcp add --transport stdio mtg-mcp "$(go env GOPATH)/bin/mtg-mcp" --scope user
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nathanmartins/mtg-mcp 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-31 30 → 2027-01-01 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a1052476c81f` · [字段定义](../../DATASET.md)*

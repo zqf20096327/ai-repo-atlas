@@ -1,6 +1,6 @@
 # vllm-project/vllm-xpu-kernels
 
-⭐ 93 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vllm-project/vllm-xpu-kernels) · 组织维护
+⭐ 94 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vllm-project/vllm-xpu-kernels) · 组织维护
 
 **vLLM 的 Intel GPU(XPU) 自定义内核组件**
 
@@ -45,13 +45,13 @@ vLLM 项目的 XPU 后端组件，为 Intel GPU 提供 SYCL/DPC++ 编写、基�
 
 ```mermaid
 xychart-beta
-    title "vllm-project/vllm-xpu-kernels 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 86 --> 94
-    line [87, 88, 89, 90, 91, 92, 93]
+    title "vllm-project/vllm-xpu-kernels 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 86 --> 95
+    line [87, 88, 89, 90, 91, 92, 93, 94]
 ```
 
-2026-12-01 87 → 2026-12-31 93（+6）
+2026-12-02 87 → 2027-01-01 94（+7）
 
 
 ---

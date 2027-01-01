@@ -1,6 +1,6 @@
 # fideus-labs/KonfAI
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/fideus-labs/KonfAI) · [官网](https://fideus-labs.github.io/KonfAI/) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/fideus-labs/KonfAI) · [官网](https://fideus-labs.github.io/KonfAI/) · 组织维护
 
 **医疗影像 AI 的 YAML 声明式训练/推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fideus-labs/KonfAI 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-27", "2027-01-01"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-12-01 18 → 2026-12-31 19（+1）
+2026-12-02 18 → 2027-01-01 19（+1）
 
 
 ---

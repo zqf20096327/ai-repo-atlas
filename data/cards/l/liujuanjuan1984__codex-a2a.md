@@ -1,6 +1,6 @@
 # liujuanjuan1984/codex-a2a
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/liujuanjuan1984/codex-a2a) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/liujuanjuan1984/codex-a2a) · 个人维护
 
 **为开发者把本地 Codex CLI 封装为 A2A 协议服务的适配器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liujuanjuan1984/codex-a2a 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-01 18 → 2026-12-31 18（+0）
+2026-12-02 18 → 2027-01-01 18（+0）
 
 
 ---

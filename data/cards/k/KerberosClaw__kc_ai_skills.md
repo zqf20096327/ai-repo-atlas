@@ -1,6 +1,6 @@
 # KerberosClaw/kc_ai_skills
 
-⭐ 81 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KerberosClaw/kc_ai_skills) · 个人维护 · 中文 README
+⭐ 82 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KerberosClaw/kc_ai_skills) · 个人维护 · 中文 README
 
 **中文優先的 Claude Code/Codex agent skills 實用合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KerberosClaw/kc_ai_skills 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
-    y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
+    y-axis "stars" 79 --> 83
+    line [80, 81, 82]
 ```
 
-2026-12-02 80 → 2026-12-31 81（+1）
+2026-12-03 80 → 2027-01-01 82（+2）
 
 
 ---

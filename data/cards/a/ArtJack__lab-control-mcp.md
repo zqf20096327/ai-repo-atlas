@@ -1,6 +1,6 @@
 # ArtJack/lab-control-mcp
 
-⭐ 112 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/ArtJack/lab-control-mcp) · [官网](https://artjeck.com) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/ArtJack/lab-control-mcp) · [官网](https://artjeck.com) · 个人维护
 
 **MCP server：通过对话客户端远程运维家庭 AI 实验室**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArtJack/lab-control-mcp 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 23 --> 120
-    line [31, 33, 109, 110, 111, 112, 112]
+    title "ArtJack/lab-control-mcp 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-18", "2026-12-27", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 26 --> 119
+    line [33, 109, 110, 111, 112, 78]
 ```
 
-2026-12-02 31 → 2026-12-31 112（+81）
+2026-12-03 33 → 2027-01-01 78（+45）
 
 
 ---

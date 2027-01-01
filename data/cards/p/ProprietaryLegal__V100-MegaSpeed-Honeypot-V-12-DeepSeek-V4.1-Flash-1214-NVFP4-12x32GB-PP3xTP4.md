@@ -41,6 +41,18 @@ PLI Labs 发布的模型服务包：在 12 张 V100-SXM2 32 GB（3 组 NVLink �
 > L79: vLLM's OpenAI and Anthropic APIs. The engine is PLI Labs' copy of 1Cat-vLLM, the
 > L96: You need twelve V100-SXM2 32 GB on three NVLink boards of four, an NVIDIA driver from 550 to 580, twelve processor 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-31 24 → 2027-01-01 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `1b00133d01d2` · [字段定义](../../DATASET.md)*

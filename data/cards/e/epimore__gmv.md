@@ -1,6 +1,6 @@
 # epimore/gmv
 
-⭐ 217 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/epimore/gmv) · 个人维护 · 中文 README
+⭐ 217 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/epimore/gmv) · 个人维护 · 中文 README
 
 **Rust 编写的视音频监控基础设施：接入、流媒体与视觉分析**
 
@@ -46,12 +46,12 @@ GMV 是 Rust 构建的端到端视音频基础设施，分四个模块：Guard�
 ```mermaid
 xychart-beta
     title "epimore/gmv 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
     y-axis "stars" 216 --> 219
     line [218, 217, 217]
 ```
 
-2026-12-02 218 → 2026-12-31 217（-1）
+2026-12-03 218 → 2027-01-01 217（-1）
 
 
 ---

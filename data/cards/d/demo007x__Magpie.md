@@ -1,6 +1,6 @@
 # demo007x/Magpie
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/demo007x/Magpie) · [官网](https://demo007x.github.io/Magpie/) · 个人维护 · 中文 README
+⭐ 46 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/demo007x/Magpie) · [官网](https://demo007x.github.io/Magpie/) · 个人维护 · 中文 README
 
 **macOS/Windows 划词即取 AI 翻译/解释/总结的悬浮条工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "demo007x/Magpie 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 36 --> 47
-    line [37, 39, 40, 41, 42, 43, 44, 45, 46, 46]
+    title "demo007x/Magpie 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 38 --> 47
+    line [39, 40, 41, 42, 43, 44, 45, 46, 46]
 ```
 
-2026-12-02 37 → 2026-12-31 46（+9）
+2026-12-03 39 → 2027-01-01 46（+7）
 
 
 ---

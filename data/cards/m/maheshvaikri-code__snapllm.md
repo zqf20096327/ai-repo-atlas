@@ -1,6 +1,6 @@
 # maheshvaikri-code/snapllm
 
-⭐ 44 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/maheshvaikri-code/snapllm) · 个人维护
+⭐ 44 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/maheshvaikri-code/snapllm) · 个人维护
 
 **本地与远端多模型统一接入的推理服务器，替代 Ollama 定位**
 
@@ -47,12 +47,12 @@ C++17 实现的本地模型服务器：在本机运行 GGUF 聊天/视觉模型�
 ```mermaid
 xychart-beta
     title "maheshvaikri-code/snapllm 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-12-02 44 → 2026-12-31 44（+0）
+2026-12-03 44 → 2027-01-01 44（+0）
 
 
 ---

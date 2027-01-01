@@ -1,6 +1,6 @@
 # helloianneo/ian-xiaohei-scenes
 
-⭐ 570 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/helloianneo/ian-xiaohei-scenes) · [官网](https://www.ianneo.xyz) · 个人维护 · 中文 README
+⭐ 571 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/helloianneo/ian-xiaohei-scenes) · [官网](https://www.ianneo.xyz) · 个人维护 · 中文 README
 
 **给中文内容创作者的 Codex Skill，生成小黑实物场景配图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "helloianneo/ian-xiaohei-scenes 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 564 --> 571
-    line [565, 566, 565, 566, 567, 568, 569, 570]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-26", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 564 --> 572
+    line [566, 565, 566, 567, 568, 569, 570, 571]
 ```
 
-2026-12-01 565 → 2026-12-31 570（+5）
+2026-12-02 566 → 2027-01-01 571（+5）
 
 
 ---

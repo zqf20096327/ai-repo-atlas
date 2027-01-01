@@ -1,6 +1,6 @@
 # FareedKhan-dev/explainable-weights
 
-⭐ 4 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/FareedKhan-dev/explainable-weights) · [官网](https://medium.com/@fareedkhandev/building-explainable-ai-with-agents-that-write-every-weight-7e13d904dae0) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/FareedKhan-dev/explainable-weights) · [官网](https://medium.com/@fareedkhandev/building-explainable-ai-with-agents-that-write-every-weight-7e13d904dae0) · 个人维护
 
 **用 AI agent 以可读代码手写 transformer 权重的论文配套代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/explainable-weights 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-03 3 → 2026-12-31 4（+1）
+2026-12-03 3 → 2027-01-01 5（+2）
 
 
 ---

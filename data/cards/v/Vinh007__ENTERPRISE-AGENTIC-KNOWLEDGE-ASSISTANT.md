@@ -42,6 +42,18 @@
 > L17: Internal enterprise engineering documents are often scattered across multiple formats (`PDF`, `DOCX`, `MD`, `TXT`) 
 > L27:  - **Stage 2 (Reranking & Anti-Hallucination)**: Rescores candidates with a Cross-Encoder (`cross-encoder/ms-marco-
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vinh007/ENTERPRISE-AGENTIC-KNOWLEDGE-ASSISTANT 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e8531ca59881` · [字段定义](../../DATASET.md)*

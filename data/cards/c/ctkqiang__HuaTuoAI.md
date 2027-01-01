@@ -1,6 +1,6 @@
 # ctkqiang/HuaTuoAI
 
-⭐ 152 · Python · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/ctkqiang/HuaTuoAI) · 个人维护 · 中文 README
+⭐ 153 · Python · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/ctkqiang/HuaTuoAI) · 个人维护 · 中文 README
 
 **输入图像识别分类中草药的 CNN 图像分类系统**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ctkqiang/HuaTuoAI 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-18", "2026-12-24", "2026-12-26", "2026-12-27", "2027-01-01"]
     y-axis "stars" 149 --> 154
-    line [150, 151, 152, 153, 152, 152]
+    line [150, 151, 152, 153, 152, 153]
 ```
 
-2026-12-02 150 → 2026-12-31 152（+2）
+2026-12-03 150 → 2027-01-01 153（+3）
 
 
 ---

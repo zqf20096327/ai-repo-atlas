@@ -1,6 +1,6 @@
 # ailia-ai/ailia-models
 
-⭐ 2,406 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/ailia-ai/ailia-models) · 组织维护
+⭐ 2,406 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ailia-ai/ailia-models) · 组织维护
 
 **429 个预训练 AI 模型合集：统一 CLI 运行检测/识别/生成**
 
@@ -46,12 +46,12 @@ ailia SDK 的预训练模型集合，共 429 个模型，覆盖目标检测、�
 ```mermaid
 xychart-beta
     title "ailia-ai/ailia-models 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2404 --> 2408
     line [2407, 2406, 2405, 2407, 2406, 2406]
 ```
 
-2026-12-02 2,407 → 2026-12-31 2,406（-1）
+2026-12-03 2,407 → 2027-01-01 2,406（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # PlayzAe/pc-bridge
 
-⭐ 5 · HTML · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/PlayzAe/pc-bridge) · 个人维护
+⭐ 5 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/PlayzAe/pc-bridge) · 个人维护
 
 **让免费网页版 AI 看屏、点击、操作 Windows 的桥接工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PlayzAe/pc-bridge 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-28 3 → 2026-12-31 5（+2）
+2026-12-28 3 → 2027-01-01 5（+2）
 
 
 ---

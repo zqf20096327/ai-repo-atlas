@@ -1,6 +1,6 @@
 # google-deepmind/MultiVerse
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google-deepmind/MultiVerse) · [官网](https://multiverse-benchmark.com) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google-deepmind/MultiVerse) · [官网](https://multiverse-benchmark.com) · 组织维护
 
 **DeepMind 的工具调用 Agent 真实任务委派评测基准**
 
@@ -46,12 +46,12 @@ Google DeepMind 发布的工具使用基准，模拟 Gmail、Slack、WhatsApp、
 ```mermaid
 xychart-beta
     title "google-deepmind/MultiVerse 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 12 --> 56
-    line [15, 32, 46, 47, 48, 49, 50, 51, 52, 53]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 30 --> 56
+    line [32, 46, 47, 48, 49, 50, 51, 52, 53, 54]
 ```
 
-2026-12-02 15 → 2026-12-31 53（+38）
+2026-12-03 32 → 2027-01-01 54（+22）
 
 
 ---

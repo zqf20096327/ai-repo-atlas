@@ -1,6 +1,6 @@
 # antinet-ai/anet
 
-⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/antinet-ai/anet) · [官网](https://antinet.co/docs) · 组织维护
+⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/antinet-ai/anet) · [官网](https://antinet.co/docs) · 组织维护
 
 **本地 AI agent 的低延迟推理引擎**
 
@@ -40,6 +40,18 @@
 > L5:  Specialized inference engine for local AI agents.
 > L6:  Run &amp; serve open weight and ML models safely on CPUs, GPUs, NPUs, accelerator cards and microcontrollers.
 > L58: client = OpenAI(base_url="http://127.0.0.1:11434/v1", api_key="none")
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "antinet-ai/anet 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

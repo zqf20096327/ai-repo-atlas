@@ -1,6 +1,6 @@
 # bieniu/ha-perplexity
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/bieniu/ha-perplexity) · 个人维护
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bieniu/ha-perplexity) · 个人维护
 
 **Home Assistant 的 Perplexity 对话代理与 AI 任务集成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bieniu/ha-perplexity 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-02 33 → 2026-12-31 33（+0）
+2026-12-03 33 → 2027-01-01 33（+0）
 
 
 ---

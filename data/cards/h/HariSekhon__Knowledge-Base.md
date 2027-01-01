@@ -41,6 +41,18 @@
 > L40: Repo focused on advanced knowledge, tips & tricks, debugging & fixes.
 > L629: ## AI & Automation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HariSekhon/Knowledge-Base 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 419 --> 421
+    line [420, 420]
+```
+
+2026-12-31 420 → 2027-01-01 420（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `f2b1399624c4` · [字段定义](../../DATASET.md)*

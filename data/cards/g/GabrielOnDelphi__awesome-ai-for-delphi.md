@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GabrielOnDelphi/awesome-ai-for-delphi 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "GabrielOnDelphi/awesome-ai-for-delphi 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 36 --> 40
-    line [37, 39]
+    line [37, 39, 39]
 ```
 
-2026-12-30 37 → 2026-12-31 39（+2）
+2026-12-30 37 → 2027-01-01 39（+2）
 
 
 ---

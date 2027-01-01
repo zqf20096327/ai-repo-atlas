@@ -1,6 +1,6 @@
 # Yuuzulight/Mana
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Yuuzulight/Mana) · 个人维护
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Yuuzulight/Mana) · 个人维护
 
 **Windows 本地优先 AI 桌面伴侣：语音+Live2D 全程不离机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yuuzulight/Mana 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-01 10 → 2026-12-31 10（+0）
+2026-12-02 10 → 2027-01-01 10（+0）
 
 
 ---

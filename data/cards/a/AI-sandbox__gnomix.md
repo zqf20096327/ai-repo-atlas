@@ -1,6 +1,6 @@
 # AI-sandbox/gnomix
 
-⭐ 137 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AI-sandbox/gnomix) · [官网](https://www.nature.com/articles/s41467-026-75391-0) · 组织维护
+⭐ 138 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/AI-sandbox/gnomix) · [官网](https://www.nature.com/articles/s41467-026-75391-0) · 组织维护
 
 **基因组本地血统推断工具：推断 DNA 片段的人群来源**
 
@@ -44,13 +44,13 @@ Gnomix 是一个本地血统推断（local ancestry inference）的 Python 实�
 
 ```mermaid
 xychart-beta
-    title "AI-sandbox/gnomix 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 128 --> 138
-    line [129, 130, 131, 132, 133, 134, 135, 136, 137, 137]
+    title "AI-sandbox/gnomix 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 129 --> 139
+    line [130, 131, 132, 133, 134, 135, 136, 137, 138]
 ```
 
-2026-12-01 129 → 2026-12-31 137（+8）
+2026-12-02 130 → 2027-01-01 138（+8）
 
 
 ---

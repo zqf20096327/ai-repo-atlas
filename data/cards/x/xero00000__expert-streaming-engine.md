@@ -1,6 +1,6 @@
 # xero00000/expert-streaming-engine
 
-⭐ 48 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
+⭐ 48 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
 
 **让消费级硬件本地运行超大 MoE 模型的推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xero00000/expert-streaming-engine 星数(近 12 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    title "xero00000/expert-streaming-engine 星数(近 13 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 19 --> 50
-    line [21, 22, 25, 26, 29, 30, 31, 33, 35, 36, 37, 48]
+    line [21, 22, 25, 26, 29, 30, 31, 33, 35, 36, 37, 48, 48]
 ```
 
-2026-12-01 21 → 2026-12-31 48（+27）
+2026-12-02 21 → 2027-01-01 48（+27）
 
 
 ---

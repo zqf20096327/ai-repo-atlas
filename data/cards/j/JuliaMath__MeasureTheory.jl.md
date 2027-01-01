@@ -1,6 +1,6 @@
 # JuliaMath/MeasureTheory.jl
 
-⭐ 405 · Julia · MIT · 推送 2026-12-30 · [GitHub](https://github.com/JuliaMath/MeasureTheory.jl) · 组织维护
+⭐ 406 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JuliaMath/MeasureTheory.jl) · 组织维护
 
 **Julia 测度论库：为概率编程与统计计算提供测度原语**
 
@@ -38,6 +38,18 @@
 
 > L9: `MeasureTheory.jl` is a package for building and reasoning about measures.
 > L13: Probabilistic programming and statistical computing are vibrant areas in the development of the Julia programming l
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JuliaMath/MeasureTheory.jl 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 404 --> 407
+    line [405, 406]
+```
+
+2026-12-31 405 → 2027-01-01 406（+1）
 
 
 ---

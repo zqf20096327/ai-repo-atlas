@@ -42,6 +42,18 @@
 > L131: - **Native C++ Engine:** A portable cognitive core designed for performance and integration across environments.
 > L138: - **Optional language models:** Connect conversational and reasoning capabilities to persistent individual state.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "njacobx/Contextual-Relational-Intelligence 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `432a6ffa35c5` · [字段定义](../../DATASET.md)*

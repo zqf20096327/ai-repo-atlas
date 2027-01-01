@@ -1,6 +1,6 @@
 # skillful2002/MD-Writer
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/skillful2002/MD-Writer) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/skillful2002/MD-Writer) · 个人维护 · 中文 README
 
 **本地优先的 Markdown 所见即所得编辑器，内置 AI 写作助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "skillful2002/MD-Writer 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 20 --> 28
-    line [21, 24, 25, 26, 27, 27]
+    x-axis ["2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 20 --> 29
+    line [21, 24, 25, 26, 27, 28]
 ```
 
-2026-12-23 21 → 2026-12-31 27（+6）
+2026-12-23 21 → 2027-01-01 28（+7）
 
 
 ---

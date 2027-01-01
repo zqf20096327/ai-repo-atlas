@@ -1,6 +1,6 @@
 # SsssssSynqa/tether-agent-runtime
 
-⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/SsssssSynqa/tether-agent-runtime) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/SsssssSynqa/tether-agent-runtime) · 个人维护 · 中文 README
 
 **本地优先的 agent 运行时：为纯 API agent 提供跨通道连续会话与分层记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SsssssSynqa/tether-agent-runtime 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 11 --> 14
-    line [13, 12, 13, 13]
+    x-axis ["2026-12-03", "2026-12-25", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 11 --> 15
+    line [13, 12, 13, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 14（+1）
 
 
 ---

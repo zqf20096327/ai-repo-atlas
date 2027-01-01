@@ -1,6 +1,6 @@
 # DazzleML/Claude-Session-Backup
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/DazzleML/Claude-Session-Backup) · 个人维护
+⭐ 17 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/DazzleML/Claude-Session-Backup) · 个人维护
 
 **Claude Code 会话的 git 备份与恢复 CLI（csb）**
 
@@ -47,12 +47,12 @@ Python CLI 工具 csb，备份 ~/.claude/projects/ 下的 Claude Code 会话 JSO
 ```mermaid
 xychart-beta
     title "DazzleML/Claude-Session-Backup 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
     y-axis "stars" 15 --> 18
-    line [17, 16, 16]
+    line [17, 16, 17]
 ```
 
-2026-12-02 17 → 2026-12-31 16（-1）
+2026-12-03 17 → 2027-01-01 17（+0）
 
 
 ---

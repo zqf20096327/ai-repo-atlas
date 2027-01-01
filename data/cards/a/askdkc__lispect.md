@@ -1,6 +1,6 @@
 # askdkc/lispect
 
-⭐ 3 · Common Lisp · MIT · 推送 2026-12-30 · [GitHub](https://github.com/askdkc/lispect) · 个人维护
+⭐ 3 · Common Lisp · MIT · 推送 2026-12-31 · [GitHub](https://github.com/askdkc/lispect) · 个人维护
 
 **为 coding agent 定约束规则的静态类型 Lisp 编译器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "askdkc/lispect 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-27", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-31 3（+0）
+2026-12-27 3 → 2027-01-01 3（+0）
 
 
 ---

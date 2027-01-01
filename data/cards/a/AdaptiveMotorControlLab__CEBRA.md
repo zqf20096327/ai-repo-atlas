@@ -1,6 +1,6 @@
 # AdaptiveMotorControlLab/CEBRA
 
-⭐ 1,148 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AdaptiveMotorControlLab/CEBRA) · [官网](https://cebra.ai) · 组织维护
+⭐ 1,149 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AdaptiveMotorControlLab/CEBRA) · [官网](https://cebra.ai) · 组织维护
 
 **神经与行为数据联合分析的自监督嵌入库（科研）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AdaptiveMotorControlLab/CEBRA 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 1138 --> 1149
-    line [1139, 1140, 1142, 1143, 1144, 1145, 1146, 1148, 1148]
+    title "AdaptiveMotorControlLab/CEBRA 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 1139 --> 1150
+    line [1140, 1142, 1143, 1144, 1145, 1146, 1148, 1149]
 ```
 
-2026-12-01 1,139 → 2026-12-31 1,148（+9）
+2026-12-02 1,140 → 2027-01-01 1,149（+9）
 
 
 ---

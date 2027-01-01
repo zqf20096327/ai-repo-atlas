@@ -1,6 +1,6 @@
 # IgorAherne/StableProjectorz
 
-⭐ 142 · C# · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/IgorAherne/StableProjectorz) · [官网](https://stableprojectorz.com) · 个人维护
+⭐ 144 · C# · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/IgorAherne/StableProjectorz) · [官网](https://stableprojectorz.com) · 个人维护
 
 **基于 Unity 的工具：用 Stable Diffusion 为 3D 模型生成贴图与模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "IgorAherne/StableProjectorz 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 136 --> 143
-    line [137, 138, 139, 140, 141, 142, 142]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 136 --> 145
+    line [137, 138, 139, 140, 141, 142, 144]
 ```
 
-2026-12-01 137 → 2026-12-31 142（+5）
+2026-12-02 137 → 2027-01-01 144（+7）
 
 
 ---

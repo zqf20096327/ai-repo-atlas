@@ -1,6 +1,6 @@
 # vunokfertoas/gemini-prompts
 
-⭐ 203 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/vunokfertoas/gemini-prompts) · [官网](https://vunokfertoas.github.io/gemini-prompts/) · 个人维护 · 中文 README
+⭐ 203 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vunokfertoas/gemini-prompts) · [官网](https://vunokfertoas.github.io/gemini-prompts/) · 个人维护 · 中文 README
 
 **面向 Gemini 视频与代码生成场景的提示词与技能包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vunokfertoas/gemini-prompts 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "vunokfertoas/gemini-prompts 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 201 --> 204
-    line [202, 203]
+    line [202, 203, 203]
 ```
 
-2026-12-30 202 → 2026-12-31 203（+1）
+2026-12-30 202 → 2027-01-01 203（+1）
 
 
 ---

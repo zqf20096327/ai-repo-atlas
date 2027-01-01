@@ -45,13 +45,13 @@ MoonshotAI 发布的多模态大语言模型基准数据集：以 3,500 个 VQA 
 
 ```mermaid
 xychart-beta
-    title "MoonshotAI/WorldVQA 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 123 --> 126
-    line [125, 124, 124]
+    title "MoonshotAI/WorldVQA 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 123 --> 125
+    line [124, 124]
 ```
 
-2026-12-01 125 → 2026-12-31 124（-1）
+2026-12-02 124 → 2027-01-01 124（+0）
 
 
 ---

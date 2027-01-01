@@ -1,6 +1,6 @@
 # dhaupin/mycelium
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dhaupin/mycelium) · [官网](https://mycelium.creadev.org) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dhaupin/mycelium) · [官网](https://mycelium.creadev.org) · 个人维护
 
 **面向开发者的本地优先向量数据库，用 E8/D4 格编码存储向量**
 
@@ -46,12 +46,12 @@ mycelium 将向量量化为紧凑的 E8/D4 格码并作为本地向量数据库�
 ```mermaid
 xychart-beta
     title "dhaupin/mycelium 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-31 3（+0）
+2026-12-28 3 → 2027-01-01 3（+0）
 
 
 ---

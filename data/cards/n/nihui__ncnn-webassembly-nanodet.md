@@ -1,6 +1,6 @@
 # nihui/ncnn-webassembly-nanodet
 
-⭐ 135 · HTML · 推送 2026-10-28 · [GitHub](https://github.com/nihui/ncnn-webassembly-nanodet) · [官网](https://nihui.github.io/ncnn-webassembly-nanodet/) · 个人维护 · 中文 README
+⭐ 134 · HTML · 推送 2026-10-28 · [GitHub](https://github.com/nihui/ncnn-webassembly-nanodet) · [官网](https://nihui.github.io/ncnn-webassembly-nanodet/) · 个人维护 · 中文 README
 
 **在浏览器中用 ncnn+WebAssembly 运行 nanodet 目标检测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nihui/ncnn-webassembly-nanodet 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 134 --> 136
-    line [135, 135]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 133 --> 136
+    line [135, 134]
 ```
 
-2026-12-02 135 → 2026-12-31 135（+0）
+2026-12-03 135 → 2027-01-01 134（-1）
 
 
 ---

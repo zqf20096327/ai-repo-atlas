@@ -1,6 +1,6 @@
 # fangvv/UAV-DDPG
 
-⭐ 733 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/fangvv/UAV-DDPG) · [官网](https://fangvv.github.io/UAV-DDPG/) · 组织维护 · 中文 README
+⭐ 733 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/fangvv/UAV-DDPG) · [官网](https://fangvv.github.io/UAV-DDPG/) · 组织维护 · 中文 README
 
 **无人机辅助边缘计算卸载优化的 DDPG 论文复现代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fangvv/UAV-DDPG 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-24", "2027-01-01"]
     y-axis "stars" 730 --> 734
     line [731, 732, 733, 732, 733, 733]
 ```
 
-2026-12-01 731 → 2026-12-31 733（+2）
+2026-12-02 731 → 2027-01-01 733（+2）
 
 
 ---

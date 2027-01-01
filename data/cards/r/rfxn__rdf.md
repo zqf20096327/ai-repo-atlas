@@ -1,6 +1,6 @@
 # rfxn/rdf
 
-⭐ 21 · Shell · GPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/rfxn/rdf) · [官网](https://rfxn.github.io/rdf/) · 个人维护
+⭐ 21 · Shell · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rfxn/rdf) · [官网](https://rfxn.github.io/rdf/) · 个人维护
 
 **为 AI 编码 agent 建立项目规范治理的框架**
 
@@ -45,13 +45,13 @@ RDF (rfxn Development Framework) 是一套面向 AI 编码工具的规范驱动�
 
 ```mermaid
 xychart-beta
-    title "rfxn/rdf 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "rfxn/rdf 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 19 --> 22
-    line [20, 21]
+    line [20, 21, 21]
 ```
 
-2026-12-01 20 → 2026-12-31 21（+1）
+2026-12-02 20 → 2027-01-01 21（+1）
 
 
 ---

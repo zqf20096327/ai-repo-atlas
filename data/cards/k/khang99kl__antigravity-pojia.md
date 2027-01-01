@@ -1,6 +1,6 @@
 # khang99kl/antigravity-pojia
 
-⭐ 313 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
+⭐ 314 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
 
 **面向 Antigravity 用户的提示词预设与规则/钩子配置包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "khang99kl/antigravity-pojia 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 101 --> 332
-    line [120, 219, 223, 313, 313]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 101 --> 333
+    line [120, 219, 223, 313, 314]
 ```
 
-2026-12-25 120 → 2026-12-31 313（+193）
+2026-12-25 120 → 2027-01-01 314（+194）
 
 
 ---

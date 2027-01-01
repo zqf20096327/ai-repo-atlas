@@ -1,6 +1,6 @@
 # techbysakh963/Lifeline
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Kotlin · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/techbysakh963/Lifeline) · [官网](https://techbysakh963.github.io/Lifeline/) · 个人维护
 
 **用 root 安卓手机通过 USB 修复无法启动的 PC 的 AI 急救工具**
 
@@ -11,7 +11,7 @@ Lifeline 是一款 Android 应用（APK 分发，Apache-2.0），把已 root 的
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@ Lifeline 是一款 Android 应用（APK 分发，Apache-2.0），把已 root 的
 
 ```mermaid
 xychart-beta
-    title "techbysakh963/Lifeline 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-12-06", "2026-12-09", "2026-12-14"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    title "techbysakh963/Lifeline 星数(近 5 点)"
+    x-axis ["2026-11-16", "2026-12-06", "2026-12-09", "2026-12-14", "2027-01-01"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 8, 10]
 ```
 
-2026-11-15 5 → 2026-12-14 8（+3）
+2026-11-16 5 → 2027-01-01 10（+5）
 
 
 ---

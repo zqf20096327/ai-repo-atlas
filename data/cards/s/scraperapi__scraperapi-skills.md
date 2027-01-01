@@ -44,13 +44,13 @@ ScraperAPI 官方 Claude Code 插件，将 22 个 MCP 工具与一组 agent 技�
 
 ```mermaid
 xychart-beta
-    title "scraperapi/scraperapi-skills 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "scraperapi/scraperapi-skills 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-12-02 10 → 2026-12-31 11（+1）
+2026-12-03 11 → 2027-01-01 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # VertexCorporation/Cortex
 
-⭐ 49 · Dart · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/VertexCorporation/Cortex) · [官网](https://vertexishere.com) · 组织维护
+⭐ 49 · Dart · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/VertexCorporation/Cortex) · [官网](https://vertexishere.com) · 组织维护
 
 **混合 AI 平台：移动端本地推理+多供应商编排+检索记忆**
 
@@ -46,12 +46,12 @@ Cortex 是三层架构的混合 AI 平台：客户端运行时（对话、上下
 ```mermaid
 xychart-beta
     title "VertexCorporation/Cortex 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-12-02 49 → 2026-12-31 49（+0）
+2026-12-03 49 → 2027-01-01 49（+0）
 
 
 ---

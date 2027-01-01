@@ -1,6 +1,6 @@
 # lebek/modmixer
 
-⭐ 33 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/lebek/modmixer) · [官网](https://modmixer.com) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/lebek/modmixer) · [官网](https://modmixer.com) · 个人维护
 
 **桌面应用：用对话让 AI agent 构建 RimWorld 模组**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lebek/modmixer 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-12-02 33 → 2026-12-31 33（+0）
+2026-12-03 33 → 2027-01-01 34（+1）
 
 
 ---

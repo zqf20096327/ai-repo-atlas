@@ -1,6 +1,6 @@
 # crispy-chiken/YugiohAi
 
-⭐ 53 · HTML · GPL-3.0 · 推送 2026-05-27 · [GitHub](https://github.com/crispy-chiken/YugiohAi) · 个人维护
+⭐ 54 · HTML · GPL-3.0 · 推送 2026-05-27 · [GitHub](https://github.com/crispy-chiken/YugiohAi) · 个人维护
 
 **游戏王对战与组卡 AI 机器人（Python+C#，WIP）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "crispy-chiken/YugiohAi 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 52 --> 55
+    line [53, 54]
 ```
 
-2026-12-01 53 → 2026-12-31 53（+0）
+2026-12-02 53 → 2027-01-01 54（+1）
 
 
 ---

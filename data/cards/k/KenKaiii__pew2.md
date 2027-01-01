@@ -1,6 +1,6 @@
 # KenKaiii/pew2
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/KenKaiii/pew2) · [官网](https://www.kenkais.com) · 个人维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/KenKaiii/pew2) · [官网](https://www.kenkais.com) · 个人维护
 
 **用手机远程对话与审批本机编程 agent 的客户端**
 
@@ -44,13 +44,13 @@ pew2 由手机 App 和电脑端守护进程两部分组成：电脑上运行一�
 
 ```mermaid
 xychart-beta
-    title "KenKaiii/pew2 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-18", "2026-12-31"]
+    title "KenKaiii/pew2 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2027-01-01"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 11, 11]
+    line [12, 11, 12]
 ```
 
-2026-12-01 11 → 2026-12-31 11（+0）
+2026-12-02 12 → 2027-01-01 12（+0）
 
 
 ---

@@ -46,13 +46,13 @@ Verse 是 UIUC 可靠自主研究组开发的 Python 库，用于对多个决策
 
 ```mermaid
 xychart-beta
-    title "AutoVerse-ai/Verse-library 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    title "AutoVerse-ai/Verse-library 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-12-02 39 → 2026-12-31 40（+1）
+2026-12-03 40 → 2027-01-01 40（+0）
 
 
 ---

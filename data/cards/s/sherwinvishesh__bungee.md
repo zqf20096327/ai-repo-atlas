@@ -1,6 +1,6 @@
 # sherwinvishesh/bungee
 
-⭐ 857 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/sherwinvishesh/bungee) · [官网](https://sherwinvishesh.github.io/bungee/) · 个人维护
+⭐ 854 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/sherwinvishesh/bungee) · [官网](https://sherwinvishesh.github.io/bungee/) · 个人维护
 
 **可回退的桌面 AI 智能体：说话即自动操作你的应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sherwinvishesh/bungee 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "sherwinvishesh/bungee 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 692 --> 872
-    line [707, 857]
+    line [707, 857, 854]
 ```
 
-2026-12-30 707 → 2026-12-31 857（+150）
+2026-12-30 707 → 2027-01-01 854（+147）
 
 
 ---

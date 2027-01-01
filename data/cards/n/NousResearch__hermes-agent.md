@@ -1,10 +1,10 @@
 # NousResearch/hermes-agent
 
-⭐ 278,131 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/NousResearch/hermes-agent) · [官网](https://hermesagent.com) · 组织维护
+⭐ 278,556 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/NousResearch/hermes-agent) · [官网](https://hermesagent.com) · 组织维护
 
-**可在手机与电脑间延续对话的自我改进型个人 AI agent**
+**跨 CLI/手机/聊天平台的个人 AI Agent，记忆与技能可累积**
 
-Nous Research 开发的开源 AI agent，通过 CLI、桌面端或手机与用户持续交互。核心机制包括 agent 自主管理记忆与创建可复用技能、单一网关进程接入六个消息平台、内置 cron 定时任务、以及多子代理并行分工。模型后端可自由切换（Nous Portal、OpenRouter、OpenAI 等），并提供从 OpenClaw、Claude Code、Cursor 迁移配置与记忆的导入工具。MIT 许可。
+Nous Research 出品的个人 AI Agent：通过单一网关进程接入 Telegram、Discord、Slack、WhatsApp、Signal 与 CLI，提供 TUI 终端界面、代理策展的持久记忆、自主创建并自我改进的技能系统，以及基于 cron 的定时自然语言自动化任务。可用的模型提供方通过 hermes model 切换；六种终端后端（本地、Docker、SSH、Modal、Daytona、Vercel Sandbox）决定执行环境；支持从 OpenClaw、Claude Code、Codex CLI、Cursor 导入既有配置、记忆与技能。MIT 许可。
 
 ## 筛选速览
 
@@ -26,39 +26,40 @@ Nous Research 开发的开源 AI agent，通过 CLI、桌面端或手机与用�
 
 ## 能力要点
 
-- Agent 自主创建与迭代技能，兼容 agentskills.io 开放标准
-- 单一网关接入 Telegram、Discord、Slack、WhatsApp、Signal 与 CLI
-- 六种终端后端：本地、Docker、SSH、Modal、Daytona、Vercel Sandbox
-- 从 OpenClaw、Claude Code、Codex CLI、Cursor 导入设置与技能
+- 单一网关接入 6 个聊天平台，语音备忘转录与跨平台会话延续
+- 代理自建技能的学习闭环：FTS5 会话检索、LLM 摘要跨会话召回、兼容 agentskills.io 标准
+- 六种终端后端（local/Docker/SSH/Modal/Daytona/Vercel Sandbox），Modal/Daytona 支持无服务器持久化
+- 从 OpenClaw、Claude Code、Codex CLI、Cursor 导入配置、记忆、技能与白名单 API key
 
 ## 适用场景
 
-- 在电脑上启动任务后在手机消息平台继续跟进
-- 通过自然语言设置每日报告或夜间备份等定时自动化
-- 将复杂操作流程沉淀为可复用技能供后续调用
+- 在笔记本和服务器上运行同一 Agent，用手机继续对话
+- 把复杂任务沉淀为可复用、可自我改进的技能
+- 用自然语言设置每日报告、夜间备份等无人值守定时任务
+- 从 Claude Code/Codex/Cursor 迁移到 Hermes 并带走既有记忆
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  The self-improving AI agent from Nous Research
 > L17: Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run i
 > L21: Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with `hermes m
+> L24:  Lives where you do Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NousResearch/hermes-agent 星数(近 27 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 266260 --> 279210
-    line [267339, 267677, 268000, 268351, 268547, 268769, 269054, 269733, 270424, 270775, 271223, 271777, 272584, 273209, 273876, 274207, 274510, 274809, 275196, 275467, 275723, 275947, 276194, 276412, 276650, 277417, 278131]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 266590 --> 279643
+    line [267677, 268000, 268351, 268547, 268769, 269054, 269733, 270424, 270775, 271223, 271777, 272584, 273209, 273876, 274207, 274510, 274809, 275196, 275467, 275723, 275947, 276194, 276412, 276650, 277417, 278131, 278556]
 ```
 
-2026-12-02 267,339 → 2026-12-31 278,131（+10,792）
+2026-12-03 267,677 → 2027-01-01 278,556（+10,879）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d440f7b1ec2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a8384821f3c9` · [字段定义](../../DATASET.md)*

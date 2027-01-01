@@ -1,6 +1,6 @@
 # Open-Galapagos/evolution-fine-tuning
 
-⭐ 32 · Python · 推送 2026-06-30 · [GitHub](https://github.com/Open-Galapagos/evolution-fine-tuning) · [官网](https://open-galapagos.github.io/evolution_finetuning/) · 组织维护
+⭐ 33 · Python · 推送 2026-06-30 · [GitHub](https://github.com/Open-Galapagos/evolution-fine-tuning) · [官网](https://open-galapagos.github.io/evolution_finetuning/) · 组织维护
 
 **论文代码与数据集：用进化搜索轨迹微调小模型学会发现**
 
@@ -45,12 +45,12 @@ NeurIPS 2026 论文『Evolution Fine-Tuning (EFT)』的官方代码、数据集�
 ```mermaid
 xychart-beta
     title "Open-Galapagos/evolution-fine-tuning 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-12-02 31 → 2026-12-31 32（+1）
+2026-12-03 31 → 2027-01-01 33（+2）
 
 
 ---

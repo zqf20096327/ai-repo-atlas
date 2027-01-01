@@ -1,6 +1,6 @@
 # thalesbertaglia/enelvo
 
-⭐ 64 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/thalesbertaglia/enelvo) · [官网](http://thalesbertaglia.com/enelvo) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/thalesbertaglia/enelvo) · [官网](http://thalesbertaglia.com/enelvo) · 个人维护
 
 **葡萄牙语用户生成内容的文本规范化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thalesbertaglia/enelvo 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-12-01 64 → 2026-12-31 64（+0）
+2026-12-02 64 → 2027-01-01 64（+0）
 
 
 ---

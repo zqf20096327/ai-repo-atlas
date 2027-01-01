@@ -1,6 +1,6 @@
 # ma-pony/deepspider
 
-⭐ 24 · JavaScript · 推送 2026-09-18 · [GitHub](https://github.com/ma-pony/deepspider) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · 推送 2026-09-18 · [GitHub](https://github.com/ma-pony/deepspider) · 个人维护 · 中文 README
 
 **AI 驱动的爬虫与 JS 逆向平台，从浏览器证据恢复参数生成逻辑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ma-pony/deepspider 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-12-02 24 → 2026-12-31 24（+0）
+2026-12-03 24 → 2027-01-01 25（+1）
 
 
 ---

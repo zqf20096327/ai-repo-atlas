@@ -46,13 +46,13 @@ Hyper-Waterfall 是一套人主导的 AI 编码工作流方法论：将临时会
 
 ```mermaid
 xychart-beta
-    title "postmelee/hyper-waterfall 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-31"]
+    title "postmelee/hyper-waterfall 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
     y-axis "stars" 80 --> 83
-    line [81, 82, 81, 81]
+    line [82, 81, 81]
 ```
 
-2026-12-02 81 → 2026-12-31 81（+0）
+2026-12-03 82 → 2027-01-01 81（-1）
 
 
 ---

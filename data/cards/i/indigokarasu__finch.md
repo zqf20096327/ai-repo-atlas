@@ -1,6 +1,6 @@
 # indigokarasu/finch
 
-⭐ 32 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/indigokarasu/finch) · [官网](https://github.com/indigokarasu/ocas-finch) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/indigokarasu/finch) · [官网](https://github.com/indigokarasu/ocas-finch) · 个人维护
 
 **AI agent 会话历史挖掘器：捕捉纠错与突破信号以自改进**
 
@@ -46,12 +46,12 @@ OCAS 套件中的自我改进编排器：扫描会话转录以提取纠错、Alw
 ```mermaid
 xychart-beta
     title "indigokarasu/finch 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-22", "2027-01-01"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-12-01 31 → 2026-12-31 32（+1）
+2026-12-02 31 → 2027-01-01 32（+1）
 
 
 ---

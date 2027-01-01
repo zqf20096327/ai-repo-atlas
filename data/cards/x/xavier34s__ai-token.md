@@ -1,6 +1,6 @@
 # xavier34s/ai-token
 
-⭐ 561 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xavier34s/ai-token) · [官网](https://xavier34s.github.io/ai-token/) · 个人维护
+⭐ 560 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xavier34s/ai-token) · [官网](https://xavier34s.github.io/ai-token/) · 个人维护
 
 **为 AI 模型消费提供统一计价单位 AIT 与本地预算网关**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xavier34s/ai-token 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 560 --> 563
-    line [562, 561]
+    title "xavier34s/ai-token 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 559 --> 563
+    line [562, 561, 560]
 ```
 
-2026-12-30 562 → 2026-12-31 561（-1）
+2026-12-30 562 → 2027-01-01 560（-2）
 
 
 ---

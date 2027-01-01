@@ -1,6 +1,6 @@
 # Bilgisayar-Kavramlari-Toplulugu/ai-skills
 
-⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Bilgisayar-Kavramlari-Toplulugu/ai-skills) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Bilgisayar-Kavramlari-Toplulugu/ai-skills) · 组织维护
 
 **面向 AI 编码 agent 的社区技能库（SKILL.md，7 条）**
 
@@ -40,6 +40,18 @@ Bilgisayar Kavramları Toplulğu AI 小组维护的 Agent Skills（SKILL.md）�
 > L3: AI kodlama ajanları için topluluk tarafından yazılan, doğrulanabilir ve açık kaynaklı Agent Skills (`SKILL.md`) kütü
 > L17: `bkt-ai-skills`, Bilgisayar Kavramları Topluluğu Yapay Zeka Grubu'nun (`Bilgisayar-Kavramlari-Toplulugu`) bu paketl
 > L80: Aktif Beceri **Toplam Aktif Beceri:** 7 · **Dolu Kategori:** 7 / 11
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Bilgisayar-Kavramlari-Toplulugu/ai-skills 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-31 4 → 2027-01-01 5（+1）
 
 
 ---

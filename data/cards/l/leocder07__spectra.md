@@ -1,6 +1,6 @@
 # leocder07/spectra
 
-⭐ 19 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/leocder07/spectra) · [官网](https://pypi.org/project/spectra-ai/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leocder07/spectra) · [官网](https://pypi.org/project/spectra-ai/) · 个人维护
 
 **8 个 AI agent 给代码仓库六维评分并把关 PR**
 
@@ -40,6 +40,18 @@
 > L3: **8 AI agents grade your repository from A+ to F on six dimensions, and can block a pull request that drops below yo
 > L83: A planner agent reads the file tree (never the code) and splits the work. Six specialist agents (architecture, secu
 > L91: - **CI gates.** `--fail-on <severity>` and `--min-score <n>` set the exit code, so a pipeline can block a merge.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leocder07/spectra 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-31 19 → 2027-01-01 19（+0）
 
 
 ---

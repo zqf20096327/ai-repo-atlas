@@ -1,6 +1,6 @@
 # moreveal/samp-translator
 
-⭐ 10 · Rust · 推送 2026-12-30 · [GitHub](https://github.com/moreveal/samp-translator) · [官网](https://moreveal.github.io/samp-translator/) · 个人维护
+⭐ 10 · Rust · 推送 2026-12-31 · [GitHub](https://github.com/moreveal/samp-translator) · [官网](https://moreveal.github.io/samp-translator/) · 个人维护
 
 **SA-MP 游戏聊天与对话框的实时翻译插件，支持离线与在线模型**
 
@@ -39,6 +39,18 @@
 
 > L9: **Offline translation** runs on your PC. Download the language pack once. No API key required.
 > L29: **The built-in translator recognizes game terms without chat history.** For English ↔ Russian, a small model checks
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "moreveal/samp-translator 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

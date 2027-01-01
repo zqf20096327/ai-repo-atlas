@@ -1,6 +1,6 @@
 # XRSPACE-Inc/perxona-connect-kit
 
-⭐ 76 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护
+⭐ 76 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/XRSPACE-Inc/perxona-connect-kit) · [官网](https://connect.perxona.ai) · 组织维护
 
 **给 Web 应用添加会说话 3D AI 头像的 SDK 工具包**
 
@@ -47,12 +47,12 @@ Perxona Connect Kit 为 AI agent 提供可视化形象：将 `<sv-presenter>` We
 ```mermaid
 xychart-beta
     title "XRSPACE-Inc/perxona-connect-kit 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-23", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-23", "2026-12-25", "2027-01-01"]
     y-axis "stars" 72 --> 77
     line [73, 74, 76, 76]
 ```
 
-2026-12-02 73 → 2026-12-31 76（+3）
+2026-12-03 73 → 2027-01-01 76（+3）
 
 
 ---

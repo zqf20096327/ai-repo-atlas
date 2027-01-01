@@ -1,6 +1,6 @@
 # matteocarnelos/microflow-rs
 
-⭐ 201 · Rust · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/matteocarnelos/microflow-rs) · 个人维护
+⭐ 202 · Rust · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/matteocarnelos/microflow-rs) · 个人维护
 
 **面向 MCU 的 Rust TinyML 推理引擎，运行 TFLite 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matteocarnelos/microflow-rs 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-14", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 197 --> 202
-    line [198, 199, 200, 201, 201]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-14", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 197 --> 203
+    line [198, 199, 200, 201, 202]
 ```
 
-2026-12-01 198 → 2026-12-31 201（+3）
+2026-12-02 198 → 2027-01-01 202（+4）
 
 
 ---

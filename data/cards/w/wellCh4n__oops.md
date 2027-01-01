@@ -1,6 +1,6 @@
 # wellCh4n/oops
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/wellCh4n/oops) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wellCh4n/oops) · 个人维护 · 中文 README
 
 **供人与 AI Agent 共同操作的 Kubernetes 运维 PaaS**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wellCh4n/oops 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 15, 16, 17, 17]
+    title "wellCh4n/oops 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 15, 16, 17, 19]
 ```
 
-2026-12-01 14 → 2026-12-31 17（+3）
+2026-12-02 15 → 2027-01-01 19（+4）
 
 
 ---

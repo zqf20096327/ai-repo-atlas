@@ -45,12 +45,12 @@ TensorFlow Decision Forests（TF-DF）提供在 TensorFlow/Keras 中训练、服
 ```mermaid
 xychart-beta
     title "tensorflow/decision-forests 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 693 --> 695
     line [694, 694]
 ```
 
-2026-12-01 694 → 2026-12-31 694（+0）
+2026-12-02 694 → 2027-01-01 694（+0）
 
 
 ---

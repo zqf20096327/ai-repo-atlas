@@ -1,6 +1,6 @@
 # jkdodin2003/autocad-electrical-schematic-skill
 
-⭐ 5 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/autocad-electrical-schematic-skill) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/autocad-electrical-schematic-skill) · 个人维护 · 中文 README
 
 **让 AI Agent 无头自动化出 AutoCAD 电气图纸的技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jkdodin2003/autocad-electrical-schematic-skill 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 10
+    line [3, 5, 9]
 ```
 
-2026-12-28 3 → 2026-12-31 5（+2）
+2026-12-28 3 → 2027-01-01 9（+6）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "snrazavi/Machine_Learning_2018 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "snrazavi/Machine_Learning_2018 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 217 --> 220
-    line [218, 219]
+    line [218, 219, 219]
 ```
 
-2026-12-01 218 → 2026-12-31 219（+1）
+2026-12-02 218 → 2027-01-01 219（+1）
 
 
 ---

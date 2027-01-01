@@ -1,6 +1,6 @@
 # zyvo9/ZYVO-AI
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zyvo9/ZYVO-AI) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zyvo9/ZYVO-AI) · 个人维护
 
 **手机 Termux 上零配置运行的 AI 编码 CLI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zyvo9/ZYVO-AI 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-11-14", "2026-12-27", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-13 10 → 2026-12-31 11（+1）
+2026-11-14 10 → 2027-01-01 11（+1）
 
 
 ---

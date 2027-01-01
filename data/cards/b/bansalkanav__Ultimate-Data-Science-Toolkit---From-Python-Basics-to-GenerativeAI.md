@@ -1,6 +1,6 @@
 # bansalkanav/Ultimate-Data-Science-Toolkit---From-Python-Basics-to-GenerativeAI
 
-⭐ 972 · Jupyter Notebook · GPL-3.0 · 推送 2026-04-08 · [GitHub](https://github.com/bansalkanav/Ultimate-Data-Science-Toolkit---From-Python-Basics-to-GenerativeAI) · 个人维护
+⭐ 973 · Jupyter Notebook · GPL-3.0 · 推送 2026-04-08 · [GitHub](https://github.com/bansalkanav/Ultimate-Data-Science-Toolkit---From-Python-Basics-to-GenerativeAI) · 个人维护
 
 **数据科学与生成式 AI 学习课程仓库，含 MLOps 与案例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bansalkanav/Ultimate-Data-Science-Toolkit---From-Python-Basics-to-GenerativeAI 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-18", "2027-01-01"]
     y-axis "stars" 971 --> 974
-    line [972, 973, 972, 972]
+    line [972, 973, 972, 973]
 ```
 
-2026-12-01 972 → 2026-12-31 972（+0）
+2026-12-02 972 → 2027-01-01 973（+1）
 
 
 ---

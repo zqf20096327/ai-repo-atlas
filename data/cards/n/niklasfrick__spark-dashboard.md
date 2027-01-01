@@ -1,6 +1,6 @@
 # niklasfrick/spark-dashboard
 
-⭐ 151 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/niklasfrick/spark-dashboard) · 个人维护
+⭐ 151 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/niklasfrick/spark-dashboard) · 个人维护
 
 **NVIDIA GPU 与 LLM 推理引擎指标的实时监控面板**
 
@@ -46,12 +46,12 @@ Rust 后端经 NVML、sysinfo、procfs 每 500ms 采集 GPU/CPU/内存/磁盘/�
 ```mermaid
 xychart-beta
     title "niklasfrick/spark-dashboard 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-22", "2027-01-01"]
     y-axis "stars" 143 --> 152
     line [144, 145, 146, 147, 149, 150, 151, 151]
 ```
 
-2026-12-02 144 → 2026-12-31 151（+7）
+2026-12-03 144 → 2027-01-01 151（+7）
 
 
 ---

@@ -1,10 +1,10 @@
 # wq2012/awesome-diarization
 
-⭐ 1,923 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/wq2012/awesome-diarization) · [官网](https://wq2012.github.io/awesome-diarization/) · 个人维护
+⭐ 1,923 · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wq2012/awesome-diarization) · [官网](https://wq2012.github.io/awesome-diarization/) · 个人维护
 
-**说话人日志（Speaker Diarization）论文/库/数据集资源清单**
+**说话人日志论文、库与数据集的资源清单**
 
-按软件、评测、聚类、说话人嵌入、说话人变化检测、音频特征提取、数据增强等分类组织的说话人日志资源列表，覆盖 30 余个工具库与算法实现，含语言与描述的对照表格，并通过 pull request 接受社区补充。内容为链接与简介汇编，本身不提供可运行的模型或安装路径，也不包含安装命令与硬件要求。
+面向说话人日志领域的资源策展清单，按框架、评测、聚类、说话人嵌入、说话人变化检测等类别组织条目，覆盖 Python/PyTorch、C++、Rust、Swift、Java 等多种语言实现，并标注 legacy 与 archived 状态。接受社区通过 pull request 添加条目。清单本身不提供可运行软件，作用是组织与汇总该领域的论文、库、数据集等资料。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 按 Framework/Evaluation/Clustering/Speaker embedding 等类目组织的资源表
-- 收录 pyannote-audio、NeMo、ESPnet、FunASR 等语音处理工具条目
-- 含 DER/JER 等评测工具与聚类、嵌入算法实现链接
-- 通过 pull request 与贡献指南接受社区增补
+- 按 Framework/Evaluation/Clustering/Speaker embedding/Speaker change detection 等类别组织条目
+- 收录 pyannote-audio、NeMo、FunASR、ESPnet 等框架级工具的链接与简介
+- 标注 legacy 与 archived 条目状态
+- 通过 pull request 接受社区贡献
 
 ## 适用场景
 
-- 为说话人分割聚类任务查找可用的开源工具与论文
-- 调研说话人日志的评测方法与指标工具
-- 按类目浏览说话人嵌入与聚类算法实现
+- 调研说话人日志领域有哪些开源工具和数据集
+- 为项目选型说话人分离方案时查找候选库
+- 查找说话人日志评测指标与评分工具
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `语音识别` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -44,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "wq2012/awesome-diarization 星数(近 11 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-31"]
+    title "wq2012/awesome-diarization 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2027-01-01"]
     y-axis "stars" 1915 --> 1924
-    line [1916, 1917, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1923]
+    line [1917, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1923]
 ```
 
-2026-12-01 1,916 → 2026-12-31 1,923（+7）
+2026-12-02 1,917 → 2027-01-01 1,923（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b59b918562f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `75a52de09b5d` · [字段定义](../../DATASET.md)*

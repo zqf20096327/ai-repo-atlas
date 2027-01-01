@@ -1,6 +1,6 @@
 # vlang-science/vtl
 
-⭐ 176 · V · MIT · 推送 2026-12-29 · [GitHub](https://github.com/vlang-science/vtl) · [官网](https://vlang-science.github.io/vtl/) · 组织维护
+⭐ 176 · V · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vlang-science/vtl) · [官网](https://vlang-science.github.io/vtl/) · 组织维护
 
 **V 语言开发者的纯 V 张量库与神经网络训练模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vlang-science/vtl 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-10", "2027-01-01"]
     y-axis "stars" 175 --> 177
     line [176, 176]
 ```
 
-2026-12-10 176 → 2026-12-31 176（+0）
+2026-12-10 176 → 2027-01-01 176（+0）
 
 
 ---

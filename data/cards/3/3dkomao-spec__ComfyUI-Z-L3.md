@@ -1,6 +1,6 @@
 # 3dkomao-spec/ComfyUI-Z-L3
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/3dkomao-spec/ComfyUI-Z-L3) · 个人维护 · 中文 README
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/3dkomao-spec/ComfyUI-Z-L3) · 个人维护 · 中文 README
 
 **为 ComfyUI 提供三级显存/内存/磁盘模型权重卸载节点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "3dkomao-spec/ComfyUI-Z-L3 星数(近 4 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 3 --> 8
-    line [4, 6, 7, 7]
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 3 --> 9
+    line [4, 6, 7, 8]
 ```
 
-2026-12-24 4 → 2026-12-31 7（+3）
+2026-12-24 4 → 2027-01-01 8（+4）
 
 
 ---

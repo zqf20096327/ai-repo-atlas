@@ -1,6 +1,6 @@
 # codervisor/leanspec
 
-⭐ 309 · Rust · MIT · 推送 2026-05-20 · [GitHub](https://github.com/codervisor/leanspec) · [官网](https://lean-spec.dev) · 个人维护 · 中文 README
+⭐ 310 · Rust · MIT · 推送 2026-05-20 · [GitHub](https://github.com/codervisor/leanspec) · [官网](https://lean-spec.dev) · 个人维护 · 中文 README
 
 **工具无关的规格驱动开发（SDD）框架，统一 CLI/MCP/UI 接入 AI 助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "codervisor/leanspec 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 304 --> 310
-    line [305, 306, 305, 306, 307, 308, 309, 309]
+    title "codervisor/leanspec 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-27", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 304 --> 311
+    line [306, 305, 306, 307, 308, 309, 310]
 ```
 
-2026-12-02 305 → 2026-12-31 309（+4）
+2026-12-03 306 → 2027-01-01 310（+4）
 
 
 ---

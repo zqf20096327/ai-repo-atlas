@@ -1,6 +1,6 @@
 # DavidVeksler/CodeContext
 
-⭐ 23 · C# · MIT · 推送 2026-11-04 · [GitHub](https://github.com/DavidVeksler/CodeContext) · 个人维护
+⭐ 23 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DavidVeksler/CodeContext) · 个人维护
 
 **将代码库转为文本供 LLM 读取的 CLI 工具与 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DavidVeksler/CodeContext 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-02 23 → 2026-12-31 23（+0）
+2026-12-03 23 → 2027-01-01 23（+0）
 
 
 ---

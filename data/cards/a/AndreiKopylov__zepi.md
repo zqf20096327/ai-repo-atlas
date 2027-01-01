@@ -1,6 +1,6 @@
 # AndreiKopylov/zepi
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/AndreiKopylov/zepi) · 个人维护
+⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/AndreiKopylov/zepi) · 个人维护
 
 **Windows 代码与办公文档编辑器，内置 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AndreiKopylov/zepi 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-16", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-16", "2026-12-30", "2027-01-01"]
     y-axis "stars" 5 --> 11
     line [6, 8, 9, 10, 10]
 ```
 
-2026-11-22 6 → 2026-12-31 10（+4）
+2026-11-23 6 → 2027-01-01 10（+4）
 
 
 ---

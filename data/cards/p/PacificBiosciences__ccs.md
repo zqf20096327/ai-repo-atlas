@@ -37,6 +37,18 @@ PacBio 官方维护的 ccs 命令行工具，从 PacBio 测序数据生成高准
 > L1: <a href="https://ccs.how/">
 > L4:  CCS - Generate PacBio HiFi data
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PacificBiosciences/ccs 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 126 --> 128
+    line [127, 127]
+```
+
+2026-12-31 127 → 2027-01-01 127（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `113c8a1fedf7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # timoncool/Bulka
 
-⭐ 83 · JavaScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/timoncool/Bulka) · [官网](https://bulka.app) · 个人维护
+⭐ 83 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/timoncool/Bulka) · [官网](https://bulka.app) · 个人维护
 
 **浏览器实时写代码奏乐的 Strudel 分叉，内置 AI 编码助手**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "timoncool/Bulka 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-14", "2026-12-26", "2026-12-28", "2026-12-31"]
+    title "timoncool/Bulka 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-14", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 77 --> 84
-    line [78, 79, 80, 81, 82, 83]
+    line [78, 79, 80, 81, 82, 83, 83]
 ```
 
-2026-12-01 78 → 2026-12-31 83（+5）
+2026-12-02 78 → 2027-01-01 83（+5）
 
 
 ---

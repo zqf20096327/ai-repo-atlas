@@ -41,6 +41,18 @@
 > L5: 小町可以接梗闲聊、读图、翻聊天记录、查网页、画图，也能从网页、X / Twitter 和小红书帖子取回图片、视频。你不必把每次交流都变成命令；她会在授权范围内判断何时接话、何时保持安静。
 > L7: **Python 3.12 · DeepSeek Harness SDK 0.1.5rc1 · OneBot 11 · Windows + WSL2 + Docker**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MagicIndex135731/Komachi-qq-aibot 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0bca22945562` · [字段定义](../../DATASET.md)*

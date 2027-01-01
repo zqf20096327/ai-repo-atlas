@@ -1,6 +1,6 @@
 # CosmicLaca/CairnMark
 
-⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/CosmicLaca/CairnMark) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CosmicLaca/CairnMark) · 个人维护
 
 **本地优先的浏览器端 LLM 聊天工作台，含基准测试创建**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CosmicLaca/CairnMark 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-17", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-17", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 6
     line [3, 4, 3, 4, 5, 5]
 ```
 
-2026-12-04 3 → 2026-12-31 5（+2）
+2026-12-04 3 → 2027-01-01 5（+2）
 
 
 ---

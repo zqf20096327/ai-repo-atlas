@@ -1,6 +1,6 @@
 # junobustos/pesto
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/junobustos/pesto) · [官网](https://litica.org/pesto) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/junobustos/pesto) · [官网](https://litica.org/pesto) · 组织维护
 
 **AI agent 的本地自托管记忆服务器，经 MCP 接入**
 
@@ -45,12 +45,12 @@ Pesto 在用户机器上运行本地记忆服务器，提供笔记存储与检�
 ```mermaid
 xychart-beta
     title "junobustos/pesto 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ryoooo/gt2midi
 
-⭐ 4 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ryoooo/gt2midi) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ryoooo/gt2midi) · 个人维护
 
 **给电吉他用户的实时转 MIDI 插件，含复音检测**
 
@@ -40,6 +40,18 @@
 > L5: **gt2midi is a real-time guitar-to-MIDI CLAP plugin written in Rust, with deep learning for polyphonic pitch detecti
 > L11: - **Polyphonic tracking (experimental)** — A CNN-GRU neural network detects up to six distinct pitches at once. Mod
 > L13: - **Offline playback** — Inference runs locally on your CPU. No GPU, Python or internet connection is required to p
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ryoooo/gt2midi 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 11
+    line [4, 10]
+```
+
+2026-12-31 4 → 2027-01-01 10（+6）
 
 
 ---

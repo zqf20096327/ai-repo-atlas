@@ -1,6 +1,6 @@
 # homebrew-fat-ice/hfut-llm-bridge
 
-⭐ 5 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/homebrew-fat-ice/hfut-llm-bridge) · 个人维护 · 中文 README
+⭐ 5 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/homebrew-fat-ice/hfut-llm-bridge) · 个人维护 · 中文 README
 
 **为合工大师生将校内大模型平台桥接为本地 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "homebrew-fat-ice/hfut-llm-bridge 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-27", "2026-12-28", "2027-01-01"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-27 4 → 2026-12-31 5（+1）
+2026-12-27 4 → 2027-01-01 5（+1）
 
 
 ---

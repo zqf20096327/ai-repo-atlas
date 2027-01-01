@@ -1,6 +1,6 @@
 # uttam-gelot/payo
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/uttam-gelot/payo) · [官网](https://payo.uttamgelot.com/) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/uttam-gelot/payo) · [官网](https://payo.uttamgelot.com/) · 个人维护
 
 **面向 AI 编码工具用户：访谈后生成项目规则文件与执行钩子**
 
@@ -47,12 +47,12 @@ Payo 是一个交互式 CLI：通过访谈了解项目的语言、框架、数�
 ```mermaid
 xychart-beta
     title "uttam-gelot/payo 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15", "2027-01-01"]
     y-axis "stars" 35 --> 47
     line [36, 37, 40, 39, 42, 45, 46, 46]
 ```
 
-2026-12-02 36 → 2026-12-31 46（+10）
+2026-12-03 36 → 2027-01-01 46（+10）
 
 
 ---

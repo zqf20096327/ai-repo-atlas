@@ -46,12 +46,12 @@ OpenCode 的 token 经济插件：在每次模型请求前，用确定性本地�
 ```mermaid
 xychart-beta
     title "DanielStrandt/FewerOC 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-31 3（+0）
+2026-12-26 3 → 2027-01-01 3（+0）
 
 
 ---

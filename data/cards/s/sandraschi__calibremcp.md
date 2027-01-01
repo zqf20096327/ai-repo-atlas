@@ -1,6 +1,6 @@
 # sandraschi/calibremcp
 
-⭐ 56 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sandraschi/calibremcp) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sandraschi/calibremcp) · 个人维护
 
 **通过 MCP 将 Calibre 电子书库接入 AI 助手进行管理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sandraschi/calibremcp 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-31"]
+    title "sandraschi/calibremcp 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 51 --> 57
-    line [52, 53, 54, 55, 54, 55, 56]
+    line [52, 53, 54, 55, 54, 55, 56, 56]
 ```
 
-2026-12-01 52 → 2026-12-31 56（+4）
+2026-12-02 52 → 2027-01-01 56（+4）
 
 
 ---

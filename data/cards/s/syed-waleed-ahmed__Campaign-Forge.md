@@ -1,6 +1,6 @@
 # syed-waleed-ahmed/Campaign-Forge
 
-⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/syed-waleed-ahmed/Campaign-Forge) · [官网](https://syed-waleed-ahmed.github.io/Campaign-Forge/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/syed-waleed-ahmed/Campaign-Forge) · [官网](https://syed-waleed-ahmed.github.io/Campaign-Forge/) · 个人维护
 
 **多 agent 营销平台：从产品简报生成有证据引用的完整营销活动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "syed-waleed-ahmed/Campaign-Forge 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-21", "2026-12-24", "2027-01-01"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-21 10 → 2026-12-31 11（+1）
+2026-12-21 10 → 2027-01-01 11（+1）
 
 
 ---

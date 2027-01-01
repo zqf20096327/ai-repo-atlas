@@ -1,6 +1,6 @@
 # memevaiya2O/VeloxAI
 
-⭐ 8 · Kotlin · 推送 2026-12-29 · [GitHub](https://github.com/memevaiya2O/VeloxAI) · 个人维护
+⭐ 10 · Kotlin · 推送 2026-12-29 · [GitHub](https://github.com/memevaiya2O/VeloxAI) · 个人维护
 
 **安卓语音优先 AI 助手：读屏执行手机自动化**
 
@@ -41,6 +41,18 @@
 > L5:  A voice-first, screen-aware AI assistant for Android.
 > L39: |📱 **Phone automation**|Opens and searches apps · plays media on YouTube with an exact-title, official-result flow 
 > L178: |**Size**|≈ 24 MB|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "memevaiya2O/VeloxAI 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
+```
+
+2026-12-31 8 → 2027-01-01 10（+2）
 
 
 ---

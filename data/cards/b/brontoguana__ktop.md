@@ -1,6 +1,6 @@
 # brontoguana/ktop
 
-⭐ 95 · Rust · 推送 2026-05-06 · [GitHub](https://github.com/brontoguana/ktop) · 个人维护
+⭐ 94 · Rust · 推送 2026-05-06 · [GitHub](https://github.com/brontoguana/ktop) · 个人维护
 
 **面向混合 LLM 工作负载的终端系统资源监控器**
 
@@ -44,13 +44,13 @@ Rust 编写的 TUI 系统资源监控器，定位为跟踪混合 LLM 工作负�
 
 ```mermaid
 xychart-beta
-    title "brontoguana/ktop 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-25", "2026-12-31"]
+    title "brontoguana/ktop 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-25", "2027-01-01"]
     y-axis "stars" 93 --> 97
-    line [94, 95, 96, 95, 95]
+    line [95, 96, 95, 94]
 ```
 
-2026-12-02 94 → 2026-12-31 95（+1）
+2026-12-03 95 → 2027-01-01 94（-1）
 
 
 ---

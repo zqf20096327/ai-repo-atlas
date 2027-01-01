@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jaykef/ai-algorithms 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 183 --> 186
-    line [184, 185, 185]
+    title "Jaykef/ai-algorithms 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 184 --> 186
+    line [185, 185]
 ```
 
-2026-12-02 184 → 2026-12-31 185（+1）
+2026-12-03 185 → 2027-01-01 185（+0）
 
 
 ---

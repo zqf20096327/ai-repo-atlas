@@ -1,6 +1,6 @@
 # zmyybc/AlphaNet
 
-⭐ 123 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/zmyybc/AlphaNet) · 组织维护 · 中文 README
+⭐ 123 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/zmyybc/AlphaNet) · 组织维护 · 中文 README
 
 **面向计算材料/化学科研的局域框架等变原子间势模型与工具链**
 
@@ -47,12 +47,12 @@ AlphaNet 是一个局域框架等变原子间势：从原子环境构建局域�
 ```mermaid
 xychart-beta
     title "zmyybc/AlphaNet 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-26", "2027-01-01"]
     y-axis "stars" 121 --> 124
     line [122, 123, 123]
 ```
 
-2026-12-01 122 → 2026-12-31 123（+1）
+2026-12-02 122 → 2027-01-01 123（+1）
 
 
 ---

@@ -43,12 +43,12 @@ googleapis 维护的 MCP Toolbox 官方 Go SDK 集合，作为 MCP Toolbox 服�
 ```mermaid
 xychart-beta
     title "googleapis/mcp-toolbox-sdk-go 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-12-01 62 → 2026-12-31 62（+0）
+2026-12-02 62 → 2027-01-01 62（+0）
 
 
 ---

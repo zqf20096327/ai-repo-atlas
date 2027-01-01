@@ -1,6 +1,6 @@
 # cacheplane/b4run
 
-⭐ 246 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cacheplane/b4run) · [官网](https://b4.run) · 组织维护
+⭐ 246 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cacheplane/b4run) · [官网](https://b4.run) · 组织维护
 
 **给 TypeScript 开发者的 LangGraph.js 代理框架**
 
@@ -47,12 +47,12 @@ B4.run 是一个围绕 LangGraph.js 的 TypeScript 代理应用框架（自称 m
 ```mermaid
 xychart-beta
     title "cacheplane/b4run 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-17", "2026-12-20", "2027-01-01"]
     y-axis "stars" 245 --> 250
     line [249, 248, 247, 246, 246]
 ```
 
-2026-12-02 249 → 2026-12-31 246（-3）
+2026-12-03 249 → 2027-01-01 246（-3）
 
 
 ---

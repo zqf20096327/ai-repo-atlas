@@ -1,6 +1,6 @@
 # eYushaa/Vomic-RVC-Voice-Changer
 
-⭐ 7 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/eYushaa/Vomic-RVC-Voice-Changer) · [官网](https://vomic-rvc.github.io/) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/eYushaa/Vomic-RVC-Voice-Changer) · [官网](https://vomic-rvc.github.io/) · 个人维护 · 中文 README
 
 **Windows 实时 AI 变声器：加载 RVC 模型低延迟变声**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eYushaa/Vomic-RVC-Voice-Changer 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 8
     line [3, 5, 7, 7]
 ```
 
-2026-12-27 3 → 2026-12-31 7（+4）
+2026-12-27 3 → 2027-01-01 7（+4）
 
 
 ---

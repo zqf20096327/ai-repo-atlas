@@ -44,13 +44,13 @@ Team VPE 维护的开源工具包，提供多个面向生物医药研究的对�
 
 ```mermaid
 xychart-beta
-    title "VirtualPatientEngine/AIAgents4Pharma 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-31"]
+    title "VirtualPatientEngine/AIAgents4Pharma 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 109 --> 113
-    line [110, 111, 112]
+    line [110, 111, 112, 112]
 ```
 
-2026-12-01 110 → 2026-12-31 112（+2）
+2026-12-02 110 → 2027-01-01 112（+2）
 
 
 ---

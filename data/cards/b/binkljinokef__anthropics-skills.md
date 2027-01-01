@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "binkljinokef/anthropics-skills 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
+    title "binkljinokef/anthropics-skills 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 0 --> 226
-    line [11, 207, 206]
+    line [11, 207, 206, 206]
 ```
 
-2026-12-28 11 → 2026-12-31 206（+195）
+2026-12-28 11 → 2027-01-01 206（+195）
 
 
 ---

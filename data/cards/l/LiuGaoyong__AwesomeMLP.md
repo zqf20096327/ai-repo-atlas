@@ -1,6 +1,6 @@
 # LiuGaoyong/AwesomeMLP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 12 · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/LiuGaoyong/AwesomeMLP) · 个人维护
 
 **机器学习原子间势软件与工具的策展清单**
 
@@ -11,7 +11,7 @@ AwesomeMLP 是一个机器学习原子间势（Interatomic Potentials）主题�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@ AwesomeMLP 是一个机器学习原子间势（Interatomic Potentials）主题�
 ```mermaid
 xychart-beta
     title "LiuGaoyong/AwesomeMLP 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2027-01-01"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-25 12 → 2026-12-24 12（+0）
+2026-11-26 12 → 2027-01-01 12（+0）
 
 
 ---

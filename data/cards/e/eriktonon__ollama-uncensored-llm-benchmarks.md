@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "eriktonon/ollama-uncensored-llm-benchmarks 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    title "eriktonon/ollama-uncensored-llm-benchmarks 星数(近 3 点)"
+    x-axis ["2026-12-27", "2026-12-31", "2027-01-01"]
     y-axis "stars" 24 --> 32
-    line [25, 31]
+    line [25, 31, 31]
 ```
 
-2026-12-27 25 → 2026-12-31 31（+6）
+2026-12-27 25 → 2027-01-01 31（+6）
 
 
 ---

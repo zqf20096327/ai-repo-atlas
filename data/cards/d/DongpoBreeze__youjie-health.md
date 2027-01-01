@@ -1,6 +1,6 @@
 # DongpoBreeze/youjie-health
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/DongpoBreeze/youjie-health) · [官网](https://dongpobreeze.github.io/youjie-health/?demo=1) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DongpoBreeze/youjie-health) · [官网](https://dongpobreeze.github.io/youjie-health/?demo=1) · 个人维护 · 中文 README
 
 **本地优先健康记录工具，可选自带 Key 的 AI 估算总结**
 
@@ -39,6 +39,18 @@
 
 > L15: - **BYOK 无订阅**：直连你自己配置的 AI 服务（内置 **OpenAI、Gemini、OpenRouter、硅基流动、智谱、阿里云百炼** 一键预设，兼容任意 OpenAI 协议接口），无内置中转域名、无中间加价；不配
 > L17:  - **饮食**：支持「拍照 + 一句话描述 → 保存并后台识别」，识别后自动以估算态入账并保留原始 AI 快照，事后随时可点进核对克数；也支持「原地识别并核对」或纯手动记录。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DongpoBreeze/youjie-health 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-31 11 → 2027-01-01 11（+0）
 
 
 ---

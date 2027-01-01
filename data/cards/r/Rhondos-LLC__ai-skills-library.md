@@ -42,6 +42,18 @@ Rhondos 维护的 agent 技能集，内容为 Markdown 格式的调查剧本，�
 > L3: Agent skills that investigate SAP telemetry collected by **PowerConnect for SAP**, on whichever platform holds it: *
 > L7: The library has two forms. The **`powerconnect` bundle** is one skill that covers every topic and is where new work 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rhondos-LLC/ai-skills-library 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `db0c238d83c7` · [字段定义](../../DATASET.md)*

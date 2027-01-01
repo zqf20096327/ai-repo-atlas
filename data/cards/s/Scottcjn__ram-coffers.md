@@ -1,6 +1,6 @@
 # Scottcjn/ram-coffers
 
-⭐ 164 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Scottcjn/ram-coffers) · [官网](https://rustchain.org) · 个人维护
+⭐ 164 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Scottcjn/ram-coffers) · [官网](https://rustchain.org) · 个人维护
 
 **自托管 LLM 推理的 NUMA 内存路由架构，面向企业旧硬件**
 
@@ -46,12 +46,12 @@ RAM Coffers 是面向 LLM 推理的 NUMA 分布式条件内存架构：把模型
 ```mermaid
 xychart-beta
     title "Scottcjn/ram-coffers 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-19", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-19", "2026-12-25", "2027-01-01"]
     y-axis "stars" 162 --> 167
     line [166, 165, 166, 165, 164, 163, 164, 164]
 ```
 
-2026-12-02 166 → 2026-12-31 164（-2）
+2026-12-03 166 → 2027-01-01 164（-2）
 
 
 ---

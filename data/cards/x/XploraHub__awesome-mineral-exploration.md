@@ -1,6 +1,6 @@
 # XploraHub/awesome-mineral-exploration
 
-⭐ 58 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/XploraHub/awesome-mineral-exploration) · [官网](https://xplorahub.com) · 组织维护
+⭐ 58 · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/XploraHub/awesome-mineral-exploration) · [官网](https://xplorahub.com) · 组织维护
 
 **矿产勘探开源软件策展清单：地球物理到成矿预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "XploraHub/awesome-mineral-exploration 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2027-01-01"]
     y-axis "stars" 48 --> 59
     line [49, 50, 52, 53, 54, 55, 56, 57, 58, 58]
 ```
 
-2026-12-01 49 → 2026-12-31 58（+9）
+2026-12-02 49 → 2027-01-01 58（+9）
 
 
 ---

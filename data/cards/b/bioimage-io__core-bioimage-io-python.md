@@ -1,6 +1,6 @@
 # bioimage-io/core-bioimage-io-python
 
-⭐ 40 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bioimage-io/core-bioimage-io-python) · [官网](https://bioimage-io.github.io/core-bioimage-io-python) · 组织维护
+⭐ 40 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bioimage-io/core-bioimage-io-python) · [官网](https://bioimage-io.github.io/core-bioimage-io-python) · 组织维护
 
 **加载、运行与打包 bioimage.io 模型的 Python 库**
 
@@ -46,12 +46,12 @@ bioimageio.core 是一个 Python 包，实现 bioimage.io 模型的预测，包�
 ```mermaid
 xychart-beta
     title "bioimage-io/core-bioimage-io-python 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-12-01 40 → 2026-12-31 40（+0）
+2026-12-02 40 → 2027-01-01 40（+0）
 
 
 ---

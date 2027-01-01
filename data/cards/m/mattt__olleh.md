@@ -1,6 +1,6 @@
 # mattt/olleh
 
-⭐ 193 · Swift · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mattt/olleh) · 个人维护
+⭐ 194 · Swift · MIT · 推送 2026-11-25 · [GitHub](https://github.com/mattt/olleh) · 个人维护
 
 **让 Apple Foundation Models 通过 Ollama 兼容 API 使用的 CLI 桥接工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mattt/olleh 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
-    y-axis "stars" 191 --> 194
-    line [192, 193, 193]
+    x-axis ["2026-12-02", "2026-12-04", "2027-01-01"]
+    y-axis "stars" 191 --> 195
+    line [192, 193, 194]
 ```
 
-2026-12-01 192 → 2026-12-31 193（+1）
+2026-12-02 192 → 2027-01-01 194（+2）
 
 
 ---

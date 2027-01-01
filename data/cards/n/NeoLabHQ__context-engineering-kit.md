@@ -1,10 +1,10 @@
 # NeoLabHQ/context-engineering-kit
 
-⭐ 1,915 · TypeScript · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/NeoLabHQ/context-engineering-kit) · [官网](https://neolab.gitbook.io/cek) · 组织维护
+⭐ 1,917 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/NeoLabHQ/context-engineering-kit) · [官网](https://neolab.gitbook.io/cek) · 组织维护
 
-**面向 Claude Code 等编程 agent 的上下文工程插件集，提升 agent 输出质量**
+**提升编码 agent 输出质量的 Claude Code 技能/插件集**
 
-由 NeoLabHQ 维护的插件市场（marketplace），收录一组上下文工程技术与模式：反射循环、规格驱动开发、子代理驱动开发、代码审查、TDD 等插件，以命令、子代理和 skills 形式注入编程 agent 的上下文，目标是提高 agent 结果质量与可预测性并控制 token 占用。支持 Claude Code 原生插件机制，也可通过 npx skills / openskills 安装到 Cursor、Codex、OpenCode、Gemini CLI、Antigravity 等。其中 Review 插件自称 CodeRabbit 的开源替代。含基于论文（Self-Refine、Reflexion、Agentic Context Engineering）的技术来源说明。
+为 Claude Code、OpenCode、Cursor、Gemini CLI 等编码 agent 提供手工编写的上下文工程插件市场，含反思循环（/reflect、/memorize）、规格驱动开发、子代理开发、代码/PR 审查、TDD、文档等插件，基于 agentskills.io 规范。按插件粒度安装，只加载所需 agents/commands/skills；README 给出各流程的准确率与 token 开销对照表，并注明其指标来自生产项目一年以上的实际使用。hook 自动反射功能需安装 bun。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 插件市场形式，按需安装单个插件，各插件只加载自身 agents/commands/skills
-- 基于 agentskills.io 规范，SDD 插件基于 Arc42 文档规范
-- 提供 /reflect、/do-and-judge、/plan-task 等命令与自动反射 hooks
-- 附带各 agent 使用方式的准确率/token 开销对照表（基于生产项目使用）
+- 插件市场按需安装，各插件只加载自身 agents/commands/skills
+- 多代理代码/PR 审查插件，含 bug-hunter、code-quality-reviewer 等专门代理
+- 提供各 agent 使用流程的准确率与 token 开销对照数据
+- 基于 Self-Refine、Reflexion、Agentic Context Engineering 等论文技术
 
 ## 适用场景
 
-- 给 Claude Code 增加规格驱动开发与子代理审查能力
-- 通过 /reflect 等命令降低 agent 输出中的幻觉与遗漏
-- 用开源 Review 插件替代 CodeRabbit 做代码/PR 审查
-- 在 Cursor/OpenCode/Gemini CLI 等工具中复用同一套 skills
+- 让编码 agent 在复杂改动中减少遗漏需求与幻觉
+- 为团队 PR 审查接入多专门代理的自动审查命令
+- 按规格驱动或子代理流程组织大型任务的 agent 开发
 
 ## 场景标签
 
-`代码审查` `提示工程` · 领域:Agent 开发
+`提示工程` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L11: # Context Engineering Kit
 > L13: A hand-crafted collection of advanced context engineering techniques and patterns with minimal token footprint, foc
 > L15: The marketplace is based on prompts our company's developers have used daily for a long time, supplemented by plugi
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "NeoLabHQ/context-engineering-kit 星数(近 23 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1860 --> 1921
-    line [1865, 1868, 1871, 1873, 1875, 1878, 1884, 1889, 1890, 1892, 1894, 1895, 1900, 1903, 1904, 1907, 1908, 1912, 1914, 1915, 1914, 1916, 1915]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1864 --> 1921
+    line [1868, 1871, 1873, 1875, 1878, 1884, 1889, 1890, 1892, 1894, 1895, 1900, 1903, 1904, 1907, 1908, 1912, 1914, 1915, 1914, 1916, 1915, 1917]
 ```
 
-2026-12-02 1,865 → 2026-12-31 1,915（+50）
+2026-12-03 1,868 → 2027-01-01 1,917（+49）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `24dca7630c94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bd0eddaca47c` · [字段定义](../../DATASET.md)*

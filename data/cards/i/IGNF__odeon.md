@@ -44,12 +44,12 @@ ODEON（Object Delineation on Earth Observations with Neural network）是法国
 ```mermaid
 xychart-beta
     title "IGNF/odeon 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-31 23（+0）
+2026-12-02 23 → 2027-01-01 23（+0）
 
 
 ---

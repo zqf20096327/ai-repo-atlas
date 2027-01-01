@@ -1,6 +1,6 @@
 # ALENOC/TorusCore
 
-⭐ 4 · KiCad Layout · CERN-OHL-S-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ALENOC/TorusCore) · 个人维护
+⭐ 7 · KiCad Layout · CERN-OHL-S-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ALENOC/TorusCore) · 个人维护
 
 **容纳四枚 Axera AI 模块的 PCIe 开源硬件载卡设计**
 
@@ -39,6 +39,18 @@
 
 > L27: TorusCore is an open hardware carrier card that runs large language models on a normal PC. It holds four Axera A256
 > L62: > **Parts may change over time.** TorusCore has one goal: a platform for AI inference at the lowest possible price,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ALENOC/TorusCore 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-31 4 → 2027-01-01 7（+3）
 
 
 ---

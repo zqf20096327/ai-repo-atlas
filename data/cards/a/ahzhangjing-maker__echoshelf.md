@@ -1,6 +1,6 @@
 # ahzhangjing-maker/echoshelf
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ahzhangjing-maker/echoshelf) · [官网](https://ahzhangjing-maker.github.io/echoshelf/home/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ahzhangjing-maker/echoshelf) · [官网](https://ahzhangjing-maker.github.io/echoshelf/home/) · 个人维护 · 中文 README
 
 **本地优先的有声书工作区：听书、TTS 制作与 AI 伴读**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ahzhangjing-maker/echoshelf 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-27", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-27 3 → 2026-12-31 3（+0）
+2026-12-27 3 → 2027-01-01 3（+0）
 
 
 ---

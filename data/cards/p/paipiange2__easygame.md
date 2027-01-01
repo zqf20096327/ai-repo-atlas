@@ -1,6 +1,6 @@
 # paipiange2/easygame
 
-⭐ 522 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/paipiange2/easygame) · [官网](https://paipiange2.github.io/easygame/) · 个人维护 · 中文 README
+⭐ 576 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/paipiange2/easygame) · [官网](https://paipiange2.github.io/easygame/) · 个人维护 · 中文 README
 
 **给 AI Agent 用的小游戏多平台一键发布 Skill 与可视化工作台**
 
@@ -41,6 +41,18 @@
 > L12: 装完这个 Skill，就能让你的 AI Agent（Antigravity、Claude Code、Codex、Cursor 等）**一键发布**或**按需勾选发布** AI 小游戏到 **17 个国内外主流平台**，并自带 **
 > L60: ### 可选加分项：可视化配置 AI 助手（不配也能正常发，配了能一句话改游戏）
 > L124: - **环境要求**：仅需 **Node.js 18+**，无任何第三方 npm 依赖。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paipiange2/easygame 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 517 --> 581
+    line [522, 576]
+```
+
+2026-12-31 522 → 2027-01-01 576（+54）
 
 
 ---

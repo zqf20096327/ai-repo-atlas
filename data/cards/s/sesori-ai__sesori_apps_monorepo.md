@@ -1,6 +1,6 @@
 # sesori-ai/sesori_apps_monorepo
 
-⭐ 149 · Dart · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
+⭐ 149 · Dart · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
 
 **在电脑上通过一个聊天入口编排运行多个 AI 编码 agent 的工具**
 
@@ -46,12 +46,12 @@ Sesori 是一个 agent 编排工具：用户在一个聊天窗口发出指令，
 ```mermaid
 xychart-beta
     title "sesori-ai/sesori_apps_monorepo 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-25", "2027-01-01"]
     y-axis "stars" 143 --> 150
     line [144, 145, 146, 147, 148, 149, 149]
 ```
 
-2026-12-01 144 → 2026-12-31 149（+5）
+2026-12-02 144 → 2027-01-01 149（+5）
 
 
 ---

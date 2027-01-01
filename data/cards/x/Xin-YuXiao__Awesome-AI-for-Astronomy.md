@@ -1,6 +1,6 @@
 # Xin-YuXiao/Awesome-AI-for-Astronomy
 
-⭐ 440 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy) · [官网](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/) · 组织维护
+⭐ 440 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy) · [官网](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/) · 组织维护
 
 **面向天文研究者的 AI/ML 论文策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Xin-YuXiao/Awesome-AI-for-Astronomy 星数(近 14 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-31"]
+    title "Xin-YuXiao/Awesome-AI-for-Astronomy 星数(近 15 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 426 --> 441
-    line [427, 428, 429, 431, 433, 432, 433, 434, 436, 437, 438, 437, 438, 440]
+    line [427, 428, 429, 431, 433, 432, 433, 434, 436, 437, 438, 437, 438, 440, 440]
 ```
 
-2026-12-01 427 → 2026-12-31 440（+13）
+2026-12-02 427 → 2027-01-01 440（+13）
 
 
 ---

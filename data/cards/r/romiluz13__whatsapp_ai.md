@@ -41,6 +41,18 @@
 > L27: * **🤖 AI-Powered Summaries:** Instantly get the gist of long group chats. No more endless scrolling!
 > L28: * **❓ Intelligent Q&A:** Ask specific questions about any group conversation and get answers based on the actual me
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "romiluz13/whatsapp_ai 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
+```
+
+2026-12-31 48 → 2027-01-01 48（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0644371a644c` · [字段定义](../../DATASET.md)*

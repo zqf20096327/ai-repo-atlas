@@ -1,6 +1,6 @@
 # Spatia-AI/Spatia
 
-⭐ 5 · C · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Spatia-AI/Spatia) · 个人维护
+⭐ 5 · C · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Spatia-AI/Spatia) · 个人维护
 
 **从零用 C 写的收缩映射语言模型：训练与评分工具集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Spatia-AI/Spatia 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "Spatia-AI/Spatia 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-30 4 → 2026-12-31 5（+1）
+2026-12-30 4 → 2027-01-01 5（+1）
 
 
 ---

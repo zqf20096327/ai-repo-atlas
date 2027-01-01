@@ -1,6 +1,6 @@
 # vibheksoni/skydive-sdk
 
-⭐ 53 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vibheksoni/skydive-sdk) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vibheksoni/skydive-sdk) · 个人维护
 
 **本地重实现服务端，驱动 ChatGPT Skydive 电脑操作客户端配任意视觉模型**
 
@@ -40,6 +40,18 @@
 > L37: - **Any model.** `config.json` accepts OpenAI-compatible endpoints (OpenRouter, Ollama, LM Studio, vLLM...), OpenAI
 > L41: - **MCP ready.** `mcp_server.py` exposes the actions as MCP tools, so a model can look and act on the desktop tool 
 > L164: `agent.py` is a reference loop built on the SDK: it sends the screenshot (and optionally the Windows control list)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vibheksoni/skydive-sdk 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 52 --> 60
+    line [53, 59]
+```
+
+2026-12-31 53 → 2027-01-01 59（+6）
 
 
 ---

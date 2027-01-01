@@ -1,6 +1,6 @@
 # RegiByte/the-tower
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/RegiByte/the-tower) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RegiByte/the-tower) · 个人维护
 
 **本地优先的多编码 Agent 会话统一管理平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RegiByte/the-tower 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-30 17 → 2026-12-31 17（+0）
+2026-12-30 17 → 2027-01-01 17（+0）
 
 
 ---

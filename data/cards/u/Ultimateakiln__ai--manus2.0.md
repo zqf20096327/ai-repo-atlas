@@ -43,13 +43,13 @@ README 以宣传文案形式介绍名为 Manus 的自主 AI agent：据描述可
 
 ```mermaid
 xychart-beta
-    title "Ultimateakiln/ai--manus2.0 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 210 --> 213
-    line [211, 212, 212]
+    title "Ultimateakiln/ai--manus2.0 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 211 --> 213
+    line [212, 212]
 ```
 
-2026-12-02 211 → 2026-12-31 212（+1）
+2026-12-03 212 → 2027-01-01 212（+0）
 
 
 ---

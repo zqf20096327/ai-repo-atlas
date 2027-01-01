@@ -1,6 +1,6 @@
 # x4nth055/pythoncode-tutorials
 
-⭐ 3,003 · Jupyter Notebook · MIT · 推送 2026-09-30 · [GitHub](https://github.com/x4nth055/pythoncode-tutorials) · [官网](https://www.thepythoncode.com) · 个人维护
+⭐ 3,004 · Jupyter Notebook · MIT · 推送 2026-09-30 · [GitHub](https://github.com/x4nth055/pythoncode-tutorials) · [官网](https://www.thepythoncode.com) · 个人维护
 
 **The Python Code 网站的 Python 教程代码合集（多领域）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "x4nth055/pythoncode-tutorials 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 3000 --> 3006
-    line [3001, 3002, 3001, 3003, 3004, 3003, 3005, 3003]
+    line [3002, 3001, 3003, 3004, 3003, 3005, 3003, 3004]
 ```
 
-2026-12-01 3,001 → 2026-12-31 3,003（+2）
+2026-12-02 3,002 → 2027-01-01 3,004（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # binaryCoder-101/contextanvil
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/binaryCoder-101/contextanvil) · [官网](https://contextanvil.vercel.app) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/binaryCoder-101/contextanvil) · [官网](https://contextanvil.vercel.app) · 个人维护
 
 **为 LLM 应用按 token 预算组装 prompt 的 Python 库**
 
@@ -40,6 +40,18 @@ ContextAnvil 是构建 LLM 应用 prompt 的 Python 库：接收系统提示、�
 
 > L11: ContextAnvil is an open-source Python library that builds the prompt for your LLM app. You hand it everything that 
 > L28: ContextAnvil sits between your app and the model. For every request it scores each message, document and tool again
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "binaryCoder-101/contextanvil 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

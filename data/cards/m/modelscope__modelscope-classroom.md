@@ -1,6 +1,6 @@
 # modelscope/modelscope-classroom
 
-⭐ 1,514 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/modelscope/modelscope-classroom) · 组织维护 · 中文 README
+⭐ 1,515 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/modelscope/modelscope-classroom) · 组织维护 · 中文 README
 
 **魔搭社区深度学习与大模型教程合集（LLM/AIGC/RL/Agent）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "modelscope/modelscope-classroom 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-19", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 1507 --> 1515
-    line [1508, 1509, 1508, 1509, 1510, 1511, 1510, 1509, 1514]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-19", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1507 --> 1516
+    line [1509, 1508, 1509, 1510, 1511, 1510, 1509, 1514, 1515]
 ```
 
-2026-12-01 1,508 → 2026-12-31 1,514（+6）
+2026-12-02 1,509 → 2027-01-01 1,515（+6）
 
 
 ---

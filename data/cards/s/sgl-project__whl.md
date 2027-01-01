@@ -1,6 +1,6 @@
 # sgl-project/whl
 
-⭐ 28 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sgl-project/whl) · [官网](https://docs.sglang.io/whl/) · 组织维护
+⭐ 28 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sgl-project/whl) · [官网](https://docs.sglang.io/whl/) · 组织维护
 
 **SGLang 包的预编译 wheel 索引页，简化内核安装**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sgl-project/whl 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-01 28 → 2026-12-31 28（+0）
+2026-12-02 28 → 2027-01-01 28（+0）
 
 
 ---

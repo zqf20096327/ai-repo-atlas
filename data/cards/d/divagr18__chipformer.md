@@ -1,6 +1,6 @@
 # divagr18/chipformer
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/divagr18/chipformer) · [官网](https://divagr.com/chipformer) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/divagr18/chipformer) · [官网](https://divagr.com/chipformer) · 个人维护
 
 **把 CHIP-8 计算机编译进 transformer 权重并实时玩游戏**
 
@@ -46,12 +46,12 @@ chipformer 是一个作为 CHIP-8 计算机运行的 transformer：游戏 ROM �
 ```mermaid
 xychart-beta
     title "divagr18/chipformer 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-17", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-17", "2026-12-30", "2027-01-01"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    line [11, 12, 13, 14, 13]
 ```
 
-2026-12-02 11 → 2026-12-31 14（+3）
+2026-12-03 11 → 2027-01-01 13（+2）
 
 
 ---

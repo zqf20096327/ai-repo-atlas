@@ -45,12 +45,12 @@ chatAI4R 是一个 R 包，封装 OpenAI、Google Gemini、io.net、Replicate、
 ```mermaid
 xychart-beta
     title "kumeS/chatAI4R 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-27", "2027-01-01"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-12-02 23 → 2026-12-31 22（-1）
+2026-12-03 23 → 2027-01-01 22（-1）
 
 
 ---

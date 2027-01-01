@@ -45,13 +45,13 @@ ActiveCampaign 官方提供的 Postmark MCP 服务器，以 npm 包和源码两�
 
 ```mermaid
 xychart-beta
-    title "ActiveCampaign/postmark-mcp 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 63 --> 68
-    line [64, 65, 66, 67, 67]
+    title "ActiveCampaign/postmark-mcp 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 64 --> 68
+    line [65, 66, 67, 67]
 ```
 
-2026-12-02 64 → 2026-12-31 67（+3）
+2026-12-03 65 → 2027-01-01 67（+2）
 
 
 ---

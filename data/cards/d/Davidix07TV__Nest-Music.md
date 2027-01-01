@@ -1,6 +1,6 @@
 # Davidix07TV/Nest-Music
 
-⭐ 17 · Kotlin · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/Davidix07TV/Nest-Music) · [官网](https://davidix07tv.github.io/Nest-Music/) · 个人维护
+⭐ 17 · Kotlin · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Davidix07TV/Nest-Music) · [官网](https://davidix07tv.github.io/Nest-Music/) · 个人维护
 
 **基于 YouTube Music 的 Android/桌面端音乐播放器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Davidix07TV/Nest-Music 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 17（+0）
 
 
 ---

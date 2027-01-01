@@ -1,6 +1,6 @@
 # MeetKai/functionary
 
-⭐ 1,592 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MeetKai/functionary) · 组织维护
+⭐ 1,593 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/MeetKai/functionary) · 组织维护
 
 **支持工具调用的开源对话语言模型（含代码解释器）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MeetKai/functionary 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-31"]
+    title "MeetKai/functionary 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2027-01-01"]
     y-axis "stars" 1591 --> 1594
-    line [1592, 1593, 1592, 1593, 1592, 1592]
+    line [1593, 1592, 1593, 1592, 1593]
 ```
 
-2026-12-02 1,592 → 2026-12-31 1,592（+0）
+2026-12-03 1,593 → 2027-01-01 1,593（+0）
 
 
 ---

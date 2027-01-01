@@ -1,6 +1,6 @@
 # octog/octog
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/octog/octog) · 个人维护 · 中文 README
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/octog/octog) · 个人维护 · 中文 README
 
 **Rust 编写的个人 Agent 运行时：管理 agent 执行生命周期与恢复**
 
@@ -45,12 +45,12 @@ octog 是用 Rust 编写的 Agent Runtime，管理 agent 运行的执行生命�
 ```mermaid
 xychart-beta
     title "octog/octog 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 16
-    line [4, 12, 14, 15, 15]
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 3 --> 20
+    line [4, 12, 14, 15, 19]
 ```
 
-2026-12-21 4 → 2026-12-31 15（+11）
+2026-12-21 4 → 2027-01-01 19（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # vibheksoni/chatgpt-computer-use-mcp
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vibheksoni/chatgpt-computer-use-mcp) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vibheksoni/chatgpt-computer-use-mcp) · 个人维护
 
 **本地 MCP 服务器+JS SDK：让任意 AI agent 操作 Windows 桌面**
 
@@ -39,6 +39,18 @@
 
 > L5: A local MCP server and a small JavaScript SDK for the computer use engine OpenAI ships in the ChatGPT desktop app.
 > L6: Claude, Cursor, Codex, VS Code or your own script can see a window, click, type, drag and scroll.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vibheksoni/chatgpt-computer-use-mcp 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

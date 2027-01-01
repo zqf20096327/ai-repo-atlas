@@ -42,6 +42,18 @@
 > L10:  recombination, transposition, selection, statistics, and termination
 > L13: - `codegen` renders evolved Karva programs through optional grammar backends
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gmlewis/gep 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2026-12-31 44 → 2027-01-01 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0884ba80eb9a` · [字段定义](../../DATASET.md)*

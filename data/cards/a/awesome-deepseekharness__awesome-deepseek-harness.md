@@ -1,6 +1,6 @@
 # awesome-deepseekharness/awesome-deepseek-harness
 
-⭐ 61 · JavaScript · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
+⭐ 61 · JavaScript · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
 
 **面向 dsh 用户社区的 DeepSeek Harness 插件与资源双语目录**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "awesome-deepseekharness/awesome-deepseek-harness 星数(近 9 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-31"]
+    title "awesome-deepseekharness/awesome-deepseek-harness 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 46 --> 62
-    line [47, 48, 50, 53, 55, 58, 59, 60, 61]
+    line [47, 48, 50, 53, 55, 58, 59, 60, 61, 61]
 ```
 
-2026-12-01 47 → 2026-12-31 61（+14）
+2026-12-02 47 → 2027-01-01 61（+14）
 
 
 ---

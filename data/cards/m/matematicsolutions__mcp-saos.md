@@ -1,6 +1,6 @@
 # matematicsolutions/mcp-saos
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/matematicsolutions/mcp-saos) · [官网](https://matematicsolutions.com) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/matematicsolutions/mcp-saos) · [官网](https://matematicsolutions.com) · 组织维护
 
 **面向法律 AI 的波兰判例法 MCP 服务器，提供可核验引用**
 
@@ -40,6 +40,18 @@
 > L21: An MCP (Model Context Protocol) server for Polish case law - a connector to
 > L24: Part of the MateMatic "Polish legal AI" project. It runs as a separate process
 > L149: This connector queries its source live. It is one of the Polish and EU source connectors bundled in PATRON and wor
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "matematicsolutions/mcp-saos 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-31 11 → 2027-01-01 12（+1）
 
 
 ---

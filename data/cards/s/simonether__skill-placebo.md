@@ -1,6 +1,6 @@
 # simonether/skill-placebo
 
-⭐ 36 · Shell · MIT · 推送 2026-10-06 · [GitHub](https://github.com/simonether/skill-placebo) · 个人维护
+⭐ 37 · Shell · MIT · 推送 2026-10-06 · [GitHub](https://github.com/simonether/skill-placebo) · 个人维护
 
 **对热门编码 agent 技能做安慰剂对照评测的基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "simonether/skill-placebo 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 30 --> 37
-    line [31, 32, 33, 34, 36, 36]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 30 --> 38
+    line [31, 32, 33, 34, 36, 37]
 ```
 
-2026-12-02 31 → 2026-12-31 36（+5）
+2026-12-03 31 → 2027-01-01 37（+6）
 
 
 ---

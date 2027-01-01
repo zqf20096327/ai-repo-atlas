@@ -1,6 +1,6 @@
 # nannib/nbmultirag
 
-⭐ 33 · Python · GPL-3.0 · 推送 2026-04-14 · [GitHub](https://github.com/nannib/nbmultirag) · 个人维护
+⭐ 34 · Python · GPL-3.0 · 推送 2026-04-14 · [GitHub](https://github.com/nannib/nbmultirag) · 个人维护
 
 **本地多模态 RAG 文档聊天框架（意/英双语）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nannib/nbmultirag 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-12-02 33 → 2026-12-31 33（+0）
+2026-12-03 33 → 2027-01-01 34（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Joopinhontas/tokenveil-oss
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Joopinhontas/tokenveil-oss) · [官网](https://tokenveil.eu/) · 个人维护 · 中文 README
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Joopinhontas/tokenveil-oss) · [官网](https://tokenveil.eu/) · 个人维护 · 中文 README
 
 **自托管代理：发给 AI 前替换敏感值为令牌，返回后还原**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Joopinhontas/tokenveil-oss 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-24", "2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-24", "2026-12-25", "2027-01-01"]
     y-axis "stars" 28 --> 34
     line [29, 32, 33, 33]
 ```
 
-2026-12-02 29 → 2026-12-31 33（+4）
+2026-12-03 29 → 2027-01-01 33（+4）
 
 
 ---

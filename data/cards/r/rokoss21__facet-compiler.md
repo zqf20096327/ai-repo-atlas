@@ -1,6 +1,6 @@
 # rokoss21/facet-compiler
 
-⭐ 131 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/rokoss21/facet-compiler) · [官网](https://rokoss21.github.io/facet-compiler/) · 个人维护
+⭐ 131 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rokoss21/facet-compiler) · [官网](https://rokoss21.github.io/facet-compiler/) · 个人维护
 
 **给开发者的 FACET 契约编译器：在请求到达模型前构建与校验**
 
@@ -47,12 +47,12 @@ Rust 编写的 CLI 工具 facet-fct，读取 .facet 契约与类型化输入，�
 ```mermaid
 xychart-beta
     title "rokoss21/facet-compiler 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-12-02 131 → 2026-12-31 131（+0）
+2026-12-03 131 → 2027-01-01 131（+0）
 
 
 ---

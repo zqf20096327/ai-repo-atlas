@@ -41,6 +41,18 @@ TokenBar 是一款纯 Swift 编写的 macOS 菜单栏应用，扫描本机已安
 > L19: - **Real-time usage tracking** -- monitors token consumption and cost via provider APIs
 > L66: - macOS 14 (Sonoma) or later
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saphid/TokenBar 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a5c605b2f894` · [字段定义](../../DATASET.md)*

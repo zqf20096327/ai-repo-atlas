@@ -1,6 +1,6 @@
 # ROCm/MIVisionX
 
-⭐ 219 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ROCm/MIVisionX) · [官网](https://rocm.docs.amd.com/projects/MIVisionX/en/latest/) · 组织维护
+⭐ 219 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ROCm/MIVisionX) · [官网](https://rocm.docs.amd.com/projects/MIVisionX/en/latest/) · 组织维护
 
 **AMD 计算机视觉工具包：OpenVX 引擎、RPP 扩展与 RunVX 执行器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ROCm/MIVisionX 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-18", "2027-01-01"]
     y-axis "stars" 217 --> 220
     line [218, 219, 219]
 ```
 
-2026-12-01 218 → 2026-12-31 219（+1）
+2026-12-02 218 → 2027-01-01 219（+1）
 
 
 ---

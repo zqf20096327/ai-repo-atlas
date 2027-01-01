@@ -1,6 +1,6 @@
 # HenWorks/HenWorks-Agent-PC-Companion
 
-⭐ 162 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/HenWorks/HenWorks-Agent-PC-Companion) · 个人维护 · 中文 README
+⭐ 161 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/HenWorks/HenWorks-Agent-PC-Companion) · 个人维护 · 中文 README
 
 **手机 Hermes Agent 的 PC 端伴侣：本地网络执行任务与对话同步**
 
@@ -45,12 +45,12 @@ HenWorks Agent 安卓应用的 PC 侧伴侣程序（非官方，与 Nous Researc
 ```mermaid
 xychart-beta
     title "HenWorks/HenWorks-Agent-PC-Companion 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-27", "2027-01-01"]
     y-axis "stars" 158 --> 163
-    line [159, 160, 161, 162, 162]
+    line [159, 160, 161, 162, 161]
 ```
 
-2026-12-19 159 → 2026-12-31 162（+3）
+2026-12-19 159 → 2027-01-01 161（+2）
 
 
 ---

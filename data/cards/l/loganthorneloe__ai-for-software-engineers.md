@@ -1,6 +1,6 @@
 # loganthorneloe/ai-for-software-engineers
 
-⭐ 1,378 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/loganthorneloe/ai-for-software-engineers) · [官网](http://learn.aiforswes.com) · 个人维护
+⭐ 1,379 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/loganthorneloe/ai-for-software-engineers) · [官网](http://learn.aiforswes.com) · 个人维护
 
 **面向软件工程师的 AI 学习资源路线图清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "loganthorneloe/ai-for-software-engineers 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-14", "2026-12-21", "2026-12-24", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1375 --> 1381
-    line [1376, 1377, 1378, 1380, 1379, 1378, 1378]
+    title "loganthorneloe/ai-for-software-engineers 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-21", "2026-12-24", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 1376 --> 1381
+    line [1377, 1378, 1380, 1379, 1378, 1379]
 ```
 
-2026-12-02 1,376 → 2026-12-31 1,378（+2）
+2026-12-03 1,377 → 2027-01-01 1,379（+2）
 
 
 ---

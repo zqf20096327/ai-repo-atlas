@@ -1,6 +1,6 @@
 # in-c0/updAPI
 
-⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/in-c0/updAPI) · 个人维护
+⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/in-c0/updAPI) · 个人维护
 
 **API 演化数据集与编码 agent 时效性基准**
 
@@ -46,12 +46,12 @@ UpdAPI 跟踪真实 API/SDK 随时间的变化，将经核验、带时间戳的�
 ```mermaid
 xychart-beta
     title "in-c0/updAPI 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-02 24 → 2026-12-31 24（+0）
+2026-12-03 24 → 2027-01-01 24（+0）
 
 
 ---

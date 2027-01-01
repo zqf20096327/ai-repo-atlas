@@ -40,6 +40,18 @@ Backbone 用 Rust 编写，读取本机内存与显卡信息计算可容纳的�
 > L3: Backbone looks at your computer and works out which AI models fit its memory: one that writes text, one that reads p
 > L99: - llama.cpp, if you want every setting in your own hands. Backbone runs its server and sets the options for you.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mandarwagh9/backbone 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `7ef2538d7710` · [字段定义](../../DATASET.md)*

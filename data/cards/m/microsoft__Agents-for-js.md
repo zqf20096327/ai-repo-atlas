@@ -1,6 +1,6 @@
 # microsoft/Agents-for-js
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/microsoft/Agents-for-js) · 组织维护
+⭐ 91 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/Agents-for-js) · 组织维护
 
 **M365 Agent SDK for JavaScript：为开发者构建多渠道企业级 Agent**
 
@@ -46,13 +46,13 @@ Microsoft 365 Agent SDK 的 JavaScript/TypeScript 实现，提供一系列 NPM �
 
 ```mermaid
 xychart-beta
-    title "microsoft/Agents-for-js 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 89 --> 92
-    line [90, 91, 91]
+    title "microsoft/Agents-for-js 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
 ```
 
-2026-12-01 90 → 2026-12-31 91（+1）
+2026-12-02 91 → 2027-01-01 91（+0）
 
 
 ---

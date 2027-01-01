@@ -1,6 +1,6 @@
 # harvard-cns/orla
 
-⭐ 264 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/harvard-cns/orla) · [官网](https://orlaserver.github.io/) · 组织维护
+⭐ 264 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/harvard-cns/orla) · [官网](https://orlaserver.github.io/) · 组织维护
 
 **面向 agent 工作流的运行时自适应执行与监控层**
 
@@ -47,12 +47,12 @@ Orla 是哈佛大学 SEAS 实验室开源的 agent 执行层：agent harness 经
 ```mermaid
 xychart-beta
     title "harvard-cns/orla 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 263 --> 265
     line [264, 264]
 ```
 
-2026-12-02 264 → 2026-12-31 264（+0）
+2026-12-03 264 → 2027-01-01 264（+0）
 
 
 ---

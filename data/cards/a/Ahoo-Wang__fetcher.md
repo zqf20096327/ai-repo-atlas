@@ -1,6 +1,6 @@
 # Ahoo-Wang/fetcher
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Ahoo-Wang/fetcher) · [官网](https://fetcher.ahoo.me/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Ahoo-Wang/fetcher) · [官网](https://fetcher.ahoo.me/) · 个人维护 · 中文 README
 
 **面向现代 Web 开发的 TypeScript HTTP 客户端生态，支持 LLM 流式 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ahoo-Wang/fetcher 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2026-12-31 15（+0）
+2026-12-03 15 → 2027-01-01 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BrendanH18/OpenStreetDrive
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/BrendanH18/OpenStreetDrive) · [官网](https://brendanh18.github.io/OpenStreetDrive/) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BrendanH18/OpenStreetDrive) · [官网](https://brendanh18.github.io/OpenStreetDrive/) · 个人维护
 
 **基于 OpenStreetMap 的 3D 驾驶模拟器与 LLM 驾驶决策基准**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BrendanH18/OpenStreetDrive 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18, 18]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 14 --> 20
+    line [15, 16, 17, 18, 19]
 ```
 
-2026-12-04 15 → 2026-12-31 18（+3）
+2026-12-04 15 → 2027-01-01 19（+4）
 
 
 ---

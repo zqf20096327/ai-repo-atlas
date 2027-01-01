@@ -1,6 +1,6 @@
 # syda-ai/syda
 
-⭐ 149 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/syda-ai/syda) · [官网](https://python.syda.ai/) · 组织维护
+⭐ 151 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/syda-ai/syda) · [官网](https://python.syda.ai/) · 组织维护
 
 **AI 生成带外键引用完整性的合成数据表与文档**
 
@@ -47,12 +47,12 @@ Syda 是一个 Python 库，用大语言模型生成合成数据：相关联的�
 ```mermaid
 xychart-beta
     title "syda-ai/syda 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-15", "2026-12-16", "2027-01-01"]
     y-axis "stars" 147 --> 178
-    line [176, 151, 149, 149]
+    line [176, 151, 149, 151]
 ```
 
-2026-12-02 176 → 2026-12-31 149（-27）
+2026-12-03 176 → 2027-01-01 151（-25）
 
 
 ---

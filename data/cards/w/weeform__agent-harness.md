@@ -1,6 +1,6 @@
 # weeform/agent-harness
 
-⭐ 8 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/weeform/agent-harness) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/weeform/agent-harness) · 个人维护 · 中文 README
 
 **为四个编码 Agent 统一渲染规则、技能与命令的配置框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "weeform/agent-harness 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 5 --> 9
-    line [6, 8]
+    title "weeform/agent-harness 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 11
+    line [6, 8, 10]
 ```
 
-2026-12-30 6 → 2026-12-31 8（+2）
+2026-12-30 6 → 2027-01-01 10（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0x3e4/hecate
 
-⭐ 14 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/0x3e4/hecate) · [官网](https://hecate.pw) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/0x3e4/hecate) · [官网](https://hecate.pw) · 个人维护
 
 **自托管漏洞管理平台：聚合CVE库、SCA扫描、SBOM/VEX与供应链恶意软件检测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0x3e4/hecate 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-16", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-16", "2026-12-27", "2027-01-01"]
     y-axis "stars" 12 --> 15
     line [13, 14, 13, 14, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 14（+1）
+2026-12-03 13 → 2027-01-01 14（+1）
 
 
 ---

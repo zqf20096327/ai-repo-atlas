@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mostafaMaghool/bidiflow 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-31"]
+    title "mostafaMaghool/bidiflow 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 3 --> 9
-    line [4, 6, 8]
+    line [4, 6, 8, 8]
 ```
 
-2026-12-24 4 → 2026-12-31 8（+4）
+2026-12-24 4 → 2027-01-01 8（+4）
 
 
 ---

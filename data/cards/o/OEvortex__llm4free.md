@@ -1,6 +1,6 @@
 # OEvortex/llm4free
 
-⭐ 397 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/OEvortex/llm4free) · [官网](https://pypi.org/project/llm4free/) · 个人维护
+⭐ 397 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/OEvortex/llm4free) · [官网](https://pypi.org/project/llm4free/) · 个人维护
 
 **将 40+ 逆向第三方 AI 网站后端统一为 OpenAI 兼容接口的 Python 工具包**
 
@@ -11,7 +11,7 @@ Python 包，收集经逆向工程得到的第三方 AI 网站后端，并将其
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 包，收集经逆向工程得到的第三方 AI 网站后端，并将其
 ```mermaid
 xychart-beta
     title "OEvortex/llm4free 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-30", "2027-01-01"]
     y-axis "stars" 385 --> 398
     line [386, 387, 388, 389, 390, 391, 393, 396, 397, 397]
 ```
 
-2026-12-02 386 → 2026-12-31 397（+11）
+2026-12-03 386 → 2027-01-01 397（+11）
 
 
 ---

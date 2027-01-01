@@ -1,6 +1,6 @@
 # dev-luigi/neural-network-digits
 
-⭐ 44 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/dev-luigi/neural-network-digits) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/dev-luigi/neural-network-digits) · 个人维护
 
 **从零实现的手写数字识别神经网络，带可视化教学 GUI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dev-luigi/neural-network-digits 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    x-axis ["2026-12-02", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45]
 ```
 
-2026-12-01 43 → 2026-12-31 44（+1）
+2026-12-02 43 → 2027-01-01 45（+2）
 
 
 ---

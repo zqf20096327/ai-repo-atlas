@@ -45,12 +45,12 @@ POC 级预警系统：从 Sentinel-2 影像检测漂浮马尾藻，用 NOAA/USF 
 ```mermaid
 xychart-beta
     title "Ayege/descubreplayas 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 13（+0）
 
 
 ---

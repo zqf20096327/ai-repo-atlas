@@ -1,6 +1,6 @@
 # Bader-Aloqily/claude-code-stock-picker
 
-⭐ 14 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/Bader-Aloqily/claude-code-stock-picker) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/Bader-Aloqily/claude-code-stock-picker) · 个人维护
 
 **在 Claude Code 内运行的每周美股 AI 选股命令系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Bader-Aloqily/claude-code-stock-picker 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-12-02 14 → 2026-12-31 14（+0）
+2026-12-03 14 → 2027-01-01 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # manurueda/dardo
 
-⭐ 220 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
+⭐ 223 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
 
 **用语音控制 Mac 的开源桌面 agent，复用已有 Claude 套餐**
 
@@ -46,13 +46,13 @@ Rust 编写的 macOS 语音控制 agent：语音经本地 Cohere Transcribe Nano
 
 ```mermaid
 xychart-beta
-    title "manurueda/dardo 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 14 --> 238
-    line [32, 158, 172, 187, 203, 216, 220]
+    title "manurueda/dardo 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 13 --> 242
+    line [32, 158, 172, 187, 203, 216, 220, 223]
 ```
 
-2026-12-24 32 → 2026-12-31 220（+188）
+2026-12-24 32 → 2027-01-01 223（+191）
 
 
 ---

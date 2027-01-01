@@ -1,6 +1,6 @@
 # deepfounder-ai/castor
 
-⭐ 69 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/deepfounder-ai/castor) · [官网](https://qwe-qwe.deepfounder.ai/) · 组织维护
+⭐ 70 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/deepfounder-ai/castor) · [官网](https://qwe-qwe.deepfounder.ai/) · 组织维护
 
 **自托管商业流程 AI agent：客服/自动化/知识检索/定时报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deepfounder-ai/castor 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
 ```
 
-2026-12-02 69 → 2026-12-31 69（+0）
+2026-12-03 69 → 2027-01-01 70（+1）
 
 
 ---

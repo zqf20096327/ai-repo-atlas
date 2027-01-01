@@ -1,6 +1,6 @@
 # blaneart/chatporteur
 
-⭐ 8 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/blaneart/chatporteur) · 个人维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/blaneart/chatporteur) · 个人维护
 
 **在 48GB Mac 本地运行 Mistral 5 Nano/Flash 的原生聊天应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blaneart/chatporteur 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 9
-    line [3, 8, 8]
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 11
+    line [3, 8, 10]
 ```
 
-2026-12-28 3 → 2026-12-31 8（+5）
+2026-12-28 3 → 2027-01-01 10（+7）
 
 
 ---

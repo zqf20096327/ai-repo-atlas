@@ -1,6 +1,6 @@
 # pgEdge/pgedge-vectorizer
 
-⭐ 42 · PLpgSQL · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pgEdge/pgedge-vectorizer) · [官网](https://docs.pgedge.com/pgedge-vectorizer/) · 组织维护
+⭐ 43 · PLpgSQL · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pgEdge/pgedge-vectorizer) · [官网](https://docs.pgedge.com/pgedge-vectorizer/) · 组织维护
 
 **给开发者的 PostgreSQL 扩展：自动分块并生成向量嵌入**
 
@@ -45,12 +45,12 @@ PostgreSQL 扩展，通过触发器与后台 worker 对已有表的文本列做�
 ```mermaid
 xychart-beta
     title "pgEdge/pgedge-vectorizer 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-31"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-12-03", "2026-12-07", "2027-01-01"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43]
 ```
 
-2026-12-02 41 → 2026-12-31 42（+1）
+2026-12-03 41 → 2027-01-01 43（+2）
 
 
 ---

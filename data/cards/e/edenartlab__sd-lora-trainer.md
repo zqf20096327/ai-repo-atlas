@@ -45,12 +45,12 @@ Eden 团队开发的 Stable Diffusion 训练器：单个训练脚本与 loss 模
 ```mermaid
 xychart-beta
     title "edenartlab/sd-lora-trainer 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-01 70 → 2026-12-31 70（+0）
+2026-12-02 70 → 2027-01-01 70（+0）
 
 
 ---

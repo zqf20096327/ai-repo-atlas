@@ -1,6 +1,6 @@
 # liut/morign
 
-⭐ 42 · Go · MIT · 推送 2026-11-15 · [GitHub](https://github.com/liut/morign) · 个人维护 · 中文 README
+⭐ 42 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/liut/morign) · 个人维护 · 中文 README
 
 **Go 版 AI 聊天后端：知识库问答、MCP 工具与 OAuth 认证**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liut/morign 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-12-01 42 → 2026-12-31 42（+0）
+2026-12-02 42 → 2027-01-01 42（+0）
 
 
 ---

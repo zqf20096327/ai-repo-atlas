@@ -1,6 +1,6 @@
 # honestTai/hsocial
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/honestTai/hsocial) · [官网](https://hsocial.app) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/honestTai/hsocial) · [官网](https://hsocial.app) · 个人维护 · 中文 README
 
 **开源 AI Agent 工作台：多设备加密协同运行多个编码 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "honestTai/hsocial 星数(近 5 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 12
-    line [3, 5, 7, 11, 11]
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 14
+    line [3, 5, 7, 11, 13]
 ```
 
-2026-12-26 3 → 2026-12-31 11（+8）
+2026-12-26 3 → 2027-01-01 13（+10）
 
 
 ---

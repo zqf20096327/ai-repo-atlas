@@ -1,6 +1,6 @@
 # V0val0x/DroidPath
 
-⭐ 16 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/V0val0x/DroidPath) · [官网](https://v0val0x.github.io/DroidPath/) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/V0val0x/DroidPath) · [官网](https://v0val0x.github.io/DroidPath/) · 个人维护
 
 **让 AI agent 通过无障碍树控制 Android 手机的 MCP 服务器**
 
@@ -47,12 +47,12 @@ Rust + Kotlin 实现的 MCP 服务器与确定性 QA 运行器：向 AI agent �
 ```mermaid
 xychart-beta
     title "V0val0x/DroidPath 星数(近 8 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 14, 15, 16, 15, 16, 16]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 14, 15, 16, 15, 16, 17]
 ```
 
-2026-12-09 14 → 2026-12-31 16（+2）
+2026-12-09 14 → 2027-01-01 17（+3）
 
 
 ---

@@ -44,13 +44,13 @@ gpt-tokenizer 是用 TypeScript 编写的字节对编码（BPE）分词/解码�
 
 ```mermaid
 xychart-beta
-    title "niieani/gpt-tokenizer 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
+    title "niieani/gpt-tokenizer 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 860 --> 865
-    line [861, 862, 864]
+    line [861, 862, 864, 864]
 ```
 
-2026-12-01 861 → 2026-12-31 864（+3）
+2026-12-02 861 → 2027-01-01 864（+3）
 
 
 ---

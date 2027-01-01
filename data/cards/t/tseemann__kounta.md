@@ -1,6 +1,6 @@
 # tseemann/kounta
 
-⭐ 11 · Perl · GPL-3.0 · 推送 2026-01-17 · [GitHub](https://github.com/tseemann/kounta) · 个人维护
+⭐ 11 · Perl · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/tseemann/kounta) · 个人维护
 
 **从多组基因组数据生成唯 k-mer 计数矩阵的命令行工具**
 
@@ -45,12 +45,12 @@ Perl 编写的生物信息学命令行工具：输入 N 个样本的 contigs（F
 ```mermaid
 xychart-beta
     title "tseemann/kounta 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-31 11（+0）
+2026-12-02 11 → 2027-01-01 11（+0）
 
 
 ---

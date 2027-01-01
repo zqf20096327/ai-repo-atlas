@@ -1,6 +1,6 @@
 # raintree-technology/docpull
 
-⭐ 30 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/raintree-technology/docpull) · [官网](https://raintree.technology/portfolio#docpull) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/raintree-technology/docpull) · [官网](https://raintree.technology/portfolio#docpull) · 组织维护
 
 **给 AI agent 抓取并锁定网页证据、追踪引用变更的本地工具**
 
@@ -46,12 +46,12 @@ DocPull 将任意公开网页源（文档站、定价页、changelog、GitHub �
 ```mermaid
 xychart-beta
     title "raintree-technology/docpull 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-02 30 → 2026-12-31 30（+0）
+2026-12-03 30 → 2027-01-01 30（+0）
 
 
 ---

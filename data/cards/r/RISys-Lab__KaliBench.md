@@ -40,6 +40,18 @@ Kali Linux 自然语言到命令翻译的细粒度基准：包含 8,504 条已�
 > L34: KaliBench evaluates natural-language-to-command translation on Kali Linux, with **8,504 verified query-command pair
 > L36: We release RedSage-K models and reproducible training pipelines for supervised fine-tuning (SFT) and reinforcement 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RISys-Lab/KaliBench 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0cbc51aa3cd9` · [字段定义](../../DATASET.md)*

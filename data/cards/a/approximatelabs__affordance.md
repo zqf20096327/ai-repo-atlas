@@ -1,6 +1,6 @@
 # approximatelabs/affordance
 
-⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/approximatelabs/affordance) · [官网](https://affordance.rs) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/approximatelabs/affordance) · [官网](https://affordance.rs) · 组织维护
 
 **用 TSX 编写 agent 应用的模型渲染引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "approximatelabs/affordance 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2027-01-01"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-12-02 28 → 2026-12-31 30（+2）
+2026-12-03 28 → 2027-01-01 30（+2）
 
 
 ---

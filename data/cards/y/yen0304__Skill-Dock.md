@@ -45,12 +45,12 @@ VS Code / Cursor 扩展，用于在本地（默认 ~/.skilldock/skills/）创建
 ```mermaid
 xychart-beta
     title "yen0304/Skill-Dock 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-02 18 → 2026-12-31 18（+0）
+2026-12-03 18 → 2027-01-01 18（+0）
 
 
 ---

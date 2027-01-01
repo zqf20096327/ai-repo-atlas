@@ -1,6 +1,6 @@
 # Kromatic-Innovation/athenaeum
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Kromatic-Innovation/athenaeum) · [官网](https://kromatic.com) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Kromatic-Innovation/athenaeum) · [官网](https://kromatic.com) · 组织维护
 
 **给 AI agent 的跨会话记忆层：分层编译与溯源记忆管道**
 
@@ -46,12 +46,12 @@ Athenaeum 是面向 AI agent 的外部记忆层：agent 通过 MCP 工具将观�
 ```mermaid
 xychart-beta
     title "Kromatic-Innovation/athenaeum 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-27", "2027-01-01"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-02 13 → 2026-12-31 14（+1）
+2026-12-03 13 → 2027-01-01 14（+1）
 
 
 ---

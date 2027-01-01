@@ -1,6 +1,6 @@
 # torrentclaw/torrentclaw-skill
 
-⭐ 14 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/torrentclaw/torrentclaw-skill) · [官网](https://torrentclaw.com/skill) · 组织维护
+⭐ 15 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/torrentclaw/torrentclaw-skill) · [官网](https://torrentclaw.com/skill) · 组织维护
 
 **给 AI 编码 agent 用的种子搜索技能：自然语言找片并确认后下载**
 
@@ -45,12 +45,12 @@ TorrentClaw 的官方 agent 技能：在支持 Agent Skills 规范的工具（Cl
 ```mermaid
 xychart-beta
     title "torrentclaw/torrentclaw-skill 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-12-09", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-12-09 13 → 2026-12-31 14（+1）
+2026-12-09 13 → 2027-01-01 15（+2）
 
 
 ---

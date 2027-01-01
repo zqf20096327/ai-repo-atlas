@@ -1,6 +1,6 @@
 # awilakeface294-maker/coregold-midjourney-subscription-card-opening-guide
 
-⭐ 24 · 推送 2026-12-26 · [GitHub](https://github.com/awilakeface294-maker/coregold-midjourney-subscription-card-opening-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 32 · 推送 2026-12-26 · [GitHub](https://github.com/awilakeface294-maker/coregold-midjourney-subscription-card-opening-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **用 CoreGold 虚拟卡开通 Midjourney 会员的中文教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "awilakeface294-maker/coregold-midjourney-subscription-card-opening-guide 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 19 --> 25
-    line [20, 24]
+    title "awilakeface294-maker/coregold-midjourney-subscription-card-opening-guide 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 19 --> 33
+    line [20, 24, 32]
 ```
 
-2026-12-30 20 → 2026-12-31 24（+4）
+2026-12-30 20 → 2027-01-01 32（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # gradetwo/yeban
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/gradetwo/yeban) · [官网](https://yeban.wangda.today) · 个人维护 · 中文 README
+⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/gradetwo/yeban) · [官网](https://yeban.wangda.today) · 个人维护 · 中文 README
 
 **开源 Rust DAW，内置 MCP 工具供 AI 编曲混音**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gradetwo/yeban 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-31"]
+    title "gradetwo/yeban 星数(近 3 点)"
+    x-axis ["2026-11-19", "2026-12-31", "2027-01-01"]
     y-axis "stars" 3 --> 11
-    line [4, 10]
+    line [4, 10, 10]
 ```
 
-2026-11-19 4 → 2026-12-31 10（+6）
+2026-11-19 4 → 2027-01-01 10（+6）
 
 
 ---

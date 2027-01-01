@@ -1,6 +1,6 @@
 # lucidrains/rectified-flow-pytorch
 
-⭐ 491 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lucidrains/rectified-flow-pytorch) · 个人维护
+⭐ 491 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lucidrains/rectified-flow-pytorch) · 个人维护
 
 **PyTorch 版 rectified flow 生成建模库及后续改进实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/rectified-flow-pytorch 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-18", "2027-01-01"]
     y-axis "stars" 490 --> 493
     line [491, 492, 491, 491]
 ```
 
-2026-12-02 491 → 2026-12-31 491（+0）
+2026-12-03 491 → 2027-01-01 491（+0）
 
 
 ---

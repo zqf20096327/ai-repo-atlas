@@ -1,6 +1,6 @@
 # hec-ovi/gamentic
 
-⭐ 30 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/hec-ovi/gamentic) · [官网](https://hec-ovi.github.io/gamentic/) · 组织维护
+⭐ 31 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/hec-ovi/gamentic) · [官网](https://hec-ovi.github.io/gamentic/) · 组织维护
 
 **自托管本地 AI 地下城 RPG：浏览器游玩，全本地生成文本/图像/语音**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hec-ovi/gamentic 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-18", "2026-12-31"]
+    title "hec-ovi/gamentic 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-18", "2027-01-01"]
     y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 32, 30, 30]
+    line [31, 32, 33, 32, 30, 31]
 ```
 
-2026-12-02 30 → 2026-12-31 30（+0）
+2026-12-03 31 → 2027-01-01 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # misospace/pr-reviewer-action
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/misospace/pr-reviewer-action) · 组织维护
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/misospace/pr-reviewer-action) · 组织维护
 
 **供开发者在 CI 中对 PR 运行 AI 代码审查的 GitHub Action**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "misospace/pr-reviewer-action 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-02 22 → 2026-12-31 22（+0）
+2026-12-03 22 → 2027-01-01 22（+0）
 
 
 ---

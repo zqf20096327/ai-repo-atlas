@@ -1,6 +1,6 @@
 # gokayfem/ComfyUI-Texture-Simple
 
-⭐ 61 · Python · GPL-3.0 · 推送 2026-08-01 · [GitHub](https://github.com/gokayfem/ComfyUI-Texture-Simple) · 个人维护
+⭐ 61 · JavaScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/gokayfem/ComfyUI-Texture-Simple) · 个人维护
 
 **ComfyUI 离线 PBR 纹理制作与实时材质预览节点包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gokayfem/ComfyUI-Texture-Simple 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-12-01 61 → 2026-12-31 61（+0）
+2026-12-02 61 → 2027-01-01 61（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # raulfraile/ladybug
 
-⭐ 436 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/raulfraile/ladybug) · [官网](https://packagist.org/packages/raulfraile/ladybug) · 个人维护
+⭐ 436 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/raulfraile/ladybug) · [官网](https://packagist.org/packages/raulfraile/ladybug) · 个人维护
 
 **给 PHP 开发者的可读变量转储工具，含面向 AI 工具的省 token 导出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raulfraile/ladybug 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
+    x-axis ["2026-12-25", "2027-01-01"]
     y-axis "stars" 435 --> 437
     line [436, 436]
 ```
 
-2026-12-25 436 → 2026-12-31 436（+0）
+2026-12-25 436 → 2027-01-01 436（+0）
 
 
 ---

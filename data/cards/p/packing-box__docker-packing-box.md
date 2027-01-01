@@ -1,6 +1,6 @@
 # packing-box/docker-packing-box
 
-⭐ 70 · YARA · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/packing-box/docker-packing-box) · 个人维护
+⭐ 70 · YARA · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/packing-box/docker-packing-box) · 个人维护
 
 **面向安全研究者的加壳检测数据集生成与模型训练 Docker 工具箱**
 
@@ -47,12 +47,12 @@ Docker 容器形式的 CLI 环境，集成可执行文件分析器、加壳检�
 ```mermaid
 xychart-beta
     title "packing-box/docker-packing-box 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-01 70 → 2026-12-31 70（+0）
+2026-12-02 70 → 2027-01-01 70（+0）
 
 
 ---

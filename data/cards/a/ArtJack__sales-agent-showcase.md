@@ -1,6 +1,6 @@
 # ArtJack/sales-agent-showcase
 
-⭐ 110 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ArtJack/sales-agent-showcase) · [官网](https://artjeck.com/work/sales) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/ArtJack/sales-agent-showcase) · [官网](https://artjeck.com/work/sales) · 个人维护
 
 **给开发者的多市场转售自动化架构净化展示仓**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArtJack/sales-agent-showcase 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-28", "2026-12-31"]
+    title "ArtJack/sales-agent-showcase 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 21 --> 118
-    line [29, 30, 31, 106, 107, 108, 110]
+    line [29, 30, 31, 106, 107, 108, 110, 76]
 ```
 
-2026-12-01 29 → 2026-12-31 110（+81）
+2026-12-02 29 → 2027-01-01 76（+47）
 
 
 ---

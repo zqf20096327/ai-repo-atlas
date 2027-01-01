@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "woctezuma/stable-diffusion-colab 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-31"]
+    title "woctezuma/stable-diffusion-colab 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 320 --> 324
-    line [321, 323]
+    line [321, 323, 323]
 ```
 
-2026-12-23 321 → 2026-12-31 323（+2）
+2026-12-23 321 → 2027-01-01 323（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # nezirer/homeplot
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nezirer/homeplot) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nezirer/homeplot) · 个人维护
 
 **本地优先的 3D 家装设计工具，AI 代理代为建模改稿**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nezirer/homeplot 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-18", "2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-18 3 → 2026-12-31 4（+1）
+2026-12-18 3 → 2027-01-01 4（+1）
 
 
 ---

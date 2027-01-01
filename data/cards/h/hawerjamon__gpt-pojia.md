@@ -1,6 +1,6 @@
 # hawerjamon/gpt-pojia
 
-⭐ 582 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
+⭐ 585 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
 
 **面向 GPT 系模型的越狱提示词包与回归测试集**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hawerjamon/gpt-pojia 星数(近 6 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 147 --> 621
-    line [186, 283, 288, 289, 582, 582]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 147 --> 624
+    line [186, 283, 288, 289, 582, 585]
 ```
 
-2026-12-25 186 → 2026-12-31 582（+396）
+2026-12-25 186 → 2027-01-01 585（+399）
 
 
 ---

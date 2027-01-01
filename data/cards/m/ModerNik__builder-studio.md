@@ -1,6 +1,6 @@
 # ModerNik/builder-studio
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ModerNik/builder-studio) · [官网](https://builder-studio.modernik.dev) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ModerNik/builder-studio) · [官网](https://builder-studio.modernik.dev) · 个人维护
 
 **用代码与 AI 设计 Minecraft 建筑的 Windows 桌面工作站**
 
@@ -40,6 +40,18 @@ Electron 桌面应用，以 Python 构建脚本驱动 Minecraft 建筑设计：�
 > L7:  Builder Studio is a Windows desktop workstation for designing Minecraft builds with code and AI.
 > L34: Work with **Claude** (Claude Code account), **Codex** (ChatGPT sign-in), **Antigravity** (Google sign-in), or a loc
 > L85: |**Minecraft**|Minecraft Java Edition **1.12 – 26.3** (default `26.3`) for block textures, plus Litematica / WorldE
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ModerNik/builder-studio 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

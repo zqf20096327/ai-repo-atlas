@@ -1,6 +1,6 @@
 # jaehyeon-kim/odctl
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/jaehyeon-kim/odctl) · [官网](https://jaehyeon.me/odctl) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jaehyeon-kim/odctl) · [官网](https://jaehyeon.me/odctl) · 个人维护
 
 **一条命令在本机启动已互联的开源数据栈**
 
@@ -46,12 +46,12 @@ odctl 是命令行工具，通过 Docker Compose 在本机启动 Kafka、Flink�
 ```mermaid
 xychart-beta
     title "jaehyeon-kim/odctl 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 13（+0）
 
 
 ---

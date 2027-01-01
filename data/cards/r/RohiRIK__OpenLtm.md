@@ -1,6 +1,6 @@
 # RohiRIK/OpenLtm
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/RohiRIK/OpenLtm) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RohiRIK/OpenLtm) · 个人维护
 
 **给多编码 Agent 提供共享本地长期记忆的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RohiRIK/OpenLtm 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-30", "2027-01-01"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-12-02 31 → 2026-12-31 33（+2）
+2026-12-03 31 → 2027-01-01 33（+2）
 
 
 ---

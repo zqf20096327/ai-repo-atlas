@@ -1,59 +1,59 @@
 # 0xsline/OpenChatCut
 
-⭐ 3,926 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
+⭐ 3,941 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
 
-**对话式 AI 视频编辑器：Agent 与多轨时间线协同的本地项目编辑**
+**本地优先的对话式 AI 视频编辑器，Agent 直接编辑多轨时间线**
 
-开源的 ChatCut 替代品（AGPL），将对话 Agent 与专业多轨时间线编辑放在同一工作区。Agent（内置或通过 MCP 接入的 Claude Code、Codex 等外部客户端）读取项目上下文并调用编辑工具，把修改以提案形式写入真实轨道、片段、转场、字幕与效果，可手动继续编辑、撤销或交接给其他 Agent。支持词级转录驱动剪辑、图像/视频/语音/音乐生成、WebGL 特效、导出 MP4/FCXML。另有付费 Pro 桌面版（本地模型、硬件加速导出、7 天试用）。
+开源（AGPL）的视频编辑器，将对话式 Agent 与专业多轨时间线编辑放在同一工作区：内置 Agent 与外部 MCP 客户端（Codex、Claude Code）共享同一套编辑工具，编辑以提案形式写入真实轨道、片段、转场、字幕与效果，可手动继续编辑、撤销或保存版本。支持词级转写的文本驱动剪辑、图像/视频/语音/音乐生成任务、WebGL 特效与 Motion Graphics，可导出 MP4、音频、字幕、FCFPXML。项目与媒体默认留在本地。另提供带本地模型与硬件加速导出的 Pro 桌面版（7 天试用）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Agent 与外部 MCP 客户端共享同一套编辑工具，修改写入真实时间线
-- 词级转录驱动剪辑、自动字幕与说话人识别
-- WebGL 视觉特效、LUT、运动图形模板与人像分割避让字幕
-- 提供 macOS/Windows/Linux 桌面安装包与 Docker 部署
+- 内置 Agent 与外部 MCP Agent 共享同一套编辑工具，编辑写入真实时间线
+- 词级转写驱动的文本剪辑、停顿处理与说话人识别
+- 支持 MP4、音频、字幕、FCXML 及完整项目数据导出，含硬件感知 H.264 加速
+- 提供 macOS/Windows/Linux 桌面安装包及源码、Docker 运行方式
 
 ## 适用场景
 
-- 通过文字让 Agent 完成粗剪、转场、配乐与节奏调整
-- 口播/访谈视频按文本删除停顿与口误并自动生成字幕
-- 用 MCP 让 Codex/Claude Code 检查和修改真实项目文件
-- 多格式快速产出短视频并发布到社交平台
+- 通过文字描述让 Agent 完成粗剪、转场与配乐，再手动微调
+- 访谈/口播视频的转写、删错、去停顿与自动字幕
+- 用 MCP 让 Codex/Claude Code 检查并修改真实视频项目
+- 短视频社媒内容的重构图、标题、配音与包装生成
 
 ## 场景标签
 
-`图像视频处理` `视频生成` `图像生成` · 领域:内容生成
+`语音识别` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L9:  Let Codex, Claude Code, and the built-in agent read, edit, and export real video projects that remain fully editabl
+> L52: OpenChatCut is an **open-source ChatCut alternative**: a video editor that brings **conversational agents** and **p
 > L64: - 🤖 **Agent-native**: the built-in agent and external MCP agents share the same editing tools.
-> L124: |Timeline|Multitrack editing, move, trim, split, ripple edits, snapping, keyframes, markers, undo, and redo|
+> L164: - **Developer automation**: use MCP to let Codex, Claude Code, or another compatible client inspect and modify a r
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "0xsline/OpenChatCut 星数(近 27 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 3358 --> 3977
-    line [3409, 3427, 3456, 3473, 3485, 3500, 3513, 3533, 3561, 3583, 3592, 3602, 3607, 3633, 3646, 3660, 3671, 3680, 3694, 3721, 3733, 3752, 3768, 3804, 3817, 3840, 3926]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3376 --> 3992
+    line [3427, 3456, 3473, 3485, 3500, 3513, 3533, 3561, 3583, 3592, 3602, 3607, 3633, 3646, 3660, 3671, 3680, 3694, 3721, 3733, 3752, 3768, 3804, 3817, 3840, 3926, 3941]
 ```
 
-2026-12-01 3,409 → 2026-12-31 3,926（+517）
+2026-12-02 3,427 → 2027-01-01 3,941（+514）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8b5966ab40b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `75214c7c3d2b` · [字段定义](../../DATASET.md)*

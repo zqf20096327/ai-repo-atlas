@@ -1,6 +1,6 @@
 # sproutshield/sproutshield
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/sproutshield/sproutshield) · [官网](https://sproutshield.org) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/sproutshield/sproutshield) · [官网](https://sproutshield.org) · 组织维护
 
 **家庭安全与反诈自托管平台：保护儿童与老人上网安全**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sproutshield/sproutshield 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-31 3（+0）
+2026-12-21 3 → 2027-01-01 4（+1）
 
 
 ---

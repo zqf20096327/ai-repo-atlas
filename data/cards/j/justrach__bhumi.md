@@ -1,6 +1,6 @@
 # justrach/bhumi
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/justrach/bhumi) · [官网](https://bhumi.trilok.ai) · 个人维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/justrach/bhumi) · [官网](https://bhumi.trilok.ai) · 个人维护
 
 **Rust 编写的 Python AI 推理客户端库，统一接入多家 LLM API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "justrach/bhumi 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 67 --> 69
-    line [68, 68]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 67 --> 70
+    line [68, 69]
 ```
 
-2026-12-02 68 → 2026-12-31 68（+0）
+2026-12-03 68 → 2027-01-01 69（+1）
 
 
 ---

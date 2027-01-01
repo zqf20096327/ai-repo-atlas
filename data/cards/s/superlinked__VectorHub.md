@@ -1,6 +1,6 @@
 # superlinked/VectorHub
 
-⭐ 537 · Jupyter Notebook · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/superlinked/VectorHub) · [官网](https://superlinked.com/examples/) · 组织维护
+⭐ 536 · Jupyter Notebook · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/superlinked/VectorHub) · [官网](https://superlinked.com/examples/) · 组织维护
 
 **向量检索学习资源库：帮助开发者入门向量检索与选型**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "superlinked/VectorHub 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-09", "2026-12-19", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-09", "2026-12-19", "2027-01-01"]
     y-axis "stars" 535 --> 539
-    line [536, 537, 538, 537, 537]
+    line [536, 537, 538, 537, 536]
 ```
 
-2026-12-02 536 → 2026-12-31 537（+1）
+2026-12-03 536 → 2027-01-01 536（+0）
 
 
 ---

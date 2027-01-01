@@ -1,6 +1,6 @@
 # Hedlen/awesome-segment-anything
 
-⭐ 1,691 · MIT · 推送 2026-04-26 · [GitHub](https://github.com/Hedlen/awesome-segment-anything) · 个人维护
+⭐ 1,690 · MIT · 推送 2026-04-26 · [GitHub](https://github.com/Hedlen/awesome-segment-anything) · 个人维护
 
 **追踪 Segment Anything 相关论文与项目的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Hedlen/awesome-segment-anything 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-15", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 1690 --> 1697
-    line [1696, 1694, 1692, 1691, 1691]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-15", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 1689 --> 1697
+    line [1696, 1694, 1692, 1691, 1690]
 ```
 
-2026-12-01 1,696 → 2026-12-31 1,691（-5）
+2026-12-02 1,696 → 2027-01-01 1,690（-6）
 
 
 ---

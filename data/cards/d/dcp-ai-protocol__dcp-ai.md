@@ -1,6 +1,6 @@
 # dcp-ai-protocol/dcp-ai
 
-⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dcp-ai-protocol/dcp-ai) · [官网](https://dcp-ai.org) · 组织维护 · 中文 README
+⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dcp-ai-protocol/dcp-ai) · [官网](https://dcp-ai.org) · 组织维护 · 中文 README
 
 **为开放网络上的自主 AI agent 提供可移植问责协议与多语言 SDK**
 
@@ -46,12 +46,12 @@ DCP 定义面向 AI agent 的问责层：通过责任主体绑定、意图声明
 ```mermaid
 xychart-beta
     title "dcp-ai-protocol/dcp-ai 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-31 23（+0）
+2026-12-02 23 → 2027-01-01 23（+0）
 
 
 ---

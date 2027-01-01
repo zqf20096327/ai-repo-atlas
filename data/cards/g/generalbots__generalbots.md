@@ -1,6 +1,6 @@
 # generalbots/generalbots
 
-⭐ 109 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护 · 中文 README
+⭐ 109 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护 · 中文 README
 
 **自托管办公套件与多智能体平台：替代 Microsoft 365/Google Workspace**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "generalbots/generalbots 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2027-01-01"]
     y-axis "stars" 98 --> 110
     line [99, 100, 102, 103, 104, 105, 106, 107, 109, 109]
 ```
 
-2026-12-02 99 → 2026-12-31 109（+10）
+2026-12-03 99 → 2027-01-01 109（+10）
 
 
 ---

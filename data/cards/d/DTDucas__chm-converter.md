@@ -1,6 +1,6 @@
 # DTDucas/chm-converter
 
-⭐ 111 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DTDucas/chm-converter) · [官网](https://dtducas.com/projects/chm-converter) · 个人维护 · 中文 README
+⭐ 112 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DTDucas/chm-converter) · [官网](https://dtducas.com/projects/chm-converter) · 个人维护 · 中文 README
 
 **把 CHM 帮助文档转换为 Markdown 并生成检索索引的 Python 工具**
 
@@ -44,13 +44,13 @@ Python 编写的 Compiled HTML Help（.chm）转换工具：通过 7-Zip 解包 
 
 ```mermaid
 xychart-beta
-    title "DTDucas/chm-converter 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 107 --> 112
-    line [108, 109, 111]
+    title "DTDucas/chm-converter 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 107 --> 113
+    line [108, 109, 111, 112]
 ```
 
-2026-12-01 108 → 2026-12-31 111（+3）
+2026-12-02 108 → 2027-01-01 112（+4）
 
 
 ---

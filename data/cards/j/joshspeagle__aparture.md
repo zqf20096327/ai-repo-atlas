@@ -1,6 +1,6 @@
 # joshspeagle/aparture
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/joshspeagle/aparture) · [官网](https://joshspeagle.com/aparture/) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/joshspeagle/aparture) · [官网](https://joshspeagle.com/aparture/) · 个人维护
 
 **面向科研人员：按个人研究方向筛选 arXiv 论文并生成每日简报**
 
@@ -48,12 +48,12 @@ Aparture 让用户用几段文字描述自己的研究，每次运行对所在 a
 ```mermaid
 xychart-beta
     title "joshspeagle/aparture 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-02 20 → 2026-12-31 20（+0）
+2026-12-03 20 → 2027-01-01 20（+0）
 
 
 ---

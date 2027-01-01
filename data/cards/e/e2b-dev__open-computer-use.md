@@ -1,6 +1,6 @@
 # e2b-dev/open-computer-use
 
-⭐ 2,434 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/e2b-dev/open-computer-use) · [官网](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=open-computer-use) · 组织维护
+⭐ 2,433 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/e2b-dev/open-computer-use) · [官网](https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=open-computer-use) · 组织维护
 
 **开源 LLM 驱动的云 Linux 计算机操作 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "e2b-dev/open-computer-use 星数(近 14 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 2417 --> 2435
-    line [2418, 2421, 2423, 2424, 2425, 2426, 2427, 2428, 2429, 2430, 2431, 2432, 2433, 2434]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2420 --> 2435
+    line [2421, 2423, 2424, 2425, 2426, 2427, 2428, 2429, 2430, 2431, 2432, 2433, 2434, 2433]
 ```
 
-2026-12-02 2,418 → 2026-12-31 2,434（+16）
+2026-12-03 2,421 → 2027-01-01 2,433（+12）
 
 
 ---

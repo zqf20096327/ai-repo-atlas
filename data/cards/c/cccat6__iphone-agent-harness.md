@@ -1,6 +1,6 @@
 # cccat6/iphone-agent-harness
 
-⭐ 57 · C · MIT · 推送 2026-11-18 · [GitHub](https://github.com/cccat6/iphone-agent-harness) · [官网](https://igent.cc) · 个人维护 · 中文 README
+⭐ 58 · C · MIT · 推送 2026-11-18 · [GitHub](https://github.com/cccat6/iphone-agent-harness) · [官网](https://igent.cc) · 个人维护 · 中文 README
 
 **用 AI 通过 Safari 与 ESP32 蓝牙桥自动化操作 iPhone 的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cccat6/iphone-agent-harness 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 52 --> 58
-    line [53, 54, 55, 56, 57, 57]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-14", "2026-12-15", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 52 --> 59
+    line [53, 54, 55, 56, 57, 58]
 ```
 
-2026-12-02 53 → 2026-12-31 57（+4）
+2026-12-03 53 → 2027-01-01 58（+5）
 
 
 ---

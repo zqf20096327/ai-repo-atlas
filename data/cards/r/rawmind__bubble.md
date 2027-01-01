@@ -1,6 +1,6 @@
 # rawmind/bubble
 
-⭐ 5 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/rawmind/bubble) · 个人维护
+⭐ 5 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rawmind/bubble) · 个人维护
 
 **在 Mac 上以 VM 沙箱隔离运行 AI 编码代理的 CLI 工具**
 
@@ -45,12 +45,12 @@ bubble 将项目文件夹完整复制到一台虚拟机（内含锁定容器）�
 ```mermaid
 xychart-beta
     title "rawmind/bubble 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-30 5 → 2026-12-31 5（+0）
+2026-12-30 5 → 2027-01-01 5（+0）
 
 
 ---

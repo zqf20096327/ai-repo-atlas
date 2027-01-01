@@ -1,6 +1,6 @@
 # NeelDevenShah/Amazon-ML-Challenge-2025
 
-⭐ 10 · Jupyter Notebook · 推送 2026-01-04 · [GitHub](https://github.com/NeelDevenShah/Amazon-ML-Challenge-2025) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Amazon ML Challenge 2025 价格预测竞赛的高排名解决方案集**
 

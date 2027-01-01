@@ -1,6 +1,6 @@
 # MeteoraAg/docs
 
-⭐ 10 · MDX · 推送 2026-12-30 · [GitHub](https://github.com/MeteoraAg/docs) · [官网](https://docs.meteora.ag) · 组织维护
+⭐ 10 · MDX · 推送 2026-12-31 · [GitHub](https://github.com/MeteoraAg/docs) · [官网](https://docs.meteora.ag) · 组织维护
 
 **Meteora（Solana DeFi 协议）的官方文档站点**
 
@@ -37,6 +37,18 @@
 
 > L1: # Meteora Documentation
 > L3: All things Meteora.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MeteoraAg/docs 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # yyexee/prompt-injection
 
-⭐ 257 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/yyexee/prompt-injection) · [官网](https://yyexee.github.io/prompt-injection/) · 个人维护 · 中文 README
+⭐ 257 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/prompt-injection) · [官网](https://yyexee.github.io/prompt-injection/) · 个人维护 · 中文 README
 
 **扫描 AI agent 技能与提示词文件中注入风险的 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yyexee/prompt-injection 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 256 --> 258
     line [257, 257]
 ```
 
-2026-12-30 257 → 2026-12-31 257（+0）
+2026-12-30 257 → 2027-01-01 257（+0）
 
 
 ---

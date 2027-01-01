@@ -1,6 +1,6 @@
 # tensorflow/tflite-support
 
-⭐ 443 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/tensorflow/tflite-support) · 组织维护
+⭐ 444 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tensorflow/tflite-support) · 组织维护
 
 **帮助开发者将 TFLite 模型部署到移动设备的工具库**
 
@@ -45,12 +45,12 @@ TensorFlow 官方的移动端 ML 部署工具包，含四部分：跨平台部�
 ```mermaid
 xychart-beta
     title "tensorflow/tflite-support 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 439 --> 444
-    line [440, 441, 442, 443, 443]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-14", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 439 --> 445
+    line [440, 441, 442, 443, 444]
 ```
 
-2026-12-01 440 → 2026-12-31 443（+3）
+2026-12-02 440 → 2027-01-01 444（+4）
 
 
 ---

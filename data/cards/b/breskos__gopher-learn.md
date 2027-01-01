@@ -1,6 +1,6 @@
 # breskos/gopher-learn
 
-⭐ 15 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/breskos/gopher-learn) · 个人维护
+⭐ 15 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/breskos/gopher-learn) · 个人维护
 
 **纯 Go 无依赖的表格与流数据机器学习库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "breskos/gopher-learn 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-19", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-19", "2026-12-26", "2027-01-01"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-12-01 13 → 2026-12-31 15（+2）
+2026-12-02 13 → 2027-01-01 15（+2）
 
 
 ---

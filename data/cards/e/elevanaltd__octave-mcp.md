@@ -1,6 +1,6 @@
 # elevanaltd/octave-mcp
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/elevanaltd/octave-mcp) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/elevanaltd/octave-mcp) · 组织维护
 
 **面向 LLM 流水线的结构化文档格式与 MCP 服务器**
 
@@ -46,12 +46,12 @@ OCTAVE 是一种结构化文档格式，配套提供 MCP 服务器与 CLI：文�
 ```mermaid
 xychart-beta
     title "elevanaltd/octave-mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-12-02 53 → 2026-12-31 53（+0）
+2026-12-03 53 → 2027-01-01 53（+0）
 
 
 ---

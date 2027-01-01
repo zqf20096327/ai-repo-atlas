@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "GeostatsGuy/PythonNumericalDemos 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
+    title "GeostatsGuy/PythonNumericalDemos 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1470 --> 1473
-    line [1471, 1472, 1471]
+    line [1471, 1472, 1471, 1471]
 ```
 
-2026-12-01 1,471 → 2026-12-31 1,471（+0）
+2026-12-02 1,471 → 2027-01-01 1,471（+0）
 
 
 ---

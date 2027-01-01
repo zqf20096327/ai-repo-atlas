@@ -1,6 +1,6 @@
 # Gythiro/yt-dual-subs
 
-⭐ 110 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Gythiro/yt-dual-subs) · [官网](https://gythiro.github.io/yt-dual-subs/) · 个人维护 · 中文 README
+⭐ 110 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Gythiro/yt-dual-subs) · [官网](https://gythiro.github.io/yt-dual-subs/) · 个人维护 · 中文 README
 
 **给 YouTube 观看者提供原声+译文的双语字幕浏览器扩展**
 
@@ -39,6 +39,18 @@ Manifest V3 浏览器扩展，读取 YouTube 视频的真实字幕轨（timedtex
 
 > L16:  A clean‑room, source‑available Manifest V3 extension. It reads the video's real caption track, translates it, and 
 > L34: - **Or bring your own API key** — fourteen providers, including DeepSeek, Gemini, DeepL, Alibaba Cloud Model Studio
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gythiro/yt-dual-subs 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 109 --> 111
+    line [110, 110]
+```
+
+2026-12-31 110 → 2027-01-01 110（+0）
 
 
 ---

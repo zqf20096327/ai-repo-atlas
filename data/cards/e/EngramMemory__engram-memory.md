@@ -1,6 +1,6 @@
 # EngramMemory/engram-memory
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-06-01 · [GitHub](https://github.com/EngramMemory/engram-memory) · [官网](https://engrammemory.ai) · 组织维护
+⭐ 41 · Python · NOASSERTION · 推送 2026-06-01 · [GitHub](https://github.com/EngramMemory/engram-memory) · [官网](https://engrammemory.ai) · 组织维护
 
 **自托管的 AI agent 持久记忆系统（MCP 服务，三层检索）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EngramMemory/engram-memory 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-12-03", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-12-02 39 → 2026-12-31 40（+1）
+2026-12-03 39 → 2027-01-01 41（+2）
 
 
 ---

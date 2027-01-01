@@ -1,6 +1,6 @@
 # tisankanj/slop-check
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/tisankanj/slop-check) · [官网](https://www.npmjs.com/package/@tisankan/slop-check) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tisankanj/slop-check) · [官网](https://www.npmjs.com/package/@tisankan/slop-check) · 个人维护
 
 **检查 git diff 中 AI 生成代码残留物的零依赖 Linter**
 
@@ -46,13 +46,13 @@ slop-check 是一个零依赖、无需 API key 的 Linter，只读取 git diff �
 
 ```mermaid
 xychart-beta
-    title "tisankanj/slop-check 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
+    title "tisankanj/slop-check 星数(近 8 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 12
-    line [3, 4, 5, 6, 7, 9, 11]
+    line [3, 4, 5, 6, 7, 9, 11, 11]
 ```
 
-2026-12-10 3 → 2026-12-31 11（+8）
+2026-12-10 3 → 2027-01-01 11（+8）
 
 
 ---

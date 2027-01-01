@@ -1,6 +1,6 @@
 # sfxnz/Qwen4-35B-A3B-FP8-vLLM-DGX-Spark
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/sfxnz/Qwen4-35B-A3B-FP8-vLLM-DGX-Spark) · 个人维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/sfxnz/Qwen4-35B-A3B-FP8-vLLM-DGX-Spark) · 个人维护
 
 **在 DGX Spark 上以 vLLM 部署 Qwen4-35B-A3B-FP8 的一键服务方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sfxnz/Qwen4-35B-A3B-FP8-vLLM-DGX-Spark 星数(近 2 点)"
-    x-axis ["2026-12-25", "2026-12-31"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-25", "2027-01-01"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-25 5 → 2026-12-31 5（+0）
+2026-12-25 5 → 2027-01-01 6（+1）
 
 
 ---

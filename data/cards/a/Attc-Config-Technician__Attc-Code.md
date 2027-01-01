@@ -1,6 +1,6 @@
 # Attc-Config-Technician/Attc-Code
 
-⭐ 19 · C · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Attc-Config-Technician/Attc-Code) · [官网](https://attc-config-technician.github.io/Attc-Code/) · 个人维护
+⭐ 20 · C · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Attc-Config-Technician/Attc-Code) · [官网](https://attc-config-technician.github.io/Attc-Code/) · 个人维护
 
 **在 Android 上运行 Ubuntu 24.04 与五个 AI 编码 CLI 的终端应用**
 
@@ -47,12 +47,12 @@ Attc Code 通过 proot 在 Android 手机（arm64, Android 8+，无需 root）�
 ```mermaid
 xychart-beta
     title "Attc-Config-Technician/Attc-Code 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2026-12-31"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-12-03", "2026-12-06", "2027-01-01"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-12-02 18 → 2026-12-31 19（+1）
+2026-12-03 18 → 2027-01-01 20（+2）
 
 
 ---

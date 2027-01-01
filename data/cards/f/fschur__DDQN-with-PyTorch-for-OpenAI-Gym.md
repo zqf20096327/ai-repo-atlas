@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "fschur/DDQN-with-PyTorch-for-OpenAI-Gym 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 70 --> 72
     line [71, 71]
 ```
 
-2026-12-01 71 → 2026-12-31 71（+0）
+2026-12-02 71 → 2027-01-01 71（+0）
 
 
 ---

@@ -42,6 +42,18 @@ F4Code 是 T3 Code 的非官方分支（MIT 许可），通过 Node WebSocket �
 > L73: Run a model on your own machine and connect your coding agent to a local server such as Ollama or LM Studio.
 > L146: You need at least one agent installed and signed in. Install F4Code covers
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FantasyAILab/f4code 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-31 6 → 2027-01-01 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `26513235dc9c` · [字段定义](../../DATASET.md)*

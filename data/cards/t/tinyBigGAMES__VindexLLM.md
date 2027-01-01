@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tinyBigGAMES/VindexLLM 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 74 --> 80
-    line [75, 79, 79]
+    title "tinyBigGAMES/VindexLLM 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 78 --> 80
+    line [79, 79]
 ```
 
-2026-12-01 75 → 2026-12-31 79（+4）
+2026-12-02 79 → 2027-01-01 79（+0）
 
 
 ---

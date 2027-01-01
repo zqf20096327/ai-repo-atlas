@@ -42,6 +42,18 @@
 > L29: For whoever uses it, it is a coding agent. Inside, it is a *harness*: the program that gives an AI model its tools,
 > L51: 2. Connect a provider with `/login` and choose the model with `/model`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qode-tech/qode.cli 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-31 8 → 2027-01-01 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `96849f030ac3` · [字段定义](../../DATASET.md)*

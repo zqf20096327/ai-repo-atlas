@@ -44,13 +44,13 @@ TemplatesGrokBot.com 的配套仓库，收录 11,184 个 Grok Bot 模板，按 2
 
 ```mermaid
 xychart-beta
-    title "templatesgrokbot/templatesgrokbot.com 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-23", "2026-12-31"]
+    title "templatesgrokbot/templatesgrokbot.com 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35]
+    line [32, 33, 34, 35, 35]
 ```
 
-2026-12-02 32 → 2026-12-31 35（+3）
+2026-12-03 32 → 2027-01-01 35（+3）
 
 
 ---

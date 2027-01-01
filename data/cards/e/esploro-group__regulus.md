@@ -1,6 +1,6 @@
 # esploro-group/regulus
 
-⭐ 15 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/esploro-group/regulus) · [官网](https://regulus.esploro.group) · 组织维护
+⭐ 15 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/esploro-group/regulus) · [官网](https://regulus.esploro.group) · 组织维护
 
 **给 Google ADK 金融监管场景补齐合规层：审计、留存、急停等**
 
@@ -41,6 +41,18 @@ Regulus 是面向 Google ADK 的 Java 21 合规层，以 6 个 ADK BasePlugin �
 > L12: Regulus is a Java 21 compliance layer for Google's Agent Development Kit (ADK): regulation
 > L14: and ADK plugins for policy, privacy, audit, kill switch, model risk and data residency. The
 > L111: ADK ships a capable AI agent runtime. **It doesn't ship the audit trail
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "esploro-group/regulus 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-31 15 → 2027-01-01 15（+0）
 
 
 ---

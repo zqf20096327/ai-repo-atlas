@@ -1,6 +1,6 @@
 # elliejayliquid/pulse
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/elliejayliquid/pulse) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/elliejayliquid/pulse) · 个人维护
 
 **给 AI 伴侣提供心跳循环、记忆与 Telegram 聊天的后台守护进程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elliejayliquid/pulse 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-20", "2027-01-01"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-02 14 → 2026-12-31 15（+1）
+2026-12-03 14 → 2027-01-01 15（+1）
 
 
 ---

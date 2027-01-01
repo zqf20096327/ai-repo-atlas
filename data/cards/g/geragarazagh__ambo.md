@@ -1,6 +1,6 @@
 # geragarazagh/ambo
 
-⭐ 3 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/geragarazagh/ambo) · [官网](https://geragaraza.com/apps/ambo/) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/geragarazagh/ambo) · [官网](https://geragaraza.com/apps/ambo/) · 个人维护
 
 **在 Mac/iPhone/iPad 上使用 Claude Code 等编码代理的 GUI**
 
@@ -37,6 +37,18 @@ Ambo 为 Antigravity、Claude Code 和 Codex 提供图形界面，覆盖 Mac、i
 
 > L5: GUI for Antigravity, Claude Code and Codex on Mac, iPhone and iPad.
 > L9: The agents read and change files and run commands anywhere on the Mac, without asking first.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "geragarazagh/ambo 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jcommaret/kodia
 
-⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/jcommaret/kodia) · 个人维护
+⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jcommaret/kodia) · 个人维护
 
 **基于 VS Code 的开源 AI 代码编辑器，可接入云端或本地模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jcommaret/kodia 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-06", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2027-01-01"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-12-02 39 → 2026-12-31 41（+2）
+2026-12-03 39 → 2027-01-01 41（+2）
 
 
 ---

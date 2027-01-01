@@ -1,6 +1,6 @@
 # JakobBorek/kaido
 
-⭐ 4 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JakobBorek/kaido) · [官网](https://kaido-assistant.vercel.app) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JakobBorek/kaido) · [官网](https://kaido-assistant.vercel.app) · 个人维护
 
 **语音驱动的 macOS 助手：在你的真实应用中代为操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JakobBorek/kaido 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

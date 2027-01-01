@@ -1,6 +1,6 @@
 # dev-formata-io/limitr
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/dev-formata-io/limitr) · [官网](https://limitr.dev) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/dev-formata-io/limitr) · [官网](https://limitr.dev) · 组织维护
 
 **嵌入应用内的 AI 路由库：按客户预算/限流/计费控制每次模型调用**
 
@@ -47,12 +47,12 @@ Limitr 是以库形式运行在应用进程内的 AI 路由器，与独立网关
 ```mermaid
 xychart-beta
     title "dev-formata-io/limitr 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 13（+0）
 
 
 ---

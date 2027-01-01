@@ -44,12 +44,12 @@ SiriusOne 公司发布的 Agent Skills 仓库，遵循 Agent Skills 格式（SKI
 ```mermaid
 xychart-beta
     title "SIRIUSONE-TECH/skills 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CoolThingsInc/intersection
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/CoolThingsInc/intersection) · [官网](https://coolthingsinc.github.io/intersection) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/CoolThingsInc/intersection) · [官网](https://coolthingsinc.github.io/intersection) · 个人维护
 
 **自托管 LLM 网关：密钥、限额、用量与 SSO**
 
@@ -39,6 +39,18 @@
 
 > L1: Intersection, a self-hosted LLM gateway: keys, limits, usage, SSO
 > L13: People, bots and products reach every model through one address, with keys that you issue. You see who called what,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CoolThingsInc/intersection 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-31 4 → 2027-01-01 5（+1）
 
 
 ---

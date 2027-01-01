@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "waterwater123/wintalk 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "waterwater123/wintalk 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-30 3 → 2026-12-31 5（+2）
+2026-12-30 3 → 2027-01-01 5（+2）
 
 
 ---

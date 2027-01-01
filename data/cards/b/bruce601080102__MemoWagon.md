@@ -1,6 +1,6 @@
 # bruce601080102/MemoWagon
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bruce601080102/MemoWagon) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bruce601080102/MemoWagon) · 个人维护 · 中文 README
 
 **给 Claude Code 与 Codex 用户的本地项目记忆工作台**
 
@@ -40,6 +40,18 @@
 > L7:  A local workspace for Claude Code and Codex.
 > L102: **Keep your terminal or app.** The demo uses MemoWagon’s **Project chat**, which looks up relevant records when yo
 > L108: MCP also exposes `get_work_overview` for progress. The client has to call the tools. MemoWagon can retrieve its ow
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bruce601080102/MemoWagon 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-31 10 → 2027-01-01 11（+1）
 
 
 ---

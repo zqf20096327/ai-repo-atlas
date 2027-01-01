@@ -1,6 +1,6 @@
 # QuantFunc/ComfyUI-QuantFunc
 
-⭐ 169 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/QuantFunc/ComfyUI-QuantFunc) · [官网](https://www.quantfunc.com/) · 组织维护 · 中文 README
+⭐ 170 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/QuantFunc/ComfyUI-QuantFunc) · [官网](https://www.quantfunc.com/) · 组织维护 · 中文 README
 
 **ComfyUI 的 C++/CUDA 扩散模型推理引擎，6GB 显卡可运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QuantFunc/ComfyUI-QuantFunc 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-31"]
+    title "QuantFunc/ComfyUI-QuantFunc 星数(近 8 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-31", "2027-01-01"]
     y-axis "stars" 166 --> 176
-    line [172, 174, 175, 167, 169, 168, 169]
+    line [172, 174, 175, 167, 169, 168, 169, 170]
 ```
 
-2026-12-07 172 → 2026-12-31 169（-3）
+2026-12-07 172 → 2027-01-01 170（-2）
 
 
 ---

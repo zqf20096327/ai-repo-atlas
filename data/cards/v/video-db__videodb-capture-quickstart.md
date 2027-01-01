@@ -46,12 +46,12 @@ VideoDB Capture SDK 提供实时桌面采集能力：后端创建会话并签发
 ```mermaid
 xychart-beta
     title "video-db/videodb-capture-quickstart 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-02 29 → 2026-12-31 29（+0）
+2026-12-03 29 → 2027-01-01 29（+0）
 
 
 ---

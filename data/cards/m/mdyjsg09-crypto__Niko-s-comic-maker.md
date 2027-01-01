@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mdyjsg09-crypto/Niko-s-comic-maker 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    title "mdyjsg09-crypto/Niko-s-comic-maker 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
 ```
 
-2026-12-01 45 → 2026-12-31 46（+1）
+2026-12-02 46 → 2027-01-01 46（+0）
 
 
 ---

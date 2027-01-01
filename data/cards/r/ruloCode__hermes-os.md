@@ -1,6 +1,6 @@
 # ruloCode/hermes-os
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ruloCode/hermes-os) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ruloCode/hermes-os) · 个人维护
 
 **西语界面的本地优先个人 AI 操作系统，基于 Claude Agent SDK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ruloCode/hermes-os 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-01 17 → 2026-12-31 17（+0）
+2026-12-02 17 → 2027-01-01 17（+0）
 
 
 ---

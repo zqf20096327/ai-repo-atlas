@@ -1,6 +1,6 @@
 # QwenLM/qwen-code-action
 
-⭐ 46 · Shell · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/QwenLM/qwen-code-action) · 组织维护
+⭐ 47 · Shell · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/QwenLM/qwen-code-action) · 组织维护
 
 **在 GitHub 仓库中集成 Qwen Code 的自动化开发工作流 Action**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QwenLM/qwen-code-action 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-22", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46, 46]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-22", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-12-01 43 → 2026-12-31 46（+3）
+2026-12-02 43 → 2027-01-01 47（+4）
 
 
 ---

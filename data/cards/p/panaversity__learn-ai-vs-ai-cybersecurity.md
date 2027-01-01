@@ -1,6 +1,6 @@
 # panaversity/learn-ai-vs-ai-cybersecurity
 
-⭐ 21 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) · 组织维护
 
 **37 步实战训练营：构建 AI 防守与 AI 攻击系统学习网络安全**
 
@@ -44,13 +44,13 @@ Panaversity 出品的实战型网络安全训练营（课程代码 FDE-561）：
 
 ```mermaid
 xychart-beta
-    title "panaversity/learn-ai-vs-ai-cybersecurity 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31"]
+    title "panaversity/learn-ai-vs-ai-cybersecurity 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 11 --> 22
-    line [12, 15, 19, 20, 21]
+    line [12, 15, 19, 20, 21, 21]
 ```
 
-2026-12-23 12 → 2026-12-31 21（+9）
+2026-12-23 12 → 2027-01-01 21（+9）
 
 
 ---

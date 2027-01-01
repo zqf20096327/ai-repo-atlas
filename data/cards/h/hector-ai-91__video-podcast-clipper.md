@@ -1,6 +1,6 @@
 # hector-ai-91/video-podcast-clipper
 
-⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hector-ai-91/video-podcast-clipper) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hector-ai-91/video-podcast-clipper) · 个人维护
 
 **把长视频自动切成竖屏短片的本地剪辑流水线，供创作者与 AI agent 调用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hector-ai-91/video-podcast-clipper 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-12-02", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-12-01 14 → 2026-12-31 15（+1）
+2026-12-02 14 → 2027-01-01 16（+2）
 
 
 ---

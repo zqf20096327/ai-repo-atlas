@@ -1,6 +1,6 @@
 # uncooks/unc
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/uncooks/unc) · [官网](https://unc.sh) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/uncooks/unc) · [官网](https://unc.sh) · 个人维护
 
 **自托管编码 agent 编排平台：手机端遥控多 agent 协作开发**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "uncooks/unc 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-16", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-12-16 11 → 2026-12-31 12（+1）
+2026-12-16 11 → 2027-01-01 13（+2）
 
 
 ---

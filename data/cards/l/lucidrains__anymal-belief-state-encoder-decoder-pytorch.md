@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucidrains/anymal-belief-state-encoder-decoder-pytorch 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
+    title "lucidrains/anymal-belief-state-encoder-decoder-pytorch 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-25", "2026-12-31", "2027-01-01"]
     y-axis "stars" 87 --> 90
-    line [89, 88, 89]
+    line [89, 88, 89, 89]
 ```
 
-2026-12-02 89 → 2026-12-31 89（+0）
+2026-12-03 89 → 2027-01-01 89（+0）
 
 
 ---

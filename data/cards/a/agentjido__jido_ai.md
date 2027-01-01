@@ -1,6 +1,6 @@
 # agentjido/jido_ai
 
-⭐ 211 · Elixir · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/agentjido/jido_ai) · [官网](https://jido.run/ecosystem/jido_ai) · 组织维护
+⭐ 211 · Elixir · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/agentjido/jido_ai) · [官网](https://jido.run/ecosystem/jido_ai) · 组织维护
 
 **Elixir 开发者的 AI Agent 运行时层：工具调用与推理策略编排**
 
@@ -46,12 +46,12 @@ Jido 生态的核心包，以 Elixir 模块定义工具与 Agent，提供同步/
 ```mermaid
 xychart-beta
     title "agentjido/jido_ai 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 210 --> 212
     line [211, 211]
 ```
 
-2026-12-02 211 → 2026-12-31 211（+0）
+2026-12-03 211 → 2027-01-01 211（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "5235aa-web/Pebble_companionchat 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "5235aa-web/Pebble_companionchat 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 104 --> 107
-    line [105, 106]
+    line [105, 106, 106]
 ```
 
-2026-12-02 105 → 2026-12-31 106（+1）
+2026-12-03 105 → 2027-01-01 106（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lusor-ai/phone-cli
 
-⭐ 327 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lusor-ai/phone-cli) · 组织维护 · 中文 README
+⭐ 507 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lusor-ai/phone-cli) · 组织维护 · 中文 README
 
 **让 coding agent 通过 CLI/MCP 控制真实 iPhone 与 Android 的工具**
 
@@ -44,13 +44,13 @@ phone-cli 为 coding agent 提供单一命令行工具与 MCP 服务器（stdio 
 
 ```mermaid
 xychart-beta
-    title "lusor-ai/phone-cli 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 357
-    line [19, 42, 161, 327]
+    title "lusor-ai/phone-cli 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 555
+    line [19, 42, 161, 327, 507]
 ```
 
-2026-12-27 19 → 2026-12-31 327（+308）
+2026-12-27 19 → 2027-01-01 507（+488）
 
 
 ---

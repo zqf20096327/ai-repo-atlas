@@ -1,6 +1,6 @@
 # firice/relay-translate
 
-⭐ 50 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
+⭐ 51 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/firice/relay-translate) · 个人维护 · 中文 README
 
 **免费翻译聚合接口，兼容 OpenAI/DeepL 协议供客户端直连**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "firice/relay-translate 星数(近 12 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 13 --> 53
-    line [16, 26, 25, 27, 31, 35, 38, 41, 44, 46, 49, 50]
+    title "firice/relay-translate 星数(近 13 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 13 --> 54
+    line [16, 26, 25, 27, 31, 35, 38, 41, 44, 46, 49, 50, 51]
 ```
 
-2026-12-03 16 → 2026-12-31 50（+34）
+2026-12-03 16 → 2027-01-01 51（+35）
 
 
 ---

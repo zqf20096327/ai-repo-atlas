@@ -1,6 +1,6 @@
 # Toklove/SelfEvolvingTrader
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Toklove/SelfEvolvingTrader) · [官网](https://toklove.github.io/SelfEvolvingTrader/) · 个人维护 · 中文 README
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Toklove/SelfEvolvingTrader) · [官网](https://toklove.github.io/SelfEvolvingTrader/) · 个人维护 · 中文 README
 
 **AI 价格行为交易终端：LLM 经验卡进化驱动加密合约分析执行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Toklove/SelfEvolvingTrader 星数(近 6 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 5 --> 21
-    line [6, 9, 12, 16, 19, 20]
+    title "Toklove/SelfEvolvingTrader 星数(近 7 点)"
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 23
+    line [6, 9, 12, 16, 19, 20, 22]
 ```
 
-2026-12-25 6 → 2026-12-31 20（+14）
+2026-12-25 6 → 2027-01-01 22（+16）
 
 
 ---

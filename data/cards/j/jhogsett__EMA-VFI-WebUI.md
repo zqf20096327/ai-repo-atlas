@@ -1,6 +1,6 @@
 # jhogsett/EMA-VFI-WebUI
 
-⭐ 74 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/jhogsett/EMA-VFI-WebUI) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jhogsett/EMA-VFI-WebUI) · 个人维护
 
 **EMA-VFI 帧插值/修复的 Gradio Web 界面，配 Real-ESRGAN 放大**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jhogsett/EMA-VFI-WebUI 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-12-02 74 → 2026-12-31 74（+0）
+2026-12-03 74 → 2027-01-01 74（+0）
 
 
 ---

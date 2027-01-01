@@ -1,6 +1,6 @@
 # pixelpiano0/anima-local-studio
 
-⭐ 15 · Python · 推送 2026-12-08 · [GitHub](https://github.com/pixelpiano0/anima-local-studio) · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-12-08 · [GitHub](https://github.com/pixelpiano0/anima-local-studio) · 个人维护 · 中文 README
 
 **8-11GB 显卡可跑的 Anima 本地生图与 LoRA 训练工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pixelpiano0/anima-local-studio 星数(近 7 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 2 --> 16
-    line [3, 11, 12, 13, 14, 15, 15]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-23", "2027-01-01"]
+    y-axis "stars" 2 --> 18
+    line [3, 11, 12, 13, 14, 15, 17]
 ```
 
-2026-12-09 3 → 2026-12-31 15（+12）
+2026-12-09 3 → 2027-01-01 17（+14）
 
 
 ---

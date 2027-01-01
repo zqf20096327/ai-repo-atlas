@@ -1,6 +1,6 @@
 # Notchly/Notchly
 
-⭐ 64 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Notchly/Notchly) · [官网](https://notchly.xyz) · 组织维护
+⭐ 65 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Notchly/Notchly) · [官网](https://notchly.xyz) · 组织维护
 
 **把 MacBook 刘海变成控制面板的 macOS 应用，带 Codex AI 通知**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Notchly/Notchly 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 58 --> 65
-    line [59, 60, 61, 62, 63, 64, 64]
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-26", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 58 --> 66
+    line [59, 60, 61, 62, 63, 64, 65]
 ```
 
-2026-12-01 59 → 2026-12-31 64（+5）
+2026-12-02 59 → 2027-01-01 65（+6）
 
 
 ---

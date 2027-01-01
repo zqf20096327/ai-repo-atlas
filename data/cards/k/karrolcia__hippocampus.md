@@ -1,6 +1,6 @@
 # karrolcia/hippocampus
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/karrolcia/hippocampus) · 个人维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/karrolcia/hippocampus) · 个人维护
 
 **自托管 MCP 记忆服务器：让 AI 跨平台共享记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "karrolcia/hippocampus 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2026-12-31 13（+0）
+2026-12-03 13 → 2027-01-01 13（+0）
 
 
 ---

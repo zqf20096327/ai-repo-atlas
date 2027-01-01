@@ -1,6 +1,6 @@
 # srmorete/mobile-device-mcp
 
-⭐ 63 · TypeScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/srmorete/mobile-device-mcp) · [官网](https://www.npmjs.com/package/@srmorete/mobile-device-mcp) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/srmorete/mobile-device-mcp) · [官网](https://www.npmjs.com/package/@srmorete/mobile-device-mcp) · 个人维护
 
 **让 AI agent 控制 iOS/Android 设备的 MCP 服务器，支持多设备并行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "srmorete/mobile-device-mcp 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 55 --> 64
-    line [56, 57, 58, 59, 60, 63, 63]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 55 --> 65
+    line [56, 57, 58, 59, 60, 63, 64]
 ```
 
-2026-12-02 56 → 2026-12-31 63（+7）
+2026-12-03 56 → 2027-01-01 64（+8）
 
 
 ---

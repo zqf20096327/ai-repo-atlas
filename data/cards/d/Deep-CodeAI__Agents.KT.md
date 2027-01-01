@@ -46,12 +46,12 @@ Agents.KT 是 JVM 上的类型化 Agent 框架：每个 Agent 声明输入/输�
 ```mermaid
 xychart-beta
     title "Deep-CodeAI/Agents.KT 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 17（+0）
 
 
 ---

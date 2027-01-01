@@ -1,6 +1,6 @@
 # aijacob/forgetmeknot
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aijacob/forgetmeknot) · 个人维护
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aijacob/forgetmeknot) · 个人维护
 
 **给 AI agent 的本地加密长期记忆：不出机器、不设服务器**
 
@@ -40,6 +40,18 @@
 
 > L7: Your coding agent forgets everything when the session ends. forgetmeknot keeps the decisions, conventions and fixes,
 > L21: 25 agents are known: Amp, Antigravity, Claude Desktop, Cline, Cline CLI, Codex, Copilot in VS Code, Copilot CLI, Cr
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aijacob/forgetmeknot 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

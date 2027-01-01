@@ -1,6 +1,6 @@
 # Devinterview-io/numpy-interview-questions
 
-⭐ 39 · 推送 2026-01-04 · [GitHub](https://github.com/Devinterview-io/numpy-interview-questions) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **NumPy 面试题库：为 ML/数据科学求职者提供 70 道问答**
 

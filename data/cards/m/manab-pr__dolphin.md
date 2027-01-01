@@ -1,6 +1,6 @@
 # manab-pr/dolphin
 
-⭐ 8 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/manab-pr/dolphin) · 个人维护
+⭐ 8 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/manab-pr/dolphin) · 个人维护
 
 **自托管上下文中枢：同步团队 AI 编码代理的共享工程知识**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "manab-pr/dolphin 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-16", "2027-01-01"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-16 8 → 2026-12-31 8（+0）
+2026-12-16 8 → 2027-01-01 8（+0）
 
 
 ---

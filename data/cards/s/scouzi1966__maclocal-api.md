@@ -1,6 +1,6 @@
 # scouzi1966/maclocal-api
 
-⭐ 357 · Swift · MIT · 推送 2026-12-27 · [GitHub](https://github.com/scouzi1966/maclocal-api) · 个人维护
+⭐ 357 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/scouzi1966/maclocal-api) · 个人维护
 
 **把 Apple Silicon Mac 变成本地 OpenAI 兼容 AI 服务器的 CLI**
 
@@ -45,13 +45,13 @@ AFM 提供一个 Swift 编写的命令行工具与本地服务器，聚合 Apple
 
 ```mermaid
 xychart-beta
-    title "scouzi1966/maclocal-api 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-18", "2026-12-21", "2026-12-31"]
+    title "scouzi1966/maclocal-api 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-12", "2026-12-18", "2026-12-21", "2027-01-01"]
     y-axis "stars" 353 --> 358
-    line [354, 355, 354, 355, 356, 357, 357]
+    line [355, 354, 355, 356, 357, 357]
 ```
 
-2026-12-02 354 → 2026-12-31 357（+3）
+2026-12-03 355 → 2027-01-01 357（+2）
 
 
 ---

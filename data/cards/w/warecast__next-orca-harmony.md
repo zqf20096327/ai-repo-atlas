@@ -1,6 +1,6 @@
 # warecast/next-orca-harmony
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/warecast/next-orca-harmony) · [官网](https://podpilot.cn) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/warecast/next-orca-harmony) · [官网](https://podpilot.cn) · 个人维护 · 中文 README
 
 **鸿蒙 NEXT 上的远程终端与 AI 智能体管理客户端**
 
@@ -41,6 +41,18 @@
 > L5: **远程终端与智能体管理 · 本地优先多协议鸿蒙客户端**
 > L9: > **PodPilot** 是支持多协议的独立开源鸿蒙（HarmonyOS NEXT）客户端，当前内置 **Orca**（基于 MIT 协议的开源项目 `stablyai/orca`）、**Herdr**（SSH / `tsnet
 > L111: 1. **远程客户端架构**：所有代码执行、终端命令与智能体任务均运行在已配对的个人桌面端或远程主机（Orca / Herdr / Rex / tmux / SSH 等）上，客户端不内置本地 Shell 或公网大模型推理服务。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "warecast/next-orca-harmony 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-31 11 → 2027-01-01 11（+0）
 
 
 ---

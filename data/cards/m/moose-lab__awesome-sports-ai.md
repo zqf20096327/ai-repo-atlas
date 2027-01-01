@@ -1,6 +1,6 @@
 # moose-lab/awesome-sports-ai
 
-⭐ 22 · JavaScript · CC0-1.0 · 推送 2026-08-31 · [GitHub](https://github.com/moose-lab/awesome-sports-ai) · [官网](https://sports-ai-hub.pages.dev/) · 组织维护
+⭐ 21 · JavaScript · CC0-1.0 · 推送 2026-08-31 · [GitHub](https://github.com/moose-lab/awesome-sports-ai) · [官网](https://sports-ai-hub.pages.dev/) · 组织维护
 
 **体育 AI 开源工具/数据集/模型策展清单，含可运行原型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "moose-lab/awesome-sports-ai 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-28", "2026-12-31"]
+    title "moose-lab/awesome-sports-ai 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 22]
+    line [20, 21, 22, 21]
 ```
 
-2026-12-02 20 → 2026-12-31 22（+2）
+2026-12-03 20 → 2027-01-01 21（+1）
 
 
 ---

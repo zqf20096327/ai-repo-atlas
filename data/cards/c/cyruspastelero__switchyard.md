@@ -1,6 +1,6 @@
 # cyruspastelero/switchyard
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cyruspastelero/switchyard) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/cyruspastelero/switchyard) · 个人维护
 
 **多 Claude Code agent 的实时监控面板：状态、成本、指令注入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cyruspastelero/switchyard 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-01 11 → 2026-12-31 11（+0）
+2026-12-02 11 → 2027-01-01 11（+0）
 
 
 ---

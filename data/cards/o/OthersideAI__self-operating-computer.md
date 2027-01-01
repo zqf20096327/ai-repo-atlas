@@ -1,6 +1,6 @@
 # OthersideAI/self-operating-computer
 
-⭐ 10,341 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/OthersideAI/self-operating-computer) · [官网](https://www.hyperwriteai.com/self-operating-computer) · 组织维护
+⭐ 10,343 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/OthersideAI/self-operating-computer) · [官网](https://www.hyperwriteai.com/self-operating-computer) · 组织维护
 
 **让多模态模型接管鼠标键盘自动操作电脑的 agent 框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OthersideAI/self-operating-computer 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 10323 --> 10342
-    line [10324, 10326, 10327, 10332, 10334, 10335, 10336, 10341]
+    title "OthersideAI/self-operating-computer 星数(近 9 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10323 --> 10344
+    line [10324, 10326, 10327, 10332, 10334, 10335, 10336, 10341, 10343]
 ```
 
-2026-12-21 10,324 → 2026-12-31 10,341（+17）
+2026-12-21 10,324 → 2027-01-01 10,343（+19）
 
 
 ---

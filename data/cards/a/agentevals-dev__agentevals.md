@@ -1,6 +1,6 @@
 # agentevals-dev/agentevals
 
-⭐ 183 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/agentevals-dev/agentevals) · [官网](https://aevals.ai/) · 组织维护
+⭐ 183 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/agentevals-dev/agentevals) · [官网](https://aevals.ai/) · 组织维护
 
 **从 OpenTelemetry 追踪中评分 Agent 行为的评估工具**
 
@@ -47,12 +47,12 @@ agentevals 是一个基于 OpenTelemetry 追踪的 Agent 评估框架：作为 O
 ```mermaid
 xychart-beta
     title "agentevals-dev/agentevals 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-28", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-28", "2026-12-30", "2027-01-01"]
     y-axis "stars" 171 --> 184
     line [172, 176, 177, 178, 179, 180, 181, 183, 183]
 ```
 
-2026-12-02 172 → 2026-12-31 183（+11）
+2026-12-03 172 → 2027-01-01 183（+11）
 
 
 ---

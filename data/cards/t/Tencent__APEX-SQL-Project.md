@@ -1,6 +1,6 @@
 # Tencent/APEX-SQL-Project
 
-⭐ 25 · Python · 推送 2026-05-18 · [GitHub](https://github.com/Tencent/APEX-SQL-Project) · 组织维护 · 中文 README
+⭐ 26 · Python · 推送 2026-05-18 · [GitHub](https://github.com/Tencent/APEX-SQL-Project) · 组织维护 · 中文 README
 
 **Agentic Text-to-SQL 研究框架：假设-验证循环探索数据库生成 SQL**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent/APEX-SQL-Project 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    title "Tencent/APEX-SQL-Project 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-13", "2027-01-01"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-12-02 22 → 2026-12-31 25（+3）
+2026-12-03 23 → 2027-01-01 26（+3）
 
 
 ---

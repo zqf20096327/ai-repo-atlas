@@ -1,6 +1,6 @@
 # Link2theWorld/kyuu
 
-⭐ 35 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Link2theWorld/kyuu) · [官网](https://link2theworld.github.io/kyuu/) · 个人维护 · 中文 README
+⭐ 36 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Link2theWorld/kyuu) · [官网](https://link2theworld.github.io/kyuu/) · 个人维护 · 中文 README
 
 **单 Go 二进制的自托管 CTEM 工具，审计含自托管 AI 暴露面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Link2theWorld/kyuu 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 38
-    line [3, 4, 7, 28, 32, 35, 35]
+    x-axis ["2026-12-16", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 0 --> 39
+    line [3, 4, 7, 28, 32, 35, 36]
 ```
 
-2026-12-16 3 → 2026-12-31 35（+32）
+2026-12-16 3 → 2027-01-01 36（+33）
 
 
 ---

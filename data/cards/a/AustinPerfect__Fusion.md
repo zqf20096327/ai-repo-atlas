@@ -1,6 +1,6 @@
 # AustinPerfect/Fusion
 
-⭐ 3 · Svelte · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/AustinPerfect/Fusion) · 个人维护 · 中文 README
+⭐ 3 · Svelte · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/AustinPerfect/Fusion) · 个人维护 · 中文 README
 
 **macOS 本地多模型 AI 编码工作台：统一编排多个 CLI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AustinPerfect/Fusion 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2026-12-31 3（+0）
+2026-12-28 3 → 2027-01-01 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # healthonrails/annolid
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
+⭐ 65 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
 
 **多动物行为标注与追踪的桌面/CLI 平台，供行为研究者使用**
 
@@ -46,12 +46,12 @@ Annolid 提供桌面标注 GUI（annolid）与组合式 CLI（annolid-run），�
 ```mermaid
 xychart-beta
     title "healthonrails/annolid 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-23", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-23", "2027-01-01"]
     y-axis "stars" 59 --> 66
     line [60, 62, 63, 64, 65, 65]
 ```
 
-2026-12-01 60 → 2026-12-31 65（+5）
+2026-12-02 60 → 2027-01-01 65（+5）
 
 
 ---

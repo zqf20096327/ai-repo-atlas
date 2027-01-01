@@ -1,6 +1,6 @@
 # hesperos-lab/zotero-assistant
 
-⭐ 3 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/hesperos-lab/zotero-assistant) · [官网](https://za.hesperosai.com/) · 组织维护 · 中文 README
+⭐ 3 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hesperos-lab/zotero-assistant) · [官网](https://za.hesperosai.com/) · 组织维护 · 中文 README
 
 **Zotero 本地 AI 插件：论文精读、双语 PDF 翻译与 MCP 检索**
 
@@ -41,6 +41,18 @@
 > L1: # Zotero Assistant
 > L26: - **8 客户端一键 MCP 配置向导与 `<20ms` 中英混合本地检索**：一键检测并配置 Claude Desktop / Claude Code / Codex / Cursor / Windsurf / VS Code
 > L32: - **多智能体带页码精读**：接入本机已有 Claude Code / Codex / AntiGravity 或第三方 API，支持单 Agent 与多角色交叉挑刺，所有结论强制附带精确 PDF 原文页码跳转。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hesperos-lab/zotero-assistant 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

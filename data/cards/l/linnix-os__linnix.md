@@ -1,6 +1,6 @@
 # linnix-os/linnix
 
-⭐ 253 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/linnix-os/linnix) · 组织维护
+⭐ 253 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/linnix-os/linnix) · 组织维护
 
 **eBPF+PSI 的 Kubernetes 可观测性工具：定位哪个进程在拖慢谁**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "linnix-os/linnix 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
     y-axis "stars" 251 --> 254
     line [252, 253, 253]
 ```
 
-2026-12-02 252 → 2026-12-31 253（+1）
+2026-12-03 252 → 2027-01-01 253（+1）
 
 
 ---

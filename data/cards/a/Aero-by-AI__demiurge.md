@@ -1,6 +1,6 @@
 # Aero-by-AI/demiurge
 
-⭐ 79 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Aero-by-AI/demiurge) · 个人维护
+⭐ 104 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Aero-by-AI/demiurge) · 个人维护
 
 **从 SSD 直读、纯 CPU 运行 Qwen4-35B 的 C++ 推理调试引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aero-by-AI/demiurge 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 19 --> 84
-    line [24, 79]
+    title "Aero-by-AI/demiurge 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 16 --> 112
+    line [24, 79, 104]
 ```
 
-2026-12-30 24 → 2026-12-31 79（+55）
+2026-12-30 24 → 2027-01-01 104（+80）
 
 
 ---

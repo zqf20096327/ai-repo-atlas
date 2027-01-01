@@ -1,6 +1,6 @@
 # dakotamurphyucf/ochat
 
-⭐ 31 · OCaml · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dakotamurphyucf/ochat) · [官网](https://ochatlabs.com) · 个人维护
+⭐ 31 · OCaml · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dakotamurphyucf/ochat) · [官网](https://ochatlabs.com) · 个人维护
 
 **开发者用 OCaml 编写的文本文件定义与运行 LLM agent 工具包**
 
@@ -46,12 +46,12 @@ Ochat 让用户以文本文件（ChatMD 格式）定义 AI agent——包含指�
 ```mermaid
 xychart-beta
     title "dakotamurphyucf/ochat 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-02 31 → 2026-12-31 31（+0）
+2026-12-03 31 → 2027-01-01 31（+0）
 
 
 ---

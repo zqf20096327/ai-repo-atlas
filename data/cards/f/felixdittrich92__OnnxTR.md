@@ -1,6 +1,6 @@
 # felixdittrich92/OnnxTR
 
-⭐ 205 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/felixdittrich92/OnnxTR) · [官网](https://github.com/mindee/doctr) · 个人维护
+⭐ 206 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/felixdittrich92/OnnxTR) · [官网](https://github.com/mindee/doctr) · 个人维护
 
 **基于 ONNX 的 OCR 推理库，从文档中定位并识别文字**
 
@@ -47,12 +47,12 @@ docTR 库的 ONNX 推理管线封装，不依赖 PyTorch 或 TensorFlow。从 PD
 ```mermaid
 xychart-beta
     title "felixdittrich92/OnnxTR 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-19", "2026-12-31"]
-    y-axis "stars" 202 --> 206
-    line [203, 204, 205, 205]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-19", "2027-01-01"]
+    y-axis "stars" 202 --> 207
+    line [203, 204, 205, 206]
 ```
 
-2026-12-01 203 → 2026-12-31 205（+2）
+2026-12-02 203 → 2027-01-01 206（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # pymc-devs/ptgp
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pymc-devs/ptgp) · 组织维护
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/pymc-devs/ptgp) · 组织维护
 
 **面向从业者的高斯过程建模库，基于 PyTensor/PyMC**
 
@@ -46,13 +46,13 @@ PTGP 是构建在 PyTensor 符号图与重写系统上的高斯过程库，提�
 
 ```mermaid
 xychart-beta
-    title "pymc-devs/ptgp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    title "pymc-devs/ptgp 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-12-01 16 → 2026-12-31 17（+1）
+2026-12-02 16 → 2027-01-01 17（+1）
 
 
 ---

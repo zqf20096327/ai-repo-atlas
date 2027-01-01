@@ -46,12 +46,12 @@ Microsoft Frontier Tour 2027 的 ILL234 场次配套实验仓库：围绕 Caldov
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL234-coding-with-agents-in-github-copilot-cli 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-12", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-26", "2027-01-01"]
     y-axis "stars" 36 --> 46
     line [37, 38, 43, 45, 45]
 ```
 
-2026-12-01 37 → 2026-12-31 45（+8）
+2026-12-02 37 → 2027-01-01 45（+8）
 
 
 ---

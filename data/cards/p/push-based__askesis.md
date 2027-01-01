@@ -1,6 +1,6 @@
 # push-based/askesis
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/push-based/askesis) · [官网](https://push-based.github.io/askesis/) · 组织维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/push-based/askesis) · [官网](https://push-based.github.io/askesis/) · 组织维护
 
 **给学习者与写作者：在 Obsidian 库中闭环目标、习惯与知识掌握**
 
@@ -41,6 +41,18 @@
 > L9: **Plan your goals, master what you learn, and ship real work. Your local-first Obsidian system for projects, daily h
 > L21: - **Learn & Spar.** Convert PDFs, EPUBs, and handwritten notes into chapters and concept notes in your own words. C
 > L51: You need Node.js 24+, an Obsidian vault, and Ollama with a Gemma model (plus an optional Gemini API key for the jud
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "push-based/askesis 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 58 --> 60
+    line [59, 59]
+```
+
+2026-12-31 59 → 2027-01-01 59（+0）
 
 
 ---

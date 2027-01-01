@@ -1,6 +1,6 @@
 # LoganBooker/SesquiLSR
 
-⭐ 126 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LoganBooker/SesquiLSR) · 个人维护
+⭐ 127 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LoganBooker/SesquiLSR) · 个人维护
 
 **为扩散模型用户提供 1.0-2.0x 任意倍率的潜空间上采样器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LoganBooker/SesquiLSR 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 120 --> 127
-    line [121, 123, 124, 125, 126, 125, 126]
+    title "LoganBooker/SesquiLSR 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 120 --> 128
+    line [121, 123, 124, 125, 126, 125, 126, 127]
 ```
 
-2026-12-01 121 → 2026-12-31 126（+5）
+2026-12-02 121 → 2027-01-01 127（+6）
 
 
 ---

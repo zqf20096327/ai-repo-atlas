@@ -1,6 +1,6 @@
 # BrettKinny/dotty-stackchan
 
-⭐ 145 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/BrettKinny/dotty-stackchan) · [官网](https://www.youtube.com/@dotty-stackchan) · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/BrettKinny/dotty-stackchan) · [官网](https://www.youtube.com/@dotty-stackchan) · 个人维护
 
 **自托管语音助手栈：让 M5Stack StackChan 桌面机器人本地运行对话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BrettKinny/dotty-stackchan 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 136 --> 146
-    line [137, 138, 140, 141, 142, 143, 144, 145]
+    title "BrettKinny/dotty-stackchan 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 136 --> 147
+    line [137, 138, 140, 141, 142, 143, 144, 145, 146]
 ```
 
-2026-12-01 137 → 2026-12-31 145（+8）
+2026-12-02 137 → 2027-01-01 146（+9）
 
 
 ---

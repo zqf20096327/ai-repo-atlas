@@ -1,6 +1,6 @@
 # surmeliugur/VeloceRS
 
-⭐ 8 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/surmeliugur/VeloceRS) · [官网](https://github.com/surmeliugur/VeloceRS) · 个人维护
+⭐ 8 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/surmeliugur/VeloceRS) · [官网](https://github.com/surmeliugur/VeloceRS) · 个人维护
 
 **纯 Rust 本地 LLM 编排器：低显存硬件上运行大模型并接入编码 Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "surmeliugur/VeloceRS 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "surmeliugur/VeloceRS 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 4 --> 9
-    line [5, 8]
+    line [5, 8, 8]
 ```
 
-2026-12-30 5 → 2026-12-31 8（+3）
+2026-12-30 5 → 2027-01-01 8（+3）
 
 
 ---

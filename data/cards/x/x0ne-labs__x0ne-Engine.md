@@ -41,6 +41,18 @@
 > L13: an OpenAI-compatible API and its own GPU engine, x0ne Core. It runs on confidential GPUs
 > L25: > **Beta.** x0ne Engine is not end-to-end confidential yet, and `x0ne cloud`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "x0ne-labs/x0ne-Engine 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6f5c4533c87d` · [字段定义](../../DATASET.md)*

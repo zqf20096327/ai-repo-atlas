@@ -1,6 +1,6 @@
 # Alibaba-Quark/SSP
 
-⭐ 108 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Alibaba-Quark/SSP) · [官网](https://arxiv.org/abs/2510.18821) · 组织维护 · 中文 README
+⭐ 109 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Alibaba-Quark/SSP) · [官网](https://arxiv.org/abs/2510.18821) · 组织维护 · 中文 README
 
 **训练带搜索引擎调用能力的对抗自博弈 agent 的 RL 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alibaba-Quark/SSP 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 106 --> 109
-    line [107, 108, 108]
+    x-axis ["2026-12-03", "2026-12-25", "2027-01-01"]
+    y-axis "stars" 106 --> 110
+    line [107, 108, 109]
 ```
 
-2026-12-02 107 → 2026-12-31 108（+1）
+2026-12-03 107 → 2027-01-01 109（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlessandroCaforio/Academic-Writing
 
-⭐ 29 · Jupyter Notebook · MIT · 推送 2026-03-31 · [GitHub](https://github.com/AlessandroCaforio/Academic-Writing) · 个人维护
+⭐ 30 · Jupyter Notebook · MIT · 推送 2026-03-31 · [GitHub](https://github.com/AlessandroCaforio/Academic-Writing) · 个人维护
 
 **用 Claude Code 多智能体流程写实证经济学硕士论文的完整实践记录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlessandroCaforio/Academic-Writing 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 28, 29]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-12", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 28, 29, 30]
 ```
 
-2026-12-01 27 → 2026-12-31 29（+2）
+2026-12-02 28 → 2027-01-01 30（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # spiral/json-schema-generator
 
-⭐ 115 · PHP · MIT · 推送 2026-11-23 · [GitHub](https://github.com/spiral/json-schema-generator) · 组织维护
+⭐ 115 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/spiral/json-schema-generator) · 组织维护
 
 **从 PHP DTO 类生成 JSON Schema，用于 LLM 结构化输出与工具参数**
 
@@ -45,12 +45,12 @@ Spiral 维护的 PHP Composer 包：通过 Generator::generate 读取 DTO 类（
 ```mermaid
 xychart-beta
     title "spiral/json-schema-generator 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 114 --> 116
     line [115, 115]
 ```
 
-2026-12-02 115 → 2026-12-31 115（+0）
+2026-12-03 115 → 2027-01-01 115（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BurlacuAndrei/sparkkeep
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/BurlacuAndrei/sparkkeep) · 个人维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/BurlacuAndrei/sparkkeep) · 个人维护
 
 **自托管 AI 收集与分诊引擎：把链接笔记变成可执行看板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BurlacuAndrei/sparkkeep 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-21", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-21", "2027-01-01"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-01 10 → 2026-12-31 12（+2）
+2026-12-02 10 → 2027-01-01 12（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yanstd888/awesome-blood-agents 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "yanstd888/awesome-blood-agents 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 30]
 ```
 
-2026-12-30 29 → 2026-12-31 30（+1）
+2026-12-30 29 → 2027-01-01 30（+1）
 
 
 ---

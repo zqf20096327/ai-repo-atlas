@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Shashank-Tripathi-07/awesome-ml-systems-engineering 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-26", "2027-01-01"]
     y-axis "stars" 26 --> 30
     line [27, 29, 29]
 ```
 
-2026-12-01 27 → 2026-12-31 29（+2）
+2026-12-02 27 → 2027-01-01 29（+2）
 
 
 ---

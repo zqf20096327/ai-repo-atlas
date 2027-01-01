@@ -1,6 +1,6 @@
 # irtazahashmi/ironpet
 
-⭐ 17 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/irtazahashmi/ironpet) · [官网](https://ironpet.ai) · 个人维护
+⭐ 17 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/irtazahashmi/ironpet) · [官网](https://ironpet.ai) · 个人维护
 
 **Mac/iPhone/Watch 上监控与审批编码 agent 的桌面伴侣应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "irtazahashmi/ironpet 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-31"]
+    title "irtazahashmi/ironpet 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-12-21 15 → 2026-12-31 17（+2）
+2026-12-21 15 → 2027-01-01 17（+2）
 
 
 ---

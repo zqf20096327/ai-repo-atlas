@@ -1,6 +1,6 @@
 # leeguooooo/shikigami
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/leeguooooo/shikigami) · [官网](https://shikigami.leeguoo.com) · 个人维护 · 中文 README
+⭐ 37 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leeguooooo/shikigami) · [官网](https://shikigami.leeguoo.com) · 个人维护 · 中文 README
 
 **飞书/Lark 个人 AI 代答与编码任务交接助手**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "leeguooooo/shikigami 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 22 --> 26
-    line [23, 25]
+    title "leeguooooo/shikigami 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 22 --> 38
+    line [23, 25, 37]
 ```
 
-2026-12-30 23 → 2026-12-31 25（+2）
+2026-12-30 23 → 2027-01-01 37（+14）
 
 
 ---

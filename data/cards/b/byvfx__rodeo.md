@@ -1,6 +1,6 @@
 # byvfx/rodeo
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/byvfx/rodeo) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/byvfx/rodeo) · 个人维护
 
 **面向 VFX 破坏镜头的刚体与断裂求解器（Houdini 节点）**
 
@@ -40,6 +40,18 @@
 > L12: A research solver for rigid bodies and fracture, with a Houdini solver node for destruction shots. It started as an
 > L15: freedom per body). The learned part did not pay (see The network: a negative result).
 > L20: > Houdini node exist and are tested. Once the classical solver was tuned, the network no longer made it faster, so 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "byvfx/rodeo 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-31 3 → 2027-01-01 4（+1）
 
 
 ---

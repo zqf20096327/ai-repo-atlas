@@ -41,6 +41,18 @@
 > L75: ## 🤖 Machine Learning
 > L110: |🔍 Skill Details|Per-skill demand level predicted by Decision Tree|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VegirajuMahaveerVarma/skillgap-intelligence-system 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-31 42 → 2027-01-01 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `df46bd33a326` · [字段定义](../../DATASET.md)*

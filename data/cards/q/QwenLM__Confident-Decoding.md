@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "QwenLM/Confident-Decoding 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-31"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    title "QwenLM/Confident-Decoding 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2027-01-01"]
+    y-axis "stars" 35 --> 38
+    line [36, 37, 37]
 ```
 
-2026-12-01 35 → 2026-12-31 37（+2）
+2026-12-02 36 → 2027-01-01 37（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # d9d-project/d9d
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/d9d-project/d9d) · [官网](https://d9d-project.github.io/d9d/) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/d9d-project/d9d) · [官网](https://d9d-project.github.io/d9d/) · 组织维护
 
 **面向研究者/工程师的可组合 PyTorch 分布式训练框架**
 
@@ -45,13 +45,13 @@ d9d 是基于 PyTorch 的分布式训练框架：用户以纯 PyTorch 编写模�
 
 ```mermaid
 xychart-beta
-    title "d9d-project/d9d 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-31"]
-    y-axis "stars" 45 --> 50
-    line [46, 47, 48, 49, 49]
+    title "d9d-project/d9d 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-15", "2027-01-01"]
+    y-axis "stars" 46 --> 50
+    line [47, 48, 49, 49]
 ```
 
-2026-12-02 46 → 2026-12-31 49（+3）
+2026-12-03 47 → 2027-01-01 49（+2）
 
 
 ---

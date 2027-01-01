@@ -1,6 +1,6 @@
 # pzc2004/HSR_Nous
 
-⭐ 13 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/pzc2004/HSR_Nous) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/pzc2004/HSR_Nous) · 个人维护 · 中文 README
 
 **为星穹铁道玩家提供可复现的配装配队模拟求解环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pzc2004/HSR_Nous 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 14（+1）
 
 
 ---

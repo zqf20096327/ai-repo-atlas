@@ -40,6 +40,18 @@
 > L5: A Model Context Protocol (MCP) server for Strava integration. Access your activities, athlete stats, segments, and r
 > L13: This MCP server provides 11 tools to interact with your Strava account, organized into 5 categories:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eddmann/strava-mcp 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9aa5c7d6a2da` · [字段定义](../../DATASET.md)*

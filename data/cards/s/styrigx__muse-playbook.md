@@ -1,6 +1,6 @@
 # styrigx/muse-playbook
 
-⭐ 24 · Python · 推送 2026-12-27 · [GitHub](https://github.com/styrigx/muse-playbook) · 个人维护 · 中文 README
+⭐ 26 · Python · 推送 2026-12-27 · [GitHub](https://github.com/styrigx/muse-playbook) · 个人维护 · 中文 README
 
 **Meta Muse 个人 AI 助手的中文技巧手册：762 条玩法分类整理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "styrigx/muse-playbook 星数(近 7 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 9 --> 25
-    line [10, 12, 14, 16, 17, 23, 24]
+    title "styrigx/muse-playbook 星数(近 8 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 27
+    line [10, 12, 14, 16, 17, 23, 24, 26]
 ```
 
-2026-12-17 10 → 2026-12-31 24（+14）
+2026-12-17 10 → 2027-01-01 26（+16）
 
 
 ---

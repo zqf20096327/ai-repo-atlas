@@ -1,6 +1,6 @@
 # Softjey/claude-profiler
 
-⭐ 17 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Softjey/claude-profiler) · [官网](https://www.npmjs.com/package/claude-profiler) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Softjey/claude-profiler) · [官网](https://www.npmjs.com/package/claude-profiler) · 个人维护
 
 **为 Claude Code 会话做耗时分析：模型/工具/等待时间终端拆解**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Softjey/claude-profiler 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 17, 17]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 17, 18]
 ```
 
-2026-12-20 14 → 2026-12-31 17（+3）
+2026-12-20 14 → 2027-01-01 18（+4）
 
 
 ---

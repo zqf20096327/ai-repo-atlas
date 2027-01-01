@@ -1,6 +1,6 @@
 # onnx/onnxmltools
 
-⭐ 1,175 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/onnx/onnxmltools) · [官网](https://onnx.ai) · 组织维护
+⭐ 1,174 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/onnx/onnxmltools) · [官网](https://onnx.ai) · 组织维护
 
 **将多框架训练好的模型转换为 ONNX 格式的 Python 转换库**
 
@@ -44,13 +44,13 @@ ONNXMLTools 提供将 LightGBM、XGBoost、CatBoost、Core ML、H2O、libsvm、S
 
 ```mermaid
 xychart-beta
-    title "onnx/onnxmltools 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-15", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 1174 --> 1180
-    line [1179, 1178, 1177, 1176, 1175]
+    title "onnx/onnxmltools 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-15", "2026-12-22", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1173 --> 1180
+    line [1179, 1178, 1177, 1176, 1175, 1174]
 ```
 
-2026-12-01 1,179 → 2026-12-31 1,175（-4）
+2026-12-02 1,179 → 2027-01-01 1,174（-5）
 
 
 ---

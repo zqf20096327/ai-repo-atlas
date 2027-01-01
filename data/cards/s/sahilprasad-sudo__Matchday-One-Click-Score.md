@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sahilprasad-sudo/Matchday-One-Click-Score 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "sahilprasad-sudo/Matchday-One-Click-Score 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 8 --> 106
-    line [16, 98]
+    line [16, 98, 98]
 ```
 
-2026-12-30 16 → 2026-12-31 98（+82）
+2026-12-30 16 → 2027-01-01 98（+82）
 
 
 ---

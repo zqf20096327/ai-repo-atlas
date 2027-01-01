@@ -46,12 +46,12 @@ Python 实现的（多块）偏最小二乘回归包，用于对单变量或多�
 ```mermaid
 xychart-beta
     title "DTUComputeStatisticsAndDataAnalysis/MBPLS 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-31"]
+    x-axis ["2026-12-04", "2027-01-01"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-04 33 → 2026-12-31 33（+0）
+2026-12-04 33 → 2027-01-01 33（+0）
 
 
 ---

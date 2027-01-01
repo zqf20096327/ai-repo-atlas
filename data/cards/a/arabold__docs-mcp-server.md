@@ -1,10 +1,10 @@
 # arabold/docs-mcp-server
 
-⭐ 2,020 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/arabold/docs-mcp-server) · [官网](https://grounded.tools) · 个人维护
+⭐ 2,024 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/arabold/docs-mcp-server) · [官网](https://grounded.tools) · 个人维护
 
-**为 AI 编码助手提供版本匹配的文档检索 MCP 服务器**
+**为 AI 编码助手提供按版本索引的文档检索 MCP 服务器**
 
-面向 AI 编码助手的文档索引服务：从网站、GitHub 仓库、npm/PyPI 包与本地文件夹抓取文档，按库版本分别存储，通过 MCP 协议、命令行与 Web UI 提供全文与可选向量检索，使助手基于文档而非记忆回答。运行在本机，索引存于本地 SQLite；向量检索可接 OpenAI、Ollama、Gemini 等嵌入提供方，配本地模型时数据不离开本机。需 Node.js 22.14+ 或 Docker；支持 Helm/Kubernetes 部署与 OAuth2/OIDC 认证。
+一个 MCP 服务器：从网站、GitHub/Gitea/Forgejo 仓库、npm、PyPI 与本地文件夹抓取文档，按库版本分别建立索引，通过 MCP（stdio 或 Streamable HTTP）、命令行与 Web UI 提供检索；全文检索为主，可配置嵌入模型启用向量检索，索引用本地 SQLite 存储。需 Node.js 22.14+ 或 Docker 运行。遥测默认开启，可关闭。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 按库版本分别存储文档索引，检索定位到项目所用版本
-- 支持网页、GitHub、npm、PyPI、本地文件夹与 ZIP/TAR 归档，可读 HTML/PDF/Office/EPUB/Notebook 等格式
-- 通过 MCP（stdio 或 Streamable HTTP）服务任意 MCP 客户端，另提供 CLI 与 Web UI
-- llms.txt 感知的网页抓取与检索质量基准工具
+- 支持网站、代码托管仓库、npm/PyPI 包与本地文件夹/压缩包作为文档来源
+- 每个库版本独立索引，检索指向项目实际使用的版本
+- 抓取时识别 llms.txt 并优先读取站点发布的 Markdown 版本
+- 提供 CLI、Web UI 与 Helm/Kubernetes 部署方式
 
 ## 适用场景
 
-- 让 Cursor/Claude Code 等 MCP 客户端基于项目所用版本的官方文档回答
-- 为编码 agent 提供可脚本化的文档索引与检索 CLI
-- 本地部署文档知识库，配合本地嵌入模型保持数据在本机
+- 让编码助手按我项目的依赖版本查阅库文档
+- 为多个库的官方文档建立本地可检索索引
+- 在脚本或编码代理中用 CLI 索引和搜索文档
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Grounded Docs gives your AI coding assistant a documentation index that matches the library versions you use. It fet
-> L5: It is an open-source alternative to Context7, Nia and Ref.Tools.
 > L16: - Works with any MCP client, over stdio or Streamable HTTP.
+> L5: It is an open-source alternative to Context7, Nia and Ref.Tools.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "arabold/docs-mcp-server 星数(近 24 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1917 --> 2029
-    line [1926, 1931, 1934, 1938, 1942, 1946, 1949, 1955, 1959, 1962, 1968, 1970, 1978, 1979, 1981, 1985, 1989, 1994, 1998, 2001, 2005, 2012, 2019, 2020]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1922 --> 2033
+    line [1931, 1934, 1938, 1942, 1946, 1949, 1955, 1959, 1962, 1968, 1970, 1978, 1979, 1981, 1985, 1989, 1994, 1998, 2001, 2005, 2012, 2019, 2020, 2024]
 ```
 
-2026-12-02 1,926 → 2026-12-31 2,020（+94）
+2026-12-03 1,931 → 2027-01-01 2,024（+93）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `d82c17c22069` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `0b6d67122b84` · [字段定义](../../DATASET.md)*

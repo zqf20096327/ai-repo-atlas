@@ -1,6 +1,6 @@
 # WHU-Sigma/HyperSIGMA
 
-⭐ 403 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/WHU-Sigma/HyperSIGMA) · 组织维护 · 中文 README
+⭐ 405 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/WHU-Sigma/HyperSIGMA) · 组织维护 · 中文 README
 
 **高光谱遥感影像解译基础模型：预训练权重与多任务微调代码**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WHU-Sigma/HyperSIGMA 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 396 --> 404
-    line [397, 398, 399, 400, 401, 403]
+    title "WHU-Sigma/HyperSIGMA 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 396 --> 406
+    line [397, 398, 399, 400, 401, 403, 405]
 ```
 
-2026-12-01 397 → 2026-12-31 403（+6）
+2026-12-02 397 → 2027-01-01 405（+8）
 
 
 ---

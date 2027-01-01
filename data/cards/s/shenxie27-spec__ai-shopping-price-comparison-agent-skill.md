@@ -1,6 +1,6 @@
 # shenxie27-spec/ai-shopping-price-comparison-agent-skill
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/shenxie27-spec/ai-shopping-price-comparison-agent-skill) · [官网](https://api.solzero.top/ecom-rebate-app/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shenxie27-spec/ai-shopping-price-comparison-agent-skill) · [官网](https://api.solzero.top/ecom-rebate-app/) · 个人维护 · 中文 README
 
 **面向普通购物者的淘宝/拼多多 AI 比价与找低价 Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shenxie27-spec/ai-shopping-price-comparison-agent-skill 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

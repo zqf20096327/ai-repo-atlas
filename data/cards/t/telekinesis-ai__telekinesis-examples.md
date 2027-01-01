@@ -44,12 +44,12 @@ Telekinesis Agentic OS 的示例仓库：Telekinesis 是面向通用机器人的
 ```mermaid
 xychart-beta
     title "telekinesis-ai/telekinesis-examples 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-20", "2027-01-01"]
     y-axis "stars" 87 --> 90
     line [88, 89, 89]
 ```
 
-2026-12-02 88 → 2026-12-31 89（+1）
+2026-12-03 88 → 2027-01-01 89（+1）
 
 
 ---

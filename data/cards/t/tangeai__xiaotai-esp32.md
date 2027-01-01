@@ -1,6 +1,6 @@
 # tangeai/xiaotai-esp32
 
-⭐ 20 · C · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tangeai/xiaotai-esp32) · [官网](https://xiaotai.chat) · 组织维护 · 中文 README
+⭐ 20 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tangeai/xiaotai-esp32) · [官网](https://xiaotai.chat) · 组织维护 · 中文 README
 
 **给 ESP32 开发板刷的固件：AI 语音对话、微信通话与对讲**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tangeai/xiaotai-esp32 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2027-01-01"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 20, 20]
 ```
 
-2026-12-10 19 → 2026-12-31 20（+1）
+2026-12-10 19 → 2027-01-01 20（+1）
 
 
 ---

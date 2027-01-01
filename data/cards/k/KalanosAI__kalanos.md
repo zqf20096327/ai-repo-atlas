@@ -1,6 +1,6 @@
 # KalanosAI/kalanos
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/KalanosAI/kalanos) · [官网](https://kalanos.ai/grader) · 组织维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/KalanosAI/kalanos) · [官网](https://kalanos.ai/grader) · 组织维护
 
 **机器人数据集质量 CLI：训练前审计录制数据**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KalanosAI/kalanos 星数(近 4 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31"]
-    y-axis "stars" 8 --> 50
-    line [11, 12, 13, 47]
+    title "KalanosAI/kalanos 星数(近 5 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 8 --> 53
+    line [11, 12, 13, 47, 50]
 ```
 
-2026-12-23 11 → 2026-12-31 47（+36）
+2026-12-23 11 → 2027-01-01 50（+39）
 
 
 ---

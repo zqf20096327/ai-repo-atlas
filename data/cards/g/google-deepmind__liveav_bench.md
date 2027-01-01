@@ -45,13 +45,13 @@ Google DeepMind 发布的评测基准，用数分钟真实第一人称/屏幕共
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/liveav_bench 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    title "google-deepmind/liveav_bench 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-24 10 → 2026-12-31 11（+1）
+2026-12-24 10 → 2027-01-01 11（+1）
 
 
 ---

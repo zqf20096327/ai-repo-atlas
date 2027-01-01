@@ -1,6 +1,6 @@
 # hexaquarks/didakt
 
-⭐ 93 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/hexaquarks/didakt) · [官网](https://didakt.vercel.app) · 个人维护
+⭐ 152 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hexaquarks/didakt) · [官网](https://didakt.vercel.app) · 个人维护
 
 **面向科研人员的终端论文检索、PDF 阅读与文献组织工作台**
 
@@ -40,6 +40,18 @@
 > L8: A terminal workspace for finding, reading and organizing research papers from multiple providers.
 > L25: - Ask AI Chat about a paper and jump straight to cited pages.
 > L44: ## Install
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hexaquarks/didakt 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 88 --> 157
+    line [93, 152]
+```
+
+2026-12-31 93 → 2027-01-01 152（+59）
 
 
 ---

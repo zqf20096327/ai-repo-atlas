@@ -1,6 +1,6 @@
 # oy-ai/konyok
 
-⭐ 812 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/oy-ai/konyok) · [官网](https://oy-ai.dev/) · 个人维护
+⭐ 817 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/oy-ai/konyok) · [官网](https://oy-ai.dev/) · 个人维护
 
 **面向 Apple Silicon Mac 的本地 LLM 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oy-ai/konyok 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 891
-    line [13, 804, 812]
+    title "oy-ai/konyok 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 897
+    line [13, 804, 812, 817]
 ```
 
-2026-12-28 13 → 2026-12-31 812（+799）
+2026-12-28 13 → 2027-01-01 817（+804）
 
 
 ---

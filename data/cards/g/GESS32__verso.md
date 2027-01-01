@@ -1,6 +1,6 @@
 # GESS32/verso
 
-⭐ 4 · Rust · MPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/GESS32/verso) · 个人维护 · 中文 README
+⭐ 5 · Rust · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/GESS32/verso) · 个人维护 · 中文 README
 
 **本地 GPU 任务队列：让聊天模型与 ComfyUI 等工具共享一块 GPU**
 
@@ -41,6 +41,18 @@ Verso 为本地 AI 与其他工具排布任务队列，使多个引擎共享同�
 > L16: Verso queues jobs for local AI and other tools so they can share one GPU and CPU.
 > L49:  Write a tool. Describe a script, an HTTP service or a ComfyUI workflow in <code>verso.json</code>.
 > L53:  Give your agent tools. Connect Claude Code, Codex, OpenCode or pi to the station over MCP.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GESS32/verso 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-31 4 → 2027-01-01 5（+1）
 
 
 ---

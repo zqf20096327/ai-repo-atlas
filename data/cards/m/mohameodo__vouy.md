@@ -1,6 +1,6 @@
 # mohameodo/vouy
 
-⭐ 12 · Zig · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/mohameodo/vouy) · [官网](https://vo.uy) · 个人维护
+⭐ 13 · Zig · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mohameodo/vouy) · [官网](https://vo.uy) · 个人维护
 
 **桌面端 AI 编程 agent：修 bug、写测试、提交前审查**
 
@@ -44,13 +44,13 @@ Vouy 是一个面向桌面（macOS/Windows/Linux）的 AI 编程 agent 应用：
 
 ```mermaid
 xychart-beta
-    title "mohameodo/vouy 星数(近 7 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 13
-    line [3, 5, 6, 8, 9, 10, 12]
+    title "mohameodo/vouy 星数(近 8 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 14
+    line [3, 5, 6, 8, 9, 10, 12, 13]
 ```
 
-2026-12-20 3 → 2026-12-31 12（+9）
+2026-12-20 3 → 2027-01-01 13（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # ftooling/fmath
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ftooling/fmath) · [官网](https://ftooling.dev/) · 个人维护
+⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ftooling/fmath) · [官网](https://ftooling.dev/fmath/) · 个人维护
 
 **为 fcode 提供精确计算与形式化验证的垂直工具包**
 
@@ -45,12 +45,12 @@ Rust 工作区，含三个 crate：fmath-core 提供离线精确算术、符号�
 ```mermaid
 xychart-beta
     title "ftooling/fmath 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2026-12-31 10（+0）
+2026-12-26 10 → 2027-01-01 10（+0）
 
 
 ---

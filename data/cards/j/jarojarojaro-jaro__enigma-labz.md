@@ -1,6 +1,6 @@
 # jarojarojaro-jaro/enigma-labz
 
-⭐ 51 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/jarojarojaro-jaro/enigma-labz) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jarojarojaro-jaro/enigma-labz) · 个人维护
 
 **为 RX 7900 XTX 显卡提供本地 LLM 部署配置与实测数据**
 
@@ -44,13 +44,13 @@ Enigma LABZ 发布的单卡（RX 7900 XTX 24GB、Linux、默认频率）本地 L
 
 ```mermaid
 xychart-beta
-    title "jarojarojaro-jaro/enigma-labz 星数(近 5 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 15 --> 54
-    line [18, 20, 29, 50, 51]
+    title "jarojarojaro-jaro/enigma-labz 星数(近 6 点)"
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 14 --> 62
+    line [18, 20, 29, 50, 51, 58]
 ```
 
-2026-12-25 18 → 2026-12-31 51（+33）
+2026-12-25 18 → 2027-01-01 58（+40）
 
 
 ---

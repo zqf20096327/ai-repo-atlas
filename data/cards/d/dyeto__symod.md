@@ -40,6 +40,18 @@
 > L3: Symod ("see-mod", as in *see model*): lightweight, self-hosted tracing for LLM apps and agents. One binary, one SQLi
 > L5: symod receives OpenTelemetry traces (OTLP/HTTP) and shows every LLM call, tool call and retrieval as a timeline buil
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dyeto/symod 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-31 6 → 2027-01-01 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d585e1c35abf` · [字段定义](../../DATASET.md)*

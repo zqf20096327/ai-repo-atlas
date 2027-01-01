@@ -40,6 +40,18 @@
 > L3: Vision Transformer models in Rust, built with [`tch`], the Rust bindings for LibTorch.
 > L5: This crate is for building and experimenting with ViT-style image, video, sequence, and self-supervised transformer 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iBz-04/vitch 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-31 11 → 2027-01-01 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `70bfd8e26749` · [字段定义](../../DATASET.md)*

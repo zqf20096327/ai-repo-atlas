@@ -1,10 +1,10 @@
 # web-casa/divemakeup
 
-⭐ 1,607 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
+⭐ 1,616 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护
 
-**开源桌面 AI 伴侣：看屏幕、听语音、代你操作电脑**
+**桌面 AI 伴侣：看屏幕、指路或代操作，BYOK 多模型**
 
-基于纯 Go 的桌面 AI 伴侣应用，通过语音指令查看屏幕并执行操作或指出操作路径，提供代做与演示两种模式，含四级安全模式（Full Auto/AI Auto/Approval/Read-Only）、可撤销操作、HMAC IPC 与多进程隔离架构。模型自选（BYOK）：云端语音模型、本地 llama-server/Ollama 等，并可作为 MCP 2.0 server 供其他 agent 调用。提供 macOS/Windows/Linux 安装包，约 30 MB 内存占用，无需 Electron。
+开源桌面 AI 伴侣，纯 Go 实现、约 30 MB 内存、无 Electron，覆盖 macOS 14+/Windows/Linux。通过实时语音接收指令，读取用户授权的屏幕内容后以两种方式协助：代为点击输入（含 Full Auto/AI Auto/Approval/Read-Only 四种安全模式，终端命令、支付、删除前默认询问），或在屏幕上圈注并讲解操作步骤。模型由用户自备（云端 API 或本地 llama-server/Ollama 等），并提供 MCP 2.0 server（stdio/HTTP）供其他 agent 接入。安装包经签名公证，也可用 Go 从源码构建。
 
 ## 筛选速览
 
@@ -20,40 +20,41 @@
 
 ## 能力要点
 
-- 语音+截图驱动的桌面操作 agent，代点击输入或圈注讲解
-- 四级安全模式与独立进程审批窗口，Esc 15 ms 内收回控制
-- BYOK：Qwen/Gemini/OpenAI/豆包等云端与 Ollama/llama-server 等本地模型
-- 内置 MCP 2.0 server（stdio/HTTP），并提供 Skydive-Arena 基准评测
+- 两种协助模式：代操作（代点代输）与圈注讲解
+- 四种安全模式，敏感操作（终端/支付/删除）默认先询问；动作可撤销可重放
+- BYOK：云端 Qwen/Gemini/OpenAI 等、本地 llama-server/Ollama/LM Studio 等、订阅 CLI 桥接
+- 多进程纵深防御架构与 MCP 2.0 server（stdio + loopback HTTP/SSE）
 
 ## 适用场景
 
-- 用一句话完成邮件回复、表单填写、文件整理等桌面任务
-- 学习模式下让 AI 圈注界面位置并逐步讲解操作
-- 通过 MCP 将桌面操作能力接入其他 agent
-- 在虚拟机中使用 Full Auto 模式批量自动操作
+- 用语音让 AI 代为完成填表、整理文件、回复邮件等桌面操作
+- 让 AI 在屏幕上圈出控件并讲解，学习自己完成操作
+- 通过 MCP 把桌面控制能力接入其他 agent
+- 在虚拟机中以 Full Auto 模式跑自动化任务
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L15:  An open-source AI companion for your desktop. It sees your screen, then points the way or does it for you.
-> L86: ## Bring your own model
-> L91: - **For other agents:** an MCP 2.0 server over `stdio` or HTTP.
+> L54: - **Do it for me** — it clicks and types for you. Except in Full Auto, it asks first for terminal commands, payment
+> L88: - **Cloud, with live voice:** Qwen, Gemini, OpenAI, Doubao, MOSS and others. Platforms such as OpenRouter or OpenCo
+> L89: - **Local, at no cost:** the built-in `llama-server`, or Ollama, LM Studio, Lemonade and oMLX.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "web-casa/divemakeup 星数(近 13 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 27 --> 1750
-    line [170, 674, 987, 1167, 1295, 1335, 1386, 1431, 1472, 1514, 1525, 1587, 1607]
+    title "web-casa/divemakeup 星数(近 14 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 26 --> 1760
+    line [170, 674, 987, 1167, 1295, 1335, 1386, 1431, 1472, 1514, 1525, 1587, 1607, 1616]
 ```
 
-2026-12-18 170 → 2026-12-31 1,607（+1,437）
+2026-12-18 170 → 2027-01-01 1,616（+1,446）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d37e10ae723f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `27b30862766a` · [字段定义](../../DATASET.md)*

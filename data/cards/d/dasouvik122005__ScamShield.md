@@ -1,6 +1,6 @@
 # dasouvik122005/ScamShield
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-08-10 · [GitHub](https://github.com/dasouvik122005/ScamShield) · [官网](https://scamshield-w5dh.onrender.com/) · 个人维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-08-10 · [GitHub](https://github.com/dasouvik122005/ScamShield) · [官网](https://scamshield-w5dh.onrender.com/) · 个人维护
 
 **求职者的 AI 假招聘检测平台：实时计算职位信任分**
 
@@ -40,6 +40,18 @@
 > L16: **ScamShield** is an advanced, real-time AI/ML platform designed to protect job seekers from fraudulent employment 
 > L28: - **5-Pillar Trust Engine**: Employs a multi-faceted verification pipeline incorporating machine learning and heuri
 > L44: 1. **🧠 NLP Text Analysis**:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dasouvik122005/ScamShield 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-31 12 → 2027-01-01 13（+1）
 
 
 ---

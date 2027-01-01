@@ -1,6 +1,6 @@
 # fspinna/pyrregular
 
-⭐ 26 · Python · BSD-3-Clause · 推送 2026-10-18 · [GitHub](https://github.com/fspinna/pyrregular) · [官网](https://fspinna.github.io/pyrregular/) · 个人维护
+⭐ 26 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/fspinna/pyrregular) · [官网](https://fspinna.github.io/pyrregular/) · 个人维护
 
 **不规则时间序列的 Python 框架：34 个数据集与分类基准**
 
@@ -45,12 +45,12 @@ ICLR 2026 论文配套的 Python 框架，处理采样不均匀、缺失观测�
 ```mermaid
 xychart-beta
     title "fspinna/pyrregular 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-12-01 25 → 2026-12-31 26（+1）
+2026-12-02 25 → 2027-01-01 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mervew2003/langgraph
 
-⭐ 557 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Mervew2003/langgraph) · [官网](https://mervew2003.github.io/langgraph/) · 个人维护
+⭐ 575 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Mervew2003/langgraph) · [官网](https://mervew2003.github.io/langgraph/) · 个人维护
 
 **面向 LLM agent 开发者的有状态多智能体编排框架文档**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mervew2003/langgraph 星数(近 7 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 608
-    line [42, 182, 265, 374, 435, 499, 557]
+    title "Mervew2003/langgraph 星数(近 8 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 628
+    line [42, 182, 265, 374, 435, 499, 557, 575]
 ```
 
-2026-12-24 42 → 2026-12-31 557（+515）
+2026-12-24 42 → 2027-01-01 575（+533）
 
 
 ---

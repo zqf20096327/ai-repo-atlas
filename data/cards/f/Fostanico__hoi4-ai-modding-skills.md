@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Fostanico/hoi4-ai-modding-skills 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-31"]
+    title "Fostanico/hoi4-ai-modding-skills 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-31", "2027-01-01"]
     y-axis "stars" 12 --> 16
-    line [13, 15]
+    line [13, 15, 15]
 ```
 
-2026-12-04 13 → 2026-12-31 15（+2）
+2026-12-04 13 → 2027-01-01 15（+2）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alebal123bal/khadas_yolov8n_multithread 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-12-02 94 → 2026-12-31 94（+0）
+2026-12-03 94 → 2027-01-01 94（+0）
 
 
 ---

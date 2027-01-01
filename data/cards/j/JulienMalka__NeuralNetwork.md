@@ -40,6 +40,18 @@
 > L9: It has a backPropagation and a gradientDescent method to train it.
 > L11: The Main file is using the MNIST database to train a NeuronalNetwork with 30 neurons in the hidden layer, 28*28 neu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JulienMalka/NeuralNetwork 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-31 10 → 2027-01-01 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2e31121bce20` · [字段定义](../../DATASET.md)*

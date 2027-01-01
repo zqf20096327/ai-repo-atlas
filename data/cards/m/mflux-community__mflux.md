@@ -1,10 +1,10 @@
 # mflux-community/mflux
 
-⭐ 2,796 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
+⭐ 2,799 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mflux-community/mflux) · 组织维护
 
-**在 Mac 上本地运行最新生成式图像/视频模型的原生 MLX 实现**
+**在 Mac 上以原生 MLX 本地运行最新生成式图像模型**
 
-MFLUX 将 Huggingface Diffusers/Transformers 中的多个生成式图像模型逐行移植为 MLX 实现，全部从头用 MLX 编写，仅复用 Transformers 的 tokenizer。提供 CLI 与 Python API 两种使用方式，支持量化、本地模型加载、LoRA 微调与多 LoRA、ControlNet、放大、图像编辑等功能，并支持 schedulers、元数据导出与 mflux.web 命名空间下的第三方 UI 包及 mflux.extras 插件机制。面向在 Apple Silicon（及 NVIDIA 环境）上本地生成图像的用户。
+MFLUX 是多个 Hugging Face Diffusers/Transformers 生成式图像与视频模型的逐行 MLX 移植实现，全部用 MLX 从零实现，仅使用 Transformers 的 tokenizer。通过 CLI 命令或 Python API 生成图像，首次运行自动下载模型权重。支持 Z-Image、FLUX.1/.2/.3、Qwen Image、FIBO、SeedVR2、Depth Pro 等多个模型家族，提供量化、LoRA 微调与加载、ControlNet、图像编辑、放大、深度估计等功能。面向在 Apple Silicon Mac 上本地运行这些模型的用户，另提供 DGX/NVIDIA 安装路径。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ MFLUX 将 Huggingface Diffusers/Transformers 中的多个生成式图像模型�
 
 ## 能力要点
 
-- 多个生成式图像模型家族的 MLX 从零实现（Z-Image、FLUX.1/2/3、Qwen Image、SeedVR2、Depth Pro 等）
-- LoRA 微调与多 LoRA 加载，含 LyCORIS LoKr 支持
-- ControlNet、深度条件、inpainting、放大与多图编辑
-- CLI 与 Python API，量化与本地模型加载
+- FLUX、Qwen Image、Z-Image、SeedVR2 等多个模型家族的原生 MLX 实现
+- 支持 LoRA 加载/训练（含 multi-LoRA、LyCORIS LoKr）、ControlNet、inpainting、放大
+- 提供量化与本地模型加载，Apple M1 系列 GPU 可用 Float16 计算
+- CLI 与 Python API 两种使用方式，uv tool install 一条命令安装
 
 ## 适用场景
 
-- 在我的 Mac 上不依赖云端服务本地生成图像
-- 用 LoRA 微调定制图像生成风格
-- 对图片做编辑、inpainting 或放大处理
-- 做 Depth Pro 深度估计
+- 在没有云 GPU 的 Mac 上本地生成图像
+- 对 FLUX/Qwen 等模型做 LoRA 微调训练
+- 图像编辑、参考图生成、放大与深度图提取
 
 ## 场景标签
 
@@ -38,8 +37,8 @@ MFLUX 将 Huggingface Diffusers/Transformers 中的多个生成式图像模型�
 
 ## 证据(README 行号)
 
-> L16: MFLUX is a line-by-line MLX port of several state-of-the-art generative image models from the Huggingface Diffusers
 > L10: Run the latest state-of-the-art generative image models locally on your Mac in native MLX!
+> L16: MFLUX is a line-by-line MLX port of several state-of-the-art generative image models from the Huggingface Diffusers
 > L123: - Text-to-image and image-to-image generation.
 
 ## 星数曲线
@@ -47,13 +46,13 @@ MFLUX 将 Huggingface Diffusers/Transformers 中的多个生成式图像模型�
 ```mermaid
 xychart-beta
     title "mflux-community/mflux 星数(近 27 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2648 --> 2809
-    line [2661, 2664, 2667, 2670, 2672, 2674, 2679, 2697, 2704, 2711, 2716, 2720, 2725, 2730, 2740, 2747, 2753, 2754, 2759, 2761, 2766, 2770, 2774, 2778, 2782, 2790, 2796]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2651 --> 2812
+    line [2664, 2667, 2670, 2672, 2674, 2679, 2697, 2704, 2711, 2716, 2720, 2725, 2730, 2740, 2747, 2753, 2754, 2759, 2761, 2766, 2770, 2774, 2778, 2782, 2790, 2796, 2799]
 ```
 
-2026-12-02 2,661 → 2026-12-31 2,796（+135）
+2026-12-03 2,664 → 2027-01-01 2,799（+135）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4ab99f729031` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `515bfdba3937` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # gomate-community/TrustRAG
 
-⭐ 1,288 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/gomate-community/TrustRAG) · [官网](https://gomate-community.github.io/TrustRAG) · 组织维护 · 中文 README
+⭐ 1,287 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/gomate-community/TrustRAG) · [官网](https://gomate-community.github.io/TrustRAG) · 组织维护 · 中文 README
 
 **可配置模块化 RAG 框架：检索增强问答与深度搜索**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gomate-community/TrustRAG 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-22", "2026-12-31"]
+    title "gomate-community/TrustRAG 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-22", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1284 --> 1289
-    line [1285, 1286, 1287, 1288]
+    line [1285, 1286, 1287, 1288, 1287]
 ```
 
-2026-12-01 1,285 → 2026-12-31 1,288（+3）
+2026-12-02 1,285 → 2027-01-01 1,287（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # isonlycoolie/starfall
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/isonlycoolie/starfall) · [官网](https://theskyfall.site) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/isonlycoolie/starfall) · [官网](https://theskyfall.site) · 个人维护
 
 **开源自研桌面 AI 代理：用语音/文字让 AI 操作 Windows/Mac 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "isonlycoolie/starfall 星数(近 7 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 14
     line [4, 5, 6, 7, 12, 13, 13]
 ```
 
-2026-12-19 4 → 2026-12-31 13（+9）
+2026-12-19 4 → 2027-01-01 13（+9）
 
 
 ---

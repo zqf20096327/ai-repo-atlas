@@ -1,6 +1,6 @@
 # Steinbeck-Lab/DECIMER.ai
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Steinbeck-Lab/DECIMER.ai) · [官网](https://decimer.ai) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Steinbeck-Lab/DECIMER.ai) · [官网](https://decimer.ai) · 组织维护
 
 **从论文 PDF/图片中提取化学结构并转为 SMILES 的平台**
 
@@ -46,12 +46,12 @@ DECIMER（Deep lEarning for Chemical IMagE Recognition）从科学文献与图�
 ```mermaid
 xychart-beta
     title "Steinbeck-Lab/DECIMER.ai 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-14", "2026-12-31"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-14", "2027-01-01"]
     y-axis "stars" 5 --> 11
     line [6, 7, 10, 10]
 ```
 
-2026-11-26 6 → 2026-12-31 10（+4）
+2026-11-27 6 → 2027-01-01 10（+4）
 
 
 ---

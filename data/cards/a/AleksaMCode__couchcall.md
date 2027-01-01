@@ -1,6 +1,6 @@
 # AleksaMCode/couchcall
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AleksaMCode/couchcall) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AleksaMCode/couchcall) · 个人维护
 
 **自托管 Telegram 机器人：发消息即可把影视加入媒体库**
 
@@ -39,6 +39,18 @@
 
 > L13: **Couchcall** is a self-hosted Telegram bot that turns a message like "get me Metropolis" into a film or TV episode
 > L44: - **n8n**: runs the workflow that handles each message (`n8n/workflows/`). A model, reached through OpenRouter, wor
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AleksaMCode/couchcall 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-31 4 → 2027-01-01 7（+3）
 
 
 ---

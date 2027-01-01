@@ -1,6 +1,6 @@
 # microsoft/AIAgentsforITOps
 
-⭐ 88 · PowerShell · MIT · 推送 2026-09-22 · [GitHub](https://github.com/microsoft/AIAgentsforITOps) · 组织维护
+⭐ 89 · PowerShell · MIT · 推送 2026-09-22 · [GitHub](https://github.com/microsoft/AIAgentsforITOps) · 组织维护
 
 **面向 IT/Ops 的 Azure AI agent 基础设施管理工作坊**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/AIAgentsforITOps 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 87 --> 89
-    line [88, 88]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 87 --> 90
+    line [88, 89]
 ```
 
-2026-12-01 88 → 2026-12-31 88（+0）
+2026-12-02 88 → 2027-01-01 89（+1）
 
 
 ---

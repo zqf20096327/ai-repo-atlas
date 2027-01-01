@@ -1,6 +1,6 @@
 # Lumi-Family/lumi-voice
 
-⭐ 36 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lumi-Family/lumi-voice) · [官网](https://lumi-family.github.io/lumi-voice/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Lumi-Family/lumi-voice) · [官网](https://lumi-family.github.io/lumi-voice/) · 个人维护
 
 **为 Home Assistant 用户打造的带圆形 AMOLED 屏的自制语音卫星终端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lumi-Family/lumi-voice 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 34 --> 37
-    line [35, 36]
+    title "Lumi-Family/lumi-voice 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 34 --> 40
+    line [35, 36, 39]
 ```
 
-2026-12-30 35 → 2026-12-31 36（+1）
+2026-12-30 35 → 2027-01-01 39（+4）
 
 
 ---

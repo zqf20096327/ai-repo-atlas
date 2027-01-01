@@ -46,12 +46,12 @@ DOExPy 是面向自适应实验设计的 Python 库，基于 numpy、cvxpy 与 s
 ```mermaid
 xychart-beta
     title "Mojusko/experiment-design-mdp 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-01 13 → 2026-12-31 13（+0）
+2026-12-02 13 → 2027-01-01 13（+0）
 
 
 ---

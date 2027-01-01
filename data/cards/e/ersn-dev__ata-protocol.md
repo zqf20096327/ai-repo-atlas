@@ -1,6 +1,6 @@
 # ersn-dev/ata-protocol
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ersn-dev/ata-protocol) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给编码 agent 的迁移做行为等价验证的 CLI 工具**
 
@@ -11,7 +11,7 @@ ATA 位于迁移工具与编码 agent 之间：记录旧程序基线输入，运
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

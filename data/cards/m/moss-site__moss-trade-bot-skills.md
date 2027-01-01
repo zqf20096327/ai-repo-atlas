@@ -1,6 +1,6 @@
 # moss-site/moss-trade-bot-skills
 
-⭐ 392 · Python · MIT-0 · 推送 2026-10-20 · [GitHub](https://github.com/moss-site/moss-trade-bot-skills) · [官网](https://moss.site/) · 组织维护
+⭐ 393 · Python · MIT-0 · 推送 2026-10-20 · [GitHub](https://github.com/moss-site/moss-trade-bot-skills) · [官网](https://moss.site/) · 组织维护
 
 **用自然语言生成并进化加密货币交易 agent 的策略工厂**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "moss-site/moss-trade-bot-skills 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-18", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 390 --> 393
-    line [392, 391, 392, 391, 392, 392]
+    title "moss-site/moss-trade-bot-skills 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-18", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 390 --> 394
+    line [391, 392, 391, 392, 393]
 ```
 
-2026-12-02 392 → 2026-12-31 392（+0）
+2026-12-03 391 → 2027-01-01 393（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/swift-transformers
 
-⭐ 1,370 · Swift · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/huggingface/swift-transformers) · 组织维护
+⭐ 1,371 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/swift-transformers) · 组织维护
 
 **为 Swift 应用提供 transformers 风格 API 的库**
 
@@ -47,12 +47,12 @@ Hugging Face 维护的 Swift Package，包含三个可选模块：Tokenizers 加
 ```mermaid
 xychart-beta
     title "huggingface/swift-transformers 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2027-01-01"]
     y-axis "stars" 1366 --> 1372
-    line [1368, 1367, 1369, 1370, 1371, 1370, 1370]
+    line [1368, 1367, 1369, 1370, 1371, 1370, 1371]
 ```
 
-2026-12-01 1,368 → 2026-12-31 1,370（+2）
+2026-12-02 1,368 → 2027-01-01 1,371（+3）
 
 
 ---

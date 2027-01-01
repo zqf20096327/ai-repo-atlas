@@ -1,6 +1,6 @@
 # dreamference/ragon
 
-⭐ 43 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/dreamference/ragon) · [官网](https://ragon.dreamference.ai) · 组织维护
+⭐ 43 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/dreamference/ragon) · [官网](https://ragon.dreamference.ai) · 组织维护
 
 **在自有硬件上完全本地运行的编码 Agent（Codex 分支）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dreamference/ragon 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-27", "2027-01-01"]
     y-axis "stars" 1 --> 46
     line [4, 41, 42, 43, 43]
 ```
 
-2026-12-01 4 → 2026-12-31 43（+39）
+2026-12-02 4 → 2027-01-01 43（+39）
 
 
 ---

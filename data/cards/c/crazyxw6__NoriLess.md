@@ -1,6 +1,6 @@
 # crazyxw6/NoriLess
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/crazyxw6/NoriLess) · [官网](https://noriless.thevibehosting.com/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/crazyxw6/NoriLess) · [官网](https://noriless.thevibehosting.com/) · 个人维护 · 中文 README
 
 **BYOK 用户的本地多模型聊天客户端，带隐私脱敏**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "crazyxw6/NoriLess 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "crazyxw6/NoriLess 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 11]
 ```
 
-2026-12-30 3 → 2026-12-31 4（+1）
+2026-12-30 3 → 2027-01-01 11（+8）
 
 
 ---

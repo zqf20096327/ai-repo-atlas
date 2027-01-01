@@ -1,6 +1,6 @@
 # google/pyglove
 
-⭐ 725 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google/pyglove) · 组织维护
+⭐ 726 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google/pyglove) · 组织维护
 
 **Python 对象操控库：符号化编程支撑 AutoML 与程序搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "google/pyglove 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-17", "2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-17", "2026-12-27", "2027-01-01"]
     y-axis "stars" 724 --> 727
-    line [725, 726, 725, 725]
+    line [725, 726, 725, 726]
 ```
 
-2026-12-01 725 → 2026-12-31 725（+0）
+2026-12-02 725 → 2027-01-01 726（+1）
 
 
 ---

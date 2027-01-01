@@ -45,13 +45,13 @@ BOLDFlow 的官方 PyTorch 实现，为 ICLR 2027 论文代码。模型以条件
 
 ```mermaid
 xychart-beta
-    title "Prot10/boldflow 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "Prot10/boldflow 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-30 3 → 2026-12-31 4（+1）
+2026-12-30 3 → 2027-01-01 4（+1）
 
 
 ---

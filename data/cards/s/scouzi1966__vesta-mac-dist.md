@@ -44,13 +44,13 @@ Vesta 是面向 macOS Tahoe（26.0+）Apple Silicon 用户的 SwiftUI AI 聊天�
 
 ```mermaid
 xychart-beta
-    title "scouzi1966/vesta-mac-dist 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    title "scouzi1966/vesta-mac-dist 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 84 --> 86
+    line [85, 85]
 ```
 
-2026-12-02 84 → 2026-12-31 85（+1）
+2026-12-03 85 → 2027-01-01 85（+0）
 
 
 ---

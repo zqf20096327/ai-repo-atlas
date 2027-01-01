@@ -1,6 +1,6 @@
 # fendouai/OpenCVTutorials
 
-⭐ 1,440 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/fendouai/OpenCVTutorials) · [官网](http://woshicver.com/) · 个人维护 · 中文 README
+⭐ 1,439 · Python · Apache-2.0 · 推送 2026-07-28 · [GitHub](https://github.com/fendouai/OpenCVTutorials) · [官网](http://woshicver.com/) · 个人维护 · 中文 README
 
 **OpenCV-Python 4.1 官方教程的中文翻译文档**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "fendouai/OpenCVTutorials 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-09", "2026-12-31"]
+    title "fendouai/OpenCVTutorials 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2027-01-01"]
     y-axis "stars" 1438 --> 1441
-    line [1440, 1439, 1440, 1440]
+    line [1439, 1440, 1439]
 ```
 
-2026-12-01 1,440 → 2026-12-31 1,440（+0）
+2026-12-02 1,439 → 2027-01-01 1,439（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # keyshadougherty70-dev/coregold-usdt-trc20-first-time-deposit-checklist.md
 
-⭐ 6 · 推送 2026-12-30 · [GitHub](https://github.com/keyshadougherty70-dev/coregold-usdt-trc20-first-time-deposit-checklist.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 15 · 推送 2026-12-30 · [GitHub](https://github.com/keyshadougherty70-dev/coregold-usdt-trc20-first-time-deposit-checklist.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **零基础用户用 USDT 开虚拟卡订阅海外 AI 服务的核对清单**
 
@@ -38,6 +38,18 @@
 > L2: 专为零基础小白准备的“首次开卡全流程核对清单”：把提前买 U 避开 T+1 冻结、TRC20 转账核对、开卡缓冲计算、账单地址复制、绑定 Apple Pay/Google Pay 以及常见卡点速查全部整理成一张可打勾的执行表。
 > L5: 如果你从来没开过虚拟卡，也不想看一堆复杂的金融名词，直接把这篇文章当成**执行清单**，从上往下一步一步打勾，第一次也能顺利搞定海外 AI 订阅。
 > L28: - [ ] **选对卡段分类**：订 ChatGPT / Claude / Gemini / Midjourney / Cursor / API 选 **「AI 工具」** 分类；买域名 / 云主机 / 独立站 / 海淘 / 投海
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "keyshadougherty70-dev/coregold-usdt-trc20-first-time-deposit-checklist.md 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 16
+    line [6, 15]
+```
+
+2026-12-31 6 → 2027-01-01 15（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ararararararaki/TK-Prompt-Canvas
 
-⭐ 3 · HTML · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Ararararararaki/TK-Prompt-Canvas) · [官网](https://github.com/Ararararararaki/TK-Prompt-Canvas/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Ararararararaki/TK-Prompt-Canvas) · [官网](https://github.com/Ararararararaki/TK-Prompt-Canvas/releases/latest) · 个人维护 · 中文 README
 
 **Windows AI 绘图提示词工作台：图生提示词并接 ComfyUI 生图**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ararararararaki/TK-Prompt-Canvas 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-31"]
+    x-axis ["2026-12-20", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-31 3（+0）
+2026-12-20 3 → 2027-01-01 3（+0）
 
 
 ---

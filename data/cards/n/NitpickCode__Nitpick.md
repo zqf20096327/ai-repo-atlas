@@ -1,6 +1,6 @@
 # NitpickCode/Nitpick
 
-⭐ 67 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NitpickCode/Nitpick) · [官网](https://nitpickcode.github.io/nitpick-website/) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NitpickCode/Nitpick) · [官网](https://nitpickcode.github.io/nitpick-website/) · 个人维护
 
 **面向开发者的 AI PR 代码审查工具，只报真实 bug 与安全问题**
 
@@ -45,13 +45,13 @@ Nitpick 以 GitHub Action 或 CLI 形式读取 pull request diff，标记真实 
 
 ```mermaid
 xychart-beta
-    title "NitpickCode/Nitpick 星数(近 11 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 38 --> 69
-    line [40, 45, 49, 51, 56, 57, 59, 61, 60, 61, 67]
+    title "NitpickCode/Nitpick 星数(近 12 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 37 --> 79
+    line [40, 45, 49, 51, 56, 57, 59, 61, 60, 61, 67, 76]
 ```
 
-2026-12-18 40 → 2026-12-31 67（+27）
+2026-12-18 40 → 2027-01-01 76（+36）
 
 
 ---

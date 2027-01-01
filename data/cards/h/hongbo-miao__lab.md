@@ -1,6 +1,6 @@
 # hongbo-miao/lab
 
-⭐ 303 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hongbo-miao/lab) · 个人维护
+⭐ 304 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hongbo-miao/lab) · 个人维护
 
 **AI agents 与 AI 模型技术栈的知识清单仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hongbo-miao/lab 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-31"]
-    y-axis "stars" 302 --> 304
-    line [303, 303]
+    x-axis ["2026-12-21", "2027-01-01"]
+    y-axis "stars" 302 --> 305
+    line [303, 304]
 ```
 
-2026-12-21 303 → 2026-12-31 303（+0）
+2026-12-21 303 → 2027-01-01 304（+1）
 
 
 ---

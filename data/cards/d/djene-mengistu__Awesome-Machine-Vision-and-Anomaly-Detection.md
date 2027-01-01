@@ -1,6 +1,6 @@
 # djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection
 
-⭐ 22 · Python · 推送 2026-12-03 · [GitHub](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · [官网](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · 个人维护
+⭐ 23 · Python · 推送 2026-12-03 · [GitHub](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · [官网](https://github.com/djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection) · 个人维护
 
 **工业异常检测与缺陷分割的论文策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "djene-mengistu/Awesome-Machine-Vision-and-Anomaly-Detection 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23]
 ```
 
-2026-12-01 20 → 2026-12-31 22（+2）
+2026-12-02 20 → 2027-01-01 23（+3）
 
 
 ---

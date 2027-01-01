@@ -44,13 +44,13 @@ TensorFlow 官方仓库（已声明 DEPRECATED）提供的 Python API：通过 r
 
 ```mermaid
 xychart-beta
-    title "tensorflow/cloud 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-05", "2026-12-31"]
+    title "tensorflow/cloud 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-31", "2027-01-01"]
     y-axis "stars" 379 --> 383
-    line [380, 381, 382]
+    line [380, 381, 382, 382]
 ```
 
-2026-12-01 380 → 2026-12-31 382（+2）
+2026-12-02 380 → 2027-01-01 382（+2）
 
 
 ---

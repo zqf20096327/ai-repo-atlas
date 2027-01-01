@@ -45,12 +45,12 @@ ICLR 2026 论文的官方实现：把任意带标签图经结构引导的可逆�
 ```mermaid
 xychart-beta
     title "BUPT-GAMMA/Graph-Tokenization-for-Bridging-Graphs-and-Transformers 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-12-02 39 → 2026-12-31 39（+0）
+2026-12-03 39 → 2027-01-01 39（+0）
 
 
 ---

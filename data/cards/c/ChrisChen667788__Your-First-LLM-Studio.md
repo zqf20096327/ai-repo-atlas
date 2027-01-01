@@ -1,6 +1,6 @@
 # ChrisChen667788/Your-First-LLM-Studio
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio/blob/main/docs/README.md) · 个人维护 · 中文 README
+⭐ 79 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio/blob/main/docs/README.md) · 个人维护 · 中文 README
 
 **在自己的任务上比较本地 LLM 的评测工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ChrisChen667788/Your-First-LLM-Studio 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-16", "2027-01-01"]
     y-axis "stars" 78 --> 83
     line [81, 82, 81, 79, 79]
 ```
 
-2026-12-01 81 → 2026-12-31 79（-2）
+2026-12-02 81 → 2027-01-01 79（-2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "timothy-watt/python-for-ai-ml 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-10", "2026-12-31"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    title "timothy-watt/python-for-ai-ml 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
+    y-axis "stars" 31 --> 34
+    line [32, 33, 33]
 ```
 
-2026-12-01 31 → 2026-12-31 33（+2）
+2026-12-02 32 → 2027-01-01 33（+1）
 
 
 ---

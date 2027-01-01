@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "grayrepo-byte/Agenvas 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-31"]
+    title "grayrepo-byte/Agenvas 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-10-18 3 → 2026-12-31 10（+7）
+2026-10-18 3 → 2027-01-01 10（+7）
 
 
 ---

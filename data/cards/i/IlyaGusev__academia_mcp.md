@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IlyaGusev/academia_mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "IlyaGusev/academia_mcp 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 92 --> 95
-    line [94, 93]
+    line [94, 93, 93]
 ```
 
-2026-12-02 94 → 2026-12-31 93（-1）
+2026-12-03 94 → 2027-01-01 93（-1）
 
 
 ---

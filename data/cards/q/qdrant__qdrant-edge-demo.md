@@ -44,13 +44,13 @@ qdrant 维护的概念验证项目，演示智能眼镜在无网络连接时记�
 
 ```mermaid
 xychart-beta
-    title "qdrant/qdrant-edge-demo 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-31"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    title "qdrant/qdrant-edge-demo 星数(近 2 点)"
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 64 --> 66
+    line [65, 65]
 ```
 
-2026-12-01 64 → 2026-12-31 65（+1）
+2026-12-02 65 → 2027-01-01 65（+0）
 
 
 ---

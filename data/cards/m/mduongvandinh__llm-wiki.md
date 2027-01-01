@@ -1,6 +1,6 @@
 # mduongvandinh/llm-wiki
 
-⭐ 222 · HTML · MIT · 推送 2026-04-16 · [GitHub](https://github.com/mduongvandinh/llm-wiki) · 个人维护
+⭐ 223 · HTML · MIT · 推送 2026-04-16 · [GitHub](https://github.com/mduongvandinh/llm-wiki) · 个人维护
 
 **由 LLM 自动构建与维护的个人知识库系统**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mduongvandinh/llm-wiki 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 220 --> 223
-    line [221, 222, 222]
+    title "mduongvandinh/llm-wiki 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 221 --> 224
+    line [222, 223]
 ```
 
-2026-12-02 221 → 2026-12-31 222（+1）
+2026-12-03 222 → 2027-01-01 223（+1）
 
 
 ---

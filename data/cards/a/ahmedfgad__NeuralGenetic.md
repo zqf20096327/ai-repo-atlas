@@ -43,13 +43,13 @@ NeuralGenetic 是 PyGAD 库的 pygad.gann 模块源码仓库，用于以遗传�
 
 ```mermaid
 xychart-beta
-    title "ahmedfgad/NeuralGenetic 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-31"]
+    title "ahmedfgad/NeuralGenetic 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-31", "2027-01-01"]
     y-axis "stars" 252 --> 255
-    line [254, 253, 254]
+    line [254, 253, 254, 254]
 ```
 
-2026-12-01 254 → 2026-12-31 254（+0）
+2026-12-02 254 → 2027-01-01 254（+0）
 
 
 ---

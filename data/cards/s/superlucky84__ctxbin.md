@@ -1,6 +1,6 @@
 # superlucky84/ctxbin
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/superlucky84/ctxbin) · [官网](https://superlucky84.github.io/ctxbin/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/superlucky84/ctxbin) · [官网](https://superlucky84.github.io/ctxbin/) · 个人维护
 
 **CLI 工具：为 AI 编码 agent 存取复用项目上下文与技能**
 
@@ -46,12 +46,12 @@ ctxbin 是一个 Node.js CLI，将分支级上下文、agent 规则与技能以 
 ```mermaid
 xychart-beta
     title "superlucky84/ctxbin 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2026-12-31 14（+0）
+2026-12-03 14 → 2027-01-01 14（+0）
 
 
 ---

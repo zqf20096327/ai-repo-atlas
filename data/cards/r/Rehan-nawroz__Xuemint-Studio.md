@@ -42,6 +42,18 @@
 > L48: - **Bring your own key.** Plug-and-play presets for OpenAI, Anthropic, Google Gemini, Groq, OpenRouter, Mistral, De
 > L94: The key rule: **every change goes through one operation layer**, whether it comes from the UI, the chat, MCP, or th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rehan-nawroz/Xuemint-Studio 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `ea7f7bbb5e7b` · [字段定义](../../DATASET.md)*

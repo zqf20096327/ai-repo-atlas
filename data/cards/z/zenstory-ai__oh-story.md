@@ -1,6 +1,6 @@
 # zenstory-ai/oh-story
 
-⭐ 10,065 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zenstory-ai/oh-story) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
+⭐ 10,104 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zenstory-ai/oh-story) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
 
 **装进编程 Agent 的网文写作 skill 包，覆盖扫榜到成稿**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zenstory-ai/oh-story 星数(近 8 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 9599 --> 10107
-    line [9641, 9680, 9742, 9780, 9825, 9910, 9959, 10065]
+    title "zenstory-ai/oh-story 星数(近 9 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 9595 --> 10150
+    line [9641, 9680, 9742, 9780, 9825, 9910, 9959, 10065, 10104]
 ```
 
-2026-12-21 9,641 → 2026-12-31 10,065（+424）
+2026-12-21 9,641 → 2027-01-01 10,104（+463）
 
 
 ---

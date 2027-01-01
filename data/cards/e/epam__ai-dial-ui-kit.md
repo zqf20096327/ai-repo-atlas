@@ -46,12 +46,12 @@ EPAM 发布的生产级 React 组件库（TypeScript 编写，Apache 2.0），�
 ```mermaid
 xychart-beta
     title "epam/ai-dial-ui-kit 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-31 10（+0）
+2026-12-03 10 → 2027-01-01 10（+0）
 
 
 ---

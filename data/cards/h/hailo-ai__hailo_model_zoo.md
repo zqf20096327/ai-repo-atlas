@@ -1,6 +1,6 @@
 # hailo-ai/hailo_model_zoo
 
-⭐ 731 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hailo-ai/hailo_model_zoo) · 组织维护
+⭐ 732 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/hailo-ai/hailo_model_zoo) · 组织维护
 
 **为 Hailo 加速硬件提供预训练模型与编译评估环境**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hailo-ai/hailo_model_zoo 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 726 --> 732
-    line [727, 728, 729, 730, 731, 731]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-13", "2026-12-18", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 726 --> 733
+    line [727, 728, 729, 730, 731, 732]
 ```
 
-2026-12-01 727 → 2026-12-31 731（+4）
+2026-12-02 727 → 2027-01-01 732（+5）
 
 
 ---

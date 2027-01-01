@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agynio/claude-map-reduce-memory 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    title "agynio/claude-map-reduce-memory 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-12-02 29 → 2026-12-31 30（+1）
+2026-12-03 30 → 2027-01-01 30（+0）
 
 
 ---

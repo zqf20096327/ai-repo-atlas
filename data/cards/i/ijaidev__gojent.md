@@ -1,6 +1,6 @@
 # ijaidev/gojent
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ijaidev/gojent) · [官网](gojent.com) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ijaidev/gojent) · [官网](gojent.com) · 个人维护
 
 **Go 开发者的轻量 AI agent 运行时：流式循环、类型化工具、多模型适配**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ijaidev/gojent 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-31"]
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-09", "2026-12-12", "2027-01-01"]
     y-axis "stars" 6 --> 15
     line [7, 10, 12, 14, 14]
 ```
 
-2026-11-25 7 → 2026-12-31 14（+7）
+2026-11-26 7 → 2027-01-01 14（+7）
 
 
 ---

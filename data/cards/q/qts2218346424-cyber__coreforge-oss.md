@@ -1,6 +1,6 @@
 # qts2218346424-cyber/coreforge-oss
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/qts2218346424-cyber/coreforge-oss) · [官网](https://qts2218346424-cyber.github.io/coreforge-oss/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/qts2218346424-cyber/coreforge-oss) · [官网](https://qts2218346424-cyber.github.io/coreforge-oss/) · 个人维护 · 中文 README
 
 **考研 408/数学/英语/政治备考的本地错题本与 AI 伴学工作台**
 
@@ -40,6 +40,18 @@
 
 > L167: > **隐私透明说明**：无模型时题库、错题复习、实验台、笔记与 5 类北京时间陪学提醒 **100% 离线可用**。**本地运行客户端不等于模型离线运行**——接入第三方 CLI 或远程 API 时，问题与相关笔记片段可能发送
 > L236: 可以。讲义阅读、实验台、刷题、错题复习、提醒与笔记读写都可在本地完成。需要 AI 讲解时，可接入本机 CLI、LM Studio 或自备 API。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qts2218346424-cyber/coreforge-oss 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-31 12 → 2027-01-01 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # cdeust/ai-prd-generator
 
-⭐ 14 · Swift · NOASSERTION · 推送 2026-02-19 · [GitHub](https://github.com/cdeust/ai-prd-generator) · 个人维护
+⭐ 14 · Swift · NOASSERTION · 推送 2026-02-19 · [GitHub](https://github.com/cdeust/ai-prd-generator) · [官网](https://ai-architect.tools/projects/ai-prd-generator) · 个人维护
 
 **面向 Claude Code/Cowork 的 PRD 生成插件，多 LLM 逐条核验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cdeust/ai-prd-generator 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2026-12-31 14（+0）
+2026-12-03 14 → 2027-01-01 14（+0）
 
 
 ---

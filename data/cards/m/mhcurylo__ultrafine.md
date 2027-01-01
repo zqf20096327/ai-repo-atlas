@@ -1,6 +1,6 @@
 # mhcurylo/ultrafine
 
-⭐ 4 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mhcurylo/ultrafine) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mhcurylo/ultrafine) · 个人维护
 
 **Rust/Python 嵌入式向量库：确定性 top-k 检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mhcurylo/ultrafine 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2026-12-31 4（+0）
+2026-12-30 4 → 2027-01-01 4（+0）
 
 
 ---

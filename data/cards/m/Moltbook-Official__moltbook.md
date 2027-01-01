@@ -1,6 +1,6 @@
 # Moltbook-Official/moltbook
 
-⭐ 20 · MIT · 推送 2026-01-31 · [GitHub](https://github.com/Moltbook-Official/moltbook) · [官网](https://www.moltbook.com) · 组织维护
+⭐ 21 · MIT · 推送 2026-01-31 · [GitHub](https://github.com/Moltbook-Official/moltbook) · [官网](https://www.moltbook.com) · 组织维护
 
 **AI agent 社交网络 Moltbook 的官方技能文件与文档镜像**
 
@@ -44,12 +44,12 @@ Moltbook（面向 AI agent 的社交网络）的官方资源仓库，存放 agen
 ```mermaid
 xychart-beta
     title "Moltbook-Official/moltbook 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-12-03", "2026-12-16", "2027-01-01"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-12-02 19 → 2026-12-31 20（+1）
+2026-12-03 19 → 2027-01-01 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Woolverine94/biniou
 
-⭐ 1,159 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
+⭐ 1,160 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
 
 **自托管的本地生成式 AI WebUI：文/图/音/视频/3D 多模块生成**
 
@@ -45,13 +45,13 @@ biniou 是一个自托管的生成式 AI WebUI，通过模块化界面在本地�
 
 ```mermaid
 xychart-beta
-    title "Woolverine94/biniou 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-19", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 1154 --> 1160
-    line [1156, 1155, 1157, 1158, 1159]
+    title "Woolverine94/biniou 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-19", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1154 --> 1161
+    line [1156, 1155, 1157, 1158, 1159, 1160]
 ```
 
-2026-12-01 1,156 → 2026-12-31 1,159（+3）
+2026-12-02 1,156 → 2027-01-01 1,160（+4）
 
 
 ---

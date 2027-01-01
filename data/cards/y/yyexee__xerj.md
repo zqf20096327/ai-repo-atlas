@@ -1,6 +1,6 @@
 # yyexee/xerj
 
-⭐ 276 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/yyexee/xerj) · [官网](https://yyexee.github.io/xerj/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 LLM agent 提供语义检索与 MCP 服务的工具**
 
@@ -11,7 +11,7 @@ xerj 定位为面向 agent 的 AI 搜索引擎与 MCP 服务器，打包为独�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

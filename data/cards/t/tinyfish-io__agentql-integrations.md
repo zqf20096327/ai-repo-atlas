@@ -44,12 +44,12 @@ AgentQL 官方维护的集成仓库：AgentQL 通过 AgentQL 查询或自然语�
 ```mermaid
 xychart-beta
     title "tinyfish-io/agentql-integrations 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-12-02 33 → 2026-12-31 34（+1）
+2026-12-03 33 → 2027-01-01 34（+1）
 
 
 ---

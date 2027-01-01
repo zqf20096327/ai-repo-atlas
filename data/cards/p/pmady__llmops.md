@@ -1,6 +1,6 @@
 # pmady/llmops
 
-⭐ 21 · Shell · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/pmady/llmops) · 个人维护
+⭐ 22 · Shell · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/pmady/llmops) · 个人维护
 
 **LLMOps 工具、框架与资源的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pmady/llmops 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-26", "2026-12-31"]
-    y-axis "stars" 19 --> 22
-    line [21, 20, 21, 21]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-26", "2027-01-01"]
+    y-axis "stars" 19 --> 23
+    line [21, 20, 21, 22]
 ```
 
-2026-12-02 21 → 2026-12-31 21（+0）
+2026-12-03 21 → 2027-01-01 22（+1）
 
 
 ---

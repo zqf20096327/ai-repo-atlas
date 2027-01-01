@@ -1,6 +1,6 @@
 # tamtom/phonedive
 
-⭐ 61 · Swift · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/tamtom/phonedive) · [官网](https://omartamimi.com/tools/phonedive/?lang=en) · 个人维护
+⭐ 76 · Swift · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/tamtom/phonedive) · [官网](https://omartamimi.com/tools/phonedive/?lang=en) · 个人维护
 
 **Android/iOS 手机语音视觉控制助手，开源 Skydive 替代**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tamtom/phonedive 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 41 --> 62
-    line [42, 61]
+    title "tamtom/phonedive 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 39 --> 79
+    line [42, 61, 76]
 ```
 
-2026-12-30 42 → 2026-12-31 61（+19）
+2026-12-30 42 → 2027-01-01 76（+34）
 
 
 ---

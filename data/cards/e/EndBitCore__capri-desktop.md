@@ -1,6 +1,6 @@
 # EndBitCore/capri-desktop
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/EndBitCore/capri-desktop) · 个人维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/EndBitCore/capri-desktop) · 个人维护
 
 **Windows 桌面 AI 伴侣：本地/云模型驱动的动画角色与 PC 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EndBitCore/capri-desktop 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

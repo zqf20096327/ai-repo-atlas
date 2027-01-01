@@ -1,6 +1,6 @@
 # Hye-steam/VantaCode
 
-⭐ 42 · Kotlin · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Hye-steam/VantaCode) · [官网](https://hye-steam.github.io/VantaCode/) · 个人维护 · 中文 README
+⭐ 44 · Kotlin · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Hye-steam/VantaCode) · [官网](https://hye-steam.github.io/VantaCode/) · 个人维护 · 中文 README
 
 **Android 上的 AI 编程 Agent：手机内完成写码、调试与构建**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hye-steam/VantaCode 星数(近 7 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 18 --> 44
-    line [20, 21, 22, 23, 37, 38, 42]
+    title "Hye-steam/VantaCode 星数(近 8 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 46
+    line [20, 21, 22, 23, 37, 38, 42, 44]
 ```
 
-2026-12-17 20 → 2026-12-31 42（+22）
+2026-12-17 20 → 2027-01-01 44（+24）
 
 
 ---

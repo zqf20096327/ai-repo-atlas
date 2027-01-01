@@ -1,6 +1,6 @@
 # InCogNiTo124/knarrow
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/InCogNiTo124/knarrow) · [官网](https://knarrow.readthedocs.io/en/latest/) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/InCogNiTo124/knarrow) · [官网](https://knarrow.readthedocs.io/en/latest/) · 个人维护
 
 **检测数据序列拐点(knee point)的 Python 库，含 CLI**
 
@@ -43,12 +43,12 @@ knarrow 是一个用多种方法检测曲线拐点(knee point)的 Python 库：�
 ```mermaid
 xychart-beta
     title "InCogNiTo124/knarrow 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-01 19 → 2026-12-31 19（+0）
+2026-12-02 19 → 2027-01-01 19（+0）
 
 
 ---

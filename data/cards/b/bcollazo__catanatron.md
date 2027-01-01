@@ -1,6 +1,6 @@
 # bcollazo/catanatron
 
-⭐ 455 · Python · GPL-3.0 · 推送 2026-09-16 · [GitHub](https://github.com/bcollazo/catanatron) · [官网](https://docs.catanatron.com) · 个人维护
+⭐ 456 · Python · GPL-3.0 · 推送 2026-09-16 · [GitHub](https://github.com/bcollazo/catanatron) · [官网](https://docs.catanatron.com) · 个人维护
 
 **卡坦岛（Settlers of Catan）游戏模拟器与 AI 机器人**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bcollazo/catanatron 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 448 --> 456
-    line [449, 450, 451, 452, 453, 454, 455]
+    title "bcollazo/catanatron 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 448 --> 457
+    line [449, 450, 451, 452, 453, 454, 455, 456]
 ```
 
-2026-12-02 449 → 2026-12-31 455（+6）
+2026-12-03 449 → 2027-01-01 456（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # eyuputku57-ops/claude-opus-5-6-sonnet-5-6-card-opening-tutorial.md
 
-⭐ 14 · 推送 2026-12-29 · [GitHub](https://github.com/eyuputku57-ops/claude-opus-5-6-sonnet-5-6-card-opening-tutorial.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 23 · 推送 2026-12-29 · [GitHub](https://github.com/eyuputku57-ops/claude-opus-5-6-sonnet-5-6-card-opening-tutorial.md) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向小白的 Claude 会员/API 绑卡付费分步教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "eyuputku57-ops/claude-opus-5-6-sonnet-5-6-card-opening-tutorial.md 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 7 --> 15
-    line [8, 14]
+    title "eyuputku57-ops/claude-opus-5-6-sonnet-5-6-card-opening-tutorial.md 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 7 --> 24
+    line [8, 14, 23]
 ```
 
-2026-12-30 8 → 2026-12-31 14（+6）
+2026-12-30 8 → 2027-01-01 23（+15）
 
 
 ---

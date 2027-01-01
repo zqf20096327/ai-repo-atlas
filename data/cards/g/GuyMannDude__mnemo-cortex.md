@@ -46,12 +46,12 @@ Mnemo Cortex 是一个以 MCP server 形式运行的本地优先记忆系统，�
 ```mermaid
 xychart-beta
     title "GuyMannDude/mnemo-cortex 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 161 --> 163
     line [162, 162]
 ```
 
-2026-12-02 162 → 2026-12-31 162（+0）
+2026-12-03 162 → 2027-01-01 162（+0）
 
 
 ---

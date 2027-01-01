@@ -1,6 +1,6 @@
 # grawwww-studio/comfyui-minimax-h3-sparse-attention
 
-⭐ 8 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/grawwww-studio/comfyui-minimax-h3-sparse-attention) · 组织维护
+⭐ 9 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/grawwww-studio/comfyui-minimax-h3-sparse-attention) · 组织维护
 
 **ComfyUI 上 MiniMax H3 图生视频的提速工作流与实测数据集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "grawwww-studio/comfyui-minimax-h3-sparse-attention 星数(近 4 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    title "grawwww-studio/comfyui-minimax-h3-sparse-attention 星数(近 5 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 7, 8, 9]
 ```
 
-2026-12-26 5 → 2026-12-31 8（+3）
+2026-12-26 5 → 2027-01-01 9（+4）
 
 
 ---

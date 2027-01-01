@@ -45,12 +45,12 @@ mcboost 是 mlr-org 生态中的 R 包，实现 Multi-Calibration Boosting（Heb
 ```mermaid
 xychart-beta
     title "mlr-org/mcboost 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-27", "2027-01-01"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-27 33 → 2026-12-31 33（+0）
+2026-12-27 33 → 2027-01-01 33（+0）
 
 
 ---

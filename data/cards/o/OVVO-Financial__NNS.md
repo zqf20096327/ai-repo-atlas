@@ -1,6 +1,6 @@
 # OVVO-Financial/NNS
 
-⭐ 117 · HTML · 推送 2026-12-27 · [GitHub](https://github.com/OVVO-Financial/NNS) · [官网](https://github.com/OVVO-Financial/NNS/blob/NNS-Beta-Version/examples/index.md) · 组织维护
+⭐ 117 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/OVVO-Financial/NNS) · [官网](https://github.com/OVVO-Financial/NNS/blob/NNS-Beta-Version/examples/index.md) · 组织维护
 
 **基于部分矩的非线性非参数统计 R 包**
 
@@ -44,12 +44,12 @@ NNS 是一个 R 包，以部分矩为基础提供非线性统计分析能力：�
 ```mermaid
 xychart-beta
     title "OVVO-Financial/NNS 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-14", "2027-01-01"]
     y-axis "stars" 115 --> 118
     line [116, 117, 117]
 ```
 
-2026-12-01 116 → 2026-12-31 117（+1）
+2026-12-02 116 → 2027-01-01 117（+1）
 
 
 ---

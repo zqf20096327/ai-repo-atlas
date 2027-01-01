@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Designing-Hybrid-AI-Systems 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-12-01 23 → 2026-12-31 22（-1）
+2026-12-02 23 → 2027-01-01 22（-1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Happy-Chen-CH/Educational_RAG_System 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-16", "2026-12-31"]
+    title "Happy-Chen-CH/Educational_RAG_System 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2027-01-01"]
     y-axis "stars" 30 --> 36
-    line [34, 35, 31, 31]
+    line [35, 31, 31]
 ```
 
-2026-12-02 34 → 2026-12-31 31（-3）
+2026-12-03 35 → 2027-01-01 31（-4）
 
 
 ---

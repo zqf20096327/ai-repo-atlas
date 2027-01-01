@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "elsyegvirre/claw-shield 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "elsyegvirre/claw-shield 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 98 --> 167
-    line [103, 162]
+    line [103, 162, 162]
 ```
 
-2026-12-30 103 → 2026-12-31 162（+59）
+2026-12-30 103 → 2027-01-01 162（+59）
 
 
 ---

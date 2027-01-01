@@ -1,6 +1,6 @@
 # guohuiyuan/novel-scan
 
-⭐ 18 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/guohuiyuan/novel-scan) · 个人维护 · 中文 README
+⭐ 19 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/guohuiyuan/novel-scan) · 个人维护 · 中文 README
 
 **把网文 .txt 生成可发布扫书稿的 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guohuiyuan/novel-scan 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 10 --> 19
-    line [11, 12, 13, 16, 17, 18, 18]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 10 --> 20
+    line [11, 12, 13, 16, 17, 18, 19]
 ```
 
-2026-12-02 11 → 2026-12-31 18（+7）
+2026-12-03 11 → 2027-01-01 19（+8）
 
 
 ---

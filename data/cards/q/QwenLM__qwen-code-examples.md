@@ -1,6 +1,6 @@
 # QwenLM/qwen-code-examples
 
-⭐ 150 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/QwenLM/qwen-code-examples) · 组织维护 · 中文 README
+⭐ 151 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/QwenLM/qwen-code-examples) · 组织维护 · 中文 README
 
 **Qwen Code 实用示例与最佳实践合集（技能/扩展/SDK）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "QwenLM/qwen-code-examples 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-12", "2026-12-31"]
-    y-axis "stars" 147 --> 151
-    line [148, 149, 150, 150]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-12", "2027-01-01"]
+    y-axis "stars" 147 --> 152
+    line [148, 149, 150, 151]
 ```
 
-2026-12-01 148 → 2026-12-31 150（+2）
+2026-12-02 148 → 2027-01-01 151（+3）
 
 
 ---

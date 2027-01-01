@@ -1,6 +1,6 @@
 # ltlkong/NullReader
 
-⭐ 219 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ltlkong/NullReader) · 个人维护 · 中文 README
+⭐ 220 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ltlkong/NullReader) · 个人维护 · 中文 README
 
 **给开发者和 AI Agent 用的网页抓取与 Web 转 API 平台**
 
@@ -39,6 +39,18 @@ Rust 编写的分布式网页数据采集平台，提供三个入口：Playgroun
 
 > L7:  Scrape any page, turn websites into APIs, and watch what changes: by API, in Studio, or from your AI.
 > L74: claude mcp add --transport http nullreader http://127.0.0.1:8088/mcp
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ltlkong/NullReader 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 218 --> 221
+    line [219, 220]
+```
+
+2026-12-31 219 → 2027-01-01 220（+1）
 
 
 ---

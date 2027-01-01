@@ -1,6 +1,6 @@
 # microsoft/CyberBattleSim
 
-⭐ 1,808 · Jupyter Notebook · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/CyberBattleSim) · 组织维护
+⭐ 1,807 · Jupyter Notebook · MIT · 推送 2026-11-13 · [GitHub](https://github.com/microsoft/CyberBattleSim) · 组织维护
 
 **微软的网络安全强化学习实验仿真平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/CyberBattleSim 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-28", "2026-12-31"]
+    title "microsoft/CyberBattleSim 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1802 --> 1809
-    line [1804, 1803, 1804, 1805, 1806, 1807, 1808]
+    line [1804, 1803, 1804, 1805, 1806, 1807, 1808, 1807]
 ```
 
-2026-12-01 1,804 → 2026-12-31 1,808（+4）
+2026-12-02 1,804 → 2027-01-01 1,807（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # rayyume/RayNews-Reader
 
-⭐ 24 · Python · 推送 2026-12-30 · [GitHub](https://github.com/rayyume/RayNews-Reader) · [官网](https://news.rayyu.me/) · 个人维护 · 中文 README
+⭐ 25 · Python · 推送 2026-12-31 · [GitHub](https://github.com/rayyume/RayNews-Reader) · [官网](https://news.rayyu.me/) · 个人维护 · 中文 README
 
 **自托管新闻聚合阅读器：把 Telegram 频道变成个人新闻站**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rayyume/RayNews-Reader 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-12-25", "2026-12-28", "2027-01-01"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-12-25 23 → 2026-12-31 24（+1）
+2026-12-25 23 → 2027-01-01 25（+2）
 
 
 ---

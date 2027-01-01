@@ -1,6 +1,6 @@
 # am423/projectsmd
 
-⭐ 26 · Rust · MIT · 推送 2026-04-30 · [GitHub](https://github.com/am423/projectsmd) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-04-30 · [GitHub](https://github.com/am423/projectsmd) · 个人维护
 
 **单文件项目管理的 CLI：让 agent 跨会话延续项目上下文**
 
@@ -45,12 +45,12 @@ Rust 编写的单二进制 CLI，通过一个 project.md 文件（YAML frontmatt
 ```mermaid
 xychart-beta
     title "am423/projectsmd 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-12-02 26 → 2026-12-31 26（+0）
+2026-12-03 26 → 2027-01-01 27（+1）
 
 
 ---

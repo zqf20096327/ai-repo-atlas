@@ -1,10 +1,10 @@
 # kornia/kornia-rs
 
-⭐ 789 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护
+⭐ 790 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护 · 中文 README
 
-**给 Rust/Python 开发者的低层 Rust 计算机视觉与图像 I/O 库**
+**Rust 底层 3D 计算机视觉库，含 Python 绑定**
 
-以 Rust 编写的低层计算机视觉库，提供图像读取/写入（15 种格式）、灰度/缩放/旋转等处理操作、V4L2 相机采集、视频写入，以及仿射光束平差等几何求解。同一套 Image API 依据数据所在位置分发到 CPU 或 NVIDIA GPU；通过 DLPack 与 CUDA Array Interface 与 PyTorch、TensorRT 零拷贝互操作，并提供将 NV12 帧融合为归一化模型输入的 CUDA 预处理内核。经 PyO3/Maturin 提供 Python 绑定，wheel 覆盖 Linux/macOS/Windows；从 sdist 构建需 Rust 工具链、C 编译器、nasm 与 cmake。
+kornia 是 Rust 编写的底层计算机视觉库，提供图像 I/O（libjpeg-turbo 解码、15 种格式读取）、图像处理（灰度/缩放/旋转/裁剪/归一化）、视频捕获与写入、AprilTag 与 FAST 特征检测、仿射光束平差等。同一 API 在 CPU 或 NVIDIA GPU 上分发执行，通过 DLPack 与 CUDA Array Interface 零拷贝交接 PyTorch/TensorRT。提供 PyO3/Maturin 生成的 Python 绑定，Linux/macOS/Windows 有预编译 wheel；Python API 仅暴露 Rust API 子集，sdist 安装需 Rust 工具链、C 编译器、nasm 与 cmake。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 同一 API 按数据驻留位置分发 CPU/CUDA 内核，无独立 GPU 类型
+- 同一 Image 与算子在 CPU/GPU 按数据驻留分发，无独立 GPU 类型
 - DLPack 与 __cuda_array_interface__ 与 PyTorch 零拷贝互操作
-- Preprocessor 将 resize/normalize/HWC→CHW 融合为单个 CUDA 内核
-- libjpeg-turbo 解码与 NEON/AVX2 SIMD 内核，支持自由线程 Python 构建
+- Preprocessor 将 NV12/YUYV→归一化 CHW 融合为单 CUDA kernel
+- 支持 Python 3.9–3.15 含自由线程构建，wheel 覆盖 amd64/arm64/Jetson
 
 ## 适用场景
 
-- 在 Rust 或 Python 中做高性能图像读写与处理
-- 搭建 GPU 常驻的实时相机→预处理→推理管线
-- 机器人/SLAM 场景中的相机标定与光束平差求解
-- 多线程 Python 服务中并行调用图像操作
+- 实时相机管线中将帧 fused 预处理后直接送推理引擎
+- Rust 项目中做多格式图像读写与 SIMD 加速处理
+- Python 中对深度图等 uint16 科学图像做无损编解码
+- 多相机多视角场景做仿射光束平差优化
 
 ## 场景标签
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "kornia/kornia-rs 星数(近 16 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 760 --> 791
-    line [762, 763, 765, 769, 770, 771, 772, 775, 776, 778, 779, 781, 783, 784, 785, 789]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 761 --> 792
+    line [763, 765, 769, 770, 771, 772, 775, 776, 778, 779, 781, 783, 784, 785, 789, 790]
 ```
 
-2026-12-01 762 → 2026-12-31 789（+27）
+2026-12-02 763 → 2027-01-01 790（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `63c37f1d966f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c991b24287d2` · [字段定义](../../DATASET.md)*

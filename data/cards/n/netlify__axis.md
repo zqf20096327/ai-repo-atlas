@@ -1,6 +1,6 @@
 # netlify/axis
 
-⭐ 72 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/netlify/axis) · [官网](https://axis.run) · 组织维护
+⭐ 73 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/netlify/axis) · [官网](https://axis.run) · 组织维护
 
 **评测 AI agent 使用服务体验的评分框架与工具**
 
@@ -44,13 +44,13 @@ Netlify 开源的 Agent 体验评测工具：给定场景、agent 与提示词�
 
 ```mermaid
 xychart-beta
-    title "netlify/axis 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-31"]
-    y-axis "stars" 68 --> 73
-    line [71, 70, 69, 70, 72]
+    title "netlify/axis 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 68 --> 74
+    line [71, 70, 69, 70, 72, 73]
 ```
 
-2026-12-02 71 → 2026-12-31 72（+1）
+2026-12-03 71 → 2027-01-01 73（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # fyjgtddco/DSH-SW-and-CAD
 
-⭐ 110 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/fyjgtddco/DSH-SW-and-CAD) · [官网](https://fyjgtddco.github.io/dsh-engineering-site/#home) · 个人维护 · 中文 README
+⭐ 110 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/fyjgtddco/DSH-SW-and-CAD) · [官网](https://fyjgtddco.github.io/dsh-engineering-site/#home) · 个人维护 · 中文 README
 
 **面向机械设计的 DeepSeek Harness 工程模式插件预设**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fyjgtddco/DSH-SW-and-CAD 星数(近 15 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 73 --> 113
-    line [76, 87, 93, 94, 95, 96, 97, 95, 96, 97, 100, 102, 104, 110, 110]
+    title "fyjgtddco/DSH-SW-and-CAD 星数(近 14 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 85 --> 112
+    line [87, 93, 94, 95, 96, 97, 95, 96, 97, 100, 102, 104, 110, 110]
 ```
 
-2026-12-02 76 → 2026-12-31 110（+34）
+2026-12-03 87 → 2027-01-01 110（+23）
 
 
 ---

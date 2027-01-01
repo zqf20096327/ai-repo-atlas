@@ -1,6 +1,6 @@
 # onlybooks/llm
 
-⭐ 201 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/onlybooks/llm) · [官网](https://www.onlybook.co.kr/entry/llm) · 组织维护
+⭐ 200 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/onlybooks/llm) · [官网](https://www.onlybook.co.kr/entry/llm) · 组织维护
 
 **LLM 应用开发教程书的配套代码仓库（韩文，556页）**
 
@@ -46,12 +46,12 @@ onlybook 出版社 LLM 实战书籍的 GitHub 配套仓库，提供全书 16 章
 ```mermaid
 xychart-beta
     title "onlybooks/llm 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-16", "2026-12-17", "2027-01-01"]
     y-axis "stars" 197 --> 202
-    line [198, 199, 200, 201, 201]
+    line [198, 199, 200, 201, 200]
 ```
 
-2026-12-02 198 → 2026-12-31 201（+3）
+2026-12-03 198 → 2027-01-01 200（+2）
 
 
 ---

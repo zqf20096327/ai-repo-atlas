@@ -1,6 +1,6 @@
 # mrtransition/poteto-method
 
-⭐ 8 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mrtransition/poteto-method) · 个人维护 · 中文 README
+⭐ 10 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mrtransition/poteto-method) · 个人维护 · 中文 README
 
 **给 AI 协作开发者的提示词与验收纪律方法包（DSH Skill）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mrtransition/poteto-method 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 6, 8]
+    title "mrtransition/poteto-method 星数(近 5 点)"
+    x-axis ["2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 11
+    line [4, 5, 6, 8, 10]
 ```
 
-2026-12-25 4 → 2026-12-31 8（+4）
+2026-12-25 4 → 2027-01-01 10（+6）
 
 
 ---

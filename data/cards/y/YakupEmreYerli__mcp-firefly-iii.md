@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "YakupEmreYerli/mcp-firefly-iii 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-26", "2026-12-31"]
+    title "YakupEmreYerli/mcp-firefly-iii 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-26", "2026-12-31", "2027-01-01"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-16 10 → 2026-12-31 12（+2）
+2026-12-16 10 → 2027-01-01 12（+2）
 
 
 ---

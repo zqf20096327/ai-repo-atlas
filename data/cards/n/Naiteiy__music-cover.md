@@ -45,13 +45,13 @@ Electron 桌面应用，把 .ncm 解密、UVR 人声/伴奏分离、去混响降
 
 ```mermaid
 xychart-beta
-    title "Naiteiy/music-cover 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "Naiteiy/music-cover 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 23 --> 43
-    line [24, 42]
+    line [24, 42, 42]
 ```
 
-2026-12-30 24 → 2026-12-31 42（+18）
+2026-12-30 24 → 2027-01-01 42（+18）
 
 
 ---

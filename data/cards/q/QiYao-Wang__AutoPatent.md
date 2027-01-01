@@ -1,6 +1,6 @@
 # QiYao-Wang/AutoPatent
 
-⭐ 221 · JavaScript · 推送 2026-01-04 · [GitHub](https://github.com/QiYao-Wang/AutoPatent) · [官网](https://autopatent.wangqiyao.me/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **多智能体框架：从草稿自动生成完整专利文档（附 D2P 基准）**
 

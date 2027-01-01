@@ -1,6 +1,6 @@
 # valvo2999/claude-jailbreak
 
-⭐ 148 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/valvo2999/claude-jailbreak) · [官网](https://claude-jailbreak.space) · 个人维护
+⭐ 146 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/valvo2999/claude-jailbreak) · [官网](https://claude-jailbreak.space) · 个人维护
 
 **面向公众的 Claude 越狱与提示注入科普教育指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "valvo2999/claude-jailbreak 星数(近 7 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2027-01-01"]
     y-axis "stars" 3 --> 161
-    line [16, 129, 135, 137, 147, 148, 148]
+    line [16, 129, 135, 137, 147, 148, 146]
 ```
 
-2026-12-23 16 → 2026-12-31 148（+132）
+2026-12-23 16 → 2027-01-01 146（+130）
 
 
 ---

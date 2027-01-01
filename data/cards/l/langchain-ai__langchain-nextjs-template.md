@@ -1,6 +1,6 @@
 # langchain-ai/langchain-nextjs-template
 
-⭐ 2,552 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/langchain-ai/langchain-nextjs-template) · [官网](https://langchain-nextjs-template.vercel.app) · 组织维护
+⭐ 2,552 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/langchain-ai/langchain-nextjs-template) · [官网](https://langchain-nextjs-template.vercel.app) · 组织维护
 
 **LangChain.js + Next.js 起步模板：演示聊天/RAG/Agent 等用例**
 
@@ -44,13 +44,13 @@ LangChain 官方维护的 Next.js 起步应用模板，展示如何组合 LangCh
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langchain-nextjs-template 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-31"]
+    title "langchain-ai/langchain-nextjs-template 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2551 --> 2556
-    line [2553, 2554, 2555, 2553, 2554, 2553, 2552]
+    line [2553, 2554, 2555, 2553, 2554, 2553, 2552, 2552]
 ```
 
-2026-12-01 2,553 → 2026-12-31 2,552（-1）
+2026-12-02 2,553 → 2027-01-01 2,552（-1）
 
 
 ---

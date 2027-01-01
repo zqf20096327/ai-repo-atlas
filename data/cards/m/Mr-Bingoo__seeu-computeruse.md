@@ -1,6 +1,6 @@
 # Mr-Bingoo/seeu-computeruse
 
-⭐ 43 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mr-Bingoo/seeu-computeruse) · 个人维护 · 中文 README
+⭐ 52 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mr-Bingoo/seeu-computeruse) · 个人维护 · 中文 README
 
 **让 AI 客户端在 Mac/Win/Linux 后台操作电脑的 MCP 工具**
 
@@ -46,13 +46,13 @@ SeeU 通过代理光标与后台窗口读写，让 Claude、Codex、Cursor 等 A
 
 ```mermaid
 xychart-beta
-    title "Mr-Bingoo/seeu-computeruse 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 10 --> 46
-    line [13, 14, 15, 16, 17, 20, 43]
+    title "Mr-Bingoo/seeu-computeruse 星数(近 8 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 10 --> 55
+    line [13, 14, 15, 16, 17, 20, 43, 52]
 ```
 
-2026-12-01 13 → 2026-12-31 43（+30）
+2026-12-02 13 → 2027-01-01 52（+39）
 
 
 ---

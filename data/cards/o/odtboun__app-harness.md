@@ -1,6 +1,6 @@
 # odtboun/app-harness
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/odtboun/app-harness) · [官网](https://leftspinai.com) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/odtboun/app-harness) · [官网](https://leftspinai.com) · 组织维护
 
 **移动应用 AI 功能的自托管后端：持久运行、用户隔离**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "odtboun/app-harness 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-31"]
+    x-axis ["2026-12-21", "2026-12-22", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-21 3 → 2026-12-31 4（+1）
+2026-12-21 3 → 2027-01-01 4（+1）
 
 
 ---

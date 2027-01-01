@@ -1,6 +1,6 @@
 # apache/flink-agentic-streams
 
-⭐ 513 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/apache/flink-agentic-streams) · [官网](https://nightlies.apache.org/flink/flink-agents-docs-main/) · 组织维护
+⭐ 513 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/apache/flink-agentic-streams) · [官网](https://nightlies.apache.org/flink/flink-agents-docs-main/) · 组织维护
 
 **基于 Apache Flink 的 Agentic AI 流式框架**
 
@@ -43,12 +43,12 @@ Apache Flink Agentic Streams 是构建在 Apache Flink 之上的 Agentic AI 框�
 ```mermaid
 xychart-beta
     title "apache/flink-agentic-streams 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
+    x-axis ["2026-12-28", "2027-01-01"]
     y-axis "stars" 512 --> 514
     line [513, 513]
 ```
 
-2026-12-28 513 → 2026-12-31 513（+0）
+2026-12-28 513 → 2027-01-01 513（+0）
 
 
 ---

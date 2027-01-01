@@ -47,12 +47,12 @@ Centrex 是面向 Genesys Cloud™ 的 MCP 服务器，让 Claude、GitHub Copil
 ```mermaid
 xychart-beta
     title "KamiSama-97/centrex-genesys-cloud-mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-24", "2027-01-01"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-24 6 → 2026-12-31 6（+0）
+2026-12-24 6 → 2027-01-01 6（+0）
 
 
 ---

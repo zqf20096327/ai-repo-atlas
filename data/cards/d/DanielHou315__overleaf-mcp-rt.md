@@ -1,6 +1,6 @@
 # DanielHou315/overleaf-mcp-rt
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/DanielHou315/overleaf-mcp-rt) · [官网](https://www.npmjs.com/package/overleaf-mcp-rt) · 个人维护
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/DanielHou315/overleaf-mcp-rt) · [官网](https://www.npmjs.com/package/overleaf-mcp-rt) · 个人维护
 
 **给 AI coding agent 提供 Overleaf LaTeX 项目实时读写与编译能力的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DanielHou315/overleaf-mcp-rt 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-03", "2026-12-10", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-31"]
-    y-axis "stars" 16 --> 23
-    line [17, 18, 19, 20, 21, 22, 22]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-22", "2026-12-23", "2026-12-24", "2027-01-01"]
+    y-axis "stars" 16 --> 24
+    line [17, 18, 19, 20, 21, 22, 23]
 ```
 
-2026-12-01 17 → 2026-12-31 22（+5）
+2026-12-02 17 → 2027-01-01 23（+6）
 
 
 ---

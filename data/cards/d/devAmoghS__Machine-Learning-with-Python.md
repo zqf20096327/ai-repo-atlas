@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "devAmoghS/Machine-Learning-with-Python 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-31"]
+    title "devAmoghS/Machine-Learning-with-Python 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1330 --> 1334
-    line [1333, 1332, 1331]
+    line [1333, 1332, 1331, 1331]
 ```
 
-2026-12-01 1,333 → 2026-12-31 1,331（-2）
+2026-12-02 1,333 → 2027-01-01 1,331（-2）
 
 
 ---

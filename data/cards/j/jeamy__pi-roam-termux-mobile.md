@@ -1,6 +1,6 @@
 # jeamy/pi-roam-termux-mobile
 
-⭐ 20 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jeamy/pi-roam-termux-mobile) · 个人维护
+⭐ 22 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jeamy/pi-roam-termux-mobile) · 个人维护
 
 **在 Android 手机侧载运行 Pi Roam 编码代理的实验性 App，SSH 与电脑配对**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jeamy/pi-roam-termux-mobile 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 18 --> 21
-    line [19, 20]
+    title "jeamy/pi-roam-termux-mobile 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 22]
 ```
 
-2026-12-30 19 → 2026-12-31 20（+1）
+2026-12-30 19 → 2027-01-01 22（+3）
 
 
 ---

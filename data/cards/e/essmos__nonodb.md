@@ -1,6 +1,6 @@
 # essmos/nonodb
 
-⭐ 23 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/essmos/nonodb) · [官网](https://nonodb.com) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/essmos/nonodb) · [官网](https://nonodb.com) · 个人维护
 
 **面向小型 VM 与边缘设备的 JSON 文档数据库，一个进程覆盖七种数据库角色**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "essmos/nonodb 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-01 23 → 2026-12-31 23（+0）
+2026-12-02 23 → 2027-01-01 23（+0）
 
 
 ---

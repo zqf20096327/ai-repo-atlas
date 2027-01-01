@@ -1,6 +1,6 @@
 # supermemoryai/memorybench
 
-⭐ 348 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/supermemoryai/memorybench) · [官网](https://supermemory.ai/docs/memorybench/overview) · 组织维护
+⭐ 349 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/supermemoryai/memorybench) · [官网](https://supermemory.ai/docs/memorybench/overview) · 组织维护
 
 **AI 记忆系统评测框架：可复现、可审计地运行记忆基准**
 
@@ -46,13 +46,13 @@ MemoryBench 是面向 AI 记忆系统与 RAG 的统一评测框架：以 SHA-256
 
 ```mermaid
 xychart-beta
-    title "supermemoryai/memorybench 星数(近 11 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 336 --> 349
-    line [337, 338, 339, 341, 342, 343, 344, 345, 346, 348, 348]
+    title "supermemoryai/memorybench 星数(近 10 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 337 --> 350
+    line [338, 339, 341, 342, 343, 344, 345, 346, 348, 349]
 ```
 
-2026-12-02 337 → 2026-12-31 348（+11）
+2026-12-03 338 → 2027-01-01 349（+11）
 
 
 ---

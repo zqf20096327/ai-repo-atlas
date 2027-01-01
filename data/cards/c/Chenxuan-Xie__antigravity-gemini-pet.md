@@ -1,6 +1,6 @@
 # Chenxuan-Xie/antigravity-gemini-pet
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Chenxuan-Xie/antigravity-gemini-pet) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Chenxuan-Xie/antigravity-gemini-pet) · 个人维护 · 中文 README
 
 **给 Google Antigravity 用户的 Gemini 娘桌面宠物伴侣**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Chenxuan-Xie/antigravity-gemini-pet 星数(近 10 点)"
-    x-axis ["2026-12-14", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 15
-    line [3, 4, 5, 9, 10, 11, 12, 13, 14, 14]
+    x-axis ["2026-12-14", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 17
+    line [3, 4, 5, 9, 10, 11, 12, 13, 14, 16]
 ```
 
-2026-12-14 3 → 2026-12-31 14（+11）
+2026-12-14 3 → 2027-01-01 16（+13）
 
 
 ---

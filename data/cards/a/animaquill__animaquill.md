@@ -1,6 +1,6 @@
 # animaquill/animaquill
 
-⭐ 55 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/animaquill/animaquill) · [官网](https://animaquill.com) · 个人维护 · 中文 README
+⭐ 59 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/animaquill/animaquill) · [官网](https://animaquill.com) · 个人维护 · 中文 README
 
 **AI 生成动画片段的视频编辑器：AI 做剪辑，人随时接手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "animaquill/animaquill 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 44 --> 56
-    line [45, 55]
+    title "animaquill/animaquill 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 44 --> 60
+    line [45, 55, 59]
 ```
 
-2026-12-30 45 → 2026-12-31 55（+10）
+2026-12-30 45 → 2027-01-01 59（+14）
 
 
 ---

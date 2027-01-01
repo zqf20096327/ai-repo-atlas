@@ -1,6 +1,6 @@
 # DeeStiz/quench
 
-⭐ 7 · C · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/DeeStiz/quench) · 个人维护
+⭐ 8 · C · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DeeStiz/quench) · 个人维护
 
 **Mac 上运行开源语言模型的本地推理引擎，提供 OpenAI/Anthropic 兼容 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DeeStiz/quench 星数(近 4 点)"
-    x-axis ["2026-12-25", "2026-12-26", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-12-25", "2026-12-26", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-12-25 5 → 2026-12-31 7（+2）
+2026-12-25 5 → 2027-01-01 8（+3）
 
 
 ---

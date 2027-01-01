@@ -1,6 +1,6 @@
 # godelcomplete9/deepsearch-academic
 
-⭐ 187 · Python · 推送 2026-08-14 · [GitHub](https://github.com/godelcomplete9/deepsearch-academic) · 个人维护
+⭐ 188 · Python · 推送 2026-08-14 · [GitHub](https://github.com/godelcomplete9/deepsearch-academic) · 个人维护
 
 **本地学术文献检索问答助手：搜论文、RAPTOR 索引、回答问题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "godelcomplete9/deepsearch-academic 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
-    y-axis "stars" 186 --> 188
-    line [187, 187]
+    x-axis ["2026-12-02", "2027-01-01"]
+    y-axis "stars" 186 --> 189
+    line [187, 188]
 ```
 
-2026-12-01 187 → 2026-12-31 187（+0）
+2026-12-02 187 → 2027-01-01 188（+1）
 
 
 ---

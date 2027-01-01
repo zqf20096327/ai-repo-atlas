@@ -1,6 +1,6 @@
 # Heman10x-NGU/bloodgate
 
-⭐ 6 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Heman10x-NGU/bloodgate) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Heman10x-NGU/bloodgate) · 个人维护
 
 **读取 LiteLLM 配置的 LLM 网关，以单二进制提供 OpenAI/Anthropic API**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Heman10x-NGU/bloodgate 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "Heman10x-NGU/bloodgate 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-12-30 4 → 2026-12-31 6（+2）
+2026-12-30 4 → 2027-01-01 7（+3）
 
 
 ---

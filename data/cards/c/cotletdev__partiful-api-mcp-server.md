@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cotletdev/partiful-api-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-18", "2026-12-31"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 10, 10]
+    title "cotletdev/partiful-api-mcp-server 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-18", "2027-01-01"]
+    y-axis "stars" 7 --> 11
+    line [8, 10, 10]
 ```
 
-2026-11-22 7 → 2026-12-31 10（+3）
+2026-11-23 8 → 2027-01-01 10（+2）
 
 
 ---

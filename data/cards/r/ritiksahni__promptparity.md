@@ -41,6 +41,18 @@
 > L5: Your agent test fails, then passes on the next try. PromptParity saves the model replies from each run so you can te
 > L37: Your test runs again. PromptParity answers matching requests from the recording without contacting the model. Fix h
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ritiksahni/promptparity 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0d54075cce74` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # scottmartinanderson/clearfront
 
-⭐ 19 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/scottmartinanderson/clearfront) · [官网](https://clearfront.sh) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/scottmartinanderson/clearfront) · [官网](https://clearfront.sh) · 个人维护
 
 **开源 AI OSINT agent：扫描 3,400+ 公开数据源绘制数字足迹**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "scottmartinanderson/clearfront 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 12 --> 20
-    line [13, 14, 15, 16, 17, 19]
+    title "scottmartinanderson/clearfront 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-27", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 12 --> 23
+    line [13, 14, 15, 16, 17, 19, 22]
 ```
 
-2026-12-01 13 → 2026-12-31 19（+6）
+2026-12-02 13 → 2027-01-01 22（+9）
 
 
 ---

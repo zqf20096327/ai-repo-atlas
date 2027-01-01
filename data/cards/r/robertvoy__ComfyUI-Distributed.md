@@ -1,6 +1,6 @@
 # robertvoy/ComfyUI-Distributed
 
-⭐ 669 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/robertvoy/ComfyUI-Distributed) · 个人维护
+⭐ 669 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/robertvoy/ComfyUI-Distributed) · 个人维护
 
 **ComfyUI 分布式扩展：跨多 GPU 与多机并行生成/放大图片视频**
 
@@ -45,13 +45,13 @@ ComfyUI 的 custom node 扩展，把工作流分发到多块 GPU 并行执行：
 
 ```mermaid
 xychart-beta
-    title "robertvoy/ComfyUI-Distributed 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-25", "2026-12-28", "2026-12-31"]
+    title "robertvoy/ComfyUI-Distributed 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-25", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 659 --> 670
-    line [660, 661, 662, 663, 664, 665, 667, 669]
+    line [660, 661, 662, 663, 664, 665, 667, 669, 669]
 ```
 
-2026-12-01 660 → 2026-12-31 669（+9）
+2026-12-02 660 → 2027-01-01 669（+9）
 
 
 ---

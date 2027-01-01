@@ -1,6 +1,6 @@
 # voska/hass-mcp
 
-⭐ 352 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/voska/hass-mcp) · 个人维护
+⭐ 352 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/voska/hass-mcp) · 个人维护
 
 **让 Claude 等 LLM 通过 MCP 查询和控制 Home Assistant 的服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "voska/hass-mcp 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-24", "2027-01-01"]
     y-axis "stars" 351 --> 354
     line [353, 352, 352]
 ```
 
-2026-12-02 353 → 2026-12-31 352（-1）
+2026-12-03 353 → 2027-01-01 352（-1）
 
 
 ---

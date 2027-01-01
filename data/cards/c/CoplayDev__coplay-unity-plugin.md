@@ -1,6 +1,6 @@
 # CoplayDev/coplay-unity-plugin
 
-⭐ 166 · 推送 2026-09-01 · [GitHub](https://github.com/CoplayDev/coplay-unity-plugin) · [官网](https://www.coplay.dev) · 组织维护
+⭐ 167 · 推送 2026-09-01 · [GitHub](https://github.com/CoplayDev/coplay-unity-plugin) · [官网](https://www.coplay.dev) · 组织维护
 
 **面向 Unity 开发者的自然语言 AI Copilot 插件**
 
@@ -45,12 +45,12 @@ Unity 编辑器插件形式的 AI 助手：通过自然语言控制 Unity 执行
 ```mermaid
 xychart-beta
     title "CoplayDev/coplay-unity-plugin 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-31"]
-    y-axis "stars" 164 --> 167
-    line [165, 166, 166]
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
+    y-axis "stars" 164 --> 168
+    line [165, 166, 167]
 ```
 
-2026-12-02 165 → 2026-12-31 166（+1）
+2026-12-03 165 → 2027-01-01 167（+2）
 
 
 ---

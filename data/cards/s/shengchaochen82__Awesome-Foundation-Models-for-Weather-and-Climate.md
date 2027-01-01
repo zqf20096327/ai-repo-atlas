@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate 星数(近 2 点)"
-    x-axis ["2026-12-27", "2026-12-31"]
+    x-axis ["2026-12-27", "2027-01-01"]
     y-axis "stars" 301 --> 303
     line [302, 302]
 ```
 
-2026-12-27 302 → 2026-12-31 302（+0）
+2026-12-27 302 → 2027-01-01 302（+0）
 
 
 ---

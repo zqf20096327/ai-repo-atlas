@@ -1,6 +1,6 @@
 # matlab-deep-learning/Pretrained-YOLOv8-Network-For-Object-Detection
 
-⭐ 70 · MATLAB · AGPL-3.0 · 推送 2026-01-23 · [GitHub](https://github.com/matlab-deep-learning/Pretrained-YOLOv8-Network-For-Object-Detection) · [官网](https://in.mathworks.com/help/vision/ug/getting-started-with-object-detection-using-deep-learning.html) · 组织维护
+⭐ 70 · MATLAB · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/matlab-deep-learning/Pretrained-YOLOv8-Network-For-Object-Detection) · [官网](https://in.mathworks.com/help/vision/ug/getting-started-with-object-detection-using-deep-learning.html) · 组织维护
 
 **MATLAB 版 YOLOv8 预训练模型库：目标检测与实例分割**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/Pretrained-YOLOv8-Network-For-Object-Detection 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-01 70 → 2026-12-31 70（+0）
+2026-12-02 70 → 2027-01-01 70（+0）
 
 
 ---

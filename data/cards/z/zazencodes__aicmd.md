@@ -1,6 +1,6 @@
 # zazencodes/aicmd
 
-⭐ 11 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/zazencodes/aicmd) · [官网](https://zazencodes.com/) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/zazencodes/aicmd) · [官网](https://zazencodes.com/) · 个人维护
 
 **开发者在终端里把自然语言转成 shell 命令的 CLI 工具**
 
@@ -46,12 +46,12 @@ Go 编写的命令行工具：用户输入命令描述，工具将其注入提�
 ```mermaid
 xychart-beta
     title "zazencodes/aicmd 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
 ```
 
-2026-12-02 11 → 2026-12-31 11（+0）
+2026-12-03 11 → 2027-01-01 13（+2）
 
 
 ---

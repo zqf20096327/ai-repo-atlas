@@ -1,6 +1,6 @@
 # OpenBMB/ParamMute
 
-⭐ 64 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OpenBMB/ParamMute) · [官网](https://passionate11.github.io/ParamMute-project-page/) · 组织维护 · 中文 README
+⭐ 65 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OpenBMB/ParamMute) · [官网](https://passionate11.github.io/ParamMute-project-page/) · 组织维护 · 中文 README
 
 **研究者的 RAG 知识冲突方法与评测基准工具包**
 
@@ -46,12 +46,12 @@ NeurIPS 2025 论文的官方实现：ParamMute 通过抑制中深层 FFN 激活�
 ```mermaid
 xychart-beta
     title "OpenBMB/ParamMute 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 63 --> 66
+    line [64, 65]
 ```
 
-2026-12-02 64 → 2026-12-31 64（+0）
+2026-12-03 64 → 2027-01-01 65（+1）
 
 
 ---

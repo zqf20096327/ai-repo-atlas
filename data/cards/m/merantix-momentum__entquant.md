@@ -45,13 +45,13 @@ EntQuant 是面向 LLM 的后训练压缩库：权重保持 Float8/Int8 高精�
 
 ```mermaid
 xychart-beta
-    title "merantix-momentum/entquant 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    title "merantix-momentum/entquant 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-12-02 29 → 2026-12-31 30（+1）
+2026-12-03 30 → 2027-01-01 30（+0）
 
 
 ---

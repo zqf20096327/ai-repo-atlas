@@ -1,6 +1,6 @@
 # antongulin/robin
 
-⭐ 80 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/antongulin/robin) · [官网](https://www.robinreview.dev) · 个人维护
+⭐ 81 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/antongulin/robin) · [官网](https://www.robinreview.dev) · 个人维护
 
 **以 GitHub Action 形式为每个 PR 提供免费 AI 代码评审**
 
@@ -47,12 +47,12 @@ Robin 以可复用 GitHub Action 运行在用户自己的仓库中，不依赖�
 ```mermaid
 xychart-beta
     title "antongulin/robin 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-31"]
-    y-axis "stars" 65 --> 81
-    line [66, 67, 71, 72, 73, 74, 76, 78, 79, 80]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 66 --> 82
+    line [67, 71, 72, 73, 74, 76, 78, 79, 80, 81]
 ```
 
-2026-12-02 66 → 2026-12-31 80（+14）
+2026-12-03 67 → 2027-01-01 81（+14）
 
 
 ---

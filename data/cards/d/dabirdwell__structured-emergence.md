@@ -1,6 +1,6 @@
 # dabirdwell/structured-emergence
 
-⭐ 17 · Python · 推送 2026-12-16 · [GitHub](https://github.com/dabirdwell/structured-emergence) · [官网](http://www.structuredemergence.com) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dabirdwell/structured-emergence) · [官网](http://www.structuredemergence.com) · 个人维护
 
 **面向研究者的意识涌现研究框架：理论、工具与实验文档**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dabirdwell/structured-emergence 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 17（+0）
 
 
 ---

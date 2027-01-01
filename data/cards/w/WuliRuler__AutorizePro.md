@@ -1,6 +1,6 @@
 # WuliRuler/AutorizePro
 
-⭐ 629 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/WuliRuler/AutorizePro) · 个人维护 · 中文 README
+⭐ 630 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/WuliRuler/AutorizePro) · 个人维护 · 中文 README
 
 **内置 AI 分析的 Burp 越权检测插件，降低误报**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WuliRuler/AutorizePro 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-26", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-26", "2026-12-30", "2027-01-01"]
     y-axis "stars" 628 --> 631
-    line [629, 630, 629, 629]
+    line [629, 630, 629, 630]
 ```
 
-2026-12-02 629 → 2026-12-31 629（+0）
+2026-12-03 629 → 2027-01-01 630（+1）
 
 
 ---

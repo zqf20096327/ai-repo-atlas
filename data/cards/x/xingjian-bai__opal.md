@@ -1,6 +1,6 @@
 # xingjian-bai/opal
 
-⭐ 497 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/xingjian-bai/opal) · [官网](https://xingjianbai.com/reactive-optimizers/) · 组织维护
+⭐ 498 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/xingjian-bai/opal) · [官网](https://xingjianbai.com/reactive-optimizers/) · 组织维护
 
 **训练中由 coding agent 在线改写优化器的 PyTorch 包装器**
 
@@ -45,13 +45,13 @@ OPAL 将 PyTorch 优化器包装为一行代码的程序，训练过程中由编
 
 ```mermaid
 xychart-beta
-    title "xingjian-bai/opal 星数(近 10 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 487 --> 498
-    line [488, 489, 490, 491, 492, 494, 495, 496, 497, 497]
+    title "xingjian-bai/opal 星数(近 9 点)"
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 488 --> 499
+    line [489, 490, 491, 492, 494, 495, 496, 497, 498]
 ```
 
-2026-12-01 488 → 2026-12-31 497（+9）
+2026-12-02 489 → 2027-01-01 498（+9）
 
 
 ---

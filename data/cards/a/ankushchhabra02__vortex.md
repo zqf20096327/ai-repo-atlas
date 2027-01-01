@@ -1,6 +1,6 @@
 # ankushchhabra02/vortex
 
-⭐ 17 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/ankushchhabra02/vortex) · [官网](https://vortex-rho-cyan.vercel.app) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ankushchhabra02/vortex) · [官网](https://vortex-rho-cyan.vercel.app) · 个人维护
 
 **自托管 RAG 文档问答应用：用多种 LLM 与私有文档对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ankushchhabra02/vortex 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 18（+1）
 
 
 ---

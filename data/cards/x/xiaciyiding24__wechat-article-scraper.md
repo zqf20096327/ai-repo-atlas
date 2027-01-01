@@ -41,6 +41,18 @@ Python 编写的微信公众号图文采集工具：通过搜狗微信搜索发�
 > L3: > **中文** · 公众号文章采集：搜狗发现 + 全文抓取，多线程并发 + 线程安全限速；采集之后可本地全文检索（FTS5）、导出 RAG 语料包与 EPUB 电子书、按订阅一键查新；导出 Markdown / Text / HT
 > L56: - **MCP Server**：32 个工具，stdio JSON-RPC 2.0，帧通道固定 UTF-8（中文 Windows 的 ANSI 代码页不再被标题里的 emoji 崩掉）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiaciyiding24/wechat-article-scraper 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `78c97f2ac42f` · [字段定义](../../DATASET.md)*

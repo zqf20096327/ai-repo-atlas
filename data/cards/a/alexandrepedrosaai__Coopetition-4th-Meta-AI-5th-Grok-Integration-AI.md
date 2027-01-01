@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexandrepedrosaai/Coopetition-4th-Meta-AI-5th-Grok-Integration-AI 星数(近 4 点)"
-    x-axis ["2026-12-01", "2026-12-18", "2026-12-21", "2026-12-31"]
+    title "alexandrepedrosaai/Coopetition-4th-Meta-AI-5th-Grok-Integration-AI 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-18", "2026-12-21", "2026-12-31", "2027-01-01"]
     y-axis "stars" 15 --> 22
-    line [16, 17, 20, 21]
+    line [16, 17, 20, 21, 21]
 ```
 
-2026-12-01 16 → 2026-12-31 21（+5）
+2026-12-02 16 → 2027-01-01 21（+5）
 
 
 ---

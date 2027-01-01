@@ -1,6 +1,6 @@
 # decrypthub/IOSDecryptHub
 
-⭐ 170 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/decrypthub/IOSDecryptHub) · [官网](https://ios.decrypthub.com/) · 组织维护 · 中文 README
+⭐ 172 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/decrypthub/IOSDecryptHub) · [官网](https://ios.decrypthub.com/) · 组织维护 · 中文 README
 
 **面向 AI Agent 的 iOS 越狱运行时分析平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "decrypthub/IOSDecryptHub 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 136 --> 173
-    line [139, 170]
+    title "decrypthub/IOSDecryptHub 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 136 --> 175
+    line [139, 170, 172]
 ```
 
-2026-12-28 139 → 2026-12-31 170（+31）
+2026-12-28 139 → 2027-01-01 172（+33）
 
 
 ---

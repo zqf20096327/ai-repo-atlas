@@ -1,6 +1,6 @@
 # tinyhumansai/tinyflows
 
-⭐ 91 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/tinyhumansai/tinyflows) · [官网](https://crates.io/crates/tinyflows) · 个人维护
+⭐ 91 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/tinyhumansai/tinyflows) · [官网](https://crates.io/crates/tinyflows) · 个人维护
 
 **面向开发者的 Rust 工作流自动化引擎库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tinyhumansai/tinyflows 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-31"]
-    y-axis "stars" 85 --> 92
-    line [86, 87, 88, 89, 90, 91, 91]
+    title "tinyhumansai/tinyflows 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2027-01-01"]
+    y-axis "stars" 86 --> 92
+    line [87, 88, 89, 90, 91, 91]
 ```
 
-2026-12-02 86 → 2026-12-31 91（+5）
+2026-12-03 87 → 2027-01-01 91（+4）
 
 
 ---

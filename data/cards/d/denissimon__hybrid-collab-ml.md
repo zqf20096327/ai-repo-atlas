@@ -1,6 +1,6 @@
 # denissimon/hybrid-collab-ml
 
-⭐ 11 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/denissimon/hybrid-collab-ml) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **隐私敏感领域的混合协同训练方案与端侧个性化参考实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # w1ne/darktable-mcp
 
-⭐ 17 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/w1ne/darktable-mcp) · [官网](https://shylenko.com/notes/darktable-mcp/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/w1ne/darktable-mcp) · [官网](https://shylenko.com/notes/darktable-mcp/) · 个人维护
 
 **让 AI 客户端通过 MCP 操作 darktable 照片库的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "w1ne/darktable-mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-12-02 17 → 2026-12-31 17（+0）
+2026-12-03 17 → 2027-01-01 18（+1）
 
 
 ---

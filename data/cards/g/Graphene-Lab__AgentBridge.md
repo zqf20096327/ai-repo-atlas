@@ -1,6 +1,6 @@
 # Graphene-Lab/AgentBridge
 
-⭐ 27 · C# · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Graphene-Lab/AgentBridge) · [官网](https://graphenelab.it/AgentBridge/) · 组织维护
+⭐ 27 · C# · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Graphene-Lab/AgentBridge) · [官网](https://graphenelab.it/AgentBridge/) · 组织维护
 
 **面向办公场景的本地自主 AI 助手，以 MCP 服务器形式提供**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Graphene-Lab/AgentBridge 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-25", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 19 --> 28
-    line [20, 22, 23, 24, 25, 26, 27, 27]
+    title "Graphene-Lab/AgentBridge 星数(近 7 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-25", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 21 --> 28
+    line [22, 23, 24, 25, 26, 27, 27]
 ```
 
-2026-12-02 20 → 2026-12-31 27（+7）
+2026-12-03 22 → 2027-01-01 27（+5）
 
 
 ---

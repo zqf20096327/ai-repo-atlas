@@ -46,12 +46,12 @@ Go 编写的 CLI 工具，将 Codex、Claude Code、Gemini CLI 等 agent 命令�
 ```mermaid
 xychart-beta
     title "buildoak/agent-mux 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-01 36 → 2026-12-31 36（+0）
+2026-12-02 36 → 2027-01-01 36（+0）
 
 
 ---

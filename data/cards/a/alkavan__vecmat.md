@@ -1,6 +1,6 @@
 # alkavan/vecmat
 
-⭐ 48 · C · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/alkavan/vecmat) · 个人维护
+⭐ 48 · C · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/alkavan/vecmat) · 个人维护
 
 **面向 2D/3D 图形、物理与机器学习的 C 语言数学与线性代数库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alkavan/vecmat 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-31"]
+    title "alkavan/vecmat 星数(近 4 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
     y-axis "stars" 45 --> 49
-    line [46, 47, 48]
+    line [46, 47, 48, 48]
 ```
 
-2026-12-27 46 → 2026-12-31 48（+2）
+2026-12-27 46 → 2027-01-01 48（+2）
 
 
 ---

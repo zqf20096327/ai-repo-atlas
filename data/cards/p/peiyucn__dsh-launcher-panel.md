@@ -1,6 +1,6 @@
 # peiyucn/dsh-launcher-panel
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/peiyucn/dsh-launcher-panel) · [官网](https://marketplace.visualstudio.com/items?itemName=peiyucn.dsh-launcher-panel) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/peiyucn/dsh-launcher-panel) · [官网](https://marketplace.visualstudio.com/items?itemName=peiyucn.dsh-launcher-panel) · 个人维护 · 中文 README
 
 **在 VS Code 内启动并管理 DeepSeek Harness 的扩展面板**
 
@@ -46,12 +46,12 @@ VS Code 扩展，通过 dsh 的公共入口（pnpm 托管安装或源码 checkou
 ```mermaid
 xychart-beta
     title "peiyucn/dsh-launcher-panel 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-02 18 → 2026-12-31 18（+0）
+2026-12-03 18 → 2027-01-01 18（+0）
 
 
 ---

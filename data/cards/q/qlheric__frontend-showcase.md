@@ -1,6 +1,6 @@
 # qlheric/frontend-showcase
 
-⭐ 5 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/qlheric/frontend-showcase) · [官网](https://qlheric.github.io/frontend-showcase/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/qlheric/frontend-showcase) · [官网](https://qlheric.github.io/frontend-showcase/) · 个人维护 · 中文 README
 
 **前端开发者：三栈 monorepo 前端工程展示（含 AI Agent 工作台）**
 
@@ -47,12 +47,12 @@ pnpm monorepo 下的三套前端应用与共享包：Vue 3.5 运营中后台、R
 ```mermaid
 xychart-beta
     title "qlheric/frontend-showcase 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2027-01-01"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-18 3 → 2026-12-31 5（+2）
+2026-12-18 3 → 2027-01-01 6（+3）
 
 
 ---

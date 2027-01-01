@@ -1,6 +1,6 @@
 # cyrusbehr/YOLOv8-TensorRT-CPP
 
-⭐ 739 · C++ · MIT · 推送 2026-05-30 · [GitHub](https://github.com/cyrusbehr/YOLOv8-TensorRT-CPP) · 个人维护
+⭐ 738 · C++ · MIT · 推送 2026-05-30 · [GitHub](https://github.com/cyrusbehr/YOLOv8-TensorRT-CPP) · 个人维护
 
 **TensorRT C++ 实现 YOLOv8：GPU 上跑检测/分割/姿态估计**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cyrusbehr/YOLOv8-TensorRT-CPP 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-10", "2026-12-20", "2026-12-23", "2026-12-31"]
+    title "cyrusbehr/YOLOv8-TensorRT-CPP 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-20", "2026-12-23", "2026-12-31", "2027-01-01"]
     y-axis "stars" 734 --> 740
-    line [735, 736, 737, 738, 739]
+    line [735, 736, 737, 738, 739, 738]
 ```
 
-2026-12-01 735 → 2026-12-31 739（+4）
+2026-12-02 735 → 2027-01-01 738（+3）
 
 
 ---

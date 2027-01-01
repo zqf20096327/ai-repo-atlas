@@ -1,6 +1,6 @@
 # rhaist/machinery-learning
 
-⭐ 3 · MDX · MIT · 推送 2026-12-27 · [GitHub](https://github.com/rhaist/machinery-learning) · [官网](https://machinerylearning.eu/) · 组织维护
+⭐ 3 · MDX · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rhaist/machinery-learning) · [官网](https://machinerylearning.eu/) · 组织维护
 
 **面向大众与工程师的 AI 工作原理在线科普指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rhaist/machinery-learning 星数(近 2 点)"
-    x-axis ["2026-12-26", "2026-12-31"]
+    x-axis ["2026-12-26", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-26 3 → 2026-12-31 3（+0）
+2026-12-26 3 → 2027-01-01 3（+0）
 
 
 ---

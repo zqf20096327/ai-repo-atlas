@@ -1,6 +1,6 @@
 # afaq-ahmad/MultiView-Vision-Annotator
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/afaq-ahmad/MultiView-Vision-Annotator) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/afaq-ahmad/MultiView-Vision-Annotator) · 个人维护
 
 **给 CV 工程师的本地多相机跟踪标注工具**
 
@@ -40,6 +40,18 @@
 > L16: MVA helps computer-vision engineers and annotators turn detector/tracker predictions into reviewable datasets witho
 > L28: |Local-first workflow|Original videos and annotations stay on your machine. No cloud upload or model download is re
 > L46: Prerequisites: Python 3.12 x64, a modern Chromium-based browser and enough local SSD space. Packaged Windows builds
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "afaq-ahmad/MultiView-Vision-Annotator 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-31 4 → 2027-01-01 4（+0）
 
 
 ---

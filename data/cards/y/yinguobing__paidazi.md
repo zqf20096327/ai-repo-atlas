@@ -1,6 +1,6 @@
 # yinguobing/paidazi
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/yinguobing/paidazi) · [官网](https://yinguobing.cn/tools/paidazi/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **三维单机麻将桌：三个 AI 搭子陪你打忻州扣点**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # WakeupMonster/monster-dive
 
-⭐ 4 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/WakeupMonster/monster-dive) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/WakeupMonster/monster-dive) · 个人维护
 
 **面向 Mac 用户的印地语/英语语音电脑操作助手**
 
@@ -46,12 +46,12 @@ macOS 原生 Swift 编写的语音控制助手：用户以 Hindi/English/Hinglis
 ```mermaid
 xychart-beta
     title "WakeupMonster/monster-dive 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-21", "2026-12-24", "2027-01-01"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-21 3 → 2026-12-31 4（+1）
+2026-12-21 3 → 2027-01-01 4（+1）
 
 
 ---

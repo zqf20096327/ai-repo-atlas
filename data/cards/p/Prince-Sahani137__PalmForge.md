@@ -1,6 +1,6 @@
 # Prince-Sahani137/PalmForge
 
-⭐ 6 · Kotlin · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Prince-Sahani137/PalmForge) · 个人维护
+⭐ 17 · Kotlin · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Prince-Sahani137/PalmForge) · 个人维护
 
 **把安卓手机变成个人 AI 工作台的本地优先应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Prince-Sahani137/PalmForge 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6, 6]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    y-axis "stars" 2 --> 18
+    line [3, 4, 6, 17]
 ```
 
-2026-12-27 3 → 2026-12-31 6（+3）
+2026-12-27 3 → 2027-01-01 17（+14）
 
 
 ---

@@ -44,13 +44,13 @@ FacePlugin 提供的全离线 Android 活体检测 SDK 仓库，包含引擎 AAR
 
 ```mermaid
 xychart-beta
-    title "Faceplugin-ltd/FaceLivenessDetection-Android 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
+    title "Faceplugin-ltd/FaceLivenessDetection-Android 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-13", "2026-12-31", "2027-01-01"]
     y-axis "stars" 46 --> 50
-    line [47, 48, 49]
+    line [47, 48, 49, 49]
 ```
 
-2026-12-01 47 → 2026-12-31 49（+2）
+2026-12-02 47 → 2027-01-01 49（+2）
 
 
 ---

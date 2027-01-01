@@ -1,10 +1,10 @@
 # LocalMaxxer/LocalMaxxer
 
-⭐ 1,282 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 组织维护
+⭐ 1,529 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 个人维护
 
-**本地 LLM 推理与 Agent 桌面应用：8 GB 显卡离线跑大模型**
+**本地 LLM 推理引擎：在 8 GB GPU 上离线运行大模型与 Agent**
 
-基于 Rust 与 Vulkan 的本地推理引擎，跨 Windows/macOS/Linux 运行 Hugging Face 上的模型，宣称在 8 GB 显存上以 100 tok/s 跑 Qwen 4、30 tok/s 跑 DeepSeek V4.1 Flash。内置双引擎（针对单模型手工调优的 Turbo 与通用引擎），采用 GPU/CPU 分工与 SSD 流式读取机制容纳超显存模型。附带 MaxxBot 定时机器人流水线、PC Maxxer 桌面操作代理与计划执行工具模式。提供安装包与一键终端安装脚本。
+基于 Rust 与 Vulkan 的本地大模型运行应用，支持 Windows、macOS（Apple Silicon）与 Linux，完全离线运行。核心机制包括 SSD 流式加载超出显存/内存的模型、Turbo 投机解码加速（Qwen 4 约 100 tok/s、DeepSeek V4.1 Flash 约 30 tok/s）以及针对特定模型手工调优的 Turbo 引擎和通用引擎双轨设计。内置 MaxxBot 定时任务机器人、PC Maxxer 桌面自动化、计划式工具执行与代码生成视频功能。提供安装包与终端脚本安装。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- Rust + Vulkan 引擎，支持 NVIDIA/AMD/Intel/Apple Silicon
-- 双引擎：Turbo 手工调优 + General 跑 Hugging Face 全部模型，超出显存部分分流至 RAM 与 SSD
-- MaxxBot 定时机器人可组环式流水线，读取/写入文件、运行命令、联网搜索
-- PC Maxxer 以窗口元素（非截图）驱动桌面点击与输入，Esc 中止、敏感操作先询问
+- Rust + Vulkan 引擎，模型可从 SSD 流式加载，无体积上限
+- Turbo 投机解码：Qwen 4 在 8 GB GPU 上约 100 tok/s
+- MaxxBot 机器人支持定时、循环协作与任意模型
+- PC Maxxer 桌面操作（文本/语音）与代码生成视频
 
 ## 适用场景
 
-- 在本地离线运行 Qwen 4 / DeepSeek 等模型进行对话与写代码
-- 配置多个定时机器人自动完成检索、整理、写稿的夜间流水线
-- 用语音或文字让模型代为操作 PC/Mac 上的应用
-- 在 8 GB 显卡与 16 GB 内存上运行 700B+ 参数的量化模型
+- 在无网络环境下私下运行本地大模型对话
+- 给机器人安排定时任务并接力完成
+- 让模型直接操作我的电脑完成桌面任务
+- 用一句话生成代码动画视频
 
 ## 场景标签
 
-`推理引擎` `AI 助手` `GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` `推理引擎` `视频生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  LocalMaxxer: Qwen 4 At 100 tok/s And DeepSeek V4.1 At 30 tok/s On An 8 GB GPU
-> L117: ## Run Any Model From Hugging Face
-> L136:  Turbo Tuned by hand for one model at a time, with its own drafter wherever there is one The list above
+> L6:  Runs any open model, including models too large for GPU/RAM - by streaming from SSD.
+> L161: ### Two Engines In One App
+> L109: **MaxxBots are tiny bots that do real jobs on your computer.** Give one a job in plain words, pick the model that 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "LocalMaxxer/LocalMaxxer 星数(近 11 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 0 --> 1409
-    line [4, 5, 6, 12, 16, 134, 216, 279, 419, 1008, 1282]
+    title "LocalMaxxer/LocalMaxxer 星数(近 12 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 0 --> 1681
+    line [4, 5, 6, 12, 16, 134, 216, 279, 419, 1008, 1282, 1529]
 ```
 
-2026-12-18 4 → 2026-12-31 1,282（+1,278）
+2026-12-18 4 → 2027-01-01 1,529（+1,525）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `121df097d598` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f6684c86c08a` · [字段定义](../../DATASET.md)*

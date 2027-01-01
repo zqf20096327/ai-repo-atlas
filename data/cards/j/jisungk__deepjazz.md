@@ -1,6 +1,6 @@
 # jisungk/deepjazz
 
-⭐ 2,894 · Python · Apache-2.0 · 推送 2026-03-19 · [GitHub](https://github.com/jisungk/deepjazz) · [官网](http://deepjazz.io) · 个人维护
+⭐ 2,893 · Python · Apache-2.0 · 推送 2026-03-19 · [GitHub](https://github.com/jisungk/deepjazz) · [官网](http://deepjazz.io) · 个人维护
 
 **用 Keras/Theano LSTM 从 MIDI 学习并生成爵士乐的项目**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "jisungk/deepjazz 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-31"]
+    title "jisungk/deepjazz 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-31", "2027-01-01"]
     y-axis "stars" 2892 --> 2896
-    line [2895, 2894, 2893, 2894, 2893, 2894]
+    line [2895, 2894, 2893, 2894, 2893, 2894, 2893]
 ```
 
-2026-12-01 2,895 → 2026-12-31 2,894（-1）
+2026-12-02 2,895 → 2027-01-01 2,893（-2）
 
 
 ---

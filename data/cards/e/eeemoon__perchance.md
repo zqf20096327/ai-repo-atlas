@@ -1,6 +1,6 @@
 # eeemoon/perchance
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-06-08 · [GitHub](https://github.com/eeemoon/perchance) · 个人维护
+⭐ 79 · Python · Apache-2.0 · 推送 2026-06-08 · [GitHub](https://github.com/eeemoon/perchance) · 个人维护
 
 **Perchance 非官方 Python API：文本与图像生成**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "eeemoon/perchance 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 77 --> 79
-    line [78, 78]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 77 --> 80
+    line [78, 79]
 ```
 
-2026-12-02 78 → 2026-12-31 78（+0）
+2026-12-03 78 → 2027-01-01 79（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # CodingLikeCoking/MIT-No-Proprietary-AI
 
-⭐ 73 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) · 个人维护
+⭐ 83 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) · 个人维护
 
 **排除 Claude 与闭源权重 AI 开发的 MIT 风格自定义许可证**
 
@@ -45,13 +45,13 @@ MIT-NPAI-1.0 是 The Shop 的 MITNC-1.0 的独立改编许可证，非上游版�
 
 ```mermaid
 xychart-beta
-    title "CodingLikeCoking/MIT-No-Proprietary-AI 星数(近 8 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 6 --> 79
-    line [12, 15, 18, 31, 42, 48, 67, 73]
+    title "CodingLikeCoking/MIT-No-Proprietary-AI 星数(近 9 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 5 --> 90
+    line [12, 15, 18, 31, 42, 48, 67, 73, 83]
 ```
 
-2026-12-23 12 → 2026-12-31 73（+61）
+2026-12-23 12 → 2027-01-01 83（+71）
 
 
 ---

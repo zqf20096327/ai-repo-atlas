@@ -1,6 +1,6 @@
 # lufox-digital/skill-repo-skill
 
-⭐ 25 · Shell · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://github.com/lufox-digital/skill-repo-skill) · 组织维护
+⭐ 25 · Shell · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://github.com/lufox-digital/skill-repo-skill) · 组织维护
 
 **规范 Agent Skill 仓库布局与发布流程的 Claude Code 技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/skill-repo-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-31"]
+    x-axis ["2026-12-05", "2027-01-01"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-05 25 → 2026-12-31 25（+0）
+2026-12-05 25 → 2027-01-01 25（+0）
 
 
 ---

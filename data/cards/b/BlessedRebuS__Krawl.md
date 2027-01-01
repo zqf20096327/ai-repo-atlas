@@ -1,10 +1,10 @@
 # BlessedRebuS/Krawl
 
-⭐ 863 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/BlessedRebuS/Krawl) · [官网](https://demo.krawlme.com/das_dashboard) · 个人维护
+⭐ 863 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BlessedRebuS/Krawl) · [官网](https://demo.krawlme.com/das_dashboard) · 个人维护
 
-**云原生 Web 蜜罐与反爬欺骗服务器，诱捕攻击者与爬虫**
+**面向蓝队的云原生 Web 蜜罐服务器，诱捕分析爬虫与攻击者**
 
-Krawl 是一个可定制的云原生欺骗服务器：生成含假管理面板、假配置文件、假凭据的仿真 Web 应用，用于检测、延迟并分析恶意攻击者、爬虫与自动化扫描器。机制包括 AI 生成的欺骗页面、无限链接蜘蛛陷阱、robots.txt 蜜罐路径、Canary Token 告警、3100+ 条 YARA 攻击检测规则（覆盖 2500+ CVE）及实时仪表盘。支持 Standalone（SQLite）与 Scalable（PostgreSQL+Redis）两种部署模式，IP 信誉系统可导出封禁清单对接防火墙。
+Krawl 是一个云原生欺骗服务器，通过生成含假登录页、假凭据、蜜罐路径与蜘蛛陷阱的假 Web 应用来检测、延迟并分析恶意攻击者、爬虫与扫描器。AI 用于生成欺骗页面模板。检测基于 3,100 余条内置 YARA 规则（覆盖 2,500+ CVE），每次请求被扫描并返回对应假回复。仪表盘支持活动地图、攻击分类、TLSH 威胁聚类与 IP 画像；IP 信誉评分驱动封禁列表导出与防火墙联动。部署支持 Docker 单容器、Compose 及 Kubernetes/Helm，Standalone 模式无外部依赖。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@ Krawl 是一个可定制的云原生欺骗服务器：生成含假管理面板�
 ## 能力要点
 
 - AI 生成欺骗页面，可导出/导入管理
-- 3100+ 内置 YARA 规则检测 Web 攻击与 2500+ CVE 利用请求
-- IP 信誉分类（attacker/bad_crawler/good_crawler/regular_user）与封禁清单联邦共享
-- Helm Chart 原生部署 Kubernetes，可水平扩展
+- YARA 规则检测：3,100+ 规则覆盖 2,500+ CVE 并映射 MITRE ATT&CK
+- IP 信誉评分（5 信号加权）驱动封禁导出，支持 iptables/nftables/Cloudflare 同步
+- 多种部署模式：Standalone（SQLite，零外部依赖）与 Scalable（PostgreSQL+Redis）
 
 ## 适用场景
 
-- 给已有服务加反向代理前置蜜罐，屏蔽爬虫与恶意访问
-- 收集攻击者 IP 并导出至 OPNsense、Fail2Ban、Cloudflare 等防火墙
-- 在仪表盘中分析攻击载荷、凭据捕获与攻击类型分布
+- 在真实服务前部署蜜罐，识别并延迟恶意爬虫与扫描器
+- 导出攻击者 IP 封禁列表，接入防火墙自动封锁
+- 通过仪表盘对可疑 IP 做取证分析
+- 与社区共享每周更新的攻击者封禁列表
 
 ## 场景标签
 
@@ -37,22 +38,22 @@ Krawl 是一个可定制的云原生欺骗服务器：生成含假管理面板�
 
 ## 证据(README 行号)
 
+> L8:  A modern, customizable web honeypot server designed to detect and track malicious activity from attackers and web c
 > L42: **Krawl** is a cloud‑native deception server designed to detect, delay, and analyze malicious attackers, web crawle
 > L52: - **AI Generated Deception Pages**: **Let attackers help generate your fake vulnerable attack surface**
-> L119: **Scalable**: designed for production environments or high-traffic honeypots. The Helm chart defaults to this mode
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "BlessedRebuS/Krawl 星数(近 17 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31"]
-    y-axis "stars" 843 --> 864
-    line [844, 846, 847, 848, 849, 852, 856, 857, 858, 857, 859, 860, 861, 862, 863, 862, 863]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 845 --> 864
+    line [846, 847, 848, 849, 852, 856, 857, 858, 857, 859, 860, 861, 862, 863, 862, 863, 863]
 ```
 
-2026-12-02 844 → 2026-12-31 863（+19）
+2026-12-03 846 → 2027-01-01 863（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f8247030ffe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `20fe46dc3a34` · [字段定义](../../DATASET.md)*

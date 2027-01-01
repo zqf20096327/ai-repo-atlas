@@ -1,6 +1,6 @@
 # supermemoryai/smfs
 
-⭐ 498 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/supermemoryai/smfs) · [官网](https://smfs.ai) · 组织维护
+⭐ 497 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/supermemoryai/smfs) · [官网](https://smfs.ai) · 组织维护
 
 **把 Supermemory 记忆暴露为本地文件系统供 AI 代理读写检索**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "supermemoryai/smfs 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-07", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-31"]
+    title "supermemoryai/smfs 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-31", "2027-01-01"]
     y-axis "stars" 493 --> 499
-    line [494, 495, 494, 495, 496, 498]
+    line [494, 495, 494, 495, 496, 498, 497]
 ```
 
-2026-12-01 494 → 2026-12-31 498（+4）
+2026-12-02 494 → 2027-01-01 497（+3）
 
 
 ---

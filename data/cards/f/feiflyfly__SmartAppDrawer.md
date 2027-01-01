@@ -1,6 +1,6 @@
 # feiflyfly/SmartAppDrawer
 
-⭐ 3 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/feiflyfly/SmartAppDrawer) · 个人维护 · 中文 README
+⭐ 3 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/feiflyfly/SmartAppDrawer) · 个人维护 · 中文 README
 
 **Android 应用分类抽屉：AI 加本地规则自动细分应用标签**
 
@@ -39,6 +39,18 @@
 
 > L3:  为「强迫症懒人」打造的零第三方依赖 Android 智能应用分类抽屉
 > L60: |**本地 Ollama（免 Key）**|`qwen2.5:7b`|直连 `http://127.0.0.1:11434/v1`，完全离线无外网上传|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "feiflyfly/SmartAppDrawer 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

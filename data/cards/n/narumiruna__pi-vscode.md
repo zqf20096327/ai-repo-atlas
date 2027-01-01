@@ -1,6 +1,6 @@
 # narumiruna/pi-vscode
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/narumiruna/pi-vscode) · [官网](https://marketplace.visualstudio.com/items?itemName=narumi.narumi-pi) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/narumiruna/pi-vscode) · [官网](https://marketplace.visualstudio.com/items?itemName=narumi.narumi-pi) · 个人维护
 
 **在 VS Code 中使用 Pi 编码代理的扩展**
 
@@ -40,6 +40,18 @@
 
 > L3: Use your existing Pi providers, models, and tools in VS Code.
 > L38: 2. A configured Pi provider for model requests.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "narumiruna/pi-vscode 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-31 10 → 2027-01-01 11（+1）
 
 
 ---

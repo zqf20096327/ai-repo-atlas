@@ -46,12 +46,12 @@ Plexiglass 对 JSON HTTP 应用端点和 Python 可调用对象执行显式安�
 ```mermaid
 xychart-beta
     title "w4-advisory/plexiglass 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 155 --> 157
     line [156, 156]
 ```
 
-2026-12-01 156 → 2026-12-31 156（+0）
+2026-12-02 156 → 2027-01-01 156（+0）
 
 
 ---

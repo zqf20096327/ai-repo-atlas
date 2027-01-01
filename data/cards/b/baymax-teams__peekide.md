@@ -1,6 +1,6 @@
 # baymax-teams/peekide
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/baymax-teams/peekide) · 组织维护 · 中文 README
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/baymax-teams/peekide) · 组织维护 · 中文 README
 
 **为审查 AI 写的代码提供的轻量 IDE，看改动、跑服务、断点调试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "baymax-teams/peekide 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-12-30", "2027-01-01"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-12-30 23 → 2026-12-31 23（+0）
+2026-12-30 23 → 2027-01-01 24（+1）
 
 
 ---

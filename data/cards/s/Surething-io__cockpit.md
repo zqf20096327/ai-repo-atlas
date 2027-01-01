@@ -1,6 +1,6 @@
 # Surething-io/cockpit
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护 · 中文 README
 
 **自托管开源 AI 编码驾驶舱，统一接入多种模型管理项目**
 
@@ -46,12 +46,12 @@ OpenCockpit 是一个开源、可自托管的 AI 编码驾驶舱，以 Web 服�
 ```mermaid
 xychart-beta
     title "Surething-io/cockpit 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-14", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-14", "2027-01-01"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-12-01 49 → 2026-12-31 50（+1）
+2026-12-02 49 → 2027-01-01 50（+1）
 
 
 ---

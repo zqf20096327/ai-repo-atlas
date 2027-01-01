@@ -46,12 +46,12 @@ Oracle 提供的无代码部署平台，将生成式 AI 工作负载部署到租
 ```mermaid
 xychart-beta
     title "oracle-quickstart/oci-ai-blueprints 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-12-02 59 → 2026-12-31 59（+0）
+2026-12-03 59 → 2027-01-01 59（+0）
 
 
 ---

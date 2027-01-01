@@ -1,6 +1,6 @@
 # dsh-plugin-lab/dsh-workbuddy-bridge
 
-⭐ 73 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dsh-plugin-lab/dsh-workbuddy-bridge) · [官网](https://www.npmjs.com/package/dsh-workbuddy-bridge) · 组织维护 · 中文 README
+⭐ 73 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dsh-plugin-lab/dsh-workbuddy-bridge) · [官网](https://www.npmjs.com/package/dsh-workbuddy-bridge) · 组织维护 · 中文 README
 
 **把 WorkBuddy 桌面 App 的模型接入 DSH 对话窗口的插件**
 
@@ -45,13 +45,13 @@ DSH（DeepSeek Harness）插件，复用本机 WorkBuddy 桌面 App 的登录凭
 
 ```mermaid
 xychart-beta
-    title "dsh-plugin-lab/dsh-workbuddy-bridge 星数(近 18 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
+    title "dsh-plugin-lab/dsh-workbuddy-bridge 星数(近 19 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 51 --> 75
-    line [53, 54, 56, 57, 58, 57, 58, 60, 61, 63, 64, 66, 68, 70, 72, 71, 72, 73]
+    line [53, 54, 56, 57, 58, 57, 58, 60, 61, 63, 64, 66, 68, 70, 72, 71, 72, 73, 73]
 ```
 
-2026-12-02 53 → 2026-12-31 73（+20）
+2026-12-03 53 → 2027-01-01 73（+20）
 
 
 ---

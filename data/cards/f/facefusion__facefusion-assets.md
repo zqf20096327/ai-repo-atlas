@@ -39,13 +39,13 @@ facefusion/facefusion-assets 是 FaceFusion（人脸操作平台）的配套资�
 
 ```mermaid
 xychart-beta
-    title "facefusion/facefusion-assets 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "facefusion/facefusion-assets 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 297 --> 300
-    line [298, 299]
+    line [298, 299, 299]
 ```
 
-2026-12-02 298 → 2026-12-31 299（+1）
+2026-12-03 298 → 2027-01-01 299（+1）
 
 
 ---

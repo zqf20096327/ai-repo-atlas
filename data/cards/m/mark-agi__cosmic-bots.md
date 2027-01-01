@@ -1,6 +1,6 @@
 # mark-agi/cosmic-bots
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mark-agi/cosmic-bots) · [官网](https://cosmicagi.cn/software) · 组织维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/mark-agi/cosmic-bots) · [官网](https://cosmicagi.cn/software) · 组织维护 · 中文 README
 
 **跨平台桌面 AI 工作区：对话、编码、文件与多 agent 协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mark-agi/cosmic-bots 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-30", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2026-12-31 3（+0）
+2026-12-30 3 → 2027-01-01 3（+0）
 
 
 ---

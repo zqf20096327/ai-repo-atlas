@@ -1,6 +1,6 @@
 # blackdwarftech/siphon
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/blackdwarftech/siphon) · [官网](https://siphon.blackdwarf.in) · 组织维护
+⭐ 65 · Python · Apache-2.0 · 推送 2026-05-12 · [GitHub](https://github.com/blackdwarftech/siphon) · [官网](https://siphon.blackdwarf.in) · 组织维护
 
 **自托管 AI 电话基础设施：SIP 桥接 LLM 的语音通话框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "blackdwarftech/siphon 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-12-03", "2027-01-01"]
+    y-axis "stars" 63 --> 66
+    line [64, 65]
 ```
 
-2026-12-02 64 → 2026-12-31 64（+0）
+2026-12-03 64 → 2027-01-01 65（+1）
 
 
 ---

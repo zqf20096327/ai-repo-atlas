@@ -1,6 +1,6 @@
 # agimx-ai/seedagent-tia-programming
 
-⭐ 23 · 推送 2026-10-12 · [GitHub](https://github.com/agimx-ai/seedagent-tia-programming) · 组织维护 · 中文 README
+⭐ 25 · 推送 2026-10-12 · [GitHub](https://github.com/agimx-ai/seedagent-tia-programming) · 组织维护 · 中文 README
 
 **西门子 TIA Portal 工控 AI 编程智能体：自然语言生成 SCL 并编译下载**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agimx-ai/seedagent-tia-programming 星数(近 8 点)"
-    x-axis ["2026-12-01", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-27", "2026-12-31"]
-    y-axis "stars" 16 --> 24
-    line [17, 18, 19, 20, 21, 22, 23, 23]
+    x-axis ["2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-27", "2027-01-01"]
+    y-axis "stars" 16 --> 26
+    line [17, 18, 19, 20, 21, 22, 23, 25]
 ```
 
-2026-12-01 17 → 2026-12-31 23（+6）
+2026-12-02 17 → 2027-01-01 25（+8）
 
 
 ---

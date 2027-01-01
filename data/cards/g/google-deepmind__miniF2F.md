@@ -45,13 +45,13 @@ openai/miniF2F 的 fork，将原 Lean 3 题目经 mathport 翻译为 Lean 4，�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/miniF2F 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-16", "2026-12-31"]
+    title "google-deepmind/miniF2F 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-31", "2027-01-01"]
     y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    line [15, 16, 17, 17]
 ```
 
-2026-12-01 15 → 2026-12-31 17（+2）
+2026-12-02 15 → 2027-01-01 17（+2）
 
 
 ---

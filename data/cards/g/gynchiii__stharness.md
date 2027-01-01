@@ -1,6 +1,6 @@
 # gynchiii/stharness
 
-⭐ 3 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gynchiii/stharness) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gynchiii/stharness) · 个人维护
 
 **本地终端优先的 Rust 编码 agent，连接自托管模型服务器**
 
@@ -40,6 +40,18 @@
 
 > L3: A terminal-first local coding agent that talks to a model server you host.
 > L20: You need a reachable model server: a `llama-server`, a llama.cpp router,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gynchiii/stharness 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
 
 
 ---

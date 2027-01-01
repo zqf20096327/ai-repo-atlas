@@ -1,6 +1,6 @@
 # chen-985211/cleancode
 
-⭐ 121 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/chen-985211/cleancode) · 个人维护 · 中文 README
+⭐ 121 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chen-985211/cleancode) · 个人维护 · 中文 README
 
 **在画布上并行运行多个编程 Agent 的桌面开发环境**
 
@@ -47,12 +47,12 @@ CleanCode 是一个桌面应用（ADE），将 Codex、Claude Code 等 11 种命
 ```mermaid
 xychart-beta
     title "chen-985211/cleancode 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-18", "2026-12-27", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-18", "2026-12-27", "2026-12-30", "2027-01-01"]
     y-axis "stars" 115 --> 122
     line [116, 117, 119, 120, 121, 121]
 ```
 
-2026-12-02 116 → 2026-12-31 121（+5）
+2026-12-03 116 → 2027-01-01 121（+5）
 
 
 ---

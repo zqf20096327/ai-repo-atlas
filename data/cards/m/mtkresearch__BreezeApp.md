@@ -45,12 +45,12 @@ MediaTek Research 開源的 Android/iOS 純手機 AI 應用，v2 採用 Git Subm
 ```mermaid
 xychart-beta
     title "mtkresearch/BreezeApp 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-30", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
     y-axis "stars" 249 --> 252
     line [250, 251, 251]
 ```
 
-2026-12-02 250 → 2026-12-31 251（+1）
+2026-12-03 250 → 2027-01-01 251（+1）
 
 
 ---

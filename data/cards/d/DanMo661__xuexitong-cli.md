@@ -1,6 +1,6 @@
 # DanMo661/xuexitong-cli
 
-⭐ 48 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/DanMo661/xuexitong-cli) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/DanMo661/xuexitong-cli) · 个人维护 · 中文 README
 
 **给学生的超星学习通 CLI 与 MCP 服务器：查课表/盯作业/下课件**
 
@@ -40,6 +40,18 @@
 
 > L3: 把超星学习通直接接进你的 AI Agent 或终端命令行。不管是在 Claude Desktop、Cursor、ZCode、OpenCode、Antigravity 里一句话查课表、盯截止、扒题干、下课件，还是在终端里敲一行 `xx
 > L25: - **默认推荐流程**：先由本工具把作业题干、题图、老师模板附件和对应课件精准拉到本地文件夹，再让 AI 结合本地资料起草或整理成稿。你自己核对一遍，确认内容无误后再上传提交。这样既能防止 AI 幻觉把半成品直接交进不可撤回的作
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DanMo661/xuexitong-cli 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
+```
+
+2026-12-31 48 → 2027-01-01 49（+1）
 
 
 ---

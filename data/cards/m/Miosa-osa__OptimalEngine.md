@@ -1,6 +1,6 @@
 # Miosa-osa/OptimalEngine
 
-⭐ 65 · Elixir · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Miosa-osa/OptimalEngine) · 组织维护
+⭐ 66 · Elixir · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/Miosa-osa/OptimalEngine) · 组织维护
 
 **多租户数据与知识引擎：为应用与 AI agent 提供共享事实源**
 
@@ -46,13 +46,13 @@ MIOSA 背后的数据与知识引擎，为人员、应用与 AI agent 提供跨�
 
 ```mermaid
 xychart-beta
-    title "Miosa-osa/OptimalEngine 星数(近 2 点)"
-    x-axis ["2026-12-28", "2026-12-31"]
-    y-axis "stars" 61 --> 66
-    line [62, 65]
+    title "Miosa-osa/OptimalEngine 星数(近 3 点)"
+    x-axis ["2026-12-28", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 61 --> 67
+    line [62, 65, 66]
 ```
 
-2026-12-28 62 → 2026-12-31 65（+3）
+2026-12-28 62 → 2027-01-01 66（+4）
 
 
 ---

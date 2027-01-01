@@ -1,6 +1,6 @@
 # ranajahanzaib/local-agent-reliability
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ranajahanzaib/local-agent-reliability) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ranajahanzaib/local-agent-reliability) · 个人维护
 
 **评估本地 LLM 工具调用可靠性的工具包（仪表盘+FastAPI+CLI）**
 
@@ -46,12 +46,12 @@ AgentBench 是一套本地优先的工具调用可靠性评估工具：Next.js �
 ```mermaid
 xychart-beta
     title "ranajahanzaib/local-agent-reliability 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-31"]
+    x-axis ["2026-12-13", "2027-01-01"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-31 3（+0）
+2026-12-13 3 → 2027-01-01 3（+0）
 
 
 ---

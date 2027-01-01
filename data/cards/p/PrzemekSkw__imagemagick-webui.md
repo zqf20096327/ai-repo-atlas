@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PrzemekSkw/imagemagick-webui 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    title "PrzemekSkw/imagemagick-webui 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
     y-axis "stars" 141 --> 144
-    line [143, 142]
+    line [143, 142, 142]
 ```
 
-2026-12-02 143 → 2026-12-31 142（-1）
+2026-12-03 143 → 2027-01-01 142（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sou350121/Spatial-Intelligence-Handbook
 
-⭐ 43 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sou350121/Spatial-Intelligence-Handbook) · [官网](https://kensou.mintlify.app) · 个人维护 · 中文 README
+⭐ 43 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/sou350121/Spatial-Intelligence-Handbook) · [官网](https://kensou.mintlify.app) · 个人维护 · 中文 README
 
 **跨机器人形态的空间智能（SLAM/3D重建）论文手册**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sou350121/Spatial-Intelligence-Handbook 星数(近 5 点)"
-    x-axis ["2026-12-01", "2026-12-04", "2026-12-19", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-19", "2026-12-24", "2027-01-01"]
     y-axis "stars" 39 --> 44
     line [40, 41, 42, 43, 43]
 ```
 
-2026-12-01 40 → 2026-12-31 43（+3）
+2026-12-02 40 → 2027-01-01 43（+3）
 
 
 ---

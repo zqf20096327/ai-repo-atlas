@@ -1,10 +1,10 @@
 # nexscope-ai/eCommerce-Skills
 
-⭐ 1,999 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/nexscope-ai/eCommerce-Skills) · 组织维护
+⭐ 2,012 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nexscope-ai/eCommerce-Skills) · 组织维护
 
-**面向电商卖家的 AI agent 技能合集（营销/定价/供应链）**
+**面向电商卖家的 AI agent 技能合集（跨平台运营指令文件）**
 
-以纯文本 markdown 指令文件形式发布的电商技能合集，供支持 Skills 格式的 agent 读取；按竞品分析、定价与利润、增长扩张、营销、Listing 优化、广告、监控、供应链等类别组织 60+ 个技能，覆盖 Amazon、Shopify、eBay、Etsy、TikTok Shop、Walmart 平台。通过 npx skills add 命令全局安装或按技能安装，无需二进制与 API key；标注 Available/Beta 两种状态。另有 Amazon 专项技能合集与 Nexscope MCP 工具/API 的链接。
+由 Nexscope 维护的电商领域 agent 技能合集：以 markdown 指令文件形式为 AI agent 提供在线销售专业知识，覆盖竞品分析、定价与利润核算、增长扩张、营销、Listing 优化、广告、监控、供应链等类别。通过 npx skills add 安装单个或全部技能，声明兼容支持 Skills 格式的 agent（OpenClaw、Claude Code、Cursor、Windsurf、Codex）。无需二进制与 API key；README 另引流至其 MCP 工具与 API 产品。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 60+ 个 markdown 技能，分 8 类（竞品/定价/增长/营销/Listing/广告/监控/供应链）
-- 覆盖 Amazon、Shopify、eBay、Etsy、TikTok Shop、Walmart 多平台
-- npx skills add 全局或按需安装单个技能
-- 纯文本指令文件，无需 API key 与安装配置
+- markdown 格式技能文件，无需二进制、API key 或额外设置
+- npx skills add 按合集或单个技能安装
+- 覆盖竞品分析、定价、增长、营销、Listing、广告、监控、供应链等类别
+- 声明支持 OpenClaw、Claude Code、Cursor、Windsurf、Codex 等代理
 
 ## 适用场景
 
-- 让 AI 助手诊断店铺增长路径并生成 90 天路线图
-- 计算 Amazon/Shopify/TikTok 等平台的 FBA 费用与盈亏平衡定价
-- 为多平台商品生成 SEO 优化的商品描述与标题
-- 监控品牌提及与竞品价格变动
+- 让 AI 助手分析店铺增长路径与单位经济模型
+- 计算 Amazon/TikTok/Walmart 等平台的费用与盈亏平衡
+- 生成各平台 SEO 优化的商品描述
+- 制定跨平台 PPC 广告预算与 ROAS 目标
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L42: E-commerce skills are plain-text instruction files that give AI agents specialized expertise in selling online. No 
-> L82: **Status key:** ✅ Available (production-ready) · 🔶 Beta (functional, being improved)
+> L7: **Free AI agent skills for Amazon, Shopify, eBay, Etsy, TikTok Shop & Walmart sellers.**
+> L14: Works with **OpenClaw** · **Claude Code** · **Cursor** · **Windsurf** · **Codex** · any agent that supports the Ski
+> L44: E-commerce skills are plain-text instruction files that give AI agents specialized expertise in selling online. No 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nexscope-ai/eCommerce-Skills 星数(近 27 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31"]
-    y-axis "stars" 1544 --> 2040
-    line [1585, 1595, 1603, 1619, 1625, 1639, 1653, 1669, 1675, 1685, 1690, 1697, 1708, 1713, 1725, 1732, 1738, 1755, 1798, 1815, 1837, 1873, 1897, 1924, 1942, 1981, 1999]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 1554 --> 2053
+    line [1595, 1603, 1619, 1625, 1639, 1653, 1669, 1675, 1685, 1690, 1697, 1708, 1713, 1725, 1732, 1738, 1755, 1798, 1815, 1837, 1873, 1897, 1924, 1942, 1981, 1999, 2012]
 ```
 
-2026-12-02 1,585 → 2026-12-31 1,999（+414）
+2026-12-03 1,595 → 2027-01-01 2,012（+417）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `9ea4fdc22107` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6059d5a3c0b9` · [字段定义](../../DATASET.md)*

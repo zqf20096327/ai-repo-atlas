@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "YSGStudyHards/Awesome-Tools 星数(近 2 点)"
-    x-axis ["2026-12-30", "2026-12-31"]
+    title "YSGStudyHards/Awesome-Tools 星数(近 3 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
     y-axis "stars" 1241 --> 1244
-    line [1242, 1243]
+    line [1242, 1243, 1243]
 ```
 
-2026-12-30 1,242 → 2026-12-31 1,243（+1）
+2026-12-30 1,242 → 2027-01-01 1,243（+1）
 
 
 ---

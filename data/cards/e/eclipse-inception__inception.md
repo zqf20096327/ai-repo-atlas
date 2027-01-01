@@ -1,6 +1,6 @@
 # eclipse-inception/inception
 
-⭐ 742 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/eclipse-inception/inception) · [官网](https://eclipse-inception.github.io) · 组织维护
+⭐ 742 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/eclipse-inception/inception) · [官网](https://eclipse-inception.github.io) · 组织维护
 
 **面向标注团队的多层文本语义标注与知识管理平台**
 
@@ -46,12 +46,12 @@ Eclipse INCEpTION 是一个语义标注平台：支持用户自定义标注方�
 ```mermaid
 xychart-beta
     title "eclipse-inception/inception 星数(近 7 点)"
-    x-axis ["2026-12-01", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-31"]
-    y-axis "stars" 735 --> 743
-    line [736, 737, 738, 739, 740, 741, 742]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-31", "2027-01-01"]
+    y-axis "stars" 736 --> 743
+    line [737, 738, 739, 740, 741, 742, 742]
 ```
 
-2026-12-01 736 → 2026-12-31 742（+6）
+2026-12-02 737 → 2027-01-01 742（+5）
 
 
 ---

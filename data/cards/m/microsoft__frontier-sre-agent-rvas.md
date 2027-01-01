@@ -1,6 +1,6 @@
 # microsoft/frontier-sre-agent-rvas
 
-⭐ 10 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/frontier-sre-agent-rvas) · [官网](https://microsoft.github.io/frontier-sre-agent-rvas/) · 组织维护
+⭐ 10 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/frontier-sre-agent-rvas) · [官网](https://microsoft.github.io/frontier-sre-agent-rvas/) · 组织维护
 
 **针对 Azure SRE Agent 的动手实验与挑战集合，按三条轨道组织**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/frontier-sre-agent-rvas 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-31"]
+    x-axis ["2026-12-18", "2027-01-01"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-31 10（+0）
+2026-12-18 10 → 2027-01-01 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iunera/ypipe
 
-⭐ 16 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/iunera/ypipe) · [官网](https://ypipe.com) · 组织维护
+⭐ 16 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/iunera/ypipe) · [官网](https://ypipe.com) · 组织维护
 
 **给企业与开发者的本地一体化 AI 平台：捆绑推理引擎、模型与 MCP 运行时**
 
@@ -47,12 +47,12 @@ YPipe 是一个本地优先、可离线运行的神经符号 AI 平台，以单�
 ```mermaid
 xychart-beta
     title "iunera/ypipe 星数(近 3 点)"
-    x-axis ["2026-12-01", "2026-12-13", "2026-12-31"]
+    x-axis ["2026-12-02", "2026-12-13", "2027-01-01"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-01 15 → 2026-12-31 16（+1）
+2026-12-02 15 → 2027-01-01 16（+1）
 
 
 ---

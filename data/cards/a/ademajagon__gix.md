@@ -45,12 +45,12 @@ Go 编写的单二进制 CLI：读取暂存区 diff，生成 Conventional Commit
 ```mermaid
 xychart-beta
     title "ademajagon/gix 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-02 47 → 2026-12-31 47（+0）
+2026-12-03 47 → 2027-01-01 47（+0）
 
 
 ---

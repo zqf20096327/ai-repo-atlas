@@ -1,6 +1,6 @@
 # Lumacodes/obsidianShe
 
-⭐ 25 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lumacodes/obsidianShe) · [官网](https://github.com/Lumacodes/obsidianShe) · 个人维护
+⭐ 29 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lumacodes/obsidianShe) · [官网](https://github.com/Lumacodes/obsidianShe) · 个人维护
 
 **Obsidian 用户：本地 AI 笔记助手 + AES-256-GCM 加密工作区**
 
@@ -39,6 +39,18 @@
 
 > L22: 1. **Evolving `.md` personality for local LLMs** — Nexus reads your non-protected Markdown notes over time, extract
 > L23: 2. **AES-256-GCM `Vault/` lock** — passcode-protects sensitive folders, encrypts files at rest (`NEXUS_ENC_V1`), ob
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lumacodes/obsidianShe 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 24 --> 30
+    line [25, 29]
+```
+
+2026-12-31 25 → 2027-01-01 29（+4）
 
 
 ---

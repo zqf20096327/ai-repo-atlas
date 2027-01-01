@@ -45,12 +45,12 @@ Python 编写的 CLI，用于从终端管理 Weaviate 向量数据库实例：�
 ```mermaid
 xychart-beta
     title "weaviate/weaviate-cli 星数(近 2 点)"
-    x-axis ["2026-12-01", "2026-12-31"]
+    x-axis ["2026-12-02", "2027-01-01"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-01 32 → 2026-12-31 32（+0）
+2026-12-02 32 → 2027-01-01 32（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L5: imagewarden serves a diffusers text-to-image model over HTTP and decides whether a new version of that model is good
 > L26: Then comes probation. The candidate answers all live requests and works through 40 more prompts in the background. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mehmeteminyayla/imagewarden 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `44d352db3f28` · [字段定义](../../DATASET.md)*

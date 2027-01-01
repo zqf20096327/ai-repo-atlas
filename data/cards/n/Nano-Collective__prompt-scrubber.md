@@ -1,6 +1,6 @@
 # Nano-Collective/prompt-scrubber
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber)
+⭐ 26 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber)
 
 **本地清洗提示词中敏感信息的 CLI/代理工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nano-Collective/prompt-scrubber 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-31"]
+    x-axis ["2026-12-03", "2027-01-01"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-02 26 → 2026-12-31 26（+0）
+2026-12-03 26 → 2027-01-01 26（+0）
 
 
 ---

@@ -41,6 +41,18 @@ BATHOS 是运行在 Claude Code 之上的工作流编排方法包：通过 .clau
 > L60: |**Orchestration**|Markdown **slash commands**, **roles**, and **hooks** under `.claude/`|Runs waves; spawns / revi
 > L67: - **Claude Code v2.1.32+** with the **Agent Teams** experimental feature enabled
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "taxideftis/bathos 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2026-12-31 32 → 2027-01-01 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ed36cea81d30` · [字段定义](../../DATASET.md)*

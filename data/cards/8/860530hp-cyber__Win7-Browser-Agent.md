@@ -41,6 +41,18 @@
 > L15: **Win7-Browser-Agent (`TabAgent-Lite`)** is an open-source, pure-browser AI workbench and web automation agent engi
 > L17: Most modern Chrome AI extensions break immediately on Windows 7 because they rely on newer Manifest V3 APIs such as
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "860530hp-cyber/Win7-Browser-Agent 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-31 3 → 2027-01-01 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1797caa876e3` · [字段定义](../../DATASET.md)*

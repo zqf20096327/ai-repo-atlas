@@ -1,6 +1,6 @@
 # YuvrajSingh-mist/Paper-Replications-and-Experiments
 
-⭐ 433 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/YuvrajSingh-mist/Paper-Replications-and-Experiments) · [官网](https://www.smolhub.com/) · 个人维护
+⭐ 433 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/YuvrajSingh-mist/Paper-Replications-and-Experiments) · [官网](https://www.smolhub.com/) · 个人维护
 
 **从零复现 AI/ML 论文的 PyTorch 代码与训练实验合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YuvrajSingh-mist/Paper-Replications-and-Experiments 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-24", "2026-12-31"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-24", "2027-01-01"]
     y-axis "stars" 430 --> 434
     line [431, 432, 433, 433]
 ```
 
-2026-12-02 431 → 2026-12-31 433（+2）
+2026-12-03 431 → 2027-01-01 433（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Proof-Line/proofline
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Proof-Line/proofline) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Proof-Line/proofline) · 组织维护
 
 **给 LLM/PyTorch 开发者的零 GPU 性能分析与内核编译规划工具**
 
@@ -41,6 +41,18 @@ Proofline 是面向 PyTorch 与 LLM 工作负载的 MLSys 分析工具：在 CPU
 > L7:  Zero-GPU Roofline, C++23 Compiler &amp; Micro-Kernel Planner for PyTorch, LLMs &amp; Coding Agents.
 > L25: Most users never read a 500-line profiler manual — hand this prompt directly to **Claude Code, Codex, Cursor, or An
 > L33: - **Native MCP server (`proofline mcp`)**: exposes **21 JSON-RPC tools** sharing the exact same C++23 engine and Du
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Proof-Line/proofline 星数(近 2 点)"
+    x-axis ["2026-12-31", "2027-01-01"]
+    y-axis "stars" 49 --> 53
+    line [50, 52]
+```
+
+2026-12-31 50 → 2027-01-01 52（+2）
 
 
 ---
