@@ -45,13 +45,13 @@ OpenAudit 将实验室发布的 system card、安全报告、承诺与事件汇�
 
 ```mermaid
 xychart-beta
-    title "decoderesearch/openaudit 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "decoderesearch/openaudit 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-31 3 → 2027-01-01 4（+1）
+2026-12-31 3 → 2027-01-02 4（+1）
 
 
 ---

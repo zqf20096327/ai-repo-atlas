@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "jerich2121/cs-video-courses 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    title "jerich2121/cs-video-courses 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-12-02 22 → 2027-01-01 21（-1）
+2026-12-03 21 → 2027-01-02 21（+0）
 
 
 ---

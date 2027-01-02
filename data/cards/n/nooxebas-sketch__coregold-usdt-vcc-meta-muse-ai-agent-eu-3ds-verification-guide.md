@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide 星数(近 7 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 52
-    line [7, 21, 24, 33, 39, 48]
+    line [7, 21, 24, 33, 39, 48, 48]
 ```
 
-2026-12-23 7 → 2027-01-01 48（+41）
+2026-12-23 7 → 2027-01-02 48（+41）
 
 
 ---

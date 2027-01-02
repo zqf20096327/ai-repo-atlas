@@ -39,6 +39,18 @@
 > L11: ## 一、研发与自动化团队常见的 3 类海外账单
 > L19: ## 二、海外云 GPU 与算力平台最容易坑新手的 3 个计费细节
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ruletascasiteveo1-bot/xiaomi-robotics-2-embodied-ai-developer-billing-guide.md 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2027-01-01 8 → 2027-01-02 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `924f677d2cfc` · [字段定义](../../DATASET.md)*

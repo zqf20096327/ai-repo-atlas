@@ -40,6 +40,18 @@ LawBotics 定位为面向小型律所与独立律师的合同审查 SaaS 平台�
 > L3:  Proprietary SaaS platform.
 > L108: Proprietary. All rights reserved. This is not free or open-source software — see the LICENSE file for details. No 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hasnaintypes/lawbotics 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2027-01-01 30 → 2027-01-02 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 low · 依据 README sha `4c3fe18eb9ce` · [字段定义](../../DATASET.md)*

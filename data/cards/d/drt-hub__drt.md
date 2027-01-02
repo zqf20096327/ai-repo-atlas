@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/drt-hub/drt) · [官网](https://drt-hub.github.io/drt-web/) · 组织维护
 
-**数据仓库到业务工具的反向 ETL CLI：以 YAML 管理同步**
+**面向代码优先数据栈的反向 ETL：从数仓激活数据到业务工具**
 
-定位为数据栈的『反向链路』：从仓库读取数据激活到 Slack、HubSpot、REST API 等目的地，以 YAML 声明式配置、Git 版本化、PR 审查，采用与 dbt 相同的 DX。提供 12 种源连接器与 39 种目的地连接器，CLI 覆盖 init/plan/apply/validate/docs 等；drt plan 输出只读变更集，apply 前校验并带 max_delete_pct 等删除守卫，write_policy 支持仅填充空值。AI 部分：内置 MCP server 供 Claude/Cursor 调用 18 个工具，另提供 Claude Code 技能生成与调试同步配置；Apache 2.0，可自托管。
+定位为数据栈的第三段（dlt 加载、dbt 转换、drt 激活），以 YAML 声明式定义数据同步，从数仓/数据库读取数据写回 Slack、HubSpot 等 SaaS 工具，全部在用户自有仓库与运行环境中执行，无托管中介。关键机制：drt plan 只读预览变更集、drt apply 校验后写入、max_delete_pct 删除护栏、fill_empty 写入策略。提供 CLI、MCP 服务器与 Claude Code 技能；Apache 2.0 开源，核心边界见 OPEN_CORE.md；plan 需目标端可回读，目前限于 SQL 数据库与数仓。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 12 源 × 39 目的地连接器，YAML 声明式同步定义
-- drt plan/apply 写前审查机制与删除百分比守卫
-- 内置 MCP server（18 个工具）与 Claude Code 技能集
-- plan/apply 流程可在 GitHub Actions PR 评论中落地
+- drt plan / drt apply 的先审后写机制与删除护栏
+- 内置 MCP 服务器（18 个工具）可接入 Claude、Cursor 等客户端
+- 13 个数据源、39 个目标端连接器，pip extras 按需安装
+- 提供 Claude Code 技能生成同步 YAML、调试与从其他工具迁移
 
 ## 适用场景
 
-- 把数仓中清洗好的用户属性同步回 HubSpot/Pipedrive 等 CRM
-- 在 CI 流水线中以 exit code 与 JSON 输出驱动同步
-- 用 Claude Code 对话生成、调试和迁移同步配置
-- 向 Slack/Discord 推送仓库数据的 webhook 通知
+- 把数仓中算好的字段回填到 CRM 等业务系统
+- 用 GitHub Actions/Dagster 调度数据激活流水线
+- 在 PR 中评审同步计划后再应用到生产
+- 让 AI 工具通过 MCP 代为运行和检查同步
 
 ## 场景标签
 
- · 领域:数据工程/数据管道
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: dlt loads data in, dbt transforms it, and **drt** activates it back out — reverse ETL from your warehouse to the too
 > L40: **LLM-native.** A built-in MCP server and Claude Code skills let AI tools author and run your syncs.
+> L42: **Free and open source.** Every connector, the CLI, the MCP server, and the sync engine — Apache 2.0, self-hosted, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "drt-hub/drt 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-14", "2026-12-24", "2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-14", "2026-12-24", "2026-12-27", "2027-01-02"]
     y-axis "stars" 36 --> 41
     line [37, 38, 39, 40, 40]
 ```
 
-2026-12-03 37 → 2027-01-01 40（+3）
+2026-12-04 37 → 2027-01-02 40（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `aa5a62153b63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2d8e471a9dba` · [字段定义](../../DATASET.md)*

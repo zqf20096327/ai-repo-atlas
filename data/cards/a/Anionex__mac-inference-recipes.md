@@ -41,6 +41,18 @@
 > L7: |Qwen4-35B-A3B|文本、读图、本地 API · Hybrid Q4 MLX、Splash 1.8.2、IncoAI DFlash2|单路 Decode 112.5 tok/s|
 > L8: |MiniCPM-o 5.5|全双工语音、摄像头、屏幕共享、工具调用 · 官方 Q4_K_M、llama.cpp-omni、Metal|纯文本 Decode 74.44 tok/s，开启工具调用后每秒输入单元的提交延迟 P95 为 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Anionex/mac-inference-recipes 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
+```
+
+2027-01-01 55 → 2027-01-02 55（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e38ab03a32fe` · [字段定义](../../DATASET.md)*

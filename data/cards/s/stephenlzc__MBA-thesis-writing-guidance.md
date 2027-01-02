@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stephenlzc/MBA-thesis-writing-guidance 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2027-01-01"]
+    title "stephenlzc/MBA-thesis-writing-guidance 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-12", "2027-01-02"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 12, 13, 13]
+    line [13, 12, 13, 13]
 ```
 
-2026-12-02 12 → 2027-01-01 13（+1）
+2026-12-03 13 → 2027-01-02 13（+0）
 
 
 ---

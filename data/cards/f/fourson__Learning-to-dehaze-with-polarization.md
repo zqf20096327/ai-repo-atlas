@@ -41,6 +41,18 @@
 > L33: python execute/infer_full.py -r checkpoint/full.pth --data_dir <path_to_input_data> --result_dir <path_to_result_da
 > L61: ## Training your own model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fourson/Learning-to-dehaze-with-polarization 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2027-01-01 44 → 2027-01-02 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1816137b0dda` · [字段定义](../../DATASET.md)*

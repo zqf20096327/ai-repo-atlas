@@ -44,13 +44,13 @@ Tokenlearn 是 MinishLab 提供的静态嵌入模型训练方法与 Python 包�
 
 ```mermaid
 xychart-beta
-    title "MinishLab/tokenlearn 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
+    title "MinishLab/tokenlearn 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-01", "2027-01-02"]
     y-axis "stars" 112 --> 116
-    line [113, 114, 115]
+    line [113, 114, 115, 115]
 ```
 
-2026-12-03 113 → 2027-01-01 115（+2）
+2026-12-04 113 → 2027-01-02 115（+2）
 
 
 ---

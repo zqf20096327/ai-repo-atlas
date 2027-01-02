@@ -40,6 +40,18 @@
 > L125: ## 🤖人工智能 Artificial Intelligence
 > L132: - 李宏毅 機器學習📺🍭
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sudonam/open-college-courses 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 236 --> 238
+    line [237, 237]
+```
+
+2027-01-01 237 → 2027-01-02 237（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f08d86ec1258` · [字段定义](../../DATASET.md)*

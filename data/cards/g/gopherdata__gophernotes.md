@@ -45,13 +45,13 @@ gophernotes 是一个 Jupyter 内核，让用户在浏览器 notebook 或 nterac
 
 ```mermaid
 xychart-beta
-    title "gopherdata/gophernotes 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-15", "2027-01-01"]
-    y-axis "stars" 3967 --> 3971
-    line [3968, 3969, 3970, 3970]
+    title "gopherdata/gophernotes 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-15", "2027-01-02"]
+    y-axis "stars" 3968 --> 3971
+    line [3969, 3970, 3970]
 ```
 
-2026-12-03 3,968 → 2027-01-01 3,970（+2）
+2026-12-04 3,969 → 2027-01-02 3,970（+1）
 
 
 ---

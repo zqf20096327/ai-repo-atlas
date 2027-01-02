@@ -46,12 +46,12 @@ Pragmatic AI Labs 出品的配套项目（《Pragmatic AI》第 6 章），通�
 ```mermaid
 xychart-beta
     title "noahgift/socialpowernba 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-02 30 → 2027-01-01 30（+0）
+2026-12-03 30 → 2027-01-02 30（+0）
 
 
 ---

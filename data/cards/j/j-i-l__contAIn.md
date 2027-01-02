@@ -46,12 +46,12 @@ cont[AI]n 用 rootful Podman 容器运行 OpenCode 编码 agent，使其只能�
 ```mermaid
 xychart-beta
     title "j-i-l/contAIn 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-31 10 → 2027-01-01 10（+0）
+2026-12-31 10 → 2027-01-02 10（+0）
 
 
 ---

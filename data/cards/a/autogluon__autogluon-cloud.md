@@ -45,12 +45,12 @@ AutoGluon-Cloud 是 AutoGluon 团队推出的 Python 库，用于在 Amazon Sage
 ```mermaid
 xychart-beta
     title "autogluon/autogluon-cloud 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-02"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-12-02 41 → 2027-01-01 42（+1）
+2026-12-03 41 → 2027-01-02 42（+1）
 
 
 ---

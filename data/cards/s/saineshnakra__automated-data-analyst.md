@@ -47,12 +47,12 @@ ADA 是供语言模型调用的数学工具集：读取 CSV/Excel，用 pandas�
 ```mermaid
 xychart-beta
     title "saineshnakra/automated-data-analyst 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-03 36 → 2027-01-01 36（+0）
+2026-12-04 36 → 2027-01-02 36（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cambridge-ICCS/practical-ml-with-pytorch 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 43 --> 48
-    line [44, 46, 47, 47]
+    title "Cambridge-ICCS/practical-ml-with-pytorch 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2027-01-02"]
+    y-axis "stars" 45 --> 48
+    line [46, 47, 47]
 ```
 
-2026-12-02 44 → 2027-01-01 47（+3）
+2026-12-03 46 → 2027-01-02 47（+1）
 
 
 ---

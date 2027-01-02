@@ -40,6 +40,18 @@
 > L17: |Engine|prebuilt files in `engine/` (aarch64, CUDA 13, two halves of one server); no weights inside. Which source a
 > L20: |API|`/v1/chat/completions`, `/v1/responses`, `/v1/messages` on the head Spark, port 8000|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Blackwellboy/dsv41-1214-oceans12-be 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2027-01-01 18 → 2027-01-02 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `f5d1d585c1a8` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ojspace/md-anything 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 50 --> 53
-    line [51, 52, 52]
+    title "ojspace/md-anything 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
 ```
 
-2026-12-02 51 → 2027-01-01 52（+1）
+2026-12-03 52 → 2027-01-02 52（+0）
 
 
 ---

@@ -46,12 +46,12 @@ React Native 库，通过 Nitro Modules 封装 Google LiteRT-LM，在 iOS/Androi
 ```mermaid
 xychart-beta
     title "hung-yueh/react-native-litert-lm 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-12", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-12", "2026-12-18", "2027-01-02"]
     y-axis "stars" 65 --> 69
     line [66, 67, 68, 68]
 ```
 
-2026-12-03 66 → 2027-01-01 68（+2）
+2026-12-04 66 → 2027-01-02 68（+2）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ROBERT-ADDO-ASANTE-DARKO/basketball_analysis 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2027-01-01 3（+0）
+2026-12-30 3 → 2027-01-02 3（+0）
 
 
 ---

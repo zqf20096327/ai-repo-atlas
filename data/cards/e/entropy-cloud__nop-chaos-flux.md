@@ -44,13 +44,13 @@ NOP Chaos Flux 是一个基于七原语（Template/ScopeRef/Value/Resource/React
 
 ```mermaid
 xychart-beta
-    title "entropy-cloud/nop-chaos-flux 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-16", "2027-01-01"]
+    title "entropy-cloud/nop-chaos-flux 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-16", "2027-01-01", "2027-01-02"]
     y-axis "stars" 40 --> 45
-    line [41, 42, 43, 44]
+    line [41, 42, 43, 44, 44]
 ```
 
-2026-12-03 41 → 2027-01-01 44（+3）
+2026-12-04 41 → 2027-01-02 44（+3）
 
 
 ---

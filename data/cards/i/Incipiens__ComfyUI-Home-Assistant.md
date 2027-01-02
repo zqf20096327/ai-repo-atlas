@@ -44,12 +44,12 @@ Home Assistant 自定义组件，通过 HA 的 AI Task 平台 Generate Image 动
 ```mermaid
 xychart-beta
     title "Incipiens/ComfyUI-Home-Assistant 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-24", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-24", "2027-01-02"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-03 15 → 2027-01-01 16（+1）
+2026-12-04 15 → 2027-01-02 16（+1）
 
 
 ---

@@ -45,13 +45,13 @@ OptiQ 是针对 GGUF 模型的量化器：在 GPU 上逐行搜索 ggml K/legacy/
 
 ```mermaid
 xychart-beta
-    title "srose69/optiq 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "srose69/optiq 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 4 --> 10
-    line [5, 9]
+    line [5, 9, 9]
 ```
 
-2026-12-31 5 → 2027-01-01 9（+4）
+2026-12-31 5 → 2027-01-02 9（+4）
 
 
 ---

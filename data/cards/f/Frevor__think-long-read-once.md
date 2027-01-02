@@ -41,6 +41,18 @@
 > L116: All paper tables and figures are backed by the single-source JSON ledgers, calibrated retrieval heads, and verbati
 > L125: |2WikiMultiHopQA|Tables (`60`--`2,000` facts) & Wikipedia prose (`20`--`320` passages)|Ho et al. (COLING 2020)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Frevor/think-long-read-once 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8e9e6b52d03d` · [字段定义](../../DATASET.md)*

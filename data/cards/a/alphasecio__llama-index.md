@@ -46,12 +46,12 @@ alphasecio 维护的 LlamaIndex 示例应用集合，含两个 Streamlit 应用�
 ```mermaid
 xychart-beta
     title "alphasecio/llama-index 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-03 55 → 2027-01-01 55（+0）
+2026-12-04 55 → 2027-01-02 55（+0）
 
 
 ---

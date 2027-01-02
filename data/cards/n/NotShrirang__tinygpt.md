@@ -48,12 +48,12 @@ TinyGPT 是 GPT 架构的教学实现，包含三个模型：51M 的 TinyGPT（T
 ```mermaid
 xychart-beta
     title "NotShrirang/tinygpt 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-03 19 → 2027-01-01 19（+0）
+2026-12-04 19 → 2027-01-02 19（+0）
 
 
 ---

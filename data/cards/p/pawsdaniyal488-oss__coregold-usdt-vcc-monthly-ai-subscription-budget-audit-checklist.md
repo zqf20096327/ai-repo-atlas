@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist 星数(近 7 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 4 --> 48
-    line [7, 18, 19, 32, 36, 45]
+    line [7, 18, 19, 32, 36, 45, 45]
 ```
 
-2026-12-23 7 → 2027-01-01 45（+38）
+2026-12-23 7 → 2027-01-02 45（+38）
 
 
 ---

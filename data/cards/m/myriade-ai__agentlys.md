@@ -46,12 +46,12 @@ Agentlys 是一个异步原生的 Python AI agent 库，核心约 500 行代码�
 ```mermaid
 xychart-beta
     title "myriade-ai/agentlys 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-03 31 → 2027-01-01 31（+0）
+2026-12-04 31 → 2027-01-02 31（+0）
 
 
 ---

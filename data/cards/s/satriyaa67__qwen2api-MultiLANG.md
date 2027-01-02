@@ -46,12 +46,12 @@ YuJunZhiXue/qwen2API 的 fork，唯一改动是为管理 WebUI 增加英语与�
 ```mermaid
 xychart-beta
     title "satriyaa67/qwen2api-MultiLANG 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-20", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-20", "2027-01-02"]
     y-axis "stars" 45 --> 48
     line [47, 46, 46]
 ```
 
-2026-12-03 47 → 2027-01-01 46（-1）
+2026-12-04 47 → 2027-01-02 46（-1）
 
 
 ---

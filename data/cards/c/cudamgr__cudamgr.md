@@ -46,12 +46,12 @@ CudaMgr 从 NVIDIA 官方渠道下载 CUDA redistributables，解包到用户目
 ```mermaid
 xychart-beta
     title "cudamgr/cudamgr 星数(近 2 点)"
-    x-axis ["2026-12-20", "2027-01-01"]
+    x-axis ["2026-12-20", "2027-01-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-20 13 → 2027-01-01 13（+0）
+2026-12-20 13 → 2027-01-02 13（+0）
 
 
 ---

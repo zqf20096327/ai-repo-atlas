@@ -45,12 +45,12 @@ LibertAI 维护的 agents 工具库，提供 x402 与 agentkit-plugin 两个包�
 ```mermaid
 xychart-beta
     title "Libertai/libertai-agents 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-03 31 → 2027-01-01 31（+0）
+2026-12-04 31 → 2027-01-02 31（+0）
 
 
 ---

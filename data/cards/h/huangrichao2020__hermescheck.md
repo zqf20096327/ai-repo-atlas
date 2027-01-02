@@ -45,12 +45,12 @@ hermescheck 是一个 Python CLI 工具，扫描 AI agent 代码库（首个深�
 ```mermaid
 xychart-beta
     title "huangrichao2020/hermescheck 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-03 37 → 2027-01-01 37（+0）
+2026-12-04 37 → 2027-01-02 37（+0）
 
 
 ---

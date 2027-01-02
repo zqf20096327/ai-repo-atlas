@@ -45,13 +45,13 @@ Python 库与 CLI：在计算词错误率（WER）之前，将参考转写与 ST
 
 ```mermaid
 xychart-beta
-    title "gladiaio/normalization 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "gladiaio/normalization 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 30]
 ```
 
-2026-12-03 29 → 2027-01-01 30（+1）
+2026-12-04 29 → 2027-01-02 30（+1）
 
 
 ---

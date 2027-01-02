@@ -46,12 +46,12 @@ Symfony AI 的 Mate 组件：提供命令行助手 vendor/bin/mate，将项目�
 ```mermaid
 xychart-beta
     title "symfony/ai-mate 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-12-03 47 → 2027-01-01 47（+0）
+2026-12-04 47 → 2027-01-02 47（+0）
 
 
 ---

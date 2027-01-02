@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chandraputrajogja-sudo/coregold-ai-chip-curbs-usdt-trc20-deposit-safety-guide 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "chandraputrajogja-sudo/coregold-ai-chip-curbs-usdt-trc20-deposit-safety-guide 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 1 --> 42
-    line [4, 24, 30, 39]
+    line [4, 24, 30, 39, 39]
 ```
 
-2026-12-27 4 → 2027-01-01 39（+35）
+2026-12-27 4 → 2027-01-02 39（+35）
 
 
 ---

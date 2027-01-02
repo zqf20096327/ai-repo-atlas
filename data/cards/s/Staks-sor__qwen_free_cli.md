@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · 推送 2026-12-28 · [GitHub](https://github.com/Staks-sor/qwen_free_cli) · [官网](https://stas-sor.ru/) · 个人维护
 
-**在项目内运行 Qwen Code CLI 编码代理的启动模板**
+**在任意项目中通过 OpenAI 兼容 API 运行 Qwen Code CLI 的模板**
 
-最小化模板项目：将 qwen_free_cli 文件夹克隆进任意项目，通过 shell 脚本以 --auth-type openai 方式启动 Qwen Code CLI 终端编码代理，access_token 从 credentials.json 读取，连接 OpenAI-compatible 端点（qwen.aikit.club/v1，模型 qwen3.6-plus），读写父项目文件。附带最小 Python API 客户端与 chat.py 验证脚本，可在 PyCharm/VS Code 内置终端或普通终端运行，支持交互与 one-shot 两种模式（one-shot 下部分端点可能将 tool-call 以纯文本返回）。
+一个最小化模板仓库：将 qwen_free_cli 目录复制进任意项目后，通过 shell 脚本以 --auth-type openai 方式启动 Qwen Code CLI 编码代理，从 credentials.json 读取 access token 连接指定的 OpenAI 兼容 endpoint，代理可读取和修改父项目文件。README 覆盖 GitHub 克隆、npm 安装 CLI、Python venv 依赖、token 配置、交互式与 one-shot 运行、PyCharm/VS Code 集成及常见错误排查。由 Python/Telegram 机器人开发者个人维护。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以 --auth-type openai 绕过 IDE OAuth，从项目内 credentials.json 读取 token
-- 连接 OpenAI-compatible 端点并使用 qwen3.6-plus 模型
-- 提供交互与 one-shot 两种运行模式
-- 附 chat.py 用于验证 token 与端点连通性
+- 提供 shell 脚本以 OpenAI 兼容 API 方式启动 Qwen Code CLI
+- token 存放于 credentials.json 并经 .gitignore 排除
+- 支持交互式与 one-shot 两种运行模式
+- 含用于 API 连通性检查的 Python 聊天脚本
 
 ## 适用场景
 
-- 在自有项目中以 CLI 方式使用编码代理生成和修改文件
-- 在 PyCharm/VS Code 内置终端运行 Qwen Code 而不依赖 IDE 扩展
-- 用提供的 Python 脚本快速验证 API token 与端点
+- 在自己的项目中快速接入 Qwen Code 编码代理
+- 在 PyCharm/VS Code 内置终端里运行编码代理
+- 用自有 OpenAI 兼容 endpoint 的 token 驱动 CLI 编码助手
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: Минимальный шаблон для запуска `Qwen Code CLI` как coding agent через OpenAI-compatible API.
-> L31: `Qwen Code CLI` - это не сама модель. Это терминальный агент для программирования.
-> L39:   -> подключается к https://qwen.aikit.club/v1
+> L5: Минимальный шаблон для запуска `Qwen Code CLI` как coding agent через OpenAI-compatible API.
+> L33: `Qwen Code CLI` - это не сама модель. Это терминальный агент для программирования.
+> L43:   -> читает и меняет файлы родительского проекта
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Staks-sor/qwen_free_cli 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-02 32 → 2027-01-01 32（+0）
+2026-12-03 32 → 2027-01-02 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `d01f6b6b69c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `82f5109f92ea` · [字段定义](../../DATASET.md)*

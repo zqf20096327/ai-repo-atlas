@@ -41,6 +41,18 @@ Hivantoji（万朵叽）是一个编排工具：在已登录的 Codex、Antigrav
 > L30: - **跨客户端自有订阅编排** — 直接复用本机已登录的 **Codex、Antigravity、DeepSeek Harness 与 WorkBuddy**，按需选择独立执行、客户端原生蜂群、同厂商或跨厂商混编，无需重新配置模
 > L31: - **原生对话、侧栏与工作台** — 通过 MCP 与 MCP Apps 直接在原客户端内展开**对话侧栏**或**嵌入卡片**，也可在系统浏览器打开**项目协作空间**统一管理多对话、多批次与历史回放。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Peacefuldoge/hivantoji 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bd1c00715ec5` · [字段定义](../../DATASET.md)*

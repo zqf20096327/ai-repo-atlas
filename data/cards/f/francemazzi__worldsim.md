@@ -45,12 +45,12 @@ WorldSim 是面向 Node.js/TypeScript 的可嵌入多智能体模拟引擎，无
 ```mermaid
 xychart-beta
     title "francemazzi/worldsim 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-02 12 → 2027-01-01 12（+0）
+2026-12-03 12 → 2027-01-02 12（+0）
 
 
 ---

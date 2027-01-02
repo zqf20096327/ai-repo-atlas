@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 14 --> 32
-    line [15, 22, 31]
+    line [15, 22, 31, 31]
 ```
 
-2026-12-30 15 → 2027-01-01 31（+16）
+2026-12-30 15 → 2027-01-02 31（+16）
 
 
 ---

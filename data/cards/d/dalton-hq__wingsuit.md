@@ -47,12 +47,12 @@ macOS 桌面代理应用（Swift 前端 + Rust 核心），可同时在 Safari�
 ```mermaid
 xychart-beta
     title "dalton-hq/wingsuit 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2027-01-01 3（+0）
+2026-12-30 3 → 2027-01-02 3（+0）
 
 
 ---

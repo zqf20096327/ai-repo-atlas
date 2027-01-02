@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "khoraVIE/Hand-pose-detection-benchmark 星数(近 2 点)"
-    x-axis ["2026-12-25", "2027-01-01"]
+    x-axis ["2026-12-25", "2027-01-02"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-25 8 → 2027-01-01 8（+0）
+2026-12-25 8 → 2027-01-02 8（+0）
 
 
 ---

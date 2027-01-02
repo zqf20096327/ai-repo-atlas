@@ -45,12 +45,12 @@ Turing 接收 AI agent（OpenClaw、Codex、Claude Code 等）对代码库、协
 ```mermaid
 xychart-beta
     title "turing-draw/turing 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-17", "2026-12-18", "2027-01-02"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-17 3 → 2027-01-01 5（+2）
+2026-12-17 3 → 2027-01-02 5（+2）
 
 
 ---

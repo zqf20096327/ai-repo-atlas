@@ -45,13 +45,13 @@ musclesworked.com 动作-肌肉映射 API 的 MCP server 封装：接入 Claude 
 
 ```mermaid
 xychart-beta
-    title "csjoblom/musclesworked-mcp 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "csjoblom/musclesworked-mcp 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 12 --> 30
-    line [13, 26, 29]
+    line [13, 26, 29, 29]
 ```
 
-2026-12-30 13 → 2027-01-01 29（+16）
+2026-12-30 13 → 2027-01-02 29（+16）
 
 
 ---

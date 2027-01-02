@@ -45,12 +45,12 @@ AgentGuard 是一个 MCP 服务器，为 Claude、GPT、Gemini 等 AI 编程 age
 ```mermaid
 xychart-beta
     title "rlabs-cl/agentguard-lib 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-17", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-17", "2027-01-02"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-03 11 → 2027-01-01 12（+1）
+2026-12-04 11 → 2027-01-02 12（+1）
 
 
 ---

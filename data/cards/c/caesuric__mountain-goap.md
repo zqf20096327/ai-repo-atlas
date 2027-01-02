@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "caesuric/mountain-goap 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    title "caesuric/mountain-goap 星数(近 3 点)"
+    x-axis ["2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 128 --> 131
-    line [129, 130]
+    line [129, 130, 130]
 ```
 
-2026-12-30 129 → 2027-01-01 130（+1）
+2026-12-30 129 → 2027-01-02 130（+1）
 
 
 ---

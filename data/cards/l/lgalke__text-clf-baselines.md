@@ -45,12 +45,12 @@ ACL 2022 论文《Bag-of-Words vs. Graph vs. Sequence in Text Classification》�
 ```mermaid
 xychart-beta
     title "lgalke/text-clf-baselines 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-02 29 → 2027-01-01 29（+0）
+2026-12-03 29 → 2027-01-02 29（+0）
 
 
 ---

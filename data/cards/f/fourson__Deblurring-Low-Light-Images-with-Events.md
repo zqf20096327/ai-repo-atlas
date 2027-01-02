@@ -40,6 +40,18 @@ IJCV 2023 论文的配套代码，实现两阶段去模糊框架与运动感知�
 > L9: Modern image-based deblurring methods usually show degenerate performance in low-light conditions since the images o
 > L53: python execute/infer_full.py -r checkpoint/final.pth --rgb 0 --data_dir data/test --result_dir <path_to_result> --d
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fourson/Deblurring-Low-Light-Images-with-Events 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2027-01-01 24 → 2027-01-02 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b41fe33b586c` · [字段定义](../../DATASET.md)*

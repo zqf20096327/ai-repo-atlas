@@ -44,13 +44,13 @@ SeqSeg 是一个基于深度学习与几何追踪的血管分割工具：沿血�
 
 ```mermaid
 xychart-beta
-    title "numisveinsson/SeqSeg 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    title "numisveinsson/SeqSeg 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
 ```
 
-2026-12-02 26 → 2027-01-01 27（+1）
+2026-12-03 27 → 2027-01-02 27（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-local-ai) · [官网](https://www.npmjs.com/package/dsh-local-ai) · 组织维护 · 中文 README
 
-**把 Ollama 等本地模型接入 DeepSeek Harness 并按规则路由、自动回退云端**
+**DeepSeek Harness 插件：把 Ollama 本地模型接入为一等提供方并按规则分流**
 
-面向 DeepSeek Harness 的纯 host 插件：通过 ctx.llm.registerAdapter 将本机 Ollama 及任意 OpenAI 兼容本地后端（LM Studio、vLLM、llama.cpp）注册为一等提供方；提供 5 个模型管理工具（list/show/pull/remove/health）、/ollama 状态总览命令，支持按任务类型或关键词分流请求到本地，本地在首 token 前失败自动回退云端。含并发/超时治理、fail-closed 拉取删除审批与输出脱敏。安装依赖 DSH >=0.4.0-rc.1 与 Node 特定版本。
+面向 DeepSeek Harness 的无 UI 纯 host 插件：通过 ctx.llm.registerAdapter 将本机 Ollama 与 OpenAI 兼容本地后端注册为一等提供方，内置 5 个模型管理工具（列出/详情/拉取/删除/健康检查）与 /ollama 状态总览命令；支持按 purpose、关键词或 always 规则将请求分流到本地，本地在首个 token 前失败自动回退云端。依赖 DSH 0.3/0.4 版本段与 Node ^24.22.3||>=26.13.1，经 dsh plugin 命令安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 ctx.llm.registerAdapter 将 Ollama 与 OpenAI 兼容本地后端注册为一等提供方
-- 按 purpose/keywords/always 规则路由到本地，首 token 前失败自动回退云端
-- ollama_list/show/pull/remove/health 五个模型管理工具与 /ollama 状态总览
-- modelChangeApproval fail-closed 审批与错误输出脱敏
+- 按任务类型/关键词路由本地模型，失败自动回退云端
+- 5 个模型管理工具与 /ollama 一键状态总览
+- ollama_pull/ollama_remove 默认 fail-closed 用户审批
+- 输出自动脱敏：剥离 userinfo、密钥参数与控制字符
 
 ## 适用场景
 
-- 让 agent 的会话压缩等任务走本地模型、失败回退云端
-- 含敏感关键词的请求固定路由到本地以离线处理
-- 在 DeepSeek Harness 中查看、拉取、清理本机 Ollama 模型
+- 把会话压缩等任务固定路由到本地模型以离线运行
+- 含敏感关键词的请求不走云端、只走本地模型
+- 管理本机 Ollama 模型的发现、拉取与清理
 
 ## 场景标签
 
@@ -44,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-local-ai 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-28", "2027-01-01"]
+    title "PerryLink/dsh-local-ai 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-28", "2027-01-01", "2027-01-02"]
     y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31]
+    line [28, 29, 30, 31, 31]
 ```
 
-2026-12-02 28 → 2027-01-01 31（+3）
+2026-12-03 28 → 2027-01-02 31（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8cebd5af2e8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8af4d5db2ec0` · [字段定义](../../DATASET.md)*

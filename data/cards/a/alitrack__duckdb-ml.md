@@ -41,6 +41,18 @@ duckdb-ml 是 DuckDB 扩展，提供列式原生的训练+推理机器学习能�
 > L3: **Lightweight, columnar-native, train+inference ML extension for DuckDB.**
 > L13: ## Algorithms (35)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alitrack/duckdb-ml 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2027-01-01 14 → 2027-01-02 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `70dc56ecdf8b` · [字段定义](../../DATASET.md)*

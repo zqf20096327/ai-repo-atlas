@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/udayj/visiongrep) · 个人维护
 
-**给编码 Agent 用的本地 CLIP 语义图片搜索 CLI**
+**面向编码 agent 的本地语义图片搜索 CLI，基于 CLIP**
 
-Rust 编写的单二进制命令行工具，用 CLIP 模型按内容搜图片：支持文本描述、示例图片或两者组合查询，输出纯文本/JSON/NUL 分隔路径，可与 jq、xargs、fd、git ls-files 等管道衔接。模型在本地运行（约 375 MB，首次下载），之后离线可用；嵌入结果存 SQLite 索引，支持断点续索引和 contact-sheet 预览图。定位为主要供 Claude Code、Codex 等编码 Agent 通过 shell 调用，附带 SKILL.md 安装说明；不支持打标、移动、编辑图片，也不调用语言模型。
+用 Rust 编写的单二进制命令行工具：对文件夹内的图片建立 CLIP 嵌入索引（存于 .visiongrep.db），之后可用文本描述、参考图片或两者组合检索相似图片，输出 JSON、纯文本路径或 NUL 分隔路径，便于接入 jq/xargs 等 shell 工具。主要面向可执行 shell 命令的编码 agent（附 SKILL.md 技能文件与 AGENTS.md 示例），也可人工使用。模型首次下载约 376–433 MB，之后可离线运行；支持断点续索引、contact sheet 网格图、多参考图与可调阈值。不支持 Intel Mac。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的单二进制命令行工具，用 CLIP 模型按内容搜图片：
 
 ## 能力要点
 
-- 文本/图片/组合三种查询方式，结果输出 JSON 与编号 contact-sheet PNG
-- 本地 CLIP 模型（DataComp 视觉模型 INT8 量化），下载后离线运行
-- 嵌入索引存 .visiongrep.db，支持中断续跑与增量索引
-- SKILL.md 与 AGENTS.md 片段供 Agent 集成调用
+- 文本+参考图组合检索，输出 JSON/纯文本/NUL 分隔路径
+- 嵌入索引持久化，重复查询毫秒级返回，支持断点续跑
+- 提供 agent skill 文件与 AGENTS.md 集成说明
+- 预编译二进制支持 Apple Silicon（Core ML/Neural Engine）与 Linux（ONNX INT8）
 
 ## 适用场景
 
-- 让编码 Agent 在大图库里按描述找封面图或素材
-- 用现有图片做 mood board 找更多相似图
-- 本地离线对几千张照片做语义检索并管道接 xargs/jq 处理
+- 让编码 agent 在项目图片库中按内容描述找图
+- 从示例图批量找出风格相近的图片填入 mood board
+- 在几千张照片中离线筛选封面图候选并生成对照网格
 
 ## 场景标签
 
@@ -39,20 +39,21 @@ Rust 编写的单二进制命令行工具，用 CLIP 模型按内容搜图片：
 
 > L3: visiongrep searches a folder of images by what is in them. You describe what you want, show it
 > L10: It is written mainly for coding agents such as Claude Code and Codex, though it works just as
-> L20: The CLIP models run on your machine. They are downloaded once, about 375 MB, and after that
+> L20: The CLIP models run on your machine. The initial download is about 433 MB on macOS
+> L235: On Apple Silicon, visiongrep uses native Core ML to run the FP16 DataComp CLIP vision
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "udayj/visiongrep 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "udayj/visiongrep 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 20 --> 28
-    line [21, 24, 27]
+    line [21, 24, 27, 27]
 ```
 
-2026-12-30 21 → 2027-01-01 27（+6）
+2026-12-30 21 → 2027-01-02 27（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `da1fa2109ac4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6e39288cf6cb` · [字段定义](../../DATASET.md)*

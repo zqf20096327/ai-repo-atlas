@@ -46,12 +46,12 @@ Cortecho 是 echo-dot-assist（hassmic）配套的服务端：通过 ESPHome 原
 ```mermaid
 xychart-beta
     title "aformusatii/cortecho 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-20", "2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-07", "2026-12-20", "2026-12-28", "2027-01-02"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-07 3 → 2027-01-01 5（+2）
+2026-12-07 3 → 2027-01-02 5（+2）
 
 
 ---

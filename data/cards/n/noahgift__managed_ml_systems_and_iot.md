@@ -45,12 +45,12 @@ Pragmatic AI Labs 出品的 Live Lesson 课程资料仓库，包含 Colab notebo
 ```mermaid
 xychart-beta
     title "noahgift/managed_ml_systems_and_iot 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-03 41 → 2027-01-01 41（+0）
+2026-12-04 41 → 2027-01-02 41（+0）
 
 
 ---

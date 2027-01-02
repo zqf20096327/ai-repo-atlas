@@ -46,12 +46,12 @@ BATHOS 是运行在 Claude Code 之上的工作流编排方法包：通过 .clau
 ```mermaid
 xychart-beta
     title "taxideftis/bathos 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-31 32 → 2027-01-01 32（+0）
+2026-12-31 32 → 2027-01-02 32（+0）
 
 
 ---

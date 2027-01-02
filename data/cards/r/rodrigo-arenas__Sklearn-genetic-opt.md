@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rodrigo-arenas/Sklearn-genetic-opt 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "rodrigo-arenas/Sklearn-genetic-opt 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 397 --> 400
-    line [398, 399]
+    line [398, 399, 399]
 ```
 
-2026-12-02 398 → 2027-01-01 399（+1）
+2026-12-03 398 → 2027-01-02 399（+1）
 
 
 ---

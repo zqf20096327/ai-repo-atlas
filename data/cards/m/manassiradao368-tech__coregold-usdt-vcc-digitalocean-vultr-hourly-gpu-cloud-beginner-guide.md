@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "manassiradao368-tech/coregold-usdt-vcc-digitalocean-vultr-hourly-gpu-cloud-beginner-guide 星数(近 8 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "manassiradao368-tech/coregold-usdt-vcc-digitalocean-vultr-hourly-gpu-cloud-beginner-guide 星数(近 9 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 0 --> 62
-    line [5, 15, 21, 35, 36, 44, 48, 57]
+    line [5, 15, 21, 35, 36, 44, 48, 57, 57]
 ```
 
-2026-12-19 5 → 2027-01-01 57（+52）
+2026-12-19 5 → 2027-01-02 57（+52）
 
 
 ---

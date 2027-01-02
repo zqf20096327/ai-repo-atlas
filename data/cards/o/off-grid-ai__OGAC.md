@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/off-grid-ai/OGAC) · [官网](https://ogac.getoffgridai.co) · 组织维护
 
-**为小企业代建并运行 AI 自动化，支持自装**
+**为中小企业用自然语言构建并托管 AI 业务自动化**
 
-OGAC 是 Off Grid AI（Wednesday 团队）的业务自动化产品：用户描述重复性工作（如催收逾期发票、销售跟进），官方 14 天内免费构建前五个自动化并在真实业务上运行。托管版每月 $149.50 覆盖构建、托管与维护；也可自行安装，25 人以内免费，需 Node 22+ 与 Docker，通过 git clone 加 npm 安装，依赖经 make -C deploy 在 Docker 中启动。AI 运行于其自有 Boost 私有 AI，宣称零数据保留。
+OGAC 是一个业务自动化产品：用户描述手工重复工作（如催收逾期发票、销售电话跟进），由团队在 14 天内免费搭建前五个自动化流程并托管运行，之后按每月 $149.50 收费；也提供自行安装路径，源码托管在 GitHub，免费供 25 人以内使用，需 Node 22+ 与 Docker，通过 git clone、npm install 与 Docker 部署启动。AI 部分运行在其 Boost 私有 AI 上，声明零数据保留。许可为 Source-Available，超过 25 人或商用转售需商业许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ OGAC 是 Off Grid AI（Wednesday 团队）的业务自动化产品：用户描�
 
 ## 能力要点
 
-- 口述描述杂务即可代建自动化（托管版 14 天内上线）
-- 托管版 $149.50/月，自装版 25 人以内免费
-- AI 运行于 Boost 私有 AI，宣称零数据保留
-- 提供完整自装流程：git clone + npm + Docker
+- 描述式构建：以一句话描述手工流程生成自动化
+- 14 天免费代建前五个自动化，Managed 模式含托管、更新与修复
+- Boost 私有 AI 运行，声明零数据保留、工作区隔离
+- 自装版免费供 25 人以内，提供完整本地部署命令
 
 ## 适用场景
 
-- 把催收逾期发票这类重复杂务交给自动流程每周执行
+- 自动催收逾期账款并发送提醒邮件
 - 销售通话后自动生成跟进内容
-- 在自己服务器上自托管，团队 25 人以内免费使用
-- 机构、律所、财务顾问等行业找现成自动化起点
+- 替代人工处理每周数小时的重复事务流程
 
 ## 场景标签
 
@@ -38,7 +37,7 @@ OGAC 是 Off Grid AI（Wednesday 团队）的业务自动化产品：用户描�
 
 ## 证据(README 行号)
 
-> L7:  Tell us what you keep doing by hand, like chasing unpaid invoices or writing the follow-up after every sales call.
+> L22:  OGAC turning one sentence, &quot;Chase every unpaid invoice on Monday morning,&quot; into a weekly run: it found 7
 > L33: - **Nothing to look after.** $149.50 a month covers building, hosting, updates and fixing whatever breaks, for as m
 > L68: Free for up to 25 people. You need Node 22+ and Docker.
 
@@ -47,13 +46,13 @@ OGAC 是 Off Grid AI（Wednesday 团队）的业务自动化产品：用户描�
 ```mermaid
 xychart-beta
     title "off-grid-ai/OGAC 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2027-01-02"]
     y-axis "stars" 27 --> 35
     line [28, 30, 31, 34, 33, 34, 34]
 ```
 
-2026-12-03 28 → 2027-01-01 34（+6）
+2026-12-04 28 → 2027-01-02 34（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `18f0a80608ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `a07537954e2d` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hannesrudolph/imessage-query-fastmcp-mcp-server 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2027-01-01"]
-    y-axis "stars" 82 --> 87
-    line [83, 84, 85, 86, 86]
+    title "hannesrudolph/imessage-query-fastmcp-mcp-server 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-13", "2027-01-02"]
+    y-axis "stars" 83 --> 87
+    line [84, 85, 86, 86]
 ```
 
-2026-12-03 83 → 2027-01-01 86（+3）
+2026-12-04 84 → 2027-01-02 86（+2）
 
 
 ---

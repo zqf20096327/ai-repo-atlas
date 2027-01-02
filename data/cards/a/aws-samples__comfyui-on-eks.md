@@ -45,13 +45,13 @@ AWS 官方示例仓库，提供一套基于 AWS CDK 与 EKS Blueprints 的基础
 
 ```mermaid
 xychart-beta
-    title "aws-samples/comfyui-on-eks 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "aws-samples/comfyui-on-eks 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 166 --> 169
-    line [167, 168]
+    line [167, 168, 168]
 ```
 
-2026-12-31 167 → 2027-01-01 168（+1）
+2026-12-31 167 → 2027-01-02 168（+1）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aasimansari1/market-regime-detection 星数(近 2 点)"
-    x-axis ["2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-28", "2027-01-02"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-12-28 72 → 2027-01-01 72（+0）
+2026-12-28 72 → 2027-01-02 72（+0）
 
 
 ---

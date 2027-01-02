@@ -45,13 +45,13 @@ Network Optix Meta 平台的开源组件仓库，包含用于构建所有 Powere
 
 ```mermaid
 xychart-beta
-    title "networkoptix/nx_open 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    title "networkoptix/nx_open 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 84 --> 86
+    line [85, 85]
 ```
 
-2026-12-03 84 → 2027-01-01 85（+1）
+2026-12-04 85 → 2027-01-02 85（+0）
 
 
 ---

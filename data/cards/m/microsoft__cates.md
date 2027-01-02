@@ -45,13 +45,13 @@ CATES 标准的参考实现，对仓库级与路径级指令、prompt 库、chat
 
 ```mermaid
 xychart-beta
-    title "microsoft/cates 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "microsoft/cates 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-12-02 17 → 2027-01-01 18（+1）
+2026-12-03 18 → 2027-01-02 18（+0）
 
 
 ---

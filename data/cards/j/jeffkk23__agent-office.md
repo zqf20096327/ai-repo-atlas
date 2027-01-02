@@ -41,6 +41,18 @@
 > L26: Running Ollama, LM Studio, Claude Code, Codex, and background scripts at the same time turns your machine into a me
 > L66: - **Live busy vs. idle floorplan.** Idle models and agents relax in the top lounge (cafe, sofa with a studio cat th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jeffkk23/agent-office 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `174f27851122` · [字段定义](../../DATASET.md)*

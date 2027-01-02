@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "masteryee-labs/Open-Godot-MCP 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "masteryee-labs/Open-Godot-MCP 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-12-03 16 → 2027-01-01 17（+1）
+2026-12-04 16 → 2027-01-02 17（+1）
 
 
 ---

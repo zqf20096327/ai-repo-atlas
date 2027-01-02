@@ -47,12 +47,12 @@ Coder One AI Sports Challenge 2020 的游戏环境，供参赛者用 Python 编�
 ```mermaid
 xychart-beta
     title "CoderOneHQ/dungeons-and-data-structures 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-03 22 → 2027-01-01 22（+0）
+2026-12-04 22 → 2027-01-02 22（+0）
 
 
 ---

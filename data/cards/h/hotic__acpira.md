@@ -1,10 +1,10 @@
 # hotic/acpira
 
-⭐ 33 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护 · 中文 README
+⭐ 33 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护
 
-**基于 ACP 的原生编码代理工作台：统一运行多个 agent CLI**
+**给 coding agent 的原生工作台：统一运行与管理多个 agent CLI**
 
-以 Rust 为核心、基于 Agent Client Protocol 构建的编码代理工作台。桌面应用、VS Code/Cursor 扩展、IntelliJ IDEA 插件共享同一引擎与会话数据；通过 ACP 驱动 Claude Code、Codex、Kimi Code 等官方 agent CLI，内置 agent 可接任何 OpenAI 或 Anthropic 兼容端点。支持 @name 跨 agent 委派、热插拔插件（可由 agent 自行起草、逐版确认、可回滚）、SSH 远程文件夹与手机配对遥控。桌面提供 macOS/Windows/Linux 安装包，Linux 为预览版。
+以 Rust 编写、基于 ACP（Agent Client Protocol）的编码 agent 工作台。同一引擎提供原生桌面应用、VS Code/Cursor/IntelliJ IDEA 插件及 iPhone/Android 配对应用。可通过 ACP 驱动 Claude Code、Codex 等 vendor CLI（保留各自 harness），内置 agent 则可接任意 OpenAI/Anthropic 兼容端点运行读取、编辑、执行命令、联网搜索与规划。支持跨 agent @ 召回委派、热插拔自扩展插件（每版需确认、可回滚）、SSH 远程目录与设备配对，无账号。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 通过 ACP 驱动 Claude Code、Codex、Kimi Code 等 13 种 agent CLI，CLI 由厂商自带 harness 运行
-- 内置 agent 接任何 OpenAI 或 Anthropic 兼容端点，覆盖读文件、编辑、运行命令、联网搜索与规划
-- 插件为文件夹形式，热插拔、逐版本确认、可回滚，agent 可自行起草插件
-- SSH 远程主机文件夹与扫码配对的 iPhone/Android 遥控，无需账号
+- 通过 ACP 连接 Claude Code/Codex 等 13+ 个 agent CLI，保留其原 harness
+- 内置 agent 支持任意 OpenAI/Anthropic 兼容端点
+- 插件为文件夹形式，agent 可自写插件，逐版本确认并可回滚
+- 桌面/IDE/手机多端共享会话与配置（~/.acpira）
 
 ## 适用场景
 
-- 在一个界面里同时管理 Claude Code、Codex 等多个编码 agent 的会话
-- 只有模型 API 时用内置 agent 完成日常读写代码与跑测试
-- 通过手机扫码远程审批和操控电脑上运行的 agent 任务
-- 用插件机制为团队添加自定义工具、MCP 服务器或专属 agent
+- 在统一界面管理并切换多个编码 agent CLI
+- 在手机上配对驱动电脑上的 agent 会话与审批
+- 通过 SSH 在远程主机目录上运行 agent
+- 用插件扩展 agent 的工具、MCP 服务器与专用 agent
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L2:  A native workbench for coding agents.
-> L9: Acpira is built on ACP with a Rust core. It runs Claude Code and Codex on your own login and their own harness, or i
-> L87: Acpira connects to agent CLIs through ACP and keeps model calls and execution in the selected agent. Claude Code, C
+> L10: Acpira is built on ACP with a Rust core. It runs Claude Code and Codex on your own login and their own harness, or 
+> L88: Acpira connects to agent CLIs through ACP and keeps model calls and execution in the selected agent. Claude Code, C
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hotic/acpira 星数(近 13 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2027-01-01"]
-    y-axis "stars" 22 --> 34
-    line [23, 25, 26, 27, 28, 27, 29, 28, 29, 31, 32, 33, 33]
+    title "hotic/acpira 星数(近 12 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2027-01-02"]
+    y-axis "stars" 24 --> 34
+    line [25, 26, 27, 28, 27, 29, 28, 29, 31, 32, 33, 33]
 ```
 
-2026-12-03 23 → 2027-01-01 33（+10）
+2026-12-04 25 → 2027-01-02 33（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `f5b7a03d4c34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `2d3d0929fe04` · [字段定义](../../DATASET.md)*

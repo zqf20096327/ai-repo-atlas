@@ -2,9 +2,9 @@
 
 ⭐ 30 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Lincoln-cn/JAiRouter) · [官网](https://jairouter.com/) · 个人维护 · 中文 README
 
-**给 JVM/Spring Boot 团队的自托管 LLM 网关，统一接入多模型后端**
+**面向 JVM 团队的自托管 LLM 网关：统一入口管理多模型后端**
 
-以 Java + Spring Boot 实现的自托管 AI 模型网关，在 Ollama、vLLM、GPUStack、Xinference、LocalAI 及 OpenAI/Anthropic/Gemini 等云模型前提供单一 OpenAI 兼容端点；叠加八种负载均衡策略、四种限流器、实例级熔断与跨实例 failover、JWT+API key 的 RBAC（7 角色/79 权限码）、三级调用历史与脱敏、Prometheus/OpenTelemetry 可观测性，并提供 55 页 Web 控制台支持热更新配置。提供 Docker 镜像与 jar 两种运行方式，生产环境启动强制校验 JWT 密钥与管理员密码。
+以 Java + Spring Boot 实现的自托管 AI 模型网关，在已运行的模型服务（Ollama、vLLM、GPUStack、Xinference、LocalAI）及云端 API 前提供单一 OpenAI 兼容端点。客户端仅改 base_url 即可沿用 OpenAI SDK、LangChain、LlamaIndex 代码。网关层提供 8 种负载均衡策略、熔断与跨实例故障转移、限流、配额、RBAC（79 个权限码、7 个内置角色）、调用审计与 55 页 Web 控制台，配置可热更新。定位中小规模部署，非通用代理，无 SaaS 形态；生产模式强制要求 JWT 密钥与管理员密码否则拒绝启动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一 OpenAI 兼容端点接入 7 类服务（chat/embedding/rerank/语音/图像）
-- 八种负载均衡策略与实例级熔断、跨实例 failover
-- RBAC（7 角色、79 权限码）、API key 细粒度授权与审计日志
-- 生产启动安全门：弱密钥或默认密码拒绝启动
+- 单一 OpenAI 兼容端点接入 Ollama/vLLM/GPUStack/Xinference/LocalAI 与 OpenAI/Anthropic/Gemini 云端模型
+- 8 种负载均衡策略、实例级熔断与请求级跨实例故障转移
+- RBAC（79 权限码、7 角色）、PII 脱敏、AES-256-GCM 加密调用记录与审计日志
+- 55 页 Web 控制台支持运行时热更新配置，中英双语
 
 ## 适用场景
 
-- 为自托管推理集群提供统一入口与权限/审计层
-- Spring Boot 团队复用现有 JVM 运维体系管理模型流量
-- 多副本部署下做分布式限流、配额与共享状态
-- 在不改客户端代码的情况下切换或切换模型后端
+- 为自托管推理集群提供统一入口并做权限与审计管控
+- 多后端 LLM 部署中实现自动故障转移与负载均衡
+- 按 API key/IP/租户维度做限流与配额管理
+- 企业内部集中治理调用日志、脱敏与留存策略
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 ## 证据(README 行号)
 
 > L56: JAiRouter is a **self-hosted AI model gateway**. It puts one OpenAI-compatible endpoint in front of
-> L62: limiting, circuit breaking with failover to a *different* healthy instance, RBAC, audit logging,
 > L8:  Routing · load balancing · rate limiting · circuit breaking · failover · RBAC · audit · visual console
 
 ## 星数曲线
@@ -47,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "Lincoln-cn/JAiRouter 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-22", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-22", "2027-01-02"]
     y-axis "stars" 26 --> 31
     line [27, 28, 29, 28, 29, 30, 30]
 ```
 
-2026-12-03 27 → 2027-01-01 30（+3）
+2026-12-04 27 → 2027-01-02 30（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2fe145dc18f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `628afcaf6f6b` · [字段定义](../../DATASET.md)*

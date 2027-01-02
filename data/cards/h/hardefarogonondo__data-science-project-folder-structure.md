@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "hardefarogonondo/data-science-project-folder-structure 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-21", "2027-01-01"]
-    y-axis "stars" 23 --> 28
-    line [24, 25, 27, 27]
+    title "hardefarogonondo/data-science-project-folder-structure 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-21", "2027-01-02"]
+    y-axis "stars" 24 --> 28
+    line [25, 27, 27]
 ```
 
-2026-12-03 24 → 2027-01-01 27（+3）
+2026-12-04 25 → 2027-01-02 27（+2）
 
 
 ---

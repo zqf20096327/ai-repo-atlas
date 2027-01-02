@@ -41,6 +41,18 @@
 > L59: |**Food intelligence**|Upload a meal photo; the AI identifies the dish, estimates the portion and returns calories,
 > L60: |**Lab interpretation**|Upload a report image or PDF; the AI extracts every test name, value, unit and reference ra
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Adityachoudhary67/Nutrisafe-ai 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ca37c8104cf0` · [字段定义](../../DATASET.md)*

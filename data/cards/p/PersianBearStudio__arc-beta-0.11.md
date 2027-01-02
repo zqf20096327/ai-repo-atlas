@@ -41,6 +41,18 @@ A.R.C 是一个本地优先的 AI agent 应用，默认以 Rust 编写的 arc-co
 > L28: |🖱 **It operates the machine**|Files, bash (Linux/macOS) or PowerShell / cmd (Windows), processes, clipboard, web, 
 > L30: |🔐 **Least privilege**|Tools are risk-graded; high-risk actions (shell, delete, kill, clipboard read, JS eval…) pau
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PersianBearStudio/arc-beta-0.11 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `682d6000d4bf` · [字段定义](../../DATASET.md)*

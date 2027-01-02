@@ -40,6 +40,18 @@ PyTorch + C++17 实现的长上下文记忆架构与 retrofit 工具包：通过
 > L23: **Noesis-Halo** is a long-context memory architecture and retrofit toolkit that attaches **Strict Total-O(1) memory
 > L29: - **Zero-Dependency C++17 Core & `llama.cpp` Integration**: `cpp/include/llama-noesis-halo.h` / `Altena-Works/llama
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Altena-Works/Noesis-Halo 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2027-01-01 9 → 2027-01-02 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `e2e83082ddd4` · [字段定义](../../DATASET.md)*

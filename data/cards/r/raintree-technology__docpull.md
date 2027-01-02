@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/raintree-technology/docpull) · [官网](https://raintree.technology/portfolio#docpull) · 组织维护
 
-**给 AI agent 抓取并锁定网页证据、追踪引用变更的本地工具**
+**为 AI agent 抓取并锁定网页上下文的 CLI/SDK/MCP 工具**
 
-DocPull 将任意公开网页源（文档站、定价页、changelog、GitHub 仓库、npm/PyPI 包、论文、PDF 等）抓取到本地，生成带哈希与稳定 ID 的 lockfile，供 agent 从锁定副本中查询带精确来源区间的片段；当上游页面变化导致已保存引用过期或矛盾时通过 impact 命令报告。提供 CLI、Python SDK、TypeScript SDK 与 MCP server，全部获取、索引与查询在本地运行，无需账号或付费 API。默认路径不处理复杂交互式浏览器流程、CAPTCHA 或需登录的面板。
+DocPull 抓取公开网页源（文档站、定价页、changelog、feed、仓库、包、论文、PDF），生成带哈希与稳定 ID 的锁文件，供 agent 从锁定副本中引用带精确来源区间的片段，并在上游页面变更时用 impact 命令标记已保存引用的失效状态。抓取、抽取、索引、diff、查询均在本地运行，无需账号或付费 API。支持 CI 门禁检查引用覆盖与新鲜度，提供预构建 pack 注册表与签名校验。限制：默认路径不支持交互式浏览器工作流、CAPTCHA 或私有面板。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DocPull 将任意公开网页源（文档站、定价页、changelog、GitHub �
 
 ## 能力要点
 
-- 抓取并锁定网页源，生成含哈希、manifest 与 lockfile 的可复现上下文
-- impact 命令标记引用为 valid/stale/contradicted/broken
-- MCP server 暴露 query/impact/read/fetch 等工具集（core/project/packs/all）
-- ci 命令检查新鲜度、引用覆盖与权限门禁，GitHub Action 在 PR 上运行
+- 锁定抓取副本并生成 context.lock.json，支持复现 agent 上下文
+- impact 命令将保存的引用标记为 valid/stale/contradicted/broken
+- 提供 MCP server（stdio 与 HTTP）及 Claude Code/Codex/Cursor 技能安装
+- GitHub Action 在 PR 上运行 docpull ci 并在硬门禁失败时退出非零
 
 ## 适用场景
 
-- 为依赖实时网页的 agent 锁定可复现的引用证据
-- 在 PR 中自动检测被引用内容是否被上游修改
-- 给 Claude Code/Cursor 等本地 agent 客户端接入文档查询工具
+- agent 回答依赖在线网页时追踪其实际使用的页面来源
+- 上游文档变更后检测哪些已引用内容失效
+- 在 CI 中校验引用覆盖与上下文包质量
 
 ## 场景标签
 
@@ -46,13 +46,13 @@ DocPull 将任意公开网页源（文档站、定价页、changelog、GitHub �
 ```mermaid
 xychart-beta
     title "raintree-technology/docpull 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-03 30 → 2027-01-01 30（+0）
+2026-12-04 30 → 2027-01-02 30（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `78cc1572cac7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f4ec262bb805` · [字段定义](../../DATASET.md)*

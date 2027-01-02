@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/av/skills) · [官网](https://github.com/av/skills) · 个人维护
 
-**面向 Claude Code 等 coding agent 的技能库（27 个）**
+**为编程 Agent 提供编排/代码质量/写作类技能库**
 
-一个面向 Claude Code、Codex、OpenCode、Cursor 等 coding agent 的技能（skills）集合，共 27 个，通过 npx skills add 按名称或通配安装到项目或全局。技能覆盖四类：子代理编排（有向图 workgraph、状态机 workmachine、限时迭代）、代码质量与测试（修复 AI 引入的坏模式、自主找 bug 流水线）、写作与研究（长文工厂、时间窗研究档案）、本地 LLM（Harbor 运行本地模型、拉取 llamacpp 模型）。也可手动把整个技能文件夹复制到 .claude/skills/ 或 .agents/skills/ 目录。
+由个人维护的 28 个 Agent 技能集合，面向 Claude Code、Codex、OpenCode、Cursor 等编程 Agent，通过 npx skills 命令按需安装到项目或用户目录。技能分四类：编排与自主工作（workgraph 有向图编排、timeboxed-iterating 定时迭代）、代码质量与测试（bugbash/bughunt 排查流水线）、写作与研究（article-factory 长文生产流水线）、本地 LLM（配合 Harbor 运行本地模型）。手动安装需复制整个技能文件夹，仅复制 SKILL.md 会导致部分技能不完整。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 27 个技能，npx skills add 按名称或 '*' 全量安装
-- 子代理编排：有向图节点门控、事件驱动状态机、限时迭代
-- 自主 bug 狩猎流水线：并行发现、独立分诊、修复后审计
-- 本地 LLM 技能：Harbor 运行本地模型与 llamacpp 模型拉取
+- 28 个技能，覆盖编排、代码质量、写作研究与本地 LLM 四类
+- workgraph/workmachine 提供子 Agent 图编排与状态机执行模式
+- 支持 npx skills add 按需安装单个或全部技能，可指定目标 Agent
+- run-llms/pull-llamacpp-model 技能配合 Harbor 运行本地 LLM
 
 ## 适用场景
 
-- 把多个 coding agent 作为子代理纳入编排工作流
-- 对代码库做自主实验以优化单个指标
-- 系统性修复 AI 生成代码中的重复逻辑与过度工程
-- 从主题出发生成带来源的长文或研究报告
+- 让编程 Agent 以编排方式执行多步骤任务
+- 对项目做自动化 bug 排查与集成测试
+- 用编排流水线生产长文与研究档案
+- 在本地环境运行和管理 LLM 模型
 
 ## 场景标签
 
@@ -39,20 +39,21 @@
 ## 证据(README 行号)
 
 > L6: A library of agent skills by @av for **Claude Code**, **Codex**, **OpenCode**, **Cursor** and other coding agents — 
-> L30: 27 skills. Install any of them with `npx skills add av/skills --skill <name>`.
+> L11: npx skills add av/skills --skill <name>
+> L34:  &nbsp;**workgraph** — Orchestrate work as a cyclic directed graph of subagent-executed nodes with transition crite
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "av/skills 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-20", "2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-20", "2026-12-27", "2027-01-02"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-12-03 29 → 2027-01-01 31（+2）
+2026-12-04 29 → 2027-01-02 31（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c5b8ec18be71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `91cec3306599` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ Keepfold 是一个运行在用户电脑上的 AI 应用记忆层：把用户在�
 
 ```mermaid
 xychart-beta
-    title "alenissacsam-2/keepfold 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 2 --> 5
-    line [4, 3, 3]
+    title "alenissacsam-2/keepfold 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
 ```
 
-2026-12-03 4 → 2027-01-01 3（-1）
+2026-12-04 3 → 2027-01-02 3（+0）
 
 
 ---

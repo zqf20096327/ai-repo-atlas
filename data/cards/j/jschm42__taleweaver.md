@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jschm42/taleweaver) · 个人维护
 
-**本地优先的 AI 文字冒险游戏引擎，玩家直接游玩 AI 生成的互动故事**
+**本地运行的 AI 文字冒险游戏引擎，游戏规则约束 AI 叙事**
 
-本地自托管的互动小说引擎，将确定性 Python 游戏机制与 LLM 叙事分离为两阶段架构：本地 RPG 引擎先校验移动、库存、骰子与脚本，LLM 再将状态转换转为叙事与对话。功能含卡牌战术战斗、漫画式叙事面板、AI 世界生成器、Python 事件脚本沙箱、双层级验证（图审计+LLM 情节漏洞检测）、TTS/STT 语音与场景插画生成。通过 LiteLLM 接入云端 API 或本地 Ollama 等端点，数据存于本地 SQLite。提供 setup 脚本与 Docker 部署。
+开源文字冒险引擎：把世界状态保存在游戏引擎中，玩家自由输入后先由引擎校验锁、物品栏、骰子与脚本，再由 AI 生成描述。支持角色语音、图像与音乐生成（云服务或本地模型），面向玩家提供任务/战斗/存档系统，面向作者提供 World-Builder、可视化编辑器、Python 脚本与验证工具。通过 API key 或本地模型接入，数据保留在本地机器。另内置实验性卡牌骰子玩法 TaleClash，并提供 MCP 服务器供编码 agent 构建冒险。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 确定性两阶段循环：本地引擎先校验规则与状态，LLM 再生成叙事
-- Agent 创作工具：npx taleweaver-skills 技能包与内置 MCP 服务器端点
-- 语音与视觉：多 TTS 供应商、faster-whisper 本地 STT、场景插画生成
-- TaleClash 内置 200 张插画卡牌的三路卡牌骰子对决
+- 引擎先校验游戏规则，AI 仅负责描述结果
+- 支持云 API 或本地 Ollama/OpenAI 兼容服务作为模型来源
+- World-Builder 可从故事构想生成可玩冒险，含验证与修复建议
+- 内置 MCP 服务器与 agent skills，支持 Claude Code/Cursor 等编码 agent 构建冒险
 
 ## 适用场景
 
-- 在自己机器上玩由 LLM 主持、规则确定可信的文字冒险
-- 用 Claude Code 等 agent 从提示词生成并导入完整冒险模组
-- 自托管运行并按需配置云端或本地 LLM 供应商
+- 在本地机器上玩带插画和配音的 AI 文字冒险
+- 用 World-Builder 和可视化编辑器创作自己的冒险
+- 用编码 agent 通过 MCP 接口批量生成与验证冒险内容
 
 ## 场景标签
 
- · 领域:游戏/互动小说
+`编码 Agent` `语音合成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: An open-source, local-first interactive fiction engine combining adaptive AI storytelling with deterministic Python 
-> L27: Bring your own model: a cloud API key, a local **Ollama**, or any OpenAI-compatible endpoint through LiteLLM. Confi
-> L59: 2. **Pass 2 (Atmospheric Narration):** The LLM translates the validated state transition into evocative prose, dyna
+> L26: TaleWeaver keeps the world in a game engine. You type whatever you like, the engine checks locks, inventory, dice a
+> L47: Open `http://127.0.0.1:8000`, add your AI provider under **Administration → API keys** and start an adventure from 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jschm42/taleweaver 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-12", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-12", "2027-01-02"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-12-03 29 → 2027-01-01 31（+2）
+2026-12-04 29 → 2027-01-02 31（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `11646b694c25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `7ecc6ac56fe1` · [字段定义](../../DATASET.md)*

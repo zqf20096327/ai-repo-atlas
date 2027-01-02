@@ -41,6 +41,18 @@
 > L67: - Search has two modes: **by keyword**, instant, and **by meaning**, which
 > L74: One command (`python3 instalar.py`), no manual steps:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "piecarlos/muse-live-memory 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `65e6aa20cf44` · [字段定义](../../DATASET.md)*

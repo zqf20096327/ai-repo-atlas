@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Qengineering/Jetson-Nano-image 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 155 --> 158
-    line [156, 157, 157]
+    title "Qengineering/Jetson-Nano-image 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 156 --> 158
+    line [157, 157]
 ```
 
-2026-12-02 156 → 2027-01-01 157（+1）
+2026-12-03 157 → 2027-01-02 157（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "openai/openai-realtime-twilio-demo 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-31", "2027-01-01"]
+    title "openai/openai-realtime-twilio-demo 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 538 --> 541
-    line [539, 540, 539]
+    line [539, 540, 539, 539]
 ```
 
-2026-12-21 539 → 2027-01-01 539（+0）
+2026-12-21 539 → 2027-01-02 539（+0）
 
 
 ---

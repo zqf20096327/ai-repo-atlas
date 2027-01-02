@@ -44,12 +44,12 @@ README 描述的 Manus 是一个自主 AI Agent：用户描述需求后，由 Ag
 ```mermaid
 xychart-beta
     title "CombineExpertSilo/ai--manus 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-03 41 → 2027-01-01 41（+0）
+2026-12-04 41 → 2027-01-02 41（+0）
 
 
 ---

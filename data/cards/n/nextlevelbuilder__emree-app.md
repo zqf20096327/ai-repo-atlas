@@ -42,6 +42,18 @@
 > L7: Emree is made for people who want to get office work done with AI and do not want to learn about models, graphics me
 > L38: At the first start Emree finds the processor, memory, graphics card and free disk space, and offers models from sma
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nextlevelbuilder/emree-app 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2027-01-01 44 → 2027-01-02 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `35978ed9e8f7` · [字段定义](../../DATASET.md)*

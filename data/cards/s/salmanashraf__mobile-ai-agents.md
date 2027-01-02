@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/salmanashraf/mobile-ai-agents) · [官网](https://salmanashraf.github.io/mobile-ai-agents/) · 个人维护
 
-**移动应用开发的 AI Agent 工作流编排工具包**
+**移动 App 开发的 AI Agent 编排工具包**
 
-面向移动应用开发的 AI agent 编排工具包，以技能与工作流的形式接入 Claude Code、Codex、Cursor 等编程工具，覆盖需求澄清、规划、实现、代码与安全审查、设备测试到交付报告的流程。支持 Android、iOS、Flutter、React Native、Kotlin Multiplatform 五类平台，可连接 GitHub、Jira、Figma 与 Mobile MCP，保存项目上下文与验证证据。通过 npm 安装，MIT 许可。
+面向移动应用开发的 AI agent harness，以技能与工作流形式接入 AI 编码工具：从产品简报、Figma 设计、网站或既有 App 出发，覆盖需求澄清、计划、实现、代码与安全评审、设备测试与交付准备，并保存项目上下文与验证证据。通过 npx 安装器配置 Claude Code、Codex、Cursor 等客户端，可选连接 GitHub、Jira、Figma、Mobile MCP；本身不安装 SDK、不构建应用，需自备 Node.js 18+、平台 SDK（Xcode、Android Studio、Flutter 等）与模拟器或真机。MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 以 skills/workflows 在既有编程工具内编排 plan→build→review→verify 流程
-- 支持 Android/iOS/Flutter/React Native/KMP 五类移动平台
-- 提供 /mobile-mcp-qa 设备测试与带验证状态的报告
-- 可选连接 GitHub、Jira、Figma 与 Mobile MCP
+- Plan → Build → Review → Verify → Prepare delivery → Save context 的 agent 编排流程
+- 支持 Android、iOS、Flutter、React Native、Kotlin Multiplatform 五类平台
+- 提供 /mobile-mcp-qa 设备 QA 与截图、报告等验证证据输出
+- npx 一条命令配置多种 AI 编码工具与外部服务连接
 
 ## 适用场景
 
-- 在现有移动项目中让 AI 编程工具实现并真机验证新功能
-- 对发布候选做代码、安全、UI 与设备检查并生成交付报告
-- 从产品简报或 Figma 设计出发启动新应用开发
+- 给现有移动 App 描述一个功能改动，走计划-实现-验证流程
+- 从 Figma 设计或产品简报启动一个新 App 的开发
+- 发布前做代码、安全、UI 与设备测试并产出交付报告
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -44,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "salmanashraf/mobile-ai-agents 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-31", "2027-01-01"]
-    y-axis "stars" 38 --> 44
-    line [39, 40, 41, 43, 43]
+    title "salmanashraf/mobile-ai-agents 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-31", "2027-01-02"]
+    y-axis "stars" 39 --> 44
+    line [40, 41, 43, 43]
 ```
 
-2026-12-02 39 → 2027-01-01 43（+4）
+2026-12-03 40 → 2027-01-02 43（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f05fb5902072` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9be22d0c51c7` · [字段定义](../../DATASET.md)*

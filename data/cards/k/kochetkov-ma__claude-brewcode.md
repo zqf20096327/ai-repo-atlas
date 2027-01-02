@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/kochetkov-ma/claude-brewcode) · [官网](https://doc-claude.brewcode.app/) · 个人维护
 
-**为 Claude Code 提供技能/代理/审查插件的市场套件**
+**Claude Code 的插件市场：代码审查、规划、文档与部署工具套件**
 
-面向 Claude Code 的插件市场仓库，包含三个 mods（占位符指令、计划努力级别、定时提醒）与三个插件（brewcode 仓库准备、brewtools 日常工具、brewdoc 文档），提供语义代码搜索、约定文档、项目代理、审查命令、文件任务板、文本优化、密钥扫描、发布页面等 14 个技能与 6 个代理。通过 claude plugin 命令安装，要求 Claude Code 2.1.333+，macOS/Linux 运行，不支持原生 Windows。
+面向 Claude Code 用户的插件与 mod 市场仓库，含三部分：mods（通过 `++r` 等占位符注入审查指令、调整规划强度、定时提醒）、plugins（brewcode 准备仓库：语义代码搜索 semble、编码规范、项目 agent、/superreview 审查命令、任务板；brewtools 文本优化、密钥扫描、部署、SSH、subagent 时限；brewdoc 文档同步与发布到 brewpage.app）。共 15 个技能、6 个 agent，通过 `claude plugin` 命令安装，要求 Claude Code 2.1.333+，支持 macOS 13+/Linux，不支持原生 Windows。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- `++r`/`++m` 等占位符以单条指令触发审查、管理等固定工作流
-- 14 个技能与 6 个代理，含 skill/agent/mod 创建器
-- semble-setup 提供经 Git 与团队共享的语义代码搜索（本机运行）
-- /brewdoc:publish 无需账号将文件发布为网页链接
+- 三个 mods 通过 ++ 占位符改变 Claude Code 行为（审查、规划强度、提醒）
+- 15 个技能、6 个 agent：语义搜索 semble、/superreview 审查、任务板、文本优化
+- deploy-admin 支持 GitHub releases、CI/CD、Docker 与 SSH Linux 服务器部署
+- semble 搜索在本地机器运行，团队可通过 Git 共享
 
 ## 适用场景
 
-- 为接入 Claude Code 的项目一键配置搜索、约定、代理与审查
-- 合并前用 /superreview 做深度代码审查
-- 用文件任务板管理多步骤开发任务
+- 给 Claude Code 项目一键配置审查命令、规范文档与项目 agent
+- 合并前对分支做深度审查并复现发现的问题
+- 用文件任务板管理大型任务并通过 ++m 分派给多个 agent
+- 把文档或报告一键发布为可分享网页
 
 ## 场景标签
 
-`提示工程` `代码审查` · 领域:Agent 开发
+`代码审查` `语义搜索` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: Add-ons for Claude Code, all from one marketplace:
-> L126: |Claude Code 2.1.333 or newer|required by the mods; use a current version for the plugins too|
-> L127: |macOS 13+|the tests also pass on Linux; native Windows is not supported|
+> L11: - **Three plugins** prepare a repository for work with Claude: code search by meaning, written conventions, project
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kochetkov-ma/claude-brewcode 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-18", "2027-01-02"]
     y-axis "stars" 40 --> 44
     line [41, 42, 43, 43]
 ```
 
-2026-12-02 41 → 2027-01-01 43（+2）
+2026-12-03 41 → 2027-01-02 43（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `dc4088ef2980` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6dbe25b886ba` · [字段定义](../../DATASET.md)*

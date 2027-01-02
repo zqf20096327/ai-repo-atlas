@@ -44,13 +44,13 @@ Cordon 是面向 LLM 应用的开源多层安全中间件，在提示词进入�
 
 ```mermaid
 xychart-beta
-    title "harshitrwt/Cordon 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 9 --> 14
-    line [10, 13, 13]
+    title "harshitrwt/Cordon 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-12-03 10 → 2027-01-01 13（+3）
+2026-12-04 13 → 2027-01-02 13（+0）
 
 
 ---

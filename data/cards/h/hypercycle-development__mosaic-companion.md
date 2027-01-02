@@ -45,12 +45,12 @@ HyperCycle 开发的开源 Electron 桌面应用，以浏览器式标签页界�
 ```mermaid
 xychart-beta
     title "hypercycle-development/mosaic-companion 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-03 20 → 2027-01-01 20（+0）
+2026-12-04 20 → 2027-01-02 20（+0）
 
 
 ---

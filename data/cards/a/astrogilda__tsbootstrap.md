@@ -47,12 +47,12 @@ tsbootstrap 是一个 Python 库，对时间序列与不等长面板数据提供
 ```mermaid
 xychart-beta
     title "astrogilda/tsbootstrap 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 97 --> 99
     line [98, 98]
 ```
 
-2026-12-02 98 → 2027-01-01 98（+0）
+2026-12-03 98 → 2027-01-02 98（+0）
 
 
 ---

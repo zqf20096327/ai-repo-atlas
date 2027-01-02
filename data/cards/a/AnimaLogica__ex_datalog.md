@@ -2,15 +2,15 @@
 
 ⭐ 31 · Elixir · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AnimaLogica/ex_datalog) · 个人维护
 
-**Elixir 纯实现 Datalog 引擎：递归规则推理与溯源**
+**Elixir 逻辑推理库：规则推导、溯源与分层取反**
 
-以 Elixir 库形式提供的 Datalog 引擎，采用自底向上半朴素不动点求值。程序通过声明式 Builder API 或 Ecto 风格的 Schema DSL 构建，编译为引擎中立 IR，由可插拔存储后端（Map/ETS）求值；支持分层否定、递归规则、约束、聚合、BEAM 回调谓词、magic sets 实验特性、每条事实的溯源解释与 telemetry 事件。面向需要在 BEAM 上做规则推理、图遍历与派生知识计算的 Elixir 开发者。
+用 Elixir 实现的 Datalog 引擎，采用自底向上的半朴素不动点求值，提供声明式 Schema DSL 与低层 Builder API 两套编程接口；规则编译为中间表示后由可插拔存储后端（Map/ETS）求值，支持递归规则、分层否定、聚合、算术与类型约束、magic sets 实验策略；可记录每个事实的推导来源，并通过 :telemetry 事件暴露求值生命周期；文档将其定位为可为 LLM 提供知识层的组件。经 Hex.pm 以 mix 依赖方式分发。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 半朴素不动点求值与分层否定
-- 溯源/explain 记录每条事实的推导依据
-- 可插拔存储后端（Map/ETS）并保证结果确定一致
-- Schema DSL 与 Builder API 两种构建方式
+- 半朴素不动点求值，支持递归规则与分层否定
+- 推导溯源：explain: true 记录每个事实的来源与依据
+- 可插拔存储后端 Map/ETS，输出确定性可复现
+- 聚合、约束、参数化查询与查询计划 explain_plan
 
 ## 适用场景
 
-- 在 Elixir 项目中做递归查询与图遍历
-- 构建规则型授权（RBAC）或依赖分析系统
-- 为派生事实提供可解释的推导链
+- 在 Elixir 应用里做递归图遍历与依赖分析
+- 实现 RBAC/授权等规则系统并追踪每条结论的出处
+- 为知识图谱类应用提供派生知识的推理层
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L5: ExDatalog implements bottom-up Datalog evaluation using semi-naive fixpoint
 > L17: and how Datalog can serve as a knowledge layer for LLMs.
-> L32: It continues to influence modern databases, compilers, static analysis tools, knowledge graphs, authorization syste
+> L49: - **Provenance / derivation explain** (`explain: true`)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AnimaLogica/ex_datalog 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2027-01-01"]
+    title "AnimaLogica/ex_datalog 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2027-01-01", "2027-01-02"]
     y-axis "stars" 28 --> 32
-    line [29, 30, 31]
+    line [29, 30, 31, 31]
 ```
 
-2026-12-02 29 → 2027-01-01 31（+2）
+2026-12-03 29 → 2027-01-02 31（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ddad231b6f5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6569e233eb36` · [字段定义](../../DATASET.md)*

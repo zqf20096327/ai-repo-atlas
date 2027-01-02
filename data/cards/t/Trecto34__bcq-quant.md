@@ -42,6 +42,18 @@ BCQ 是为 AMD BC-250（gfx1013、16 GB 共享 GDDR6）设计的混合编解码�
 > L29: BCQ spends bits where they lower KL divergence: each MoE expert gets a codec
 > L111: Published BCQ packs, all runnable in PreonStar:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Trecto34/bcq-quant 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2027-01-01 7 → 2027-01-02 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9c89bece7b8e` · [字段定义](../../DATASET.md)*

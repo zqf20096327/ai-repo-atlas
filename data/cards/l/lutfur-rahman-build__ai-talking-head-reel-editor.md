@@ -41,6 +41,18 @@
 > L134: - Python 3.9+ and ffmpeg (setup guides above)
 > L141: ├── SKILL.md              <- master skill file. Point your agent here.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lutfur-rahman-build/ai-talking-head-reel-editor 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b697065527bd` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Deepparse 是一个用深度学习解析多国街道地址的 Python 库，基�
 
 ```mermaid
 xychart-beta
-    title "GRAAL-Research/deepparse 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-26", "2027-01-01"]
-    y-axis "stars" 360 --> 364
-    line [361, 362, 363, 363]
+    title "GRAAL-Research/deepparse 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-26", "2027-01-02"]
+    y-axis "stars" 361 --> 364
+    line [362, 363, 363]
 ```
 
-2026-12-02 361 → 2027-01-01 363（+2）
+2026-12-03 362 → 2027-01-02 363（+1）
 
 
 ---

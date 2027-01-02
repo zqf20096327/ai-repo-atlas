@@ -41,6 +41,18 @@
 > L51: ### Optional AI assistants
 > L53: In the preview, **Set up a secretary** prepares instructions for **Hermes Agent**,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "akremenetsky/kanban-starlane 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `83163c54a748` · [字段定义](../../DATASET.md)*

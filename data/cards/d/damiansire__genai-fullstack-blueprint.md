@@ -46,12 +46,12 @@ TypeScript monorepo 形式的脚手架项目，供开发者在其上构建多模
 ```mermaid
 xychart-beta
     title "damiansire/genai-fullstack-blueprint 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-12-03 92 → 2027-01-01 92（+0）
+2026-12-04 92 → 2027-01-02 92（+0）
 
 
 ---

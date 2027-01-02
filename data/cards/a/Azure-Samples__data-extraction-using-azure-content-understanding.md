@@ -46,12 +46,12 @@ Azure-Samples 官方示例项目：用 Azure Content Understanding 从文档中�
 ```mermaid
 xychart-beta
     title "Azure-Samples/data-extraction-using-azure-content-understanding 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-09", "2027-01-02"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-12-03 30 → 2027-01-01 31（+1）
+2026-12-04 30 → 2027-01-02 31（+1）
 
 
 ---

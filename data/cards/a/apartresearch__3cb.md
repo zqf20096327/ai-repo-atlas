@@ -41,6 +41,18 @@
 > L49: * `harness.py` brings everything together and implements actually running an agent in an environment against a task
 > L2:  What happens when AI agents become capable hackers? And what can we do to figure out whether they are? We create a 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "apartresearch/3cb 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2027-01-01 17 → 2027-01-02 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `4278a49da1bc` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "smousavi05/EQTransformer 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 420 --> 423
-    line [421, 422, 422]
+    title "smousavi05/EQTransformer 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 421 --> 423
+    line [422, 422]
 ```
 
-2026-12-02 421 → 2027-01-01 422（+1）
+2026-12-03 422 → 2027-01-02 422（+0）
 
 
 ---

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide 星数(近 6 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 7 --> 39
-    line [9, 12, 24, 30, 37]
+    line [9, 12, 24, 30, 37, 37]
 ```
 
-2026-12-24 9 → 2027-01-01 37（+28）
+2026-12-24 9 → 2027-01-02 37（+28）
 
 
 ---

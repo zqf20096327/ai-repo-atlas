@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 6 --> 61
-    line [10, 17, 32, 33, 45, 50, 57]
+    line [10, 17, 32, 33, 45, 50, 57, 57]
 ```
 
-2026-12-21 10 → 2027-01-01 57（+47）
+2026-12-21 10 → 2027-01-02 57（+47）
 
 
 ---

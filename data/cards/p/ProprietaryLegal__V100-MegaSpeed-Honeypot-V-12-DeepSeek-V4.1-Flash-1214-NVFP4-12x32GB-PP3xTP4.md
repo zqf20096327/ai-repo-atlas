@@ -46,12 +46,12 @@ PLI Labs 发布的模型服务包：在 12 张 V100-SXM2 32 GB（3 组 NVLink �
 ```mermaid
 xychart-beta
     title "ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-31 24 → 2027-01-01 24（+0）
+2026-12-31 24 → 2027-01-02 24（+0）
 
 
 ---

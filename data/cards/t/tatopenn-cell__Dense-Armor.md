@@ -45,13 +45,13 @@ Python 编写的低层学习工具库，按在线学习、深度学习、批式�
 
 ```mermaid
 xychart-beta
-    title "tatopenn-cell/Dense-Armor 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    title "tatopenn-cell/Dense-Armor 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-12-02 12 → 2027-01-01 13（+1）
+2026-12-03 13 → 2027-01-02 13（+0）
 
 
 ---

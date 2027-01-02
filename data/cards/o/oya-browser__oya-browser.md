@@ -42,6 +42,18 @@
 > L49: - **Provider choice.** The same API runs browsers on your own Docker hosts, Oya Cloud,
 > L195: session. Oya writes the local configuration for an MCP server named `oya-browser` at
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oya-browser/oya-browser 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a171b4e50654` · [字段定义](../../DATASET.md)*

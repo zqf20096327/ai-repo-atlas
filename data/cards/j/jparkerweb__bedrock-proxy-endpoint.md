@@ -45,12 +45,12 @@ Node.js 实现的代理服务器：以标准 OpenAI API 格式（baseUrl、apiKe
 ```mermaid
 xychart-beta
     title "jparkerweb/bedrock-proxy-endpoint 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-19", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-19", "2027-01-02"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-12-03 17 → 2027-01-01 18（+1）
+2026-12-04 17 → 2027-01-02 18（+1）
 
 
 ---

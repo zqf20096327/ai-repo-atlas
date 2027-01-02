@@ -44,13 +44,13 @@ NeurIPS 2025 Spotlight 论文 "Tensor Product Attention Is All You Need" 的官�
 
 ```mermaid
 xychart-beta
-    title "tensorgi/TPA 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-31", "2027-01-01"]
-    y-axis "stars" 463 --> 468
-    line [464, 465, 466, 467, 467]
+    title "tensorgi/TPA 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-31", "2027-01-02"]
+    y-axis "stars" 464 --> 468
+    line [465, 466, 467, 467]
 ```
 
-2026-12-02 464 → 2027-01-01 467（+3）
+2026-12-03 465 → 2027-01-02 467（+2）
 
 
 ---

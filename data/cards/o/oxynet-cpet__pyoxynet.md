@@ -46,12 +46,12 @@ pyoxynet 是基于 Oxynet 论文方法的开源研究包：输入逐秒的 CPET 
 ```mermaid
 xychart-beta
     title "oxynet-cpet/pyoxynet 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-02 27 → 2027-01-01 27（+0）
+2026-12-03 27 → 2027-01-02 27（+0）
 
 
 ---

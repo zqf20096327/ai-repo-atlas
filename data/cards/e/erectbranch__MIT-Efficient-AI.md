@@ -46,12 +46,12 @@ MIT Song Han 团队课程 TinyML and Efficient AI Computing 的讲义仓库，�
 ```mermaid
 xychart-beta
     title "erectbranch/MIT-Efficient-AI 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-30", "2027-01-02"]
     y-axis "stars" 58 --> 62
     line [59, 60, 61, 61]
 ```
 
-2026-12-03 59 → 2027-01-01 61（+2）
+2026-12-04 59 → 2027-01-02 61（+2）
 
 
 ---

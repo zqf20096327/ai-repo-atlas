@@ -41,6 +41,18 @@ wherein 是 Rust CLI 与库，无需索引或后台服务，在本地分析 Git 
 > L4: library that gives a coding agent a ranked starting point or builds a size-limited prompt
 > L26: |Give an agent a starting point|`wherein --agent "How does secret redaction work?"`|A compact project map and sugge
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nixnado/wherein 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2027-01-01 6 → 2027-01-02 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `08077ee5fc21` · [字段定义](../../DATASET.md)*

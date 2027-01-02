@@ -46,12 +46,12 @@ ECCV 2026 论文的官方仓库，包含两部分：VG-GUI-Bench 是评测 MLLM 
 ```mermaid
 xychart-beta
     title "VG-GUI-TASKER/VG-GUI-TASKER 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-03 23 → 2027-01-01 23（+0）
+2026-12-04 23 → 2027-01-02 23（+0）
 
 
 ---

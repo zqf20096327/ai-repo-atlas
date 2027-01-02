@@ -40,6 +40,18 @@
 > L8: ## Notebooks
 > L12: * Synthesizing time series
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tirthajyoti/Synthetic-data-gen 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 83 --> 85
+    line [84, 84]
+```
+
+2027-01-01 84 → 2027-01-02 84（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ed66dc3b8b01` · [字段定义](../../DATASET.md)*

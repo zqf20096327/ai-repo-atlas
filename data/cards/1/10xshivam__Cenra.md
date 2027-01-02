@@ -46,12 +46,12 @@ Cenra 是面向现代 SaaS 公司的 AI 支持代理：通过 Firecrawl 与 Jina
 ```mermaid
 xychart-beta
     title "10xshivam/Cenra 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-02 37 → 2027-01-01 37（+0）
+2026-12-03 37 → 2027-01-02 37（+0）
 
 
 ---

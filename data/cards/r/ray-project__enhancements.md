@@ -45,12 +45,12 @@ Ray 项目的治理类仓库，跟踪 Ray Enhancement Proposals（REP）：提�
 ```mermaid
 xychart-beta
     title "ray-project/enhancements 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-12-02 68 → 2027-01-01 68（+0）
+2026-12-03 68 → 2027-01-02 68（+0）
 
 
 ---

@@ -45,12 +45,12 @@ GenAssist 是一个用于构建、管理和部署 AI agent 的开源平台，内
 ```mermaid
 xychart-beta
     title "RitechSolutions/genassist 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-12-03 64 → 2027-01-01 64（+0）
+2026-12-04 64 → 2027-01-02 64（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # gangtao/AgentPitch
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/gangtao/AgentPitch) · [官网](https://gangtao.github.io/AgentPitch/) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/gangtao/AgentPitch) · [官网](https://gangtao.github.io/AgentPitch/) · 个人维护 · 中文 README
 
-**给足球爱好者与开发者的 LLM 驱动多智能体足球模拟平台**
+**让每个球员都是 AI agent 的 LLM 足球模拟平台**
 
-一个足球模拟平台：场上每名球员作为独立 agent，按队伍的 decide() 回调函数决策，回调由用户手写或由 LLM 生成，支持 Python、JavaScript、Rust 三种语言并在语言专属沙箱内运行。平台包含 tick 物理引擎、越位/犯规等比赛规则、2D/3D 浏览器观赛器、杯赛/联赛/竞技场等赛制，以及以 .pitchpack 文件导入俱乐部或整联赛的战术包机制。设计阶段可接入 LLM，运行阶段不调用 LLM，同种子同策略结果可复现。
+足球模拟平台：场上每个球员是一个 AI agent，用户或 LLM 为每队编写 decide() 策略函数（支持 Python/JavaScript/Rust），在沙箱内每 tick 对每名球员执行一次。运行时不调用 LLM，结果可由种子复现。提供 3D 物理引擎、真实比赛规则（越位、犯规、点球大战等）、浏览器 2D/3D 观赛视图、杯赛/联赛等竞赛模式。安装方式包括发行版程序、pip 源码安装、Docker 镜像与 uvx；界面与文档支持英语和简体中文。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 每名球员是独立 AI agent，按 per-tick 执行 decide() 回调
-- 策略可用 Python/JavaScript/Rust 编写，运行在 RestrictedPython/QuickJS/Wasmtime 沙箱
-- 支持 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 及本地 Ollama 生成策略
-- 比赛可导出为单文件 HTML 分享，且不包含战术内容
+- 每名球员为独立 AI agent，策略以 Python/JS/Rust 代码编写并在语言专属沙箱中运行
+- 支持 LLM 生成策略（OpenAI/Anthropic/Gemini/DeepSeek/OpenRouter/Ollama），运行时不调用 LLM，同种子结果可复现
+- 3D 物理、真实规则（越位/犯规/加时/点球）、2D/3D 浏览器观赛与单文件 HTML 导出
+- Docker 镜像、发行版独立程序与 pip/uvx 多种安装途径
 
 ## 适用场景
 
-- 用 LLM 为自建球队生成战术策略并观看比赛验证
-- 组织杯赛或联赛对比不同战术代码的效果
-- 把一场比赛打包成单 HTML 文件分享给他人观看
+- 用代码或 LLM 编写战术策略并观看比赛检验效果
+- 组织杯赛或联赛进行系列对抗
+- 导出单文件 HTML 分享比赛回放而不泄露战术
 
 ## 场景标签
 
-`多智能体` `代码生成` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: An LLM-powered soccer simulation where every player on the field is an AI agent. You or a large language model write
-> L63: - **Design time.** You build a team and write its strategy, by hand or with an LLM, in Python, JavaScript, or Rust.
-> L64: - **Run time.** In a match, series, cup, or league, teams play their strategies. No LLM is called and no strategy c
+> L10: An LLM-powered soccer simulation where every player on the field is an AI agent. You or a large language model writ
+> L16: - **Strategies as code.** An LLM (or you) writes one `decide()` function per team in Python, JavaScript, or Rust. I
+> L68: - **Run time.** In a match, series, cup, or league, teams play their strategies. No LLM is called and no strategy c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gangtao/AgentPitch 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-16", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-16", "2027-01-02"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-12-03 29 → 2027-01-01 30（+1）
+2026-12-04 29 → 2027-01-02 30（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1d7fa05790ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `87d94169d761` · [字段定义](../../DATASET.md)*

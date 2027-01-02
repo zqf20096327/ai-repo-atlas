@@ -41,6 +41,18 @@
 > L30: For connected chat, choose an AI profile in setup or **Settings → AI providers**. Uuli works with providers such as
 > L41: - **Run a team of agents.** Choose agents and review assignments before starting. Follow the team chat, see depende
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "uulicom/uuli 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2027-01-01 12 → 2027-01-02 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a1468717ac56` · [字段定义](../../DATASET.md)*

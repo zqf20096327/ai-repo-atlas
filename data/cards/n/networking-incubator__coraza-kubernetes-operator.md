@@ -44,13 +44,13 @@ Coraza Kubernetes Operator 通过 CRD 对 Kubernetes 集群上的 Web 应用防�
 
 ```mermaid
 xychart-beta
-    title "networking-incubator/coraza-kubernetes-operator 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2027-01-01"]
+    title "networking-incubator/coraza-kubernetes-operator 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-10", "2027-01-02"]
     y-axis "stars" 23 --> 26
-    line [24, 25, 24, 25, 25]
+    line [25, 24, 25, 25]
 ```
 
-2026-12-03 24 → 2027-01-01 25（+1）
+2026-12-04 25 → 2027-01-02 25（+0）
 
 
 ---

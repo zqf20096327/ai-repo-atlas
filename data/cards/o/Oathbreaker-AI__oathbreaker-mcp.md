@@ -46,12 +46,12 @@ Oathbreaker 的 MCP server，提供 ask、list_models、get_balance 三个工具
 ```mermaid
 xychart-beta
     title "Oathbreaker-AI/oathbreaker-mcp 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-15", "2026-12-16", "2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-15", "2026-12-16", "2026-12-27", "2027-01-02"]
     y-axis "stars" 3 --> 11
     line [4, 6, 9, 10, 10]
 ```
 
-2026-12-03 4 → 2027-01-01 10（+6）
+2026-12-04 4 → 2027-01-02 10（+6）
 
 
 ---

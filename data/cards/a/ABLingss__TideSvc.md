@@ -40,6 +40,18 @@ TideSVC 提供 44.1 kHz 的普通话与英语零样本歌声转换（SVC），�
 > L18: **TideSVC** is a compact **60M-parameter** zero-shot bilingual (Mandarin & English) singing voice conversion framew
 > L20: - **Single Checkpoint, Unified Modes**: Powers both offline synthesis (**0.073 RTF**) and bounded-context real-time
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ABLingss/TideSvc 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f083511c8cb8` · [字段定义](../../DATASET.md)*

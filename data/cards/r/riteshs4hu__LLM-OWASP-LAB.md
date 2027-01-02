@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "riteshs4hu/LLM-OWASP-LAB 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    title "riteshs4hu/LLM-OWASP-LAB 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
 ```
 
-2026-12-03 19 → 2027-01-01 20（+1）
+2026-12-04 20 → 2027-01-02 20（+0）
 
 
 ---

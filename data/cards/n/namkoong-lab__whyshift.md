@@ -46,12 +46,12 @@ Python 包 WhyShift，基于真实表格数据（ACS Income/PubCov/Mobility、Ta
 ```mermaid
 xychart-beta
     title "namkoong-lab/whyshift 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-12-02 62 → 2027-01-01 62（+0）
+2026-12-03 62 → 2027-01-02 62（+0）
 
 
 ---

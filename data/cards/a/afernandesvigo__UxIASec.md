@@ -42,6 +42,18 @@
 > L10: *function calling*, a visible **agent trace**, and a vulnerable mode and a secure mode per lab.
 > L93: Nineteen labs on the **OWASP Top 10 for LLM Applications 2026** and the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "afernandesvigo/UxIASec 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2027-01-01 6 → 2027-01-02 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `7c8586e69405` · [字段定义](../../DATASET.md)*

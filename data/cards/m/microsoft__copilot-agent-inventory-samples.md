@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/copilot-agent-inventory-samples 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-19", "2027-01-01"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30, 30]
+    title "microsoft/copilot-agent-inventory-samples 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-19", "2027-01-02"]
+    y-axis "stars" 28 --> 31
+    line [29, 30, 30]
 ```
 
-2026-12-02 28 → 2027-01-01 30（+2）
+2026-12-03 29 → 2027-01-02 30（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**把 Hugging Face 开源 LLM/VLM 转换为端侧 LiteRT-LM 文件的转换器**
+**把开源 Hugging Face 大模型转换成端侧 LiteRT-LM 文件的转换器**
 
-一个模型格式转换工具：读取 Hugging Face 上的开源权重仓库（LLM、VLM、OCR、说话人分离、语音合成等检查点），输出可在 Google LiteRT-LM 运行时上运行的 .litertlm 文件，覆盖 Android/iOS/macOS/Windows/Linux。支持 LoRA/PEFT 微调权重自动合并，拒绝 gated、remote-code 与预量化仓库；转换后用锁文件校验字节一致，并对 chat 模板模型运行 8 个测试问题做输出比对。已发布 129 个转换结果并附带在手机与 Mac 上实测的解码速度表。
+一个转换工具链：读取 Hugging Face 上的开放权重 LLM/VLM/语音/OCR 模型，生成可在 Google LiteRT-LM 运行时（Android/iOS/macOS/Windows/Linux）加载的 .litertlm 文件。附带 GPU 图重写工具（fast.py、decode_form.py）、tflite 优化工具、锁文件校验（verify_lock.py）与质量检查（聊天模板答 8 题、与原模型对照续写）。已发布 129 个转换及手机/Mac 实测速度表；拒绝 gated、remote-code、预量化仓库。通过 PyPI 包或克隆仓库使用，需 uv。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 一键命令 uvx hf-to-litertlm 完成 PyPI 包路径转换
-- LoRA/PEFT 微调仓库自动合并；拒绝 gated 与 remote-code 仓库并说明原因
-- 锁文件校验（verify_lock.py）重建文件并逐字节比对 MATCH
-- 已发布 129 个转换，附手机/Mac 端解码速度数据表
+- 一条命令将 HF 开源权重转换为 .litertlm 并输出实测速度
+- 转换后自动校验：与原模型对照答案/续写，锁文件逐字节复建验证
+- GPU 图重写与 draft model 嵌入工具，可就地修改文件
+- 支持 LoRA/PEFT 微调合并与混合架构（granite-4.0-h、Falcon-H1、Zamba2、Nemotron-H）
 
 ## 适用场景
 
-- 把开源模型转成 .litertlm 嵌入 Android/iOS 应用
-- 转换自己在 Hugging Face 上发布的微调模型用于端侧运行
-- 查询某开源模型在手机 GPU/NPU 上的实测解码速度
+- 把自己微调的开源模型部署到 Android/iOS 应用端侧运行
+- 为已有模型生成 GPU 优化版本并在手机/Mac 上测速
+- 查找已转换好的端侧模型并按 repo 名直接加载
 
 ## 场景标签
 
- · 领域:AI 基础设施/模型转换工具
+`微调` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Convert open-weight Hugging Face LLMs and VLMs into `.litertlm` files for Google's LiteRT-LM runtime (Android, iOS, 
-> L66: uvx hf-to-litertlm <org>/<model>
-> L86: `convert.py` handles finetunes of Qwen3.5, LFM2.5, MiniCPM5, granite-4.0-h, Falcon-H1 and Nemotron-H, and every den
+> L78: uvx hf-to-litertlm <org>/<model>
+> L98: `convert.py` handles finetunes of Qwen3.5, LFM2.5, MiniCPM5, granite-4.0-h, Falcon-H1 and Nemotron-H, and every den
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "john-rocky/hf-to-litertlm 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-24", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-24", "2027-01-02"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-12-03 32 → 2027-01-01 33（+1）
+2026-12-04 32 → 2027-01-02 33（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `84115325ec21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b710bfa6644f` · [字段定义](../../DATASET.md)*

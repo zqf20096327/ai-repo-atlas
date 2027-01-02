@@ -38,6 +38,18 @@ GitHub 个人资料页 README，内容为个人介绍而非软件产品：自述
 > L1: Patrick Jane — full-stack developer
 > L5: **Full-stack developer, based in Cairo.** I build AI products end to end — the model calls, the interface, the deplo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "revolover00/revolover00 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6b835c2e897b` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ AmpereComputing 维护的 llama.cpp 优化构建，以 Docker 镜像形式发布
 ```mermaid
 xychart-beta
     title "AmpereComputingAI/llama.cpp 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-17", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-17", "2027-01-02"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-12-03 44 → 2027-01-01 45（+1）
+2026-12-04 44 → 2027-01-02 45（+1）
 
 
 ---

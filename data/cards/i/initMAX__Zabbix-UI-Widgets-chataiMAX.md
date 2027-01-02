@@ -46,12 +46,12 @@ chataiMAX 是 Zabbix 前端的 AI 聊天小部件，让运维人员在仪表盘�
 ```mermaid
 xychart-beta
     title "initMAX/Zabbix-UI-Widgets-chataiMAX 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-30 13 → 2027-01-01 13（+0）
+2026-12-30 13 → 2027-01-02 13（+0）
 
 
 ---

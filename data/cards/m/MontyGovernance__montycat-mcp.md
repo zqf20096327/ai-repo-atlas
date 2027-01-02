@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MontyGovernance/montycat-mcp 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-30", "2027-01-01"]
+    title "MontyGovernance/montycat-mcp 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-30", "2027-01-02"]
     y-axis "stars" 25 --> 28
-    line [27, 26, 27, 27]
+    line [26, 27, 27]
 ```
 
-2026-12-03 27 → 2027-01-01 27（+0）
+2026-12-04 26 → 2027-01-02 27（+1）
 
 
 ---

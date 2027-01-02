@@ -46,12 +46,12 @@ MCP 服务器，为 AI agent 提供虚幻引擎 C++ API 文档的本地 SQLite �
 ```mermaid
 xychart-beta
     title "fuatcankoseoglu/unreal-api-mcp 星数(近 2 点)"
-    x-axis ["2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-27", "2027-01-02"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-12-27 104 → 2027-01-01 104（+0）
+2026-12-27 104 → 2027-01-02 104（+0）
 
 
 ---

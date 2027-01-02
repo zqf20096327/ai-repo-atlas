@@ -2,15 +2,15 @@
 
 ⭐ 34 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/krispuckett/halfwild) · [官网](https://www.krispuckett.com/halfwild) · 个人维护
 
-**在自己 Mac 上运行所选编码 agent 的 iOS 客户端应用**
+**把自选 coding agent 接入 iOS 应用的自托管客户端**
 
-Halfwild 是开源 iOS 应用（MIT 许可），通过 SwiftUl 构建界面，用户在 Mac 上运行 Claude Code 或 Codex 等 agent，并借助 Tailscale 使 iPhone 从任意位置连接到该 agent。界面以线程形式组织对话，支持置顶与最近线程、选择题卡片、清单卡片，.Dynamic Island 中显示八个像素动物之一。作者声明不提供支持，用户需自行用编码 agent 协助构建；要求 macOS 26.6+、约 20 GB 空间、Xcode、iOS 27+ 设备。
+Halfwild 是一个开源 iOS 应用（SwiftUI），配合运行在用户 Mac 上的 agent（如 Claude Code、Codex、Gemini key 或本地模型）使用：以线程形式与 agent 对话，保存提醒与待办列表、规划日程、查看照片、免提交谈，并通过 Dynamic Island 像素动物与锁屏卡片展示 agent 工作状态。依赖 Tailscale 实现手机到 Mac 的远程连接。安装通过终端脚本下载仓库到 ~/halfwild 运行，需 Xcode 与 macOS/iOS 特定版本；作者声明不提供支持，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Halfwild 是开源 iOS 应用（MIT 许可），通过 SwiftUl 构建界面，�
 
 ## 能力要点
 
-- 支持接入 Claude、ChatGPT、Gemini key、本地模型或自定义 agent
-- 通过 Tailscale 实现手机远程连接 Mac 上的 agent
-- 线程式对话管理，含选择题与清单卡片
-- Dynamic Island 像素动物动画，可选免提交谈
+- 将用户自选的 agent（Claude Code/Codex/Gemini key/本地模型）接入 iOS 应用
+- 线程式对话管理提醒、待办、日程规划与照片查看
+- Dynamic Island 像素动物与锁屏卡片展示 agent 状态
+- 通过 Tailscale 从任意位置连接 Mac 上的 agent
 
 ## 适用场景
 
-- 在 iPhone 上随时与跑在自己 Mac 上的 agent 对话
-- 把提醒、待办交给 agent 保管并让它规划一天
-- 让 agent 查看照片或免提交谈
+- 在 iPhone 上随时与运行在自己 Mac 上的 agent 对话
+- 用 agent 记录提醒和待办、规划一天
+- 免提语音与 agent 交流并接收完成通知
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ Halfwild 是开源 iOS 应用（MIT 许可），通过 SwiftUl 构建界面，�
 ## 证据(README 行号)
 
 > L3: Halfwild is open source, and it lets you connect the agent of your choice to a beautiful iOS app.
-> L35: - **An agent.** Claude Code with a Claude plan, Codex with a ChatGPT plan, a Gemini key, a model on your Mac, or an
+> L14: You talk to your agent in threads, one for each thing you’re working on. Tell it your reminders, your to-dos, anyth
+> L37: - **An agent.** Claude Code with a Claude plan, Codex with a ChatGPT plan, a Gemini key, a model on your Mac, or an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "krispuckett/halfwild 星数(近 4 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "krispuckett/halfwild 星数(近 5 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 19 --> 35
-    line [20, 29, 30, 34]
+    line [20, 29, 30, 34, 34]
 ```
 
-2026-12-28 20 → 2027-01-01 34（+14）
+2026-12-28 20 → 2027-01-02 34（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2ebedd9ee43f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1e18e0c5ec23` · [字段定义](../../DATASET.md)*

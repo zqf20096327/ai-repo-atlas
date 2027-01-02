@@ -40,6 +40,18 @@
 > L12: GroovaMusic is an end-to-end music generation agent that transforms multimodal user requests (text, images, or both
 > L14: We release the inference code and pretrained weights for **Producer**, an autoregressive model that operates on con
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "inclusionAI/GroovaMusic 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 123 --> 125
+    line [124, 124]
+```
+
+2027-01-01 124 → 2027-01-02 124（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `30a861048539` · [字段定义](../../DATASET.md)*

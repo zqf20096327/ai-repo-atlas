@@ -42,6 +42,18 @@
 > L60: |`bin/omega-flux3-worker`|`560 KB`|Direct `sm_89` FLUX.3 Image Klein (`Q8_0` DiT + Qwen3-VL-4B + FLUX.2 VAE) worker
 > L81: ./omegapulsar --model flux3-klein --size 1024x576 "a red fox in snow"         # one-shot image
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chungpulsar/omega-pulsar 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8a6dbfb86fda` · [字段定义](../../DATASET.md)*

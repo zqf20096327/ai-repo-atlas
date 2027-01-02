@@ -2,9 +2,9 @@
 
 ⭐ 40 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jxoesneon/mempalace-rs) · [官网](https://crates.io/crates/mempalace-rs) · 个人维护
 
-**Rust 编写的本地离线 AI 记忆系统，为 agent 提供长期记忆**
+**为 AI agent 提供本地离线长期记忆的 Rust 系统**
 
-面向 AI agent 的本地优先记忆系统：从本地代码库与对话中挖掘内容，构建 SQLite + usearch 向量存储的四层记忆栈（L0-L3），提供 AAAK 压缩（约 30x token 缩减）、带时间有效期的知识图谱、agent 日记与语义搜索。通过 20 个 MCP 工具（stdio）接入 Claude Code、Cursor、Windsurf 等 15+ 客户端，另提供 CLI（init/mine/search 等）。需 Rust 1.70+ 从源码构建，Crates.io 安装标注即将推出；支持 Termux/ARM64（需脚本安装 onnxruntime）。为 Python 版 mempalace 的功能移植。
+用 Rust 实现的本地、离线优先记忆系统：把本地代码库与对话挖掘进结构化、可检索的"记忆宫殿"，含 L0-L3 四层记忆栈、AAAK 压缩（约 30x token 缩减）、带时间区间的时序知识图谱、SQLite 与向量存储。通过 20 个 MCP 工具供 agent 调用，提供 CLI（mine/search/prune/mcp-server 等）与 15+ 平台接入指南。安装需 Rust 1.70+ 并从源码编译；Crates.io 安装标注为尚未可用。
 
 ## 筛选速览
 
@@ -16,43 +16,42 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- L0-L3 四层记忆栈，SQLite + usearch 向量存储，零网络嵌入式
-- AAAK 压缩实现约 30x token 缩减
-- 20 个 MCP 工具（mempalace_ 前缀）供 agent 交互
-- 带 valid_from/valid_to 的时间性知识图谱与 agent 日记
+- L0-L3 四层记忆栈与 AAAK 压缩（约 30x token 缩减）
+- 带 valid_from/valid_to 的时序知识图谱
+- 20 个 MCP 工具供 agent 通过 stdio 调用
+- 支持 Android Termux（ARM64），提供 onnxruntime 环境脚本
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等 agent 客户端挂载长期记忆后端
-- 挖掘本地代码库与会话记录并做语义搜索
-- 以 MCP server 形式运行，为 agent 提供知识图谱与日记工具
+- 让编程 agent 长期记住项目代码库的上下文
+- 为 agent 对话建立可语义检索的持久记忆
+- 对记忆做语义去重与知识图谱时间线查询
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: A high-performance, local, offline-first memory system built in Rust. Gives agents long-term retention by mining lo
 > L18: - **20 MCP Tools**: Full Model Context Protocol integration for agent interaction
-> L159: The project exposes 20 tools via Model Context Protocol (all prefixed with `mempalace_`):
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jxoesneon/mempalace-rs 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-30", "2027-01-02"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-12-03 39 → 2027-01-01 40（+1）
+2026-12-04 39 → 2027-01-02 40（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `5321a8c6f359` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8188f737f626` · [字段定义](../../DATASET.md)*

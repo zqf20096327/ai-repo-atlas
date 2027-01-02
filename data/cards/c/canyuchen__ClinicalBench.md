@@ -45,12 +45,12 @@ KDD 2026 论文的官方代码库，提供可安装的 clinicalbench 包：在 M
 ```mermaid
 xychart-beta
     title "canyuchen/ClinicalBench 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-03 41 → 2027-01-01 41（+0）
+2026-12-04 41 → 2027-01-02 41（+0）
 
 
 ---

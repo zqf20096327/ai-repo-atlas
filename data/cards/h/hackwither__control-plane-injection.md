@@ -40,6 +40,18 @@
 > L9: This repository demonstrates Control-Plane Injection, a class of attack in which a low-privilege peer forges a contr
 > L54: Framework-agnostic toy orchestrator plus four pluggable channels. Standard library only, in-memory, no network, no 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hackwither/control-plane-injection 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d3f3fae063fa` · [字段定义](../../DATASET.md)*

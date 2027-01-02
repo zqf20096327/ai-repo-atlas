@@ -46,12 +46,12 @@ DELM 提供一条可断点续跑的提取流水线：读取 TXT/HTML/MD/DOCX/PDF
 ```mermaid
 xychart-beta
     title "Center-for-Applied-AI/delm 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-03 14 → 2027-01-01 14（+0）
+2026-12-04 14 → 2027-01-02 14（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ShadowHorn-Project/ShadowHorn 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
+    title "ShadowHorn-Project/ShadowHorn 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 14 --> 19
-    line [15, 16, 18]
+    line [15, 16, 18, 18]
 ```
 
-2026-12-28 15 → 2027-01-01 18（+3）
+2026-12-28 15 → 2027-01-02 18（+3）
 
 
 ---

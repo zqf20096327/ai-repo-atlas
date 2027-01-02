@@ -47,12 +47,12 @@ Jester 是一个跨 Windows、macOS、Linux(X11) 与 Android 的桌面/手机自
 ```mermaid
 xychart-beta
     title "Projectmonetspace/Jester 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "next-token-tv/next-token-skill 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    title "next-token-tv/next-token-skill 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 62 --> 64
+    line [63, 63]
 ```
 
-2026-12-03 62 → 2027-01-01 63（+1）
+2026-12-04 63 → 2027-01-02 63（+0）
 
 
 ---

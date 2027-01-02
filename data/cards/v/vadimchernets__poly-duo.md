@@ -45,13 +45,13 @@ Poly Duo 是一个签名的 Apple Shortcut（附 Android 版应用）：向 Chat
 
 ```mermaid
 xychart-beta
-    title "vadimchernets/poly-duo 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "vadimchernets/poly-duo 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-12-03 13 → 2027-01-01 14（+1）
+2026-12-04 14 → 2027-01-02 14（+0）
 
 
 ---

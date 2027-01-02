@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/acoyfellow/my-ax) · 个人维护
 
-**自托管在 Cloudflare 上的个人 AI 代理运行环境**
+**个人自托管的 Cloudflare AI agent 运行环境**
 
-面向单一操作者的个人 AI 代理环境，部署在 Cloudflare Workers/Durable Objects 上，以 Cloudflare Access 单一身份为信任边界，个人机器零入站端口。代理可通过 Spores 零容器单元、永久 Personal Apps（PWA）、持久 Linux 沙箱（快照至 R2）、外联配对机器（machinectl）、浏览器与 Canvas 等表面执行动作；支持 WebRTC 全双工语音与 24/7 自主任务，每次运行留有可查的 receipt，可用 brain_query 检索 90 天的速度、成本、工具与错误数据。README 明确声明这是作者自用环境，不承诺多租户或向后兼容。
+面向单一操作者的个人 AI agent 环境，部署在 Cloudflare（Workers、Containers、D1、KV、R2、Durable Objects、Access）。Agent 可在零容器 Spore 单元、持久 Linux 沙箱、已配对个人机器上写文件与执行命令，通过 Signet 代理对外发 least-privilege 凭据；支持语音（WebRTC 实时模型）、自主 Mission 循环、子 agent 并行委派、MCP 接入与 90 天运行轨迹查询。README 明确声明这是作者个人的单租户环境，无引导向导、无向后兼容承诺，仅供 fork 参考加固模式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以 Cloudflare Access 为唯一信任边界，个人机器零入站端口
-- 多表面执行：Spores、Personal Apps、持久沙箱、配对机器、浏览器、Canvas
-- WebRTC 全双工语音（OpenAI Realtime/Gemini Live/Workers AI）与 24/7 自主任务循环
-- 每次运行生成 receipt，brain_query 可查 90 天运行 traces
+- agent 可在沙箱/配对机器上写文件并执行命令，动作可审计且可 SIGKILL 终止
+- Signet 代理使容器零原始凭据，强制 repo 白名单与受保护分支
+- 零容器 Spores（Durable Object 单元，Plan 9 风格 /mnt/* VFS、原子检查点）
+- 语音模式支持 OpenAI Realtime / Gemini Live / Workers AI 多后端
 
 ## 适用场景
 
-- 在自有 Cloudflare 账户上运行一个个人 AI 代理并远程操作配对机器
-- 让代理长期自主执行任务并在完成时推送通知
-- 为代理生成的 UI 与应用保持统一设计语言
+- 自托管一个可操作文件与命令的个人 AI agent
+- 参考其沙箱隔离与凭据代理加固模式
+- 通过语音或异步 Mission 让 agent 长时间执行任务
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L5: > My AX is a one-person personal AI operating environment on Cloudflare — built around my own machines, habits, tast
-> L21: - **Voice-first or async — never babysitting a spinner.** Talk full-duplex over WebRTC (`GPT Live 1.2`, `GPT Realti
+> L22: - **Voice-first or async — never babysitting a spinner.** Talk full-duplex over WebRTC (`GPT Live 1.2`, `GPT Realti
+> L42: - **Frontier + Workers AI catalog.** Routes across Anthropic (`Opus/Sonnet 5.6`, `Opus/Sonnet/Haiku 5.5`, `Fable 5.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "acoyfellow/my-ax 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-21", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-21", "2027-01-02"]
     y-axis "stars" 40 --> 45
     line [41, 42, 43, 44, 43, 43]
 ```
 
-2026-12-02 41 → 2027-01-01 43（+2）
+2026-12-03 41 → 2027-01-02 43（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a3d412b30495` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9dfbf87da1a2` · [字段定义](../../DATASET.md)*

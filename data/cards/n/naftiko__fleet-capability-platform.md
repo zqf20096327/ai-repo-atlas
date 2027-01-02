@@ -48,12 +48,12 @@ Naftiko Fleet 是面向企业自动化自动化的 agentic capability 平台，�
 ```mermaid
 xychart-beta
     title "naftiko/fleet-capability-platform 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-30 14 → 2027-01-01 14（+0）
+2026-12-30 14 → 2027-01-02 14（+0）
 
 
 ---

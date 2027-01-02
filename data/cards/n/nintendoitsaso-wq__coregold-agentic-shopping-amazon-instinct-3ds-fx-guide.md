@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide 星数(近 6 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 9 --> 40
-    line [11, 15, 25, 31, 38]
+    line [11, 15, 25, 31, 38, 38]
 ```
 
-2026-12-24 11 → 2027-01-01 38（+27）
+2026-12-24 11 → 2027-01-02 38（+27）
 
 
 ---

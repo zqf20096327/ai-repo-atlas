@@ -46,12 +46,12 @@ Graphite 从 JVM 字节码、编译后 JavaScript 产物、Swift/Objective-C 项
 ```mermaid
 xychart-beta
     title "johnsonlee/graphite 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-24", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-24", "2027-01-02"]
     y-axis "stars" 79 --> 82
     line [80, 81, 81]
 ```
 
-2026-12-03 80 → 2027-01-01 81（+1）
+2026-12-04 80 → 2027-01-02 81（+1）
 
 
 ---

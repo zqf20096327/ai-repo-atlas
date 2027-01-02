@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AL-MARID/Lorph) · [官网](https://lorph-576d0.web.app) · 个人维护
 
-**本地优先的多提供商 AI 聊天、深度研究与自治代理平台**
+**本地优先的多供应商 AI 聊天、深度研究与自治 Agent 平台**
 
-React 19 + Node.js/Express 全栈应用，将三种会话模式整合于单一工作区：流式标准聊天（支持本地文档 OCR/PDF/DOCX/XLSX 解析）、多迭代深度研究引擎（查询分解、多源检索、带引用的综合回答），以及带审批门与回滚的自治编码与浏览器代理（32 个注册工具、TaskGraph 任务规划、AST 代码图）。安全机制包括 AES 加密密钥库、SSRF 防护、低权限命令执行。提供完整阿拉伯语 RTL/英语双语界面。
+React 19 + Node.js/Express 全栈应用，整合三种会话模式：标准多供应商流式聊天（支持本地文档 OCR/PDF/DOCX/XLSX 提取）、迭代式深度网络研究（分解查询、多源检索、生成带引用的回答）、权限门控的自治编码与浏览器 Agent（32 个工具、任务规划、低权限命令执行、工作区 diff 与回滚）。安全机制包括 AES 加密密钥库、SSRF 防护、审批分级。支持阿拉伯语 RTL 与英语 LTR 双语界面。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ React 19 + Node.js/Express 全栈应用，将三种会话模式整合于单一�
 
 ## 能力要点
 
-- 46 个预编目免费/社区提供商（488 模型）+ 6 个官方内置提供商 + 自定义 OpenAI/Anthropic/Ollama/Gemini 兼容端点
-- 自治代理含 32 个注册工具、审批分级（6 个 ToolRiskTier）、工作区 diff 与回滚
-- 深度研究引擎：查询分解、Wikipedia/YouTube/HTML 多路检索、Cheerio 抓取、引用合成
-- MCP 服务器接入与懒加载 SKILL.md 技能包，Playwright 实时浏览器验证
+- 统一 llmRouter 支持 5 种线格式，接入 6 家官方与 46 家预编目免费供应商（488 模型）
+- 自治 Agent 含 32 个注册工具、审批门控、工作区 diff 与回滚
+- 深度研究模式支持维基百科、YouTube 及 HTML 回退检索并合成带引用回答
+- AES 加密密钥库、SSRF 防护与低权限命令执行等本地安全机制
 
 ## 适用场景
 
-- 在单一本地界面中使用多个云端与本地 LLM 提供商聊天
-- 让代理在受控审批下执行本地编码任务并回滚变更
-- 运行多迭代网络深度研究并生成带引用的综合报告
-- 接入 MCP 服务器扩展代理工具集
+- 在本地统一管理多个 LLM 供应商并对比健康状态
+- 让 Agent 在审批门控下执行编码任务并验证结果
+- 做多来源检索的深度研究并生成带引用的报告
 
 ## 场景标签
 
-`模型网关` `浏览器自动化` `聊天机器人` `编码 Agent` · 领域:Agent 开发
+`聊天机器人` `编码 Agent` `浏览器自动化` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: Lorph is a full-stack, local-first AI platform combining **high-speed multi-provider chat**, **iterative Deep Web Re
+> L22: |**Deep Research**|Telescope Toggle (`🔭`)|Explicit user-controlled multi-iteration research engine powered by `Deep
 > L23: |**Autonomous Agent**|Agent Mode|Full local-first engineering runtime with task planning (`TaskGraph`), **32 regist
 
 ## 星数曲线
@@ -46,13 +46,13 @@ React 19 + Node.js/Express 全栈应用，将三种会话模式整合于单一�
 ```mermaid
 xychart-beta
     title "AL-MARID/Lorph 星数(近 2 点)"
-    x-axis ["2026-12-25", "2027-01-01"]
+    x-axis ["2026-12-25", "2027-01-02"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-25 34 → 2027-01-01 34（+0）
+2026-12-25 34 → 2027-01-02 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `02b1518eecd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0d8bbd9ae511` · [字段定义](../../DATASET.md)*

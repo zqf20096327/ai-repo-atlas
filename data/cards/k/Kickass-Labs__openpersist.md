@@ -46,12 +46,12 @@ openpersist 为实时 agent 提供基础设施：应用通过一条持久连接�
 ```mermaid
 xychart-beta
     title "Kickass-Labs/openpersist 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-30 9 → 2027-01-01 9（+0）
+2026-12-30 9 → 2027-01-02 9（+0）
 
 
 ---

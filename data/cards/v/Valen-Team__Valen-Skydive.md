@@ -40,6 +40,18 @@ Valen Skydive 是一个开源桌面 AI 助手应用，覆盖 macOS、Windows 与
 > L3:  The interruptible open-source AI desktop assistant · macOS, Windows &amp; Linux
 > L24: The desktop app needs a vision model. Use a signed-in CLI, connect an API or run a model locally with Ollama or LM 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Valen-Team/Valen-Skydive 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 905 --> 907
+    line [906, 906]
+```
+
+2027-01-01 906 → 2027-01-02 906（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b22ab4095a7c` · [字段定义](../../DATASET.md)*

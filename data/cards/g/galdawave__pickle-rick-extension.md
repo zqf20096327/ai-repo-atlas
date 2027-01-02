@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "galdawave/pickle-rick-extension 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 450 --> 453
-    line [451, 452, 452]
+    title "galdawave/pickle-rick-extension 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 451 --> 453
+    line [452, 452]
 ```
 
-2026-12-03 451 → 2027-01-01 452（+1）
+2026-12-04 452 → 2027-01-02 452（+0）
 
 
 ---

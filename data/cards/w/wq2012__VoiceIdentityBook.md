@@ -41,6 +41,18 @@
 > L86: ## 配套开源项目与预训练模型
 > L103: ## 思考与练习参考答案
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wq2012/VoiceIdentityBook 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 174 --> 176
+    line [175, 175]
+```
+
+2027-01-01 175 → 2027-01-02 175（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4ee0f9aa2b74` · [字段定义](../../DATASET.md)*

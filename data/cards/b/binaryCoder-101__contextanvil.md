@@ -46,12 +46,12 @@ ContextAnvil 是构建 LLM 应用 prompt 的 Python 库：接收系统提示、�
 ```mermaid
 xychart-beta
     title "binaryCoder-101/contextanvil 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

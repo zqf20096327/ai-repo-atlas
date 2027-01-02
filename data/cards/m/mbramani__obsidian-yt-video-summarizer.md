@@ -45,12 +45,12 @@ Obsidian 社区插件，提取 YouTube 视频字幕并发送给 Gemini、OpenAI�
 ```mermaid
 xychart-beta
     title "mbramani/obsidian-yt-video-summarizer 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-12-03 45 → 2027-01-01 45（+0）
+2026-12-04 45 → 2027-01-02 45（+0）
 
 
 ---

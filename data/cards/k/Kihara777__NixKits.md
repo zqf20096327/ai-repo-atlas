@@ -2,9 +2,9 @@
 
 ⭐ 28 · Nix · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
 
-**Nix/NixOS 用户与 AI 编码助手的软件、补丁与技能合集**
+**为 Nix/NixOS 用户提供 AI 编码工具打包、模块与中文技能的合集**
 
-一个 Nix flake 仓库，聚合软件包（B 站 CLI、MCP Server、终端编码代理等）、NixOS 模块、DSH 插件与 Agent 预设、系统补丁及面向 AI 编码助手的 SKILL.md 技能集。通过 flake input 声明式接入，提供二进制缓存与 nix develop 开发环境。技能主要面向中文用户与中国开源模型；补丁部分为 overlay、不在二进制缓存中，个别包限定 Linux 平台。
+以 Nix flake 形式组织的合集仓库，包含四类内容：软件包（如 B 站 CLI、多个 MCP Server、终端编码代理、Nix 格式化器）、DSH 插件与 Agent 预设（NixOS 模式、狐莉模式等）、nixpkgs overlay 补丁（asusctl 修补、ComfyUI ROCm 集成等），以及供 AI 编码助手使用的中文 SKILL.md 技能集（flake 更新检查、打包、上游贡献审计等）。通过 flake input 引入，提供二进制缓存声明与 nix develop 开发环境；技能面向中文用户与中国开源模型编写。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 以 Nix flake 形式提供软件、补丁、NixOS 模块的声明式安装
-- 收录多个 MCP Server（Blender、Godot、逆向工程 CLI）与终端编码代理
-- 提供十余个面向 AI 编码助手的中文 SKILL.md 技能
-- 经 nixConfig 自动声明二进制缓存，并提供 nix develop 即用环境
+- flake input 一行引入，声明二进制缓存（cachix）
+- 收录多个 MCP Server（Blender、Godot、逆向工程 CLI rea）
+- 提供 dsh 插件索引（format 1 JSON）与 Agent 预设分发机制
+- 18 个中文编写的 AI 编码助手技能，含 NixOS 维护与 llama.cpp 调优
 
 ## 适用场景
 
-- 在 NixOS 上声明式安装 AI 编码工具与 MCP 服务
-- 为 AI 编码助手安装 Nix 打包与维护相关技能
-- 为 asusctl、ComfyUI 等上游包应用定制补丁
+- 在 NixOS 上声明式安装 AI 编码工具与 MCP Server
+- 给 AI 编码助手安装 Nix 打包/维护类中文技能
+- 为 AI 代理预设 NixOS 专用会话模式
+- 用 ROCm 补丁在 AMD GPU 上运行 ComfyUI
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `图像生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: NixKits — 软件、补丁、NixOS 模块与 AI 编码助手的技能合集。
-> L92: 供 AI 编码助手使用的技能：
-> L94: > 本项目的技能主要面向中文用户和中国开源模型，所有 SKILL.md 均使用中文编写。
+> L93: 供 AI 编码助手使用的技能：
+> L27: |bili-agent|为 AI 代理设计的 B 站 CLI（`bili`：每条命令一个 JSON、零交互）|docs/zh/bili-agent.md|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Kihara777/NixKits 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-18", "2027-01-01"]
+    title "Kihara777/NixKits 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-01", "2027-01-02"]
     y-axis "stars" 27 --> 31
-    line [30, 29, 28]
+    line [30, 29, 28, 28]
 ```
 
-2026-12-02 30 → 2027-01-01 28（-2）
+2026-12-03 30 → 2027-01-02 28（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c5edcf27b9ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `57ca7d3ce73e` · [字段定义](../../DATASET.md)*

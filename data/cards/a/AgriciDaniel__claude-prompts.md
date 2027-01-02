@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/claude-prompts 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-19", "2027-01-01"]
-    y-axis "stars" 119 --> 124
-    line [120, 121, 123, 123]
+    title "AgriciDaniel/claude-prompts 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-19", "2027-01-02"]
+    y-axis "stars" 120 --> 124
+    line [121, 123, 123]
 ```
 
-2026-12-03 120 → 2027-01-01 123（+3）
+2026-12-04 121 → 2027-01-02 123（+2）
 
 
 ---

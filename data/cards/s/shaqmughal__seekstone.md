@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shaqmughal/seekstone) · [官网](https://seekstone.dev) · 个人维护
 
-**面向 MCP 客户端的 Obsidian 库直读检索服务器**
+**免插件直读 Obsidian 库的 MCP 服务器，控制返回上下文体积**
 
-以文件系统直连方式为 Claude 等 MCP 客户端提供 Obsidian 库的读写与检索：不依赖 Obsidian 应用运行或 REST 插件，进程内维护全文索引，支持模糊全文检索、可选的本地语义检索（一次性约 30 MB 嵌入模型下载，运行时离线）以及按 frontmatter 属性/标签/时间的结构化查询。返回约 2 KB 的排名摘录以控制上下文占用，共 26 个工具，支持 SEEKSTONE_READ_ONLY 只读模式。MIT 许可，Node.js ≥ 22.22，支持 macOS/Linux/Windows。
+Seekstone 是一个 Obsidian MCP 服务器，让 Claude 等 Model Context Protocol 客户端直接读写磁盘上的 Obsidian vault，无需运行 Obsidian 应用或安装 Local REST API 插件。它维护进程内全文索引，提供关键词全文检索（模糊与前缀匹配）、可选的本地语义检索（设备端嵌入模型，一次性下载约 30 MB）和按 frontmatter 属性/标签/时间/大小的结构化查询 query_notes。搜索默认返回约 120 字符的排序摘录，payload 约 2 KB；共 26 个工具，支持只读模式（去掉 11 个写工具）。通过 npm 分发，支持 Claude Desktop、Claude Code、Cursor、VS Code 等客户端，跨 macOS/Linux/Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 文件系统直连，Obsidian 应用关闭时仍可工作
-- 三种检索模式：全文、可选本地语义、frontmatter 结构化查询
-- 搜索结果以排名摘录返回，单次查询约 2 KB
-- 提供 seekstone init 非交互式配置 Claude Desktop/Claude Code/Cursor/VS Code
+- 进程内暖索引，关键词搜索毫秒级返回，无需 Obsidian 应用或插件运行
+- 搜索返回排序摘录，payload 约 2 KB，含语义搜索与 frontmatter 结构化查询
+- 26 个 MCP 工具，SEEKSTONE_READ_ONLY=1 可切只读模式降低工具列表 token 开销
+- npx -y seekstone init 非交互式自动检测 vault 并写入客户端配置
 
 ## 适用场景
 
-- 让 Claude 搜索和读取我的整个 Obsidian 笔记库
-- 用自然语言查询如'本周改动了哪些草稿笔记'
-- 在笔记数量增长后仍保持低延迟检索
+- 让 Claude 直接检索和读取我的 Obsidian 笔记库
+- 用结构化查询回答『这周改了哪些草稿笔记』
+- 在 Claude Desktop 里一键安装并选择 vault
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L43: **Seekstone is an Obsidian MCP server** — it gives Claude (and any Model Context Protocol client) direct read and w
 > L54: Published on npm as `seekstone` — install with `npx -y seekstone`. (Previously also published as `obsidian-mcp-seek
-> L96: When a session starts, most MCP clients load the server's tool list (each tool's name, description, and input schem
+> L110: `seekstone init` is fully non-interactive — with `--write` it validates the vault and patches the client config in
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "shaqmughal/seekstone 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-19", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-19", "2027-01-02"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-12-03 41 → 2027-01-01 42（+1）
+2026-12-04 41 → 2027-01-02 42（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a1d8fb88e38f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `593df4ac12bf` · [字段定义](../../DATASET.md)*

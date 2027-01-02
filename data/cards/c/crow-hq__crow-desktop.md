@@ -46,13 +46,13 @@ Crow 是一款跨平台桌面应用，扫描用户指定文件夹中的 PDF、Wo
 
 ```mermaid
 xychart-beta
-    title "crow-hq/crow-desktop 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    title "crow-hq/crow-desktop 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
 ```
 
-2026-12-03 18 → 2027-01-01 19（+1）
+2026-12-04 19 → 2027-01-02 19（+0）
 
 
 ---

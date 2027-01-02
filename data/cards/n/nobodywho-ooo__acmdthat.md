@@ -45,13 +45,13 @@ Rust 编写的命令行工具：接收自然语言请求，由本地 LLM 生成�
 
 ```mermaid
 xychart-beta
-    title "nobodywho-ooo/acmdthat 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "nobodywho-ooo/acmdthat 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-03 4 → 2027-01-01 5（+1）
+2026-12-04 4 → 2027-01-02 5（+1）
 
 
 ---

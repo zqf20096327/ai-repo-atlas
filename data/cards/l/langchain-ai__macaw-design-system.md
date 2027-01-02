@@ -44,13 +44,13 @@ LangChain 官方的共享设计系统，包含 React 组件库（@langchain/maca
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/macaw-design-system 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-25", "2027-01-01"]
-    y-axis "stars" 12 --> 18
-    line [13, 14, 15, 16, 17, 17]
+    title "langchain-ai/macaw-design-system 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-18", "2026-12-25", "2027-01-02"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17, 17]
 ```
 
-2026-12-02 13 → 2027-01-01 17（+4）
+2026-12-03 14 → 2027-01-02 17（+3）
 
 
 ---

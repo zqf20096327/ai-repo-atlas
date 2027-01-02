@@ -45,12 +45,12 @@ PHDMamba 论文（IEEE Geoscience and Remote Sensing Letters 2025）的 PyTorch 
 ```mermaid
 xychart-beta
     title "YichuXu/PHDMamba 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-02 18 → 2027-01-01 18（+0）
+2026-12-03 18 → 2027-01-02 18（+0）
 
 
 ---

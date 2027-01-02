@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "weslynn/AlphaTree-graphic-deep-neural-network 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-18", "2027-01-01"]
+    title "weslynn/AlphaTree-graphic-deep-neural-network 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-18", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3023 --> 3029
-    line [3028, 3027, 3025, 3024]
+    line [3028, 3027, 3025, 3024, 3024]
 ```
 
-2026-12-02 3,028 → 2027-01-01 3,024（-4）
+2026-12-03 3,028 → 2027-01-02 3,024（-4）
 
 
 ---

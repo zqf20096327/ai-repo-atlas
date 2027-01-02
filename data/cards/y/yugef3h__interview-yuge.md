@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yugef3h/interview-yuge 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    title "yugef3h/interview-yuge 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 68 --> 70
+    line [69, 69]
 ```
 
-2026-12-03 68 → 2027-01-01 69（+1）
+2026-12-04 69 → 2027-01-02 69（+0）
 
 
 ---

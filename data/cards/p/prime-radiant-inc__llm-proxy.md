@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "prime-radiant-inc/llm-proxy 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "prime-radiant-inc/llm-proxy 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 31 --> 34
-    line [32, 33]
+    line [32, 33, 33]
 ```
 
-2026-12-03 32 → 2027-01-01 33（+1）
+2026-12-04 32 → 2027-01-02 33（+1）
 
 
 ---

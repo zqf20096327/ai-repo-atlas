@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
 
-**Rust agent 框架：提供崩溃安全工具执行与持久化运行**
+**Rust 语言的 LLM Agent 框架：提供崩溃安全的工具执行**
 
-由 25 个 crate 组成的纯 Rust 工作区，对外提供统一 facade：agent、工具调用、RAG/BM25/混合检索、LangGraph 风格图编排、MCP、A2A、guardrails 与评测。核心机制是崩溃安全的工具执行：副作用操作记录以 Prepared→InFlight→Succeeded/Failed/Unknown 状态机持久化，未确认结果不自动重试；0.35 起整个 run 成为可重放、分叉、对比的持久对象。默认构建不捆绑数据库依赖，多主机后端需自行实现接口。
+由 25 个 crate 组成的纯 Rust 工作区，提供单一公共门面：Agent、工具、RAG/BM25/混合检索、LangGraph、MCP、A2A、guardrails 与评测。核心机制是崩溃安全的工具执行：工具调用前先持久化状态（Prepared→InFlight→Succeeded/Failed/Unknown），进程重启后按 run_id 对账，未知结果不自动重试而交由操作者裁决；配合 RunJournal 将整次运行做成可重建、分支、对比的持久对象。以 Cargo crate 分发，要求使用方提供 Tokio 运行时；多主机后端未内置，需自行实现存储 trait。
 
 ## 筛选速览
 
@@ -20,40 +20,41 @@
 
 ## 能力要点
 
-- 崩溃安全工具执行：操作状态机持久化，write-before-side-effect 顺序
-- 持久化 run：journal 支持重放、分叉、diff，无需再次调用模型
-- Run→评测、反馈、经验库、回归冻结用例等 opt-in 模块
-- lc-runtime 提供 /v1/runs HTTP 接口与只读 UI
+- 崩溃安全工具执行：副作用前写状态，重启后按 run_id 对账
+- 持久化运行（RunJournal）：可 replay/fork/diff，多 Agent 运行记录为树
+- 多 Agent 模式（Supervisor、GroupChat、Swarm、PlanExecute、ReWOO、LATS 等）接入同一持久化模型
+- 评测/反馈/经验闭环：annotate_run、feedback、experience、回归冻结与跨进程重跑
 
 ## 适用场景
 
-- 构建涉及外部副作用（支付等）且需崩溃恢复的 agent
-- 长时间运行任务的暂停/续跑/交接与人工审批
-- 对 agent 运行做回归冻结用例与失败变体对比
-- 多 agent 编排（Supervisor/FanOut/Swarm/PlanExecute 等）
+- 构建有外部副作用（如支付类）工具的 LLM Agent，需要中断后安全恢复
+- 需要将 Agent 运行过程持久化并回放、分支、做回归对比
+- 用纯 Rust 替代 Python 生态构建生产级多 Agent 系统
+- 搭建带经验积累与撤销机制的长期运行 Agent 服务
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **Production-grade Rust agents with crash-safe tool execution.**
 > L11: A 25-crate pure-Rust workspace with one public facade: agents, tools, RAG / BM25 / hybrid
-> L40: framework's normal retry/timeout behavior. No proc macro is required for this
+> L87: 0.34.0 introduced an opt-in reliable path for tools with external side effects:
+> L130: The framework cannot make an arbitrary external service exactly-once. The
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "atliliw/langchainrust 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 22 --> 30
-    line [23, 24, 25, 27, 28, 29, 29]
+    title "atliliw/langchainrust 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-30", "2027-01-02"]
+    y-axis "stars" 23 --> 30
+    line [24, 25, 27, 28, 29, 29]
 ```
 
-2026-12-03 23 → 2027-01-01 29（+6）
+2026-12-04 24 → 2027-01-02 29（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a2bacb7f75bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c83fad1d66a4` · [字段定义](../../DATASET.md)*

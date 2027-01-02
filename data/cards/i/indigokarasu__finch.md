@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/indigokarasu/finch) · [官网](https://github.com/indigokarasu/ocas-finch) · 个人维护
 
-**AI agent 会话历史挖掘器：捕捉纠错与突破信号以自改进**
+**给 AI agent 的自我改进技能：从会话历史提炼规则**
 
-OCAS 套件中的自我改进编排器：扫描会话转录以提取纠错、Always/Never 指令、突破与方法论等学习信号，并按类型分流——指令经 memory_guard.py 写入 MEMORY.md，技能补丁暂存待 ocas-fellow 审查，用户级信号写入 Chronicle。同时压缩 MEMORY.md 控制字符上限、跟踪进行中任务并扫描系统健康。仅观察与记录，不执行任务、不读取邮件/日历/Drive（3.3.0 起）。依赖 Hermes Agent 运行时。
+Finch 是一个面向 AI agent 的 self-improvement 技能：读取用户的会话历史，检测其中的纠正、突破与行为模式，将纠正以用户原话为证据整理成规则提案，并在控制记忆体积的同时保留规则。同一技能适配 Hermes、Claude Code、Claude Duet、Muse Code 和 Muse app 五个平台，各平台利用各自的记忆与调度机制实现六项一致的结果。支持通过 cron 独立运行；不执行任务、不读取邮件日历、不自行修改其他技能。开发侧提供 Python 单元测试与 PII 检查脚本，核心 finch.py 仅用 Python 3.9+ 标准库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OCAS 套件中的自我改进编排器：扫描会话转录以提取纠错、Alw
 
 ## 能力要点
 
-- 从会话转录挖掘纠错、指令、突破与方法论信号并自动分流
-- MEMORY.md 压缩以保持在字符上限内且不丢失指令
-- finch:track 记录项目/进行中任务/todos 到 tracker.json 与 tracker.md
-- finch:dry-run 全流程演练不写入任何内容
+- 从会话历史检测纠正、突破与行为模式并生成规则提案
+- 规则以用户原话为证据，需用户确认
+- 同一技能适配 Hermes、Claude Code、Claude Duet、Muse Code、Muse app 五个平台
+- finch.py 仅依赖 Python 3.9+ 标准库
 
 ## 适用场景
 
-- 让 agent 系统从历史会话中积累行为模式并减少人工记录
-- 控制 MEMORY.md 体积同时保留关键指令
-- 跟踪分散在会话、日志、看板中的进行中任务
+- 让 agent 在后续会话中持续遵循用户曾给出的纠正
+- 控制 agent 记忆体积，避免规则被挤占丢失
+- 通过 cron 让规则审查在无人值守下定期运行
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ OCAS 套件中的自我改进编排器：扫描会话转录以提取纠错、Alw
 
 ## 证据(README 行号)
 
-> L3:  Finch — OCAS self-improvement orchestrator
-> L9: Skills drift. Finch catches the drift: it scans session transcripts for corrections, directives, breakthroughs and m
-> L49: Hermes Agent runtime. Reads session transcripts, journals, logs and MEMORY.md from the active profile.
+> L3:  Finch, a self-improvement skill for AI agents
+> L7: One skill for **Hermes**, **Claude Code**, **Claude Duet**, **Muse Code** and the **Muse app**. You get the same six
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "indigokarasu/finch 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-22", "2027-01-02"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-12-02 31 → 2027-01-01 32（+1）
+2026-12-03 31 → 2027-01-02 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `226a27581af5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `97dcf13e1c96` · [字段定义](../../DATASET.md)*

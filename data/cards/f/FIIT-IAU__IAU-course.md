@@ -44,12 +44,12 @@ FIIT STU（斯洛伐克理工大学）IAU_B 课程 'Intelligent Data Analysis' �
 ```mermaid
 xychart-beta
     title "FIIT-IAU/IAU-course 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-02 55 → 2027-01-01 55（+0）
+2026-12-03 55 → 2027-01-02 55（+0）
 
 
 ---

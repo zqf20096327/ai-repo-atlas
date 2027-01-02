@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hereandnowai/master-langgraph-workflows-in-python-20-real-world-agent-projects-by-hereandnow-ai 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-15", "2026-12-22", "2026-12-23", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-15", "2026-12-22", "2026-12-23", "2027-01-02"]
     y-axis "stars" 56 --> 61
     line [57, 58, 59, 60, 60]
 ```
 
-2026-12-03 57 → 2027-01-01 60（+3）
+2026-12-04 57 → 2027-01-02 60（+3）
 
 
 ---

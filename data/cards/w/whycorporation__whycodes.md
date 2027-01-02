@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "whycorporation/whycodes 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2027-01-01"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30, 30]
+    title "whycorporation/whycodes 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2027-01-02"]
+    y-axis "stars" 28 --> 31
+    line [29, 30, 30]
 ```
 
-2026-12-03 28 → 2027-01-01 30（+2）
+2026-12-04 29 → 2027-01-02 30（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/affromero/kin3o) · [官网](https://kin3o.com) · 个人维护
 
-**终端文本生成 Lottie 动画的 AI CLI 工具**
+**开发者在终端用自然语言生成 Lottie 动画的 CLI**
 
-面向开发者的命令行工具：将自然语言 prompt 转为可播放的 Lottie JSON 与交互式 dotLottie 状态机，AI 后端复用已有的 Claude Code/Codex/Anthropic 订阅。生成流程含 JSON 提取、Lottie 校验与自动修复；另支持搜索/下载/发布 LottieFiles 市场动画、浏览器实时预览，export 命令经无头 Chrome 与 FFmpeg 导出 MP4/WebM/GIF（需自装这两个系统依赖）。npm 全局安装或 npx 直接运行，TypeScript 实现，MIT 许可。
+面向开发者的命令行工具：将自然语言提示转换为可播放的 Lottie JSON 动画及交互式 dotLottie 状态机，通过用户已有的 Claude 或 Codex 订阅调用 AI。支持静态与交互两种生成模式、动效人格预设、设计 tokens、浏览器实时预览，并可调用 LottieFiles 市场搜索、下载（122K+ 动画）与发布。导出 MP4/WebM/GIF 需系统装有 Chrome/Chromium 与 FFmpeg；构建分支要求 Node.js 22.12.0+，已发布版本支持 Node 18。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- prompt 生成 Lottie JSON 与 dotLottie 交互状态机，含校验与自动修复
-- 复用已有 Claude Code / Codex / Anthropic 订阅作为 AI 后端
-- LottieFiles 市场搜索、下载、AI 精修与发布
-- 导出 MP4/WebM/GIF 与本地实时预览（SSE 自动刷新）
+- 自然语言生成 Lottie JSON 与交互式 dotLottie 状态机（hover/click/tap）
+- 复用已有 Claude/Codex 订阅，支持 claude-code/codex/anthropic 三种 provider
+- 内置 LottieFiles 市场搜索、下载与发布工作流
+- 导出管线：headless Chrome 逐帧捕获 + FFmpeg 转 MP4/WebM/GIF
 
 ## 适用场景
 
-- 在终端从文字描述生成 UI 动画与微交互
-- 为 React/iOS/Web 项目生成可直接使用的 Lottie 动画文件
-- 搜索下载社区动画并用 AI 精修后发布回市场
+- 在前端/移动项目中快速生成 loading 与微交互动画
+- 从命令行为 React/lottie-web/lottie-ios 提供 Lottie 素材
+- 生成带状态机的交互式按钮动画并发布到 LottieFiles
 
 ## 场景标签
 
@@ -38,21 +38,20 @@
 ## 证据(README 行号)
 
 > L14: AI-powered Lottie animation generator. Turns natural language prompts into valid, playable Lottie JSON and interact
-> L55: kin3o generate "pulsing circle that breathes"
-> L137: Static:      prompt → generate() → extractJson() → validateLottie() → autoFix() → .json → preview
+> L30: |**kin3o**|Developers who want animations from their terminal|CLI-first, uses your existing AI subscription, open s
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "affromero/kin3o 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-14", "2026-12-19", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-14", "2026-12-19", "2027-01-02"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-12-03 29 → 2027-01-01 31（+2）
+2026-12-04 29 → 2027-01-02 31（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `4058c87985a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `467b264195f2` · [字段定义](../../DATASET.md)*

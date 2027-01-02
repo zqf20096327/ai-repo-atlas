@@ -40,6 +40,18 @@ Blood 语言编写的环境中的结构化抽取库：定义 schema 后调用 Op
 > L13: **Structured extraction for LLM agents in Blood.**
 > L23: **The problem:** an LLM replies with messy text, but your app needs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zul-Qarnain/blood-instructor 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e25b96204441` · [字段定义](../../DATASET.md)*

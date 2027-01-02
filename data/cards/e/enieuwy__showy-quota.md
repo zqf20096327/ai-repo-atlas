@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/enieuwy/showy-quota) · 个人维护
 
-**在 SketchyBar/tmux/Zellij 常驻显示 AI 订阅配额用量**
+**为 macOS/Linux 状态栏显示 AI 套餐配额用量的条带工具**
 
-由 CodexBar 驱动的状态条插件集合，从 CodexBar 的 /health 与 /usage 接口读取各 AI 订阅的配额与窗口数据，渲染为 SketchyBar 行/环形、tmux 状态栏、Zellij WASM 插件、Waybar/Polybar 模块及 CLI statusline 等多种形态；自身不做认证与解析，凭证与配额解析完全依赖 CodexBar。提供 pacing 标记、good/warn/bad 阈值着色、多主题与诊断命令（--diagnose 支持 JSON 与脱敏）。发布物为预编译二进制与 shell 脚本，安装无需 Rust 工具链。
+由 CodexBar 驱动的常驻配额条带，在 SketchyBar、tmux、Zellij（含 WASM 插件）、Waybar、Polybar 及 Agent CLI statusline 等多种界面上渲染 AI 套餐用量；提供按剩余额度与时间阈值的配色、节奏标记、多主题（Catppuccin/Nord 等）与可选 ring 模式。认证与解析完全依赖 CodexBar，自身零配置；发布 tarball 含预编译二进制，无需 Rust/Cargo。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 支持 SketchyBar、tmux、Zellij、Waybar、Polybar、CLI statusline 六类展示面
-- 零认证配置：凭证与解析全部依赖 CodexBar
-- 阈值着色与 pacing 标记，内置 Catppuccin/Nord/Dracula 等主题
-- --diagnose 输出 JSON 诊断并支持 --redact 脱敏
+- 支持 SketchyBar/tmux/Zellij/Waybar/Polybar 等多种状态栏 surface
+- 零认证零配置，凭据与解析全部由 CodexBar 承担
+- 多主题与 dual/mono3/mono4/dual2 终端渲染模式
+- 供应商故障时图标变色并点击跳转官方状态页
 
 ## 适用场景
 
-- 在 macOS 菜单栏常驻查看 Claude/Codex 等订阅配额余量
-- 在 tmux/Zellij 终端条中显示 AI 用量进度
-- 用 hook/cron 脚本读取配额数据做自动化提醒
+- 在菜单栏或终端多路复用器中常驻查看 AI 套餐剩余额度
+- 多家 AI 服务用量到期与重置时间的集中提示
+- 定制个人状态栏（ricing）主题与配色
 
 ## 场景标签
 
- · 领域:开发者工具/状态栏监控
+ · 领域:开发工具/状态栏监控
 
 ## 证据(README 行号)
 
 > L3: Always-on AI plan quota strips for **SketchyBar**, **Zellij**, and **tmux**,
-> L13: codexbar serve → http://127.0.0.1:8080/health + /usage
 > L20: - **Zero auth/config:** Relies entirely on CodexBar for credentials and parsing.
+> L43: 1. **Install and enable CodexBar.** It is the only thing that talks to providers.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "enieuwy/showy-quota 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-14", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-14", "2027-01-02"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-12-03 27 → 2027-01-01 28（+1）
+2026-12-04 27 → 2027-01-02 28（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `073e2acb3ffc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1250d966dffa` · [字段定义](../../DATASET.md)*

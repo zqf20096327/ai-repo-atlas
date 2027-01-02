@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/DiegoLopez0208/RpgMakerMVUltimate-MCP) · [官网](https://www.npmjs.com/package/rpgmaker-mv-mcp) · 个人维护
 
-**让 AI agent 检查、编辑并试玩 RPG Maker MV 项目的 MCP 服务器**
+**让 AI agent 检查、编辑与试玩 RPG Maker MV 项目的 MCP 服务器**
 
-一个 Model Context Protocol 服务器，通过 18 个整合工具让 AI agent 读写磁盘上的真实 RPG Maker MV 项目：生成地图（106 个 RTP 模板克隆或语义布局两条路径）、以真实 ID 编辑数据库与事件、离线分析项目一致性问题（断链转移、开关从未置位、不可达地图等）。附带 live bridge 插件：试玩中回传异常、玩家位置、截图与录屏，并支持不丢进度的地图热重载。面向 MV 1.6.1 项目开发者，需 Node.js 20.19.0+，编辑前需关闭 MV 编辑器；生成的数据仍需在项目的图块集与插件中验证。
+一个 Model Context Protocol 服务器，通过 18 个工具让 AI agent 直接操作磁盘上的真实 RPG Maker MV 项目：读取整个项目并解释事件不触发、地图不可达等问题的原因；生成与手工风格一致的地图（RTP 模板克隆与语义化任务图两种路径，同 seed 结果可复现）；通过 WebSocket 桥接运行游戏并回报异常、玩家位置、截图与录制。需 Node.js 20.19+，经 npm、MCPB 包或源码运行，兼容 Claude Desktop/Claude Code/opencode 等 MCP 客户端。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 18 个整合工具：构建（地图/事件/数据库）、理解（离线项目分析）、观察（试玩遥测）
-- 地图生成支持 RTP 模板克隆与任务图驱动的语义布局（同 seed 可复现）
-- live bridge 回传异常堆栈、玩家位置、截图与 WebM 录屏，支持地图热重载不丢存档
-- read-only 的 analyze_project 提供 validate/explain/usage/balance 等 13 种视图
+- 18 个 MCP 工具：项目分析、事件/数据库编辑、地图生成与试玩
+- 语义化地图生成按任务图构建，同 seed 结果一致且钥匙在门前可达
+- live bridge 提供遥测、热重载、截图与 WebM 录制
+- 106 个内置 RTP 地图模板与 21 种主题
 
 ## 适用场景
 
-- 排查 MV 事件不触发、地图不可达、引用断裂等问题
-- 让 agent 按主题批量生成地图并布线事件
-- 在真实引擎中试玩验证修改并留存截图/录屏证据
+- 排查 MV 项目中事件不触发、传送失效、变量未置位等隐藏问题
+- 让 AI agent 按主题批量生成可通关的地图并自动接线事件
+- 在 AI 编辑地图后热重载并录制试玩证据做验证
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -44,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "DiegoLopez0208/RpgMakerMVUltimate-MCP 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-12", "2027-01-01"]
+    title "DiegoLopez0208/RpgMakerMVUltimate-MCP 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-12", "2027-01-01", "2027-01-02"]
     y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36]
+    line [33, 34, 35, 36, 36]
 ```
 
-2026-12-03 33 → 2027-01-01 36（+3）
+2026-12-04 33 → 2027-01-02 36（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9ee6da6602f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `15dfb87c1036` · [字段定义](../../DATASET.md)*

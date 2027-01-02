@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Undertone0809/ultra-hd-portrait-skill 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "Undertone0809/ultra-hd-portrait-skill 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 22 --> 41
-    line [23, 40]
+    line [23, 40, 40]
 ```
 
-2026-12-31 23 → 2027-01-01 40（+17）
+2026-12-31 23 → 2027-01-02 40（+17）
 
 
 ---

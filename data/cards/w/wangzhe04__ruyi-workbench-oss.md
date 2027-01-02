@@ -46,12 +46,12 @@ clean-room 实现的 Windows 本地 AI 工作台，通过 Anthropic Messages / O
 ```mermaid
 xychart-beta
     title "wangzhe04/ruyi-workbench-oss 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-12", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-12", "2027-01-02"]
     y-axis "stars" 51 --> 55
     line [52, 53, 54, 54]
 ```
 
-2026-12-03 52 → 2027-01-01 54（+2）
+2026-12-04 52 → 2027-01-02 54（+2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/cluaiz/cluaiz) · [官网](https://cluaiz.com) · 组织维护
 
-**本地 AI 推理引擎：多模态、代理与工具经统一 API 交付**
+**本地 AI 推理引擎：聊天/语音/视觉/Agent 一体化 API**
 
-用 Rust 编写的本地 AI 引擎：聊天、视觉、语音合成/转录与嵌入共享一个进程、一个模型库和一个 OpenAI 兼容 API。每次加载模型前测量空闲 GPU 显存与 RAM，自动决定层放置、上下文与 KV cache；MoE 专家在内存不足时可从 SSD 流式读取。代理可读写文件并执行命令，默认沙箱、变更前询问并记录审计日志；技能、插件与 MCP 服务器提供扩展，数据可存于文件、SQLite、Postgres、MySQL 或 MongoDB。通过安装脚本分发，支持 Windows/Linux/macOS。
+以 Rust 编写的推理引擎，将 GGUF 模型推理、语音合成与转写、视觉、嵌入与向量检索、Agent 与 MCP 工具整合在同一进程与一个 OpenAI 兼容 API 下。加载前测量可用 GPU 内存与 RAM 并规划模型分层放置，支持 MoE 专家从 SSD 流式读取。附带桌面 App、`cluaiz agent` 编码代理与工具权限审批、审计日志机制。底层推理使用 llama.cpp 与 ONNX Runtime；提供 Windows/macOS/Linux 安装脚本。
 
 ## 筛选速览
 
@@ -20,41 +20,41 @@
 
 ## 能力要点
 
-- 每次加载前测量 GPU/RAM 并自动规划模型放置，`cluaiz show` 打印决策依据
-- 聊天、视觉、语音、转录与嵌入共用一个进程、模型库与 OpenAI 兼容 API
-- MoE 模型超过 VRAM+RAM 时从 SSD 流式运行（含专家预取与缓存）
-- 代理默认沙箱运行、变更前询问、全操作写入审计日志
+- 单进程提供聊天、视觉、语音、转写与嵌入，共用一个 OpenAI 兼容 API
+- 加载前测量 GPU 内存与 RAM 并自动规划模型放置（GPU 层/KV cache）
+- MoE 模型超过 VRAM+RAM 时从 SSD 流式读取专家
+- Agent 沙箱默认模式、操作审批与审计日志
 
 ## 适用场景
 
-- 在没有独立 GPU 或显存有限的机器上运行大模型
-- 用一个服务同时给应用提供聊天、语音与嵌入接口
-- 让代理在文件夹内读写文件、执行命令并保留审计记录
-- 接入 Claude Desktop、Cursor 等 MCP 客户端
+- 在小内存机器上加载超出 VRAM+RAM 的大模型推理
+- 为应用提供本地 OpenAI 兼容 API 并接入 MCP 工具
+- 在文件夹内运行编码代理读写文件与执行命令
+- 本地构建带语音与文档检索的应用
 
 ## 场景标签
 
-`推理引擎` `多模态` `语音合成` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L20: Models that think, see, listen, speak and remember, behind one OpenAI-compatible API, on your machine
-> L25: Agents read, edit and run commands, and ask before they touch. Skills, plugins and MCP servers teach it something
-> L66: |**Your existing apps**|OpenAI-compatible routes, plus CEP (JSON-RPC 2.0) over HTTP, MCP or a C library for everyth
-> L134: Under the hood, GGUF models run on llama.cpp and speech and vision models on
+> L22: Models that think, see, listen, speak and remember, behind one OpenAI-compatible API, on your machine
+> L49: - **One engine for chat, voice, vision and embeddings.** Chat, vision, speech, transcription and embeddings share o
+> L51: - **Works with what you already use.** Any OpenAI client can point at Cluaiz, and MCP clients such as Claude
+> L69: |**Your existing apps**|OpenAI-compatible routes, plus CEP (JSON-RPC 2.0) over HTTP, MCP or a C library for everyth
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "cluaiz/cluaiz 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-28", "2027-01-01"]
-    y-axis "stars" 33 --> 39
-    line [34, 35, 36, 37, 38, 37, 37]
+    title "cluaiz/cluaiz 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-28", "2027-01-02"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38, 37, 37]
 ```
 
-2026-12-03 34 → 2027-01-01 37（+3）
+2026-12-04 35 → 2027-01-02 37（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e19643f41264` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `332b5afcac42` · [字段定义](../../DATASET.md)*

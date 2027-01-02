@@ -46,12 +46,12 @@ axoned 是 AXONE 网络（dPoS layer 1）的节点软件，基于 Cosmos SDK 与
 ```mermaid
 xychart-beta
     title "axone-protocol/axoned 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 175 --> 177
     line [176, 176]
 ```
 
-2026-12-03 176 → 2027-01-01 176（+0）
+2026-12-04 176 → 2027-01-02 176（+0）
 
 
 ---

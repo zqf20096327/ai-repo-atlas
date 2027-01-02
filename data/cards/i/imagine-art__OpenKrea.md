@@ -46,13 +46,13 @@ ImagineArt 开源的浏览器创作工作室，提供实时画布（绘制即预
 
 ```mermaid
 xychart-beta
-    title "imagine-art/OpenKrea 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    title "imagine-art/OpenKrea 星数(近 3 点)"
+    x-axis ["2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-12-30 18 → 2027-01-01 19（+1）
+2026-12-30 18 → 2027-01-02 19（+1）
 
 
 ---

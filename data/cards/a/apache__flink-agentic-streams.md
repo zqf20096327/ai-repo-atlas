@@ -43,12 +43,12 @@ Apache Flink Agentic Streams 是构建在 Apache Flink 之上的 Agentic AI 框�
 ```mermaid
 xychart-beta
     title "apache/flink-agentic-streams 星数(近 2 点)"
-    x-axis ["2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-28", "2027-01-02"]
     y-axis "stars" 512 --> 514
     line [513, 513]
 ```
 
-2026-12-28 513 → 2027-01-01 513（+0）
+2026-12-28 513 → 2027-01-02 513（+0）
 
 
 ---

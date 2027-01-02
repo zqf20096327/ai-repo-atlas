@@ -46,12 +46,12 @@ DrDebits 将 TPB 框架、APES 110、APES 220 及 AML/CTF 义务转化为可用�
 ```mermaid
 xychart-beta
     title "ryanduguid/DrDebits 星数(近 2 点)"
-    x-axis ["2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-27", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-27 14 → 2027-01-01 14（+0）
+2026-12-27 14 → 2027-01-02 14（+0）
 
 
 ---

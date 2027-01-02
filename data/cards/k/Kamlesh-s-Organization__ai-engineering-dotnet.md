@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kamlesh-s-Organization/ai-engineering-dotnet 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-31 7 → 2027-01-01 7（+0）
+2026-12-31 7 → 2027-01-02 7（+0）
 
 
 ---

@@ -43,12 +43,12 @@ symfony 组织维护的 Symfony AI Mate 桥接扩展，为 AI Mate 提供 Symfon
 ```mermaid
 xychart-beta
     title "symfony/ai-symfony-mate-extension 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-03 11 → 2027-01-01 11（+0）
+2026-12-04 11 → 2027-01-02 11（+0）
 
 
 ---

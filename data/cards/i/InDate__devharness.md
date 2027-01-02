@@ -46,12 +46,12 @@ devharness 是一个 MCP 服务器，通过 Chrome DevTools Protocol 驱动 Chro
 ```mermaid
 xychart-beta
     title "InDate/devharness 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-09", "2027-01-02"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-12-03 20 → 2027-01-01 21（+1）
+2026-12-04 20 → 2027-01-02 21（+1）
 
 
 ---

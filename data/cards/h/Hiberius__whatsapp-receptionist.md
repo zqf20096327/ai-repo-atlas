@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Hiberius/whatsapp-receptionist) · [官网](https://generationl.agency/?utm_source=github&utm_campaign=whatsapp-receptionist) · 组织维护
 
-**给预约型商户的 WhatsApp AI 前台：自动应答、订预约、必要时转人工**
+**给预约制小店的自托管 WhatsApp AI 接待机器人**
 
-自托管的 WhatsApp AI 接待员应用：基于固定规则前置过滤（紧急/STOP/求人工），Haiku 分类意图，预约由代码查空闲时段写入数据库（拒双订），问题类消息由 Opus 结合商户价格、营业时间与备注生成回复；支持语音笔记转写（ElevenLabs）、Google Calendar、多商户隔离与 Stripe 月费。语言为英语与意大利语。技术栈 Next.js 15/React 19/Node 22/Supabase PostgreSQL，MIT 许可，可部署在 Vercel 或 Docker。
+面向诊所、美容院、工作室等预约制商家的开源 WhatsApp AI 接待员：客户在聊天中约时间，应用读取营业时间与服务时长、查询 Google Calendar，提供最多三个空档并由代码锁定时段；紧急或要求人工的消息经固定规则前置筛后转人工接管。支持英语与意大利语、语音留言转录（ElevenLabs）、多租户（多商家独立号码与配置）、Stripe 月付。依赖 Node.js 22 与 Supabase，可部署于 Vercel 或 Docker。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 固定规则先行拦截紧急与人工请求，AI 之前检查告警信号
-- 预约时段由代码与数据库决定，模型不做空档判定
-- 多商户单实例隔离，各自号码、设置与对话
-- 无 Claude key 时以固定规则回复，可脱离 AI 运行
+- 聊天内预约：代码判定空档，数据库拒绝重复时段
+- 固定规则前置筛查紧急/STOP/转人工消息，人工接管后助手静默
+- 多租户：一套部署托管多个商家，各自号码与配置
+- 支持 Vercel 或 Docker 部署，可无 Claude key 以固定规则运行
 
 ## 适用场景
 
-- 牙科诊所/美容沙龙用 WhatsApp 自动应答并订预约
-- 代理机构为客户各自号码托管接待服务
-- 夜间营业外时段自动回复价格与空档咨询
+- 诊所让客户在 WhatsApp 上自助预约就诊时间
+- 美容院用机器人自动回复价格与营业时间咨询
+- 代理机构为多个客户各开一个独立号码的接待机器人
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L3:  The open-source AI receptionist for WhatsApp
-> L149:  A WhatsApp message meets the fixed rules first: an emergency goes straight to a person. Then Claude Haiku 5.5 wor
-> L151: 1. **Fixed rules read the message first.** Emergencies, legal threats, STOP and requests for a person are caught h
+> L112: For version 0.3 we went through the whole code with Claude Opus 5.6, ran the app against a real database and fixed
+> L153: 3. **Appointments go to code.** It reads the date, looks for free times and books. No model decides if 3 pm is fre
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Hiberius/whatsapp-receptionist 星数(近 8 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-28", "2027-01-01"]
+    title "Hiberius/whatsapp-receptionist 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-28", "2027-01-01", "2027-01-02"]
     y-axis "stars" 35 --> 44
-    line [36, 37, 38, 39, 40, 41, 42, 43]
+    line [36, 37, 38, 39, 40, 41, 42, 43, 43]
 ```
 
-2026-12-02 36 → 2027-01-01 43（+7）
+2026-12-03 36 → 2027-01-02 43（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `663251f583fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `025fdc3fc58f` · [字段定义](../../DATASET.md)*

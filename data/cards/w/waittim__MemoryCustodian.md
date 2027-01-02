@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/waittim/MemoryCustodian) · [官网](https://www.zekun.blog/2026/07/01/memory-custodian/) · 个人维护
 
-**给编码 Agent 提供仓库内持久化项目记忆的工具**
+**为编码 agent 提供仓库内持久化项目记忆的 CLI 与技能**
 
-以纯 Markdown 文件（docs/memory/）在仓库中存储项目记忆——决策、约束、被否决方案、项目概览，并通过 manifest 规则按任务类别与显式 scope 路由有界的上下文包，替代向提示词堆塞内容。提供 Python 标准库实现的 CLI（read/forget/check/migrate 等命令），条目带稳定 ID 与证据要求，写入采用锁与事务日志，删除为预览优先。不使用 RAG 或向量库，零第三方运行时依赖，完全离线运行。
+以纯 Markdown 形式将项目决策、约束、否决方案存入仓库 docs/memory/ 目录，通过 manifest 规则按任务类别与显式 scope 路由生成有界上下文包，供 Codex、Claude Code、Gemini 等编码 agent 跨会话读取。CLI 仅用 Python 标准库实现，离线运行，不依赖 RAG 或向量数据库；写入采用外部锁与事务日志，遗忘操作先预览、限定显式范围，并声明不重写 Git 历史或不保证完全擦除。提供 skill/plugin 安装脚本与 pip 可编辑安装。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 记忆以可审查、可 diff、可提交的纯 Markdown 存于仓库
-- manifest 确定性路由上下文包，无 LLM 排序与嵌入
-- Python stdlib only，零第三方运行时依赖，离线可用
-- 写入用外部锁与事务日志，遗忘预览优先且界定擦除范围
+- 纯 Markdown 存储于仓库，可像代码一样评审、diff、回滚
+- manifest 确定性路由有界上下文包，无 LLM 排序、无 RAG/向量库
+- 仅 Python 标准库实现，零第三方运行时依赖，完全离线
+- 外部锁与事务日志支持并发写入恢复与中断检测
 
 ## 适用场景
 
-- 让新 Agent 会话无需重新学习仓库已有的架构决策
-- 团队把项目约束与被否决方案纳入代码评审流程
-- 控制多 Agent 协作时注入提示词的上下文体量
-- 需要跨 Codex/Claude Code/Gemini 共享项目记忆的仓库
+- 让编码 agent 在新会话中恢复已有的架构决策与约束
+- 团队共享可评审的项目记忆文件并纳入版本控制
+- 在 CI 或任意 shell 中用 CLI 检查记忆文件预算与冲突
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5: MemoryCustodian helps agents remember what matters: decisions, constraints, rejected ideas, and project context — ac
 > L7: It stores memory as plain Markdown in your repo and routes a bounded context pack using manifest rules, the supplied
-> L219: - `adapters/`: Platform bootstrap snippets for Codex, Claude Code, Gemini, and generic agents.
+> L109: 1. **Bootstrap stays thin.** `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` tell the agent where project memory lives.
+> L214: - **Python stdlib only:** Zero third-party runtime dependencies; fully offline and lightweight.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "waittim/MemoryCustodian 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-15", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-15", "2027-01-02"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-12-03 26 → 2027-01-01 27（+1）
+2026-12-04 26 → 2027-01-02 27（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d5fc25b07359` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `58a7631600a0` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L5: Animate a short story in which the characters do the talking with their hands, eyes and posture. This skill gives Co
 > L82: A coding agent adapts the scene files for each shot. The demo is a worked example with fixed staging and timing. Ch
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Clara-Vale-Studio/2.5d-story-animation 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8818730c7495` · [字段定义](../../DATASET.md)*

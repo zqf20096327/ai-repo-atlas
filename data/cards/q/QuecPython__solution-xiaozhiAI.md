@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QuecPython/solution-xiaozhiAI 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 53 --> 57
-    line [56, 54, 54]
+    title "QuecPython/solution-xiaozhiAI 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
 ```
 
-2026-12-03 56 → 2027-01-01 54（-2）
+2026-12-04 54 → 2027-01-02 54（+0）
 
 
 ---

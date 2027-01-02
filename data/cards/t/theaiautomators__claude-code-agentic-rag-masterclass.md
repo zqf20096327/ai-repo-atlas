@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "theaiautomators/claude-code-agentic-rag-masterclass 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-24", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 197 --> 202
-    line [198, 199, 200, 201, 200, 200]
+    title "theaiautomators/claude-code-agentic-rag-masterclass 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-24", "2026-12-30", "2027-01-02"]
+    y-axis "stars" 198 --> 202
+    line [199, 200, 201, 200, 200]
 ```
 
-2026-12-03 198 → 2027-01-01 200（+2）
+2026-12-04 199 → 2027-01-02 200（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/turbot/steampipe-mcp) · 组织维护
 
-**连接 Claude 等 AI 助手与 Steampipe 云数据的 MCP 服务器**
+**让 AI 助手用自然语言探索和查询 Steampipe 云基础设施数据的 MCP 服务器**
 
-Turbot 开源的 Model Context Protocol 服务器，在 AI 助手与 Steampipe 数据之间架桥：提供 steampipe_query（PostgreSQL 语法只读 SQL）、表/插件列表与详情查询等工具、best_practices 提示词及连接状态资源。支持本地 Steampipe 实例与 Turbot Pipes 云工作区两种后端，通过 npx 运行，配置写入 Claude Desktop、Cursor 等 AI 助手的 MCP 配置文件。前置要求 Node.js v22+，本地模式需先运行 Steampipe 服务；所有查询为只读。
+一个 Model Context Protocol 服务器，连接 Claude Desktop、Cursor 等 AI 助手与 Steampipe 数据，提供只读 SQL 查询能力，覆盖 AWS、Azure、GCP 等 100+ 云服务插件。支持本地 Steampipe 实例（默认 localhost:9193）和 Turbot Pipes 云工作区两种后端。提供 5 个工具（查询、表列表、表详情、插件列表、插件详情）、best_practices 提示词和连接状态资源。需 Node.js v22+，本地使用需先启动 Steampipe 服务。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Turbot 开源的 Model Context Protocol 服务器，在 AI 助手与 Steampipe �
 
 ## 能力要点
 
-- 提供 steampipe_query、表列表、插件详情等 5 个 MCP 工具与 best_practices 提示词
-- 支持本地 Steampipe 安装与 Turbot Pipes 工作区两种连接方式
-- 覆盖 AWS、Azure、GCP 及 100+ 云服务数据源
-- 所有查询只读，使用 PostgreSQL 语法
+- 5 个 MCP 工具：SQL 查询、表列表/详情、插件列表/详情
+- 支持本地 Steampipe 与 Turbot Pipes 工作区两种连接方式
+- 内置 best_practices 提示词指导 LLM 编写 Steampipe SQL
+- 所有查询强制只读，密码在状态资源中自动掩码
 
 ## 适用场景
 
-- 用自然语言查询和分析云基础设施资源
-- 通过 AI 助手做安全与合规检查（如未轮换的 IAM 密钥）
-- 生成基础设施资源清单报告
-- 让 LLM 辅助编写和调试 Steampipe SQL 查询
+- 用自然语言查询 AWS/Azure/GCP 资源清单
+- 让 AI 助手分析安全合规问题（如密钥未轮换的 IAM 用户）
+- 生成基础设施报告（如 EC2 实例及关联 EBS 卷）
+- 排查资源成本与标签合规情况
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ Turbot 开源的 Model Context Protocol 服务器，在 AI 助手与 Steampipe �
 
 > L1: # Steampipe Model Context Protocol (MCP) Server
 > L3: Unlock the power of AI-driven infrastructure analysis with Steampipe! This Model Context Protocol server seamlessly 
-> L95: ### Tools
+> L97: - **steampipe_query**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "turbot/steampipe-mcp 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-12-03 48 → 2027-01-01 48（+0）
+2026-12-04 48 → 2027-01-02 48（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `58840be2d50f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0711456bb5b6` · [字段定义](../../DATASET.md)*

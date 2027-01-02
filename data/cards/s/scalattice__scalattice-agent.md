@@ -46,12 +46,12 @@ Scalattice 推理网络（Robottik Ltd 产品）的 GPU agent：在有 GPU 的�
 ```mermaid
 xychart-beta
     title "scalattice/scalattice-agent 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-03 11 → 2027-01-01 11（+0）
+2026-12-04 11 → 2027-01-02 11（+0）
 
 
 ---

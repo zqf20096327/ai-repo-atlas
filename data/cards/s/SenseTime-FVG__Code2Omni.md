@@ -41,6 +41,18 @@ Code2Omni 是一个可加载到现有模型（如 Codex）的多模态创作 Ski
 > L51: These steps use Codex. Install Node.js 22.13 or later; the browser preview does not require npm project dependencie
 > L74: Start a new Codex session in that project. Give the subject and duration, describe how the visuals and sound should
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SenseTime-FVG/Code2Omni 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `80d8d25366a4` · [字段定义](../../DATASET.md)*

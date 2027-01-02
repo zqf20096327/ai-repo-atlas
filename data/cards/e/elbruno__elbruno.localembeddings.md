@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "elbruno/elbruno.localembeddings 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "elbruno/elbruno.localembeddings 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 46 --> 49
-    line [47, 48]
+    line [47, 48, 48]
 ```
 
-2026-12-02 47 → 2027-01-01 48（+1）
+2026-12-03 47 → 2027-01-02 48（+1）
 
 
 ---

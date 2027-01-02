@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pathologyDIVA/DIVA-app 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "pathologyDIVA/DIVA-app 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 9 --> 20
-    line [10, 19]
+    line [10, 19, 19]
 ```
 
-2026-12-31 10 → 2027-01-01 19（+9）
+2026-12-31 10 → 2027-01-02 19（+9）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "indiser/ViralContent-Factory 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-20", "2027-01-01"]
+    title "indiser/ViralContent-Factory 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-20", "2027-01-02"]
     y-axis "stars" 24 --> 27
-    line [25, 26, 25, 25]
+    line [26, 25, 25]
 ```
 
-2026-12-03 25 → 2027-01-01 25（+0）
+2026-12-04 26 → 2027-01-02 25（-1）
 
 
 ---

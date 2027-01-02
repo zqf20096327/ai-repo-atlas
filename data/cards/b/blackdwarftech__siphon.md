@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blackdwarftech/siphon 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "blackdwarftech/siphon 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 63 --> 66
-    line [64, 65]
+    line [64, 65, 65]
 ```
 
-2026-12-03 64 → 2027-01-01 65（+1）
+2026-12-04 64 → 2027-01-02 65（+1）
 
 
 ---

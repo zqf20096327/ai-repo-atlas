@@ -45,13 +45,13 @@ Rust + Next.js monorepo 实现的 AI API 网关：后端用 Axum/SeaORM/Redis/Po
 
 ```mermaid
 xychart-beta
-    title "zzispp/Hook 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "zzispp/Hook 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 20 --> 23
-    line [21, 22]
+    line [21, 22, 22]
 ```
 
-2026-12-03 21 → 2027-01-01 22（+1）
+2026-12-04 21 → 2027-01-02 22（+1）
 
 
 ---

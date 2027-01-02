@@ -45,12 +45,12 @@ Node.js + React 全栈 RAG 平台，核心为两层语义缓存：先查 Redis S
 ```mermaid
 xychart-beta
     title "georgejosephcodes/CacheIQ 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-30 4 → 2027-01-01 4（+0）
+2026-12-30 4 → 2027-01-02 4（+0）
 
 
 ---

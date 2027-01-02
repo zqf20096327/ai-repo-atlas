@@ -41,6 +41,18 @@
 > L35: 4. **Zero `natten` Dependency**: Pure Triton (`torch>=2.3.0`, `triton>=3.0.0`), supporting BF16 & FP16, `B >= 1`, `
 > L40: pip install --no-build-isolation .
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "premantchaudhari/flash-ltx-vae 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ae9ac10c6247` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@ R 语言包，用树算法结合 Horvitz-Thompson 估计量，在聚类网络干
 ```mermaid
 xychart-beta
     title "fbargaglistoffi/NetworkCausalTree 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2027-01-01 10（+0）
+2026-12-03 10 → 2027-01-02 10（+0）
 
 
 ---

@@ -42,6 +42,18 @@ GeneLoop 是一个自我改进 agent 平台，从真实完成的任务运行中�
 > L17: This repository is the official **public hub for downloads, bug reports, and feature requests** (core application s
 > L23: |**GeneLoop Web**|Run tasks directly in the browser with zero installation|Open Web App →|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GeneLoopAI/geneloop 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2027-01-01 6 → 2027-01-02 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `096bbf54f125` · [字段定义](../../DATASET.md)*

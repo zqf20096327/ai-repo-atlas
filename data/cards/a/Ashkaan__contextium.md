@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Ashkaan/contextium) · [官网](https://contextium.ai) · 个人维护
 
-**为 AI 编码工具提供持久化上下文的 git 工作台框架**
+**为 AI 编程工具建立持久上下文工作台的开源框架**
 
-把所有项目、工作记录与 AI 技能放进一个 git 仓库，由各支持的工具（T3 Code、Claude Code、Codex、Cursor 等）读取同一份 AGENTS.md 与 .agents/ 配置，免去逐工具同步。核心机制包括：思考与实现分离的 Loop 三动词流程、每会话独立 git worktree、spec-kit/MADR 格式的规格与决策记录、提交前自动检查脚本，以及日志/决策记录/git log 三层记忆。技能脚本以 TypeScript 运行于 Node 22.6+，安装器交互式生成配置，MIT 许可。
+Contextium 用一个 git 仓库承载所有项目的规范、路线图、决策记录与会话日志，配合 AGENTS.md 与 .agents/ 目录让多个 AI 编程工具读取同一份上下文。核心机制包括：思考与执行分离的三动词 Loop、每会话独立 git worktree、spec-kit/MADR 格式的规格与决策文件、推送前的脚本化检查，以及三层记忆。支持 T3 Code、Claude Code、Codex、Gemini CLI 等工具接入；脚本需 Node 22.6+ 运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 一套共享配置（AGENTS.md/.agents/）供多种 AI 编码工具读取
-- 每会话独立 git worktree，可并行推进互不冲突的 roadmap 行
-- 11 个技能：Loop 流程、两类审计评审、/qa（Playwright 截图检查）等
-- 评审跳过撰写该工作的模型，并留下一次性评审记录
+- 一个 git 工作台，多工具共享 AGENTS.md 与 .agents/，无需逐工具同步
+- 思考/执行间的 fresh-context 边界设计，配 /spec-audit 与 /implement-audit 双审查
+- 评审由 Codex 或 Grok CLI 执行且跳过撰写该工作的模型
+- 每个会话独立 git worktree，路线图按行合并支持并行会话
 
 ## 适用场景
 
-- 让 AI 编码会话跨天保留项目偏好与上下文
-- 多个 AI 会话并行开发同一仓库的不同任务
-- 以规格与决策记录约束 AI 生成代码的流程与质量
+- 让 AI 编程会话长期延续项目上下文与规范
+- 多个 AI 工具（Claude Code/Codex/Gemini CLI）共用同一套工作约定
+- 以 spec 与决策记录管理 AI 辅助开发的项目流程
+- 为 AI 编写的代码强制执行评审与检查流程
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` · 领域:编码与开发
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: > Give your AI an operating system.
-> L5: Contextium sets up your workbench: one git repo that holds every project you work on, the records of
+> L7: agreement in `AGENTS.md` and the rest in `.agents/` — and every supported tool reads that one copy,
 > L62: The installer's first question is which tool you drive the workbench with. T3 Code is the recommended
 
 ## 星数曲线
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "Ashkaan/contextium 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-06", "2027-01-02"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-12-03 37 → 2027-01-01 38（+1）
+2026-12-04 37 → 2027-01-02 38（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `511a0f18b4e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b642cffceea2` · [字段定义](../../DATASET.md)*

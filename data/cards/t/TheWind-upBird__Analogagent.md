@@ -45,12 +45,12 @@ KDD 2026（AI4Science, Oral）论文配套实现：用多智能体系统执行�
 ```mermaid
 xychart-beta
     title "TheWind-upBird/Analogagent 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-03 17 → 2027-01-01 17（+0）
+2026-12-04 17 → 2027-01-02 17（+0）
 
 
 ---

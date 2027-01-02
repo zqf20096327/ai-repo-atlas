@@ -45,12 +45,12 @@ Picsart 官方开发者文档仓库，覆盖 Picsart 生成式 AI CLI、MCP 服�
 ```mermaid
 xychart-beta
     title "PicsArt/picsart-mcp-cli-docs 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-30 10 → 2027-01-01 10（+0）
+2026-12-30 10 → 2027-01-02 10（+0）
 
 
 ---

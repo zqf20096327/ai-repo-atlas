@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/m4bwav/sfxwright) · 个人维护
 
-**给 AI 编码代理做游戏/影视音效的技能包与脚本**
+**为游戏/影视产出与审计音效的 AI agent 技能与脚本**
 
-sfxwright 是面向 AI 编码代理的技能（Claude Code 插件形式安装）加一个标准库 Python 脚本，用于音效的规划、生成、编辑、检测与文档化。生成路径有两条：sfx.py synth/patch 用程序化配方渲染脚步、火焰、爆炸等，无模型、无下载；已有 ComfyUI 服务器的可经 sfx.py gen 运行 Stable Audio 系列模型。检测命令按测量报告削波、循环接缝、近重复等，并为每个文件保留模型、prompt、seed 与许可的溯源记录；未知名许可会阻断商业项目，拒绝复刻知名音效。脚本仅需 Python 3.9+；ffmpeg 为可选依赖。
+面向 AI 编码 agent 的技能包加一个独立 Python 脚本：从需求清单生成 sounds.json 音效计划，用程序化合成（无需模型、无 GPU）产出脚步、爆炸、火焰等音效，也可连接 ComfyUI 服务器运行 Stable Audio 生成；提供剪辑、循环、脚步序列等脚本编辑，以及测量式检查（削波、剪辑结尾、咔嗒声、变体重复度）和逐文件来源/许可溯源。经 claude plugin marketplace 或 agy 安装，其他 agent 可直接运行脚本。默认参数基于单人盲听小样本，作者声明其检查覆盖有局限。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ sfxwright 是面向 AI 编码代理的技能（Claude Code 插件形式安装）
 
 ## 能力要点
 
-- 程序化配方合成音效，无模型、无下载、无 GPU
-- 可选接入自有 ComfyUI 运行 Stable Audio 3 / Open
-- 按测量执行的检测命令（check/set/timing/compare）与 ship 出厂判定
-- 每文件溯源：模型、prompt、seed、许可随文件保留并跨编辑存活
+- 程序化合成无需模型、下载与 GPU，带 seed 可复现
+- 逐文件溯源：模型、prompt、seed、许可随文件保存，ND 许可拒绝编辑、未知许可阻止商用
+- 测量式检查命令集（check/set/timing/compare/avsync/ship）
+- 可读取 ComfyUI 服务器运行 Stable Audio 3 / Stable Audio Open
 
 ## 适用场景
 
-- 为游戏事件批量规划并生成脚步、UI 音、爆炸等音效
-- 上线前按测量检查削波、循环接缝与变体重复度
-- 记录每个音效文件的来源与许可以便合规交付
+- 为游戏事件批量规划并生成音效变体
+- 发布前检查音效是否可商用并留存来源记录
+- 为引擎/Blender 相机轨迹做声景同步与音画对齐
 
 ## 场景标签
 
- · 领域:游戏/媒体音频工具
+ · 领域:游戏音频/内容生成工具
 
 ## 证据(README 行号)
 
 > L7: AI sound effects tend to fail in the same ways: a 3 second request returns 1.6 seconds and silence, one footstep get
 > L50: - **Sounds with no model.** `sfx.py synth` renders footsteps, struck objects, UI clicks, wind, fire, explosions, gu
+> L70: - **Provenance that survives edits.** Model, prompt, seed, library, licence and every processing step travel with e
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "m4bwav/sfxwright 星数(近 17 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-31", "2027-01-02"]
     y-axis "stars" 4 --> 31
     line [6, 7, 8, 13, 14, 16, 17, 18, 19, 21, 22, 24, 25, 26, 27, 29, 29]
 ```
 
-2026-12-05 6 → 2027-01-01 29（+23）
+2026-12-05 6 → 2027-01-02 29（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b4ed5b1f13f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1c456c8bce25` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Kyvvu 策略引擎的集成集合：通过各框架专属包连接 LangChain、L
 ```mermaid
 xychart-beta
     title "Kyvvu/kyvvu-integrations 星数(近 2 点)"
-    x-axis ["2026-12-24", "2027-01-01"]
+    x-axis ["2026-12-24", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2027-01-01 3（+0）
+2026-12-24 3 → 2027-01-02 3（+0）
 
 
 ---

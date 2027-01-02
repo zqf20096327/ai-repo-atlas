@@ -46,12 +46,12 @@ YSCV 是一组 Rust crate 工作区，直接在 Rust 中运行 ONNX 模型，CPU
 ```mermaid
 xychart-beta
     title "enthropy7/YSCV 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-12-03 64 → 2027-01-01 64（+0）
+2026-12-04 64 → 2027-01-02 64（+0）
 
 
 ---

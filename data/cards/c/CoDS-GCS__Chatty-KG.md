@@ -40,6 +40,18 @@
 > L3: Chatty-KG is a multi-agent system that answers questions over a knowledge graph in a conversation. Its LLM agents tr
 > L5: **Paper:** Chatty-KG: A Multi-Agent AI System for On-Demand Conversational Question Answering over Knowledge Graphs,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CoDS-GCS/Chatty-KG 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2027-01-01 16 → 2027-01-02 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8584bb41980d` · [字段定义](../../DATASET.md)*

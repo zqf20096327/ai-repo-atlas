@@ -44,13 +44,13 @@ ClarityCode 对 GitHub 仓库进行静态分析与 AI 模型综合评估，输�
 
 ```mermaid
 xychart-beta
-    title "shreyashpatel5506/githubanalyzer 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2027-01-01"]
+    title "shreyashpatel5506/githubanalyzer 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2027-01-01", "2027-01-02"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18]
+    line [16, 17, 18, 18]
 ```
 
-2026-12-02 16 → 2027-01-01 18（+2）
+2026-12-03 16 → 2027-01-02 18（+2）
 
 
 ---

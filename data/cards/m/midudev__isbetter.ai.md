@@ -2,9 +2,9 @@
 
 ⭐ 65 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/midudev/isbetter.ai) · [官网](https://isbetter.ai) · 个人维护
 
-**在同一提示词下盲测对比多个 AI 模型的输出、速度与成本**
+**多模型盲测对比平台：同 prompt 流式出答案、测速度成本**
 
-一个模型对比平台：让两个匿名模型回答同一提示词，用户盲选更优结果后揭示来源，投票汇总为 Bradley–Terry 公共排行榜，附速度、token 与成本数据。自带 Playground，支持同时向最多 6 个模型发起同一提示并流式查看结果，可提取代码并在沙箱中实时预览。密钥保存在浏览器 localStorage，不经过其服务器。基于 Astro + Cloudflare Workers/D1/R2 构建，投票需 Google 登录，完整榜单与对决功能需本地配置 D1/R2 及 OAuth 凭据。
+一个让用户对 AI 模型做盲选对比的 Web 应用：同一个 prompt 发给多个模型，答案流式展示并附沙箱实时代码预览，支持隐藏模型身份投票并生成 Bradley–Terry 排行榜，记录速度、token 数与成本。提供两种使用路径：线上盲决斗（Google 登录投票），以及自带 API key 的 Playground（最多 6 模型同赛、key 存浏览器 localStorage）。技术栈为 Astro + Cloudflare Workers + D1/R2，需 Node ≥24 与 Bun。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 盲测对决：匿名双模型同题作答，投票后揭示来源
-- Playground 同一提示最多对 6 个模型流式对比，含首 token 时间、生成速度、成本指标
-- 支持 12 类接入渠道，含任何 OpenAI 兼容本地服务器（Ollama、LM Studio、llama.cpp）
-- 密钥仅存浏览器 localStorage，服务器不经手 API key
+- 同一 prompt 并发对比最多 6 个模型，SSE 流式输出
+- 三种结果视图：原始输出、抽取代码、沙箱实时预览
+- 盲选投票 + Bradley–Terry 排行榜（含 95% 区间、速度与成本指标）
+- API key 仅存浏览器 localStorage，不经服务器
 
 ## 适用场景
 
-- 盲选判断哪个模型的输出更适合我的任务
-- 对比各模型的生成速度、token 用量与成本
-- 在本地通过 OpenAI 兼容服务器对比自托管模型
+- 用同一 prompt 对比多个模型谁答得更好
+- 按速度与成本挑选适合的模型
+- 分享一场模型对战链接给他人查看结果
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L14: - **Playground** — the original bring-your-own-keys arena at `/playground`:
 > L26: ## Supported providers
-> L66: - Streaming responses over SSE with a per-provider registry (`src/scripts/providers/`)
+> L12: - **Leaderboard** — Bradley–Terry scores with 95% intervals, per category, next to measured speed and cost per run 
+> L61: - Astro with server routes on Cloudflare Workers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "midudev/isbetter.ai 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-14", "2026-12-18", "2026-12-19", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-14", "2026-12-18", "2026-12-19", "2027-01-02"]
     y-axis "stars" 61 --> 66
     line [62, 63, 64, 65, 65]
 ```
 
-2026-12-03 62 → 2027-01-01 65（+3）
+2026-12-04 62 → 2027-01-02 65（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `10092b09ee6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `54807913e351` · [字段定义](../../DATASET.md)*

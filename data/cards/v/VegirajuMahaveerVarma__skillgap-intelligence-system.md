@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VegirajuMahaveerVarma/skillgap-intelligence-system 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-12-31 42 → 2027-01-01 42（+0）
+2026-12-31 42 → 2027-01-02 42（+0）
 
 
 ---

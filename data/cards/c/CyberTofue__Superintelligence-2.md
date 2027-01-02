@@ -40,6 +40,18 @@ Superintelligence 生态中的第二个模型：151.6M 参数 decoder-only trans
 > L5:  151.6M SOTA frontier reasoning language model.
 > L14:  Superintelligence 2 is the second model in the Superintelligence ecosystem, with each model designed to reach the 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CyberTofue/Superintelligence-2 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `cfec9b24c585` · [字段定义](../../DATASET.md)*

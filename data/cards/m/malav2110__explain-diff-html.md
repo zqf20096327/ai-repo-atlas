@@ -2,9 +2,9 @@
 
 ⭐ 27 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/malav2110/explain-diff-html) · [官网](https://malav2110.github.io/explain-diff-html/) · 个人维护
 
-**给开发者把 PR/diff 变成可交互 HTML 讲解页的 agent 技能**
+**把 PR/代码 diff 转成自包含 HTML 讲解页的 agent skill**
 
-以 SKILL.md 格式分发的 agent 技能：指向 PR、分支或 commit 区间后，读取 diff、周边代码、调用方、相关定义、提交与文档，生成单个自包含 HTML 页面，含背景、直觉、按代码逻辑流排序的走读、五道测验题四个部分。输出双击即可打开，深浅色自适应，Mermaid 图需 CDN 网络。要求 git、gh（需认证）、node≥22.18，命令为 POSIX shell，Linux/macOS 直接运行，Windows 需 WSL 或 Git Bash。明确不做代码评审、不评判改动正确性，页面为单次快照不随后续提交更新。
+以 SKILL.md 格式分发的 agent skill：读入 pull request、分支或 commit 区间，读取 diff 及周边代码、调用关系、提交与文档，按代码的逻辑执行路径（而非 Git 文件顺序）生成四段式讲解页（背景、直觉、代码走读、五题测验），输出单文件 HTML，CSS/JS 内联，双击即可打开。生成页带 file:line 锚点校验与来源行。仅解释变更、不评审变更；需 git/gh/node，POSIX shell 环境，Windows 需 WSL 或 Git Bash。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 生成单个自包含 HTML 页面，四段结构（背景/直觉/代码走读/五题测验）
-- 按请求流而非文件路径排序讲解，锚点在目标 ref 上经只读校验
-- 安装器 skills 可达 79 个 agent（Claude Code、Codex、Cursor、Gemini CLI 等）
-- Mermaid 图校验与来源标注（provenance line）
+- 按请求在系统中的路径排序讲解，而非按文件名顺序
+- 输出自包含 HTML 页：四段结构+五题交互测验，支持明暗主题
+- 对 target ref 重新校验每处 file:line 引用
+- npx skills add 可装到 Claude Code、Codex、Cursor 等 79 个 agent
 
 ## 适用场景
 
-- 评审前让 AI 帮我按逻辑流读懂一个大 PR
-- 给新同事生成介绍某基础功能来源的历史 PR 讲解页
-- 把事故报告/RCA 与 diff 一起喂给它，看故障与修复的关联
-- 理解 agent 生成的大体量机器代码改动
+- 评审 PR 前先获得按逻辑流讲解的页面
+- 新员工通过历史 PR 了解代码库
+- 阅读 AI 生成的大型变更
+- 把事故报告/RCA 与 diff 关联起来讲解 bug 修复
 
 ## 场景标签
 
- · 领域:开发者工具/代码理解
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "malav2110/explain-diff-html 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-27", "2027-01-01"]
+    title "malav2110/explain-diff-html 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-27", "2027-01-01", "2027-01-02"]
     y-axis "stars" 21 --> 28
-    line [22, 23, 24, 25, 26, 27]
+    line [22, 23, 24, 25, 26, 27, 27]
 ```
 
-2026-12-03 22 → 2027-01-01 27（+5）
+2026-12-04 22 → 2027-01-02 27（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `93b57878f94e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c08a439d9d69` · [字段定义](../../DATASET.md)*

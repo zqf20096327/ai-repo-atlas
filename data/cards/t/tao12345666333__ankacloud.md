@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tao12345666333/ankacloud) · [官网](https://ankacloud.moelove.info) · 个人维护 · 中文 README
 
-**单用户自托管控制平面：为云端沙箱中的编码 agent 持久化记忆**
+**个人自托管的编码 agent 控制平面：沙箱即用即弃、记忆长期保留**
 
-自托管的编码 agent 控制平面：agent 在一次性云沙箱中执行任务，而线程注册、沙箱生命周期、消息中继与记忆持久化由控制平面管理，跨任务保留记忆、人格与技能。架构为单 FastAPI 进程加单个 SQLite 文件，无需队列或 Redis，面向单操作者多线程的单用户场景。内置 agent 本体为未修改的 ankaloop，SOUL/IDENTITY/AGENTS.md 等配置集中管理并注入每个沙箱。支持 Web UI 与 Telegram 交互、看板视图、记忆面板与定时任务。
+自托管的单用户控制平面，管理运行在一次性云沙箱中的编码 agent：一个线程对应一个沙箱，代码、shell 与网络均在沙箱内隔离执行；而 agent 的记忆、人格（SOUL/IDENTITY/AGENTS.md）与技能集中保存在控制平面并注入每个沙箱，实现跨任务延续。架构为单 FastAPI 进程加 SQLite，无队列无 Redis；沙箱提供方默认 E2B，也支持本地 Docker 与多家云沙箱服务；模型接入任意 OpenAI 兼容端点。提供 Web UI、看板视图、Telegram 通道与定时任务。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 每个线程一个独立云沙箱，代码与 shell 在沙箱内隔离执行
-- 跨线程共享的长期记忆，dreamer 定时将线程归档为长期记忆
-- 支持多种沙箱后端（E2B/Luxor/Runta/GMI Cloud/InstaBox/Tensorlake/本地 Docker）
-- 任意 OpenAI 兼容端点均可作为模型提供方
+- 一线程一沙箱，记忆在控制平面跨任务持久化
+- SOUL/IDENTITY/skills 集中管理并注入每个沙箱
+- 支持 E2B、本地 Docker 及多家云沙箱提供方
+- Web UI 看板、Telegram 通道、MCP 工具与定时提示
 
 ## 适用场景
 
-- 让编码 agent 记住跨任务的决定与项目上下文
-- 在手机上通过 Telegram 追踪和派发 agent 线程
-- 本地 Docker 沙箱里试用编码 agent 而无需云沙箱账号
+- 让编码 agent 记住此前项目决策，跨线程持续协作
+- 在隔离沙箱中让 agent 改代码并自动开 PR
+- 通过手机 Telegram 查看和派发 agent 任务
+- 自托管管理个人的多个后台 agent 线程
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "tao12345666333/ankacloud 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-17", "2026-12-21", "2026-12-24", "2026-12-28", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-17", "2026-12-21", "2026-12-24", "2026-12-28", "2026-12-30", "2027-01-02"]
     y-axis "stars" 19 --> 32
     line [20, 21, 23, 24, 25, 26, 31, 31]
 ```
 
-2026-12-03 20 → 2027-01-01 31（+11）
+2026-12-04 20 → 2027-01-02 31（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `2da44b4606c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `534e9b36686f` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 61 · Python · 推送 2026-12-29 · [GitHub](https://github.com/ashuiGordon/stata-cli) · [官网](https://ashuigordon.github.io/stata-cli/) · 个人维护 · 中文 README
 
-**让 AI 编码代理运行 Stata 并返回 JSON 结果的 CLI**
+**给 AI 编码助手调用本机 Stata 的命令行工具**
 
-基于 PyStata 的命令行工具，供 Codex、Claude Code、Cursor 等 AI 编码代理在终端运行 Stata 代码与 .do 文件。提供结构化 JSON 输出、退出码与 SKILL.md 定义，代理无需额外配置即可调用；支持数据查看、变量元数据、r()/e() 结果与矩阵读取、图形导出，并内置 57 个主题的 Stata 参考库。守护进程模式将启动时间从约 2-3 秒降至约 85 毫秒。需本机已安装 Stata 17+ 与 Python 3.9+。
+基于 PyStata 的 Stata 命令行工具，供终端用户及 Codex、Claude Code、Cursor 等 agent 通过 Bash 调用本机 Stata。提供常驻 daemon 会话、JSON Lines 流式多请求执行、.do 文件运行、数据/变量/矩阵/宏的 JSON 读取、图表导出与执行中断。安装时向检测到的 agent 客户端自动注册 SKILL.md 技能文件，并提供 61 主题的 Stata 参考技能库。MIT 许可，但 Stata 本体需用户自备独立许可（17+ 版本）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 面向 Agent 设计：JSON 输出、退出码与 SKILL.md 开箱即用
-- 守护进程模式后台保持 PyStata 存活，支持并行会话
-- 以 JSON 返回数据集、变量元数据、r()/e() 结果与矩阵
-- 内置 57 主题技能库：语法、计量经济学、因果推断、社区包
+- JSON Lines 流式执行与常驻 daemon，支持 --session 并行会话
+- r()/e()/s() 结果、矩阵、变量元数据以结构化 JSON 返回
+- 向检测到的 Codex/Claude Code 安装自动注册技能（skill install/uninstall）
+- 内置 61 主题 Stata 参考技能库，含计量经济学与因果推断
 
 ## 适用场景
 
-- 让 AI 编码代理代替我运行 .do 文件并读取计量结果
-- 在命令行中以 JSON 形式检查数据集与回归输出
-- 自动化因果推断分析流程并导出图形
+- 让 Claude Code/Codex/Cursor 直接运行 .do 文件并读取回归结果
+- 在同一个常驻会话里连续发送多条 Stata 请求而无需重复加载数据
+- 在终端查看数据集、导出图表、中断长时间运行的命令
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L13: An agent-native command-line interface for Stata via PyStata. Let Codex, Claude Code, Cursor, and other AI coding a
-> L19: - **Agent-Native Design** — Structured JSON output, exit codes, and a SKILL.md definition out of the box — AI Agent
+> L5: stata-cli: agent-native Stata CLI for AI coding agents
+> L13: ashuiGordon/stata-cli runs Stata locally through PyStata. Run a do-file, inspect a dataset, or export a graph from 
+> L29: - **Open source** — The CLI uses the MIT license. Stata requires a separate license.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ashuiGordon/stata-cli 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-31", "2027-01-02"]
     y-axis "stars" 59 --> 62
     line [61, 60, 61, 61]
 ```
 
-2026-12-02 61 → 2027-01-01 61（+0）
+2026-12-03 61 → 2027-01-02 61（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `c08b42f7a50b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d87029a8885d` · [字段定义](../../DATASET.md)*

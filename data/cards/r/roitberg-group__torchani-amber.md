@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "roitberg-group/torchani-amber 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2027-01-01"]
+    title "roitberg-group/torchani-amber 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-15", "2027-01-01", "2027-01-02"]
     y-axis "stars" 16 --> 19
-    line [18, 17, 18]
+    line [18, 17, 18, 18]
 ```
 
-2026-12-02 18 → 2027-01-01 18（+0）
+2026-12-03 18 → 2027-01-02 18（+0）
 
 
 ---

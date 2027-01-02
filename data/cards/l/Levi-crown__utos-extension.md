@@ -41,6 +41,18 @@
 > L36: Most open source browser agents need an API key, which is billed separately from a Google AI or ChatGPT subscriptio
 > L134: |MCP mode|Claude Code, Codex or another AI app that supports MCP, with the plan you have there. Paste the command 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Levi-crown/utos-extension 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `a09aee96ecda` · [字段定义](../../DATASET.md)*

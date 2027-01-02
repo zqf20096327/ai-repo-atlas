@@ -45,12 +45,12 @@ Fed-BioMed 是一个开源项目，基于 Python、PyTorch 与 Scikit-learn，�
 ```mermaid
 xychart-beta
     title "fedbiomed/fedbiomed 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-18", "2027-01-02"]
     y-axis "stars" 91 --> 94
     line [92, 93, 93]
 ```
 
-2026-12-03 92 → 2027-01-01 93（+1）
+2026-12-04 92 → 2027-01-02 93（+1）
 
 
 ---

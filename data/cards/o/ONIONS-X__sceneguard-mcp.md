@@ -41,6 +41,18 @@
 > L32: SceneGuard needs the Godot addon and a live connection: open the editor with the plugin enabled, or run the game wi
 > L38: - An MCP client that can run a local stdio server (OpenCode, Claude Desktop, Claude Code, Cursor, VS Code, and simi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ONIONS-X/sceneguard-mcp 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e739e037e3e1` · [字段定义](../../DATASET.md)*

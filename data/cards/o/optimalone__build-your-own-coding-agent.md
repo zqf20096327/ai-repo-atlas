@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "optimalone/build-your-own-coding-agent 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    title "optimalone/build-your-own-coding-agent 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2027-01-01", "2027-01-02"]
     y-axis "stars" 105 --> 109
-    line [106, 107, 108]
+    line [106, 107, 108, 108]
 ```
 
-2026-12-03 106 → 2027-01-01 108（+2）
+2026-12-04 106 → 2027-01-02 108（+2）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · 推送 2026-12-31 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://autolocal.app/) · 组织维护
 
-**本地 AI 工作站应用：自动扫描硬件并下载适配的本地模型**
+**本地 AI 工作站与个人助理：在桌面运行本地 LLM**
 
-Autobahn 是一个面向 Windows、macOS 和 Linux 的桌面应用，安装后扫描用户机器，选择可在该硬件上运行的模型并下载针对硬件优化过的版本，定位为本地 AI 工作站与个人助手。项目宣称其优化 agent 持续编写 GPU 内核，每个新版本在速度、内存和精度上有改动。当前发布处于 Alpha 阶段，通过 Releases 页面下载安装包，问题反馈通过 Discord 进行。
+Autobahn 是一款跨 Windows、macOS、Linux 的桌面应用，定位为本地 AI 工作站与个人助理。首次启动时检测硬件并建议模型，一键下载与切换模型；支持将文件夹关联为项目、按自然语言描述创建周期性工作流、本地转录会议与德英听写，并可配对 Android 手机远程继续任务。提供 clients connect/disconnect 命令将本地模型接入 Claude Code、Codex、OpenCode 等编程代理。当前为 alpha 阶段，通过发行页安装包分发，内置设备基准测试并可选择向社区提交结果。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ Autobahn 是一个面向 Windows、macOS 和 Linux 的桌面应用，安装后�
 
 ## 能力要点
 
-- 安装后扫描机器硬件，自动挑选并下载可运行的模型
-- 覆盖 Windows (x64)、Linux (x64)、macOS 三平台安装包
-- 持续优化机制：优化 agent 编写 GPU 内核并定期发布新版本
+- 首次启动检测硬件并建议、下载与切换本地模型
+- 自然语言描述创建周期性工作流（如每周五审阅笔记并起草周报）
+- 本地转录英文与德文语音、听写聊天消息
+- clients connect 命令接入 Claude Code/Codex/OpenCode 编程代理
 
 ## 适用场景
 
-- 在本机搭建本地推理环境并自动匹配硬件可运行的模型
-- 在 Windows/Linux/macOS 桌面上使用本地 AI 助手
-- 参与 Alpha 测试并反馈使用问题
+- 在本地运行 LLM 处理文件、比较方案而不上传数据
+- 把本地模型作为编程代理的后端来审查代码变更
+- 本地转录会议或语音听写消息
+- 对配对 Android 手机发起任务、模型在电脑上运行
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `工作流自动化` `语音识别` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  Autobahn makes your computer the most productive local AI workstation.
-> L11:  Get things done on your machine, powered by the fastest AI inference engine on Windows, macOS and Linux.
-> L43: After installation, Autobahn scans your machine, picks the
+> L9:  Run local LLMs with the fastest AI inference engine on Windows, macOS and Linux.
+> L57: Start a model in Autobahn, then paste this prompt into Claude Code, Codex or OpenCode.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tebjan/autobahn 星数(近 6 点)"
-    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "tebjan/autobahn 星数(近 7 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 20 --> 38
-    line [21, 22, 24, 31, 33, 37]
+    line [21, 22, 24, 31, 33, 37, 37]
 ```
 
-2026-12-24 21 → 2027-01-01 37（+16）
+2026-12-24 21 → 2027-01-02 37（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `90dd4287a17a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3e4b1c172f8d` · [字段定义](../../DATASET.md)*

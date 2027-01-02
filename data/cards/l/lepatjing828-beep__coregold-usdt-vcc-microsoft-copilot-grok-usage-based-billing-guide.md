@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lepatjing828-beep/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "lepatjing828-beep/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 5 --> 56
-    line [9, 16, 30, 31, 40, 45, 52]
+    line [9, 16, 30, 31, 40, 45, 52, 52]
 ```
 
-2026-12-21 9 → 2027-01-01 52（+43）
+2026-12-21 9 → 2027-01-02 52（+43）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shriarul5273/depth_estimation 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "shriarul5273/depth_estimation 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-12-02 11 → 2027-01-01 10（-1）
+2026-12-03 11 → 2027-01-02 10（-1）
 
 
 ---

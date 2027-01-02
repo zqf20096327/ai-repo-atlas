@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itouchz/awesome-deep-time-series-representations 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-25", "2027-01-01"]
-    y-axis "stars" 210 --> 216
-    line [211, 212, 213, 214, 215, 215]
+    title "itouchz/awesome-deep-time-series-representations 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-14", "2026-12-25", "2027-01-02"]
+    y-axis "stars" 211 --> 216
+    line [212, 213, 214, 215, 215]
 ```
 
-2026-12-02 211 → 2027-01-01 215（+4）
+2026-12-03 212 → 2027-01-02 215（+3）
 
 
 ---

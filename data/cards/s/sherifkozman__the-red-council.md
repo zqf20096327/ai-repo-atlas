@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sherifkozman/the-red-council 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-22", "2027-01-01"]
+    title "sherifkozman/the-red-council 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-02"]
     y-axis "stars" 17 --> 20
-    line [19, 18, 19, 19]
+    line [18, 19, 19]
 ```
 
-2026-12-03 19 → 2027-01-01 19（+0）
+2026-12-04 18 → 2027-01-02 19（+1）
 
 
 ---

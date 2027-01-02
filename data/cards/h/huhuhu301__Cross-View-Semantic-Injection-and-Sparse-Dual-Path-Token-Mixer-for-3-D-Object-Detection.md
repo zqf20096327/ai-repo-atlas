@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2027-01-01"]
-    y-axis "stars" 13 --> 23
-    line [14, 16, 19, 21, 22, 22]
+    title "huhuhu301/Cross-View-Semantic-Injection-and-Sparse-Dual-Path-Token-Mixer-for-3-D-Object-Detection 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2027-01-02"]
+    y-axis "stars" 15 --> 23
+    line [16, 19, 21, 22, 22]
 ```
 
-2026-12-02 14 → 2027-01-01 22（+8）
+2026-12-03 16 → 2027-01-02 22（+6）
 
 
 ---

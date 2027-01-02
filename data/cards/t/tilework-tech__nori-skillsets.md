@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tilework-tech/nori-skillsets 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "tilework-tech/nori-skillsets 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 170 --> 173
-    line [171, 172]
+    line [171, 172, 172]
 ```
 
-2026-12-03 171 → 2027-01-01 172（+1）
+2026-12-04 171 → 2027-01-02 172（+1）
 
 
 ---

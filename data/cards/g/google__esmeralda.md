@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/google/esmeralda) · [官网](https://google.github.io/esmeralda/) · 组织维护
 
-**企业团队在 Google Cloud 部署治理型多智能体平台的参考架构**
+**面向企业的 Google Cloud 多 Agent 平台治理化部署蓝图**
 
-面向在 Google Cloud 上将多智能体系统推进到生产环境的企业团队，提供一套 Terraform/Terragrunt 基础设施蓝图与 esmeralda CLI。架构分为 L0–L5 六层，通过私有 DNS、Agent Registry、env.yaml 与 agent.yaml 四个契约让七个工程团队并行交付；内置 SPIFFE 代理身份、中央 Agent Gateway 出站管控、Apigee 令牌配额、BigQuery 按团队计费视图。CLI 不发布在 PyPI，需从仓库检出后以 uv run 运行，依赖 uv/gcloud/terraform/terragrunt 等工具链。
+在 Google Cloud 上部署受治理多 Agent 平台的 Terraform/Terragrunt 蓝图：ADK 与 A2A Agent 运行于 Agent Runtime，通过 Central Agent Gateway 执行出站调用治理、Agent Registry 白名单与 SPIFFE 身份校验，支持私有 MCP 工具服务器、Apigee LLM 令牌配额、Model Armor 检查（可选）与按团队 BigQuery 计费视图。附带 esmeralda CLI 用于守护式 plan/apply、目录解析与在线验证。面向需要将 Agent 从原型推进到生产的多团队企业组织。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- L0–L5 六层解耦架构，七个团队按稳定契约并行交付
-- SPIFFE 代理身份 + 中央 Agent Gateway 默认拒绝出站管控
-- Apigee 令牌配额与 BigQuery 按团队/按代理计费视图
-- esmeralda CLI 提供 plan/apply 守卫、目录解析与只读 MCP server
+- 六层解耦架构（L0 CI/CD 至 L5 Workloads），七个团队可并行交付
+- Central Agent Gateway 按 Agent Registry 白名单与 SPIFFE 身份治理 Agent 出站调用
+- Apigee LLM 令牌配额、按团队计费 BigQuery 视图（FinOps）
+- esmeralda CLI：守护式 Terraform plan/apply、目录解析、只读 MCP server
 
 ## 适用场景
 
-- 把部门的 ADK/A2A 智能体接入带出站治理的企业平台
-- 为多团队搭建智能体私有 MCP 工具服务与内网路由
-- 建立按团队计量的 LLM 用量与 FinOps 审计体系
+- 企业将多团队 AI Agent 从笔记本原型推进到受治理的生产环境
+- 为 Agent 出站调用建立默认拒绝的零信任治理与身份体系
+- 按部门统计 Agent 令牌成本与延迟并做计费分摊
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L3:  An open-source blueprint for a governed multi-agent platform on Google Cloud: ADK and A2A agents on Agent Runtime, 
+> L23: **Esmeralda** solves this with a **Decoupled Layered Architecture that enables Multi-Track Parallelism**. By separa
 > L75: |**Unified Developer CLI**|**`esmeralda` CLI, Central Provider Pins & MCP Server**|First-class CLI (`uv run esmeral
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "google/esmeralda 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-28", "2027-01-01"]
-    y-axis "stars" 35 --> 47
-    line [36, 37, 38, 39, 40, 42, 44, 45, 46, 46]
+    title "google/esmeralda 星数(近 9 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-28", "2027-01-02"]
+    y-axis "stars" 36 --> 47
+    line [37, 38, 39, 40, 42, 44, 45, 46, 46]
 ```
 
-2026-12-02 36 → 2027-01-01 46（+10）
+2026-12-03 37 → 2027-01-02 46（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `97298868ba7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `c6203f0346ad` · [字段定义](../../DATASET.md)*

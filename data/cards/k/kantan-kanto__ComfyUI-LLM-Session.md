@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kantan-kanto/ComfyUI-LLM-Session 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-26", "2027-01-01"]
+    title "kantan-kanto/ComfyUI-LLM-Session 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-26", "2027-01-01", "2027-01-02"]
     y-axis "stars" 38 --> 45
-    line [39, 40, 44]
+    line [39, 40, 44, 44]
 ```
 
-2026-12-21 39 → 2027-01-01 44（+5）
+2026-12-21 39 → 2027-01-02 44（+5）
 
 
 ---

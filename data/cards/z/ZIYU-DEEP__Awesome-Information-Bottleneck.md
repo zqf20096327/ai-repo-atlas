@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZIYU-DEEP/Awesome-Information-Bottleneck 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 403 --> 406
-    line [404, 405, 405]
+    title "ZIYU-DEEP/Awesome-Information-Bottleneck 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 404 --> 406
+    line [405, 405]
 ```
 
-2026-12-02 404 → 2027-01-01 405（+1）
+2026-12-03 405 → 2027-01-02 405（+0）
 
 
 ---

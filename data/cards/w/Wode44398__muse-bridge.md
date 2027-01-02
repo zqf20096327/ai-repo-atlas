@@ -2,9 +2,9 @@
 
 ⭐ 38 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Wode44398/muse-bridge) · 个人维护 · 中文 README
 
-**在 Muse VM 上一条消息部署 Claude Code 及多模型 agent 工作台**
+**在 Muse agent VM 上一条消息部署 Claude Code 与多模型工作台**
 
-面向 Muse agent VM 用户的部署工具：向 Muse 发送一条消息即可完成 Claude Code 的下载、校验、安装、watchdog 注册与首次使用引导，全程无需终端。安装后通过浏览器（手机/电脑）访问工作区，基于官方 Claude Agent SDK 提供工具调用、子代理、会话恢复等能力；可选安装 dimensio 多模型工作台，模型密钥经 Model Hub 统一配置。需要 Muse 账户，Claude Code 需自备 Pro/Max 订阅 token，dimensio 需至少一家模型商的 API key。
+通过向 Muse agent 发送一条消息完成部署：下载 release、校验 checksum、安装并注册自愈 watchdog，用户无需操作终端；部署后浏览器打开 URL 即可使用 Claude Code（基于官方 Claude Agent SDK，含子代理、会话恢复、权限审批等）及可选安装的多模型工作台 dimensio。支持手机/桌面/Android 应用访问、多用户邀请码、Model Hub 统一管理多家提供商的 API key。需要 Muse 账号；Claude Code 需 Claude Pro/Max 订阅，dimensio 需至少一家模型提供商的 API key。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条消息驱动 Muse 完成部署、watchdog 自愈与版本更新/回滚
-- 基于官方 Claude Agent SDK：子代理、上下文压缩、会话恢复、PR 跟踪
-- Model Hub 统一接入 Anthropic/OpenAI/Gemini 兼容端点与多家国产模型 API
-- 提供 Android App 与 Windows 桌面客户端连接，界面支持英文/简体中文
+- 一条消息完成部署，约 5–10 分钟，无需终端操作
+- 基于官方 Claude Agent SDK 的完整 Claude Code 功能（子代理、会话恢复、diff 审查）
+- Model Hub 统一接入多家提供商 endpoint 并分配给 Claude/dimensio/Media Studio
+- watchdog 在 VM 重启后 60 秒内恢复服务，支持自动更新与回滚
 
 ## 适用场景
 
-- 在 Muse VM 上免终端部署浏览器可用的 Claude Code
-- 手机上通过浏览器或 App 使用 Claude Code 写代码、操作文件
-- 用一套密钥配置在多个模型（DeepSeek/Kimi/GLM/Qwen 等）间切换
-- 多用户场景下用邀请码给朋友分发各自的 agent 配额
+- 在 Muse VM 上快速部署浏览器可访问的 Claude Code 工作区
+- 用手机或电脑远程操作服务器上的编程 agent
+- 多用户共享一套自托管 agent 工作台并按成员控制权限
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: **One-message deployment of Claude Code on your Muse agent VM.** Once it's installed, open a URL in any browser, on 
-> L16: - **Full Claude Code.** Powered by the official Claude Agent SDK: tool use, subagents, workflows, context compactio
+> L7: Muse does the whole deployment for you. Send it one message and it downloads the release, asks you four questions, i
 > L20: - **dimensio, a multi-model workspace.** Its models come from the Model Hub and you can switch at any time. It has 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Wode44398/muse-bridge 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-16", "2026-12-21", "2026-12-22", "2027-01-01"]
+    title "Wode44398/muse-bridge 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-16", "2026-12-21", "2026-12-22", "2027-01-01", "2027-01-02"]
     y-axis "stars" 32 --> 39
-    line [33, 34, 35, 36, 37, 38]
+    line [33, 34, 35, 36, 37, 38, 38]
 ```
 
-2026-12-03 33 → 2027-01-01 38（+5）
+2026-12-04 33 → 2027-01-02 38（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e849a44bb2db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0de8dc92ec84` · [字段定义](../../DATASET.md)*

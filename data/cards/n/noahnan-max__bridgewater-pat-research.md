@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "noahnan-max/bridgewater-pat-research 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-23", "2027-01-01"]
+    title "noahnan-max/bridgewater-pat-research 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-23", "2027-01-02"]
     y-axis "stars" 10 --> 14
-    line [12, 11, 12, 13, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-12-02 12 → 2027-01-01 13（+1）
+2026-12-03 11 → 2027-01-02 13（+2）
 
 
 ---

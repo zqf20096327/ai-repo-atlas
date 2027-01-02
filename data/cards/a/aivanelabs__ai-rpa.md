@@ -47,12 +47,12 @@ Record & Replay 是面向 AI Agent 的自动化工具：用户在 Chrome/Edge �
 ```mermaid
 xychart-beta
     title "aivanelabs/ai-rpa 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2027-01-01 14（+0）
+2026-12-03 14 → 2027-01-02 14（+0）
 
 
 ---

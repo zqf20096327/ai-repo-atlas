@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SuyashMore/MevonAI-Speech-Emotion-Recognition 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 181 --> 184
-    line [183, 182, 182]
+    title "SuyashMore/MevonAI-Speech-Emotion-Recognition 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 181 --> 183
+    line [182, 182]
 ```
 
-2026-12-03 183 → 2027-01-01 182（-1）
+2026-12-04 182 → 2027-01-02 182（+0）
 
 
 ---

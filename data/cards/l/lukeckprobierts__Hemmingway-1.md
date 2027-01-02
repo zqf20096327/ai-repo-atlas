@@ -46,12 +46,12 @@ Hemmingway-1 是一个 27B 参数的开放权重语言模型，基于 Qwen3.8-27
 ```mermaid
 xychart-beta
     title "lukeckprobierts/Hemmingway-1 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-12-03 49 → 2027-01-01 49（+0）
+2026-12-04 49 → 2027-01-02 49（+0）
 
 
 ---

@@ -43,13 +43,13 @@ ComfyUI 自定义节点扩展：针对工作流（有向无环图）应用分层
 
 ```mermaid
 xychart-beta
-    title "phineas-pta/comfyui-auto-nodes-layout 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-19", "2026-12-31", "2027-01-01"]
-    y-axis "stars" 72 --> 77
-    line [73, 74, 75, 76, 76]
+    title "phineas-pta/comfyui-auto-nodes-layout 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-31", "2027-01-02"]
+    y-axis "stars" 73 --> 77
+    line [74, 75, 76, 76]
 ```
 
-2026-12-02 73 → 2027-01-01 76（+3）
+2026-12-03 74 → 2027-01-02 76（+2）
 
 
 ---

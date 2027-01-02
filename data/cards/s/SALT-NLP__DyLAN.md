@@ -40,6 +40,18 @@
 > L22: In this work, we propose to construct a strategic team of agents communicating in a dynamic interaction architectur
 > L71: ## Installation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SALT-NLP/DyLAN 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 222 --> 224
+    line [223, 223]
+```
+
+2027-01-01 223 → 2027-01-02 223（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ce19605b9400` · [字段定义](../../DATASET.md)*

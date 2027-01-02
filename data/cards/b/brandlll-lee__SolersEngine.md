@@ -44,13 +44,13 @@ Solers 是基于 Godot 4.7.1 的引擎分支，核心是在编辑器内运行一
 
 ```mermaid
 xychart-beta
-    title "brandlll-lee/SolersEngine 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 37 --> 42
-    line [38, 41, 41]
+    title "brandlll-lee/SolersEngine 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-12-03 38 → 2027-01-01 41（+3）
+2026-12-04 41 → 2027-01-02 41（+0）
 
 
 ---

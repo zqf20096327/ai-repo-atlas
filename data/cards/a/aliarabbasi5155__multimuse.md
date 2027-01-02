@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aliarabbasi5155/multimuse 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "aliarabbasi5155/multimuse 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 8
-    line [3, 7]
+    line [3, 7, 7]
 ```
 
-2026-12-31 3 → 2027-01-01 7（+4）
+2026-12-31 3 → 2027-01-02 7（+4）
 
 
 ---

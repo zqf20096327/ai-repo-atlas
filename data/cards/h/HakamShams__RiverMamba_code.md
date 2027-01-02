@@ -45,12 +45,12 @@ NeurIPS'25 论文 RiverMamba 的复现代码，由波恩大学计算机视觉组
 ```mermaid
 xychart-beta
     title "HakamShams/RiverMamba_code 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-02 22 → 2027-01-01 22（+0）
+2026-12-03 22 → 2027-01-02 22（+0）
 
 
 ---

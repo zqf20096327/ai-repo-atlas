@@ -46,12 +46,12 @@ OpenClaw 的 Python 重实现：无 Node.js/Rust/C 扩展，pip 安装后以 CLI
 ```mermaid
 xychart-beta
     title "ericwang915/PythonClaw 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-18", "2027-01-02"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-12-03 48 → 2027-01-01 49（+1）
+2026-12-04 48 → 2027-01-02 49（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L20: - agents/ 多 Agent 协作
 > L40: 开源的 AI 自动化渗透测试 Agent：侦察 → 验证 → 利用 → 报告，发现可复现。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyexee/zidonghua-shentou 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 513 --> 515
+    line [514, 514]
+```
+
+2027-01-01 514 → 2027-01-02 514（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `cd6202593d0e` · [字段定义](../../DATASET.md)*

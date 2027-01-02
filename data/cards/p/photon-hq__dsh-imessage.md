@@ -46,12 +46,12 @@ dsh-imessage 是 DeepSeek Harness 的插件，为其 web profile 增加 Photon �
 ```mermaid
 xychart-beta
     title "photon-hq/dsh-imessage 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-15", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-15", "2027-01-02"]
     y-axis "stars" 25 --> 28
     line [27, 26, 27, 27]
 ```
 
-2026-12-02 27 → 2027-01-01 27（+0）
+2026-12-03 27 → 2027-01-02 27（+0）
 
 
 ---

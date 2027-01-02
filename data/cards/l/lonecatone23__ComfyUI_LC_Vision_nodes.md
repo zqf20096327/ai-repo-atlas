@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lonecatone23/ComfyUI_LC_Vision_nodes 星数(近 2 点)"
-    x-axis ["2026-12-26", "2027-01-01"]
+    x-axis ["2026-12-26", "2027-01-02"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-26 25 → 2027-01-01 25（+0）
+2026-12-26 25 → 2027-01-02 25（+0）
 
 
 ---

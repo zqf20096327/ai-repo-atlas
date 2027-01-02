@@ -42,12 +42,12 @@ Torsten 是由 Metrum Research Group 维护的 C++/Stan 函数集合，用于支
 ```mermaid
 xychart-beta
     title "metrumresearchgroup/Torsten 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 66 --> 68
     line [67, 67]
 ```
 
-2026-12-02 67 → 2027-01-01 67（+0）
+2026-12-03 67 → 2027-01-02 67（+0）
 
 
 ---

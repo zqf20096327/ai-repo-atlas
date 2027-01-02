@@ -45,12 +45,12 @@ DrugReasoner 是一个药物审批结果预测系统：使用微调的 Llama-3.1
 ```mermaid
 xychart-beta
     title "mohammad-gh009/DrugReasoner 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2027-01-01 13（+0）
+2026-12-03 13 → 2027-01-02 13（+0）
 
 
 ---

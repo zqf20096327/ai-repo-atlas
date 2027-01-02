@@ -46,13 +46,13 @@ Node.js 命令行工具，封装 TypeSafe 的 Jev 判定模型：给定内容与
 
 ```mermaid
 xychart-beta
-    title "Nasrallah-AL/jev-cli 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 21 --> 24
-    line [23, 22, 22]
+    title "Nasrallah-AL/jev-cli 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 21 --> 23
+    line [22, 22]
 ```
 
-2026-12-03 23 → 2027-01-01 22（-1）
+2026-12-04 22 → 2027-01-02 22（+0）
 
 
 ---

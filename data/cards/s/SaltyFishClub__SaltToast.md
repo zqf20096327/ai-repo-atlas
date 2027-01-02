@@ -41,6 +41,18 @@
 > L36: - **多协议 LLM 接入**：支持 OpenAI Chat / Responses、Anthropic Messages 和 Google Gemini Interactions 接口，支持流式输出、思考强度切换、多模态看图、
 > L37: - **工作台工具协同**：AI 可在对话中调用工作台能力，包括调整参数、生图与重绘、查看画板和批注、检索标签与管理词库，并支持按预设配置工具权限与批量编排。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SaltyFishClub/SaltToast 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2027-01-01 26 → 2027-01-02 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `405073c5bb74` · [字段定义](../../DATASET.md)*

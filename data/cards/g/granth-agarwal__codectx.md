@@ -45,12 +45,12 @@ Python 编写的 CLI 工具，将仓库编译为单个 CONTEXT.md 供 LLM 推理
 ```mermaid
 xychart-beta
     title "granth-agarwal/codectx 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-03 29 → 2027-01-01 29（+0）
+2026-12-04 29 → 2027-01-02 29（+0）
 
 
 ---

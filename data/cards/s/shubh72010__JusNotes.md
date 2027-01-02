@@ -45,12 +45,12 @@ Kotlin + Jetpack Compose + Material 3 构建的 Android 笔记应用，采用 MV
 ```mermaid
 xychart-beta
     title "shubh72010/JusNotes 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-28", "2027-01-02"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-03 11 → 2027-01-01 12（+1）
+2026-12-04 11 → 2027-01-02 12（+1）
 
 
 ---

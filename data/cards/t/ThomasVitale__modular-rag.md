@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThomasVitale/modular-rag 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 74 --> 77
-    line [75, 76, 76]
+    title "ThomasVitale/modular-rag 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 75 --> 77
+    line [76, 76]
 ```
 
-2026-12-03 75 → 2027-01-01 76（+1）
+2026-12-04 76 → 2027-01-02 76（+0）
 
 
 ---

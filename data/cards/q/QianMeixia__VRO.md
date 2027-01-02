@@ -45,12 +45,12 @@ VRO（vul-research-orchestrator）是面向已授权源码的安全研究系统�
 ```mermaid
 xychart-beta
     title "QianMeixia/VRO 星数(近 2 点)"
-    x-axis ["2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-28", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-28 3 → 2027-01-01 3（+0）
+2026-12-28 3 → 2027-01-02 3（+0）
 
 
 ---

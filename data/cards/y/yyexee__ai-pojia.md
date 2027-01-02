@@ -40,6 +40,18 @@ ai-pojia 自述为 Claude 与 GPT 的双破甲客户端，版本 3.16.3，附带
 > L16: ai-pojia 是 **Claude 与 GPT 的双破甲客户端**（3.16.3）：Claude jailbreak + GPT jailbreak 两套，附带 Codex 破甲与 Cursor 破甲；自带 DSH runti
 > L30: npm install
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyexee/ai-pojia 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 277 --> 279
+    line [278, 278]
+```
+
+2027-01-01 278 → 2027-01-02 278（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `078267906e1b` · [字段定义](../../DATASET.md)*

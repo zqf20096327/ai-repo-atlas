@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "blessingyakubu400-art/kimi-k3-2-flash-glm-5-4-deepseek-v4-1-hybrid-stack.md 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 5 --> 23
-    line [6, 13, 22]
+    line [6, 13, 22, 22]
 ```
 
-2026-12-30 6 → 2027-01-01 22（+16）
+2026-12-30 6 → 2027-01-02 22（+16）
 
 
 ---

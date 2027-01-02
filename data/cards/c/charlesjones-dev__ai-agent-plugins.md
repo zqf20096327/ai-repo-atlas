@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/charlesjones-dev/ai-agent-plugins) · [官网](https://charlesjones.dev) · 个人维护
 
-**面向 Claude Code 等编程 agent 的插件集：git 工作流与代码审计**
+**为 Claude Code 等 agent 提供的 18 个开发工作流插件集**
 
-一套 18 个 Claude Code 插件，覆盖提示词改写、git 工作流（.gitignore 生成、preflight 检查、commit/PR）、代码审计（可访问性、安全、性能、合规、技术债）、发布检查与团队知识库等；其中 12 个同时运行在 Codex 和 Cursor。每个插件以斜杠命令形式提供，可按需单独安装；Claude Code 专属插件依赖 subagents、CLAUDE.md、状态栏等平台特性，部分还依赖对应的 MCP 服务器（如 Azure DevOps、Playwright）。
+一组以命令形式运行的 agent 插件，覆盖 git 工作流（.gitignore 生成、提交/PR）、代码审计（无障碍、安全、性能、技术债、许可证合规）、SEO/文案审计、团队知识库、提示词改写、Swift 发布检查与无人值守审阅流程。全部 18 个插件在 Claude Code 运行，其中 12 个兼容 Codex 与 Cursor（遵循 Agent Plugins 1.0 格式）；Claude Code 专属插件依赖 subagents、CLAUDE.md、状态栏或 T3 Code 工具。通过 marketplace 机制按需安装单个插件，审计类插件参数化以支持无人值守运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 18 个插件以斜杠命令提供，按需安装；12 个兼容 Codex 与 Cursor
-- 安全审计提供三级深度、多独立遍历与 Markdown/JSON/SARIF 报告
-- 审计技能接受参数化设置，支持定时或无人值守运行
-- 遵循 Agent Plugins 1.0 格式，其他支持该标准的 agent 可加载
+- 18 个插件以 /命令 形式运行，可按需单独安装
+- 12 个插件兼容 Codex 与 Cursor，遵循 Agent Plugins 1.0 格式
+- 安全审计支持三档深度、SARIF 报告与并行 subagent 审阅
+- ai-improve 生成可由其他模型执行的实现计划，不改源码
 
 ## 适用场景
 
-- 在 Claude Code 里一键完成 commit、push 与 PR 创建前检查
-- 对代码库做安全/性能/可访问性/合规审计并生成报告
-- 把团队规范沉淀为按文件自动加载的知识库规则
-- 用 skills.sh CLI 把技能复制进支持 Agent Skills 格式的 agent
+- 在 Claude Code 中一键完成 git 初始化、提交与 PR 创建
+- 对代码库做安全/性能/无障碍/合规审计并生成报告
+- 用 ai-workflow 让分支自动走完审阅、合并与部署流程
+- 为团队维护随文件加载的知识库与 CLAUDE.md 规则
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `提示工程` · 领域:Agent 开发
+`编码 Agent` `代码审查` `工作流自动化` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Plugins for prompt writing, git and project workflows, code audits and release checks. All 18 run in Claude Code, an
+> L13: Most skills are commands you run by name, such as `/git-init` in Claude Code and Cursor. Some skills work entirely 
 > L36: The Claude Code-only plugins depend on Claude Code subagents, settings files, rules, the status line, CLAUDE.md or 
 
 ## 星数曲线
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "charlesjones-dev/ai-agent-plugins 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-12-03 37 → 2027-01-01 37（+0）
+2026-12-04 37 → 2027-01-02 37（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d332a5a3b6be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `c9e09ceab822` · [字段定义](../../DATASET.md)*

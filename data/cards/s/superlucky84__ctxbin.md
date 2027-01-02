@@ -46,12 +46,12 @@ ctxbin 是一个 Node.js CLI，将分支级上下文、agent 规则与技能以 
 ```mermaid
 xychart-beta
     title "superlucky84/ctxbin 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-03 14 → 2027-01-01 14（+0）
+2026-12-04 14 → 2027-01-02 14（+0）
 
 
 ---

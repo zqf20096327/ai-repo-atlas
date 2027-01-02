@@ -41,6 +41,18 @@
 > L11: Requirements: **Godot 4.5 or newer** (4.5 to 4.8 are tested), the godot-mcp files from the latest release, and an M
 > L47: AI client <-stdio JSON-RPC-> godot-mcp <-WebSocket :<bridge port>-> addons/godot_mcp (inside the Godot editor)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeegzoog/godot-mcp 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d830d2fd3bca` · [字段定义](../../DATASET.md)*

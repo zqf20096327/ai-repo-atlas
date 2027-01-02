@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YunyiFlux/ScrapeClaw 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "YunyiFlux/ScrapeClaw 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 53 --> 56
-    line [55, 54]
+    line [55, 54, 54]
 ```
 
-2026-12-03 55 → 2027-01-01 54（-1）
+2026-12-04 55 → 2027-01-02 54（-1）
 
 
 ---

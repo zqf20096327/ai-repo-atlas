@@ -2,9 +2,9 @@
 
 ⭐ 38 · Astro · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Free-The-Ai/free-ai) · [官网](https://freetheai.org) · 个人维护
 
-**开发者用单个 OpenAI 兼容密钥访问多家模型并按 token 付费的 API 网关**
+**为开发者提供单一 OpenAI 兼容 API 聚合多家模型并按 token 计费**
 
-FreeTheAI 提供 OpenAI 兼容的 API 网关：一个账户一个密钥即可访问 GPT、Claude、Gemini、Grok、GLM、Kimi、MiniMax 等多家提供商的模型，按各提供商标价从统一钱包按 token 计费，无订阅。支持流式输出、工具调用、带来源引用的联网搜索；同时兼容 Chat Completions、Responses 与 Anthropic Messages 三种接口。免费层已于 2026 年 11 月 10 日对多数账户关闭，现为付费使用；需在 freetheai.org 注册充值后使用新域名 base URL。
+FreeTheAI 是一个 AI 模型市场：用户注册一个账号、持一把 API key，即可调用 GPT、Claude、Gemini、Grok、GLM、Kimi、MiniMax 等多家供应方的模型，从单一钱包按各供应方标价按 token 计费，无订阅制。接口兼容 OpenAI 协议，同时支持 Chat Completions、Responses 与 Anthropic Messages 格式，支持流式、工具调用与带来源的网络搜索。提供 Python/JS/Go 官方 SDK 与示例代码；曾有的免费额度已于 2026 年 11 月 10 日对多数账号关闭，旧域名与旧 key 已失效。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FreeTheAI 提供 OpenAI 兼容的 API 网关：一个账户一个密钥即可访
 
 ## 能力要点
 
-- OpenAI 兼容 base URL，一个密钥接入多家模型提供商
-- 统一钱包按 token 计费，默认路由到所关注提供商中最低价者
-- 支持 Chat Completions、Responses、Anthropic Messages 接口及流式与工具调用
-- 提供 Python/JS/Go 官方 SDK、examples 示例与面向编码 agent 的 SKILL.md
+- 一把 API key 与一个钱包接入多家供应方模型，按 token 计费
+- 兼容 OpenAI 协议，并支持 Chat Completions、Responses、Anthropic Messages 三种接口
+- 支持流式输出、工具调用与带来源的网络搜索
+- 提供 Python、JavaScript/TypeScript、Go 官方 SDK 及示例代码库
 
 ## 适用场景
 
-- 用一个 API 密钥在多个模型提供商之间按价格路由请求
-- 把 SillyTavern、Open WebUI、Cline 等现有应用接到统一网关
-- 让编码 agent 通过 SKILL.md 为用户的工具配置模型访问
+- 用一个 key 在多个大模型供应方之间调用模型并统一计费
+- 把现有的 OpenAI 兼容客户端（如 SillyTavern、Cline）指向新网关
+- 为编码 agent 提供统一接入端点与 SKILL.md 配置指引
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ FreeTheAI 提供 OpenAI 兼容的 API 网关：一个账户一个密钥即可访
 
 > L18: FreeTheAI is an AI model marketplace with one OpenAI-compatible API. One account and one API key reach models from 
 > L55: Chat Completions, Responses, and Anthropic Messages are supported, with streaming and tool calls. Claude Code and t
-> L61: |Python|`pip install freetheai`|freetheai-python|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Free-The-Ai/free-ai 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-15", "2027-01-02"]
     y-axis "stars" 37 --> 40
     line [39, 38, 38]
 ```
 
-2026-12-02 39 → 2027-01-01 38（-1）
+2026-12-03 39 → 2027-01-02 38（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2c582ea3ac8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0c0b731f994b` · [字段定义](../../DATASET.md)*

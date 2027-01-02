@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lswlc33/zeeho-dashboard-next 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "lswlc33/zeeho-dashboard-next 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 43 --> 46
-    line [44, 45]
+    line [44, 45, 45]
 ```
 
-2026-12-31 44 → 2027-01-01 45（+1）
+2026-12-31 44 → 2027-01-02 45（+1）
 
 
 ---

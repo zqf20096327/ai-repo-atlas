@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bommarito-consulting/ai-law-finance-book 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-12-30 73 → 2027-01-01 73（+0）
+2026-12-30 73 → 2027-01-02 73（+0）
 
 
 ---

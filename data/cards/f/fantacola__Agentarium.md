@@ -42,6 +42,18 @@
 > L7: **No API key required** — starts with **3 pre-loaded English showcase runs** plus a free offline demo mode, or conne
 > L110: Agentarium is designed as a **local-first, single-user laboratory tool**. It has **no user authentication or multi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fantacola/Agentarium 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `cd4c88b54acd` · [字段定义](../../DATASET.md)*

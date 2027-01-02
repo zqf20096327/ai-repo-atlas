@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YellowDuckStudio/deferred-topk 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2027-01-01"]
+    title "YellowDuckStudio/deferred-topk 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2027-01-01", "2027-01-02"]
     y-axis "stars" 17 --> 21
-    line [20, 19, 18]
+    line [20, 19, 18, 18]
 ```
 
-2026-12-21 20 → 2027-01-01 18（-2）
+2026-12-21 20 → 2027-01-02 18（-2）
 
 
 ---

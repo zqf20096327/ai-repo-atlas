@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IHaBiS02/ComfyUI-MAGI2-FITQ 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "IHaBiS02/ComfyUI-MAGI2-FITQ 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 7
-    line [4, 6]
+    line [4, 6, 6]
 ```
 
-2026-12-31 4 → 2027-01-01 6（+2）
+2026-12-31 4 → 2027-01-02 6（+2）
 
 
 ---

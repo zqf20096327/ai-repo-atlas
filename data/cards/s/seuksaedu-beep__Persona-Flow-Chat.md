@@ -47,12 +47,12 @@ PersonaForge 是一个创建和运行 AI 对话人格的创意沙盒：通过 Pe
 ```mermaid
 xychart-beta
     title "seuksaedu-beep/Persona-Flow-Chat 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 127 --> 129
     line [128, 128]
 ```
 
-2026-12-03 128 → 2027-01-01 128（+0）
+2026-12-04 128 → 2027-01-02 128（+0）
 
 
 ---

@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "hecateadis-ux/coregold-usdt-vcc-free-trial-saas-codeant-ai-prevent-auto-renewal-guide 星数(近 9 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "hecateadis-ux/coregold-usdt-vcc-free-trial-saas-codeant-ai-prevent-auto-renewal-guide 星数(近 10 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 0 --> 73
-    line [6, 14, 24, 30, 46, 47, 55, 60, 67]
+    line [6, 14, 24, 30, 46, 47, 55, 60, 67, 67]
 ```
 
-2026-12-18 6 → 2027-01-01 67（+61）
+2026-12-18 6 → 2027-01-02 67（+61）
 
 
 ---

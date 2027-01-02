@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rexoplanets/layout-studio-moss-image-regional-loras-adapter 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-12", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-05", "2026-12-12", "2026-12-18", "2027-01-02"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-12-05 4 → 2027-01-01 6（+2）
+2026-12-05 4 → 2027-01-02 6（+2）
 
 
 ---

@@ -42,6 +42,18 @@
 > L83: The AI runs `init_project.py` to scaffold the project, then confirms word-count tiers and your evidence-corpus setu
 > L120: - **Platform compatibility**: follows the Agent Skills open specification; works with any compliant AI assistant.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "newdeme/monograph-writing 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `d37ce311980a` · [字段定义](../../DATASET.md)*

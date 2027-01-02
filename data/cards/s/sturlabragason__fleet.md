@@ -46,12 +46,12 @@ fleet 将 Copilot CLI、Claude Code、agy、vibe、Pi 等编码 agent 会话放�
 ```mermaid
 xychart-beta
     title "sturlabragason/fleet 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-12", "2026-12-27", "2027-01-01"]
+    x-axis ["2026-11-28", "2026-12-12", "2026-12-27", "2027-01-02"]
     y-axis "stars" 7 --> 13
     line [8, 9, 12, 12]
 ```
 
-2026-11-27 8 → 2027-01-01 12（+4）
+2026-11-28 8 → 2027-01-02 12（+4）
 
 
 ---

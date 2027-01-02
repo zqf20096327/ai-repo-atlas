@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/plune-ai/cairn) · [官网](https://plune.ai/cairn) · 组织维护
 
-**自动巡检 Web 系统并生成 UI/API/单元/文档测试的 QA agent**
+**自主探索 Web 应用并生成 UI/API/单元/文档测试的 QA agent CLI**
 
-面向 Web 应用的自主 QA agent（Node.js/TypeScript CLI + 库）：用保存的登录会话进入应用，基于 ARIA 快照与截图观察页面并验证每个定位器，按 ISO/IEC/IEEE 29119-4 方法（等价类/边界值/决策表/状态迁移）设计测试用例，生成可运行的 @playwright/test 代码并自修复，经由 Langfuse 追踪评分与自我改进。区分 ATC（自动生成代码）与 MTC（留给人）两类用例，提供 design/automate/explore 三种模式，另含双身份 IDOR/越权 API 安全检查、离线回放查看器与交互式 TUI。需 Node.js 20+，浏览器为单独下载。
+Node.js/TypeScript 编写的自主 QA agent：用保存的登录会话进入 Web 应用，通过 ARIA 快照与截图观察页面，按 ISO/IEC/IEEE 29119-4 方法（EP/BVA/决策表/状态迁移）设计测试用例，生成可运行的 @playwright/test 代码，并带自验证、自修复与基于 Langfuse 的自改进。提供 design/automate/explore 三种解耦模式、双身份 IDOR 与提权 API 安全检查、离线录屏回放查看器与交互式 TUI。以全局 CLI 与库两种形式提供，可嵌入其他 TypeScript 项目。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 按 29119-4 方法设计用例并生成 POM 风格 @playwright/test 代码，含 keep-best 自修复
-- ATC/MTC 区分：代码自动生成的用例与留给人工的用例分开
-- 双身份 API 安全检查（WSTG-ATHZ-04 IDOR / WSTG-ATHZ-03 越权）
-- --screencast 录制每场景 .webm 与 trace 时间码，cairn view 离线回放
+- 登录会话探索 + 29119-4 方法论用例设计（ATC 可自动化 / MTC 留人工）
+- 生成 @playwright/test 代码并自验证、自修复（keep-best 策略）
+- 双身份 API 安全检查（IDOR/提权，含 OWASP WSTG 编号）
+- --screencast 记录 .webm 与 trace 时间码，离线 view.html 回放
 
 ## 适用场景
 
 - 为登录后的 Web 应用自动生成并维护 Playwright 测试套件
-- 在 CI 中定期巡检站点，发现 UI 缺陷与可访问性问题
-- 对 staging API 做跨身份的 IDOR/越权检测
-- 在审查新用例前回放 agent 操作录像
+- 对 staging API 做双身份越权与 IDOR 检测
+- 审批前回看 agent 操作录屏与分步时间码
+- 将测试生成能力作为库嵌入现有 TypeScript 工程
 
 ## 场景标签
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "plune-ai/cairn 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-16", "2026-12-23", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-16", "2026-12-23", "2026-12-31", "2027-01-02"]
     y-axis "stars" 36 --> 42
     line [37, 38, 39, 40, 41, 41]
 ```
 
-2026-12-02 37 → 2027-01-01 41（+4）
+2026-12-03 37 → 2027-01-02 41（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `47bd657374b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b3c6147eec1f` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L2: Jupyter Notebooks on the topics of statistical analysis, mathematics, and numerical/sceintific computing (in Python)
 > L41: ## Reproducible notebook execution
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tirthajyoti/Stats-Maths-with-Python 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 1044 --> 1046
+    line [1045, 1045]
+```
+
+2027-01-01 1,045 → 2027-01-02 1,045（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `eab84b7e2547` · [字段定义](../../DATASET.md)*

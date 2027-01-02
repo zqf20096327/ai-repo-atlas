@@ -45,12 +45,12 @@ Python 命令行工具，面向 LangSmith 云端与自部署工作区用户，�
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-data-migration-tool 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-02 12 → 2027-01-01 12（+0）
+2026-12-03 12 → 2027-01-02 12（+0）
 
 
 ---

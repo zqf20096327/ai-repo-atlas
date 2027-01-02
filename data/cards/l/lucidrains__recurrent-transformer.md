@@ -43,12 +43,12 @@ lucidrains 对 Harvard 的 Costin-Andrei Oncescu 等人提出的 Recurrent Trans
 ```mermaid
 xychart-beta
     title "lucidrains/recurrent-transformer 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-03 26 → 2027-01-01 26（+0）
+2026-12-04 26 → 2027-01-02 26（+0）
 
 
 ---

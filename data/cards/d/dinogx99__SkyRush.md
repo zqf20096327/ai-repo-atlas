@@ -47,12 +47,12 @@ Rust 编写的 Windows 桌面自动化 agent：通过 Windows UI Automation 读�
 ```mermaid
 xychart-beta
     title "dinogx99/SkyRush 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

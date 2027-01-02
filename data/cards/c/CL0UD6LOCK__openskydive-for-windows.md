@@ -41,6 +41,18 @@
 > L5:  An independent, open-source Computer Use agent inspired by Skydive.
 > L66: |Provider|Windows environment variable|Default model · override|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CL0UD6LOCK/openskydive-for-windows 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2027-01-01 9 → 2027-01-02 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9f79656e4dfa` · [字段定义](../../DATASET.md)*

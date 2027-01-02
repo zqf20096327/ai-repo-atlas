@@ -45,12 +45,12 @@ FastAPI 应用，提供 OpenAI Vector Stores 兼容的 HTTP 端点：创建/列�
 ```mermaid
 xychart-beta
     title "BerriAI/litellm-pgvector 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-02"]
     y-axis "stars" 92 --> 95
     line [93, 94, 94]
 ```
 
-2026-12-02 93 → 2027-01-01 94（+1）
+2026-12-03 93 → 2027-01-02 94（+1）
 
 
 ---

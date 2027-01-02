@@ -2,34 +2,34 @@
 
 ⭐ 44 · C · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/MuhammadSadiyev/zllm) · [官网](https://huggingface.co/xabarquti) · 个人维护
 
-**本地 LLM 推理引擎：SSD 文档记忆加速本地问答**
+**C/CUDA 本地 LLM 推理运行时：6GB GPU 跑 7B 并提供 SSD 文档问答**
 
-用 C 编写的本地 LLM 推理引擎，目标是在笔记本、服务器和 GPU 上以较少配置运行本地模型。核心机制包括：将压缩后的文档记忆直接存于 NVMe SSD 以加速长文档问答、提供兼容 OpenAI API 的 `zllm serve` 服务、独立的 C11 推理引擎 `zllm-run` 与单文件 `.zllm` 模型格式（内嵌 BPE tokenizer、FP16 KV cache、SSD KV 页读写）。可选 llama-cpp 后端运行本地 GGUF 模型，需 CUDA 时走动态 Driver API/NVRTC。首次运行自动下载 Qwen2.5-1.5B-Instruct。
+以单个 C 文件实现、配合 CUDA 运行时库的本地推理引擎，无需 Python/PyTorch 与 CUDA Toolkit 编译，通过 make 构建后加载 Hugging Face 上的 .zllm 量化模型（当前限定 Qwen2.5 0.5B–7B 家族），支持 CPU（AVX2/AVX-512）与 NVIDIA GPU（sm_70+，draft/chunk-8 prefill 需 sm_80+），使用 0.5B draft 模型做无损投机解码。另含可选 Python 原型的 SSD 文档记忆：一次性索引 txt/md/pdf 后缓存 KV 到 SSD，提供 ask 命令与 OpenAI 兼容 API server。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
+| 硬件要求 | `cpu-ok` | |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 压缩文档记忆存于 SSD，长文档问答无需重读原文
-- 提供兼容 OpenAI API 的服务端 `zllm serve`
-- 零依赖 C11 推理引擎与单文件 `.zllm` 模型格式
-- 可选 `--backend llama-cpp` 加载本地 GGUF 模型（含 CUDA）
+- 单 C 文件构建，运行时加载 NVIDIA 驱动与 libnvrtc，无需 nvcc 编译
+- 0.5B draft 模型投机解码，README 标称 7B GPU 上最高 102 tok/s
+- SSD KV-cache 文档索引，索引一次后重复问答无需重读文档
+- zllm serve 提供兼容 OpenAI 的 API 服务
 
 ## 适用场景
 
-- 在笔记本 CPU/GPU 上本地运行小模型做推理
-- 对本地文档建立索引后进行问答（RAG）
-- 用 `zllm serve` 提供 OpenAI 兼容的本地 API
+- 在 6GB 显存的笔记本 GPU 上本地运行 7B 模型对话
+- 对本地文档建立索引后离线做快速问答
+- 通过本地 OpenAI 兼容接口为其他应用提供推理服务
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L17: It saves compressed document memory directly on your SSD (answering questions over long files **15x to 21x faster**
-> L37: For maximum CPU or CUDA GPU speed (`18.4x` CPU / `15.5x` GPU speedup), pass any local GGUF model with `--backend ll
+> L5: **Fast local AI in C & CUDA — run 7B models on a 6 GB laptop GPU**
+> L15: Zero Python, zero PyTorch, no `nvcc` / CUDA Toolkit build needed *(Linux / Windows x86_64 CPU + NVIDIA GPU; `--gpu`
+> L64: - `zllm-run` currently targets the `Qwen2.5` family (`0.5B`–`7B`, `.zllm` format) on x86_64 CPU (`AVX2` / `AVX-512`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "MuhammadSadiyev/zllm 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
+    title "MuhammadSadiyev/zllm 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 30 --> 45
-    line [31, 43, 44]
+    line [31, 43, 44, 44]
 ```
 
-2026-12-28 31 → 2027-01-01 44（+13）
+2026-12-28 31 → 2027-01-02 44（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e6356334cf1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5973d7197909` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L8:  Use it as a lightweight native AI coding &amp; Office/3D/DB/SSH desktop, or embed the QuickAgent kernel directly in
 > L38: |**2. QuickAgent inside YOUR App** *(Agent-as-a-Plugin / Embeddable SDK)*|`QuickAgent Kernel ──▶ Your Web / Native 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "quickagent-lab/quickagent 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2027-01-01 12 → 2027-01-02 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f02b53d8aac6` · [字段定义](../../DATASET.md)*

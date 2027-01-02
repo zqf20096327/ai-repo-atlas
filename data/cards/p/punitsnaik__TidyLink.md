@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "punitsnaik/TidyLink 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "punitsnaik/TidyLink 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-12-03 27 → 2027-01-01 28（+1）
+2026-12-04 27 → 2027-01-02 28（+1）
 
 
 ---

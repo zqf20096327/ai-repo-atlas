@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlphaLima/ha-drive-energy-doc 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-20", "2027-01-01"]
+    title "AlphaLima/ha-drive-energy-doc 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-20", "2027-01-01", "2027-01-02"]
     y-axis "stars" 6 --> 10
-    line [7, 8, 9]
+    line [7, 8, 9, 9]
 ```
 
-2026-12-03 7 → 2027-01-01 9（+2）
+2026-12-04 7 → 2027-01-02 9（+2）
 
 
 ---

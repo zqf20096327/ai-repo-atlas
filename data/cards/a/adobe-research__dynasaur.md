@@ -43,12 +43,12 @@ Adobe Research 发布的 LLM agent 框架（COLM 2025 论文）：以编程语�
 ```mermaid
 xychart-beta
     title "adobe-research/dynasaur 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 361 --> 363
     line [362, 362]
 ```
 
-2026-12-03 362 → 2027-01-01 362（+0）
+2026-12-04 362 → 2027-01-02 362（+0）
 
 
 ---

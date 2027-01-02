@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentteamhq/agentteam-email 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-23", "2027-01-01"]
+    title "agentteamhq/agentteam-email 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-23", "2027-01-02"]
     y-axis "stars" 49 --> 52
-    line [51, 50, 51, 51]
+    line [50, 51, 51]
 ```
 
-2026-12-03 51 → 2027-01-01 51（+0）
+2026-12-04 50 → 2027-01-02 51（+1）
 
 
 ---

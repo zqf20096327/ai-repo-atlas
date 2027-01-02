@@ -45,12 +45,12 @@ Career Hunter 是一个开源 Claude Code 插件，面向游戏行业求职者�
 ```mermaid
 xychart-beta
     title "MichaelSyvovol/gamedev-career-agent 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2027-01-01"]
+    x-axis ["2026-12-10", "2026-12-12", "2027-01-02"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-10 3 → 2027-01-01 4（+1）
+2026-12-10 3 → 2027-01-02 4（+1）
 
 
 ---

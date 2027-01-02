@@ -45,12 +45,12 @@ trekhleb.dev 个人网站的源码仓库，基于 Gatsby 构建，收集作者�
 ```mermaid
 xychart-beta
     title "trekhleb/trekhleb.github.io 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 240 --> 242
     line [241, 241]
 ```
 
-2026-12-02 241 → 2027-01-01 241（+0）
+2026-12-03 241 → 2027-01-02 241（+0）
 
 
 ---

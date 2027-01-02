@@ -44,13 +44,13 @@ CyberRunner 是一个 AI 机器人项目：通过相机俯视迷宫盘面采集�
 
 ```mermaid
 xychart-beta
-    title "thomasbi1/cyberrunner 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 129 --> 132
-    line [130, 131, 131]
+    title "thomasbi1/cyberrunner 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 130 --> 132
+    line [131, 131]
 ```
 
-2026-12-02 130 → 2027-01-01 131（+1）
+2026-12-03 131 → 2027-01-02 131（+0）
 
 
 ---

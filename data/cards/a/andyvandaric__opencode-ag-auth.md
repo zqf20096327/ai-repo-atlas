@@ -45,12 +45,12 @@ opencode-antigravity-auth 的安全导向分支，作为 OpenCode 插件通过 G
 ```mermaid
 xychart-beta
     title "andyvandaric/opencode-ag-auth 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-12-03 68 → 2027-01-01 68（+0）
+2026-12-04 68 → 2027-01-02 68（+0）
 
 
 ---

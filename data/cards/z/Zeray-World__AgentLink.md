@@ -40,6 +40,18 @@
 > L15: AgentLink is a small, dependency-light LAN bridge between an AI agent on computer **A** and another computer **B**.
 > L53: - **Three permission modes on both A and B** (both default to `full` for trusted LAN setups):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zeray-World/AgentLink 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `27b7fc1789ce` · [字段定义](../../DATASET.md)*

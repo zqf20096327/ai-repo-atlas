@@ -40,6 +40,18 @@
 > L15: An LLM **skill** that drives **QGIS** through the **QGIS MCP plugin** to make
 > L55: - **QGIS MCP plugin** — install from QGIS Plugin Manager, then `Start Server` (port 9876)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maydengximin-sketch/qgis-map-workflow 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `49b5ef756f49` · [字段定义](../../DATASET.md)*

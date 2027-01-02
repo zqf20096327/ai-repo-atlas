@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZFancy/awesome-activation-engineering 星数(近 2 点)"
-    x-axis ["2026-12-21", "2027-01-01"]
+    x-axis ["2026-12-21", "2027-01-02"]
     y-axis "stars" 141 --> 143
     line [142, 142]
 ```
 
-2026-12-21 142 → 2027-01-01 142（+0）
+2026-12-21 142 → 2027-01-02 142（+0）
 
 
 ---

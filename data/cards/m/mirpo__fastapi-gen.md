@@ -45,12 +45,12 @@ Python 命令行工具，通过 uvx/pip 安装后以 fastapi-gen my_app 生成 F
 ```mermaid
 xychart-beta
     title "mirpo/fastapi-gen 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-03 12 → 2027-01-01 12（+0）
+2026-12-04 12 → 2027-01-02 12（+0）
 
 
 ---

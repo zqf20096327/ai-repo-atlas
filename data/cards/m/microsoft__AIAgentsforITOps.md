@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/AIAgentsforITOps 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "microsoft/AIAgentsforITOps 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 87 --> 90
-    line [88, 89]
+    line [88, 89, 89]
 ```
 
-2026-12-02 88 → 2027-01-01 89（+1）
+2026-12-03 88 → 2027-01-02 89（+1）
 
 
 ---

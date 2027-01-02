@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JasonHoku/ComfyUI-Ultimate-Auto-Sampler-Config-Grid-Testing-Suite 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-27", "2027-01-01"]
-    y-axis "stars" 106 --> 111
-    line [107, 108, 109, 110, 110]
+    title "JasonHoku/ComfyUI-Ultimate-Auto-Sampler-Config-Grid-Testing-Suite 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-27", "2027-01-02"]
+    y-axis "stars" 107 --> 111
+    line [108, 109, 110, 110]
 ```
 
-2026-12-02 107 → 2027-01-01 110（+3）
+2026-12-03 108 → 2027-01-02 110（+2）
 
 
 ---

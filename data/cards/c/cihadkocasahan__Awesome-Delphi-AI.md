@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cihadkocasahan/Awesome-Delphi-AI 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 5 --> 13
-    line [6, 7, 8, 12, 12]
+    title "cihadkocasahan/Awesome-Delphi-AI 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-30", "2027-01-02"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 12, 12]
 ```
 
-2026-11-24 6 → 2027-01-01 12（+6）
+2026-11-25 7 → 2027-01-02 12（+5）
 
 
 ---

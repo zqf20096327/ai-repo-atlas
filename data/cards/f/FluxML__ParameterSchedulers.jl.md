@@ -45,12 +45,12 @@ ParameterSchedulers.jl 提供 ML 常见超参数调度器：实现 Step、Exp、
 ```mermaid
 xychart-beta
     title "FluxML/ParameterSchedulers.jl 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-02 41 → 2027-01-01 41（+0）
+2026-12-03 41 → 2027-01-02 41（+0）
 
 
 ---

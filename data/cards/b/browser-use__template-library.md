@@ -45,12 +45,12 @@ browser-use 官方模板库：以 templates.json 作为模板注册表，记录�
 ```mermaid
 xychart-beta
     title "browser-use/template-library 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-02 28 → 2027-01-01 28（+0）
+2026-12-03 28 → 2027-01-02 28（+0）
 
 
 ---

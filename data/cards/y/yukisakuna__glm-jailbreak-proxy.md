@@ -46,12 +46,12 @@ deepseek-jailbreak-proxy 的 fork，以本地代理形式在 GLM 与客户端之
 ```mermaid
 xychart-beta
     title "yukisakuna/glm-jailbreak-proxy 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

@@ -47,12 +47,12 @@ TVCN 维护的开源内容仓，收录 152 篇中英双语 Markdown（76 对，1
 ```mermaid
 xychart-beta
     title "tvcn/local-ai-video-production 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2027-01-01 3（+0）
+2026-12-30 3 → 2027-01-02 3（+0）
 
 
 ---

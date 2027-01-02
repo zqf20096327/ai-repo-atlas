@@ -46,12 +46,12 @@ landmines 读取项目 lockfile，检索与所固定版本完全对应的开放 
 ```mermaid
 xychart-beta
     title "devanshranjan10/landmines 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-03 11 → 2027-01-01 11（+0）
+2026-12-04 11 → 2027-01-02 11（+0）
 
 
 ---

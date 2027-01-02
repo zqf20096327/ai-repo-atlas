@@ -41,6 +41,18 @@
 > L18: ## 二、月底 3 分钟 AI 订阅断舍离自检表
 > L27: ## 三、用 CoreGold 把“断舍离”真正落地（零基础 4 步）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kimpoungajoyce-cmd/bytedance-seedance-arr-rumor-ai-roi-budget-guide.md 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d8f83b76813b` · [字段定义](../../DATASET.md)*

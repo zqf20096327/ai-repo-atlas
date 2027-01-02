@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/PowerPlatform-DataverseClient-Python 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-22", "2026-12-28", "2027-01-01"]
-    y-axis "stars" 62 --> 67
-    line [63, 64, 65, 66, 66]
+    title "microsoft/PowerPlatform-DataverseClient-Python 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-22", "2026-12-28", "2027-01-02"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 66, 66]
 ```
 
-2026-12-02 63 → 2027-01-01 66（+3）
+2026-12-03 64 → 2027-01-02 66（+2）
 
 
 ---

@@ -41,13 +41,13 @@ lucidrains 维护的教学性仓库，目的在于向学生和希望理解 trans
 
 ```mermaid
 xychart-beta
-    title "lucidrains/learn-attention 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-26", "2027-01-01"]
+    title "lucidrains/learn-attention 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-26", "2027-01-02"]
     y-axis "stars" 61 --> 64
-    line [63, 62, 63, 63]
+    line [62, 63, 63]
 ```
 
-2026-12-02 63 → 2027-01-01 63（+0）
+2026-12-03 62 → 2027-01-02 63（+1）
 
 
 ---

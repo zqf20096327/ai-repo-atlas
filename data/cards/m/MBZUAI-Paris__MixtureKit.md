@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/MBZUAI-Paris/MixtureKit) · [官网](https://mbzuai-paris.github.io/MixtureKit/) · 组织维护
 
-**把多个微调模型组合成 MoE 模型并训练路由的框架**
+**给LLM开发者：把已有微调模型与LoRA组合成MoE并导出**
 
-面向已有基座模型及其多个微调版本的 PyTorch 框架：通过 BTX、Mixtral 式 MoE、BTS 三种方法把微调检查点合并为单一 Mixture-of-Experts 模型，训练逐 token 选择专家的路由（含负载均衡损失、可选专家 LoRA），并提供逐层逐 token 的路由可视化、基于 lm-evaluation-harness 的基准测试、Hugging Face Hub 上传与导出为原生 Mixtral/Qwen3-MoE 格式（可用于 GGUF/llama.cpp/vLLM/MLX）。合并可在笔记本上运行，路由训练需 GPU。ACL 2026 系统演示论文，BSD-3-Clause 许可。
+面向持有微调模型与LoRA适配器的开发者的MoE组合框架：支持Traditional/BTX/BTS三种组合方式、LoRA零落盘合并、稠密模型上采样为细粒度MoE、保留视觉塔的VLM组合；提供Ridge/Prototype路由校准、SFT训练、Delta-SVD压缩、专家增删、量化审计，以及MixtureKit Studio实时路由可视化与SteerMoE推理时引导。合并结果原生导出GGUF/vLLM/MLX，可脱离本库独立加载。以PyPI包与CLI提供，BSD-3-Clause许可，发表于ACL 2026 Demo。
 
 ## 筛选速览
 
@@ -13,45 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种合并方法（BTX/Traditional/BTS）统一于一份 YAML 配置
-- 合并逐张量读写，笔记本内存即可完成
-- 路由训练含负载均衡损失，可选专家 LoRA，支持单卡或多卡
-- 逐层逐 token 的路由可视化（应用/HTML 页/Notebook 内嵌）
+- 将现有微调模型与LoRA适配器组合为MoE模型
+- Ridge校准与SFT路由训练（含DeepSeek-V3偏置）
+- MixtureKit Studio 60fps路由可视化与SteerMoE引导
+- 原生导出GGUF/vLLM/MLX，合并模型无本库依赖
 
 ## 适用场景
 
-- 把数学、代码、语言等多个微调模型合并成一个 MoE 模型
-- 训练并观察路由器如何为每个 token 选择专家
-- 导出为原生 MoE 格式后在 llama.cpp/vLLM 等运行时使用
+- 把多个领域微调模型合并成一个MoE模型
+- 训练并校验MoE路由器，可视化token路由行为
+- 将合并结果导出为GGUF供本地推理
+- 无GPU环境下通过Studio Demo检查路由
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`微调` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L17: language. MixtureKit composes them into a single Mixture-of-Experts model whose routers
-> L49: * **Router training included**: `mixturekit train` trains the routers (or the BTS stitch
+> L5:  Turn the fine-tuned models and LoRA adapters you already have into one Mixture-of-Experts model.
+> L27:   B --> C["Calibrate / Train<br/>Ridge · SFT · DeepSeek-V3 Bias"]
+> L61: ## Supported Models & Runtimes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MBZUAI-Paris/MixtureKit 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2026-12-26", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-18", "2026-12-26", "2027-01-02"]
     y-axis "stars" 40 --> 44
     line [41, 42, 43, 43]
 ```
 
-2026-12-03 41 → 2027-01-01 43（+2）
+2026-12-04 41 → 2027-01-02 43（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `e81142897fe1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7f752d1fc68d` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ProjectDMX/BigRabbit
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护 · 中文 README
 
-**单消费级 GPU 上并行运行多个 AI Agent 的白盒推理引擎**
+**单张消费级 GPU 并行运行多个 AI agent 的本地推理引擎**
 
-面向本地运行的 LLM 推理引擎：在单张消费级 NVIDIA GPU 上以动态 right-sized batching 支持多 Agent 并发推理与多路对话，实时展示 Agent 内部推理过程（br monitor 显示吞吐与显存）。内置 SafeServe 安全监控：缓存探针信号、用注意力追踪工具调用来源、对被标记的调用请求用户审批，自称降低攻击成功率并控制误拦截与解码开销。支持 Qwen/GLM 系列 MoE 模型的 BF16/FP8/NVFP4/GGUF 等权重格式与自研量化格式。提供脚本安装与源码构建两条路径，需 Linux x86-64 与 CUDA 13。
+面向本地的 LLM 推理服务引擎：支持在单张 NVIDIA 消费级 GPU 上以动态批处理并行服务多 agent 与并发会话，内置 br monitor 查看吞吐与显存占用；特色是白盒安全层 SafeServe——缓存模型内部探针信号，用注意力追踪工具调用来源，标记的风险操作需用户批准后才执行，并支持自定义探针标记越狱尝试。支持 Windows 11（WSL2）与 Linux 安装脚本，也可从源码构建（需 uv 与 CUDA 构建工具）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单消费级 GPU 上多 Agent 并发推理（RTX 5090 上给出并发 tok/s 数据）
-- SafeServe 白盒安全监控：探针信号 + 注意力溯源 + 工具调用审批/回放
-- 支持 BF16、FP8、NVFP4、GGUF 及自研 bigrabbit-2bit 等量化格式
-- 提供 DSH Web 界面用于对话与监控
+- 单 GPU 上多 agent 并发推理，动态 right-sized 批处理
+- SafeServe 白盒安全监控：标记工具调用需用户批准，可自定义探针
+- 支持 Qwen/GLM 等语言模型与 Wan2.1 视频生成模型，多量化格式
+- 提供 Windows PowerShell 脚本与 Linux bash 脚本一键安装
 
 ## 适用场景
 
-- 在本地 GPU 上同时运行多个 AI Agent 处理复杂工作流
-- 对 Agent 的工具调用进行审批与安全监控
-- 在受限显存下运行量化 MoE 模型并实时查看吞吐与显存
+- 在一块消费级 GPU 上同时驱动多个本地 AI agent
+- 运行个人 agent 时对其高风险工具调用进行人工审批
+- 本地部署并监控 agent 工作流的吞吐与显存
 
 ## 场景标签
 
@@ -38,22 +38,21 @@
 ## 证据(README 行号)
 
 > L1: BigRabbit — White-Box Serving for Local AI
-> L23: Linux x86-64 · NVIDIA Ampere or newer · CUDA 13 · Memory guide · Image inputs
-> L44: BigRabbit delivers **SOTA single-request performance** and uses dynamic right-sized batching to **maximize throughp
-> L82: source <(curl -fsSL https://github.com/ProjectDMX/BigRabbit/releases/latest/download/install.sh) --yes
+> L34: BigRabbit lets you monitor your agent’s internal reasoning in real time and gives you the final say on any action i
+> L49: BigRabbit delivers **SOTA single-request performance** and uses dynamic right-sized batching to **maximize throughp
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ProjectDMX/BigRabbit 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30", "2027-01-01"]
+    title "ProjectDMX/BigRabbit 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 18 --> 43
-    line [20, 32, 33, 35, 38, 40, 41]
+    line [20, 32, 33, 35, 38, 40, 41, 41]
 ```
 
-2026-12-21 20 → 2027-01-01 41（+21）
+2026-12-21 20 → 2027-01-02 41（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `79dace72411d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8ef37ef7a6d3` · [字段定义](../../DATASET.md)*

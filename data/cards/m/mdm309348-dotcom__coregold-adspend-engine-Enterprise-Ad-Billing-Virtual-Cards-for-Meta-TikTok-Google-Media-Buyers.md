@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "mdm309348-dotcom/coregold-adspend-engine-Enterprise-Ad-Billing-Virtual-Cards-for-Meta-TikTok-Google-Media-Buyers 星数(近 11 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2027-01-01"]
+    title "mdm309348-dotcom/coregold-adspend-engine-Enterprise-Ad-Billing-Virtual-Cards-for-Meta-TikTok-Google-Media-Buyers 星数(近 10 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24", "2027-01-02"]
     y-axis "stars" 106 --> 135
-    line [119, 120, 127, 133, 130, 128, 123, 122, 109, 108, 108]
+    line [120, 127, 133, 130, 128, 123, 122, 109, 108, 108]
 ```
 
-2026-12-03 119 → 2027-01-01 108（-11）
+2026-12-04 120 → 2027-01-02 108（-12）
 
 
 ---

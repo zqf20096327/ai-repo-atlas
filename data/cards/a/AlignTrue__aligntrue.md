@@ -46,12 +46,12 @@ AlignTrue 自述为 AI 的 system of record，围绕可信与可审计组织能�
 ```mermaid
 xychart-beta
     title "AlignTrue/aligntrue 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-03 26 → 2027-01-01 26（+0）
+2026-12-04 26 → 2027-01-02 26（+0）
 
 
 ---

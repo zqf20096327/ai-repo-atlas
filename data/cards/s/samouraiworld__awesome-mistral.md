@@ -1,10 +1,10 @@
 # samouraiworld/awesome-mistral
 
-⭐ 51 · Python · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/samouraiworld/awesome-mistral) · 个人维护
+⭐ 51 · Python · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/samouraiworld/awesome-mistral)
 
-**面向 AI 工程师与开发者的 Mistral 生态资源策展清单**
+**Mistral AI 生态的资源、工具与项目目录清单**
 
-独立社区维护的 Mistral AI 生态目录，收录官方与社区资源：模型家族（API 与开源权重）、开发工具、文档与产品更新。按官方/社区/实验性三类标注条目，标注 star 数快照与发布日期；提供模型许可证说明（Apache 2.0、Modified MIT、Ecosystem Open-Weight License 及其收入门槛条款）、退役时间表与定期审校机制（目标每周，最长间隔 31 天），并附审计、维护流程与安全政策文档。收录不构成 Mistral AI 背书。
+面向 AI 工程师、研究者和开发者的独立社区目录，收录 Mistral AI 生态的模型、开发者工具、研究与产品更新。条目按官方/社区/实验性标注，提供模型家族表格（上下文长度、许可、价格）、许可条款说明（Modified MIT、各代 Ecosystem Open-Weight License）、模型退役日期跟踪，并声明每周定期审阅与审计流程。目录本身不提供模型或服务，仅做信息聚合与链接。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 覆盖模型目录、API 定价、许可证类型与退役日期的结构化快照
-- 区分开源权重可本地部署与托管 API 服务两类可用性
-- 标注 Modified MIT / Ecosystem Open-Weight License 的收入门槛与 MaaS 商业授权要求
-- 定期审校机制：目标每周更新，最长不超过 31 天
+- 按官方/社区/实验性三类标注条目，声明每周定期审阅（不超过 31 天）
+- 模型表格覆盖上下文窗口、许可类型与 API 价格快照
+- 详细梳理各 Mistral 许可条款（收入阈值、Model-as-a-Service 限制）与模型退役日期
 
 ## 适用场景
 
-- 为项目选型 Mistral 模型时查询许可证与退役时间表
-- 查找 Mistral 官方与社区的开发工具和示例资源
-- 评估模型本地部署所需的 GPU 配置与推理路径
+- 查找 Mistral 生态的官方工具与社区项目
+- 对比 Mistral 各模型的许可条款与定价
+- 跟踪模型的废弃与退役时间线
 
 ## 场景标签
 
@@ -38,6 +37,7 @@
 ## 证据(README 行号)
 
 > L3: > A curated list of awesome resources, tools, libraries, and projects for the Mistral AI ecosystem.
+> L5: An independent community directory of Mistral AI models, developer tools, research and product updates. Mistral publ
 > L7: Curated for AI engineers, researchers and developers. Inclusion does not imply endorsement by Mistral AI or compatib
 
 ## 星数曲线
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "samouraiworld/awesome-mistral 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-22", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-22", "2027-01-02"]
     y-axis "stars" 48 --> 52
     line [49, 50, 51, 51]
 ```
 
-2026-12-03 49 → 2027-01-01 51（+2）
+2026-12-04 49 → 2027-01-02 51（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d6b6a9dbe709` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `50eb0e6adc69` · [字段定义](../../DATASET.md)*

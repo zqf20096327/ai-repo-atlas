@@ -46,12 +46,12 @@ Aidevix CLI 是一个 bash 编写的交互式启动器：输入 aidevix 后弹�
 ```mermaid
 xychart-beta
     title "SUNNATBEE/sunnatbeeCLI 星数(近 2 点)"
-    x-axis ["2026-12-23", "2027-01-01"]
+    x-axis ["2026-12-23", "2027-01-02"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-23 21 → 2027-01-01 21（+0）
+2026-12-23 21 → 2027-01-02 21（+0）
 
 
 ---

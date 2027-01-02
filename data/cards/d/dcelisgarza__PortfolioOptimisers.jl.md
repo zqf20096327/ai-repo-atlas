@@ -2,15 +2,15 @@
 
 ⭐ 35 · Julia · EUPL-1.2 · 推送 2026-12-31 · [GitHub](https://github.com/dcelisgarza/PortfolioOptimisers.jl) · [官网](https://dcelisgarza.github.io/PortfolioOptimisers.jl/stable/) · 个人维护
 
-**Julia 投资组合优化库：从价格表到买入股数的完整流程**
+**Julia 投资组合优化库，覆盖从价格表到买入股数**
 
-面向 Julia 的投资组合优化库，覆盖从价格数据到最终买入股数的全流程：价格转收益与资产筛选、多种协方差估计与去噪、先验与观点融合（Black-Litterman、熵池化）、50 余种风险度量、多种优化器与在线组合选择，以及约束、交易成本、交叉验证调参、整数股份分配与 Markdown/HTML 报告。基于 JuMP 构建，不内置求解器，需用户自配 Clarabel、HiGHS 等 JuMP 兼容求解器。组件为不可变估计器，可通过构造函数替换。
+面向量化投资者与研究者的 Julia 组合优化库：把价格转收益、清洗数据、筛选资产，提供 Gerber/Tyler 等协方差估计与去噪，支持四变体 Black-Litterman、熵池化、50+ 风险度量、层级风险平价与嵌套优化、风险预算、约束与交易成本、滚动交叉验证调参，最终将权重转成整数股并输出 Markdown/HTML 报告。基于 JuMP 构建，自带无求解器，需用户指定 Clarabel/HiGHS 等 JuMP 兼容求解器。文档声明示例不构成投资建议。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | EUPL-1.2 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 50 余种风险度量（CVaR、EVaR、RLVaR、回撤、OWA 等）
-- 层级风险平价、HERC、嵌套聚类优化与风险预算
-- 四种 Black-Litterman 变体与熵池化观点融合
-- 基于 JuMP，支持任何 JuMP 兼容求解器
+- 50+ 风险度量（CVaR/EVaR/RLVaR/回撤等）与四种 Black-Litterman 变体
+- 组合式不可变估计器设计：先验、风险度量、约束均可替换
+- 基于 JuMP，可使用任意 JuMP 支持的求解器，自带不含求解器
+- 覆盖从价格数据到整数股分配与报告绘制的完整流程
 
 ## 适用场景
 
-- 构建并回测多资产投资组合优化策略
-- 对协方差矩阵做去噪、收缩与因子建模
-- 用 walk-forward 交叉验证调参并生成组合报告
-- 把优化权重转换为可买入的整数股数
+- 构建并回测均值-风险、风险预算或层级风险平价组合
+- 加入因子敞口、换手率、集中度等约束的组合优化
+- 用滚动交叉验证调参并生成组合报告
 
 ## 场景标签
 
@@ -39,20 +38,21 @@
 ## 证据(README 行号)
 
 > L3: `PortfolioOptimisers.jl` is a portfolio optimisation (portfolio optimization) library for Julia.
-> L78: We compute the returns with `prices_to_returns`. `PortfolioOptimisers.jl` builds its optimisation problems with `Ju
+> L28: - **Risk measures.** The library has over 50 of them. Among them are variance, lower moments, mean absolute deviati
+> L90: We compute the returns with `prices_to_returns`. `PortfolioOptimisers.jl` builds its optimisation problems with `Ju
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dcelisgarza/PortfolioOptimisers.jl 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-17", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-17", "2026-12-18", "2027-01-02"]
     y-axis "stars" 31 --> 36
     line [32, 33, 34, 35, 35]
 ```
 
-2026-12-02 32 → 2027-01-01 35（+3）
+2026-12-03 32 → 2027-01-02 35（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `414339d23492` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1863a376c409` · [字段定义](../../DATASET.md)*

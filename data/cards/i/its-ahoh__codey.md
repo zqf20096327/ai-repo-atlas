@@ -47,12 +47,12 @@ Codey 是面向已使用 Claude Code、Codex、OpenCode 等 coding agent CLI 的
 ```mermaid
 xychart-beta
     title "its-ahoh/codey 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-17", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-17", "2027-01-02"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-12-03 18 → 2027-01-01 19（+1）
+2026-12-04 18 → 2027-01-02 19（+1）
 
 
 ---

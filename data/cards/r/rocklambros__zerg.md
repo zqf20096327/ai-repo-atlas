@@ -45,12 +45,12 @@ ZERG 是 Python CLI 工具，用于编排多个 Claude Code 实例（zergling）
 ```mermaid
 xychart-beta
     title "rocklambros/zerg 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-03 35 → 2027-01-01 35（+0）
+2026-12-04 35 → 2027-01-02 35（+0）
 
 
 ---

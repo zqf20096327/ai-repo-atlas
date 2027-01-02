@@ -40,6 +40,18 @@
 > L21: This repository is a **complete, beginner-to-intermediate data science masterclass** that teaches five interconnect
 > L86: #### 🧠 Pillar 5 — Agentic AI (32 notebooks)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
+```
+
+2027-01-01 44 → 2027-01-02 44（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c10748b2c8d1` · [字段定义](../../DATASET.md)*

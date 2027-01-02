@@ -42,6 +42,18 @@
 > L86: |**GraphProtocol v2.2.0 Supergraph & AI**|Embedded 8-branch supergraph (**321 typed ops**: `system`, `colima`, `doc
 > L120: **Native MCP Stdio Server (`cui mcp` or `colimaui mcp`)** — Exposes **22 typed JSON-RPC 2.0 MCP tools** (`colima_l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vnknowledge2014/omni-colima-ui 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
+```
+
+2027-01-01 41 → 2027-01-02 41（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1aaf011a6ad0` · [字段定义](../../DATASET.md)*

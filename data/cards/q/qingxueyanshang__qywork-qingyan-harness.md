@@ -2,9 +2,9 @@
 
 ⭐ 39 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/qingxueyanshang/qywork-qingyan-harness) · [官网](https://qywork.io) · 组织维护 · 中文 README
 
-**多模型接入、多 Agent 协作的轻量化 Agent 桌面工作台**
+**面向终端用户的多模型多 Agent 协作桌面 Agent 工作台**
 
-以 Agent = Model + Harness 为架构的桌面工作台：模型负责推理，本产品提供工具执行、上下文管理、记忆、技能与任务编排。支持接入 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 三类协议的服务（含本地模型服务），主/子 Agent 可跨模型组成 DAG 协作，带检查点审查与异步执行。工作台覆盖会话、画布（图像/视频生成）、Office 文档、终端与浏览器。Windows 约 41 MiB 安装包，桌面版免装 Bun/Rust；Office 工具需 Python 与文档库，公式重算与 PDF 导出仅限 Windows。
+以 Agent = Model + Harness 为结构的桌面工作台：模型负责推理，本产品提供工具执行、上下文管理、记忆、Skills、MCP 与任务编排，并集成为本地工作台。支持接入 Anthropic Messages、OpenAI Chat Completions、OpenAI Responses 三类接口及兼容服务与本地模型服务，多 Agent 组成 DAG 分工并带检查点审查；可直接用于编程、制作 PPT 与 Office 文档、在画布生成图像与视频。桌面安装包约 41 MiB，采用 QyWork 社区许可（非标准开源许可），部分商业场景须书面授权。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 三类接口协议接入多模型服务，主/子 Agent 可用不同模型
-- 多 Agent 按依赖组成 DAG，支持异步执行与检查点审查
-- 画布批量编排图像、视频与音频生成卡
-- Agent 读取、制作与修改 Word、PPT、Excel
+- 多模型接入：三类接口协议，多服务多模型会话内切换，主/子 Agent 可用不同模型
+- 多 Agent Graph 协作：DAG 依赖、并行分工、异步执行与检查点审查
+- 模块化 Harness：Skills、Memory、MCP、Plugins、Agent Team 均有管理入口
+- 工作台覆盖文件编辑、浏览器与终端、Office 文档读写、画布图像/视频生成
 
 ## 适用场景
 
-- 在本地工作台中让多个模型分工完成编程任务
-- 用画布批量生成角色图、场景图与分镜视频
-- 让 Agent 直接制作可编辑的 PPT 与 Office 文档
-- 配置 MCP 与技能目录定制领域 Agent
+- 用一个工作台接入多家模型服务做编程与代码修改
+- 通过 Agent 编排批量生成角色图、场景图与分镜视频
+- 让 Agent 读取并制作可编辑的 Word、PPT、Excel 文档
+- 组合领域技能、项目记忆与业务系统 MCP 运行领域任务
 
 ## 场景标签
 
-`多智能体` `视频生成` `图像生成` `Agent 框架` · 领域:Agent 开发
+`多智能体` `视频生成` `图像生成` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **支持多模型接入与多 Agent 协作的轻量化 Agent Harness，源码公开。**
 > L5: Agent = Model + Harness。模型负责推理，QyWork 提供工具执行、上下文管理、记忆、技能与任务编排，
-> L7: 或组合领域知识、工具和角色，定制自己的 Agent。
+> L100: |画布|在画布中编排图像、视频与音频生成卡及其连线，运行生成、截取视频帧、导出时间线成片；Agent 可新建、读取、修改与运行画布，也可以在会话中直接生成图像、视频与音频。生成模型可配置在自行添加的模型服务下，登录 QyWork
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "qingxueyanshang/qywork-qingyan-harness 星数(近 10 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-25", "2027-01-01"]
-    y-axis "stars" 27 --> 41
-    line [28, 29, 30, 31, 34, 37, 38, 40, 39, 39]
+    title "qingxueyanshang/qywork-qingyan-harness 星数(近 9 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-25", "2027-01-02"]
+    y-axis "stars" 28 --> 41
+    line [29, 30, 31, 34, 37, 38, 40, 39, 39]
 ```
 
-2026-12-03 28 → 2027-01-01 39（+11）
+2026-12-04 29 → 2027-01-02 39（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e35fac7e2f80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `7386c53616e0` · [字段定义](../../DATASET.md)*

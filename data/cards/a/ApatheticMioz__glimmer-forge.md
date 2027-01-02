@@ -2,9 +2,9 @@
 
 ⭐ 44 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ApatheticMioz/glimmer-forge) · 个人维护
 
-**单卡 RTX 3090 上运行 Muse Glimmer 1.5 30B 的 Rust CUDA 推理引擎**
+**面向单卡 RTX 3090 的 Muse Glimmer 1.5 30B 推理引擎**
 
-以单个 Rust 编译二进制加载 GGUF 权重，在 24 GB RTX 3090（sm_86）上服务 Muse Glimmer 1.5 30B，提供三套 Profile（1M/2M KV 池、abliterated+LoRA），内置 DFlash-2 投机解码、fused LoRA 多适配器与 ViT-G/14 视觉输入。对外提供 OpenAI 与 Anthropic 风格的 HTTP/SSE 接口、工具调用解析、reasoning_effort 与 logprobs 支持。Windows 预编译版本经 GitHub Actions 构建并附带构建来源证明，运行需 CUDA 13.1 运行时（或下载 DLL 包）。
+以 Rust + CUDA 实现的本地推理引擎，运行 Meta Muse Glimmer 1.5 30B，加载标准 GGUF 权重，提供三档运行档位（1M Q4_K、2M IQ3_XXS、Abliterated+LoRA），支持 1M/2M 统一 KV 池、DFlash-2 投机解码、融合 LoRA 多适配器、ViT-G/14 视觉与 RAM/磁盘 KV 分层；以单二进制分发，对外提供 OpenAI 与 Anthropic 兼容的 HTTP/SSE 接口、Prometheus /metrics 与 JSONL 诊断。面向在 24 GB 级单卡上运行该模型的本地部署用户。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制加载 GGUF，1M/2M 统一 KV 池与三套 Profile
-- 原生 OpenAI 与 Anthropic 双协议 HTTP/SSE 服务接口
-- DFlash-2 投机解码、fused LoRA 多适配器、ViT-G/14 视觉输入
-- 预编译版本带 SHA256 校验与 GitHub 构建来源证明
+- 单二进制加载标准 GGUF 权重，三档运行档位
+- 1M/2M 统一 KV 池、DFlash-2 投机解码、运行时多适配器融合 LoRA
+- 提供 OpenAI 与 Anthropic 兼容 HTTP/SSE API 及 Prometheus /metrics
+- 支持 RAM/磁盘 KV 分层与可配置快照缓存
 
 ## 适用场景
 
-- 在单张 RTX 3090 上本地部署 30B 模型进行长上下文推理
-- 用 OpenAI/Anthropic 兼容接口接入现有客户端工具链
-- 运行时切换 LoRA 适配器服务 abliterated 模型
-- 并发长上下文服务场景下控制显存与主机内存占用
+- 在单张 RTX 3090 上本地部署 30B 长上下文模型
+- 为并发编码 agent 提供本地长上下文推理服务
+- 需要运行时加载 LoRA 适配器的推理场景
 
 ## 场景标签
 
@@ -38,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L19: Glimmer Forge is a native Rust + `sm_86` CUDA inference engine for Meta Muse Glimmer 1.5 30B on a single 24 GB RTX 
-> L19: Glimmer Forge is a native Rust + `sm_86` CUDA inference engine for Meta Muse Glimmer 1.5 30B on a single 24 GB RTX 
-> L149: The OpenAI and Anthropic streaming APIs, ATEM tool-call parsing, and the 16-token CoW Radix cache run in this sing
+> L19: Glimmer Forge is a native Rust + CUDA (`sm_86` / `sm_89` / `sm_120`) inference engine for Meta Muse Glimmer 1.5 30B
+> L19: Glimmer Forge is a native Rust + CUDA (`sm_86` / `sm_89` / `sm_120`) inference engine for Meta Muse Glimmer 1.5 30B
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ApatheticMioz/glimmer-forge 星数(近 6 点)"
-    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "ApatheticMioz/glimmer-forge 星数(近 7 点)"
+    x-axis ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 8 --> 47
-    line [11, 17, 21, 29, 38, 44]
+    line [11, 17, 21, 29, 38, 44, 44]
 ```
 
-2026-12-26 11 → 2027-01-01 44（+33）
+2026-12-26 11 → 2027-01-02 44（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `6262eb806101` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b6cb9ec3afff` · [字段定义](../../DATASET.md)*

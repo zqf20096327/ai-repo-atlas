@@ -44,12 +44,12 @@ IEEE TGRS'22 论文《An Empirical Study of Remote Sensing Pretraining》的官�
 ```mermaid
 xychart-beta
     title "ViTAE-Transformer/RSP 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-23", "2026-12-27", "2027-01-02"]
     y-axis "stars" 158 --> 161
     line [159, 160, 160]
 ```
 
-2026-12-23 159 → 2027-01-01 160（+1）
+2026-12-23 159 → 2027-01-02 160（+1）
 
 
 ---

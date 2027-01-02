@@ -45,13 +45,13 @@ Dream 是一款桌面应用，把终端中的 AI agent CLI（Codex、Claude Code
 
 ```mermaid
 xychart-beta
-    title "umami-software/dream 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    title "umami-software/dream 星数(近 3 点)"
+    x-axis ["2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 50 --> 56
-    line [51, 55]
+    line [51, 55, 55]
 ```
 
-2026-12-30 51 → 2027-01-01 55（+4）
+2026-12-30 51 → 2027-01-02 55（+4）
 
 
 ---

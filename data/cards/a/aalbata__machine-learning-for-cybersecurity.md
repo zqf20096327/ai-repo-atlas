@@ -2,9 +2,9 @@
 
 ⭐ 28 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aalbata/machine-learning-for-cybersecurity) · [官网](https://aalbata.github.io/machine-learning-for-cybersecurity/) · 个人维护
 
-**免费的网络安全机器学习课程，含课程、实验与测验**
+**网络安全方向机器学习的免费在线课程（12 单元含实验）**
 
-由阿联酋高等教育技术学院 Dr. Ali Al Bataineh 编写的免费在线课程，属 NSF 资助的 2026 AI in Cybersecurity Education Summer Institute 成果。覆盖两个方向：机器学习在入侵、恶意软件、钓鱼与欺诈检测中的应用，以及机器学习系统自身遭受的攻击与防御（对抗样本、数据投毒、深度伪造、针对语言模型的 prompt injection）。共 12 个单元，每单元含 3 节课、可在 Colab 或笔记本 CPU 上运行的实验、带解答的练习和自测题；代码 MIT 许可，内容 CC BY 4.0。
+由 Higher Colleges of Technology 教师开发、NSF 资助暑期研究项目产出的免费课程，内容分两线：机器学习在入侵、恶意软件、钓鱼、欺诈检测中的应用，以及对抗样本、投毒数据、deepfake 与 prompt injection 等针对 ML 系统的攻击与防御。12 个单元含数学推导、可在 Colab 或笔记本 CPU 运行的实验、练习与自测题，课程网站经 GitHub Pages 发布，全部数字与图表可由源码重建，代码 MIT、内容 CC BY 4.0。
 
 ## 筛选速览
 
@@ -20,25 +20,23 @@
 
 ## 能力要点
 
-- 12 个单元，每单元含课程、实验、练习与自测题
-- 实验可在 Google Colab 或本地 CPU 运行，无需 GPU
-- 全部数据、图表、网页可由 4 个脚本从源码重建
-- 代码 MIT、内容 CC BY 4.0 双许可分发
+- 12 个单元：11 个教学单元各含 3 课、实验、练习与自测题，第 12 单元为项目指南
+- 实验可在 Google Colab 或笔记本 CPU 上运行，无需 GPU 或付费服务
+- 全部数字、图表与网页可由四个命令从源码重建
+- 代码 MIT 许可，课程内容 CC BY 4.0
 
 ## 适用场景
 
-- 学习机器学习在入侵/恶意软件/钓鱼检测中的应用
-- 了解对抗样本、投毒、deepfake 与 prompt injection 攻防
-- 培训预算有限的学生或分析师免费系统学习
-- 教师在教学中引用或复用课程材料
+- 自学机器学习在安全检测中的应用与对抗攻击防御
+- 高校教师将课程用于安全方向教学
+- 无培训预算的安全分析师免费获得系统学习材料
 
 ## 场景标签
 
-`教程课程` `网络安全` · 领域:学习与行业
+`网络安全` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: A free course by Dr. Ali Al Bataineh, Higher Colleges of Technology, United Arab Emirates.
 > L10: The course covers two related subjects. The first is how machine learning is applied to security problems such as i
 > L14: Units 1 to 11 each have three lessons with the mathematics, worked examples and references, labs that run on Google
 
@@ -47,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "aalbata/machine-learning-for-cybersecurity 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-13", "2026-12-25", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-13", "2026-12-25", "2027-01-02"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-12-02 25 → 2027-01-01 28（+3）
+2026-12-03 25 → 2027-01-02 28（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1ca339c162a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `964a45582630` · [字段定义](../../DATASET.md)*

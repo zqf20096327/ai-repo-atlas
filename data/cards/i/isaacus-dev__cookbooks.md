@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "isaacus-dev/cookbooks 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 62 --> 65
-    line [63, 64, 64]
+    title "isaacus-dev/cookbooks 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
 ```
 
-2026-12-03 63 → 2027-01-01 64（+1）
+2026-12-04 64 → 2027-01-02 64（+0）
 
 
 ---

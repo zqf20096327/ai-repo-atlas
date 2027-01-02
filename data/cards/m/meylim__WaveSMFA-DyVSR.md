@@ -42,6 +42,18 @@ WaveSMFA-DyVSR 是一个循环结构的动漫视频超分辨率 PyTorch 模型�
 > L49: On CPU, `Wave.from_pretrained(scale=2)` downloads and verifies the ONNX graph from Hugging Face. Use 4 for 4×. Both
 > L130: Use a separate environment with CUDA-enabled PyTorch 2.6, TensorRT 11.5 and HEVC NVENC. Build engines on the targe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "meylim/WaveSMFA-DyVSR 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3bf5408a3f45` · [字段定义](../../DATASET.md)*

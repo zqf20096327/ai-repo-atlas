@@ -42,13 +42,13 @@ README 为一篇操作教程：以 NVIDIA 与 SpaceXSI 加入 Frontier Model For
 
 ```mermaid
 xychart-beta
-    title "ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide 星数(近 6 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 14 --> 42
-    line [16, 17, 28, 34, 40]
+    line [16, 17, 28, 34, 40, 40]
 ```
 
-2026-12-24 16 → 2027-01-01 40（+24）
+2026-12-24 16 → 2027-01-02 40（+24）
 
 
 ---

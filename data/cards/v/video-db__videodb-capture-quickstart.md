@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · ISC · 推送 2026-12-29 · [GitHub](https://github.com/video-db/videodb-capture-quickstart) · [官网](https://docs.videodb.io/pages/ingest/capture-sdks/overview) · 组织维护
 
-**让 AI agent 实时读取桌面屏幕与声音的开发者 SDK**
+**让 AI Agent 实时读取屏幕与音频的桌面采集 SDK**
 
-VideoDB Capture SDK 提供实时桌面采集能力：后端创建会话并签发短时令牌，桌面客户端据此流式传输屏幕、麦克风与系统音频，云端执行转录、视觉描述、语义索引等 AI 处理，通过 webhook 与 WebSocket 返回结构化事件（2 秒内）。提供 Node.js 与 Python 双 SDK、6 个可本地运行的示例应用（会议助手、生产力追踪、agent 技能录制等）。使用需注册获取 API key，处理在 VideoDB Cloud 上运行。
+VideoDB Capture SDK 是一个实时桌面采集开发工具包：桌面客户端采集屏幕、麦克风与系统音频并流式上传，云端运行转录、视觉索引、音频索引等 AI 处理，通过 Webhook 与 WebSocket 向后端返回带时间戳的结构化事件。架构上后端创建会话并铸造短时令牌，API key 不下发给客户端；开发者自行选择启用的 AI 管线。提供 Node.js 与 Python 包、快速上手示例及六个完整示例应用，桌面采集仅支持 macOS 13+、Windows x64 与 Linux x64（预览）。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ VideoDB Capture SDK 提供实时桌面采集能力：后端创建会话并签发
 
 ## 能力要点
 
-- 采集屏幕、麦克风、系统音频三路通道并返回带时间戳的结构化事件
-- 后端持有 API key、客户端仅用短时会话令牌的令牌分发机制
-- Node.js 与 Python 双语言 SDK，附 6 个可本地运行的完整示例应用
-- 录制桌面工作流并可编译为可复用的 AI-agent 技能（Open Record & Replay）
+- 流式采集屏幕、麦克风与系统音频，2 秒内返回结构化洞察
+- 转录、场景索引、音频索引等 AI 管线由开发者自行选择触发
+- 短时会话令牌机制，API key 保留在服务器端
+- 提供 Node.js/Python SDK 与六个可本地运行的示例应用
 
 ## 适用场景
 
-- 给我的编码 agent 加上屏幕感知和语音感知能力
-- 做实时会议转录和会议纪要工具
-- 做屏幕录制后用自然语言查询内容的应用
+- 给编程 Agent 加上屏幕与语音感知能力
+- 全天录屏并生成工作总结与每日回顾
+- 双通道转录的实时会议助手
+- 录制桌面操作流程并编译为可回放的 Agent 技能
 
 ## 场景标签
 
-`语音识别` `多模态` · 领域:感知与多模态
+`多模态` `语音识别` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L34: The Capture SDK below is for writing code against VideoDB yourself.
 > L40: A real-time desktop capture SDK that lets your AI see and hear what's happening on a user's screen.
 > L42: VideoDB Capture gives AI agents eyes and ears—stream screen, mic, and system audio for real-time processing, delive
+> L34: The Capture SDK below is for writing code against VideoDB yourself.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "video-db/videodb-capture-quickstart 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-03 29 → 2027-01-01 29（+0）
+2026-12-04 29 → 2027-01-02 29（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `37898d7a453a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `89417b5d62bb` · [字段定义](../../DATASET.md)*

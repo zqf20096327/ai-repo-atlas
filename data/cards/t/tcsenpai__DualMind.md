@@ -44,13 +44,13 @@ Python 编写的命令行 AI 对话模拟器：通过 Ollama API 让两个可配
 
 ```mermaid
 xychart-beta
-    title "tcsenpai/DualMind 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "tcsenpai/DualMind 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 59 --> 62
-    line [61, 60]
+    line [61, 60, 60]
 ```
 
-2026-12-03 61 → 2027-01-01 60（-1）
+2026-12-04 61 → 2027-01-02 60（-1）
 
 
 ---

@@ -42,6 +42,18 @@ Finthesis 提供一个将数据、特征、模型、策略与评估器以可插�
 > L115: The central design principle is **contribute once, use the same research engine everywhere**. The engine is indepe
 > L159: Finthesis does not require us to host an LLM. Bring your own MCP-compatible agent, API or local model. Your agent 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "manthanthakker/Finthesis 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 100 --> 102
+    line [101, 101]
+```
+
+2027-01-01 101 → 2027-01-02 101（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `7a5b348f00ac` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L10: ayder-cli is a light, portable agent for your terminal. You choose the model, on your own machine or in the cloud, 
 > L14: - **Agentic workflow** -- the LLM reads files, edits code, runs shell commands, and iterates autonomously with conf
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ayder/ayder-cli 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f0b8ab10d335` · [字段定义](../../DATASET.md)*

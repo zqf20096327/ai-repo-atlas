@@ -2,9 +2,9 @@
 
 ⭐ 42 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gabrielmaialva33/winx-code-agent) · [官网](https://crates.io/crates/winx-code-agent) · 个人维护
 
-**让远程 AI agent 通过 MCP 接入本地开发环境的运行时**
+**为远程 AI agent 提供持久开发环境的 Rust MCP 运行时**
 
-用 Rust 编写的 MCP 运行时，将无法直接访问用户机器的远程 AI agent（如 ChatGPT 及其他 MCP 客户端）连接到本地或远程开发环境。核心机制：winxd 守护进程管理控制平面，每个会话由 winx-guardian 持有 PTY，HTTP 断连后会话可恢复；提供持久 shell 会话、令牌预算的文件读取、单一 EditFiles 受控编辑协议、tree-sitter 代码导航，以及三种权限模式（完全/只读/命令白名单）。主部署路径为 Streamable HTTP（默认仅回环绑定、强制 bearer token），stdio 供本地客户端使用。作者说明它面向不在本机的 agent，不替代 Claude Code、Codex 等本地工具。
+以 Rust 实现的 MCP 运行时，将远程 AI agent（ChatGPT 等 MCP 客户端）接入其本身无法直接触达的本地或远程开发环境。提供持久化 PTY 会话（HTTP 断连后可恢复）、受控文件编辑（单一 EditFiles 工具、原子提交、可撤销）、token 预算化的输出压缩与代码导航。主部署路径为绑定 loopback、要求强 bearer token 的 Streamable HTTP 端点，stdio 供本地客户端使用；分离的 winxd 控制面与 winx-guardian 进程保障会话跨重启存活。以 cargo install 分发，支持 Linux/macOS/Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- PTY 会话跨 HTTP 断连、客户端重启与适配器升级保持存活
-- 三种工作模式（wcgw/architect/code_writer）与 tree-sitter 命令白名单解析
-- 单一 EditFiles 工具：计划/提交引擎、原子写入、校验与撤销
-- tree-sitter CodeMap 支持 13 种语言的符号导航，输出按 token 预算裁剪
+- 持久化 PTY 会话，跨 HTTP 断连与守护进程重启恢复
+- 单一 EditFiles 受控编辑协议：原子批次、验证、撤销
+- token 预算化输出：终端渲染去噪、无损折叠重复行
+- 三种工作区模式（wcgw/architect/code_writer）与可选 Landlock 沙箱
 
 ## 适用场景
 
-- 让 ChatGPT 等云端 agent 在我的本地开发环境里执行命令和改代码
-- 多个 MCP 客户端共享同一个开发环境的持久会话
-- 对 agent 可执行的命令做白名单限制，按只读或受限模式运行
+- 让云端 agent 在我的本地开发环境执行命令与编辑文件
+- 在 ChatGPT 等托管客户端中复用本地终端会话
+- 为多个 MCP 客户端提供同一个持久化开发环境
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L15:  An MCP runtime that connects remote AI agents to the development environments they cannot reach on their own.
 > L26: Winx is an **MCP runtime that connects remote AI agents** (ChatGPT and other MCP clients) to local or remote
-> L29: a hardened **Streamable HTTP** endpoint; stdio remains fully supported for local MCP clients.
+> L36: On Linux, macOS, and native Windows, Winx separates the MCP adapter from the processes that own each PTY. `winxd`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "gabrielmaialva33/winx-code-agent 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-17", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-17", "2027-01-02"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-12-02 41 → 2027-01-01 42（+1）
+2026-12-03 41 → 2027-01-02 42（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `2b9c5fb549bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ec03f14e4d9b` · [字段定义](../../DATASET.md)*

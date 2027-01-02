@@ -45,13 +45,13 @@ Andrej Karpathy 的 llama2.c 的 Haskell 移植：整个程序（tokenizer、tra
 
 ```mermaid
 xychart-beta
-    title "chris-ch/llama2.hs 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "chris-ch/llama2.hs 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-31 4 → 2027-01-01 5（+1）
+2026-12-31 4 → 2027-01-02 5（+1）
 
 
 ---

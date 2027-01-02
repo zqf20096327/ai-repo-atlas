@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EndlessBlueWJL/schengen-visa-guide 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-17", "2027-01-01"]
+    title "EndlessBlueWJL/schengen-visa-guide 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-17", "2027-01-02"]
     y-axis "stars" 33 --> 36
-    line [34, 35, 34, 34]
+    line [35, 34, 34]
 ```
 
-2026-12-02 34 → 2027-01-01 34（+0）
+2026-12-03 35 → 2027-01-02 34（-1）
 
 
 ---

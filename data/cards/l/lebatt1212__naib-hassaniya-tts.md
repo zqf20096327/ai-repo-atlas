@@ -40,6 +40,18 @@
 > L22: A **LoRA parameter-efficient fine-tune** of `k2-fsa/OmniVoice` adapted for **Hassaniya Arabic (`mey`)** and Maurita
 > L33: - **Base Model:** `k2-fsa/OmniVoice` (discrete non-autoregressive diffusion language model initialized from `Qwen/Q
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lebatt1212/naib-hassaniya-tts 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `65622e480d3e` · [字段定义](../../DATASET.md)*

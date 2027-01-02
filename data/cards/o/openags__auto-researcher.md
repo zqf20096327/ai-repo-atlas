@@ -45,12 +45,12 @@ OpenAGS 是开源 TypeScript/Node.js 框架，编排一组 AI agent 协作完成
 ```mermaid
 xychart-beta
     title "openags/auto-researcher 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-09", "2027-01-02"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-03 11 → 2027-01-01 12（+1）
+2026-12-04 11 → 2027-01-02 12（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L7: A local agent that drafts chat replies in your voice. Paste a message, get a draft, then accept, edit or reject it.
 > L16: - **It stays on your machine.** The models run locally through Ollama. There's no account and no cloud.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "priyamgupta281/mini_me 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2027-01-01 9 → 2027-01-02 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b9e732f49038` · [字段定义](../../DATASET.md)*

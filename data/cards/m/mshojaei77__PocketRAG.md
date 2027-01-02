@@ -41,6 +41,18 @@ PocketRAG 是一个精简的 Python 参考实现，覆盖本地文档 RAG 的完
 > L18: - Generate an answer using a local Ollama model.
 > L65: The current prototype is designed for local Ollama use, not a cloud service. It does not provide verified page cita
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mshojaei77/PocketRAG 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
+```
+
+2027-01-01 41 → 2027-01-02 41（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `97fd7e2c8174` · [字段定义](../../DATASET.md)*

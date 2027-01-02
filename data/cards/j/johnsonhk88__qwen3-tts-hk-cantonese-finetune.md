@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "johnsonhk88/qwen3-tts-hk-cantonese-finetune 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-18", "2026-12-26", "2027-01-01"]
+    title "johnsonhk88/qwen3-tts-hk-cantonese-finetune 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-18", "2026-12-26", "2027-01-02"]
     y-axis "stars" 36 --> 40
-    line [38, 37, 38, 39, 39]
+    line [37, 38, 39, 39]
 ```
 
-2026-12-03 38 → 2027-01-01 39（+1）
+2026-12-04 37 → 2027-01-02 39（+2）
 
 
 ---

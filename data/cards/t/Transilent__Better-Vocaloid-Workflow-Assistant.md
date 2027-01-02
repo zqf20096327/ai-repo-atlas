@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) · [官网](https://vwa.transilent.dev) · 个人维护 · 中文 README
 
-**歌声合成本地工作台与 MCP 服务器，服务 AI agent**
+**Windows 歌声合成工作台，向 AI agent 开放本地 MCP 服务**
 
-面向 Windows x64 的歌声合成歌曲制作桌面工具，将翻唱/人声项目的前后期步骤整合到一个工作区：人声/伴奏分离、自动转写（本地音视频或 B 站链接）、参考人声注入既有乐谱、歌词审校与快速调音、渲染 QA 对比、Vocal Repair、16 轨混音、PV 视频与 16+ 项目格式互转。默认不覆盖源文件。通过 PyPI 包 vwa-mcp 提供 MCP 服务器（10 个工具、25 个 song_ops 动作），并附可安装 Agent Skill。自身不捆绑商业歌声库或合成引擎，最终渲染仍在外部编辑器中完成。
+面向歌声合成翻唱与人声项目的桌面工作台，将前置（人声/伴奏分离、自动转谱、参考注入）与后置（审校快调、渲染 QA、人声修复、多轨混音、PV 交付、16+ 工程格式互转）步骤整合在同一工作区，默认写新文件不覆盖源工程。不捆绑商业声库与合成引擎，最终渲染仍在用户所选编辑器中进行。同时通过 PyPI 包 vwa-mcp 与注册表条目提供本地 MCP 服务（10 个工具、25+ song_ops 动作），供 AI agent 调用。仅支持 Windows 10/11 x64，AI 模型包为可选下载。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 人声/伴奏分离、自动转写与参考人声注入乐谱
-- 16+ 项目格式读取与转换（SVP/VPR/ACEP/USTX/MusicXML 等）
-- vwa-mcp 提供 MCP 服务器与可安装 Agent Skill
-- 自动硬件检测：NVIDIA CUDA / DirectML / WebGPU / CPU
+- 自动转谱与人声分离，支持普通话/粤语/日语/英语歌词识别
+- 读取并互转 SVP/VPR/ACEP/USTX/VSQX 等 16+ 工程与歌词格式
+- 内置 16 轨实时混音器与 REAPER .rpp 导出
+- 提供 vwa-mcp PyPI 包与 Agent Skill，支持 claude-code/codex/cursor 等客户端注册
 
 ## 适用场景
 
-- 为翻唱项目批量分离人声并自动生成转写乐谱
-- 把导出的工程直接发送到 TuneLab 或 ACE Studio
-- 让 AI agent 通过 MCP 调用乐谱审校与格式转换能力
-- 多轨混音与 PV 成片交付
+- 从音频或 B 站链接批量生成干声并自动转谱到所选歌声编辑器
+- 在多个歌声合成工程格式之间做转换与审校修改
+- 分离人声/伴奏后做多轨混音并导出 PV 成片
+- 让本地 AI agent 通过 MCP 检查乐句、附加汉字、做转音 QA 与格式转换
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L37: VWA (Vocaloid Workflow Assistant) is a song-centric Windows desktop tool that groups common pre- and post-productio
-> L50:  - Automatic tempo estimation, note transcription, reference pitch extraction, independent MIDI shared-note suppres
-> L92: VWA ships both a cross-platform pure-Python package **`vwa-mcp`** on PyPI and the Official MCP Registry (`io.github
+> L43: > VWA does not bundle commercial voicebanks or synthesis engines. Final vocal rendering still runs in your chosen e
+> L48:  - Dual top-level modes: **Auto-Transcribe from Audio** (local audio/video or Bilibili URLs, batch queue, arbitrary
+> L91: VWA ships both a cross-platform pure-Python package **`vwa-mcp`** on PyPI and the Official MCP Registry (`io.github
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Transilent/Better-Vocaloid-Workflow-Assistant 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-02"]
     y-axis "stars" 39 --> 45
     line [40, 41, 42, 43, 44, 44]
 ```
 
-2026-12-23 40 → 2027-01-01 44（+4）
+2026-12-23 40 → 2027-01-02 44（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `af52f5901877` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `119180fc66c3` · [字段定义](../../DATASET.md)*

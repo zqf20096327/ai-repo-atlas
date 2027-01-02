@@ -47,12 +47,12 @@ Rust 编写的 CLI/TUI 安装器与性能面板，面向消费级 AMD Radeon GPU
 ```mermaid
 xychart-beta
     title "scooter-lacroix/Stan-s-ML-Stack 星数(近 2 点)"
-    x-axis ["2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-27", "2027-01-02"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-12-27 56 → 2027-01-01 56（+0）
+2026-12-27 56 → 2027-01-02 56（+0）
 
 
 ---

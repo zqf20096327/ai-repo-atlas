@@ -42,6 +42,18 @@ Openlisten 是一个免费、自托管的社交聆听工具，监控 X、Hacker 
 > L31: - **AI triage:** relevance score plus labels: bug, feature_request, complaint, question, lead, praise, competitor_m
 > L36: - **MCP server** so agents can search mentions, read briefs and create Linear issues (see Use it from Claude or Cod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Paul-Taiwo/openlisten 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `98ae1cfdb0d3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · HTML · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Spike8086/CloverPal) · 个人维护 · 中文 README
 
-**Android 离线 LLM 客户端，支持多角色群聊扮演**
+**Android 离线 LLM 客户端：本地多角色扮演与语音识别**
 
-面向 Android 的完全离线 LLM 客户端，基于针对 ARMv8.4 DotProd 优化的 llama.cpp 在设备端推理，数据不出手机。功能包括 HTML 实时预览、.txt/.docx/.pdf 文档读入上下文、KaTeX 数学渲染、基于 whisper.cpp 的 99 语言离线语音识别，以及多角色群聊的 Offline Silly Tavern 模式。通过 HuggingFace/ModelScope 一键下载或外部直读导入 GGUF 模型。iOS 版标注为即将推出。
+完全离线运行的 Android LLM 客户端，基于 llama.cpp（ARMv8.4 DotProd 优化）在设备端推理 GGUF 模型。功能包括多角色群聊（2–3 个 AI 角色互相对话）的离线 Silly Tavern 模式、whisper.cpp 离线语音识别（99 种语言）、文档解析（txt/docx/pdf 读入上下文）、LaTeX 渲染、HTML 沙盒实时预览、会话管理与 HuggingFace/ModelScope 一键下载模型。提供 Android APK 下载，iOS 版本标注为即将推出。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- llama.cpp（ARMv8.4 DotProd 优化）设备端 GGUF 推理
+- 100% 设备端推理，数据不离开手机
+- 多 AI 角色群聊的 Offline Silly Tavern 模式
 - whisper.cpp 离线语音识别，自动检测 99 种语言
-- Offline Silly Tavern 多角色群聊（2–3 个 AI 角色）
-- 7 语言界面与主题自定义
+- 支持 Qwen3.5/Qwen3/Gemma/LLaMA 等 GGUF 架构与思考预算控制
 
 ## 适用场景
 
-- 在 Android 手机上无需网络运行本地 GGUF 模型对话
-- 创建多个角色让它们在群聊中互相扮演对话
-- 把 PDF/DOCX 文档读入聊天上下文提问
+- 在 Android 手机上离线运行本地大模型聊天
+- 让多个自定义 AI 角色在群聊中互相扮演对话
+- 离线将语音转文字并送入本地模型处理
+- 读取本地 docx/pdf 文档并基于其内容提问
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `语音识别` `推理引擎` · 领域:对话与助手
+`聊天机器人` `语音识别` `文档解析` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -44,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "Spike8086/CloverPal 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27, 27]
+    title "Spike8086/CloverPal 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-30", "2027-01-02"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27, 27]
 ```
 
-2026-12-03 24 → 2027-01-01 27（+3）
+2026-12-04 25 → 2027-01-02 27（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `52d81d2aa49b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e284865b7480` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TimeCopilot/foundationforecast 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-22", "2027-01-01"]
-    y-axis "stars" 37 --> 43
-    line [38, 39, 40, 42, 42]
+    title "TimeCopilot/foundationforecast 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-22", "2027-01-02"]
+    y-axis "stars" 38 --> 43
+    line [39, 40, 42, 42]
 ```
 
-2026-12-02 38 → 2027-01-01 42（+4）
+2026-12-03 39 → 2027-01-02 42（+3）
 
 
 ---

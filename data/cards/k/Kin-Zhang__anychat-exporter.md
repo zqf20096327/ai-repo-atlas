@@ -40,6 +40,18 @@
 > L3: A GreasyFork script to export the chat history of ChatGPT, Claude, AI Google Studio and Gemini in various formats, i
 > L11: <align>Install `Tampermonkey` </align>
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kin-Zhang/anychat-exporter 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6daa584d714c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/mrconter1/vibemathed) · [官网](https://vibemathed.com) · 组织维护
 
-**记录被 AI 求解的数学问题的社区策展目录**
+**记录 AI 求解数学问题的社区策展目录站**
 
-vibemathed.com 的源码仓库：一个由社区维护的网站，追踪、策展已被 AI 模型完全或部分解决的数学问题，覆盖 12 个数学领域共 1,546 条条目，每条标注结果、状态、验证阶梯（从 Lean 内核校验到有争议）、AI 贡献层级与显著性分数。提交经策展人审核后发布，附公开队列与变更日志。数据集通过 API 提供，站点代码基于 Next.js + CockroachDB，可本地部署。
+vibemathed.com 是一个社区策展的数学问题求解记录：追踪 1,546 条被 AI 模型全部或部分解决的数学问题，每条包含结果/状态、验证等级（从 Lean 内核检查到争议）、AI 贡献层级、重要性与贡献度双评分，全部附可核查的一手来源并区分未审/部分/争议结果。提供公开数据集 API（CC BY 4.0）、社区提交-审稿流程，并用 GitHub Workflow 重建 Lean 证明做站点确认。源码为 Next.js 全栈应用，可本地部署。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ vibemathed.com 的源码仓库：一个由社区维护的网站，追踪、策�
 
 ## 能力要点
 
-- 1,546 条条目按验证阶梯与 AI 贡献层级标注
-- Frontiers 机制追踪矩阵乘法指数、素数间隔等量的演进阶梯
-- 附带 Lean 证明仓库的自动重建验证工作流（verify-lean.yml）
-- 全量数据集可通过 /api/dataset 获取，内容按 CC BY 4.0 授权
+- 1,546 条记录、12 个数学领域，537 条完全解决、721 条候选待审
+- 验证阶梯（Lean 内核检查至争议）与 AI 贡献分层标注
+- CI 自动重建 Lean 证明并打印公理使用情况
+- 公开数据集 API 与 problems.json 种子快照
 
 ## 适用场景
 
-- 查找某个数学问题是否已被 AI 模型解决及证据来源
-- 提交或审核 AI 求解数学问题的条目
-- 以 API 形式批量获取 AI 数学成果数据集
+- 查找某数学问题是否已被 AI 模型解决及来源
+- 查看 AI 对前沿数学量（如矩阵乘法指数）的推进记录
+- 本地部署一个社区策展数据站点
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: **vibemathed.com** is a community of mathematicians
 > L4: and enthusiasts tracking, curating and cataloguing the mathematical problems
-> L5: that have been solved, fully or partially, by AI models - from famous
+> L15: 1,546 tracked entries across twelve areas of mathematics, 537 of them fully
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mrconter1/vibemathed 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-10", "2027-01-02"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-12-03 36 → 2027-01-01 37（+1）
+2026-12-04 36 → 2027-01-02 37（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9a8bb7e1df7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c9e50680604e` · [字段定义](../../DATASET.md)*

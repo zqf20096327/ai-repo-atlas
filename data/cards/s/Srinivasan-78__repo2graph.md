@@ -47,12 +47,12 @@ repo2graph 用 tree-sitter 解析仓库生成调用/导入/共变图，再以 BM
 ```mermaid
 xychart-beta
     title "Srinivasan-78/repo2graph 星数(近 2 点)"
-    x-axis ["2026-12-21", "2027-01-01"]
+    x-axis ["2026-12-21", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2027-01-01 10（+0）
+2026-12-21 10 → 2027-01-02 10（+0）
 
 
 ---

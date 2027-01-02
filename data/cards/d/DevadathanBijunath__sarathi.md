@@ -43,6 +43,18 @@
 > L44: |`what's on my screen`, `summarize my clipboard`|reads the words and explains them, on your computer|
 > L69: Get the voice in the **Setup** tab on a Mac (123 MB) or the **AI** tab on Windows (232 MB). It all runs on your com
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DevadathanBijunath/sarathi 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9a89a95c2ac1` · [字段定义](../../DATASET.md)*

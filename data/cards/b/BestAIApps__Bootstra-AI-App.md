@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BestAIApps/Bootstra-AI-App 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-18", "2027-01-01"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    title "BestAIApps/Bootstra-AI-App 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-18", "2027-01-02"]
+    y-axis "stars" 39 --> 42
+    line [40, 41, 41]
 ```
 
-2026-12-03 39 → 2027-01-01 41（+2）
+2026-12-04 40 → 2027-01-02 41（+1）
 
 
 ---

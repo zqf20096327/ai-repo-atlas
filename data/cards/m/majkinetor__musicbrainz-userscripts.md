@@ -40,6 +40,18 @@
 > L1: # String Theory
 > L7: Import releases, credits, covers, ISRCs and links from the streaming platforms; match artists and recordings in one 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "majkinetor/musicbrainz-userscripts 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2027-01-01 42 → 2027-01-02 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `63379812ea92` · [字段定义](../../DATASET.md)*

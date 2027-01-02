@@ -46,12 +46,12 @@ Python 库，将 Qiskit 的量子分类算法与 pyRiemann 的黎曼几何结合
 ```mermaid
 xychart-beta
     title "pyRiemann/pyRiemann-qiskit 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-02 30 → 2027-01-01 30（+0）
+2026-12-03 30 → 2027-01-02 30（+0）
 
 
 ---

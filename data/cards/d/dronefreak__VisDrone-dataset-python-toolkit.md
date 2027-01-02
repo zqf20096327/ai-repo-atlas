@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dronefreak/VisDrone-dataset-python-toolkit 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-31", "2027-01-01"]
-    y-axis "stars" 87 --> 91
-    line [88, 89, 90, 90]
+    title "dronefreak/VisDrone-dataset-python-toolkit 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-02"]
+    y-axis "stars" 88 --> 91
+    line [89, 90, 90]
 ```
 
-2026-12-02 88 → 2027-01-01 90（+2）
+2026-12-03 89 → 2027-01-02 90（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 21 --> 37
-    line [22, 27, 36]
+    line [22, 27, 36, 36]
 ```
 
-2026-12-30 22 → 2027-01-01 36（+14）
+2026-12-30 22 → 2027-01-02 36（+14）
 
 
 ---

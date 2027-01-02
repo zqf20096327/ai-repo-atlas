@@ -41,6 +41,18 @@
 > L22: |`«aprender-lean»`|lakefile.toml (`srcDir = "core"`)|`AprenderLeanCore`|None (pure Lean 4)|43|355|3|
 > L127: |2. 100% Coverage & Axiom Pin|100% of theorems (416/416) audited in core/Axioms.lean & math/Axioms.lean against `[
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paiml/aprender-lean 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4bf0a43ede9b` · [字段定义](../../DATASET.md)*

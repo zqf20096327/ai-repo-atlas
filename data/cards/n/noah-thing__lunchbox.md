@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · 推送 2026-12-30 · [GitHub](https://github.com/noah-thing/lunchbox) · [官网](https://mylunchbox.dev) · 个人维护
 
-**桌面共享 agent 房间：多厂商 CLI agent 协作同一任务**
+**让多家 CLI agent 同室协作的桌面应用**
 
-基于 Electron 的桌面应用，把 Claude Code、Codex、Grok Build、Antigravity、OpenCode 等 CLI agent 与本地模型放进同一会话，共享同一记忆，相互移交任务并校验彼此结果；某个 agent 达到用量上限时由下一个接续。使用用户在各厂商已有的登录与套餐，数据不经 Lunchbox 服务器。提供 Pool 用量汇总、缓存优化 Savings、25 个 Flows 定时任务模板、四级权限模式与命令拦截规则。
+Electron 桌面应用，把 Claude Code、Codex、Grok Build、Antigravity、OpenCode 等命令行 agent 以及 Ollama/LM Studio/llama.cpp 本地模型放在同一个房间里协作：共享记忆、互相移交任务、互相核验结果，某个 agent 达到用量上限后由下一个接续。每个工具使用用户已有的登录与套餐，数据不经 Lunchbox 服务器，每日仅发送匿名计数。提供 Plan/Ask/Auto/Full access 四级权限模式、命令黑名单、消息前文件夹快照回滚、缓存节省统计与定时 Flows。提供 macOS/Windows/Linux 安装脚本与安装包。
 
 ## 筛选速览
 
@@ -16,25 +16,25 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多厂商 agent 同房间协作，共享版本化记忆块，按增量发送
-- 用量上限自动切换接续 agent 并交接任务简报
-- Proof 机制要求测试通过声明附带修改后的 0 退出运行记录
-- Plan/Ask/Auto/Full access 四级模式与 `rm -rf ~` 等命令拦截
+- 多 agent 同房间协作：共享记忆、任务移交、结果核验（声明测试通过需有匹配的 0 退出命令）
+- 用量上限接续与 Stacks 多账号轮换，Pool 汇总各计划余量
+- Plan/Ask/Auto/Full access 四级权限模式与命令黑名单策略
+- 房间以 .jsonl 存储、消息前快照支持回退/fork/导出，附 25 个定时 Flows 模板
 
 ## 适用场景
 
-- 让 Claude、Grok、Codex 在同一任务上分工协作并互相校验
-- 本地模型（Ollama/LM Studio/llama.cpp）与云端 agent 混合编队
-- 按日程自动运行夜间测试、SEO 检查等定时流程
-- 汇总各订阅套餐与 API key 的用量与重置时间
+- 让 Claude Code 规划、Grok 检索 X、Codex 写页面并跑测试，一个任务多 agent 接力
+- 某个 agent 用量用尽时自动换下一个接续同一任务
+- 用 Ollama/LM Studio/llama.cpp 本地模型参与团队协作房间
+- 定时执行夜间测试或每周 SEO 检查等流程
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "noah-thing/lunchbox 星数(近 10 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-30", "2027-01-01"]
+    title "noah-thing/lunchbox 星数(近 11 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-28", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 18 --> 32
-    line [19, 20, 21, 22, 25, 26, 27, 28, 30, 31]
+    line [19, 20, 21, 22, 25, 26, 27, 28, 30, 31, 31]
 ```
 
-2026-12-03 19 → 2027-01-01 31（+12）
+2026-12-04 19 → 2027-01-02 31（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8233732bc219` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `32dae96f67bb` · [字段定义](../../DATASET.md)*

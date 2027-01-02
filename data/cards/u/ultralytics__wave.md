@@ -45,13 +45,13 @@ Ultralytics WAVE（Waveform Vector Exploitation）为全波形飞行时间粒子
 
 ```mermaid
 xychart-beta
-    title "ultralytics/wave 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-09", "2027-01-01"]
-    y-axis "stars" 90 --> 98
-    line [91, 94, 95, 97, 97]
+    title "ultralytics/wave 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-09", "2027-01-02"]
+    y-axis "stars" 93 --> 98
+    line [94, 95, 97, 97]
 ```
 
-2026-12-02 91 → 2027-01-01 97（+6）
+2026-12-03 94 → 2027-01-02 97（+3）
 
 
 ---

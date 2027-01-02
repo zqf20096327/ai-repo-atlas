@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hearmeman24/Magi2-ComfyUI-HmAI 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "Hearmeman24/Magi2-ComfyUI-HmAI 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 10
-    line [3, 6, 9]
+    line [3, 6, 9, 9]
 ```
 
-2026-12-30 3 → 2027-01-01 9（+6）
+2026-12-30 3 → 2027-01-02 9（+6）
 
 
 ---

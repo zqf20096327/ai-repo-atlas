@@ -44,13 +44,13 @@ pyLLMSearch 提供基于 YAML 配置的本地文档问答（RAG）系统：解�
 
 ```mermaid
 xychart-beta
-    title "snexus/llm-search 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 660 --> 663
-    line [662, 661, 661]
+    title "snexus/llm-search 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 660 --> 662
+    line [661, 661]
 ```
 
-2026-12-03 662 → 2027-01-01 661（-1）
+2026-12-04 661 → 2027-01-02 661（+0）
 
 
 ---

@@ -44,13 +44,13 @@ NimbleChonk 是 Linux 下的 C++20/CUDA/AVX-512 推理引擎与 OpenAI 兼容服
 
 ```mermaid
 xychart-beta
-    title "hamb1y/nimblechonk 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "hamb1y/nimblechonk 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 0 --> 96
-    line [4, 53, 88]
+    line [4, 53, 88, 88]
 ```
 
-2026-12-30 4 → 2027-01-01 88（+84）
+2026-12-30 4 → 2027-01-02 88（+84）
 
 
 ---

@@ -45,12 +45,12 @@ Swift/SwiftUI 编写的 macOS 菜单栏翻译应用：连接用户自选的翻�
 ```mermaid
 xychart-beta
     title "SherlockGougou/MenuTranslate 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-03 5 → 2027-01-01 5（+0）
+2026-12-04 5 → 2027-01-02 5（+0）
 
 
 ---

@@ -46,12 +46,12 @@ RPipe 是研究项目的代码模板：用 study.yaml 与 experiment_config.yaml
 ```mermaid
 xychart-beta
     title "DreamSoul-AI/RPipe 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-02 25 → 2027-01-01 25（+0）
+2026-12-03 25 → 2027-01-02 25（+0）
 
 
 ---

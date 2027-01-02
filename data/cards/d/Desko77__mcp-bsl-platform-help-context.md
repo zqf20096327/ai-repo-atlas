@@ -44,13 +44,13 @@ Python 实现的 MCP 服务器（Kotlin 版 mcp-bsl-platform-context 的移植�
 
 ```mermaid
 xychart-beta
-    title "Desko77/mcp-bsl-platform-help-context 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    title "Desko77/mcp-bsl-platform-help-context 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
 ```
 
-2026-12-02 19 → 2027-01-01 20（+1）
+2026-12-03 20 → 2027-01-02 20（+0）
 
 
 ---

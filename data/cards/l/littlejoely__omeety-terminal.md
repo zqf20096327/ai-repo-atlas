@@ -47,12 +47,12 @@ Chrome/Edge 扩展加本地 Host：在浏览器侧栏运行真实 PTY 终端，�
 ```mermaid
 xychart-beta
     title "littlejoely/omeety-terminal 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-02 21 → 2027-01-01 21（+0）
+2026-12-03 21 → 2027-01-02 21（+0）
 
 
 ---

@@ -47,12 +47,12 @@ F4Code 是 T3 Code 的非官方分支（MIT 许可），通过 Node WebSocket �
 ```mermaid
 xychart-beta
     title "FantasyAILab/f4code 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-31 6 → 2027-01-01 6（+0）
+2026-12-31 6 → 2027-01-02 6（+0）
 
 
 ---

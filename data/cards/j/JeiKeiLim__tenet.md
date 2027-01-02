@@ -46,12 +46,12 @@ Tenet 是一个运行在 Claude Code、OpenCode、Codex 等编码 agent 之上�
 ```mermaid
 xychart-beta
     title "JeiKeiLim/tenet 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 94 --> 96
     line [95, 95]
 ```
 
-2026-12-02 95 → 2027-01-01 95（+0）
+2026-12-03 95 → 2027-01-02 95（+0）
 
 
 ---

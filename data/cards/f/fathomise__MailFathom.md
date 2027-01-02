@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fathomise/MailFathom 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    title "fathomise/MailFathom 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
 ```
 
-2026-12-03 22 → 2027-01-01 23（+1）
+2026-12-04 23 → 2027-01-02 23（+0）
 
 
 ---

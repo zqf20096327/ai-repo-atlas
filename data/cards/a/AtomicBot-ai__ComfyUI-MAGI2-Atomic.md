@@ -45,13 +45,13 @@ ComfyUI 自定义节点，为量化 MAGI-2 482B 模型提供原生 CUDA 采样�
 
 ```mermaid
 xychart-beta
-    title "AtomicBot-ai/ComfyUI-MAGI2-Atomic 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "AtomicBot-ai/ComfyUI-MAGI2-Atomic 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 13
-    line [4, 12]
+    line [4, 12, 12]
 ```
 
-2026-12-31 4 → 2027-01-01 12（+8）
+2026-12-31 4 → 2027-01-02 12（+8）
 
 
 ---

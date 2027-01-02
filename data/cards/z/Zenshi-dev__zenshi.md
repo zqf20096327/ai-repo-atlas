@@ -41,6 +41,18 @@
 > L40: |Multi-provider router|Translates streaming requests across OpenAI Chat, OpenAI Responses, Anthropic Messages, and 
 > L50: - **Desktop app**: Native installers for Windows, macOS, and Linux, with system-proxy-aware streaming auto-updates.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zenshi-dev/zenshi 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
+```
+
+2027-01-01 52 → 2027-01-02 52（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c25759d24ade` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/EnragedAntelope/comfyui-identity-forge) · [官网](https://enragedantelope.github.io/comfyui-identity-forge/gallery/cosplay/) · 个人维护
 
-**ComfyUI 角色设定节点：下拉选择生成可复现的角色提示词**
+**ComfyUI 角色描述生成节点：下拉选择即可产出可复现角色提示词**
 
-作为 ComfyUI 自定义节点包，将下拉框选择转换为自然语言角色描述文本与 JSON，供图像模型渲染使用。字段可为 Random（随机）、锁定值或 None（省略），由约束引擎避免特征冲突；seed 驱动保证可复现。节点含人物、Archetype、Cosplayer（含手写服装描述）、Creature、Modifier、Vault 存取、Turnaround/表情/服装/场景/年龄表等，可通过 upstream 输入串联。安装为克隆到 custom_nodes 目录，无 Python 依赖。
+一组 ComfyUI 自定义节点，将下拉选项转换为自然语言角色描述（prompt_text/prompt_json），供图像模型渲染。核心机制是约束引擎自动消除属性矛盾（如发型与胡须冲突），字段支持 Random/Lock/None 三态，seed 驱动可复现。节点涵盖随机人物、原型装扮、跨性别 cosplay（含手写考据的服装描述）与生物形态改造，另有 Turnaround/Expression/Outfit/Scene/Age Progression 等参考表生成节点，以及 Vault 存取预设。安装仅需克隆到 custom_nodes，无 Python 依赖；seed 复现仅在单一版本内有效。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 下拉选择 + 约束引擎生成连贯、seed 可复现的角色提示词文本与 JSON
-- Cosplayer 节点携带手写、经核对的服装描述，支持跨性别改编
-- Turnaround/Expression/Outfit/Scene/Age Progression 等参考表节点输出同角色多视角/表情/服装列表
-- Vault 保存/加载角色预设，节点可经 upstream 输入串联
+- 约束引擎自动消除角色属性间的矛盾描述
+- seed 驱动的可复现角色生成，支持锁定/随机/省略三态字段
+- cosplay 角色带手写考据的服装描述文本，不依赖模型认识角色名
+- 节点链式组合：Archetype→Cosplayer→Creature→Modifier 依次传递
 
 ## 适用场景
 
-- 不写提示词工程即可生成连贯角色描述并批量渲染
-- 为未见过的角色生成服装细节描述供任意图像模型渲染
-- 为同一角色一次性生成多角度/多表情参考图
-- 保存喜欢的角色为预设并在后续工作流中复用
+- 不写提示词直接生成连贯可复现的角色图像
+- 批量生成同一角色的多角度参考图与表情表
+- 给不同图像模型生成不冲突的角色描述文本
 
 ## 场景标签
 
@@ -39,7 +38,6 @@
 ## 证据(README 行号)
 
 > L7: Identity Forge turns menu choices into clean, natural-language character descriptions that feed directly into your i
-> L98: |**Identity Forge**|Lockable dropdowns in collapsible groups + the constraint engine → `prompt_text` (prose), `prom
 > L112: Clone into `custom_nodes` and restart ComfyUI (no Python dependencies):
 
 ## 星数曲线
@@ -47,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "EnragedAntelope/comfyui-identity-forge 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-09", "2026-12-25", "2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-25", "2026-12-28", "2027-01-02"]
     y-axis "stars" 28 --> 34
     line [29, 30, 31, 32, 33, 33]
 ```
 
-2026-12-02 29 → 2027-01-01 33（+4）
+2026-12-03 29 → 2027-01-02 33（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d2a172adc31f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `551ca11921f9` · [字段定义](../../DATASET.md)*

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "JodusNodus/opencode-chrome-annotation 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-12-03 82 → 2027-01-01 82（+0）
+2026-12-04 82 → 2027-01-02 82（+0）
 
 
 ---

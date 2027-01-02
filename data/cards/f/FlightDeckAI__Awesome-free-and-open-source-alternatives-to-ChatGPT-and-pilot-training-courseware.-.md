@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "FlightDeckAI/Awesome-free-and-open-source-alternatives-to-ChatGPT-and-pilot-training-courseware.- 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-14", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-14", "2027-01-02"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-12-03 23 → 2027-01-01 24（+1）
+2026-12-04 23 → 2027-01-02 24（+1）
 
 
 ---

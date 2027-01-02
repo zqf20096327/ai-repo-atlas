@@ -46,12 +46,12 @@ AI Traffic Control 是部署在 agent 会话中的策略引擎：提示词、工
 ```mermaid
 xychart-beta
     title "akasecurity/ai-tc 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-03 17 → 2027-01-01 17（+0）
+2026-12-04 17 → 2027-01-02 17（+0）
 
 
 ---

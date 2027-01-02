@@ -40,6 +40,18 @@ Rust 核心 + PyO3 绑定的工具，把运行中的 vLLM/SGLang 会话（权重
 > L12: **git for live LLM agent sessions.**
 > L63: - **Platform + framework teams.** `thaw.fork(llm)` returns a portable, serializable handle you can ship across proc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thaw-ai/thaw 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d6d2b9819af9` · [字段定义](../../DATASET.md)*

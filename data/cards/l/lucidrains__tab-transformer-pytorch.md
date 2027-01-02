@@ -44,12 +44,12 @@ lucidrains 维护的 PyTorch 模型实现库，复现 TabTransformer——一种
 ```mermaid
 xychart-beta
     title "lucidrains/tab-transformer-pytorch 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-13", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-13", "2027-01-02"]
     y-axis "stars" 1095 --> 1098
     line [1097, 1096, 1096]
 ```
 
-2026-12-03 1,097 → 2027-01-01 1,096（-1）
+2026-12-04 1,097 → 2027-01-02 1,096（-1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "coolbat/awesome-gpt-ada-usecase 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-28", "2027-01-01"]
+    title "coolbat/awesome-gpt-ada-usecase 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-28", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3]
+    line [3, 4, 3, 3]
 ```
 
-2026-12-24 3 → 2027-01-01 3（+0）
+2026-12-24 3 → 2027-01-02 3（+0）
 
 
 ---

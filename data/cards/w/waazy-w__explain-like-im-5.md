@@ -40,6 +40,18 @@
 > L5: A Claude skill that turns jargon into plain technical English — without dropping the facts.
 > L31: npx skills add waazy-w/explain-like-im-5 -g
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "waazy-w/explain-like-im-5 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `03f2772ff5ff` · [字段定义](../../DATASET.md)*

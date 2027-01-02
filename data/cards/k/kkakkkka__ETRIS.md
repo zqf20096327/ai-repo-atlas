@@ -46,12 +46,12 @@ Bridging Vision and Language Encoders 一文（ICCV 2023）的官方 PyTorch 代
 ```mermaid
 xychart-beta
     title "kkakkkka/ETRIS 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-02"]
     y-axis "stars" 152 --> 155
     line [153, 154, 154]
 ```
 
-2026-12-02 153 → 2027-01-01 154（+1）
+2026-12-03 153 → 2027-01-02 154（+1）
 
 
 ---

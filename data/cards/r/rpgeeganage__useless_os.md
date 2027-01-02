@@ -42,6 +42,18 @@
 > L20: **Agent software factory · Experimental on main.** A resident or paired agent can give the computer one objective a
 > L32: **One runtime, different hardware.** Feature flags and capacity adapt work to a device or container. Small boards c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rpgeeganage/useless_os 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f0053a009419` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L3:  An OpenAI-compatible API for Duck.ai — one Go binary. No Node, no Python, no browser.
 > L11: - **OpenAI-compatible API** — `POST /v1/chat/completions` and `GET /v1/models`, shaped after the OpenAI API referen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vauth/duckapi 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bad76a203c79` · [字段定义](../../DATASET.md)*

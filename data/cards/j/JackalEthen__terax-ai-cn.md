@@ -46,13 +46,13 @@ Terax 的中文汉化版本，原作者 Crynta，遵循 Apache License 2.0。本
 
 ```mermaid
 xychart-beta
-    title "JackalEthen/terax-ai-cn 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "JackalEthen/terax-ai-cn 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-12-03 17 → 2027-01-01 18（+1）
+2026-12-04 18 → 2027-01-02 18（+0）
 
 
 ---

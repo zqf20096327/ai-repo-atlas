@@ -2,9 +2,9 @@
 
 ⭐ 39 · Lean · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Robby955/FormalSLT) · [官网](https://robby955.github.io/FormalSLT/) · 个人维护
 
-**给科研人员提供机器可验证的统计学习理论 Lean 4 形式化证明库**
+**统计学习理论的 Lean 4 机器校验证明库**
 
-用 Lean 4 逐步机检的机器学习数学证明库：覆盖经验 Bernstein 与 anytime PAC-Bayes 界、VC/Rademacher 理论、度量熵与 chaining、置信序列与 e-process、自适应/平稳轨迹下的风险界，以及 Brier 风险证书 CLI 等示例。通过 Lake 以 git 依赖方式接入 Lean 项目，提供定理地图与声明检索；依赖 Lean 4.32.2 与对应 Mathlib 版本，MIT 许可。
+FormalSLT 是一个用 Lean 4 逐条机器校验的机器学习数学证明库，覆盖 VC/Rademacher 理论、度量熵与 chaining、PAC-Bayes 界、置信序列与 e-process、自适应/依赖轨迹学习与平稳风险等结果，目标是为经典学习理论与序贯方法提供可组合、可扩展的形式化基础。附带 Python 验证器与风险证书 CLI，可对持有的预测数据检查 Brier 风险的 anytime 上界，并通过 lake 构建。要求 Lean 4.32.2 与 Mathlib 4.32.2。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- PAC-Bayes、VC、Rademacher、chaining、置信序列等模块化 Lean 形式化结果
-- 风险证书 CLI 可检验 held-out 预测的 anytime 期望 Brier 上界并搜索混合权重
-- 提供 worked example（8,224 条观测的 Brier 上界 0.073268）与端到端应用
-- lake update/cache/build 标准工作流，发布 v0.5.0 打 tag 依赖
+- 覆盖 VC、Rademacher、PAC-Bayes、置信序列等学习理论结果的形式化证明
+- 提供 Python 验证器与 risk certificate CLI，可对预测数据检查 certified 上界
+- 通过 Lake 项目依赖引入，提供四个稳定 topic import
+- 所有证明由 Lean 4 逐步机器校验
 
 ## 适用场景
 
-- 在学习理论研究中引用机器可验证的定理证明
-- 为泛化界/序贯方法的结果构建可复现的 Lean artifact
-- 对预测器或预测混合做 held-out 风险上界证书检验
+- 在 Lean/Mathlib 项目中引用学习理论的形式化定理
+- 对模型误差界声明进行机器校验复核
+- 复现论文附带的形式化 artifact
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:形式化数学/机器学习理论
 
 ## 证据(README 行号)
 
 > L10: FormalSLT is a library of mathematical proofs about machine learning, checked
 > L17: from adaptive or dependent trajectories. The goal is a coherent Lean
-> L145: FormalSLT currently uses Lean 4.32.2 and Mathlib 4.32.2. The stable topic
+> L205: - `FormalSLT/PACBayes`: PAC-Bayes inequalities and change-of-measure tools
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Robby955/FormalSLT 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2026-12-24", "2026-12-31", "2027-01-01"]
-    y-axis "stars" 32 --> 40
-    line [33, 34, 35, 36, 39, 39]
+    title "Robby955/FormalSLT 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-13", "2026-12-24", "2026-12-31", "2027-01-02"]
+    y-axis "stars" 33 --> 40
+    line [34, 35, 36, 39, 39]
 ```
 
-2026-12-02 33 → 2027-01-01 39（+6）
+2026-12-03 34 → 2027-01-02 39（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1c083422020d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `66210001b93e` · [字段定义](../../DATASET.md)*

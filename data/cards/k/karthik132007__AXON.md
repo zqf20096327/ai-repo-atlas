@@ -40,6 +40,18 @@
 > L3: AXON is a native IDE for Python notebooks, built with Rust and GPUI. Run code in a local Jupyter kernel, get type hi
 > L10: AXON is in early development. Linux is the primary platform. Apple Silicon macOS and Windows x64 support are experi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "karthik132007/AXON 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2027-01-01 16 → 2027-01-02 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6937a99003f9` · [字段定义](../../DATASET.md)*

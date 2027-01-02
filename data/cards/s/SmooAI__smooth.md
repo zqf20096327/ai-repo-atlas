@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SmooAI/smooth) · [官网](https://smoo.ai) · 组织维护
 
-**单机编排多个编码 AI Agent 的 CLI：统一任务列表、消息与构建队列**
+**单机多 AI 编码代理的协调 CLI：共享任务与队列**
 
-一个二进制命令行工具 th，在同一台机器上协调 Claude Code、Codex、OpenCode、Cursor、Antigravity 等编码 Agent：通过共享任务列表（Pearls）、跨厂商 Agent 邮件、上下文耗尽时的交接（handoff）、构建队列与缓存、测试结果核验（attested checks）解决多 Agent 并行运行时的冲突问题。本地存储数据，无需账号，MIT 许可。支持通过 skills 与 MCP server 让 Agent 自主调用这些能力，另提供 SmoothFlow 后台会话管理与 macOS 应用。
+Rust 编写的命令行工具 `th`，用于在同一台机器上同时运行多个编码代理（Claude Code、Codex、OpenCode、Cursor、Antigravity）时协调它们的工作：共享任务列表（Pearls）、跨供应商代理消息、上下文满载时交接会话、构建队列与构建缓存、多代理团队、代理可自查并记录结果的校验机制（attest）。数据保存在本机，无需账号。提供 skills 与 MCP server 供代理调用。Windows 需 WSL，Intel Mac 需源码构建。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 跨厂商 Agent 共享任务列表（Pearls）与依赖管理
-- Agent 间消息（th msg）与上下文交接（handoff）
-- 构建队列按内存/CPU 排队重命令，跨 worktree 构建缓存
-- th attest 自行运行检查并将结果记录到 GitHub commit
+- Pearls 共享任务列表与跨供应商代理消息（agent mail）
+- 构建队列按内存/CPU 空闲调度重命令，构建缓存跨 worktree 复用
+- attested checks：`th` 自行运行检查并将结果记录到 GitHub 对应 commit
+- 通过 skills 与 MCP server 让代理自主调用全部功能
 
 ## 适用场景
 
-- 在同一台机器同时运行多个编码 Agent 而互不干扰
-- 给多个不同厂商的 Agent 指派同一目标组成团队
-- 长时间项目让 Agent 共享计划与笔记并只向人请求决策
+- 在同一台机器同时运行多个不同厂商的编码代理而不互相冲突
+- 长周期多代理项目：共享计划、看板与交接会话
+- 协调多 worktree 的 Rust/重编译缓存与测试队列
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "SmooAI/smooth 星数(近 4 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "SmooAI/smooth 星数(近 5 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 10 --> 30
-    line [11, 21, 25, 29]
+    line [11, 21, 25, 29, 29]
 ```
 
-2026-12-28 11 → 2027-01-01 29（+18）
+2026-12-28 11 → 2027-01-02 29（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bb620c0501c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `8496bc3e7a22` · [字段定义](../../DATASET.md)*

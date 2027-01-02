@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kbhujbal/AlphaAnalyst-open-source-autonomous-equity-research-agent 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-21", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-21", "2027-01-02"]
     y-axis "stars" 53 --> 56
     line [54, 55, 55]
 ```
 
-2026-12-03 54 → 2027-01-01 55（+1）
+2026-12-04 54 → 2027-01-02 55（+1）
 
 
 ---

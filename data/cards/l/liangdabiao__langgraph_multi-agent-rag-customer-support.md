@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liangdabiao/langgraph_multi-agent-rag-customer-support 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-16", "2026-12-24", "2027-01-01"]
+    title "liangdabiao/langgraph_multi-agent-rag-customer-support 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-16", "2026-12-24", "2027-01-01", "2027-01-02"]
     y-axis "stars" 358 --> 361
-    line [360, 359, 360, 359]
+    line [360, 359, 360, 359, 359]
 ```
 
-2026-12-03 360 → 2027-01-01 359（-1）
+2026-12-04 360 → 2027-01-02 359（-1）
 
 
 ---

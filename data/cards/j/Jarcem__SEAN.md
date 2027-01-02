@@ -42,6 +42,18 @@
 > L22: SEAN is a Go HTTP/MCP service plus a local Python worker. One agent can submit a conclusion or a knowledge candidat
 > L58:  If it can speak MCP, it can share memory.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jarcem/SEAN 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `67bbdc91d8b0` · [字段定义](../../DATASET.md)*

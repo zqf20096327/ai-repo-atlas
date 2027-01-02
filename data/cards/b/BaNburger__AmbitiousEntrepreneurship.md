@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BaNburger/AmbitiousEntrepreneurship 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-19", "2027-01-01"]
-    y-axis "stars" 25 --> 31
-    line [26, 27, 28, 30, 30]
+    title "BaNburger/AmbitiousEntrepreneurship 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-19", "2027-01-02"]
+    y-axis "stars" 26 --> 31
+    line [27, 28, 30, 30]
 ```
 
-2026-12-03 26 → 2027-01-01 30（+4）
+2026-12-04 27 → 2027-01-02 30（+3）
 
 
 ---

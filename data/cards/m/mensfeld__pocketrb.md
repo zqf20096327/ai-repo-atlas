@@ -2,9 +2,9 @@
 
 ⭐ 38 · Ruby · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mensfeld/pocketrb) · 个人维护
 
-**Ruby 轻量 AI agent 框架：多 LLM 接入与多渠道助手**
+**Ruby 轻量 AI agent 框架：多 LLM 接入，CLI/Telegram/WhatsApp 运行**
 
-以 Ruby gem 形式发布的 agent 框架，提供 CLI 聊天、Telegram/WhatsApp 机器人与 gateway 模式接入五种 LLM 通道（Anthropic API、Claude CLI 订阅、OpenRouter、OpenAI 兼容服务器、RubyLLM）。内置文件读写、shell 执行、浏览器自动化、网页抓取等工具，配合 JSON 关键词记忆（无向量库依赖）、IDENTITY/MEMORY.md 人格文件、运行时可创建的 SKILL.md 技能、cron 定时任务，以及超过 40 条消息或约 50k token 后的上下文压缩。WhatsApp 需外部 whatsapp-web.js 桥接与额外 gem。
+以 Ruby gem 形式发布的 AI agent 框架，支持多 LLM 提供方（Anthropic 默认、OpenRouter、TrustedRouter、OpenAI 兼容接口、RubyLLM、Claude CLI）。提供 CLI 聊天、Telegram 与 WhatsApp 机器人三种通道，内置文件操作、shell 执行、网页抓取、无头 Chromium 自动化、cron 调度等工具；通过 JSON 关键词匹配实现无外部依赖的记忆系统，支持 persona 身份分离、运行时技能创建与上下文压缩（40 条消息或约 50k tokens 触发摘要）。WhatsApp 通道需自备 whatsapp-web.js 桥接与额外 gem。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 五种 provider 通道，含 OpenAI 兼容本地模型服务器（vLLM/llama.cpp/Ollama 等）
-- JSON 关键词记忆系统，无向量数据库等外部依赖
-- 运行时通过 skill_create 工具创建新技能，人格与工作区分离（Personas）
-- CLI/Telegram/WhatsApp 多渠道并行运行与 cron 定时任务
+- 六种 LLM 接入方式，含 OpenAI 兼容接口连接本地模型（vLLM/llama.cpp/Ollama 等）
+- CLI、Telegram、WhatsApp 多通道运行，Gateway 模式可同时启动全部服务
+- 无外部依赖的 JSON 记忆系统与 persona 身份/工作区分离
+- 内置技能系统，agent 可在运行时用 skill_create 工具创建新技能
 
 ## 适用场景
 
-- 在终端或 Telegram 上运行一个可操作文件系统与 shell 的助手
-- 通过 OpenAI 兼容接口搭配本地模型运行 agent
-- 为不同用途配置独立记忆与人格的便携式 agent
-- 定时执行巡检类自动化任务并推送到聊天渠道
+- 用 Ruby 搭建接入自家工具的 LLM agent
+- 在 Telegram/WhatsApp 上部署带记忆与定时任务的机器人
+- 通过 OpenAI 兼容接口让 agent 使用本地部署的模型
 
 ## 场景标签
 
-`Agent 框架` `聊天机器人` `浏览器自动化` `网页抓取` · 领域:Agent 开发
+`Agent 框架` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: A pocket-sized Ruby AI agent framework with multi-LLM support and advanced capabilities.
-> L12: - **Multi-LLM support**: Claude API, OpenRouter, OpenAI-compatible APIs, RubyLLM, Claude CLI (subscription)
-> L53: - `-p, --provider PROVIDER` - LLM provider (anthropic, openrouter, openai_compatible, ruby_llm, claude_cli)
+> L12: - **Multi-LLM support**: Claude API, OpenRouter, TrustedRouter, OpenAI-compatible APIs, RubyLLM, Claude CLI (subscr
+> L233: ## Providers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mensfeld/pocketrb 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-19", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-19", "2027-01-02"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-12-03 37 → 2027-01-01 38（+1）
+2026-12-04 37 → 2027-01-02 38（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `7c522826790e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b2a8af9d8e50` · [字段定义](../../DATASET.md)*

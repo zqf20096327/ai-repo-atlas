@@ -47,12 +47,12 @@ Deep Bug Swarm 是运行在 SharedNet Swarm 上的多智能体代码审查产品
 ```mermaid
 xychart-beta
     title "systemind-team/deep-bug-swarm 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2027-01-01 3（+0）
+2026-12-30 3 → 2027-01-02 3（+0）
 
 
 ---

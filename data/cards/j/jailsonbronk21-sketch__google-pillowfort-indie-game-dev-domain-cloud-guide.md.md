@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jailsonbronk21-sketch/google-pillowfort-indie-game-dev-domain-cloud-guide.md 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "jailsonbronk21-sketch/google-pillowfort-indie-game-dev-domain-cloud-guide.md 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 13
-    line [3, 12]
+    line [3, 12, 12]
 ```
 
-2026-12-31 3 → 2027-01-01 12（+9）
+2026-12-31 3 → 2027-01-02 12（+9）
 
 
 ---

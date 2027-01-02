@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashutosh-rath02/atrophy 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 133 --> 136
-    line [134, 135, 135]
+    title "ashutosh-rath02/atrophy 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 134 --> 136
+    line [135, 135]
 ```
 
-2026-12-03 134 → 2027-01-01 135（+1）
+2026-12-04 135 → 2027-01-02 135（+0）
 
 
 ---

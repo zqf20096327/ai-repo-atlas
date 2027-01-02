@@ -2,9 +2,9 @@
 
 ⭐ 34 · Java · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/sterlp/eclipse-peon-ai) · [官网](https://peon-ai-4e.sterl.org/) · 个人维护
 
-**Eclipse IDE 内置 LLM 助手插件，支持离线本地模型**
+**面向 Eclipse 用户的离线优先 LLM 编程助手插件**
 
-以 Eclipse 插件形式安装的 LLM 助手，集成进工作台为开发者提供聊天、语音对话与工作区操作能力。工具层覆盖文件读写、查找替换、构建项目、运行 JUnit 测试、经 JDT 查找类型引用及只读诊断 shell；支持 MCP 服务器（HTTP/STDIO、OAuth2 登录）、可自指向的 Web 搜索（DuckDuckGo 或自建 SearXNG）、会话压缩与跨会话记忆。构建测试目标为 Eclipse 2026-09，需要 Java 21，提供更新站点、Marketplace 与源码构建三种获取途径。
+以 Eclipse 插件形式集成到工作台的 LLM 助手：提供聊天界面、多标签会话、语音对话、工作区读写/搜索/构建/测试工具、活动编辑器上下文感知、上下文压缩、codegraph 知识图谱接入、MCP 服务器（HTTP/STDIO/OAuth2）、可自定 web 搜索（DuckDuckGo/SearXNG）与跨会话记忆，并支持自定义 agent、斜杠命令与技能（遵循 agentskills.io 规范）。基于 LangChain4j 构建，重点支持 llama.cpp 等本地 LLM；需 Java 21 与 Eclipse 2026-09，通过更新站点或 Marketplace 安装。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 聊天/语音对话，感知活动工作区、编辑器与选区上下文
-- 工作区工具：读写文件、grep、构建、运行 JUnit、JDT 代码查询
-- 支持 Ollama、LM Studio、llama.cpp 等本地后端及多家云端提供方
-- 自定义 agents、slash 命令与 skills（遵循 agentskills.io 规范）
+- 工作区工具：读写文件、grep、构建项目、运行 JUnit 并报告堆栈
+- 多 Provider：Ollama/LM Studio/llama.cpp 本地，OpenAI/Claude/Gemini 等云端
+- MCP 支持（HTTP/STDIO/OAuth2 登录）与自定义 agent/命令/技能
+- 上下文压缩与 codegraph 知识图谱单次调用检索
 
 ## 适用场景
 
-- 在 Eclipse 中让 AI 读写代码、跑测试并汇报错误
-- 用本地 llama.cpp/Ollama 模型离线进行代码助手对话
-- 通过 MCP 服务器扩展工具并保持 token 在内存中
+- 在 Eclipse 中离线使用本地 LLM 辅助日常开发
+- 让 AI 读取工作区上下文并代为执行构建/测试/编辑
+- 通过自定义 agent 和技能固化团队工作流
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `语音 Agent` · 领域:编码与开发
+`AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: A lightweight, context-aware LLM assistant that integrates directly into your Eclipse workbench to support developer
-> L34: - **Any provider, local or hosted** — Ollama, LM Studio, OpenAI and OpenAI-compatible, Azure Foundry, GitHub Copilo
-> L133: - Java 21
+> L36: - **Any provider, local or hosted** — Ollama, LM Studio, OpenAI and OpenAI-compatible, Azure Foundry, GitHub Copilo
+> L233: - LangChain4j - Java LLM framework
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "sterlp/eclipse-peon-ai 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-30", "2027-01-02"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-12-03 33 → 2027-01-01 34（+1）
+2026-12-04 33 → 2027-01-02 34（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8412f5ff07bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `057e62885c8d` · [字段定义](../../DATASET.md)*

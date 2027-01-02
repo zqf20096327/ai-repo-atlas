@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caitongbo/ComfyUI-MiniMaxH3-LongVideo-DigitalHuman 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-10-26", "2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 11
     line [3, 10, 10]
 ```
 
-2026-10-26 3 → 2027-01-01 10（+7）
+2026-10-26 3 → 2027-01-02 10（+7）
 
 
 ---

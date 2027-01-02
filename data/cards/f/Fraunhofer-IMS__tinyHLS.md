@@ -46,12 +46,12 @@ Fraunhofer IMS 开发的紧凑型硬件编译器：读取 tensorflow.keras 神�
 ```mermaid
 xychart-beta
     title "Fraunhofer-IMS/tinyHLS 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-07", "2027-01-02"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-03 16 → 2027-01-01 17（+1）
+2026-12-04 16 → 2027-01-02 17（+1）
 
 
 ---

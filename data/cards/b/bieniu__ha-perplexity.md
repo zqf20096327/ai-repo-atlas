@@ -4,7 +4,7 @@
 
 **Home Assistant 的 Perplexity 对话代理与 AI 任务集成**
 
-为 Home Assistant 提供 Perplexity 集成：可将其配置为语音助手的对话代理，支持 Fast/Low/Medium/High 四种预设与可选推理强度配置；提供 AI Task 平台用于界面内的 AI 建议，以及基于 Perplexity Decisions API 的 ai_task.evaluate，用概率回答是非/选择/评分问题并支持图像附件评估；可控制暴露给 Assist 的实体并通过 GetLiveContext 工具读取实时实体状态，支持带计时器的延迟指令。安装来自 Home Assistant Marketplace 或手动安装，需在 Perplexity 账户页生成 API key。因 Perplexity 停用 Sonar 模型，集成已迁移到 Agent API 并自动迁移旧配置条目。
+为 Home Assistant 提供 Perplexity 接入的自定义集成，通过 Home Assistant Marketplace 或手动安装，配置时填入 Perplexity API key。支持三种用法：作为语音助手的 conversation agent（beta）、AI Task 平台生成文本内容、AI Task 评估（ai_task.evaluate，基于 Perplexity Decisions API 返回 yes/no、选择、打分及概率，可附 PNG/JPEG/WebP 图像）。提供 Fast/Low/Medium/High 四种 Agent API 预设、可调 reasoning effort、通过 Assist API 控制暴露实体、GetLiveContext 实时状态查询、定时器与延迟指令，以及默认关闭的 token 用量诊断传感器。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 作为 Home Assistant 语音助手的 Perplexity 对话代理（beta）
-- AI task evaluation 经 Decisions API 输出概率型答案，支持 PNG/JPEG/WebP 图像附件
-- 四种 Agent API 预设（Fast/Low/Medium/High）与可配置推理强度
-- 通过 Assist API 的 LLM 工具控制实体暴露并经 GetLiveContext 获取实时状态
+- conversation agent、AI Task、AI Task 评估三种平台接入
+- Decisions API 返回 yes/no/选择/打分及概率，支持图像附件
+- Fast/Low/Medium/High 四种 Agent API 预设与 reasoning effort 配置
+- 每个 agent/任务的 token 用量诊断传感器（默认关闭）
 
 ## 适用场景
 
-- 用 Perplexity 作为 Home Assistant 的语音对话代理
-- 让 AI 根据相机快照统计车辆数量并生成天气描述
-- 让 AI 依据概率判断是否发送通知
+- 把 Home Assistant 语音助手的对话代理切换为 Perplexity
+- 用 AI Task 生成天气描述等文本或从摄像头快照计数物体
+- 用 Decisions API 做是否发通知等自动化决策
+- 通过 token 用量传感器统计各 agent 的用量
 
 ## 场景标签
 
-`语音 Agent` `聊天机器人` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: Perplexity integration for Home Assistant.
-> L52: Perplexity integration supports:
-> L54: - Conversation platform (beta)
+> L29: Now you can add Perplexity conversation agent, AI task or AI task evaluation configuration.
+> L33: To configure Perplexity as a conversation agent for you Voice assistant:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bieniu/ha-perplexity 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-03 33 → 2027-01-01 33（+0）
+2026-12-04 33 → 2027-01-02 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `56d26a910b48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a8fa9a22ec40` · [字段定义](../../DATASET.md)*

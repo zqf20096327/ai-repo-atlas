@@ -44,13 +44,13 @@ GMI 是面向 AI agent 的记忆治理层：为每条事实提供逻辑键哈希
 
 ```mermaid
 xychart-beta
-    title "NANDHAKRISHNANNK/gmi 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "NANDHAKRISHNANNK/gmi 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 4 --> 21
-    line [5, 20]
+    line [5, 20, 20]
 ```
 
-2026-12-31 5 → 2027-01-01 20（+15）
+2026-12-31 5 → 2027-01-02 20（+15）
 
 
 ---

@@ -43,13 +43,13 @@ O'Reilly 图书《Deep Learning for Biology》的伴随仓库，提供第 2-6 �
 
 ```mermaid
 xychart-beta
-    title "deep-learning-for-biology/notebooks 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-26", "2027-01-01"]
+    title "deep-learning-for-biology/notebooks 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-26", "2027-01-01", "2027-01-02"]
     y-axis "stars" 148 --> 152
-    line [150, 149, 151]
+    line [150, 149, 151, 151]
 ```
 
-2026-12-02 150 → 2027-01-01 151（+1）
+2026-12-03 150 → 2027-01-02 151（+1）
 
 
 ---

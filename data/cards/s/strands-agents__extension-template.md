@@ -45,12 +45,12 @@ Strands Agents 官方的扩展开发模板 monorepo，提供 Python 与 TypeScri
 ```mermaid
 xychart-beta
     title "strands-agents/extension-template 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-05", "2027-01-02"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-03 11 → 2027-01-01 12（+1）
+2026-12-04 11 → 2027-01-02 12（+1）
 
 
 ---

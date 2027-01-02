@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tboulet/Alan-Code-agent 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 25 --> 29
-    line [26, 28, 28]
+    title "tboulet/Alan-Code-agent 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-12-03 26 → 2027-01-01 28（+2）
+2026-12-04 28 → 2027-01-02 28（+0）
 
 
 ---

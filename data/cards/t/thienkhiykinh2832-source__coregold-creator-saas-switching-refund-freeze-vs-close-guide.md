@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide 星数(近 6 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 45
-    line [6, 10, 28, 35, 42]
+    line [6, 10, 28, 35, 42, 42]
 ```
 
-2026-12-24 6 → 2027-01-01 42（+36）
+2026-12-24 6 → 2027-01-02 42（+36）
 
 
 ---

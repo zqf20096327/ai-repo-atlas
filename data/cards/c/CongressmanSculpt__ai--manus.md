@@ -45,12 +45,12 @@ README 描述 Manus 为自主 AI agent，代替用户执行代码与浏览器操
 ```mermaid
 xychart-beta
     title "CongressmanSculpt/ai--manus 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-03 41 → 2027-01-01 41（+0）
+2026-12-04 41 → 2027-01-02 41（+0）
 
 
 ---

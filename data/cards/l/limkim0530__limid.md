@@ -42,6 +42,18 @@ Limid 是开源 Chrome/Edge 扩展，在阅读页面上对选中文本直接执�
 > L25: - **Bring Your Own Key (BYOK).** No accounts, no subscriptions, and no developer proxy server. Requests go straight
 > L88: |**OpenAI Chat Completions**|OpenAI, Azure OpenAI, DeepSeek, Grok, OpenRouter, Alibaba Cloud Model Studio, GLM, Kim
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "limkim0530/limid 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `ad682ce48241` · [字段定义](../../DATASET.md)*

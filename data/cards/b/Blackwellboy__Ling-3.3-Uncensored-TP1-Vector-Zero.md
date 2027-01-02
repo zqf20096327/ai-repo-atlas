@@ -41,6 +41,18 @@
 > L63: git clone https://github.com/Blackwellboy/Ling-3.3-Uncensored-TP1-Vector-Zero.git ~/vectorzero && bash ~/vectorzero
 > L103: curl -s http://127.0.0.1:8000/v1/chat/completions -H 'Content-Type: application/json' -d '{
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Blackwellboy/Ling-3.3-Uncensored-TP1-Vector-Zero 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `f007f2e0b780` · [字段定义](../../DATASET.md)*

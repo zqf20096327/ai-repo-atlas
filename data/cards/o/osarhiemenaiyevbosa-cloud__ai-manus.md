@@ -46,12 +46,12 @@ Manus 是一个自主运行的通用 AI Agent，面向家庭、学习与轻量�
 ```mermaid
 xychart-beta
     title "osarhiemenaiyevbosa-cloud/ai-manus 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 92 --> 94
     line [93, 93]
 ```
 
-2026-12-03 93 → 2027-01-01 93（+0）
+2026-12-04 93 → 2027-01-02 93（+0）
 
 
 ---

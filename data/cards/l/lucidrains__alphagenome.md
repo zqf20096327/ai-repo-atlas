@@ -46,12 +46,12 @@ lucidrains 对 DeepMind AlphaGenome（统一 DNA 序列的调节变异效应预�
 ```mermaid
 xychart-beta
     title "lucidrains/alphagenome 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-12-03 102 → 2027-01-01 102（+0）
+2026-12-04 102 → 2027-01-02 102（+0）
 
 
 ---

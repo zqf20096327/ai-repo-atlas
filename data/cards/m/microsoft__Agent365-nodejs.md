@@ -44,12 +44,12 @@ Microsoft Agent 365 SDK 的 Node.js/TypeScript monorepo，在 Microsoft 365 Agen
 ```mermaid
 xychart-beta
     title "microsoft/Agent365-nodejs 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-02 24 → 2027-01-01 24（+0）
+2026-12-03 24 → 2027-01-02 24（+0）
 
 
 ---

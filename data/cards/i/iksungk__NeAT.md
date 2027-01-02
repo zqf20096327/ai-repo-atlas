@@ -40,6 +40,18 @@
 > L3: This repository contains the code for Neural fields for Adaptive Optical Two-photon Fluorescence Microscopy (NeAT). 
 > L19: Core routine that takes a 3D image stack as input and outputs aberration and structural estimations. Key physical p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iksungk/NeAT 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `b5b8e8a5770e` · [字段定义](../../DATASET.md)*

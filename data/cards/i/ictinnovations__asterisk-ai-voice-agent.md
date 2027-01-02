@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ictinnovations/asterisk-ai-voice-agent) · [官网](https://ictinnovations.com/asterisk-ai-voice-agent-audiosocket-open-source/) · 组织维护
 
-**自托管 AI 电话语音代理：在 Asterisk 通话中接入 STT→LLM→TTS**
+**给 Asterisk PBX 用户提供自托管电话 AI 语音对话代理**
 
-一个与 Asterisk PBX 配合的 sidecar 服务：通过 AudioSocket（或可选 chan_websocket）接收通话音频，运行流式语音识别→LLM→语音合成循环，支持打断（barge-in）、工具调用与通话转接/回调等 webhook 逻辑。LLM 为 Anthropic Claude（可按模块接口换用其他模型），TTS 默认本地 Piper（无需 API key），STT 支持 OpenAI Whisper、ElevenLabs Scribe、60db。按 persona（YAML）配置问候语、提示词、声音与工具；以 Docker 或 pip 安装，需 Asterisk 18+ 与所选服务商 API key。
+作为 Asterisk 的 sidecar 运行：通过 AudioSocket 承接通话音频，执行流式 STT → LLM → TTS 循环，支持打断（barge-in）和工具调用（webhook 形式）。STT 支持 Whisper、ElevenLabs Scribe、60db；LLM 使用 Anthropic Claude 流式输出，可按模块接口替换；TTS 支持本地 Piper（免密钥）或 ElevenLabs。以 Docker、pip 安装或 systemd 服务运行，需要 Asterisk 18+ 及所选服务商的 API 密钥。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 流式 STT→LLM→TTS 循环，LLM 逐 token 输出以降低响应等待
-- 支持打断与 WebRTC VAD 端点检测
-- 工具调用通过自控 webhook 执行（转接、回调、CRM 查询）
-- Piper 本地 TTS 无需 key；persona 用 YAML 定义
+- AudioSocket 流式 STT → LLM → TTS 通话循环
+- caller 打断时立即停止播报（barge-in）
+- LLM tool_use 通过用户自控的 webhook 触发外呼/回拨/CRM 操作
+- Persona 以 YAML 定义问候语、提示词、语音、模型与工具
 
 ## 适用场景
 
-- 给公司电话热线接入 AI 坐席进行真实对话
-- 让 AI 在通话中执行转接、预约回拨、查 CRM
-- 在自托管 PBX 上用本地 TTS 跑语音代理，不经过按分钟计费的 SaaS
+- 在自托管 PBX 上为来电提供语音对话应答
+- 让 AI 代理在通话中查询 CRM 或执行转接、回拨
+- 对通话延迟、打断与音频节奏进行自建部署调优
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L7: Put an AI agent on the phone. Asterisk bridges a live call to this sidecar over AudioSocket, and the sidecar runs a 
-> L21: - **The brain** is Anthropic Claude, streamed token-by-token so the agent starts replying before the whole answer i
-> L35: 3. It speaks the greeting (TTS → AUDIO frames), then loops: caller audio → STT → on a final transcript, stream the 
+> L9: Put an AI agent on the phone. Asterisk bridges a live call to this sidecar over AudioSocket, and the sidecar runs a 
+> L23: - **The brain** is Anthropic Claude, streamed token-by-token so the agent starts replying before the whole answer i
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ictinnovations/asterisk-ai-voice-agent 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-12", "2026-12-15", "2026-12-25", "2026-12-27", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 30 --> 38
-    line [31, 32, 33, 34, 35, 36, 37, 37]
+    title "ictinnovations/asterisk-ai-voice-agent 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-12", "2026-12-15", "2026-12-25", "2026-12-27", "2026-12-30", "2027-01-02"]
+    y-axis "stars" 31 --> 38
+    line [32, 33, 34, 35, 36, 37, 37]
 ```
 
-2026-12-03 31 → 2027-01-01 37（+6）
+2026-12-04 32 → 2027-01-02 37（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1c8f837203f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `44fa7fb8934c` · [字段定义](../../DATASET.md)*

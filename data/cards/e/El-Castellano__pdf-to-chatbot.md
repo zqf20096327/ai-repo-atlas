@@ -41,6 +41,18 @@
 > L20: * **Web UI**: a polished browser chat interface (FastAPI + Tailwind) with live
 > L229: ## Web UI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "El-Castellano/pdf-to-chatbot 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6a6075a5211b` · [字段定义](../../DATASET.md)*

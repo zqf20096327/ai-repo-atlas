@@ -47,12 +47,12 @@ Carer Healthcare AI 开源的医院运营智能体平台：通过 Fabric（FHIR 
 ```mermaid
 xychart-beta
     title "Carer-Healthcare-AI/Hospilot 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-03 19 → 2027-01-01 19（+0）
+2026-12-04 19 → 2027-01-02 19（+0）
 
 
 ---

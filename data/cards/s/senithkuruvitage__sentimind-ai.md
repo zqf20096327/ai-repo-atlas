@@ -40,13 +40,13 @@
 
 ```mermaid
 xychart-beta
-    title "senithkuruvitage/sentimind-ai 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "senithkuruvitage/sentimind-ai 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-30 3 → 2027-01-01 5（+2）
+2026-12-30 3 → 2027-01-02 5（+2）
 
 
 ---

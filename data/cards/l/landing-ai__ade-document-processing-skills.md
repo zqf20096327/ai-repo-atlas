@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "landing-ai/ade-document-processing-skills 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-24", "2026-12-27", "2027-01-01"]
-    y-axis "stars" 70 --> 77
-    line [71, 74, 75, 76, 76]
+    title "landing-ai/ade-document-processing-skills 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-24", "2026-12-27", "2027-01-02"]
+    y-axis "stars" 73 --> 77
+    line [74, 75, 76, 76]
 ```
 
-2026-12-02 71 → 2027-01-01 76（+5）
+2026-12-03 74 → 2027-01-02 76（+2）
 
 
 ---

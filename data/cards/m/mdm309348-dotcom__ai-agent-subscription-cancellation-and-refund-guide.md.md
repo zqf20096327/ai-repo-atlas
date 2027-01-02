@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mdm309348-dotcom/ai-agent-subscription-cancellation-and-refund-guide.md 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "mdm309348-dotcom/ai-agent-subscription-cancellation-and-refund-guide.md 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 7 --> 18
-    line [8, 17]
+    line [8, 17, 17]
 ```
 
-2026-12-31 8 → 2027-01-01 17（+9）
+2026-12-31 8 → 2027-01-02 17（+9）
 
 
 ---

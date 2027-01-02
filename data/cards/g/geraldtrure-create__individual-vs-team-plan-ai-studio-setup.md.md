@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "geraldtrure-create/individual-vs-team-plan-ai-studio-setup.md 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "geraldtrure-create/individual-vs-team-plan-ai-studio-setup.md 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 6 --> 16
-    line [7, 15]
+    line [7, 15, 15]
 ```
 
-2026-12-31 7 → 2027-01-01 15（+8）
+2026-12-31 7 → 2027-01-02 15（+8）
 
 
 ---

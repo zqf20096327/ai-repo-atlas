@@ -44,13 +44,13 @@ MIT 许可的开源图标库，覆盖 AI/LLM、agents、MCP、RAG、数据工程
 
 ```mermaid
 xychart-beta
-    title "Iconmind/iconmind 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2027-01-01"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    title "Iconmind/iconmind 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2027-01-02"]
+    y-axis "stars" 15 --> 18
+    line [16, 17, 17]
 ```
 
-2026-12-03 15 → 2027-01-01 17（+2）
+2026-12-04 16 → 2027-01-02 17（+1）
 
 
 ---

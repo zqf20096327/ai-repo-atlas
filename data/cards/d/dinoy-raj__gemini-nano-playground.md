@@ -45,12 +45,12 @@ Android 应用，通过 ML Kit GenAI Prompt API（com.google.mlkit:genai-prompt�
 ```mermaid
 xychart-beta
     title "dinoy-raj/gemini-nano-playground 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-12", "2026-12-24", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-12", "2026-12-24", "2027-01-02"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-12-03 17 → 2027-01-01 19（+2）
+2026-12-04 17 → 2027-01-02 19（+2）
 
 
 ---

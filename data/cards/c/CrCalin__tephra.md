@@ -41,6 +41,18 @@
 > L18: The model is 53 GB and the card has 24 GB. The engine writes 178 to 203 tokens per second, reads long prompts at ab
 > L71: For other models, or for something ready-made, use llama.cpp or Strata.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CrCalin/tephra 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a0d2aeb61567` · [字段定义](../../DATASET.md)*

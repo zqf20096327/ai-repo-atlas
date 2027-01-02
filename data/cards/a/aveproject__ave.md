@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/aveproject/ave) · [官网](https://aveproject.org/) · 组织维护
 
-**面向 agentic AI 组件的行为漏洞分类标准与记录目录**
+**面向安全团队的 agentic AI 行为漏洞分类标准与记录目录**
 
-AVE 为 agentic AI 组件（skill 文件、MCP server、系统提示词、agent 插件）的可武器化行为类分配稳定标识符，用 OWASP AIVSS v0.8 打分，并映射到 OWASP MCP Top 10、MITRE ATLAS 等框架。当前含 89 条记录（82 active），通过 JSON 目录、只读 API 与 SARIF 约定提供数据，提供 8 个扫描器 crosswalk。README 明确它是标准而非产品，检测需由实现该标准的扫描器完成，记录本身不执行任何拦截。
+AVE 是 agentic AI 组件的行为分类标准（非产品）：为 skill 文件、MCP server、系统提示词等可被武器化的行为类别分配稳定 ID，按 OWASP AIVSS v0.8 规范打分，并映射到 OWASP MCP Top 10、MITRE ATLAS 等框架。记录经提案、撰写、CI 校验、发布四阶段维护，当前含 89 条记录（82 active）；提供只读公开 API、可下载的全量 JSON 目录与可固定的版本发布；另含 8 个到第三方扫描器的 crosswalk。它不做运行时拦截，需独立的策略/门禁层消费其记录。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@ AVE 为 agentic AI 组件（skill 文件、MCP server、系统提示词、agent 
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -24,16 +24,16 @@ AVE 为 agentic AI 组件（skill 文件、MCP server、系统提示词、agent 
 
 ## 能力要点
 
-- 89 条行为类记录，每条含稳定 ave_id、AIVSS 分数与行为指纹
-- 提供只读公开 API 与可 pin 的目录 release（带 checksum）
-- 8 个扫描器 crosswalk，映射到 OWASP MCP Top 10 / MITRE ATLAS
-- 每条记录附一致性 fixture 供实现方验证
+- 89 条行为漏洞记录，含 AIVSS v0.8 评分与行为指纹
+- 映射 OWASP MCP Top 10 / MITRE ATLAS / NIST AI RMF
+- 只读公开 API 与可 pin 的目录发布（checksum/attest）
+- 8 个扫描器 crosswalk 及 SARIF 输出约定
 
 ## 适用场景
 
-- 在 CI 中按 ave_id 对 agentic 组件的安全发现去重与报告
-- 脚本或 IDE 中查询某条 agentic 漏洞类的定义与缓解措施
-- 将自己的扫描器规则映射到统一的行为漏洞标识
+- CI 中按固定目录版本对 skill/MCP 组件做安全门禁
+- 跨不同扫描器统一漏洞命名并去重
+- 查询某条 agent 行为漏洞类的评分与缓解措施
 
 ## 场景标签
 
@@ -50,13 +50,13 @@ AVE 为 agentic AI 组件（skill 文件、MCP server、系统提示词、agent 
 ```mermaid
 xychart-beta
     title "aveproject/ave 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-14", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-14", "2027-01-02"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-12-03 26 → 2027-01-01 27（+1）
+2026-12-04 26 → 2027-01-02 27（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0a29e3f513fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `ea055061aa44` · [字段定义](../../DATASET.md)*

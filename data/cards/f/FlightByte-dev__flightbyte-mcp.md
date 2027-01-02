@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "FlightByte-dev/flightbyte-mcp 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    title "FlightByte-dev/flightbyte-mcp 星数(近 3 点)"
+    x-axis ["2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 12 --> 16
-    line [13, 15]
+    line [13, 15, 15]
 ```
 
-2026-12-30 13 → 2027-01-01 15（+2）
+2026-12-30 13 → 2027-01-02 15（+2）
 
 
 ---

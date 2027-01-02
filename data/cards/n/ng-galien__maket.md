@@ -47,12 +47,12 @@ Maket 提供 MCP server 与桌面应用，为 Claude、Codex、Gemini 等 MCP �
 ```mermaid
 xychart-beta
     title "ng-galien/maket 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-03 21 → 2027-01-01 21（+0）
+2026-12-04 21 → 2027-01-02 21（+0）
 
 
 ---

@@ -42,6 +42,18 @@ pcbsmith 是一个 headless 确定性流水线：AI agent（Claude Code、Codex�
 > L26: at a time. pcbsmith is a **headless, deterministic pipeline** with a tiny input format that agents
 > L42:  everywhere; an MCP server
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wellkilo/pcbsmith 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `817f19799ebc` · [字段定义](../../DATASET.md)*

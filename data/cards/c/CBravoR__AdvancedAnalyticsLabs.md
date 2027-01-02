@@ -2,9 +2,9 @@
 
 ⭐ 35 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/CBravoR/AdvancedAnalyticsLabs) · 个人维护
 
-**面向商科与统计教学的数据分析实验 notebooks 集合（20 个）**
+**为商科与统计学生的分析课程提供 20 个教学实验笔记本**
 
-由高校教师维护的教学用 Jupyter notebooks 集合，共 20 个实验，覆盖五大主题：Python 入门与收益管理、银行监管（巴塞尔资本、债券定价）、信用风险建模（数据预处理、评分卡、随机森林/XGBoost、PD/LGD 校准与验证、公平性审计、压力测试）、深度学习及 SQL/可视化/可解释性等。信用风险部分含超出内存规模的 SGD 训练、SHAP 解释与 Fairlearn 公平性审计；L36 介绍用 Hugging Face transformers 在免费 Colab GPU 上运行开放权重 LLM Gemma 做提示工程。以 GPL v3 许可发布，附无保证声明。
+面向本科与硕士课程的分析实验笔记本集合，作者用于商学院与统计系教学，共 20 个实验分五类主题：Python 入门、银行监管（Basel 资本要求、债券定价）、信用风险建模（评分卡、LGD、模型验证、公平性审计、压力测试）、深度学习及其他（SQL、可视化、可解释性）。实验以 Python 笔记本形式提供，使用 polars、scikit-learn、XGBoost、Fairlearn 等库，其中第 14 个实验用 Hugging Face transformers 运行开放权重 LLM 做提示工程。许可为 GPL v3。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 20 个教学 notebooks 覆盖信用风险建模全流程（评分卡、校准、验证、压力测试）
-- 含 Fairlearn 公平性审计与 Fairlearn ThresholdOptimizer 后处理实验
-- L36 提示工程实验在免费 Colab GPU 上运行 Gemma 开放权重模型
-- GPL v3 许可，面向 BSc/MSc 课程教学
+- 20 个实验覆盖 Python 入门、银行监管、信用风险建模与深度学习
+- 包含 Basel 资本要求、模型验证、压力测试等银行业分析全流程实验
+- 使用 polars、scikit-learn、XGBoost、Fairlearn、Shap 等库
+- 提供开放权重 LLM 提示工程与 SHAP 原因陈述生成实验
 
 ## 适用场景
 
-- 我在商科或统计课上需要配套的数据分析实验材料
-- 学习信用评分卡与 PD/LGD 建模的完整流程
-- 了解信用模型公平性审计与监管压力测试方法
+- 在数据分析课程中练习信用评分与风险模型构建
+- 学习 Basel 监管公式与银行压力测试的 Python 实现
+- 练习 LLM 提示工程并生成模型解释文本
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "CBravoR/AdvancedAnalyticsLabs 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-02 35 → 2027-01-01 35（+0）
+2026-12-03 35 → 2027-01-02 35（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `625363631266` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `60e2f0438ee6` · [字段定义](../../DATASET.md)*

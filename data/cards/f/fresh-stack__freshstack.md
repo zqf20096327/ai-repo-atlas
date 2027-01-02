@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fresh-stack/freshstack 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "fresh-stack/freshstack 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 33 --> 36
-    line [34, 35]
+    line [34, 35, 35]
 ```
 
-2026-12-02 34 → 2027-01-01 35（+1）
+2026-12-03 34 → 2027-01-02 35（+1）
 
 
 ---

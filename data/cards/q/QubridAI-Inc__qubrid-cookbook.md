@@ -46,12 +46,12 @@ Qubrid 平台的示例手册：以 Python、JavaScript 与 cURL 提供调用多�
 ```mermaid
 xychart-beta
     title "QubridAI-Inc/qubrid-cookbook 星数(近 2 点)"
-    x-axis ["2026-12-21", "2027-01-01"]
+    x-axis ["2026-12-21", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2027-01-01 10（+0）
+2026-12-21 10 → 2027-01-02 10（+0）
 
 
 ---

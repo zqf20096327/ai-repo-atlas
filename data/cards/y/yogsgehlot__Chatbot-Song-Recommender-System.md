@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yogsgehlot/Chatbot-Song-Recommender-System 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-24", "2026-12-31", "2027-01-01"]
+    title "yogsgehlot/Chatbot-Song-Recommender-System 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-24", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 14 --> 19
-    line [15, 16, 17, 18]
+    line [15, 16, 17, 18, 18]
 ```
 
-2026-12-02 15 → 2027-01-01 18（+3）
+2026-12-03 15 → 2027-01-02 18（+3）
 
 
 ---

@@ -45,12 +45,12 @@ University of Ruhuna 的机器学习课程项目：基于 AGMARKNET 公开批发
 ```mermaid
 xychart-beta
     title "kaluarachchiteshan/agromaster-risk-calculation-ml 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

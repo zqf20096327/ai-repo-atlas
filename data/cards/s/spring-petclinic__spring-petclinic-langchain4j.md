@@ -2,9 +2,9 @@
 
 ⭐ 27 · Java · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/spring-petclinic/spring-petclinic-langchain4j) · 组织维护
 
-**演示如何在 Java 应用中接入 LLM 的 Spring Boot 示例**
+**Java 开发者的 LangChain4j 集成示例：给 Petclinic 加聊天机器人**
 
-在经典 Spring Petclinic 应用基础上加入 LangChain4j 驱动的聊天机器人，作为演示如何在 Java 应用中集成 LLM 能力的示例工程。通过统一抽象层解耦 LLM/embedding 实现，演示 Memory、AI Services、系统提示词、流式输出、Function calling、结构化输出与 RAG（启动时向量化兽医数据）等机制。支持 Maven/Gradle 构建，需 Java 17+，LLM 供应商通过 Maven profile 与 Spring profile 切换；默认 OpenAI，llama3.1 模型下功能不完全。
+在 Spring Petclinic 示例应用上集成由 LangChain4j 驱动的聊天机器人，用于演示如何在 Java 应用中接入 LLM 能力。机制包括：统一抽象层解耦 LLM/嵌入提供方、多用户对话记忆、@AiService 声明式 AI 服务、TokenStream 流式响应、@Tool 函数调用、结构化输出、基于向量嵌入的 RAG 检索兽医数据，以及 RAG 前置的内容审核。支持 OpenAI/OpenRouter/Azure OpenAI/Ollama（部分）作为提供方，通过 Maven/Gradle profile 切换；llama3.1 模型下功能不完整。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 统一抽象层，仅靠 application.properties 即可切换 LLM 供应商
-- 演示 RAG：InMemoryEmbeddingStore 存储兽医数据，LLM 决定是否跳过检索
-- 支持 Function calling（@Tool 注解）与 Java POJO 结构化输出
-- OpenRouter 提供免费演示档位，无需付费 OpenAI 账号或本地 Ollama
+- 统一抽象层通过 application.properties 切换 LLM 提供方
+- RAG：启动时将兽医数据摄入 InMemoryEmbeddingStore，LLM 决策是否跳过检索
+- 函数调用（@Tool）、结构化输出、流式 SSE 响应
+- OpenAI 审核模型在消息进入 RAG/记忆前做内容审核
 
 ## 适用场景
 
-- 作为参考示例，学习如何在 Java/Spring Boot 项目中接入 LangChain4j
-- 试用自然语言查询与管理宠物诊所数据的聊天机器人
-- 比较不同 LLM 供应商（OpenAI/OpenRouter/Azure/Ollama）在示例中的配置方式
+- 作为 Java 应用集成 LLM 的参考示例工程
+- 用自然语言查询和操作诊所数据（查主人、加宠物、记录就诊）
+- 体验 OpenRouter 免费模型或本地 Ollama 运行聊天机器人
 
 ## 场景标签
 
-`聊天机器人` `RAG` · 领域:对话与助手
+`聊天机器人` `RAG` `教程课程` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "spring-petclinic/spring-petclinic-langchain4j 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-09", "2027-01-02"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-12-03 26 → 2027-01-01 27（+1）
+2026-12-04 26 → 2027-01-02 27（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `0f1a5bbc5af2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `74e01e651ae1` · [字段定义](../../DATASET.md)*

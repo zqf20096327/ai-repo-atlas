@@ -2,9 +2,9 @@
 
 ⭐ 28 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
 
-**手机端监控与控制 Herdr 工作区和 AI agent 的 Web 界面**
+**手机端 Web 界面：远程监控与控制本地 Herdr 的 AI 编码 agent**
 
-Shepherdr 是 Herdr 的配套 Web 界面，在本地机器上运行并通过私有 HTTPS 地址供手机访问。功能包括查看 agent 状态（working/blocked/idle/done 等）、读取终端输出并发送文本或快捷键、向运行中的 agent 发送文件（shepherdr share）、双向工单（agent 请求决策或分配任务）、浏览器通知，以及基于 passkey 的免账号登录。依赖本机 Herdr 0.9.0+ 或 Herdr app，提供 Linux/macOS 预编译包、go install 与源码构建三种安装方式。
+Shepherdr 是 Herdr 的手机友好 Web 前端，在本机与 Herdr TUI 或 Herdr app 并行运行，通过私有 HTTPS 地址（如 Tailscale Serve）从手机查看 agent 状态（working/blocked/done 等）、读取并操作终端（内置 bloodterm 触屏终端）、收发文件与双向工单。安全机制包括 passkey 登录、设备信任、仅监听 loopback。要求本机运行 Herdr 0.9.0+ 并在 PATH 中提供 herdr CLI；通过发布归档、go install 或源码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Shepherdr 是 Herdr 的配套 Web 界面，在本地机器上运行并通过私�
 
 ## 能力要点
 
-- 手机端直接查看 agent 状态并读取/操控终端输出
-- Agent 可通过 shepherdr share/ticket 命令发送文件与发起工单
-- Passkey 登录、默认仅监听 loopback，支持 Tailscale Serve 私网访问
-- 为 Claude Code、Codex、Gemini 等多个 coding agent 提供快捷键与斜杠命令
+- 触屏终端直接读取输出、发送文本/快捷键并传文件
+- 为 Claude Code、Codex、Gemini、Grok 等提供 agent 快捷键与斜杠命令
+- 双向工单：回答 agent 提问、下发任务、按项目分组
+- passkey 登录与设备信任，仅 loopback 私有部署
 
 ## 适用场景
 
-- 在手机上查看和回复家中机器上运行中的 coding agent
-- agent 遇到阻塞时通过通知打开其终端进行干预
-- 让 agent 把生成的文件（如截图）分享到手机预览下载
+- 在手机上查看并控制本地运行的编码 agent
+- agent 被阻塞或完成时收到推送通知并跳转终端
+- 让 agent 通过 shepherdr share 分享生成文件供预览下载
 
 ## 场景标签
 
@@ -38,7 +38,6 @@ Shepherdr 是 Herdr 的配套 Web 界面，在本地机器上运行并通过私�
 ## 证据(README 行号)
 
 > L19: Shepherdr lets you check and control your local Herdr workspaces, terminals, and agents from your phone. It runs on
-> L22: - **Direct terminal control** — Read output, send text or shortcuts, and give a running agent files as local paths.
 > L23: - **Agent shortcuts** — Keys and slash commands for Claude Code, Codex, Gemini, Antigravity, Grok, oh-my-pi, and op
 
 ## 星数曲线
@@ -46,13 +45,13 @@ Shepherdr 是 Herdr 的配套 Web 界面，在本地机器上运行并通过私�
 ```mermaid
 xychart-beta
     title "luiscleto/shepherdr 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-27", "2027-01-02"]
     y-axis "stars" 25 --> 29
     line [26, 27, 28, 28]
 ```
 
-2026-12-03 26 → 2027-01-01 28（+2）
+2026-12-04 26 → 2027-01-02 28（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2c8a316da902` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a5ece831941d` · [字段定义](../../DATASET.md)*

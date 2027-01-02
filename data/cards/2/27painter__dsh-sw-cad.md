@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/27painter/dsh-sw-cad) · 个人维护 · 中文 README
 
-**让 AI Agent 驱动 AutoCAD/SolidWorks 并核验交付的 MCP 插件**
+**让 AI agent 驱动 AutoCAD/SolidWorks 并核验交付的插件**
 
-面向 dsh/Codex/Antigravity 的插件，封装两个 MCP server（AutoCAD 260 工具、SolidWorks 72 工具）与两个技能，使 Agent 能在 ISO 图纸上绘图、建模零件并导出 STEP。核心是 `dsh-sw-cad deliver` 命令：离线读回 DXF/DWG/PDF/STEP 与审查报告，输出 pass/fail 判定；半交付模式按公差、材料牌号、Ra 系列等标准表拒收越界值。上游项目经 PyPI/固定 commit 拉取，本仓库另编写 AutoCAD 技能、CLI 与两个补丁。
+一个可安装到 dsh/Codex/Antigravity 的插件包，内含两个 MCP server（AutoCAD 260 个工具、SolidWorks 72 个工具）与两个 skill，使 agent 能在 ISO 图纸上绘图、建模、导出 STEP，并将结果读回核验。核心机制是 `dsh-sw-cad deliver` 离线检查器：对 DXF/DWG/PDF/STEP/审阅报告做验证，半交付模式按标准表（公差配合、材料牌号、Ra 系列）拒绝超表数值。上游 MCP server 从 PyPI/克隆以固定版本获取，本仓库不内嵌上游代码。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- AutoCAD MCP server 提供 260 个工具（搜索入口 + COM/无头 ezdxf）
-- deliver 命令离线读回图纸与 STEP 并输出可核验判定
-- 半交付模式按标准值表（公差/材料/表面处理/Ra）拒收越界值
-- 同时提供 Codex、Antigravity、dsh 三种插件外壳及 npm/源码安装
+- AutoCAD MCP server 提供 260 个工具（full 模式启用 255 个），经搜索入口调用
+- deliver 离线核验 DXF/DWG/PDF/STEP 与审阅报告，输出 pass/fail 判定与 delivery.json
+- 半交付模式按标准值表校验公差、材料等级与表面处理
+- 同时提供 Codex、Antigravity、dsh 三种插件外壳及任意 MCP client 可用的 stdio server
 
 ## 适用场景
 
-- 让 Codex/Antigravity 里的 Agent 按描述在 AutoCAD 画图并导出 PDF
-- 用 SolidWorks 建模零件并导出 STEP
-- 对 Agent 产出的图纸交付做离线核验与标准值检查
+- 用自然语言让 agent 在 AutoCAD 画带标题栏的图纸并导出 PDF
+- 在 SolidWorks 中由 agent 建模法兰类零件并导出 STEP
+- 交付前离线核验图纸/模型文件是否符合标准表数值
+- 在无 CAD 软件的机器上单独运行 deliver 检查交付文件
 
 ## 场景标签
 
@@ -39,20 +40,20 @@
 
 > L13: A dsh / Codex / Antigravity plugin that lets an agent drive **AutoCAD and SolidWorks** for real: draw on an ISO she
 > L28: |`autocad` MCP server|260 tools (255 enabled in `full`) behind a search entry, COM or headless ezdxf|upstream U-C4N
-> L32: |`dsh-sw-cad` CLI|install, doctor, where, serve, **deliver**, **mode**|**authored here**|
+> L152: dsh, Codex, and Antigravity are not required. Both are ordinary stdio MCP servers, so any client that takes an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "27painter/dsh-sw-cad 星数(近 13 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-01"]
-    y-axis "stars" 18 --> 36
-    line [19, 22, 23, 25, 26, 28, 29, 30, 31, 33, 34, 35, 35]
+    title "27painter/dsh-sw-cad 星数(近 12 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-28", "2026-12-31", "2027-01-02"]
+    y-axis "stars" 21 --> 36
+    line [22, 23, 25, 26, 28, 29, 30, 31, 33, 34, 35, 35]
 ```
 
-2026-12-02 19 → 2027-01-01 35（+16）
+2026-12-03 22 → 2027-01-02 35（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6408f23bb61d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `68201c3c3ca2` · [字段定义](../../DATASET.md)*

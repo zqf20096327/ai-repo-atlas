@@ -2,9 +2,9 @@
 
 ⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/christiandoxa/prodex) · [官网](https://github.com/christiandoxa/prodex/releases) · 个人维护
 
-**给多账号 Codex/Claude Code 用户的配额轮换与多供应商封装网关**
+**多账号多供应商的 Codex CLI 包装器，带配额轮换与网关**
 
-prodex 是 Codex CLI 与 Claude Code 的封装器：在同一前端下管理多个 Codex 账号配置，配额耗尽前自动轮换符合条件的 profile，并通过临时 provider bridge 启动 Gemini、DeepSeek、Anthropic、Copilot、Kiro、本地 OpenAI 兼容端点等供应商。内置 `prodex gateway` 提供 OpenAI 兼容桥接路由，配额查询覆盖多类账号。定位为受限范围的 Codex 网关而非通用 LLM SDK；本身不含 Codex，需另行安装官方 Codex CLI（0.153.2+）。提供 macOS/Linux 与 Windows 安装脚本，npm 包仅含封装器与平台二进制。
+Prodex 以 CLI 包装器形式管理多个 Codex 账号：当配额耗尽时在合规 profile 间自动轮换，并保持会话与创建它的 profile 绑定。支持 profile 路由与会话级 provider 桥两条路径，可在同一前端下启动 Gemini、Claude、Copilot、DeepSeek 等供应商；内置 OpenAI 兼容网关、配额预检与配额视图，代理仅在请求提交前轮换且不重放已提交输出。安装时需自备官方 Codex CLI（0.153.2+）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ prodex 是 Codex CLI 与 Claude Code 的封装器：在同一前端下管理多�
 
 ## 能力要点
 
-- 多 Codex 账号 profile 管理与配额感知自动轮换
-- 同一前端启动 Gemini/DeepSeek/Anthropic/Copilot/Kiro 等供应商
-- OpenAI 兼容 provider bridge 网关（`prodex gateway`）
-- 多供应商配额视图与请求前提交轮换（保留会话亲和性）
+- 多 Codex 账号配额感知路由与自动轮换，仅提交前轮换、不中断流
+- 同一前端启动多种供应商：Gemini/Claude/Copilot/Kiro/DeepSeek 等
+- OpenAI 兼容 provider 网关，支持 Responses/Chat Completions/Messages/embeddings 路由
+- profile 凭据隔离，各供应商提供 prodex quota 配额视图
 
 ## 适用场景
 
-- 多个 Codex 账号配额轮着用，不想手动切换登录
-- 在 Codex CLI 前端里直接跑 DeepSeek、Gemini 等供应商
-- 查看各供应商账号的剩余配额
-- 本地 OpenAI 兼容服务接入 Codex 工作流
+- 同时持有多个 Codex 账号，配额用尽自动切换
+- 在不更换前端的情况下让 Codex 走非 OpenAI 供应商
+- 集中查看各账号/供应商的配额与用量
 
 ## 场景标签
 
@@ -39,21 +38,21 @@ prodex 是 Codex CLI 与 Claude Code 的封装器：在同一前端下管理多�
 ## 证据(README 行号)
 
 > L6: `prodex` is a multi-account, multi-provider Codex wrapper with quota-aware profile routing.
-> L39: ## Supported providers
-> L82: - Prodex stays a scoped Codex gateway, not a general-purpose LLM SDK.
+> L43: - **Profile-backed routing**: persisted profiles that Prodex can select, rotate, and inspect where provider APIs al
+> L61: `prodex gateway` starts the OpenAI-compatible provider bridge in the foreground. The listener defaults to loopback
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "christiandoxa/prodex 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-14", "2027-01-01"]
-    y-axis "stars" 61 --> 65
-    line [62, 63, 64, 64]
+    title "christiandoxa/prodex 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-14", "2027-01-02"]
+    y-axis "stars" 62 --> 65
+    line [63, 64, 64]
 ```
 
-2026-12-03 62 → 2027-01-01 64（+2）
+2026-12-04 63 → 2027-01-02 64（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8b5860f663d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `4f724eb21634` · [字段定义](../../DATASET.md)*

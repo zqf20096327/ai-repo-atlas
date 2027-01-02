@@ -47,12 +47,12 @@ hyperdrive 是一个 Python 算法交易库，供量化研究团队 Algotrade.io
 ```mermaid
 xychart-beta
     title "alkalescent/hyperdrive 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 160 --> 162
     line [161, 161]
 ```
 
-2026-12-03 161 → 2027-01-01 161（+0）
+2026-12-04 161 → 2027-01-02 161（+0）
 
 
 ---

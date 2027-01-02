@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · 推送 2026-12-30 · [GitHub](https://github.com/awelist/awesome-ai-edge-computing) · [官网](https://lnktr.net/awesome) · 个人维护
 
-**面向边缘设备运行 AI 模型的资源清单**
+**面向开发者的边缘设备运行 AI 模型资源清单**
 
-一条 awesome 类策展清单，按类别组织在智能手机、IoT 设备、嵌入式系统与硬件加速器上运行 AI 模型所需的工具与资料：收录边缘推理框架与库（TensorFlow Lite、ONNX Runtime、PyTorch Mobile、Apache TVM 等）、边缘 AI 硬件与加速器（Jetson、Coral、树莓派等）、部署平台、模型优化工具、应用案例、课程与书籍。维护方接受社区贡献，要求遵循 CONTRIBUTING.md，许可为 CC0。清单仅汇总条目，不含自身可安装代码。
+一个 awesome 类型的精选清单，收录在智能手机、IoT 设备、嵌入式系统与硬件加速器上运行 AI 模型的工具、框架、库与资源。条目按框架与库、硬件与加速器、部署平台、优化工具、应用、学习资源、书籍等类别组织，每条附一句话说明。清单声明 Edge AI 的关注点是本地处理数据以降低延迟并增强隐私。接受按 CONTRIBUTING.md 要求的社区贡献，采用 CC0 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 分类收录边缘推理框架、硬件加速器、部署平台、优化工具
-- 含计算机视觉、语音助手、车载等边缘 AI 应用案例条目
-- 附 TinyML/Edge AI 课程、官方文档与书籍等学习资源
+- 按框架/硬件/部署平台/优化工具/应用/学习资源等类别组织条目
+- 收录 TensorFlow Lite、ONNX Runtime、Apache TVM 等边缘推理框架条目
+- 收录 NVIDIA Jetson、Google Coral、Raspberry Pi 等硬件平台条目
+- 采用 CC0 许可并接受社区贡献
 
 ## 适用场景
 
-- 为边缘设备选型 AI 推理框架和硬件平台时查找候选
-- 查找模型量化、剪枝等边缘部署优化工具
-- 寻找 TinyML 与边缘 AI 的入门课程和书籍
+- 为边缘设备部署 AI 模型寻找框架和工具的起点
+- 选型边缘 AI 硬件加速器时参考收录的平台清单
+- 查找边缘 AI 相关的课程、教程与书籍
 
 ## 场景标签
 
@@ -36,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome AI for Edge Computing Awesome Lists
-> L11: > A curated list of awesome tools, frameworks, libraries, and resources for running AI models on edge devices, incl
+> L1: # Awesome AI for Edge Computing
+> L5: > A curated list of awesome tools, frameworks, libraries, and resources for running AI models on edge devices, inclu
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "awelist/awesome-ai-edge-computing 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-22", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-22", "2026-12-30", "2027-01-02"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-12-03 35 → 2027-01-01 37（+2）
+2026-12-04 35 → 2027-01-02 37（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `10eb4fce7cb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4a46da15b05f` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Yume Companion 是一个运行在 Windows 与 Android 上的 AI 陪伴程序：�
 
 ```mermaid
 xychart-beta
-    title "Kreqzxoo/Yume-Companion 星数(近 2 点)"
-    x-axis ["2026-11-02", "2027-01-01"]
+    title "Kreqzxoo/Yume-Companion 星数(近 3 点)"
+    x-axis ["2026-11-02", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-11-02 3 → 2027-01-01 10（+7）
+2026-11-02 3 → 2027-01-02 10（+7）
 
 
 ---

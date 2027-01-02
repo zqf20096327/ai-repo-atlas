@@ -46,12 +46,12 @@ Windows 托盘应用，在本地启动 OpenAI 兼容 API 的 LLM 推理服务器
 ```mermaid
 xychart-beta
     title "fischerf/tokenkessel 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

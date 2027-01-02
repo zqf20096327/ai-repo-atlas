@@ -46,13 +46,13 @@ SECourses 出品的 14 讲免费视频课程资料库，主讲人 Dr. Furkan Gö
 
 ```mermaid
 xychart-beta
-    title "FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-31", "2027-01-01"]
+    title "FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 17 --> 21
-    line [18, 19, 20]
+    line [18, 19, 20, 20]
 ```
 
-2026-12-25 18 → 2027-01-01 20（+2）
+2026-12-25 18 → 2027-01-02 20（+2）
 
 
 ---

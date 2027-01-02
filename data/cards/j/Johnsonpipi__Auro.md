@@ -41,6 +41,18 @@ Electron 本地优先桌面应用，把会议记录、项目知识库、AI 幻�
 > L22: - **Build the deck with an agent**: describe the talk, drop in documents or an old `.pptx`, and get a 1920×1080 dec
 > L37: |**Models & BYOK**|Built-in agent (Gemini, OpenAI-compatible, DeepSeek, Ollama) + local **Claude Code**, **Codex** 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Johnsonpipi/Auro 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2027-01-01 49 → 2027-01-02 49（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `afac06a021c5` · [字段定义](../../DATASET.md)*

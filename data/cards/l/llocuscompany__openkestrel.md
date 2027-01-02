@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "llocuscompany/openkestrel 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    title "llocuscompany/openkestrel 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-12-03 3 → 2027-01-01 5（+2）
+2026-12-04 5 → 2027-01-02 5（+0）
 
 
 ---

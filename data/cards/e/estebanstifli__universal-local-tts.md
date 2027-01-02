@@ -41,6 +41,18 @@
 > L55: Universal Local TTS runs neural text-to-speech (TTS) models such as Kokoro on your own computer
 > L189: The service answers OpenAI's `POST /v1/audio/speech` on `http://127.0.0.1:7701`, so existing OpenAI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "estebanstifli/universal-local-tts 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `41b844fc2a1e` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ Tridem 是一个本地 LLM 推理引擎，将 Unsloth 的 GGUF 格式 Mistral 5 
 > L9: work on every layer together, instead of taking turns. It speaks the OpenAI API, with a 262,144-token context, think
 > L76: - **Cards:** NVIDIA RTX 30, 40 or 50 series. One card, or two to four equal ones. 12 GB each or more is best; 10 GB
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saikiran-rs/tridem 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `4695ad5298d6` · [字段定义](../../DATASET.md)*

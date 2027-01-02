@@ -41,6 +41,18 @@ ClaudeCoder 是一个 GitHub Action：当 PR 带有 claudecoder 标签时自动�
 > L102: 3. Generate code suggestions using Claude 3.7 Sonnet
 > L103: 4. Apply the suggested changes to the pull request branch
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EndemicMedia/claudecoder 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2027-01-01 24 → 2027-01-02 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `44a190b3a7bd` · [字段定义](../../DATASET.md)*

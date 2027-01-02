@@ -46,12 +46,12 @@ Tauri 2 桌面 IDE，用于运行和管控多个 AI 编码 agent：每个 agent 
 ```mermaid
 xychart-beta
     title "kantorarthur/AGENTCode-IDE 星数(近 2 点)"
-    x-axis ["2026-12-24", "2027-01-01"]
+    x-axis ["2026-12-24", "2027-01-02"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-24 7 → 2027-01-01 7（+0）
+2026-12-24 7 → 2027-01-02 7（+0）
 
 
 ---

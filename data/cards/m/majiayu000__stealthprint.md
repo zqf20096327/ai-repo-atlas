@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/majiayu000/stealthprint) · 个人维护 · 中文 README
 
-**对 OpenAI 兼容端点上的匿名模型做多维指纹识别的 Python 工具**
+**对 OpenAI 兼容端点上的匿名模型做指纹鉴别的 Python 工具库**
 
-以库和 CLI 形式提供的模型指纹识别工具包：针对任意 OpenAI 兼容端点背后的隐匿/匿名模型，通过 tokenizer 差分、聊天模板开销、上下文长度阶梯、错误文本、视觉/视频模态等多层探针收集证据，输出带稳定英文键的 JSON 结果并存档为可复现的静态调查网站。端点、模型 ID 与 API key 均显式传入，不绑定具体模型名；附带目录监控（watch）在 OpenRouter 等目录中发现新增模型并推送 webhook。目标 API 调用可能产生计费，且匹配结果是对计数路径的证据而非对模型权重的证明。
+面向任何 OpenAI 兼容端点背后的隐匿/匿名模型提供指纹鉴别：端点、模型 ID 与 API key 均显式传入，不绑定具体模型名。通过 tokenizer 差分、wrapper 开销、上下文长度阶梯、错误文本、视觉/视频探测、分段与截断等多层探测收集证据，支持 catalog 监控（每 5 分钟定时检查）、webhook 通知与本地静态调查网站构建。README 明确探测调用可能产生计费，且强调匹配结果不构成对模型权重、架构或厂商的证明。提供 CLI 与 Python API，支持中英文界面。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 12+ 层探针（tokenizer/wrapper/context/errors/vision/video 等）生成多维指纹
-- watch 子命令监控模型目录变更，回测 180 份 OpenRouter 历史目录提前中位 7 天发现隐匿发布
-- profile 保存与 sentinel 复测，区分 unchanged/changed/unverifiable 并以退出码传递结果
-- 内置覆盖中、日、韩、泰、俄等 12+ 语言的自定义探针集，CLI 支持 en/zh 本地化
+- 12+ 层探测：tokenizer、wrapper、context、errors、vision、segment、truncation 等
+- catalog 监控每 5 分钟定时检查并在 180 份归档目录上回测
+- CLI 输出支持 en/zh 本地化，数据键保持英文
+- 自定义探测集与本地候选 tokenizer 比对（零额外 API 成本）
 
 ## 适用场景
 
-- 识别某个 OpenAI 兼容 API 背后的隐匿模型可能对应的开源词表
-- 监控模型目录中新增/下线的模型 ID 并自动推送事件
-- 为模型溯源调查构建可复现的证据档案网站
-- 用本地 tokenizer 文件零 API 成本地对比候选词表
+- 鉴别某个 OpenAI 兼容端点背后实际运行的模型
+- 监控模型目录中新隐匿模型的出现与消失
+- 对已建档模型做低成本哨兵复测以发现更换
+- 为模型身份调查构建可复现的证据档案网站
 
 ## 场景标签
 
-`模型评测` `LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 生态/模型鉴别与监控工具
 
 ## 证据(README 行号)
 
 > L5: A reusable library for fingerprinting stealth / anonymous models served behind
-> L6: any OpenAI-compatible endpoint. The library is **bound to no model name** —
-> L171: |Layer|Command|Answers|
+> L187: |L1 tokenizer|`tokenizer`|Which open vocab does this model tokenize like? Hardest evidence; all comparison tokens 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "majiayu000/stealthprint 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-03 33 → 2027-01-01 33（+0）
+2026-12-04 33 → 2027-01-02 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2b04d0df5824` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `babdd376ccee` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PedroMarinhoDev/ComfyUI-HunyuanImage3 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    title "PedroMarinhoDev/ComfyUI-HunyuanImage3 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 43 --> 46
-    line [45, 44, 45]
+    line [45, 44, 45, 45]
 ```
 
-2026-12-02 45 → 2027-01-01 45（+0）
+2026-12-03 45 → 2027-01-02 45（+0）
 
 
 ---

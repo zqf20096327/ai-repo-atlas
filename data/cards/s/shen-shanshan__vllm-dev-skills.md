@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/shen-shanshan/vllm-dev-skills) · [官网](https://shen-shanshan.github.io/vllm-dev-skills/) · 个人维护 · 中文 README
 
-**为 vLLM 开发者提供的 Claude Code 技能集，覆盖开发全流程**
+**面向 vLLM 开发者的 Claude Code agent 技能集合**
 
-面向 vLLM 开发者与社区贡献者的 Claude Code agent 技能合集，包含 22 个技能，按环境准备、需求发现、代码阅读、功能设计、代码贡献、性能优化、代码评审、技术写作等阶段组织。技能可组合成一个开发闭环：用自然语言描述任务，agent 按描述自动选择技能，技能间可互相调用。多个技能专注 AMD ROCm/AMD GPU 路径的代码贡献与 PR 评审，写作类技能输出中文教程、博客及知乎、公众号文案。作者建议 fork 后按个人环境与风格定制。
+为 vLLM 开发生命周期整理的 Claude Code agent 技能集合，覆盖环境准备、任务发现、代码阅读教程生成、功能设计、RFC 编写、代码贡献、测试生成、基准测试对比、PR 审查与技术博客写作等 20 余项任务。技能以工作流形式组合使用，Agent 按描述自动选择技能，技能之间可互相调用。部分技能针对 AMD/ROCm 场景与中文输出定制，作者声明部分技能编码个人环境与风格，需 fork 修改后使用。
 
 ## 筛选速览
 
@@ -13,47 +13,47 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 22 个技能覆盖 vLLM 开发生命周期：发现、学习、设计、开发、优化、评审、写作
-- 技能可互相调用，自然语言描述任务即可由 agent 自动匹配技能
-- 专注 AMD ROCm 路径的代码开发与 PR 评审技能（含 FlyDSL kernel 编写）
-- 提供中文教程生成与知乎、微信公众号、英文官方博客风格的写作技能
+- 20+ 项覆盖 vLLM 开发全周期的技能（环境/设计/贡献/审查/写作）
+- 技能按描述自动匹配、可互相调用，slash 命令为显式覆盖
+- 生成中文技术教程与知乎/微信公众号格式的博客文稿
+- ROCm/AMD GPU 专属的代码开发、内核编写与 PR 审查技能
 
 ## 适用场景
 
-- 在 ROCm nightly 容器中一键准备 vLLM 开发环境
-- 为 vLLM 功能和模型生成中文技术教程
-- 批量评审 AMD/ROCm 相关 PR 并生成英文评审评论
-- 对比 profiler trace 寻找 kernel 优化机会
+- 为 vLLM 找社区可贡献的任务并分析 open issue
+- 生成 vLLM 功能或模型的中文技术教程与博客
+- 审查 vLLM 的 ROCm/ViT PR 并产出英文评审意见
+- 对比性能基准与 profiler trace 寻找优化点
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `AI 写作` `教程课程` · 领域:编码与开发
+`编码 Agent` `AI 写作` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A curated collection of Claude Code agent skills that accelerate the entire vLLM development lifecycle — from unders
-> L44: These skills are not meant to be called one by one. Together they cover one development loop, from finding a proble
-> L54: ### 👩‍💻 As a Developer
+> L41: ## 🧭 AI-native Workflow
+> L45: These skills are not meant to be called one by one. Together they cover one development loop, from finding a proble
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "shen-shanshan/vllm-dev-skills 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 35 --> 42
-    line [36, 37, 38, 39, 40, 41, 41]
+    title "shen-shanshan/vllm-dev-skills 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-30", "2027-01-02"]
+    y-axis "stars" 36 --> 42
+    line [37, 38, 39, 40, 41, 41]
 ```
 
-2026-12-03 36 → 2027-01-01 41（+5）
+2026-12-04 37 → 2027-01-02 41（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b29e690051f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `980e9b3d44dd` · [字段定义](../../DATASET.md)*

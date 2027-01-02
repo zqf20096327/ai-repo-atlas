@@ -45,12 +45,12 @@ pmclone 从公开链上数据重建 Polymarket BTC 5 分钟 Up/Down 市场中每
 ```mermaid
 xychart-beta
     title "matteobertoli194/pmclone 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-23", "2026-12-30", "2027-01-02"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2027-01-01 4（+1）
+2026-12-23 3 → 2027-01-02 4（+1）
 
 
 ---

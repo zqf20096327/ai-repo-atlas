@@ -41,6 +41,18 @@ LOOM 是一个编程任务数据系统：基于开源环境构建器 Repo2Env �
 > L9: To that end, we propose **LOOM**, a general data system design for verifiable environments that scales out new categ
 > L38: - **Shared data infrastructure**: Every task type reuses the same scheduler and state machine (`loomd.py`), contain
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "newmoon-ai/loom 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2027-01-01 9 → 2027-01-02 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `fa4324cc3f99` · [字段定义](../../DATASET.md)*

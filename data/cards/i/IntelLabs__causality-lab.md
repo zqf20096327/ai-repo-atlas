@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "IntelLabs/causality-lab 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 253 --> 257
-    line [254, 256, 256]
+    title "IntelLabs/causality-lab 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 255 --> 257
+    line [256, 256]
 ```
 
-2026-12-02 254 → 2027-01-01 256（+2）
+2026-12-03 256 → 2027-01-02 256（+0）
 
 
 ---

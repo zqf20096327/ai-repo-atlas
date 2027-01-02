@@ -46,12 +46,12 @@ TANGO 是一个集成机器学习框架（Target Aware No-code neural network Ge
 ```mermaid
 xychart-beta
     title "ML-TANGO/TANGO 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 167 --> 169
     line [168, 168]
 ```
 
-2026-12-02 168 → 2027-01-01 168（+0）
+2026-12-03 168 → 2027-01-02 168（+0）
 
 
 ---

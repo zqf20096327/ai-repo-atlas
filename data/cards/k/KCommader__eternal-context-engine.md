@@ -47,12 +47,12 @@ ECE 在本地运行一个引擎，把用户的决策、偏好与事实以纯 Mar
 ```mermaid
 xychart-beta
     title "KCommader/eternal-context-engine 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-30 5 → 2027-01-01 5（+0）
+2026-12-30 5 → 2027-01-02 5（+0）
 
 
 ---

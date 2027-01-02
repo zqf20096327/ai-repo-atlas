@@ -45,12 +45,12 @@ alpacawork 是运行在个人 PC 上的 AI harness：调用已安装的 Claude C
 ```mermaid
 xychart-beta
     title "alpacakit/alpacawork 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-05", "2027-01-02"]
     y-axis "stars" 9 --> 13
     line [10, 12, 12]
 ```
 
-2026-12-03 10 → 2027-01-01 12（+2）
+2026-12-04 10 → 2027-01-02 12（+2）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "constructelligence-lab/awesome-construction-takeoff-and-estimating-ai 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-13", "2026-12-24", "2026-12-26", "2027-01-01"]
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-24", "2026-12-26", "2027-01-02"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-12-09 3 → 2027-01-01 6（+3）
+2026-12-09 3 → 2027-01-02 6（+3）
 
 
 ---

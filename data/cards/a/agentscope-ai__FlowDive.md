@@ -41,6 +41,18 @@ FlowDive 是面向 macOS 的开源 computer use agent：Swift 应用负责悬浮
 > L76: |Voice input|Run `make models` once, then turn on the microphone. Silero VAD detects speech and SenseVoice transcri
 > L82: The **Swift app** handles the floating bar, microphone, screenshots and desktop input. The **Python controller** on
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "agentscope-ai/FlowDive 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2027-01-01 11 → 2027-01-02 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6cec223f4274` · [字段定义](../../DATASET.md)*

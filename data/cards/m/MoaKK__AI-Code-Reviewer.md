@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MoaKK/AI-Code-Reviewer 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 38 --> 41
-    line [40, 39, 39]
+    title "MoaKK/AI-Code-Reviewer 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
 ```
 
-2026-12-03 40 → 2027-01-01 39（-1）
+2026-12-04 39 → 2027-01-02 39（+0）
 
 
 ---

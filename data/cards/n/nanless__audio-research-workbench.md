@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nanless/audio-research-workbench 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-25", "2027-01-01"]
-    y-axis "stars" 47 --> 55
-    line [48, 49, 53, 54, 54]
+    title "nanless/audio-research-workbench 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-25", "2027-01-02"]
+    y-axis "stars" 48 --> 55
+    line [49, 53, 54, 54]
 ```
 
-2026-12-03 48 → 2027-01-01 54（+6）
+2026-12-04 49 → 2027-01-02 54（+5）
 
 
 ---

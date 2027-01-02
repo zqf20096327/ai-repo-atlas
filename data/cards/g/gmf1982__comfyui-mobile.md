@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gmf1982/comfyui-mobile 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 7 --> 11
-    line [8, 10, 10]
+    title "gmf1982/comfyui-mobile 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-21 8 → 2027-01-01 10（+2）
+2026-12-03 10 → 2027-01-02 10（+0）
 
 
 ---

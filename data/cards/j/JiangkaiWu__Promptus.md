@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JiangkaiWu/Promptus 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    title "JiangkaiWu/Promptus 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
 ```
 
-2026-12-02 103 → 2027-01-01 104（+1）
+2026-12-03 104 → 2027-01-02 104（+0）
 
 
 ---

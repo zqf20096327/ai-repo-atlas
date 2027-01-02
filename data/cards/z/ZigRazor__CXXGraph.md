@@ -45,13 +45,13 @@ CXXGraph 是一个 header-only 的 C++17 图算法库，提供节点/边图对�
 
 ```mermaid
 xychart-beta
-    title "ZigRazor/CXXGraph 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 741 --> 744
-    line [742, 743, 743]
+    title "ZigRazor/CXXGraph 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 742 --> 744
+    line [743, 743]
 ```
 
-2026-12-02 742 → 2027-01-01 743（+1）
+2026-12-03 743 → 2027-01-02 743（+0）
 
 
 ---

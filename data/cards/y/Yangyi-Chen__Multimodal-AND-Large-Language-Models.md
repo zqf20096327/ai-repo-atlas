@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yangyi-Chen/Multimodal-AND-Large-Language-Models 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-07", "2027-01-01"]
+    title "Yangyi-Chen/Multimodal-AND-Large-Language-Models 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-07", "2027-01-02"]
     y-axis "stars" 763 --> 766
-    line [765, 764, 765, 765]
+    line [764, 765, 765]
 ```
 
-2026-12-02 765 → 2027-01-01 765（+0）
+2026-12-03 764 → 2027-01-02 765（+1）
 
 
 ---

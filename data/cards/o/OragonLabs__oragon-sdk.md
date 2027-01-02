@@ -42,6 +42,18 @@ Oragon 提供一个推理引擎与配套 Python SDK：在同一台自有 CPU 或
 > L71: Built on llama.cpp and vLLM.
 > L63: SDK: Apache 2.0, open source. Engine: closed source, free up to US$1M a year in revenue. Details in LICENSING.md.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OragonLabs/oragon-sdk 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2027-01-01 7 → 2027-01-02 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `71fa849478de` · [字段定义](../../DATASET.md)*

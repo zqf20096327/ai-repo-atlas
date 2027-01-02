@@ -45,13 +45,13 @@ Python 编写的 MetaTrader 4 交易研究原型，把行情读取、LLM 分析�
 
 ```mermaid
 xychart-beta
-    title "toki-plus/ai-trader-for-mt4 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    title "toki-plus/ai-trader-for-mt4 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
 ```
 
-2026-12-03 30 → 2027-01-01 31（+1）
+2026-12-04 31 → 2027-01-02 31（+0）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jawherr/machine-learning-algorithme 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2027-01-01"]
-    y-axis "stars" 26 --> 55
-    line [28, 35, 52, 53, 53]
+    title "jawherr/machine-learning-algorithme 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2027-01-02"]
+    y-axis "stars" 34 --> 54
+    line [35, 52, 53, 53]
 ```
 
-2026-12-03 28 → 2027-01-01 53（+25）
+2026-12-04 35 → 2027-01-02 53（+18）
 
 
 ---

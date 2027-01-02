@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "pushpakumarbalan/linkedIn-job-directory 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-12-30 110 → 2027-01-01 110（+0）
+2026-12-30 110 → 2027-01-02 110（+0）
 
 
 ---

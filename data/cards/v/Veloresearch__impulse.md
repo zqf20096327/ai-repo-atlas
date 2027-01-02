@@ -2,58 +2,58 @@
 
 ⭐ 42 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Veloresearch/impulse) · [官网](https://veloresearch.com/impulse) · 组织维护
 
-**本地运行 GGUF 模型的桌面应用：长记忆、电脑操作与 OpenAI 兼容 API**
+**本地运行 LLM 的一站式 AI 桌面应用：聊天/文档/代码/设计**
 
-Velocity 公司开发的 Windows/Linux 桌面应用，加载任意 GGUF 模型并按显卡自动选择运行方式。提供带引用的联网聊天、语音转录、文件问答、Python 沙箱、图表绘制与计算机操作（读取窗口控件、四级权限控制）。核心机制 Momentum 可让 8K 窗口的模型覆盖最多 3200 万 token 的本地材料，不使用嵌入与向量数据库；上下文以可移植 .mfyc 文件保存。同时对外提供 OpenAI 兼容 API 与 MCP 服务器供其他应用调用。无账户、无遥测；计算机操作功能仅限 Windows 且为新功能。
+面向个人用户的 Windows 桌面应用，将多种 AI 用途集中于一体：带来源引用的网络搜索问答、PDF 文档旁路对照阅读、生成 Word/Excel/PDF 文件、文件夹内经确认执行的代码编辑、设计板排版、图像/短影片/语音生成、笔记管理。模型可在本地运行（GGUF 格式，内置 llama.cpp 与自研 Kinetic 引擎），也可接入自有 API key 使用更大的模型，并提供 OpenAI 兼容地址与 MCP 工具支持。个人使用免费，组织或商业用途需商业许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Momentum 记忆：8K 窗口模型覆盖最多 32M token 本地文档，不用嵌入与向量库
-- 对外提供 OpenAI 兼容 API 地址与 MCP，供其他应用调用
-- 计算机操作：直读窗口控件而非像素猜测，四级权限、可随时停止
-- 联网搜索先行作答，每条声明带编号引用溯源
+- 本地 GGUF 模型运行，内置 llama.cpp 与自研 Kinetic 双引擎
+- 网络搜索答案附带来源页面，可逐会话开关搜索权限
+- 文件夹内代码编辑逐行展示、可部分或全部回退
+- OpenAI 兼容本地地址与 MCP 工具接入，多用户分房间隔离
 
 ## 适用场景
 
-- 在本机离线运行 GGUF 模型进行带来源的联网问答
-- 把整个文件夹或代码仓库加入记忆后跨全部内容提问
-- 让本地模型代为操作电脑上的应用（Windows，需授权）
-- 通过 OpenAI 兼容 API 让其他 agent 应用接入本地模型
+- 在无网络环境下用本地模型进行问答与文档处理
+- 让 AI 阅读合同等 PDF 并对照原文页核对回答
+- 用自有 OpenRouter key 在本地客户端调用更大的模型
+- 在其他电脑或手机上远程使用家里电脑的模型
 
 ## 场景标签
 
-`GUI 自动化` `推理引擎` `语音识别` `文档问答` · 领域:效率与自动化
+`编码 Agent` `AI 助手` `图像生成` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L52: - **One app for running models locally.** Download or add a GGUF model, and Impulse chooses how it runs on your gra
-> L173:  Connect: the API address copied, the key, and ready-made curl, Python and JavaScript requests Connect : one addre
-> L174:  Apps with opencode and Hermes Agent, then Plugins and the Files preset opening Apps and Plugins : agents in one c
+> L3: **Impulse** is one app for everything you do with AI. Ask questions, work through documents, change code, keep notes
+> L108: Impulse runs models in the GGUF format, and two engines come with it: llama.cpp, and Kinetic, our own. Most models
+> L140: Free for people, paid for companies. Use in an organisation, or in work for a client, needs a commercial licence, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Veloresearch/impulse 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-21", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-21", "2027-01-02"]
     y-axis "stars" 39 --> 43
     line [40, 41, 42, 42]
 ```
 
-2026-12-03 40 → 2027-01-01 42（+2）
+2026-12-04 40 → 2027-01-02 42（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `2c1ced5e31b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `03cc38fa0f81` · [字段定义](../../DATASET.md)*

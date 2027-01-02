@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "codez0mb1e/FinArt.AI 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    title "codez0mb1e/FinArt.AI 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-12-02 41 → 2027-01-01 42（+1）
+2026-12-03 42 → 2027-01-02 42（+0）
 
 
 ---

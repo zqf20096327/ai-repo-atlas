@@ -44,13 +44,13 @@ Python 库，供 LLM Chatbot、AI Agent 和 Auto-dev 方案从 GitHub 公开项�
 
 ```mermaid
 xychart-beta
-    title "JetXu-LLM/llama-github 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2027-01-01"]
-    y-axis "stars" 285 --> 290
-    line [289, 287, 286, 286]
+    title "JetXu-LLM/llama-github 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2027-01-02"]
+    y-axis "stars" 285 --> 288
+    line [287, 286, 286]
 ```
 
-2026-12-03 289 → 2027-01-01 286（-3）
+2026-12-04 287 → 2027-01-02 286（-1）
 
 
 ---

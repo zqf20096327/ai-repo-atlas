@@ -47,12 +47,12 @@ OKFy 将文档网站与本地 Markdown/MDX 文件夹转换为 Open Knowledge For
 ```mermaid
 xychart-beta
     title "0dust/OKFy 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-12-03 75 → 2027-01-01 75（+0）
+2026-12-04 75 → 2027-01-02 75（+0）
 
 
 ---

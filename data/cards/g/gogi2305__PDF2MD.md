@@ -46,12 +46,12 @@ Tkinter 桌面应用（Windows/Linux/macOS），将 PDF、扫描件、照片、O
 ```mermaid
 xychart-beta
     title "gogi2305/PDF2MD 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2027-01-01 13（+0）
+2026-12-03 13 → 2027-01-02 13（+0）
 
 
 ---

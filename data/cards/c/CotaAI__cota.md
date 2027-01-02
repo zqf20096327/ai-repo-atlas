@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CotaAI/cota) · [官网](https://cotaai.github.io/cota/) · 组织维护 · 中文 README
 
-**面向开发者的 Bot 开发部署平台：用标注对话示例构建智能体**
+**面向开发者的 Bot 构建与部署平台：用标注对话案例组织可靠智能体**
 
-Cota 是一个 Bot 开发与部署平台，用 Skill 描述能力、Policy 以 YAML/Markdown 业务案例指导行为，模型按对话与执行结果选择组合能力并调用工具；提供工作台 Trace 查看、cota eval 评测（含 LLM 评委与版本比较）、Policy 本地索引检索，以及 Shell/网页聊天/飞书等交付入口。面向懂业务、能编辑 YAML/Markdown 并维护运行环境的开发者；当前不提供托管平台与可视化拖拽搭建，执行协调以单进程为边界。
+Cota 是一个 Bot 开发与部署平台，面向懂业务、愿意编辑 YAML/Markdown 并维护运行环境的开发者。核心机制是用 Skill 描述能力、用 Policy（YAML/Markdown 业务案例）指导做法，模型按需检索案例而非每次注入；提供 cota init/run/shell/eval 命令行工作流、Trace 执行记录工作台、基于 LLM 评委的对话评测与版本比较，Bot 可通过聊天入口或 Bot 文件夹交付。限制：单进程执行边界，无托管云平台与可视化搭建，自动优化仍在规划中。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Cota 是一个 Bot 开发与部署平台，用 Skill 描述能力、Policy 以 Y
 
 ## 能力要点
 
-- Skill+Policy 机制：业务案例本地索引，模型按需查阅 policy_guidance，无需训练命令
-- cota eval 对话评测：LLM 逐项评判、重评与多次评测比较，weather 示例含 30 个评测案例
-- 多交付方式：聊天服务入口或含配置/案例的 Bot 文件夹独立部署
-- 内置飞书 Channel，其它平台以独立 Channel 包安装；支持文件附件与群聊上下文
+- Skill 定义能力、Policy 业务案例指导做法，模型按需检索 policy_guidance
+- cota eval 用 LLM 评委按验证集逐项评判，支持 compare 版本比较
+- 工作台 Trace 查看工具、子 Bot 与模型请求，可导出 Policy 草稿
+- 交付方式：聊天服务入口或含配置/案例的 Bot 文件夹独立部署
 
 ## 适用场景
 
-- 给个人或团队搭一个长期使用的对话助手，保留会话与记忆
-- 构建对接业务接口的客服机器人，按会话保存历史与排队
-- 通过评测集对比修改前后的 Bot 表现，持续迭代业务策略
-- 在飞书或群聊场景部署被 @ 回应的社群助手
+- 给自己搭一个长期使用的个人助手，保留对话与记忆
+- 搭客服或业务助手，对接业务接口按会话管理历史
+- 给团队或社群做被 @ 回应的群聊助手
+- 把自己的网页/小程序通过 HTTP/WebSocket 接入 Bot 能力
 
 ## 场景标签
 
-`聊天机器人` `Agent 框架` `模型评测` · 领域:Agent 开发
+`聊天机器人` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@ Cota 是一个 Bot 开发与部署平台，用 Skill 描述能力、Policy 以 Y
 ```mermaid
 xychart-beta
     title "CotaAI/cota 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-19", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-19", "2027-01-02"]
     y-axis "stars" 31 --> 35
     line [32, 34, 34]
 ```
 
-2026-12-03 32 → 2027-01-01 34（+2）
+2026-12-04 32 → 2027-01-02 34（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `91c0a5d89dec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c9a36f12eb32` · [字段定义](../../DATASET.md)*

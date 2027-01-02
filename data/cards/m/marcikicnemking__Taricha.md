@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/marcikicnemking/Taricha) · 个人维护
 
-**本地工程/设计/媒体应用整合桌面工作室**
+**把工程/设计/媒体桌面应用连为一体的本地工作室**
 
-用 Rust/Tauri 构建的免费桌面工作室，将 74 个工程、设计与媒体应用（Blender、FreeCAD、KiCad、QGIS、VS Code 等）通过桥接链接到同一工作区：内嵌窗口并排、跨应用文件连接、带单位与材料库的公式表、17 领域技能包、文件管理器与时间线。内置 AI 助手，可用本地免费模型（如 Ollama）或自备 API key，且任何改动需用户点击确认。提供 Windows/macOS 安装包与脚本安装。
+Taricha 是一个运行在本机的免费桌面工作室，通过 bridge 连接 74 个应用与工具（Blender、FreeCAD、KiCad、QGIS 等），在一个工作区内并排显示真实窗口，并在保存时把变更同步到另一应用：脚本在各应用内执行，文件（STL、STEP、SVG、GeoJSON）在保存后重读，公式表可向各应用发送带单位的数值。含 17 个领域的技能包、文件浏览器/时间线/源码管理，以及可选的本地模型或自有 API key 的 AI 助手；连接需手动点击 Start，应用未签名会触发系统警告。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 通过桥接链接 74 个应用：Blender、FreeCAD、KiCad、QGIS 等
-- 一个工作区内嵌真实应用窗口（Windows）
-- AI 助手可用本地免费模型或自备 API key，改动需用户确认
-- 公式表含 116 种材料与单位，17 个领域技能包
+- 连接 74 个应用与工具，保存即同步（Blender/FreeCAD/KiCad/QGIS 等实时桥接）
+- 公式表提供单位与 116 种材料，数值可双向回传
+- AI 助手可用本地模型或自有 key，需点击确认才生效
+- 提供文件浏览器、编辑器、时间线与源码管理
 
 ## 适用场景
 
-- 在同一工作区中并排使用 CAD、电子、仿真与设计工具
-- 跨应用同步文件内容变更
-- 用本地模型驱动的 AI 助手辅助工程与设计工作
+- OpenSCAD 画的模型保存后自动出现在 Blender 中
+- FreeCAD 与 SolidWorks/Fusion 360 之间用 STEP 文件交换精确形状
+- 在一个工作区内管理 CAD、仿真与设计类桌面软件
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:工程/设计工具集成
 
 ## 证据(README 行号)
 
-> L22: |**Bridges**|Links 74 apps and tools, such as Blender, FreeCAD and KiCad: the whole list|
-> L27: |**AI assistant**|With a free model on your computer, or your own key. It changes nothing without your click|
+> L5: Taricha is a free desktop studio that brings your engineering, design and media apps together.
+> L24: |**Bridges**|Links 74 apps and tools, such as Blender, FreeCAD and KiCad: the whole list|
+> L29: |**AI assistant**|With a free model on your computer, or your own key. It changes nothing without your click|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "marcikicnemking/Taricha 星数(近 5 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "marcikicnemking/Taricha 星数(近 6 点)"
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 0 --> 36
-    line [3, 14, 29, 31, 33]
+    line [3, 14, 29, 31, 33, 33]
 ```
 
-2026-12-27 3 → 2027-01-01 33（+30）
+2026-12-27 3 → 2027-01-02 33（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bc24dfdf7c51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2cbd9094dcd2` · [字段定义](../../DATASET.md)*

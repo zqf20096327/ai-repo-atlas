@@ -46,12 +46,12 @@ Bing-su/adetailer 的非官方分支，作为 AUTOMATIC1111、Forge、Forge Neo 
 ```mermaid
 xychart-beta
     title "xXIlRizzoXx/adetailer-ultimate 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-31 16 → 2027-01-01 16（+0）
+2026-12-31 16 → 2027-01-02 16（+0）
 
 
 ---

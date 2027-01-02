@@ -42,6 +42,18 @@
 > L34: |**一线开发者 / 个人创作者**|一个**轻量级 Windows 本地 AI Agent 工作台**：无需捆绑独立 Electron / Chromium 浏览器（Windows 桌面壳复用系统 WebView2 Runtim
 > L35: |**想从零自建 Agent 的工程师**|一套**无 LangChain / AutoGen / 前端构建链绑定的完整工程参考实现**：核心后端编排仅依赖 Python 标准库，前端为原生 HTML/CSS/JS，桌面外壳为轻量
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huatiti233/DeepSleep 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2027-01-01 7 → 2027-01-02 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `35a18c0d700b` · [字段定义](../../DATASET.md)*

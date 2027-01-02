@@ -40,6 +40,18 @@ ChatBI 是一个以聊天交互方式执行 BI 分析的系统：用户通过对
 > L5: ChatBI 是一个通过跟 AI 聊天来进行 BI 分析的系统。
 > L11: - 通过 AI 聊天分析数据：支持 OpenAI、通义（千问）、DeepSeek 等
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chatbi/chatbi 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 356 --> 358
+    line [357, 357]
+```
+
+2027-01-01 357 → 2027-01-02 357（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `923f7dd6259c` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fstech-digital/operational-ontology-framework 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-31", "2027-01-02"]
     y-axis "stars" 15 --> 18
     line [17, 16, 16]
 ```
 
-2026-12-03 17 → 2027-01-01 16（-1）
+2026-12-04 17 → 2027-01-02 16（-1）
 
 
 ---

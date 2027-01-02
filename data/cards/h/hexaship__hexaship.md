@@ -46,12 +46,12 @@ Hexaship 以 CLI 和 MCP server 形式运行，为 Claude Code、Codex、Grok �
 ```mermaid
 xychart-beta
     title "hexaship/hexaship 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

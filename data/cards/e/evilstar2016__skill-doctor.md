@@ -47,12 +47,12 @@ skill-doctor 是运行在本地的诊断 CLI：扫描编码 agent 的技能、�
 ```mermaid
 xychart-beta
     title "evilstar2016/skill-doctor 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-02 16 → 2027-01-01 16（+0）
+2026-12-03 16 → 2027-01-02 16（+0）
 
 
 ---

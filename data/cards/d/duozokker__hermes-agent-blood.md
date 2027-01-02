@@ -41,6 +41,18 @@
 > L24: |**Chat**|Streaming answers, tools with approval, resume, `/rollback`, `/pause`, `/personality`, skills and plugin 
 > L25: |**Models**|OpenAI-compatible, Anthropic, Responses, Bedrock and Gemini formats, retries, fallbacks, several keys p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "duozokker/hermes-agent-blood 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2027-01-01 20 → 2027-01-02 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `850a128a6cc5` · [字段定义](../../DATASET.md)*

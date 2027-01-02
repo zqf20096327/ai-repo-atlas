@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
 
-**给渗透测试者的 nmap+LLM 漏洞扫描与报告工具**
+**用 LLM 把 nmap 扫描结果整理成可读漏洞报告的渗透测试助手**
 
-将 nmap 网络扫描与自托管或 OpenAI 兼容的 LLM 结合的安全工具：自动扫描目标系统，按 OSV/NVD/GitHub 公告源核验漏洞并附带来源 URL，用决策模型对 Metasploit 模块做候选排序，生成带公告引用的报告；默认只发现不执行，利用模块需显式授权。面向 HackTheBox/TryHackMe 练习者与安全测试人员，提供 Docker 镜像、交互式命令行、报告查看页面及供编码 agent 调用的 skill。
+将 nmap 网络扫描与自托管（或任意 OpenAI 兼容）LLM 结合的工具：自动发现主机与服务、查询 OSV/NVD/GitHub Advisory 生成带出处 CVE 佐证、对 Metasploit 模块做候选排序、按需执行模块并生成报告。所有操作通过浏览器完成（CLI 版已停更，末版为 cli-final-v1）。无 AI key 时扫描仍可运行，只有摘要与对话需要模型。默认单用户模式，访问由 local/network 模式保护。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- LLM 报告仅在公告查询命中时命名漏洞并附来源 URL
-- Baseten 决策模型对 Metasploit 模块候选排序，失败时回退本地打分
-- Discover/Authorize 两段式：模块执行需 --authorize-module 显式授权
-- 支持交互式自然语言驱动扫描，并提供 Claude Code/Cursor/Codex 可用的 skill
+- 漏洞命名须以公开 advisory 查询（OSV/NVD/GitHub）返回为前提并附 URL
+- Metasploit 候选模块经决策模型排序，执行始终需逐项确认
+- 无 AI key 也可完成扫描，仅报告摘要与 Chat 需要 LLM
+- 提供基于图的可评估工作区 Engage，支持运行对比与快照报告
 
 ## 适用场景
 
-- 对 HackTheBox/TryHackMe 靶机自动扫描并生成可读漏洞报告
-- 对内网网段批量扫描并对比两次运行的端口与版本变化
-- 通过编码 agent 在仓库中触发批量扫描
+- 对授权目标做自动化漏洞扫描并生成可读报告
+- 为发现的服务筛选并验证可能的 Metasploit 模块
+- 对两次扫描结果做差异比较以跟踪暴露面变化
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L2: VulnMapAI combines the power of nmap’s detailed network scanning with the natural language processing capabilities o
-> L24: VulnMapAI talks to an **OpenAI-compatible Chat Completions endpoint**, so you can point it at any self-hosted model
-> L8: - **Metasploit Integration:** Integrates with Metasploit for searching and verifying exploits.
+> L5: - **Automated Network Scanning:** Uses Nmap for automated discovery and scanning of systems.
+> L45: VulnMapAI talks to an **OpenAI-compatible Chat Completions endpoint**, so you can point it at any self-hosted model
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "davidalami/VulnMapAI 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-25", "2027-01-02"]
     y-axis "stars" 32 --> 35
     line [34, 33, 33]
 ```
 
-2026-12-02 34 → 2027-01-01 33（-1）
+2026-12-03 34 → 2027-01-02 33（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6eed653a1dc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `7a9924458441` · [字段定义](../../DATASET.md)*

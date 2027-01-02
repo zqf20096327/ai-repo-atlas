@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jexchan/dailyup-second-brain-starter 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2027-01-01"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 39]
+    title "jexchan/dailyup-second-brain-starter 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-02"]
+    y-axis "stars" 37 --> 40
+    line [38, 39, 39]
 ```
 
-2026-12-02 37 → 2027-01-01 39（+2）
+2026-12-03 38 → 2027-01-02 39（+1）
 
 
 ---

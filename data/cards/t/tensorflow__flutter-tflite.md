@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tensorflow/flutter-tflite 星数(近 2 点)"
-    x-axis ["2026-10-18", "2027-01-01"]
+    title "tensorflow/flutter-tflite 星数(近 3 点)"
+    x-axis ["2026-10-18", "2027-01-01", "2027-01-02"]
     y-axis "stars" 652 --> 655
-    line [654, 653]
+    line [654, 653, 653]
 ```
 
-2026-10-18 654 → 2027-01-01 653（-1）
+2026-10-18 654 → 2027-01-02 653（-1）
 
 
 ---

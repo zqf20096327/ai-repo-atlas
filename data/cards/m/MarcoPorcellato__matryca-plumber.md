@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarcoPorcellato/matryca-plumber 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    title "MarcoPorcellato/matryca-plumber 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 103 --> 107
-    line [104, 105, 106]
+    line [104, 105, 106, 106]
 ```
 
-2026-12-03 104 → 2027-01-01 106（+2）
+2026-12-04 104 → 2027-01-02 106（+2）
 
 
 ---

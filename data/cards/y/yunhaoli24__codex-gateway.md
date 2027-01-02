@@ -1,10 +1,10 @@
 # yunhaoli24/codex-gateway
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yunhaoli24/codex-gateway) · 个人维护 · 中文 README
+⭐ 40 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yunhaoli24/codex-gateway) · 个人维护
 
-**自托管 Web 前端与 SSH 网关，浏览器管理远程 Codex 会话**
+**自托管 Web 前端与 SSH 网关，浏览器中管理远程 Codex 会话**
 
-基于 Nuxt/Vue 的自托管网关：通过 SSH 连接远程机器，下载并管理官方 Codex app-server 守护进程，在浏览器中渲染对话、审批、文件改动、推理与子代理活动。每个账户管理自己的主机、置顶与通知配置，支持多标签共享 SSH/RPC 生命周期、浏览器重载后恢复线程状态、跨主机 tmux 监控与 CPU/GPU 指标查看。协议基线为 Codex 0.179.0，Codex 为唯一已实现的 provider，需远程主机运行 Linux/macOS。
+基于 Nuxt 4.7/Vue 3 的自托管网关，通过 SSH 连接远程主机并管理官方 Codex app-server 守护进程，在浏览器中渲染对话、审批、文件变更、推理与子代理活动。每个账户独立管理主机、置顶与通知偏好；提供远程文件编辑、浏览器预览、CPU/GPU 监控、跨主机 tmux 任务监控与完成通知。协议基线为 Codex 0.179.0，Codex 为唯一已实现的 provider。会话状态以官方 app-server 为准，网关 SQLite 仅存账户配置。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 浏览器多标签共享每用户/主机的 SSH 与 RPC 生命周期
-- 自动下载校验官方 Codex 独立归档并通过 SFTP 升级，无需远程 Node/npm
-- 跨主机 tmux 监控与 pane 退出/恢复的浏览器及 Bark 通知
-- 可停靠 IDE 式工作区：Agent、文件、终端、浏览器、子代理面板
+- 浏览器中打开多台服务器上的 Codex 会话，SSH/RPC 生命周期按用户共享
+- 远程主机指标监控：CPU/内存/网络/磁盘/GPU 利用率与进程归属
+- 跨主机 tmux 监控，pane 退出或回到 shell 时推送通知
+- 支持 password/私钥/ssh-agent/SOCKS 代理与 keyboard-interactive MFA 登录
 
 ## 适用场景
 
-- 在浏览器中打开多台服务器上的 Codex 会话
-- 远程查看与干预长时间运行的训练/推理任务
-- 监控远程主机的 CPU、内存、GPU 与磁盘指标
-- 在代理循环旁直接开 SSH 终端检查远程环境
+- 在浏览器中从任意设备管理多台远程主机上的 Codex 会话
+- 监控远程主机上的长时间训练或推理任务并接收完成通知
+- 在对话旁边直接查看 CPU/GPU 指标与手动 SSH 终端排障
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L15: Codex Gateway is a web frontend and connection gateway for the official Codex app-server.
-> L17: Gateway connects to remote machines over SSH, manages the official Codex daemon, and renders conversations, approva
 > L89: The stack is Nuxt 4.7 / Vue 3 / TypeScript, with Pinia for browser state, Dockview for workspace layout, TanStack V
+> L17: Gateway connects to remote machines over SSH, manages the official Codex daemon, and renders conversations, approva
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yunhaoli24/codex-gateway 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2026-12-26", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-22", "2026-12-26", "2027-01-02"]
     y-axis "stars" 39 --> 42
     line [40, 41, 40, 40]
 ```
 
-2026-12-02 40 → 2027-01-01 40（+0）
+2026-12-03 40 → 2027-01-02 40（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `301e17362572` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f148da6542e5` · [字段定义](../../DATASET.md)*

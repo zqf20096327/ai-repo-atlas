@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "BySuspect/AutoPixAiCreditClaimer 星数(近 2 点)"
-    x-axis ["2026-12-21", "2027-01-01"]
+    x-axis ["2026-12-21", "2027-01-02"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-21 22 → 2027-01-01 22（+0）
+2026-12-21 22 → 2027-01-02 22（+0）
 
 
 ---

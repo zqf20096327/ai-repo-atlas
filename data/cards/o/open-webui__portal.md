@@ -45,13 +45,13 @@ Portal 由 Open WebUI 维护，是一个将已有屏幕（手机、平板、笔�
 
 ```mermaid
 xychart-beta
-    title "open-webui/portal 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "open-webui/portal 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 75 --> 85
-    line [76, 84]
+    line [76, 84, 84]
 ```
 
-2026-12-31 76 → 2027-01-01 84（+8）
+2026-12-31 76 → 2027-01-02 84（+8）
 
 
 ---

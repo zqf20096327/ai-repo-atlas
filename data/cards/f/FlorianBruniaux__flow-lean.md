@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FlorianBruniaux/flow-lean) · 个人维护
 
-**给 LLM agent 输出瘦身的行为控制技能包：简洁、行动优先、保留证据与风险**
+**给 LLM agent 装的输出控制技能：精简、行动优先、保留证据与风险**
 
-以 Markdown 技能形式装入 Claude Code、Codex 等宿主的输出控制规则集，融合 ponytail（最小方案）、i-have-adhd（行动优先）、caveman（零废话密度）三个技能为一条规则。提供 /flow-lean detailed|concise|ultra 三档密度切换、recap 控制、D1/R1 稳定引用柄、可选 Skills used 页脚，并按风险保留条件与授权边界。Claude Code 与 Codex 有插件市场原生安装路径，其余宿主可直接加载 SKILL.md；含 25 例回归评测与 API 评测工具。
+一个以纯 Markdown 技能形式分发的输出控制规则包，可装入 Claude Code、Codex 等 agent 宿主，使回复以结论/命令开头、压缩篇幅、保留可执行步骤与风险说明。提供 detailed/concise/ultra 三档密度切换、Skills used 页脚开关、D1/R1 稳定引用等机制，并附安装验证方法与 30 用例评测套件。README 明确其小型压缩测试不构成通用基准或省钱声明，overlay 部分标注为实验性。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 三档密度切换 /flow-lean detailed|concise|ultra（lite/full 别名）
-- 模型无关的纯 Markdown 规则，其他宿主可加载同一 SKILL.md
-- 融合 caveman/ponytail/i-have-adhd 三个技能为单一规则
-- 附 25 例回归评测套件与 API 驱动的盲评 harness
+- 模型无关的纯 Markdown 技能，可经宿主原生技能机制加载
+- 三档密度切换（/flow-lean detailed|concise|ultra）与 80 词目标
+- 行动优先结构：首行给命令或结论，保留证据与风险边界
+- 提供安装验证清单与行为 canary 测试
 
 ## 适用场景
 
-- 让编码 agent 回答直接给出命令与结论而不是冗长铺垫
-- 压缩 LLM 输出篇幅同时保留风险提示与可验证证据
-- 在多个宿主（Claude Code/Codex/其他）间使用同一套输出规范
+- 让 Claude Code/Codex 的回复少铺垫、直接给可执行命令
+- 压缩 agent 输出同时保留风险提示与回滚方案
+- 统一多个 LLM agent 的回复结构与密度
 
 ## 场景标签
 
-`提示工程` `模型评测` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: Adaptive output control for LLM agents: minimal solution, action-first
-> L10: Claude Code and Codex; other hosts can load the same plain-Markdown skill.
-> L106: Use the canonical `skills/flow-lean/SKILL.md`
+> L130: developer, or project instructions. The rules are model-agnostic Markdown;
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "FlorianBruniaux/flow-lean 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-31", "2027-01-01"]
-    y-axis "stars" 23 --> 30
-    line [24, 27, 29, 29]
+    title "FlorianBruniaux/flow-lean 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-31", "2027-01-02"]
+    y-axis "stars" 26 --> 30
+    line [27, 29, 29]
 ```
 
-2026-12-03 24 → 2027-01-01 29（+5）
+2026-12-04 27 → 2027-01-02 29（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ee5532aec397` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `a1f0c902d25b` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Stable Scripts UI 是面向 Stable Scripts（一种 Python 脚本）的 Web/桌�
 ```mermaid
 xychart-beta
     title "sunxfancy/SSUI 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-03 35 → 2027-01-01 35（+0）
+2026-12-04 35 → 2027-01-02 35（+0）
 
 
 ---

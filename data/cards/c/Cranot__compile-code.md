@@ -45,13 +45,13 @@ roam-code 引擎之上的薄 CLI：在编码 agent 首个 token 之前，用确�
 
 ```mermaid
 xychart-beta
-    title "Cranot/compile-code 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2027-01-01"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    title "Cranot/compile-code 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2027-01-02"]
+    y-axis "stars" 29 --> 32
+    line [30, 31, 31]
 ```
 
-2026-12-03 29 → 2027-01-01 31（+2）
+2026-12-04 30 → 2027-01-02 31（+1）
 
 
 ---

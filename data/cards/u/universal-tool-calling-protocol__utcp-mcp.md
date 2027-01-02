@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "universal-tool-calling-protocol/utcp-mcp 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-14", "2026-12-21", "2027-01-01"]
-    y-axis "stars" 221 --> 226
-    line [222, 223, 224, 225, 225]
+    title "universal-tool-calling-protocol/utcp-mcp 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-14", "2026-12-21", "2027-01-02"]
+    y-axis "stars" 222 --> 226
+    line [223, 224, 225, 225]
 ```
 
-2026-12-03 222 → 2027-01-01 225（+3）
+2026-12-04 223 → 2027-01-02 225（+2）
 
 
 ---

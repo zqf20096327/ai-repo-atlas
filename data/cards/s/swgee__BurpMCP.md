@@ -45,12 +45,12 @@ Burp Suite 扩展，内置 MCP Server 对接 Burp 扩展 API，使 Claude Deskto
 ```mermaid
 xychart-beta
     title "swgee/BurpMCP 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-10", "2027-01-02"]
     y-axis "stars" 55 --> 59
     line [58, 56, 56]
 ```
 
-2026-12-03 58 → 2027-01-01 56（-2）
+2026-12-04 58 → 2027-01-02 56（-2）
 
 
 ---

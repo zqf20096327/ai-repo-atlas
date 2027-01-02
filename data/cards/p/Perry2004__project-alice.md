@@ -45,13 +45,13 @@ Project ALICE 提供基于 microVM 的隔离 Linux 客户机环境，其中所�
 
 ```mermaid
 xychart-beta
-    title "Perry2004/project-alice 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "Perry2004/project-alice 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 21
-    line [4, 6, 20]
+    line [4, 6, 20, 20]
 ```
 
-2026-12-30 4 → 2027-01-01 20（+16）
+2026-12-30 4 → 2027-01-02 20（+16）
 
 
 ---

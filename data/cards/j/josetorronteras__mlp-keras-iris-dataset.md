@@ -43,12 +43,12 @@ Jupyter Notebook 教程：使用 Keras 深度学习库构建全连接神经网�
 ```mermaid
 xychart-beta
     title "josetorronteras/mlp-keras-iris-dataset 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2027-01-01 10（+0）
+2026-12-04 10 → 2027-01-02 10（+0）
 
 
 ---

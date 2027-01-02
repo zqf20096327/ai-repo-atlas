@@ -40,6 +40,18 @@ AirPilot 是一个以 Windows 10/11 为主的桌面 agent：悬浮语音条让�
 > L21: Closed desktop agents (like OpenAI Skydive) lock you into monthly subscriptions and fixed cloud models, while most 
 > L46: - **External APIs + local models, freely mix-and-match**: MIT licensed with zero seat fees or platform quotas. **No
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "li-xiu-qi/AirPilot 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6a908436d22d` · [字段定义](../../DATASET.md)*

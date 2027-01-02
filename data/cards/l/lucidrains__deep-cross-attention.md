@@ -44,12 +44,12 @@ Heddes 等人在 Google Research 提出的 DeepCrossAttention（DCA）的 PyTorc
 ```mermaid
 xychart-beta
     title "lucidrains/deep-cross-attention 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2027-01-02"]
     y-axis "stars" 112 --> 116
     line [113, 114, 115, 115]
 ```
 
-2026-12-03 113 → 2027-01-01 115（+2）
+2026-12-04 113 → 2027-01-02 115（+2）
 
 
 ---

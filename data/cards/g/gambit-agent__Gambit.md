@@ -2,9 +2,9 @@
 
 ⭐ 43 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gambit-agent/Gambit) · [官网](https://gambit-docs.vercel.app) · 组织维护
 
-**终端里的编码 agent harness：任意模型、多 agent 协作与文件级撤销**
+**终端里的编码 agent CLI：多模型接入、多 agent 协作与文件级撤销**
 
-Gambit 是一个不到 20 MB 的终端程序，读取并编辑代码、运行命令、把工作交给其他 agent，模型由用户选择。支持 OpenRouter/OpenAI/Anthropic/Bedrock 及本地 LM Studio/Ollama；可启动共享任务清单的多 agent 团队（swarm）。权限从全部询问到全部自动，可按命令/文件设规则，可选第二模型预审与 Linux 沙箱；Esc Esc 连同文件改动一起撤销。agents/commands/skills 为 Markdown 文件，插件用 Lua，hooks 与 MCP 配置为 JSON；提供 /import 从 Claude Code 迁移，支持 gambit -p 脚本模式、ACP 编辑器接入与 GitHub Actions。Windows 上需已装 Git。
+一个不足 20 MB 的终端 agent 程序：读取并编辑代码、运行命令、把任务分派给其他 agent，模型由用户选择。支持单 agent、共享任务列表的团队以及可并行的 swarm 模式，swarm 会派未参与编写的 agent 复核结果。权限方面提供信任目录机制、命令级规则、可选的二次模型审查与 Linux/WSL 沙箱；Esc Esc 可撤销消息及其文件改动。程序本身用 Blood 语言编写，通过 /import 可迁移 Claude Code 的既有配置。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Gambit 是一个不到 20 MB 的终端程序，读取并编辑代码、运行命
 
 ## 能力要点
 
-- 任意模型接入：OpenRouter/OpenAI/Anthropic/Bedrock 或本地 LM Studio/Ollama
-- 多 agent swarm：共享任务清单、互相通信、数量随机器资源扩展
-- 权限体系：规则约束命令/文件/站点，第二模型预审，Linux/WSL 沙箱
-- Esc Esc 撤销消息及其文件改动；/review 自检式代码审查
+- 接入 OpenRouter、OpenAI、Anthropic、Amazon Bedrock 及任意 OpenAI 兼容服务器或本地 LM Studio/Ollama
+- swarm/团队模式：多个 agent 共享任务列表并由其他 agent 复核结果
+- Esc Esc 撤销消息及其引发的文件改动；费用逐会话/逐 agent 可见并可设上限
+- 支持 gambit -p 脚本调用、ACP 编辑器接入与 GitHub Actions PR 审查
 
 ## 适用场景
 
-- 在终端用自然语言让 agent 修 bug、跑测试、写提交信息
-- 启动多 agent 团队做安全审查或大规模重构
-- 在 GitHub Actions 中对 pull request 做自动审查
-- 通过 ACP 在 Zed 等编辑器中调用 agent
+- 在终端让 agent 读取并修改代码、修构建错误
+- 对代码改动做提交前的多 agent 交叉审查
+- 在 GitHub Actions 中对 pull request 运行审查
+- 通过 ACP 在 Zed 等编辑器中使用编码 agent
 
 ## 场景标签
 
@@ -39,21 +39,20 @@ Gambit 是一个不到 20 MB 的终端程序，读取并编辑代码、运行命
 ## 证据(README 行号)
 
 > L12: Gambit reads and edits your code, runs commands, and hands work to other agents, with the model you choose. It is o
-> L14: - **Any model.** OpenRouter, OpenAI, Anthropic, ChatGPT Plus/Pro, Z.AI Coding Plan, Amazon Bedrock, or your own com
-> L20: - **Yours to shape.** Agents, commands and skills are Markdown files. Plugins are Lua, and hooks, rules and MCP ser
+> L14: - **Any model.** OpenRouter, OpenAI, Anthropic, ChatGPT Plus/Pro, Z.AI Coding Plan, Amazon Bedrock, any OpenAI-comp
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "gambit-agent/Gambit 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "gambit-agent/Gambit 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 10 --> 46
-    line [13, 41, 43]
+    line [13, 41, 43, 43]
 ```
 
-2026-12-30 13 → 2027-01-01 43（+30）
+2026-12-30 13 → 2027-01-02 43（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `1f286b4ab81a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4e1ada58feee` · [字段定义](../../DATASET.md)*

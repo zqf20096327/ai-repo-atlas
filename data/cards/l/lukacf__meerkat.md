@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lukacf/meerkat) · 个人维护
 
-**Rust 编写的 agent 运行时平台：构建、托管与运营 AI agent**
+**为开发者提供的 Rust 优先 agent 构建与运行平台**
 
-开源、provider 无关的 Rust agent 平台，含四个产品：Core（agent 运行时，提供 rkat CLI、REST/JSON-RPC/MCP 服务器与 Rust/Python/TypeScript/Web SDK）、Meta（身份、记忆、路由、审批与控制台）、Connect（agent 主导的集成安装配置）、Forge（对话式打包 agent 应用，developer alpha）。Core 覆盖 agent 执行、持久化、调度、WorkGraph、多 agent 编排（mobs），使用 SQLite/JSONL 存储，Cargo workspace 组织。
+Meerkat 是一个 provider 无关的开源 AI agent 平台，以 Rust Cargo workspace 形式交付四个产品：Core（agent 运行时，含 rkat CLI、REST/JSON-RPC/MCP 服务器与 Rust/Python/TypeScript/Web SDK）、Meta（身份、记忆、路由、审批与控制台）、Connect（agent 主导的集成发现与安装）、Forge（对话式打包 agent 应用的安装器，developer alpha）。运行时统一管理 agent 执行、类型化事件、providers、工具、持久化与多 agent 编排，内置 SQLite/JSONL 持久化、调度、WorkGraph 与 mob 多 agent 团队机制。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 一个 Rust 运行时统一 agent 执行、providers、工具、持久化与多 agent 编排
-- CLI、REST、JSON-RPC、MCP 及 Python/TypeScript/Web SDK 共享同一套契约
-- Anthropic、OpenAI、Gemini、Azure、Copilot 与 OpenAI 兼容自托管模型共用一个模型目录
-- durable 调度、WorkGraph、审批记录与带签名的 mob 打包
+- 统一 Rust 运行时覆盖 agent 执行、工具、持久化、调度与多 agent 编排
+- 多语言 SDK 面：Rust/Python/TypeScript/Web(WASM)，CLI/REST/JSON-RPC/MCP 服务器
+- Realm 作用域的会话、凭据绑定、调度、WorkGraph 与 mob 团队机制
+- 支持 OpenAI/Anthropic/Gemini/Azure/Copilot 路由与 OpenAI 兼容自托管模型
 
 ## 适用场景
 
-- 在命令行运行 agent 或嵌入自己的应用
-- 运营多个协作 agent 组成的长时系统
-- 通过 CLI、SDK 或 MCP 客户端接入同一 agent 会话
+- 在命令行或 CI 中运行与自动化 agent 会话
+- 将 agent 嵌入自有应用并通过 SDK 驱动运行时
+- 编排多个带身份与审批的 agent 组成协作系统
+- 用 Forge 对话式设计并打包一个 agent 应用
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: Meerkat is an open-source, provider-agnostic platform for AI agents. Run an
+> L20: coordinated system of agents that works over time. One Rust runtime owns agent
 > L74: Core is the composable agent runtime: a shared runtime, not a fixed agent user
-> L201: - **Providers and models.** Anthropic, OpenAI, Gemini, Azure and other cloud
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lukacf/meerkat 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-26", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-26", "2026-12-30", "2027-01-02"]
     y-axis "stars" 24 --> 30
     line [25, 26, 29, 29]
 ```
 
-2026-12-03 25 → 2027-01-01 29（+4）
+2026-12-04 25 → 2027-01-02 29（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `2a130af89861` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e179dd7b4de8` · [字段定义](../../DATASET.md)*

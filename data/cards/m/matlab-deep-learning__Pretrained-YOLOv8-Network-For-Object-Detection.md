@@ -45,12 +45,12 @@ MathWorks 维护的仓库，提供在 COCO 2017 上训练的 5 种规模（n/s/m
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/Pretrained-YOLOv8-Network-For-Object-Detection 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-02 70 → 2027-01-01 70（+0）
+2026-12-03 70 → 2027-01-02 70（+0）
 
 
 ---

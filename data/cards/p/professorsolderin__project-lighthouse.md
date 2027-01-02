@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "professorsolderin/project-lighthouse 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-16", "2026-12-18", "2027-01-01"]
-    y-axis "stars" 100 --> 105
-    line [101, 102, 103, 104, 104]
+    title "professorsolderin/project-lighthouse 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-16", "2026-12-18", "2027-01-02"]
+    y-axis "stars" 101 --> 105
+    line [102, 103, 104, 104]
 ```
 
-2026-12-03 101 → 2027-01-01 104（+3）
+2026-12-04 102 → 2027-01-02 104（+2）
 
 
 ---

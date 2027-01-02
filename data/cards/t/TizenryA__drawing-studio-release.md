@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "TizenryA/drawing-studio-release 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "TizenryA/drawing-studio-release 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 196 --> 201
-    line [197, 200]
+    line [197, 200, 200]
 ```
 
-2026-12-31 197 → 2027-01-01 200（+3）
+2026-12-31 197 → 2027-01-02 200（+3）
 
 
 ---

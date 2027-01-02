@@ -45,12 +45,12 @@ Manifest V3 浏览器扩展，读取 YouTube 视频的真实字幕轨（timedtex
 ```mermaid
 xychart-beta
     title "Gythiro/yt-dual-subs 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-12-31 110 → 2027-01-01 110（+0）
+2026-12-31 110 → 2027-01-02 110（+0）
 
 
 ---

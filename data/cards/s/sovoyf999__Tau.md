@@ -47,12 +47,12 @@ Tau 将官方 Pi 编码 agent 及其运行时（Node 26、bash/git/curl/jq/Pytho
 ```mermaid
 xychart-beta
     title "sovoyf999/Tau 星数(近 2 点)"
-    x-axis ["2026-12-23", "2027-01-01"]
+    x-axis ["2026-12-23", "2027-01-02"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-23 5 → 2027-01-01 5（+0）
+2026-12-23 5 → 2027-01-02 5（+0）
 
 
 ---

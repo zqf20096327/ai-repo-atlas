@@ -2,9 +2,9 @@
 
 ⭐ 31 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
 
-**压缩编码 agent 工具输出的 CLI，减少发给模型的重复上下文**
+**为 Claude Code/OpenCode 会话压缩重复上下文的 CLI 代理，降低 token 成本**
 
-TokenDefrag 是一个本地运行的命令行与桌面工具，在编码 agent（Claude Code、OpenCode、Pi、Codex CLI）把工具输出发给模型前将其缩短：折叠重复行、保留诊断信息，原文保存到本地以供恢复。支持 shadow 模式（只估算不改写）与 live 模式（实验性改写）；通过 Claude 原生 hook、OpenCode 插件、CLI proxy 与 Pi 扩展接入。无遥测、无额外模型调用；Codex CLI 仅支持估算。
+Go 编写的本地 CLI：在 Claude Code CLI 之外提供代理模式，在提示缓存过期后对较早对话轮次做摘要以缩短重发的上下文；另提供 OpenCode V2 插件缩短大型工具输出、Pi 实验性启动器，以及 Codex CLI/Pi 的离线只读用量估算（estimate/doctor/stats）。运行在本机、无遥测；live 重写为可选且实验性，短会话或无中断的会话收益小，摘要会丢失部分细节导致额外重读请求。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ TokenDefrag 是一个本地运行的命令行与桌面工具，在编码 agent�
 
 ## 能力要点
 
-- 支持 shadow 估算与 live 改写两种模式，live 模式 opt-in
-- 通过原生 Claude hook、OpenCode 插件、CLI proxy、Pi 扩展接入
-- 本地运行，无遥测、无额外模型调用，原文本地保存可恢复
-- 读取本地 Claude Code、OpenCode、Codex CLI、Pi 历史做 token 节省估算
+- CLI 代理在缓存过期后摘要旧轮次，实测长会话按清单价格省 24.6%–86.7% 成本
+- OpenCode 插件缩短命令输出与失败日志，保留退出状态
+- estimate/doctor/stats 离线只读估算历史会话的可节省量
+- 本地 dashboard 展示节省趋势与集成设置
 
 ## 适用场景
 
-- 编码 agent 处理大量重复日志时减少 prompt token 消耗
-- 先运行估算模式查看可能节省的 token 再决定是否启用改写
-- 不希望工具输出离开本机的本地化上下文压缩
+- 长 Claude Code 会话中断后返回时降低重发缓存成本
+- 为 OpenCode 安装插件压缩大型工具输出
+- 离线估算自己历史会话的 token 节省空间
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5: TokenDefrag shortens noisy tool output before your coding agent sends it to the model.
-> L32: Start in **shadow mode** to leave tool results unchanged. Choose **live mode** to shorten them.
-> L37: |Claude Code CLI or Claude Desktop|`tokendefrag claude install-hooks`|`tokendefrag claude install-hooks --live`|
+> L1: TokenDefrag: less re-reading, more building. For long Claude Code CLI sessions, OpenCode and Pi.
+> L40: again. TokenDefrag summarizes older turns at that moment, so Claude rebuilds a shorter one.
+> L44: |**Claude Code CLI with the proxy**|Command output and older turns|Long sessions you return to after a break. Littl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yuseferi/token-defrag 星数(近 9 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-02"]
     y-axis "stars" 19 --> 32
     line [21, 20, 22, 23, 24, 29, 30, 31, 31]
 ```
 
-2026-12-03 21 → 2027-01-01 31（+10）
+2026-12-04 21 → 2027-01-02 31（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `d6e7fc098feb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `dbb33d4111b9` · [字段定义](../../DATASET.md)*

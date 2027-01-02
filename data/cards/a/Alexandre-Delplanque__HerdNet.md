@@ -45,12 +45,12 @@ ISPRS 论文 "From Crowd to Herd Counting" 的官方代码：实现 HerdNet 模�
 ```mermaid
 xychart-beta
     title "Alexandre-Delplanque/HerdNet 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-25", "2026-12-31", "2027-01-02"]
     y-axis "stars" 57 --> 61
     line [58, 59, 60, 60]
 ```
 
-2026-12-02 58 → 2027-01-01 60（+2）
+2026-12-03 58 → 2027-01-02 60（+2）
 
 
 ---

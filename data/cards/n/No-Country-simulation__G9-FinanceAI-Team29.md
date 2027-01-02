@@ -47,12 +47,12 @@ Hackathon（Oracle ONE + No Country）产出的全栈个人理财平台：用户
 ```mermaid
 xychart-beta
     title "No-Country-simulation/G9-FinanceAI-Team29 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-03 29 → 2027-01-01 29（+0）
+2026-12-04 29 → 2027-01-02 29（+0）
 
 
 ---

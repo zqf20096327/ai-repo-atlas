@@ -39,6 +39,18 @@
 > L1: # Awesome AI-Friendly CLI
 > L5: AI agents don't need progress bars, color codes, banners, or interactive prompts. Most CLI tools have flags to turn 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alies-dev/awesome-ai-friendly-cli 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `29db95db3937` · [字段定义](../../DATASET.md)*

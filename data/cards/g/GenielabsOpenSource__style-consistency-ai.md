@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GenielabsOpenSource/style-consistency-ai 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-24", "2027-01-01"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    title "GenielabsOpenSource/style-consistency-ai 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-24", "2027-01-02"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17, 17]
 ```
 
-2026-12-03 14 → 2027-01-01 17（+3）
+2026-12-04 15 → 2027-01-02 17（+2）
 
 
 ---

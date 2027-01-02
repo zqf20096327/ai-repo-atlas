@@ -45,13 +45,13 @@ kiso 是一个 TypeScript 编写的 agent harness，核心约束是持久性：�
 
 ```mermaid
 xychart-beta
-    title "vincemakes/kiso 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-26", "2027-01-01"]
-    y-axis "stars" 97 --> 101
-    line [98, 99, 100, 100]
+    title "vincemakes/kiso 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-26", "2027-01-02"]
+    y-axis "stars" 98 --> 101
+    line [99, 100, 100]
 ```
 
-2026-12-03 98 → 2027-01-01 100（+2）
+2026-12-04 99 → 2027-01-02 100（+1）
 
 
 ---

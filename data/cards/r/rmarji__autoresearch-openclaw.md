@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rmarji/autoresearch-openclaw 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-28", "2027-01-01"]
+    title "rmarji/autoresearch-openclaw 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-28", "2027-01-01", "2027-01-02"]
     y-axis "stars" 27 --> 31
-    line [28, 29, 30]
+    line [28, 29, 30, 30]
 ```
 
-2026-12-03 28 → 2027-01-01 30（+2）
+2026-12-04 28 → 2027-01-02 30（+2）
 
 
 ---

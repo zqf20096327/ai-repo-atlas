@@ -46,12 +46,12 @@ UnrealAIIntegrationPlatform（UAIP）是一个 Unreal Engine 插件，通过 MCP
 ```mermaid
 xychart-beta
     title "Naotsun19B/UnrealAIIntegrationPlatform-Document 星数(近 2 点)"
-    x-axis ["2026-12-14", "2027-01-01"]
+    x-axis ["2026-12-14", "2027-01-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-14 13 → 2027-01-01 13（+0）
+2026-12-14 13 → 2027-01-02 13（+0）
 
 
 ---

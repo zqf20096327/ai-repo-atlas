@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deepmodeling/DeePTB 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 125 --> 128
-    line [126, 127, 127]
+    title "deepmodeling/DeePTB 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 126 --> 128
+    line [127, 127]
 ```
 
-2026-12-02 126 → 2027-01-01 127（+1）
+2026-12-03 127 → 2027-01-02 127（+0）
 
 
 ---

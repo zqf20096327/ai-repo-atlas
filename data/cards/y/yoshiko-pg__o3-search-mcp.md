@@ -45,12 +45,12 @@ MCP 服务器：注册到 AI 编程 agent（如 Claude Code）后，agent 可自
 ```mermaid
 xychart-beta
     title "yoshiko-pg/o3-search-mcp 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 285 --> 287
     line [286, 286]
 ```
 
-2026-12-03 286 → 2027-01-01 286（+0）
+2026-12-04 286 → 2027-01-02 286（+0）
 
 
 ---

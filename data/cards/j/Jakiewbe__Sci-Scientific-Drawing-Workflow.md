@@ -41,6 +41,18 @@
 > L123: - **MCP 与技能体系**：`scidrawing-mcp`（兼容别名 `sci-fig-mcp`）提供 `--profile core`（8 核心工具：`probe`、`list_models`、`figure_init`
 > L124: - **可选 L3 内置积木（已冻结，仅修 bug）**：18 种内置模型、42 个二维原语、15 种布局（含 `free_canvas`）与 7 种期刊风格按需组合，不强套外部原创图。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jakiewbe/Sci-Scientific-Drawing-Workflow 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2027-01-01 8 → 2027-01-02 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1fdcf5bc913c` · [字段定义](../../DATASET.md)*

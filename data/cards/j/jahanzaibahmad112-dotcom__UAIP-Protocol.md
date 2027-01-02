@@ -47,12 +47,12 @@ UAIP 是面向自主 AI agent 的安全结算与互操作协议，含 Python SDK
 ```mermaid
 xychart-beta
     title "jahanzaibahmad112-dotcom/UAIP-Protocol 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-02 12 → 2027-01-01 12（+0）
+2026-12-03 12 → 2027-01-02 12（+0）
 
 
 ---

@@ -45,12 +45,12 @@ KGP Talkie 维护的 Udemy 课程目录仓库，按 LLM 与 AI Agent 开发、�
 ```mermaid
 xychart-beta
     title "laxmimerit/AI-Agent-Projects 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-02 33 → 2027-01-01 33（+0）
+2026-12-03 33 → 2027-01-02 33（+0）
 
 
 ---

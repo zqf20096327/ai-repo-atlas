@@ -40,6 +40,18 @@
 > L3: Filled icons drawn to match Lucide: the same names, the same 24×24 grid, so both can be used in one interface.
 > L10: - **147 icons Lucide does not have**, mostly for finance, AI and hearts (`ipo`, `etf`, `bull`, `ai`, `bot-search`, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JonyLab/lucide-filled 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2027-01-01 8 → 2027-01-02 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ff256dbbdae6` · [字段定义](../../DATASET.md)*

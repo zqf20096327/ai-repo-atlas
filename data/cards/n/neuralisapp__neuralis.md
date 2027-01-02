@@ -46,12 +46,12 @@ Neuralis 是一个自托管的多人、多 Agent 平台：人与 Agent 在共享
 ```mermaid
 xychart-beta
     title "neuralisapp/neuralis 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-31 14 → 2027-01-01 14（+0）
+2026-12-31 14 → 2027-01-02 14（+0）
 
 
 ---

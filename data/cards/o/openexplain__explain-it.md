@@ -41,6 +41,18 @@ Explain It 提供 `.explain` 开放格式与本地应用：从文本、Mermaid �
 > L59: The app’s built-in chat needs your own LLM key or a local model.
 > L208: Released: v0.13.1. In the web app, a chat with your own LLM key
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openexplain/explain-it 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6c7bb9e3b62f` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lovnishverma/Python-Getting-Started 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    title "lovnishverma/Python-Getting-Started 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
 ```
 
-2026-12-02 49 → 2027-01-01 50（+1）
+2026-12-03 50 → 2027-01-02 50（+0）
 
 
 ---

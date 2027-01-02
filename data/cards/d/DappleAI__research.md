@@ -45,12 +45,12 @@ DappleAI 的研究索引仓库：收录 5 篇 PDF 论文（Litepaper、可用性
 ```mermaid
 xychart-beta
     title "DappleAI/research 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2027-01-01 4（+0）
+2026-12-04 4 → 2027-01-02 4（+0）
 
 
 ---

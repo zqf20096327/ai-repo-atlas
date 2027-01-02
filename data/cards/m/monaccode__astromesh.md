@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/monaccode/astromesh) · [官网](https://monaccode.github.io/astromesh/) · 个人维护
 
-**面向开发者的多模型 AI agent 运行时，YAML 定义+API 部署**
+**面向开发者的多模型 AI agent 运行时，YAML 定义+编排部署**
 
-以 YAML 或 Python 定义 agent 的开源运行时：按角色路由到不同模型，内置 ReAct、Plan & Execute、Pipeline、Supervisor 等 7 种编排模式，以 REST/WebSocket API 部署，集成 RAG、记忆、MCP 工具、护栏与 OpenTelemetry 可观测性。提供 ADK、可视化构建器 Forge、A2A 互操作等生态组件；部分组件（Herald、Nexus 等）源码未公开。支持人工确认写操作、子 agent 成本归并与 eval.yaml 评测门禁。
+开源 AI agent 运行时：以 YAML 或 Python（ADK）定义 agent，按角色路由到不同模型，内置 7 种多 agent 编排模式，部署为 REST/WebSocket API。围绕运行时提供 RAG 摄取与检索、语义/情景记忆、MCP 工具、输入输出护栏、人工审批写入、evals 与 OpenTelemetry 观测等组件；另有可视化构建器 Forge、云端部署 Orbit、多租户计费 Nexus 等部分闭源组件。Apache-2.0 许可，需 Python 3.12+ 与 uv。
 
 ## 筛选速览
 
@@ -20,41 +20,40 @@
 
 ## 能力要点
 
-- YAML 声明 agent，7 种多 agent 编排模式
-- REST/WebSocket API 部署，支持多模型路由与回退
-- 内置 RAG、记忆、MCP 工具与输入输出护栏
-- eval.yaml 评测门禁与 OpenTelemetry 追踪
+- YAML/Python 两种方式定义 agent，路由到多模型并带回退
+- 7 种内置多 agent 编排模式（ReAct、Plan & Execute、Supervisor 等）
+- evals 以 *.eval.yaml 形式随 agent 存放，可接入构建失败
+- 写入操作支持人工确认与 proposal 模式
 
 ## 适用场景
 
-- 用配置文件定义 agent 并部署为 API 服务
-- 为 agent 搭建 RAG 知识接入与记忆管理
-- 需要人工审批的写操作自动化流程
-- 多 agent 系统的成本追踪与评测门禁
+- 用 YAML 快速定义并跑起一个带工具和记忆的 agent
+- 需要按成本或延迟在多模型间路由并带 fallback
+- 搭建多租户 agent 托管并计量计费
+- 为 agent 变更加 eval 门禁防止回归
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型网关` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  An open-source runtime for AI agents, and everything around it.
 > L5:  Describe an agent in YAML or Python. Astromesh runs it, routes it across models, gives it tools,
 > L177: The layers underneath are the API, the runtime engine that loads agents from YAML, the core
-> L178: services (model router, memory, tools, prompts, guardrails) and the infrastructure (providers,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "monaccode/astromesh 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-03 41 → 2027-01-01 41（+0）
+2026-12-04 41 → 2027-01-02 41（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `dccaed81090d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4eed3e769f8a` · [字段定义](../../DATASET.md)*

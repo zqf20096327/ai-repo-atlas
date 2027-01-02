@@ -41,6 +41,18 @@
 > L5: episode with the Grail") instead of guessing an exact title. It builds a local vector index from
 > L6: your library metadata and runs offline with Ollama or against OpenAI and any OpenAI-compatible API,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Franciskid/jellyfin-plugin-ai-search 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2027-01-01 13 → 2027-01-02 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2290eb786a64` · [字段定义](../../DATASET.md)*

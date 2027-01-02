@@ -45,12 +45,12 @@ README 描述的自主 AI Agent：用户以自然语言下达任务，agent 自�
 ```mermaid
 xychart-beta
     title "trackersnailgrip/ai--manus2.0 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 211 --> 213
     line [212, 212]
 ```
 
-2026-12-03 212 → 2027-01-01 212（+0）
+2026-12-04 212 → 2027-01-02 212（+0）
 
 
 ---

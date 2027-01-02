@@ -46,12 +46,12 @@ antenati 从意大利 Portale Antenati 州档案馆以 IIIF 方式下载登记�
 ```mermaid
 xychart-beta
     title "gcerretani/antenati 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-12-31 75 → 2027-01-01 75（+0）
+2026-12-31 75 → 2027-01-02 75（+0）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Carla-de-Beer/p5js-projects 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "Carla-de-Beer/p5js-projects 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 16 --> 20
-    line [19, 17]
+    line [19, 17, 17]
 ```
 
-2026-12-02 19 → 2027-01-01 17（-2）
+2026-12-03 19 → 2027-01-02 17（-2）
 
 
 ---

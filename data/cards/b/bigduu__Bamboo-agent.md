@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**Rust 本地优先 agent 运行时：为开发者管理会话、工具与任务**
+**本地优先的 Rust agent 运行时，管理会话/工具/子代理/工作流**
 
-以 Rust 实现的 AI agent harness 与运行时，提供会话恢复、工具调用、MCP 扩展、子代理协作、工作流、定时任务与上下文组装，支持 HTTP/SSE/WebSocket 传输。面向开发者与个人用户：Supervisor 会话可跨会话分派并复核项目工作，Personal Bot 管理日程与提醒。安装途径含 GitHub 预编译可执行文件、npm 与 cargo；首次使用需在向导中选择模型提供方并填入 API key。附带 Bodhi 桌面应用安装器与 CLI 启动基准数据。
+以 Rust 编写的本地优先 agent harness 与运行时：通过 Supervisor 会话协调多个执行会话，支持会话恢复、Ledger 待办与提醒、Jiandu 项目决策记忆、定时任务与工作流、MCP 服务器接入、Skills 与 hooks 扩展、浏览器与 Nova 桌面工具，权限模式控制无人值守执行。提供 CLI、TUI、HTTP/SSE/WebSocket 服务端、ACP stdio 接口与 Rust SDK 嵌入方式。需在安装向导中选择模型提供方并配置 API key。提供 macOS/Linux/Windows 预编译可执行文件，也可经 npm 或 Cargo 安装。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 会话恢复与历史检索，长对话可回取早前轮次
-- Agent Team/Supervisor 机制：单会话拆分检查、跨会话复核与审批
-- 支持 MCP 服务器、Skills 打包、hooks 与浏览器/Nova 桌面工具
-- 提供 bamboo serve 的 HTTP/SSE 接口与 Rust SDK 及多语言客户端
+- Supervisor 跨会话协调、Agent Team 会话内拆分检查与子代理委派
+- 支持 MCP 服务器、Skills、hooks 及浏览器/Nova 桌面工具扩展
+- 会话恢复、上下文检索与自适应保留的历史管理机制
+- HTTP/SSE/WebSocket 服务端、ACP stdio 与 Rust SDK 多种接入入口
 
 ## 适用场景
 
-- 让一个会话构建项目、另一个会话核对安装步骤，再由人工决定发布
-- 通过 bamboo tui 或 CLI 在终端内运行带工具权限的 agent 任务
-- 用 bamboo serve 构建浏览器聊天或接入 ACP 编辑器/评测框架
-- 用 Ledger 与 schedule 管理个人提醒与项目决策记录
+- 在本地终端通过 CLI/TUI 运行编码与项目类 agent 任务
+- 将多个执行会话按工单依赖组织并逐个审查产出
+- 通过 HTTP/SSE API 把 agent 会话嵌入自建前端或编辑器
+- 用定时任务与工作流自动化重复性 agent 步骤
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **A high-performance AI agent harness in Rust.** Use Personal Bot for everyday tasks and coordinate project work acr
-> L117: To run workers elsewhere, configure remote workers or choose an external executor such as Claude Code or Codex.
-> L141: |Start a chat over HTTP and stream events|Run `bamboo serve`. See the curl example and API and SSE reference. Buil
+> L141: - **Resume and steer.** Continue a saved session with `bamboo -s SESSION_ID -p "Check the failing test again."`. D
+> L162: |Start a chat over HTTP and stream events|Run `bamboo serve`. See the curl example and API and SSE reference. Buil
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bigduu/Bamboo-agent 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-13", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-13", "2026-12-30", "2027-01-02"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-12-03 27 → 2027-01-01 29（+2）
+2026-12-04 27 → 2027-01-02 29（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `123f22a3605d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `602a2b8b8c89` · [字段定义](../../DATASET.md)*

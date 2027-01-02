@@ -45,13 +45,13 @@ Python 库，结合 pyannote.audio 做说话人分离、resemblyzer 计算语音
 
 ```mermaid
 xychart-beta
-    title "Gr122lyBr/voicetag 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    title "Gr122lyBr/voicetag 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
 ```
 
-2026-12-02 54 → 2027-01-01 55（+1）
+2026-12-03 55 → 2027-01-02 55（+0）
 
 
 ---

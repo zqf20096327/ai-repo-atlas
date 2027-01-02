@@ -46,12 +46,12 @@ Forge 位于上游 agent 与数据库之间，接收 Direct SQL 或受限的 For
 ```mermaid
 xychart-beta
     title "shisuidata/Forge 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-03 13 → 2027-01-01 13（+0）
+2026-12-04 13 → 2027-01-02 13（+0）
 
 
 ---

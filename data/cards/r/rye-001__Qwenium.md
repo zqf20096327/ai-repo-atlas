@@ -42,6 +42,18 @@
 > L7: OpenAI-compatible server, a terminal chat and a C++ library.
 > L30: ./build/bin/qwenium-server -m model.gguf -c 8192 -s 2 --host 127.0.0.1     # or serve on port 8080
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rye-001/Qwenium 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d90bf2874682` · [字段定义](../../DATASET.md)*

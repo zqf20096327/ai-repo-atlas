@@ -45,12 +45,12 @@ GradNorm 论文（Chen 等 2017）的 PyTorch 实用实现：通过梯度归一�
 ```mermaid
 xychart-beta
     title "lucidrains/gradnorm-pytorch 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 134 --> 136
     line [135, 135]
 ```
 
-2026-12-03 135 → 2027-01-01 135（+0）
+2026-12-04 135 → 2027-01-02 135（+0）
 
 
 ---

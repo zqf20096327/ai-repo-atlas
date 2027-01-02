@@ -2,9 +2,9 @@
 
 ⭐ 28 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dynalm-project/dynalm) · [官网](https://dynalm.in) · 组织维护
 
-**在 Mac/Linux/Windows 本地运行 LLM 的引擎，内置 OpenAI 兼容服务器**
+**在本地 CPU/GPU 运行 LLM 的开源推理引擎，提供 OpenAI 兼容 API**
 
-单二进制本地 LLM 推理引擎：无需 Python/PyTorch/Docker，支持拉取 GGUF 模型、CLI 聊天与 OpenAI 兼容 API 服务（/v1/chat/completions 等），附带浏览器版 DynaLM Studio 查看实时速度与内存。支持 CPU 与 GPU（Apple Metal 已验证，Vulkan/CUDA 实验性）、连续批处理、分页 KV 缓存、前缀共享，以及基于磁盘的 MoE 专家加载。安装用 shell/PowerShell 脚本或 Docker；llama.cpp/Ollama 为其基准对比与命令对照对象。
+DynaLM 是一个无需 Python/PyTorch/Docker 的单程序本地 LLM 推理引擎，支持 macOS/Linux/Windows，通过 curl/PowerShell 脚本安装，也可用 Docker 运行。内置 OpenAI 兼容 API（chat/completions、embeddings、rerank、音频转录与合成），支持 GGUF 等格式与 Llama、Qwen、Gemma、Phi、Mistral、DeepSeek 等模型家族，提供连续批处理、分页 KV 缓存与前缀共享以服务多用户。GPU 侧 Apple Metal 已验证，Vulkan/CUDA 为实验性；README 包含与 llama.cpp、Ollama 的自测性能对比数据，但注明仅自有客户端通过 API 验证。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 API 服务器（chat/completions、streaming）
-- CPU 与 Apple Metal GPU 运行，Vulkan/CUDA 为实验性支持
-- 支持 Llama、Qwen、Gemma、Phi、Mistral、Granite、DeepSeek 等 GGUF 模型族
-- 连续批处理、分页 KV 缓存、前缀共享，支持多用户并发
+- OpenAI 兼容 API 服务器，含 embeddings、rerank、语音转录/合成端点
+- 连续批处理、分页 KV 缓存与前缀共享的多用户机制
+- 支持 GGUF、SafeTensors、GPTQ、AWQ 格式与多种量化（Q2_K 到 F32）
+- Apple Metal GPU 支持已验证，Vulkan/CUDA 为实验性
 
 ## 适用场景
 
-- 在本地离线运行聊天模型，数据不出机器
-- 为基于 OpenAI API 的工具提供本地后端
-- 在单机上用 API 服务并发服务多个用户
+- 在个人电脑上离线运行聊天模型并保证提示词不出本机
+- 为基于 OpenAI SDK/LangChain 的工具提供本地 API 后端
+- 多用户并发场景下的本地模型服务
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "dynalm-project/dynalm 星数(近 13 点)"
-    x-axis ["2026-10-30", "2026-11-11", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "dynalm-project/dynalm 星数(近 14 点)"
+    x-axis ["2026-10-31", "2026-11-11", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 1 --> 30
-    line [3, 4, 13, 15, 18, 20, 21, 22, 23, 24, 26, 27, 28]
+    line [3, 4, 13, 15, 18, 20, 21, 22, 23, 24, 26, 27, 28, 28]
 ```
 
-2026-10-30 3 → 2027-01-01 28（+25）
+2026-10-31 3 → 2027-01-02 28（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0b455f56e391` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `cb10819a2e2d` · [字段定义](../../DATASET.md)*

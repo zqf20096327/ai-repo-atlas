@@ -43,12 +43,12 @@ Auto Runtime 是运行 Auto playbooks 的软件组件。使用方式有两条路
 ```mermaid
 xychart-beta
     title "BeOnAuto/runtime 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-12-03 109 → 2027-01-01 109（+0）
+2026-12-04 109 → 2027-01-02 109（+0）
 
 
 ---

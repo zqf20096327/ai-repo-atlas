@@ -41,6 +41,18 @@
 > L25: `--backend auto` tries CUDA, HIP, OpenCL, and CPU in that order. `--backend cuda` falls back to OpenCL and CPU. `--
 > L93: `serve` exposes an OpenAI-compatible API and a browser playground at `http://127.0.0.1:8080/` with the command abov
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sahenjp/siliex 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `68eab75beac0` · [字段定义](../../DATASET.md)*

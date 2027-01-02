@@ -45,12 +45,12 @@ UFERSA 计算机工程专业的神经网络课程（PEX0023）配套 GitHub 仓�
 ```mermaid
 xychart-beta
     title "roscibely/neural_networks 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-02 22 → 2027-01-01 22（+0）
+2026-12-03 22 → 2027-01-02 22（+0）
 
 
 ---

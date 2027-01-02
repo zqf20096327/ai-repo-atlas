@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nondeletable/ComfyLauncher 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "nondeletable/ComfyLauncher 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 63 --> 67
-    line [64, 66]
+    line [64, 66, 66]
 ```
 
-2026-12-02 64 → 2027-01-01 66（+2）
+2026-12-03 64 → 2027-01-02 66（+2）
 
 
 ---

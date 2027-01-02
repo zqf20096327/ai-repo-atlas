@@ -42,6 +42,18 @@
 > L9: Choose **Ollama, Anthropic, OpenAI, NVIDIA NIM, Groq, OpenRouter or a custom API**. Review proposed edits, approve c
 > L31: - **Tool cards** show arguments, red and green unified diff hunks, and a ✓ or ✗ outcome. A small activity indicator
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arinborgamer/potato-code 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2027-01-01 11 → 2027-01-02 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `cd88e51baed1` · [字段定义](../../DATASET.md)*

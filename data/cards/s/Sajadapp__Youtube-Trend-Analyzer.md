@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · 推送 2026-12-31 · [GitHub](https://github.com/Sajadapp/Youtube-Trend-Analyzer) · 个人维护
 
-**监控 YouTube 趋势并用 LLM 分析、推送 Telegram 的异步机器人**
+**面向内容创作者的 YouTube 趋势追踪与 LLM 情感/钩子分析 Telegram 报告工具**
 
-异步 Python 机器人：通过 YouTube RSS 与 Data API v3 双通道抓取趋势视频，提取病毒式传播指标，用 Gemini/DeepSeek 分析爆款钩子、情绪与内容策略，并将 HTML 分析卡片经 Telegram 长轮询机器人推送（波斯语界面）。使用 SQLite 本地缓存跳过已处理视频并追踪播放速度与配额状态；配置经 pydantic-settings 与 .env 管理，支持单次与定时轮询两种运行模式。面向希望自动获取 YouTube 趋势分析报告的内容创作者或运营者，需自备 YouTube API key、LLM key 与 Telegram bot token。
+用 Python 编写的 YouTube 频道追踪工具：读取频道 RSS（条目不足时补充主题搜索），按每小时观看量对近期视频排序，调用 LLM 对元数据与抽样评论估计受众情感并建议可能的钩子，生成波斯语策略报告经 Telegram bot 推送。需 YouTube Data API v3 key、LLM 提供方账号与 Telegram bot；数据存于本地 SQLite，支持单次运行与定时轮询（默认 60 分钟，可设 5 分钟以上）。模型输出仅为编辑参考建议，非病毒概率预测。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- RSS 优先、YouTube Data API v3 兜底的双抓取引擎
-- Gemini/DeepSeek 分析爆款钩子、情绪与内容策略
-- 多层解析器从 LLM 回复中恢复合法 JSON
-- SQLite 缓存去重并追踪播放速度与 API 配额
+- RSS 优先读取频道以减少 API 调用，统计与评论仍需 YouTube Data API v3
+- LLM 从元数据与抽样评论生成情感估计与钩子建议，报告为波斯语
+- 支持 once/scheduled 两种运行模式，本地状态存 SQLite（data/trends.db）
+- LLM 提供方可配置：默认 OpenAI 兼容端点，OpenAI 可作降级备用
 
 ## 适用场景
 
-- 我想定时收到 YouTube 热门视频的 AI 策略分析报告
-- 我想追踪自己领域视频的播放增速并分析爆款原因
-- 通过 Telegram 自动接收格式化的趋势分析卡片
+- 追踪多个 YouTube 频道哪些视频观看增速最快
+- 获取波斯语的受众反应与选题建议报告
+- 定时轮询并在有达标新视频时向 Telegram 频道推送
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: An asynchronous, production-ready Python framework that monitors YouTube video trends in real-time, extracts viral m
-> L12: - **🧠 Fault-Tolerant LLM Analysis:** Gemini / DeepSeek analysis of viral hooks, sentiment, and content strategy.
+> L5: **Which videos are picking up views fastest, and what could you try next?** Track YouTube channels, rank recent uplo
+> L15: The view count comes from YouTube. Velocity is the average since publication. The model estimates sentiment and sug
+> L63: For channel monitoring, put channel IDs in the array, e.g. `["UC..."]`. With an empty list, discovery uses topic se
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Sajadapp/Youtube-Trend-Analyzer 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-12-03 42 → 2027-01-01 42（+0）
+2026-12-04 42 → 2027-01-02 42（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `0b53ed597852` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `731e154bfc28` · [字段定义](../../DATASET.md)*

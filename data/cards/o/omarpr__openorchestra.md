@@ -46,13 +46,13 @@ Rust 编写的原生 macOS 应用（Windows beta），将 Claude Code、Codex、
 
 ```mermaid
 xychart-beta
-    title "omarpr/openorchestra 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2027-01-01"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 13, 13]
+    title "omarpr/openorchestra 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2027-01-02"]
+    y-axis "stars" 10 --> 14
+    line [11, 13, 13]
 ```
 
-2026-12-03 10 → 2027-01-01 13（+3）
+2026-12-04 11 → 2027-01-02 13（+2）
 
 
 ---

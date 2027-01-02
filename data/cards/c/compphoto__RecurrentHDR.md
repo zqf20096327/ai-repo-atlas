@@ -45,13 +45,13 @@ SIGGRAPH Asia 2026 论文 "Recurrent Dynamic Range Extension" 的官方代码仓
 
 ```mermaid
 xychart-beta
-    title "compphoto/RecurrentHDR 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-12-03", "2026-12-16", "2027-01-01"]
-    y-axis "stars" 4 --> 12
-    line [5, 10, 11, 11]
+    title "compphoto/RecurrentHDR 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-16", "2027-01-02"]
+    y-axis "stars" 9 --> 12
+    line [10, 11, 11]
 ```
 
-2026-11-07 5 → 2027-01-01 11（+6）
+2026-12-03 10 → 2027-01-02 11（+1）
 
 
 ---

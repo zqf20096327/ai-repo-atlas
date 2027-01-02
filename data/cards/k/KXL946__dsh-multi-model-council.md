@@ -40,6 +40,18 @@ DeepSeek Harness（DSH）的多模型协同插件，在侧栏提供面板，将�
 > L7: DeepSeek Harness（DSH）插件。装上之后左侧栏多出一块面板，把「开五个窗口、来回粘贴、自己比对」压成一次调用。
 > L63: |**并行征询** `parallel`（默认）|同一问题分发给所有成员，各自独立作答，原文全部返回|N 次（并发）|要多视角参考、交叉验证，但不需要统一结论|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KXL946/dsh-multi-model-council 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c6a207bb0306` · [字段定义](../../DATASET.md)*

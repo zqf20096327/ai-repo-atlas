@@ -46,13 +46,13 @@ sofagent 定位为嵌在成熟 Agent（DSH/OpenClaw/WorkBuddy）与模型层之�
 
 ```mermaid
 xychart-beta
-    title "KongFangXun/sofagent-archive 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "KongFangXun/sofagent-archive 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 57 --> 60
-    line [58, 59]
+    line [58, 59, 59]
 ```
 
-2026-12-31 58 → 2027-01-01 59（+1）
+2026-12-31 58 → 2027-01-02 59（+1）
 
 
 ---

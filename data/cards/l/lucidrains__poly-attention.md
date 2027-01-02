@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lucidrains/poly-attention) · 个人维护
 
-**高阶自注意力 Poly-Attention 的 PyTorch 实现库**
+**面向深度学习研究者的高阶自注意力机制 PyTorch 实现**
 
-实现 Chakrabarti 等人提出的 Poly-Attention（高阶自注意力通用方案），提供可导入的 PolyAttention 模块与基于该注意力的 Vision Transformer 变体 PolyViT，支持键值缓存与 GQA 缓存优化，附 train_function_composition.py 快速测试脚本。面向使用 PyTorch 构建与实验注意力机制变体的深度学习研究者与开发者，以 pip 包形式分发。
+将 Chakrabarti 等人（Columbia）提出的 Poly-attention 高阶自注意力方案实现为 PyTorch 模块，提供标准形式、线性（kernel）变体及任意阶线性形式，并附一个基于该注意力构建的 Vision Transformer（PolyViT）。面向研究人员与开发者，pip 安装后可在自定义模型中调用；README 含 function composition 任务的演示脚本与快速测试命令，并附多篇相关论文引用。
 
 ## 筛选速览
 
@@ -20,37 +20,38 @@
 
 ## 能力要点
 
-- 提供 PolyAttention 模块与 PolyViT（基于 Poly-Attention 的 Vision Transformer）
-- 支持 n 阶 poly attention 的键值缓存与 GQA 缓存
-- 附 train_function_composition.py 快速测试脚本
+- PolyAttention 高阶自注意力模块的 PyTorch 实现
+- LinearPolyAttention / LinearNPolyAttention 线性与任意阶变体
+- 基于 Poly-Attention 的 Vision Transformer（PolyViT）
+- n-order 注意力的 key value 缓存与 GQA 缓存优化
 
 ## 适用场景
 
-- 在自有 Transformer 中替换/实验高阶注意力模块
-- 复现 Poly-Attention 论文实验
-- 研究注意力变体对函数复合等任务的影响
+- 在自己的 Transformer 模型中替换/试验高阶自注意力机制
+- 复现论文中 function composition 任务的训练演示
+- 基于 PolyViT 搭建视觉模型进行实验
 
 ## 场景标签
 
- · 领域:深度学习/Transformer 组件
+ · 领域:深度学习/模型组件
 
 ## 证据(README 行号)
 
 > L3: Implementation of Poly-Attention, a general scheme for higher-order self-attention
-> L20: A Vision Transformer based on Poly-Attention
+> L14: import torch
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lucidrains/poly-attention 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-03 55 → 2027-01-01 55（+0）
+2026-12-04 55 → 2027-01-02 55（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `a38ad6965a9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9463ae18a669` · [字段定义](../../DATASET.md)*

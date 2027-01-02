@@ -46,12 +46,12 @@ NeurIPS 2026 论文 Continuous-Time Distribution Matching (CDM) 的官方代码�
 ```mermaid
 xychart-beta
     title "byliutao/CDM 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-04", "2027-01-02"]
     y-axis "stars" 154 --> 157
     line [155, 156, 156]
 ```
 
-2026-12-02 155 → 2027-01-01 156（+1）
+2026-12-03 155 → 2027-01-02 156（+1）
 
 
 ---

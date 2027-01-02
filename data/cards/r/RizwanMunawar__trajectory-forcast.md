@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RizwanMunawar/trajectory-forcast 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-17", "2027-01-01"]
+    title "RizwanMunawar/trajectory-forcast 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-17", "2027-01-01", "2027-01-02"]
     y-axis "stars" 25 --> 29
-    line [26, 27, 28]
+    line [26, 27, 28, 28]
 ```
 
-2026-12-02 26 → 2027-01-01 28（+2）
+2026-12-03 26 → 2027-01-02 28（+2）
 
 
 ---

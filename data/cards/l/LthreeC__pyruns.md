@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
 
-**给 ML 实验者的批量任务提交与结果跟踪 CLI**
+**给训练实验做批量提交、GPU 排队与结果跟踪的 CLI**
 
-pyruns 是一个 Python 命令行实验管理工具：用 `pyr exec` 提交 Shell 命令或脚本任务，按配置文件自动展开批量任务并并行运行；任务按 project→workspace→task→run 层级落盘，保存命令、参数、环境变量、日志、指标与 artifacts。GPU 队列按卡数、空闲显存、空闲率等待达标后自动启动。提供 Web UI（显式启动）、`diff` 对比输入快照、`record/track` 记录指标、CSV/JSON 导出与 `--json` 机器输出。GPU 队列依赖可选的 GPU 支持，其余功能可在 CPU 上使用。
+Pyruns 是一个 Python CLI 实验管理工具：用 `pyr exec` 提交已有训练命令，支持从 YAML/argparse 自动展开批量任务、并行运行，并将命令、参数、环境变量、日志、指标与 artifacts 落盘到 `project -> workspace -> task -> run` 目录结构。`--gpu-queue` 可按卡数、空闲显存与空闲率等待 GPU 达标后自动启动。提供可选 Web UI（`pyr ui`）做监控、图表与运行对比，支持 `record`/`track` 脚本内 API、CSV/JSON 导出与软删除恢复。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ pyruns 是一个 Python 命令行实验管理工具：用 `pyr exec` 提交 Shel
 
 ## 能力要点
 
-- 从 YAML 配置自动展开批量任务并并行运行（-j）
-- --gpu-queue 按卡数/空闲显存/空闲率/时长等待 GPU 达标后自动运行
-- Git 式 CLI 命令集与 Web UI 共享同一磁盘状态
-- 零侵入 argparse 解析与 pyruns.load()/record()/track() 脚本 API
+- `--gpu-queue` 按卡数、空闲显存与空闲率自动排队启动任务
+- 从 YAML 配置或 argparse 脚本自动生成批量任务并并行运行
+- 命令、参数、环境变量、日志与指标统一落盘，`diff` 对比两次实验
+- 可选 Web UI 与 CLI 共享磁盘状态，提供曲线对比与 CSV 导出
 
 ## 适用场景
 
-- 批量跑超参数网格实验并按任务名查日志、重跑
-- 等 GPU 空闲后自动启动训练任务
-- 用 diff 对比两次实验的参数与结果
-- 在 CI/agent 中通过 --json 输出集成实验流程
+- 多组超参数批量跑训练并保留每轮日志和参数
+- 多张 GPU 排队等显存空闲后自动启动训练
+- 用 Web UI 监控训练曲线并对比不同 seed 的结果
 
 ## 场景标签
 
@@ -38,21 +37,22 @@ pyruns 是一个 Python 命令行实验管理工具：用 `pyr exec` 提交 Shel
 
 ## 证据(README 行号)
 
-> L73: - CLI 一次调用完成一件事，适合人、脚本、CI 和 AI agent。
+> L12: **GPU 空出来就自动开跑，跑完能查到当时的参数。** 用 `pyr exec` 提交已有的训练命令，在后台等卡，按任务名查日志、重跑。Python 配置任务还会保留每次启动的输入快照，方便用 `pyr diff` 对比两次实验
 > L72: - `--gpu-queue` 按卡数、每卡空闲显存和空闲率等待 GPU 达标后自动运行。
+> L273: ### Script Workspace
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "LthreeC/pyruns 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-28", "2027-01-01"]
-    y-axis "stars" 39 --> 48
-    line [47, 46, 43, 41, 40, 41, 41]
+    title "LthreeC/pyruns 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-28", "2027-01-02"]
+    y-axis "stars" 39 --> 47
+    line [46, 43, 41, 40, 41, 41]
 ```
 
-2026-12-02 47 → 2027-01-01 41（-6）
+2026-12-03 46 → 2027-01-02 41（-5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1d830179ee25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `221a04296d19` · [字段定义](../../DATASET.md)*

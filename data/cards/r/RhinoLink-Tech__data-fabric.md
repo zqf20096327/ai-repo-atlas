@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RhinoLink-Tech/data-fabric 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "RhinoLink-Tech/data-fabric 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 55 --> 59
-    line [56, 58]
+    line [56, 58, 58]
 ```
 
-2026-12-31 56 → 2027-01-01 58（+2）
+2026-12-31 56 → 2027-01-02 58（+2）
 
 
 ---

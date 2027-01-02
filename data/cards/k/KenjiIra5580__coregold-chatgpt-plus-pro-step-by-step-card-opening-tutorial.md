@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial 星数(近 5 点)"
+    x-axis ["2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 35
-    line [4, 21, 26, 33]
+    line [4, 21, 26, 33, 33]
 ```
 
-2026-12-27 4 → 2027-01-01 33（+29）
+2026-12-27 4 → 2027-01-02 33（+29）
 
 
 ---

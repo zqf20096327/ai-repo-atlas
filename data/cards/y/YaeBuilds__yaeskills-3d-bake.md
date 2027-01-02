@@ -46,12 +46,12 @@ Python+Blender 命令行管线：从 Poly Haven/Sketchfab 抓取 CC0/CC-BY 模�
 ```mermaid
 xychart-beta
     title "YaeBuilds/yaeskills-3d-bake 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2027-01-01 3（+0）
+2026-12-30 3 → 2027-01-02 3（+0）
 
 
 ---

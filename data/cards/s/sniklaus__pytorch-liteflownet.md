@@ -44,12 +44,12 @@ LiteFlowNet 光流估计网络的个人 PyTorch 复现，目标与官方 Caffe �
 ```mermaid
 xychart-beta
     title "sniklaus/pytorch-liteflownet 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 431 --> 433
     line [432, 432]
 ```
 
-2026-12-02 432 → 2027-01-01 432（+0）
+2026-12-03 432 → 2027-01-02 432（+0）
 
 
 ---

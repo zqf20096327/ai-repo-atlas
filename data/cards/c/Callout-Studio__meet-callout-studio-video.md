@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Callout-Studio/meet-callout-studio-video 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "Callout-Studio/meet-callout-studio-video 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 107 --> 232
-    line [117, 222]
+    line [117, 222, 222]
 ```
 
-2026-12-31 117 → 2027-01-01 222（+105）
+2026-12-31 117 → 2027-01-02 222（+105）
 
 
 ---

@@ -46,12 +46,12 @@ MCP2Lambda 是一个 MCP 服务器，作为 MCP 客户端与 AWS Lambda 之间�
 ```mermaid
 xychart-beta
     title "danilop/MCP2Lambda 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-12-03 110 → 2027-01-01 110（+0）
+2026-12-04 110 → 2027-01-02 110（+0）
 
 
 ---

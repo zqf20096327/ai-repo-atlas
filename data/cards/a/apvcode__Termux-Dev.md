@@ -41,6 +41,18 @@
 > L16: <code>npm install -g termux-dev</code>
 > L83:  **OpenRouter**, **Google** (Gemini), **DeepSeek**, **Groq**, **Mistral**, **OpenAI**, **Alibaba**, **MiniMax**, **
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "apvcode/Termux-Dev 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
+```
+
+2027-01-01 52 → 2027-01-02 52（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d8b48fd595e6` · [字段定义](../../DATASET.md)*

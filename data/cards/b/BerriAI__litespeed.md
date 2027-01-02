@@ -45,12 +45,12 @@ Litespeed 是运行在本地的 coding agent，提供终端 CLI、Apple silicon 
 ```mermaid
 xychart-beta
     title "BerriAI/litespeed 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-02"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-12-02 28 → 2027-01-01 29（+1）
+2026-12-03 28 → 2027-01-02 29（+1）
 
 
 ---

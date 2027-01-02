@@ -46,12 +46,12 @@ Langfuse 官方维护的 Terraform 模块，通过托管服务在 Google Cloud �
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-terraform-gcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-02 34 → 2027-01-01 34（+0）
+2026-12-03 34 → 2027-01-02 34（+0）
 
 
 ---

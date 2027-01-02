@@ -44,12 +44,12 @@ Video Depth Anything 的非官方 ComfyUI 实现，以 custom_nodes 形式接入
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI-Video-Depth-Anything 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2026-12-26", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-25", "2026-12-26", "2027-01-02"]
     y-axis "stars" 63 --> 66
     line [64, 65, 64, 64]
 ```
 
-2026-12-02 64 → 2027-01-01 64（+0）
+2026-12-03 64 → 2027-01-02 64（+0）
 
 
 ---

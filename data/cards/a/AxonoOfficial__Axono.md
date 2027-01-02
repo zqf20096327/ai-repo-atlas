@@ -46,13 +46,13 @@ Axono 自述为轻量级人工智能算法库，提供张量抽象与算子接�
 
 ```mermaid
 xychart-beta
-    title "AxonoOfficial/Axono 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    title "AxonoOfficial/Axono 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-12-03 31 → 2027-01-01 32（+1）
+2026-12-04 32 → 2027-01-02 32（+0）
 
 
 ---

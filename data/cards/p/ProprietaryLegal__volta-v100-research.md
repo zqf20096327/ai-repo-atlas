@@ -45,12 +45,12 @@ PLI Labs 关于在 2018 年 Tesla V100（Volta, sm_70）上运行大型模型的
 ```mermaid
 xychart-beta
     title "ProprietaryLegal/volta-v100-research 星数(近 2 点)"
-    x-axis ["2026-12-21", "2027-01-01"]
+    x-axis ["2026-12-21", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2027-01-01 3（+0）
+2026-12-21 3 → 2027-01-02 3（+0）
 
 
 ---

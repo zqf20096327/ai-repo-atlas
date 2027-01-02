@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "godelcomplete9/deepsearch-academic 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "godelcomplete9/deepsearch-academic 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 186 --> 189
-    line [187, 188]
+    line [187, 188, 188]
 ```
 
-2026-12-02 187 → 2027-01-01 188（+1）
+2026-12-03 187 → 2027-01-02 188（+1）
 
 
 ---

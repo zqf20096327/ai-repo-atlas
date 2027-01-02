@@ -46,12 +46,12 @@ Apache Spark 与 Weaviate 向量数据库之间的官方连接器：在 Spark �
 ```mermaid
 xychart-beta
     title "weaviate/spark-connector 星数(近 2 点)"
-    x-axis ["2026-11-27", "2027-01-01"]
+    x-axis ["2026-11-28", "2027-01-02"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-27 35 → 2027-01-01 35（+0）
+2026-11-28 35 → 2027-01-02 35（+0）
 
 
 ---

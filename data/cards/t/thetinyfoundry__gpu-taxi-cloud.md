@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thetinyfoundry/gpu-taxi-cloud 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "thetinyfoundry/gpu-taxi-cloud 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 11 --> 15
-    line [12, 14]
+    line [12, 14, 14]
 ```
 
-2026-12-31 12 → 2027-01-01 14（+2）
+2026-12-31 12 → 2027-01-02 14（+2）
 
 
 ---

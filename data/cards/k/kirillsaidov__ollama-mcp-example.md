@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kirillsaidov/ollama-mcp-example 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-13", "2027-01-01"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    title "kirillsaidov/ollama-mcp-example 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-02"]
+    y-axis "stars" 25 --> 28
+    line [26, 27, 27]
 ```
 
-2026-12-02 25 → 2027-01-01 27（+2）
+2026-12-03 26 → 2027-01-02 27（+1）
 
 
 ---

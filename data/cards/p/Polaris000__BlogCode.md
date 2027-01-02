@@ -2,9 +2,9 @@
 
 ⭐ 32 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Polaris000/BlogCode) · [官网](https://polaris000.github.io/writing) · 个人维护
 
-**博客文章配套代码示例集合：统计、机器学习与聊天机器人**
+**技术博客文章的配套 Notebook 与代码示例集**
 
-个人博客（Medium 及个人网站）文章的配套代码示例仓库，内容以表格形式按发布日期与主题索引，涵盖统计学（假设检验、最大似然、贝叶斯 Jacobian 调整）、算法（动态规划、生日悖论）、Python 技巧（NumPy 性能、装饰器）、多标签分类器评估，以及多篇基于 Rasa 的聊天机器人 NLU 示例。使用方式为 fork/clone 仓库后用 conda 创建 Python 3.8 环境，按需安装 requirements 文件中的依赖，每个项目目录内有各自的 README。
+为发布在个人博客、Towards Data Science 与 Medium 上的技术文章提供配套代码：涵盖统计推断与 MLE、概率建模、pandas/NumPy 性能优化、概率模拟、sklearn 多标签分类评估、Rasa 聊天机器人构建、神经网络解决 XOR 问题、动态规划等内容。每个条目以文件夹组织并附独立说明，多数支持在 Colab 中打开运行；依赖按 Python 数据科学与旧版 Rasa 示例分两组 requirements 提供，MIT 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 20+ 篇文章配套代码，覆盖统计、算法、Python 与聊天机器人
-- 部分文章提供 Open In Colab 一键运行入口
-- 依赖分为 Rasa 与 Python 数据科学两类，分别提供 requirements 文件
+- 17 篇文章的配套 Notebook/仿真/代码样本，多数提供 Colab 入口
+- 覆盖统计、概率建模、ML 分类、NLP 聊天机器人与算法可视化
+- 依赖分为通用 Python 数据科学与旧版 Rasa 两组 requirements
+- 各项目文件夹自带 README 说明额外步骤
 
 ## 适用场景
 
-- 跟着博客文章学习统计学与机器学习概念并运行代码
-- 参考 Rasa 聊天机器人的搭建与失败处理示例
-- 在 Colab 中直接运行部分文章的示例代码
+- 按文章配套代码动手复现统计与机器学习示例
+- 在 Colab 中直接运行 Notebook 学习 pandas/NumPy 性能技巧
+- 参考 Rasa 聊天机器人系列示例构建自己的机器人
 
 ## 场景标签
 
@@ -36,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L4: This is a repository of code samples from my blogposts. I'm writing on Medium at the moment. You can find me here.
-> L7: |Link to the article|Code|Publish Date|Topics|
+> L5: Companion notebooks, simulations, and code samples for technical essays published at polaris000.github.io/writing, T
+> L7: ## Articles & Companion Code
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Polaris000/BlogCode 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-02 32 → 2027-01-01 32（+0）
+2026-12-03 32 → 2027-01-02 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f170c67f31ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d85341322541` · [字段定义](../../DATASET.md)*

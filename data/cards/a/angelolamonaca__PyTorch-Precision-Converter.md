@@ -46,12 +46,12 @@ Python 命令行工具（PyPI 包 pytorch-precision-converter），将 PyTorch c
 ```mermaid
 xychart-beta
     title "angelolamonaca/PyTorch-Precision-Converter 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-18", "2027-01-02"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-12-03 15 → 2027-01-01 17（+2）
+2026-12-04 15 → 2027-01-02 17（+2）
 
 
 ---

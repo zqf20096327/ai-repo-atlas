@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgaMiko/pixel_character_generator 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2027-01-01"]
-    y-axis "stars" 151 --> 155
-    line [152, 153, 154, 154]
+    title "AgaMiko/pixel_character_generator 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-02"]
+    y-axis "stars" 152 --> 155
+    line [153, 154, 154]
 ```
 
-2026-12-02 152 → 2027-01-01 154（+2）
+2026-12-03 153 → 2027-01-02 154（+1）
 
 
 ---

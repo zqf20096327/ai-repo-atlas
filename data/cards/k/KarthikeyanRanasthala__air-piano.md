@@ -40,6 +40,18 @@
 > L5: Rest your hand on any desk and tap thumb through pinky — each finger plays its own piano note straight out of the Wa
 > L33: - **On-device 5-finger classifier (`AirPiano/Motion/FingerClassifier.swift`, `AirPiano/Motion/FingerModel.json`)**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KarthikeyanRanasthala/air-piano 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2027-01-01 9 → 2027-01-02 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1704be428e19` · [字段定义](../../DATASET.md)*

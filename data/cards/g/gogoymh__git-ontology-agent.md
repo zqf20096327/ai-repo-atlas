@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gogoymh/git-ontology-agent) · [官网](https://goyodrive.com/) · 个人维护
 
-**用 git 分支+本体管理 agent 中途请求与合并的框架**
+**用 git 分支与本体内存管理 agent 任务中途插入请求的框架**
 
-Python 3.9+、零依赖的 agent 请求编排工具：每条用户新请求开启一个 git 分支（req/<n>），工作状态记录为类型化 claim（Request/Constraint/Assumption/Finding/Decision/Progress）并维护 depends_on 依赖图；由决策模型判断新请求与进行中任务的关系（supplement/correction/independent/cancel/progress），只重做受依赖影响的步骤，合并时按 claim 类型规则处理冲突，并依据 claim status 区分已确认与进行中内容，生成中期与最终回答。提供终端 UI 与 MCP 支持，需连接模型使用。
+一个 Python（3.9+，零依赖）实现的 agent 任务编排层：每条用户请求开一个 `req/<n>` git 分支，工作状态以带类型与依赖关系的 claims 记录；由决策模型判定新消息与进行中任务的关系（supplement/correction/independent/cancel/progress），只重做受影响的 claim，并按类型规则做 claim 级三方合并。支持中途答案（interim）与合并后最终答案，可溯源到产生它的请求，还可将文件编辑作为单次 commit 应用。通过 MCP 接入，需连接模型后使用。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Python 3.9+、零依赖的 agent 请求编排工具：每条用户新请求开�
 
 ## 能力要点
 
-- 每请求一个 git 分支，claim 级三路合并
-- 依赖图决定仅重做受影响的步骤
-- 决策模型判断请求关系，置信度低于阈值时向用户追问
-- claim status 控制中期回答措辞，无效结果不陈述
+- 每请求一个 git 分支，claim 级依赖图决定只重做受影响步骤
+- 决策模型判定 5 类关系（supplement/correction/independent/cancel/progress），置信度低于阈值时改为向用户提问
+- 按 claim 类型规则解决合并冲突，剩余冲突交由用户回复裁决
+- interim/final 两级答案，按 claim status 选择措辞并标注来源请求
 
 ## 适用场景
 
-- agent 执行长任务时中途补充约束而不必重跑全部步骤
-- 并行插入独立问题并各自合并结果
-- 追溯最终回答中每部分来源请求
+- 任务执行中追加约束或纠正，只重做受影响部分而非全部重来
+- 在 agent 工作期间插入无关问题并立即得到回答
+- 追踪最终答案中每个结果来自哪条请求
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L19: **Why use Git and an ontology for an agent?**
 > L21: Git lets the agent keep working on one branch while it handles a separate request on another. The ontology tracks d
-> L149: |4|Process|LLM + ontology|one claim commit per step, any working style (ReAct or other); only dependents of a chan
-> L167: { "model": "typesafe/jev-1.14",
+> L144: |#|Step|Engine|What happens|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "gogoymh/git-ontology-agent 星数(近 9 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-24", "2026-12-30", "2027-01-01"]
+    title "gogoymh/git-ontology-agent 星数(近 10 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-24", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 34 --> 44
-    line [35, 36, 37, 38, 39, 40, 41, 42, 43]
+    line [35, 36, 37, 38, 39, 40, 41, 42, 43, 43]
 ```
 
-2026-12-03 35 → 2027-01-01 43（+8）
+2026-12-04 35 → 2027-01-02 43（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `6f9e48e5b15c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d81dcf8ccc11` · [字段定义](../../DATASET.md)*

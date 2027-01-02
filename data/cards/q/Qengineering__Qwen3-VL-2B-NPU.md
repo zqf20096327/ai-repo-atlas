@@ -45,12 +45,12 @@ Qengineering 提供的 C++ 应用，将 Qwen3-VL-2B 视觉语言模型部署到 
 ```mermaid
 xychart-beta
     title "Qengineering/Qwen3-VL-2B-NPU 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-03 43 → 2027-01-01 43（+0）
+2026-12-04 43 → 2027-01-02 43（+0）
 
 
 ---

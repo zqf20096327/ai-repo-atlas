@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lygitdata/GarmentIQ 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    title "lygitdata/GarmentIQ 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-12-03 39 → 2027-01-01 40（+1）
+2026-12-04 40 → 2027-01-02 40（+0）
 
 
 ---

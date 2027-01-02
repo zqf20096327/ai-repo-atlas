@@ -41,6 +41,18 @@
 > L20: - **Natural conversation.** Just talk. The avatar answers in about 0.8 seconds,
 > L58: are made with Godot; a Python backend and llama.cpp run the models.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bentay85/AI-Video-Call 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a7434a141720` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ digoal（德哥）维护的 AI agent 技能仓库：以 submodule 方式聚合�
 
 ```mermaid
 xychart-beta
-    title "digoal/skills 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "digoal/skills 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 40 --> 43
-    line [42, 41]
+    line [42, 41, 41]
 ```
 
-2026-12-03 42 → 2027-01-01 41（-1）
+2026-12-04 42 → 2027-01-02 41（-1）
 
 
 ---

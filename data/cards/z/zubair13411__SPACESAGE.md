@@ -40,6 +40,18 @@ SPACESAGE 读取 NASA Earth Information Center 图片，将图片从左到右切
 > L26: 2. Each slice is split into **three bands** (top, middle, bottom). Warmth (red minus blue) and brightness are measu
 > L27: 3. The **middle band** sets the lead melody (warmer = higher). The **bottom band** sets a deep bass and the **top b
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zubair13411/SPACESAGE 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2027-01-01 6 → 2027-01-02 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `8c15d58247c3` · [字段定义](../../DATASET.md)*

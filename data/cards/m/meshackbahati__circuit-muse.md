@@ -45,13 +45,13 @@ CircuitMuse 是一款桌面应用，用于搭建单片机电路：画布、代�
 
 ```mermaid
 xychart-beta
-    title "meshackbahati/circuit-muse 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-22", "2027-01-01"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    title "meshackbahati/circuit-muse 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-02"]
+    y-axis "stars" 10 --> 13
+    line [11, 12, 12]
 ```
 
-2026-12-03 10 → 2027-01-01 12（+2）
+2026-12-04 11 → 2027-01-02 12（+1）
 
 
 ---

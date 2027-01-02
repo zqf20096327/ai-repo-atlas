@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Asaad-Siddiqui/corel-mcp 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "Asaad-Siddiqui/corel-mcp 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 19 --> 23
-    line [20, 22]
+    line [20, 22, 22]
 ```
 
-2026-12-31 20 → 2027-01-01 22（+2）
+2026-12-31 20 → 2027-01-02 22（+2）
 
 
 ---

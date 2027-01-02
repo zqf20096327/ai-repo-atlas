@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PRIYAtechky/Genetic_Forecasting_of_Huntington_Disease 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-02"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-12-02 20 → 2027-01-01 21（+1）
+2026-12-03 20 → 2027-01-02 21（+1）
 
 
 ---

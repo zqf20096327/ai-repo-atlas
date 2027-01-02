@@ -41,6 +41,18 @@
 > L9:  Updated every day from the providers' own pages.
 > L15: ## Shutdowns in the next 30 days
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mnfst/llm-shutdowns 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2027-01-01 12 → 2027-01-02 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `66765540e677` · [字段定义](../../DATASET.md)*

@@ -43,12 +43,12 @@ Reddit-Nemesis 是一个 Python 编写的 Reddit 机器人：抓取指定 subred
 ```mermaid
 xychart-beta
     title "diegovelilla/reddit-nemesis 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-12-03 54 → 2027-01-01 54（+0）
+2026-12-04 54 → 2027-01-02 54（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit 星数(近 6 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 8 --> 44
-    line [11, 15, 27, 33, 41]
+    line [11, 15, 27, 33, 41, 41]
 ```
 
-2026-12-24 11 → 2027-01-01 41（+30）
+2026-12-24 11 → 2027-01-02 41（+30）
 
 
 ---

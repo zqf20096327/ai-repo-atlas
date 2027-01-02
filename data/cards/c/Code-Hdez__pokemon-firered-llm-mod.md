@@ -46,12 +46,12 @@ Lua+Python 桥接层，在 mGBA 模拟器中运行宝可梦火红时拦截 NPC �
 ```mermaid
 xychart-beta
     title "Code-Hdez/pokemon-firered-llm-mod 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-03 15 → 2027-01-01 15（+0）
+2026-12-04 15 → 2027-01-02 15（+0）
 
 
 ---

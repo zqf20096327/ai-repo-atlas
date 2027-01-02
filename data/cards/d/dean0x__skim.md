@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dean0x/skim) · [官网](https://dean0x.github.io/x/skim/) · 个人维护
 
-**为编码 agent 压缩上下文的 CLI：用更少 token 读取代码**
+**为 AI 编码代理压缩代码上下文、降低 token 消耗的 CLI 工具**
 
-基于 tree-sitter、用 Rust 编写的命令行工具，为编码 agent 优化输入上下文：以函数签名/结构大纲模式读取代码、按定义优先输出搜索结果、过滤命令输出（测试/git/编译器等只保留关键行）、提供调用图与变更热力图，支持 token 预算控制。覆盖 18 种语言。`skim init` 可为 Claude Code、Codex、Cursor 等 agent 自动配置读取与搜索方式。提供 npm、cargo、Homebrew 三种安装途径，单二进制、无账号无遥测。README 的准确性与 token 对比数据来自其自述的 14 任务评测。
+面向编码代理的上下文优化 CLI，基于 tree-sitter 为 18 种语言提供真实解析器。读取代码时输出结构大纲、函数签名、定义优先的搜索结果、调用图与变更热力图，并压缩命令输出（测试、git log、编译器日志等）为关键行。支持按 token 预算降级视图粒度，skim init 一条命令为 Claude Code、Codex、Cursor 等多个代理配置读取方式。以单个 Rust 二进制分发，无账号无遥测。npm、cargo、Homebrew 三种安装方式，Cargo 需 Rust 1.89+。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 18 种语言的解析器，签名模式可将代码库 token 量缩至 1/29（自述数据）
-- 命令输出过滤：同命令同判定结果，只保留关键行
-- 调用图、循环依赖检测与变更热力图
-- skim init 一条命令为 10 种 agent 自动配置
+- 18 语言的 tree-sitter 解析，输出大纲/签名/符号视图与 token 预算模式
+- skim init 自动发现并配置 Claude Code、Codex、Cursor 等 13 个代理
+- 调用图、循环依赖检测与文件变更热力图
+- 压缩 cargo test、git log、docker/kubectl 等命令输出，失败时保留完整输出
 
 ## 适用场景
 
-- 让编码 agent 在有限上下文窗口内读取大型代码库
-- 压缩测试/构建等命令输出供 agent 阅读
-- 修改代码前查看调用关系与易变更文件
+- 让编码代理在读取大型代码库时消耗更少上下文 token
+- 给代理配置按定义优先的代码搜索方式
+- 在编辑前查看调用关系与高变更风险文件
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI 编码代理生态
 
 ## 证据(README 行号)
 
-> L1: # Skim: by far the most advanced context optimization engine
 > L10: Every file your agent opens and every log it scrolls through eats the context you need for the real work. Skim give
 > L103: One command, no questions. `skim init` finds your agents and teaches them to read structure without the bodies and
 
@@ -46,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "dean0x/skim 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-10", "2027-01-02"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-12-03 31 → 2027-01-01 32（+1）
+2026-12-04 31 → 2027-01-02 32（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `02e6cb891cd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `945bb7d0fff3` · [字段定义](../../DATASET.md)*

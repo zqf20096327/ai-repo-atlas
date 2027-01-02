@@ -41,6 +41,18 @@ Kumiko Runtime（krt）是一个用 Rust/CUDA 实现的推理运行时，用于�
 > L23: **Kumiko Runtime (`krt`) v4** executes **Polar-Coded Lattice Quantization (PCLQ, $N = 16{,}384$)** checkpoints on a
 > L57: > **Figure 1 | Kumiko Runtime (`krt`) v2 end-to-end architecture and cross-GPU hardware mapping.** **(01)** `KrtDev
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Altena-Works/kumiko-runtime 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `3b43f63121ad` · [字段定义](../../DATASET.md)*

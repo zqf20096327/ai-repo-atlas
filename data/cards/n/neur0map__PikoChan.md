@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neur0map/PikoChan 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "neur0map/PikoChan 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-12-02 24 → 2027-01-01 25（+1）
+2026-12-03 25 → 2027-01-02 25（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/YavuzAkbay/TickerGlass) · [官网](https://github.com/YavuzAkbay/TickerGlass/releases/latest) · 个人维护
 
-**自托管的股票图表、筛选、回测与投资组合跟踪应用**
+**自托管股票图表、筛选、回测与投资组合追踪工具**
 
-开源自托管的市场分析应用：提供 13 类图表类型、85+ 内置指标、70+ 绘图工具、多图同步布局、无代码策略回测、逐笔回放与纸面交易、市场筛选器、SEC 文件读取与带交易日志的投资组合跟踪。数据存本地 SQLite/PostgreSQL，行情可接 Yahoo Finance 等数据源或离线导入。AI 部分通过本地 Ollama 或自有 API key 的模型对图表和基本面做分析并标注支撑/阻力位。桌面版内置 Python 与 Node.js 运行时，也可 Docker Compose 自托管。
+在本地运行的开源金融图表与交易研究平台，功能包括 85+ 内置指标、70+ 绘图工具、多图布局、市场筛选器、无代码策略回测、逐日盘中回放与模拟交易、投资组合追踪与经纪商 CSV 导入。数据本地存储于 SQLite/PostgreSQL，无遥测。提供 macOS/Windows/Linux 桌面应用与 Docker Compose 自托管（含 Unraid/NAS/Kubernetes 模板）。AI 分析部分支持通过 Ollama 本地模型或自带 API key 的云端模型解读图表与基本面。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 85+ 内置指标与 JavaScript 沙箱自定义指标
-- 无代码策略回测与逐 K 线市场回放（含纸面交易）
-- 本地 Ollama 模型做图表与基本面 AI 分析
-- 数据本地存储，无遥测，多平台桌面包与 Docker 部署
+- 85+ 指标、70+ 绘图工具、最多 16 图同步的多图布局
+- 无代码策略回测（含止损、手续费、滑点、权益曲线）
+- 本地 AI 图表与基本面分析（Ollama）或自有 API key 云端模型
+- Docker Compose 一条命令自托管，预构建 amd64/arm64 镜像
 
 ## 适用场景
 
-- 在自己机器上自托管一套股票图表与盯盘工具
-- 对持仓做回测和投资组合表现分析
-- 用本地模型对图表做技术面解读而不上传数据
+- 在自己的 NAS/服务器上自托管股票图表与筛选工具
+- 无代码方式回测交易策略并生成绩效报告
+- 追踪投资组合、导入经纪商 CSV 并记录交易日志
+- 用本地 Ollama 模型对图表做支撑/阻力分析
 
 ## 场景标签
 
@@ -39,19 +40,20 @@
 
 > L5: **Pro-grade stock charting, screening and portfolio tracking that runs on your own machine.**
 > L56: |AI analyst for charts and fundamentals, local (Ollama) or your own API key|Cloud AI or none|✅|
+> L93: - Ask AI about the chart: technical and fundamental analysis by a local model (Ollama) or a cloud model; finds leve
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "YavuzAkbay/TickerGlass 星数(近 13 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01"]
+    title "YavuzAkbay/TickerGlass 星数(近 14 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 58 --> 89
-    line [60, 61, 62, 63, 64, 65, 66, 67, 70, 71, 72, 74, 87]
+    line [60, 61, 62, 63, 64, 65, 66, 67, 70, 71, 72, 74, 87, 87]
 ```
 
-2026-12-13 60 → 2027-01-01 87（+27）
+2026-12-13 60 → 2027-01-02 87（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `10d578729a23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `db99c64bc955` · [字段定义](../../DATASET.md)*

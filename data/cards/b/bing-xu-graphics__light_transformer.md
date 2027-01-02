@@ -46,12 +46,12 @@ SIGGRAPH 2026 论文 "A Generalizable Light Transport 3D Embedding for Global Il
 ```mermaid
 xychart-beta
     title "bing-xu-graphics/light_transformer 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-17", "2026-12-18", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-17", "2026-12-18", "2026-12-31", "2027-01-02"]
     y-axis "stars" 19 --> 24
     line [20, 21, 22, 23, 23]
 ```
 
-2026-12-02 20 → 2027-01-01 23（+3）
+2026-12-03 20 → 2027-01-02 23（+3）
 
 
 ---

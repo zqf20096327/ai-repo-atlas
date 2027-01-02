@@ -41,12 +41,12 @@ Coursera/Duke MIDS 机器学习课程相关的示例仓库，演示如何将训�
 ```mermaid
 xychart-beta
     title "noahgift/boston_housing_pickle 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-31 19 → 2027-01-01 19（+0）
+2026-12-31 19 → 2027-01-02 19（+0）
 
 
 ---

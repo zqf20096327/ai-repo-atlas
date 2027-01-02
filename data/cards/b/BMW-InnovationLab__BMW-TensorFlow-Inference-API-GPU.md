@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BMW-InnovationLab/BMW-TensorFlow-Inference-API-GPU 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 310 --> 312
     line [311, 311]
 ```
 
-2026-12-02 311 → 2027-01-01 311（+0）
+2026-12-03 311 → 2027-01-02 311（+0）
 
 
 ---

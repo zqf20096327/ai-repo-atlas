@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jaronhonda387-design/coregold-usdt-vcc-openai-codex-16x-one-card-vs-multiple-cards 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "jaronhonda387-design/coregold-usdt-vcc-openai-codex-16x-one-card-vs-multiple-cards 星数(近 7 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 0 --> 45
-    line [3, 18, 19, 29, 34, 42]
+    line [3, 18, 19, 29, 34, 42, 42]
 ```
 
-2026-12-23 3 → 2027-01-01 42（+39）
+2026-12-23 3 → 2027-01-02 42（+39）
 
 
 ---

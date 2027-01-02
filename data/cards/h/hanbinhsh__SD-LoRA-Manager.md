@@ -47,12 +47,12 @@ Windows 桌面应用（Qt 构建），用于整理本地 Stable Diffusion 模型
 ```mermaid
 xychart-beta
     title "hanbinhsh/SD-LoRA-Manager 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-12-02 39 → 2027-01-01 39（+0）
+2026-12-03 39 → 2027-01-02 39（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Microsoft Frontier Tour 2027 的实验课程仓库（ILL392），通过现场演
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL392-Build-smarter-AI-agents-with-your-operational-data 星数(近 2 点)"
-    x-axis ["2026-12-12", "2027-01-01"]
+    x-axis ["2026-12-12", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2027-01-01 10（+0）
+2026-12-12 10 → 2027-01-02 10（+0）
 
 
 ---

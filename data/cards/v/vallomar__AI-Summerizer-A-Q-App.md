@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vallomar/AI-Summerizer-A-Q-App 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "vallomar/AI-Summerizer-A-Q-App 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 14 --> 17
-    line [16, 15]
+    line [16, 15, 15]
 ```
 
-2026-12-31 16 → 2027-01-01 15（-1）
+2026-12-31 16 → 2027-01-02 15（-1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LevelPixel/ComfyUI-LevelPixel 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-22", "2027-01-01"]
-    y-axis "stars" 32 --> 36
-    line [33, 34, 35, 35]
+    title "LevelPixel/ComfyUI-LevelPixel 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-02"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-12-03 33 → 2027-01-01 35（+2）
+2026-12-04 34 → 2027-01-02 35（+1）
 
 
 ---

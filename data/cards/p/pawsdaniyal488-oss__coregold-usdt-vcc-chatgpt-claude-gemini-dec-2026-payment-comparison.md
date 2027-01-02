@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "pawsdaniyal488-oss/coregold-usdt-vcc-chatgpt-claude-gemini-dec-2026-payment-comparison 星数(近 6 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "pawsdaniyal488-oss/coregold-usdt-vcc-chatgpt-claude-gemini-dec-2026-payment-comparison 星数(近 7 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 0 --> 48
-    line [4, 20, 21, 30, 36, 44]
+    line [4, 20, 21, 30, 36, 44, 44]
 ```
 
-2026-12-23 4 → 2027-01-01 44（+40）
+2026-12-23 4 → 2027-01-02 44（+40）
 
 
 ---

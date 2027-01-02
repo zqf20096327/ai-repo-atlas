@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NEXTINDIE/DeepSeek-Harness-for-VS-Code 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-26", "2027-01-01"]
+    title "NEXTINDIE/DeepSeek-Harness-for-VS-Code 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-26", "2027-01-02"]
     y-axis "stars" 13 --> 16
-    line [15, 14, 15, 15]
+    line [14, 15, 15]
 ```
 
-2026-12-03 15 → 2027-01-01 15（+0）
+2026-12-04 14 → 2027-01-02 15（+1）
 
 
 ---

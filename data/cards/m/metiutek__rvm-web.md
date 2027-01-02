@@ -42,6 +42,18 @@
 > L72: - GPU accelerated (CUDA) with automatic CPU fallback
 > L173: No. RVM runs a local web UI on `localhost`; files never leave your computer. After the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "metiutek/rvm-web 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `885b4c93e6e8` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Lecta 把 .pptx/.ppt/.pdf 课件渲染为阅读页，为每页幻灯片生成 AI
 
 ```mermaid
 xychart-beta
-    title "chenjinxian1/Lecta 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-15", "2027-01-01"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    title "chenjinxian1/Lecta 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-15", "2027-01-02"]
+    y-axis "stars" 4 --> 7
+    line [5, 6, 6]
 ```
 
-2026-12-03 4 → 2027-01-01 6（+2）
+2026-12-04 5 → 2027-01-02 6（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Chrome MV3 扩展+本地 Python 服务器：读取页面图片，经 comic-text-
 ```mermaid
 xychart-beta
     title "gravewhisper/yomikae 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-02 13 → 2027-01-01 13（+0）
+2026-12-03 13 → 2027-01-02 13（+0）
 
 
 ---

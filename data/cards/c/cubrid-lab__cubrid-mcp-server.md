@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cubrid-lab/cubrid-mcp-server) · [官网](https://cubrid-lab.github.io/cubrid-mcp-server/) · 组织维护
 
-**让 LLM 客户端通过 MCP 检查 CUBRID 数据库并执行只读查询**
+**让 LLM 通过 MCP 只读检查 CUBRID 数据库的 server**
 
-面向 CUBRID 数据库的 Model Context Protocol 服务器，通过 pycubrid 连接数据库，向 MCP 客户端暴露 11 个只读工具（表清单、schema 元数据、索引、执行计划、行数统计、健康检查等）与 schema 类 MCP Resources，并提供 9 个指导性 Prompt 模板。默认启用 SQL 白名单强制只读，写入需通过环境变量显式开启且仅限单条 DML。支持多连接配置、输出截断、超时与审计日志等可调参数，通过 uvx/pipx 从 PyPI 运行或源码安装，文档给出 Claude Desktop、Claude Code 与 Cursor 的接入配置。要求 Python 3.11+ 和可访问的 CUBRID 10.2–11.4 broker。
+面向 CUBRID 数据库的 Model Context Protocol server：通过 pycubrid 向 MCP 客户端暴露 12 个工具（列出表名、读取 schema、查看索引与执行计划、执行只读 SQL 等），并将 schema 元数据以只读 MCP Resources 与 Prompt 模板形式发布。默认启用代码级 SQL 白名单强制只读，输出截断、超时与审计日志可经环境变量配置；支持单进程内配置多个 CUBRID 连接。写操作默认关闭，需显式 opt-in 才注册 execute_write 工具。README 给出 uvx/pipx/源码三种运行方式及 Claude Desktop、Claude Code、Cursor 的接入配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 11 个 MCP 工具覆盖 schema 检查、执行计划与只读查询
-- 默认 SQL 白名单只读强制，写模式默认关闭且仅限单条 DML
-- schema 元数据同时以 MCP Resources 形式暴露
-- 支持单进程多连接与按连接独立的只读/审计配置
+- 12 个 MCP 工具覆盖 schema 检查、执行计划与只读 SQL
+- 默认 SQL 白名单只读强制，含 SELECT 内副语句（INCR/DECR 等）的专项拦截
+- schema 元数据同时以 MCP Resources 与 Prompt 模板暴露
+- 支持多连接配置与按连接独立的只读/写入开关
 
 ## 适用场景
 
-- 让 Claude Desktop 或 Cursor 直接查询 CUBRID 数据库的表结构与数据
-- 让 AI 客户端以受控只读方式做数据分析
-- 从 MySQL 迁移到 CUBRID 时转换 SQL 方言
+- 让 Claude Desktop / Cursor 等客户端查询 CUBRID 表结构与数据
+- 为接入 LLM 的 CUBRID 数据库配置只读安全通道
+- 用自然语言生成并校验 CUBRID 方言 SQL
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L8: A Model Context Protocol server for CUBRID, enabling LLMs to safely inspect schemas and execute read-only queries vi
-> L226: The server is **read-only by default**. A code-level SQL whitelist allows only `SELECT`, `SHOW`, `DESC`, `DESCRIBE
+> L45: Schema metadata is also exposed as read-only MCP Resources, so clients can discover and read schema context without
+> L258: The server is **read-only by default**. A code-level SQL whitelist allows only `SELECT`, `SHOW`, `DESC`, `DESCRIBE
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cubrid-lab/cubrid-mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-03 36 → 2027-01-01 36（+0）
+2026-12-04 36 → 2027-01-02 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2a70bc978188` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c7b7b508b859` · [字段定义](../../DATASET.md)*

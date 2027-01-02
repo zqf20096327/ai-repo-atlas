@@ -44,13 +44,13 @@ O'Reilly 图书 Transformers - The Definitive Guide 的官方配套代码库：�
 
 ```mermaid
 xychart-beta
-    title "Nicolepcx/transformers-the-definitive-guide 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-27", "2027-01-01"]
-    y-axis "stars" 482 --> 488
-    line [483, 484, 486, 487, 486, 487, 487]
+    title "Nicolepcx/transformers-the-definitive-guide 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-27", "2027-01-02"]
+    y-axis "stars" 483 --> 488
+    line [484, 486, 487, 486, 487, 487]
 ```
 
-2026-12-02 483 → 2027-01-01 487（+4）
+2026-12-03 484 → 2027-01-02 487（+3）
 
 
 ---

@@ -44,13 +44,13 @@ CodeAlive 是基于图谱检索的代码库上下文引擎，通过 MCP 服务�
 
 ```mermaid
 xychart-beta
-    title "CodeAlive-AI/codealive-mcp 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 88 --> 91
-    line [90, 89, 89]
+    title "CodeAlive-AI/codealive-mcp 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 88 --> 90
+    line [89, 89]
 ```
 
-2026-12-02 90 → 2027-01-01 89（-1）
+2026-12-03 89 → 2027-01-02 89（+0）
 
 
 ---

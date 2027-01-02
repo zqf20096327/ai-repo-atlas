@@ -45,13 +45,13 @@ RAMDeck 商业产品的公开参考快照：包含贡献节点代理与 RPC work
 
 ```mermaid
 xychart-beta
-    title "trademav/ramdeck-core-public 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-18", "2027-01-01"]
-    y-axis "stars" 70 --> 74
-    line [71, 72, 73, 73]
+    title "trademav/ramdeck-core-public 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-02"]
+    y-axis "stars" 71 --> 74
+    line [72, 73, 73]
 ```
 
-2026-12-02 71 → 2027-01-01 73（+2）
+2026-12-03 72 → 2027-01-02 73（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cross2pro/DeepSeek-OCR-Dashboard 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-09", "2027-01-01"]
-    y-axis "stars" 105 --> 109
-    line [108, 107, 106, 106]
+    title "Cross2pro/DeepSeek-OCR-Dashboard 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-09", "2027-01-02"]
+    y-axis "stars" 105 --> 108
+    line [107, 106, 106]
 ```
 
-2026-12-03 108 → 2027-01-01 106（-2）
+2026-12-04 107 → 2027-01-02 106（-1）
 
 
 ---

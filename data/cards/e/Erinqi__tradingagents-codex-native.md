@@ -46,12 +46,12 @@ TradingAgents 风格的 Codex 原生插件：由当前 Codex 任务模型承担�
 ```mermaid
 xychart-beta
     title "Erinqi/tradingagents-codex-native 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-03 15 → 2027-01-01 15（+0）
+2026-12-04 15 → 2027-01-02 15（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/EnragedAntelope/EA_LMStudio) · 个人维护
 
-**ComfyUI 节点：经 LM Studio 接入本地 LLM/VLM**
+**ComfyUI 节点：经本地 LM Studio 调用 LLM/视觉模型**
 
-一个 ComfyUI 自定义节点，通过 LM Studio 本地服务器调用本地 LLM 与视觉模型，提供提示词增强、图像描述生成、推理内容提取、JSON Schema 约束输出、可取消流式生成与 VRAM 自动卸载管理。支持最多 4 张图像输入、自动模型发现、采样器参数控制与推测解码统计。需在 ComfyUI 之外先运行启用本地服务器的 LM Studio（验证版本 0.4.19），Python 3.11+，经 ComfyUI Manager 或 git clone 手动安装。
+面向 ComfyUI 工作流的 LM Studio 集成节点：启动时自动发现已加载模型，支持文本提示词增强、最多 4 张图片的视觉描述（可约束为 JSON Schema 输出）、思维链内容抽取、可取消的流式生成与采样参数控制；生成后自动卸载模型释放显存，并在 troubleshooting 输出中报告被服务端丢弃的参数与推理统计。依赖已启用本地服务器的 LM Studio（验证至 0.4.19）与 lmstudio Python 包，支持远程服务器与 API token 配置。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 通过 JSON Schema 约束解码，输出可直接被下游节点解析
-- 利用 LM Studio 推理分割或标签回退提取思考内容（DeepSeek R1/Qwen3/QwQ 等）
-- 生成后自动卸载模型释放 VRAM，并与 LM Studio 确认
-- 参数回执校验与 tokens/sec、TTFT 等推理统计诊断
+- 自动发现 LM Studio 模型并填充节点下拉列表
+- JSON Schema 约束解码，下游节点可直接解析输出
+- 使用 LM Studio 的 reasoning split 抽取 DeepSeek/Qwen/GLM 等模型的思考内容
+- 生成后自动卸载模型（含 draft 模型）并向服务端确认显存释放
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中用本地 LLM 把简短想法扩写成文生图提示词
-- 用视觉模型给图像生成 schema 约束的 JSON 描述供下游节点使用
-- 离线环境下在图像工作流中调用本地大模型
+- 在 ComfyUI 工作流中把简短想法增强为完整的文生图提示词
+- 用本地视觉模型给图片生成符合 schema 的 JSON 描述供后续节点使用
+- 需要管理本地显存、生成后自动卸载模型的ComfyUI用户
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "EnragedAntelope/EA_LMStudio 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-19", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-19", "2026-12-30", "2027-01-02"]
     y-axis "stars" 25 --> 30
     line [26, 27, 28, 29, 29]
 ```
 
-2026-12-03 26 → 2027-01-01 29（+3）
+2026-12-04 26 → 2027-01-02 29（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `00222607e496` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `183cc5e364b5` · [字段定义](../../DATASET.md)*

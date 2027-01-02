@@ -42,6 +42,18 @@
 > L105: Continuous 研序 connects directly to official local CLIs you already installed and signed into. It auto-detects whic
 > L137: |`backend/`|FastAPI server, execution engine, official CLI adapters, read-only history adapters, Git Worktree mana
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "li-zijun/continuous-xuyan 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c9b677150909` · [字段定义](../../DATASET.md)*

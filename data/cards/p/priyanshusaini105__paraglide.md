@@ -2,9 +2,9 @@
 
 ⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/priyanshusaini105/paraglide) · [官网](https://priyanshusaini105.github.io/paraglide/) · 个人维护
 
-**开源语音电脑操作 agent：说话即控制 Linux/Windows 桌面**
+**Linux/Windows 语音桌面操作 agent：说话即执行**
 
-以 Rust 编写的语音电脑操作 agent：麦克风常开，语音在本地由 Whisper 转写，简单指令无模型直接执行，复杂请求经一次模型调用转为动作，涉及屏幕的操作交给截图 agent 查看、执行并检查。内置评分与重放机制，成功的请求可复用，风险步骤默认等待确认。默认通过 OpenRouter 调用模型，也支持 Groq/Cerebras/Gemini 等或本地 ollama/lmstudio。提供 Linux 一行安装脚本，Windows 为预览版。
+用 Rust 编写的语音 computer-use agent：语音检测与 Whisper 转录在本机运行，短命令免模型即时执行，其余经一次模型调用转为动作；需要屏幕的任务交给截图 agent，从桌面无障碍树读取命名元素或从图片操作并自检结果。支持任务保存回放、MCP 暴露给其他 agent、风险步骤等待确认。默认经 OpenRouter 调用模型，也可配本地 OpenAI 兼容服务。当前为 proof of concept/public beta，Linux（GNOME on Wayland）为主，Windows/macOS 为预览。
 
 ## 筛选速览
 
@@ -15,44 +15,44 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地 Whisper 语音转写，音频不出本机
-- 简单指令停话后约 1 秒执行，可边说边执行
-- 截图 agent 处理需要看屏幕的任务，风险步骤等待确认
-- 按成功/失败评分学习，已验证请求可无模型重放
+- 本地 Whisper 转录，音频不出本机，短命令停声后约 1 秒执行
+- Linux 上从无障碍树读取按钮/字段/链接，多数步骤无需截图
+- 任务保存为 routine，无模型秒级回放，不匹配时移交 agent
+- 经 MCP 供 Claude Code、Cursor 等客户端调用
 
 ## 适用场景
 
-- 语音口述打开浏览器并搜索内容
-- 需要看屏幕的操作（点击结果、查找信息）由 agent 代做
-- 本地推理环境下通过 ollama 等运行模型
+- 语音口述让电脑打开浏览器、填表、比较选项
+- 把重复操作存为 routine 一句话回放
+- 让 Claude Code/Cursor 通过 MCP 操控桌面任务
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  a voice computer-use agent, in Rust, built for speed.
 > L14: Paraglide listens all the time, transcribes on your machine as you talk, and acts on your
-> L148: 1. **Hear.** Voice detection and Whisper run on your machine, so audio never leaves it.
+> L222: 1. **Hear.** Voice detection and Whisper run on your machine, so audio never leaves it.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "priyanshusaini105/paraglide 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-27", "2027-01-02"]
     y-axis "stars" 33 --> 44
     line [34, 39, 43, 42, 42]
 ```
 
-2026-12-18 34 → 2027-01-01 42（+8）
+2026-12-18 34 → 2027-01-02 42（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fd83b6d8db54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0e8d52937f62` · [字段定义](../../DATASET.md)*

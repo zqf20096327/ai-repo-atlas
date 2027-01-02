@@ -40,6 +40,18 @@
 > L5: An information filter for the age of LLM slop. It collects what you choose to read
 > L13: - **Yours:** runs on your machine with the models you choose, hosted or local. Your votes,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "508-dev/lightcone-forest 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `486ad616daa8` · [字段定义](../../DATASET.md)*

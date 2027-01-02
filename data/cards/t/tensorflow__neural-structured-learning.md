@@ -45,13 +45,13 @@ Neural Structured Learning（NSL）是 TensorFlow 下的训练框架，供开发
 
 ```mermaid
 xychart-beta
-    title "tensorflow/neural-structured-learning 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 1013 --> 1016
-    line [1014, 1015, 1015]
+    title "tensorflow/neural-structured-learning 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 1014 --> 1016
+    line [1015, 1015]
 ```
 
-2026-12-02 1,014 → 2027-01-01 1,015（+1）
+2026-12-03 1,015 → 2027-01-02 1,015（+0）
 
 
 ---

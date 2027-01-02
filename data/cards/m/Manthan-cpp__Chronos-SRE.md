@@ -40,6 +40,18 @@
 > L16: > **Chronos-SRE** is an enterprise-grade autonomous Site Reliability Engineering platform. Powered by **NVIDIA Nemo
 > L48: 2. **Causal Reasoning Swarm**: Uses **NVIDIA Nemotron-70B** via **Nebius Token Factory** to isolate root causes and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Manthan-cpp/Chronos-SRE 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2027-01-01 12 → 2027-01-02 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1cd9c6f38e80` · [字段定义](../../DATASET.md)*

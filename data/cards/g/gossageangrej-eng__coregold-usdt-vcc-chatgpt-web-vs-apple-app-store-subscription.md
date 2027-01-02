@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "gossageangrej-eng/coregold-usdt-vcc-chatgpt-web-vs-apple-app-store-subscription 星数(近 7 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "gossageangrej-eng/coregold-usdt-vcc-chatgpt-web-vs-apple-app-store-subscription 星数(近 8 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 1 --> 53
-    line [5, 11, 26, 27, 38, 42, 49]
+    line [5, 11, 26, 27, 38, 42, 49, 49]
 ```
 
-2026-12-21 5 → 2027-01-01 49（+44）
+2026-12-21 5 → 2027-01-02 49（+44）
 
 
 ---

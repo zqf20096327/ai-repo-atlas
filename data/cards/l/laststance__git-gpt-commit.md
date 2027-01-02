@@ -2,9 +2,9 @@
 
 ⭐ 34 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/laststance/git-gpt-commit) · [官网](https://www.npmjs.com/package/@laststance/git-gpt-commit) · 个人维护
 
-**给 Git 用户的 AI 生成 commit message 扩展**
+**AI 生成 Git 提交信息的命令行扩展（npm 包）**
 
-npm 安装的 Git 扩展，读取暂存区改动并调用 OpenAI 模型生成 commit message。提供六个子命令：生成提交信息、选择模型、切换提交信息语言（支持 11 种语言）、开关 conventional commit 前缀（feat:/fix: 等）、管理 API key、查看配置。配置持久化在 ~/.git-gpt-commit-config.json；API key 存于用户配置。要求 Node.js 22.12.0 及以上；v0.9.0 为对原 nooqta/git-commit-gpt 修复后发布的 fork。
+作为 Git 扩展运行，读取暂存区的 diff 并调用 OpenAI 模型生成提交信息，随后由开发者确认提交。支持模型选择、提交信息语言切换（11 种语言）、conventional commit 前缀开关，并从最近 20 条提交的主题行学习既有风格。lockfile 内容不发送至 OpenAI，仅暂存 lockfile 时返回固定信息且不调用 API。配置持久化于 ~/.git-gpt-commit-config.json，需 Node.js 22.12.0+。
 
 ## 筛选速览
 
@@ -20,39 +20,37 @@ npm 安装的 Git 扩展，读取暂存区改动并调用 OpenAI 模型生成 co
 
 ## 能力要点
 
-- 基于暂存改动生成 commit message（git gpt commit）
-- 可选 OpenAI 模型，已弃用模型自动映射到最近可用模型
-- 提交信息支持 11 种语言与 conventional commit 前缀开关
-- 配置与 API key 存储在本地用户配置文件
+- git gpt commit 基于暂存变更生成提交信息
+- git gpt model 选择模型，默认 gpt-6-luna
+- git gpt lang 支持 11 种提交信息语言
+- lockfile 内容不出站，仅 lockfile 时固定信息且无 API 调用
 
 ## 适用场景
 
-- 提交代码时自动生成 commit message
-- 统一团队的 conventional commit 前缀规范
-- 以多语言输出提交信息
+- 暂存代码后一键生成符合仓库既有风格的提交信息
+- 团队统一 conventional commit 前缀与提交语言
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  <code>An AI-powered Git extension</code> that generates commit messages using OpenAI's models,
-> L13: There are two ways to install the Git extension: using npm or manual installation. Node.js 22.12.0 or later is requ
-> L56:  Choose from available models (gpt-6-luna, gpt-6.1-terra, gpt-6.2-sol). The default is gpt-6-luna, the cheapest and
+> L35: git gpt commit // generate commit message with AI
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "laststance/git-gpt-commit 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-06", "2027-01-02"]
     y-axis "stars" 33 --> 36
     line [35, 34, 34]
 ```
 
-2026-12-02 35 → 2027-01-01 34（-1）
+2026-12-03 35 → 2027-01-02 34（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `637bbe963d0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1c78c945965f` · [字段定义](../../DATASET.md)*

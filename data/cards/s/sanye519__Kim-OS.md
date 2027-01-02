@@ -42,6 +42,18 @@ Kim OS 是一套挂载在本地模型厂商 CLI（Antigravity CLI、Kimi Code CL
 > L35: > **先说清楚定位（重要）**：Kim OS 是一套**挂载在本地 CLI 之上的交互工作台**，**本身不提供模型服务，也不能直接使用任何平台的订阅额度**。你必须先在自己电脑上安装并登录至少一个模型厂商的底层 CLI（比如 
 > L106: |双内核自动分流|反重力模型走 Antigravity CLI，第三方供应商模型走 Kimi Code CLI，随时切模型不用换窗口，历史对话自动接着聊。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sanye519/Kim-OS 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2027-01-01 6 → 2027-01-02 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `3d4dc34e7f07` · [字段定义](../../DATASET.md)*

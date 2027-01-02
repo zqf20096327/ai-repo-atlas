@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rayliuca/grammared-language 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-16", "2027-01-01"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    title "rayliuca/grammared-language 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-16", "2027-01-02"]
+    y-axis "stars" 41 --> 44
+    line [42, 43, 43]
 ```
 
-2026-12-03 41 → 2027-01-01 43（+2）
+2026-12-04 42 → 2027-01-02 43（+1）
 
 
 ---

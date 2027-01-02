@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/AI-CoScientist 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 135 --> 137
     line [136, 136]
 ```
 
-2026-12-03 136 → 2027-01-01 136（+0）
+2026-12-04 136 → 2027-01-02 136（+0）
 
 
 ---

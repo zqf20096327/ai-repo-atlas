@@ -45,12 +45,12 @@ OpenCode 插件，把内置 websearch 经由 25 个免费引擎的故障感知�
 ```mermaid
 xychart-beta
     title "terry2010/opencode-free-search 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-31 4 → 2027-01-01 4（+0）
+2026-12-31 4 → 2027-01-02 4（+0）
 
 
 ---

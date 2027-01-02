@@ -41,6 +41,18 @@ Udemy、机器之心、深蓝学院、语音之家等平台说话人识别课程
 > L9: In this project, we will build an LSTM-based or Transformer-based speaker recognition system from scratch.
 > L11: We will train the neural network on LibriSpeech, and evaluate the Equal Error Rate (EER).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wq2012/SpeakerRecognitionFromScratch 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
+```
+
+2027-01-01 48 → 2027-01-02 48（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a49da78fa92e` · [字段定义](../../DATASET.md)*

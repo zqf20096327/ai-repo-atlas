@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jasonmanesis/Satellite-Imagery-Datasets-Containing-Ships 星数(近 3 点)"
-    x-axis ["2026-12-27", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-27", "2026-12-31", "2027-01-02"]
     y-axis "stars" 612 --> 616
     line [613, 615, 615]
 ```
 
-2026-12-27 613 → 2027-01-01 615（+2）
+2026-12-27 613 → 2027-01-02 615（+2）
 
 
 ---

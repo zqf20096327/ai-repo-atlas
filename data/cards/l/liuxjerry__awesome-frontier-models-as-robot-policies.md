@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liuxjerry/awesome-frontier-models-as-robot-policies 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-18", "2027-01-02"]
     y-axis "stars" 7 --> 10
     line [8, 9, 9]
 ```
 
-2026-12-03 8 → 2027-01-01 9（+1）
+2026-12-04 8 → 2027-01-02 9（+1）
 
 
 ---

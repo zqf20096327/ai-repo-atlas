@@ -47,12 +47,12 @@ Regulus 是面向 Google ADK 的 Java 21 合规层，以 6 个 ADK BasePlugin �
 ```mermaid
 xychart-beta
     title "esploro-group/regulus 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-31 15 → 2027-01-01 15（+0）
+2026-12-31 15 → 2027-01-02 15（+0）
 
 
 ---

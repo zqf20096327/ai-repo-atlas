@@ -40,6 +40,18 @@
 > L9: DictaScript 是一个本地优先的 Windows 自动化流程（RPA）平台，安装包同时附带桌面语音助手。
 > L39: - AI 助手：使用 OpenAI 兼容接口生成/修复流程与执行 AI 组件；配置只保存在本机。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sky01-demon/DictaScript 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `0c616bf315c1` · [字段定义](../../DATASET.md)*

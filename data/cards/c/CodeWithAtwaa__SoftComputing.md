@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CodeWithAtwaa/SoftComputing 星数(近 2 点)"
-    x-axis ["2026-12-14", "2027-01-01"]
+    x-axis ["2026-12-14", "2027-01-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-14 4 → 2027-01-01 4（+0）
+2026-12-14 4 → 2027-01-02 4（+0）
 
 
 ---

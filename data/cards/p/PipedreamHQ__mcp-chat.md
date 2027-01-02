@@ -46,12 +46,12 @@ Pipedream 构建的开源聊天应用示例，基于 Vercel AI SDK 与 Pipedream
 ```mermaid
 xychart-beta
     title "PipedreamHQ/mcp-chat 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 196 --> 198
     line [197, 197]
 ```
 
-2026-12-03 197 → 2027-01-01 197（+0）
+2026-12-04 197 → 2027-01-02 197（+0）
 
 
 ---

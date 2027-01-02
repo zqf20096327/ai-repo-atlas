@@ -41,6 +41,18 @@
 > L9:  Vue 3.5 + TypeScript + Vite 7 + Element Plus 企业级管理后台：后端驱动动态权限、按需插拔 AI / 二三维 GIS / 埋点与会话回放、国密 SM2/SM4 传输加密与严格 CSP 加固
 > L116: |**AI 智能中心**（`modules/ai`）|按需插拔|多模型与密钥托管、知识库向量检索、应用编排画布、提示词、MCP 工具、数据集、用量配额账单与悬浮对话助手（文档）|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mugsun/mugsun-pc 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b6adbf93d47b` · [字段定义](../../DATASET.md)*

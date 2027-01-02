@@ -46,12 +46,12 @@ LilCaddie 以 MCP 服务器、hooks 和命令行的形式，在 agent harness �
 ```mermaid
 xychart-beta
     title "willcooley/lilcaddie 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-09", "2026-12-18", "2027-01-02"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-09 3 → 2027-01-01 4（+1）
+2026-12-09 3 → 2027-01-02 4（+1）
 
 
 ---

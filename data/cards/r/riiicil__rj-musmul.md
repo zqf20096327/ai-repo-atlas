@@ -42,6 +42,18 @@
 > L21: - **Studio (`Alt+3`):** Image 2 and Video 2 generation queue with `Auto` staffed rotation, expandable Batches accor
 > L23:  - **Agent API:** Loopback REST `/v1` server (35 OpenAPI 3.1 routes), 33-tool stateless Streamable HTTP MCP server,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "riiicil/rj-musmul 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `2c2957c8011d` · [字段定义](../../DATASET.md)*

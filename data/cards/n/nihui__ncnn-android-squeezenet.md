@@ -46,12 +46,12 @@ ncnn 库官方示例工程：在 Android 上运行 SqueezeNet 卷积神经网络
 ```mermaid
 xychart-beta
     title "nihui/ncnn-android-squeezenet 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 188 --> 190
     line [189, 189]
 ```
 
-2026-12-02 189 → 2027-01-01 189（+0）
+2026-12-03 189 → 2027-01-02 189（+0）
 
 
 ---

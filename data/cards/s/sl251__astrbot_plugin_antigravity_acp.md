@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sl251/astrbot_plugin_antigravity_acp) · 个人维护 · 中文 README
 
-**让 AstrBot 通过 ACP 协议接入 Antigravity Gemini 模型的插件**
+**AstrBot 插件：经官方 Antigravity CLI 以 ACP 接入 Gemini**
 
-AstrBot 插件，通过本机 Google 官方 agy CLI 以 stdio/ACP 协议将 Antigravity 中的 Gemini 模型接入 AstrBot 对话，无需 API Key，账号认证由官方客户端完成。支持思考强度调节、用户图片识别（Vision）、MCP 工具调用（权限由宿主审批）、429 熔断与会话复用，并提供 WebUI 管理面板做运行监控、额度查询与会话重建。限制：单账号自用，CLI 内置终端/写文件/浏览器操作保持禁用，账号存在被验证或限流的风险。要求 AstrBot >=4.29.4,<4.31 与 Python 3.11+。
+面向 AstrBot 用户的插件，通过 ACP 协议与本机 Google 官方 agy CLI 以 stdio 通信，将 Antigravity 账号下的 Gemini 模型接入 AstrBot 对话，支持思考档位调节、图片识别与 MCP 工具调用，账号认证由官方客户端负责，无需 API Key。内置 WebUI 管理面板提供运行监控、额度查询、会话管理与工具权限控制；工具默认拒绝，需宿主审批。要求 AstrBot 4.29.4–4.31、Python 3.11+，并自行安装官方 agy CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AstrBot 插件，通过本机 Google 官方 agy CLI 以 stdio/ACP 协议将 Anti
 
 ## 能力要点
 
-- 通过官方 agy CLI 走标准 stdio/ACP 通信接入 Gemini，免 API Key
-- 支持图片识别、思考强度档位（default 至 xhigh）与 MCP 工具调用
-- WebUI 面板提供运行监控、额度查询、会话受控重建与用量热力图
-- 工具权限管控：内置工具默认拒绝，外部工具经宿主审批
+- 通过 ACP 协议 stdio 直连官方 agy CLI，无需 API Key 与反代
+- 支持思考强度调节、图片识别（Vision）与 MCP 工具调用
+- WebUI 面板：实时监控、额度查询、会话池管理与用量热力图
+- 工具权限默认拒绝，429 熔断与防重放拦截
 
 ## 适用场景
 
-- 在 AstrBot 机器人中通过官方账号调用 Gemini 模型对话
-- 给聊天机器人接入图片识别与 MCP 工具能力
-- 需要查看模型账号额度与每日用量的管理场景
+- 在 AstrBot 机器人里用 Antigravity 账号调用 Gemini 对话
+- 需要 MCP 工具调用与图片输入的聊天机器人接入
+- 监控和管理模型会话、额度与用量统计
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ AstrBot 插件，通过本机 Google 官方 agy CLI 以 stdio/ACP 协议将 Anti
 
 > L8:  通过 ACP 协议，让 AstrBot 直接使用 Google Antigravity 中的 Gemini 模型。
 > L30: 相比反代和直接调用非公开接口，本插件选择了更简单的接入方式：通过 ACP 协议与本机官方 `agy` 客户端通信，将 Antigravity 的模型能力接入 AstrBot。
-> L54: - **稳定性与宿主兼容**：支持 `AstrBot >=4.29.4, <4.31`（含 4.30.0 生产实机验收），具备 429 熔断与候选归因、交付正文/工具后防重放拦截、超时迟到工具结果无工具收尾、上下文防误压缩与斜杠命
+> L51: - **官方 CLI 接入**：原生 stdio 直连 `agy acp`，支持思考强度调节（`default` / `low` / `medium` / `high` / `xhigh`，可用档位由模型决定）、用户直接发送图片的
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "sl251/astrbot_plugin_antigravity_acp 星数(近 14 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25", "2027-01-01"]
-    y-axis "stars" 16 --> 40
-    line [18, 21, 22, 24, 28, 30, 31, 32, 34, 35, 36, 37, 38, 38]
+    title "sl251/astrbot_plugin_antigravity_acp 星数(近 13 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25", "2027-01-02"]
+    y-axis "stars" 20 --> 39
+    line [21, 22, 24, 28, 30, 31, 32, 34, 35, 36, 37, 38, 38]
 ```
 
-2026-12-02 18 → 2027-01-01 38（+20）
+2026-12-03 21 → 2027-01-02 38（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8de23ff1af38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `deeb0ff7d169` · [字段定义](../../DATASET.md)*

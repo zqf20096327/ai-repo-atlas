@@ -44,13 +44,13 @@ PyTorchKR 维护的社区仓库，将 PyTorch 官方教程（基于 pytorch/tuto
 
 ```mermaid
 xychart-beta
-    title "PyTorchKR/tutorials-kr 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-19", "2027-01-01"]
-    y-axis "stars" 374 --> 378
-    line [375, 376, 377, 377]
+    title "PyTorchKR/tutorials-kr 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-19", "2027-01-02"]
+    y-axis "stars" 375 --> 378
+    line [376, 377, 377]
 ```
 
-2026-12-02 375 → 2027-01-01 377（+2）
+2026-12-03 376 → 2027-01-02 377（+1）
 
 
 ---

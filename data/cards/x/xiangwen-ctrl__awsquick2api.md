@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiangwen-ctrl/awsquick2api 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "xiangwen-ctrl/awsquick2api 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-12-03 9 → 2027-01-01 10（+1）
+2026-12-04 10 → 2027-01-02 10（+0）
 
 
 ---

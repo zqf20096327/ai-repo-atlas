@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hector-ai-91/video-podcast-clipper 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2027-01-01"]
+    title "hector-ai-91/video-podcast-clipper 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2027-01-01", "2027-01-02"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16]
+    line [14, 15, 16, 16]
 ```
 
-2026-12-02 14 → 2027-01-01 16（+2）
+2026-12-03 14 → 2027-01-02 16（+2）
 
 
 ---

@@ -44,12 +44,12 @@ Python 编写的角色图片预处理工具，通过背景透明化（rembg 多�
 ```mermaid
 xychart-beta
     title "Inupedia/anime-character-image-preprocessing 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-02"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-12-02 37 → 2027-01-01 38（+1）
+2026-12-03 37 → 2027-01-02 38（+1）
 
 
 ---

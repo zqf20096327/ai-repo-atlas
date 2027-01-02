@@ -44,13 +44,13 @@ Cerebrium（Serverless GPU 平台）官方维护的示例仓库，收录在平�
 
 ```mermaid
 xychart-beta
-    title "CerebriumAI/examples 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-15", "2027-01-01"]
-    y-axis "stars" 523 --> 527
-    line [526, 525, 524, 524]
+    title "CerebriumAI/examples 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-15", "2027-01-02"]
+    y-axis "stars" 523 --> 526
+    line [525, 524, 524]
 ```
 
-2026-12-03 526 → 2027-01-01 524（-2）
+2026-12-04 525 → 2027-01-02 524（-1）
 
 
 ---

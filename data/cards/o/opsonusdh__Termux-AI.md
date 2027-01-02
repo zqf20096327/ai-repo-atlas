@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/opsonusdh/Termux-AI) · 个人维护
 
-**在 Termux 上运行的模块化自主 AI agent，提供终端聊天与工具执行**
+**把安卓手机变成可运行 Agent 的 Termux 自治 AI 开发环境**
 
-面向 Android Termux 环境的 Python 编写的 agent，完全在本机运行，推理依赖免费云端 LLM API。终端聊天循环支持 /agent 直连模式与 Supervisor→Worker→Critic 项目任务循环，提供工具调用、持久会话记忆、Flask 浏览器界面（SSE 流式与 WebSocket）、语音输入输出（Termux-STT/edge-tts）、WhatsApp 与 Google 插件、MCP 服务器管理、权限门与错误自动切换模型等机制。语音与浏览器等部分依赖为可选安装。
+Termux 上的模块化自治 AI Agent「Orion」，完全在本机运行，通过免费云 LLM API 推理。提供终端聊天循环与工具调用、持久记忆、语音输入输出（Termux-STT / Edge TTS）、直接 Agent 模式与 Supervisor→Worker→Critic 项目任务循环。支持 headless 一次性运行、基于 termux-job-scheduler 的 /cron 定时任务、生命周期 hooks、MCP 服务器管理与 OAuth、GitHub 插件，以及无需前端构建的 Flask 浏览器界面（SSE 流式、会话库、远程 token 鉴权）。依赖 Python 3.10+ 及若干 pip/pkg 包，语音与浏览器工具为可选组件。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 终端聊天与 /agent 模式（含 Supervisor→Worker→Critic 自动循环）
-- Flask 浏览器界面：SSE 流式回复、会话库、附件与沙盒 HTML 实时预览
-- 语音输入（Termux-STT）与语音输出（云语音轮换 + edge-tts 回退）
-- 插件与 MCP 服务器管理、权限门（off/semi/full/full-trust）
+- 终端聊天 + /agent 直接 Agent 模式与 Supervisor→Worker→Critic 项目任务循环
+- headless 一次性模式（python core -p）配合 /cron 定时任务与生命周期 hooks
+- Flask 浏览器界面：SSE 流式、会话库、token 鉴权与远程访问控制
+- MCP 服务器管理（含 OAuth）、插件系统、/undo 文件回退与 /usage token 报表
 
 ## 适用场景
 
-- 在 Android 手机 Termux 里运行可执行 shell 命令的编码/调试 agent
-- 通过浏览器界面在局域网内远程使用手机上的 agent 会话
-- 用语音免手操作完成多步骤任务
-- 接入 WhatsApp 或 Google 邮件/日历/云端盘作为 agent 触发渠道
+- 在安卓手机上用自然语言让 Agent 完成编码、调试与研究任务
+- 通过 /cron 定时执行提示词并收集日志
+- 在浏览器中管理会话、语音交互与附件
+- 接入 MCP 服务器扩展 Agent 的工具能力
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `语音 Agent` · 领域:对话与助手
+`编码 Agent` `AI 助手` `语音合成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "opsonusdh/Termux-AI 星数(近 7 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-31", "2027-01-02"]
     y-axis "stars" 25 --> 32
     line [26, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-12-05 26 → 2027-01-01 31（+5）
+2026-12-05 26 → 2027-01-02 31（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `3227bc2e6b05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `7350b15dc238` · [字段定义](../../DATASET.md)*

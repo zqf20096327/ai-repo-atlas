@@ -40,6 +40,18 @@ OAW 读取用户已有的 Web 日志（经 SIEM 或 WAF API），检测 JA4 指�
 > L17: - **Your model, or none.** Local with Ollama, or Anthropic, OpenAI, xAI, DeepSeek, OpenRouter and compatible APIs. 
 > L23: > It is not a WAF: it sits next to yours and proposes. Independent project, not affiliated with Cloudflare, whose A
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "psiquis/open-autonomous-waf 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2027-01-01 17 → 2027-01-02 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c597dbc35268` · [字段定义](../../DATASET.md)*

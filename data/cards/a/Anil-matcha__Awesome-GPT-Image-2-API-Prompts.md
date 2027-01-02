@@ -2,9 +2,9 @@
 
 ⭐ 28 · 推送 2026-12-30 · [GitHub](https://github.com/Anil-matcha/Awesome-GPT-Image-2-API-Prompts) · [官网](https://muapi.ai) · 个人维护
 
-**GPT-Image-2 提示词策展清单：人像/海报/插画等即用提示词**
+**面向 OpenAI gpt-image-2 API 的提示词参考合集**
 
-面向使用 OpenAI Images API（模型 gpt-image-2）的开发者与创作者的提示词合集，按人像摄影、海报插画等类别组织，每条提示词附来源作者；README 给出 OpenAI Python SDK 调用示例，说明所有提示词均可直接用于 API。仓库同时推广 MuAPI 托管 API 及其配套工具链（playground、CLI、agent skills、SaaS 模板）作为关联项目。内容为静态提示词列表，不含可运行代码或安装流程。
+整理可直接用于 OpenAI Images API 的 GPT-Image-2 提示词与输出示例，按人像摄影、海报插画等类别组织，每条附来源署名；README 提供 Python 调用示例，并收录相关项目链接（Hugging Face 模型卡、CLI 工具、SaaS 项目等）。内容以清单形式提供，不含可运行的图像生成实现，使用需自备 API 访问。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- 分类组织的 gpt-image-2 即用提示词，每条附来源作者
-- 提供 OpenAI Images API 的 Python 调用示例
-- 覆盖人像摄影、海报、插画等多种图像生成场景
+- 分类组织的 gpt-image-2 提示词合集（人像/海报/插画等）
+- 提供 OpenAI Images API 的 Python 调用示例代码
+- 每条提示词标注来源作者
+- 收录相关项目与替代接入方式（MuAPI 托管 API）链接
 
 ## 适用场景
 
-- 开发图像生成应用时查找现成的高质量提示词
-- 学习 gpt-image-2 的提示词写法与模式
-- 快速试验 OpenAI Images API 不同风格输出
+- 构建图像生成应用时查找可复用的提示词模板
+- 调试 gpt-image-2 API 时参考成熟提示词写法
+- 按类别浏览学习图像生成的提示词模式
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`图像生成` `精选清单` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -43,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/Awesome-GPT-Image-2-API-Prompts 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "Anil-matcha/Awesome-GPT-Image-2-API-Prompts 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-12-02 27 → 2027-01-01 28（+1）
+2026-12-03 27 → 2027-01-02 28（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `7c1009941b8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `94487f949ec9` · [字段定义](../../DATASET.md)*

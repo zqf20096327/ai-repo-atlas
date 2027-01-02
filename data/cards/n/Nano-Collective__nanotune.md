@@ -45,12 +45,12 @@ Nano Collective 开发的命令行工具，用于在 Apple Silicon 上微调小�
 ```mermaid
 xychart-beta
     title "Nano-Collective/nanotune 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-31", "2027-01-02"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-12-03 42 → 2027-01-01 43（+1）
+2026-12-04 42 → 2027-01-02 43（+1）
 
 
 ---

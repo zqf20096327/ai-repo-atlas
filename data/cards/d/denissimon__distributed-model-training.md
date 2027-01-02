@@ -40,6 +40,18 @@
 > L3: This project aims to show an approach and mechanisms for implementing distributed training of a machine learning mod
 > L43: Update: originally, `Swift for TensorFlow` was used (now in archived mode), but other tools such as `TensorFlow`, `
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "denissimon/distributed-model-training 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2027-01-01 11 → 2027-01-02 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `426b123d8383` · [字段定义](../../DATASET.md)*

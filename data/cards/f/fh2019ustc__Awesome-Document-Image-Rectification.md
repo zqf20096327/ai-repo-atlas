@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fh2019ustc/Awesome-Document-Image-Rectification 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-26", "2026-12-31", "2027-01-01"]
+    title "fh2019ustc/Awesome-Document-Image-Rectification 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-26", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 574 --> 578
-    line [575, 576, 577, 576]
+    line [575, 576, 577, 576, 576]
 ```
 
-2026-12-02 575 → 2027-01-01 576（+1）
+2026-12-03 575 → 2027-01-02 576（+1）
 
 
 ---

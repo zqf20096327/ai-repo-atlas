@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "codewith-aditya/Tavilyd 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "codewith-aditya/Tavilyd 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 15 --> 47
-    line [17, 45]
+    line [17, 45, 45]
 ```
 
-2026-12-31 17 → 2027-01-01 45（+28）
+2026-12-31 17 → 2027-01-02 45（+28）
 
 
 ---

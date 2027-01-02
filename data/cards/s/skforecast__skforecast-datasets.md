@@ -45,12 +45,12 @@ skforecast 库所用数据集的集中存放仓库，同时收录相关教程使
 ```mermaid
 xychart-beta
     title "skforecast/skforecast-datasets 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-02 17 → 2027-01-01 17（+0）
+2026-12-03 17 → 2027-01-02 17（+0）
 
 
 ---

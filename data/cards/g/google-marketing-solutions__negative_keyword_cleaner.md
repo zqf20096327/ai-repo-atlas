@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-marketing-solutions/negative_keyword_cleaner 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-19", "2026-12-31", "2027-01-01"]
+    title "google-marketing-solutions/negative_keyword_cleaner 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-19", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 34 --> 37
-    line [35, 36, 35, 36]
+    line [35, 36, 35, 36, 36]
 ```
 
-2026-12-03 35 → 2027-01-01 36（+1）
+2026-12-04 35 → 2027-01-02 36（+1）
 
 
 ---

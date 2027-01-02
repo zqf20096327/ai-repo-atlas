@@ -41,6 +41,18 @@
 > L14: - Self-healing workflow with answer validation
 > L134: 9. A critic validates whether the answer is supported by the retrieved context.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anuhya-7842/Self-Healing-RAG 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2027-01-01 12 → 2027-01-02 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b00aa41fc8cb` · [字段定义](../../DATASET.md)*

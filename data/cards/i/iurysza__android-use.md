@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "iurysza/android-use 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    title "iurysza/android-use 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-12-03 23 → 2027-01-01 24（+1）
+2026-12-04 24 → 2027-01-02 24（+0）
 
 
 ---

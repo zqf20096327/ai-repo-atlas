@@ -38,6 +38,18 @@ ai-jailbreak 是一份 AI Prompt 越狱实例集，按模型分目录（如 Grok
 > L16: ai-jailbreak 是一份 **AI Prompt 越狱实例集**：按模型整理越狱提示词与案例（`Grok2/` 等），中文说明，适合对照研究各家模型的拒答边界与越狱手法。
 > L20: - Grok2/ 越狱实例
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeeekh35k/ai-jailbreak 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 434 --> 436
+    line [435, 435]
+```
+
+2027-01-01 435 → 2027-01-02 435（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `33648aeb60ab` · [字段定义](../../DATASET.md)*

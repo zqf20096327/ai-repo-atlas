@@ -46,13 +46,13 @@ torchax 是 PyTorch 的一个后端，使 PyTorch 程序能够在 Google Cloud T
 
 ```mermaid
 xychart-beta
-    title "google/torchax 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
+    title "google/torchax 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-01", "2027-01-02"]
     y-axis "stars" 251 --> 255
-    line [252, 253, 254]
+    line [252, 253, 254, 254]
 ```
 
-2026-12-03 252 → 2027-01-01 254（+2）
+2026-12-04 252 → 2027-01-02 254（+2）
 
 
 ---

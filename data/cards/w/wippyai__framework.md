@@ -45,12 +45,12 @@ Wippy 官方的 Lua 组件 monorepo，为 Wippy 运行时上的并发 AI agent �
 ```mermaid
 xychart-beta
     title "wippyai/framework 星数(近 2 点)"
-    x-axis ["2026-12-13", "2027-01-01"]
+    x-axis ["2026-12-13", "2027-01-02"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-13 70 → 2027-01-01 70（+0）
+2026-12-13 70 → 2027-01-02 70（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide 星数(近 6 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 40
-    line [5, 8, 24, 30, 37]
+    line [5, 8, 24, 30, 37, 37]
 ```
 
-2026-12-24 5 → 2027-01-01 37（+32）
+2026-12-24 5 → 2027-01-02 37（+32）
 
 
 ---

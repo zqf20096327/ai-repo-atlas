@@ -41,6 +41,18 @@ Strands Decider 是一个'决策模型'（system one 类）：不做文本生成
 > L29: and traditional classification models: it is a general-purpose classification and scoring
 > L32: agentic workflows built with the Strands Agents SDK.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "strands-agents/strands-decider 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 1407 --> 1409
+    line [1408, 1408]
+```
+
+2027-01-01 1,408 → 2027-01-02 1,408（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9f49f4988874` · [字段定义](../../DATASET.md)*

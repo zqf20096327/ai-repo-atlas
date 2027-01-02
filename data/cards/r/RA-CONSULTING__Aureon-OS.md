@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RA-CONSULTING/Aureon-OS) · [官网](https://aureonzorzatechnologies.pl) · 组织维护
 
-**面向证据密集型工作的自主 AI 操作层，含交易研究**
+**自带 7B 模型的自主交易/认知操作系统，零外部 LLM API**
 
-Aureon OS（Harmonic Nexus Core）是一个 Python 3.11+ 与 Node.js 20 的本地栈，包含 operator API、公共 MCP 服务器、前端仪表盘与 HNC/Auris/QGITA 内进程报告，定位为证据密集、高控制度工作的 AI 操作层，覆盖交易研究、自主操作与研究场景。默认 guarded 模式关闭实盘交易与外部 LLM（离线适配器），发布边界与 go-live 状态标记为 HOLD，提供 require-pin 提交哈希校验机制。源码经 install.sh/install.cmd 安装，Windows 路径声明尚未经实测。
+自称'主权 AI 操作系统'的 Python/Node 项目，内嵌 Aureon-7B（HF: GaryLeckey/aureon-7b）与 HNC-v2 模型，运行 46-organ 监督进程、MCP 只读端点与四交易所执行路由（Capital.com/Kraken/Alpaca/Binance）。安装通过 git clone 后运行 install.sh --smoke 做离线守护冒烟（不读 .env、不下单），配置完整交易所密钥后可启动实盘。README 注明 Windows 冒烟尚未实测、无交易业绩记录。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@ Aureon OS（Harmonic Nexus Core）是一个 Python 3.11+ 与 Node.js 20 的本�
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 提供 operator API、MCP 服务器与仪表盘的本地栈一键 smoke 脚本（Linux/Windows）
-- guarded 模式默认禁用实盘交易、真实订单与外部模型 HTTP
-- require-pin 机制按固定提交哈希校验源码后才允许启动
-- 发布边界与 go-live 状态持续标记 HOLD，并声明无交易 track record
+- 内置 Aureon-7B LoRA + HNC-v2 模型，声明不调用外部 LLM API
+- 提供 install.sh --smoke 守护冒烟：离线适配器、禁用真实订单
+- 只读 MCP 公开端点对 stage 3/4 下单路径做围栏隔离
+- 双密钥治理的四交易所执行路由
 
 ## 适用场景
 
-- 在离线 guarded 模式下本地运行并评估该 AI 操作栈
-- 通过公共 MCP 服务器的只读阶段（1-2 阶段）接入
-- 在未设置交易所密钥的条件下做只读行情获取与测试
+- 在本地克隆并以离线冒烟模式评估该运行时
+- 配置交易所密钥后运行自主交易执行路由
+- 通过本地 MCP 端点做只读接入
 
 ## 场景标签
 
@@ -37,22 +37,22 @@ Aureon OS（Harmonic Nexus Core）是一个 Python 3.11+ 与 Node.js 20 的本�
 
 ## 证据(README 行号)
 
-> L7: **The operating system for evidence-heavy, high-control work: a grounded AI operating layer.**
-> L8: Trading research · autonomous operator · planetary/HNC research · a coding organism — one auditable system.
-> L41: The smoke sets `AUREON_AUTONOMY_MODE=guarded`, `AUREON_LIVE_TRADING=0`, `AUREON_DISABLE_REAL_ORDERS=1`, `AUREON_DIS
+> L7: **The sovereign AI operating system for autonomous cognition, planetary/HNC deep reasoning, self-evolving code, and 
+> L28: Aureon OS is **Production Ready** — complete with its built-in sovereign Aureon 7B + HNC v2 LLM, 46-organ runtime, 
+> L120: Aureon OS is engineered as a **fully sovereign, live-armed autonomous organism** that runs 100% on its own in-hous
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "RA-CONSULTING/Aureon-OS 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-12-03 40 → 2027-01-01 40（+0）
+2026-12-04 40 → 2027-01-02 40（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `d33e4736c321` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `8ece6fc8057b` · [字段定义](../../DATASET.md)*

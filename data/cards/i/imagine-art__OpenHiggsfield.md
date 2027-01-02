@@ -46,13 +46,13 @@ ImagineArt 开发的开源浏览器工作室，用于规划镜头、编辑图片
 
 ```mermaid
 xychart-beta
-    title "imagine-art/OpenHiggsfield 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    title "imagine-art/OpenHiggsfield 星数(近 3 点)"
+    x-axis ["2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 22 --> 29
-    line [23, 28]
+    line [23, 28, 28]
 ```
 
-2026-12-30 23 → 2027-01-01 28（+5）
+2026-12-30 23 → 2027-01-02 28（+5）
 
 
 ---

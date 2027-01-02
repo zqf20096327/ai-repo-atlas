@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "demoos415/lua-script-bridge 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    title "demoos415/lua-script-bridge 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
 ```
 
-2026-12-02 69 → 2027-01-01 70（+1）
+2026-12-03 70 → 2027-01-02 70（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L66: |**MCP Manager**|Registered and Discovered server views with client/transport filters, organized detail tabs (`Over
 > L180: Run `bbr client capabilities` to inspect exact adapter support. BlackBox Recorder is an independent open-source pr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Perfee123/BlackBoxRecorder 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2027-01-01 6 → 2027-01-02 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `30a10101bffd` · [字段定义](../../DATASET.md)*

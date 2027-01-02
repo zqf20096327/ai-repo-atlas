@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/constructorfabric/gears-frontx) · [官网](https://frontx.cfabric.org/) · 组织维护
 
-**面向开发者的 AI 驱动前端项目脚手架生态**
+**面向 AI 编码代理的前端开发生态，脚手架到升级全程受控**
 
-FrontX（Gears 的一部分）是为 AI 编码代理构建前端项目设计的生态：由微前端运行时与类型系统、frontx CLI、AI 工具框架三部分组成。模板定义项目形态，CLI 管理模板的安装、组装、校验与可审查升级，AI 工具为 agent 提供技能与生态知识。核心框架与 UI 框架无关，模板单独存放于另一仓库。服务对象为 Template Developers 与 Project Developers 两类开发者。
+FrontX 是 Gears 体系下用于 AI 驱动前端项目开发的开源工具集，由三部分组成：支持微前端运行时装配的核心框架、管理模板全生命周期的 frontx CLI（安装/校验/组装/升级模板并记录来源），以及为编码代理提供技能与生态知识的 AI Tooling 包。面向两类开发者：设计发布模板的 Template Developers 与基于模板组装业务的 Project Developers，代理执行操作、人类负责意图设定与变更审查，升级以可审查变更集落地并支持回滚。运行需 Node.js 24+ 与 npm 11+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FrontX（Gears 的一部分）是为 AI 编码代理构建前端项目设计的�
 
 ## 能力要点
 
-- frontx CLI 覆盖模板安装、组装、校验、独立升级全生命周期
-- 微前端运行时按需加载并做类型校验，UI 框架无关
-- AI 工具框架为 agent 提供技能、工作流与自动激活的模板扩展
-- 模板升级以可审查变更集形式落地，支持非破坏性回滚
+- 微前端运行时：按需加载、类型定义校验、UI 框架无关
+- frontx CLI 管理模板安装/组装/来源记录/独立升级
+- AI Tooling 为代理提供生态技能，模板可自带 AI 扩展并自动激活
+- 模板升级以可审查变更集交付，支持非破坏性回滚
 
 ## 适用场景
 
-- 让 AI 代理从一句话脚手架开始搭建并持续扩展 SaaS 前端
-- 多团队独立开发屏幕包并在运行时组装成产品
-- 为模板捆绑专属 AI 能力供代理自动发现使用
+- 让编码代理用一句话从模板搭建多屏前端应用
+- 多团队产品按微前端拆分、经类型契约独立发布加载
+- 为团队自研模板打包配套的代理技能与规范
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ FrontX（Gears 的一部分）是为 AI 编码代理构建前端项目设计的�
 ## 证据(README 行号)
 
 > L7: **FrontX** (part of Gears) is an **ecosystem for AI-driven creation of frontend projects**. It gives AI agents stabl
-> L107: Equips **AI agents with ecosystem-wide capabilities** and lets templates
-> L137: - **The ecosystem**, this repository: the microfrontend runtime and type system, the API layer, the `frontx` CLI, 
+> L104: Equips **AI agents with ecosystem-wide capabilities** and lets templates
+> L65: FrontX delivers on the above through three capability sets. Architecturally the
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "constructorfabric/gears-frontx 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-03 30 → 2027-01-01 30（+0）
+2026-12-04 30 → 2027-01-02 30（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6f7de4c2aca6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6bbf76af8f3a` · [字段定义](../../DATASET.md)*

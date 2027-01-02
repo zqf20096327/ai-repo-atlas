@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Proof-Line/proofline 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "Proof-Line/proofline 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 49 --> 53
-    line [50, 52]
+    line [50, 52, 52]
 ```
 
-2026-12-31 50 → 2027-01-01 52（+2）
+2026-12-31 50 → 2027-01-02 52（+2）
 
 
 ---

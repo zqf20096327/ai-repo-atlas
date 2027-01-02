@@ -47,12 +47,12 @@ Windows 桌面动画伴侣应用，内置 llama.cpp + Gemma 模型的本地大�
 ```mermaid
 xychart-beta
     title "shahriarhaqueabir/Sloppy 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2027-01-01 3（+0）
+2026-12-30 3 → 2027-01-02 3（+0）
 
 
 ---

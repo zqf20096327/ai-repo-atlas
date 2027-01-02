@@ -46,12 +46,12 @@ PmPWorld 是一个关于莫霍面反射波（PmP 震相）的资料与数据库�
 ```mermaid
 xychart-beta
     title "Seismic-Data-imaging-the-Earth/PmPWorld 星数(近 2 点)"
-    x-axis ["2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-09", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2027-01-01 10（+0）
+2026-12-09 10 → 2027-01-02 10（+0）
 
 
 ---

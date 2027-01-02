@@ -45,13 +45,13 @@ Oracle 官方维护的示例仓库，收录在 Oracle AI Data Platform Workbench
 
 ```mermaid
 xychart-beta
-    title "oracle-samples/oracle-aidp-samples 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-31", "2027-01-01"]
-    y-axis "stars" 61 --> 68
-    line [62, 63, 64, 65, 66, 67, 67]
+    title "oracle-samples/oracle-aidp-samples 星数(近 6 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-31", "2027-01-02"]
+    y-axis "stars" 62 --> 68
+    line [63, 64, 65, 66, 67, 67]
 ```
 
-2026-12-02 62 → 2027-01-01 67（+5）
+2026-12-03 63 → 2027-01-02 67（+4）
 
 
 ---

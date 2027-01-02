@@ -40,6 +40,18 @@
 > L7: FoLoRa trains LoRA adapters for LLMs with ordinary backpropagation on a phone, using the Hexagon NPU of Snapdragon
 > L63: **Requirements.** A phone with a Snapdragon 8 Elite (Hexagon v79) or Snapdragon 8 Elite Gen 5 (Hexagon v81) and 16 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flyingdoog/FoLoRa 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a2f0ca116ae6` · [字段定义](../../DATASET.md)*

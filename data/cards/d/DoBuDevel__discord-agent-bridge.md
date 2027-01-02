@@ -46,12 +46,12 @@ TypeScript 编写的 CLI 桥接工具：将 Claude Code、OpenCode 等 AI 编程
 ```mermaid
 xychart-beta
     title "DoBuDevel/discord-agent-bridge 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-02 31 → 2027-01-01 31（+0）
+2026-12-03 31 → 2027-01-02 31（+0）
 
 
 ---

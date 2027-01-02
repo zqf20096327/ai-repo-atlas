@@ -46,12 +46,12 @@ clai 是一个 unix 风格的命令行 agentic harness（batteries not included�
 ```mermaid
 xychart-beta
     title "baalimago/clai 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-09", "2027-01-02"]
     y-axis "stars" 152 --> 155
     line [153, 154, 154]
 ```
 
-2026-12-03 153 → 2027-01-01 154（+1）
+2026-12-04 153 → 2027-01-02 154（+1）
 
 
 ---

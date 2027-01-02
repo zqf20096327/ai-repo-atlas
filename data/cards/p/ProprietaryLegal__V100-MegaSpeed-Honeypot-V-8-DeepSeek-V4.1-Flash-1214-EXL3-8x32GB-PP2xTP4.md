@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-12-31 48 → 2027-01-01 48（+0）
+2026-12-31 48 → 2027-01-02 48（+0）
 
 
 ---

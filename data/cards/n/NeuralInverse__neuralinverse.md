@@ -45,13 +45,13 @@ Neural Inverse OSS 是基于 VS Code 代码库的开源编辑器（Apache 2.0）
 
 ```mermaid
 xychart-beta
-    title "NeuralInverse/neuralinverse 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-27", "2027-01-01"]
-    y-axis "stars" 220 --> 225
-    line [221, 222, 224, 223, 223]
+    title "NeuralInverse/neuralinverse 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-27", "2027-01-02"]
+    y-axis "stars" 221 --> 225
+    line [222, 224, 223, 223]
 ```
 
-2026-12-03 221 → 2027-01-01 223（+2）
+2026-12-04 222 → 2027-01-02 223（+1）
 
 
 ---

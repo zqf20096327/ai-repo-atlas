@@ -46,12 +46,12 @@ Python 库形式封装 DALL-E 3 非官方 API：使用 Selenium WebDriver 打开
 ```mermaid
 xychart-beta
     title "Agora-Lab-AI/Dalle3 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 191 --> 193
     line [192, 192]
 ```
 
-2026-12-03 192 → 2027-01-01 192（+0）
+2026-12-04 192 → 2027-01-02 192（+0）
 
 
 ---

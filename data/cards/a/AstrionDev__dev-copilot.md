@@ -45,12 +45,12 @@ CLI 形式的开发者问答 chatbot agent，基于 LangChain（可选 LangGraph
 ```mermaid
 xychart-beta
     title "AstrionDev/dev-copilot 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2027-01-01 14（+0）
+2026-12-03 14 → 2027-01-02 14（+0）
 
 
 ---

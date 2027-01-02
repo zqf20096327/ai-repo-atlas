@@ -42,6 +42,18 @@
 > L56: - **Ask Llama Chat** in any app's text-selection menu: explain, translate or rewrite the text, or ask about it.
 > L93: On a computer, the desktop app (early: the same chats, notes, skills, pages, scheduled tasks and voice, plus
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sigmaSd/llama-chat 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `615fe01115b8` · [字段定义](../../DATASET.md)*

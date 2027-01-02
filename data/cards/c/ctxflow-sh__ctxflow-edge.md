@@ -46,12 +46,12 @@ ctxflow 的客户端 SDK 仓库：面向使用检索上下文的 agent（RAG、�
 ```mermaid
 xychart-beta
     title "ctxflow-sh/ctxflow-edge 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2027-01-01 3（+0）
+2026-12-30 3 → 2027-01-02 3（+0）
 
 
 ---

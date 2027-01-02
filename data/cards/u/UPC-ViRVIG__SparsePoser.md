@@ -44,13 +44,13 @@ ACM TOG 论文 SparsePoser 的官方实现：用 PyTorch 网络从稀疏追踪�
 
 ```mermaid
 xychart-beta
-    title "UPC-ViRVIG/SparsePoser 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    title "UPC-ViRVIG/SparsePoser 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
 ```
 
-2026-12-02 52 → 2027-01-01 53（+1）
+2026-12-03 53 → 2027-01-02 53（+0）
 
 
 ---

@@ -45,13 +45,13 @@ blooddesign 是一个自托管的设计编辑器，用户与任意 AI 模型在�
 
 ```mermaid
 xychart-beta
-    title "anything-that-has-blood/blooddesign 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "anything-that-has-blood/blooddesign 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-31 4 → 2027-01-01 5（+1）
+2026-12-31 4 → 2027-01-02 5（+1）
 
 
 ---

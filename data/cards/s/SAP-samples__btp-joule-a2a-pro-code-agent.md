@@ -45,12 +45,12 @@ SAP 团队提供的企业级参考实现，演示在 SAP BTP 上用 TypeScript +
 ```mermaid
 xychart-beta
     title "SAP-samples/btp-joule-a2a-pro-code-agent 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-10", "2027-01-02"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-12-03 24 → 2027-01-01 25（+1）
+2026-12-04 24 → 2027-01-02 25（+1）
 
 
 ---

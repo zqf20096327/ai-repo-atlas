@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chrisrogers3d/sam3_3d_blender53_splat 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2027-01-01"]
+    title "chrisrogers3d/sam3_3d_blender53_splat 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 4 --> 10
-    line [5, 8, 9]
+    line [5, 8, 9, 9]
 ```
 
-2026-12-28 5 → 2027-01-01 9（+4）
+2026-12-28 5 → 2027-01-02 9（+4）
 
 
 ---

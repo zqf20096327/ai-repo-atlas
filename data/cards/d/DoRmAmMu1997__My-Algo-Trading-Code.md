@@ -2,15 +2,15 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DoRmAmMu1997/My-Algo-Trading-Code) · 个人维护
 
-**面向印度指数期权的多策略回测与模拟交易套件**
+**面向印度指数期权交易者的多策略回测与模拟交易套件**
 
-Python 算法交易系统：一条 CLI 流水线（fetch-data → backtest → run）下载 DhanHQ 一分钟历史数据，回测约 29 个策略并以多线程方式并行模拟交易，支持六家经纪商的实盘切换（默认 paper，双重开关门控）。安全机制包括成交确认、每日最大亏损 kill-switch、行情健康门与崩溃恢复。含两个可选关闭的 AI agent（Claude 的 SL hunting 策略、Codex 的 CPR Trend-Day Rider）。MIT 许可的个人研究代码，非投资建议，需自行验证策略。
+Python 编写的 NIFTY/BANKNIFTY/FINNIFTY 指数期权交易系统：通过 Dhan API 下载市场数据，对约 29 个日内策略（Renko、EMA、CPR 族、ORB 等）做回测，并以多线程 runner 并行跑纸面交易；默认纸面交易，需全局与策略级双重开关才接入真实券商（支持 Kotak Neo、Shoonya、Flattrade、Dhan、Zerodha、mStock 六家）。含入场/出场确认、日最大亏损 kill-switch、崩溃恢复等安全机制，提供 Telegram 通知、可选仪表盘与 Google Sheets 记账。另含两个可选 LLM 交易 agent（Claude 的 SL hunting 策略、Codex 的 CPR 策略），默认关闭。面向有 DhanHQ 账户的印度期权交易者与 Python 开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Python 算法交易系统：一条 CLI 流水线（fetch-data → backtest → r
 
 ## 能力要点
 
-- 一条 CLI 流水线覆盖取数、回测、多线程并行模拟交易
-- 六家经纪商统一接口，未知经纪商名失败回退到 paper 模式
-- 可选 Claude/Codex LLM trading agent，默认关闭且仅 paper
-- 成交确认、kill-switch、配置漂移审计等安全机制
+- 一个 CLI 管道：fetch-data → backtest → 多线程纸面交易 run
+- ~29 个核心策略并行运行，另有可选的 Claude 与 Codex AI 交易 agent
+- 六家券商统一接口，默认纸面交易且需双重开关才实盘
+- 逐笔成交确认、日最大亏损 kill-switch、崩溃持久化会话状态
 
 ## 适用场景
 
-- 在 DhanHQ 账户下并行模拟测试多个日内期权策略
-- 参考多线程交易 runner 的工程实现（行情共享、经纪商抽象、订单对账）
-- 回测五年印度指数数据评估策略盈亏
+- 实盘前对多个日内期权策略并行做纸面验证
+- 复用共享行情、订单对账与熔断等交易基础设施的代码示例
+- 在浏览器沙箱中用 23 个指标自建策略并回测五年数据
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ Python 算法交易系统：一条 CLI 流水线（fetch-data → backtest → r
 
 > L3: **A multi-strategy NIFTY index-options trading system in Python. It downloads market data, backtests strategies on i
 > L12: - **~29 core strategies** (Renko, EMA, Heikin-Ashi, CPR family, Supertrend, ORB, hedged puts, long strangle, short 
-> L107: - An **optional, opt-in LLM trading agent** — the "sl_hunting_ai_agent" — a Claude agent that trades a discretiona
+> L108: - An **optional, opt-in LLM trading agent** — the "sl_hunting_ai_agent" — a Claude agent that trades a discretiona
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DoRmAmMu1997/My-Algo-Trading-Code 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-14", "2026-12-28", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-14", "2026-12-28", "2026-12-30", "2027-01-02"]
     y-axis "stars" 22 --> 32
     line [23, 24, 25, 27, 31, 31]
 ```
 
-2026-12-03 23 → 2027-01-01 31（+8）
+2026-12-04 23 → 2027-01-02 31（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6de127f7aad7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0fc9c8b01da7` · [字段定义](../../DATASET.md)*

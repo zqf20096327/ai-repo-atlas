@@ -45,12 +45,12 @@ Learning Multi-View Aggregation In the Wild for Large-Scale 3D Semantic Segmenta
 ```mermaid
 xychart-beta
     title "drprojects/DeepViewAgg 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-02"]
     y-axis "stars" 238 --> 241
     line [239, 240, 240]
 ```
 
-2026-12-02 239 → 2027-01-01 240（+1）
+2026-12-03 239 → 2027-01-02 240（+1）
 
 
 ---

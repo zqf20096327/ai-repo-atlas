@@ -46,13 +46,13 @@ MIT 许可的本地优先桌面应用，覆盖 Windows、macOS 与 Linux。将�
 
 ```mermaid
 xychart-beta
-    title "VyomKulshrestha/Heliox-OS 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
+    title "VyomKulshrestha/Heliox-OS 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01", "2027-01-02"]
     y-axis "stars" 69 --> 72
-    line [71, 70, 71]
+    line [71, 70, 71, 71]
 ```
 
-2026-12-02 71 → 2027-01-01 71（+0）
+2026-12-03 71 → 2027-01-02 71（+0）
 
 
 ---

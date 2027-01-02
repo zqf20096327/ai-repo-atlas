@@ -46,12 +46,12 @@ Electron 桌面应用，以 Python 构建脚本驱动 Minecraft 建筑设计：�
 ```mermaid
 xychart-beta
     title "ModerNik/builder-studio 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

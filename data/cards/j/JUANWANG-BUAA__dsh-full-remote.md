@@ -46,12 +46,12 @@ dsh-full-remote 是 DeepSeek Harness 的插件，在 Harness Web 服务器前放
 ```mermaid
 xychart-beta
     title "JUANWANG-BUAA/dsh-full-remote 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-12", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-12", "2027-01-02"]
     y-axis "stars" 50 --> 53
     line [52, 51, 52, 52]
 ```
 
-2026-12-03 52 → 2027-01-01 52（+0）
+2026-12-04 52 → 2027-01-02 52（+0）
 
 
 ---

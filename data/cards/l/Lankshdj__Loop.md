@@ -40,6 +40,18 @@
 > L7: Official code repository for **Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?**.
 > L9: We conduct a controlled long-CoT supervised fine-tuning (SFT) study across six open-weight base models (16 fine-tune
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lankshdj/Loop 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f690c8c4aa18` · [字段定义](../../DATASET.md)*

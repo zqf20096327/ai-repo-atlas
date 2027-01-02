@@ -45,12 +45,12 @@ Krita 绘图软件的 Stable Diffusion 插件，Fork 自 auto-sd-paint-ext，已
 ```mermaid
 xychart-beta
     title "poipoi300/auto-sd-krita-ext-xl 星数(近 2 点)"
-    x-axis ["2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-28", "2027-01-02"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-28 36 → 2027-01-01 36（+0）
+2026-12-28 36 → 2027-01-02 36（+0）
 
 
 ---

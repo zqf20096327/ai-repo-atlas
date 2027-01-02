@@ -42,6 +42,18 @@
 > L16: Hold a key, ask "where do I change the export format?", and let go. Hamnava looks at your screen and circles the bu
 > L27: - **Does tasks.** Clicks, types, opens apps, reads and writes files in folders you allow, and searches the web. It 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rebalhassan/hamnava 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2027-01-01 8 → 2027-01-02 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `afdb6256707d` · [字段定义](../../DATASET.md)*

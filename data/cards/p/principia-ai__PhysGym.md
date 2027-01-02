@@ -45,12 +45,12 @@ NeurIPS 2025 Datasets and Benchmarks Track 收录的基准套件：提供 97 个
 ```mermaid
 xychart-beta
     title "principia-ai/PhysGym 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-12-03 104 → 2027-01-01 104（+0）
+2026-12-04 104 → 2027-01-02 104（+0）
 
 
 ---

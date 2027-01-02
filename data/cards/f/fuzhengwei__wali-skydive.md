@@ -44,13 +44,13 @@ Rust 单进程实现的 macOS 原生 AI 桌面智能体：悬浮岛常驻交互�
 
 ```mermaid
 xychart-beta
-    title "fuzhengwei/wali-skydive 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "fuzhengwei/wali-skydive 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    line [4, 5, 6, 6]
 ```
 
-2026-12-30 4 → 2027-01-01 6（+2）
+2026-12-30 4 → 2027-01-02 6（+2）
 
 
 ---

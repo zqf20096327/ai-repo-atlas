@@ -41,6 +41,18 @@
 > L98: - **Drop-in serving APIs:** OpenAI-compatible **`/v1/chat/completions`** and **`/v1/responses`**, native **Tekken v
 > L23: - **Zero PyTorch, bare-metal C++20:** Standalone `sm_120a` binary (`LDD_TORCH=0`) uses **`422.02 MiB` host RSS**, b
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EncodexLabs/ZeroLattice 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1623dbc5d216` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/RUBRIC2013/FewerOC) · 个人维护
 
-**OpenCode 上下文压缩插件：裁剪旧工具输出以减少 token 消耗**
+**OpenCode 插件：压缩旧工具输出以减少 token 消耗**
 
-面向 OpenCode v2 的单文件插件：在每次模型请求前，由本地确定性路由器对旧的已完成工具结果生成更小的视图（折叠日志、源码声明骨架、JSON 压缩、去重、折叠被取代的读取），经整请求准入门估算变小后提交，不修改持久化历史。带句柄的省略视图可通过 feweroc_expand 恢复原文。单文件零配置，无遥测、无辅助模型调用；性能基准仅在 DeepInfra/Windows 11/OpenCode v2.5.1 下验证，许可证为专有免费软件。
+OpenCode 的单文件插件，在每次模型请求前由本地确定性路由器对旧的已完成工具输出提出更小的视图（折叠日志、声明骨架、JSON 压缩、去重），经整体重算的准入门确认变小后才提交；带句柄的省略视图可通过 feweroc_expand 恢复原文。零配置、无遥测、无辅助模型调用、自身不发起网络请求；不修改持久化历史。基准仅在 DeepInfra 单一供应商、Windows 11、OpenCode v2.5.1 上验证，无第三方独立安全审查。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地确定性路由压缩旧工具输出，无辅助模型调用
-- feweroc_expand 可按 digest 校验句柄恢复原文（单范围 16,000 字符上限）
-- /feweroc-status 与 /feweroc-reset 提供本地节省估算与计数重置
-- 2,240 集实时基准：合并 39.3% token 节省（CI 30.0–45.4%）
+- 本地确定性路由器压缩旧工具输出，无辅助模型调用
+- feweroc_expand 支持摘要校验的句柄恢复原文（单段 16,000 字符上限）
+- 提供 /feweroc-status 与 /feweroc-reset 本地统计与重置命令
+- 2240 集直播矩阵测得合并 39.3% token 节省（v1.5.1 构建）
 
 ## 适用场景
 
-- 为 OpenCode 编码会话降低重复上下文的 token 开销
-- 长时间编码任务中控制 API 成本
-- 需要可恢复省略内容并保留错误/警告模式的日志裁剪
+- 长会话编码任务中降低重复发送旧上下文的 token 开销
+- 在按 token 计费的 API 用量下控制模型请求成本
+- 查看插件对本地请求的节省估算
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L5: **FewerOC trims redundant old tool output from each OpenCode request — logs,
+> L24: opencode plugin add feweroc
 > L66: On every model request, a deterministic local router proposes smaller views of
-> L84: - **Two models, one provider (DeepInfra), one OS (Windows 11), OpenCode v2.5.1.** Other providers, operating system
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "RUBRIC2013/FewerOC 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-30", "2027-01-01"]
+    title "RUBRIC2013/FewerOC 星数(近 4 点)"
+    x-axis ["2026-12-25", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 10 --> 38
-    line [12, 22, 36]
+    line [12, 22, 36, 36]
 ```
 
-2026-12-25 12 → 2027-01-01 36（+24）
+2026-12-25 12 → 2027-01-02 36（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `39438bb2a0bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `340526d9adea` · [字段定义](../../DATASET.md)*

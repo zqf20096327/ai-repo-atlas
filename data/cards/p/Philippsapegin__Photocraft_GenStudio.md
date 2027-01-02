@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Philippsapegin/Photocraft_GenStudio 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-28", "2027-01-01"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    title "Philippsapegin/Photocraft_GenStudio 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-28", "2027-01-02"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 22]
 ```
 
-2026-12-02 20 → 2027-01-01 22（+2）
+2026-12-03 21 → 2027-01-02 22（+1）
 
 
 ---

@@ -46,12 +46,12 @@ RPA（Raw-Patch Attribution）提供一个约 6M 参数的 CNN，将输入图像
 ```mermaid
 xychart-beta
     title "Asaf-Livne/raw-patch-attribution 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-02 36 → 2027-01-01 36（+0）
+2026-12-03 36 → 2027-01-02 36（+0）
 
 
 ---

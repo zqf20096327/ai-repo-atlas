@@ -41,6 +41,18 @@
 > L5: 2026 年 12 月 30 日，阿里巴巴发布了 **Qwen-Image-3.5** 图像生成编辑模型，主打最多约 500 次连续编辑操作和多语言文字生成，官方称可进行 100 轮以上编辑不漂移，在 Arena 图像编辑榜单并列第
 > L29: ## 三、零基础用 CoreGold 开通 Midjourney 等海外设计工具（完整 4 步）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "laloli2145-star/qwen-image-3-5-ai-design-tools-comparison-and-card-guide.md 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2027-01-01 8 → 2027-01-02 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `21d7ca459288` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/LING-6150/whitescroll) · [官网](https://ling-6150.github.io/whitescroll/) · 组织维护 · 中文 README
 
-**数学/物理教学 AI 白板，学生做预测、模型生成课程与讲解**
+**面向数学物理教学的交互式 AI 白板，用 Lean 4 校验计算**
 
-面向课堂与自学的交互式白板：学生绘制箭头或选择答案后提交预测（如斜面摩擦方向），应用计算并展示对比结果，内置代数、串并联电路、动能等示例课程。浏览器演示版预置回复、无需安装与 API key；完整版需 Python 3.11+ 从仓库根目录运行服务器，可连接教学模型生成课程，并用 Lean 4 规则校验目标量、符号与单位，未决分歧会阻止结果输出。支持离线试用与 MCP 客户端调用绘图/计算工具。注意：托管模型会收到问题与课程内容，云图服务会收到场景描述，可能产生费用；普通文字与浮点估算无形式化证明。
+WhiteScroll 是一个用于教与学的交互式白板：可暂停课程、提问、在板面上绘图或修改参数，由语言模型解读请求，Lean 4 定义规则校验所支持的计算、图表与编辑。预设课程离线可用，无需账号、模型或 API key；完整应用需自行启动服务器并选择托管模型服务。支持通过 MCP 客户端调用其工具，许可为 MIT + No Capture（MITNC-1.1）的自定义 source-available 许可，允许商用但有排除条款。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Lean 4 规则校验计算的目标量、符号与单位，未决分歧阻止输出
-- 浏览器演示无需安装或 API key，含四个交互活动
-- MCP 客户端可绘图、运行计算、编辑共享区域
-- 支持本地模型运行（--no-model 可跳过加载本地 Qwen）
+- Lean 4 规则校验计算、图表与板面编辑，未解决的分歧会阻止结果输出
+- 预设课程离线运行，无需账号、模型或 API key（Python 3.11+）
+- 提供 MCP 客户端接入方式，可在不加载模型的情况下列出与调用工具
+- 内置 Gauss 17 边形、Erdős 问题 846 等示范课程
 
 ## 适用场景
 
-- 物理课上让学生先预测摩擦力方向再核对
-- 拖动参数观察二次函数两种形式的联动变化
-- 调值对比电路电流与动能的计算结果
-- 通过 MCP 客户端以工具调用方式操作白板
+- 数学物理课堂中暂停讲解并向 AI 提问或操作图形
+- 让学生动手构造几何图形并验证计算与证明
+- 通过 MCP 客户端以编程方式编辑共享白板
 
 ## 场景标签
 
@@ -38,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: **An AI whiteboard that checks its math.** Ask about a step, change a value and compare results. In the full app, Le
-> L42: For supported tasks, a second model call reads the prompt without seeing the proposed answer. Lean rules compare de
-> L25: To generate lessons and ask your own questions, run these commands from the repository root with Python 3.11+ (use 
+> L3: WhiteScroll is an interactive AI whiteboard for teaching and learning. Pause a lesson, ask a question, draw on the b
+> L36: The preset lessons work without an account, model or API key. With Python 3.11 or newer, run the following command 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "LING-6150/whitescroll 星数(近 4 点)"
-    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "LING-6150/whitescroll 星数(近 5 点)"
+    x-axis ["2026-12-28", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 38
-    line [5, 17, 25, 35]
+    line [5, 17, 25, 35, 35]
 ```
 
-2026-12-28 5 → 2027-01-01 35（+30）
+2026-12-28 5 → 2027-01-02 35（+30）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7d372b37b689` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `706e63e05eb6` · [字段定义](../../DATASET.md)*

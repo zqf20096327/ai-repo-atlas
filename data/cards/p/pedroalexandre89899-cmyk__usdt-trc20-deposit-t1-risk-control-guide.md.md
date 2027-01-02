@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pedroalexandre89899-cmyk/usdt-trc20-deposit-t1-risk-control-guide.md 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "pedroalexandre89899-cmyk/usdt-trc20-deposit-t1-risk-control-guide.md 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 13 --> 31
-    line [14, 21, 30]
+    line [14, 21, 30, 30]
 ```
 
-2026-12-30 14 → 2027-01-01 30（+16）
+2026-12-30 14 → 2027-01-02 30（+16）
 
 
 ---

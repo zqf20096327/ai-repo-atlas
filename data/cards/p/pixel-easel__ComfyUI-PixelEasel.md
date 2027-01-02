@@ -41,6 +41,18 @@ ComfyUI 自定义节点包，读取视频中单一人脸，用户可点击时间
 > L3: **GNM Studio: change the acting in a video, inside ComfyUI.**
 > L7: Connect a video and the node reads the face. Click a moment, click another expression, and you get a clean 3D head v
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pixel-easel/ComfyUI-PixelEasel 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c5845856ad4e` · [字段定义](../../DATASET.md)*

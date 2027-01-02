@@ -45,12 +45,12 @@ napari 插件，基于预训练 DINOv2 视觉 Transformer 的嵌入计算 patch 
 ```mermaid
 xychart-beta
     title "AAitorG/napari-DINOSim 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-02 31 → 2027-01-01 31（+0）
+2026-12-03 31 → 2027-01-02 31（+0）
 
 
 ---

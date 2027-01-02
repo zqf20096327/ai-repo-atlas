@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide 星数(近 8 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide 星数(近 9 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 67
-    line [8, 18, 25, 40, 41, 50, 53, 62]
+    line [8, 18, 25, 40, 41, 50, 53, 62, 62]
 ```
 
-2026-12-19 8 → 2027-01-01 62（+54）
+2026-12-19 8 → 2027-01-02 62（+54）
 
 
 ---

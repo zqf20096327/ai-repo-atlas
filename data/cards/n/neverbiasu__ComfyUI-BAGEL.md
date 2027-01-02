@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "neverbiasu/ComfyUI-BAGEL 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 186 --> 189
-    line [187, 188, 188]
+    title "neverbiasu/ComfyUI-BAGEL 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 187 --> 189
+    line [188, 188]
 ```
 
-2026-12-02 187 → 2027-01-01 188（+1）
+2026-12-03 188 → 2027-01-02 188（+0）
 
 
 ---

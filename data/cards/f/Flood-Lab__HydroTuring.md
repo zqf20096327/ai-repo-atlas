@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Flood-Lab/HydroTuring) · [官网](https://flood-lab.github.io/HydroTuring/) · 组织维护 · 中文 README
 
-**检验 AI 水文模型是否守恒质量/能量/动量的基准套件**
+**面向水文 AI 模型的质量/能量/动量守恒基准测试套件**
 
-面向 AI 水文模型的物理守恒基准：模型通过 /io 契约接入后，45 个探针（质量 30、能量 7、动量 8）检验水量平衡、能量平衡与汇流是否守恒，全部探针通过才给出 PASS 判定。仓库内置故意违反守恒的破损模型作为探针的验收门（每个探针须通过精确守恒参考模型并捕获对应破损模型才被合并）。社区可提交探针或模型提案，合并一个探针或 5 个被接受模型可成为论文共同作者。
+HydroTuring 是一个水文模型基准：任何 AI 水文模型通过 /io 契约接入后，运行 49 个探针（质量 33、能量 7、动量 9）检验水量平衡、能量平衡与汇流守恒，输出逐项通过/失败的判定及理由。仓库内置多个故意违反守恒的参考模型用于验证探针有效性，探针须先通过完全守恒模型并捕获对应破损模型方可合入。社区可提交探针或模型提案，合入一个探针或五个被接受的模型提案可获论文共同署名。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 45 个守恒探针覆盖质量、能量、动量三类守恒律
-- 内置 reference_cheater 等破损模型作为探针验收基准
-- 模型经由 /io 契约接入，要求报告绝对储存状态
-- 开放探针与模型提案，合并贡献可获论文共同作者署名
+- 49 个守恒探针：质量 33、能量 7、动量 9
+- 通过 /io 契约接入任意 AI 水文模型并输出带理由的判定
+- 内置故意破损的参考模型（如 reference_cheater）验证探针效力
+- 探针合入门槛：须通过精确守恒模型并捕获目标破损模型
 
 ## 适用场景
 
-- 评估自己的 AI 水文模型是否满足水量与能量守恒
-- 提交新的物理守恒探针加入基准
-- 为论文研究提供经过守恒检验的模型评估结果
+- 检验我的水文模型水量/能量收支是否闭合
+- 以社区名义提交守恒探针并参与论文署名
+- 用输出契约把自有模型接入基准并获取逐项判定
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L12: A benchmark that asks one question of any AI hydrologic model: **does it
 > L41:  Any AI hydrologic model enters through the /io contract, HydroTuring probes it against mass, energy and momentum, 
-> L45: A benchmark that only checks closure is trivially gamed. A set of deliberately
+> L59: Forty-nine: thirty-three under mass, seven under energy and nine under momentum.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Flood-Lab/HydroTuring 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-02"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-12-02 41 → 2027-01-01 42（+1）
+2026-12-03 41 → 2027-01-02 42（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `77a75b8d3223` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fa4ae7915c7b` · [字段定义](../../DATASET.md)*

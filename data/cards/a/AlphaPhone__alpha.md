@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AlphaPhone/alpha) · [官网](https://alphaphone.dev) · 组织维护
 
-**运行在手机上的开源 agentic Android 系统/启动器**
+**住在手机上的开源 Android AI 代理系统，跨应用执行并先询问**
 
-Alpha 是驻留在手机本地的个人 AI agent，通过 Ask Alpha 入口跨邮件、日历、地图、笔记、照片与文件执行操作，并在执行前请求用户确认。agent、记忆与数据库在设备端运行；推理可选 Local AI 模式，用 llama.cpp 在本机运行语言模型且不静默回退云端，登录后部分功能仍走 Alpha Cloud。普通 Android 可装 launcher APK（minSdk 29），Pixel 10a 可刷 Alpha OS 工厂镜像；开发需 Node 26、pnpm 10.24.0、Dafny 4.11 与 openssl。
+Alpha 是运行在手机本体的个人 AI 代理：通过 Ask Alpha 输入文字或语音，代理在邮件、日历、地图、笔记、照片、文件间执行操作，重要动作前需用户确认。代理、记忆与数据库运行在设备端；文本推理可用 Local AI 模式由 llama.cpp 在本地运行，无云端静默回退，登录后部分功能（照片描述、云邮件/日历/Slack 集成）仍走 Alpha Cloud。普通 Android 手机可安装 launcher APK（Android 10+，验证于 Android 14+），Phone/Contacts/SMS 代理需刷入 Alpha OS（AOSP 系统角色）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Alpha 是驻留在手机本地的个人 AI agent，通过 Ask Alpha 入口跨邮
 
 ## 能力要点
 
-- Agent 跨邮件/日历/地图/笔记/照片/文件工作，执行前请求确认
-- Local AI 模式经 llama.cpp 在设备端推理，无云端静默回退
-- 提供 launcher APK（Android 10+）与 Pixel 工厂镜像两种安装路径
-- 内置 SHA-256 与签名证书校验流程
+- 设备端代理、记忆与数据库，llama.cpp 本地文本推理且无云端静默回退
+- Ask Alpha 跨邮件/日历/地图/笔记/照片/文件工作，重要操作前询问
+- 普通 Android 可装 launcher APK，Pixel 可刷完整 Alpha OS 工厂镜像
+- 发布物提供 SHA-256、签名证书与 AVB 公钥等校验元数据
 
 ## 适用场景
 
-- 在不刷机的普通 Android 手机上体验 AI agent 启动器
-- 在设备端本地运行语言模型以减少云依赖
-- 在 Pixel 设备上安装完整的 Alpha OS 定制系统
+- 在现有 Android 手机上以 launcher 形式使用 AI 代理
+- 需要本地推理、数据不出设备的手机代理场景
+- 在 Pixel 上刷入完整代理系统获得 Phone/Contacts/SMS 代理能力
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ Alpha 是驻留在手机本地的个人 AI agent，通过 Ask Alpha 入口跨邮
 
 > L8: Alpha is a personal AI agent that lives on the phone itself. Tap **Ask
 > L68:  language model runs locally on the phone with `llama.cpp`, and a text turn is
+> L31:  **Contacts**, and **SMS** require Alpha OS (AOSP-only system roles and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AlphaPhone/alpha 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2027-01-01"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2027-01-02"]
     y-axis "stars" 25 --> 30
     line [26, 28, 29, 29]
 ```
 
-2026-12-16 26 → 2027-01-01 29（+3）
+2026-12-16 26 → 2027-01-02 29（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `2b30b1221c5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `0d5be108f606` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lumacodes/obsidianShe 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "Lumacodes/obsidianShe 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 24 --> 30
-    line [25, 29]
+    line [25, 29, 29]
 ```
 
-2026-12-31 25 → 2027-01-01 29（+4）
+2026-12-31 25 → 2027-01-02 29（+4）
 
 
 ---

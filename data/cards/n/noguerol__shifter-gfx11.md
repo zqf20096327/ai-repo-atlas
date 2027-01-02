@@ -45,12 +45,12 @@ busterwood/shifter-780m 的 fork，为统一内存 AMD APU（HX 370/Radeon 890M�
 ```mermaid
 xychart-beta
     title "noguerol/shifter-gfx11 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

@@ -46,12 +46,12 @@ DIMVA 2026 论文 Whispers in the Machine 的代码仓库：将敏感数据抽�
 ```mermaid
 xychart-beta
     title "LostOxygen/llm-confidentiality 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-12-03 45 → 2027-01-01 45（+0）
+2026-12-04 45 → 2027-01-02 45（+0）
 
 
 ---

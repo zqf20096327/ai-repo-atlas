@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ge-limin/ai-native-engineering-manifesto 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-16", "2027-01-01"]
+    title "Ge-limin/ai-native-engineering-manifesto 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-16", "2027-01-02"]
     y-axis "stars" 327 --> 330
-    line [329, 328, 329, 329]
+    line [328, 329, 329]
 ```
 
-2026-12-03 329 → 2027-01-01 329（+0）
+2026-12-04 328 → 2027-01-02 329（+1）
 
 
 ---

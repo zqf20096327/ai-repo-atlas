@@ -41,6 +41,18 @@ realeval 是一个 CLI 评测工具：用户给自己的任务（可由模型从
 > L3: Can you trust this model with your tasks? Give realeval some tasks and a model. It asks each task several times, set
 > L70: - **Models:** a plain name runs on Ollama. `claude-...`, `gpt-...` and `gemini-...` use their API (`uv tool install
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "2listic/realeval 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b151bb14acad` · [字段定义](../../DATASET.md)*

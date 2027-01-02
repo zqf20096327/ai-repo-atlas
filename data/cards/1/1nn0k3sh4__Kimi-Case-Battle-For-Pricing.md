@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "1nn0k3sh4/Kimi-Case-Battle-For-Pricing 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 15 --> 18
-    line [17, 16, 16]
+    title "1nn0k3sh4/Kimi-Case-Battle-For-Pricing 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-12-03 17 → 2027-01-01 16（-1）
+2026-12-04 16 → 2027-01-02 16（+0）
 
 
 ---

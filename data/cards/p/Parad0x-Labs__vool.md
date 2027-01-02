@@ -2,57 +2,58 @@
 
 ⭐ 33 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Parad0x-Labs/vool) · [官网](https://vool.dev) · 组织维护
 
-**本地优先的个人 agent 运行时：本地模型执行任务并留存记忆**
+**本地优先的 AI 工作站：桌面+CLI 运行本地/云端模型**
 
-Parad0x Labs 开发的桌面端个人 agent 应用：连接本地 LLM（通过 Ollama 等本地运行时），可读代码库、编辑文件、运行测试、做网页研究；提供跨会话的本地记忆与检索、工具活动记录、可离线验证的签名回执，以及工作区权限与审批控制。安装时按硬件选择本地模型档位，云模型为可选接入。当前 0.7.5-beta，提供 macOS（Apple Silicon/Intel）与 Linux 安装包，Windows 仅源码实验路径；Intel Mac 本地模型限 CPU 运行。
+VOOL Goblin 是一款本地优先的 AI 工作站，提供 Tauri v2 桌面应用与 vool CLI 两种形态，运行时零 npm 依赖、仅使用 Node.js 22 内置模块。它自动探测 Metal/MLX、CUDA、ROCm 并选取适配硬件的本地模型（Ollama/LM Studio/llama.cpp），支持本地与云端的混合路由（VOOL Hybrid），升级云端时剥离本地记忆；预付费通道为 VOOL Spark（$5/$15/$10 档位），也可自带 OpenRouter 账户。技能与 MCP 工具在 OS 沙箱内 SHA-256 固定运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 LLM 默认运行，无需账户或云 API key
-- 跨会话本地记忆、上下文管理与检索，附 LoCoMo 基准结果
-- 签名 honesty receipts 提供可离线验证的防篡改操作记录
-- 工作区范围、操作模式与敏感操作权限检查，支持插件与 MCP
+- 零 npm 依赖，仅用 Node.js 22 内置模块构建
+- 自动探测 Metal/MLX、CUDA、ROCm 并匹配本地模型（Ollama/LM Studio/llama.cpp）
+- 本地-云端混合路由，云端升级前剥离本地记忆（KYU）
+- 自铸技能与 stdio MCP 工具在 OS Seatbelt 沙箱内 SHA-256 固定运行
 
 ## 适用场景
 
-- 让 agent 在本地模型上读代码、修 bug、跑测试
-- 跨会话保留项目决策与上下文，下次继续
-- 研究网页资料并保存带引用的结果
+- 在没有云端订阅的情况下离线运行本地模型对话与编码任务
+- 通过 vool CLI 在终端或 headless SSH 服务器上使用同一本地引擎
+- 需要本地记忆不出机器、云端任务脱敏升级的隐私敏感工作流
+- 用预付费 Spark 计划或 OpenRouter BYOK 按需接入 300+ 云端模型
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L11: **VOOL is a local-first personal agent from Parad0x Labs.** It connects conversation to action: read a project, edi
-> L13: Start with a local model and no VOOL account or cloud API key. Connect your own cloud provider when you want more m
-> L29: Run local inference through Ollama or supported local runtimes, or connect a cloud model with your own credentials.
+> L7:  A clean-sheet, local-first AI workstation for Desktop &amp; Terminal (<code>vool</code>). Not another wrapper aroun
+> L50: - **Fully offline `$0` execution with local models** — probes Apple Metal / MLX, NVIDIA `CUDA`, AMD `ROCm`, and SSD
+> L51: - **Hybrid local/cloud execution with sterile cloud escalation (`VOOL Hybrid`)** — everyday tasks and private chats
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Parad0x-Labs/vool 星数(近 6 点)"
-    x-axis ["2026-12-01", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "Parad0x-Labs/vool 星数(近 7 点)"
+    x-axis ["2026-12-02", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 4 --> 35
-    line [15, 6, 7, 24, 25, 33]
+    line [15, 6, 7, 24, 25, 33, 33]
 ```
 
-2026-12-01 15 → 2027-01-01 33（+18）
+2026-12-02 15 → 2027-01-02 33（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `d7b43acac24e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `a57de4edc8ea` · [字段定义](../../DATASET.md)*

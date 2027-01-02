@@ -2,9 +2,9 @@
 
 ⭐ 28 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ottenbreit-data-science/aplr) · 个人维护
 
-**Python 可解释回归/分类建模库：自动分段线性回归**
+**Python 回归/分类库：构建可解释的分段线性预测模型**
 
-APLR 是一个 Python 机器学习库，使用由 Mathias von Ottenbreit 开发的自动分段线性回归（Automatic Piecewise Linear Regression）方法构建预测模型，支持回归、分类与调参 API。README 描述其预测精度常与树类方法相当，同时提供更平滑、可解释的预测。通过 pip 安装，可选 [plots] 附加绘图依赖；支持 Windows、多数 Linux 发行版与 macOS。方法论有 2024 年发表于 Computational Statistics 的论文可引用。
+APLR 是一个 Python 机器学习库，基于 Mathias von Ottenbreit 提出的自动分段线性回归方法，用于构建预测性且可解释的回归与分类模型。模型项支持分段线性项与样条项两种类型，由 term_type 参数选择；APLRTuner 默认对两种类型做调优。作者在已发表论文基础上持续更新功能。通过 pip 安装，支持 Windows、多数 Linux 发行版与 macOS。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ APLR 是一个 Python 机器学习库，使用由 Mathias von Ottenbreit 开发�
 
 ## 能力要点
 
-- 自动分段线性回归方法，支持回归与分类
-- 提供 Regression/Classification/Tuning 三类 API
-- pip install aplr 可选 [plots] 附加绘图依赖
-- 附带已发表论文与文章、示例等文档资源
+- 支持回归与分类两类任务
+- 提供分段线性项（aplr）与样条项（spline）两种模型项类型
+- 内置 APLR 调优器，默认尝试两种项类型
+- 预测更平滑且可解释
 
 ## 适用场景
 
-- 需要可解释预测的回归或分类建模
-- 偏好平滑预测而非树类方法的场景
-- 学术研究中引用已发表方法论进行建模
+- 需要可解释的回归预测模型时
+- 需要可解释的分类模型时
+- 在建模时对比分段线性项与样条项的效果
 
 ## 场景标签
 
- · 领域:机器学习/可解释建模
+ · 领域:机器学习/统计建模
 
 ## 证据(README 行号)
 
 > L5: APLR allows you to build predictive and interpretable regression or classification machine learning models in Python
-> L17: - Regression
+> L7: Models can consist of two types of terms, chosen with the `term_type` parameter:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ottenbreit-data-science/aplr 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-03 28 → 2027-01-01 28（+0）
+2026-12-04 28 → 2027-01-02 28（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `fc4ef264f988` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a9c8b4f26b7e` · [字段定义](../../DATASET.md)*

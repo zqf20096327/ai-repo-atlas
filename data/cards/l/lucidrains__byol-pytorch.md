@@ -45,12 +45,12 @@ DeepMind 论文 Bootstrap Your Own Latent 的 PyTorch 实现：提供一个模�
 ```mermaid
 xychart-beta
     title "lucidrains/byol-pytorch 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-18", "2027-01-02"]
     y-axis "stars" 1899 --> 1902
     line [1900, 1901, 1901]
 ```
 
-2026-12-03 1,900 → 2027-01-01 1,901（+1）
+2026-12-04 1,900 → 2027-01-02 1,901（+1）
 
 
 ---

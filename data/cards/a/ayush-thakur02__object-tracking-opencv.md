@@ -41,6 +41,18 @@
 > L12: - YOLOv4 inference through `cv2.dnn_DetectionModel`.
 > L17: The tracker is an educational baseline. It does not use a Kalman filter, appearance
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ayush-thakur02/object-tracking-opencv 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2027-01-01 12 → 2027-01-02 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6c3edb68664c` · [字段定义](../../DATASET.md)*

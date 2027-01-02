@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/simplicial-attention 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-12-30 49 → 2027-01-01 49（+0）
+2026-12-30 49 → 2027-01-02 49（+0）
 
 
 ---

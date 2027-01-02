@@ -45,12 +45,12 @@ ToleranceArena 用于寻找运动机构破坏间隙（clearance）要求的位�
 ```mermaid
 xychart-beta
     title "vladimirrott/tolerance-arena 星数(近 2 点)"
-    x-axis ["2026-12-05", "2027-01-01"]
+    x-axis ["2026-12-05", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-05 14 → 2027-01-01 14（+0）
+2026-12-05 14 → 2027-01-02 14（+0）
 
 
 ---

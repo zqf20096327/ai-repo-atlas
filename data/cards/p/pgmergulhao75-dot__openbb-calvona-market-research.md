@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pgmergulhao75-dot/openbb-calvona-market-research 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2027-01-01"]
-    y-axis "stars" 40 --> 46
-    line [45, 44, 43, 42, 41, 41]
+    title "pgmergulhao75-dot/openbb-calvona-market-research 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2027-01-02"]
+    y-axis "stars" 40 --> 45
+    line [44, 43, 42, 41, 41]
 ```
 
-2026-12-03 45 → 2027-01-01 41（-4）
+2026-12-04 44 → 2027-01-02 41（-3）
 
 
 ---

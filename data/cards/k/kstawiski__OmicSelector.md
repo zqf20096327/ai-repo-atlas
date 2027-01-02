@@ -45,12 +45,12 @@ OmicSelector 是一个面向生物标志物研究者的 R 包，基于 mlr3 生�
 ```mermaid
 xychart-beta
     title "kstawiski/OmicSelector 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-02 36 → 2027-01-01 36（+0）
+2026-12-03 36 → 2027-01-02 36（+0）
 
 
 ---

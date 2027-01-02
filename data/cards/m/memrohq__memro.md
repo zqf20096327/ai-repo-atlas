@@ -2,9 +2,9 @@
 
 ⭐ 43 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
 
-**多编码 agent 的共享长期记忆与协调层：跨工具跨机器**
+**为多个编码 agent 提供共享记忆与文件协调的工具**
 
-为多个编码 agent（Claude Code、Codex、Cursor、Gemini CLI 等）提供统一长期记忆与协调基础设施：通过 MCP server 提供 remember/recall 两条指令沉淀和检索带日期、可标记被替代的决策记忆；通过每条 prompt 和编辑前触发的 hook 做文件声明，防止两个 agent 同时改同一文件；另有规则注入、跨 agent 消息、实时看板与 memro land 合并保护。部署方式为 Memro Cloud、Docker 自托管或 --offline 纯本地，提供 Python/npm/Go SDK。
+Memro 为 Claude Code、Codex、Cursor、Gemini CLI 等编码 agent 提供共享长期记忆与协调层：通过 MCP server 提供 remember/recall 两个操作，通过 hooks 在每次提示与编辑时拦截，编辑前向本地协调器声明文件占用以避免相互覆盖，规则只需说一次即可在每次提示时送达所有工具。提供三种部署：Memro Cloud、Docker 自托管、--offline 完全本地。非商业用途免费，商业使用需 Memro Cloud 或商业许可。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- MCP server 提供 remember/recall，记忆按日期、标签与替代链组织
-- 编辑前 hook 声明文件，阻止跨 folder/worktree/机器/队友的编辑冲突
-- 规则一次声明后在每条 prompt 注入所有工具（150/150 vs 58/150 基准）
-- npx memro-cli board 实时看板，桌面与移动端同步
+- 跨工具、跨会话、跨机器的共享记忆（remember/recall，按语义与关键词检索）
+- 编辑前文件声明机制，第二个 agent 会被告知谁持有文件
+- npx 一条命令接入 9 种工具，提供 Python/npm/Go SDK
+- --offline 模式无账号、数据不出本机、CLI 无遥测
 
 ## 适用场景
 
-- 同时运行多个编码 agent 时防止互相覆盖编辑
-- 让一个工具里做的决策在其他工具和下次会话中被召回
-- 团队多人各自跑 agent 时共享项目记忆并保持私有记忆隔离
+- 同时运行多个编码 agent，避免重复劳动与文件覆盖
+- 让一个工具里的决策在另一个工具的下个会话被召回
+- 团队多人多机器协作时共享项目记忆并保持个人记忆私密
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: Memro: say it once, every agent remembers. No agent steps on another. One shared memory and one live board for Claud
 > L13: **Memro is long-term memory and coordination for coding agents.** Run more than one coding agent and they work blin
-> L28: `npx memro-cli connect` adds two things to each tool: an MCP server with `remember` and `recall`, and hooks that ru
+> L40: `npx memro-cli connect` adds two things to each tool: an MCP server with `remember` and `recall`, and hooks that ru
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "memrohq/memro 星数(近 9 点)"
-    x-axis ["2026-12-03", "2026-12-12", "2026-12-14", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "memrohq/memro 星数(近 10 点)"
+    x-axis ["2026-12-04", "2026-12-12", "2026-12-14", "2026-12-22", "2026-12-26", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 28 --> 44
-    line [29, 30, 33, 34, 35, 36, 41, 42, 43]
+    line [29, 30, 33, 34, 35, 36, 41, 42, 43, 43]
 ```
 
-2026-12-03 29 → 2027-01-01 43（+14）
+2026-12-04 29 → 2027-01-02 43（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `09b67f422ea5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3929d11c506c` · [字段定义](../../DATASET.md)*

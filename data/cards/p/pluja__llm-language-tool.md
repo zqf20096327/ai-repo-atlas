@@ -41,6 +41,18 @@
 > L9: - **Zero backend** everything runs and stores locally in your browser. No accounts, no databases, no server infrastr
 > L24: All processing happens in your browser. Your text and API keys never pass through any intermediary server. You conn
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pluja/llm-language-tool 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `43470ff0003f` · [字段定义](../../DATASET.md)*

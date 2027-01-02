@@ -45,13 +45,13 @@ Langfuse 官方维护的示例索引仓库，收录三类内容：使用示例�
 
 ```mermaid
 xychart-beta
-    title "langfuse/langfuse-examples 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 42 --> 45
-    line [44, 43, 43]
+    title "langfuse/langfuse-examples 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
 ```
 
-2026-12-02 44 → 2027-01-01 43（-1）
+2026-12-03 43 → 2027-01-02 43（+0）
 
 
 ---

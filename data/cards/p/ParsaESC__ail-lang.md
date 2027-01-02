@@ -41,6 +41,18 @@ AIL 是一门编译到严格 ISO C11 的系统编程语言，工具链为零外�
 > L52: # Start stdio MCP server for AI coding agents (Claude Desktop, Cursor, Gemini CLI, etc.)
 > L84: - **Pretraining familiarity**: LLMs already know Python, Rust, and C11 with 0 spec tokens. AIL requires injecting A
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ParsaESC/ail-lang 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `fff673be843e` · [字段定义](../../DATASET.md)*

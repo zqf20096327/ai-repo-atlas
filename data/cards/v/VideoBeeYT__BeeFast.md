@@ -46,12 +46,12 @@ BeeFast 是基于 VoltaXceed 的实验性分支，为 sm_70 架构的 Tesla V100
 ```mermaid
 xychart-beta
     title "VideoBeeYT/BeeFast 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-31 4 → 2027-01-01 4（+0）
+2026-12-31 4 → 2027-01-02 4（+0）
 
 
 ---

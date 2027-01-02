@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shamisen-dev/gemini-mcp-hub 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "shamisen-dev/gemini-mcp-hub 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 15 --> 20
-    line [16, 19]
+    line [16, 19, 19]
 ```
 
-2026-12-31 16 → 2027-01-01 19（+3）
+2026-12-31 16 → 2027-01-02 19（+3）
 
 
 ---

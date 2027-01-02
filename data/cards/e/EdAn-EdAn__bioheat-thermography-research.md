@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EdAn-EdAn/bioheat-thermography-research 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "EdAn-EdAn/bioheat-thermography-research 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 30 --> 48
-    line [31, 40, 47]
+    line [31, 40, 47, 47]
 ```
 
-2026-12-30 31 → 2027-01-01 47（+16）
+2026-12-30 31 → 2027-01-02 47（+16）
 
 
 ---

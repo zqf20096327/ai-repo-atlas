@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide 星数(近 9 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "eragritchiegg15-beep/coregold-usdt-vcc-runway-gen-4-commercial-api-video-rendering-beginner-guide 星数(近 10 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 0 --> 75
-    line [3, 11, 20, 28, 43, 45, 57, 61, 69]
+    line [3, 11, 20, 28, 43, 45, 57, 61, 69, 69]
 ```
 
-2026-12-18 3 → 2027-01-01 69（+66）
+2026-12-18 3 → 2027-01-02 69（+66）
 
 
 ---

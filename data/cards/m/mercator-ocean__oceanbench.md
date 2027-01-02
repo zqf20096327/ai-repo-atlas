@@ -46,12 +46,12 @@ OceanBench 是 Mercator Ocean International 开发的基准评测库：将海洋
 ```mermaid
 xychart-beta
     title "mercator-ocean/oceanbench 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-13", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-13", "2027-01-02"]
     y-axis "stars" 56 --> 60
     line [57, 58, 59, 59]
 ```
 
-2026-12-02 57 → 2027-01-01 59（+2）
+2026-12-03 57 → 2027-01-02 59（+2）
 
 
 ---

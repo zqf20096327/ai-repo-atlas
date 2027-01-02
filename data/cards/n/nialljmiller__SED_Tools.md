@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nialljmiller/SED_Tools 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 24 --> 29
-    line [28, 25, 25]
+    title "nialljmiller/SED_Tools 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-12-03 28 → 2027-01-01 25（-3）
+2026-12-04 25 → 2027-01-02 25（+0）
 
 
 ---

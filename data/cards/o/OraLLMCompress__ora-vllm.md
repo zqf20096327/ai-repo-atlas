@@ -41,6 +41,18 @@
 > L5: `ora-vllm` is a third-party exact-wire GGUF and EXL3 CUDA kernel plugin for vLLM by Ora Computing, running on top of
 > L11: - **Stock vLLM and PyPI `humming-kernels`:** Installs as a standard `vllm.general_plugins` entry point (`ora = "ora
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OraLLMCompress/ora-vllm 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2027-01-01 32 → 2027-01-02 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `cdf1b0b88dc4` · [字段定义](../../DATASET.md)*

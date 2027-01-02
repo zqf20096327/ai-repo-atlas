@@ -45,13 +45,13 @@ ARFS 是一个 Python 特征选择库，实现多种 All Relevant Feature Select
 
 ```mermaid
 xychart-beta
-    title "ThomasBury/arfs 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 144 --> 147
-    line [145, 146, 146]
+    title "ThomasBury/arfs 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 145 --> 147
+    line [146, 146]
 ```
 
-2026-12-02 145 → 2027-01-01 146（+1）
+2026-12-03 146 → 2027-01-02 146（+0）
 
 
 ---

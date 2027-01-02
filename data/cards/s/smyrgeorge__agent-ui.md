@@ -2,9 +2,9 @@
 
 ⭐ 35 · Emacs Lisp · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/smyrgeorge/agent-ui) · 个人维护
 
-**为 Emacs 中编码 agent 提供画布式工作可视化的包**
+**给 Emacs 中 coding agent 提供实时画布的包**
 
-Agent UI 是一个 Emacs Lisp 包，为运行在 agent-shell 中的编码 agent 提供会话底部的画布：以进度条、清单、表格、图表、diff、图示等 30 种组件类型就地更新展示 agent 的工作进展，并通过选择、确认、表单等问答组件将用户输入回传到会话提示。驱动方式为 bin/agent-ui 命令（JSON 进出）或 MCP 工具；另支持仓库内提交的项目仪表盘，可导出 SVG/PDF，终端与图形帧均可用。尚未上 MELPA，需从 GitHub 安装，依赖 Emacs 29.1+ 与 agent-shell、vui。
+Emacs Lisp 包，为运行在 agent-shell 中的编码 agent 在会话窗格底部提供一个画布：以进度条、清单、表格、图表、diff、图示和提问等 30 种组件实时展示 agent 工作过程，用户的回答回写进会话提示。通过 bin/agent-ui 命令行（JSON 进出）或 MCP 工具驱动，经 emacsclient 到达 Emacs 服务端。依赖 Emacs 29.1+、agent-shell 与 vui；部分组件可选 mmdc、LaTeX、curl、rsvg-convert。尚未上 MELPA，需从 GitHub 安装。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ Agent UI 是一个 Emacs Lisp 包，为运行在 agent-shell 中的编码 agent 
 
 ## 能力要点
 
-- 30 种展示与问答组件，随工作进展就地更新
-- 通过 bin/agent-ui 命令或 MCP 工具驱动，JSON 进出
-- 项目仪表盘以 .el 文件存于仓库，按需打开并定期刷新
-- 每个组件可跟随命令、文件或轮询作为数据源
+- 30 种展示与提问组件，原位更新而非滚出对话
+- 命令行（bin/agent-ui，JSON 进出）与 MCP 工具两种驱动方式
+- 提问组件（choice/confirm/form/rank 等）答案回写会话提示
+- 项目仪表盘以文件形式存于仓库，可导出 PDF
 
 ## 适用场景
 
-- 让编码 agent 在 Emacs 会话中可视化展示计划、构建进度与测试结果
-- 通过选择、表单等方式与 agent 交互确认方案或变更
-- 为项目维护可提交到仓库的服务状态/CI 仪表盘
+- 在 Emacs 中查看 coding agent 的构建进度、测试与计划
+- 通过表单或选项向 agent 回答问题并继续会话
+- 为项目维护一个随仓库提交的仪表盘
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/agent 基础设施
 
 ## 证据(README 行号)
 
 > L5: Agent UI gives a coding agent running in agent-shell a canvas at the
 > L22: - **Driven from the agent's shell** with one command (`bin/agent-ui`, JSON in and out), or as **MCP tools**.
-> L91: - agent-shell and vui, installed
+> L90: - Emacs 29.1 or later, running as a server (`M-x server-start`): the command reaches Emacs through `emacsclient`.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "smyrgeorge/agent-ui 星数(近 14 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 5 --> 37
-    line [7, 10, 19, 23, 25, 24, 26, 27, 28, 30, 31, 32, 34, 35]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-30", "2027-01-01", "2027-01-02"]
+    y-axis "stars" 8 --> 37
+    line [10, 19, 23, 25, 24, 26, 27, 28, 30, 31, 32, 34, 35, 35]
 ```
 
-2026-12-03 7 → 2027-01-01 35（+28）
+2026-12-04 10 → 2027-01-02 35（+25）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dfdc958e921d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `31b35da5ad11` · [字段定义](../../DATASET.md)*

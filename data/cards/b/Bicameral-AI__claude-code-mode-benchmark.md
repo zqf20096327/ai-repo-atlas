@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bicameral-AI/claude-code-mode-benchmark 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-22", "2027-01-01"]
+    title "Bicameral-AI/claude-code-mode-benchmark 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-02"]
     y-axis "stars" 4 --> 7
-    line [5, 6, 5, 5]
+    line [6, 5, 5]
 ```
 
-2026-12-03 5 → 2027-01-01 5（+0）
+2026-12-04 6 → 2027-01-02 5（-1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ysyx2008/SailFish) · [官网](http://www.sfterm.com) · 个人维护 · 中文 README
 
-**桌面个人秘书智能体：主动联系你、记住你并操作电脑**
+**个人桌面 AI 秘书：操作电脑、主动触达、记忆用户**
 
-基于 Electron 的桌面 AI 智能体，定位为个人秘书而非纯聊天工具：提供任务与 Reach 两种工作入口，支持三层记忆与本地知识库、本地与 SSH 终端执行、浏览器桥接、计算机操作、邮件/日历/Office 文档处理，以及通过微信、钉钉、飞书、企业微信、Slack、Telegram 和网页多渠道主动联系用户。产品不内置模型，需自带 API key（要求 Function Calling），支持本地 Ollama；提供 CLI 无头模式与沙箱隔离；官方仅提供 macOS 与 Windows 包，无 Linux 桌面版；采用 AGPL v3 与商业许可双授权。
+基于 Electron 的桌面智能体应用，定位为个人秘书而非纯聊天机器人。功能覆盖本地/SSH 终端操作、文件管理、浏览器桥接控制、Computer Use、三级记忆与本地知识库、待办/联系人/邮件/日历/办公文档技能，以及通过微信、钉钉、飞书、Slack、Telegram 等多渠道主动触达。不内置模型，需自备 API key，要求模型支持 Function Calling；支持本地 Ollama 离线运行。提供 macOS/Windows 安装包与无头 CLI，无官方 Linux 桌面版。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 三层记忆 + 本地知识库，文档留在本机按需检索
-- 本地/SSH 终端、浏览器桥接与 Computer Use 操作桌面应用
-- Awaken + Watch 主动监控并通过多 IM 渠道主动联系用户
-- sailfish CLI 无头运行，--sandbox 隔离运行时数据
+- 本地/SSH 终端、文件管理、浏览器桥接与 Computer Use 电脑操作能力
+- 三级记忆 + 本地知识库，文档保留在本机
+- Awaken/Watch 主动监控与多渠道触达（微信/钉钉/飞书/Slack/Telegram/Web）
+- sailfish CLI 无头运行，支持 --sandbox 隔离
 
 ## 适用场景
 
-- 让 AI 助手代为执行本地命令、读写文件和远程服务器操作
-- 通过微信/钉钉等 IM 与同一秘书继续对话并接收主动推送
-- 用自然语言生成 Word/Excel/PPT/PDF 办公文档
-- 内网或离线环境下配合私有模型与本地 Ollama 使用
+- 让 AI 直接操作我的电脑：跑命令、读写文件、控制浏览器
+- 通过微信/钉钉等 IM 随时联系我的秘书并接收主动提醒
+- 内网或离线环境下用本地模型运行桌面智能体
+- 用自然语言安排待办、邮件、日历与办公文档工作
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `Agent 记忆` · 领域:Agent 开发
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L29: SailFish isn't a chatbot waiting for commands. It's a **personal secretary** living on your desktop — with its own 
 > L131: SailFish does not ship a model — you bring an API key. Settings include one-click presets; configure several and s
-> L187: The desktop app (Electron) and the CLI share one backend. The UI renders; sessions, memory, and tool execution liv
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ysyx2008/SailFish 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-23", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-23", "2027-01-02"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-12-03 26 → 2027-01-01 27（+1）
+2026-12-04 26 → 2027-01-02 27（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f15a280e3c51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `dd62f1ced880` · [字段定义](../../DATASET.md)*

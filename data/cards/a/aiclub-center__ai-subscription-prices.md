@@ -46,13 +46,13 @@ AI CLUB 公开数据镜像仓库：每日由 GitHub Actions 自动抓取更新�
 
 ```mermaid
 xychart-beta
-    title "aiclub-center/ai-subscription-prices 星数(近 2 点)"
-    x-axis ["2026-12-27", "2027-01-01"]
+    title "aiclub-center/ai-subscription-prices 星数(近 3 点)"
+    x-axis ["2026-12-27", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-27 3 → 2027-01-01 4（+1）
+2026-12-27 3 → 2027-01-02 4（+1）
 
 
 ---

@@ -46,12 +46,12 @@ Agent Wiki 是一个纯 markdown 文件构成的知识库（vault），配一个
 ```mermaid
 xychart-beta
     title "TacoTakumi/agent-wiki 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-12-03 57 → 2027-01-01 57（+0）
+2026-12-04 57 → 2027-01-02 57（+0）
 
 
 ---

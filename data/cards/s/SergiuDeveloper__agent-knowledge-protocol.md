@@ -40,6 +40,18 @@ AKP 是一个连接 AI agent 与多个独立知识提供方的开放协议：age
 > L6:  An open protocol that connects AI agents to many independent knowledge providers.
 > L33: This repository is the **provider kit** 🧰: everything you need to serve facts to the network and be cited every tim
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SergiuDeveloper/agent-knowledge-protocol 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c9958076273a` · [字段定义](../../DATASET.md)*

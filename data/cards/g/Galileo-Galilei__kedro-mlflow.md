@@ -45,12 +45,12 @@ kedro-mlflow 是一个 Kedro 插件，将 MLflow 能力集成进 Kedro 项目：
 ```mermaid
 xychart-beta
     title "Galileo-Galilei/kedro-mlflow 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 237 --> 239
     line [238, 238]
 ```
 
-2026-12-02 238 → 2027-01-01 238（+0）
+2026-12-03 238 → 2027-01-02 238（+0）
 
 
 ---

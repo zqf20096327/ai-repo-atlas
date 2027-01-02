@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gyozahq/knowledge-factory 星数(近 2 点)"
-    x-axis ["2026-12-25", "2027-01-01"]
+    title "gyozahq/knowledge-factory 星数(近 3 点)"
+    x-axis ["2026-12-25", "2027-01-01", "2027-01-02"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-25 6 → 2027-01-01 7（+1）
+2026-12-25 6 → 2027-01-02 7（+1）
 
 
 ---

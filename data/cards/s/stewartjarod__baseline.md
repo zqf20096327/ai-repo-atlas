@@ -46,12 +46,12 @@ Rust 编写的单二进制 CI 工具，通过 baseline.toml 配置强制团队�
 ```mermaid
 xychart-beta
     title "stewartjarod/baseline 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-03 11 → 2027-01-01 11（+0）
+2026-12-04 11 → 2027-01-02 11（+0）
 
 
 ---

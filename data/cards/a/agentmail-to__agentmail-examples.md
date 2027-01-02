@@ -45,13 +45,13 @@ AgentMail（面向 AI agent 的邮件 API）官方维护的示例仓库：提供
 
 ```mermaid
 xychart-beta
-    title "agentmail-to/agentmail-examples 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-21", "2027-01-01"]
+    title "agentmail-to/agentmail-examples 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-21", "2027-01-01", "2027-01-02"]
     y-axis "stars" 45 --> 50
-    line [46, 47, 48, 49]
+    line [46, 47, 48, 49, 49]
 ```
 
-2026-12-03 46 → 2027-01-01 49（+3）
+2026-12-04 46 → 2027-01-02 49（+3）
 
 
 ---

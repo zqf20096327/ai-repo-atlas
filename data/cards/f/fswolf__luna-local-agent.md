@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/fswolf/luna-local-agent) · [官网](https://github.com/fswolf/luna-local-agent/wiki) · 个人维护
 
-**全本地多模型协作的语音 AI 伴侣/家庭助手**
+**全本地多模型 AI agent：语音、视觉、记忆与工具执行**
 
-由多个本地模型协同构成的家庭常驻 agent：聊天模型生成回复并选择工具，小模型分别负责语音识别、合成、图像理解、语义检索与相关性排序，全部运行在本机（LM Studio 或 llama.cpp）。harness 在会话间维护状态：事实存储、对话笔记、从错误中提炼的经验、情绪值、家庭成员身份。工具带审批机制（文件、命令、邮件、家庭自动化、MCP 服务器）。每轮保留推理过程与逐 token 概率的可视化。默认猫娘人设可切换为助手/伴侣/主播预设。
+在本地运行多个小模型协作的常驻 agent：主聊天模型生成回复并选工具，旁路模型处理语音转文字、文字转语音、图像、语义搜索与相关性排序；harness 在会话间维护事实、笔记、教训、情绪值与家庭成员身份。工具覆盖文件、命令、邮件、网络研究、Home Assistant 与 MCP 服务器，每步需用户批准。逐 token 概率与推理记录可实时查看。默认角色为带 Live2D/VRM 立绘的猫娘，预设可切换为助手/伴侣/主播。通过 LM Studio 或 llama.cpp 调模型，桌面应用或源码安装，Linux 优先。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多本地模型分工：聊天、语音识别（Faster-Whisper）、TTS（Kokoro）、视觉、语义检索
-- 逐 token 概率、推理草稿与异常回合标记的实时检视
-- 工具调用需逐项批准，默认关闭 shell/邮件等高危工具
-- 情绪值系统影响回复语气与 Live2D/VRM 形象表情，且不改变工具执行
+- 多本地模型协作：Whisper 语音识别、Kokoro TTS、视觉与语义搜索各由独立模型承担
+- SQLite 长期记忆库带浏览器编辑器，按说话人区分记忆
+- 逐 token 概率、推理暂存与实时监控的可解释性视图
+- 工具执行需审批，含 MCP 生态接入与 Home Assistant 家居控制
 
 ## 适用场景
 
-- 在全屋部署一个本地语音助手，识别不同家庭成员并隔离各自记忆
-- 通过 Home Assistant 控制灯光、插座、温控器等智能家居
-- 让 agent 管理日历、邮件、提醒与本地知识库检索
-- 直播/陪伴场景：Live2D 形象、TTS 读弹幕、下棋玩游戏
+- 在家中部署本地语音助手，控制灯光、插座和恒温器
+- 研究 agent 的推理过程与 token 级置信度
+- 搭建带情绪状态与长期记忆的桌面 AI 伴侣
+- 通过手机或平板在房间间走动对话
 
 ## 场景标签
 
-`语音 Agent` `知识库管理` `AI 助手` · 领域:对话与助手
+`语音 Agent` `AI 助手` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: Luna isn't one model. A chat model generates the replies and picks the
+> L54: - LM Studio or llama.cpp: the local model. Any model with tool calling should work; the installer picks one for you
 > L91: Everything runs locally. No cloud APIs required.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "fswolf/luna-local-agent 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2027-01-01"]
+    title "fswolf/luna-local-agent 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-01", "2027-01-02"]
     y-axis "stars" 29 --> 40
-    line [30, 31, 39]
+    line [30, 31, 39, 39]
 ```
 
-2026-12-02 30 → 2027-01-01 39（+9）
+2026-12-03 30 → 2027-01-02 39（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `9ffb3adb9f5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `60a5b94f8bab` · [字段定义](../../DATASET.md)*

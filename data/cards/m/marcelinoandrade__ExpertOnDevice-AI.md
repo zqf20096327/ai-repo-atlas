@@ -41,6 +41,18 @@
 > L16: This is **edge orchestration**, not an on-device LLM. The ESP32 holds the microphone, display, battery policy, SD a
 > L64: Cloud is Architecture A (default). Architecture B is your own gateway: same POST from the ESP32, Whisper + LLM on y
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marcelinoandrade/ExpertOnDevice-AI 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2027-01-01 11 → 2027-01-02 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a080241383b1` · [字段定义](../../DATASET.md)*

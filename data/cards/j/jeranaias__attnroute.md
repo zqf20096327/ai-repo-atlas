@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jeranaias/attnroute) · 个人维护
 
-**为 Claude Code 提供上下文路由与成本测量的本地钩子套件**
+**本地面板查看 Claude Code 用量与成本并减少浪费**
 
-attnroute 是面向 Claude Code 的本地零外发钩子套件，通过注意力追踪、热衰减、共激活学习与 PageRank 依赖图对文件做分级注入（HOT/WARM/COLD），压缩上下文体积；附带 4 个行为插件（VerifyFirst 读后写检查、LoopBreaker 循环检测、BurnRate 令牌预算、ContextGuard 压缩恢复），并提供 session_state 压缩回执、read_ledger 去重、output_cap 输出截断及基于真实转录的账单对比测量。Python 3.10+，核心零依赖，MIT 许可。
+读取 Claude Code 在本地保存的会话记录，生成本地仪表盘展示按日、模型、项目的成本构成，指出具体浪费项（如昂贵模型上的子代理、闲置至缓存过期的会话、过大的上下文）。通过 hooks 缩长命令输出、在上下文压缩后恢复决策笔记，并提供跨 MCP 应用共享的笔记。无网络连接、无依赖，仅需 Python 3.10+。带随机化对照的节省测量脚本。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ attnroute 是面向 Claude Code 的本地零外发钩子套件，通过注意力
 
 ## 能力要点
 
-- 4 个自动运行的行为插件：VerifyFirst、LoopBreaker、BurnRate、ContextGuard
-- BM25/语义/依赖图/关键词多级搜索策略，无依赖时优雅降级
-- attnroute savings 基于真实 Claude 转录对比 treated vs baseline 账单用量（95% CI）
-- 零网络外发（no_egress.py），所有状态保存在本地
+- 按日/模型/项目的成本报告，单独区分用户会话与子代理
+- 缩短长命令输出：保留首尾、完整文本保留一天，退出码不变
+- 上下文压缩后恢复决策笔记、编辑文件与最近测试结果
+- 提供 MCP server，可在 Cursor/Codex/Claude Desktop 等应用中配置
 
 ## 适用场景
 
-- 在大型代码库上减少 Claude Code 的令牌消耗与文件搜索开销
-- 压缩后自动恢复工作文件集，防止 /compact 丢失关键规则
-- 团队共享多会话状态看板（board/team CLI）
-- 测量上下文管理工具对实际账单的影响
+- 查看 Claude Code 花费在哪些模型和项目上
+- 定位子代理、闲置会话等具体浪费项并调整设置
+- 在多个 AI 编码工具间共享项目决策笔记
 
 ## 场景标签
 
-`编码 Agent` `LLM 可观测性` · 领域:编码与开发
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L76: attnroute is a **local, zero-egress hook suite for Claude Code** that combines intelligent context routing, behavio
-> L79: - **Smart context routing**: Tracks working memory with heat decay, repo-scoped co-activation learning, structural 
+> L17: That reads the transcripts Claude Code already keeps on your computer and shows what they cost.
+> L74: ||Spend report|Notes|Shorter output|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jeranaias/attnroute 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-03 29 → 2027-01-01 29（+0）
+2026-12-04 29 → 2027-01-02 29（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5ce8b1612c38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7b6da70044e7` · [字段定义](../../DATASET.md)*

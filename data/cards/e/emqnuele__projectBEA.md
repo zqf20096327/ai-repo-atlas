@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/emqnuele/projectBEA) · [官网](https://projectbea.emqnuele.dev/) · 个人维护
 
-**常驻 AI 人格引擎：跨 Discord/Telegram/Twitch/Minecraft 用同一个记忆陪伴交互**
+**跨 Discord/Telegram/Twitch/Minecraft 的常驻 AI 人格引擎**
 
-以长驻进程运行单一角色（默认 Bea），把各平台输入汇为一条感知总线，由注意力机制按批次决定回应、工具调用或忽略。记忆层包含本地嵌入检索的日记、人物卡片与夜间自我巩固，全部存于单个 SQLite 文件。输出侧提供 10 种语音引擎与 10 种转录器（部分本地无 GPU 运行）、三种直播形象后端（PNG/VRM/VTube Studio），以及 FastAPI + React 的管理面板。支持脚本一键安装与带记忆合并的更新流程。
+以单个长驻进程运行一个角色（默认 Bea）：各平台消息汇聚为统一感知流，经优先级注意力门控决定回应与否，LLM 按批调用而非逐条调用；记忆层含本地嵌入日记、人物卡片与夜间自省（self-lore），全部存于单个 SQLite 文件。输出端支持 10 种语音引擎与 11 种转录器（部分可本地运行、无需 GPU 与 key）、三种直播头像后端（PNG/VRM 3D/VTube Studio），以及通过 BeaCraft 客户端模组在原版服务器上以普通玩家身份行动的 Minecraft 技能。技能插件体系由所有者运行时开关，角色文件可随版本更新合并保留。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 跨平台的单一感知总线与注意力批次调用，聊天繁忙时成本不随消息数线性增长
-- 本地嵌入日记检索与夜间 self-lore 巩固，记忆无需 API 调用
-- 10 种语音引擎/10 种转录器，含本地无 GPU 选项与语音混音工作台
-- 技能插件系统：Discord/Telegram/Twitch/YouTube/Minecraft/屏幕观看/OBS 导演等按需开关
+- 单一感知总线与注意力门控：每批感知一次模型调用
+- 本地嵌入记忆（日记/人物卡/夜间自省）存于单个 SQLite 文件
+- 10 种语音引擎 + 11 种转录器，其中 3 种语音、4 种转录可本地无 GPU 运行
+- Minecraft 技能经 BeaCraft 模组在原版服务器模拟真实玩家
 
 ## 适用场景
 
-- 在直播中运行一个能语音互动、控制 OBS 场景的 AI 虚拟主播
-- 让 AI 角色作为普通玩家加入 Minecraft 原版服务器一起玩
-- 在 Discord/Telegram 与一个跨平台共享记忆的 AI 伙伴长期聊天
+- 打造跨多平台共享同一记忆的 AI 主播/虚拟主播
+- 让 AI 以玩家身份加入原版 Minecraft 服务器与人互动
+- 在 Discord/Telegram 社群里维护一个常驻人格角色
+- 本地语音与转录方案驱动离线或无 key 环境
 
 ## 场景标签
 
-`聊天机器人` `语音合成` `语音 Agent` · 领域:对话与助手
+`聊天机器人` `语音合成` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  An always-on AI persona engine for Discord, Telegram, Twitch, YouTube and Minecraft.
-> L23: ProjectBEA runs one character, Bea by default, as a long-lived process. It does
-> L25: to do, and acts.
+> L37: - **Input.** Twitch and YouTube chat, Discord text and voice, Telegram, Minecraft events,
+> L294: A **skill** is a plugin that can perceive, expose tools, add prompt rules and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "emqnuele/projectBEA 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-16", "2026-12-24", "2026-12-31", "2027-01-01"]
+    title "emqnuele/projectBEA 星数(近 6 点)"
+    x-axis ["2026-12-04", "2026-12-16", "2026-12-24", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 33 --> 41
-    line [34, 36, 37, 38, 40]
+    line [34, 36, 37, 38, 40, 40]
 ```
 
-2026-12-03 34 → 2027-01-01 40（+6）
+2026-12-04 34 → 2027-01-02 40（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c93e0a2dcaab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6729f3fa2e08` · [字段定义](../../DATASET.md)*

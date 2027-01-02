@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zeusolimpiano749-bot/virtual-card-bin-avs-3ds-beginner-dictionary.md 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "zeusolimpiano749-bot/virtual-card-bin-avs-3ds-beginner-dictionary.md 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 7 --> 17
-    line [8, 16]
+    line [8, 16, 16]
 ```
 
-2026-12-31 8 → 2027-01-01 16（+8）
+2026-12-31 8 → 2027-01-02 16（+8）
 
 
 ---

@@ -42,6 +42,18 @@
 > L23: - **模型庫**：封面卡片牆、搜尋、收藏、標籤、備註、基礎模型篩選；改名、移動、刪除、設為封面、找重複檔案、檢查更新。左側可以切換成按資料夾、作者或類型（style、character、concept…）瀏覽。支援 LoRA、C
 > L28: - **節點「LoRA Loader Plus」**：一個節點載入多個 LoRA，直接在節點上搜尋、開關、調強度、排序。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "acer1204/ComfyUI-CivitAI-Manager-Plus 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2027-01-01 6 → 2027-01-02 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `1209b46964ae` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 43 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/cyrus-cai/notchi) · [官网](https://notch.website/) · 个人维护
 
-**Mac 用户在刘海/菜单栏使用的个人 AI 助手应用**
+**macOS 刘海中的个人 AI 助手，数据本地可控**
 
-Notchi 是一款开源 macOS 应用，驻留在菜单栏/刘海位置，用户可直接向其提问：联网搜索回答、追问保留上文、统一会话记忆、按时间文本生成提醒事项、数字以图表呈现，并可执行系统命令完成任务。通过 BYOK（自带 API key）直连用户自己的模型服务商，聊天与记忆数据保留在本地，无需注册，设置中的 Audit 页面列出其发出的每个请求。通过 Homebrew cask 安装，MIT 许可。
+Notchi 是一款开源的 macOS 菜单栏/刘海位应用，提供问答（可联网搜索）、追问续接、统一对话线程与上下文记忆、提醒事项写入、图表化回答，以及把项目任务交给 Codex、Claude Code、Cursor 等编码 Agent 的入口；还能调用 Mac 系统命令自行完成任务。数据方面聊天与记忆保存在本地，无需注册，用户自带模型 provider 的 key 直连，Settings 中可审计发出的模型、语音输入、更新及 Telegram/飞书请求。通过 Homebrew cask 安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Notchi 是一款开源 macOS 应用，驻留在菜单栏/刘海位置，用户�
 
 ## 能力要点
 
-- 驻留 Mac 刘海/菜单栏的问答入口，支持联网搜索与追问上下文
-- 将含时间的文本转为提醒事项，数字答案渲染为图表
-- 可调用系统命令自主完成任务
-- 本地数据存储、无注册、自带 API key、请求可审计
+- 对话、记忆与聊天数据保留在本地 Mac，无需注册
+- 自带 key 直连模型 provider，请求可在 Settings→Audit 中审计
+- 提醒事项识别（含时间的行转入 Reminders）与图表化回答
+- 可把项目移交给 Codex / Claude Code / Cursor 等 Agent 并运行系统命令
 
 ## 适用场景
 
-- 在菜单栏随时向 AI 提问并保留会话记忆
-- 把带时间的指令快速变成系统提醒
-- 把项目任务交给 Codex/Claude Code/Cursor 等 agent 处理
-- 在不经过第三方中转的情况下直连自己的模型服务商
+- 在 Mac 刘海处随手提问并联网搜索答案
+- 用一句话把带时间的待办写入系统提醒事项
+- 把一个项目文件夹交给编码 Agent 跑任务
+- 需要一个数据不出本机、可审计请求的个人 AI 入口
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: **Your personal AI, 100% in your control.** Born in the Mac notch — now beyond it.
 > L46: **Agents** — Hand a project to Codex, Claude Code or Cursor
-> L58: - **Bring your own key** — Connect your model provider directly, without Notchi in between
+> L56: - **Local data** — Chats and memory stay on your Mac
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cyrus-cai/notchi 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-21", "2026-12-28", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-21", "2026-12-28", "2026-12-31", "2027-01-02"]
     y-axis "stars" 38 --> 44
     line [39, 40, 41, 42, 43, 43]
 ```
 
-2026-12-03 39 → 2027-01-01 43（+4）
+2026-12-04 39 → 2027-01-02 43（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `bdd81728f320` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bac30afbfb7a` · [字段定义](../../DATASET.md)*

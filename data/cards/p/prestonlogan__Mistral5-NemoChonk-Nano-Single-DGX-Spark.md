@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark 星数(近 5 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30", "2027-01-01"]
+    title "prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark 星数(近 6 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 4 --> 16
-    line [5, 7, 9, 12, 15]
+    line [5, 7, 9, 12, 15, 15]
 ```
 
-2026-12-23 5 → 2027-01-01 15（+10）
+2026-12-23 5 → 2027-01-02 15（+10）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VectifyAI/ChatIndex 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 180 --> 183
-    line [181, 182, 182]
+    title "VectifyAI/ChatIndex 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 181 --> 183
+    line [182, 182]
 ```
 
-2026-12-03 181 → 2027-01-01 182（+1）
+2026-12-04 182 → 2027-01-02 182（+0）
 
 
 ---

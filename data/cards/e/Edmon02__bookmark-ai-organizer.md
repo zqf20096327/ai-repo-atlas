@@ -45,12 +45,12 @@ Manifest V3 Chrome 扩展：通过用户选择的 LLM 供应商（OpenRouter/Ope
 ```mermaid
 xychart-beta
     title "Edmon02/bookmark-ai-organizer 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-03 25 → 2027-01-01 25（+0）
+2026-12-04 25 → 2027-01-02 25（+0）
 
 
 ---

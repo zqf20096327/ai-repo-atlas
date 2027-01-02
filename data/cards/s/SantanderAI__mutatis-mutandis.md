@@ -46,12 +46,12 @@ Santander AI Lab 与比萨大学论文《Mutatis Mutandis: Revisiting the Compar
 ```mermaid
 xychart-beta
     title "SantanderAI/mutatis-mutandis 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-10", "2027-01-02"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-12-03 25 → 2027-01-01 26（+1）
+2026-12-04 25 → 2027-01-02 26（+1）
 
 
 ---

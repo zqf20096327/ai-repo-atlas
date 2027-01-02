@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Muhannad-Khaled/Agentic-AI-Design-Patterns 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-21", "2026-12-25", "2027-01-01"]
+    title "Muhannad-Khaled/Agentic-AI-Design-Patterns 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-21", "2026-12-25", "2027-01-02"]
     y-axis "stars" 36 --> 39
-    line [37, 38, 37, 38, 38]
+    line [38, 37, 38, 38]
 ```
 
-2026-12-03 37 → 2027-01-01 38（+1）
+2026-12-04 38 → 2027-01-02 38（+0）
 
 
 ---

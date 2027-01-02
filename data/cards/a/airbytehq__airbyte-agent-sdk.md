@@ -44,13 +44,13 @@ Airbyte 公司维护的 Python SDK：将 50+ 第三方 API 连接器封装为带
 
 ```mermaid
 xychart-beta
-    title "airbytehq/airbyte-agent-sdk 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-22", "2027-01-01"]
-    y-axis "stars" 136 --> 141
-    line [137, 139, 140, 140]
+    title "airbytehq/airbyte-agent-sdk 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-02"]
+    y-axis "stars" 138 --> 141
+    line [139, 140, 140]
 ```
 
-2026-12-03 137 → 2027-01-01 140（+3）
+2026-12-04 139 → 2027-01-02 140（+1）
 
 
 ---

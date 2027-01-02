@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）的供应商管理插件，替换内置 Models 设置�
 ```mermaid
 xychart-beta
     title "realchendahuang/dsh-provider-studio 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-03 12 → 2027-01-01 12（+0）
+2026-12-04 12 → 2027-01-02 12（+0）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "guoxun/AgenticRec 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    title "guoxun/AgenticRec 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
 ```
 
-2026-12-03 48 → 2027-01-01 49（+1）
+2026-12-04 49 → 2027-01-02 49（+0）
 
 
 ---

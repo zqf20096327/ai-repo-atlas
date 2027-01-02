@@ -40,6 +40,18 @@
 > L19: ## 怎么用 / How to use
 > L31: - 真实去重 / Real counts, deduplicated
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aether-quill05/tokenbigking-prices 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bba89fa5651f` · [字段定义](../../DATASET.md)*

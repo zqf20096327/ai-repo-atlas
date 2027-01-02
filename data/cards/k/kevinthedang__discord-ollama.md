@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kevinthedang/discord-ollama 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-10", "2027-01-01"]
-    y-axis "stars" 195 --> 199
-    line [198, 197, 196, 196]
+    title "kevinthedang/discord-ollama 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-10", "2027-01-02"]
+    y-axis "stars" 195 --> 198
+    line [197, 196, 196]
 ```
 
-2026-12-02 198 → 2027-01-01 196（-2）
+2026-12-03 197 → 2027-01-02 196（-1）
 
 
 ---

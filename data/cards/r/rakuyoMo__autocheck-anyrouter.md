@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rakuyoMo/autocheck-anyrouter 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-17", "2027-01-01"]
+    title "rakuyoMo/autocheck-anyrouter 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-17", "2027-01-02"]
     y-axis "stars" 32 --> 35
-    line [33, 34, 33, 33]
+    line [34, 33, 33]
 ```
 
-2026-12-03 33 → 2027-01-01 33（+0）
+2026-12-04 34 → 2027-01-02 33（-1）
 
 
 ---

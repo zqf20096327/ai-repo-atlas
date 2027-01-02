@@ -41,6 +41,18 @@
 > L26: - **It really uses the computer.** This is computer use with your own apps, not a chat window. It works them throug
 > L29: - **Any model, on almost any computer.** Thinking, listening and speaking each run on your computer or with an API 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kshafeekm/mindspace 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1cf523b156c7` · [字段定义](../../DATASET.md)*

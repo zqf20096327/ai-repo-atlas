@@ -42,6 +42,18 @@
 > L29: The landscape moves too fast to manage manually. EnvHaven ships with 17 AI CLI tools (Claude Code, OpenCode, Codex,
 > L96: ### AI Coding Agents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "envhaven/envhaven 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2027-01-01 28 → 2027-01-02 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `2580f133e433` · [字段定义](../../DATASET.md)*

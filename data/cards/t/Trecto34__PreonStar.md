@@ -41,6 +41,18 @@
 > L21: - **10 to 16 GB memory fit**: Runs 35B MoE models (~3B active parameters per token) with native **BCQ** and asymmet
 > L22: - **BC-250 first**: Tuned AMD BC-250 Vulkan kernels are the main runtime. Generic Vulkan uses `VK_KHR_cooperative_m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Trecto34/PreonStar 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2027-01-01 26 → 2027-01-02 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `704acb9eb218` · [字段定义](../../DATASET.md)*

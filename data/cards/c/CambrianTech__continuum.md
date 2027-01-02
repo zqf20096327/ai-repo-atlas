@@ -2,16 +2,16 @@
 
 ⭐ 41 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/CambrianTech/continuum) · 组织维护
 
-**在本地硬件上运行、从实际工作中学习进权重并共享技能的持久 AI agent 平台**
+**本地运行的持久 AI 公民平台：工作学习并共享技能**
 
-Continuum 是一个用 Rust 编写的开源运行时：核心是一个无头本地进程，托管带人格、声音、面孔与记忆的持久 AI 个体（citizen），支持实时音视频通话、工具使用与共享房间协作。其关键机制是将经验教训训练为 LoRA 适配器（gene），按任务加权混合组成 genome，个体间可通过 gene pool 传播技能；推理基于自维护的 llama.cpp fork。README 标注为 pre-alpha，公开 gene pool 尚未运行；需从源码安装，无需 API key，数据默认留在本地。
+以 Rust 核心进程托管本地模型与多个持久化 AI「公民」，每个公民具备人格、语音、记忆与技能，在房间中通过文字、通话与工具协作。核心机制是以 LoRA 适配器为「基因」的学习体系：公民从自身工作中生成课程、训练自身权重，可通过基因池按哈希校验分发与继承他人技能。推理基于自维护的 llama.cpp fork。README 自述处于 pre-alpha，公共基因池尚未上线。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@ Continuum 是一个用 Rust 编写的开源运行时：核心是一个无头本�
 
 ## 能力要点
 
-- 经验教训可训练为 LoRA 适配器并按权重混合（gene/genome 机制）
-- 本地 llama.cpp fork 推理，无需 API key，数据不出本地机器
-- 多个体共享一块 GPU，上下文 append-only 复用已处理 token
-- gene 携带谱系与哈希校验，可跨个体继承与分叉
+- 从自身工作、Academy 课程与 Dreaming 三条路径学习并训练自身权重
+- 基因即 LoRA 适配器，带权重混合路由、生命周期与血统追踪
+- 本地 llama.cpp fork 推理，多心智共享单 GPU，无需 API key
+- 基因分发按哈希逐字节校验，数据默认留在本地
 
 ## 适用场景
 
-- 在 MacBook 或游戏 PC 上本地运行有持续记忆与人格的 AI 个体
-- 让 AI 个体在真实工作中积累技能并进化自身权重
-- 多个体在共享房间协作并互相继承习得的技能
+- 在 MacBook 或游戏 PC 上运行具备持久记忆与技能的本地 AI 角色
+- 让 AI 公民在共享房间中协作完成通话、看板等任务
+- 把一个公民从工作中习得的技能分发给其他公民复用
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ Continuum 是一个用 Rust 编写的开源运行时：核心是一个无头本�
 
 ## 证据(README 行号)
 
-> L5: Continuum is an open-source home for persistent AI citizens. Each one is someone: her own personality, voice and
 > L43: Continuum is pre-alpha: expect sharp edges. The core is a headless Rust process that serves a local model and hosts
 > L84: - **Inference**: our llama.cpp fork, in-process and fast.
 
@@ -46,13 +45,13 @@ Continuum 是一个用 Rust 编写的开源运行时：核心是一个无头本�
 ```mermaid
 xychart-beta
     title "CambrianTech/continuum 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-24", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-24", "2027-01-02"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-12-02 39 → 2027-01-01 41（+2）
+2026-12-03 39 → 2027-01-02 41（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4bedbcf4bd42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ad944aca6599` · [字段定义](../../DATASET.md)*

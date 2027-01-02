@@ -45,12 +45,12 @@ Western 大学 OC2 实验室发布的 IEEE ICC 2022 论文配套代码：用 CNN
 ```mermaid
 xychart-beta
     title "Western-OC2-Lab/Intrusion-Detection-System-Using-CNN-and-Transfer-Learning 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-25", "2027-01-02"]
     y-axis "stars" 206 --> 209
     line [207, 208, 208]
 ```
 
-2026-12-02 207 → 2027-01-01 208（+1）
+2026-12-03 207 → 2027-01-02 208（+1）
 
 
 ---

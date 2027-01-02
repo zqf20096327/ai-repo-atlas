@@ -47,12 +47,12 @@ Etica Build 维护的开源 agent 模板库，收录 52 个覆盖单一职能的
 ```mermaid
 xychart-beta
     title "eticastudio/agents-in-production 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

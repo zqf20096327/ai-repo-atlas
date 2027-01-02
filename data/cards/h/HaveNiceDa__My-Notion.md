@@ -45,12 +45,12 @@ pnpm monorepo 工程的定制化个人 Notion：Web 端为 Next.js + Convex + Cl
 ```mermaid
 xychart-beta
     title "HaveNiceDa/My-Notion 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-03 13 → 2027-01-01 13（+0）
+2026-12-04 13 → 2027-01-02 13（+0）
 
 
 ---

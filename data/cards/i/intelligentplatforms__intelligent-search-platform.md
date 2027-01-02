@@ -40,6 +40,18 @@
 > L13: A self-contained search backend that indexes content from REST APIs, websites (sitemap, followed links or a single 
 > L121: ISP fuses BM25 lexical and cosine-similarity semantic results using **Reciprocal Rank Fusion**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "intelligentplatforms/intelligent-search-platform 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
+```
+
+2027-01-01 50 → 2027-01-02 50（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6c4483023831` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaojie-yahu/xiaozhi-esp32-music-wechat 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-16", "2027-01-01"]
+    title "xiaojie-yahu/xiaozhi-esp32-music-wechat 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-16", "2027-01-01", "2027-01-02"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-03 10 → 2027-01-01 12（+2）
+2026-12-04 10 → 2027-01-02 12（+2）
 
 
 ---

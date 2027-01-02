@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/priyankark/phonepi-mcp) · [官网](https://www.phonepimcp.com/) · 个人维护
 
-**让 AI 助手远程操控手机的 MCP 服务器与配套应用**
+**MCP 服务器+手机伴生应用：让桌面 AI 工具远程操作手机**
 
-由 MCP 服务器与手机配套应用组成的项目：通过 Model Context Protocol 让 Cursor、Claude Desktop 等 MCP 客户端以自然语言执行 23+ 种手机操作，包括联系人与短信管理、通话发起、剪贴板共享、通知、电池状态、定时提醒与远程查找手机。服务器本地自托管，应用与服务器经由本地网络或 VPN 连接，无第三方远程服务器；Android 1.0.1+ 支持后台连接，iOS 需保持应用前台。详细文档在 phonepimcp.com。
+由 MCP 服务器与手机伴生应用组成的工具集：桌面端 MCP 服务器通过本地网络与手机应用配对，向 Cursor、Claude Desktop 等 MCP 客户端暴露 23+ 个工具，覆盖短信、电话、联系人、剪贴板、通知、电量查询、找手机响铃等设备操作。服务器完全本地托管、开源，仅接受私有网络/回环/Tailscale 地址连接；手机链路未加密，需自行配置 IP 白名单或 Tailscale。安装与详细文档位于 phonepimcp.com。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 23+ 种手机直接操作（短信/通话/联系人/剪贴板/通知/电池等）
-- 服务器本地自托管，应用与服务器经本地网络或 VPN 连接
-- Android 支持后台服务并在网络切换后自动重连
-- 短信采用手机端确认发送机制，composer 启动不代表送达
+- 通过 MCP 协议向桌面 AI 客户端暴露 23+ 个手机操作工具
+- 服务器本地托管、全开源，无第三方远程服务器参与连接
+- 仅接受私有网络/回环/Tailscale 连接，支持 PHONEPI_ALLOWED_IPS/HOST 白名单
+- Android 支持后台服务保持连接，断线后自动重试
 
 ## 适用场景
 
-- 通过 Cursor/Claude Desktop 用自然语言操作手机
-- 跨设备共享剪贴板与内容
-- 远程查看电池状态、定位查找手机
-- 让 AI 助手管理联系人、提醒与定时器
+- 在 Cursor 或 Claude Desktop 里用自然语言给手机发短信、打电话
+- 通过 AI 助手查手机电量、设置提醒、查找手机位置
+- 在桌面与手机之间共享剪贴板和笔记片段
 
 ## 场景标签
 
@@ -38,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L1: # PhonePi MCP: Turn your phone into a toolbox for AI assistants using Model Context Protocol
 > L3: A powerful MCP server and companion app that allows you to manage and control your phone remotely using natural lang
+> L19: - You are completely in charge around hosting the MCP server locally. The code is completely open source.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "priyankark/phonepi-mcp 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-12-03 40 → 2027-01-01 40（+0）
+2026-12-04 40 → 2027-01-02 40（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `75f481e214ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6342393623ca` · [字段定义](../../DATASET.md)*

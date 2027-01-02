@@ -45,13 +45,13 @@ Montis.icu 围绕 Intervals.icu 运动员数据构建确定性耐力训练引擎
 
 ```mermaid
 xychart-beta
-    title "revo2wheels/intervalsicugptcoach-public 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    title "revo2wheels/intervalsicugptcoach-public 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
 ```
 
-2026-12-03 52 → 2027-01-01 53（+1）
+2026-12-04 53 → 2027-01-02 53（+0）
 
 
 ---

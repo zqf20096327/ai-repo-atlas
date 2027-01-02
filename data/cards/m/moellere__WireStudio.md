@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/moellere/WireStudio) · [官网](https://wirestudio.io) · 个人维护
 
-**为 ESP32/ESP8266 设备提供 AI Agent 驱动的硬件设计工具**
+**给嵌入式开发者的 ESP32/ESP8266 硬件设计工具，从单一设计文件生成固件与 PCB**
 
-以单一 design.json（板卡+元件+连接）为输入，生成引脚分配、电气校验、多框架固件（ESPHome/Tasmota/WLED/LoRaWAN/Meshtastic/CircuitPython/MicroPython）、ASCII 接线图、KiCad 原理图与 PCB、JLCPCB 打样包和 OpenSCAD 外壳。可通过 Web UI、内置 agent 或任意 MCP 客户端驱动；MCP 服务器在 Claude Code/Desktop 下操作。含子电路、库存 BOM 核对替换、远程工作台刷写。v1.4.3 发布于 PyPI，部署支持 Docker/Kubernetes，未与 ESPHome 项目关联。
+以一份 `design.json`（板卡+元件+连接）驱动全部产物：CSP 求解器分配合法引脚，校验器检出 boot-strap/ADC2-WiFi/电压冲突，随后生成 ESPHome YAML、Tasmota 模板、WLED、LoRaWAN、Meshtastic、CircuitPython/MicroPython 固件、ASCII 接线图、KiCad 原理图与 PCB、JLCPCB 制造包及 OpenSCAD 外壳。可通过 Web UI、内置 agent 或任意 MCP 客户端操作。组件库存支持与 BOM 交叉核对并推荐替代料。经 PyPI 安装，文档说明可用 Docker/Kubernetes 自托管。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一 design.json 驱动固件、原理图、PCB、外壳、BOM 全部产物
-- CSP 求解器分配引脚，校验 boot-strap/ADC2-WiFi/电压冲突
-- 内置 agent 与 MCP 服务器，可从 Claude Code/Desktop 驱动
-- 支持六种固件框架的统一 WebSerial 刷写与远程工作台
+- 单一 design.json 同时生成固件、接线图、原理图、PCB、制造包与外壳
+- CSP 引脚求解器与电气校验（boot-strap/ADC2-WiFi/电压冲突）
+- 一次烧录对话框覆盖六种固件框架（WebSerial + esptool-js）
+- MCP server 可让 headless 客户端从 design.json 走到已入网设备
 
 ## 适用场景
 
-- 从设计文件一路产出 ESPHome 固件与可打样的 PCB 文件
-- 通过 MCP 在 Claude Code 中以对话方式完成设计到刷机
-- LoRaWAN 设备对接 ChirpStack 的组网与密钥配置
-- 按手头元件库存核对 BOM 并生成采购清单
+- 为 ESP32/ESP8266 设备完成从选型到打板的完整设计流程
+- 生成并通过 CI 门禁验证的 ESPHome YAML 固件
+- 管理 LoRaWAN 无线板的固件烧录与 ChirpStack 入网配置
+- 用手头元件库存核对 BOM 并生成采购清单
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L11: CPL / Gerber / drill), and a parametric OpenSCAD enclosure. Drive it
+> L12: from the web UI, the built-in agent, or any MCP client.
 > L91: - MCP server — drive the studio from Claude Code / Desktop.
-> L98: `v1.4.3` — on PyPI (`pip install wirestudio`). What 1.0 promises, and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "moellere/WireStudio 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-15", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-15", "2026-12-31", "2027-01-02"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-12-02 28 → 2027-01-01 30（+2）
+2026-12-03 28 → 2027-01-02 30（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `1efddda80c4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `d373d682e350` · [字段定义](../../DATASET.md)*

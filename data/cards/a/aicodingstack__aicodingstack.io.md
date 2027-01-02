@@ -45,12 +45,12 @@ AI Coding Stack 是一个收录 AI 编程工具、模型与平台的目录网站
 ```mermaid
 xychart-beta
     title "aicodingstack/aicodingstack.io 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-03 31 → 2027-01-01 31（+0）
+2026-12-04 31 → 2027-01-02 31（+0）
 
 
 ---

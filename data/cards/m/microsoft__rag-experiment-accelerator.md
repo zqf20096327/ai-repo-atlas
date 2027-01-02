@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/rag-experiment-accelerator 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-28", "2027-01-01"]
-    y-axis "stars" 318 --> 323
-    line [319, 320, 321, 322, 322]
+    title "microsoft/rag-experiment-accelerator 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-28", "2027-01-02"]
+    y-axis "stars" 319 --> 323
+    line [320, 321, 322, 322]
 ```
 
-2026-12-03 319 → 2027-01-01 322（+3）
+2026-12-04 320 → 2027-01-02 322（+2）
 
 
 ---

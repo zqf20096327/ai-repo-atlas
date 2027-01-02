@@ -46,12 +46,12 @@ MCP 服务器，将 Zscaler Zero Trust Exchange 平台（ZPA/ZIA/ZDX/ZCC 等）�
 ```mermaid
 xychart-beta
     title "zscaler/zscaler-mcp-server 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-02"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-12-03 56 → 2027-01-01 57（+1）
+2026-12-04 56 → 2027-01-02 57（+1）
 
 
 ---

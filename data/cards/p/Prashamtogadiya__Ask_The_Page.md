@@ -42,6 +42,18 @@
 > L4: panel backed by a Python agent (FastAPI + LangGraph). It reads articles, PDFs, YouTube transcripts, code
 > L26: |**Your own keys and models**|Paste your own keys in the panel (Groq, Gemini, OpenRouter, OpenAI, Anthropic, Jina, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Prashamtogadiya/Ask_The_Page 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `792f367b7569` · [字段定义](../../DATASET.md)*

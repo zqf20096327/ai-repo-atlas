@@ -46,12 +46,12 @@ contentbit 提供 CLI 命令：`check` 读取静态构建产出的 HTML，报告
 ```mermaid
 xychart-beta
     title "agonist/contentbit 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-03 17 → 2027-01-01 17（+0）
+2026-12-04 17 → 2027-01-02 17（+0）
 
 
 ---

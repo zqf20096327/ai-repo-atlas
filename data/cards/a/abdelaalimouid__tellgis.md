@@ -41,6 +41,18 @@
 > L34: You need QGIS 3 or 4, and an AI agent that can run commands on your computer, such as Claude Code or Codex. A chat 
 > L96: 2. **It uses QGIS's own tools.** Each step is a numbered script with the menu path beside it, so you can redo it by
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abdelaalimouid/tellgis 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 76 --> 78
+    line [77, 77]
+```
+
+2027-01-01 77 → 2027-01-02 77（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `364e7da18479` · [字段定义](../../DATASET.md)*

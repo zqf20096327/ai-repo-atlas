@@ -41,6 +41,18 @@
 > L5: Privacy-first, 100% local personal assistant workspace for Windows, Linux, web, and Android under an **Open-Core mod
 > L6: - **Open-Source Core** (this repo, AGPL-3.0): local chat, engine-agnostic model selection (`llama.cpp` / GGUF / Stra
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "todda98/omnilocal-ai 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2027-01-01 12 → 2027-01-02 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `288fe49008b1` · [字段定义](../../DATASET.md)*

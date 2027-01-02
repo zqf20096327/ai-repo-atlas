@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gauthamp10/Google-Playstore-Dataset 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-12-31 61 → 2027-01-01 61（+0）
+2026-12-31 61 → 2027-01-02 61（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "byigorduvanov/claude-adaptive-orchestration 星数(近 2 点)"
-    x-axis ["2026-12-16", "2027-01-01"]
+    x-axis ["2026-12-16", "2027-01-02"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-16 20 → 2027-01-01 20（+0）
+2026-12-16 20 → 2027-01-02 20（+0）
 
 
 ---

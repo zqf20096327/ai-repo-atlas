@@ -41,6 +41,18 @@ AION 是一个处于早期阶段的研究与工程项目，愿景是构建本地
 > L12: The public test lounge contains three offline games, a deterministic weekly scenario calculator and a deterministic
 > L38: AION is currently a private beta under development. The working local prototype includes Spanish chat workflows, of
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "greenoiahmed9-hub/AION-Community 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2027-01-01 6 → 2027-01-02 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `38be9bc005a1` · [字段定义](../../DATASET.md)*

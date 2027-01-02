@@ -46,12 +46,12 @@ TypeScript/npm 库，将 HTML 转为 Markdown 并为标题、段落、链接、�
 ```mermaid
 xychart-beta
     title "lightfeed/scrapedown 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-03 17 → 2027-01-01 17（+0）
+2026-12-04 17 → 2027-01-02 17（+0）
 
 
 ---

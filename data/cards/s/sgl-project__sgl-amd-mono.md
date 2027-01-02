@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sgl-project/sgl-amd-mono) · 组织维护
 
-**SGLang 的 AMD GPU 单内核解码插件，加速小批量推理**
+**SGLang 的 AMD GPU 单核插件：加速小批量解码与验证**
 
-为 SGLang 推理框架提供的 AMD monokernel 插件包：将所覆盖模型的小批量 decode 与 verify 步骤编译为持久内核，把注意力、MoE 块与张量并行 all-reduce 合并到一两次 launch 中执行，其余步骤仍走 SGLang 原代码。通过 `--enable-amd-monokernel` 启动并支持按实现切换；目前为实验状态，支持模型与配置可能变动。需 SGLang ROCm 镜像环境，DeepSeek-V4.1-Flash 步骤还需 hipcc 与 ninja。
+作为 SGLang 的通用插件，将其覆盖模型的小批量 decode 与 verify 步骤合并为持久化 kernel，单次或两次 launch 完成整个 decoder 层（attention、MoE、两次张量并行 all-reduce）。通过 `--enable-amd-monokernel` 启用，启动时检查环境、模型加载后构建 kernel；未被覆盖的步骤仍走 SGLang 原生代码。面向在 AMD Instinct MI350X/MI355X（gfx950）上运行 SGLang 的部署者，支持 DeepSeek、GLM、Qwen、Kimi、MiniMax 等模型，处于实验阶段。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 覆盖 DeepSeek/GLM/Qwen/Kimi 等 11 组模型的 decode 与目标验证步骤
-- 单内核将注意力、MoE 与张量并行 all-reduce 合并为一至两次 launch
-- 作为 SGLang 通用插件，加 flag 启用、去 flag 后 SGLang 不受影响
-- 不支持的配置会在启动时中止并列出原因
+- 小批量 decode/verify 合并为 1-2 次 launch 的持久化 kernel
+- 通过 SGLang 启动开关启用，未覆盖步骤回退 SGLang 原生前向
+- 支持多种模型与可选 kernel 实现（gluon/tlx）
+- 不支持的配置会在启动时逐条列出原因
 
 ## 适用场景
 
-- 在 AMD MI350X/MI355X 上部署 SGLang 服务并加速小批量 decode
-- 为已支持的模型启用持久内核化的 verify/draft 流程
-- 按模型选择不同的内核实现（默认/gluon/tlx）
+- 在 MI350X/MI355X 上部署 SGLang 推理服务
+- 对 DeepSeek/GLM/Qwen 等模型做小批量解码加速
+- PD 分离部署中对 decode 节点启用单核加速
 
 ## 场景标签
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "sgl-project/sgl-amd-mono 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2027-01-01"]
-    y-axis "stars" 24 --> 33
-    line [25, 26, 27, 28, 29, 30, 31, 32, 32]
+    title "sgl-project/sgl-amd-mono 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2027-01-02"]
+    y-axis "stars" 25 --> 33
+    line [26, 27, 28, 29, 30, 31, 32, 32]
 ```
 
-2026-12-02 25 → 2027-01-01 32（+7）
+2026-12-03 26 → 2027-01-02 32（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `37e27ef599c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `db4ed6ccd0ce` · [字段定义](../../DATASET.md)*

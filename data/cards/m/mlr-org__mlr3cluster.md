@@ -2,9 +2,9 @@
 
 ⭐ 27 · R · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/mlr-org/mlr3cluster) · [官网](https://mlr3cluster.mlr-org.com/) · 组织维护
 
-**R 的 mlr3 生态聚类分析扩展包：39 种聚类学习器**
+**mlr3 生态的 R 聚类分析扩展包**
 
-mlr-org 维护的 mlr3 生态扩展包，为 mlr3 机器学习框架提供聚类分析能力，接替 mlr2 的聚类功能。当前包含 39 个聚类学习器（划分、层次、模糊、基于密度、混合模型等类型）、12 个聚类性能度量（轮廓系数、Calinski-Harabasz 等）和 2 个内置任务；与 mlr3viz 集成可一行代码生成可视化。各学习器依赖 cluster、dbscan、RWeka 等第三方 R 包。通过 CRAN 或 GitHub 安装，计划后续接入 mlr3pipelines。
+mlr3 机器学习生态的聚类分析扩展包，接替 mlr2 中的聚类能力。提供 39 种聚类 learner（划分式、层次、模糊等）与 13 个聚类性能度量，内置 2 个入门聚类任务，并通过 mlr3viz 支持一行代码生成可视化。各 learner 依赖不同的后端 R 包（如 dbscan、cluster、RWeka、ClusterR 等）。安装方式为 CRAN 稳定版或 GitHub 开发版，文档见包官网与 mlr3book 聚类章节。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ mlr-org 维护的 mlr3 生态扩展包，为 mlr3 机器学习框架提供聚类
 
 ## 能力要点
 
-- 39 个聚类学习器覆盖划分/层次/模糊/密度/混合模型等类型
-- 12 个聚类性能度量（轮廓系数、Dunn、Davies-Bouldin 等）
-- 与 mlr3viz 集成，一行代码生成可视化
-- 提供 2 个内置任务供上手
+- 39 种聚类 learner，覆盖划分式、层次、模糊等方法
+- 13 个聚类性能度量（如 Silhouette、Davies-Bouldin）
+- 内置 2 个入门聚类任务
+- 与 mlr3viz 集成实现一行代码可视化
 
 ## 适用场景
 
-- 在 mlr3 工作流中执行聚类建模与性能评估
-- 快速尝试多种聚类算法并对比结果
-- 聚类结果可视化展示
+- 在 mlr3 框架下统一运行和评估多种聚类算法
+- 用内置任务上手 R 聚类分析
+- 为聚类结果计算 Silhouette 等内部度量指标
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ mlr-org 维护的 mlr3 生态扩展包，为 mlr3 机器学习框架提供聚类
 
 > L14: **mlr3cluster** is an extension package for cluster analysis within the
 > L38: - A selection of 39 clustering learners that represent a wide variety of
-> L40: - A selection of 12 performance measures
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mlr-org/mlr3cluster 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-02 27 → 2027-01-01 27（+0）
+2026-12-03 27 → 2027-01-02 27（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `41fb1c2d8496` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `66f55ef7966c` · [字段定义](../../DATASET.md)*

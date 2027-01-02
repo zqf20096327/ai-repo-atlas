@@ -2,9 +2,9 @@
 
 ⭐ 36 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/buraksenyurt/ai-based-development-lecture) · 个人维护
 
-**面向本科生的 AI 辅助软件开发课程资料与示例代码库**
+**AI 辅助软件开发大学课程的讲义与示例代码仓库**
 
-土耳其语课程仓库，隶属 Sektör Kampüste 项目，面向本科院系学生。分两部分：第一部分为传统软件开发基础（SDLC、异常处理、日志监控、代码质量、测试、架构、分布式系统）；第二部分讲 AI 辅助开发，含 RAG（Qdrant + LM Studio 本地实现）、MCP Server 编写、自定义 Agent/Skill/插件、Agentic Coding、LoRA 微调、安全风险与反模式等 21 章。每章配有 apps/ 目录下的示例应用映射表，另附课程指南、术语表与样例试卷。
+土耳其语课程仓库，面向本科生的「AI 支持的软件开发」课程。分两部分：第一部分讲授传统软件开发基础（SDLC、异常处理、测试、架构、分布式系统）；第二部分讲授用 AI 工具开发软件，涵盖 RAG、MCP Server 开发、Custom Agent/Skill/Plugin、Vibe 与 Agentic Coding、LoRA 微调、AI 安全、Evals 等主题。每个章节对应 apps/ 下的示例应用，并附课程指南、术语表、期末样卷与参考文献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 22 个章节覆盖从传统 SDLC 到 RAG、MCP、Agentic Coding 的课程路径
-- RAG 章节用 Qdrant 与 LM Studio 搭建本地知识库并开发 Python 客户端
-- LoRA 章节覆盖 RunPod GPU 训练、GGUF 转换与 LM Studio 测试流程
-- apps/ 目录提供章节与示例应用的对应表及附加课程资源
+- 23 个章节覆盖传统 SDLC 到 RAG/MCP/Agent/Fine-tuning/Evals
+- 每章配套 apps/ 目录下的编号示例应用映射表
+- 包含 MCP Server 编写、Claude Plugin 打包、Docker sandbox 安全 PoC 等动手实验
+- 附课程指南、术语表、期末样卷与参考文献等教学资源
 
 ## 适用场景
 
-- 系统学习 AI 辅助软件开发的课程材料
-- 按章节运行 apps/ 下的示例工程练习 RAG、MCP、微调等技术
-- 了解 AI 编码工具的安全风险与常见反模式
+- 学习 RAG、MCP、Agentic Coding 等 AI 开发概念
+- 按章节运行配套示例应用练习
+- 参考课程大纲设计类似的 AI 开发教学
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "buraksenyurt/ai-based-development-lecture 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-22", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-22", "2026-12-30", "2027-01-02"]
     y-axis "stars" 32 --> 37
     line [33, 35, 36, 36]
 ```
 
-2026-12-03 33 → 2027-01-01 36（+3）
+2026-12-04 33 → 2027-01-02 36（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `91a10194b07f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `32112c0825ea` · [字段定义](../../DATASET.md)*

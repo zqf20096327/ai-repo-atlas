@@ -47,12 +47,12 @@ Kotlin Multiplatform 架构库，提供严格 MVI 表现层（ViewIntent→Actio
 ```mermaid
 xychart-beta
     title "Fuusio/kide 星数(近 2 点)"
-    x-axis ["2026-12-26", "2027-01-01"]
+    x-axis ["2026-12-26", "2027-01-02"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-26 11 → 2027-01-01 11（+0）
+2026-12-26 11 → 2027-01-02 11（+0）
 
 
 ---

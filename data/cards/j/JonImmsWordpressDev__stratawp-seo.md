@@ -2,9 +2,9 @@
 
 ⭐ 40 · PHP · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/JonImmsWordpressDev/stratawp-seo) · [官网](https://stratawpseo.com) · 个人维护
 
-**WordPress 站长的 AI 内容生成与 SEO/AEO 一体化插件**
+**WordPress 站长的一体化 SEO 与 AI 引用可见性插件**
 
-单个 WordPress 插件打包四块功能：一是基于用户自带 API key 的 AI 内容引擎，支持 Anthropic/OpenAI/Google/xAI 四家，生成含内链、FAQ schema、目录的站点感知文章与页面；二是 AI 可见性（AEO）层，含 4 维 AEO 评分、动态 llms.txt、15 个 AI 爬虫的 robots 管控与引用追踪漏斗；三是技术 SEO 套件（站点地图、重定向、schema @graph、审计、爬虫）；四是带月度预算上限的自动化层。可替换或与 Yoast/Rank Math 共存。
+面向 WordPress 站点的免费 SEO 插件，包含四个部分：使用自有 API key（Claude、GPT、Gemini、Grok）生成站点感知博客文章的内容引擎；涵盖站点地图、重定向、schema @graph、审计与站内爬虫的技术 SEO 套件；追踪 ChatGPT/Claude/Gemini/Grok 是否引用站点的 AEO 层（评分、llms.txt、引用追踪、AI 引流分析）；以及带月度预算上限的自动化层。提供 zip 下载安装，可替代或与 Yoast/Rank Math 共存。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多供应商 AI 内容生成（Claude/GPT/Gemini/Grok），模型列表每日从各 API 动态发现
-- AEO 评分与 AI 引用追踪：爬取→访问→被引用三段漏斗分析
-- 动态 llms.txt 与 15 个 AI 爬虫的 robots.txt 允许/屏蔽管理
-- Autopilot Guardian 按月度预算上限控制 AI 支出
+- 多供应商 AI 内容生成（Anthropic/OpenAI/Google/xAI），模型列表每日从各 API 动态发现
+- AEO 评分含 4 个可引用性维度，动态 llms.txt 管理 15 种已知 AI 爬虫的 robots.txt 访问
+- 爬取→访问→引用三段漏斗分析，按引擎记录引用状态（cited/lost/never/mixed）
+- Autopilot Guardian 以月度预算上限控制 AI 支出并重试瞬时失败
 
 ## 适用场景
 
-- 在自己的 WordPress 站点上批量生成符合 SEO 结构的博客文章
-- 追踪 ChatGPT/Perplexity 等引擎是否引用了自己的内容
-- 从 Yoast 或 Rank Math 一键迁移技术 SEO 配置
+- 让网站内容被 AI 回答引擎引用并追踪引用效果
+- 在一个插件里管理站点地图、重定向、schema 与站内审计
+- 用自有 API key 批量生成并自动发布博客文章
+- 从 Yoast/Rank Math 一键迁移 SEO 数据
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L16: **AI-powered SEO that knows your WordPress site — and knows how AI search works.** Generate site-aware blog posts, 
+> L28: StrataWP SEO is four products in one plugin:
 > L30: 1. **An AI content engine** — site-aware blog posts (Anthropic, OpenAI, Google, xAI) with internal linking, FAQ sch
-> L32: 3. **A complete technical SEO suite** — XML sitemaps, redirect manager, breadcrumbs, a unified schema.org `@graph` 
+> L31: 2. **An AI visibility & AEO layer** — the differentiator. Every post is scored on 4 AI-citeability dimensions (incl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "JonImmsWordpressDev/stratawp-seo 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 39 --> 42
-    line [41, 40, 40]
+    title "JonImmsWordpressDev/stratawp-seo 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-12-03 41 → 2027-01-01 40（-1）
+2026-12-04 40 → 2027-01-02 40（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1563813c9f91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `950741629877` · [字段定义](../../DATASET.md)*

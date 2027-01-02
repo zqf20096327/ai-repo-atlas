@@ -2,9 +2,9 @@
 
 ⭐ 33 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/AndraxDev/speak-gpt-web) · [官网](https://assistant.teslasoft.org) · 个人维护
 
-**基于 ReactJS 的开源网页版 AI 聊天助手（SpeakGPT Web）**
+**面向普通用户的网页版多模型 AI 聊天助手客户端**
 
-SpeakGPT 的 Web/桌面版本，用 ReactJS 与 Material Design 3 构建，作为本科论文成果发布。面向终端用户提供聊天、DALL·E 图像生成、GPT-4 Vision、系统消息、提示词商店、Playground、AI 照片编辑等功能；除 OpenAI API 外，通过 OpenRouter 支持 LLaMA、Gemini、Mistral、Perplexity、Claude 等模型，并支持自定义 API 端点与微调模型。API key 存储在本地设备，提供 iframe 嵌入式助手（payload 定制名称/图标/初始消息）与 Chrome 扩展目录。署名使用要求，版权归作者所有。
+基于 ReactJS 与 Google Material Design 3 构建的 SpeakGPT 网页版，用户通过自有 API key 调用模型服务。功能覆盖聊天、DALL-e 图像生成、GPT 4 Vision 图像理解、提示词存储、Playground、AI 照片编辑等，支持自定义 API endpoint 与微调模型，并可经 OpenRouter 使用 LLama、Gemini、Mistral、Perplexity、Claude 等模型。另提供 iframe/React 嵌入助手（payload 参数可定制）与未打包的 Chrome 扩展。API key 存于本地，生产构建代码经过混淆，需署名使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SpeakGPT 的 Web/桌面版本，用 ReactJS 与 Material Design 3 构建，作�
 
 ## 能力要点
 
-- 聊天、DALL·E 图像生成、GPT-4 Vision、Playground、AI 照片编辑
-- 通过 OpenRouter 支持 LLaMA/Gemini/Mistral/Claude 等多家模型，支持自定义 API 端点
-- iframe 嵌入式助手，可用 base64 payload 定制
-- API key 本地存储，不收集个人数据
+- 支持自定义 API endpoint 与微调模型
+- 经 OpenRouter 接入 LLama、Gemini、Mistral、Perplexity、Claude 等模型
+- 提供 iframe/React 代码片段将助手嵌入第三方网站
+- 附 Chrome 扩展目录（未打包版本）
 
 ## 适用场景
 
-- 在浏览器中使用自己的 API key 与多种模型对话
-- 把 AI 助手嵌入自己的网站或应用
-- 在网页端生成图像与编辑照片
+- 在浏览器中直接与多个模型对话和图像生成
+- 把可定制的 AI 助手嵌入自己的网站或应用
+- 使用自有 API key 以按量付费方式使用 GPT 服务
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ SpeakGPT 的 Web/桌面版本，用 ReactJS 与 Material Design 3 构建，作�
 
 ## 证据(README 行号)
 
+> L3: SpeakGPT is an advanced and highly intuitive open-source AI assistant that utilizes the powerful OpenAI technologies
 > L23: - [x] Chat
-> L24: - [x] Images generation (DALL-e)
 > L36: - [x] Supported models from OpenRouter like LLama, Gemini, Mistral, Perplexity, Claude and more
 
 ## 星数曲线
@@ -46,13 +46,13 @@ SpeakGPT 的 Web/桌面版本，用 ReactJS 与 Material Design 3 构建，作�
 ```mermaid
 xychart-beta
     title "AndraxDev/speak-gpt-web 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-02 33 → 2027-01-01 33（+0）
+2026-12-03 33 → 2027-01-02 33（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `2799609a0828` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f0697607eea7` · [字段定义](../../DATASET.md)*

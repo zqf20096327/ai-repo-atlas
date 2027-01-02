@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cre4T3Tiv3/gitvoyant 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 85 --> 88
-    line [87, 86, 86]
+    title "Cre4T3Tiv3/gitvoyant 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
 ```
 
-2026-12-03 87 → 2027-01-01 86（-1）
+2026-12-04 86 → 2027-01-02 86（+0）
 
 
 ---

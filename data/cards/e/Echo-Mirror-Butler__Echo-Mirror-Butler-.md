@@ -41,6 +41,18 @@
 > L23: The app also tracks your mood, logs daily habits, and uses Google Gemini AI to generate personalized insights, pred
 > L58: ### 🤖 AI-Powered Insights (Google Gemini)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Echo-Mirror-Butler/Echo-Mirror-Butler- 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `096a0b9c428f` · [字段定义](../../DATASET.md)*

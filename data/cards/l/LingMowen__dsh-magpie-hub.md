@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的插件：实现 magpie 插件协议的宿主，使�
 
 ```mermaid
 xychart-beta
-    title "LingMowen/dsh-magpie-hub 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-13", "2026-12-18", "2027-01-01"]
-    y-axis "stars" 5 --> 12
-    line [6, 8, 9, 11, 11]
+    title "LingMowen/dsh-magpie-hub 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-13", "2026-12-18", "2027-01-02"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 11, 11]
 ```
 
-2026-12-03 6 → 2027-01-01 11（+5）
+2026-12-04 8 → 2027-01-02 11（+3）
 
 
 ---

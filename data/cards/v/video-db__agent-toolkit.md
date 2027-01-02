@@ -46,12 +46,12 @@ video-db 的 agent toolkit 仓库是其早期版本，主体工作已迁移到 V
 ```mermaid
 xychart-beta
     title "video-db/agent-toolkit 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-12-03 50 → 2027-01-01 50（+0）
+2026-12-04 50 → 2027-01-02 50（+0）
 
 
 ---

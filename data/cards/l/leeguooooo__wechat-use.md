@@ -46,13 +46,13 @@ wechat-use 提供 CLI、MCP、HTTP/SSE Bridge 和 Wechaty gateway 等入口，�
 
 ```mermaid
 xychart-beta
-    title "leeguooooo/wechat-use 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "leeguooooo/wechat-use 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 247 --> 251
-    line [248, 250]
+    line [248, 250, 250]
 ```
 
-2026-12-31 248 → 2027-01-01 250（+2）
+2026-12-31 248 → 2027-01-02 250（+2）
 
 
 ---

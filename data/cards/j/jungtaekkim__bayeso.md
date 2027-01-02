@@ -43,13 +43,13 @@ BayesO 是一个用 Python 编写的贝叶斯优化软件包，定位为 Simple,
 
 ```mermaid
 xychart-beta
-    title "jungtaekkim/bayeso 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "jungtaekkim/bayeso 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 96 --> 99
-    line [97, 98]
+    line [97, 98, 98]
 ```
 
-2026-12-02 97 → 2027-01-01 98（+1）
+2026-12-03 97 → 2027-01-02 98（+1）
 
 
 ---

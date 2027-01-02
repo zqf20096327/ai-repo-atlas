@@ -46,12 +46,12 @@ colab-llm 是一个命令行工具，用付费 Colab 算力在 Google Colab 上�
 ```mermaid
 xychart-beta
     title "incredible404-rgb/colab-gpu-llm-service 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-30 10 → 2027-01-01 10（+0）
+2026-12-30 10 → 2027-01-02 10（+0）
 
 
 ---

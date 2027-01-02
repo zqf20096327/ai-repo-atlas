@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DraconDev/pi-goal-list-loop-audit) · [官网](https://pi.dev/packages/pi-goal-list-loop-audit) · 个人维护
 
-**给 Pi coding agent 加长期任务监督：目标、队列与独立审计**
+**为 Pi 编码代理提供长期目标监督与完成审计的扩展**
 
-GLLA 是 Pi 编码代理的扩展包，把一项实质工作变成被监督的持久过程：用户确认目标与验收标准后，代理跨多轮持续推进，状态（目标、任务、证据、归档）落盘保存，中断后可按类别恢复；完成声明由独立的新进程审计员对照契约核验，被拒绝的声明回到工作队列而非被记为完成。提供 /goal、/list、/loop 等命令族，覆盖单目标、积压队列、指标循环与按规范建项目四种工作形态，并内置自动压缩与 bounded 恢复机制。需 Pi 0.84.2–2.0.0 与 Node 22.19+。
+GLLA 是 Pi 编码代理的扩展包，把大块工作变成可监督的持久流程：用户确认目标与验收标准后，代理跨多轮持续推进；目标、进度与完成声明保存在磁盘状态根目录，独立的审计进程在新的 Pi 会话中核对完成声明，被拒绝的声明退回继续工作。提供 /goal、/list、/loop、/loop respec 四种工作形态，覆盖单目标、待办队列、度量循环与按规范建项目。要求 Pi 0.84.2+ 与 Node 22.19+；审计器可运行 shell 命令，隔离性依赖宿主权限或容器。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ GLLA 是 Pi 编码代理的扩展包，把一项实质工作变成被监督的�
 
 ## 能力要点
 
-- 独立审计进程核验完成声明，拒绝的声明回到工作状态
-- 四类工作形态：/goal 单目标、/list 队列、/loop 指标循环、/loop respec 按规范建项目
-- 目标/队列/审计声明/归档持久化到磁盘，支持分类别恢复
-- auto-compactor 在安全边界机会式压缩上下文，失败不等于完成
+- 独立审计进程在会话外核对完成声明，拒绝即退回工作
+- /goal、/list、/loop、/loop respec 四种工作形态
+- 持久化状态与中断恢复：暂停/等待/恢复、stale handle 记录
+- 自动压缩器在安全边界处理长上下文，压缩后从持久状态重建目标
 
 ## 适用场景
 
-- 让代理完成跨多个子系统、需要跨轮持续推进的功能或迁移
-- 把 backlog 清单导入为可逐项审计、自动推进的工作池
-- 按 SPEC.md 规范驱动项目构建并对需求逐项验证
-- 长时间运行后中断恢复并保留证据记录
+- 让 Pi 持续推进跨子系统的功能开发或迁移并在完成后被审计
+- 把 plan.md 导入为待办队列逐项验证处理
+- 按 SPEC.md 驱动项目构建并对已验收能力做回归检查
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ GLLA 是 Pi 编码代理的扩展包，把一项实质工作变成被监督的�
 
 ## 证据(README 行号)
 
-> L47: GLLA supplies that supervision inside Pi.
-> L49: pauses and completion claims on disk. A separate auditor inspects the result
 > L12: pi install npm:pi-goal-list-loop-audit
+> L32: - **Pi `>=0.84.2 <2.0.0`** — works with the 0.x line and every 1.x release.
+> L47: GLLA supplies that supervision inside Pi.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DraconDev/pi-goal-list-loop-audit 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-18", "2027-01-02"]
     y-axis "stars" 29 --> 32
     line [31, 30, 30]
 ```
 
-2026-12-03 31 → 2027-01-01 30（-1）
+2026-12-04 31 → 2027-01-02 30（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `257b7224d110` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `9eefdc5f603d` · [字段定义](../../DATASET.md)*

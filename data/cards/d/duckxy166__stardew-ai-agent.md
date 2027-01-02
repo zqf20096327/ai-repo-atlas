@@ -42,6 +42,18 @@
 > L60:  This mod runs an MCP server *inside the game*, so outside AIs can connect and play.
 > L104: - 🤖 **Plays most of the game.** 73 tools for farming, fishing, mining, combat, cooking, crafting, shopping,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "duckxy166/stardew-ai-agent 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2027-01-01 37 → 2027-01-02 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f0d021316b1a` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # kdeps/kdeps
 
-⭐ 40 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 组织维护
+⭐ 40 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 个人维护
 
-**YAML 声明式 AI 代理工作流框架，自托管本地模型运行**
+**在自有硬件上用 YAML 声明式编排 AI 工作流的开源运行时**
 
-kdeps 是一个基于 YAML 的声明式、git-native AI 代理工作流框架：把一个 workflow.yaml 变成自托管的 AI 代理，由调度器、聊天消息、文件、webhook 或 API 调用触发运行，流程按 requires 顺序执行确定性步骤，带轮次上限的代理循环调用工具，默认通过 llamafile 和 Ollama 使用本地模型，数据不出本地网络甚至可气隙运行。工作流可作为容器镜像、单二进制、可启动 ISO 或 Kubernetes 清单部署，并以 HTTP API、MCP 服务器或 A2A 代理形式对外提供服务。安装提供 brew、脚本及 PowerShell 途径，采用 Apache 2.0 许可。
+开源 AI 工作流与 agent 运行时：用户以 YAML 文件编写工作流步骤（校验、模型调用、工具、HTTP、SQL、脚本），单个二进制在本机运行，支持 API、聊天监听器（Telegram/Slack/Discord/WhatsApp/webhook 等）与 MCP/A2A 对外服务。默认通过 llamafile 与 Ollama 运行本地模型，可离线，也可配置云模型。内置队列、重试、鉴权、限流与加密密钥库；工作流可打包为容器镜像、含模型的二进制或可启动 ISO。提供 kdeps test 运行 evals、kdeps store 付费包分发。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ kdeps 是一个基于 YAML 的声明式、git-native AI 代理工作流框架：
 
 ## 能力要点
 
-- YAML 声明式工作流：确定性步骤 + 带轮次上限的代理循环
-- 默认本地模型（llamafile/Ollama），支持完全离线气隙运行
-- 以容器、二进制（含模型）、ISO 或 Kubernetes 清单部署
-- 可服务为 HTTP API、MCP 服务器或 A2A 代理，提供加密 vault 存放密钥
+- YAML 声明式工作流，步骤按固定顺序运行，agent 循环有轮数上限
+- 默认本地模型（llamafile/Ollama），可完全离线运行
+- 内置服务器：API、队列、重试、鉴权、限流与多种监听器
+- 可打包为容器、含模型的单二进制、ISO 或 Kubernetes 部署
 
 ## 适用场景
 
-- 在本地网络内用 RAG 回答自有文档问题
-- 为 Telegram/Slack/Discord/WhatsApp 搭建事件驱动聊天机器人
-- 为 Claude 或 Cursor 等 MCP 客户端提供工具
-- 把代理打包成 USB 随身设备或离线定时任务
+- 把内部流程编排成可离线运行的 AI 工作流服务
+- 在自有基础设施上部署 Telegram/Slack 等渠道的 agent 机器人
+- 基于自有文档搭建离线 RAG 问答 agent
+- 为 Claude/Cursor 等 MCP 客户端提供工具服务
 
 ## 场景标签
 
-`工作流自动化` `聊天机器人` `RAG` · 领域:效率与自动化
+`工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  kdeps is a declarative, git-native, YAML-based framework for deterministic AI agent workflows.
-> L76: 1. **Workflows** - a YAML pipeline. Each event starts one run: an API call, an MCP tool call, an A2A message, a fil
-> L28: - **Your hardware, your data.** Local models through llamafile and Ollama. Nothing leaves your network unless a ste
+> L7:  kdeps is an open-source runtime for AI workflows and agents.
+> L39: - **Your hardware, your data.** Local models through llamafile and Ollama are the default. Nothing leaves your netw
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kdeps/kdeps 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-16", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-16", "2026-12-30", "2027-01-02"]
     y-axis "stars" 37 --> 41
     line [38, 39, 40, 40]
 ```
 
-2026-12-03 38 → 2027-01-01 40（+2）
+2026-12-04 38 → 2027-01-02 40（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `579c366b3b78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6520436671b8` · [字段定义](../../DATASET.md)*

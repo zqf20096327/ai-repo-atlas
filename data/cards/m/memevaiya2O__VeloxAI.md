@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "memevaiya2O/VeloxAI 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "memevaiya2O/VeloxAI 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 7 --> 11
-    line [8, 10]
+    line [8, 10, 10]
 ```
 
-2026-12-31 8 → 2027-01-01 10（+2）
+2026-12-31 8 → 2027-01-02 10（+2）
 
 
 ---

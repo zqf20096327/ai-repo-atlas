@@ -46,12 +46,12 @@ Santander AI Lab 开源的 Python CLI/技能：为单个或多个代码仓库创
 ```mermaid
 xychart-beta
     title "SantanderAI/ralph-vault-skill 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-30", "2027-01-02"]
     y-axis "stars" 68 --> 71
     line [69, 70, 70]
 ```
 
-2026-12-03 69 → 2027-01-01 70（+1）
+2026-12-04 69 → 2027-01-02 70（+1）
 
 
 ---

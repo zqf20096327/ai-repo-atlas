@@ -44,12 +44,12 @@ DeepDream Maker 是包裹 Google Deep Dream 的 Web 应用（Flask + React），
 ```mermaid
 xychart-beta
     title "OverStruck/deep-dream-maker 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-27", "2027-01-02"]
     y-axis "stars" 53 --> 56
     line [55, 54, 54]
 ```
 
-2026-12-03 55 → 2027-01-01 54（-1）
+2026-12-04 55 → 2027-01-02 54（-1）
 
 
 ---

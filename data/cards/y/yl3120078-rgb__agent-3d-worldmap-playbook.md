@@ -41,6 +41,18 @@
 > L91: - `docs/AGENT_WORKFLOW_PROMPT.md`：**可直接复制喂给 AI Agent 的标准建图指令蓝图**（内置四阶段推进法、算力分级约束、反规整布局提醒、以及本机部署验收标准）。
 > L93: - `reference/station_ondemand_example.py`：**脱敏后的本机按需渲染调度服务参考源码**（实现请求拉起子进程、空闲 15 秒自动释放渲染进程、无请求自动退出）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yl3120078-rgb/agent-3d-worldmap-playbook 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2f4ebb15d6ba` · [字段定义](../../DATASET.md)*

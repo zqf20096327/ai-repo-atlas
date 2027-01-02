@@ -1,10 +1,10 @@
 # hmziqrs/claude-multi
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hmziqrs/claude-multi) · [官网](https://claude-multi.hmziq.xyz) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hmziqrs/claude-multi) · [官网](https://claude-multi.hmziq.xyz) · 个人维护 · 中文 README
 
-**为开发者运行多个隔离 Claude Code 实例，各配独立供应商与配置**
+**为开发者并行运行多个隔离 Claude Code 实例的工具**
 
-一个 CLI/TUI 工具，可在同一台机器上创建并管理多个互相隔离的 Claude Code 实例：每个实例拥有独立配置目录（~/.claude-<name>/）、插件、MCP 服务器与 claude-<name> 别名命令。通过内置的 20 个供应商模板写入 ANTHROPIC_BASE_URL 等环境变量，把 GLM、DeepSeek、Kimi、Qwen、MiniMax 等端点接到未修改的 claude 二进制上；插件与技能可通过符号链接同步回主配置。要求 Node.js 22+ 或 Bun 1+ 且本机已装 Claude Code。
+claude-multi 是一个 CLI 工具，用于并排运行相互隔离的 Claude Code 实例：每个实例拥有独立的 provider、配置目录（~/.claude-<name>/）、插件、MCP 服务器和 claude-<name> 命令。内置 21 个 provider 模板（GLM、MiniMax、DeepSeek、MiMo、Kimi、Qwen、OpenRouter 等），通过写入 ANTHROPIC_BASE_URL 等环境变量切换后端；插件与技能可自动同步回主配置。需 Node.js 22+ 或 Bun 1+，用户自备各 provider 的 API key，支持 macOS/Linux/Windows。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 一键生成 claude-<name> 隔离实例命令与独立配置目录
-- 内置 GLM/DeepSeek/Kimi/Qwen/MiniMax/StepFun 等 20 个供应商端点模板
-- doctor 子命令备份并同步模板更新；插件/技能符号链接自动共享
-- 不做 fork 或补丁，直接运行原版 claude 二进制
+- 每个实例独立配置目录、插件、MCP 服务器与 claude-<name> 命令
+- 内置 21 个 provider 模板，覆盖 GLM/Kimi/Qwen/DeepSeek/MiMo 等
+- 插件与技能自动同步到所有实例，可按实例关闭
+- 提供 doctor check/fix 子命令处理模板变更与备份
 
 ## 适用场景
 
-- 在同一天切换不同供应商模板而不用手改 settings.json
-- 为不同项目维护相互隔离的 Claude Code 配置与插件
-- 避免为每家模型厂商单独学习其 CLI 工具
+- 同机并存多个 provider 配置的 Claude Code 实例，无需手改 settings.json
+- 为不同项目分配独立插件与 MCP 服务器配置
+- 切换服务商后保留 /loop、skills、插件等既有工作流
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  Run multiple isolated Claude Code instances side by side. Each one gets its own provider, config directory, plugins
-> L59: ## Providers
-> L87: Each instance is a config dir at `~/.claude-<name>/` plus a wrapper script at `~/.local/bin/claude-<name>` that set
+> L15: Run isolated Claude Code instances side by side. Each one has its own provider, config directory, plugins, MCP serv
+> L78: Each instance is a config directory at `~/.claude-<name>/` and a wrapper script at `~/.local/bin/claude-<name>`. Th
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hmziqrs/claude-multi 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-03 32 → 2027-01-01 32（+0）
+2026-12-04 32 → 2027-01-02 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5f92a16fa908` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d100de0b1c82` · [字段定义](../../DATASET.md)*

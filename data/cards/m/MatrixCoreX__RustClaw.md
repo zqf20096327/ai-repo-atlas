@@ -47,12 +47,12 @@ MatrixCoreX 用 Rust 编写的自托管 AI agent 平台，面向 Raspberry Pi、
 ```mermaid
 xychart-beta
     title "MatrixCoreX/RustClaw 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-09", "2027-01-02"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-12-02 27 → 2027-01-01 28（+1）
+2026-12-03 27 → 2027-01-02 28（+1）
 
 
 ---

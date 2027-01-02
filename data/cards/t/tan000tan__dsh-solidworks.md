@@ -46,12 +46,12 @@ dsh-solidworks 由一个 MCP 服务器和 DeepSeek Harness 插件组成，通过
 ```mermaid
 xychart-beta
     title "tan000tan/dsh-solidworks 星数(近 2 点)"
-    x-axis ["2026-12-26", "2027-01-01"]
+    x-axis ["2026-12-26", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-26 10 → 2027-01-01 10（+0）
+2026-12-26 10 → 2027-01-02 10（+0）
 
 
 ---

@@ -46,12 +46,12 @@ GitHub 官方仓库发布的桌面应用，用于在本地与云端管理 GitHub
 ```mermaid
 xychart-beta
     title "trackersnailgrip/GitHub-Copilot-app 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 224 --> 226
     line [225, 225]
 ```
 
-2026-12-03 225 → 2027-01-01 225（+0）
+2026-12-04 225 → 2027-01-02 225（+0）
 
 
 ---

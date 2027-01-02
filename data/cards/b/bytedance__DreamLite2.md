@@ -42,6 +42,18 @@
 > L27: DreamLite2 combines hybrid attention with lightweight latent compression to reduce computational costs. Through two
 > L48: DreamLite2 requires `transformers>=5.16.1` for Qwen3.5 support.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bytedance/DreamLite2 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
+```
+
+2027-01-01 39 → 2027-01-02 39（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0c95080a4d46` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AISquare-Studio/rlx) · [官网](https://gorlx.ai/) · 组织维护
 
-**给开发者的 AI 编码 agent 管理器：管 Claude Code 与 Codex 车队**
+**管理 Claude Code 与 Codex 编码 agent 的指挥器**
 
-rlx 是运行于终端的 AI 编码 agent 管理工具：用户向 manager 用自然语言下达目标，由它规划并启动 Claude Code 或 Codex 的 coder/tester/reviewer agent，agent 以真实 tmux 会话运行。关键机制包括多账号用量管理与限额自动切换（支持 Kimi Code、Amazon Bedrock 通道）、跨会话记忆（写入 Claude Code hooks）、board 唤醒策略与全量 CLI 命令。它自身不写代码不推送，PR 须人工在 GitHub 批准且 CI 通过才合并。数据本地存储于 ~/.rlx 的 SQLite，无自有云服务；支持 macOS/Linux/WSL2，Windows 经 WSL2 运行。
+rlx 是 AI 编码 agent 的管理器：用户向 manager 用自然语言下达目标，它规划任务并启动 coder、tester、reviewer 等 Claude Code 或 Codex 会话，直到目标完成；本身不写代码、不推送，PR 须经人工在 GitHub 批准且 CI 全绿才合并。支持按账户用量自动迁移 agent（五小时/周限额）、跨会话记忆（存于本地 SQLite）、TUI 直接进入 agent 真实会话、SSH 远程接入与全量 CLI 命令。需 macOS/Linux/WSL2、tmux 3.2+ 及 Claude Code 或 Codex 本体。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ rlx 是运行于终端的 AI 编码 agent 管理工具：用户向 manager 用�
 
 ## 能力要点
 
-- 自然语言下达目标，manager 自动编排 coder/tester/reviewer agent
-- 多账号用量管理：用量达限自动切换账号并续接会话
-- 跨会话记忆通过 agent hooks 注入每个新会话
-- 所有界面功能均有对应 CLI 命令并支持 --json
+- 自然语言目标驱动：自动启动 coder/tester/reviewer 并持续推进
+- 账户限额管理：agent 触顶自动迁移到有余量的账户并续跑
+- 跨会话记忆：偏好与项目约定写入每个新会话，本地 SQLite 存储
+- PR 合并需人工批准且 CI 全绿，manager 本身不写代码不推送
 
 ## 适用场景
 
-- 同时管理多个项目里的 Claude Code/Codex 会话
-- 多个账号轮换以延续编码任务不中断
-- 让 manager 规划目标并拆分给多个 agent 协作
-- 在仓库中独立使用跨会话记忆功能
+- 同时跑多个 AI 编码 agent 并按账户额度自动调度
+- 把一个开发目标交给 manager，由它组织编码、测试与评审
+- 让项目约定与个人偏好在每次新会话自动生效
 
 ## 场景标签
 
-`多智能体` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: rlx is a manager for your AI coding agents: Claude Code and Codex.
 > L19: - **Talk to the manager; it does the rest.** Tell it the goal in plain words.
-> L29: - **Local-first.** Your memory, boards and fleet live in a SQLite store under
+> L20:  It plans the work, starts the coders, testers and reviewers, and keeps going
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AISquare-Studio/rlx 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-30", "2027-01-02"]
     y-axis "stars" 18 --> 35
     line [19, 28, 30, 32, 33, 34, 34]
 ```
 
-2026-12-13 19 → 2027-01-01 34（+15）
+2026-12-13 19 → 2027-01-02 34（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d5516b6d20d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6ebcdc2d6c03` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Microsoft Frontier Tour 2027 会话 ILL344 的动手实验仓库：指导学习�
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL344-turning-data-into-agent-ready-knowledge-with-microsoft-iq 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-02 16 → 2027-01-01 16（+0）
+2026-12-03 16 → 2027-01-02 16（+0）
 
 
 ---

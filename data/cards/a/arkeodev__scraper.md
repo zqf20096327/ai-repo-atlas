@@ -44,12 +44,12 @@ mole 是一个 Streamlit 应用，用 Playwright 抓取指定网页的文本内�
 ```mermaid
 xychart-beta
     title "arkeodev/scraper 星数(近 2 点)"
-    x-axis ["2026-12-25", "2027-01-01"]
+    x-axis ["2026-12-25", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-25 14 → 2027-01-01 14（+0）
+2026-12-25 14 → 2027-01-02 14（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/h4rcakedv/muse2gate) · 个人维护
 
-**自托管网关：将 Muse 账号接入 WhatsApp/Telegram 等 11 个聊天渠道**
+**自托管网关：将 Muse 接入 WhatsApp/Telegram/Web/API**
 
-以本地服务形式运行的网关，将已登录的 Muse 账号桥接到 WhatsApp Cloud API、Telegram、Discord、Slack、QQ 等 11 个聊天平台，以及自有 Web 控制台和聊天页面。提供兼容 OpenAI Chat Completions/Responses 与 Anthropic Messages 的 API 端点、ACP v1 桥接供 IDE 连接、多账号按渠道或 API key 分配、服务端自动批准 Muse 审批卡（基于按站点/动作/聊天配置的可信规则，结账卡永不自动批准）、出站代理与日志导出。README 明确声明非 Meta/Muse 官方产品，依赖上游协议，可能随协议变更失效。
+以单一本地服务形式运行，将已认证的 Muse 账号桥接到多个渠道：WhatsApp Cloud API、Telegram 机器人、Discord/Slack/LINE 等 11 个聊天平台，以及兼容 OpenAI 和 Anthropic `/v1` 的 API。内置 Web 控制台，支持多账号管理、5 种状态的账号状态雷达、配额监控和 7 天统计。服务器端处理审批卡片，支持 YOLO 模式、可信站点/操作/会话规则和采购保护。基于 Python 3.11+ 和 Node 22+ 构建，可通过 Docker Compose 或源码运行。README 声明其未与 Meta 关联，且使用非官方渠道，可能随时失效。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 桥接 11 个聊天平台：QQ、Telegram、Discord、Slack、Matrix、WhatsApp、LINE 等
-- 提供兼容 OpenAI 与 Anthropic 的 API 端点（/v1）及 ACP v1 桥接
-- 服务端自动批准审批卡：YOLO 模式或按站点/动作/聊天的可信规则，结账与购买卡永不自动批准
-- Web 控制台支持印尼语/英语、多账号分配、出站代理与在线更新
+- 兼容 OpenAI Chat Completions/Responses 与 Anthropic Messages 的 /v1 API
+- 服务器端 auto-approve：YOLO 模式、trusted_sites/actions/chats 规则与采购保护
+- 支持 11 个聊天平台转发与多账号会话隔离/配额监控
+- AES-256-GCM + Scrypt 加密备份与 Web 控制台在线更新
 
 ## 适用场景
 
-- 用自己的 Muse 账号在 Telegram/WhatsApp 等平台上回复消息
-- 让已有支持 OpenAI API 的应用改为调用本地 Muse 网关
-- 为长期运行的 Muse 任务配置审批卡自动通过规则
-- 在 IDE 中通过 ACP 连接本地 Muse 会话
+- 在 Telegram/WhatsApp 中使用自己的 Muse 账号回复对话
+- 让第三方工具经由兼容 OpenAI/Anthropic 的本地 API 调用 Muse
+- 多账号场景下集中监控配额并自动化审批流程
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5:  Gateway self-hosted buat nyambungin Muse ke WhatsApp, Telegram, web, dan API kompatibel OpenAI &amp; Anthropic.
-> L23: Intinya muse2gate itu jembatan biar Muse bisa diakses dari luar aplikasi Muse. Yang jawab tetap Muse dari akun kamu
-> L48: - API kompatibel OpenAI Chat Completions dan Responses, API kompatibel Anthropic Messages, sesi logis, upload file 
+> L5:  Gateway self-hosted untuk menghubungkan Muse ke WhatsApp, Telegram, konsol web, dan API yang kompatibel dengan Open
+> L29: - **API Kompatibel OpenAI & Anthropic** agar aplikasi, bot, atau alat pihak ketiga dapat memanggil Muse menggunakan
+> L64: - **API kompatibel OpenAI** (Chat Completions & Responses) dan **Anthropic** (Messages), sesi logis, unggah berkas 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "h4rcakedv/muse2gate 星数(近 10 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-02"]
     y-axis "stars" 22 --> 38
     line [23, 28, 29, 32, 33, 34, 35, 36, 37, 37]
 ```
 
-2026-12-20 23 → 2027-01-01 37（+14）
+2026-12-20 23 → 2027-01-02 37（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `08580cc9bb41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a91143e1a1a1` · [字段定义](../../DATASET.md)*

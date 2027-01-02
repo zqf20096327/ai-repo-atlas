@@ -41,6 +41,18 @@ FondPeace 提供 20 个专职 Python Agent（编码、调试、测试、安全�
 > L61: > **Requirements:** Python 3.9+ in `PATH` for the local sidecar agent runtime (`agent.py` uses pure Python stdlib —
 > L63: ## 20 Autonomous Specialist Agents (`~/Desktop/FondPeace`)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CrazyFondpeace/Fondpeace 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c5dcc689f6d7` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Cidadão.AI 的后端 API 仓库（MIT 开源镜像），用 FastAPI 构建多�
 ```mermaid
 xychart-beta
     title "anderson-ntlabs/cidadao.ai-backend 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-12-03 35 → 2027-01-01 35（+0）
+2026-12-04 35 → 2027-01-02 35（+0）
 
 
 ---

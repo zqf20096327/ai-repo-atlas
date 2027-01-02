@@ -46,12 +46,12 @@ co:op 将 Claude Code、Codex、Antigravity CLI、Grok CLI 或 OpenRouter 模型
 ```mermaid
 xychart-beta
     title "AndrewDryga/coop 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-22", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-02"]
     y-axis "stars" 99 --> 102
     line [100, 101, 101]
 ```
 
-2026-12-03 100 → 2027-01-01 101（+1）
+2026-12-04 100 → 2027-01-02 101（+1）
 
 
 ---

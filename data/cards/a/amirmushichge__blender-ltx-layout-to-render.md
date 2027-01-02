@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "amirmushichge/blender-ltx-layout-to-render 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "amirmushichge/blender-ltx-layout-to-render 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 16 --> 33
-    line [17, 30, 32]
+    line [17, 30, 32, 32]
 ```
 
-2026-12-30 17 → 2027-01-01 32（+15）
+2026-12-30 17 → 2027-01-02 32（+15）
 
 
 ---

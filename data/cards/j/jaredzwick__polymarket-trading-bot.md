@@ -46,12 +46,12 @@ TypeScript + Bun 编写的 Polymarket 预测市场交易机器人：内置事件
 ```mermaid
 xychart-beta
     title "jaredzwick/polymarket-trading-bot 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-03 27 → 2027-01-01 27（+0）
+2026-12-04 27 → 2027-01-02 27（+0）
 
 
 ---

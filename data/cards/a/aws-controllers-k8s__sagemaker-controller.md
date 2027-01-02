@@ -46,12 +46,12 @@ AWS Controllers for Kubernetes（ACK）项目中针对 Amazon SageMaker 的服�
 ```mermaid
 xychart-beta
     title "aws-controllers-k8s/sagemaker-controller 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-06", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-06", "2027-01-02"]
     y-axis "stars" 51 --> 54
     line [53, 52, 52]
 ```
 
-2026-12-02 53 → 2027-01-01 52（-1）
+2026-12-03 53 → 2027-01-02 52（-1）
 
 
 ---

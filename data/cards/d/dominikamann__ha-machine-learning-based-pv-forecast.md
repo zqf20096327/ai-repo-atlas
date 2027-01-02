@@ -47,12 +47,12 @@ Home Assistant 集成：读取用户已有的产量传感器历史（recorder �
 ```mermaid
 xychart-beta
     title "dominikamann/ha-machine-learning-based-pv-forecast 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-31", "2027-01-02"]
     y-axis "stars" 11 --> 16
     line [12, 13, 15, 15]
 ```
 
-2026-12-02 12 → 2027-01-01 15（+3）
+2026-12-03 12 → 2027-01-02 15（+3）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "roy-reshef/socratic-ai-prompt-skill 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-21", "2027-01-01"]
+    title "roy-reshef/socratic-ai-prompt-skill 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-21", "2027-01-01", "2027-01-02"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18]
+    line [16, 17, 18, 18]
 ```
 
-2026-12-03 16 → 2027-01-01 18（+2）
+2026-12-04 16 → 2027-01-02 18（+2）
 
 
 ---

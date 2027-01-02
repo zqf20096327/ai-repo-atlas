@@ -47,12 +47,12 @@ Multimeter 是面向 VS Code 与 CI 的 REST 客户端和 API 测试工具：API
 ```mermaid
 xychart-beta
     title "mshobeyri/multimeter 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-12", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-12", "2027-01-02"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-03 14 → 2027-01-01 15（+1）
+2026-12-04 14 → 2027-01-02 15（+1）
 
 
 ---

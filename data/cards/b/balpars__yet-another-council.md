@@ -46,12 +46,12 @@ YAC 是一个本地运行的 Python 应用：扫描 PATH 中已安装并登录�
 ```mermaid
 xychart-beta
     title "balpars/yet-another-council 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

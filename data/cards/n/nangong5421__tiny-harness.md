@@ -40,6 +40,18 @@
 > L14: tiny-harness is an open source, lightweight agent harness in Python, made for beginners and for developers who want
 > L16: If you can write a Python function, you can start, with no heavy framework and no paid API. tiny-harness works with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nangong5421/tiny-harness 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e3d3ae8028bc` · [字段定义](../../DATASET.md)*

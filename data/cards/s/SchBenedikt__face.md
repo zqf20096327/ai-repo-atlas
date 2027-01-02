@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SchBenedikt/face) · [官网](https://dev.to/techtech/face-recognition-system-that-actually-works-453e) · 个人维护
 
-**本地人脸检测与识别工具：在自有照片集中搜索人物**
+**自托管本地人脸识别与照片搜索工具，私有检索照片中的人物**
 
-以 Streamlit 运行的本地人脸检索应用：导入照片后检测人脸、本地索引嵌入向量，回答"某个人出现在我哪些照片里"，输出可人工复核的排序结果，不搜索公共网络。提供 Buffalo_L 嵌入管线（SCRFD/RetinaFace 检测）、余弦排序、可调阈值、mutual-kNN 人脸分组、实时摄像头检测，以及可选的年龄/性别/表情估计。另以 PyPI 包形式提供可复用的 Python 库、HTTP REST 服务和 Immich 兼容端点。默认仅绑定 127.0.0.1，输出为排序信号而非身份证明。
+本地运行的人脸索引与搜索系统：导入照片后用 Buffalo_L 嵌入（SCRFD/RetinaFace 检测）做人脸向量化，通过 ChromaDB 相似度检索与 SQLite 元数据索引，回答某张人脸出现在哪些照片中。提供 Streamlit UI、Python 库 face_service、HTTP REST 服务与 Python SDK，并兼容 Immich ML 端点与 Nextcloud 客户端。默认绑定 127.0.0.1、无云账户，人脸嵌入保留在本地；仅处理获得授权的图片，不做公共网络搜索。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 本地索引与检索，默认仅绑定 127.0.0.1，无需云服务与账号
-- Buffalo_L 嵌入 + SCRFD/RetinaFace 检测，余弦排序与可调阈值预设
-- 互-kNN 两级分组算法，5 万张以上切换 IVF-Flat 索引
-- PyPI 包提供 Python 库、HTTP 服务与 Immich 兼容 /predict 端点
+- Buffalo_L 嵌入 + SCRFD 检测（RetinaFace 回退）与余弦排序
+- ChromaDB 向量检索 + SQLite 元数据索引两级存储
+- 版本化 REST API 1.4.0、OpenAPI 文档与 Python SDK
+- Immich 兼容 /predict ML 端点与 Nextcloud PHP 客户端示例
 
 ## 适用场景
 
-- 在自己的照片集中检索某个人出现的照片
-- 将人脸识别管线嵌入 Immich 或 Nextcloud 应用作为 ML 后端
-- 通过本地摄像头实时识别已命名的人脸
-- 整理照片库并对未命名人脸分组后人工命名
+- 在自己的照片库中搜索某个人物出现的照片
+- 通过 Immich 或 Nextcloud 接入人脸识别能力
+- 对本地照片做分组整理并人工确认命名
 
 ## 场景标签
 
@@ -38,22 +37,23 @@
 
 ## 证据(README 行号)
 
-> L20: > **What is this?** You import photos you are authorized to process. The app
-> L103: - **Face search** with Buffalo_L embeddings (SCRFD when its local ONNX
-> L158: ## 📦 PyPI package `smart-face-recognition`
+> L10: **Private face search for your own photo collection.**
+> L19: Face Search indexes faces from photos you are allowed to process and answers one
+> L148: - **Face search:** Buffalo_L embeddings, SCRFD when available (RetinaFace
+> L163: - **Integration ready:** versioned HTTP API `1.4.0` (`/v1`), OpenAPI docs at
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SchBenedikt/face 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-31", "2027-01-02"]
     y-axis "stars" 29 --> 37
     line [30, 31, 32, 33, 35, 36, 36]
 ```
 
-2026-12-03 30 → 2027-01-01 36（+6）
+2026-12-04 30 → 2027-01-02 36（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fb3170573c18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8e73447d27a1` · [字段定义](../../DATASET.md)*

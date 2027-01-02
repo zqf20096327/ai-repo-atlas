@@ -40,6 +40,18 @@
 > L11: ## 一、迁移别急着搬家，先把这 3 样东西存到本地
 > L22: |你原本在做的事|更稳妥的独立/海外替代方案|计费方式|大致预算|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "remoniaperfumes9-eng/wenxin-agent-platform-shutdown-ai-workflow-migration-guide.md 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2027-01-01 8 → 2027-01-02 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e7bbfa9a53dc` · [字段定义](../../DATASET.md)*

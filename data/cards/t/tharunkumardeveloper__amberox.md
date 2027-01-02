@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tharunkumardeveloper/amberox 星数(近 2 点)"
-    x-axis ["2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-10", "2027-01-02"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-10 9 → 2027-01-01 9（+0）
+2026-12-10 9 → 2027-01-02 9（+0）
 
 
 ---

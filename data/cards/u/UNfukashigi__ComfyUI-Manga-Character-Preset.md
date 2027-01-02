@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "UNfukashigi/ComfyUI-Manga-Character-Preset 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    title "UNfukashigi/ComfyUI-Manga-Character-Preset 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
 ```
 
-2026-12-03 5 → 2027-01-01 6（+1）
+2026-12-04 6 → 2027-01-02 6（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/eldermoraes/quarkus-agentic-scaffolding) · [官网](https://www.skills.sh/eldermoraes/quarkus-agentic-scaffolding) · 个人维护
 
-**为 Quarkus+LangChain4j 智能体应用提供脚手架技能与编码规范**
+**为 Java 开发者提供 Quarkus+LangChain4j agent 应用的脚手架技能与规范**
 
-面向 Java 技术栈的 agent 脚手架工件：包含常驻编码规范文件（Claude 用 CLAUDE.md，其他 agent 用 AGENTS.md）和三个技能——setup-agentic-scaffolding 校验工具链并注册 Quarkus Agents MCP 与 context7，scaffold-project 从模板生成新项目或添加 AI service/agent/RAG 管道等组件，audit-project 检查既有项目与规范的符合度。通过 skills CLI 或各 agent 插件市场安装，支持 Claude Code、Codex、Gemini CLI、GitHub Copilot、Cursor、IBM Bob 等多款 agent。
+面向 Java 技术栈的分发工件：包含三个 Agent Skills（环境检查与 MCP 注册的 setup、端到端生成 Quarkus + LangChain4j 项目的 scaffold-project、按规范审计现有项目的 audit-project）以及始终生效的编码规范文件（Claude 用 CLAUDE.md、其他 agent 用 AGENTS.md）。支持 Anthropic 的 Agent Skills 格式，可通过 skills CLI 一条命令安装到 Claude Code、Codex、Gemini CLI、Copilot、Cursor 等兼容 agent，或以插件市场方式安装。依赖 JDK 25/GraalVM、JBang 与容器运行时，并要求注册 Quarkus Agents MCP 与 context7 两个 MCP 服务器。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 三个技能覆盖环境搭建、项目脚手架生成、项目规范审计
-- 常驻规范文件 CLAUDE.md/AGENTS.md 随技能自动落入项目根目录
-- 注册 Quarkus Agents MCP 与 context7 两个 MCP 服务器
-- 通过 npx skills add 一条命令安装到多款支持 Agent Skills 的 agent
+- 三个技能：环境检查注册 MCP、端到端项目脚手架、现有项目规范审计
+- CLAUDE.md/AGENTS.md 常驻编码规范随项目根目录分发
+- 支持 Claude Code、Codex、Gemini CLI、Copilot、Cursor 等多种 agent 安装
+- 要求 JDK 25/GraalVM、JBang、容器运行时工具链
 
 ## 适用场景
 
-- 快速生成 Quarkus + LangChain4j 智能体应用的起步项目
-- 在既有项目中添加 AI service、RAG 管道或 MCP 客户端组件
-- 审计现有 Java 项目对脚手架规范的符合情况
+- 在 Claude Code/Codex 等 agent 中一键生成 Quarkus + LangChain4j 项目
+- 为现有 Java AI 项目添加 AI 服务、agent 工作流、RAG 管道等组件
+- 按统一规范审计团队既有项目的结构与约定
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: A small, opinionated, distribution-ready artifact for building AI and agent applications on the
 > L8: (`CLAUDE.md` for Claude, `AGENTS.md` for Codex, Bob, and Gemini) with three skills that set up the
-> L26: The skills.sh CLI detects your agents and installs all three skills
+> L40: - **`/scaffold-project`** — creates a new Quarkus + LangChain4j project end-to-end, and also
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "eldermoraes/quarkus-agentic-scaffolding 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-03 28 → 2027-01-01 28（+0）
+2026-12-04 28 → 2027-01-02 28（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d52bfe3dfaef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `880e5df9ab42` · [字段定义](../../DATASET.md)*

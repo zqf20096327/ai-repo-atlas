@@ -47,12 +47,12 @@ oktoflow/IIP-Ecosphere 提供厂商中立、可互操作的 Industry 4.0/IIoT �
 ```mermaid
 xychart-beta
     title "iip-ecosphere/platform 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-03 26 → 2027-01-01 26（+0）
+2026-12-04 26 → 2027-01-02 26（+0）
 
 
 ---

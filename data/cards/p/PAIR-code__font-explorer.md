@@ -43,12 +43,12 @@ Google PAIR 开源的字体潜在空间探索网站源码，配套 Distil.pub �
 ```mermaid
 xychart-beta
     title "PAIR-code/font-explorer 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-02 36 → 2027-01-01 36（+0）
+2026-12-03 36 → 2027-01-02 36（+0）
 
 
 ---

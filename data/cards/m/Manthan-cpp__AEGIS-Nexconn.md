@@ -42,6 +42,18 @@
 > L48: Standard Retrieval-Augmented Generation (RAG) relies on static vector stores containing legal acts like the **Bhara
 > L99: ### 4. 💬 AI Emotional Companion (Trauma-Informed & Consensual Memory)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Manthan-cpp/AEGIS-Nexconn 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2027-01-01 11 → 2027-01-02 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d69b0821d794` · [字段定义](../../DATASET.md)*

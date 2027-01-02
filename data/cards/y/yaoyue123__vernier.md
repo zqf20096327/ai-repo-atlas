@@ -42,6 +42,18 @@
 > L40: - **DeepSeek when you want it.** Optional AI chat, natural-language screening, multi-agent research, six-stage deep
 > L41: - **Built for automation.** A read-only local REST API and a 43-tool MCP server expose the same workflows as the de
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yaoyue123/vernier 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `36b2a87ab96a` · [字段定义](../../DATASET.md)*

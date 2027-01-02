@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "timoheimonen/macOS-memory-benchmark 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2026-12-16", "2027-01-01"]
+    title "timoheimonen/macOS-memory-benchmark 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-16", "2027-01-01", "2027-01-02"]
     y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28]
+    line [25, 26, 27, 28, 28]
 ```
 
-2026-12-03 25 → 2027-01-01 28（+3）
+2026-12-04 25 → 2027-01-02 28（+3）
 
 
 ---

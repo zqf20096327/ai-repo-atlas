@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hanhuark/machine-learning-for-engineers 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-27", "2026-12-31", "2027-01-01"]
+    title "hanhuark/machine-learning-for-engineers 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-27", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 56 --> 60
-    line [57, 58, 59, 58]
+    line [57, 58, 59, 58, 58]
 ```
 
-2026-12-03 57 → 2027-01-01 58（+1）
+2026-12-04 57 → 2027-01-02 58（+1）
 
 
 ---

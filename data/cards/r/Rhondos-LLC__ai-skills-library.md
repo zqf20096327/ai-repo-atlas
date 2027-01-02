@@ -47,12 +47,12 @@ Rhondos 维护的 agent 技能集，内容为 Markdown 格式的调查剧本，�
 ```mermaid
 xychart-beta
     title "Rhondos-LLC/ai-skills-library 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-31 10 → 2027-01-01 10（+0）
+2026-12-31 10 → 2027-01-02 10（+0）
 
 
 ---

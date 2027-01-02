@@ -40,13 +40,13 @@
 
 ```mermaid
 xychart-beta
-    title "basicallysource/sorter 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 146 --> 149
-    line [147, 148, 148]
+    title "basicallysource/sorter 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 147 --> 149
+    line [148, 148]
 ```
 
-2026-12-02 147 → 2027-01-01 148（+1）
+2026-12-03 148 → 2027-01-02 148（+0）
 
 
 ---

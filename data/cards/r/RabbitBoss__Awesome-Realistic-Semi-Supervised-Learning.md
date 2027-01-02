@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "RabbitBoss/Awesome-Realistic-Semi-Supervised-Learning 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-13", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-13", "2027-01-02"]
     y-axis "stars" 124 --> 127
     line [125, 126, 126]
 ```
 
-2026-12-02 125 → 2027-01-01 126（+1）
+2026-12-03 125 → 2027-01-02 126（+1）
 
 
 ---

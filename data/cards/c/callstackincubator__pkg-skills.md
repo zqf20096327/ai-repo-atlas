@@ -44,13 +44,13 @@ Callstack 维护的 npm CLI：递归扫描项目下所有 package.json，将发�
 
 ```mermaid
 xychart-beta
-    title "callstackincubator/pkg-skills 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "callstackincubator/pkg-skills 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 20 --> 23
-    line [21, 22]
+    line [21, 22, 22]
 ```
 
-2026-12-03 21 → 2027-01-01 22（+1）
+2026-12-04 21 → 2027-01-02 22（+1）
 
 
 ---

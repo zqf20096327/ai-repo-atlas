@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial 星数(近 3 点)"
-    x-axis ["2026-12-30", "2026-12-31", "2027-01-01"]
+    title "lashbrookauda-design/coregold-cursor-ai-coding-card-opening-tutorial 星数(近 4 点)"
+    x-axis ["2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 18 --> 33
-    line [19, 24, 32]
+    line [19, 24, 32, 32]
 ```
 
-2026-12-30 19 → 2027-01-01 32（+13）
+2026-12-30 19 → 2027-01-02 32（+13）
 
 
 ---

@@ -45,12 +45,12 @@ AAanalysis 是基于序列的蛋白质预测 Python 框架，核心算法包括 
 ```mermaid
 xychart-beta
     title "breimanntools/aaanalysis 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-12-02 90 → 2027-01-01 90（+0）
+2026-12-03 90 → 2027-01-02 90（+0）
 
 
 ---

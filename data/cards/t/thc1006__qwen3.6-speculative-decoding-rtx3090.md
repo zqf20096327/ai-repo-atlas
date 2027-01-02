@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thc1006/qwen3.6-speculative-decoding-rtx3090) · 个人维护
 
-**RTX 3090 上 Qwen3.6 投机解码的实测数据与审计研究**
+**RTX 3090 上 Qwen3.6 投机解码的 llama.cpp 实测数据集**
 
-针对 llama.cpp 在单张 RTX 3090 上运行 Qwen3.6-35B-A3B GGUF 量化模型的投机解码微基准研究，提供原始数据、分析脚本与可复现流程。仓库分两层：早期 v1-v3 存档运行，以及带匹配基线、GPU 遥测和逐请求记录的受控运行（3002 次臂运行）。审计撤回了原头条机制（100% 接受率归因 MoE 开销），ERRATA.md 记录全部更正，配对块分析与自助法/t 区间脚本拒绝数据漂移。面向需要复现或核验该硬件区间推理性能的研究者。
+一份基准测量研究仓库：在单张 24 GB RTX 3090 上，用 llama.cpp 固定 commit 3737e4137 测量投机解码（DFlash、MTP、n-gram、外部草稿模型）对 Qwen3.6-35B-A3B UD-Q4_K_XL 解码速度的影响。仓库保存请求记录、分析代码与修正声明清单，发布的图表由校验器从提交数据重新推导（漂移即失败），另附覆盖度探测与 ERRATA.md 自我勘误列表。报告覆盖 GPU 内存布局、草稿深度、并发请求、thinking 开关与 CPU 核心位置等变量。
 
 ## 筛选速览
 
@@ -13,45 +13,46 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 存档层与受控层两级数据，受控层含匹配无投机基线与 GPU 遥测
-- 自查撤回'100% 草稿接受率'头条机制，ERRATA.md 列全部更正项
-- 配对块分析脚本提供自助法与 t 区间两种区间估计
-- 提供固定二进制、ABBA 排序的受控复测 harness bench/retest_runner.py
+- 提交的原始请求记录与分析代码，图表由校验器从数据重新推导
+- ERRATA.md 记录本研究的自我勘误（A13/A14/A16/A17/A20 等）
+- 覆盖单请求、并发、草稿深度、thinking 开关与 CPU 核心位置多组实验
+- 报告 GPU 内存布局对速度与输出文本的影响（--fit 权重下移机制）
 
 ## 适用场景
 
-- 复现该模型与硬件组合下的投机解码基准数据
-- 在报告 llama.cpp 性能数字前核查本研究的勘误
-- 参考其受控实验设计（拉丁方/ABBA/预注册式分析计划）开展推理基准测试
+- 在 RTX 3090 上为 Qwen3.6-35B-A3B 选择投机解码策略时参考实测数据
+- 复现或核验投机解码基准结果的数值
+- 研究 llama.cpp --fit 权重下移对 MoE 推理的影响
 
 ## 场景标签
 
-`模型评测` `推理引擎` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L11: > one run per cell. It is a single-request decode microbenchmark for exactly the
-> L16: > The **controlled tier** is runs A to W2, 3002 arm-runs in 74 directories,
+> L5: Measurements of how much speculative decoding changes the decode speed of
+> L7: repository holds the request records, the analysis code and a list of the claims
+> L14: ## Results
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "thc1006/qwen3.6-speculative-decoding-rtx3090 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-02 34 → 2027-01-01 34（+0）
+2026-12-03 34 → 2027-01-02 34（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `7acf9f278a14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0d78b9f1a0c3` · [字段定义](../../DATASET.md)*

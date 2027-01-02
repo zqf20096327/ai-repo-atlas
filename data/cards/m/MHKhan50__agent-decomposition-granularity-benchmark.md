@@ -46,12 +46,12 @@ ADGB 由两部分组成：一个受控合成模拟器，以及一次在本地小
 ```mermaid
 xychart-beta
     title "MHKhan50/agent-decomposition-granularity-benchmark 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-31 10 → 2027-01-01 10（+0）
+2026-12-31 10 → 2027-01-02 10（+0）
 
 
 ---

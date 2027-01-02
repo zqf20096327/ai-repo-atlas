@@ -2,9 +2,9 @@
 
 ⭐ 27 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/vlainic/vlainic.github.io) · [官网](https://vlainic.github.io/) · 个人维护
 
-**数据科学家个人博客：分享七年从业经历与项目**
+**数据科学家个人 GitHub Pages 博客：记录七年从业经历与项目**
 
-部署于 GitHub Pages 的个人博客（ablog），记录作者作为数据科学家的职业经历：涵盖电竞/博彩、图书零售、肉类加工等领域的机器学习与运筹优化项目，包括胜率预测模型、推荐系统、混合整数规划赛程编排，以及当前的游戏开发工作室。内容以职业自述、工作经历和项目介绍为主，博客区标注为写作中（WIP）。
+这是一位数据科学家（前实验等离子体物理博士）的 GitHub Pages 个人站点首页，介绍其职业背景与工作经历（电竞博彩预测模型、推荐系统、肉类加工运筹优化等），并列出个人项目：体育联赛排程 OR-Tools 程序、体育贴士订阅产品、独立游戏工作室、核聚变教育网络。README 同时陈述作者对 AI Engineer 岗位潮的个人观点、收听的 AI/ML 播客清单及旧博文入口。站点使用 ablog 搭建，无安装或运行说明。
 
 ## 筛选速览
 
@@ -20,14 +20,14 @@
 
 ## 能力要点
 
-- 记录数据科学家七年的工作经历与项目
-- 覆盖强化学习、MIP、约束编程、推荐系统等方法
-- 包含 GitHub Pages 个人站点与游戏开发工作室介绍
+- 按雇主（Volur/WIN.gg/Hyperplane 等）分节陈述数据科学工作经历
+- 列出个人项目：LZR 赛程排程器、RapidTipster、Fusion 29 游戏工作室等
+- 包含 AI/ML 相关播客清单与作者对 AI Engineer 角色的个人看法
 
 ## 适用场景
 
-- 了解一位数据科学家的职业路径与项目经验
-- 查看运筹优化在体育联盟赛程编排中的应用案例
+- 了解一位数据科学家的职业路径与项目案例
+- 查找作者关于电竞胜率模型、推荐系统等工作的博文入口
 
 ## 场景标签
 
@@ -37,19 +37,20 @@
 
 > L1: # Welcome *ablog*
 > L3: I will use this GitHub Pages to write about my 7-year journey so far as a **Data Scientist**. In my initial version 
+> L71: ## My projects & interests
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "vlainic/vlainic.github.io 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-03 27 → 2027-01-01 27（+0）
+2026-12-04 27 → 2027-01-02 27（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5ba7dcad91ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `462b6a407687` · [字段定义](../../DATASET.md)*

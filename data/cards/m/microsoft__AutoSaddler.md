@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/AutoSaddler 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "microsoft/AutoSaddler 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 264 --> 291
-    line [266, 289]
+    line [266, 289, 289]
 ```
 
-2026-12-31 266 → 2027-01-01 289（+23）
+2026-12-31 266 → 2027-01-02 289（+23）
 
 
 ---

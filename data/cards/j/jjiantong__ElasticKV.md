@@ -45,13 +45,13 @@ ElasticKV 是论文的官方实现，一个面向 LLM serving 的混合保真 KV
 
 ```mermaid
 xychart-beta
-    title "jjiantong/ElasticKV 星数(近 3 点)"
-    x-axis ["2026-12-24", "2026-12-30", "2027-01-01"]
+    title "jjiantong/ElasticKV 星数(近 4 点)"
+    x-axis ["2026-12-24", "2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 8
-    line [3, 6, 7]
+    line [3, 6, 7, 7]
 ```
 
-2026-12-24 3 → 2027-01-01 7（+4）
+2026-12-24 3 → 2027-01-02 7（+4）
 
 
 ---

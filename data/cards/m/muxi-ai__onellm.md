@@ -46,12 +46,12 @@ OneLLM 是一个 provider-agnostic 的 Python 库，按 OpenAI 客户端 API 设
 ```mermaid
 xychart-beta
     title "muxi-ai/onellm 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-12-03 52 → 2027-01-01 52（+0）
+2026-12-04 52 → 2027-01-02 52（+0）
 
 
 ---

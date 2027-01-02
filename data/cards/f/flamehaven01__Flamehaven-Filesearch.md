@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "flamehaven01/Flamehaven-Filesearch 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-22", "2027-01-01"]
+    title "flamehaven01/Flamehaven-Filesearch 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-22", "2027-01-02"]
     y-axis "stars" 108 --> 111
-    line [109, 110, 109, 109]
+    line [110, 109, 109]
 ```
 
-2026-12-03 109 → 2027-01-01 109（+0）
+2026-12-04 110 → 2027-01-02 109（-1）
 
 
 ---

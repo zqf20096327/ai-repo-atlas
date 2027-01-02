@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FareedKhan-dev/rag-zero-hallucinations 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2027-01-01"]
-    y-axis "stars" 179 --> 185
-    line [180, 181, 182, 184, 184]
+    title "FareedKhan-dev/rag-zero-hallucinations 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2027-01-02"]
+    y-axis "stars" 180 --> 185
+    line [181, 182, 184, 184]
 ```
 
-2026-12-03 180 → 2027-01-01 184（+4）
+2026-12-04 181 → 2027-01-02 184（+3）
 
 
 ---

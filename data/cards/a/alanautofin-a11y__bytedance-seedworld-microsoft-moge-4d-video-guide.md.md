@@ -40,6 +40,18 @@
 > L5: 2026 年 12 月 30 日，AI 空间与视频生成领域迎来两条重磅消息：**字节跳动推出可编程 4D 世界模型 SeedWorld 1.0 Preview**（邀测阶段，可分别控制空间、时间与事件），**微软开源 MoGe-4D
 > L22: ## 三、用 CoreGold 3 分钟跑通项目专卡（完整步骤）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alanautofin-a11y/bytedance-seedworld-microsoft-moge-4d-video-guide.md 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `97262825093e` · [字段定义](../../DATASET.md)*

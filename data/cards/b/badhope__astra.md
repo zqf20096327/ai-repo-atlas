@@ -2,9 +2,9 @@
 
 ⭐ 50 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/badhope/astra) · [官网](https://astra.badhope.top) · 个人维护 · 中文 README
 
-**自托管 AI 网关+Agent 工作台：统一 API key、模型市场与多步 Agent**
+**自托管 AI 网关 + Agent 工作区，一个密钥管模型接入与多步任务**
 
-将 OpenAI 兼容模型网关与 Codex 风格 Agent 工作台合入同一代码库：网关侧提供模型路由、渠道适配、配额计费、缓存记账、渠道健康检查与请求日志；Agent 侧支持规划、步数限制、循环检测、沙箱文件/Shell 工具、网页抓取、浏览器自动化、MCP、子 Agent 与定时任务。网关与 Agent 解耦，用户可自带上游 URL 和 API key。基于 New API 二次开发，AGPL-3.0 许可，Go+React 实现，支持源码构建或 Docker 部署。
+将 OpenAI 兼容的模型网关与 Codex 风格的 Agent 工作区合并在一个代码库：网关侧提供模型路由、渠道适配、配额计费、缓存核算与请求日志；Agent 侧支持规划、步数限制、沙箱文件/Shell 工具、网页搜索抓取、MCP、子代理与团队、项目工作区与定时任务等。运营商可将网关作为 API 中转开放，也可关闭中转改为订阅制 Agent 服务。AGPL-3.0 许可，基于 New API 构建，提供 Docker Compose、源码编译与 Electron 桌面端部署方式。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- OpenAI 兼容 /v1 端点，带 key 创建到实测请求的引导流程
-- 模型市场展示价格、缓存命中率与实测吞吐排行（200+ 模型）
-- Agent 支持规划、MCP、子 Agent、工作区、checkpoint 与审批
-- systemd 沙箱+域名白名单 egress 代理控制 Agent 网络出口
+- OpenAI 兼容 /v1 端点与从建密钥到实测请求的引导流程
+- 实测数据的模型市场：展示价格、缓存命中与吞吐排行（当前比较 200+ 模型、200+ 路由）
+- Agent 引擎支持 MCP、子代理、沙箱出站代理与域名白名单、检查点与审批提示
+- 独立 Agent worker 可水平扩展，共享数据库队列并优雅退出
 
 ## 适用场景
 
-- 自托管一个带计费与用量记录的模型 API 中转
-- 运营按订阅模式的 Agent 工作台服务
-- 给团队统一发放 API key 并审计各渠道上游余额
+- 自托管统一管理多个上游模型的 API 密钥、余额与用量
+- 把多步骤代码/文件任务交给 Agent 工作区执行
+- 面向用户开放模型中转服务并做渠道与计费运营
 
 ## 场景标签
 
-`模型网关` `浏览器自动化` `网页抓取` · 领域:Agent 开发
+`模型网关` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Astra puts two pieces of infrastructure that usually live apart into one codebase: an OpenAI-compatible model gatew
-> L47: Astra exposes an OpenAI-compatible `/v1` endpoint and a guided path from creating a key, copying the endpoint, choo
 > L53: |Gateway|Model routing, channel adapters, protocol conversion, quotas, billing, request logging|`relay/`, `relaykit
+> L54: |Agent|Planning, tool loop, sandbox, MCP, skills, subagents, workspaces, checkpoints, schedules, GitHub/CI|`control
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "badhope/astra 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2027-01-01"]
+    title "badhope/astra 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2027-01-01", "2027-01-02"]
     y-axis "stars" 48 --> 52
-    line [49, 51, 50]
+    line [49, 51, 50, 50]
 ```
 
-2026-12-21 49 → 2027-01-01 50（+1）
+2026-12-21 49 → 2027-01-02 50（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `03c3ed49c3bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `05ff115acf8d` · [字段定义](../../DATASET.md)*

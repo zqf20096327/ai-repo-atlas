@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tencent/CognitiveKernel-Pro 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 531 --> 534
-    line [533, 532, 532]
+    title "Tencent/CognitiveKernel-Pro 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 531 --> 533
+    line [532, 532]
 ```
 
-2026-12-03 533 → 2027-01-01 532（-1）
+2026-12-04 532 → 2027-01-02 532（+0）
 
 
 ---

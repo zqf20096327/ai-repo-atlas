@@ -42,6 +42,18 @@
 > L20: - **🔒 Local-only** — one SQLite file on your disk. No account, no telemetry, no cloud sync. Even when your LLM is c
 > L131: Runs on Bun (`bun:sqlite`) or Node 22.13+ (`node:sqlite`) — auto-detected; anything older refuses to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mb77lol/espresso-mind 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `96ab25ea41b7` · [字段定义](../../DATASET.md)*

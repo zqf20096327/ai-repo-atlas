@@ -42,6 +42,18 @@
 > L48: - **AI Judge Decision**: a decision grounded in the round's saved judge paradigm and flow summary
 > L53: - **Full timed rounds**: opening statements, cross-examination, and closing statements, ending in an AI-judged scor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "debate/debate-ai.com 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `88670ef33845` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ emmtrix ONNX-to-C Code Generator 将 ONNX 模型编译为可移植、确定性�
 
 ```mermaid
 xychart-beta
-    title "emmtrix/emx-onnx-cgen 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-21", "2026-12-24", "2027-01-01"]
-    y-axis "stars" 44 --> 49
-    line [45, 46, 47, 48, 48]
+    title "emmtrix/emx-onnx-cgen 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-21", "2026-12-24", "2027-01-02"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48, 48]
 ```
 
-2026-12-03 45 → 2027-01-01 48（+3）
+2026-12-04 46 → 2027-01-02 48（+2）
 
 
 ---

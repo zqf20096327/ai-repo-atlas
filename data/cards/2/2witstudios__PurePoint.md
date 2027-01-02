@@ -1,10 +1,10 @@
 # 2witstudios/PurePoint
 
-⭐ 28 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
 
-**给开发者管理多个编码 agent 的多路复用工作区与编排 CLI**
+**让多个编码 Agent 并行分工协作的多路复用工作台**
 
-面向使用编码 agent 的开发者：把 agent 对话、终端、文件编辑器、diff 和浏览器放在同一工作区的多路复用应用，并提供 `pu` CLI 用于编排嵌套 git worktree 的 agent 任务流。每个任务对应一个 worktree，子任务派生子 worktree，子 PR 指向父分支实现堆叠式审查。支持 Mac/Windows/Linux 组成 mesh，agent 在持有代码的机器上运行，可从手机查看、批准和应答。不含托管模型，需用户自行安装并登录已有 agent（Claude Code、Codex、OpenCode、Pi 或任意 ACP agent/CLI）。桌面版支持 macOS 与 Windows，Linux 提供守护进程安装脚本。
+面向已订阅编码 Agent 的开发者的开源多路复用器：把 Claude Code、Codex、OpenCode 等 ACP Agent 以聊天形式接入同一工作区，每个任务分配独立 git worktree 与分支，子任务可派生子 worktree 形成堆叠 PR；Agent、终端、文件、diff 与浏览器以面板/标签组织。设备间点对点端到端加密组网，无托管中继与账号；Agent 常驻于持有代码的机器，可从 iPhone/iPad 监控与审批。附 `pu` CLI（21 条命令，支持 JSON 输出）与 BYO Agent Kit Rust crate。桌面应用覆盖 macOS/Windows，Linux 以 daemon 运行；项目声明处于早期开发阶段。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 任意标签页可承载 agent、终端、文件、diff 或浏览器页面
-- 嵌套 git worktree：任务-子任务各有分支与 checkout，子 PR 指向父分支
-- `pu` CLI 全命令支持 --json，发送带回执可等待
-- BYO Agent Kit：开源 Rust crate 提供统一对话层
+- 每个任务独立 git worktree 与分支，子任务生成堆叠 PR
+- 支持 Claude Code、Codex、OpenCode、Pi 及任意 ACP Agent，无托管模型与账号
+- Mac/Windows/iPad/iPhone 与 Linux 服务器端到端加密组网，无托管中继
+- `pu` CLI 全命令支持 --json，附 BYO Agent Kit Rust 聊天层 crate
 
 ## 适用场景
 
-- 把大改动拆成多个 worktree 让 agent 并行工作并逐个审查
-- 在手机上批准、应答服务器上持续运行的 agent
-- 用 `pu spawn`/`pu swarm` 让 agent 互相委派子任务
+- 让多个已付费编码 Agent 同时分工处理功能、缺陷与测试
+- 把长任务放在服务器上过夜运行，从手机审批与查看
+- 把大改动拆成小 PR 逐个审查合并
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **The multiplexer for coding agents.**
-> L5: Agents, terminals, files and a browser in one workspace. Orchestrate them from the `pu` CLI, steer them from your ph
-> L70: PurePoint has no hosted model and no account to create. Each agent runs its own program under the plan you're alrea
+> L7: PurePoint is the multiplexer for coding agents: agents, terminals, files and a browser in one workspace, across all 
+> L74: Use the best agent for each job, and switch when a better one ships. PurePoint works with Claude Code, Codex, OpenC
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "2witstudios/PurePoint 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-25", "2027-01-02"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-12-02 27 → 2027-01-01 28（+1）
+2026-12-03 27 → 2027-01-02 28（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `bef5ab2a5a06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f51b0add7c0d` · [字段定义](../../DATASET.md)*

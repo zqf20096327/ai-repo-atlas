@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "T8mars/Comfyui-Qwen-Image-2.1-Fun-Controlnet-Union-T8 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-21", "2026-12-24", "2027-01-01"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    title "T8mars/Comfyui-Qwen-Image-2.1-Fun-Controlnet-Union-T8 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-21", "2026-12-24", "2027-01-02"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28, 28]
 ```
 
-2026-12-02 25 → 2027-01-01 28（+3）
+2026-12-03 26 → 2027-01-02 28（+2）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mattiamalonni/chat-for-opencode 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "mattiamalonni/chat-for-opencode 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-12-03 10 → 2027-01-01 11（+1）
+2026-12-04 11 → 2027-01-02 11（+0）
 
 
 ---

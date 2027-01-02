@@ -45,12 +45,12 @@ DeepEcho 是 SDV（Synthetic Data Vault）项目的组成部分，由 DataCebo �
 ```mermaid
 xychart-beta
     title "sdv-dev/DeepEcho 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 125 --> 127
     line [126, 126]
 ```
 
-2026-12-02 126 → 2027-01-01 126（+0）
+2026-12-03 126 → 2027-01-02 126（+0）
 
 
 ---

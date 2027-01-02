@@ -41,6 +41,18 @@
 > L5: `2 supervisor agents` · `5 sub-agents (1 trained ML model)` · `2 n8n workflows` · `4 Docker services`
 > L16: n8n · Google Gemini · scikit-learn · FastAPI · Remotion · edge-tts · PostgreSQL · Telegram · Docker Compose
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vishnu-Snehit/AD-Pilot-n8n-multi-agent 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `3af3605e2614` · [字段定义](../../DATASET.md)*

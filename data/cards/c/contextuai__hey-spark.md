@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "contextuai/hey-spark 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 8 --> 12
-    line [9, 11, 11]
+    title "contextuai/hey-spark 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-12-02 9 → 2027-01-01 11（+2）
+2026-12-03 11 → 2027-01-02 11（+0）
 
 
 ---

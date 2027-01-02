@@ -46,12 +46,12 @@ Jeff Fessler 与 Raj Nadakuditi（密歇根大学）所著《Linear Algebra for 
 ```mermaid
 xychart-beta
     title "JeffFessler/book-la-demo 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 83 --> 85
     line [84, 84]
 ```
 
-2026-12-02 84 → 2027-01-01 84（+0）
+2026-12-03 84 → 2027-01-02 84（+0）
 
 
 ---

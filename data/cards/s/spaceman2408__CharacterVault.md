@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/spaceman2408/CharacterVault) · [官网](https://charactervault.app/) · 个人维护
 
-**浏览器端角色卡与Lorebook编辑器，可选AI辅助写作**
+**浏览器端 SillyTavern 兼容的角色卡编辑器，可选 AI 辅助写作与聊天**
 
-CharacterVault 是一个在浏览器中创建、编辑和管理角色扮演角色卡与 Lorebook 的工具，兼容 SillyTavern 的 V2/V3 卡片格式。核心功能为完整卡片编辑器、Lorebook 编辑器与递归映射、PNG/JSON 导入导出、快照与 ZIP 备份，数据仅存于浏览器 IndexedDB。AI 功能全部可选且自带密钥（bring-your-own-key）：包括 Orion 聊天助手、可审阅 diff 的 AI Agent、文本工具栏与整卡生成工作室，通过任意 OpenAI 兼容端点接入，本产品自身不设 AI 服务器。无需服务器或账号。
+在浏览器中运行的角色扮演角色卡编辑器：覆盖 V2/V3 字段编辑、lorebook 编辑与递归映射、PNG/JSON 导入导出、快照与 ZIP 备份，数据存于浏览器 IndexedDB。内置与角色对话功能（swipes、分支、摘要、prompt 检视器）。AI 功能全部可选且自带密钥：Orion 写作助手、Vega 自动编写卡片的 agent、AI 工具栏与卡片生成工作室；通过任意 OpenAI 兼容端点接入，无自有 AI 服务器。GPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ CharacterVault 是一个在浏览器中创建、编辑和管理角色扮演角�
 
 ## 能力要点
 
-- 支持 V2/V3 全字段卡片编辑与 SillyTavern 格式的 Lorebook 及递归映射
-- AI 功能全部可选：Agent 写卡、文本增强工具栏、从概念生成整卡
-- 数据本地存储于浏览器 IndexedDB，支持快照对比与 ZIP 备份恢复
-- 提供在线版、源码运行与 Docker 部署三种使用方式
+- V2/V3 角色卡与 SillyTavern lorebook 全字段编辑，含递归映射
+- 数据仅存浏览器 IndexedDB，AI 功能可选且自带密钥
+- Vega agent 编辑卡片时可预览 diff 再应用
+- PNG 内嵌数据卡片与 SillyTavern Companion 双向同步
 
 ## 适用场景
 
-- 在浏览器里编辑和管理 SillyTavern 角色卡与 Lorebook
-- 用 AI 辅助补写、改写或从标签生成角色卡
-- 批量整理角色库并备份迁移到新环境
+- 为 SillyTavern 或兼容前端编写和管理角色卡
+- 在浏览器中直接与角色对话并管理长对话
+- 从概念或标签批量生成完整角色卡
+- 多角色共享同一本 lorebook 并统一编辑
 
 ## 场景标签
 
-`AI 写作` `知识库管理` `AI 助手` · 领域:对话与助手
+`AI 写作` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L23: - **Full card editor**: every V2/V3 field, including description, personality, scenario, greetings, example dialogu
-> L58: Every AI feature is optional. The editor, lorebooks, import, export, and snapshots all work without it.
-> L60: To turn AI on, add any OpenAI-compatible endpoint in **Settings → AI Config**. Presets are included for NanoGPT (wi
+> L77: Every AI feature is optional. The editor, lorebooks, import, export, and snapshots all work without it. Chatting wi
+> L79: To turn AI on, add any OpenAI-compatible endpoint in **Settings → AI**. Presets are included for NanoGPT (with sign
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "spaceman2408/CharacterVault 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-10", "2027-01-02"]
     y-axis "stars" 28 --> 32
     line [29, 30, 31, 31]
 ```
 
-2026-12-03 29 → 2027-01-01 31（+2）
+2026-12-04 29 → 2027-01-02 31（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `593855a28d6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8eb7f689c424` · [字段定义](../../DATASET.md)*

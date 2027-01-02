@@ -46,12 +46,12 @@ Tithon 是一个 Python notebook 工具：notebook 文件为 percent 格式纯�
 ```mermaid
 xychart-beta
     title "rnoro/tithon 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-02 14 → 2027-01-01 14（+0）
+2026-12-03 14 → 2027-01-02 14（+0）
 
 
 ---

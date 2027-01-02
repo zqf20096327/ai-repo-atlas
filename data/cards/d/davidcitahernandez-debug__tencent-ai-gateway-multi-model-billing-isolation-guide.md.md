@@ -40,6 +40,18 @@
 > L3: # 多模型时代怎么管账？从腾讯云 AI Gateway 升级聊起：中小团队分卡隔离实操
 > L13: ## 二、5 列内部多卡台账模板
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "davidcitahernandez-debug/tencent-ai-gateway-multi-model-billing-isolation-guide.md 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2027-01-01 9 → 2027-01-02 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d15997d4cc85` · [字段定义](../../DATASET.md)*

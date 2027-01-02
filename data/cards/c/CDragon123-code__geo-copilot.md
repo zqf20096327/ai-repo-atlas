@@ -45,13 +45,13 @@ Chrome/Edge（Manifest V3）扩展，用于以产品为中心的 GEO（生成式
 
 ```mermaid
 xychart-beta
-    title "CDragon123-code/geo-copilot 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    title "CDragon123-code/geo-copilot 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-12-03 22 → 2027-01-01 21（-1）
+2026-12-04 21 → 2027-01-02 21（+0）
 
 
 ---

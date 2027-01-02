@@ -39,6 +39,18 @@
 > L7: **Authoritative sources of information, such as highly cited papers, influential books, and reputable websites, on A
 > L15: ## Topics and directory listings
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tirthajyoti/Papers-Literature-ML-DL-RL-AI 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2970 --> 2972
+    line [2971, 2971]
+```
+
+2027-01-01 2,971 → 2027-01-02 2,971（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `afc71dd98a3e` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIAnytime/rag-evaluator 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "AIAnytime/rag-evaluator 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 44 --> 47
-    line [45, 46]
+    line [45, 46, 46]
 ```
 
-2026-12-03 45 → 2027-01-01 46（+1）
+2026-12-03 45 → 2027-01-02 46（+1）
 
 
 ---

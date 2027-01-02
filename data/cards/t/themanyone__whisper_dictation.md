@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "themanyone/whisper_dictation 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 294 --> 297
-    line [295, 296, 296]
+    title "themanyone/whisper_dictation 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 295 --> 297
+    line [296, 296]
 ```
 
-2026-12-03 295 → 2027-01-01 296（+1）
+2026-12-04 296 → 2027-01-02 296（+0）
 
 
 ---

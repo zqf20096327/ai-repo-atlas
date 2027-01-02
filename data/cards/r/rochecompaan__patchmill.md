@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rochecompaan/patchmill) · [官网](https://patchmill.dev) · 个人维护
 
-**把 issue 转成 pull request 的 agent 驱动软件工厂**
+**AI agent 驱动的软件工厂：将 issue 自动转为 pull request**
 
-Patchmill 在本地仓库克隆中运行，调用 AI 编码 agent（Pi）读取 issue、撰写设计与实现计划、编写代码并开出 pull request，用户负责审查与合并。核心程序只负责启动 agent、认领 issue 和检查结果；工作流由 Markdown 格式的 Skills 指令文件定义，可编辑或替换。支持 GitHub（gh CLI）与 Forgejo/Gitea（tea CLI），提供 planning gate 审批门、无人值守 run 循环、SQLite 事件账本、交互式 Pi 控制台和 Web board。需 Node.js 24+、Git 2.38+ 及已登录的宿主 CLI。
+Patchmill 读取 issue 跟踪器中的 issue，通过 AI 编码 agent（Pi）完成分诊、撰写系统设计与实现计划、编写代码，并开启 pull request 供用户审查合并。工作流由 Markdown 格式的 Skills 文件定义，可编辑或替换；内核程序只负责启动 agent、推进 issue 状态与检查结果。运行在本地仓库克隆中，通过 gh CLI 支持 GitHub，通过 tea CLI 支持 Forgejo/Gitea。需要 Node.js 24+、Git 2.38+ 及 Pi 支持的模型供应商账号。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Patchmill 在本地仓库克隆中运行，调用 AI 编码 agent（Pi）读取 
 
 ## 能力要点
 
-- issue→triage→plan→implement→PR 的全流程标签驱动状态机（agent-ready/in-progress/agent-done 等）
-- Skills（Markdown 指令文件）与内核分离，工作流可自定义
-- planning gate 可在写代码前要求人工合并 spec/plan 审批 PR
-- run-once/run/dry-run/plan-only/--interactive 多种运行模式与 systemd 示例
+- issue 自动流转：分诊打标→认领→规划→实现→交接 PR
+- Skills（Markdown 指令文件）定义并定制 agent 各阶段行为
+- 支持规划门控：spec/plan 可单独开 PR 审批后再写代码
+- 支持无人值守运行与交互式控制台两种模式
 
 ## 适用场景
 
-- 让 agent 按批次把 issue tracker 中标记好的 issue 自动实现成 PR
-- 在写代码前通过 planning gate 人工审批设计文档与计划
-- 无人值守循环跑 issue 队列并自动解决与基分支的冲突
-- 通过交互式控制台与 agent 协作完成单个 issue 的规划与实现
+- 让 agent 自动处理 backlog 中标记为 agent-ready 的 issue
+- 在规划阶段通过门控 PR 审批设计文档再放行实现
+- 用 systemd 常驻运行器持续分诊和执行 issue
 
 ## 场景标签
 
@@ -39,20 +38,20 @@ Patchmill 在本地仓库克隆中运行，调用 AI 编码 agent（Pi）读取 
 ## 证据(README 行号)
 
 > L3: Patchmill turns issues in your issue tracker into pull requests. It uses an AI
-> L45: Patchmill has two parts. A small kernel (the core program) starts Pi, claims
+> L46: Patchmill has two parts. A small kernel (the core program) starts Pi, claims
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rochecompaan/patchmill 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2027-01-02"]
     y-axis "stars" 22 --> 28
     line [23, 24, 25, 26, 27, 27]
 ```
 
-2026-12-03 23 → 2027-01-01 27（+4）
+2026-12-04 23 → 2027-01-02 27（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `b49dcff50387` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fc5292e9bdfc` · [字段定义](../../DATASET.md)*

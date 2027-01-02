@@ -45,12 +45,12 @@ Heidelberg Flow Image Processor（heiFIP）以 C++ 实现，读取离线 pcap �
 ```mermaid
 xychart-beta
     title "stefanDeveloper/heiFIP 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-02 29 → 2027-01-01 29（+0）
+2026-12-03 29 → 2027-01-02 29（+0）
 
 
 ---

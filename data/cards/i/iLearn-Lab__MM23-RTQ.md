@@ -45,12 +45,12 @@ ACM Multimedia 2023 论文 RTQ 的官方代码：提出 Refine、Temporal model�
 ```mermaid
 xychart-beta
     title "iLearn-Lab/MM23-RTQ 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2027-01-01 15（+0）
+2026-12-03 15 → 2027-01-02 15（+0）
 
 
 ---

@@ -45,12 +45,12 @@ AAAI 2021 论文《From Label Smoothing to Label Relaxation》的补充材料与
 ```mermaid
 xychart-beta
     title "julilien/LabelRelaxation 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2027-01-01 15（+0）
+2026-12-03 15 → 2027-01-02 15（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Calypso 出品的 MCP 服务器，提供 10 个工具：elephant-ask 从已保�
 ```mermaid
 xychart-beta
     title "calypso-so/elephant-mcp 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2027-01-01 4（+0）
+2026-12-04 4 → 2027-01-02 4（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L37: ## Essential tutorial-type notebooks on Pandas and Numpy
 > L50: ## Tutorial-type notebooks covering regression, classification, clustering, dimensionality reduction, and some basi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tirthajyoti/Machine-Learning-with-Python 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3346 --> 3348
+    line [3347, 3347]
+```
+
+2027-01-01 3,347 → 2027-01-02 3,347（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `304698e9fd3f` · [字段定义](../../DATASET.md)*

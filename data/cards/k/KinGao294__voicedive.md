@@ -42,6 +42,18 @@ macOS 上的语音驱动桌面自动化工具，纯 Swift 零第三方依赖：�
 > L62: - **AI 使唤 AI（内置 26 款 AI Agent 零成本转告）**：直接跨软件调度 **Grok Bot、Grok Build、Codex、Claude、Claude Code、Cursor、ChatGPT、Gemini
 > L107: VoiceDive 采用「**本地零成本通道 + 快脑决策模型 + 慢脑多模态模型**」三层分流，只把真正需要思考的话发给 OpenRouter：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KinGao294/voicedive 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 246 --> 248
+    line [247, 247]
+```
+
+2027-01-01 247 → 2027-01-02 247（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b9a0a14e1376` · [字段定义](../../DATASET.md)*

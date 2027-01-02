@@ -43,12 +43,12 @@ Ambo 为 Antigravity、Claude Code 和 Codex 提供图形界面，覆盖 Mac、i
 ```mermaid
 xychart-beta
     title "geragarazagh/ambo 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

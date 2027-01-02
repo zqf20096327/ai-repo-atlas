@@ -2,9 +2,9 @@
 
 ⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/OriEra-engine/engine) · [官网](https://oriera-engine.github.io/engine/) · 组织维护 · 中文 README
 
-**AI 驱动、可自演化的跨平台开放 3D 世界引擎运行时**
+**AI 原生开放世界引擎：多端运行时与具身训练场**
 
-用 Rust 编写的开放数字世界运行时，11 层架构，面向 PC/移动/Web/AR/脑机接口（预留）五端接入。提供 18 个浏览器 demo（AI NPC 对话与记忆、自然语言改写物理法则、文生图/文生 3D 等），以及具身仿真台：Rapier 3D 物理机械臂抓放任务，经浏览器、Studio、CLI、Python（Gymnasium 桥）四入口导出 LeRobotDataset 训练数据。Agent 层使用 LangGraph 与 MCP 协议，v1 为规则解析。桌面端 Studio 提供免命令行打包版，Apache-2.0 许可。
+以 Rust 编写的 11 层架构世界引擎运行时，覆盖 PC/移动/Web/AR 五端（脑机接口仅预留位），提供 3D AI NPC 对话、AI 导演、自然语言生成粒子世界等能力，并附能力实装状态表。同一内核兼作具身训练场：rapier3d 物理、LeRobotDataset v2.1/v3.0 数据导出、Gymnasium 桥接 stable-baselines3，含 ONNX 推理与训练回归闸门。安装途径含 crates.io、预编译 CLI、git clone 与 Windows 桌面端 Studio。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 11 层架构与五端接入，Web 端 demo 已在浏览器可玩
-- 具身仿真台四入口采集，直出 LeRobotDataset v2.1/v3.0 数据
-- Agent 层基于 LangGraph + MCP，含 NPC 记忆与 AI 导演
-- 能力状态表逐项标注实装/规划/预留
+- 11 层架构、五端接入，能力状态逐行标注实装/规划/预留
+- 具身仿真台：浏览器/Studio/CLI/Python 四入口导出 LeRobot 训练数据
+- oriera-infer 支持 ONNX Runtime 执行器与 13 家供应商预设离线自检
+- 跨平台逐位确定性采集与指纹回执、第三方独立校验脚本
 
 ## 适用场景
 
-- 在浏览器里运行 AI NPC 与自然语言生成世界的 demo
-- 采集机械臂抓放训练数据并接入 Gymnasium 训练
-- 基于 11 层内核开发 AI 原生游戏原型
+- 搭建可由 AI 驱动、自然语言创作内容的 3D 开放世界原型
+- 采集机械臂桌面抓放的确定性训练数据并跑训练闭环
+- 在浏览器直接演示 AI NPC 对话与长期记忆
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: **AI 原生、虚实融合、可自演化的开放数字世界运行时**
-> L111: |Agent|LangGraph + MCP 协议（v1 规则解析，未来接 LLM）|
-> L27: **不重造物理引擎，不重造数据集格式**——把自己做成便宜、可复位、可回放的训练场（world as benchmark）。物理与数据出口对接开源标准：Rapier 3D 接触物理 × LeRobotDataset v2.1 训练
+> L49: OriEra 不是又一个游戏引擎。我们要做的是：在 PC、手机、网页、AR 眼镜（以及未来的脑机接口）上，跑一个**能被 AI 驱动、能持续自我演化、用户可以用自然语言创造内容**的实时 3D 世界。
+> L102: |Agent|LangGraph + MCP 协议（v1 规则解析，未来接 LLM）|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "OriEra-engine/engine 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2027-01-02"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-12-03 34 → 2027-01-01 36（+2）
+2026-12-04 34 → 2027-01-02 36（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 high · 依据 README sha `bc7806d901f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `c76d5e768133` · [字段定义](../../DATASET.md)*

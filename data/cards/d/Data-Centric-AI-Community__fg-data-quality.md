@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Data-Centric-AI-Community/fg-data-quality 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2027-01-01"]
-    y-axis "stars" 455 --> 458
-    line [456, 457, 457]
+    title "Data-Centric-AI-Community/fg-data-quality 星数(近 2 点)"
+    x-axis ["2026-12-03", "2027-01-02"]
+    y-axis "stars" 456 --> 458
+    line [457, 457]
 ```
 
-2026-12-02 456 → 2027-01-01 457（+1）
+2026-12-03 457 → 2027-01-02 457（+0）
 
 
 ---

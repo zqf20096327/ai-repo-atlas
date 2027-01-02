@@ -41,6 +41,18 @@ FastAPI 本地单用户应用：导入 PDF 或粘贴文字，按章节提取原�
 > L38: 2. **选择模型**　打开「模型 API」，填写 OpenAI 兼容接口的 Base URL、模型名称和密钥。可使用 DeepSeek 或本机 Ollama，例如 `http://127.0.0.1:11434/v1`。校验模型
 > L60: - 本地单用户应用。FastAPI 监听 `127.0.0.1:8765`，不要将服务暴露到公网。题库、导入的 PDF、答题记录、分组和固定解析等保存在未加密的 `data/tiyu.db`。升级前请先停服并备份整个 data 目
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "laohanyin/tiyu 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d1eea703427d` · [字段定义](../../DATASET.md)*

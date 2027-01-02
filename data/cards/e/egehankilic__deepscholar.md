@@ -46,12 +46,12 @@ FastAPI + Next.js + pgvector 构建的单机研究论文问答系统：上传 PD
 ```mermaid
 xychart-beta
     title "egehankilic/deepscholar 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-03 20 → 2027-01-01 20（+0）
+2026-12-04 20 → 2027-01-02 20（+0）
 
 
 ---

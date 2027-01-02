@@ -45,13 +45,13 @@ FacePlugin 的 Android SDK，提供完全端侧运行的人脸识别与被动活
 
 ```mermaid
 xychart-beta
-    title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Android 星数(近 6 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2027-01-01"]
+    title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Android 星数(近 5 点)"
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2027-01-02"]
     y-axis "stars" 473 --> 477
-    line [474, 475, 474, 475, 476, 476]
+    line [475, 474, 475, 476, 476]
 ```
 
-2026-12-02 474 → 2027-01-01 476（+2）
+2026-12-03 475 → 2027-01-02 476（+1）
 
 
 ---

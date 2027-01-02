@@ -41,6 +41,18 @@ Mailfit 是自托管的 AI 邮件与 newsletter 工具：读取联系人及接�
 > L15: Mailfit is a layer on top of the tools you already send with: it runs no sending server of its own.
 > L112: |Any OpenAI-compatible service (OpenAI, Mistral, Ollama, LM Studio...)|base address, model, key|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mailfit-ai/Mailfit.ai 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2027-01-01 7 → 2027-01-02 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2f332ce90778` · [字段定义](../../DATASET.md)*

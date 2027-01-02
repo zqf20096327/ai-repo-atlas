@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "andyzengmath/claude-code-on-copilot 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    title "andyzengmath/claude-code-on-copilot 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
 ```
 
-2026-12-03 4 → 2027-01-01 5（+1）
+2026-12-04 5 → 2027-01-02 5（+0）
 
 
 ---

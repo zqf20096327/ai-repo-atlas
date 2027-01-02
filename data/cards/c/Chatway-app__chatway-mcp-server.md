@@ -47,12 +47,12 @@ Chatway 在线客服平台的官方 MCP 服务器，通过 Model Context Protoco
 ```mermaid
 xychart-beta
     title "Chatway-app/chatway-mcp-server 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-10", "2027-01-02"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-12-03 34 → 2027-01-01 35（+1）
+2026-12-04 34 → 2027-01-02 35（+1）
 
 
 ---

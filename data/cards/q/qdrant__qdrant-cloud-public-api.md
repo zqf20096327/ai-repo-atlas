@@ -45,12 +45,12 @@ Qdrant 官方仓库，托管 Qdrant Cloud 平台管理 API 的 Protocol Buffer �
 ```mermaid
 xychart-beta
     title "qdrant/qdrant-cloud-public-api 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-02 12 → 2027-01-01 12（+0）
+2026-12-03 12 → 2027-01-02 12（+0）
 
 
 ---

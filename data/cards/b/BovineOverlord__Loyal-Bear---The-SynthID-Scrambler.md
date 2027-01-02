@@ -45,12 +45,12 @@ Loyal Bear – The SynthID Scrambler 是一个去除图像内嵌 SynthID 隐形�
 ```mermaid
 xychart-beta
     title "BovineOverlord/Loyal-Bear---The-SynthID-Scrambler 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-15", "2026-12-21", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-15", "2026-12-21", "2026-12-30", "2027-01-02"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-12-03 25 → 2027-01-01 28（+3）
+2026-12-04 25 → 2027-01-02 28（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # semihbugrasezer/seerxo
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/semihbugrasezer/seerxo) · [官网](https://www.seerxo.com) · 组织维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/semihbugrasezer/seerxo) · [官网](https://www.seerxo.com) · 个人维护
 
-**面向 Etsy 卖家的 listing 生成与审计 CLI/MCP 工具**
+**Etsy 卖家的 AI 标题/描述/标签生成 CLI 与 MCP 服务器**
 
-为 Etsy 卖家生成完整 listing：前置关键词标题（含 A/B 变体）、hook-first 描述、13 个合规标签与属性字段，输出可直接粘贴到 Etsy。同一账号跨 CLI、Claude Desktop（MCP）、Claude Code skill 与 Web 应用四个渠道共享积分池。已有 listing 可通过 analyze（带来源的就绪度发现）、optimize（改写前后评分对比）与 keywords（Etsy autosuggest 关键词排名）继续改进，支持 txt/CSV 批量处理。AI 动作按积分计费：免费 5 次/月，Premium 最高 300 次/月。
+面向 Etsy 卖家的文案工具：输入一次产品描述，生成标题（含备选）、纯文本描述、13 个标签及属性与关键词建议；也提供对已有 listing 打分并给出修改项的分析（免费）、批量处理 products.txt/CSV 逐条计费。分发形式包括 npm 全局安装的 CLI、托管 MCP 服务器（Claude/ChatGPT 连接器接入）、Claude Code 插件与 Claude Code skill。生成走按月的 credit 额度（免费 5 条/月，付费至 300 条/月），不读取或修改用户的 Etsy 店铺。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一次生成标题、描述、13 标签与属性，默认符合 Etsy 字段规则（标题≤140 字符、标签≤20 字符等）
-- CLI / Claude Desktop MCP / Claude Code skill / Web 应用四渠道共享同一积分池
-- analyze、optimize、keywords 对已有 listing 做评分、改写与关键词挖掘
-- 支持 txt/CSV 批量生成，中途停止重跑不重复扣费
+- 一次输入生成标题、描述、13 个标签、属性与关键词建议
+- 托管 MCP 服务器（api.seerxo.com/mcp）+ 本地 Claude Desktop 两种接入方式
+- CLI 提供 analyze（免费打分）、batch（批量 CSV）、--json 脚本输出
+- Claude Code 插件与 skill 可补充材料/尺寸等缺失信息后再消耗 credit
 
 ## 适用场景
 
-- 新品上架时一键生成符合 Etsy 规则的标题、描述与标签
-- 对已有 listing 做就绪度审计并按建议改写
-- 从 Etsy autosuggest 挖掘排名关键词
-- 批量处理多个产品的 listing 生成
+- 为手工产品批量生成 Etsy listing 文案
+- 分析现有 listing 哪些字段薄弱并改写
+- 在 Claude/ChatGPT 对话中直接要一份 listing
 
 ## 场景标签
 
@@ -38,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L13: Front-loaded SEO title (+ A/B variants) · hook-first description · all **13 tags** ·
-> L15: Then keep improving: **score**, **fix**, and **keyword-mine** existing listings from the same CLI, MCP server, and 
-> L46: |🤖 **Claude Desktop (MCP)**|"Generate a listing" mid-conversation|Setup ↓|
+> L7: **Describe your product once. Get an Etsy title, a description and 13 tags, ready to paste.**
+> L75: Seerxo runs a hosted MCP server for Etsy listings, so there is nothing to install:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "semihbugrasezer/seerxo 星数(近 2 点)"
-    x-axis ["2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-28", "2027-01-02"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-28 31 → 2027-01-01 31（+0）
+2026-12-28 31 → 2027-01-02 31（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `05a605b847e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `847a6eb5ca5e` · [字段定义](../../DATASET.md)*

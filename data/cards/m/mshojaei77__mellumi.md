@@ -40,6 +40,18 @@
 > L12: Mellumi is a local-first personal AI companion built to help people turn questions and goals into useful work they 
 > L14: The project pairs a Windows-first desktop interface with the existing **ReActMCP** Python agent engine. Run compati
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mshojaei77/mellumi 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 143 --> 145
+    line [144, 144]
+```
+
+2027-01-01 144 → 2027-01-02 144（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c9dd9bda566f` · [字段定义](../../DATASET.md)*

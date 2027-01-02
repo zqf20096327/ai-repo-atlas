@@ -40,6 +40,18 @@
 > L11: **All of Arcane for your AI assistant.** Every capability of the Docker management platform's API, as 551 actions i
 > L23: - **Three tool surfaces.** `dynamic`, the default: 2 tools, ~900 tokens of context. `meta`: 55 tools, ~41 k tokens.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getarcaneapp/mcp 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `73792da89cc0` · [字段定义](../../DATASET.md)*

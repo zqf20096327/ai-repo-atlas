@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Vedantgitbot/booth) · [官网](https://pypi.org/project/boothpy/) · 个人维护
 
-**面向 LLM 开发者的输出校验检查点库**
+**给 LLM 应用加输出校验检查点的零依赖 Python 库**
 
-零依赖的 Python 库，在模型响应与应用下一步动作之间插入检查点：解析输出、检测歧义、按置信度阈值（默认 0.7）判定，并提供 check_with_evidence() 用用户指定的比较函数对照证据评估答案。返回结构化 BoothResult，含 ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED 五种状态码、重试机制与诊断字段。模型调用由应用自己负责，BOOTH 本身不访问任何 provider；MIT 许可，经 PyPI 分发。
+BOOTH 在 LLM 响应与应用下一步动作之间插入检查点，返回结构化 BoothResult，让应用据此决定继续、拒绝或处理不确定。三个 API：同步 check()（解析/歧义/置信度/自定义校验，带重试）、异步 acheck()、check_with_evidence()（用自备比较器核验答案与证据，不调用 LLM）。零依赖、provider 无关，模型调用函数由应用提供。提供同步/异步、证据核验与多个 provider 示例。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- check()/check_with_evidence()/acheck() 三个 API，同步与异步
-- 五种状态码（ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED）的结构化 BoothResult
-- check_with_evidence() 本身不调用 LLM，比较函数由用户提供
-- 零依赖、provider 无关：应用自行提供模型调用函数
+- 三种检查点 API：check()、acheck()、check_with_evidence()，返回含状态码与诊断字段的 BoothResult
+- ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED 状态码，置信度阈值默认 0.7
+- 零依赖且 provider 无关，应用自带模型调用函数
+- 附带 Groq、Ollama、Gemini、Anthropic、Hugging Face 等可运行示例并记录实测结果
 
 ## 适用场景
 
-- 拦截幻觉/编造的回答，如文档问答中与政策矛盾
-- 对结构化 JSON 输出做解析与置信度把关
-- 本地小模型部署时做证据一致性校验
-- RAG 管道中对最终答案与检索证据的一致性检查
+- 在 LLM 应用里拦截低置信、含歧义或解析失败的模型输出
+- 用证据比较器校验 RAG 回答是否与文档一致
+- 数学/多步推理任务用 REASONING_SUFFIX 给模型留推理空间
 
 ## 场景标签
 
- · 领域:LLM 基础设施/可靠性
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L37: BOOTH adds a checkpoint between an LLM response and your application's next action. It returns a structured `BoothR
-> L164: |`booth.check()`|Synchronous|Evaluates model responses for parsing, ambiguity, confidence, and an optional custom 
-> L229: BOOTH has zero dependencies and is provider-agnostic. Your application supplies the model-calling function, so BOO
+> L199: BOOTH has zero dependencies and is provider-agnostic. Your application supplies the model-calling function, so BOO
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Vedantgitbot/booth 星数(近 13 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-28", "2027-01-01"]
-    y-axis "stars" 32 --> 44
-    line [33, 34, 36, 34, 35, 36, 35, 36, 38, 40, 41, 42, 43]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26", "2026-12-28", "2027-01-01", "2027-01-02"]
+    y-axis "stars" 33 --> 44
+    line [34, 36, 34, 35, 36, 35, 36, 38, 40, 41, 42, 43, 43]
 ```
 
-2026-12-03 33 → 2027-01-01 43（+10）
+2026-12-04 34 → 2027-01-02 43（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `abc17205c525` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9b5b436d29a4` · [字段定义](../../DATASET.md)*

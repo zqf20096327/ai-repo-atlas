@@ -45,13 +45,13 @@ Rust 库 lmcpp（原 llm_client），用于在 Rust 程序中启动 llama.cpp �
 
 ```mermaid
 xychart-beta
-    title "ShelbyJenkins/llm_client 星数(近 2 点)"
-    x-axis ["2026-12-27", "2027-01-01"]
+    title "ShelbyJenkins/llm_client 星数(近 3 点)"
+    x-axis ["2026-12-27", "2027-01-01", "2027-01-02"]
     y-axis "stars" 253 --> 256
-    line [254, 255]
+    line [254, 255, 255]
 ```
 
-2026-12-27 254 → 2027-01-01 255（+1）
+2026-12-27 254 → 2027-01-02 255（+1）
 
 
 ---

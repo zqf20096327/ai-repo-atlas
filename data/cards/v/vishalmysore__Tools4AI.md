@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vishalmysore/Tools4AI 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 189 --> 192
-    line [190, 191, 191]
+    title "vishalmysore/Tools4AI 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 190 --> 192
+    line [191, 191]
 ```
 
-2026-12-03 190 → 2027-01-01 191（+1）
+2026-12-04 191 → 2027-01-02 191（+0）
 
 
 ---

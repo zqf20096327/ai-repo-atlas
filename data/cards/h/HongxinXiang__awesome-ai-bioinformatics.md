@@ -41,6 +41,18 @@
 > L5: A field guide to AI in biology. Explore **65 tasks** across **12 fields**, from protein folding to spatial omics.
 > L7: **760 papers** · **129 data resources** · **66 models** · **66 tutorials and tools** · **Evaluation guide** · **Cont
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HongxinXiang/awesome-ai-bioinformatics 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 58 --> 60
+    line [59, 59]
+```
+
+2027-01-01 59 → 2027-01-02 59（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b65ecfa258e4` · [字段定义](../../DATASET.md)*

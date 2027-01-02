@@ -46,12 +46,12 @@ TypeScript 的 agent 框架，构建在 FootprintJS 执行溯源之上：运行�
 ```mermaid
 xychart-beta
     title "footprintjs/agentfootprint 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-03 22 → 2027-01-01 22（+0）
+2026-12-04 22 → 2027-01-02 22（+0）
 
 
 ---

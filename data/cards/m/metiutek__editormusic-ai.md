@@ -46,13 +46,13 @@ medit 是一个在浏览器中运行的开源 DAW，提供编排、钢琴卷帘�
 
 ```mermaid
 xychart-beta
-    title "metiutek/editormusic-ai 星数(近 2 点)"
-    x-axis ["2026-12-27", "2027-01-01"]
+    title "metiutek/editormusic-ai 星数(近 3 点)"
+    x-axis ["2026-12-27", "2027-01-01", "2027-01-02"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-27 3 → 2027-01-01 5（+2）
+2026-12-27 3 → 2027-01-02 5（+2）
 
 
 ---

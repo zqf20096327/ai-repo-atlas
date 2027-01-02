@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 个人维护
 
-**让 AI agent 在你已登录浏览器的后台标签中干活**
+**让 AI 代理在后台标签页使用你已登录的真实浏览器**
 
-由两部分组成：broker 是常驻后台的本地代理，占用浏览器调试端口（9222），为每个 agent 分配独立后台标签（lease 机制），防止 agent 抢占或干扰用户正在使用的标签；agent 是运行在 Apple Silicon Mac 上的本地 AI 助手，用本地模型把英文任务拆解为浏览器与 shell 操作，不调用云端 API。支持 Mac/Windows/Linux 的一键安装脚本，Linux 暂无。依赖 CDP，兼容 Playwright、browser-use 等现有工具。
+由两部分组成：broker 是运行于 Mac/Windows/Linux 的本地代理程序，占有浏览器调试端口 9222，为每个代理分配独立后台标签页（lease 机制），检测真人输入时拒绝代理操作，任务结束关闭其打开的标签；agent（agent.py）运行在 Apple Silicon Mac 上，使用本地模型执行英文任务指令，在浏览器与 shell 中完成操作，不调用云端 API。broker 兼容任何使用 CDP 的浏览器自动化工具。安装方式为一行脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- broker 为每个 agent 提供独立后台标签的 lease 机制，任务结束自动关闭标签
-- 检测真实键鼠输入（event.isTrusted），用户操作时 agent 让出标签
-- bb-click 以截图定位按钮发送真实鼠标点击，并在 3 秒无变化时重试
-- agent 本地模型运行于 Apple Silicon，无云端 API
+- broker 为每个代理分配独占标签页租约，任务结束自动关闭
+- 检测真实键鼠输入，用户操作期间代理在该标签页的操作被拒绝
+- 本地模型驱动，无云端 API 参与
+- 兼容 Playwright、browser-use、chrome-devtools-mcp 等 CDP 工具
 
 ## 适用场景
 
-- 让 AI 代办已登录网站上的杂事（如填写隐私退出表单、整理 webmail）
-- 多个 AI agent 在同一浏览器中并行工作互不干扰
-- 用 Playwright/browser-use 等现有 CDP 工具接入 broker 获得标签隔离
+- 让代理代为处理已登录网站的表单填写、邮箱整理等事务
+- 多个 AI 代理共享一个浏览器且互不干扰
+- 代理在后台标签页工作时不占用前台屏幕
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L29: It has two parts. **The broker** runs quietly in the background and gives every agent its own tab, kept apart from 
+> L78: To run the agent itself on an Apple Silicon Mac, first set up the local model server from claude-code-local, then r
 > L93: The repo is two pieces built to work together. **The agent** (`agent.py`): you type a task in plain English, a mode
-> L95: The broker works with any tool that speaks the Chrome DevTools Protocol (Playwright, chrome-devtools-mcp, agent-bro
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "nicedreamzapp/browser-agent 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    title "nicedreamzapp/browser-agent 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 29 --> 33
-    line [30, 31, 32]
+    line [30, 31, 32, 32]
 ```
 
-2026-12-02 30 → 2027-01-01 32（+2）
+2026-12-03 30 → 2027-01-02 32（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 low · 依据 README sha `94d33e8af6c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `8abb132aac7a` · [字段定义](../../DATASET.md)*

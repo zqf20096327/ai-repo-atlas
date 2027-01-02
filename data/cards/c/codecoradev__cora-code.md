@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/codecoradev/cora-code) · [官网](https://codecora.dev) · 组织维护
 
-**开发者的终端 AI 代码审查 CLI：BYOK 接任意模型**
+**开发者终端 AI 代码审查 CLI：自带 API key 即可出审查结论**
 
-Cora 是以 CLI 为核心的 AI 代码审查与代码智能工具：调用本地代码索引、确定性检查（规则/密钥/安全）与由用户所选模型充当的评审者，返回审查结论、CI 判定与语义搜索。支持 staged/branch/unpushed 三种 diff 范围、pre-commit 钩子、GitHub Actions 及其他 CI 平台，可输出 SARIF 上传 Code Scanning。无 API key 时仍可运行确定性检查，由用户的编码 agent 自行完成 AI 评审。单二进制、无运行时依赖。
+Cora 是一个 Rust 编写的单二进制 CLI，用于代码审查与代码智能：对 staged/分支/未推送变更运行 LLM 审查，同时内置无需 LLM 的规则、安全模式与密钥检测；还提供 18 语言符号索引、调用图、混合语义搜索（FTS5+本地嵌入模型+图，RRF 融合）、MCP server（23 工具）及 Claude Code 等 agent 的 hook 集成。采用 BYOK 模式，用户自备任意 OpenAI 兼容 API key；无 key 时仍可运行确定性检查。CI 通过 GitHub Action 接入，输出 SARIF。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Cora 是以 CLI 为核心的 AI 代码审查与代码智能工具：调用本地
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- BYOK：支持 OpenAI、Anthropic、Groq、Ollama、Z.AI 及任意 OpenAI 兼容 API
-- 确定性扫描器无需 LLM 即可运行规则、安全模式与密钥检测
-- 18 种语言符号索引 + FTS5/向量/调用图混合语义搜索（RRF 融合），本地 33.5 MB 模型离线可用
-- MCP 服务器提供 23 个工具供 AI 编码 agent 调用
+- BYOK：支持 OpenAI、Anthropic、Groq、Ollama、Z.AI 或任意 OpenAI 兼容 API，无 key 时仍可运行确定性检查
+- 本地代码索引与混合语义搜索，release 二进制内含 33.5 MB 嵌入模型，无需 GPU 与 API key
+- 提供 MCP server（23 工具）与 Claude Code、Hermes、pi、omp、opencode 的 hook/skill 集成
+- CI 质量门禁与 SARIF 输出，可上传 GitHub Code Scanning
 
 ## 适用场景
 
-- PR 合并前在 CI 中做质量门禁与安全扫描
-- 提交前用 pre-commit 钩子拦截问题
-- 让本地编码 agent 在每次提示前获得相关代码上下文
-- 跨多个仓库做符号追踪、影响分析与语义检索
+- 在终端对暂存区或分支差异做 AI 代码审查
+- PR 检查中以质量门禁和 SARIF 结果接入 CI
+- 让本地 AI coding agent 通过 MCP/hook 获得语义代码检索
+- 对多仓库做统一符号索引与调用链/死代码分析
 
 ## 场景标签
 
@@ -47,13 +47,13 @@ Cora 是以 CLI 为核心的 AI 代码审查与代码智能工具：调用本地
 ```mermaid
 xychart-beta
     title "codecoradev/cora-code 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-21", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-21", "2026-12-30", "2027-01-02"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-12-03 31 → 2027-01-01 33（+2）
+2026-12-04 31 → 2027-01-02 33（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `74f508fac8ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `eb7baf43403c` · [字段定义](../../DATASET.md)*

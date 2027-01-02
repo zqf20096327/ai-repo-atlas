@@ -40,6 +40,18 @@ Space Dive 是一个 Android 应用（Android 12+，GPL-3.0）：用户说一句
 > L12: Tap the start button, the home screen widget or the power button, and say what you need. Space Dive opens your apps
 > L108: 4. **Plan.** ChatGPT or Claude proposes the next steps as text. It cannot touch the phone.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NamaiBest/space-dive 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e6705f87929f` · [字段定义](../../DATASET.md)*

@@ -47,12 +47,12 @@ Electron 桌面端与 Android Kotlin 端双客户端，为 17 款 AI 编程助�
 ```mermaid
 xychart-beta
     title "guowei-3399/dingtu-client 星数(近 2 点)"
-    x-axis ["2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-09", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2027-01-01 3（+0）
+2026-12-09 3 → 2027-01-02 3（+0）
 
 
 ---

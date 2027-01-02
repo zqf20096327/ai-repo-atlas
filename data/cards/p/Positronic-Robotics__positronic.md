@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Positronic-Robotics/positronic 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2027-01-01"]
-    y-axis "stars" 92 --> 96
-    line [93, 94, 95, 95]
+    title "Positronic-Robotics/positronic 星数(近 3 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2027-01-02"]
+    y-axis "stars" 93 --> 96
+    line [94, 95, 95]
 ```
 
-2026-12-03 93 → 2027-01-01 95（+2）
+2026-12-04 94 → 2027-01-02 95（+1）
 
 
 ---

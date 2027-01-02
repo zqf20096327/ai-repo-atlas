@@ -42,6 +42,18 @@
 > L5: QuizWeaver helps teachers generate curriculum-aligned quizzes, study materials, rubrics, and scaffolded variants — a
 > L113: - **One way out** -- Every real model is reached through a single gateway on LiteLLM: Gemini, Claude, OpenAI, Vert
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Robyn-Collie/QuizWeaver 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `be4a86fee312` · [字段定义](../../DATASET.md)*

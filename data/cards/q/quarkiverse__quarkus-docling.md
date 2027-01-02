@@ -42,13 +42,13 @@ Quarkiverse 维护的 Quarkus 扩展，封装 Docling Java 项目，通过 REST 
 
 ```mermaid
 xychart-beta
-    title "quarkiverse/quarkus-docling 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "quarkiverse/quarkus-docling 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 20 --> 23
-    line [22, 21]
+    line [22, 21, 21]
 ```
 
-2026-12-03 22 → 2027-01-01 21（-1）
+2026-12-04 22 → 2027-01-02 21（-1）
 
 
 ---

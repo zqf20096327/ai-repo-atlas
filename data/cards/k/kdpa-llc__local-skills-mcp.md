@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kdpa-llc/local-skills-mcp) · 组织维护
 
-**让任意 MCP 客户端加载本地技能文件的服务器**
+**为 MCP 客户端提供按需加载本地 SKILL.md 技能库的服务器**
 
-一个通用 MCP 服务器，从本地文件系统聚合 SKILL.md 技能并暴露给任意 MCP 兼容客户端。按优先级聚合内置技能与多个技能目录，采用懒加载（初始仅载入名称/描述，约 50 tokens/技能，完整内容按需读取），提供 search_skills、get_skill、get_skill_file、validate_skill、evaluate_skill 五个工具，支持热重载、符号链接目录发现与触发可靠性评估。需 Node.js 22+，npm 全局安装或源码构建，完全本地运行。
+一个 Model Context Protocol 服务器，管理 SKILL.md 格式的本地技能文件夹，供多个 agent 共享指令；提供搜索（支持 Unicode 关键词与拼写容错）、分页浏览、技能校验（--check）、文件分页读取、目录覆盖优先级规则等机制。通过 stdio 通信，支持 Claude Code 以 / 命令原生调用（--native-skills）、prompt 菜单（--prompts）与资源附加（--resources），支持 --watch 变更通知。需 Node.js 22+，通过 npm 全局安装或源码构建。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 懒加载机制：初始仅载入技能名称/描述（约 50 tokens/技能），完整内容按需读取
-- 多目录聚合与优先级覆盖：内置技能、~/.claude/skills、./.claude/skills、./skills、$SKILLS_DIR
-- 五个工具 API：搜索、加载、读取技能内文件、校验 SKILL.md、评估触发可靠性
-- 热重载：技能的新增、编辑、删除即时生效，无需重启
+- SKILL.md 技能目录的搜索、分页与按需加载
+- --check 离线校验与覆盖副本判定
+- --native-skills 使 Claude Code 以 / 命令直接运行共享技能
+- 目录优先级与项目级覆盖共享技能机制
 
 ## 适用场景
 
-- 将写好的技能在 Claude Code、Cline、Continue.dev 等多个 MCP 客户端间复用
-- 本地离线运行 MCP 服务器，技能内容不离开本地文件系统
-- 用触发关键词组织专家技能，让 agent 在合适时机按需调用
+- 团队把公共 prompt 技能集中在一个目录供多个 agent 复用
+- 在 Claude Code 中把共享技能当作斜杠命令运行
+- 项目用同名技能覆盖团队通用技能
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L34: A **universal** Model Context Protocol (MCP) server that enables **any LLM or AI agent** to access expert skills fr
-> L55: - **✨ Focused API** - Five tools: `search_skills` to discover skills on demand, `get_skill` to load one, `get_skill
-> L179: 1. AI sees all available skill names/descriptions (auto-updated, ~50 tokens each)
+> L34: Local Skills MCP is a [Model Context Protocol][mcp-protocol] server for folders of
+> L3: **Find local skills, load instructions on demand, and browse their reference files from any MCP client.**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kdpa-llc/local-skills-mcp 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-03 43 → 2027-01-01 43（+0）
+2026-12-04 43 → 2027-01-02 43（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `39b47f6b96e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `313ecfda7b9b` · [字段定义](../../DATASET.md)*

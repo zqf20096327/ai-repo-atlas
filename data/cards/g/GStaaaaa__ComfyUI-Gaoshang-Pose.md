@@ -45,13 +45,13 @@ ComfyUI 自定义节点，提供最多 9 人的独立姿势编辑器：彩色编
 
 ```mermaid
 xychart-beta
-    title "GStaaaaa/ComfyUI-Gaoshang-Pose 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-18", "2027-01-01"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    title "GStaaaaa/ComfyUI-Gaoshang-Pose 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-18", "2027-01-02"]
+    y-axis "stars" 25 --> 28
+    line [26, 27, 27]
 ```
 
-2026-12-02 25 → 2027-01-01 27（+2）
+2026-12-03 26 → 2027-01-02 27（+1）
 
 
 ---

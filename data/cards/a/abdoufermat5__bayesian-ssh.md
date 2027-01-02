@@ -40,6 +40,18 @@
 > L9: A native Rust SSH session manager and GPU-accelerated Spatial Workstation for people and AI agents. Type part of a n
 > L19:  &nbsp;MCP server (28 tools, including Scheduler automation) for Claude Code, Codex, Cursor, VS Code, omp and Antig
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abdoufermat5/bayesian-ssh 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2027-01-01 21 → 2027-01-02 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e063b7b2b420` · [字段定义](../../DATASET.md)*

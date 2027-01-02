@@ -46,12 +46,12 @@ LangChain 与 DigitalOcean Gradient Serverless Inference 的集成包，以 Chat
 ```mermaid
 xychart-beta
     title "digitalocean/langchain-gradient 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-22", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-22", "2027-01-02"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-12-02 16 → 2027-01-01 15（-1）
+2026-12-03 16 → 2027-01-02 15（-1）
 
 
 ---

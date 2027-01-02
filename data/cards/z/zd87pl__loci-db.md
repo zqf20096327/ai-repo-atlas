@@ -40,6 +40,18 @@
 > L3: LOCI (loci-stdb) gives robots and physical AI a 4D `(x, y, z, t)` memory of *what* they saw, *where* and *when*, so 
 > L182: 1. **A library.** `pip install loci-stdb` gives any embedding an address in space and time, with one query that co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zd87pl/loci-db 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6950441da0e9` · [字段定义](../../DATASET.md)*

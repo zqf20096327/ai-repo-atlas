@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jonghwan-dev/Awesome-Segmentation-in-Medical 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    title "Jonghwan-dev/Awesome-Segmentation-in-Medical 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 11]
+    line [11, 12, 11, 11]
 ```
 
-2026-12-02 11 → 2027-01-01 11（+0）
+2026-12-03 11 → 2027-01-02 11（+0）
 
 
 ---

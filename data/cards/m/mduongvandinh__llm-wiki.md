@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mduongvandinh/llm-wiki 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "mduongvandinh/llm-wiki 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 221 --> 224
-    line [222, 223]
+    line [222, 223, 223]
 ```
 
-2026-12-03 222 → 2027-01-01 223（+1）
+2026-12-04 222 → 2027-01-02 223（+1）
 
 
 ---

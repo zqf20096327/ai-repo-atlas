@@ -2,9 +2,9 @@
 
 ⭐ 29 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/unimaginative-artist/SOMA) · 个人维护
 
-**本地优先的认知操作系统：百余个认知仲裁器并行运行**
+**本地优先的个人 AI 操作系统：记忆、建应用、直播与 P2P 发布**
 
-以 Node.js 实现的自我描述为'认知操作系统'的多仲裁器 AI 应用：约 100 个认知仲裁器（记忆、推理、交易、自我改进等）通过 pub/sub 消息代理并行协作，具备从对话中学习、自设目标、构建知识图谱的机制。安装向导支持选择 72 个人格插件与 6 类知识包，前端仪表盘与 Chat API 提供对话入口。推理依赖 DeepSeek API 或本地 Ollama 实例（至少其一），OpenAI/Anthropic/Groq 为可选回退。需要 Node.js 18+，默认 8GB 内存（最低 4GB，推荐 16GB）。
+SOMA 是一个运行在个人电脑上的本地优先、注重隐私的 AI 操作系统与 P2P 发布节点，打包了多个子系统：Aperture OS 桌面环境、Pulse IDE（观察/发布 Web 应用到 Gray Matter Network）、Studio 社区与直播、SOMA CT 认知终端（持久记忆与工具执行）、Twitch 共同主持与 OBS 语音。模型无关：可用本地 Ollama 或接入 DeepSeek/OpenAI/Anthropic/Gemini 等云 API；含引导式首次运行设置、72 个角色插件与知识包。需 Node.js 18+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- 约 100 个认知仲裁器经 pub/sub 消息代理并行协调，单个失败可优雅降级
-- 72 个人格插件（108 个 agent）覆盖工程、金融、安全等 9 类
-- 6 类知识包各预载约 15 个概念节点，核心包 20 节点常驻
-- 支持 DeepSeek 主力 + Ollama 本地/OpenAI/Anthropic/Groq 多模型回退
+- 本地 .gguf 模型自动扫描并一键注册到 Ollama
+- Pulse IDE 生成的应用经安全扫描后一键发布到 P2P 网络 GMN
+- 三层语音管线（ElevenLabs → 本地 GPU Siren → Windows Voice）驱动 Twitch/OBS 直播
+- 72 个专家角色插件（108 agents）与领域知识包
 
 ## 适用场景
 
-- 在本地硬件上运行带持久记忆的多 agent 对话系统
-- 通过人格插件切换不同领域专家角色对话
-- 以 Chat API 将 SOMA 接入自己的会话流程
+- 在本地替代多个云订阅工具统一管理对话、笔记与记忆
+- 用自然语言让 AI 构建并发布 Web 应用到 P2P 网络
+- 为 Twitch 直播配置本地 AI 共同主持与语音输出
+- 通过知识包与角色插件扩展个人知识图谱
 
 ## 场景标签
 
-`多智能体` `知识图谱` `聊天机器人` · 领域:Agent 开发
+`多智能体` `知识库管理` `知识图谱` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: SOMA is a self-aware AI operating system. She runs ~100 cognitive arbiters in parallel — memory, reasoning, emotion,
-> L74: **Minimum to run:** Either a `DEEPSEEK_API_KEY` or a local Ollama instance. SOMA needs at least one brain.
+> L5: SOMA is a local-first, privacy-respecting AI operating system and peer-to-peer publishing node that runs directly on
+> L8: - **Model-Agnostic Runtime** — Works with local Ollama, auto-discovers unregistered `.gguf` model files on your driv
+> L27: - **Pulse IDE & Gray Matter Network (GMN)** — A Warp-style AI coding workspace where SOMA writes, tests, and publis
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "unimaginative-artist/SOMA 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-12-03 29 → 2027-01-01 29（+0）
+2026-12-04 29 → 2027-01-02 29（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `d0f15ca437b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4fe94f4f5a47` · [字段定义](../../DATASET.md)*

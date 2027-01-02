@@ -44,13 +44,13 @@ Brainsmith 是微软开源的 AI 加速编译工具链：读取 ONNX 神经网�
 
 ```mermaid
 xychart-beta
-    title "microsoft/brainsmith 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-21", "2027-01-01"]
-    y-axis "stars" 62 --> 66
-    line [63, 64, 65, 65]
+    title "microsoft/brainsmith 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-21", "2027-01-02"]
+    y-axis "stars" 63 --> 66
+    line [64, 65, 65]
 ```
 
-2026-12-02 63 → 2027-01-01 65（+2）
+2026-12-03 64 → 2027-01-02 65（+1）
 
 
 ---

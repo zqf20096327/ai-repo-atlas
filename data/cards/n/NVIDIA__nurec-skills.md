@@ -43,12 +43,12 @@ NVIDIA Omniverse NuRec 的 agent 技能集合，用于自动驾驶与机器人�
 ```mermaid
 xychart-beta
     title "NVIDIA/nurec-skills 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-12-02 52 → 2027-01-01 52（+0）
+2026-12-03 52 → 2027-01-02 52（+0）
 
 
 ---

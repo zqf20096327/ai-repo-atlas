@@ -44,13 +44,13 @@ reliquary-tc 是一个为 Obsidian vault 提供治理化访问的 Model Context 
 
 ```mermaid
 xychart-beta
-    title "The-40-Thieves/reliquary-tc 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-12", "2026-12-26", "2027-01-01"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    title "The-40-Thieves/reliquary-tc 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-26", "2027-01-02"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20, 20]
 ```
 
-2026-12-02 17 → 2027-01-01 20（+3）
+2026-12-03 18 → 2027-01-02 20（+2）
 
 
 ---

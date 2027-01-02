@@ -44,13 +44,13 @@ ClosedLoop.AI 以开源 Claude Code 插件形式发布的一组多智能体 SDLC
 
 ```mermaid
 xychart-beta
-    title "closedloop-ai/claude-plugins 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-12", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 121 --> 126
-    line [122, 123, 124, 125, 125]
+    title "closedloop-ai/claude-plugins 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-12", "2026-12-30", "2027-01-02"]
+    y-axis "stars" 122 --> 126
+    line [123, 124, 125, 125]
 ```
 
-2026-12-03 122 → 2027-01-01 125（+3）
+2026-12-04 123 → 2027-01-02 125（+2）
 
 
 ---

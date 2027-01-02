@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GavinHacker/recsys_core 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "GavinHacker/recsys_core 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 293 --> 296
-    line [295, 294]
+    line [295, 294, 294]
 ```
 
-2026-12-31 295 → 2027-01-01 294（-1）
+2026-12-31 295 → 2027-01-02 294（-1）
 
 
 ---

@@ -41,6 +41,18 @@ Rust 编写的 CLI（saga）与图形窗口（saga-window），供使用编码 a
 > L9: Your agent works on one step at a time, and moves on only when that step's check passes.
 > L94: You need Rust with Cargo. From a clone's root, run `cargo install --path crates/saga` for the CLI, and `cargo insta
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "whaaaley/saga 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `35a62004fac4` · [字段定义](../../DATASET.md)*

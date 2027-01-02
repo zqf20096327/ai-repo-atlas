@@ -45,13 +45,13 @@ LangChain.dart 是 LangChain Python 框架的非官方 Dart 移植版，为 Dart
 
 ```mermaid
 xychart-beta
-    title "davidmigloz/langchain_dart 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-21", "2026-12-24", "2027-01-01"]
+    title "davidmigloz/langchain_dart 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-21", "2026-12-24", "2027-01-01", "2027-01-02"]
     y-axis "stars" 685 --> 689
-    line [687, 686, 687, 688]
+    line [687, 686, 687, 688, 688]
 ```
 
-2026-12-03 687 → 2027-01-01 688（+1）
+2026-12-04 687 → 2027-01-02 688（+1）
 
 
 ---

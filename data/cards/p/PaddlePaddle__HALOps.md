@@ -2,15 +2,15 @@
 
 ⭐ 28 · Cuda · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PaddlePaddle/HALOps) · 组织维护 · 中文 README
 
-**面向开发者的 LLM 推理高性能算子库**
+**面向开发者的 NVIDIA SM100 GPU LLM 推理算子库**
 
-ERNIE 团队开发的 LLM 推理算子库，基于 CUTLASS/CuTe 面向 SM100 架构构建，覆盖 Attention、MoE 与 MLA 热点路径；通过 PDL、多流重叠、算子融合与 MegaKernel 减少核间气泡。提供 GQA 注意力、FP8/FP4 多精度 GEMM、MegaKernel 稀疏 MLA 与低延迟解码算子。Python 3.10+、PyTorch 2.13+、CUDA 13.0+ 与 SM100 GPU 为必需条件，支持 wheel 安装或源码构建。
+ERNIE 团队基于 CUTLASS/CuTe 开发的 LLM 推理算子库，针对 SM100 架构使用 tcgen05、TMEM、TMA，覆盖 Attention、MoE、MLA 热点路径，通过 PDL、多流重叠、算子融合与 MegaKernel 减少核间空泡。提供 GQA 变长 prefill 与分页 KV decode、FP8/FP4 块缩放 GEMM、MegaKernel 稀疏 MLA 与低延迟 decode 算子。仅支持 SM100 GPU 与 CUDA 13.0+，提供预编译 wheel 与源码构建两种安装方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,38 +20,39 @@ ERNIE 团队开发的 LLM 推理算子库，基于 CUTLASS/CuTe 面向 SM100 架
 
 ## 能力要点
 
-- GQA 注意力：变长 prefill 与 paged-KV decode，支持 BF16/FP8 KV cache 与投机解码
-- FP8 (MXFP8) 与 FP4 (NVFP4/MXFP4) block-scaled GEMM，覆盖 dense、batched 与 MoE 分组负载
-- MegaKernel 稀疏 MLA，消除核间调度与中间显存往返
-- 低并发解码场景的低延迟 GEMM、MegaLLMoE MegaKernel 与 One-Pass mHC
+- 基于 CUTLASS/CuTe 直接使用 tcgen05、TMEM 与 TMA，覆盖 Attention/MoE/MLA 热点路径
+- FP8 (MXFP8) 与 FP4 (NVFP4/MXFP4) 块缩放 GEMM 支持稠密、批量与 MoE 分组负载
+- MegaKernel 稀疏 MLA 与 MegaLLMoE，去除核间调度与中间显存往返
+- 提供 NF12 权重打包，打包后可释放原 BF16 权重，FP32 累加输出 BF16
 
 ## 适用场景
 
-- 为 SM100 GPU 上的 LLM 推理替换底层注意力与 GEMM 算子
-- 在长上下文、小批量解码场景利用 SM100 算力与带宽
-- 以 FP8/FP4 量化 GEMM 运行 dense 或 MoE 推理负载
+- 在 SM100 GPU 上部署 LLM 推理并替换底层 GEMM/Attention 算子
+- 长上下文、小批量 decode 场景调用低延迟算子
+- 为自研推理引擎集成量化算子与分组量化流程
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L13: HALOps (High-performance Accelerated LLM Operators) is a high-performance operator library for large language model
 > L19: HALOps is designed from the ground up for the SM100 architecture. Built on CUTLASS / CuTe, it uses tcgen05, TMEM an
+> L35: ## Hardware and Software Requirements
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "PaddlePaddle/HALOps 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-12-02 28 → 2027-01-01 28（+0）
+2026-12-03 28 → 2027-01-02 28（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ccd8e6fcfcf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ced6ab50f839` · [字段定义](../../DATASET.md)*

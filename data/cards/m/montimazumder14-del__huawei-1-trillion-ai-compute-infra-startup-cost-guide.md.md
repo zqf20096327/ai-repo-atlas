@@ -40,6 +40,18 @@
 > L3: # 华为 2027 聚焦 AI 算力基建：大厂砸钱建底座，普通创业者怎么搭最省钱的海外工具栈？
 > L25: ## 三、用 CoreGold 把海外轻资产账单管清楚（新手 4 步实操）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "montimazumder14-del/huawei-1-trillion-ai-compute-infra-startup-cost-guide.md 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2027-01-01 6 → 2027-01-02 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `243f92d7ff85` · [字段定义](../../DATASET.md)*

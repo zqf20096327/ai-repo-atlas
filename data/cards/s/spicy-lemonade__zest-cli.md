@@ -45,12 +45,12 @@ Zest CLI 在 macOS 本地运行一个经 SFT 与 DPO 训练的 Qwen3.5-9B 模型
 ```mermaid
 xychart-beta
     title "spicy-lemonade/zest-cli 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-03 27 → 2027-01-01 27（+0）
+2026-12-04 27 → 2027-01-02 27（+0）
 
 
 ---

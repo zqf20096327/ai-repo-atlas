@@ -44,13 +44,13 @@ NeurIPS 2026 论文『Evolution Fine-Tuning (EFT)』的官方代码、数据集�
 
 ```mermaid
 xychart-beta
-    title "Open-Galapagos/evolution-fine-tuning 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2027-01-01"]
+    title "Open-Galapagos/evolution-fine-tuning 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2027-01-01", "2027-01-02"]
     y-axis "stars" 30 --> 34
-    line [31, 32, 33]
+    line [31, 32, 33, 33]
 ```
 
-2026-12-03 31 → 2027-01-01 33（+2）
+2026-12-04 31 → 2027-01-02 33（+2）
 
 
 ---

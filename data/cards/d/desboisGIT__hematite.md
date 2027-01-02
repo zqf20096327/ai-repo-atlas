@@ -42,6 +42,18 @@
 > L38: |Gradients of your own function|`g.gradient(loss, [weights])?` with a `hematite.Graph`|
 > L73: - Train networks with convolution, pooling, layer normalization, dropout, gradient descent and Adam.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "desboisGIT/hematite 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2027-01-01 7 → 2027-01-02 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `fa52db382e97` · [字段定义](../../DATASET.md)*

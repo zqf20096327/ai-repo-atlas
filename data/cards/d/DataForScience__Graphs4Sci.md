@@ -44,12 +44,12 @@ Data For Science（Bruno Gonçalves）Substack 专栏的代码仓库：每篇博
 ```mermaid
 xychart-beta
     title "DataForScience/Graphs4Sci 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-12-02 50 → 2027-01-01 50（+0）
+2026-12-03 50 → 2027-01-02 50（+0）
 
 
 ---

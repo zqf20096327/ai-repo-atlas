@@ -45,12 +45,12 @@ SkillAsk 以 MCP 服务器或 Windows 应用的形式接入编码 agent：在 ag
 ```mermaid
 xychart-beta
     title "Ayush1222222/skillask 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-31 4 → 2027-01-01 4（+0）
+2026-12-31 4 → 2027-01-02 4（+0）
 
 
 ---

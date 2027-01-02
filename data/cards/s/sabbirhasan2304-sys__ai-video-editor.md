@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sabbirhasan2304-sys/ai-video-editor 星数(近 2 点)"
-    x-axis ["2026-12-10", "2027-01-01"]
+    x-axis ["2026-12-10", "2027-01-02"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-10 5 → 2027-01-01 5（+0）
+2026-12-10 5 → 2027-01-02 5（+0）
 
 
 ---

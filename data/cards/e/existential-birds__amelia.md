@@ -45,12 +45,12 @@ Amelia 是面向软件开发的多 Agent 编排 CLI 工具：任务在 LangGraph
 ```mermaid
 xychart-beta
     title "existential-birds/amelia 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-03 21 → 2027-01-01 21（+0）
+2026-12-04 21 → 2027-01-02 21（+0）
 
 
 ---

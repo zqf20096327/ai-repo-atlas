@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SimpleAI2026/SimpleExcalidraw) · [官网](https://excalidraw-phi-woad.vercel.app) · 个人维护 · 中文 README
 
-**面向中文用户的 Excalidraw 定制版，加 AI 生成与动画回放**
+**中文增强的 Excalidraw 画板：加 AI 画布对话与绘制动画**
 
-基于 Excalidraw 的定制 fork，在原白板绘图之上增加：中文手写字体回退栈、多画布管理、AI 生成图形（替换/插入/新建画布，支持上传 PDF/md/txt/csv 作为 Prompt）、Mermaid 转图、右侧 SimpleChat 聊天面板（工具调用读写画布）以及基于 SVG+ WAAPI 的笔迹动画回放。Web 应用，本地以 Node/Yarn 启动或 Docker Compose 运行；实时协作需自行部署 excalidraw-room。
+Excalidraw 的定制 fork，在原画板基础上增加：中文手写字体回退栈、应用内多画布切换、SimpleChat AI 画布对话面板（通过 get_selection/get_scene_summary 工具读取画布上下文，insert_elements 安全追加元素）、以及基于 SVG 导出的绘制动画预览（5–90 秒时长、循环与播放控制）。AI 对话支持 OpenAI 兼容接口（SSE 流式）与 Chrome 内置 Gemini Nano 纯聊天，配置持久化于 localStorage，历史按画布隔离存于 IndexedDB。默认未记住 API Key 时密钥仅存内存。提供 Vercel 在线地址、本地 yarn 启动与 Docker Compose 方式。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- AI 生成图形：替换/插入/新建画布，可上传 PDF/md/txt/csv 作 Prompt
-- SimpleChat 聊天面板提供 get_selection/insert_elements 等画布工具调用
-- Mermaid → Excalidraw 转换
-- SVG + WAAPI 的绘图笔迹动画回放（播放/暂停/取消/循环）
+- AI 画布对话通过三个画布工具读取选区/场景摘要并安全追加元素
+- 默认模型 zai-org/GLM-5.3-Flash，可在设置中修改，支持 OpenAI 兼容 Base URL 与代理
+- 绘制动画预览支持 5/10/15/30/60/90 秒时长、循环、暂停/继续、重播，无 WAAPI 时降级为静态 SVG
+- 多画布切换、中文手写字体、聊天历史按画布隔离存 IndexedDB
 
 ## 适用场景
 
-- 在中文环境下使用白板绘图并多画布管理
-- 把文档或 Mermaid 代码转成图表画布
-- 录讲/演示时回放绘图笔迹过程
+- 需要在白板中用对话方式让 AI 读取并修改当前图形
+- 中文界面与中文手写风格的图表/示意图绘制
+- 把画布图形导出为绘制过程的动画演示
+- 本地或 Docker 自托管在线画板
 
 ## 场景标签
 
-`聊天机器人` `文档解析` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L4: SimpleExcalidraw 是 Excalidraw 的定制 fork：中文手写体、多画布、AI 生成、Mermaid 转换、绘图动画回放。
-> L15: - [x] AI 生成（替换 / 插入 / 新建画布；可取消；PDF/md/txt/csv 灌入 Prompt）
+> L3: SimpleExcalidraw 是 Excalidraw 的定制 fork：中文手写体、多画布、AI 画布对话（SimpleChat）与绘图动画预览。
+> L14: - [x] AI 画布对话（SimpleChat）：通过工具读取当前选区与画布摘要（`get_selection` / `get_scene_summary`）、安全追加元素（`insert_elements`，自动重映射内部 I
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SimpleAI2026/SimpleExcalidraw 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-03 36 → 2027-01-01 36（+0）
+2026-12-04 36 → 2027-01-02 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `0a5b9df8f061` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `718513d40eca` · [字段定义](../../DATASET.md)*

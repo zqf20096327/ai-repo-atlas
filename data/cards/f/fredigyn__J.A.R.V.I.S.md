@@ -41,6 +41,18 @@
 > L63:  ("Encaminhando para o sistema, senhor") e chama a tool `enviar_para_opencode(tarefa, detalhes)`.
 > L83: |`gemini_live.py`|WebSocket Gemini Live 4, áudio PCM (mic 16 kHz / saída 24 kHz), tool|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fredigyn/J.A.R.V.I.S 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6f874075d954` · [字段定义](../../DATASET.md)*

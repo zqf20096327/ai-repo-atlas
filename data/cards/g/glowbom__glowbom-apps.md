@@ -46,12 +46,12 @@ Glowbom 提供连接 Mac 上 Glowbom Desktop 的移动端（iPhone/iPad/Apple Vi
 ```mermaid
 xychart-beta
     title "glowbom/glowbom-apps 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-12-30 44 → 2027-01-01 44（+0）
+2026-12-30 44 → 2027-01-02 44（+0）
 
 
 ---

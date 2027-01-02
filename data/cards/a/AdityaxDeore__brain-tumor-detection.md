@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AdityaxDeore/brain-tumor-detection 星数(近 2 点)"
-    x-axis ["2026-12-20", "2027-01-01"]
+    x-axis ["2026-12-20", "2027-01-02"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-20 31 → 2027-01-01 31（+0）
+2026-12-20 31 → 2027-01-02 31（+0）
 
 
 ---

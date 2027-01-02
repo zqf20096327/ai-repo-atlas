@@ -41,6 +41,18 @@
 > L37: - **Plugs into your tools:** OpenAI- and Anthropic-compatible API with tool calls, ready for coding agents.
 > L55: **Standalone per-user installer (`v2.0.0`, recommended):** download `maya-engine-2.0.0-linux-x86_64.sh` (Linux) or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mw00/MayaEngine 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4621 --> 4623
+    line [4622, 4622]
+```
+
+2027-01-01 4,622 → 2027-01-02 4,622（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ecc1cf1006f0` · [字段定义](../../DATASET.md)*

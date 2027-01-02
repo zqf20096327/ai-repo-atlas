@@ -41,6 +41,18 @@
 > L5:  An open-source AI agent for local models.
 > L25: Mokun is a free, open-source AI agent that runs on your own computer. Hand it a job the way you would ask a colleag
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mokun-app/mokun 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `94a825b2ebb8` · [字段定义](../../DATASET.md)*

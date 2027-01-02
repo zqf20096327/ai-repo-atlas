@@ -46,12 +46,12 @@ Azure-Samples 维护的 VoiceRAG 模式示例应用：浏览器采集语音输�
 ```mermaid
 xychart-beta
     title "Azure-Samples/aisearch-openai-rag-audio 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 566 --> 568
     line [567, 567]
 ```
 
-2026-12-02 567 → 2027-01-01 567（+0）
+2026-12-03 567 → 2027-01-02 567（+0）
 
 
 ---

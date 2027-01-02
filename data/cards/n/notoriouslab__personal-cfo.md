@@ -46,12 +46,12 @@ Python CLI 参考实现：读取银行账单（CSV / Markdown+JSON / 手写 pipe
 ```mermaid
 xychart-beta
     title "notoriouslab/personal-cfo 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-02 15 → 2027-01-01 15（+0）
+2026-12-03 15 → 2027-01-02 15（+0）
 
 
 ---

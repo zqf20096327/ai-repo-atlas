@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Metabuilder-Labs/tokenjam 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 123 --> 126
-    line [125, 124, 124]
+    title "Metabuilder-Labs/tokenjam 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 123 --> 125
+    line [124, 124]
 ```
 
-2026-12-03 125 → 2027-01-01 124（-1）
+2026-12-04 124 → 2027-01-02 124（+0）
 
 
 ---

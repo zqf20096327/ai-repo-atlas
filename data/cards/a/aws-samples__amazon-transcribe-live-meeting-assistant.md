@@ -44,13 +44,13 @@ AWS 官方示例方案（MIT-0），部署到用户自己的 AWS 账户。虚拟
 
 ```mermaid
 xychart-beta
-    title "aws-samples/amazon-transcribe-live-meeting-assistant 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-24", "2026-12-25", "2027-01-01"]
-    y-axis "stars" 173 --> 180
-    line [174, 175, 177, 178, 179, 179]
+    title "aws-samples/amazon-transcribe-live-meeting-assistant 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-24", "2026-12-25", "2027-01-02"]
+    y-axis "stars" 174 --> 180
+    line [175, 177, 178, 179, 179]
 ```
 
-2026-12-03 174 → 2027-01-01 179（+5）
+2026-12-04 175 → 2027-01-02 179（+4）
 
 
 ---

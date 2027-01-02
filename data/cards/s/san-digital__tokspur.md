@@ -2,9 +2,9 @@
 
 ⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
 
-**在 Apple silicon Mac 上本地运行 Qwen 的推理服务器**
+**在 Apple silicon Mac 本地运行 Qwen 并接入编程代理的服务器**
 
-面向 macOS 的本地 LLM 运行工具：下载并伺服 Qwen4（32 GB 内存起）与 Flash-Next（128 GB 起）模型，通过 DFlash2 投机解码、共享前缀缓存、KV 分叉与 SSD 检查点管理长上下文与多 agent 场景。服务器暴露 OpenAI Chat Completions/Responses、Anthropic Messages 与 stdio MCP 三种接口，供 OpenCode、Codex CLI、Claude Code、Cline 等客户端接入；另含 tokspur review 子命令，读取 Word/PDF 文档并按 references/ 中的政策生成带修订追踪的 docx。仅支持 macOS 26 及以上。
+tokspur 是一个本地 LLM 推理服务器：在 macOS（26+、M1–M5、统一内存 32 GB 起）上下载并运行 Qwen4-35B-A3B（32 GB）或 Flash-Next（128 GB），配合 DFlash2 投机解码 drafter 启动本地 API。服务器提供 OpenAI Chat Completions/Responses 与 Anthropic Messages 协议、stdio MCP 工具，支持 KV 缓存复用、多 agent 并发、live forking 分支回复与 SSD 断点恢复。附带合同审阅流程：按政策比对条款并在 Word 中打开建议修改。通过签名公证的安装脚本分发，模型下载后可离线运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地运行 Qwen4-35B-A3B 与 Flash-Next，按 Mac 内存自动选型
-- DFlash2 投机解码与共享前缀缓存，改问句时从已存 512-token 边界续读
-- 提供 OpenAI/Anthropic 兼容 API 与本地 stdio MCP 工具
-- tokspur review 输出带 track changes 与证据清单的 docx 审阅结果
+- 本地服务器提供 OpenAI Chat Completions/Responses 与 Anthropic Messages 协议及 stdio MCP
+- DFlash2 投机解码与共享前缀缓存，Qwen4 在 32 GB 起、Flash-Next 在 128 GB 起可运行
+- live KV forking 可从同一对话点派生最多 3 条分支回复
+- 合同审阅工作流：标注并保留脚注与连字符，建议修改可在 Word 中打开
 
 ## 适用场景
 
-- 在 Mac 上为编码 agent（OpenCode/Codex CLI）提供本地模型后端
-- 断网环境下离线运行模型
-- 按自有政策审阅合同并导出 Word 修订稿
-- 多个 agent 共享同一批文件时的本地推理服务
+- 在 Mac 上离线运行 Qwen，为 OpenCode/Codex CLI/编辑器提供本地模型
+- 让编程代理连接本地大模型进行代码工作
+- 按自有政策审阅 Word 合同并接受/拒绝建议措辞
+- 在长摘要生成过程中追加独立提问并查看两条回复
 
 ## 场景标签
 
@@ -38,22 +38,21 @@
 
 ## 证据(README 行号)
 
-> L6: **Run Qwen4 on a 32 GB Mac or the full 177B Flash-Next model on 128 GB.** Both run locally on Apple silicon with no 
-> L155: The server supports OpenAI Chat Completions and Responses, plus Anthropic Messages. For MCP tools, configure your 
-> L159: |OpenCode, Cline, Aider and Chat Completions clients|`http://127.0.0.1:18081/v1`|`/v1/chat/completions`|
+> L35: tokspur serve --drafter dflash2 --shared-prefix-cache
+> L167: The server supports OpenAI Chat Completions and Responses, plus Anthropic Messages. For MCP tools, configure your 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "san-digital/tokspur 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-03 30 → 2027-01-01 30（+0）
+2026-12-04 30 → 2027-01-02 30（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `c59ccf48e143` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `25a50f58e74b` · [字段定义](../../DATASET.md)*

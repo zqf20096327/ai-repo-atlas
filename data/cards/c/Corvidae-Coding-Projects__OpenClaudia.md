@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Corvidae-Coding-Projects/OpenClaudia 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 97 --> 100
-    line [98, 99, 99]
+    title "Corvidae-Coding-Projects/OpenClaudia 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 98 --> 100
+    line [99, 99]
 ```
 
-2026-12-03 98 → 2027-01-01 99（+1）
+2026-12-04 99 → 2027-01-02 99（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Deen-Media/dgx-monarch) · 组织维护
 
-**在两台 DGX Spark 上分布式运行 ComfyUI 图像/视频生成**
+**在两台 NVIDIA DGX Spark 上跨机分布式生成图像与视频的 ComfyUI 扩展**
 
-面向拥有两台 NVIDIA DGX Spark 的 ComfyUI 用户的分布式生成工具：把一次图像或视频渲染拆分到两块 GPU、在两台机器上并行跑不同任务（Fleet）、或用 FSDP 分片受支持的模型权重以容纳更大 checkpoint。提供模型加载器、采样器、内存控制（slab residency、低 RSS LoRA）与 71 个示例工作流；文本编码、VAE 解码等仍留在 ComfyUI。以 custom_nodes 源码安装方式集成，附带 CLI（dgxm）、TUI 仪表盘与草稿状态的 Studio 浏览器工作台。要求现有 ComfyUI 安装与匹配的 CUDA torch 构建。
+以 ComfyUI custom_nodes 形式安装的分布式渲染扩展：提供模型加载器、采样器与内存控制节点，将受支持的图像/视频任务在一对 DGX Spark 间做 Ulysses/序列切分、Fleet 双提示并行或 FSDP 权重分片，附带 77 个示例工作流、`dgxm top` 终端监控与可选的浏览器 Studio 工作台。依赖既有 ComfyUI 安装与匹配的双机环境，README 声明仅记录 DGX Spark 上的运行结果，单 GPU 与短渲染场景收益有限。
 
 ## 筛选速览
 
@@ -16,43 +16,44 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单任务跨两 GPU 拆分渲染（Ulysses/cfg2 等）与双任务并行（Fleet）
-- FSDP 权重分片容纳更大模型，slab residency 与低 RSS LoRA 减少重复显存占用
-- 71 个示例工作流，覆盖 Krea2、MiniMax H3、Ideogram4、Qwen Image 2.1 等
-- dgxm top / ComfyUI 侧栏显示内存、进度、连接状态；首用 Gate 自动对照单 GPU 结果校验
+- 跨两台 DGX Spark 分布式渲染图像与视频（Ulysses/cfg2 切分、Fleet 并行、FSDP 分片）
+- 提供 77 个示例工作流与模板入口，覆盖 Krea2、MiniMax H3、Ideogram4、Qwen Image 等模型家族
+- `dgxm top` 与 ComfyUI 侧边栏显示内存、渲染进度与连接状态
+- 支持通过编码代理按 SKILL.md 完成安装与恢复流程
 
 ## 适用场景
 
-- 我有两台 DGX Spark，想缩短 ComfyUI 图像或视频渲染时间
-- 想在两块 GPU 上同时跑不同提示词的独立渲染任务
-- 单个 Spark 显存放不下某个大模型，需要把权重分片到两台机器
+- 在两台 DGX Spark 上缩短大尺寸图像或长视频的渲染等待
+- 用 Fleet 在两块 GPU 上同时跑不同提示词
+- 用 FSDP 分片加载超出单机显存的模型权重
+- 让编码代理按文档指引自动完成集群安装与验证
 
 ## 场景标签
 
-`图像生成` `视频生成` `推理引擎` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L3: # Use both Sparks in ComfyUI
 > L9: Generate images and video across two DGX Sparks from one ComfyUI window. Split a render between the GPUs, run separa
-> L11: DGX Monarch provides model loaders, samplers, memory controls, and 71 example workflows. Text encoding, VAE decode,
-> L198: DGX Monarch uses PyTorch Monarch for actors and xDiT / xfuser for parallel attention, inside ComfyUI. These depend
+> L156: You need an existing ComfyUI installation. For the tested two-Spark setup, both hosts need matching software and m
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Deen-Media/dgx-monarch 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-31", "2027-01-01"]
+    title "Deen-Media/dgx-monarch 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 61 --> 76
-    line [62, 63, 64, 65, 66, 67, 75]
+    line [62, 63, 64, 65, 66, 67, 75, 75]
 ```
 
-2026-12-02 62 → 2027-01-01 75（+13）
+2026-12-03 62 → 2027-01-02 75（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `d2d0ce56bff3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ed208cab4139` · [字段定义](../../DATASET.md)*

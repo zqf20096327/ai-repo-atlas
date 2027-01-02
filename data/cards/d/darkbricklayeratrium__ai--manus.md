@@ -45,12 +45,12 @@ README 描述 Manus 为自主 AI 代理，可在最少监督下编写并执行�
 ```mermaid
 xychart-beta
     title "darkbricklayeratrium/ai--manus 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-12-03 40 → 2027-01-01 40（+0）
+2026-12-04 40 → 2027-01-02 40（+0）
 
 
 ---

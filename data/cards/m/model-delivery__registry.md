@@ -2,9 +2,9 @@
 
 ⭐ 28 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/model-delivery/registry) · [官网](https://model.delivery) · 组织维护
 
-**自托管的 Hugging Face 模型/数据集镜像仓库，供现有 HF 工具读写**
+**自托管 Hugging Face 模型镜像与注册表，供内网/离线分发**
 
-用 Go 编写的单一二进制，提供 Hugging Face 兼容 API：设置 HF_ENDPOINT 后，huggingface_hub、transformers、diffusers、hf CLI 等现有工具可直接从中下载和上传模型与数据集。支持镜像指定 revision、按需 pull-through 缓存、定时跟进上游、多上游容灾、私有/gated 仓库（HF token）、SHA-256 校验与不可变 revision。元数据存 SQLite、文件存本地磁盘或 S3 兼容桶，带 Web UI、token 访问控制、备份与 Prometheus 监控端点。README 注明为 early release，并列有不支持功能清单与兼容表。
+用 Go 编写的单二进制自托管注册表：从 Hugging Face 镜像仓库或推送自有模型与数据集，通过设置 HF_ENDPOINT 让 huggingface_hub、transformers、diffusers 与 hf CLI 等现有工具直接读写。内置 SQLite 元数据与磁盘存储，大部署可接 S3 兼容桶；支持拉取缓存、多上游、按 SHA-256 校验、不可变 revision、令牌访问控制、备份与 Prometheus 监控，附 Web UI。面向需要内网/离线分发模型文件的团队。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 单一 Go 二进制，开箱仅需 SQLite 与磁盘，大部署可换 S3 兼容桶
-- 镜像/缓存/推送模型与数据集，客户端仅需设置 HF_ENDPOINT 环境变量
-- SHA-256 校验、revision 不可变、无外网环境下可服务（air-gapped）
-- 提供 Docker、Homebrew、Scoop、Helm、go install 等多种安装方式
+- 单 Go 二进制，开箱即用，SQLite+磁盘即可运行
+- 通过 HF_ENDPOINT 环境变量兼容 huggingface_hub 与 hf CLI
+- 支持镜像、按需缓存、定时跟随上游更新与多上游列表
+- SHA-256 逐文件校验、不可变 revision、S3 兼容存储与备份
 
 ## 适用场景
 
-- 在无外网/隔离网络中向训练与推理作业提供模型下载
-- 为 CI 和集群前置一个 HF pull-through 缓存代理
-- 托管团队自有的私有模型与数据集仓库
-- 规避上游故障、限流或仓库下线对构建的影响
+- 内网或气隙环境向构建、训练与推理服务分发模型
+- 为 CI 与集群在 Hugging Face 前架设拉取缓存
+- 托管团队自有的模型与数据集仓库
 
 ## 场景标签
 
- · 领域:MLOps/模型基础设施
+`MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7: **A self-hosted registry and Hugging Face mirror for AI models and datasets. Existing Hugging Face tools download fr
+> L11: Think of a Docker registry or Artifactory, built for model files. Mirror
 > L13: machine you control. Tools built on `huggingface_hub` (`transformers`,
-> L155: - **To existing clients**, through the Hugging Face compatible API,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "model-delivery/registry 星数(近 13 点)"
-    x-axis ["2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-02"]
     y-axis "stars" 5 --> 30
     line [7, 10, 12, 17, 19, 21, 22, 23, 24, 25, 26, 28, 28]
 ```
 
-2026-12-03 7 → 2027-01-01 28（+21）
+2026-12-04 7 → 2027-01-02 28（+21）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `73ac8f77454b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ce06c0559690` · [字段定义](../../DATASET.md)*

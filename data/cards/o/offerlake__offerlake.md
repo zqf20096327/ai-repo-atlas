@@ -40,6 +40,18 @@ Offerlake 汇总全球实习、PFE 毕设项目与入门级岗位，共 8,823 �
 > L7: **Every offer, one lake.** Find internships, final-year projects and first jobs. Apply directly through the employer
 > L53: We collect from employer career pages and job boards. Coverage varies by source. A listing can close between checks
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "offerlake/offerlake 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 56 --> 58
+    line [57, 57]
+```
+
+2027-01-01 57 → 2027-01-02 57（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `afc6f4b817c2` · [字段定义](../../DATASET.md)*

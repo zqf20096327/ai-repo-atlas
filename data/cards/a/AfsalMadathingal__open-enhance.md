@@ -41,6 +41,18 @@
 > L10: Upload an audio or video file, or **record your voice live in the browser**. The server **removes background noise*
 > L35: - AI **noise reduction** and **noise suppression** (DeepFilterNet3, MossFormer2)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AfsalMadathingal/open-enhance 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2027-01-01 3 → 2027-01-02 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ab07d420b58b` · [字段定义](../../DATASET.md)*

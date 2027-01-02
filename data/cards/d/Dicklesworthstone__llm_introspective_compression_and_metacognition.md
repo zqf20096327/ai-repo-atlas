@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dicklesworthstone/llm_introspective_compression_and_metacognition 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-12", "2026-12-31", "2027-01-02"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 37]
 ```
 
-2026-12-02 35 → 2027-01-01 37（+2）
+2026-12-03 35 → 2027-01-02 37（+2）
 
 
 ---

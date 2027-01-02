@@ -42,6 +42,18 @@
 > L22: - 🧠 **离线开箱可用，也支持多模型 AI**：默认纯离线规则即可准确收词（支持 NAI V3～V5、SD、ComfyUI、Midjourney）；也可按需接入 Claude Code、Codex、Antigravity、Dee
 > L46: 2. 双击 **`扣扣米提示词收集器.exe`** 即可使用——单文件零依赖，无需安装 Python 或任何运行库、不弹黑框，程序在右下角托盘运行并自动打开浏览器页面（默认 `http://127.0.0.1:8765/`）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kokomichanchan/Kokomi-Prompt-Collector 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b978a2f27cf9` · [字段定义](../../DATASET.md)*

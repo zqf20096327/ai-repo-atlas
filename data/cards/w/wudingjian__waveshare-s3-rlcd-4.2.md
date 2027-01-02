@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wudingjian/waveshare-s3-rlcd-4.2 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "wudingjian/waveshare-s3-rlcd-4.2 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 53 --> 96
-    line [56, 93]
+    line [56, 93, 93]
 ```
 
-2026-12-31 56 → 2027-01-01 93（+37）
+2026-12-31 56 → 2027-01-02 93（+37）
 
 
 ---

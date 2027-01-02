@@ -41,6 +41,18 @@ AAAI 2023 Oral 论文的官方代码：提出 Stokes 域增强管线与双分支
 > L30: ## Pre-trained models
 > L33: ## Inference
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fourson/Polarization-Aware-Low-Light-Image-Enhancement 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2027-01-01 36 → 2027-01-02 36（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d30df1a954d1` · [字段定义](../../DATASET.md)*

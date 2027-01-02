@@ -46,12 +46,12 @@ Python 编写的微信公众号图文采集工具：通过搜狗微信搜索发�
 ```mermaid
 xychart-beta
     title "xiaciyiding24/wechat-article-scraper 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

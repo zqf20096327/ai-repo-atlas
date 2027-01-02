@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vibheksoni/skydive-sdk 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    title "vibheksoni/skydive-sdk 星数(近 3 点)"
+    x-axis ["2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 52 --> 60
-    line [53, 59]
+    line [53, 59, 59]
 ```
 
-2026-12-31 53 → 2027-01-01 59（+6）
+2026-12-31 53 → 2027-01-02 59（+6）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/react-day-berlin-2026-en) · 个人维护
 
-**给开发者用 agent 技能找出通过但失效的 E2E 测试**
+**为编码 Agent 提供审查/修复/生成 E2E 测试的技能与扫描器**
 
-提供三个 Claude Code / Codex 技能（e2e-reviewer、e2e-debugger、playwright-test-generator）和一个无需 AI 的命令行扫描器，用于发现 Playwright 和 Cypress 测试中在功能损坏时仍然通过的假绿测试（false-green）。每个发现附带严重级别、file:line、证据与修复建议；reviewer 默认只读，debugger 只改测试文件，扫描器可在本地或 CI 运行。通过 skills CLI 可安装到 50+ 个编码 agent，另提供 24 种模式目录与 ESLint 规则。
+面向 Playwright 与 Cypress 端到端测试的工具集：三个可在 Claude Code、Codex 等 50+ 编码 Agent 中安装的技能（e2e-reviewer 审查、e2e-debugger 修复、playwright-test-generator 生成），以及一个无需 AI、可在本地或 CI 运行的 npx 扫描器。核心检测对象是 false-green 测试——功能损坏时仍通过的测试，按 P0/P1/P2 分级输出 file:line、证据与修复建议。附带 24 条模式目录、eslint 规则贡献及 24 个上游合并 PR 记录。需要 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- e2e-reviewer/e2e-debugger/playwright-test-generator 三个 agent 技能
-- e2e-skills scan 扫描器不使用模型，可在本地或 CI 运行
-- 通过 skills CLI 安装到 50+ 个编码 agent
-- 24 种假绿测试模式目录，发现按 P0/P1/P2 分级
+- e2e-reviewer/e2e-debugger/playwright-test-generator 三个 Agent 技能
+- 无需 AI 的 npx 扫描器，输出确定性结果，可在 CI 运行
+- 发现按 P0/P1/P2 分级，附 file:line、证据与修复建议
+- 24 条 false-green 模式目录与 eslint-plugin-playwright/cypress 规则贡献
 
 ## 适用场景
 
-- 合并 AI 生成的 Playwright/Cypress 测试前审查是否存在假绿
-- CI 中测试通过但线上功能损坏时定位无效断言
-- 修复红掉的 E2E 测试且不让 agent 改动产品代码
-- 为新功能生成 Playwright 测试覆盖
+- 提交 PR 前让 Agent 审查 Playwright/Cypress 测试是否真的有效
+- CI 中用扫描器机械检查无法失败的断言
+- 测试失败时用 e2e-debugger 定位 FLAKY/APP-REGRESSION 等原因
+- 为 AI 生成的 E2E 测试做验证，防止假绿通过
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  Claude Code and Codex skills that find the Playwright and Cypress tests that pass while your app is broken.
-> L28: A **false-green test** is an end-to-end test that passes even when the behavior it names is broken (also called an 
-> L54: npx --yes skills@1.5.21 add voidmatcha/e2e-skills#v3.12.1 --skill '*' -g -a claude-code   # Claude Code
+> L28: A **false-green test** passes even when the behavior it claims to check is broken. `e2e-skills` provides three open
+> L43: Run this command from your project root with Node.js 22 or later. No separate installation is needed. The scanner r
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "voidmatcha/e2e-skills 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-09", "2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-28", "2027-01-02"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-12-02 30 → 2027-01-01 32（+2）
+2026-12-03 30 → 2027-01-02 32（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cb03964a0073` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `87e17469dec1` · [字段定义](../../DATASET.md)*

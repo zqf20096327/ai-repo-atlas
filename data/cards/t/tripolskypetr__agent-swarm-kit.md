@@ -46,12 +46,12 @@ TypeScript 多智能体编排库，不绑定特定框架：通过 addAgent/addSw
 ```mermaid
 xychart-beta
     title "tripolskypetr/agent-swarm-kit 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-24", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-24", "2027-01-02"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-12-02 39 → 2027-01-01 40（+1）
+2026-12-03 39 → 2027-01-02 40（+1）
 
 
 ---

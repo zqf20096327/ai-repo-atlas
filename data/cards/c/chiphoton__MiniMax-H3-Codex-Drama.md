@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chiphoton/MiniMax-H3-Codex-Drama 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-31", "2027-01-01"]
+    title "chiphoton/MiniMax-H3-Codex-Drama 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 64 --> 68
-    line [65, 66, 67]
+    line [65, 66, 67, 67]
 ```
 
-2026-12-02 65 → 2027-01-01 67（+2）
+2026-12-03 65 → 2027-01-02 67（+2）
 
 
 ---

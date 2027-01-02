@@ -47,12 +47,12 @@ knault（Knowledge Vault）是本地优先的知识管理桌面/Web 应用：上
 ```mermaid
 xychart-beta
     title "mohdaffan01/knault 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-31 3 → 2027-01-01 3（+0）
+2026-12-31 3 → 2027-01-02 3（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 35 · Swift · MIT · 推送 2026-12-29 · [GitHub](https://github.com/timazed/CodexKit) · 个人维护
 
-**iOS/macOS 原生 Swift agent SDK，支持 ChatGPT 登录免 API key**
+**iOS/macOS 原生 Swift AI agent SDK，用 ChatGPT 账号登录接入**
 
-一个面向 iOS/macOS 的原生 Swift AI agent SDK：应用内嵌入 agent 编排（会话状态、工具执行、审批、持久化），通过用户的 ChatGPT 账号登录驱动模型请求，无需开发者配置 API key。提供流式与结构化输出、应用自定义工具、SQLite/Realm 会话持久化、可选本地记忆、SwiftUI 集成；推理需网络访问，账号资格与用量取决于服务方与用户账户。安装经 Xcode Swift Package Manager，另有可选 Node.js 后端执行包。
+面向 Apple 平台开发者的 Swift agent SDK：内置 agent 编排（会话状态、工具执行、审批控制、持久化），通过用户自己的 ChatGPT 账号登录发送模型请求，无需开发者管理 API key。提供流式输出、结构化输出、应用自定义工具、SQLite/Realm 两种持久化适配器、可选本地记忆与 SwiftUI 集成。需 iOS 17+/macOS 14+/Swift 6.1+/Xcode 16.3+，推理需网络访问；非官方 OpenAI SDK，模型与用量取决于用户账号。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ChatGPT 账号登录驱动的应用内 AI，无需 API key
-- 应用自定义工具与审批控制，流式与结构化输出
-- SQLite（GRDB）或 Realm 两种持久化适配器，凭证存于 Keychain
-- 无需独立 app-server、CLI 或 Node 后端，纯 Swift 集成
+- ChatGPT 账号登录接入，无需 API key
+- 应用自定义工具与审批控制、有界并行工具
+- SQLite（GRDB）或 Realm 会话持久化与上下文压缩
+- SwiftUI 集成与 iOS/macOS 演示应用
 
 ## 适用场景
 
-- 为自己的 iOS/macOS 应用内嵌 AI 助手而无需承担 API 费用
-- 构建可调用应用数据或执行授权操作的 agent，带审批流程
-- 需要跨启动恢复会话并持久化对话记录的应用
+- 在 iOS/macOS 应用中嵌入基于用户 ChatGPT 账号的 AI 功能
+- 构建可读取应用数据、执行授权操作的 agent
+- 为会话提供可跨启动恢复的本地持久化
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "timazed/CodexKit 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-25", "2027-01-02"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-12-02 34 → 2027-01-01 35（+1）
+2026-12-03 34 → 2027-01-02 35（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b3b3771b7481` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a35fe7e9e09e` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ React + Vite 单页应用：粘贴文章 URL 后，通过 Jina reader（r.jina.a
 ```mermaid
 xychart-beta
     title "MuhammadTanveerAbbas/ai-summarizer-app 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-03 14 → 2027-01-01 14（+0）
+2026-12-04 14 → 2027-01-02 14（+0）
 
 
 ---

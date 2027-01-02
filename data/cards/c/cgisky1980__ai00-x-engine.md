@@ -41,6 +41,18 @@ Ai00-X Engine 是一个纯 Rust 单可执行文件的本地 GGUF 推理引擎，
 > L17: **免费、开源、完全本地。** Ai00-X Engine 是 Ai00-X 自研的纯 Rust GGUF 推理引擎：原生加载 **RWKV-7**、**Qwen 系列** 与 20+ 主流架构（MoE 专家模型、混合线性注意力、
 > L31: |**OpenAI 兼容**|即插即用|`/v1/chat/completions`（流式 / 非流式）、`/v1/models`、Anthropic 形状 `/v1/messages`、MCP 工具调用、前缀缓存、`--para
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cgisky1980/ai00-x-engine 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fc40bc3bd3e3` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jlcglobal/jlc-global-ozon-auto-listing 星数(近 3 点)"
-    x-axis ["2026-12-28", "2026-12-31", "2027-01-01"]
+    title "jlcglobal/jlc-global-ozon-auto-listing 星数(近 4 点)"
+    x-axis ["2026-12-28", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 138 --> 148
-    line [139, 146, 147]
+    line [139, 146, 147, 147]
 ```
 
-2026-12-28 139 → 2027-01-01 147（+8）
+2026-12-28 139 → 2027-01-02 147（+8）
 
 
 ---

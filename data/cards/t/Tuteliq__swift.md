@@ -47,12 +47,12 @@ Tuteliq API 的官方 Swift 原生客户端，覆盖 iOS/macOS/tvOS/watchOS/visi
 ```mermaid
 xychart-beta
     title "Tuteliq/swift 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-03 18 → 2027-01-01 18（+0）
+2026-12-04 18 → 2027-01-02 18（+0）
 
 
 ---

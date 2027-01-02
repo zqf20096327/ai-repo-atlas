@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shishir435/ollama-client 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    title "Shishir435/ollama-client 星数(近 3 点)"
+    x-axis ["2026-12-03", "2027-01-01", "2027-01-02"]
     y-axis "stars" 74 --> 77
-    line [75, 76]
+    line [75, 76, 76]
 ```
 
-2026-12-02 75 → 2027-01-01 76（+1）
+2026-12-03 75 → 2027-01-02 76（+1）
 
 
 ---

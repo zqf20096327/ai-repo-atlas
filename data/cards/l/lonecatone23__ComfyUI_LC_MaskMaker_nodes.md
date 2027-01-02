@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_MaskMaker_nodes) · 个人维护
 
-**为 ComfyUI 提供遮罩、抠像与细化处理的 34 个自定义节点**
+**为 ComfyUI 提供蒙版/分割/扩图等 34 个图像处理节点**
 
-lonecatone23 发布的 ComfyUI 自定义节点包（v0.30.5，34 个 Python 节点），覆盖遮罩绘制与精修、抠像（BiRefNet 背景移除、SAM 3 面部/手部细节器）、扩图画布操作、360 全景视图、表情编辑、人像裁剪、旧照片损伤检测以及图像图层混合。模型按需加载，与作者的 LC123 节点包配套使用但保持独立可导入。README 以节点功能表形式逐一说明各节点参数与输出。
+lonecatone23 发布的 ComfyUI 自定义节点包（v0.30.6，34 个 Python 节点），覆盖蒙版绘制与精修、SAM 3 面部/手部 detailer、人物与背景分割（BiRefNet）、图像修复与外扩、360 全景取景、表情编辑、脸部裁切、旧照片损伤检测与图层混合等。模型按需加载，LC123 节点包保持无依赖，两者互为配套。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ lonecatone23 发布的 ComfyUI 自定义节点包（v0.30.5，34 个 Python 节�
 
 ## 能力要点
 
-- 34 个 Python 节点，覆盖遮罩、分割、抠像、扩图、升频等环节
-- 基于 SAM 3 的面部/手部 Smart Detailer 与交互式遮罩绘制
-- BiRefNet 背景移除节点复用 ComfyUI 内置加载器，无额外依赖
-- trimap 精修支持 vitmatte 与 guided_filter 两种边缘细化方法
+- SAM 3 驱动的 Touch Mask 与面部/手部智能 detailer
+- BiRefNet 背景移除并复用 ComfyUI 内置加载器
+- trimap 式蒙版精修（vitmatte/guided_filter）
+- 34 个节点，模型按需加载
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中生成人物/物体遮罩用于局部重绘
-- 批量抠像并把主体放到纯色背景上
-- 修复老照片扫描件上的划痕与污点检测
-- 从单张 360 全景图生成同一房间的多个相机视角
+- 为图像修复流程精确圈选目标物体蒙版
+- 批量抠图并替换或纯色背景
+- 从 360 全景图生成多角度场景视图
+- 修复老照片扫描件的划痕与污点
 
 ## 场景标签
 
-`图像生成` `目标检测` `图像视频处理` · 领域:内容生成
+`图像生成` `图像视频处理` `目标检测` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: Mask, matting, segmentation and image-adjustment nodes for ComfyUI by lonecatone23.
-> L8: - **Version:** 0.30.5 · **34 Python nodes**
-> L27: |**LC Remove Background ✂️**|Cut the subject out with a BiRefNet model. Outputs **cutout** (RGBA), **mask**, and **
+> L8: - **Version:** 0.30.6 · **34 Python nodes**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lonecatone23/ComfyUI_LC_MaskMaker_nodes 星数(近 2 点)"
-    x-axis ["2026-12-26", "2027-01-01"]
+    x-axis ["2026-12-26", "2027-01-02"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-12-26 32 → 2027-01-01 32（+0）
+2026-12-26 32 → 2027-01-02 32（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae59684333ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4dfd372210d4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/openclaw-easy/openclaw-easy-desktop) · [官网](https://openclaw-easy.com) · 组织维护 · 中文 README
 
-**给非技术用户的桌面 AI 助手：一键接入聊天应用**
+**把 AI 助手接入聊天应用的开源桌面安装器，无需终端**
 
-OpenClaw 的桌面封装应用（Electron），把原本需要终端、配置文件与常驻网关进程的 OpenClaw agent 平台打包为一键安装程序。用户选择模型来源（本机 Ollama 免费运行、已有账号或 API key），扫码或填入开发者参数即可让 AI 助手接入 WhatsApp、Telegram、Discord、Slack、微信、飞书、LINE 等聊天应用。提供多 agent、技能插件市场、定时自动化、记忆管理、权限控制、Whisper 语音输入与 6 种界面语言。本仓库构建无遥测版本，官方安装器另含可选托管服务。
+OpenClaw 开源 agent 引擎的桌面封装（Electron），内置上游核心，用户像普通程序一样安装后选择 AI（本机 Ollama 模型、已有账号或自己的 API key），扫码即可在 WhatsApp、Telegram、Discord、微信、飞书等聊天应用中获得助手。本仓库构建可读版本：无注册、无遥测、密钥存本机；官网安装器另含可选托管 AI 与使用数据。从源码构建需 Node 24/26 与 pnpm 12，自建安装器未签名。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ OpenClaw 的桌面封装应用（Electron），把原本需要终端、配置文
 
 ## 能力要点
 
-- 打包 OpenClaw 核心，无需终端与配置文件
-- 本机模型经 Ollama 运行，按内存推荐并下载 Qwen/Gemma 等模型
-- WhatsApp 扫码配对，无 bot token、webhook 或公网地址
-- 技能市场（ClawHub）、多 agent、定时自动化与权限控制
+- 内置 OpenClaw 引擎，支持 7 个聊天应用的应用内配置
+- 三种 AI 接入方式：Ollama 本地模型（无 key）、已有账号（ChatGPT/OpenRouter/Grok/GitHub Copilot）、自有 API key
+- 支持多 agent、定时任务、记忆管理、ClawHub 技能插件与权限控制
+- 内置聊天界面、Whisper 本地语音输入、6 种界面语言
 
 ## 适用场景
 
-- 不想碰终端的普通用户想在聊天软件里用 AI 助手
-- 用本机免费模型跑 WhatsApp/Telegram 助手且对话不出本机
-- 为不同聊天群组配置不同模型的多个 agent
-- 在应用内直接与助手对话并管理其记忆与权限
+- 不动终端配置，把 AI 助手接到自己的 WhatsApp 或 Telegram
+- 用自己的电脑跑本地模型，避免对话数据发给云服务商
+- 在 Discord/Slack 群里部署只回答已批准用户的机器人
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5:  The OpenClaw desktop app. Put an AI assistant on WhatsApp, Telegram, Discord and more — without a terminal, a serve
 > L29: **OpenClaw Easy** is that same engine wrapped in a desktop app. You install it like any other
-> L43: 3. **Choose your AI** on the page *AI provider*: **an account you already have** (ChatGPT,
+> L31: scan a QR code, and your messaging apps have an AI assistant. The OpenClaw core ships inside the
+> L44:  OpenRouter, Grok or GitHub Copilot), **your own API key**, or **a model on this computer** with
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openclaw-easy/openclaw-easy-desktop 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-22", "2026-12-28", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-22", "2026-12-28", "2026-12-30", "2027-01-02"]
     y-axis "stars" 28 --> 34
     line [29, 30, 32, 33, 33]
 ```
 
-2026-12-03 29 → 2027-01-01 33（+4）
+2026-12-04 29 → 2027-01-02 33（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `2427da4d1c3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `e8a45e0bd2d1` · [字段定义](../../DATASET.md)*

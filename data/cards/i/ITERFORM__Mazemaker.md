@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ITERFORM/Mazemaker 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    title "ITERFORM/Mazemaker 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
 ```
 
-2026-12-03 54 → 2027-01-01 55（+1）
+2026-12-04 55 → 2027-01-02 55（+0）
 
 
 ---

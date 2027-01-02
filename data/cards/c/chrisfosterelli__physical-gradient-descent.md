@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chrisfosterelli/physical-gradient-descent 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-12-02 69 → 2027-01-01 69（+0）
+2026-12-03 69 → 2027-01-02 69（+0）
 
 
 ---

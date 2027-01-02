@@ -1,10 +1,10 @@
 # scimorph/secureml
 
-⭐ 36 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/scimorph/secureml) · [官网](https://secureml.readthedocs.io) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/scimorph/secureml) · [官网](https://secureml.readthedocs.io) · 个人维护
 
-**面向开发者的隐私保护 AI Python 工具库：匿名化、差分隐私与合规检查**
+**面向开发者的隐私保护 AI 开发工具库：匿名化、合规检查与隐私训练**
 
-SecureML 是一个开源 Python 库，与 TensorFlow 和 PyTorch 集成，为开发者提供隐私保护机器学习工具：数据匿名化（K-匿名、假名化、数据脱敏）、差分隐私训练（经 Opacus 与 TF Privacy）、基于 Flower 的联邦学习与安全聚合、合成数据生成（统计建模、GAN、Copula 及 SDV 集成）。内置 GDPR、CCPA、HIPAA、LGPD 预设用于合规检查，并提供审计日志、函数级审计装饰器与 HTML/PDF 合规报告。需要 Python 3.11-3.12，通过 pip 安装。
+一个开源 Python 库，与 TensorFlow、PyTorch 集成，为处理敏感数据的 AI 开发提供工具集：K-anonymity、假名化、数据掩码等匿名化工具；通过 Opacus 与 TF Privacy 提供差分隐私训练，通过 Flower 支持联邦学习；内置 GDPR/CCPA/HIPAA/LGPD 合规预设与数据集/模型配置的风险检查器；支持基于 SDV 的合成数据生成，并提供审计日志与 HTML/PDF 合规报告。通过 pip 安装，部分功能依赖可选组件。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ SecureML 是一个开源 Python 库，与 TensorFlow 和 PyTorch 集成，为开
 
 ## 能力要点
 
-- K-匿名、假名化、数据脱敏与自动敏感数据检测等匿名化工具
-- 差分隐私训练集成 PyTorch（Opacus）与 TensorFlow（TF Privacy）
-- GDPR/CCPA/HIPAA/LGPD 四种法规预设与合规检查器
-- 审计日志、HTML/PDF 自动化合规报告与可视化仪表盘
+- K-anonymity、假名化、可配置数据掩码等匿名化工具
+- 差分隐私训练集成 Opacus 与 TF Privacy，联邦学习集成 Flower
+- GDPR/CCPA/HIPAA/LGPD 合规预设与合规检查器
+- 审计日志与 HTML/PDF 合规报告、可视化仪表盘
 
 ## 适用场景
 
-- 对含个人敏感信息的数据集做匿名化后再用于训练
-- 用差分隐私或联邦学习方式训练模型以满足合规要求
-- 生成保持统计特性的合成数据替代真实数据
-- 检查数据集与模型配置是否存在隐私合规风险并生成报告
+- 在训练前对含个人信息的数据集做匿名化处理
+- 按 GDPR 等法规预设检查数据集与模型配置的合规性
+- 用差分隐私或联邦学习在不集中数据的前提下训练模型
+- 生成保留统计属性的合成表格数据用于开发测试
 
 ## 场景标签
 
- · 领域:隐私保护机器学习/合规工具
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: SecureML is an open-source Python library that integrates with popular machine learning frameworks like TensorFlow 
 > L22:  - Differential privacy integration with PyTorch (via Opacus) and TensorFlow (via TF Privacy)
+> L23:  - Federated learning with Flower, allowing training on distributed data without centralization
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "scimorph/secureml 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-12-03 36 → 2027-01-01 36（+0）
+2026-12-04 36 → 2027-01-02 36（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1fbae25a6f2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ab78747e0c1d` · [字段定义](../../DATASET.md)*

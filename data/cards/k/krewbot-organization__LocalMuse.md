@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
 
-**开源个人 AI 代理：Mac+iPhone 本地运行，管理邮件日历与浏览器**
+**Mac/iPhone 本地个人 AI 助理，Meta Muse 的开源替代**
 
-Mac 上运行的个人代理应用，连接收件箱、日历与浏览器，在后台执行任务并在 Mac 或 iPhone 上请求用户批准。提供 Markdown 记忆库（可编辑、可查 Git 历史）、Feed/To-do 后台检查、Chrome 浏览器操作（computer use）、MCP 工具扩展与自建 Spaces。模型可本地推理（Apple silicon，需 macOS 14+）、复用 Claude/ChatGPT 订阅、API key 或 OpenAI 兼容端点。Mac 应用自带服务器；也支持 Docker 自托管于 Linux 或源码构建（需 Xcode、Bun、Go 等工具链）。
+面向个人用户的本地优先助理应用：将收件箱、日历与浏览器接入同一 agent，支持在 Apple silicon 上本地推理、Claude/ChatGPT 订阅登录、API key 或 OpenAI 兼容模型服务器四种模型接入方式。记忆以可编辑的 Markdown wiki 存储，动作执行前需在 Mac 或 iPhone 上审批。Mac 应用签名分发，也可 Docker 自托管于 Linux 或从源码构建；本地推理要求 Apple silicon，8 GB 配置不支持 shell 访问与后台 worker。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Mac 上运行的个人代理应用，连接收件箱、日历与浏览器，在�
 
 ## 能力要点
 
-- 连接 Gmail/Microsoft 365/iCloud/IMAP 的邮件与日历代理，操作前请求批准
-- Markdown 记忆库 + Feed/To-do 后台监测
-- 浏览器 computer use：使用已登录 Chrome 会话并旁观/接管
-- 按内存档位推荐本地模型，支持 llama.cpp/MLX 引擎
+- 支持本地推理（llama.cpp/DwarfStar/lamq MLX）与 Claude/ChatGPT 订阅、API key、OpenAI 兼容端点多种模型接入
+- 按内存分档（8–96 GB）推荐 Hugging Face 模型与引擎
+- Markdown wiki 记忆、背景检查的 Feed/To-do、浏览器 computer use
+- Docker 自托管与源码构建路径，MIT 许可
 
 ## 适用场景
 
-- 让代理跨邮件和日历核对行程并起草回复
-- 在浏览器中代订餐或办理事务，逐步审批
-- 无订阅情况下在 Apple silicon Mac 上完全本地运行代理
+- 让 agent 跨邮件和日历查找航班确认并起草回复
+- 在 Mac 上本地运行模型处理私密邮件而不上云
+- 通过 iPhone 远程审批助理的后台操作
+- 在 Linux 服务器上 Docker 自托管个人助理
 
 ## 场景标签
 
@@ -39,20 +40,19 @@ Mac 上运行的个人代理应用，连接收件箱、日历与浏览器，在�
 
 > L5:  KrewBot connects your inbox, calendar and browser in one personal agent. It remembers your preferences,
 > L102: |An Apple silicon Mac|Run on this Mac for local inference without an AI account|
-> L187: - **The agent runs in an engine** (Claude Agent SDK or OpenCode) with KrewBot's tools over MCP.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "krewbot-organization/LocalMuse 星数(近 17 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2027-01-02"]
     y-axis "stars" 2 --> 41
     line [5, 7, 5, 7, 8, 13, 20, 22, 30, 31, 30, 32, 33, 36, 37, 38, 38]
 ```
 
-2026-12-05 5 → 2027-01-01 38（+33）
+2026-12-05 5 → 2027-01-02 38（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c86f25ea1a7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8945e35e6581` · [字段定义](../../DATASET.md)*

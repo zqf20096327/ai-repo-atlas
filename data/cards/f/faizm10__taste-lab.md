@@ -40,6 +40,18 @@ Web 应用，通过 12 或 24 组设计对比让用户选择偏好，本地训�
 > L3: Teach your coding agent your design taste once. You get a `TASTE.md` and design tokens that Claude Code, Codex and C
 > L9: Or find your taste: pick your favorites and see if a tiny model can predict your taste. Your picks stay on your devi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "faizm10/taste-lab 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `15d5582711f3` · [字段定义](../../DATASET.md)*

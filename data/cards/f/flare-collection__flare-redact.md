@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 组织维护
 
-**给开发者把密钥和 PII 从日志与 LLM 请求中脱敏的库**
+**为日志、LLM 提示与提交做密钥/PII 脱敏的多语言库**
 
-flare-redact 是 Node.js/TypeScript 脱敏库，按值而非字段名识别 API key、token、卡号、邮箱、证件号等敏感内容，提供 157 个检测器、24 种语言的规则与校验。零依赖、进程内运行、无模型调用。接入点覆盖 console/pino/winston 日志、OpenAI 与 Anthropic 客户端包装、Vercel AI SDK 与 LangChain 中间件、Sentry、pre-commit/GitHub Actions 扫描、测试录制文件，并提供面向 Claude Code/Codex 的本地网关。同一检测规格有 Python/Go/Rust/Java/.NET 引擎并共享一致性测试集。
+在进程内对日志、错误上报、LLM 提示与 git 提交做敏感值脱敏的库：除按字段名过滤外还检测字段值本身，157 个检测器覆盖 API key、JWT、银行卡、邮箱、证件号等，默认启用 103 个，支持 24 种语言的密钥词表与证件格式。占位符可逆，应用可在回复中还原真实值；提供 shadow 模式预览、预设目标（logs/llm/gdpr/strict）、本地网关与 Fluent Bit WASM 过滤器等无代码改动接入方式。核心无依赖，不经网络调用。
 
 ## 筛选速览
 
@@ -13,47 +13,47 @@ flare-redact 是 Node.js/TypeScript 脱敏库，按值而非字段名识别 API 
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 157 个按值检测的敏感信息检测器，含 checksum 校验，24 种语言规则
-- node --import 方式零代码修改脱敏全部 console 输出
-- 包装 OpenAI/Anthropic 客户端与 Vercel AI SDK 中间件，模型只见占位符、应用还原真实值
-- pre-commit 钩子与 CI 扫描（SARIF 输出），GitHub Actions 标注 PR 中的发现项
+- 157 个检测器（默认启用 103 个），含校验位测试，覆盖 24 种语言
+- 占位符可逆还原（restore），流式场景同样适用
+- 六语言引擎（JS/TS/Python/Go/Rust/Java/.NET）跑同一检测器规范与一致性测试
+- 本地网关为 Claude Code/Codex 类 agent 提供脱敏代理，保持占位符跨轮一致以兼容提示缓存
 
 ## 适用场景
 
-- 在日志和错误追踪中阻止 token、密码、卡号泄漏
-- 调用 OpenAI/Claude 前把客户 PII 替换为占位符再还原回复
-- 提交代码前扫描新增行中的密钥
-- 让 Claude Code/Codex 等编码 agent 通过网关脱敏后访问模型
+- 在 Node.js 日志中拦截 API key、邮箱与卡号后再输出
+- 调用 OpenAI/Anthropic 前把客户 PII 换成占位符，回复中还原
+- CI/pre-commit 中扫描提交新增行并阻止敏感值入库
+- 给编码类 agent 挂网关，避免源码密钥发给模型供应商
 
 ## 场景标签
 
- · 领域:开发者工具/数据安全
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5:  Keep secrets and personal data out of your logs, Sentry, LLM prompts and commits.
-> L49: - 🤖 **Private LLM calls.** Wrap the OpenAI or Anthropic client, or add one
-> L61: - 🪶 **Zero dependencies.** Node 20+, browsers, edge runtimes, Bun and Deno;
+> L77: - **No model, no service, no network call.** `import` or `require`, and a 44 KB
+> L117: |**LLM calls**|OpenAI Anthropic Vercel AI SDK LangChain MCP|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "flare-collection/flare-redact 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-18", "2027-01-02"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-12-03 56 → 2027-01-01 57（+1）
+2026-12-04 56 → 2027-01-02 57（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6f318c97b975` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c5363b30e8a9` · [字段定义](../../DATASET.md)*

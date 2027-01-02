@@ -46,12 +46,12 @@ Unity 原型项目，将三个 AI 模型组合处理播客音频：本地通过 
 ```mermaid
 xychart-beta
     title "sergiosolorzano/TalkomicApp-Unity 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-31 27 → 2027-01-01 27（+0）
+2026-12-31 27 → 2027-01-02 27（+0）
 
 
 ---

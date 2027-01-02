@@ -42,6 +42,18 @@
 > L71: - **Natural conversation:** talk freely and interrupt her, with Google Gemini, or use an Ollama model on your own c
 > L120: **With Offline Mode on, conversations, camera pictures and maps stay on the robot**, or on your own network if you
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AndreiAvadanei/loona-robot 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2027-01-01 5 → 2027-01-02 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `89bf0bee3ab1` · [字段定义](../../DATASET.md)*

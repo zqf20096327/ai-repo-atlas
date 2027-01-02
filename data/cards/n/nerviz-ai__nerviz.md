@@ -45,12 +45,12 @@ Nerviz 是运行在 Claude Code 之上的 agent harness：以九个 YAML 架构�
 ```mermaid
 xychart-beta
     title "nerviz-ai/nerviz 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-18", "2027-01-02"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-03 12 → 2027-01-01 13（+1）
+2026-12-04 12 → 2027-01-02 13（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Anno-Mage 是一个半自动图像标注工具箱，基于 PyTorch 目标检测�
 ```mermaid
 xychart-beta
     title "virajmavani/semi-auto-image-annotation-tool 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 595 --> 597
     line [596, 596]
 ```
 
-2026-12-02 596 → 2027-01-01 596（+0）
+2026-12-03 596 → 2027-01-02 596（+0）
 
 
 ---

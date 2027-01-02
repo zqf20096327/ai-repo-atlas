@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "montevive/autocache 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 175 --> 178
-    line [177, 176, 176]
+    title "montevive/autocache 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 175 --> 177
+    line [176, 176]
 ```
 
-2026-12-03 177 → 2027-01-01 176（-1）
+2026-12-04 176 → 2027-01-02 176（+0）
 
 
 ---

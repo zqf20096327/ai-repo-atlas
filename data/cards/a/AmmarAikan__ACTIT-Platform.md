@@ -40,6 +40,18 @@
 > L42: |AI-assisted extraction|DNRTI BERT NER, a resilient sklearn fallback, IoC extraction, relevance classification, and
 > L50: ACTIT is a **production-validated graduation-project prototype**, not a commercial SOC platform or a replacement fo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AmmarAikan/ACTIT-Platform 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2027-01-01 10 → 2027-01-02 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `13e66dbae7c5` · [字段定义](../../DATASET.md)*

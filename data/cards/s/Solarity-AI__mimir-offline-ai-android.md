@@ -45,12 +45,12 @@ PocketPal AI 的加固分支，在 Android 手机上离线运行 GGUF 格式本�
 ```mermaid
 xychart-beta
     title "Solarity-AI/mimir-offline-ai-android 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-30 3 → 2027-01-01 3（+0）
+2026-12-30 3 → 2027-01-02 3（+0）
 
 
 ---

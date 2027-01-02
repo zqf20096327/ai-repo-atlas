@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "itsDigvijaysing/AI_Linux_Assistant 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-10", "2026-12-20", "2027-01-01"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22, 22]
+    title "itsDigvijaysing/AI_Linux_Assistant 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-20", "2027-01-02"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22, 22]
 ```
 
-2026-12-03 19 → 2027-01-01 22（+3）
+2026-12-04 20 → 2027-01-02 22（+2）
 
 
 ---

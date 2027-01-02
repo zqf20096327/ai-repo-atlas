@@ -41,6 +41,18 @@
 > L12: The behaviour tree is a custom AI behaviour designed to control the movement of players around the pitch
 > L33: Each player has a Player Brain, and each team has a Team Brain.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rotexpro/Football-Manager-Project 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2027-01-01 12 → 2027-01-02 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `ef20cf0ed104` · [字段定义](../../DATASET.md)*

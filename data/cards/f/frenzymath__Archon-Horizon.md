@@ -46,12 +46,12 @@ Archon Horizon 面向 Lean 4 形式化项目，提供分布式的控制平面：
 ```mermaid
 xychart-beta
     title "frenzymath/Archon-Horizon 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-12-03 40 → 2027-01-01 40（+0）
+2026-12-04 40 → 2027-01-02 40（+0）
 
 
 ---

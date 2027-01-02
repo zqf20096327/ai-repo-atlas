@@ -47,12 +47,12 @@ Node.js 工具，用一个库目录（official/github/personal/archived 四类�
 ```mermaid
 xychart-beta
     title "chenweil/skillcaddy 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-09", "2027-01-02"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-12-03 32 → 2027-01-01 33（+1）
+2026-12-04 32 → 2027-01-02 33（+1）
 
 
 ---

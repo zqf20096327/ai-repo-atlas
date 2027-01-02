@@ -41,6 +41,18 @@
 > L26: |**1**|**Two Flagship Engines**|**Krea 2** (Turbo & RAW) and **MiniMax H3 Image** at 4 MP, with optional **Krea 2 s
 > L32: |**7**|**Library & Multi-Device**|Full render library with Favorites, Reuse, and bulk delete. Runs as a ComfyUI nod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yosbelak/comfy-studio 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `194989ebc210` · [字段定义](../../DATASET.md)*

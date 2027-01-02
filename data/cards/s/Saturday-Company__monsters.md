@@ -46,12 +46,12 @@ Electron 桌面应用，运行于 Linux/Windows/macOS：一个主管 agent 规�
 ```mermaid
 xychart-beta
     title "Saturday-Company/monsters 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-31", "2027-01-02"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-12-03 16 → 2027-01-01 17（+1）
+2026-12-04 16 → 2027-01-02 17（+1）
 
 
 ---

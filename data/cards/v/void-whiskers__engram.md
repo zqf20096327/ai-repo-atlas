@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "void-whiskers/engram 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "void-whiskers/engram 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-12-03 3 → 2027-01-01 4（+1）
+2026-12-04 4 → 2027-01-02 4（+0）
 
 
 ---

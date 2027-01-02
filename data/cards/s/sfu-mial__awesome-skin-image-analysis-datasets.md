@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sfu-mial/awesome-skin-image-analysis-datasets 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-12-02 57 → 2027-01-01 57（+0）
+2026-12-03 57 → 2027-01-02 57（+0）
 
 
 ---

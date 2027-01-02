@@ -2,9 +2,9 @@
 
 ⭐ 205 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
-**Rust 实现的文档解析库：为 LLM/RAG 管线转换文档**
+**docling 的 Rust 移植：为 LLM/RAG 管线转换 PDF、Office、音频等文档**
 
-Python docling 的 Rust 移植，把 PDF、Office、HTML、扫描件、音视频等文档转换为 Markdown、docling JSON 等格式。核心机制是用单个静态二进制运行 docling 的布局分析、TableFormer 与 OCR 模型（ONNX，含 Whisper），无需 Python 与 PyTorch。提供 CLI、HTTP 服务器、MCP server，以及 Rust/Python/Node/浏览器 wasm 等多语言接口，并兼容 MarkItDown、Marker、MinerU 的 API；PDF/图片/音频转换需先下载模型（小于 1 GB）。
+IBM docling 的 Rust 实现，单静态二进制将 PDF、Office、HTML、扫描件、音频视频转换为 Markdown、docling JSON、HTML、LaTeX、RAG chunks 等格式，内置版面分析、表格识别（TableFormer）与 OCR（ONNX 模型，含 Whisper 转录），声明不依赖 Python/PyTorch。提供 CLI、Rust crate、Python/Node 包、wasm 浏览器版、HTTP 服务及 MCP server，另含兼容 MarkItDown、Marker、MinerU 的导入迁移路径。模型下载需单独执行一次；视频帧采样为可选依赖 ffmpeg。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Python docling 的 Rust 移植，把 PDF、Office、HTML、扫描件、音视频
 
 ## 能力要点
 
-- 单静态二进制运行布局分析、TableFormer、OCR、Whisper 等 ONNX 模型，无 Python/PyTorch 依赖
-- 提供 docling-serve 兼容服务器与 MCP server（docling-rs mcp）
-- 兼容 MarkItDown、Marker、MinerU 4 的 API，换 import 即可迁移
-- 多语言接入：Rust、Python、Node.js/Bun、wasm 浏览器端、C/C++/C#/Go/Java/Swift（C header）
+- 单二进制支持文档/音频/视频到 Markdown、JSON、chunks 等多格式转换
+- 内置 ONNX 模型：版面分析、TableFormer、OCR、Whisper/Parakeet 转录
+- 多语言接入面：CLI、Rust、Python、Node.js、wasm、C 头文件、HTTP 服务
+- MCP server 与 LangChain/AutoGen/Agent Framework 集成包
 
 ## 适用场景
 
-- 把文档批量转换为 Markdown/JSON 喂给 RAG 管线
-- 为 Claude Desktop、Cursor 等 MCP 客户端提供文档转换工具
-- 通过 docling-serve 兼容服务器接入 Open WebUI、n8n、Dify
-- 在浏览器本地转换文档（wasm，数据不出设备）
+- 为 RAG 管线批量解析 PDF/Office 文档为可检索 chunks
+- 本地无 Python 环境时用单二进制做文档转换与 OCR
+- 通过 MCP 让 Claude Desktop/Cursor 等 agent 读取文档
+- 浏览器端离线转换文档（wasm，数据不出本机）
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@ Python docling 的 Rust 移植，把 PDF、Office、HTML、扫描件、音视频
 
 ```mermaid
 xychart-beta
-    title "docling-project/docling.rs 星数(近 20 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31", "2027-01-01"]
-    y-axis "stars" 152 --> 209
-    line [156, 157, 162, 169, 171, 173, 177, 180, 184, 185, 187, 188, 190, 193, 194, 195, 199, 201, 205, 205]
+    title "docling-project/docling.rs 星数(近 19 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-27", "2026-12-31", "2027-01-02"]
+    y-axis "stars" 153 --> 209
+    line [157, 162, 169, 171, 173, 177, 180, 184, 185, 187, 188, 190, 193, 194, 195, 199, 201, 205, 205]
 ```
 
-2026-12-02 156 → 2027-01-01 205（+49）
+2026-12-03 157 → 2027-01-02 205（+48）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `15fc9682fb1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `9e8955511036` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L17: AI clients such as Claude can work with seekr directly through its built-in
 > L19: OpenAI-compatible model API (built-in AI agent). Either way, with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seekr-osint/seekr 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 934 --> 936
+    line [935, 935]
+```
+
+2027-01-01 935 → 2027-01-02 935（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `56f9d86b8896` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ sigil 是一个 CLI 工具（Claude Code 插件），把一个目标拆解为由
 
 ```mermaid
 xychart-beta
-    title "aijacob/sigil 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    title "aijacob/sigil 星数(近 3 点)"
+    x-axis ["2026-12-30", "2027-01-01", "2027-01-02"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-30 4 → 2027-01-01 5（+1）
+2026-12-30 4 → 2027-01-02 5（+1）
 
 
 ---

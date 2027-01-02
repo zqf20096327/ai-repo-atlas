@@ -45,13 +45,13 @@ McGill-NLP 发布的 ICML 2024 论文配套项目：提供 WebLINX 真实网站�
 
 ```mermaid
 xychart-beta
-    title "McGill-NLP/weblinx 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 164 --> 167
-    line [165, 166, 166]
+    title "McGill-NLP/weblinx 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 165 --> 167
+    line [166, 166]
 ```
 
-2026-12-03 165 → 2027-01-01 166（+1）
+2026-12-04 166 → 2027-01-02 166（+0）
 
 
 ---

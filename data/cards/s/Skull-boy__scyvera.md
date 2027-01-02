@@ -45,12 +45,12 @@ Scyvera 为 AI agent 提供运行时治理：以 contract.yaml 契约文件声�
 ```mermaid
 xychart-beta
     title "Skull-boy/scyvera 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-02 25 → 2027-01-01 25（+0）
+2026-12-03 25 → 2027-01-02 25（+0）
 
 
 ---

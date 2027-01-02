@@ -46,13 +46,13 @@ Continuity 在项目 docs/state/ 下用纯 Markdown 文件保存需求、决策�
 
 ```mermaid
 xychart-beta
-    title "yourhoneypomelo-cell/Continuity 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-06", "2026-12-25", "2027-01-01"]
-    y-axis "stars" 20 --> 27
-    line [21, 25, 26, 25, 25]
+    title "yourhoneypomelo-cell/Continuity 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-25", "2027-01-02"]
+    y-axis "stars" 24 --> 27
+    line [25, 26, 25, 25]
 ```
 
-2026-12-03 21 → 2027-01-01 25（+4）
+2026-12-04 25 → 2027-01-02 25（+0）
 
 
 ---

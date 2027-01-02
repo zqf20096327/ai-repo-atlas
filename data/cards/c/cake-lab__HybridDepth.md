@@ -45,12 +45,12 @@ HybridDepth 的官方实现：输入相机拍摄的焦面堆栈（focal stack）
 ```mermaid
 xychart-beta
     title "cake-lab/HybridDepth 星数(近 2 点)"
-    x-axis ["2026-12-02", "2027-01-01"]
+    x-axis ["2026-12-03", "2027-01-02"]
     y-axis "stars" 174 --> 176
     line [175, 175]
 ```
 
-2026-12-02 175 → 2027-01-01 175（+0）
+2026-12-03 175 → 2027-01-02 175（+0）
 
 
 ---

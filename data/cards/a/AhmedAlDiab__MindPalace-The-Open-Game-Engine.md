@@ -47,12 +47,12 @@ MindPalace 是用 Rust 编写的开源游戏引擎，目标平台为 Android（a
 ```mermaid
 xychart-beta
     title "AhmedAlDiab/MindPalace-The-Open-Game-Engine 星数(近 4 点)"
-    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-27", "2026-12-28", "2026-12-30", "2027-01-02"]
     y-axis "stars" 5 --> 12
     line [6, 7, 11, 11]
 ```
 
-2026-12-27 6 → 2027-01-01 11（+5）
+2026-12-27 6 → 2027-01-02 11（+5）
 
 
 ---

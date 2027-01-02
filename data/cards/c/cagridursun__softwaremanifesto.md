@@ -41,6 +41,18 @@
 > L6: while AI changes their work. This repository holds the text, its translations and the website.
 > L22: “Yapay Zeka Çağında Yazılım Emeği Manifestosu”). Visitors read the 12 principles, comment on
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cagridursun/softwaremanifesto 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2027-01-01 4 → 2027-01-02 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `4be4cb5ce596` · [字段定义](../../DATASET.md)*

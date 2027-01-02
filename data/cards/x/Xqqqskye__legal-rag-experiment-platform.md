@@ -46,12 +46,12 @@ GraphClarify 面向中文刑事法律咨询：用户陈述不全时，系统先�
 ```mermaid
 xychart-beta
     title "Xqqqskye/legal-rag-experiment-platform 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-12-31 78 → 2027-01-01 78（+0）
+2026-12-31 78 → 2027-01-02 78（+0）
 
 
 ---

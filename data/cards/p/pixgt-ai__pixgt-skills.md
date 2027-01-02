@@ -45,13 +45,13 @@ PixGT / 流光AI 企业版 Open API v1 的官方 Agent Skill 和零依赖 Python
 
 ```mermaid
 xychart-beta
-    title "pixgt-ai/pixgt-skills 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2027-01-01"]
+    title "pixgt-ai/pixgt-skills 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2027-01-01", "2027-01-02"]
     y-axis "stars" 4 --> 8
-    line [5, 6, 7]
+    line [5, 6, 7, 7]
 ```
 
-2026-12-23 5 → 2027-01-01 7（+2）
+2026-12-23 5 → 2027-01-02 7（+2）
 
 
 ---

@@ -45,13 +45,13 @@ Chrome 与 Edge 扩展，在下载时结合来源网页文字为附件命名，�
 
 ```mermaid
 xychart-beta
-    title "welsir/pigeonhole-lite 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 5 --> 9
-    line [6, 8, 8]
+    title "welsir/pigeonhole-lite 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
 ```
 
-2026-12-03 6 → 2027-01-01 8（+2）
+2026-12-04 8 → 2027-01-02 8（+0）
 
 
 ---

@@ -45,12 +45,12 @@ MoonshotAI 提供的 Go/Node.js/Python 三语言 SDK，将 Kimi Code（Kimi CLI�
 ```mermaid
 xychart-beta
     title "MoonshotAI/kimi-agent-sdk 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-15", "2027-01-01"]
+    x-axis ["2026-12-03", "2026-12-10", "2026-12-15", "2027-01-02"]
     y-axis "stars" 583 --> 588
     line [584, 586, 587, 587]
 ```
 
-2026-12-02 584 → 2027-01-01 587（+3）
+2026-12-03 584 → 2027-01-02 587（+3）
 
 
 ---

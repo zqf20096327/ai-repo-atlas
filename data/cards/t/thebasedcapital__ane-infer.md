@@ -41,6 +41,18 @@
 > L16: A from-scratch LLM inference engine that runs Qwen3.5-2B on three Apple Silicon accelerators simultaneously:
 > L22: No CoreML. No Python. No MLX. Just system frameworks + `objc_msgSend`.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thebasedcapital/ane-infer 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
+```
+
+2027-01-01 39 → 2027-01-02 39（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5ea28bf7fc4e` · [字段定义](../../DATASET.md)*

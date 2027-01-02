@@ -41,6 +41,18 @@
 > L24:   └─ 主力 agent（總經理：拆題、派工、驗收、整合、紅燈把關）
 > L32: You (the boss, decisions only) → lead agent (general manager: split, dispatch, verify, integrate, red-line gate) → 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vivkersatin/ai-team-os 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2027-01-01 8 → 2027-01-02 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `3ca07f20a7f7` · [字段定义](../../DATASET.md)*

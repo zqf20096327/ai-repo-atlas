@@ -43,12 +43,12 @@ lucidrains 维护的论文复现仓库，围绕 Catherine Ji 等人（Benjamin E
 ```mermaid
 xychart-beta
     title "lucidrains/SEA-pytorch 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-14", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-14", "2027-01-02"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-12-03 6 → 2027-01-01 7（+1）
+2026-12-04 6 → 2027-01-02 7（+1）
 
 
 ---

@@ -44,12 +44,12 @@ edX 课程《Mastering LLM with RAG》的配套资源仓库：8 个 Jupyter 笔�
 ```mermaid
 xychart-beta
     title "guyernest/advanced-rag 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 399 --> 401
     line [400, 400]
 ```
 
-2026-12-31 400 → 2027-01-01 400（+0）
+2026-12-31 400 → 2027-01-02 400（+0）
 
 
 ---

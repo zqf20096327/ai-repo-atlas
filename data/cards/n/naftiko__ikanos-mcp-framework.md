@@ -45,12 +45,12 @@ Ikanos 是一个声明式 MCP 集成框架：用户以单个 YAML 文件声明�
 ```mermaid
 xychart-beta
     title "naftiko/ikanos-mcp-framework 星数(近 2 点)"
-    x-axis ["2026-12-30", "2027-01-01"]
+    x-axis ["2026-12-30", "2027-01-02"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-12-30 39 → 2027-01-01 39（+0）
+2026-12-30 39 → 2027-01-02 39（+0）
 
 
 ---

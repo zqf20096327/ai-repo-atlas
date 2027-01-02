@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "junyuchen245/TransMorph_Transformer_for_Medical_Image_Registration 星数(近 2 点)"
-    x-axis ["2026-12-28", "2027-01-01"]
+    x-axis ["2026-12-28", "2027-01-02"]
     y-axis "stars" 639 --> 641
     line [640, 640]
 ```
 
-2026-12-28 640 → 2027-01-01 640（+0）
+2026-12-28 640 → 2027-01-02 640（+0）
 
 
 ---

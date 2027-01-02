@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "spring-ai-community/spring-ai-agentcore 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "spring-ai-community/spring-ai-agentcore 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 72 --> 75
-    line [74, 73]
+    line [74, 73, 73]
 ```
 
-2026-12-03 74 → 2027-01-01 73（-1）
+2026-12-04 74 → 2027-01-02 73（-1）
 
 
 ---

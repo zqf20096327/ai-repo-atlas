@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker 星数(近 5 点)"
-    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker 星数(近 6 点)"
+    x-axis ["2026-12-24", "2026-12-27", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 10 --> 40
-    line [12, 14, 23, 29, 38]
+    line [12, 14, 23, 29, 38, 38]
 ```
 
-2026-12-24 12 → 2027-01-01 38（+26）
+2026-12-24 12 → 2027-01-02 38（+26）
 
 
 ---

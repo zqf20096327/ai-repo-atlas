@@ -47,12 +47,12 @@ Virtual Fly Brain 团队维护的 MCP 服务器，向 Claude、Copilot 及任意
 ```mermaid
 xychart-beta
     title "VirtualFlyBrain/VFB3-MCP 星数(近 2 点)"
-    x-axis ["2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-31", "2027-01-02"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-31 10 → 2027-01-01 10（+0）
+2026-12-31 10 → 2027-01-02 10（+0）
 
 
 ---

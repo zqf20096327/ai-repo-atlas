@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
 
-**把已有 AI agent 变成桌面 VRM 桌宠的客户端**
+**把已有 AI agent 变成桌面 VRM 形象伴侣的应用**
 
-一款 macOS/Windows 桌面应用：将用户已在运行的 agent（OpenClaw、Hermes Agent）或任意 OpenAI 兼容模型端点接入为一个 VRM 虚拟形象，以透明置顶覆盖层形式显示在屏幕上，具备走动、攀爬窗口、跟随鼠标等桌面动画。本体不做推理，仅转发桌面事件并展示回答（文本气泡与 TTS 语音）。支持最多四个角色、自选 VRM 模型与动作、STT/TTS 后端选择、插件工具（浏览器、终端共享）以及阅读 Claude Code/Codex 会话。提供 .dmg/.exe/.msi 安装包，Intel Mac 与 Linux 不支持。
+YUI 是一个桌面伴侣应用：以透明置顶窗口形式呈现 VRM 角色，支持行走、攀爬窗口边缘、坐下等桌面动作，将用户输入转交已运行的 agent（OpenClaw、Hermes Agent 或任意 OpenAI 兼容端点）并展示其回答，本身不携带模型。支持语音输入/输出、图片发送、最多 4 个角色并存、自定义 VRM 模型与角色卡、插件工具、提醒与专注陪伴功能。提供 macOS（Apple Silicon）与 Windows x64 安装包，Linux 与 Intel Mac 不受官方支持。许可证为 PolyForm Noncommercial，商用需作者许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持接入 OpenClaw、Hermes Agent 或任意 OpenAI 兼容端点
-- VRM 桌宠覆盖层：走动、攀爬窗口、视线跟随鼠标
-- 可选 TTS（Irodori/OpenAI/Fish Audio/Qwen3-TTS/Style-Bert-VITS2）与语音输入
-- 插件系统提供浏览器、终端共享及 Claude Code/Codex 会话面板
+- 支持 OpenClaw、Hermes Agent 及任意 OpenAI 兼容端点作为后端
+- 语音对话（TTS 可选 Irodori/OpenAI/Fish Audio/Qwen3-TTS/Style-Bert-VITS2，STT 走 OpenAI 兼容转写服务器）
+- 最多同时运行 4 个角色，支持自定义 VRM 模型、.vrma 动作与角色卡导入导出
+- 插件机制提供浏览器等工具，可读取 Claude Code 与 Codex 的会话记录
 
 ## 适用场景
 
-- 给已有的编程或对话 agent 配一个桌面虚拟形象
-- 通过语音或快捷键与 agent 随时交互
-- 让桌宠在屏幕上提示会议提醒与晨间简报
+- 给已在运行的编码 agent 一个带语音的桌面形象
+- 用快捷键在任何应用里唤起对话、发图或语音提问
+- 让角色在屏幕上陪伴、提醒日程和晨间简报
 
 ## 场景标签
 
@@ -37,21 +37,22 @@
 
 ## 证据(README 行号)
 
+> L30: 2. Pick the agent you already run, **OpenClaw** or **Hermes Agent**, and choose **Copy prompt**. Give the prompt to
 > L77: - **YUI is the body.** It notices what happens on your desktop, passes it to the brain, and gives the answer a face
-> L78: - **Your agent is the brain.** OpenClaw and Hermes Agent bring memory, a persona, background work and turns they st
+> L79: - **A plain model server works too.** Any OpenAI-compatible endpoint gives you chat, and expressions when the model
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yw0nam/YUI 星数(近 8 点)"
-    x-axis ["2026-12-03", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-30", "2026-12-31", "2027-01-01"]
+    title "yw0nam/YUI 星数(近 9 点)"
+    x-axis ["2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"]
     y-axis "stars" 25 --> 41
-    line [26, 27, 28, 29, 30, 37, 39, 40]
+    line [26, 27, 28, 29, 30, 37, 39, 40, 40]
 ```
 
-2026-12-03 26 → 2027-01-01 40（+14）
+2026-12-04 26 → 2027-01-02 40（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `8f2f98053e34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b3de3c4cb533` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "roadhero/claude-code-setup 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "roadhero/claude-code-setup 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 37 --> 40
-    line [38, 39]
+    line [38, 39, 39]
 ```
 
-2026-12-03 38 → 2027-01-01 39（+1）
+2026-12-04 38 → 2027-01-02 39（+1）
 
 
 ---

@@ -42,6 +42,18 @@ Electron 桌面应用，提供三类功能：AI 聊天（可切换模型、改�
 > L15: By default, Yobi operates the Gemini, Claude, ChatGPT, Perplexity and DeepSeek websites. No API key or API usage ch
 > L63: A flow is a chain of steps. Each step's output feeds the next through `{{variables}}`:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WellWells/yobi 星数(近 2 点)"
+    x-axis ["2027-01-01", "2027-01-02"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2027-01-01 16 → 2027-01-02 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6f11ab83e8b6` · [字段定义](../../DATASET.md)*

@@ -43,12 +43,12 @@ SchemaCrawler AI 提供一个 MCP Server，让 AI agent 以交互方式查询数
 ```mermaid
 xychart-beta
     title "schemacrawler/SchemaCrawler-AI 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-18", "2026-12-31", "2027-01-01"]
+    x-axis ["2026-12-04", "2026-12-18", "2026-12-31", "2027-01-02"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-12-03 14 → 2027-01-01 16（+2）
+2026-12-04 14 → 2027-01-02 16（+2）
 
 
 ---

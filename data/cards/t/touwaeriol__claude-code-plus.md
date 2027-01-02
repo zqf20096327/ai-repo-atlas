@@ -44,13 +44,13 @@ IntelliJ IDEA 插件，将 Claude Code CLI 以图形界面嵌入 IDE：提供聊
 
 ```mermaid
 xychart-beta
-    title "touwaeriol/claude-code-plus 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-10", "2027-01-01"]
+    title "touwaeriol/claude-code-plus 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2027-01-01", "2027-01-02"]
     y-axis "stars" 140 --> 144
-    line [141, 142, 143]
+    line [141, 142, 143, 143]
 ```
 
-2026-12-03 141 → 2027-01-01 143（+2）
+2026-12-04 141 → 2027-01-02 143（+2）
 
 
 ---

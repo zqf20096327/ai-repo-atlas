@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MAD-AI-NLP/fully-automated-dropshipping-agent 星数(近 6 点)"
-    x-axis ["2026-10-23", "2026-10-24", "2026-12-16", "2026-12-18", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 2 --> 13
-    line [3, 4, 10, 11, 12, 12]
+    title "MAD-AI-NLP/fully-automated-dropshipping-agent 星数(近 5 点)"
+    x-axis ["2026-10-24", "2026-12-16", "2026-12-18", "2026-12-30", "2027-01-02"]
+    y-axis "stars" 3 --> 13
+    line [4, 10, 11, 12, 12]
 ```
 
-2026-10-23 3 → 2027-01-01 12（+9）
+2026-10-24 4 → 2027-01-02 12（+8）
 
 
 ---

@@ -45,12 +45,12 @@ BezHands 提供 Server、Client 和 Full 三种组件：AI 客户端经 Server �
 ```mermaid
 xychart-beta
     title "megamen32/bezhands 星数(近 3 点)"
-    x-axis ["2026-12-25", "2026-12-27", "2027-01-01"]
+    x-axis ["2026-12-25", "2026-12-27", "2027-01-02"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-12-25 15 → 2027-01-01 16（+1）
+2026-12-25 15 → 2027-01-02 16（+1）
 
 
 ---

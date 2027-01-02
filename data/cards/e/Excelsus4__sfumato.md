@@ -45,12 +45,12 @@ Sfumato 是一个以纯文本文件形式分发的 agent 技能（/sfumato、/sf
 ```mermaid
 xychart-beta
     title "Excelsus4/sfumato 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-03 8 → 2027-01-01 8（+0）
+2026-12-04 8 → 2027-01-02 8（+0）
 
 
 ---

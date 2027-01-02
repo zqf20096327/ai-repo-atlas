@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ricardobalk/HackGPT 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 141 --> 144
-    line [142, 143, 143]
+    title "ricardobalk/HackGPT 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 142 --> 144
+    line [143, 143]
 ```
 
-2026-12-03 142 → 2027-01-01 143（+1）
+2026-12-04 143 → 2027-01-02 143（+0）
 
 
 ---

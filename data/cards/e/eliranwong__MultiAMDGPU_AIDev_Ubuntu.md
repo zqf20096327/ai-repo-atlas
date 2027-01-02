@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eliranwong/MultiAMDGPU_AIDev_Ubuntu 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-12-03 55 → 2027-01-01 55（+0）
+2026-12-04 55 → 2027-01-02 55（+0）
 
 
 ---

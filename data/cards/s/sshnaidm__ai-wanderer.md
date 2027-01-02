@@ -44,13 +44,13 @@ OpenAI 与 Anthropic 兼容的本地代理服务器：应用统一请求单一�
 
 ```mermaid
 xychart-beta
-    title "sshnaidm/ai-wanderer 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    title "sshnaidm/ai-wanderer 星数(近 3 点)"
+    x-axis ["2026-12-04", "2027-01-01", "2027-01-02"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-12-03 14 → 2027-01-01 15（+1）
+2026-12-04 14 → 2027-01-02 15（+1）
 
 
 ---

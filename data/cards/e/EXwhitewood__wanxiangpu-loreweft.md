@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EXwhitewood/wanxiangpu-loreweft 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2027-01-01"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    title "EXwhitewood/wanxiangpu-loreweft 星数(近 2 点)"
+    x-axis ["2026-12-04", "2027-01-02"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-12-03 41 → 2027-01-01 42（+1）
+2026-12-04 42 → 2027-01-02 42（+0）
 
 
 ---

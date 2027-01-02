@@ -45,12 +45,12 @@ AiPixelPerfect 自述为基于修改版 Stable Diffusion 神经后端的 AI 图�
 ```mermaid
 xychart-beta
     title "abnormal-codex/Ai-Pixel-Design-Archive 星数(近 2 点)"
-    x-axis ["2026-12-03", "2027-01-01"]
+    x-axis ["2026-12-04", "2027-01-02"]
     y-axis "stars" 114 --> 116
     line [115, 115]
 ```
 
-2026-12-03 115 → 2027-01-01 115（+0）
+2026-12-04 115 → 2027-01-02 115（+0）
 
 
 ---

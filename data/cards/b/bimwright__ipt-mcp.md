@@ -1,10 +1,10 @@
 # bimwright/ipt-mcp
 
-⭐ 40 · C# · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bimwright/ipt-mcp) · [官网](https://bimwright.dev/ipt-mcp) · 个人维护
+⭐ 40 · C# · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bimwright/ipt-mcp) · [官网](https://bimwright.dev/ipt-mcp) · 组织维护 · 中文 README
 
-**连接 AI 客户端与本地 Autodesk Inventor 的 MCP 网关（155 工具）**
+**把 MCP AI 客户端接入本地 Inventor CAD 会话的 .NET 网关**
 
-本地运行的 .NET MCP stdio 网关加进程内 Inventor 插件，通过 Inventor 原生 .NET API 把 MCP 客户端接入本地 CAD 会话：建模参数化零件、装配与校验、原生工程图、钣金、iLogic 规则与 Roslyn C# 脚本，全部本地传输不经云端。提供 --read-only、--disable-send-code、文档锁定等安全控制。仅支持 Windows 上的 Inventor 2022-2027，2022-2023 仅为构建验证。
+本地运行的 MCP stdio 网关，通过 .NET API 将 Claude、Codex、OpenClaw 等 MCP 客户端连接到 Autodesk Inventor 2022-2027 会话，本地传输不经云端。提供 155 个类型化工具（19 个工具集），覆盖参数化零件、装配检查、原生工程图、钣金、Excel 参数表、iPart、iLogic 规则与 Roslyn C# 脚本执行。支持 --read-only（仅 41 个只读工具）、--disable-send-code、PID 确认与输出预算等安全控制。仅支持 Windows，需 Inventor 主程序；2022-2023 版本仅构建验证、未实机验证。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 155 个类型化工具覆盖 19 个工具集（含 41 个只读工具）
-- 本地回环 TCP/命名管道传输，令牌认证，无云端中继
-- 支持参数化建模、装配校验、工程图、钣金、iLogic 与 C# 脚本
-- 提供 Windows 安装包、PowerShell ZIP 与源码构建三种安装方式
+- 155 个 MCP 工具覆盖零件/装配/工程图/钣金/iLogic/C# 脚本
+- 本地环回 TCP 或命名管道传输，令牌认证，无云端中继
+- --read-only 与 --disable-send-code 分级安全控制
+- 支持 Inventor 2022-2027，含按年份的预构建 add-in
 
 ## 适用场景
 
-- 让 Claude 等 AI 客户端直接操作本地 Inventor 建模与出图
-- 用自然语言检查装配 BOM、干涉与约束健康度
-- 自动化生成 .idw/.dwg 工程图并导出 PDF/STEP/STL
+- 用 AI 客户端对话式创建参数化零件并生成原生 Inventor 工程图
+- 让 agent 检查装配 BOM、约束健康与干涉并输出间隙汇总
+- 本地执行 C# 脚本自动化 Inventor 工作流
+- 导出 STEP/STL/DXF 给下游 CFD 或 Revit 流程
 
 ## 场景标签
 
- · 领域:CAD/工程软件自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Local Model Context Protocol (MCP) gateway for Autodesk Inventor 2022-2027.
 > L18: `ipt-mcp` connects MCP-capable AI clients (Claude, Antigravity, Codex, Grok Build, Pi, OpenCode, Devin, Kilo, Herme
-> L27: |MCP protocol|MCP stdio (Tools, Prompts, explicit permission annotations, response budgets)|
+> L23: |Architecture|.NET 10 MCP stdio server + in-process per-year Inventor add-in (STA marshaled)|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "bimwright/ipt-mcp 星数(近 12 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-01"]
-    y-axis "stars" 27 --> 41
-    line [28, 29, 30, 31, 32, 33, 34, 35, 37, 38, 40, 40]
+    title "bimwright/ipt-mcp 星数(近 11 点)"
+    x-axis ["2026-12-04", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-30", "2027-01-02"]
+    y-axis "stars" 28 --> 41
+    line [29, 30, 31, 32, 33, 34, 35, 37, 38, 40, 40]
 ```
 
-2026-12-03 28 → 2027-01-01 40（+12）
+2026-12-04 29 → 2027-01-02 40（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c1d9f7b87f5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ca089495704d` · [字段定义](../../DATASET.md)*

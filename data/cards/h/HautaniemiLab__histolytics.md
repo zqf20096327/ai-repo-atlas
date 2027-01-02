@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HautaniemiLab/histolytics 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-25", "2027-01-01"]
+    title "HautaniemiLab/histolytics 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-25", "2027-01-01", "2027-01-02"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 23]
+    line [23, 24, 23, 23]
 ```
 
-2026-12-02 23 → 2027-01-01 23（+0）
+2026-12-03 23 → 2027-01-02 23（+0）
 
 
 ---
