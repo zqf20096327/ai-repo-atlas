@@ -2,9 +2,9 @@
 
 ⭐ 75 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
 
-**Mac/Windows 开源 AI 会议纪要应用，本地转写不上传录音**
+**开源本地会议纪要应用：录音转写、分说话人、生成结构化纪要**
 
-Tingo 录制 Zoom、Teams、腾讯会议、飞书等通话与麦克风音频，在本机完成转写与说话人分离，再由用户选择的 LLM 生成含主题、决议、待办与风险的结构化纪要。每个结论绑定录音时间戳可回听，因果分析生成鱼骨图并标注无证据分支。录音不上传，可用 Ollama 离线生成纪要；桌面安装包约 13 MB，语音模型首次启动另行下载，无需 Python 或 ffmpeg。提供中英双语界面与 PDF/Word/SRT/Obsidian 等导出。
+面向 Mac/Windows 桌面用户的会议记录工具：录制 Zoom/Teams/腾讯会议/飞书等会议音频与本机麦克风，在本地完成转写与说话人分离，再由所选 LLM 生成含议题、决定、待办与风险的结构化纪要。每条结论带时间戳可回听录音，因果分析生成鱼骨图并标注无证据分支。音频不上传，转写本地运行；离线纪要需通过 Ollama 下载本地模型。安装包约 13 MB，运行无需 Python 或 ffmpeg，支持 PDF/Word/SRT/Obsidian/Markdown 导出。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Tingo 录制 Zoom、Teams、腾讯会议、飞书等通话与麦克风音频，�
 
 ## 能力要点
 
-- 本地转写与说话人分离，录音不上传；Ollama 离线生成纪要
-- 纪要每条内容带时间戳可跳转回听，鱼骨图分支绑定原文引述并标记无证据
-- 支持 7 种可切换本地语音模型，中英混合及日韩粤转写
-- 实时滚动纪要、跨会议全文搜索、语音记忆自动匹配说话人
+- 本地转写与说话人分离，音频保留在本机
+- 纪要每条带时间戳，点击回听原始录音；鱼骨图分支绑定原话并标记 no evidence
+- 可切换多种本地语音模型（X-ASR、SenseVoice、Paraformer、Parakeet 等）
+- 通过 Ollama 使用本地模型离线生成纪要
 
 ## 适用场景
 
-- 会议录音后快速生成带待办与负责人的纪要
-- 本地处理敏感会议音频，不希望内容上传云端
-- 中文会议录音转文字并区分说话人
-- 把会议纪要导出到 Obsidian 或分享到飞书/钉钉群
+- 开会时实时生成纪要、决定与待办清单
+- 不出传录音的前提下本地转写会议内容
+- 会后检索跨会议的发言原文并回听时间点
+- 把纪要导出为 Obsidian 笔记或 SRT 字幕
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ Tingo 录制 Zoom、Teams、腾讯会议、飞书等通话与麦克风音频，�
 
 > L26: Tingo records the audio of Zoom, Teams, Google Meet, Tencent Meeting or Feishu calls together with your microphone,
 > L30: - **Your audio stays on your computer.** Transcription and speaker diarization run locally. A cloud model receives 
-> L36: Looking for a **free, open-source, local alternative to Otter.ai, Granola, Fireflies.ai or Fathom**, an AI meeting 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8d2675c68959` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c2d9f35ee8b4` · [字段定义](../../DATASET.md)*

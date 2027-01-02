@@ -2,9 +2,9 @@
 
 ⭐ 75 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/alexeyw/knotwork) · 个人维护
 
-**给 Android 用户的可自组装本地 AI agent：模型在手机上运行**
+**在安卓手机本地运行的自建 AI 代理应用**
 
-一个在手机端运行语言模型的 Android 应用：推理默认通过 LiteRT-LM 在设备上完成，用户可在应用内或离线浏览器编辑器中以 14 种节点类型组装 pipeline（输入、本地 LLM、可选云 LLM、工具调用、路由、评估等）。默认对敏感或破坏性工具调用（写文件、调用 MCP 服务器工具）暂停等待用户确认；支持分享目标、启动器快捷方式、时间/充电/Wi-Fi 触发器；数据库用 SQLCipher 加密，运行可按记录的 seed 与模型文件哈希逐字节复现。要求 Android 14+ 与约 2 GB 可用内存；不执行 agent 自写代码，也不操作其他应用的界面。
+Knotwork 是一个 Android 应用，通过 LiteRT-LM 在手机上运行语言模型，用户的请求经过可自行组装的 pipeline（14 种类型化节点：输入、本地/云端 LLM、工具调用、路由、评估等）处理。默认敏感或破坏性工具调用会暂停等待用户确认；支持 MCP 服务器工具、长期记忆、运行轨迹导出与种子复现校验；数据库经 SQLCipher 加密。需要 Android 14+ 与约 2 GB 可用内存；可通过 Google Play、F-Droid 或 Releases APK 安装，另有 FOSS 构建版本。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- on-device 推理（LiteRT-LM），典型对话不出设备
-- 14 种节点的 pipeline 编辑器（应用内 + 离线 HTML 浏览器编辑器）
+- 通过 LiteRT-LM 在设备端运行推理，GPU 加速可选
+- 14 种节点类型的 pipeline 编辑器（应用内与离线浏览器编辑器）
 - MCP 工具调用与敏感操作默认等待用户确认
-- 运行级可复现验证：记录 seed/采样器/模型 SHA-256，可逐字节比对
+- 运行记录含种子与模型文件 SHA-256，可逐字节验证复现
 
 ## 适用场景
 
-- 把分享的文章或截图在本地转成结构化笔记存入工作区
-- 用时间、充电、Wi-Fi 触发器自动运行指定 pipeline
-- 接入自建 Ollama/vLLM 服务器或云 provider 作为可选 LLM 后端
-- 需要核验每次 agent 运行过程与输出可复现性的场景
+- 把分享的文章或截图在本地转成结构化笔记存入收件箱
+- 用自己的服务器或云端模型 key 组装可控的对话流程
+- 用触发器（时间、充电、Wi-Fi）自动启动 pipeline 并以通知回报
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`Agent 记忆` `知识库管理` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: > **An AI agent you build, not just prompt.** A local-first Android agent whose
 > L20: Knotwork is an Android app that runs a language model on your phone and lets
 > L22: **on-device** through LiteRT-LM (Google's
+> L78: - On-device inference through LiteRT-LM: faster with a GPU, slower on CPU
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `36b7d7c3caaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `edcac5561d9d` · [字段定义](../../DATASET.md)*

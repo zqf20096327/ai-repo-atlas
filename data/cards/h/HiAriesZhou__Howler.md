@@ -2,9 +2,9 @@
 
 ⭐ 25 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HiAriesZhou/Howler) · [官网](https://howler.arieszhou.com) · 个人维护 · 中文 README
 
-**阅后即焚的 macOS 菜单栏快速 AI 问答信笺**
+**macOS 菜单栏 AI 问答应用：即写即焚的密封信问答**
 
-一款 macOS 14+ 菜单栏应用：按 ⌥H 唤出羊皮纸信笺，提问后以羽笔流式写出模型回答，按 Esc 关闭并立即清除对话。支持预设 OpenAI/Anthropic/Gemini/xAI/DeepSeek/OpenRouter 或自定义 base URL 与请求格式，密钥存入 macOS Keychain，请求直连服务不经中继；支持粘贴长文/图片与屏幕区域截图作为附件。无 Dock 图标、无日志遥测、不保存聊天记录。通过 Homebrew cask 或 dmg 安装，唯一依赖 Sparkle 用于自更新。
+面向 macOS 14+ 用户的快速问答工具：按 ⌥H 唤出羊皮纸信件，模型回答以羽毛笔流式写出，按 Esc 关闭即清除对话。支持问题/翻译查询两种蜡封模式、粘贴长文本或图片附件、区域截屏提问、问答队列，模型可切换 API Key 或本地 Magpie 订阅，自定义 base URL 与请求格式，密钥存入 macOS Keychain，无 Dock 图标，MIT 许可，仅一个依赖 Sparkle。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- ⌥H 全局唤出、Esc 关闭即清空对话的阅后即焚机制
-- 支持 6 家预设服务商与自定义 base URL/请求格式，密钥存 Keychain
-- 粘贴长文/图片与区域截图自动封蜡为附件
-- 无日志、无遥测、不保存聊天历史
+- ⌥H 全局唤出，Esc 即焚清除对话，菜单栏常驻无 Dock 图标
+- 预设 openai/anthropic/gemini/xai/deepseek/openrouter，支持自定义 base URL
+- 区域截屏提问、翻译/查词模式与长文本图片附件密封
+- 密钥直接写入 macOS Keychain，请求直连服务不经中转
 
 ## 适用场景
 
-- 随手问 AI 一个快速问题且不留痕
-- 截图后立即让模型解释选中区域
-- 用自己的 API key 直连各家模型服务
+- 在任意应用中随时唤出快捷问答，用完即清不留记录
+- 选中单词或短句即时查词翻译
+- 截取屏幕区域让模型解释内容
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Burn after reading.
-> L53: When Howler detects models in a running local Magpie app, Settings → General offers **Subscription**. Pick a model 
-> L80: |`format`|`chat-completions` (OpenAI and compatible, including local Ollama / LM Studio), `anthropic-messages`, `ge
+> L7:  A sealed letter for your quick questions on macOS.
+> L8:  Write on the parchment, and a quill writes back. Press Esc when you're done.
+> L52: When Howler detects models in a running local Magpie app, Settings → General offers **Subscription**. Pick a model 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fe7be060ff92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `719154bc6a0a` · [字段定义](../../DATASET.md)*

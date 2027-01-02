@@ -1,10 +1,10 @@
 # manuelpaulo/awesome-skydive-alternatives
 
-⭐ 93 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/manuelpaulo/awesome-skydive-alternatives) · 个人维护
+⭐ 93 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/manuelpaulo/awesome-skydive-alternatives) · 个人维护 · 中文 README
 
-**开源 Skydive 替代品对比索引：692 个项目、37 个入选详比**
+**OpenAI Skydive 开源替代品的对比清单：254+项目收录、42项详表**
 
-针对 OpenAI Skydive（2026-12-14 发布的 macOS 实时 computer-use 界面）出现后的开源替代项目索引：收录 692 个项目，对其中 37 个按平台、模型、本地/离线支持、安装方式、安全控制与成熟度做表格对比，并给出快速选择清单。声明独立、与 OpenAI 无关联；星标数于 2026-12-25 重扫，速度/延迟数据为开发者在不同硬件上的自测声明而非独立基准。面向正在选择语音+屏幕桌面 agent 的用户与决定贡献方向的开发者。
+独立维护的 awesome 类清单，索引 OpenAI Skydive（2026-12-14 发布的 macOS 计算机使用界面）发布后出现的开源替代项目：共索引 969 个，并以表格对 42 个重点项目按平台、模型、本地/离线支持、安装方式、安全控制与成熟度逐项对比，附 Quick picks 分场景推荐。声明与 OpenAI 无关联；星标数为 2027-01-01 重扫数据，速度/延迟数字为开发者自报、非独立基准。面向正在选择语音+屏幕桌面 agent 的用户与贡献者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 索引 692 个开源替代项目，详比其中 37 个
-- 对比维度：平台、模型、本地/离线支持、安装方式、安全控制
-- 按最受欢迎/跨平台/完全本地等场景给出快速选择
-- 声明星标数据时效与延迟数字为开发者自测声明
+- 索引 969 个开源替代项目，对 42 个重点项做八列对比
+- 对比维度含本地/离线支持、安装方式、安全控制与成熟度
+- 提供 Quick picks：跨平台、全本地、最小体积等分场景条目
+- 声明星标数重扫日期，标注自报性能数据非独立基准
 
 ## 适用场景
 
-- 挑选适合 Windows/Linux 或本地隐私需求的桌面 agent
-- 对比各 Skydive 开源替代项目的模型与安装路线
-- 决定向哪个桌面 agent 开源项目贡献代码
+- 挑选适合 Windows/Linux 的语音+屏幕桌面 agent
+- 寻找可全本地运行、保护隐私的 Skydive 替代品
+- 决定向哪个桌面 agent 开源项目做贡献
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome Skydive Alternatives 🪂
-> L7: Within 48 hours, dozens of open-source alternatives appeared — and they kept coming. This page indexes 692 of them a
-> L19: **Who it is for.** Anyone choosing a voice-and-screen desktop agent today, and developers deciding which project to
+> L3: **Every open-source alternative to OpenAI Skydive, compared in one place.**
+> L7: Within 48 hours, dozens of open-source alternatives appeared — and they kept coming. This page indexes 969 of them a
+> L17: **What this page does.** It collects the open-source alternatives that appeared after the announcement, compares th
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b959697030a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `cb0fb956f07b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/18534516725/llm-api-setup-guides) · [官网](https://18534516725.github.io/llm-api-setup-guides/) · 组织维护 · 中文 README
 
-**面向中文用户的 AI API 中转站配置教程集（204 篇）**
+**面向中文用户的 AI API 接入配置教程合集（207 篇）**
 
-以中文编写的 AI API 接入教程集合，共 204 篇，覆盖 112 款工具、协议与框架，按聊天客户端、AI 编程工具、本地模型、自部署知识库、SDK 框架、API 测试等类别组织。每篇包含安装、配置、首次验证与常见报错排查，教程按 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 等公开协议编写。教程示例使用纽智中转站的 API Key 演示，仓库由该公司维护，提供在线文档站与 QQ 交流群。
+以 Markdown 文档形式组织的中文教程仓库，覆盖 114 款工具、协议、平台与开发框架的 API 接入配置：每篇教程包含安装、配置、首次验证、安全提醒与常见报错排查，按聊天客户端、AI 编程工具、本地模型、自部署知识库、自动化平台、SDK 框架、API 测试等目录组织，并提供 Base URL、API Key、模型 ID 三要素的通用排错手册。仓库由纽智中转站维护，教程示例使用其配套服务演示，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 204 篇中文教程覆盖 112 款工具、协议与框架
-- 按 OpenAI/Anthropic 公开协议编写，含 Base URL、Key、模型 ID 配置方法
-- 提供通用排错手册，覆盖 401/404/429/5xx 与 SSE 等问题
-- 覆盖聊天客户端、编程工具、本地模型、知识库、SDK 等 7 个类别
+- 207 篇中文文档覆盖 114 款工具的 API 接入配置
+- 统一格式的教程结构：安装、配置、验证、排错
+- 覆盖 OpenAI Chat Completions、Responses、Anthropic Messages 三类协议
+- 附通用排错手册与兼容性总表
 
 ## 适用场景
 
-- 第一次给 Cherry Studio / Chatbox 等客户端填 API Key 时找配置步骤
-- 配置 Claude Code / Codex CLI / Cursor 等 AI 编程工具的自定义 API
-- 排查接入 API 时的 401、404、429 等报错
-- 部署 Ollama / vLLM / llama.cpp 本地模型并配置兼容 API
+- 第一次给 Cherry Studio、Chatbox 等客户端填 API Key 时照着配置
+- 配置 Claude Code、Cursor 等 AI 编程工具的自定义 API 端点
+- 遇到 401/404/429 报错时按状态码排查原因
+- 比较官方 API 与中转 API 的接入差异与风险
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L12: # AI API 中转站与自定义 API 接入教程
-> L106: > 当前共 **204 篇中文文档，覆盖 112 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **在线中文文档站**，或查看 **GitHub 教程总目录** 和 **兼容性总表**。
-> L326: **由 纽智中转站 维护 · 持续更新中**
+> L29: **本仓库把主流 AI 工具的接入方式全部整理成统一格式的详细教程**:
+> L106: > 当前共 **207 篇中文文档，覆盖 114 款工具、协议、平台与开发框架**。不知道选哪个？先打开支持站内搜索的 **在线中文文档站**，或查看 **GitHub 教程总目录** 和 **兼容性总表**。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a43ad19659db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `948ce893b6fe` · [字段定义](../../DATASET.md)*

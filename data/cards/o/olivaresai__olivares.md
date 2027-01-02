@@ -2,16 +2,16 @@
 
 ⭐ 26 · Go · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/olivaresai/olivares) · [官网](https://olivares.ai) · 组织维护 · 中文 README
 
-**自托管 AI 编码代理控制台：浏览器统一运行多种官方代理**
+**自托管 Linux AI 服务器：浏览器里统一运行多种官方 AI 编码工具与本地模型**
 
-在自有 Linux 服务器上运行官方 AI 编码代理（Claude Code、Codex、Cursor CLI 等）与本地模型，用户通过浏览器使用，桌面无需安装。提供浏览器内会话管理、终端与文件/Git 集成、内核级会话隔离、审批与紧急停止、Ed25519 签名的哈希链审计记录及四点拒绝关闭式动作检查。支持用户自有账号登录或服务器端统一配置 provider 密钥，密钥留在服务器不下发。社区版 AGPL-3.0 无人数限制，另有 Engineer/Business 付费版。
+在用户自有的 Linux 服务器上一次性安装，团队成员从浏览器使用官方 AI 编码工具（Claude Code、Codex、Cursor CLI 等十余种）与本地模型；每个会话由 namespaces、seccomp、Landlock 隔离，API key 保存在服务器并为每个会话发放独立令牌，操作记录写入可验证的签名账册，提供浏览器审批与一键停止。提供一键脚本、各发行版软件包、Docker 镜像、WSL2、Homebrew 及整机镜像多种安装方式。Community 版 AGPL-3.0 免费、不限人数，另有按月付费的 Engineer/Business/Enterprise 版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 浏览器内启动/跟随/恢复代理会话，笔记本关闭后会话在服务器继续运行
-- 密钥留在服务器，每个会话获得独立令牌
-- 内核级会话隔离与 Ed25519 签名审计记录（olivares audit verify）
-- 每日自动备份并每周测试恢复，本地用户无席位限制
+- 十余种官方 AI 编码工具原样安装、各自账户，浏览器统一访问
+- 每个会话以 namespaces、seccomp、Landlock 隔离，密钥封存于服务器
+- 签名审计账册，可用 olivares audit verify 校验
+- 本地模型支持 Ollama、vLLM、llama.cpp、LM Studio
 
 ## 适用场景
 
-- 团队在自托管服务器上集中管理多种 AI 编码代理
-- 需要代理操作审计与密钥不出服务器的合规场景
-- 统一管理自有 GPU 上的本地模型供代理调用
+- 给团队或公司统一部署一套自托管的 AI 编码工具入口
+- 在受限隔离环境中让 agent 会话访问代码与终端
+- 需要审批流与签名审计记录的 AI 使用治理
+- 在离线/内网环境运行 AI 工具（air-gapped 安装）
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L6: Run the official AI coding agents and your local models on a Linux server you own, for one builder, an engineering t
-> L101: Each tool is its vendor's own program, unmodified, from its vendor or the ACP Registry. It signs in with each pers
-> L18: This repository is **Olivares AI Community**: the open-source server, engine and web console. It is free under AGPL
+> L6: **Your own AI server.** Install it once on Linux, and everyone works with the official AI tools and your local model
+> L159: - **Your keys and your models.** An API key stays on the server, and each session gets a token of its own. Local m
+> L163: - **You decide.** Approve what matters from the browser, stop every session with one switch, and check the signed 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4b6df9fd27d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `eaecaed62fce` · [字段定义](../../DATASET.md)*

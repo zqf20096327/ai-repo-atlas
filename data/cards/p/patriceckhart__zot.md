@@ -2,9 +2,9 @@
 
 ⭐ 384 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/patriceckhart/zot) · [官网](https://zot.sh) · 个人维护
 
-**Go 编写的轻量编码 agent 运行外壳，单二进制接入 30+ 模型商**
+**Go 编写的轻量 coding agent 运行外壳，支持 30+ 模型供应商**
 
-用 Go 编写的编码 agent harness，编译为单个静态二进制，提供 TUI/print/JSON 三种运行模式。内置 read/write/edit/bash/glob 工具，支持 30+ 模型提供商内置接入，凭据支持 API key、OAuth 订阅登录与环境变量多级查找。通过 AGENTS.md 提供持久指令、SKILL.md 提供可复用指令，`zot continuous run` 提供崩溃可恢复的持久化运行，数据存于本地 journal/SQLite 或可选 PostgreSQL。内置 Telegram bot，扩展通过子进程 JSON-RPC 以任意语言实现。
+以单个静态二进制分发的终端编码 agent 工具：内置读写/编辑/bash/glob 等工具，三种运行模式（TUI、print、json），内置 Telegram bot。接入 30+ 模型供应商，支持 API key 与订阅 OAuth 登录、token 自动刷新。运行状态可持久化，`zot continuous run` 提供崩溃可恢复的持续运行，后端可选本地 journal、SQLite 或外部 PostgreSQL。扩展经 subprocess + JSON-RPC 以任意语言接入，默认不安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单静态二进制，内置 30+ 提供商接入
-- 三种运行模式：交互 TUI、print、json
-- 崩溃可恢复的持久化连续运行（journal/SQLite/PostgreSQL 后端）
-- 子进程 JSON-RPC 扩展机制，任意语言可用
+- 单个静态二进制，支持 Linux/macOS/Windows 的 amd64 与 arm64
+- 内置 30+ 供应商与本地模型（Ollama）接入，多路径凭证查找与自动 token 刷新
+- 崩溃可恢复的持续运行（continuous run/serve/attach），审批与预算持久化
+- AGENTS.md 常驻指令与 SKILL.md 可复用指令机制
 
 ## 适用场景
 
-- 在终端用编码 agent 完成读写与 bash 操作
+- 在终端里用 CLI/TUI 方式运行编码 agent
 - 通过 Telegram bot 远程驱动编码任务
-- 需要中断后可恢复的长时 agent 运行
-- 以 JSON 模式将 agent 集成到脚本或流水线
+- 需要长时间运行且崩溃后可恢复的 agent 任务
+- 管理多个模型供应商的 API key 与订阅登录
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4a764a61e026` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6dd4391bf969` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/call518/MCP-OpenStack-Ops) · [官网](https://deepwiki.com/call518/MCP-OpenStack-Ops) · 组织维护
 
-**让 AI 助手用自然语言查询与运维 OpenStack 项目的 MCP 服务器**
+**让 AI 助手经 MCP 检查与运维 OpenStack 项目的工具服务器**
 
-一个基于 FastMCP 的 OpenStack 运维 MCP 服务器，将自然语言请求转换为 OpenStack API 调用并返回结果，覆盖 Nova、Neutron、Cinder、Glance、Keystone、Heat、Octavia、Barbican 与 Gnocchi/Aodh 共 128 个工具（72 只读、56 管理）。默认只读且限定单项目，管理类工具仅在 ALLOW_MODIFY_OPERATIONS=true 时注册；支持 stdio 与 streamable-http 传输。提供 Claude Desktop 扩展包（.mcpb）、PyPI 与 Docker 部署方式，并可经 MCPO 以 OpenAPI 形式暴露工具。
+一个 MCP（Model Context Protocol）服务器，把 AI 助手的自然语言请求转换为 OpenStack API 调用并返回结果，覆盖 Nova、Neutron、Cinder、Glance、Keystone、Heat、Octavia、Barbican、Gnocchi/Aodh 等服务，共 128 个工具（72 只读、56 管理）。默认只读且限定单项目作用域，修改类工具需显式开启 ALLOW_MODIFY_OPERATIONS 后才注册；提供 Claude Desktop .mcpb 安装包、Claude Code CLI、Docker Compose（含 OpenWebUI）等多种接入方式，支持 stdio 与 streamable-http 传输。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 128 个工具覆盖计算、网络、存储、镜像、身份、Heat 编排、负载均衡与遥测
-- 默认只读、单项目作用域，写操作需显式启用并受 OpenStack policy 约束
-- 提供 Claude Desktop .mcpb 扩展、PyPI、Docker Compose（含 OpenWebUI）多种接入方式
-- Barbican 工具不接收或返回 secret payload，避免密钥内容进入 LLM
+- 128 个工具覆盖计算、网络、存储、镜像、身份、Heat 编排、Octavia 负载均衡与遥测
+- 默认只读、单项目作用域，写操作需显式开启并受 OpenStack policy 约束
+- Barbican 工具不接受/返回密钥 payload，密钥材料不进入 LLM
+- 支持 Claude Desktop (.mcpb)、Claude Code、OpenWebUI/Docker、Codex 等多种客户端接入
 
 ## 适用场景
 
-- 用自然语言查询项目内实例、网络、存储状态
+- 用自然语言查询 OpenStack 项目的实例、网络、存储与集群状态
 - 通过对话创建 Heat 自动伸缩栈与 Octavia 负载均衡器
-- 运维团队只读接入，让非管理员查看资源与配额
-- 分析 Rally 测试报告并定位负载失败原因
+- 以只读方式对项目资源做监控、用量统计与配额排查
+- 在 OpenWebUI 中为运维团队提供多用户接入入口
 
 ## 场景标签
 
- · 领域:云计算/基础设施运维
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `e0d71296d912` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e615d80e4939` · [字段定义](../../DATASET.md)*

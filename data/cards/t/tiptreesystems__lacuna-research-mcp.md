@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tiptreesystems/lacuna-research-mcp) · [官网](https://lacuna.tiptreesystems.com) · 组织维护
 
-**面向编码 agent 的 2.3M ML 论文/基准知识图谱 MCP 服务**
+**面向编程 Agent 的 ML 论文/基准知识图谱检索 MCP 服务**
 
-由 Tiptree Systems 构建的机器学习研究图谱的 MCP 服务器：以异构知识图谱链接 230 万篇 ML/AI 论文（arXiv、OpenReview、NeurIPS、ICML 等）、基准排行榜、GitHub 代码、Hugging Face 数据集与模型、研究方向、作者与会议日程，并提供溯源链接回原始论文。以 MCP stdio 与 Streamable HTTP 两种方式提供，无需 API key；支持 Claude、Cursor、VS Code、ChatGPT、Gemini 等 MCP 客户端接入，另提供独立 CLI 与九个研究技能。运行需 Python 3.11+，MIT 许可。
+由 Tiptree Systems 构建的 MCP 服务器：将 230 万篇 ML/AI 论文（arXiv、OpenReview 及主要会议）、基准排行榜、GitHub 代码、Hugging Face 数据集与模型、研究方向、作者与会议日程组织为知识图谱，并提供回溯到原始论文的来源链。供编码 Agent 与终端用户通过 MCP（stdio 或 Streamable HTTP）接入，支持托管服务器与本地安装两种方式，无需 API key；附带 CLI 可直接查询，并提供九个可选的 agent 研究技能。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 2.3M 论文的知识图谱，含代码↔论文（official_code_for）、数据集↔论文关系与溯源链
-- 基准排行榜/SOTA 查询，支持参数规模过滤与可复现性元数据
-- 支持 MCP stdio 与 Streamable HTTP，无需 API key
-- 独立 CLI 子命令（search/leaderboard/paper/schedule 等）与九个可选研究技能
+- 2.3M 论文 + 28,000+ 研究方向 + 25,000+ 生成研究提案的知识图谱
+- 基准排行榜查询，支持参数规模过滤与逐字原文引用
+- GitHub 仓库/数据集/模型到论文的 official_code_for、dataset_for 关系追踪
+- 支持 MCP Apps 的宿主可内联渲染交互式卡片
 
 ## 适用场景
 
-- 让编码 agent 查询某篇论文背后的官方代码仓库与数据集
-- 检索 gsm8k 等 ML 基准的 SOTA 排行榜
-- 查作者、机构、会议日程等研究元信息
+- 让编码 Agent 在对话中查询 SOTA 排行榜与论文原文摘录
+- 从一个 GitHub 实现回溯到其原始论文与许可文本
+- 查阅作者产出、机构名单与会议日程（如 NeurIPS 2026）
 
 ## 场景标签
 
-`知识图谱` `科研工具` · 领域:知识与检索
+`编码 Agent` `知识图谱` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `b651cc62686d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `72765ffc6567` · [字段定义](../../DATASET.md)*

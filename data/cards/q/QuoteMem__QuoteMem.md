@@ -1,10 +1,10 @@
 # QuoteMem/QuoteMem
 
-⭐ 90 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 个人维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 组织维护 · 中文 README
 
-**给 AI agent 提供本地长期记忆的 MCP 服务器，保留原文引用**
+**给 AI agent 的本地长期记忆 MCP 服务器：引用原文可审计**
 
-以本地 MCP 服务器形式运行的长期记忆服务：每条记忆保存其来源消息的原文引用，更新时保留旧版本并标记为过去，遗忘操作在部分遗忘时会以 [withheld] 遮蔽原文。保存时先校验引用是否在源消息中存在，默认由模型复核近似判断且需两次判定一致才标记旧记忆。提供 npm/CLI、桌面应用（Windows/macOS）与 Python 服务三种形式，兼容任意 MCP 客户端；默认需自备阿里云 Model Studio 的 API key。
+以本地 MCP 服务器形式为 AI 编程助手等工具提供共享的长期记忆库。保存条目须在源消息中匹配到原文引用；更新时旧版本被标记为过去并保留链接；遗忘操作支持部分句子屏蔽且有确认流程。默认通过阿里云百炼调用 DeepSeek 做对话与复核、Qwen 做嵌入，也可换 OpenAI 兼容端点或本地嵌入。数据存储留在本地，默认遮蔽密钥、邮箱与电话号码；提供 npm 全局安装、pip 安装与免终端的 Windows/macOS 桌面应用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每条记忆保留来源原文引用并校验匹配
-- 更新保留旧版本历史，遗忘可部分遮蔽原文
-- 以本地 MCP 服务器形式与多种 CLI/编辑器客户端连接
-- 提供 Windows/macOS 桌面应用，无需 Node.js 与终端
+- 每条记忆保留来源原文引用，需至少一处匹配才保存
+- 更新保留旧版本并保持链接，形成时间线历史
+- 本地 MCP 服务器，兼容 Claude Code、Cursor 等任意 MCP 客户端
+- 遗忘支持半句屏蔽、列出影响范围并等待确认
 
 ## 适用场景
 
-- 让 Claude Code、Codex、Cursor 等多个工具共享同一份本地记忆
-- 要求每条记忆可回溯到原始对话文字
-- 按时间线与人物关系可视化浏览记忆
+- 让多个 AI 编程工具共享同一份本地记忆库
+- 需要回溯每条记忆原始出处时使用
+- 要求旧记忆版本不被覆盖、遗忘不可逆的场景
+- 导入 ChatGPT/Claude/Telegram 历史聊天建立记忆库
 
 ## 场景标签
 
@@ -37,9 +38,10 @@
 
 ## 证据(README 行号)
 
-> L5: With QuoteMem, Claude Code, Codex and Cursor share one memory on your
-> L107: Install Node.js 20.3 or later and uv first.
-> L138: QuoteMem also works with Codex CLI, Gemini CLI, Cline, goose, OpenCode,
+> L87: ## How QuoteMem saves a memory
+> L157: QuoteMem also works with Codex CLI, Gemini CLI, Cline, goose, OpenCode,
+> L159: any MCP client.
+> L202: The default preset uses DeepSeek for chat and review and Qwen for embeddings,
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e7150536464b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fbf771a61d56` · [字段定义](../../DATASET.md)*

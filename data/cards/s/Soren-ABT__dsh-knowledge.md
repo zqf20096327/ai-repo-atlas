@@ -1,10 +1,10 @@
 # Soren-ABT/dsh-knowledge
 
-⭐ 140 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Soren-ABT/dsh-knowledge) · 组织维护 · 中文 README
+⭐ 140 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Soren-ABT/dsh-knowledge) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 加本地知识库与 RAG 检索的插件**
+**DeepSeek Harness 的知识库/RAG 插件：本地分块检索、按引用回读原文**
 
-DSH 的知识库插件：把本地文件夹、网页和笔记分块入库，默认用 SQLite FTS5 做关键词检索，无需模型密钥；需要语义检索时可选用本地嵌入模型、Ollama 或 OpenAI 兼容接口。支持持续同步目录变更、扫描件本地 OCR、混合检索与自适应排序、沿引用续读，以及带管理面板的资料管理。安装依赖 DSH 0.4.0-rc.2 与特定 Node.js 版本；可选的 Rust 向量加速需本机编译。
+以插件形式接入 DeepSeek Harness（DSH），把本地文件夹、网页和笔记转为可检索知识库：支持多种文档格式导入、分块、本地嵌入模型（可从 Hugging Face 下载 ONNX 模型离线运行）、SQLite 关键词+向量混合检索、重排、OCR（可选 MinerU 处理复杂表格），并提供管理面板与 15 个供 Agent 调用的检索/管理工具。默认本地检索无需模型密钥，已有 Ollama 或 OpenAI 兼容服务可按库选用。要求 DSH 0.4.0-rc.2 与特定 Node.js 版本，逐项证据核验等功能默认关闭，启用后会产生模型调用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ DSH 的知识库插件：把本地文件夹、网页和笔记分块入库，默�
 
 ## 能力要点
 
-- 默认本机 SQLite 检索，无需模型密钥；语义检索可选本地模型/Ollama/OpenAI 兼容接口
-- 15 个模型工具覆盖检索、续读、证据核验与资料管理
-- 混合检索、自适应融合排序、multiHop 同库线索追查与图排序
-- 百万向量级性能实测数据与可复现评测流程
+- 本地 SQLite FTS5 混合检索，默认无需模型密钥
+- 可从 Hugging Face 下载嵌入/重排模型离线运行，支持 q8 ONNX
+- 15 个 Agent 工具覆盖检索、续读、核对来源与资料管理
+- 原句匹配定位与 PDF 原页预览，预览限 24 MiB 一次一页
 
 ## 适用场景
 
-- 在 DeepSeek Harness 对话中检索自己的本地文档并读回原文
-- 对比新旧版采购手册等文档的差异条款
-- 管理多个知识库并按对话限定检索范围
-- 扫描件 PDF 的本地 OCR 检索
+- 让 DSH 里的对话助手检索本地文档并核对原文出处
+- 离线环境本机检索 PDF、Word、Excel 等资料
+- 给知识库配置本地嵌入模型和混合检索做召回测试
 
 ## 场景标签
 
-`RAG` `文档问答` `OCR` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **在 DeepSeek Harness 里搜索自己的文档，沿引用读回原文。**
-> L18: 把本地文件夹、网页和笔记接入 DeepSeek Harness。默认在本机用 SQLite 检索，无需模型密钥。需要语义搜索时，可按库选择本地模型、Ollama 或 OpenAI 兼容服务。
-> L26: - **限定范围**　按对话选择知识库。15 个工具支持检索、续读、核对来源和管理资料。
+> L18: 把本地文件夹、网页和笔记接入 DeepSeek Harness。默认在本机用 SQLite 检索，无需模型密钥。可直接从 Hugging Face 下载嵌入模型、重排模型或分词器，在 DSH 主机上离线使用。已有 Ollama 或
+> L28: - **限定范围**　按对话选择知识库。15 个工具支持检索、续读、核对来源和管理资料。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `912fbca6c016` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b0157f784cee` · [字段定义](../../DATASET.md)*

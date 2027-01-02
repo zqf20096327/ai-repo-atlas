@@ -2,9 +2,9 @@
 
 ⭐ 51 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
 
-**开源 UCI 国际象棋引擎：神经网络评估+alpha-beta 搜索下棋**
+**Rust 编写的 UCI 国际象棋引擎，用神经网络评估局面**
 
-用 Rust 从零编写的 UCI 协议国际象棋引擎：alpha-beta 搜索配合自有神经网络（NNUE）评估局面，输出胜方与置信度并在不确定处加深搜索，v5 在 1000 亿局面数据上训练。本身无棋盘界面，需接入 Cute Chess、Arena 等 GUI 使用，支持 Syzygy 残局库、Chess960、MultiPV 等 UCI 选项；可用 python-chess 或 cutechess-cli 调用，也可本地运行自带网页版。训练数据来自 Leela Chess Zero 公开数据，声明未使用 Stockfish 评估。
+用 Rust 从零编写的 UCI 象棋引擎，采用 alpha-beta 搜索配合自研神经网络评估局面（输出优劣与置信度，不确定处加深搜索）。v5 在 1000 亿局面数据上训练。提供 Windows/Linux 预编译下载、macOS/Linux 安装脚本与 cargo 源码编译；支持 UCI 选项（Hash、MultiPV、Syzygy 残局库、Chess960 等）、终端棋盘、局面分析、PGN 复盘、对赛工具，并可通过 python-chess 或 cutechess-cli 调用，还可本地运行网页版。训练数据来自 Leela Chess Zero 公开数据。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- NNUE 神经网络评估+alpha-beta 搜索，带内置网络文件
-- 标准 UCI 引擎，支持 Syzygy 残局库、Chess960、MultiPV、Ponder
-- 提供 Windows/Linux 下载、curl 安装脚本与 cargo 源码安装
-- 支持 python-chess 与 cutechess-cli 调用及对局
+- alpha-beta 搜索 + 自研神经网络评估（优劣与置信度双输出）
+- UCI 协议接入，支持 Syzygy 残局库、MultiPV、Chess960 等选项
+- 提供终端对弈、局面分析、PGN 复盘与引擎对赛子命令
+- 内置网页服务（cargo run --release -- serve）可浏览器对弈
 
 ## 适用场景
 
-- 在棋类 GUI 中添加引擎进行人机对弈
-- 用 python-chess 编程调用引擎分析局面
-- 用 cutechess-cli 与其他引擎做自动化对局测试
+- 在棋类 GUI（Cute Chess/Arena 等）中接入引擎对弈
+- 分析局面、复盘棋谱找出失误
+- 用 python-chess 或 cutechess-cli 组织引擎对赛
 
 ## 场景标签
 
- · 领域:游戏/棋类 AI
+ · 领域:游戏/棋类引擎
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `029bc5c42c1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `58623855821a` · [字段定义](../../DATASET.md)*

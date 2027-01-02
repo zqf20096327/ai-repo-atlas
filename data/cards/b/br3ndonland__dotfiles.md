@@ -2,9 +2,9 @@
 
 ⭐ 87 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/br3ndonland/dotfiles) · 个人维护
 
-**个人 macOS/Linux 开发环境配置文件集与一键初始化脚本**
+**macOS/Linux 开发机自动化配置的 dotfiles 仓库**
 
-Brendon Smith 的 dotfiles 仓库：存放应用配置与设置文件，兼容 Linux 和 macOS。核心是 bootstrap.sh，一个幂等的 shell 脚本，通过环境变量配置 Git 信息后从远端克隆仓库，自动完成 Homebrew 设置、执行 scripts/ 目录脚本并按 Brewfile 批量安装包与 cask 应用。README 另记录硬件清单（Apple Silicon Mac mini）、macOS/Karabiner 键位、mise 工具管理、Git 签名与 shell 配置等；仓库主题标签涉及 claude-code、codex、opencode 等 AI 编码工具，且 Warp 配置中区分 general 与 agent settings。供希望自动化、可抛弃式开发环境的开发者使用；属个人配置，非通用产品。
+个人 dotfiles 仓库：通过 bootstrap.sh 幂等脚本自动设置新机器，包括 Homebrew 安装、Brewfile 批量安装包与应用、mise 工具管理、Git 配置与 SSH/1Password 提交签名、Karabiner 键盘映射（含 Tarmak 过渡 Colemak）。支持多环境配置（env 目录 + symlink.sh 切换），工作与个人机器共享大部分配置、差异部分按环境叠加。从仓库主题与 .codex/config.toml 的配置管理看，其中包含 Codex、Claude Code 等 AI 编码工具的设置文件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Brendon Smith 的 dotfiles 仓库：存放应用配置与设置文件，兼容 L
 
 ## 能力要点
 
-- bootstrap.sh 幂等脚本一键初始化 macOS/Linux 开发机
-- 通过环境变量配置 Git 信息与仓库来源
-- Brewfile 批量管理 Homebrew 包、cask 与 mas 应用
-- mise-en-place 统一管理多语言工具版本
+- bootstrap.sh 幂等脚本一键自动配置新机
+- Brewfile 批量管理 Homebrew 包、cask 与 Mac App Store 应用
+- env 目录多环境配置切换（symlink.sh）
+- 包含 Codex/Claude Code 等编码工具的配置管理
 
 ## 适用场景
 
-- 新电脑上快速恢复我的开发环境配置
-- 用 Git 历史记录配置变更的原因与排障过程
-- 批量安装和管理 Homebrew 软件包与应用
+- 新 Mac 开发机快速自动化初始化
+- 工作与个人机器共用一套配置并区分差异
+- 管理 mise/Homebrew 开发工具链与 Git 签名配置
 
 ## 场景标签
 
- · 领域:开发环境配置/DevOps
+ · 领域:开发者工具/环境配置
 
 ## 证据(README 行号)
 
 > L11: This repo contains dotfiles, which are application configuration and settings files. They frequently begin with a d
-> L21: This dotfiles repository is meant to be installed by `bootstrap.sh`.
-> L136:  - Why are different directories used for general settings and agent settings?
+> L23: `bootstrap.sh` is a shell script to automate setup of a new macOS or Linux development machine. It is _idempotent_,
+> L72: An environment only needs the files it uses. The `Brewfile` instead has conditions like `cask "slack" if work`. Cod
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 low · 依据 README sha `e42cdb675346` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `468b13fc7939` · [字段定义](../../DATASET.md)*

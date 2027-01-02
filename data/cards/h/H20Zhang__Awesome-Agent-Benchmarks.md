@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/H20Zhang/Awesome-Agent-Benchmarks) · [官网](https://h20zhang.github.io/Awesome-Agent-Benchmarks/) · 个人维护 · 中文 README
 
-**为 agent 研究者汇总 391 个 AI agent 基准测试的清单**
+**为开发者/研究者收录 433 个 AI agent 基准并按任务域组织检索**
 
-以 awesome-list 形式维护的 AI agent 基准测试聚合清单，收录 391 个 benchmark，按 Agent Memory (83)、Retrieval & RAG (79)、Data Analysis (70)、Coding (52)、Computer Use (49)、Tool Use (58) 六类组织。每类以表格列出基准名称、发布日期与当前最佳分数，并标注来源可追溯性（带 † 的条目）。README 提供 agent.md 规范供 agent 以 PR 方式提交新条目，附简体中文版页面链接。清单本身不含安装与运行流程，主要供检索与选型参考。
+以 awesome-list 形式维护的 AI agent 基准索引，按 Agent Memory、Retrieval & RAG、Data Analysis、Coding、Computer Use、Tool Use 六个任务域收录共 433 条基准，每条以表格列出日期与最高分（best score），并提供跨基准比较与分数溯源说明；文档提供英文与简体中文版本，收录流程通过提交 benchmark 论文或仓库链接并以 agent.md 规范发起 PR 完成。本身不含可运行代码，未提供安装步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 391 个 benchmark 按六大任务类别组织
-- 每类表格记录日期与最佳分数
-- 提供 agent.md 规范供 agent 提交 PR 收录新基准
-- 提供简体中文版本
+- 6 个任务域共收录 433 条 agent 基准
+- 每条基准附日期与 best score 并可溯源至来源
+- 提供简体中文版本与 agent.md 的 PR 收录流程
 
 ## 适用场景
 
-- 为我的 agent 项目按任务类型挑选合适的评测基准
-- 查询某类基准的最新最佳分数
-- 了解 agent 记忆/RAG/编码等领域的基准发布动态
+- 为 agent 项目挑选合适的评测基准
+- 查看某任务域内各基准的最高成绩记录
+- 按基准发布日期追踪新出现的评测
 
 ## 场景标签
 
-`精选清单` `模型评测` · 领域:评测与运维
+`模型评测` `精选清单` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # Awesome Agent Benchmarks Awesome
-> L9: ## Benchmarks (391)
-> L11: - Agent Memory (83) — Recall past chats.
+> L9: ## Benchmarks (433)
+> L11: - Agent Memory (89) — Recall past chats.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ac5fe0aa0940` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4ea6039429dc` · [字段定义](../../DATASET.md)*

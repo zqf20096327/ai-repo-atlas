@@ -2,9 +2,9 @@
 
 ⭐ 24 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/thefullctx/bare-engine) · [官网](https://bareengine.dev) · 组织维护
 
-**面向 NVIDIA DGX Spark (GB10) 的单二进制 LLM 推理引擎**
+**面向 NVIDIA DGX Spark/GB10 的单二进制 LLM 推理引擎**
 
-以单个 Rust 二进制发布的 LLM 推理引擎，专门针对 NVIDIA DGX Spark 的 GB10 芯片（Blackwell sm_121a）编写 CUDA 内核，不含 Python/PyTorch/Docker。提供 OpenAI 与 Anthropic 兼容的 HTTP API（含 tool_calls 与 vision），支持从 Hugging Face 流式加载 safetensors 权重、NVFP4/MXFP8/FP8/BF16 精度、热插拔 LoRA 适配器、无损投机解码与 262K 上下文分页 KV。仅支持清单内列出的模型架构，拒绝 llama、gemma3 等未注册架构；v0.10.1 起改为非商业用途 source-available 许可。
+以单个 Rust 二进制发布的 LLM 推理引擎，专门针对 DGX Spark 的 GB10 芯片编写 sm_121a CUDA 内核，使用 NVFP4/MXFP8/FP8/BF16 权重路径，支持无损推测解码（DFlash2/MTP-3）与热切换 LoRA 适配器、262K 上下文、.bssd NVMe 检查点与 VMM 按需分页 KV。对外提供 OpenAI 与 Anthropic API，Claude Code 可将其作为本地后端；通过 curl 安装脚本部署，无需 Python/PyTorch/Docker。v0.10.1 起改为非商用 source-available 许可，商用需书面许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单个约 25 MB 的 Rust 二进制，无 Python/PyTorch/Docker 依赖
-- 原生 sm_121a CUDA 内核：NVFP4/MXFP8 Tensor-Core 计算，无 cuBLAS 与通用回退
-- OpenAI 与 Anthropic Messages API 服务端，Claude Code 可作为其后端本地运行
-- 热插拔多 LoRA、无损投机解码（DFlash2/DSpark）与 NVMe prefix cache
+- 单个约 27.1 MB Rust 二进制，无 Python/PyTorch/Docker 依赖
+- 提供 OpenAI /v1/chat/completions、/v1/responses 与 Anthropic Messages API
+- 支持 NVFP4/MXFP8/FP8/BF16 权重格式与逐 token 校验的无损推测解码
+- 支持 LoRA 热切换、262K 上下文与 .bssd 增量检查点
 
 ## 适用场景
 
-- 在 DGX Spark 上本地托管模型并通过 OpenAI/Anthropic API 调用
-- 让 Claude Code 以本地模型为后端进行编码工作
-- 在 4-bit 冻结检查点上热切换多个 LoRA 适配器做实验
+- 在 DGX Spark 上以本地 API 形式运行开源 LLM
+- 让 Claude Code 等工具通过 Anthropic API 连接本地模型
+- 从 Hugging Face 仓库直接加载 safetensors 权重推理
+- 多实例/多 lane 并行服务多个模型
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  Fast, lightweight LLM inference built only for NVIDIA DGX Spark (GB10).
-> L116: - **Agentic HTTP/SSE Server:** OpenAI (`/v1/chat/completions`, stateless `/v1/responses`, `/v1/completions`, `n = 
+> L23: - **Fits your tools.** OpenAI (`/v1/chat/completions`, `/v1/responses`) and Anthropic APIs, so Claude Code and Herm
+> L79: - **Checkpoint format** — Standard Hugging Face `.safetensors` repositories or local directories with `config.json`
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `79c06571ad0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `d98f2112bc1d` · [字段定义](../../DATASET.md)*

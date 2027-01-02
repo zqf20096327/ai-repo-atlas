@@ -2,9 +2,9 @@
 
 ⭐ 26 · Lua · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zgs225/pi2.nvim) · 个人维护
 
-**Neovim 里的编码 agent 插件：自主 pursuing 目标与定时循环**
+**Neovim 内置编码 agent：自主目标、定时循环、并行子会话与 diff 审阅**
 
-基于 pi 引擎的 Neovim 编码 agent 插件：通过 /goal 下达目标后自主调度回合，由独立评估器与用户 verify 命令判定完成，护栏机制在超支前暂停；支持 /loop 定时循环（cron/间隔）、在隔离 git worktree 中并行运行子会话并中途转向，编辑以双向 diff 呈现供接受/拒绝（diff-review 扩展为 opt-in，默认编辑直接落盘）。依赖 $PATH 中的 pi CLI（0.65.2+）与 render-markdown.nvim；模型目录与凭据配置在引擎侧 settings.json。
+基于 pi 引擎的 Neovim 编码 agent 插件。核心机制：/goal 让 agent 跨轮自主推进目标，由独立评估器与 verify 命令共同判定完成，guardrails 在超预算前暂停；/loop 支持间隔、cron 与 at 调度并持久化；子会话在隔离 git worktree 中并行运行并可中途转向。默认无权限拦截，可选安装 contrib/permission 的 diff-review 扩展实现写入前双向审阅；:PiDiff 无需扩展即可审阅已变更内容。要求 Neovim 0.10+ 与 pi CLI 0.65.2+，经插件管理器安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- /goal 自主目标：独立评估器 + verify 命令 + 护栏暂停
-- /loop 定时循环：cron/间隔/at，Loop Builder 表单与任务中心
-- 并行子会话：独立模型与 thinking level，可选 worktree 隔离
-- TypeScript 扩展机制，捆绑 13 个扩展（goal、sub-agents、todo 等）
+- /goal 自主目标：独立评估器 + verify 命令双重判定完成
+- /loop 定时循环：间隔/cron/at 调度，任务卡与 Loop Console 任务中心
+- 子会话并行：独立模型与 thinking level，git worktree 隔离
+- 可选 diff-review 扩展：写入前双向 diff 编辑、批注、接受/拒绝
 
 ## 适用场景
 
-- 在 Neovim 中让 agent 自主完成一个编码目标并监督其进度
-- 把周期性维护任务挂到 cron 式循环上自动执行
-- 多个子会话并行改代码，用 worktree 避免相互覆盖
-- 落盘前在双向 diff 中批注、修改并接受/拒绝编辑
+- 在 Neovim 中给 agent 下达自主编码目标并监督其推进
+- 用定时循环执行周期性维护任务（如每 15 分钟跑一轮检查）
+- 并行子会话在隔离 worktree 中改不同文件互不干扰
+- 写入前在双向 diff 中修改、批注并接受/拒绝 agent 的编辑
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ae26ca745582` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9cb6c0e50be7` · [字段定义](../../DATASET.md)*

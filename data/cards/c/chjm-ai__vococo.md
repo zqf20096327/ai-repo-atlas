@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chjm-ai/vococo) · 个人维护 · 中文 README
 
-**基于 Claude 订阅的单用户语音优先个人 AI 助理**
+**支持 Claude/Codex 订阅的单用户个人 AI 助理，语音通话派活与管理任务**
 
-Python 编写的个人 AI 助理：以 Claude Pro/Max 订阅（或 Anthropic 兼容端点）为大脑，提供 TUI/CLI/Web 三端共用的统一会话，支持按住说话 STT、TTS 与 Omni 实时通话；内置定时任务（cron/interval/once）、Agent 分层委托（最多两层五个子任务）、Markdown 长期记忆（~/AI_BRAIN）、多供应商热切换与危险操作三档审批闸。常驻部署文档面向 macOS+zsh，Linux 需自行写 systemd unit。
+基于 claude-agent-sdk 构建的单用户个人 AI 助理，提供 TUI/CLI/Web（自建 PWA）多渠道共享同一主会话；语音优先（STT 按住说话、TTS 朗读、Omni 实时可打断通话）、AI/脚本定时任务、Agent 分层委托（两层/五任务上限）、Markdown 长期记忆（~/AI_BRAIN）、多供应商热切换、三档危险操作闸与手机审批。核心为 Agent 循环、后台任务引擎与每会话 git worktree 隔离。部署假定 macOS + zsh，Linux 需自行编写 systemd unit；仅本机访问，公网需配 WEB_AUTH_TOKEN。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 编写的个人 AI 助理：以 Claude Pro/Max 订阅（或 Anthropic 兼
 
 ## 能力要点
 
-- 语音优先：STT 按住说话、TTS 朗读、Omni 实时可打断通话
-- 定时任务支持脚本模式，特定信号输出可零 LLM 调用
-- Agent 分层委托：两层/五任务自动链与回执投递
-- 危险操作三档安全闸与手机审批
+- TUI/CLI/Web 全端共享同一主会话，Web 为自建 PWA
+- 语音优先：STT、TTS 与 Omni 实时可打断通话
+- Agent 分层委托：最多两层、同链五个子任务，带回执投递
+- 三档危险操作闸、手机审批、doctor 自检与看门狗
 
 ## 适用场景
 
-- 语音通话给助理派活并管理日常任务
-- 设置每天定时推送的自动化 Agent 任务
-- 在手机浏览器通过 PWA 与同一会话交互
-- 接入 DeepSeek/Kimi 等 Anthropic 兼容端点切换模型
+- 用语音实时通话向 AI 助理派活并跟踪任务
+- 定时跑 AI 或脚本任务，个人数据本地独立部署
+- 多个业务 Agent 间自动派单并获取回执
+- 接入 DeepSeek/Kimi 等供应商并按需切换模型
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Python 编写的个人 AI 助理：以 Claude Pro/Max 订阅（或 Anthropic 兼
 
 ## 证据(README 行号)
 
-> L5:  基于 Claude 订阅 的个人 AI 助理，单用户、常驻、语音优先、多渠道共用一个大脑。
-> L25: - **语音优先** — 按住说话（STT）、TTS 朗读、Omni 实时免提通话（可打断）
-> L294: **前置**:Python ≥ 3.11、uv、一份 Claude Pro/Max 订阅
+> L5:  单用户个人 AI 助理 · 支持 Claude、Codex 原生和 Antigravity（agy），网页与本地数据独立部署。
+> L31: - **语音优先** — 按住说话（STT）、TTS 朗读、Omni 实时免提通话（可打断）
+> L174: core/                  agent 循环(claude-agent-sdk)· client 保温池 · prompt 组装
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `10ba3db0ed47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e0a61238ddca` · [字段定义](../../DATASET.md)*

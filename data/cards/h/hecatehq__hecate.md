@@ -2,9 +2,9 @@
 
 ⭐ 25 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
 
-**个人 agent 工作的本地控制台：网关路由、审批与监督**
+**本地优先的项目工作 AI 助手：集中管理编码代理与云/本地模型**
 
-面向需要统一管理 agent 工作的开发者/运维者，提供模型网关（OpenAI 兼容 Chat Completions 与 Anthropic 形状 Messages）、React 操作台、原生 agent_loop 任务运行时、外部编码 agent CLI 的 ACP 会话监督、审批与 Git diff 检查，以及 OpenTelemetry 观测。状态为 pre-1.0，自带 report-only QA 工作流，沙箱非容器级隔离；桌面端 macOS Apple Silicon 经启动测试，Linux/Windows 仍为实验性。MIT 许可，可桌面应用、源码或 Docker 运行。
+桌面应用形态的本地优先 AI 助手，围绕项目工作组织对话与任务。核心机制：三类后端接入（已安装编码代理、云模型 API、本地模型服务器），统一在 Inbox 中处理审批请求，在 Workspace changes 中查看文件 diff；原生任务受 Work policy 约束，编码代理在沙箱外运行需另行授权。提供模型网关（OpenAI/Anthropic 兼容格式、流式、failover、重试）、OpenTelemetry 可观测性、MCP 工具集成、bwrap/sandbox-exec 包装的沙箱策略。作者自述为 pre-1.0，文档提示阅读已知限制。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地模型网关：OpenAI 兼容与 Anthropic 形状 Messages、failover、用量可见
-- 外部 agent 监督：Codex、Claude Code、Grok Build、Cursor Agent 的 ACP 会话与审批
-- ACP stdio 端点让兼容编辑器使用原生任务运行时
-- OpenTelemetry 追踪/指标/日志与本地 trace 视图
+- 三类后端：编码代理（Claude Code、Codex、Gemini CLI 等）、云模型（OpenRouter、Fireworks AI 等）、本地模型（Ollama、LM Studio）
+- 模型网关支持 OpenAI-compatible 与 Anthropic-shaped 两种格式、failover、重试与用量统计
+- 审批收件箱与 Git diff 审查，编码代理可在浏览器关闭后继续在主机运行
+- 可选 Docker 部署，桌面包覆盖 macOS Apple Silicon/Linux/Windows
 
 ## 适用场景
 
-- 在本机统一管理多个模型 provider 与聊天路由
-- 监督外部编码 agent CLI 的审批与 diff 回看
-- 为个人与项目级 agent 工作保留证据与用量记录
+- 在一个界面里审查多个 AI 助手的文件改动与权限申请
+- 让本地模型或云模型按只读策略执行项目任务
+- 用两个并行 teammate 各自持有独立 Git checkout 对比两种实现方案
+- 通过 hecate mcp bot 让本地机器人检查待办交接
 
 ## 场景标签
 
-`模型网关` `编码 Agent` · 领域:Agent 开发
+`AI 助手` `编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22:  AI workspace and runtime for projects, chats, providers, and supervised agents.
-> L58: - **Gateway:** one local API for OpenAI-compatible Chat Completions,
-> L63: - **Native runtime:** queued task runs, tool-calling `agent_loop`, approvals,
+> L145: |**Model gateway**|OpenAI-compatible Chat Completions, Anthropic-shaped Messages, streaming, vision, model discove
+> L149: |**Tasks**|Native `agent_loop` Runs, globally reusable Work policies, one-time and cron Schedules with durable occ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `36772d6ca073` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8cc798500c09` · [字段定义](../../DATASET.md)*

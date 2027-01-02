@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · CC-BY-4.0 · 推送 2026-12-30 · [GitHub](https://github.com/newfound-labs/SkillsAllYouNeed) · [官网](https://newfound-labs.github.io/SkillsAllYouNeed/) · 组织维护
 
-**13 个 AI 助手生态 229 项第一方技能的检索目录**
+**AI 助手生态技能与能力的可检索参考目录（232 条/13 生态）**
 
-面向 AI 助手用户的参考型目录：汇总 Claude、ChatGPT、Gemini、Cursor、GitHub Copilot 等 13 个生态的 229 项第一方技能、能力与工具，按 9 个类别组织，提供全文检索、过滤芯片、详情页、36 行能力对比矩阵与深度链接；每条含触发短语、示例与官方来源链接。提供静态 skills.json API（CC BY 4.0）供 RAG/微调语料使用，并附带零依赖 Python CLI 校验本地 SKILL.md 文件。纯静态 HTML/CSS/JS，无构建步骤，托管于 GitHub Pages。
+静态站点形式的参考目录，收录 13 个主流 AI 助手生态（Claude、Claude Code、ChatGPT、Codex、Cursor、Gemini、Copilot 等）的一方言技能、能力、工具与扩展，共 232 条、分 9 类。每条含触发短语、示例与官方来源链接；支持全文搜索、过滤、36 行能力矩阵、深度链接、收藏与 JSON 导出。提供 skills.json 静态 API 与 HF 数据集供 RAG、微调等用途；附带零依赖 Python CLI 与 Agent Skill 形式的 SKILL.md 校验工具。技术栈为纯 HTML/CSS/JS，无构建步骤与运行时依赖。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 229 项技能覆盖 13 个 AI 助手生态，按 9 类组织
-- 36 行 × 13 生态的能力对比矩阵
-- skills.json 静态 JSON API（CC BY 4.0）供 RAG/微调语料使用
-- 附 SKILL.md 校验工具：网页模态框、Python CLI 与 Agent Skill 三种形态
+- 232 条一方技能条目覆盖 13 个 AI 助手生态、9 个类别
+- 全文搜索、多维过滤与 36 行跨生态能力矩阵
+- skills.json 静态 JSON API（CC BY 4.0）可用于 RAG 语料与微调数据集
+- SKILL.md 审计工具：浏览器端、零依赖 CLI 与可挂载的 Agent Skill 三种形式
 
 ## 适用场景
 
-- 查找 AI 助手不为人知的功能与触发方式
-- 向团队分享技能深度链接以快速上手
-- 下载 skills.json 作为 RAG 管道或微调数据集
-- 用 CLI 校验本地技能文件夹中的 SKILL.md 格式
+- 查找某个 AI 助手是否具备某项能力及如何触发
+- 向团队成员分享深度链接以快速上手某项功能
+- 跨平台对比各生态支持的技能矩阵
+- 下载 skills.json 作为 RAG 管道或微调语料
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L18: **SkillsAllYouNeed** is a searchable, filterable reference directory of every first-party skill, capability, tool, 
-> L14: SkillsAllYouNeed home page: 229 skills across 13 ecosystems and 9 categories, free to use
+> L24: ## Ecosystems covered (232 skills)
+> L48: - **Use as a corpus** — download `skills.json` for RAG pipelines, fine-tuning datasets, or tooling
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `950a8c93af1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `74dbe8775124` · [字段定义](../../DATASET.md)*

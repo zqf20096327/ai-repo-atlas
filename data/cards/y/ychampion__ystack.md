@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ychampion/ystack) · 个人维护
 
-**为 Claude Code 等编程 agent 提供插件、技能与配置工具集**
+**为 Claude Code 等 coding agent 提供 mods/skills 的工具包**
 
-ystack 是面向 Claude Code、Codex、OpenCode、Antigravity 与 Devin 等编程 agent 的 mods、skills 与安装配置工具集合，面向长时间运行 coding agent 的开发者。核心机制：43 个 mods 分为用量控制（context-meter、prompt-diet、output-diet、model-router）、行为约束（push-guard、verify、package-bouncer、loop-breaker）与会话管理等组别，通过 Claude Code plugin marketplace 安装，setup 脚本为检测到的每个 agent 部署 60 个技能，并支持后台自动更新与 headless 运行（claude -p、Agent SDK）。声明为早期版本 0.3。
+以 Claude Code 插件形式安装的 mods 与 skills 集合：通过 prompt-diet 按需加载技能列表、output-diet 精简构建/测试输出、context-meter 在阶段结束时生成交接摘要等方式降低每次调用的 token 消耗，并提供 model-router 分派任务、loop-breaker 中断循环、push-guard/verify/package-bouncer 等安全守卫。共 43 个 mods 与 64 个 skills，skills 可运行于 Codex、OpenCode、Antigravity、Devin。自带基于本地 14 天日志的用量统计与自动更新机制。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ ystack 是面向 Claude Code、Codex、OpenCode、Antigravity 与 Devin 等编�
 
 ## 能力要点
 
-- 43 个 mods 与 60 个 skills，通过 Claude Code 插件市场一行命令安装
-- 用量控制 mods：context-meter 交接压缩、prompt-diet/output-diet 减少每轮传输
-- 守卫 mods：push-guard、verify、package-bouncer、iron-rules 等规则以代码形式强制
-- setup 脚本为检测到的全部 agent（含 Codex、Devin）统一部署技能并支持自动更新
+- 43 个 mods + 64 个 skills，一条命令安装并自动更新
+- prompt-diet 按名加载技能，示例中首个调用体积降 29%
+- push-guard/verify/package-bouncer 等守卫拦截风险推送与不存在包
+- skills 同时支持 Codex、OpenCode、Antigravity、Devin
 
 ## 适用场景
 
-- 为长时间运行的 Claude Code 会话降低用量并保持上下文可控
-- 以规则代码约束 agent 的推送、测试与依赖包行为
-- 在同一台机器为多个编程 agent（Codex/OpenCode/Devin 等）统一安装守卫与技能
+- 降低 Claude Code 长会话的 token 消耗
+- 为 subagent 分派合适的模型与工作量
+- 阻止携带 API key 的推送与幻觉包安装
+- 统计自己日志中本工具可节省的用量
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: ystack is a collection of mods, skills, and setup tools for Claude Code, Codex, OpenCode, Antigravity and Devin. It 
-> L25: `ystack-core` is the 14 mods that carry the measured savings and the guards: `ystack-stats`, `ystack-setup`, `conte
+> L1: # ystack
+> L65: `ystack-core` is the 14 mods that carry the measured savings and the guards: `ystack-stats`, `ystack-setup`, `conte
+> L73: This installs all 43 mods plus the `self-learning` plugin, and on the first start the 64 skills too: `ystack-setup`
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-29 · 置信度 mid · 依据 README sha `51da2e656337` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `0522e65f915a` · [字段定义](../../DATASET.md)*

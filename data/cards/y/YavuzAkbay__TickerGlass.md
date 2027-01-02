@@ -2,9 +2,9 @@
 
 ⭐ 106 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/YavuzAkbay/TickerGlass) · [官网](https://github.com/YavuzAkbay/TickerGlass/releases/latest) · 个人维护
 
-**自托管股票图表、筛选、回测与投资组合追踪工具**
+**自托管的股票图表、筛选、回测与持仓跟踪工具**
 
-在本地运行的开源金融图表与交易研究平台，功能包括 85+ 内置指标、70+ 绘图工具、多图布局、市场筛选器、无代码策略回测、逐日盘中回放与模拟交易、投资组合追踪与经纪商 CSV 导入。数据本地存储于 SQLite/PostgreSQL，无遥测。提供 macOS/Windows/Linux 桌面应用与 Docker Compose 自托管（含 Unraid/NAS/Kubernetes 模板）。AI 分析部分支持通过 Ollama 本地模型或自带 API key 的云端模型解读图表与基本面。
+运行在用户自己机器上的股票分析工具：提供多图表布局、85+ 内置指标、70+ 绘图工具、筛选器、无代码策略回测、逐条回放、持仓跟踪与经纪商 CSV 导入等功能。数据存本地 SQLite/PostgreSQL 数据库，支持 Yahoo Finance 等数据源，无账户与遥测。提供 macOS/Windows/Linux 原生桌面应用、Docker Compose 自托管与 PWA；AI 分析图表功能可用本地 Ollama 模型或用户自己的 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 85+ 指标、70+ 绘图工具、最多 16 图同步的多图布局
-- 无代码策略回测（含止损、手续费、滑点、权益曲线）
-- 本地 AI 图表与基本面分析（Ollama）或自有 API key 云端模型
-- Docker Compose 一条命令自托管，预构建 amd64/arm64 镜像
+- 85+ 内置指标、70+ 绘图工具与最多 16 个同步图表布局
+- 无代码策略回测器与逐条行情回放、模拟交易
+- 持仓跟踪：基准对比、风险指标、股息与交易日志
+- 图表 AI 分析支持本地 Ollama 模型或自有 API key
 
 ## 适用场景
 
-- 在自己的 NAS/服务器上自托管股票图表与筛选工具
-- 无代码方式回测交易策略并生成绩效报告
-- 追踪投资组合、导入经纪商 CSV 并记录交易日志
-- 用本地 Ollama 模型对图表做支撑/阻力分析
+- 在自己的 NAS/服务器上搭建私有行情图表与盯盘工具
+- 无代码回测交易策略并查看绩效报告
+- 导入经纪商 CSV 记录持仓并跟踪收益与风险
+- 用本地模型对图表做技术与基本面分析
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `db99c64bc955` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `f50d615094b6` · [字段定义](../../DATASET.md)*

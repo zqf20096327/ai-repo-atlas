@@ -2,9 +2,9 @@
 
 ⭐ 146 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
 
-**纯 Rust 零依赖的本地 LLM 推理引擎，面向低显存笔记本**
+**面向低显存 NVIDIA GPU 的本地 GGUF 推理引擎**
 
-以纯 Rust（0 外部 crate）加自定义 CUDA PTX 内核与 AVX-512 指令从零实现的 LLM 与稀疏 MoE 推理引擎，编译为约 3.2 MB 单二进制，运行时不需要 Python、PyTorch 或 CUDA Toolkit。读取 GGUF 格式模型，支持 13 种架构与 23 种量化，提供交互式 chat、benchmark 模式及三层逐专家内存引擎（GPU VRAM/内存/NVMe 流式）。README 以 llama.cpp 与 Ollama 作为基准给出对比数据；不支持无 NVIDIA GPU 的机器及多模态输入。
+用 Rust 从零编写的本地 LLM 推理引擎，零外部 crate，自带 CUDA 内核。通过 VRAM、系统内存、NVMe SSD 三级内存机制将 MoE 模型权重分层放置，按需读取专家权重，从而在 4 GB 显存笔记本上运行超过内存总量的模型。提供 CLI（chat/run/bench）与本地服务器，暴露 OpenAI 兼容与 Anthropic Messages 端点，支持流式输出、tool calling 与前缀缓存；支持 13 种模型架构和 23 种 GGUF 量化格式。Windows 提供可执行文件，Linux 需从源码构建。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 零依赖，编译为约 3.2 MB 单二进制，运行无需 CUDA Toolkit
-- 支持 13 种模型架构与 23 种 GGUF 量化（含 9 种低显存 I-quant）
-- 三层逐专家内存引擎：GPU VRAM、系统内存与 NVMe 直读（O_DIRECT/FILE_FLAG_NO_BUFFERING）
-- chat 模式提供 /think、/stats、/clear 等命令，支持跨盘拆分流式（--ple）
+- 三级内存机制（VRAM/RAM/NVMe）按需运行 MoE 专家，无需整体加载模型
+- 零外部 Rust crate，自带自定义 CUDA 内核，无需 PyTorch 或 CUDA Toolkit
+- 本地服务器提供 OpenAI 兼容与 Anthropic Messages 端点，支持流式输出与 tool calling
+- 支持 13 种架构、23 种 GGUF 量化，并有自适应 KV 缓存与前缀复用
 
 ## 适用场景
 
-- 在 4–8 GB 显存的笔记本上本地运行 16–51 GB 的 GGUF 模型
-- 对 GGUF 模型做速度与 TTFT 基准测试
-- 在保持系统内存余量的同时进行多轮对话
+- 在低显存笔记本上运行超过显存和内存总量的 GGUF 模型
+- 为 OpenCode 等编码客户端提供本地推理后端
+- 通过 OpenAI 兼容 API 把本地模型接入自己的应用
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: **A custom, from-scratch Rust AI engine built to run huge local LLMs fast on normal low-VRAM laptops (4 GB–8 GB GPU)
-> L5: Most AI tools either choke OS RAM down to `0.00 GB` free when running 16 GB–51 GB models on a 4 GB VRAM / 16 GB RAM 
-> L7: - **Tiny & Zero Setup:** Compiles to a single **`~3.2 MB` binary** — no Python, no PyTorch, no Ollama, no `llama.cpp
+> L5: FerrousLLM is a **custom inference engine built from scratch in Rust** for low-VRAM laptops running Windows or Linux
+> L29: **Load a model once and use it from your own apps and coding tools.** Start `ferrous-llm serve` and point an OpenAI
+> L33: - **Stream replies.** Use OpenAI-compatible Chat Completions, raw Completions or stateless Responses. The server al
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e3c37404d20a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c77e76ea7824` · [字段定义](../../DATASET.md)*

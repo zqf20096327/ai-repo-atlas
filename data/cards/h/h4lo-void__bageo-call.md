@@ -2,9 +2,9 @@
 
 ⭐ 72 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/h4lo-void/bageo-call) · 个人维护 · 中文 README
 
-**用自己的手机号接听/代打电话的 AI 电话助手**
+**用你自己的手机号接听/代打电话的自托管 AI 电话助手**
 
-在一部带 SIM 卡的已 root 安卓手机（如 Pixel）上运行的开源自托管电话助手：通过 KernelSU/Magisk 模块以特权系统权限向通话注入声音，由 Gemini Live 接听来电、按所选风格应答、对推销和诈骗电话拖延周旋、代用户外呼并在不确定时在屏幕上询问，提供实时转写、通话摘要与来电者语言跟随。需自备 Gemini API key，不能离线运行；管理端提供 Windows/macOS/Linux 桌面程序、Docker 镜像或手机独立部署三种形态。
+Bageo 通过一台已 root 的备用 Android 手机（带自己的 SIM）接听来电并代打电话，底层走 Gemini Live 语音模型，需自备 Gemini API key 与网络。功能包括按所选风格应答、筛选推销与诈骗电话（"让他们继续说"策略）、按指令代打电话且不承诺付款或额外费用、按来电者语言应答、实时转录与摘要。提供桌面控制台（Windows/macOS/Linux 安装包或 Docker 镜像）与手机端 KernelSU/Magisk 模块两种部署方式，也支持全部运行在手机上的 standalone 模块。无法离线运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 root 模块在自己号码上接听与外呼，来电转写与摘要
-- 推销/诈骗电话『继续聊下去』拖延模式，不透露信息、不承诺
-- 支持主号呼叫转移、仅未接来电转给 AI
-- 管理端支持桌面安装包、Docker 镜像与手机 standalone 模块三种部署
+- 接听来电、实时转录并生成摘要，对方道别后自动挂断
+- 筛选推销/诈骗电话，AI 不透露信息、不达成任何承诺
+- 按书面指令代打电话，仅同意指令内容，不承诺定金或额外费用
+- 使用 SIM 所属真实号码，支持运营商呼叫前转移错过来电
 
 ## 适用场景
 
-- 用备用 Android 手机替我接听漏接来电
-- 让 AI 拖住推销和诈骗电话并给我摘要
-- 替我打电话办事并实时查看转写
+- 让 AI 代接外卖/快递等日常来电并记录留言
+- 拖延推销与诈骗电话避免泄露个人信息
+- 委托 AI 打电话预约（如订位，含备选时间）
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L10: Bageo answers calls on your own number, and can place calls for you. Self-hosted and open source. You need a rooted
 > L24: - **Answers calls.** It lets the phone ring once, then picks up in the answer style you chose. It hangs up when the
-> L74: **Can it run offline, without Google?** No. Calls go through Gemini Live. You need a network and a key. See the Roa
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e34d98526554` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7572e803e4e4` · [字段定义](../../DATASET.md)*

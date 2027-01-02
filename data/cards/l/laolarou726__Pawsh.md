@@ -1,10 +1,10 @@
 # laolarou726/Pawsh
 
-⭐ 98 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护
+⭐ 98 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
 
-**跨平台 GPU 加速终端与多协议远程工作台**
+**给开发者/运维的 GPU 加速跨平台终端与一体化远程工作台**
 
-基于 Rust + GPUI 的 GPU 加速终端与远程工作台，支持 macOS/Windows/Linux。核心终端含两层 GPU 文字渲染、shell 集成、命令历史与智能补全；以 36 个可热开关的模块化插件扩展 SSH、SFTP、RDP/VNC、Docker/Kubernetes、Mosh、串口、tmux 等连接方式。宣称 100% 纯 Rust 供应链，无 OpenSSL/libssh2 依赖。附带默认关闭的 BYOK AI 助手，支持 OpenAI/Anthropic/Gemini/Ollama 等流式对话与 MCP 客户端；安全机制含危险命令防护、OS 钥匙链凭据存储与工作区信任校验。
+用 Rust + GPUI 构建的 GPU 加速终端模拟器与纯 Rust SSH 客户端，覆盖 macOS/Windows/Linux。核心终端（两层 GPU 文本渲染、shell 集成、命令历史）之外，以 36 个可热开关的模块化插件提供 SSH/SFTP、RDP/VNC 远程桌面、Docker/Podman/Kubernetes 管理、Mosh、串口、tmux、分屏、Runbooks、代码片段等能力。可选的 BYOK AI 助手默认关闭，需用户自带 API key，支持流式输出、MCP 客户端与审批门控的 Agent 模式；关闭全部插件后仍是纯核心终端。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 36 个无需重启即可开关的模块化插件，可退化为纯核心终端
-- SSH/SFTP/RDP/VNC/Docker/K8s/Mosh/tmux 多协议统一侧边栏管理
-- 可选 BYOK AI 助手：多提供商流式对话、Agent 模式、MCP 客户端
-- 纯 Rust 供应链，零 OpenSSL/libssh2/CMake 依赖
+- 36 个模块化内置插件，可不重启随时开关，支持 --no-plugins 纯核心运行
+- 统一侧边栏管理 SSH、SFTP、RDP/VNC、Docker/Podman/Kubernetes、Mosh、串口、tmux 等多种连接
+- 可选 BYOK AI 助手：流式对话、MCP 客户端、审批门控 Agent 模式（默认关闭）
+- 沙盒化 WASM/Lua 外部插件平台，13 项显式能力审批
 
 ## 适用场景
 
-- 用一个工具管理 SSH 主机、容器与远程桌面会话
-- 在终端中调用 AI 助手分析命令输出
-- 从 Termius/PuTTY 等工具导入既有主机配置
-- 团队通过云同步 Vault 共享连接配置
+- 在一个终端里统一管理 SSH 主机、容器与远程桌面会话
+- 需要 SFTP 传输、端口转发与数据库端口模板的日常运维
+- 通过可选 AI 助手在终端内对话并按审批执行 Agent 任务
+- 按需精简插件，只保留一个快速原生 GPU 终端
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发者工具/终端
 
 ## 证据(README 行号)
 
-> L21: Most terminals make you choose between a bare-bones window and a heavy, cluttered app. **Pawsh** gives you a crisp,
+> L5:  A fast, GPU-accelerated terminal and all-in-one remote workspace for macOS, Windows, and Linux.
+> L24: - **Modular, Never Bloated** — Need SSH, SFTP 2.0, RDP/VNC remote desktop, Runbooks, History side panel, split pane
 > L46: - **Optional BYOK AI Assistant 2.0 (`pawsh.ai`, off by default)** — Real-time pure-Rust SSE/NDJSON streaming across
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ac064ea2b99b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `356239f14a77` · [字段定义](../../DATASET.md)*

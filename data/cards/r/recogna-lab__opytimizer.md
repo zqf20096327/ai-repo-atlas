@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/recogna-lab/opytimizer) · [官网](https://recogna-lab.github.io/opytimizer/) · 组织维护
 
-**元启发式优化算法 Python 库：求解单/多目标优化问题**
+**为研究者与开发者提供元启发式优化算法的 Python 库**
 
-Opytimizer 提供元启发式优化算法的 Python 实现，支持单目标与多目标问题。内置基准测试套件（经典函数、CEC 2022、ZDT、DTLZ、WFG、ZCAT），每个问题自带标准定义域与最优值/帕累托前沿。核心机制包括可组合的函数策略、自适应超启发式框架、多目标性能指标（HV/IGD/GD 等）以及可视化模块。实验可在 CPU（NumPy）或 GPU（CuPy）后端运行，整体以最小化为目标。兼容 Python 3.8+，以 pip 包形式分发，附示例目录。
+Python 3.10+ 库，用于求解、比较与创建元启发式优化算法，覆盖进化算法、群体智能、概率模型、局部搜索、遗传编程与多目标优化等类别，内置 161 个基准测试问题与 6 种搜索空间。通过统一的 space-optimizer-function API 运行，按评估次数统一预算以便公平比较；用户可继承 Optimizer 类自定义算法。支持 NumPy/CPU 与可选的 CuPy/GPU 张量化运行，提供超体积等实验指标、绘图及导出 IOHprofiler，与 PyTorch、Scikit-Learn、TensorFlow 等库有调参集成示例。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Opytimizer 提供元启发式优化算法的 Python 实现，支持单目标与�
 
 ## 能力要点
 
-- 支持单目标与多目标优化，内置 CEC 2022、ZDT、DTLZ、WFG、ZCAT 基准套件
-- 同一实验可在 NumPy（CPU）或 CuPy（GPU）后端运行
-- 包含自适应超启发式框架，自动选择与生成优化策略
-- 提供 HV、IGD、GD 等多目标性能指标与可视化模块
+- 内置 161 个基准问题（10 个套件，含 CEC 2017/2022、ZDT、DTLZ、WFG 等）
+- 6 种搜索空间：实向量、布尔、网格、超复数、树与图
+- CPU 与 GPU 双路径：NumPy 或 CuPy 张量化优化器
+- 按评估次数统一预算的公平比较机制与实验工具（指标、callbacks、导出）
 
 ## 适用场景
 
-- 为计算实验中的算法参数选择跑元启发式优化
-- 在基准函数上复现或对比多目标优化实验
-- 用 GPU 加速批量评估种群适应度
+- 无梯度目标函数的最小化求解
+- 论文实验中在相同预算下公平比较多种优化算法
+- 继承 Optimizer 类实现并测试自创算法
+- 为 PyTorch/Scikit-Learn 等模型的超参数调优
 
 ## 场景标签
 
- · 领域:优化算法/科研计算
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L10: Did you ever reach a bottleneck in your computational experiments? Are you tired of selecting suitable parameters f
-> L15: * Run the same experiments on CPU (NumPy) or GPU (CuPy);
-> L79: This is why we are called Opytimizer. This is the heart of heuristics, where you can find a large number of meta-he
+> L22: Opytimizer is a Python library to **solve, compare and create** metaheuristics. It is made for those who need to op
+> L59: - **CPU and GPU**: tensorized optimizers and benchmarks run on NumPy or CuPy, according to the `Environment`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d2cfeadfe119` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `bb1fe52398eb` · [字段定义](../../DATASET.md)*

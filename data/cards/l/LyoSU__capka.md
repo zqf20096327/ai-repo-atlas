@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/LyoSU/capka) · [官网](https://capka.app) · 个人维护
 
-**自托管的 AI 协作者：把任务和文件交给它，取回成品文件**
+**自托管的 AI agent 沙箱：交任务收成品文件**
 
-单项目开发者构建的开源自托管 AI agent 平台：用户上传文件或由 agent 在对话中下载/创建文件，每个聊天或项目获得独立的 Linux 沙箱容器（内含 Python、Node、FFmpeg、LibreOffice、Playwright 等工具），agent 在其中执行并返回报告、表格、PDF、转换文档等成品。任务以队列作业形式在服务器端逐步保存，关闭浏览器或重启后可恢复。支持云端厂商或经 Ollama 接本地模型，多用户、注册默认关闭，管理员可配置厂商、模型、MCP 工具、安全策略与审计日志。在 Linux 服务器上以 Docker 部署，单条命令安装，可选 gVisor 内核级隔离。
+在自有服务器上运行的开源 AI coworker 平台：用户上传文件并下达任务，agent 在每个会话/项目独立的 Linux 沙箱容器内执行（含 Python、Node、FFmpeg、LibreOffice、Playwright 等），返回报告、表格、转换文档或补丁等文件产出。任务以队列作业运行并逐步保存，浏览器关闭或断连后可恢复。面向非开发者用户与小团队：管理员统一配置 provider 密钥、模型、MCP 连接器与安全策略，多用户注册默认关闭，支持 gVisor 加固隔离。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每个聊天/项目独立 Linux 沙箱容器，沙箱内预装 Python/Node/FFmpeg/LibreOffice/Playwright 等工具
-- 任务为服务端队列作业，逐步保存，断连或重启后可恢复
-- 支持云端厂商 API 密钥或经 Ollama 接本地模型
-- 多用户与管理面板：用户、模型、MCP、安全策略（allow/ask/deny）、审计日志、用量
+- 每个会话/项目独立 Linux 沙箱与文件存储，队列作业断线可恢复
+- 沙箱内置 Python、Node、FFmpeg、LibreOffice、pandoc、Playwright/Chromium、OCR 工具
+- 管理面板集中管理用户、模型、MCP、技能、策略与用量
+- 可选 gVisor 内核级沙箱隔离与 Docker rootless 部署
 
 ## 适用场景
 
-- 团队在自有服务器上跑 AI 处理文件任务，文件不出内部基础设施
-- 合并数据导出、生成报告/PDF/表格等产出文件的办公任务
-- 让非开发者同事直接使用，无需了解模型厂商与密钥
+- 把五份销售导出文件合并成 PDF 报告和 Excel 工作簿
+- 文件整理清洗、文档格式转换等重复性办公任务
+- 在上传/下载的文件上做研究并产出报告
+- 团队共享一个自托管实例而不必了解 provider 与密钥
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L9:  Self-hosted AI coworker. Give it the work, get the finished files.
 > L17: You hand Capka a task and some files, and it hands back the finished thing: a
 > L35: 2. Each chat (or each project, for chats inside one) gets its own Linux sandbox and file storage
-> L58: |**Models**|Cloud providers or local models through Ollama|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `45f7b7ebc7b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `f980fe863332` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 68 · Scala · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/donderom/llm4s) · 个人维护
 
-**Scala 3 开发者调用 llama.cpp 本地模型的绑定库**
+**给 Scala 3 开发者的 llama.cpp 本地 LLM 绑定库**
 
-llm4s 是 llama.cpp 的 Scala 3 绑定库，基于 Slinc 的外部函数接口封装，实验性项目。开发者通过 build.sbt 引入 Maven Central 依赖后，可在 JVM 内加载 GGUF 模型执行流式文本补全与 embeddings 生成。要求 JDK 17 或 19，并需开启 jdk.incubator.foreign 模块；版本号后缀对应支持的 llama.cpp 发布版本。提供 ModelParams/LlmParams/EmbeddingParams 三组配置入口，附三个 scala-cli 可直接运行的自包含示例（Llama 3、gpt-oss、Qwen3.8）。
+基于 Slinc（JDK 外部函数接口）封装 llama.cpp 的 Scala 3 实验性绑定库，发布于 Maven Central。提供补全（流式输出）与文本嵌入两类 API，通过 ModelParams/LlmParams/EmbeddingParams 三个入口配置模型参数。版本号后缀对应所支持的 llama.cpp release。要求 Scala 3.3.0 与 JDK 17/19，JDK 17 需启用 incubator 的 foreign 模块与本地访问标志；README 附带三个 scala-cli 自包含示例（Llama 3、gpt-oss、Qwen3.8）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ llm4s 是 llama.cpp 的 Scala 3 绑定库，基于 Slinc 的外部函数接口�
 
 ## 能力要点
 
-- 封装 llama.cpp 为 Scala 3 库，支持流式补全与 embeddings
-- 版本后缀对应 llama.cpp 发布版本，声明 API 兼容关系
-- 提供 ModelParams、LlmParams、EmbeddingParams 三层配置入口
-- 附 scala-cli 自包含示例（Llama 3 / gpt-oss / Qwen3.8）
+- 通过 Slinc 绑定 llama.cpp，提供补全与嵌入两类 API
+- 补全支持流式输出（边生成边打印）
+- 版本号后缀标注支持的 llama.cpp release，含旧版兼容对照表
+- 提供 scala-cli 自包含示例（Llama 3 / gpt-oss / Qwen3.8）
 
 ## 适用场景
 
-- 在 Scala/JVM 项目中调用本地 llama.cpp 模型生成文本
-- 为 Scala 应用生成文本 embeddings
-- 通过 scala-cli 快速试用不同模型的推荐配置
+- 在 Scala/JVM 项目中调用本地 llama.cpp 模型做文本补全
+- 在 Scala 应用中生成文本嵌入
+- 按示例配置参数运行 Llama 3 / Qwen3.8 等模型
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理绑定
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `430009120287` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `defadb4c8cdb` · [字段定义](../../DATASET.md)*

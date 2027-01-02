@@ -2,9 +2,9 @@
 
 ⭐ 60 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hpoenixf/fundlix) · [官网](https://hpoenixf.com/fundlix/) · 个人维护 · 中文 README
 
-**自托管个人财务研究工作台，报告结论可回查证据**
+**自托管投资研究工作台：报告结论可回查原始证据**
 
-自托管的财富管理与投资研究工作台，核心是让 agent 产出的研究报告链接回原始证据（PDF 页码、数据来源），支持家庭现金流、基金配置对比与定时研究任务。由 CLI、Data、Eval、Suite、DevOps 等模块组成生态：CLI 可离线生成合成示例报告，Data 读取带日期与来源的财务数据，Eval 对已存答案做模型或人工复评。无交易执行功能；可信插件在本地无沙箱运行 JavaScript，PDF 读取器非 OCR。
+面向财富管理与投资研究的自托管工作空间：通过 CLI 或 Web 工作区提问，生成带引用来源的研究报告，可回溯到原始 PDF 页面并重新打开同一记录。核心机制包括持久化执行与运行记录（RUN_ID 可复现读取）、证据回查、定时研究与答案评审（Eval）。离线示例无需模型密钥与数据库；真实研究需自行配置授权的模型与工具。不执行交易，可信插件本地运行的 JavaScript 无沙箱隔离。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 研究报告回链原始证据，可重开同一条 Run 记录
-- 离线合成示例无需 API key、账号或数据库
-- npx 分发的 CLI 与 Docker Compose 自托管工作区两条使用路径
-- 模块化生态：Agent/CLI、Data、Eval、Suite、DevOps
+- 研究报告可回查原始证据（PDF 页面级溯源），支持重开同一 Run 记录
+- 持久化执行与检查点机制，任务结果可保存与恢复
+- Fundlix Eval 支持模型或人工评审已保存的答案
+- 提供 Agent/CLI、Data、Eval、Suite、DevOps 五个模块组成的生态
 
 ## 适用场景
 
-- 对比基金或家庭财务决策并核查报告引用的原始出处
-- 让定时研究任务产出的报告不丢失、可回放
-- 对已保存的研究答案用模型或人工评审打分
+- 家庭财务决策对比与现金流缓冲计算
+- 投资研究报告引用来源的核验与回查
+- 将两份财务文件整理为可复算的图表
+- 开发任务与验收证据的关联检查
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **A self-hosted personal finance workspace for comparing household decisions and tracing investment research back to
-> L64: |**Fundlix Eval**|Grade saved answers without asking the same question again. Use model or human review when a rule
-> L112: Choose the offline demo or real Research CLI. Real questions use your authorized provider and never fall back to a
+> L62: |**Fundlix Agent / CLI**|Ask a research question, check the cited sources, and reopen the same report.|CLI guide|
+> L108: No trade execution. Verify findings against original sources. Trusted plugins run local JavaScript without a sandb
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a39522edf1ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `56854d6c66d5` · [字段定义](../../DATASET.md)*

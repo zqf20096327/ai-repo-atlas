@@ -2,9 +2,9 @@
 
 ⭐ 140 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://devxdh.github.io/cli-token-savers/) · 个人维护
 
-**修剪 AI 编码代理读取的终端输出，节省 token 与成本**
+**为 AI 编码 agent 压缩终端输出的本地 Rust CLI 工具集**
 
-本地运行的 Rust CLI（tkr），位于常用命令与 AI 编码代理之间：对 cargo、git、gh、curl、pytest 等 49 个工具的输出进行压缩，保留错误、行号、代码、diff 与合法 JSON；被缩短的输出写入本地 .raw 备份文件供代理回读。通过 tkr init 为 12 种代理写入规则与 hook，或经内置 MCP 服务器接入无 hook 的客户端。附 tkr audit 预估节省、tkr stats 统计与基准报告。限制：以读文件为主的会话节省幅度接近基线方差。
+单个离线 Rust 二进制（tkr），围绕 AI 编码 agent 提供六类工具：通过 shell hook 自动修剪 cargo test/git/gh 等命令输出（保留错误、行号、JSON）、约 11ms 的 AI diff 审查（标记泄露密钥、新依赖、被跳过的测试）、跨 10 个 agent 的会话交接（生成脱敏简报）、带预算的代码打包与密钥擦除、本地日志的 token 消耗分析，以及含 4 个只读工具的本地 MCP 服务器。100% 本地运行，无账号、无遥测。README 附带基准测试并声明 shell 密集型工作节省约 11-20%，文件编辑型工作基本持平。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 49 个常用工具的输出修剪，保留错误与合法 JSON
-- tkr init --hook 为 Antigravity、Claude Code、Cursor 等配置 hook
-- 缩短输出写 0600 .raw 本地备份，24 小时后删除
-- tkr audit 与 tkr stats 提供按项目/本机的节省统计
+- shell hook 自动修剪终端输出并保留 .raw 备份路径
+- tkr review 约 11ms 审查 AI diff，标记密钥/依赖/测试问题
+- 跨 Antigravity、Claude Code、Codex 等 10 个 agent 的会话列表与交接
+- tkr mcp 本地服务器提供 run_compact/recall_raw/code_outline/stats 四个只读工具
 
 ## 适用场景
 
-- 让编码代理在跑测试和 git 操作时少消耗 token
-- 接入无 shell hook 的 MCP 客户端（Claude Desktop、Zed）
-- 在改造代理配置前用 audit 预估项目可节省的输出量
+- AI agent 读取命令输出时自动去除冗余日志、节省 token
+- 提交前检查 AI 生成代码中的泄露密钥与新增依赖
+- 达到速率限制时把上下文交接给另一个编码 agent 继续
+- 向 Claude/ChatGPT/Gemini 网页版粘贴代码时打包并擦除密钥
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  A small local tool that trims long terminal output before your agent reads it — meaningful cuts on shell-heavy work
-> L22: Coding agents waste your token limit on passing tests, repeated compiler errors, bot comments, and raw web pages. *
+> L3:  Local DevTools for AI coding.
+> L5:  One tiny, offline Rust binary to save tokens on noisy output , review AI diffs , switch agents without losing conte
+> L23:  Works for devs, solo builders, and vibe coders. 100% local: no account, no cloud proxy, no extra AI calls, no tele
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `cfc4b885ad05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `630e21389d6c` · [字段定义](../../DATASET.md)*

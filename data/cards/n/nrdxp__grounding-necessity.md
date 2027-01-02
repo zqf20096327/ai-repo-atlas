@@ -2,9 +2,9 @@
 
 ⭐ 83 · Lean · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/nrdxp/grounding-necessity) · 个人维护
 
-**面向 AI 安全研究者的信息论对齐形式化论文与 Lean 4 证明库**
+**面向 AI 安全研究者的信息论形式化论文与 Lean 4 证明库**
 
-仓库收录两篇伴随论文及其 Lean 4 机器验证库：《Grounding Necessity》建立封闭计算对未观测现实新增信息为零、外部通道增益至多 +b 位的加性守恒界；《Routing Compression》在有限容量瓶颈下建立乘性路由杠杆定律，并附 PyTorch 合成实验验证。定义全部基于有限类型，无测度论依赖，零 sorry、零自定义公理，面向 AI 对齐与形式化验证研究者。
+包含三篇论文及独立的 Lean 4 形式化库（共享基础：124 条已审计定理、904 个声明），研究封闭计算的信息守恒界：Paper 1 建立封闭计算对不可观测现实新增经验比特为零的加性界；Paper 2 建立有限瓶颈下路由先于压缩的乘性杠杆；Paper 3 建立评判者聚合的委托界与可废止对齐条件。Paper 2、3 附多种子 PyTorch CPU 验证实验，含 Quarto/LaTeX 源码与共享参考文献。作者说明项目源自其对 factoring-trust 相关工作的直觉。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 39+32 个头条定理、546 个经审计声明，Lean 4 机器验证
-- 零 sorry、零自定义公信，仅依赖标准公理
-- 覆盖守恒界的完整证明与可复现 PyTorch 验证实验
-- 全部定义限定在有限类型上，无测度论/ENNReal 依赖
+- 三篇论文 + Lean 4 机器检验库（124 审计定理/904 声明）
+- Paper 2、3 附多种子 PyTorch CPU 可复现验证
+- 以 nats 表述的信息界与显式适用范围限定
 
 ## 适用场景
 
-- 研究封闭计算与外部接地通道的信息论界限
-- 在对齐论证中引用机器验证的形式化结果
-- 复现或扩展有限信息论的 Lean 4 形式化
+- 研究 AI 对齐/可验证性的信息论基础
+- 复用或扩展 Lean 4/Maven Mathlib 形式化证明
+- 复现 Paper 2、3 的 PyTorch 数值验证
 
 ## 场景标签
 
@@ -37,9 +36,8 @@
 
 ## 证据(README 行号)
 
-> L9: This repository contains two companion papers and their independent, audit-gated Lean 4 libraries (built on one shar
-> L11: 1. **Paper 1 — *Grounding Necessity*:** **grounding-necessity.pdf** (Quarto source: docs/paper.qmd; Lean 4: `Ground
-> L18: This repository grew out of intuitions about alignment and "AI" systems that kept surfacing during my work on facto
+> L9: This repository contains a three-paper series and its independent, audit-gated Lean 4 libraries (built on one shared
+> L19: This repository grew out of intuitions about alignment and "AI" systems that kept surfacing during my work on facto
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e84c69573186` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ff188b7cb645` · [字段定义](../../DATASET.md)*

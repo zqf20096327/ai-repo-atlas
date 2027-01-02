@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Gitmaxd/field-theory-ui) · 个人维护
 
-**本地优先的 X/Twitter 书签浏览 Web UI，含自然语言问答**
+**本地优先的 X/Twitter 书签探索仪表盘，带自然语言问答**
 
-基于 fieldtheory CLI 的本地 Web 界面，读取已同步的书签 SQLite 数据库，提供全文搜索、作者分析、时间序列趋势、GitHub 仓库提取等 7 个只读视图。Chat 功能支持自然语言问答：标准模式无需 API key，借助 Claude Code CLI、Codex CLI 或内置模式匹配；Pro 模式通过 Anthropic 或 OpenAI API key 启用 LangChain ReAct agent，可调用沙箱只读 SQL 与 Tavily 网络搜索，并以 OpenUI 渲染交互式仪表盘。需 Node.js v20+ 与 fieldtheory CLI v1.2.0+。
+基于 fieldtheory CLI 同步数据的本地 Web 界面，用于浏览个人 X/Twitter 书签：提供全量 KPI 仪表盘、全文搜索、作者分析、时间序列、GitHub 仓库提取等 7 个视图，数据存于本地 SQLite（FTS5 全文索引），不依赖云端。Chat 视图以自然语言查询书签：标准模式无需 API key（走 Claude Code CLI/Codex CLI 或内置模式匹配）；Pro 模式由 LangChain ReAct agent 驱动，支持工具调用、流式输出与 OpenUI 交互式仪表盘，需配置 Anthropic/OpenAI key。依赖 Node.js v20+ 与 fieldtheory CLI v1.2.0+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 7 个只读视图：全文搜索、作者网格、月度趋势、GitHub 仓库提取等
-- Pro 模式 LangChain ReAct agent，最多链式调用 8 次工具（沙箱只读 SQL + Tavily 搜索）
-- 标准模式零 API key 即可用自然语言查询书签
-- OpenUI 渲染流式生成的交互式图表与 KPI 仪表盘
+- 7 个分析视图：仪表盘、全文搜索、作者网络、时间序列、GitHub 仓库等
+- 标准模式无需 API key，Pro 模式 LangChain ReAct agent 最多链式调用 8 次工具
+- execute_sql 沙箱只读 SQL 工具（SELECT-only 校验、自动 LIMIT 注入）
+- 本地运行、零云端依赖，start.sh 启动并生成局域网二维码
 
 ## 适用场景
 
-- 在本地浏览、过滤和检索我的 X/Twitter 书签
-- 用自然语言问书签相关问题并获得交互式图表回答
-- 追踪我收藏的 GitHub 仓库与兴趣随时间的变化
+- 本地检索和浏览自己积累的数千条 Twitter 书签
+- 用自然语言生成书签数据的统计仪表盘
+- 分析自己兴趣随时间的演变和收藏的 GitHub 仓库
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Local-first web interface for exploring your X/Twitter bookmarks. Built on the fieldtheory CLI.
-> L9: - Search, filter, and explore thousands of bookmarks with full-text search
-> L33: |**Chat**|Natural language Q&A with Pro mode interactive dashboards, token streaming, and copy/download actions|
+> L5: **Read-only** · **Zero cloud** · **Dark mode**
+> L44: Works out of the box with no API keys. Uses Claude Code CLI, Codex CLI, or built-in pattern matching (first availab
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `f24f8c4fd00c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5f62436e9d39` · [字段定义](../../DATASET.md)*

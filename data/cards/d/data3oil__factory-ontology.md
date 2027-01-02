@@ -1,10 +1,10 @@
 # data3oil/factory-ontology
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/data3oil/factory-ontology) · 个人维护 · 中文 README
 
-**帮中小企业把台账数据变成可自然语言问答的知识图谱**
+**让中小企业用自然语言问答工厂台账数据的本地知识图谱框架**
 
-以 CSV 台账为输入的确定性数据问答框架：一条命令把结构化台账建模为本体知识图谱（N-Triples），问答链路按规则引擎 → 公理推理机 → 逻辑桥 → GraphRAG → 混合检索依次兜底，答案附带可回溯的原文证据。提供 CLI、REST API（71 条路由，含鉴权、多租户、溯源与本体自演进端点）与纯标准库 MCP server。换行业只改词典/schema/公理集；文档检索依赖本机 Ollama embedding 与 chromadb，缺依赖时降级；规模上限为内存图台账级（≤10 万实体）。
+将 CSV 结构化台账转成本体知识图谱，规则引擎给确定性答案并附证据；核心路径纯 Python 标准库、无需 LLM、数据本地化。可选 extras 提供 REST API、LLM 兜底、GraphRAG 与向量混合检索（依赖本机 Ollama embedding 与 chromadb）、MCP 服务供 Agent 接入。提供 29 项自检门与两套评测基线；台账级规模（≤10 万实体）。面向制造业及多行业中小企业的业务人员与部署方。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 规则引擎+本体 GraphRAG+向量混合检索的多级问答链路，答案带原文证据
-- REST API、CLI 与纯标准库 MCP server 三种接入方式，只读工具暴露给 Agent
-- 本体自演进人在环闭环：候选提报→人确认并入→版本化→可回退
-- 29 道自检门与两套独立评测集（自证 331 题 + 外部 99 题）公开误答挑战
+- 确定性规则引擎问答，每个答案带可回溯的原始记录证据
+- MCP 服务（stdio JSON-RPC）供 Claude Desktop/Cursor 等客户端连接知识库
+- 人在环的本体自演进：候选提报、人工确认、版本化与回退
+- 29 项自检门与 331 题/99 题两套独立评测基线
 
 ## 适用场景
 
-- 业务人员不写 SQL 直接用自然语言查工厂台账数据
-- 对批次/原料做正反向溯源和扫码溯源
-- 让 Claude Desktop、Cursor 等 Agent 通过 MCP 连上工厂知识库
-- PDF/DOCX 文档入库后按出处检索原文
+- 业务人员不写 SQL 直接问台账数据
+- 工厂本地部署溯源与质检问答，数据不出厂
+- 让 AI Agent 通过 MCP 连接工厂知识库做问答与追溯
 
 ## 场景标签
 
-`知识图谱` `RAG` `数据分析` · 领域:效率与自动化
+`知识图谱` `RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **CSV 台账进，带证据的答案出。** 工厂本体驱动的确定性数据问答框架：把结构化台账变成可自然语言提问的知识图谱，规则引擎给确定答案，每个答案对得上原始记录。
-> L37: |`POST /api/ask`|自然语言问答（规则引擎 → 公理推理机 → 逻辑桥 → GraphRAG → 混合检索）|
-> L64: 除 REST API 外，同一套知识库也通过 **MCP（Model Context Protocol）** 暴露给 AI Agent。`codes/mcp_server.py` 是纯标准库实现，stdio JSON-RPC 2.
+> L9: > cites its source records; the core path needs no LLM and keeps data on-premise. Python standard
+> L214: - **数据形态**：最适配结构化台账（单表/多表 CSV）。非结构化文档（PDF/DOCX/TXT/MD）经 `/api/admin/doc/ingest` 入库后可被问答的 doc 分支检索，答案附原文切块出处，不生成编造内
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bc9c9e3f600a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `66ec867c2010` · [字段定义](../../DATASET.md)*

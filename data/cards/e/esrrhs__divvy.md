@@ -2,9 +2,9 @@
 
 ⭐ 62 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/esrrhs/divvy) · 个人维护 · 中文 README
 
-**统一操控多个桌面编程 Agent 应用的单文件代理层**
+**操控多个桌面 Coding Agent 应用的单 exe 代理层**
 
-Go 编写的单可执行文件，用户与其对话，由它通过 Windows UI Automation / macOS 辅助功能 API 或 CDP 直接操作 Qoder、WorkBuddy、Trae 等外部 Agent 应用的窗口完成编码任务。自身不内置模型与工具循环，上层会话为事实源；支持按备选链切换执行者、额度用尽时带摘要迁移会话、/goal 自动验收循环与一键签到。桌面 GUI 与对话驱动目前仅 Windows 10/11，macOS/Linux 需用 -web 或 -no-open 模式。
+一个单可执行文件的代理层工具：用户只与 divvy 对话，底层由 Qoder、WorkBuddy、Trae、DuMate、MiniMax Code、豆包等桌面 Agent 应用执行任务。divvy 通过 Windows UI Automation 或 CDP 直接操作这些应用的窗口（输入请求、读取输出），不调用其 API、不内置模型。提供额度用尽后的执行者自动切换与会话迁移、/goal 自动验收循环、一键签到、目录侧栏与可追溯日志。桌面窗口与 GUI 对话驱动目前仅 Windows 10/11 可用；macOS/Linux 需用 -web 或 -no-open 模式。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Go 编写的单可执行文件，用户与其对话，由它通过 Windows UI Au
 
 ## 能力要点
 
-- 单 exe，内置 WebView2 桌面窗口，不依赖 Node 或外部浏览器
-- 通过窗口操作外部 Agent 应用，不调用其 API、不需要其 token
-- 额度用尽自动按备选链切换执行者并重交对话摘要
-- 长会话迁移：最近 6 轮保留、更早在 32KB 预算内压缩并写 handoffs 文件
+- 额度用尽后按备选链（workbuddy→trae→dumate→minimax→qoder→doubao）自动切换执行者并迁移会话
+- /goal 自动验收：每轮结束后按固定格式验收，未通过带原因继续
+- 通过 UI Automation 或 CDP 操作应用窗口，不调用应用 API、不需要其 token
+- 单 exe、内置 WebView2 桌面窗口，不依赖 Node 与外部浏览器
 
 ## 适用场景
 
-- 多个桌面 Agent 应用额度分散时统一会话、自动切换执行者
-- 用 /goal 让 Agent 循环验收编码目标直到通过
-- 在 Windows 上以单一入口管理多个已登录的编程 Agent
+- 在统一的对话界面里使用多个桌面 Coding Agent，不用逐个打开应用
+- 某个 Agent 应用额度用完时，把当前对话无缝迁移到下一个继续
+- 对目标任务运行多轮自动验收循环直到通过
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `54f47f737ddb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3e9a48c83587` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 54 · Java · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Yhoanes/opencode-android) · [官网](https://yhoanes.github.io/opencode-android/) · 个人维护
 
-**在 Android 上原生运行 OpenCode 自主编程 IDE 的 ARM64 应用**
+**Android 原生 ARM64 的 OpenCode 自主编码 IDE 移植**
 
-将 OpenCode 自主软件工程引擎（opencode serve --service）与 SolidJS HTML/DOM 工作台 UI 打包为独立 Android APK，不依赖 PRoot、Glibc shim 或 Termux，直接以 Android Bionic linker 执行 clang、rust、python、nodejs 等。内置 Rust MCP 服务器插件目录（含 Ghidra 逆向、GitHub 工具、视频生成、Godot/Unity 构建等）、多 AI 提供商接入、OTA 更新与 Shizuku 提权。面向需要在 Android 手机/平板上进行代理式编码的用户。
+将 OpenCode v2.7.0 自主软件工程引擎（opencode serve --service）以纯 Bionic 方式打包为原生 Android ARM64 APK（com.oc.ide），配 SolidJS HTML/DOM 工作台 UI；不依赖 PRoot、Glibc 兼容层或 Termux，直接链接 /system/bin/linker64。提供 MCP 插件中心（18 个原生 ARM64 插件，含 Ghidra 逆向、视频生成、Godot/Unity 构建工具）、多会话工作区、文件 diff、LSP 诊断，支持 75+ AI 提供商接入。要求 Android 9.0+、ARM64、4GB RAM 起步，无需 root，提供预编译 APK 与免 Gradle 源码构建两种途径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 100% 纯 Bionic 原生 ARM64 执行，零 PRoot/Termux 依赖
-- 18 个原生 Rust MCP 插件，含 335 工具的 Craft Anything + Ghidra 插件
-- 接入 OpenAI/Anthropic/Gemini/DeepSeek/Ollama 等 75+ AI 提供商
-- 无需 Gradle 的确定性源码构建管线，可在设备上编译
+- 零 PRoot/Termux：纯 Bionic linker64 原生执行 clang/rust/python/nodejs/git/ghidra/openjdk-21
+- 18 个原生 ARM64 MCP 插件（335 个 Rust 工具，含 Ghidra 12.1.4 逆向、GitHub、Chromium DevTools 自动化）
+- 多提供商接入（OpenAI/Anthropic/Gemini/DeepSeek/OpenRouter/Ollama 等 75+）
+- 集成终端 pkg 包管理、Shizuku/rish 支持、应用内 GitHub Releases OTA 更新
 
 ## 适用场景
 
-- 在无电脑时用手机运行自主编码代理修改项目代码
-- 在 Android 设备上运行 Ghidra 做二进制反编译
-- 通过插件在移动端构建 Godot/Unity 游戏 APK
+- 在手机/平板上运行 AI 编码代理修改本地项目代码
+- 在 Android 设备上做 ELF/APK 二进制逆向与反编译
+- 无 PC 环境下从源码构建 APK 与管理开发工具链
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L24: **OpenCode for Android (`v2.7.0-r1`)** pairs the latest **OpenCode v2.7.0** autonomous software engineering engine 
+> L24: **OpenCode for Android (`v2.7.0-r2`)** pairs the latest **OpenCode v2.7.0** autonomous software engineering engine 
 > L42: |**Pure Bionic `v2.7.0` Engine + Native HTML/DOM UI**|Native ARM64 single-binary server (`opencode serve --service`
+> L69: Connect **OpenAI**, **OpenCode Console / Go**, **Anthropic (Claude)**, **GitHub Copilot**, **Google Gemini**, **Ope
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8658aa613679` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c4172e489c0d` · [字段定义](../../DATASET.md)*

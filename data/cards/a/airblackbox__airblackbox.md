@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/airblackbox/airblackbox) · [官网](https://airblackbox.ai) · 个人维护
 
-**给 AI agent 项目提供防篡改记录与 EU AI Act 合规扫描**
+**给 AI Agent 做 EU AI Act 合规扫描与防篡改行为记录的工具**
 
-以 Python 包和 CLI 提供四类功能：Record 将 agent 每个动作写入哈希链并导出可独立验证的签名文件；Scan 对代码做 50+ 条检查（约 40 条覆盖 EU AI Act 第 9/10/11/12/14/15 条，其余覆盖 GDPR 与美国州 AI 法案）；Enforce 在动作执行前按策略允许/禁止/请求人工确认；Inventory 输出 CycloneDX/SPDX 的 AI 资产清单。全部扫描与签名在本机完成，导出时仅向时间戳服务发送哈希，遥测可用环境变量关闭。README 明确声明这不是认证的合规测试。
+面向部署 AI Agent 的开发者：提供三类能力——以哈希链记录每个 agent 动作并导出可由第三方独立验证的签名文件；扫描代码找出与 EU AI Act（约 40 项检查，覆盖第 9-12、14、15 条）、GDPR 及美国州级 AI 法律的差距并给出修复提示；以及 action 运行前的策略 Gate（允许/禁止/转人工审批）。另有 CycloneDX/SPDX 形式的 AI 组件清单输出。本地运行，无账号无服务器；扫描结果本身声明非认证合规测试。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 防篡改哈希链记录，导出 .air-evidence 签名文件可由他人离线核验
-- 50+ 条检查覆盖 EU AI Act Articles 9-12、14-15 及 GDPR、美国州 AI 法案
-- 提供 LangChain、CrewAI、AutoGen、OpenAI、Claude Agent SDK 等 7 个框架的记录钩子
-- 支持 Python/TypeScript 扫描与记录，其他语言经 gateway 接入
+- 防篡改哈希链记录，导出 .air-evidence 签名文件可离线验证
+- EU AI Act/GDPR/美国州级 AI 法律差距扫描（50+ 检查）并给出修复提示
+- action 运行前的策略 Gate，支持转人工审批与签名回执
+- LangChain/CrewAI/AutoGen/OpenAI 等 7 个框架的记录 hook，跨语言经 gateway 记录
 
 ## 适用场景
 
-- 在 CI 中对 AI agent 项目做合规缺口扫描并以退出码控制流水线
-- 记录 agent 的动作历史并导出签名文件供第三方核验
-- 在动作执行前按策略拦截或要求人工审批
-- 盘点项目中使用的模型、工具与 AI 依赖包
+- 为已上线的 AI Agent 建立可第三方核验的行为存档
+- 在 CI 中以退出码阻塞未通过合规扫描的提交
+- 生成项目所用模型/工具/AI 包的 CycloneDX/SPDX 清单
+- 对 agent 的敏感动作设置策略门禁与人工审批
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L11: It also scans your code for EU AI Act gaps, and can stop an action before it runs. Everything runs on your machine.
+> L40: |**Record**|Every agent action in a tamper-evident chain, exported as a signed file|`air.record(...)`, a framework 
 > L41: |**Scan**|Gaps against the EU AI Act, GDPR and US state AI laws, with fix hints|`air-blackbox comply --scan . -v`|
 > L83: There are hooks for LangChain, CrewAI, OpenAI, Claude Agent SDK, AutoGen, Google ADK and Haystack. Agents that shar
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `056c7d23977b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9248120f9b4a` · [字段定义](../../DATASET.md)*

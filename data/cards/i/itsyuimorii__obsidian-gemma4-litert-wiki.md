@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/itsyuimorii/obsidian-gemma4-litert-wiki) · [官网](https://gemma-wiki-demo.vercel.app/tour.html) · 个人维护
 
-**Obsidian 插件：本地运行 Gemma 4 E4B 把笔记变成可对话的 LLM wiki**
+**在 Obsidian 内本地运行 Gemma 4 的笔记维基插件**
 
-Obsidian 插件，通过 LiteRT-LM 与 WebGPU 在 Obsidian 进程内本地运行 Gemma 4 E4B（约 3 GB，一次性下载后离线推理），无需 API key、服务器或账号。按 Andrej Karpathy 的 LLM-wiki 模式在笔记之上构建独立 wiki 层：为每条笔记生成摘要卡片与索引、概念页、共享词表标签、关联链接，并提供来源核对、矛盾检测与 lint；支持对单条笔记、全库（先词法检索再回答）或 wiki 目录三种模式对话，还能生成测验与闪卡。仅支持桌面端、仅 Markdown 笔记，输出均为普通 Markdown。
+Obsidian 社区插件，通过 LiteRT-LM 与 WebGPU 在 Obsidian 进程内运行 Gemma 4 E4B（约 3 GB，首次下载），实现 Karpathy LLM-wiki 模式：为每条笔记生成摘要卡、统一标签词汇、概念页与笔记间链接，并提供来源由插件列出的三种聊天模式、测验/闪卡与矛盾/出处检查。原始笔记不被模型修改，全部输出为 vault 内 Markdown，操作记录写入 log.md。仅限桌面端，需要 WebGPU 与约 3 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Obsidian 插件，通过 LiteRT-LM 与 WebGPU 在 Obsidian 进程内本地运行
 
 ## 能力要点
 
-- 通过 LiteRT-LM + WebGPU 在 Obsidian 进程内本地推理，下载后完全离线
-- 按 Karpathy LLM-wiki 模式构建独立 wiki 层，原始笔记不可被模型修改
-- Vault 模式先词法检索原始笔记、附来源行，模型补充内容带警告标注
-- 来源由插件列出而非模型引用，含 provenance 抽查、矛盾扫描与 log.md 操作记录
+- 模型经 LiteRT-LM/WebGPU 在 Obsidian 进程内本地推理，一次性下载后离线运行
+- Karpathy LLM-wiki：卡片、索引、概念页、标签与链接，全部为 Markdown
+- 14 条命令含 Quiz、Flashcards、Find gaps，可通过 skills/ 目录自定义命令
+- 原始笔记不可变约束：写入操作均需预览，来源由插件而非模型列出
 
 ## 适用场景
 
-- 在 Obsidian 中不联网、不上传笔记地与自己的知识库对话
-- 为大量未读笔记批量生成摘要卡片、标签、链接与概念页
-- 从已有笔记生成测验与闪卡用于复习
-- 扫描笔记中的矛盾与过时内容
+- 在已有笔记库上构建交叉链接的知识维基
+- 对单个笔记或整个 vault 进行带来源的离线问答
+- 从笔记生成测验与闪卡进行复习
+- 发现笔记之间的矛盾与知识缺口
 
 ## 场景标签
 
@@ -38,10 +38,10 @@ Obsidian 插件，通过 LiteRT-LM 与 WebGPU 在 Obsidian 进程内本地运行
 
 ## 证据(README 行号)
 
-> L3:  Turn your notes into a living Karpathy LLM wiki. Chat with your vault, connect ideas, find gaps, and generate quizz
+> L3:  AI for the notes you already have, running inside Obsidian. No API key, no Ollama, no server: install the plugin, a
 > L12:  Runtime: LiteRT-LM
-> L23: **Gemma 4 E4B builds Andrej Karpathy's LLM wiki out of the notes you already have.**
-> L31: - 💬 **Or just ask, without choosing** — Vault mode: every question searches your raw notes first. What they say com
+> L13:  GPU: WebGPU
+> L112: It implements **Andrej Karpathy's LLM-wiki pattern**: your raw notes are never modified *by the model* — the immut
 
 ## 星数曲线
 
@@ -57,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2e16c868a1ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `47706e98fe8c` · [字段定义](../../DATASET.md)*

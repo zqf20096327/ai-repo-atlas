@@ -2,9 +2,9 @@
 
 ⭐ 1,392 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Abraxas-365/langchain-rust) · 组织维护
 
-**LangChain 的 Rust 实现：为 Rust 开发者提供 LLM 应用构建框架**
+**给 Rust 开发者提供构建 LLM 应用的 LangChain 库**
 
-LangChain 的 Rust 语言实现，以 crates.io 库发布，提供 LLM 接入（OpenAI、Azure、Ollama、Claude 等）、Embeddings、12 种向量存储、LLM/SQL/路由/Constitutional 等多种 Chain、输出解析器、持久化记忆、带工具调用的 Agent 及语义路由；文档加载器覆盖 PDF、Pandoc、HTML、CSV、Git commits、源码、Notion 导出等格式。安装依赖 serde_json，各向量存储通过 cargo feature flag 按需启用，sqlite-vss/sqlite-vec 需额外下载库文件。面向使用 Rust 构建 LLM 应用的开发者。
+LangChain 的 Rust 语言实现，以 Rust crate 形式提供，覆盖 LLM 客户端（含响应缓存、推理输出、提示缓存）、嵌入、12 种向量库、多类 Chain、输出解析器、持久化记忆、带工具的 Agent（含流式事件与取消、追踪 span）及搜索/计算等工具，并支持 PDF/HTML/CSV/Notion 等文档加载。安装通过 cargo add，按向量库后端选择 feature flag；serde_json 为必需依赖，sqlite/postgres/surrealdb 为可选 feature。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ LangChain 的 Rust 语言实现，以 crates.io 库发布，提供 LLM 接入（
 
 ## 能力要点
 
-- 接入 OpenAI/Azure/Ollama/Claude 等 LLM，支持响应缓存与推理/提示缓存
-- 12 种向量存储后端（MongoDB Atlas、Pinecone、Qdrant、Redis 等）按 feature flag 启用
-- 多种 Chain 模式（LLM、SQL、Q&A、Map-reduce、路由、Constitutional）与带工具的 Agent
-- 文档加载器覆盖 PDF、Pandoc、HTML、CSV、源码、Git commits、Notion 导出
+- 支持多种 LLM 与嵌入后端，含响应缓存与推理/提示缓存
+- 12 种向量库与持久化记忆（SQLite/Postgres/Redis/MongoDB）
+- Chat Agent with Tools、ReAct agent、流式事件与追踪 span
+- PDF/HTML/CSV/Pandoc/Git/Notion 等文档加载器
 
 ## 适用场景
 
-- 用 Rust 构建 LLM 对话与问答应用
-- 在 Rust 项目中接入向量检索与 RAG 流程
-- 构建带自定义工具的 LLM Agent
-- 对 PDF/HTML/CSV 等文档做加载与检索
+- 用 Rust 组合 Chain 构建 LLM 应用
+- 接多种向量库搭建检索问答流程
+- 给 Agent 挂搜索、计算等自定义工具
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ LangChain 的 Rust 语言实现，以 crates.io 库发布，提供 LLM 接入（
 
 > L13: This is the Rust language implementation of LangChain.
 > L17: - LLMs
-> L178: ## Installation
+> L181: ## Installation
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bcd8e8dc4992` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1a7551c29527` · [字段定义](../../DATASET.md)*

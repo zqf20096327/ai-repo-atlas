@@ -2,9 +2,9 @@
 
 ⭐ 116 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hybroai/a2a-adapter) · [官网](https://pypi.org/project/a2a-adapter/) · 组织维护
 
-**把各类 AI agent 封装为 A2A 协议服务器的 Python SDK/CLI**
+**把任意 AI agent 封装为 A2A 协议服务器的适配 SDK**
 
-通过官方 A2A SDK 提供 AgentCard 生成、JSON-RPC、任务生命周期与流式传输，将 agent CLI、本地 agent、工作流引擎和 Python agent 框架封装为 A2A Protocol 服务器。提供两种使用方式：Python SDK（serve_agent 几行代码接入自有 agent）与 CLI（一条命令把 Claude Code、Pi 等本地 agent 暴露为 A2A 服务）。限制：单租户设计，auth_token 为共享密钥而非多用户认证；多数内置适配器仅读取文本，除非启用附件。
+a2a-adapter 将 agent CLI、本地 agent、工作流引擎与 Python agent 框架封装在 A2A（Agent-to-Agent）协议之后，基于官方 A2A SDK 处理 AgentCard 生成、JSON-RPC、任务生命周期与流式输出，适配器只需调用底层 agent。提供两种用法：Python SDK（pip 安装，代码中调用 serve_agent）与 CLI（uv tool/pipx 安装，一条命令把 Claude Code 等本地 agent 变为 A2A 服务器）。限制：单租户封装，auth_token 为共享密钥，非多用户认证；多数内置适配器仅读取文本。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持 14 种适配器（Claude Code、Codex、LangGraph、CrewAI、Ollama 等），多数支持流式输出
-- SDK 与 CLI 双形态：pip extras 按框架安装，或 uv tool/pipx 一条命令启动
-- 自动生成 Agent Card（/.well-known/agent-card.json），可挂载到现有 ASGI 应用
-- 支持 auth_token 共享密钥鉴权与 --executable 指定 agent 路径
+- 支持 16 种适配器，覆盖 Claude Code、Codex、CrewAI、LangGraph、n8n 等
+- SDK 与 CLI 两种用法，CLI 一条命令启动本地 agent 的 A2A 服务器
+- 自动生成 Agent Card（/.well-known/agent-card.json）
+- 支持 auth_token 认证与 to_a2a 挂载到已有 ASGI 应用
 
 ## 适用场景
 
-- 把自己写的 Python agent 几行代码接入 A2A 协议生态
-- 把本地 Claude Code/Codex 等 CLI agent 以一条命令暴露为 A2A 服务器
-- 为 LangChain/LangGraph/CrewAI 框架应用添加 A2A 服务能力
-- 在 upstream 网关后部署多租户 agent 服务时做协议转换
+- 把已有 agent 暴露为 A2A 协议服务器供其他 agent 调用
+- 不写代码将本地 Claude Code/Codex 接入 A2A 网络
+- 为多框架 agent 项目统一添加 A2A 协议支持
 
 ## 场景标签
 
- · 领域:LLM 基础设施/Agent 协议适配
+ · 领域:AI 基础设施/Agent 协议
 
 ## 证据(README 行号)
 
 > L10: `a2a-adapter` wraps agent CLIs, local agents, workflow engines, and Python agent
-> L13: the official A2A SDK, so your adapter only needs to invoke the underlying agent.
+> L11: frameworks behind the A2A (Agent-to-Agent) Protocol.
 > L15: Works with Claude Code, Codex, Antigravity CLI, Pi, omp, OpenClaw, n8n, LangGraph, LangChain,
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c4fe76dadcb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `169ce5533190` · [字段定义](../../DATASET.md)*

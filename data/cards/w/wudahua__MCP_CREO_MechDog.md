@@ -1,16 +1,16 @@
 # wudahua/MCP_CREO_MechDog
 
-⭐ 111 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 个人维护 · 中文 README
+⭐ 111 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 中文 README
 
-**机械工程师用自然语言驱动 Creo 建模的本地 MCP 服务**
+**让 AI 客户端通过 MCP 在 Creo 中直接参数化建模**
 
-由机械狗社区发起的本地 MCP 服务（stdio），将 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装为 130 个公开工具，供 WorkBuddy、Claude Desktop、Cursor 等 AI 客户端在 Creo 中创建原生可编辑的参数化特征（草图/拉伸/旋转/孔/钣金/装配/工程图/放样）。每次修改自动保存并重载回读校验，带 revision 版本保护与失败回滚；几何计算全部在本机 Creo 进程内完成，不上传模型。限制：仅 Windows，需自备 Creo 许可与 Toolkit SDK，Toolkit 串行单通道无排队。
+本地 stdio MCP 服务，将 PTC Creo 官方 C/C++ Toolkit 封装为 131 个工具，供 WorkBuddy、Claude Desktop、Cursor 等客户端经自然语言生成带草图、尺寸、约束与特征树的原生 .prt/.asm。每次修改后自动保存并重载回读核验特征、尺寸与体积，内置版本保护与失败回滚。限制：仅 Windows x64，需自备 Creo 9/10/12 及对应 Toolkit SDK、许可与模板，Toolkit 为串行单通道。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 130 个 MCP 工具覆盖草图、实体、钣金、装配、工程图、曲面建模
-- 保存后自动重载回读，核对特征、尺寸、体积与参数
-- revision 版本保护、执行入口状态守卫与失败自动回滚
-- 内置调用端建模 skill 手册与 12 枚种子、16 篇工程配方
+- 封装 Creo 官方 Toolkit，生成可二次编辑的原生特征树（草图/拉伸/旋转/孔/钣金/装配/工程图/放样/翼型）
+- 每步保存后从磁盘重载并核对特征、尺寸、体积（saved_file_reloaded_and_verified）
+- 内置 revision 版本保护、执行入口状态守卫与失败自动回滚
+- 仓库自带 .agents/skills/creo-modeling 建模手册，支持 skill 的客户端自动加载
 
 ## 适用场景
 
-- 参数化零件快速建模与批量改尺寸/出变体
-- 让 AI 执行草图→实体/钣金→孔/圆角→装配→工程图工作流
-- 接管已有 Creo 模型继续修改
-- 装配后做干涉检查与分色展示
+- 用自然语言让 AI 在本机 Creo 里快速参数化建模
+- 批量改尺寸、出零件变体并自动保存校验
+- 接管已有模型继续修改，走草图→实体/钣金→装配→工程图流程
 
 ## 场景标签
 
- · 领域:机械设计/CAD 自动化
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L20: > 让 AI 客户端通过 MCP，直接在 Creo Parametric 里创建**原生可编辑的参数化特征**——不是导出死网格，也不是脚本录屏模拟。
-> L22: **MCP_CREO_MechDog** 是由 **机械狗社区** 发起并开源的本地 MCP 服务（stdio）。它把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装成标准工具（当前 130 个公开工具，完整清单
-> L56: |CAD 与 SDK|Creo Parametric 9 / 10 / 12 及**对应版本的 Toolkit C/C++ SDK**（Creo 11 / 13 也可按同样方式适配，详见 Issue #26）|
+> L22: **MCP_CREO_MechDog** 是由 **机械狗社区** 发起并开源的本地 MCP 服务（stdio）。它把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装成标准工具（当前 131 个公开工具，完整清单
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `164244ecb20a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `768d0211fc41` · [字段定义](../../DATASET.md)*

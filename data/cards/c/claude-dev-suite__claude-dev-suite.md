@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/claude-dev-suite/claude-dev-suite) · 组织维护
 
-**为 AI 编程助手生成项目配置的工具箱：agents、skills、MCP、规则**
+**为一个仓库自动配置七种 AI 编码助手的工具包**
 
-面向使用 AI 编程助手的开发者：向导读取项目 manifests 检测技术栈（React、Spring Boot、Unity、Android 等），从统一的 agents/skills/MCP servers 目录生成各助手自己的配置文件（AGENTS.md、.claude/、.cursor/rules/ 等），一次安装可输出到 Claude Code、Copilot、Cursor、Gemini CLI、Codex CLI、Cline、Kimi Code 七种助手。提供桌面安装包（Windows/macOS/Linux）、npx 仅装 skills、git clone 全工具箱三种方式；MCP servers 与 dashboard 需 Node.js 20+，写入文件可提交且覆盖前备份。Task Orchestrator 与 dashboard 聊天仅限 Claude Code（基于 Claude Agent SDK）。
+指向一个仓库后，它检测技术栈并写入该技术栈所需的配置：专业 agents、框架技能知识库、MCP 服务器与路径作用域规则，一次安装可同时生成 Claude Code、GitHub Copilot、Cursor、Gemini CLI、Codex CLI、Cline 与 Kimi Code 七种助手的配置文件。核心机制是读取项目 manifests 自动探测栈、以 AGENTS.md 为跨助手主指令文件、secrets 本地加密存储且输出均可提交。桌面版需 Node.js 20+，安装器尚未代码签名。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 读取 package.xml/pom.xml 等 manifests 自动检测技术栈并预选 agents/MCP
-- 一次安装为 7 种 AI 编程助手生成各自格式的配置
-- 安装时打印各助手不支持的能力差异而非掩盖
-- 桌面安装包、npx skills、源码三种安装途径
+- 读取 manifests 自动检测技术栈，无需问卷
+- 一次安装生成七种 AI 编码助手的配置
+- Secrets 本地存储（Windows DPAPI / 0600 文件）并注入 MCP 启动器
+- 写出的配置无机器路径、无密钥明文，覆盖前自动备份
 
 ## 适用场景
 
-- 为项目里的多个 AI 编程助手统一生成 agents、skills 与 MCP 配置
-- 团队共享可提交的助手配置，新成员 clone 后即得相同设置
-- 为检测到的技术栈按需加载框架文档与领域专家 agent
+- 新接手一个 monorepo，快速为团队统一配置各 AI 编码助手
+- 让多项目复用同一套 agents、技能与 MCP 服务器目录
+- 在团队仓库中提交共享的 AI 助手配置，成员克隆即用
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编码助手配置
 
 ## 证据(README 行号)
 
 > L9: **Point it at a repo and it configures your AI coding assistant for that stack** — specialized agents, framework ski
-> L64: - **Multi-Assistant Output** - Generate configuration for **Claude Code, GitHub Copilot, Cursor, Gemini CLI, Codex 
+> L77: **Key Principle**: Dev-Suite is a **source repository** that initializes your projects. It lives alongside your pro
+> L108: - **Node.js v20+** - Required to build MCP servers and run the dashboard
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `d50ed862f9e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `dcdf00502acc` · [字段定义](../../DATASET.md)*

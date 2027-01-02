@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/imDarshanGK/AI-dev-assistant) · [官网](https://qyverixai.onrender.com/app) · 个人维护
 
-**面向开发者的代码理解与 bug 分析助手，规则引擎为主、LLM 可选**
+**面向开发者的代码审查工具：找 bug、解释代码、建议修复**
 
-QyverixAI 是一个开源 AI 开发者助手，结合本地规则引擎与可选 LLM 分析，提供代码 bug 与反模式检测、英文解释、堆栈翻译、Fix Lab 浏览器内运行对比、Secret Shield 凭据脱敏、ZIP 项目审查与 CycloneDX SBOM 导出等功能。以 FastAPI 后端加无构建步骤的浏览器前端运行，支持 WebSocket 协作与 VS Code 扩展。默认无需外部 LLM 即可运行，限制包括 Secret Shield 基于模式匹配可能漏检且不检查上传文件。
+开源开发者助手，提供代码解释、bug 定位（带行号与修复建议）、可读性改进建议、编辑器内密钥泄露警告（Secret Shield）及 ZIP 项目分析（依赖检查、CycloneDX SBOM 导出）。默认引擎为规则实现，无需 AI API key 即可运行；LLM 分析与 AI 聊天为可选项，需用户自备 provider key。含 FastAPI 后端、无构建步骤的 Web 前端与 VS Code 扩展，支持实时协作、历史记录与 Docker 部署。README 注明规则引擎可能漏报，Secret Shield 不检查上传文件。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ QyverixAI 是一个开源 AI 开发者助手，结合本地规则引擎与可选
 
 ## 能力要点
 
-- 规则引擎本地运行，默认无需外部 LLM 与 API key
-- Secret Shield 在分析前识别并脱敏可能的凭据
-- Trace Translator 将堆栈转换为可操作指引
-- ZIP 上传的项目审查与 CycloneDX SBOM 导出
+- 规则引擎默认运行，无需 AI key，可选接入 LLM
+- bug 报告带行号、英文解释与修复建议
+- Secret Shield 在编辑器内警告疑似密钥并脱敏
+- ZIP 项目分析与 CycloneDX SBOM 导出
 
 ## 适用场景
 
-- 在本地分析代码中的 bug 与反模式
-- 把堆栈报错转成可执行的修复建议
-- 上传项目 ZIP 做依赖审查并导出 SBOM
-- 在编辑器中通过 VS Code 扩展调用分析
+- 提交前检查代码中的潜在 bug 与安全问题
+- 让初学者阅读代码的英文解释与修复建议
+- 导出项目依赖的 SBOM 做软件物料清单
 
 ## 场景标签
 
@@ -38,9 +37,10 @@ QyverixAI 是一个开源 AI 开发者助手，结合本地规则引擎与可选
 
 ## 证据(README 行号)
 
-> L23: QyverixAI is an open-source AI developer assistant for understanding, debugging,
-> L24: and improving code. It combines a fast rule-based engine with optional LLM
-> L28: service: rule-based analysis works locally, and optional integrations are
+> L5: An open-source developer assistant that explains, debugs and improves your code.
+> L6: **No AI key needed.** Connect an LLM only if you want to.
+> L93: |**AI chat**|Optional, with your own provider key|
+> L104:     B -. optional .-> D[LLM provider]
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `6f4482e821db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `b6007136e4be` · [字段定义](../../DATASET.md)*

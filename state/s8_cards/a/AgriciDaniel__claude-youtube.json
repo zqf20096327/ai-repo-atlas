@@ -1,1 +1,81 @@
-{"fn": "AgriciDaniel/claude-youtube", "sha": "d432f868f305", "source": "readme", "identity": {"one_liner": "面向 YouTube 创作者的 Claude Code 技能：审计、SEO、脚本与策略", "review": "以 Claude Code 技能形式分发的 YouTube 运营工具集，含 14 个子技能命令，覆盖频道审计、视频 SEO、留存式脚本、缩略图简报、内容日历、Shorts 优化、数据分析解读、变现规划、竞品研究与选题生成。基于 Agent Skills 开放标准的三层架构：编排器路由请求，上下文收集频道定位并加载对应模板，质量门校验输出。无需 API 凭据即可手动输入数据运行；可选接入 YouTube Data API、DataForSEO MCP 与 NanoBanana MCP。", "highlights": ["14 个命令覆盖审计、SEO、脚本、日历、变现、竞品等环节", "三层层级：编排器路由、频道类型模板加载、质量门校验", "无凭据时可手动输入数据运行；可选 MCP 提供实时关键词与缩略图生成", "39 个文件、9 份参考指南与 9 类频道模板"], "use_cases": ["给现有频道做健康审计并获取优先改进项", "为一条视频生成标题、描述、标签与章节的上传元数据包", "规划月度内容日历与 Shorts 补充计划", "做多平台内容分发（博客、LinkedIn、X、播客大纲）"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": "idea"}, "eval": {"target_user": "消费者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": true, "lines": [9]}}, "links": {"scenario_tags": ["Claude Code技能", "内容创作", "YouTube运营", "SEO"], "domain": "内容创作/营销工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["anthropic"]}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L11: A comprehensive Claude Code skill for YouTube creators. Covers channel audits, video SEO, retention-engineered scripts, ", "L17: claude-youtube turns Claude Code into a YouTube growth consultant. Instead of generic advice, every recommendation is gr"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2027-01-02", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "AgriciDaniel/claude-youtube",
+ "sha": "d432f868f305",
+ "source": "readme",
+ "identity": {
+  "one_liner": "面向 YouTube 创作者的 Claude Code 技能：审计、SEO、脚本与策略",
+  "review": "以 Claude Code 技能形式分发的 YouTube 运营工具集，含 14 个子技能命令，覆盖频道审计、视频 SEO、留存式脚本、缩略图简报、内容日历、Shorts 优化、数据分析解读、变现规划、竞品研究与选题生成。基于 Agent Skills 开放标准的三层架构：编排器路由请求，上下文收集频道定位并加载对应模板，质量门校验输出。无需 API 凭据即可手动输入数据运行；可选接入 YouTube Data API、DataForSEO MCP 与 NanoBanana MCP。",
+  "highlights": [
+   "14 个命令覆盖审计、SEO、脚本、日历、变现、竞品等环节",
+   "三层层级：编排器路由、频道类型模板加载、质量门校验",
+   "无凭据时可手动输入数据运行；可选 MCP 提供实时关键词与缩略图生成",
+   "39 个文件、9 份参考指南与 9 类频道模板"
+  ],
+  "use_cases": [
+   "给现有频道做健康审计并获取优先改进项",
+   "为一条视频生成标题、描述、标签与章节的上传元数据包",
+   "规划月度内容日历与 Shorts 补充计划",
+   "做多平台内容分发（博客、LinkedIn、X、播客大纲）"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": "idea"
+ },
+ "eval": {
+  "target_user": "消费者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": true,
+   "lines": [
+    9
+   ]
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "Claude Code技能",
+   "内容创作",
+   "YouTube运营",
+   "SEO"
+  ],
+  "domain": "内容生成",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "anthropic"
+  ],
+  "scenario_tags_v2": [
+   "ai-writing"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L11: A comprehensive Claude Code skill for YouTube creators. Covers channel audits, video SEO, retention-engineered scripts, ",
+   "L17: claude-youtube turns Claude Code into a YouTube growth consultant. Instead of generic advice, every recommendation is gr"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2027-01-02",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

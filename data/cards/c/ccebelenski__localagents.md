@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ccebelenski/localagents) · 个人维护
 
-**把 Claude Code 编码代理的杂活委派给本地模型的 MCP 服务器**
+**MCP server：把编码 agent 任务分派给本地模型执行**
 
-以 MCP 服务器形式为 Claude Code 或 OpenCode 提供 run_agent 工具：每次调用在工作树中启动一个无头代理会话，其 API 流量指向用户自建的 llama.cpp、vLLM、Strata、Basalt 或 Maya 服务器，协调模型写任务简报并检查结果，本地模型执行工作。内置 shim 层抹平各本地服务器差异并记录每次请求，结果存入 SQLite 供事后读取；附带 Web 监视器查看服务器与任务状态，含状态栏与子代理配置。要求 Python 3.12+、uv 及可用的本地推理服务器。
+为 Claude Code 或 OpenCode 提供 run_agent 工具的 MCP server：每次调用在本地工作树启动一个无头 agent 会话，其 API 流量指向用户自建的 llama.cpp、vLLM、Strata、Basalt 或 Maya 服务器；协调模型撰写任务简报并核验结果，本地模型执行具体工作。内置 shim 层记录请求并抹平各本地服务器差异（含上下文溢出），所有结果写入 SQLite 数据库，附带 Web monitor 展示服务器与任务状态。依赖 Python 3.12+ 与 uv。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 为 Claude Code / OpenCode 提供 run_agent MCP 工具，委派任务到本地模型
-- 读取各服务器真实上下文窗口与槽位占用，含 /v1/models、/props、/slots、/metrics 探测
-- shim 层记录全部请求并处理上下文溢出等本地服务器差异，结果存入 SQLite
-- Web 监视器与状态栏展示任务、缓存命中与吞吐数据
+- 将 Claude Code / OpenCode 的 agent 会话流量转发到本地推理服务器
+- 每次调用读取服务器实际上下文窗口与 slot 占用状态
+- shim 层记录全部请求并处理各后端行为差异
+- SQLite 记录任务结果，附带 Web monitor 与 status line
 
 ## 适用场景
 
-- 让本地大模型承担编码代理的子任务，减少付费 token 消耗
-- 两个本地代理按约定接口并行构建包的两部分
-- 在自有 GPU 硬件上运行代理任务并监控服务器状态
+- 用本地模型承担编码 agent 的日常修改与测试任务
+- 让两个本地 agent 按约定接口并行构建包的两部分
+- 通过 Web monitor 观察本地推理服务器与在跑任务的状态
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: localagents is an MCP server that gives Claude Code or OpenCode a `run_agent` tool. Each
 > L7: default or an OpenCode one, except its API traffic goes to a llama.cpp, vLLM, Strata,
-> L31: servers do differently, context overflows included (what the shim does). Every result is recorded in one SQLite
+> L165: `/v1/chat/completions` for OpenCode jobs. llama.cpp, Strata, Basalt, Maya and vLLM serve both. Beyond that, what l
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `505604062f92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e3e25a340f60` · [字段定义](../../DATASET.md)*

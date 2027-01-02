@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sentdm-examples/ai-voice-receptionist) · [官网](https://docs.sent.dm) · 组织维护
 
-**小商户的 AI 电话前台：接听来电、预约并短信确认**
+**物业夜间 AI 语音接待员：接听租户电话、建工单并短信回执**
 
-基于 Sent 语音服务的 Python 电话接待应用：Sent 负责语音转文字与文字转语音，由用户自选的语言模型驱动对话，预约时段通过读取真实日历的工具返回，营业时间、最短提前量、每号码一约等业务规则在代码中强制校验。支持 Render/Docker 常驻模式与 Vercel Serverless 模式，共用同一套代码；含管理页面（通话记录、预约状态、就绪检查）与浏览器直接呼叫功能。需要 Sent 账号与语言模型 API key。
+面向物业管理方的下班后维修热线示例应用：租户拨打 Sent 绑定号码后，Sent 负责语音转文字与文字转语音，由用户自选的语言模型驱动对话，应用在代码中强制执行安全与分诊规则（四个安全问题、紧急转接、重复工单合并、每号码频次上限）。支持常驻模式（Render/Docker）与 Serverless 模式（Vercel）两种部署方式，附管理页面、通话记录与 Webhook 事件处理。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Sent Voice Agents SDK 对接：WebSocket 常驻连接或 Vercel Serverless 每呼连接两种模式
-- LLM 只产出对话，业务规则（时段、营业时间、防重复预约）由代码工具强制执行
-- 预约后经 Sent API 发送幂键短信确认，失败可管理页重发
-- doctor 就绪检查与浏览器麦克风呼叫，无需电话即可试听
+- Sent 承担 STT/TTS，语言模型驱动对话，安全规则在代码中强制执行
+- 四种安全问题优先询问，任一为是即紧急转接值班电话
+- 支持常驻（Render/Docker）与 Serverless（Vercel）两种部署模式
+- 带管理页面：工单状态流转、通话记录、留言管理
 
 ## 适用场景
 
-- 诊所或小店面无人接电话时自动应答并完成预约
-- 防止电话机器人编造可预约时段
-- 为通话预约系统加上短信确认与通话转写记录
+- 为物业管理处搭建下班后维修报修热线
+- 租户来电自动生成工单并以短信发送工单号
+- 燃气/火灾等紧急情况自动转接值班人员
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: This repository is a phone receptionist for a small business. It answers calls to a Sent number, finds out what the 
-> L61: The app speaks the Sent voice protocol in one of two ways. Always on, it holds one WebSocket open to Sent. Serverle
-> L116: |Language model|Anthropic Messages API or any OpenAI compatible endpoint, over `httpx`|
+> L5: An after hours maintenance line for property managers. A tenant calls a Sent number. The assistant says it is an AI,
+> L70: Stack: Python 3.12 with one asyncio loop, FastAPI and uvicorn, static HTML with plain JavaScript modules, `sentdm-v
+> L1: AI voice receptionist: an after hours maintenance line that triages tenant calls, logs a work order and texts the ti
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6fa0101ed98e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `b54aa8358bc0` · [字段定义](../../DATASET.md)*

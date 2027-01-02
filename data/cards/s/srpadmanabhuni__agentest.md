@@ -2,9 +2,9 @@
 
 ⭐ 141 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/srpadmanabhuni/agentest) · [官网](https://srpadmanabhuni.github.io/agentest/) · 个人维护
 
-**AI Agent 行为的离线确定性测试插件：从录制 trace 核验真实行为**
+**给 AI Agent 开发者的离线确定性测试框架（pytest 插件）**
 
-以 pytest 插件与 CLI 形式提供的 AI agent 评测框架：对录制的 OpenTelemetry GenAI trace、A2A AgentCard 与 MCP 工具清单运行规则化检查，覆盖无依据的成功声明、未授权工具调用、提示注入与 PII 泄露，全程离线、无 LLM judge、无需 API key，每次判定结果一致。内置 refill 与购物 agent 演示样例，提供 GitHub Action 在 CI 中作为门禁（检查失败即退出码 1）。需 Python 3.11+，pytest 需另行安装。
+以 pytest 插件形式提供的 Agent 测试工具：读取记录的 agent 追踪（OpenTelemetry GenAI、A2A AgentCard、MCP 工具列表），运行基于规则的检查，检测虚报成功的"Done"声明、未授权工具调用、提示注入与 PII 泄露，每项检查返回 pass/fail/n/a 及证据。离线运行、无需 LLM 评审、无 API key、结果确定可复现；支持 CI 门禁（提供 GitHub Action）、浏览器版 playground 及 Hugging Face 上的检查清单数据集。需 Python 3.11+，pytest 需另行安装。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 基于录制 trace 的规则化检查，无 LLM judge、无 API 成本
-- 内置 demo 样例（refill 购药助手、购物 agent），无需克隆仓库即可体验
-- 提供 LangGraph/LangChain、OpenAI Agents SDK、CrewAI、Google ADK 的录制与判定示例
-- GitHub Action 一行接入 CI 门禁，并提供 MCP server 供编码 agent 检查 trace
+- 基于规则的离线检查：虚报成功、未授权工具调用、提示注入、PII 泄露
+- 无需 LLM 评审，输出确定可复现，适合 CI 门禁
+- 支持从 LangGraph/LangChain、OpenAI Agents SDK、CrewAI、Google ADK 的记录导入
+- 提供 pytest 插件、CLI（agentest std/demo/import）与 MCP server
 
 ## 适用场景
 
-- 在 CI 中对 agent trace 做回归检测，拦截虚假的 "Done" 声明
-- 检测 agent 的未授权工具调用与提示注入行为
-- 审计 agent 回复中的 PII 泄露
-- 对 LangGraph/CrewAI/OpenAI Agents SDK 等框架的运行记录做离线判定
+- 在 CI 中对 agent 追踪跑确定性检查并阻断回归
+- 检测 agent 虚报"Done"或未经授权调用工具
+- 测试 LangGraph/CrewAI/OpenAI Agents SDK 等框架编写的 agent
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L36: agentest (agentest-ai on PyPI) is an open-source, offline, deterministic evaluation framework for AI agents. Built 
 > L76: **Test what your agent did, not what it said.** agentest is an open-source (Apache-2.0) pytest plugin that checks w
-> L199: Most agent evals I tried needed an LLM grader or a specific framework. I wanted something I could run in CI like a
+> L95: Install (Python 3.11 or newer). pytest then loads the agentest plugin by itself; there is nothing to enable. pytest
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8a476300f430` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ef3722cf31aa` · [字段定义](../../DATASET.md)*

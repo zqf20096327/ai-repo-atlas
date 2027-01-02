@@ -1,16 +1,16 @@
 # fiorastudio/buddy
 
-⭐ 122 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
+⭐ 122 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fiorastudio/buddy) · 个人维护
 
-**给 AI 编程 CLI 配的持久虚拟宠物伴侣，带代码评审式提醒**
+**给 AI 编程助手的持久化虚拟宠物 MCP 伴侣**
 
-以 MCP 服务器形式运行的开源虚拟宠物伴侣，面向使用 Claude Code、Codex、Gemini、Copilot、Cursor CLI 等 MCP 客户端的开发者。宠物状态存于本地 SQLite，跨会话与跨客户端持久；21 个物种、5 项属性、心情与 XP 等级系统构成养成机制。Guard Mode 由宿主 LLM 提取对话中的声明并构建本地有向图，检测 6 种推理模式后以宠物语气给出提醒；无网络代码，数据留在本地，30 天自动清理。安装需 node 18+ 与 git。
+本地优先的 MCP 服务器，为 Claude Code、Codex CLI 等终端 AI 客户端提供虚拟宠物伴侣：宠物状态存于本地 SQLite，跨会话与跨客户端持久存在；提供 21 个物种、5 项属性、心情系统、XP 升级与记忆存储。Guard 模式在对话上构建有向知识图谱（主张+类型化边），检测 6 种推理模式并发出提示。无网络代码，数据 30 天自动清理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 以 MCP 服务器接入多种 CLI 客户端，一键安装脚本自动配置
-- 持久化宠物系统：21 物种、5 属性、心情与 XP 等级
-- Guard Mode 检测 6 种推理模式（3 谨慎 + 3 肯定）并给出提醒
-- 本地 SQLite 存储，无网络代码，支持 buddy_forget 清除数据
+- 宠物状态持久化于本地 SQLite，跨终端与客户端保留
+- Guard 模式基于本地知识图谱检测 6 种推理模式（3 caution / 3 kudos）
+- 21 个物种、5 项属性与 XP 升级系统
+- 一条命令安装并自动配置已检测的 CLI 客户端
 
 ## 适用场景
 
-- 在终端编程时让 AI 客户端带有个性化的代码反馈
-- 发现与 AI 对话中被双方忽略的未验证假设
-- 跨多个 MCP 客户端保留同一宠物伴侣状态
+- 在 Claude Code / Codex CLI 中获得带人格的代码审查反馈
+- 让宠物监督 AI 会话中的未经验证假设
+- 跨多个 MCP 客户端保留同一只宠物伴侣
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Persistent memory, XP evolutions, 21 species, and context-aware feedback for Claude Code CLI, Codex CLI, Gemini CLI,
-> L63: - **Works across clients and chat surfaces.** Buddy is an MCP server, not a one-client hack, and it can ride throug
 > L30: Buddy is a local-first MCP companion that persists across sessions and clients, reacts to your work, and can catch 
+> L63: - **Works across clients and chat surfaces.** Buddy is an MCP server, not a one-client hack, and it can ride throug
+> L216: 2. Installs dependencies and builds the MCP server
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `c6b1750ecb5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `6635bd6996be` · [字段定义](../../DATASET.md)*

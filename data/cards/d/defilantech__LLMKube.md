@@ -2,9 +2,9 @@
 
 ⭐ 286 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/defilantech/LLMKube) · [官网](https://llmkube.com) · 组织维护
 
-**面向平台/AIOps 团队的自托管 LLM 推理 Kubernetes operator**
+**跨异构 GPU 集群自托管 LLM 推理的 Kubernetes operator**
 
-LLMKube 是一个 Kubernetes operator，通过 Model 与 InferenceService 两个 CRD 声明式管理自托管 LLM 推理：处理模型下载、缓存、GPU 调度、健康检查、扩缩容并暴露 OpenAI 兼容 API。支持 NVIDIA CUDA、AMD Vulkan、Intel 与 Apple Silicon Metal 的异构集群，Metal Agent 以原生 macOS 进程运行 llama-server 等引擎获取 Metal GPU 访问。ModelRouter 提供本地与外部 provider 间的 fail-closed 策略路由。CRD 均为 v1alpha1，字段可能在次版本间变更。
+以 Kubernetes operator 形式管理自托管 LLM 推理：用户定义 Model 与 InferenceService 两个 CRD，operator 处理模型下载、缓存、GPU 调度、健康检查、扩缩容并暴露 OpenAI 兼容 API。支持 NVIDIA CUDA、AMD Vulkan、Intel 与 Apple Silicon Metal 混合集群；Metal Agent 以原生 macOS 进程运行 llama-server/mlx-server/vllm-swift 以访问 Metal GPU；ModelRouter 提供本地与外部提供商间的 fail-closed 策略路由。CRD 均为 v1alpha1，pre-1.0，字段可能在小版本间变更。面向平台与 AI-ops 团队的本地/离线部署。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ LLMKube 是一个 Kubernetes operator，通过 Model 与 InferenceService 两个
 
 ## 能力要点
 
-- 单一 operator 管理含 NVIDIA/AMD(Vulkan)/Intel/Apple Silicon 的异构 GPU 集群
-- Metal Agent 以原生 macOS 进程运行 llama-server/mlx-server/vllm-swift 并注册回集群
-- ModelRouter 提供带 pii/phi fail-closed 语义的本地/云端策略路由
-- OpenAI 兼容端点，支持多 GPU 分片与模型缓存 PVC
+- 异构集群统一编排：NVIDIA、AMD (Vulkan)、Intel、Apple Silicon 共用同一套 CRD
+- Metal Agent 以原生 macOS 进程运行 llama-server/mlx-server/vllm-swift，获得完整 Metal GPU 访问
+- ModelRouter 提供本地与 Anthropic/OpenAI/LiteLLM 间的 fail-closed 策略路由与 pii/phi 分级
+- 多 GPU 分片、模型缓存 PVC 与 OpenAI 兼容流式端点
 
 ## 适用场景
 
-- 在本地机房混合 GPU 硬件上自托管推理，控制成本与数据隐私
-- air-gapped 环境下用 Kubernetes 统一编排 LLM 推理
-- 让 agent 在本地模型与 Claude/GPT 之间按策略选择性路由请求
-- 把 Mac Studio 的 Metal GPU 纳入 Kubernetes 推理集群
+- 在本地/离线混合硬件集群上编排 LLM 推理服务
+- 让 Mac Studio 与 Linux NVIDIA 节点组成一个受管集群
+- 对标注 pii/phi 的请求强制路由到本地后端，禁止落回云端
+- 用 Kubernetes YAML 管理模型部署、扩缩容与版本
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ LLMKube 是一个 Kubernetes operator，通过 Model 与 InferenceService 两个
 ## 证据(README 行号)
 
 > L5:  ### The Kubernetes operator for self-hosted LLM inference
+> L9:  Three things no other Kubernetes LLM operator combines: Apple Silicon inference as **native macOS processes, not co
 > L55: **LLMKube is a Kubernetes operator that turns LLM deployment into a two-resource YAML problem.** Define a `Model` a
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7c50364f90eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `10bf65086145` · [字段定义](../../DATASET.md)*

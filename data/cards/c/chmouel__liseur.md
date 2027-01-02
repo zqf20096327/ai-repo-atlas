@@ -2,9 +2,9 @@
 
 ⭐ 323 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/chmouel/liseur) · [官网](https://f-droid.org/en/packages/com.chmouel.liseur/) · 个人维护
 
-**安卓开源 EPUB 阅读器与远程书库客户端，支持有声书同步**
+**开源 Android 电子书阅读器与远程书库客户端，支持有声书跟读**
 
-Liseur 是面向 Android 的开源电子书阅读器与有声书播放器，同一本书可在阅读与收听间切换且不丢进度。支持从手机本地、calibre-web、Komga、BookOrbit、liseur-sync 或任意 OPDS 目录取书，并同步阅读位置到句子级；liseur-sync 可将书与有声书配对，朗读时逐句高亮。提供阅读伴侣问答、词典、生词卡（可导出 Anki）、翻译与 Focus Reading 逐句模式。分发渠道为 Google Play、F-Droid 与 GitHub Releases，构建说明见 DEVELOPER.md。
+面向 Android 的开源电子书阅读器与有声书播放器，使用 Kotlin/Jetpack Compose 开发。支持内嵌或通过 liseur-sync 配对的有声书，阅读与朗读可同步高亮并随时切换。书源涵盖本地、calibre-web、Komga、BookOrbit、liseur-sync 及任意 OPDS 目录，阅读进度可跨设备同步。提供词典查询、生词卡与 Anki 导出、翻译、朗读、逐句专注阅读；阅读伴读角色仅基于已读内容回答问题。无广告无账号，Google Play 版含可选统计上报，F-Droid/GitHub 版仅在用户请求时上报崩溃。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Liseur 是面向 Android 的开源电子书阅读器与有声书播放器，同�
 
 ## 能力要点
 
-- EPUB 阅读与有声书播放可切换，朗读时逐句高亮同步
-- 对接 calibre-web、Komga、BookOrbit、liseur-sync 与任意 OPDS 目录
-- 生词列表生成测验并可发送到 Anki
-- Google Drive 同步与 Hardcover 记录仅限 Play 版
+- 有声书与 EPUB 同步高亮跟读，阅读/收听位置互通
+- 支持 calibre-web、Komga、BookOrbit、OPDS 等远程书源与进度同步
+- 生词收藏、测验及导出 Anki 卡片
+- 阅读伴读角色仅引用已读内容回答，避免剧透
 
 ## 适用场景
 
-- 在安卓设备上管理并阅读 EPUB 电子书
-- 为电子书配对有声书进行边听边读
-- 通过 calibre-web/OPDS 自托管书库同步阅读进度
-- 阅读外文书时查词、翻译并积累生词卡
+- 在手机上阅读 EPUB 并跨设备同步进度
+- 边听有声书边跟读文本
+- 将 calibre-web/OPDS 书库作为移动端阅读前端
+- 读外文书时查词、翻译并积累生词卡
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+ · 领域:阅读/消费级工具
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `90aee7c3214d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `b39bd1c9fdc9` · [字段定义](../../DATASET.md)*

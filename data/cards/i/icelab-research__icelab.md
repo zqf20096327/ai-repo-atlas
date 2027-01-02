@@ -2,15 +2,15 @@
 
 ⭐ 25 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/icelab-research/icelab) · [官网](https://icelab.sh) · 组织维护
 
-**通过统一 API 让视频可搜索的服务配套 SDK 与文档库**
+**视频内容搜索 API：接入后即可用文本检索视频片段**
 
-该仓库本身不包含模型或搜索实现，而是 Ice Lab 视频搜索 API 的配套资料库：提供多语言 SDK（TypeScript/Python/Go/Rust/Java/Kotlin/Elixir，C++ 为源码形式）、`icelab` CLI 与 MCP server、示例应用与托管文档。用户通过 ingest 命令上传视频、用自然语言搜索并导出片段，API 密钥经 `.env` 配置。面向需要接入该服务的开发者与编码 agent 用户。
+Ice Lab 提供视频媒体摄入与检索的托管 API，本仓库承载其多语言 SDK、文档与示例应用。提供 CLI 工具与 MCP server，可通过一条命令在 Claude Code、Cursor 等编码代理中注册；支持 brew/npm 安装 CLI，TypeScript、Python、Go、Rust、Java、Kotlin、Elixir 七种语言的 SDK 包以及仅源码分发的 C++ helper。使用需配置 API key，检索结果可导出时间戳镜头列表与片段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 提供 7 种语言的官方 SDK 及 C++ 源码辅助库
-- CLI 支持 ingest、自然语言搜索并导出视频片段
-- `icelab mcp` 一条命令注册到多个编码 agent
-- 提供 `llms.txt` 与 SKILL.md 等 agent 可读文档
+- CLI 支持摄入视频、按文本搜索并导出片段（ingest/search 命令）
+- 一条命令向多个编码代理注册 MCP server
+- 七种语言的官方 SDK 包，C++ 提供源码 helper
+- 提供 llms.txt 与 SKILL.md 等 agent 可读文档
 
 ## 适用场景
 
-- 在自己的应用中集成视频内容搜索能力
-- 让编码 agent 通过 MCP 直接调用视频搜索 API
-- 参考示例应用学习 SDK 的同步/异步用法
+- 用自然语言在视频库中检索特定事件并导出对应片段
+- 为自己的应用集成视频搜索能力（各语言 SDK）
+- 让编码代理通过 MCP 直接调用视频搜索
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+ · 领域:视频检索/多媒体 API
 
 ## 证据(README 行号)
 
-> L7: This repository holds the SDKs, documentation, and example apps for ingesting
-> L9: `icelab` CLI & MCP server.
+> L5: Ice Lab makes your videos searchable through one API.
 > L30: Run `icelab mcp` to sign in via your browser and register `icelab` in Claude Code, Codex, Gemini CLI, Cursor, Kimi 
+> L58: Use the Ice Lab SDK for your language to ingest media and search it. Follow
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `beeb85e083c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4ef83f5a9608` · [字段定义](../../DATASET.md)*

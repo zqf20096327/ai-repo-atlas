@@ -1,10 +1,10 @@
 # opencrust-org/opencrust
 
-⭐ 151 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/opencrust-org/opencrust) · 组织维护 · 中文 README
+⭐ 151 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/opencrust-org/opencrust) · 组织维护
 
-**单二进制的个人多 agent 助手平台，接入 9 个聊天渠道**
+**Rust 编写的多渠道个人 AI 助手运行时框架**
 
-用 Rust 编写的 AI agent 框架，编译为单个 16 MB 二进制文件，空闲内存 13 MB。功能覆盖多 agent 路由、跨会话自学习技能（Markdown SKILL.md，含 prompt 注入扫描与生命周期归档）、文档 RAG（SQLite + 向量/关键词混合检索）、MCP 服务器接入（Stdio/HTTP）以及 Telegram、Discord、Slack、WhatsApp、LINE、微信、iMessage、MQTT 共 9 个渠道接入。安全机制包括 AES-256-GCM 加密凭证库、默认认证、速率限制与 token 预算。
+以单个 16 MB 二进制提供的 AI agent 框架：将 LLM 助手接入 Telegram、Discord、Slack、WhatsApp、LINE、微信、iMessage、MQTT 等 9 种渠道，内置网关与 Web/Terminal 聊天界面。支持 15 家 LLM 提供商（含 Ollama/vLLM 本地运行时）、MCP 工具接入、文档 RAG（混合检索+引用）、Markdown 技能文件与跨会话自学习技能、多 agent 路由编排。安全机制含 AES-256-GCM 凭据加密、认证默认开启、注入检测与 token 预算。安装方式为安装脚本或 Rust 1.98+ 源码编译，另有预编译二进制。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 16 MB 单二进制，空闲内存 13 MB，凭证 AES-256-GCM 加密存储
-- 接入 Telegram/Discord/Slack/WhatsApp/LINE/微信/iMessage 等 9 个渠道
-- 自学习技能系统：重复工作流 5 次以上自动沉淀为技能，安装前做 prompt 注入扫描
-- 文档 RAG：!ingest 摄取 PDF/Markdown/CSV 等，混合检索并引用来源
+- 16 MB 单二进制，9 种消息渠道接入，空闲内存 13 MB
+- 支持 15 家 LLM 提供商与 Ollama/vLLM 本地模型
+- MCP 工具接入（Stdio/HTTP）与文档 RAG 自动引用
+- Markdown 技能文件、跨会话自学习与技能生命周期管理
 
 ## 适用场景
 
-- 在 Telegram/微信等聊天渠道上运行个人 AI 助手
-- 让 agent 摄取本地文档后引用内容回答问题
-- 定义多个命名 agent 并通过 handoff 工具互相转交任务
-- 安装社区技能并让 agent 跨会话沉淀自己的工作流
+- 在 Telegram/微信/Discord 等渠道部署个人 AI 助手
+- 接入本地 Ollama/vLLM 模型搭建私有助手
+- 通过 RAG 让助手回答自己文档中的问题
+- 定义多个命名 agent 并在它们之间路由任务
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `多智能体` `RAG` · 领域:Agent 开发
+`Agent 框架` `AI 助手` `聊天机器人` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  The secure, lightweight open-source AI agent framework.
 > L27: A single 16 MB binary that runs your AI agents across Telegram, Discord, Slack, WhatsApp, WhatsApp Web, LINE, WeCha
-> L177: ### Agent Runtime
+> L94: |**LLM providers**|15|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `842400d31ffb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `cb0addd211a0` · [字段定义](../../DATASET.md)*

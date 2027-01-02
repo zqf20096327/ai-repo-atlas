@@ -1,10 +1,10 @@
 # JK-Ai-Era/octopi
 
-⭐ 131 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/JK-Ai-Era/octopi) · [官网](https://octopi-agent.com/en/) · 个人维护 · 中文 README
+⭐ 131 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/JK-Ai-Era/octopi) · [官网](https://octopi-agent.com/en/) · 组织维护 · 中文 README
 
-**构建 AI 应用的 Agent 引擎：运行时、记忆与治理一体**
+**面向构建 AI 应用的开发者的 Agent 运行引擎**
 
-Octopi 是一个 agent 引擎组件，供开发者在之上构建 AI 产品，而非独立应用或编排 DSL。引擎负责会话持续性、SQLite 存储的记忆/认知/智慧基底、可检查的上下文管线、工具权限约束（effectPolicy）与运行监督；宿主应用保留身份边界（Principal/Intent/IAM）。Agent 以 Markdown 文件目录定义，可通过 CLI 向导初始化、TUI 聊天、headless 单次运行（带退出码契约）或 TypeScript 库嵌入；支持内置工具、宿主注册工具与 MCP 服务器接入。需要 Node.js ≥ 24。
+Octopi 是一个 agent 引擎组件，用于在其上构建 AI 产品，不是独立应用或编排 DSL。引擎负责运行时：会话连续性、基于 SQLite 的记忆基底（Memory/Cognition/Wisdom）、可检视的上下文管道、治理与监督；宿主应用保留 IAM 与身份边界。Agent 以 Markdown 文件目录定义，工具来自内置、宿主注册与 MCP 服务器。提供 CLI（init 向导、serve、chat、run、doctor）、Web 控制台与 TypeScript 库两条使用路径，支持个人/组织/多组织部署模式。需 Node.js ≥ 24。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Octopi 是一个 agent 引擎组件，供开发者在之上构建 AI 产品，�
 
 ## 能力要点
 
-- 会话持续性、记忆基底、治理与监督作为引擎内置运行时
-- Agent 以 Markdown 目录定义，人格与技能可 diff/版本化
-- octopi run 提供 headless 单次运行，退出码映射结果类别
-- 支持内置工具、agent.registerTool 与 MCP SDK 客户端三种工具来源
+- 会话连续性作为一等聚合，JSONL 持久化
+- SQLite 记忆基底与逐 token 可检视的上下文管道
+- 引擎内置治理与监督，含预算与行为异常区分
+- CLI/Web 双向导，支持 headless 单次运行并返回结构化退出码
 
 ## 适用场景
 
-- 在产品中嵌入带持久记忆与权限约束的 agent 运行时
-- 用 CI 脚本以 headless 方式执行 agent 任务并按退出码判断结果
-- 为组织或多组织部署搭建共享知识库的 agent 服务
+- 在自有产品中嵌入带持久会话与记忆的 agent 运行时
+- 在 CI 或脚本中以 headless 方式运行单次 agent 任务
+- 搭建个人或组织级、多组织隔离的 agent 部署
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Octopi 是一个 agent 引擎组件，供开发者在之上构建 AI 产品，�
 
 > L34: Octopi is an **agent engine** — a component you build AI-powered
 > L40: - **The engine keeps the runtime.** Session, Run, memory, context, tools,
+> L219: Tools arrive from three places: built-in harness tools, host-registered tools
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3e348e44ea1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9fc0df48a2a9` · [字段定义](../../DATASET.md)*

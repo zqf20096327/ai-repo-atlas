@@ -2,9 +2,9 @@
 
 ⭐ 7,213 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/open-multi-agent/open-multi-agent) · [官网](https://open-multi-agent.com/go/repo) · 组织维护 · 中文 README
 
-**自托管 TypeScript 多智能体运行时：审批门禁与可审计运行记录**
+**自托管 TypeScript 多智能体运行时：审批门、可验证运行记录**
 
-OMA 是一个自托管的 TypeScript 智能体运行时库，用于协调多个智能体、插入人工审批门禁、离线检查运行记录。提供三种执行模式：runAgent() 单智能体、runTasks() 显式流水线、runTeam() 由目标自动规划任务图。通过持久化存储实现重启后从已审批内容继续；运行日志记录模型输入、工具调用与结果，verifyRun() 离线校验一致性。无遥测、无托管控制面，支持本地模型与外部 egress 策略。需要 Node.js 22+。
+OMA 是一个以 npm 库形式提供的 TypeScript agent 运行时，提供 runAgent/runTasks/runTeam 三种执行模式，围绕多智能体协调、人工审批门、可离线校验的运行日志（journal/verifyRun）与治理结论检查构建。无遥测、无托管控制面，密钥与模型由使用方自管；任务调度覆盖顺序、重试与依赖，支持检查点恢复与 OpenTelemetry 可选适配。需要 Node.js 22+，面向需要在自有环境中运行并审计 agent 的组织与开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ OMA 是一个自托管的 TypeScript 智能体运行时库，用于协调多个�
 
 ## 能力要点
 
-- 持久化人工审批门禁，重启后可从已审批内容恢复
-- 运行日志记录模型输入/工具调用/结果，verifyRun() 离线校验
-- egress 策略（offline/allowlist），连接前强制检查
-- runTeam() 一次模型调用分解目标为任务图，确定性调度器执行
+- durable approvals：重启后可从已审批内容继续的持久化审批门
+- verifiable journal：记录模型输入、工具调用与结果，verifyRun() 离线一致性校验
+- runTeam() 将目标分解为任务图，确定性调度器执行，协调器不在运行中被咨询
+- 离线 Run Viewer 回放运行：任务 DAG、span 瀑布与逐任务证据
 
 ## 适用场景
 
-- 企业内部自托管智能体工作流并保留审计记录
-- 高风险工具调用前加入人工审批环节
-- 本地/离线环境运行多智能体协作任务
+- 企业内部自托管多智能体工作流并保留可审计运行记录
+- 在关键步骤（派发任务/调用工具）前加入人工审批
+- 在本地或国内模型上运行 agent 并执行出站策略控制
+- 将 PR 审查、安全分析等场景搭建为可编排的 agent 团队
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L4:  OMA (Open Multi-Agent) is a self-hosted TypeScript agent runtime for coordinating agents, adding human approval gat
-> L52: `runAgent()` runs a single agent, `runTasks()` executes an explicit pipeline, and `runTeam()` plans from a goal. Th
+> L71: - **Your keys, your models.** Built-in adapters for Anthropic, OpenAI, Azure OpenAI, Bedrock, Gemini, Grok, NVIDIA,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `e1987b48d50f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `16193507c792` · [字段定义](../../DATASET.md)*

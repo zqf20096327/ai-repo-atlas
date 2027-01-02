@@ -2,9 +2,9 @@
 
 ⭐ 25 · Java · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/nas200-timmy/HDSL-WEB) · 个人维护 · 中文 README
 
-**自托管者的多 Agent 网页面板：单容器统一管理十余种 AI agent**
+**单容器网页面板：同一处安装与管理多种 AI agent 实例**
 
-把桌面版启动器搬进浏览器的单容器面板：登录后创建实例并启动，在同一域名、端口与证书下使用各 agent 自己的网页或终端界面。支持 dsh、Kimi Code、OpenCode、Claude Web、Qwen Code 等十余个品牌实例，同品牌装一次多实例共用；每个实例有独立 home 与回环端口，终端经 WebSocket 就地打开并支持 detach 回放。另含聊天页、插件市场、GPU 转码、Minecraft 一键开服等功能；数据集中在 /data 卷。
+把桌面版 HDSL（Hello DeepSeek! Launcher）搬进浏览器的自托管面板：一个 JVM、一个端口（默认 3080）承载面板、REST、WebSocket 与各实例反向代理。以实例为单位隔离 HOME/工作区，网页模式与原生 TUI 共用同一份会话，终端以一次性 ticket 接入。另内置聊天页（多助手、流式输出）、HDSL Studio、转码、Minecraft 服务端（默认关）与插件市场。交付形态为 fat jar、Docker 镜像与 Windows 绿色 exe，运行需 JDK 17+ 或 Docker。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 十余种 agent 品牌实例同面板管理，装一次共用
-- 网页与原生 TUI 共用同一实例与会话，刷新只 detach 不中断
-- 单 JVM 单端口承载面板、REST、WebSocket 与实例反代，含 ACME 证书
-- 面板内置聊天页、原地终端、插件市场与 GPU 转码
+- 十余种 agent/工具品牌同面板管理，同一品牌装一次多实例共用
+- 网页模式与原生 TUI 共用同一 home 与会话记录，关窗只算 detach
+- 实例级隔离：独立 home、回环端口、一次性终端 ticket、双层密码
+- 证书自签/上传/ACME 自动续期，数据集中在 /data 单目录备份
 
 ## 适用场景
 
-- 在 NAS 或服务器上统一部署和管理多个 AI agent 实例
-- 通过浏览器远程使用各 agent 的网页与终端界面
-- homelab 单容器部署，一个端口一张证书对外暴露服务
+- 在 NAS 或服务器上集中托管多个 AI agent 实例
+- 通过浏览器和终端两种方式续做同一 agent 会话
+- 自托管环境统一管理端口、证书与备份数据
+- 搭建带转码与媒体播放的家庭服务器面板
 
 ## 场景标签
 
- · 领域:开发者工具/自托管面板
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L12: 打开网页 → 登录 → 建实例 → 点「启动」，在同一个域名、端口与证书下用 agent 自己的界面。除 dsh 外，
 > L87: |多 Agent 品牌|十几种 Agent 与创作工具同面板管理，装一次多实例共用|品牌|
-> L58: - **一个 JVM、一个端口**（默认 3080）：面板、REST、WebSocket、每个实例的反代全在同一个端口后面，同一张证书；外面再套 nginx/Caddy 也好配。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `ea8fe598170e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `d5b2b328dd74` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 89 · Swift · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/mebokihq/meboki) · [官网](https://meboki.com/) · 个人维护
 
-**macOS 本地隐私语法检查器：开源自托管 LLM 修正任意应用中的英文**
+**macOS 本地语法检查器：本地开源 LLM 修正任意应用中的文本**
 
-菜单栏应用，通过捆绑的 llama.cpp 服务器在 Apple Silicon Mac 上本地运行 Gemma 4 模型，借助 Accessibility 接口读取并修正任意应用文本框中的拼写与语法错误，文本不离开本机。支持 Apple Intelligence 设备端模型作为零下载选项，可选接入自有 OpenRouter/OpenAI key 的云端检查。提供打字即检、快捷键按需检查、下划线与弹出卡片式修正确认、逐应用开关。已知限制：不适用于 Google Docs 等画布编辑器，需应用暴露 Accessibility 文本。
+菜单栏 macOS 应用，通过 Accessibility 在系统任意文本框（含 Safari、Chrome、Gmail、Notion 等）中检查拼写与语法，以下划线标注并在卡片中应用修正。默认使用捆绑的 llama.cpp 服务器运行 Gemma 4 模型，下载后可离线工作；macOS 26+ 可改用 Apple 端上模型；亦可选配自带 OpenRouter/OpenAI key 的云通道（默认关闭）。文本不离开本机，无账号与遥测。源码 GPL-3.0，签名版应用 7 天试用后进入免费模式，部分功能需许可证。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 本地运行 Gemma 4（捆绑 llama.cpp server），离线可用，文本不上传
-- 支持任意应用的文本框，含 Safari/Chrome 与 Gmail、Notion、Obsidian 等网页编辑器
-- 支持英语（美/英）、德语、荷兰语、意大利语、西班牙语（beta）
-- 可选自有 OpenRouter/OpenAI key 的云端检查，默认关闭
+- 捆绑 llama.cpp 服务器运行 Gemma 4，下载后可离线检查
+- 通过 Accessibility 在任意应用的文本框中工作，支持⌃⌥G 按需检查
+- 支持 Apple 端上模型（macOS 26+）与自带 key 的 OpenRouter/OpenAI 云通道
+- 按应用设置 On/Casual/Off，支持英式/美式/加拿大英语及德荷意西语（beta）
 
 ## 适用场景
 
-- 在任意应用中写英文时获得本地隐私的语法修正
-- 无网络环境下离线检查文本
-- 对隐私敏感、不愿注册账号或发送遥测的用户
+- 在邮件、Slack、Notion 等任意应用中离线修正英文语法
+- 处理敏感文本时避免内容上传到云端
+- 在 8/16/32 GB 内存的 Mac 上按配置选择本地模型
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:文本校对/桌面工具
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a0663fd62043` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c4668918d8b3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
 
-**面向 AI agent 开发者的 Dynatrace 可观测性接入示例集**
+**面向开发者的 AI Agent 可观测性 OTel 埋点示例集**
 
-Dynatrace 官方维护的示例仓库，演示如何用 OpenTelemetry 或 OneAgent 为 AI agent 工作负载接入可观测性，覆盖运行时监控（工具调用、依赖、token 消耗、成本）、执行链路追踪调试、LLM 评估（faithfulness/PII/bias 等指标）与编码 agent 的零代码观测。每个 demo 通过 make install/run/request 三步运行，需 uv、make 与 Dynatrace 租户；目标读者为构建 AI 应用的开发者、平台/DevOps 工程师与 agent 框架使用者。
+Dynatrace 维护的示例仓库：演示如何为 AI Agent 工作负载接入 Dynatrace 可观测性，覆盖 SDK、Agent 框架与 AI 编码 Agent 三类演示，追踪 Agent 执行、工具调用、token 消耗与成本，并支持 LLM 评估（faithfulness、PII、偏见等）。遥测可经 OneAgent、OTel SDK 或 OTel Collector 上报。各示例统一用 make install/run/request 驱动，依赖 uv、make、Docker 与 Dynatrace 租户。面向构建 AI 应用与运维 AI 系统的开发者、平台工程师。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Dynatrace 官方维护的示例仓库，演示如何用 OpenTelemetry 或 OneAge
 
 ## 能力要点
 
-- 覆盖 20+ 模型 SDK 与 agent 框架的接入示例（OpenAI、Anthropic、LangChain、CrewAI 等）
-- 编码 agent（Claude Code、Cursor、Copilot 等）零代码接入观测
-- 内置 LLM 评估：faithfulness、PII 泄露、bias、上下文相关性等指标
-- 支持 OneAgent、OTel SDK 或 OTel Collector 三种遥测上送路径
+- 覆盖 18+ SDK、15+ Agent 框架、10 个 AI 编码 Agent 的演示矩阵
+- Agent 执行全链路追踪：prompt 流、工具调用、服务依赖
+- LLM 批量评估：faithfulness、PII 泄露、偏见、上下文相关性
+- AI 编码 Agent 零代码改动采集内置 OTel 信号
 
 ## 适用场景
 
-- 为自建 AI agent 接入运行时监控与成本追踪
-- 排查 agent 工作流中的调用链与依赖问题
-- 在 Dynatrace 租户内批量评估 agent 回答质量
-- 监控团队内编码 agent 的 token 消耗与工具使用情况
+- 为 AI Agent 应用接入生产级监控与成本追踪
+- 追踪和调试复杂 Agent 工作流的执行链路
+- 对 Agent 回答做规模化质量评估
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: This project demonstrates how to instrument AI agents with Dynatrace to gain observability into Agentic AI workloads
-> L33: Evaluate AI agent responses at scale with built-in evaluation criteria—assess faithfulness, PII leakage, bias, cont
-> L43: This repository is designed for:
+> L9: Telemetry can be shipped directly via OneAgent or the OpenTelemetry (OTel) SDK, or routed through an **OTel Collecto
+> L89: |Framework|SDK version|OneAgent|OpenInference|OpenTelemetry|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ef751e66abc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6424cbf0fab2` · [字段定义](../../DATASET.md)*

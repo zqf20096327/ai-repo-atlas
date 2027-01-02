@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ThomasLangbroek/frugal) · [官网](https://thomaslangbroek.github.io/frugal/) · 个人维护
 
-**Claude Code 成本优化路由插件：子任务分派到最便宜的可用模型**
+**Claude Code 成本优化路由插件：子任务分流到最低可用模型**
 
-作为 Claude Code 插件运行，由一个路由 skill、六个 agent 定义和两个 hooks 组成，无框架与运行时。机制：主模型按决策表把子任务路由到确定性工具或 Haiku/Sonnet/Opus 分层 worker，仅在验证失败时升级到更高层；SubagentStop hook 记录 jsonl 指标，生成按层成本与节省估算报告。限制：定价需手动维护，无合成评测框架，路由策略本质上是提示词级别、靠 hooks 强制执行。
+以 Claude Code 插件形式分发，由一个路由技能、六个 agent 定义和两个 hook 组成，无框架、无运行时、无 API key。主模型充当路由器，按决策表把子任务派给 Haiku/Sonnet/Opus 等不同档位的 agent，仅在校验失败时逐级升级；确定性命令（grep/jq/git/terraform）可解决的任务不调用模型。通过 SessionStart/UserPromptSubmit/PreToolUse/SubagentStop 四级 hook 做策略注入、内联探索预算、高价档位拦截与预算恒温器，并将每次 worker 运行记录为 jsonl 指标，用 /frugal:router-stats 生成分档成本与节省报告。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 五级执行阶梯：确定性工具→Haiku→Sonnet→Opus→主模型→Fable 升级上限
-- 验证优先的升级规则：有确定性检查则运行，worker 自报 ESCALATE 仅作参考
-- 三层强制机制：策略注入、内联探索预算、昂贵层 spawn 拦截
-- SubagentStop hook 记录逐次 jsonl 指标，/frugal:router-stats 输出成本与节省报告
+- 按任务类型路由到 Haiku/Sonnet/Opus 分档 agent，失败才逐级升级
+- 四级 hook 强制执行：策略注入、内联预算、高价档拦截、预算恒温器
+- 本地 jsonl 指标与 /frugal:router-stats 成本/节省报告，数据不出本机
+- 支持按项目路由规则与模型映射覆盖（.claude/routing-overrides.md、/frugal:models）
 
 ## 适用场景
 
-- 降低 Claude Code 长会话的 token 开销
-- 团队按预算上限控制每个会话的花费
-- 通过状态栏查看会话与累计节省金额
+- 降低 Claude Code 日常编码会话的 token 开销
+- 为团队统一铺开低成本的 agent 任务分流策略
+- 按会话预算控制支出并在超限前收到告警
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dd49e0b6791c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d4a05c1bfe4c` · [字段定义](../../DATASET.md)*

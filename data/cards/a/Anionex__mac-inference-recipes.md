@@ -2,34 +2,34 @@
 
 ⭐ 55 · Metal · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Anionex/mac-inference-recipes) · 个人维护 · 中文 README
 
-**Apple Silicon 上本地运行 LLM 的配方与实测数据集**
+**给 Mac 用户的 Apple Silicon 大模型推理优化与实测数据集**
 
-面向 Mac（Apple Silicon）用户的本地推理配方仓库：为每个模型目录提供独立安装说明、运行脚本与测试数据，覆盖 Qwen4-35B-A3B（Hybrid Q4 MLX、Splash 后端）与 MiniCPM-o 5.5（llama.cpp-omni、Metal 后端）两类用例，并给出 M5 Pro 48 GB 上的吞吐与延迟实测口径。仓库由 Anionex/qwen4-mac-recipes 原地更名而来，旧目录环境可沿用；自有代码采用 Apache-2.0，模型与上游引擎许可见各模型目录。
+anionex 个人维护的非官方项目，收录其在 Apple Silicon 上修改的推理引擎、量化方案与部署脚本，并为每个模型提供复现部署入口与实测数据，覆盖速度、内存、精度与模型行为维度。表中列出 Qwen4-35B-A3B（混合精度权重合并、推测解码、KV 缓存量化、按需加载）与 MiniCPM-o 5.5（Metal 全双工推理、MoE 权重映射、工具调用、WebUI 等实验）。自有代码采用 Apache-2.0，模型权重与第三方组件许可见各模型目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个模型目录含独立安装说明、运行脚本和测试数据
-- 提供 M5 Pro 48 GB 统一内存下的吞吐/延迟实测数据
-- 支持 MLX、Splash、llama.cpp-omni、Metal 多种后端
-- 支持本地 API、GGUF、读图、全双工语音等运行方式
+- Qwen4-35B-A3B：混合精度权重合并、DFlash2 推测解码、NVFP4 KV 缓存、Engram 按需加载
+- MiniCPM-o 5.5：Metal 全双工推理、MoE 权重映射、原生工具调用与 WebUI
+- 每个模型提供复现部署脚本与实测数据
+- 自有代码 Apache-2.0 许可
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上部署 Qwen4-35B-A3B 并启动本地 API
-- 用 llama.cpp-omni 与 Metal 在本机跑 MiniCPM-o 5.5 的语音与摄像头交互
-- 参考实测数据与统计口径选择合适的量化与后端方案
+- 在 Apple Silicon 上复现大模型推理的部署流程
+- 查看量化与引擎改动对速度、内存、精度的影响数据
+- 参考 Metal 全双工推理等引擎补丁方案
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Apple Silicon 本地推理配方与实测。每个模型目录都提供独立的安装说明、运行脚本和测试数据。点模型名开始部署，点实测看数据和测试条件。
-> L7: |Qwen4-35B-A3B|文本、读图、本地 API · Hybrid Q4 MLX、Splash 1.8.2、IncoAI DFlash2|单路 Decode 112.5 tok/s|
-> L8: |MiniCPM-o 5.5|全双工语音、摄像头、屏幕共享、工具调用 · 官方 Q4_K_M、llama.cpp-omni、Metal|纯文本 Decode 74.44 tok/s，开启工具调用后每秒输入单元的提交延迟 P95 为 
+> L8: **Apple Silicon 上的大模型推理优化与实测**。这是 anionex 个人维护的非官方项目。在这里可以找到我改过的引擎、量化方案和部署脚本，也可以用原始数据复核每次改动对速度、内存、精度和模型行为的影响。
+> L10: |模型|主要工作|复现|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e38ab03a32fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `cb2dbbc57270` · [字段定义](../../DATASET.md)*

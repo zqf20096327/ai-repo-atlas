@@ -1,10 +1,10 @@
 # awesome-deepseekharness/awesome-deepseek-harness
 
-⭐ 61 · JavaScript · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 组织维护 · 中文 README
+⭐ 61 · JavaScript · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 中文 README
 
-**DeepSeek Harness (dsh) 社区维护的插件/工具/技能双语目录**
+**DeepSeek Harness (dsh) 插件、工具与技能的社区精选目录**
 
-由社区维护的 DeepSeek Harness（dsh）插件目录，声明为独立项目而非 DeepSeek 官方产品。收录插件市场、视觉、浏览器、记忆、Web UI 等类别的仓库条目，附星级与描述；提供可搜索目录网站及 catalog.json、llms.txt 结构化数据。条目以 dsh-plugin 主题标签组织便于发布者提交。README 提示 dsh 处于 Developer Preview，API 与插件契约可能变更，安装与兼容细节需查看原始仓库。
+社区维护的 DeepSeek Harness（dsh）生态目录，收录插件市场、视觉能力、浏览器集成、记忆系统、Web UI 与桌面宠物等类别的项目条目，每条附描述、星数与仓库链接；提供可搜索的双语网站及 catalog.json、llms.txt 结构化数据。安装方式为按条目使用 `dsh plugin` 命令到原仓库安装。声明为独立社区项目，非 DeepSeek 官方产品，并提示 dsh 处于 Developer Preview，API 与插件契约可能变更。
 
 ## 筛选速览
 
@@ -16,23 +16,24 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可搜索双语目录站点，附 catalog.json 与 llms.txt 结构化数据
-- 按插件市场、视觉、Web/浏览器、记忆、Web UI 等类别组织条目
-- 插件发布统一使用 dsh-plugin 主题标签收录
+- 按市场发现、视觉、浏览器、记忆、Web UI 等类别组织的插件条目表
+- 提供 catalog.json 与 llms.txt 结构化数据访问
+- 双语（English | 中文）可搜索目录网站
+- 以 `dsh-plugin` topic 标签支持插件发布者被发现
 
 ## 适用场景
 
-- 为 dsh agent 查找和比较可用插件
-- 发布 dsh 插件后提交到目录以增加曝光
-- 了解 dsh 插件生态的类别分布
+- 为 dsh agent harness 查找和比较可用插件
+- 发布 dsh 插件后通过该目录提升曝光
+- 浏览 agent 记忆、视觉、浏览器集成等生态项目
 
 ## 场景标签
 
-`精选清单` `编码 Agent` · 领域:编码与开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `4d358eefca19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `1fc331e3ff93` · [字段定义](../../DATASET.md)*

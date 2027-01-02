@@ -2,9 +2,9 @@
 
 ⭐ 124 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/DeepGym/deepgym) · [官网](https://deepgym.io) · 组织维护
 
-**为团队构建可验证奖励的 RL 训练/评测环境库**
+**为团队构建可验证奖励的 RL 环境库与 QA 审查工具**
 
-Python 库与命令行工具，用于把自有任务构建为带 0-1 评分 grader 的 RL 环境（gym）：支持由 Claude Code/Codex 从仓库历史生成环境、训练前用 QA 门检查 grader（参考解必须通过、空答案/作弊答案/损坏版本必须失败）、在本地容器或云端沙箱中隔离运行模型与 agent、逐步记录 trace（含 token 用量与成本），并将环境导出为 verl、TRL、OpenRLHF、Axolotl 的奖励函数及 Harbor 任务格式。许可为 PolyForm Noncommercial。
+DeepGym 是 Python 库与命令行工具，用于从自有任务构建强化学习环境（gym：任务+0到1评分器+参考解），训练前通过 QA 门检查评分器：参考解必须通过，空答案、作弊答案与参考解的破损变体必须失败。支持单答案、多轮 agent 会话与桌面任务三类 gym，可用 Claude Code 从仓库历史自动生成初始版本，在沙箱中隔离运行模型与 agent，逐步记录 token 用量与评分轨迹，并以奖励函数形式导出给 verl、TRL、OpenRLHF、Axolotl。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Python 库与命令行工具，用于把自有任务构建为带 0-1 评分 grad
 
 ## 能力要点
 
-- 训练前 QA 门：参考解、空答案、作弊答案、mutant 版本逐一校验 grader
-- 沙箱隔离运行（Docker/e2b/modal/Daytona），grader 与模型代码分离
-- 逐步 trace 记录，含 token 用量、判定与成本，支持 Parquet 导出
-- 环境可导出为 verl/TRL/OpenRLHF/Axolotl 奖励函数与 Harbor 任务格式
+- QA 门：参考解通过、空答案/作弊答案/破损变体必须失败，支持 --mutants 变异测试
+- 支持 Claude Code 或 Codex 从仓库历史生成 gym 初版
+- 沙箱隔离运行（本机 Docker 或 e2b/modal 云沙箱），评分器与模型代码分离
+- 轨迹导出为训练数据，gym 作为 verl/TRL/OpenRLHF/Axolotl 的奖励函数
 
 ## 适用场景
 
-- 把自有任务和代码仓库变成可训练的 RL 环境
-- 训练前检验奖励函数是否会被捷径钻空
-- 记录并审查 agent 在环境中的逐步行为与成本
+- 训练前审查自建 RL 环境的评分器是否可被作弊
+- 从自己的代码仓库历史构建代码修复类训练任务
+- 测量任务难度并记录 agent 的逐步执行轨迹
+- 为 verl/TRL/OpenRLHF 等训练框架提供可验证奖励函数
 
 ## 场景标签
 
-`模型评测` `强化学习` · 领域:评测与运维
+`强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L11: DeepGym is a Python library and command-line tool for teams that build reinforcement
 > L32: - Exports traces for training and evaluation, and provides gyms as reward functions for
-> L196: A policy learns whatever the grader pays for, shortcuts included. Before you train on a
+> L33:  verl, TRL, OpenRLHF and Axolotl.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a491ab6046a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7023c4002b7f` · [字段定义](../../DATASET.md)*

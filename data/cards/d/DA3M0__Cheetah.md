@@ -2,9 +2,9 @@
 
 ⭐ 66 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/DA3M0/Cheetah) · 个人维护
 
-**本地 LLM 推理引擎：CLI 与 OpenAI 兼容网关**
+**Rust 本地 LLM 推理引擎：提供 CLI 与 OpenAI 兼容 API**
 
-Rust/C 编写的本地语言模型推理工具，以 CLI 和 OpenAI 兼容 API 网关两种形态提供。运行 Safetensors 格式的 decoder 模型（不支持 GGUF），CPU 原生后端基于 mmap BF16 权重与 AVX2 SIMD，Vulkan 后端面向 GPU；核心机制为 Ant 分层内存——按张量在 VRAM/RAM/Disk 间分页驻留。提供 /v1/chat/completions（SSE 流式、工具调用、API key）、双向 MCP 集成、JSON 结构化输出与图像输入（LLaVA-OneVision，需 image feature）。安装走 shell 安装脚本或源码编译，Windows 尚无安装器。
+用 Rust 和 C 编写的本地语言模型推理引擎，运行 Safetensors 解码器模型。核心机制包括 Ant 分层内存（页级 VRAM/RAM/Disk 驻留控制）、原生 CPU 与 Vulkan 双后端（Metal 见主题标签）、运行时 Q8/Q4 量化、int8 KV 缓存、投机解码与 MCP 双向支持（serve 内置 MCP server，CLI 可作为 MCP client 调用外部工具）。提供 OpenAI 兼容 /v1/chat/completions 端点（SSE 流式、工具调用、API key、JSON 结构化输出）。面向构建 agent 与边缘计算场景的开发者。Windows 无安装器，需源码构建。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Rust/C 编写的本地语言模型推理工具，以 CLI 和 OpenAI 兼容 API �
 
 ## 能力要点
 
-- Ant 分层内存：按张量控制 VRAM/RAM/Disk 驻留页
-- OpenAI 兼容 API：SSE 流式、工具调用、API key
-- 双向 MCP：serve 内置 MCP server，CLI 可作 MCP client 调用工具
-- 支持 JSON 结构化输出与图像输入（image feature）
+- Ant 分层内存：按张量做页级 VRAM/RAM/Disk 驻留控制
+- OpenAI 兼容 API（SSE 流式、工具调用、JSON mode）
+- MCP 双向：内置 server，CLI 亦可作 client 接入 MCP 工具
+- 原生 CPU（AVX2）与 Vulkan 两个后端，运行时 Q8/Q4 量化
 
 ## 适用场景
 
-- 在没有外部 GPU 依赖的本地环境运行中小模型推理
-- 为本机 Agent 提供 OpenAI 兼容端点与 MCP 工具调用
-- 在低内存设备上通过分层内存策略加载较大模型
+- 在本地机器上运行开源模型做推理
+- 为 agent 应用提供 OpenAI 兼容的本地推理端点
+- 显存受限设备上通过分层内存与量化运行模型
+- 通过 MCP 协议让模型调用本地工具
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5992ad177e99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d02719a2c9f6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 137 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
-**开源自托管社媒监听：LLM 过滤帖子并推送匹配**
+**自托管的开源社交监听：用 LLM 过滤平台讨论并推送匹配**
 
-自托管社交监听服务器，聚合 Reddit、Hacker News、RSS/Atom、X/Twitter、YouTube、Product Hunt 等来源为 Feed，用户用自然语言描述相关标准，由自选 LLM（本地或 OpenAI 兼容 API）对新帖打分，匹配项经 semantic_filter 门控的 action chain 投递到 webhook、OpenBower 或日志，每步执行留有审计记录。一条脚本命令部署为 Docker 服务，附带 magpie CLI、REST API 与遥测开关。适合需要盯社区讨论的产品与社区运营者。
+从 Reddit、Hacker News、RSS/Atom、X/Twitter、YouTube、Product Hunt 拉取帖子，用户用自然语言描述关注点，由自选 LLM（本地 Ollama/vLLM/LM Studio 或任意 OpenAI 兼容 API）对每条新帖打分，匹配项经 webhook、Slack、OpenBower 或日志即时或摘要投递。以 Feed+Watch 的动作链组织，每步运行结果可审计。一条命令安装到 Linux 服务器或 Docker Desktop，Apache 2.0，含 ee/ 目录保留为未来商业功能。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 自然语言相关标准 + LLM 对新帖语义打分过滤
-- 支持本地（Ollama/vLLM/LM Studio/llama.cpp）或托管 OpenAI 兼容后端
-- action chain 投递：webhook、OpenBower、日志，支持 instant/digest 模式
-- 每步执行与投递均留审计记录，可查 Activity 页
+- 自然语言标准 + 自选 LLM 对新帖语义打分过滤
+- 支持 Reddit/HN/RSS/X/YouTube/Product Hunt 等来源
+- 动作链：semantic_filter 门槛 + webhook/Slack/OpenBower/日志投递
+- 每步运行与 webhook 调用均记录可审计
 
 ## 适用场景
 
-- 监控社区里关于自己产品的问题与抱怨并及时回应
-- 用本地模型在自有基础设施上过滤敏感讨论
-- 把匹配帖自动推送到 webhook 接入自有工作流
+- 监控社交媒体上关于我产品的讨论并及时回复
+- 用自己本地跑的模型让匹配数据留在自己的基础设施上
+- 把匹配的帖子自动推送到 Slack 频道或 webhook
 
 ## 场景标签
 
- · 领域:社媒监控/信息聚合
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `2c8422ca222c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `90e6aa78c9ba` · [字段定义](../../DATASET.md)*

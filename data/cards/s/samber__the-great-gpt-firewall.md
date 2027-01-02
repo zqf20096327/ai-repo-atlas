@@ -2,9 +2,9 @@
 
 ⭐ 102 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/samber/the-great-gpt-firewall) · 个人维护
 
-**汇总用 robots.txt 屏蔽 AI 爬虫的网站清单，按月更新**
+**robots.txt 限制 AI 爬虫/GPT 的网站策展清单**
 
-一份策展清单：收录使用 robots.txt 限制 AI Agent、AI 爬虫与 GPT 访问的网站，按新闻媒体、流媒体、音乐、社交媒体、学术出版等十余个类别组织，逐月扫描并标注通过/屏蔽/未知状态及占比。附 GPTBot 等 user-agent 的 robots.txt 规则示例与 Python 扫描脚本，可复现生成清单。声明仅供信息参考，征集补充网站、中文网站与新类别。
+收录使用 robots.txt 限制 AI Agent、AI 爬虫与 GPT 访问的网站清单，按新闻、流媒体、音乐、社交、学术、开发等约 12 个类别组织，每类给出扫描数量与放行/封锁/未知比例，并逐站标注国家与状态。清单每月更新（最新为 2027-01 批次）。提供 scrape.py 抓取脚本（Python venv + pip 安装依赖后运行）用于生成数据，README 声明仅为信息用途。面向需要了解各站点 AI 爬虫封锁策略的用户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按类别整理网站的 AI 爬虫屏蔽状态表并给出统计百分比
-- 提供 GPTBot 等 user-agent 的 robots.txt 规则示例
-- 提供 Python 扫描脚本（scrape.py）用于复现更新清单
-- 每月更新，开放 issue 征集贡献
+- 约 12 个类别、200+ 网站的封锁状态表（Passing/Blocked/Unknown 比例统计）
+- 每月更新的扫描批次（含 2027-01 更新）
+- 附 scrape.py 抓取脚本，Python 环境可自行构建数据
+- 含 OpenAI GPTBot 等 robots.txt 规则示例
 
 ## 适用场景
 
-- 查询某网站是否屏蔽了 GPTBot 等 AI 爬虫
-- 为网站编写 robots.txt 屏蔽 AI 爬虫时参考现有规则
-- 研究各类内容网站对 AI 爬虫的屏蔽比例
+- 查询某新闻或内容网站是否屏蔽 AI 爬虫
+- 研究各行业对 AI 抓取的 robots.txt 策略分布
+- 为网站配置自己的 AI 爬虫封锁规则做参考
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: This collection is a curated list of websites that employ the `robots.txt` file to restrict access to AI Agents, AI 
 > L5: It will be updated monthly.
-> L22: Please note that this blocklist is intended for informational purposes only. Despite the provoking project name, it
+> L24: ## 2027-01 update
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `3c18e53390d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `aa3d3510625d` · [字段定义](../../DATASET.md)*

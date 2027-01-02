@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
 
-**为编码 agent 提供开源模型统一 API 网关及 SDK、收据、评测工具**
+**为开源模型提供 OpenAI/Anthropic 兼容 API 网关及配套工具包**
 
-BatchIn 是一个兼容 OpenAI 与 Anthropic 协议的 API 网关，聚焦按美元计费的开源前沿模型（Kimi、MiniMax、GLM、DeepSeek、Qwen 等），现有客户端无需改写即可接入。仓库同时包含可本地、无需 API key 使用的开源工具包：JSON/工具调用修复引擎、流式竞速与本地密钥/PII 扫描守卫、Ed25519 离线签名收据签发与验证 SDK、MCP 服务器，以及零依赖的本地物理/控制评测 harness（含 pass@k、Wilson 置信区间、确定性转录哈希）。Apache-2.0 许可，单体仓形式提供 TS/Py SDK 与 CLI。
+BatchIn 提供单一 API 网关（api.batchin.tech），以 OpenAI 与 Anthropic 兼容协议暴露多个开源权重与多模态模型，面向使用编码 agent 和命令行客户端的开发者，附带 USD 按量计费、可选 Ed25519 签名用量回执、MCP server，以及可在本地无 API key 运行的开源包：JSON 修复引擎、流式竞速与预算护栏、Batch JSONL 工具、离线回执签名验证 SDK 和零依赖本地评测。Monorepo 含 TS/Python SDK、CLI、Agent Skills；Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ BatchIn 是一个兼容 OpenAI 与 Anthropic 协议的 API 网关，聚焦按美
 
 ## 能力要点
 
-- OpenAI/Anthropic 双协议兼容网关，提供 USD 计费的开源模型目录
-- Ed25519 签名使用收据（VaaS）支持离线验证
-- 零依赖本地评测 harness，含 OOD 边界、pass@k 与 SSE 流式
-- MCP 服务器连接 IDE/desktop agent 的模型目录与收据验证
+- OpenAI 与 Anthropic 双协议兼容网关，指向现有客户端无需改写 SDK
+- RFC 8032 Ed25519 签名用量回执，可离线验证
+- 零 token 确定性 JSON/tool-call 修复引擎，附 100 条 fixture 测试
+- 零依赖本地物理/控制评测 harness，约 4 秒运行
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等编码 agent 通过统一端点调用开源模型
-- 为自托管 Ollama/vLLM 网关生成可审计的签名推理收据
-- 本地检测模型静默量化、替换或多步数值任务的推理回退
-- 在提示词离开本机前扫描并脱敏 API key、JWT、PII 等敏感信息
+- 让 Claude Code/Cline/Cursor 等编码客户端接入开源模型
+- 对计费执行生成可审计的密码学签名回执
+- 本地校验与切分 Batch API JSONL 任务并预估成本
+- 检测多步数值任务上的量化异常或模型替换
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ BatchIn 是一个兼容 OpenAI 与 Anthropic 协议的 API 网关，聚焦按美
 
 ## 证据(README 行号)
 
-> L3: **A single OpenAI- and Anthropic-compatible API gateway for coding agents and developers running open-source models 
-> L15: Point any OpenAI- or Anthropic-compatible client (Claude Code, Cline, Roo Code, Cursor, OpenHands, or the standard 
-> L38: You can use BatchIn's open-source agent infrastructure packages locally with **any** LLM provider (OpenAI, Anthropi
+> L3: **A single OpenAI- and Anthropic-compatible API gateway for coding agents and developers running frontier open-weigh
+> L36: Use BatchIn's open-source agent infrastructure packages locally with **any** LLM provider (OpenAI, Anthropic, Ollam
+> L113: |Python SDK|`packages/sdk-python`|Async/sync Python client & LangChain adapter|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `eaacdc317359` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7578800a842f` · [字段定义](../../DATASET.md)*

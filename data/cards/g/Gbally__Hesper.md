@@ -1,10 +1,10 @@
 # Gbally/Hesper
 
-⭐ 33 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Gbally/Hesper) · [官网](https://gbally.github.io/Hesper/) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Gbally/Hesper) · [官网](https://gbally.github.io/Hesper/) · 个人维护
 
-**给 Mac/Win 用户的开源离线会议纪要工具**
+**面向 Teams/Zoom/Meet 用户的离线本地 AI 会议记录应用**
 
-面向 Teams、Zoom、Meet 等通话的本地会议纪要应用：录制麦克风与会议音频两条音轨，经说话人分离生成带姓名的转写，再由本地 LLM 产出摘要、决定事项与带截止日期的待办清单，支持多语言、按会议类型模板化、以及从笔记/转写中问答并给出出处。全部识别与生成在本地运行，无账号；macOS 需 Apple silicon，Windows/Linux 可用 NVIDIA 显卡加速，提供安装包与源码构建。
+在 macOS/Windows/Linux 上运行的会议记录工具：录制通话的麦克风与会议音频为双音轨，用 Whisper 做语音识别、sherpa-onnx 做说话人分离，再用 Qwen3（MLX）生成摘要、决策与带真实日期的待办，全部在本地设备运行，无账号、无云端传输。支持说话人命名记忆、多语言切换检测、术语词表、日历关联、笔记导出（Markdown/Obsidian）与本地问答（带出处）。待办与决策会对照转录复核两次。应用未公证/未签名时需手动放行。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Whisper（MLX）转写 + sherpa-onnx 说话人分离 + Qwen3 笔记生成，全流程本地运行
-- 待办与决定事项二次抽取并对照转写校验，附来源转写行回放
-- 支持导入 Teams/Zoom/Otter 等 .vtt/.srt/.docx 等转写文件生成同样的笔记
-- 99 种口语语言、会中自动检测语言切换，应用界面含中文
+- Whisper + 说话人分离 + Qwen3 全本地流水线，100% 离线运行
+- 每个待办可回溯到对应转录行并播放该时刻音频
+- 语音指纹本地保存，命名一次后后续会议自动识别说话人
+- 支持导入 .vtt/.srt/.docx 等外部转录生成同样结构的笔记
 
 ## 适用场景
 
-- 录完 Teams/Zoom 会议后自动得到摘要、决定与待办
-- 在隐私要求下不把会议音频传到云端
-- 跨会议汇总分配给自己的待办并发送跟进邮件
+- Teams/Zoom/Meet 通话后自动生成摘要、决策与待办清单
+- 在不上传录音的前提下归档与检索会议内容
+- 用本地 AI 向自己的全部会议笔记提问并获取出处
 
 ## 场景标签
 
-`语音识别` `文档问答` `AI 写作` · 领域:内容生成
+`知识库管理` `语音识别` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L11: Records your Teams, Zoom or Meet calls, works out who said what, and writes a summary, the decisions
-> L26: recognition (Whisper), speaker separation and the notes (Qwen) all run on your Mac's Apple silicon, or on
-> L156:                        notes.md      ◄── Qwen3 (MLX): summary, decisions, to-dos
+> L26: Meeting assistants usually send your calls to a cloud service. Hesper doesn't: speech
+> L156: Meeting audio (ScreenCaptureKit) ─┐                 ┌─ Whisper large-v3-turbo (MLX, GPU)
+> L168: The app is a SwiftUI menu bar app (`mac/`); the processing is a Python engine (`src/hesper/`)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `597a24fded61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `df9ac8b19f9a` · [字段定义](../../DATASET.md)*

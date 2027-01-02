@@ -1,10 +1,10 @@
 # unswitch-agent/unswitch
 
-⭐ 60 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
+⭐ 60 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 组织维护
 
-**本地优先的个人 AI 助手：整理笔记邮件日历生成会议简报**
+**本地优先的个人 AI 助手：整理邮件日历并需用户批准操作**
 
-运行在用户自己电脑上的开源本地优先个人助手，覆盖 macOS、Windows（经 WSL）与 Linux。它将用户授权的笔记、邮件、日历事件整理为晨间简报与会议简报，提供 Start 页与磁贴自定义界面、聊天问答、任务/收件箱/日历管理、个人记忆与用户自定义 Skills。默认采用 Ask first 人工审批，代码执行在 Gondolin Linux VM 沙箱内，本地模型与转录在无网络沙箱中离线运行，密钥存于 AES-256-GCM 加密保险库。可选择离线模型或云服务商接入。
+面向个人用户的桌面 AI 助手，运行于 macOS、Windows（需 WSL 2）和 Linux，可将用户选定的笔记、邮件、日历事件生成会议简报，并提供 Today 页、聊天、任务、文件瓷贴等功能。默认本地优先：聊天、转录与记忆加密存储，本地模型下载校验 SHA-256 并在无网络沙箱中运行；发送邮件、删除、修改主机文件夹等操作默认 Ask first 审批。可选离线模型（llama-server）或云服务商，Windows 端自动安装约 570 MB 本地模型（有 NVIDIA 显卡时）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 本地优先：聊天、转录、记忆、附件加密存储，默认 Ask first 审批
-- 支持离线语音转录（Whisper/tinyasr）与本地离线聊天模型（llama-server）
-- 连接 Gmail、Outlook、Drive、Slack、Notion 及自定义 MCP 服务器
-- 代码执行运行于 Gondolin Linux VM，进程受 macOS Seatbelt / Linux Bubblewrap 沙箱限制
+- 本地优先：聊天/转录/记忆加密，本地模型校验 SHA-256 并在沙箱中离线运行
+- 发送邮件、删除等敏感操作默认 Ask first 审批卡片
+- 接入 Gmail、Outlook、Drive、Slack、Notion、iCloud 及自定义 MCP 服务器
+- 支持本地语音转录（Whisper/tinyasr）与本地语音合成、语义搜索
 
 ## 适用场景
 
-- 开会前用自己授权的笔记和邮件生成会议简报与决策清单
-- 在本地离线环境下处理邮件、日历和任务并逐项审批发送动作
-- 通过磁贴持续跟踪个人项目、票务趋势等自定义信息看板
+- 开会前从自己的邮件和笔记生成会议简报与待决事项
+- 在本地离线环境下使用助手并保持数据不出本机
+- 通过审批卡片控制 AI 代发邮件、删除文件等操作
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Unswitch is an experimental, open-source, local-first personal assistant. It runs on your computer with your choice 
-> L29: Unswitch connects to Gmail, Outlook, Calendar, Drive, OneDrive, Slack, Notion, iCloud, Proton Mail, Yahoo Mail, and
+> L41: - **Human-in-the-loop approvals:** Sending emails or messages, sharing files, deleting items, modifying host folder
 > L46: - **Offline voice, search, and chat models:** Whisper and tinyasr transcription, Kokoro-82M (`Apache-2.0`, GPL-free
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6fbd3319e634` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1862313961fa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 83 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/PushpKharat/DRB) · [官网](https://pkboost.vercel.app/) · 个人维护
 
-**面向不平衡表格数据的 Rust 梯度提升库**
+**面向不平衡表格数据的 Rust 原生梯度提升库**
 
-Rust 原生的表格数据梯度提升库，结合直方图提升、Shannon 熵引导与类别不平衡处理工具，并提供实验性的数据漂移检测与响应组件；支持二分类、one-vs-rest 多分类与回归。Python 分发名为 drb-rs，提供 scikit-learn 适配器；Rust crate 沿用 pkboost 以保持下游兼容。项目处于受限诊断构建阶段，多分类、自动配置与自适应训练不在当前支持范围内，正式发布日期尚待验证。
+以 Rust 实现的梯度提升项目，结合直方图分箱与 Shannon 熵引导，面向表格数据。当前受限诊断版仅暴露二分类与显式 MSE 回归，使用单位训练权重与 32 分箱；多分类、自动配置与漂移自适应保留在研究/历史源码中，非受支持接口。Python 侧经 drb-rs 提供 drb_rs 估计器与 scikit-learn 适配器，Rust crate 沿用 pkboost 名称。项目处于受邀 beta 前，发布日期为条件性计划。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Rust 原生的表格数据梯度提升库，结合直方图提升、Shannon 熵�
 
 ## 能力要点
 
-- 直方图梯度提升结合 Shannon 熵引导
-- 内置类别不平衡处理工具
-- 实验性数据漂移检测与响应组件
+- Rust 原生梯度提升，直方图分箱 + Shannon 熵引导
 - 提供 scikit-learn 适配器（drb_rs.sklearn）
+- 针对不平衡数据的二分类与 MSE 回归
+- 支持通过 AGENTS.md 规范 AI 辅助贡献的验证流程
 
 ## 适用场景
 
-- 在 Python 中用 scikit-learn 接口训练不平衡表格数据的分类模型
-- 在需要漂移监测的场景中试验检测数据分布变化
-- 通过 Rust crate pkboost 在 Rust 项目中调用模型训练
+- 在不平衡表格数据上训练二分类模型
+- 在 Python 中以 scikit-learn 接口使用 Rust 提升树
+- 以显式 MSE 目标做回归建模
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:机器学习/表格数据建模
 
 ## 证据(README 行号)
 
-> L7: A Rust-native gradient boosting library for tabular data, with classification, regression, and experimental drift mo
-> L15: DRB combines histogram-based gradient boosting with Shannon entropy guidance, class-imbalance tools, and experiment
-> L17: The intended Python distribution is `drb-rs`. Import `drb_rs` for native estimators or `drb_rs.sklearn` for scikit-
+> L7: A Rust-native gradient boosting project for tabular data. The restricted diagnostic supports binary classification a
+> L15: DRB combines histogram-based gradient boosting with Shannon entropy guidance. The current restricted Python wheels 
+> L17: The Python source and diagnostic distribution use `drb-rs`. Import `drb_rs` for native estimators or `drb_rs.sklear
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `65d9a02f0224` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `899a520b027f` · [字段定义](../../DATASET.md)*

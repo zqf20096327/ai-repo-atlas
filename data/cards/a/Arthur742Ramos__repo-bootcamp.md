@@ -2,9 +2,9 @@
 
 ⭐ 165 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Arthur742Ramos/repo-bootcamp) · 个人维护
 
-**把任意 Git 仓库转成 Day 1 新人入职文档包的 CLI**
+**为开发者把任意 Git 仓库生成 Day 1 上手文档套件**
 
-基于 Microsoft Copilot SDK 与确定性静态分析器，将 GitHub/GitLab/Bitbucket/Azure DevOps 或自托管 Git 仓库转换为互联且经证据核验的入职文档套件，60 秒内生成 12+ 个 markdown 文件。代理式探索对每个模型命名的路径与真实 checkout 核对，缺失路径被剔除并记录在 manifest 中。支持 --no-ai 离线确定性模式运行 12 种分析器；提供本地 MCP server 供编码代理查询依赖、影响面与任务；支持 monorepo、多语言依赖生态与私有仓库认证。
+命令行工具：将 GitHub/GitLab/Bitbucket/Azure DevOps 或自托管 Git 仓库转换为新手上手文档套件，60 秒内生成 12+ 份 markdown 文档（BOOTCAMP.md、ARCHITECTURE.md、CODEMAP.md 等）。机制上结合确定性静态分析器与可选 AI agent（默认 Copilot SDK，可选 Codex/Claude Code/自定义本地命令），模型命名的路径需对照真实 checkout 验证；支持 --no-ai 完全离线模式运行全部分析器。提供 CLI、GitHub Action、本地 MCP server 与纯 ESM API。要求 Node.js 22.18+ 或 24+。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 生成 BOOTCAMP.md、ARCHITECTURE.md、CODEMAP.md 等 12+ 个入职文档
-- --no-ai 离线模式无需 Copilot token 即可运行全部独立分析器
-- 本地 stdio MCP server 暴露 repo_scan/repo_deps 等工具给编码代理
-- 支持 npm/Cargo/pip/Go/.NET/Java 多生态依赖提取与私有自托管 Git
+- 结合确定性静态分析器与可选 AI agent 生成文档
+- --no-ai 离线模式无需 token 即可运行全部分析器
+- 本地 MCP server 暴露 repo_scan/repo_deps 等工具
+- 多生态依赖提取：npm、Cargo、pip/Poetry、Go、.NET、Java
 
 ## 适用场景
 
-- 新成员加入团队时快速生成本地仓库的入门文档
-- 为编码代理生成经证据核验的 AGENTS.md / copilot-instructions.md
-- 在 CI 中以 SARIF 输出拦截入职就绪度并生成 PR 影响摘要
-- 无网络/无 token 环境下离线分析代码库健康度与依赖图
+- 新成员入职第一天快速了解仓库结构与上手任务
+- 为编码 agent 生成 AGENTS.md/CLAUDE.md 上下文文件
+- CI 中门控上手就绪度并导出 SARIF 安全扫描结果
 
 ## 场景标签
 
- · 领域:开发者工具/文档生成
+`代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L29: **Repo Bootcamp** uses the Microsoft Copilot SDK and deterministic static analyzers to turn a repository into an in
-> L45: - **Offline deterministic mode (`--no-ai`)** — Generate full onboarding kits and run all standalone analyzers (`sca
+> L29: **Repo Bootcamp** combines deterministic static analyzers with your choice of AI agent (Copilot SDK, Codex, Claude 
+> L96: - **Offline deterministic mode (`--no-ai`)** — Generate full onboarding kits and run all standalone analyzers (`sca
+> L124: `RUNBOOK.md`, `DEPENDENCIES.md`, `SECURITY.md`, `RADAR.md`, `IMPACT.md`, `METRICS.md` and `HEALTH.md` depend on th
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `361a424d21d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a875c5edb625` · [字段定义](../../DATASET.md)*

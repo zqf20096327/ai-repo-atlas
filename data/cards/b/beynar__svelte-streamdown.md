@@ -2,9 +2,9 @@
 
 ⭐ 113 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/beynar/svelte-streamdown) · [官网](https://svelte-streamdown.beynar.workers.dev/) · 个人维护
 
-**面向 AI 流式应用的开源 Svelte Markdown 渲染组件库**
+**面向 AI 流式应用渲染 Markdown 的 Svelte 组件库**
 
-Vercel Streamdown 的 Svelte 移植版，为流式 AI 应用提供一体化 Markdown 渲染：支持未完结 Markdown 块的渐进解析、token/block 流入动画与流中块的 incomplete 信号与自滚动容器；内置代码高亮（@tanstack/highlight）、复制/下载、KaTeX 数学公式（opt-in 组件）、Mermaid 图实时渲染、复杂表格（复制导出 MD/HTML/CSV/TSV、全屏）、GitHub Alert、脚注与内联引用弹窗；提供图片/链接安全控制与组件级自定义主题，通过 npm/pnpm/yarn 安装。
+Vercel Streamdown 的 Svelte 移植版，为流式输出 Markdown 的 AI 应用提供渲染组件：支持未完结 Markdown 块的渐进解析与流式动画，带图片来源白名单和链接安全控制，提供代码高亮与复制下载、KaTeX 数学公式（可选组件）、Mermaid 图表实时渲染、复杂表格（colspan/rowspan/全屏/导出 CSV/TSV）、多级列表、脚注与行内引用弹窗等；KaTeX 为重组件需按需引入，Mermaid 由 pele 绘制而非 mermaid.js。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@ Vercel Streamdown 的 Svelte 移植版，为流式 AI 应用提供一体化 Mark
 ## 能力要点
 
 - 未完结 Markdown 块的流式渐进解析与 incomplete 信号
-- KaTeX 数学、Mermaid 图、复杂表格与脚注等富 Markdown 支持
-- 图片来源白名单与链接安全控制
-- 全组件可用 Svelte snippet 自定义并支持主题化
+- 图片来源白名单与链接目的地安全控制
+- KaTeX 公式、Mermaid 图表实时渲染、行号代码块与表格导出
+- 全部组件可经 Svelte snippets 定制，附细粒度主题系统
 
 ## 适用场景
 
-- 在 Svelte 应用中流式渲染 LLM 回复的 Markdown
-- 渲染含数学公式与 Mermaid 图的 AI 生成内容
-- 为 AI 聊天界面添加可复制的代码块与内联引用弹窗
+- 为聊天类 AI 应用的流式回复渲染 Markdown
+- 渲染 LLM 输出中的数学公式与 Mermaid 图表
+- 需要展示行内引用来源的 AI 回答界面
+- 对 AI 输出中的图片与链接做安全过滤
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `bb6afa28f437` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `877c9ba42f94` · [字段定义](../../DATASET.md)*

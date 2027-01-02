@@ -2,9 +2,9 @@
 
 ⭐ 93 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dallay/agentsync) · [官网](https://dallay.github.io/agentsync/) · 个人维护
 
-**为多 AI 编码助手统一同步 agent 配置的 CLI 工具**
+**面向开发者的多 AI 编码助手配置同步 CLI（符号链接）**
 
-AgentSync 是一个用符号链接同步 AI 编码助手配置的便携 CLI。它把 `.agents/` 目录作为单一配置源，向 Claude Code、GitHub Copilot、Gemini CLI、Cursor 等 15 种工具创建符号链接，覆盖 instructions、commands、agents、skills、MCP 服务器等条目；支持 `init`、`apply`、`status` 等命令，同步时不修改用户级全局配置，并在合并 MCP 配置时保留未被管理的服务器。面向在多个 AI 编码工具间维护一致配置的开发者。
+AgentSync 是一个便携式 CLI 工具，用符号链接把 AI 编码助手配置与 MCP 服务器同步到多个工具：将 `.agents/` 目录作为单一事实来源（source of truth），通过 `init` 创建或迁移配置、`apply` 创建/刷新符号链接、`status` 检查同步状态。支持 Claude Code、GitHub Copilot、Gemini CLI、Cursor、OpenAI Codex、Qwen Code、Kimi Code CLI、Kiro IDE、OpenCode、Kilo Code 等，可同步指令、命令、子代理、技能与 MCP 配置；对支持原生 `.agents/skills/` 发现的工具避免冗余链接，合并 MCP 配置时保留未托管服务器，且不修改用户级全局配置。安装途径包括 npm、cargo、go、二进制与源码构建。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ AgentSync 是一个用符号链接同步 AI 编码助手配置的便携 CLI。�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以符号链接（非复制）同步，配置变更即时传播
-- 覆盖 15 种 AI 编码助手的配置路径差异
-- MCP 配置合并时保留未管理的服务器与无关设置
-- 不写入用户级全局配置（如 ~/.claude/）
+- 以 `.agents/` 为单一事实来源，符号链接而非复制，变更即时传播
+- 覆盖 14 种 AI 编码工具的配置路径（指令/命令/agents/skills）
+- 提供 init/apply/status 的典型工作流
+- MCP 合并保留未托管服务器，不修改用户级全局配置
 
 ## 适用场景
 
-- 团队内为多种 AI 编码工具维护统一的 instructions 与 agents 配置
-- 迁移现有配置到 `.agents/` 单一来源
-- 在不同项目工具组合下复用同一套 skills 与 MCP 服务器配置
+- 同一仓库中让 Claude Code、Cursor、Copilot 等共享一套 agent 配置
+- 团队统一管理 MCP 服务器配置并分发到各工具
+- 把已有分散的工具配置迁移到 `.agents/` 统一管理
 
 ## 场景标签
 
- · 领域:开发工具/配置管理
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: A fast, portable CLI tool for synchronizing AI agent configurations and MCP servers across multiple
+> L26: **How AgentSync works at a glance:** many AI tools expect different config locations, so AgentSync turns `.agents/`
 > L66: AgentSync maintains a **single source of truth** in `.agents/` and creates symlinks where an agent
-> L211: ## Features
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b81456fa12c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `081671d7ef67` · [字段定义](../../DATASET.md)*

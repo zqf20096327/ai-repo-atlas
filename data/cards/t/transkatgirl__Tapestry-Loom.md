@@ -2,15 +2,15 @@
 
 ⭐ 150 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/transkatgirl/Tapestry-Loom) · 个人维护
 
-**面向高级用户的 LLM 基座模型交互界面**
+**面向高级用户的 LLM 基座模型文本生成界面**
 
-一个基于 Rust/egui 的桌面图形界面，用于与 LLM 基座模型（base models）交互，设计灵感来自 mikupad、exoloom 等多个同类项目。通过 OpenAI 兼容接口连接外部推理引擎（推荐 llama.cpp 的 llama-server，也说明 vLLM 所需的额外请求参数），支持 logprobs、token ID、seriation 嵌入等功能；提供 weave 文件迁移工具，并可作为 universal-weave 框架的参考实现。提供 Windows/macOS/Linux 预编译二进制，也可从源码编译（需 Rust 与 C 编译器）。README 声明项目仍在开发中。
+一个面向 power user 的 LLM 基座模型（base model）界面应用，灵感来自 loom、mikupad 等同类项目，围绕文档节点树（weave）进行分支式文本生成与探索，支持自动节点扩展、seriation（配合嵌入模型）等功能。本身不做推理，通过 OpenAI 兼容接口对接外部推理引擎（推荐 llama.cpp 的 llama-server，vLLM 需附加请求参数），并说明各推理引擎与云供应商的兼容问题。应用处于开发中（work in progress），提供 Windows/macOS 二进制发布与 Rust 源码编译两条安装路径，许可证为 AGPLv3。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 通过 OpenAI 兼容客户端连接 llama-server、vLLM 等推理引擎
-- 推荐 llama-server 以支持除 prompt logprobs 外的全部功能
-- 内置推荐基座模型清单，支持 EmbeddingGemma 2 做嵌入/seriation
-- 作为 universal-weave 的参考实现，AGPLv3 许可
+- 对接 OpenAI 兼容推理引擎/云供应商的基座模型分支生成界面
+- 推荐 llama-server 并给出 vLLM 所需的额外请求参数
+- 提供从其他 Loom 实现迁移 weaves 的 migration-assistant
+- 基于 universal-weave 构建，可作参考应用；AGPLv3 许可
 
 ## 适用场景
 
-- 用本地推理引擎探索和试用 LLM 基座模型
-- 基于 universal-weave 构建应用时参考其实现
-- 从其他 Loom 实现迁移 weave 文件到此界面
+- 本地通过 llama-server 等引擎对基座模型做分支式文本探索
+- 从其他 Loom 类工具迁移 weaves 到本应用
+- 作为参考实现学习如何基于 universal-weave 构建应用
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:LLM 工具/文本生成前端
 
 ## 证据(README 行号)
 
 > L3: A power user focused interface for LLM base models, inspired by the designs of loom, loomsidian, exoloom, logitloom,
 > L99: llama.cpp's llama-server is recommended, as it has been confirmed to work properly with *all* of the features withi
-> L121: Most inference providers support OpenAI-compatible clients and should work with minimal configuration.
+> L109: **Ollama should *never* be used** due to bad sampling settings which cannot be overridden in API requests, along w
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4a2c8e7528e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4d68d18ad8e5` · [字段定义](../../DATASET.md)*

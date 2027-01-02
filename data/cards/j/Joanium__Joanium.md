@@ -2,9 +2,9 @@
 
 ⭐ 165 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Joanium/Joanium) · [官网](https://www.joanium.com) · 组织维护
 
-**本地优先的 AI 桌面助手：多模型对话与定时后台 Agent**
+**本地优先的桌面 AI 助手：执行定时任务与真实集成**
 
-基于 Electron/Node.js 的本地优先 AI 桌面代理应用：提供多模型聊天（10+ 提供商，含 Ollama/LM Studio 离线运行）、定时后台 Agent、Telegram/Slack/Discord 等消息渠道接入、GitHub/Gmail/Drive 等集成、MCP 支持、人设与技能系统、长期记忆与项目工作区。数据存储在本机 Data/ 目录，可完全离线运行。技能与人设预装并附社区 Marketplace。许可证为 PolyForm Noncommercial 1.0.0（禁止商用），通过下载安装包安装。
+一个 local-first 的 AI 桌面代理应用（Electron 桌面 GUI），功能包括多模型聊天、定时后台代理（如每日代码评审、PR 摘要）、GitHub/Gmail/Google Drive 等一等工具集成、Telegram/Slack/Discord 等消息渠道接入、MCP 服务器扩展、Personas 与 Skills 系统、跨会话长期记忆与项目工作区。支持 10+ 模型提供商并可切换到 Ollama/LM Studio 离线运行，数据保留在本机。采用 PolyForm Noncommercial 1.0.0 许可，通过下载安装包运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 10+ 模型提供商接入，含 Ollama/LM Studio 完全离线模式
-- 定时运行的后台 Agent（代码审查、PR 摘要等）
-- MCP 兼容服务器接入与技能/人设系统
-- Telegram/WhatsApp/Discord/Slack 等消息渠道回复
+- 多模型接入（Gemini、Claude、GPT、Grok、Mistral 等 10+ 提供商），可切换 Ollama/LM Studio 离线运行
+- 定时后台代理：按计划执行代码评审、PR 摘要、变更监控等任务
+- GitHub、Gmail、Google Drive 等工具集成与 MCP 服务器支持
+- Personas 与 Skills（markdown 文件）系统及社区 Marketplace
 
 ## 适用场景
 
-- 每天定时用 AI 汇总 GitHub issues 并推送到 Slack
-- 在本机离线运行模型处理自己的文件与代码库
-- 通过 Telegram/Slack 等聊天工具随时调用 AI 助手
+- 每天定时拉取 GitHub issues 并生成优先级清单推送到 Slack
+- 通过 Telegram/Discord/Slack 等聊天工具与 AI 助手交互
+- 在完全离线环境下用本地模型处理本机文件与任务
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `Agent 记忆` `代码审查` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L27: **Joanium is a local-first AI desktop agent that actually *does* stuff** — not just talks about doing stuff.
 > L46: Switch between Gemini, Claude, GPT, Grok, Mistral, or go fully offline with Ollama / LM Studio. 10+ providers. Use 
+> L98: **Download the app →** One click. You're in. Go.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `54affc31cce7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `127333171085` · [字段定义](../../DATASET.md)*

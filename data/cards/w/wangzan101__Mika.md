@@ -2,9 +2,9 @@
 
 ⭐ 12,424 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wangzan101/Mika) · [官网](https://mikaphone.com) · 个人维护 · 中文 README
 
-**安卓端 AI Agent：代你操作应用与网页完成任务**
+**Android 本地 AI Agent：一句话代你操作应用与网页完成任务**
 
-运行在 Android 手机本地的 AI Agent，通过读取屏幕与模拟点击操作任意应用和网页，另提供后台浏览器、手机端 Python/Node/Linux 沙箱执行、图片视频生成、AI 接听拨打电话、读取手机数据与定时自动化。无自建服务器，数据留在手机上，模型由用户自行配置 API key 或账号登录。单个 APK 安装，无需 root；操作手机应用需无线调试配对，且要求 Android 12+（推荐 14+）。支持 MCP 扩展、技能学习与其他 AI 产品通过 MCP 调用。
+安装于 Android 手机上的开源 AI 助手，通过读取屏幕与模拟点击操作任意应用和网页，无需 root、无自有服务器，数据留在手机端。核心机制：独立后台屏幕运行不打扰前台、任务完成后沉淀为技能、记忆用户偏好。功能覆盖应用操作、浏览器、Linux 沙箱跑 Python、图像/视频生成、AI 接打电话、定时自动化，并可通过 MCP 被其他 AI 产品调用。模型需用户自备 API key 或账号登录。操作手机应用需 Android 12+ 并完成无线调试配对。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 在独立后台屏幕操作应用，不占用用户当前屏幕
-- 通过读屏与找按钮适配任意应用，无需按应用集成
-- 任务完成后可转化为技能并记住用户偏好
-- 支持 MCP 服务器扩展，可被豆包/Manus 等其他 AI 产品调用
+- 后台屏幕操作任意应用与网页，无需按应用集成、无需 root
+- 模型自选：支持 26+ 提供商预设及 OpenAI/Anthropic/Gemini/OpenAI Responses 兼容端点
+- 内置 Linux 沙箱运行 Python/Node/shell 处理文件与绘图
+- MCP 扩展与其他 AI 产品（豆包、Manus、Claude Code 等）可远程调用
 
 ## 适用场景
 
-- 说一句话让 Agent 代为比价、下单、整理聊天记录
-- 定时自动化任务如每日签到、检查 GitHub issues
-- AI 代接电话并生成摘要与待办
-- 把手机任务交给电脑上的 Claude Code 等代理执行
+- 一句话在美团复购上次外卖、把小红书收藏的咖啡馆存进大众点评
+- 朗读录音转会议纪要、合并截图表格为 Excel、画消费图表
+- 设置每日定时任务如签到、检查 GitHub issues 并排序
+- 让 AI 代接电话并生成摘要与待办
 
 ## 场景标签
 
-`GUI 自动化` `浏览器自动化` `图像生成` `视频生成` · 领域:效率与自动化
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.**
+> L7: It operates apps, browses the web, runs code, makes images and videos, answers and places calls, and reads and write
 > L21:  🧩 Works with any app Reads the screen and finds buttons like a person, no per-app integration
 > L123: Presets for DeepSeek, 通义千问, 阿里云百炼 Token Plan, Kimi, 智谱, 智谱 Coding Plan, 硅基流动, 火山方舟, 火山方舟 Coding Plan, 火山方舟 Agent P
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5ef9ae85f315` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0c7d90134d6a` · [字段定义](../../DATASET.md)*

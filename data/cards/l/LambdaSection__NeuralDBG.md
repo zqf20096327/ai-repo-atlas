@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/LambdaSection/NeuralDBG) · [官网](https://lambdasection.github.io/NeuralDBG/) · 个人维护
 
-**给深度学习研究者的 PyTorch 训练因果诊断库：定位训练失败根因**
+**PyTorch 训练调试库：定位失败根因的层与步**
 
-以钩子嵌入 PyTorch 训练循环的诊断库：通过前向/反向钩子提取语义事件（梯度健康转变、激活状态偏移、优化器不稳定、数据异常 NaN/Inf/分布漂移），生成排序的因果假设，指明故障发生的层与步，覆盖 MLP/CNN/Transformer/RNN/GNN/MoE 等架构（自报 200 架构、1,200 注入验证）。运行本地，不做云端上报；兼容 torch.compile。限制：仅支持 PyTorch；高级因果推理属于专有许可的 Engine 版（pip 安装 neuraldbg-engine），Core 版 MIT。
+本地优先的 MIT 许可 Python 库，通过包裹任意 nn.Module 安装 forward/backward 钩子，将训练动态转为语义事件并构建跨层与步的因果链，输出带层与步定位的排序假设。检测范围涵盖梯度消失/爆炸、死神经元、激活饱和、优化器不稳定、数据异常与样本独立性问题。提供 CLI 自动注入钩子生成报告，可导出到零依赖 Aquarium 查看器与 Mermaid 因果图，并带 W&B、PyTorch Lightning 回调与 NeuralPrune 冗余诊断模块。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 梯度/激活/优化器/数据四类故障的语义事件提取与排序因果假设
-- 一行代码包装现有训练循环，无需改代码，兼容 torch.compile
-- 本地运行，提供 JSON 诊断导出与零依赖 HTML 因果查看器
-- 分 Core（MIT）与 Engine（专有许可）两版发布
+- forward/backward 钩子捕获语义事件并构建跨层与步的因果链
+- detect 梯度健康、激活状态、优化器稳定性、数据异常、样本独立性五类故障
+- CLI `neuraldbg run` 自动注入钩子并打印报告
+- 导出零依赖 Aquarium HTML 查看器与 Mermaid 因果图
 
 ## 适用场景
 
-- 训练出现 NaN、梯度消失/爆炸时快速定位根因层与步
-- 分析新型架构的学习动态与不稳定传播
-- 研究/工程中替代人工曲线排查，自动获得修复方向假设
+- 训练中出现 loss 尖峰或 NaN 时定位起始层与步
+- 调试消失/爆炸梯度与死神经元问题
+- 排查 MoE 专家与低秩权重的冗余（NeuralPrune）
+- 结合 W&B 或 Lightning 回调在现有训练流程中接入诊断
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: Training failed? NeuralDBG tells you **why**. It hooks into your PyTorch training loop, detects what went wrong (van
-> L28: Unlike traditional monitoring tools (TensorBoard, Weights & Biases), NeuralDBG focuses on **causal inference** rath
+> L3: **Causal debugging for PyTorch training.** NeuralDBG hooks into your training loop, turns training dynamics into sem
+> L16: NeuralDBG is a local-first, MIT-licensed Python library. Wrap any `nn.Module` with `NeuralDbg`, keep your training 
+> L107: neuraldbg run train.py                                # auto-inject NeuralDBG hooks and print a report
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `73d505bc93ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d163e5f3fbfb` · [字段定义](../../DATASET.md)*

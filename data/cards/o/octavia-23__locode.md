@@ -2,9 +2,9 @@
 
 ⭐ 26 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/octavia-23/locode) · 个人维护
 
-**低显存 Windows 本地 AI 编码 Agent，桌面与 CLI 双形态**
+**低显存硬件上运行开源模型的本地 AI 编程代理（Windows）**
 
-以 Rust 为核心的本地 AI 编码 Agent，Windows 桌面应用（Tauri + 内置 Vulkan llama.cpp）与独立终端 CLI 共享同一内核，无需 Node.js 运行时。内置 8 个 GGUF 模型目录与多量化选择下载，支持 mmproj 视觉、可调思考档位与上下文/KV 缓存配置；带文件树、可编辑代码视图与 diff 逐块接受、Git 面板、多 Shell 终端等完整工作区。编辑前需确认（approval gate）、提供 /undo 回滚，并集成 tsc、npm test、pytest、cargo check 做自动验证。面向使用消费级硬件（含 6 GB VRAM 笔记本）本地运行开放权重模型的开发者，另可通过 API key 接入云服务。
+以 Rust 为核心的本地 AI 编程代理，含 Windows 桌面应用与 CLI 两种形态，内置 Vulkan 版 llama.cpp 运行时，无需 Node.js。面向低显存消费级硬件（README 称支持 6 GB VRAM 笔记本）提供 8 个 GGUF 模型目录、多量化选择、分片下载与硬件适配标签，支持视觉投影器、思维等级切换、审批门控的文件编辑与回滚、Git 面板、多终端及自动化验证（tsc/npm test/pytest 等）。许可为 MIT。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 内置 Vulkan llama.cpp 运行时与 8 个 GGUF 模型目录，带硬件适配标签（Fits VRAM/Tight VRAM 等）
-- 桌面工作区含文件树、可编辑代码视图、逐 hunk 接受/拒绝的 diff、Git 面板与多 Shell 终端
-- 编辑与危险命令需确认（approval gates），支持 /undo 快照回滚，并集成 tsc/npm test/pytest/cargo check 自动验证
-- 可更换推理引擎（CUDA 构建、Strata 或任意 OpenAI 兼容服务器），支持 mmproj 视觉与逐请求思考档位切换
+- 内置 Vulkan llama.cpp 运行时的 Rust 核心，无需 Node.js
+- 8 模型 GGUF 目录与硬件适配标签（Fits/Tight/RAM offload）
+- 审批门控编辑与 /undo 快照回滚、Git worktree 隔离工具
+- mmproj 视觉支持与自适应 thinking 等级切换
 
 ## 适用场景
 
-- 在 6 GB 显存的笔记本上本地运行 MoE 模型做编码任务
-- 让 Agent 定位并修复失败的测试，编辑文件后自动重跑验证
-- 通过 CLI 非交互模式自动执行修复任务（--auto）
-- 扫描本地已有的 GGUF 模型文件夹（含 LM Studio、Hugging Face 缓存）复用模型
+- 在 6 GB 显存笔记本上运行 35B 级量化 MoE 模型修代码
+- 本地代理自动定位并修复失败测试后重跑验证
+- 用桌面工作区管理 Git、多终端与代理会话
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Locode is a local-first AI coding agent built around a **native Rust core** (`locode-core`) shared by a **Windows de
-> L97: Locode runs local-first with the bundled **llama.cpp** runtime (`.gguf` models with custom binary/flags, `mmproj` v
+> L72: - **Zero-setup local desktop app (Windows x64):** Download `Locode_0.7.0_x64-setup.exe` — runs the entire agent cor
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `8cd04c8119be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `33f1563f5e4e` · [字段定义](../../DATASET.md)*

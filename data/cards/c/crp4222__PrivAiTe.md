@@ -2,9 +2,9 @@
 
 ⭐ 96 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/crp4222/PrivAiTe) · [官网](https://crp4222.github.io/PrivAiTe/) · 个人维护
 
-**本地脱敏代理：在请求发往 LLM 前清除 PII 与密钥**
+**本地 PII 脱敏代理：在请求离开机器前抹除密钥与个人数据**
 
-自托管的本地代理，拦截发往 LLM 提供商及 agent CLI 的请求，对消息文本、工具调用参数、工具结果中的姓名、邮箱、卡号、密钥做替换，并在回复中还原占位符（含流式输出）。检测由 Presidio、OpenAI Privacy Filter 及自研 MiniLM 模型（opt-in 预设）在本机完成，无遥测，检测失败时阻断请求而非转发。提供网关模式对接 Claude Code 与 Codex（后者为 beta）。README 明确威胁模型边界：保护出口而非 agent 本身，system/instructions 字段不扫描。
+自托管代理，运行在 OpenAI 兼容客户端与 LLM 提供商之间：解析请求 JSON 中的消息文本、工具结果与工具调用参数，将姓名、邮箱、卡号、密钥替换为占位符，收到回复后还原（含流式输出）；检测失败时阻断请求而非转发。检测在本地运行（Presidio + 开源 Privacy Filter 模型），可选自训练 MiniLM 模型预设，含 Apple Neural Engine 加速选项。限制：检测为统计性 best-effort，不做匿名化只做假名化，不扫描 agent 自身的 system/instructions 字段。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | BSD-3-Clause |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 解析并逐值清洗 JSON 内的工具调用参数与工具结果
-- 回复还原含流式输出；检测失败时请求被阻断（fail closed）
-- 自研检测模型 crp4222/privaite-pii-minilm，ultrafast 预设在 Apple Neural Engine 上运行
-- 自带 verify 演示：一条命令对比直连与经代理的泄漏差异，无需 API key
+- 解析并脱敏工具调用参数中的值，回复含流式可还原
+- 网关模式代理 Claude Code / Codex 的原生协议
+- 自带检测模型 privaite-pii-minilm，可选 ultrafast/minilm 预设
+- 自定义 regex 模式、allow_list、按类型处置与 block_entities
 
 ## 适用场景
 
-- 让 Claude Code / Codex 等 agent CLI 在发送请求前隐藏本机密钥与个人数据
-- 为 OpenAI 兼容应用（如 Open WebUI）统一加一层出口脱敏
-- GDPR 场景下对发往云提供商的内容做假名化与传输最小化
+- 让编码 agent 读取本地 .env、日志时密钥不出机器
+- 企业向云端 LLM 发送含个人数据的文本时做传输最小化
+- 为 Open WebUI 等自托管前端前置脱敏层
 
 ## 场景标签
 
- · 领域:LLM 基础设施/隐私安全
+`模型网关` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7fd35a2c963e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `683bc343b5db` · [字段定义](../../DATASET.md)*

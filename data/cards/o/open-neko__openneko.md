@@ -2,9 +2,9 @@
 
 ⭐ 26 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/open-neko/openneko) · [官网](https://openneko.app) · 个人维护
 
-**自托管的开源 AI 运营平台：连接企业数据回答问题、跑流程并执行待批操作**
+**自托管 AI 平台：企业用自有数据运营日常业务**
 
-自托管的 AI 运营平台：通过 DeepORG（原 GraphJin）GraphQL 网关连接企业数据库、文件与外部 API，用户用自然语言提问获得基于自有数据的表格图表回答，可将重复检查固化为定时/事件触发的 workflow 与 watcher；对其他系统的写操作（Slack、Gmail、Shopify、Magento 等）以草稿形式提交管理员审批并留存决策记录。LLM 提供方可自由更换，凭证存于加密密钥库。提供 Docker 安装脚本、原生安装（需 PostgreSQL 16）与 demo/prod/dev 三种栈模式。
+连接公司内部数据系统的自托管 AI 平台：用自然语言提问并获得基于自有数据的表格与图表回答，把重复检查固化为定时或事件触发的 workflow，跨系统变更以 draft action 形式等待人工批准，并记录每次提案、决定与结果。数据经 DeepORG（原 GraphJin）GraphQL 网关只读接入；LLM 提供方可随时更换；记忆与规则存于用户自己的 Postgres。Apache-2.0，提供安装脚本、Docker 栈与原生安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自然语言问答与定时 workflow、watcher（如库存低于补货点告警）
-- 写操作需管理员审批，所有提案/决策/结果留痕
-- LLM 提供方可替换，模型不接触密钥
-- MCP 端点供 Claude、Codex 等客户端经 OAuth 接入
+- 聊天机器人以本人权限回答业务问题、运行 workflow 并提议操作
+- 自然语言定义 watcher，条件满足时通知（如库存低于订货点）
+- 动作需审批：Slack/Gmail/Sheets/Shopify/Magento 等，带触发依据
+- 沙箱化 agent runner，凭证存加密 secrets store，模型不见密钥
 
 ## 适用场景
 
-- 让 AI 基于公司数据库回答经营问题并展示底层查询
-- 把每天重复的数据检查固化为定时工作流
-- 跨系统写操作（发邮件、改订单备注）走审批流执行
+- 让员工用自然语言查询业务数据并生成图表
+- 把库存/订单类重复检查固化为定时 workflow
+- 跨系统写操作经人工审批后自动执行
+- 在一台 VM 上为多个小客户运行隔离实例
 
 ## 场景标签
 
-`数据分析` `工作流自动化` · 领域:效率与自动化
+`聊天机器人` `数据分析` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9: **OpenNeko is open-source AI for running day to day company operations. It can connect to every data system within t
-> L83: - **Any LLM provider.** The Ax agent runs with Anthropic, OpenAI, Google, Ollama and other compatible providers. Yo
-> L41: - **Answers from your data, in chat.** Ask *"Which territories drove this week's revenue drop?"* and get tables and
+> L10: **OpenNeko is open-source AI for running day to day company operations. It can connect to every data system within 
+> L46: - **Answers from your data, in chat.** Ask *"Which territories drove this week's revenue drop?"* and get tables and
+> L88: - **Any LLM provider.** The Ax agent runs with Anthropic, OpenAI, Google, Ollama and other compatible providers. Yo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b6723f9f5498` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2bb9cc50690b` · [字段定义](../../DATASET.md)*

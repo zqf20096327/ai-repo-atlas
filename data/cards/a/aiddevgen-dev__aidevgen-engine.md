@@ -2,9 +2,9 @@
 
 ⭐ 61 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
 
-**在个人电脑上本地运行 Qwen4-35B-A3B 的免费 LLM 引擎**
+**在自有 PC 上本地运行 Qwen4-35B-A3B 的免费 LLM 引擎**
 
-基于 llama.cpp 构建的本地 LLM 引擎，提供 Windows 与 Linux 预编译二进制包，解压即用、无需其他安装。启动器自动检测硬件（纯处理器、NVIDIA CUDA 卡、AMD/Intel Vulkan 卡）选择运行配置，首次启动时下载 Qwen4-35B-A3B（35B 参数 MoE 模型，约 3B 激活参数）的 GGUF 模型文件，并打开浏览器聊天页面与 OpenAI 兼容的 llama-server。聊天数据留在本地。其他系统（ARM、macOS、Android 等）提供未经真机测试的预览包，旧 glibc 系统需自行编译。
+基于 llama.cpp 构建的本地 LLM 推理引擎，面向想在自有硬件上运行 Qwen4-35B-A3B（35B 参数 MoE，约 3B 激活参数）的用户。提供 Windows 与 Linux 预编译二进制，解压即可运行；启动器检测硬件后自动在 CPU、NVIDIA（CUDA）或 AMD/Intel（Vulkan）后端间选择，首次启动下载现成 GGUF 模型，并开启浏览器聊天页与 OpenAI 兼容服务器（llama-server）。旧版 Linux 需从源码构建；ARM/macOS/Android 等为未经真机测试的预览包。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 预编译 Windows/Linux 包，解压即可启动
-- 启动器按硬件自动选择 CUDA/Vulkan/纯 CPU 配置
-- OpenAI 兼容的 llama-server 供自建程序接入
-- 聊天在本地机器上运行，数据不出 PC
+- 预编译 Windows/Linux 二进制，解压即用，无其他安装步骤
+- 启动器按硬件自动选择 CPU、CUDA 或 Vulkan 后端
+- 内置浏览器聊天页与 OpenAI 兼容服务器 llama-server
+- 提供 Qwen4-35B-A3B 现成 GGUF 模型及多平台预览包
 
 ## 适用场景
 
-- 在没有显卡的家用电脑上运行本地大模型
-- 为本机程序提供 OpenAI 兼容的本地推理接口
-- 不联网传输数据的私有聊天部署
+- 在无独立显卡的 PC 上用 CPU 本地运行 LLM
+- 为自有程序接入本地 OpenAI 兼容推理服务
+- 私有化部署聊天，对话数据不离开本机
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: **Run Qwen4-35B-A3B locally, with or without a graphics card.** aidevgen engine is a free local LLM engine
-> L11: CPUs and GPUs, with prebuilt Windows and Linux binaries and ready-made GGUF models.
-> L18: - **A chat page in your browser, and an OpenAI-compatible server** (`llama-server`) for your own programs.
+> L10: **Run Qwen4-35B-A3B locally, with or without a graphics card.** aidevgen engine is a free local LLM engine
+> L11: built on llama.cpp: fast, verified local LLM inference on consumer
+> L19: - **A chat page in your browser, and an OpenAI-compatible server** (`llama-server`) for your own programs.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8c0cd9a6028e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a487d3c459b8` · [字段定义](../../DATASET.md)*

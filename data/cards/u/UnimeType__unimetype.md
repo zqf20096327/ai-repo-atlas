@@ -2,9 +2,9 @@
 
 ⭐ 25 · Shell · 推送 2026-12-29 · [GitHub](https://github.com/UnimeType/unimetype) · [官网](https://unimetype.com) · 组织维护 · 中文 README
 
-**为双语者提供免切换键盘的音标转文字输入法**
+**多语言混排输入法：ASCII 打字后一键转写母语**
 
-UnimeType 是跨 macOS、Windows、Linux、iOS、Android、ChromeOS 的输入法产品，本仓库为其社区门户、包管理器参考与公开 issue 跟踪器。键盘始终停留在 ASCII 布局，按 Caps Lock 或点按 Convert 将拼音/Romaji/Hinglish/Arabizi 等音标草稿就地转换为母语文字，保留英文词、URL、代码片段。桌面端支持通过本地 OpenAI 兼容运行时（LM Studio、Ollama、llama-server 等）实现零网络离线转换，并在 Hugging Face 发布 Apache-2.0 权重（0.8B/4B/9B，12 种语言 13 种模式）。
+跨 macOS/Windows/Linux/iOS/Android/ChromeOS 的输入法客户端，键盘始终保持 ASCII 输入，按 Caps Lock 或点击 Convert 将拼音/Romaji/Arabizi 等语音草稿就地转写为母语文字，保留英文词、URL、代码片段。桌面端通过 OpenAI 兼容本地运行时实现 100% 离线转写，官方发布 Apache-2.0 开源权重（9B/4B 中文等）于 Hugging Face，并附本地推理工具包、JSON 协议规范与 Smoke-60 基准；本仓库作为社区门户与公共 issue 跟踪器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ UnimeType 是跨 macOS、Windows、Linux、iOS、Android、ChromeOS 的输入法
 
 ## 能力要点
 
-- ASCII 常驻布局，Caps Lock 触发就地整句转换
-- 桌面端支持通过 OpenAI 兼容本地运行时 100% 离线转换
-- Hugging Face 开放 Apache-2.0 权重与本地推理工具包及 Smoke-60 基准
-- 提供 5 个语言对的免登录浏览器转换器
+- 打字与转写分离：QWERTY 输入，Caps Lock 就地转写为母语
+- 支持中文、日文、印地、阿拉伯、俄语等 12 种语言配对英文
+- 开源离线模型（Apache-2.0）配合 Ollama/LM Studio/MLX/llama.cpp 本地运行
+- 普通打字 0 字节上传，离线模式零网络请求
 
 ## 适用场景
 
-- 在 Figma/Overleaf/Vim 中不丢单键快捷键地输入中/日/印地等文字
-- 在 WhatsApp、Slack、微信间切换时无需猜测当前键盘布局
-- 断网或隐私敏感环境下本地完成音标转母语文字
+- 中英混排写邮件或聊天时不想切换输入法
+- 在 Figma/Vim/终端中避免候选窗吞掉单键快捷键
+- 断网或隐私敏感环境下本地离线转写
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ UnimeType 是跨 macOS、Windows、Linux、iOS、Android、ChromeOS 的输入法
 
 ## 证据(README 行号)
 
+> L7:  One keyboard for all your languages, without switching keyboards across apps or mid-sentence.
 > L28: UnimeType separates **typing** from **converting**: your keyboard stays in clean, predictable ASCII at all times, a
 > L59: Desktop clients (`macOS`, `Windows`, `Linux`) support **100% offline on-device conversion** through any local OpenA
-> L62: - **Apache-2.0 Weights on Hugging Face (`12` Languages / `13` Modes)**:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fca4fd4b2956` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `956c95519749` · [字段定义](../../DATASET.md)*

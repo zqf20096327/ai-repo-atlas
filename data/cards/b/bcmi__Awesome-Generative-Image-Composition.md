@@ -2,9 +2,9 @@
 
 ⭐ 154 · Python · 推送 2027-01-01 · [GitHub](https://github.com/bcmi/Awesome-Generative-Image-Composition) · 组织维护
 
-**生成式图像合成（物体插入）论文与数据集清单**
+**生成式图像合成（物体插入）论文/数据集资源清单**
 
-以列表形式整理生成式图像合成（object insertion）领域资源，定义该任务为基于背景图（可选包围框）与前景对象图像生成合理合成图。内容按综述、在线演示、评测指标、数据集（9 个）、论文（Training-free 与 Training-based 分类）组织，多数论文条目附 arXiv、出版页与代码链接。面向图像合成方向的研究者查找文献、数据与实现。
+围绕生成式图像合成（object insertion）的资源策展清单，收录相关论文、数据集与链接。内容按 Survey、Online Demo、Evaluation Metrics、Datasets、Papers（Training-free / Training-based，含 cross-domain、+text 等标注）组织；数据集部分给出各基准的图像数量、类别数与样本构成说明；多数论文条目附 arXiv、出版页或代码仓库链接。目标读者为从事图像合成方向研究的人员。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按 Training-free / Training-based 分类整理论文条目，附代码与出版链接
-- 收录 9 个数据集，覆盖单参考/多参考、域内/跨域设定
-- 附综述链接与基于 libcom 的在线演示入口
+- 收录 10 个数据集条目，含规模与样本构成说明
+- 论文按 training-free / training-based 分类并标注 cross-domain、+text
+- 多数论文附 arXiv、出版页与代码仓库链接
+- 提供基于 libcom toolbox 的在线演示入口
 
 ## 适用场景
 
-- 进入图像合成领域时系统查找相关论文与代码
-- 为研究选择合适的评测数据集（如 MureCom、AnyInsertion）
-- 了解物体插入方法的分类脉络
+- 查找物体插入方向的论文与对应开源实现
+- 为图像合成研究选择合适的评测基准数据集
+- 调研 training-free 与 training-based 两类方法
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Awesome Generative Image Composition Awesome
 > L3: A curated list of resources including papers, datasets, and relevant links pertaining to generative image compositio
-> L36: ## Papers
-> L49: ### Training-based
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `234c9b982e63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `69b609c9d98f` · [字段定义](../../DATASET.md)*

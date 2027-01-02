@@ -1,17 +1,17 @@
 # fangvv/JMDC
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/fangvv/JMDC) · [官网](https://fangvv.github.io/JMDC/) · 组织维护 · 中文 README
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/fangvv/JMDC) · [官网](https://fangvv.github.io/JMDC/) · 个人维护
 
-**论文源码：边缘-云协同的 DNN 模型与数据联合压缩推理系统**
+**边缘-云 DNN 协同推理系统的论文源码**
 
-发表于 JPDC 期刊论文的源码实现：将 AlexNet/VGG16 按层切分到边缘设备与云服务器协同推理，用注意力机制筛选重要模型通道与中间输出区域，配合可配置位宽的量化压缩降低传输开销，并根据延迟/精度需求自适应确定分割点。提供云服务器与边缘客户端两端的 TCP 通信代码，基于 CIFAR-10 数据集评估准确率与延迟，实验硬件为 Raspberry Pi 4B。
+JMDC 论文的源码实现：将 DNN 在中间层解耦，边缘设备与云服务器通过 TCP socket 分段执行推理。核心机制包括逐层执行接口（forward 指定起止层）、注意力机制筛选重要通道与中间输出区域、可配置位宽的量化模块降低传输位数，并按延迟/精度需求自适应确定分割点。支持 AlexNet 与 VGG16 逐层模型，基于 CIFAR-10 数据集与 Raspberry Pi 4B 实验，提供云服务器、边缘客户端与独立精度评估三个脚本。依赖 PyTorch/NumPy/torchvision，需自行准备数据集与预训练模型文件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- AlexNet/VGG16 逐层执行接口（startLayer/endLayer 分割推理）
-- 可配置位宽的中间特征量化/反量化压缩模块
-- 云服务器与边缘客户端通过 TCP socket 协同完成推理
-- 提供独立脚本在全量 CIFAR-10 测试集上评估准确率
+- 逐层执行接口支持边缘-云端灵活分割（startLayer/endLayer）
+- 量化模块对中间特征做可配置位宽压缩以降低传输开销
+- 基于分区向量自动决定本地执行与云端卸载的层
+- 提供云服务器、边缘客户端与独立精度评估脚本
 
 ## 适用场景
 
-- 复现论文中边缘-云 DNN 分割推理实验
-- 研究 DNN 模型分割与中间数据压缩策略
-- 在树莓派等边缘设备上测试低延迟协同推理
+- 复现论文中边缘-云协同推理的实验结果
+- 研究 DNN 分割点选择与中间特征量化传输
+- 在树莓派等边缘设备上搭建分层推理原型
 
 ## 场景标签
 
-`模型量化` `推理引擎` `科研工具` · 领域:学习与行业
+ · 领域:边缘计算/分布式推理
 
 ## 证据(README 行号)
 
-> L5: This is the source code for our paper: **JMDC: A Joint Model and Data Compression System for Deep Neural Networks Co
-> L6: > Deep Neural Networks (DNNs) have shown exceptional promise in providing Artificial Intelligence (AI) to many compu
-> L23: Each model supports per-layer execution via a custom `forward(x, startLayer, endLayer, isTrain)` method, enabling f
+> L7: This is the source code for our paper: **JMDC: A Joint Model and Data Compression System for Deep Neural Networks Co
+> L8: > Deep Neural Networks (DNNs) have shown exceptional promise in providing Artificial Intelligence (AI) to many compu
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e669abe199bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ba6a0e761084` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # taladb/taladb
 
-⭐ 101 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/taladb/taladb) · [官网](https://taladb.dev) · 组织维护
+⭐ 101 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/taladb/taladb) · [官网](https://taladb.dev) · 个人维护
 
-**内嵌式文档与向量数据库：支撑本地优先 AI 应用**
+**为本地优先 AI 应用提供嵌入式文档与向量数据库**
 
-以 Rust 为核心的内嵌数据库，在应用进程内存储 JSON 文档与向量嵌入，无服务器、无云端往返。查询接口采用 MongoDB 风格过滤与二级索引，支持精确 k-NN 与可选 HNSW 向量检索、BM25 全文检索及 RRF 混合检索，写入具备 ACID 事务，可选 AES-GCM-256 静态加密，并提供实时订阅查询与数据迁移。同一 Rust 内核通过 WebAssembly、napi-rs、JNI、C FFI 等绑定运行于浏览器、Node.js、React Native、Android、iOS、macOS 与 Rust。MIT OR Apache-2.0 双许可。
+TalaDB 是一个以 Rust 为核心的嵌入式数据库引擎，在同一进程内存储 JSON 文档与其向量嵌入，支持 MongoDB 风格过滤、二级索引、精确 k-NN 与可选 HNSW 向量搜索、BM25 全文搜索及混合检索（RRF 融合）。数据写入具备 ACID 事务与可选 AES-GCM-256 加密，提供加密备份恢复、实时查询、迁移与变更 webhook（不做复制）。通过 WebAssembly/napi-rs/JSI/JNI/C FFI 绑定，同一引擎覆盖浏览器、Node.js、React Native、Android、iOS、macOS 与 Rust。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单引擎同时存储 JSON 文档与向量嵌入，进程内运行无服务器
-- 向量 k-NN（cosine/dot/euclidean）、可选 HNSW、BM25 与 RRF 混合检索
-- ACID 事务（基于 redb）、可选 AES-GCM-256 静态加密、实时订阅查询
-- 六平台包（浏览器/Node/React Native/Android/iOS/macOS/Rust）共享同一 Rust 内核
+- 文档与向量在同一嵌入式引擎内存储，无服务器、无云端往返
+- 向量搜索（cosine/dot/euclidean、可选 HNSW）与 BM25 全文、RRF 混合检索
+- ACID 事务、可选 AES-GCM-256 静态加密与跨端加密备份恢复
+- 一套 API 覆盖浏览器/Node.js/React Native/Android/iOS/macOS/Rust 六类平台
 
 ## 适用场景
 
-- 本地优先的移动端或浏览器应用离线存储与检索数据
-- 为端侧 AI 应用提供向量检索与混合搜索能力
-- 在无后端场景下用 webhook 将本地变更推送给服务端
+- 为离线或本地优先应用内嵌文档与向量检索能力
+- 在移动端（Android/iOS）应用内实现语义搜索
+- 混合检索：关键词与向量排序融合的本地搜索
 
 ## 场景标签
 
-`向量数据库` `语义搜索` · 领域:知识与检索
+`语义搜索` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L8:  An embedded document and vector database with a Rust core,
 > L21: TalaDB stores JSON documents and their vector embeddings in one embedded engine. You
-> L62: - **Vector search.** Exact k-NN (cosine, dot, euclidean) by default, optional HNSW, and
-> L64: - **Full-text and hybrid search.** BM25 ranking with `searchText`, and `hybridSearch`
+> L51: Each platform has a thin binding over the `taladb` crate: WebAssembly in the browser,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e4b01713df45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `53bc7010da63` · [字段定义](../../DATASET.md)*

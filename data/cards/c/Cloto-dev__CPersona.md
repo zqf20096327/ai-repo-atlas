@@ -2,9 +2,9 @@
 
 ⭐ 169 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Cloto-dev/CPersona) · [官网](https://cpersona.cloto.dev/) · 组织维护
 
-**为 MCP 客户端 agent 提供本地 SQLite 长期记忆的服务器**
+**为 MCP 客户端代理提供单文件 SQLite 本地长期记忆的服务器**
 
-一个 MCP 服务器，让 Claude Code、Codex、Claude Desktop、Cursor、VS Code 等 MCP 客户端跨会话记住决策与上下文。存储于单个本地 SQLite 文件，无账号无云服务；存储与召回过程不调用生成式模型，由 agent 自己写摘要。检索并行运行向量、全文与关键词搜索，支持日文等无空格文字；reconstruct 工具引用存储记录实现可溯源回答；无嵌入服务器时降级为关键词搜索并明示。带只读 dashboard 查看存储内容，MIT 许可。
+以 MCP 服务器形式运行的本地记忆层，供 Claude Code、Codex、Claude Desktop、Cursor、VS Code 等客户端跨会话读写决策与事件记忆。数据存于单个 SQLite 文件，无账号无云端；内部不调用生成式模型，由代理自己写入摘要，reconstruct 工具回答时引用底层存储记录以示来源。向量检索与全文、关键词检索并行，无嵌入服务器时降级为关键词检索并在每次召回时提示。另提供只读 dashboard 查看存储内容，支持从 ChatGPT/Gemini/Obsidian 等迁移既有记忆。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单 SQLite 文件本地存储，可 sqlite3 .backup 复制
-- 向量/全文/关键词三路并行检索，覆盖精确标识符与 CJK 文本
-- reconstruct 引用存储记录，回答可溯源
-- 无嵌入服务器时降级为关键词搜索并在每次召回时声明
+- 单 SQLite 文件本地存储，可用 sqlite3 .backup 直接备份
+- 不内置生成式模型，reconstruct 引用存储记录实现可追溯回答
+- 向量+全文+关键词三路检索，支持日文等无空格文字
+- pro/lite 两种模式，附 OmniMemEval LongMemEval-S 自测基准与复现适配器
 
 ## 适用场景
 
-- 让编码 agent 在新会话中延续上次的决策与上下文
-- 把 ChatGPT/Gemini/Claude memory、MEMORY.md、Obsidian 等既有记忆迁移到本地
-- 多 agent 多项目共享一个记忆库并按 project_id/channel 隔离
+- 让编码代理跨会话记住决策与上下文
+- 把 ChatGPT/Gemini/Obsidian 里的既有记忆迁入本地统一管理
+- 多代理多项目共享同一记忆库并按 project_id 隔离
 
 ## 场景标签
 
-`Agent 记忆` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Long-term memory for AI agents, in one SQLite file you own.**
 > L5: CPersona is an MCP server that lets Claude Code, Codex, Claude Desktop, Cursor, VS Code
 > L23: - **No language model inside.** CPersona never calls a generative model to store or recall.
+> L81: Memories are kept per agent, and `project_id` and `channel` let several agents and projects share
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f476f4530ea3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8b62d8a24d98` · [字段定义](../../DATASET.md)*

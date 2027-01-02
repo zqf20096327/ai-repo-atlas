@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/datalayer/agent-runtimes) · [官网](https://agent-runtimes.datalayer.tech) · 组织维护
 
-**托管 AI Agent 的 Python 服务器：运行 Agent 并以多种协议对外服务**
+**托管 AI Agent 的 Python 运行时：以多种协议对外服务**
 
-一个 Python 服务器，托管由 agentspec 构建的 Agent（默认 Pydantic AI），附带 MCP 工具、技能、代码沙箱与护栏；同时提供 React 组件（聊天、悬浮助手、Agent 工作区）与终端 CLI `agent`。可通过 ACP 等协议驱动 Claude Code 等编码 Agent 作为 harness。支持本地用自有模型密钥运行，或部署在 Datalayer 运行时上。会话支持恢复、分叉、导入导出，含工具审批、预算与 OpenTelemetry 监控。
+一个 Python 服务器运行时，托管由 agentspecs 构建的 Agent（默认基于 Pydantic AI），并附带 MCP 工具、技能、代码沙箱与护栏；同时提供 React 聊天组件与 `agent` 终端 CLI。它可驱动 Claude Code 等原生 Agent 作为 harness，支持在本地用自己的模型密钥运行，或在 Datalayer 运行时上运行。通过 AG-UI、ACP、A2A、MCP 等多种 Agent 协议对外提供服务，文档位于 agent-runtimes.datalayer.tech。许可为 BSD 3-Clause。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
+- Python 服务器托管基于 agentspecs 的 Agent（默认 Pydantic AI），附带 MCP 工具、技能、沙箱与护栏
 - 支持 AG-UI、ACP、A2A、MCP 等多种 Agent 协议
-- 本地自有模型密钥运行或 Datalayer 托管运行时两种部署方式
-- 提供 React 聊天组件与终端 CLI 两种交互形态
-- 内置护栏、工具审批、预算与 OpenTelemetry 监控
+- 提供 React 聊天组件与 `agent` CLI 终端
+- 可驱动 Claude Code、Codex、OpenCode 等作为 harness
 
 ## 适用场景
 
-- 把构建好的 Agent 以标准协议部署为服务供前端接入
-- 在同一服务器上管理多 Agent 多会话并审计调用
-- 通过 Shield 边界内驱动 Claude Code 等编码 Agent
+- 在本地用自己的模型密钥托管并服务 AI Agent
+- 将 Agent 嵌入网页通过聊天组件交互
+- 通过多种协议与外部 Agent 客户端对接
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L10: **Agent Runtimes** runs AI agents and serves them over the protocols the agent world speaks. It is a Python server 
-> L38: - Protocols: AG-UI, the Vercel AI SDK, ACP, A2A, A2UI, MCP-UI, MCP and the agent protocols.
+> L38: - Protocols: AG-UI, the Vercel AI SDK, ACP, A2A, A2UI, MCP Apps, MCP and the agent protocols.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e4ed48811a59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `164ce5450722` · [字段定义](../../DATASET.md)*

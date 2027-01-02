@@ -2,9 +2,9 @@
 
 ⭐ 51 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ShounakPatra/Solus) · 个人维护
 
-**100% 离线的 Android 本地 AI 应用：语音、图像生成与 RAG**
+**100% 离线的 Android 本地 AI 工作室：语音、图像生成、RAG 与本地 API**
 
-一款面向 Android 11+（ARM64-v8a）设备的本地 AI 工作室应用，提供免手操作的离线语音（Silero VAD + Whisper + TinyVoca TTS）、512×512 离线图像生成、跨多运行时（llama.cpp、LiteRT-LM、ONNX Runtime、Rust Candle）的 6 种模型格式加载、Rust 引擎驱动的本地 PDF/DOCX RAG，以及本地 OpenAI 兼容 API 服务器。模型经内置 Model Manager 按需下载，支持 Hexagon/MediaTek NPU 与 Vulkan 加速。提供 GitHub 签名 APK 安装包，也可从源码构建。
+面向 Android 11+（ARM64-v8a）设备的全离线 AI 应用：免手操作语音模式（Silero VAD + Whisper STT + TinyVoca TTS，支持打断）、聊天内 512×512 ONNX 图像生成、6 种模型格式经 llama.cpp / LiteRT-LM / ONNX Runtime / Rust Candle 四引擎运行，Rust JNI 引擎本地索引 PDF/DOCX 做 RAG，并提供 OpenAI 兼容本地 API 服务器（SSE 流式）。零遥测、无账号，模型经应用内 Model Manager 按需下载；可下载签名 APK，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 支持 6 种模型格式（.gguf/.litertlm/.task/.onnx/.safetensors/.tflite），跨 4 个推理引擎
-- 离线语音链路：Silero VAD + Whisper STT + TinyVoca TTS，支持 barge-in 打断
-- Rust JNI 引擎本地索引 PDF/DOCX/笔记，RAG 带来源引用
-- 本地 OpenAI 兼容 API 服务器（/v1/chat/completions 等），默认 localhost
+- 6 种模型格式（.gguf/.litertlm/.onnx 等）跨 4 个本地推理引擎
+- 免手离线语音：Silero VAD + Whisper + TinyVoca TTS，支持 barge-in 打断
+- Rust JNI 离线 RAG，索引 PDF/DOCX 并输出来源引用
+- OpenAI 兼容本地 API 服务器（/v1/chat/completions 等），支持 LAN + bearer token
 
 ## 适用场景
 
-- 无网络环境下在手机上对话、语音交互和生成图像
-- 离线查询手机里的 PDF 和 DOCX 文档内容
-- 把手机作为局域网内的本地 AI 服务端接入其他工具
+- 无网络/飞行模式下在手机上对话与语音交互
+- 离线生成 512×512 图像并导出图库
+- 本地查询 PDF/DOCX 文档并获取来源引用
+- 把手机作为局域网内的本地 AI API 服务器供 Obsidian/Termux 等工具调用
 
 ## 场景标签
 
-`语音 Agent` `图像生成` `RAG` `文档问答` · 领域:对话与助手
+`语音 Agent` `图像生成` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: ### The All-in-One Offline AI Studio for Android.
-> L60: Most Android local LLM apps wrap a single runtime in a basic chat list — and lock voice mode or a local API server 
-> L64: - **⚡ Multi-Runtime + Hardware NPU & Vulkan:** Run **6 model formats** (`.gguf`, `.litertlm`, `.task`, `.onnx`, `.s
+> L61: Most Android local LLM apps wrap a single runtime in a basic chat list — and lock voice mode or a local API server 
+> L65: - **⚡ Multi-Runtime + Hardware NPU & Vulkan:** Run **6 model formats** (`.gguf`, `.litertlm`, `.task`, `.onnx`, `.s
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `08668b474297` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fc91f546c831` · [字段定义](../../DATASET.md)*

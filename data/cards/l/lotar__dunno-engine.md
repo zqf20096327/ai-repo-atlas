@@ -2,9 +2,9 @@
 
 ⭐ 96 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
 
-**单卡/Apple Silicon 本地 LLM 推理引擎与部署栈**
+**面向个人硬件的本地 LLM 推理引擎与部署栈**
 
-DUNNO Engine 是构建于 TensorFold 之上的混合许可推理引擎与部署栈，面向单卡 CUDA（RTX 5090 SM120、RTX PRO 6000）、Google Colab G4 与 Apple Silicon Metal 4 平台，提供高上下文（262K）本地推理。核心机制为推理时优化：DFlash2 混合推测解码、KV 压缩与代理端上下文压实，默认不写 SSD、不微调权重。附带 SWE-bench Pro V2 评测流水线与 benchmark 文档，模型权重需单独下载、不捆绑分发。
+DUNNO Engine 是构建于开源 TensorFold 之上的推理引擎与部署栈，目标是在单卡 NVIDIA RTX 5090/RTX PRO 6000、Google Colab G4 或 Apple Silicon（Metal 4）上运行本地编码模型，默认 262K 上下文且关闭 KV/prompt-cache 磁盘落盘。核心机制包括 DFlash2 + Suffix-Lookup 混合投机解码、dunno_proxy 代理模式（上下文压缩、reasoning 配置）、可选 O(1) KV 压缩补丁。采用混合许可：Apache-2.0 上游与 2026-12-19 前代码，此后新增贡献为 source-available 的 MITNC-1.0；模型权重单独下载、不捆绑。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ DUNNO Engine 是构建于 TensorFold 之上的混合许可推理引擎与部署�
 
 ## 能力要点
 
-- 基于 TensorFold 的 CUDA SM120 与 Apple Silicon Metal 4 引擎补丁
-- DFlash2 + Suffix-Lookup 混合推测解码与 proxy 上下文压实
-- 262K 上下文、默认 0 字节推理 SSD 写入
-- 附带 SWE-bench Pro V2 评测脚本与复现文档
+- 支持 CUDA SM120（RTX 5090/RTX PRO 6000/Colab G4）与 Apple Silicon Metal 4 双平台
+- DFlash2 + Suffix-Lookup 混合投机解码，单一权重 Inkling-2-Mini-Derisked（17.6B 总参/5.4B 激活 NVFP4 MoE）
+- dunno_proxy 代理模式：上下文压缩到 210K token 上限与守卫配置
+- v1.2.0 提供可选 O(1) KV 压缩（--kv-compress/--horizon-kv，默认关闭）
 
 ## 适用场景
 
-- 在单张 RTX 5090 或 Apple Silicon Mac 上本地运行编程模型
-- 长上下文（210K–262K）本地代码任务推理
-- 复现其公开的 SWE-bench 基准结果
+- 在单张 RTX 5090 上以全上下文本地运行编码模型
+- 在 Apple Silicon Mac 上通过 Metal 4 运行多个 NVFP4 模型
+- 通过代理模式做长上下文推理时的 KV 显存控制
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: **Deep Unified Neural Network Optimizer — turn a single NVIDIA RTX 5090 (32 GB), RTX PRO 6000 Blackwell (96 GB), Goo
-> L7: **DUNNO Engine** (**Release `1.1.0`** — see `VERSIONING.md`) is a mixed-license inference engine and deployment stac
-> L16: > - **Models & Drafters (downloaded separately, never bundled):** **Thinking Machines Lab** (`Inkling-2-Mini`), **I
+> L7: **DUNNO Engine** (**Release `1.2.0`** — see `VERSIONING.md`) is a mixed-license inference engine and deployment stac
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 low · 依据 README sha `54a0a6df46c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `a463df6dd407` · [字段定义](../../DATASET.md)*

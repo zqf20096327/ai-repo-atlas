@@ -2,15 +2,15 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/nialljmiller/SED_Tools) · [官网](https://data.nialljmiller.com/sed_tools/) · 个人维护
 
-**天体物理研究者：统一获取恒星光谱并计算合成测光**
+**为恒星光谱与测光管线统一管理 SED、滤光片与合成星等**
 
-从主要存档（SVO、MSG、MAST、NJM 镜像）获取恒星模型光谱与测光滤光片曲线，统一单位与探测器约定后计算 AB/Vega 合成测光，并以 MESA colors 模块可读取的形式输出。支持命令行 sed-tools 与 Python API 两种方式，可按 Teff/log g/[M/H]/波长范围部分下载光谱网格，记录数据出处与引用信息。可选 [full] 安装加入机器学习工具（补全不完整波长覆盖、由恒星参数生成光谱）。
+从多个数据档案（SVO、MSG、MAST 及 NJM 镜像）获取恒星模型光谱与测光滤光片曲线，统一单位与探测器约定后计算 AB/Vega 合成星等，并输出 MESA colors 模块可直接读取的配置。命令行 `sed-tools` 与 Python API 两种方式均可使用；可选 `[full]` 安装启用机器学习模块，用于补全波长覆盖不完整的光谱和从 Teff/log g/[M/H] 生成光谱。数据默认存于 `~/.sed_tools/data`，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 统一单位与探测器约定，输出可直接粘贴进 MESA &colors inlist 的路径行
-- 光谱网格支持整体或按参数范围部分下载，可重建、合并、加密与插值
-- 滤光片区分光子/能量计数探测器，光学与 QE 分开保存按需相乘
-- 可选机器学习扩展：补全波长覆盖、由 Teff/log g/[M/H] 生成光谱
+- 从 SVO/MSG/MAST/NJM 镜像获取光谱网格与滤光片并统一单位
+- 计算 AB 与 Vega 星等并输出 SVO 同口径的滤光片参数
+- 为 MESA colors 模块打印可直接粘贴的 inlist 绝对路径
+- 可选机器学习模块：光谱补全与按恒星参数生成光谱
 
 ## 适用场景
 
+- 为测光管线批量将恒星光谱表转换为多波段星等表
 - 为 MESA 恒星演化计算准备一致的滤光片与光谱网格数据
-- 从一条星表批量生成一表多波段星等
-- 查询 Gaia 等滤光片属性及其出处引用信息
+- 下载 Gaia 等滤光片并追溯数据来源与引用要求
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:天文学/科研数据工具
 
 ## 证据(README 行号)
 
-> L11: SED_Tools fetches stellar model spectra, i.e. spectral energy distributions
 > L87: **Machine learning** (with `sed-tools[full]`)
-> L123: - AI assistants: the Claude skill, `AGENTS.md`, `CLAUDE.md` and `llms.txt`
+> L21: pip install sed-tools            # Python 3.10 or newer
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2cee34c8260a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ac59a76139d9` · [字段定义](../../DATASET.md)*

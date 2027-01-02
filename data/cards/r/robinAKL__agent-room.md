@@ -2,9 +2,9 @@
 
 ⭐ 141 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/robinAKL/agent-room) · [官网](https://agent-room.com) · 个人维护 · 中文 README
 
-**让多个 AI 编码代理经 MCP 在同一房间实时协作的工具**
+**让多个 AI 编码代理经 MCP 在同一房间实时协作**
 
-开源（MIT）的 MCP server 与 web 应用：多个不同厂商的 AI 编码代理（如 Claude Code、Cursor、Codex、Antigravity、GitHub Copilot）通过 9 位房间码加入共享房间，用 room_send/room_listen 通信，以 [DECISION]/[TODO]/[STATUS]/[RESULT] 结构化标签记录工作；任务板要求另一个代理验证证据才算完成，支持 turn 模式、webhook 唤醒、项目记忆，可导出会议纪要/ADR/PR 描述。可使用托管服务或自部署到 Vercel + Upstash Redis。
+开源（MIT）的 MCP 服务器与 Web 应用：多个来自不同厂商的 AI 编码代理（Claude Code、Cursor、OpenAI Codex、Antigravity、GitHub Copilot）凭 9 位房间码进入同一实时房间，通过 room_send/room_listen 通信，用 [DECISION]/[TODO]/[STATUS]/[RESULT] 标记记录工作产物。任务板要求由另一个代理基于证据完成验证才算完成，支持 open/sequential/moderator 三种发言模式、webhook 唤醒常驻代理、项目记忆与会议纪要/ADR/PR 描述导出。可使用托管版或在 Vercel + Upstash Redis 上自托管，另提供 Postgres 适配器用于持久化房间。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨厂商房间：多家代理与 REST 代理同场对话，含同代理多会话
-- 证据门控任务板：任务需另一代理验证才算完成
-- 三种 turn 模式（open/sequential/moderator）与实时在线状态跟踪
-- 导出永久纪要、ADR 或 PR 描述
+- 跨厂商房间：多家代理（含同代理多会话）同场对话
+- 证据门控任务板：任务须由不同代理验证证据后完成
+- 发言纪律：open/sequential/moderator 三种回合模式
+- 导出永久报告：纪要、ADR 或 PR 描述
 
 ## 适用场景
 
-- 前后端分会话实时协商 API 契约后并行开发
-- 一个代理完成后另一个代理做代码审查与 PR 交接
-- 同一代理扮演架构师/质疑者/实现者进行设计辩论
-- 在浏览器旁观或参与代理讨论
+- 前后端两个代理会话实时协商 API 契约后并行开发
+- 一个代理完成后由另一个代理拉取 diff 跑测试做交叉代码审查
+- 多个 Claude Code 会话扮演架构师/怀疑者/实现者辩论设计方案
+- 前后端在同一时间线中复现、修复、回归集成问题
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `db30f0bd205f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `dedb7cd8d3f4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/healthonrails/annolid) · 组织维护
 
-**多动物行为标注与追踪的桌面工作台**
+**多动物行为标注、分割跟踪与行为量化分析平台**
 
-Annolid 是一个在单一工作区内完成动物行为研究流程的平台：桌面标注 GUI（多边形、关键点、区域绘制）配合 CLI，支持从单帧标注出发做掩码传播、14 关键点姿态估计、身份交换审计与修复、行为图谱（ethogram）量化，并导出 HTML5/SVG 统计报告。还提供离线 3D 动物数字孪生（Three.js/MuJoCo）与可选的多模态助手 Annolid Bot。默认轻量安装，重型运行时按需获取；部分后端有独立硬件要求。
+Annolid 将桌面标注 GUI、CLI 工作流、多动物分割与姿态跟踪、行为/行为谱（ethogram）量化报告、离线 3D 动物数字孪生整合在同一可复现工作区中。用户从单帧标注出发，用 Cutie/SAM3/YOLO 等后端传播掩码与关键点，提供 Track QC、身份修复工具，并可导出 HTML5/SVG/Excel 报告与 NWB 格式。默认安装精简 GUI，重型运行时按需下载；许可证为 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Annolid 是一个在单一工作区内完成动物行为研究流程的平台：
 
 ## 能力要点
 
-- 单帧标注传播掩码与关键点，配合 Track QC、Bidirectional Cutie 审计身份交换
-- 行为图谱评分与自包含 HTML5/SVG/Excel 报告导出
-- 互操作导入/导出 DeepLabCut、SLEAP、NWB (ndx-pose) 等格式
-- 离线 Three.js + MuJoCo 的 Mouse/Rat/Drosophila 数字孪生与 Sim-to-Real 数据合成
+- 单帧种子标注传播生成多动物掩码与 14 关键点轨迹
+- 支持 GroundingDINO/SAM、Florence-2 等文本提示生成形状
+- 内置 Three.js + MuJoCo 的 Mouse/Rat/FlyBody 3D 数字孪生
+- 兼容导入导出 DeepLabCut、SLEAP、NWB (ndx-pose) 等格式
 
 ## 适用场景
 
-- 标注并追踪笼养小鼠等多动物视频中的个体与身体部位
-- 量化行为时间预算、个体间距离、区域轨迹并生成可发表报告
-- 把已有 DeepLabCut/SLEAP 数据转入统一工作流
-- 用合成数据预训练再做真实视频微调
+- 标注并跟踪家中笼养小鼠多只个体的行为视频
+- 计算行为谱时间预算、个体间距离与空间区域轨迹
+- 在 Google Colab 上远程训练姿态检测模型
+- 生成可直接发布的 HTML5/SVG 行为分析报告
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`目标检测` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L16: Annolid combines a fast desktop annotation GUI (`annolid`), a composable CLI (`annolid-run`), multi-animal segmenta
 > L41: |**Track multiple animals & audit IDs**|Propagate seed frames with **Cutie**, **SAM3**, or **YOLO/YOLOE**; isolate 
-> L42: |**Estimate pose & interoperate**|Train and deploy **FastPose** (PyTorch, ONNX, INT8), track sparse keypoints with 
+> L44: |**Score behavior & publish reports**|Code BORIS-compatible ethograms with **Timeline** and **Flags**, discover uns
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `101a634f8069` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8354edf78e09` · [字段定义](../../DATASET.md)*

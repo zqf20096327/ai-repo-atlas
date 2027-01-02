@@ -2,9 +2,9 @@
 
 ⭐ 87 · Cuda · 推送 2027-01-01 · [GitHub](https://github.com/seanyourhighness/L0xRE-Runtime) · [官网](https://github.com/seanyourhighness/L0xRE-Runtime/releases/latest) · 个人维护
 
-**在 NVIDIA RTX GPU 上本地运行多个 LLM 的推理运行时**
+**在 NVIDIA RTX GPU 上本地运行 Qwen/Inkling 等模型的运行时**
 
-面向 RTX 30/40/50 系 GPU 的本地推理运行时：引导式安装器下载自包含的 Windows/Linux 构建（捆绑 CUDA 13.3 与编译器运行时），校验模型文件并创建启动快捷方式。运行 OpenAI 兼容服务器并内嵌 WebUI，支持 DFlash2 投机解码、KV 前缀共享 fan-out、512K/1M 上下文与按需视觉；提供 8GB/12GB/16GB/24GB+ 多档 VRAM profile 与切换脚本，附 Python 无依赖 fan-out 辅助脚本与 SKILL.md 技能。
+提供 Windows/Linux 安装器的本地 LLM 运行时：引导式安装选择自包含构建（捆绑 CUDA 13.3 与编译器运行时），校验模型文件并创建快捷方式，启动带内嵌 WebUI 的 OpenAI 兼容服务器。支持 DFlash2 投机解码、KV 前缀共享 fan-out（多并发请求复用预填充前缀）、按需视觉与 512K/1M 上下文 profile。按 GPU 显存提供多档量化 profile，并附带 fan-out 脚本与 SKILL.md 技能。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 服务器，内嵌 WebUI（127.0.0.1:8080）
-- KV 前缀共享 fan-out：一个预填充前缀供 N 个并行子请求共享
-- DFlash2 投机解码与多档量化模型 profile（8–24 GB VRAM）
-- 自包含安装包捆绑 CUDA 13.3，无需单独安装 CUDA Toolkit
+- OpenAI 兼容 API 服务器与内嵌 WebUI（http://127.0.0.1:8080）
+- KV 前缀共享 fan-out，支持最多 50 并发 slot 的多用户服务
+- DFlash2 投机解码与按 GPU 显存分档的量化 profile（8/12/16/24 GB）
+- 安装器捆绑 CUDA 13.3 与编译器运行时，无需单独安装 CUDA Toolkit
 
 ## 适用场景
 
-- 在本地 RTX GPU 上以 OpenAI 兼容接口运行模型供客户端接入
-- 共享长系统提示词的并行 agent 任务 fan-out 提速
-- 12GB 显卡上通过 hybrid profile 分层到内存运行大模型
-- 为读取 SKILL.md 的 agent 框架添加 /fanout 斜杠命令
+- 在 RTX 30/40/50 系列 GPU 上本地运行 Qwen4、Inkling 等模型
+- 用 OpenAI 兼容接口把本地模型接入自己的客户端应用
+- 多并发 agent 请求下共享长系统提示前缀以降低预填充开销
+- 12 GB 显存消费级显卡上运行 30B 级模型
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bb69e6a9cdaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `451a9a1b66b4` · [字段定义](../../DATASET.md)*

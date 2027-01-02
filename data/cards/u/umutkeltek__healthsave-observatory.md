@@ -2,9 +2,9 @@
 
 ⭐ 117 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/?utm_source=github-observatory) · 个人维护
 
-**自托管健康数据观测台：汇聚 Apple Health 等数据入自有服务器**
+**自托管健康数据观测台：聚合可穿戴数据到自有数据库**
 
-自托管健康数据仓库：接收来自配套 iPhone/Android 应用的 Apple Health、Health Connect 数据，以及 Whoop/Amazfit 插件、Garmin/Samsung 等文件导入，统一写入 TimescaleDB（PostgreSQL）规范记录，各设备数据不混合、缺数日显示为空缺。提供 Web 仪表盘、REST API、Grafana、Home Assistant MQTT 传感器；用普通统计计算趋势、离群点与恢复分，不需要 AI 模型；可选本地模型（Ollama）生成每周简报。需一台常开的 2 核 4GB 机器与 Docker，约 620MB 内存、10GB 磁盘。
+接收来自 HealthSave iPhone 应用、Health Auto Export、Garmin/Samsung 文件导入及早期插件的可穿戴与血液检测数据，统一存入自有服务器上的 TimescaleDB，各设备数据分开保存。提供 Web 仪表盘、REST API、Grafana 面板、MQTT/Home Assistant 传感器输出；发现项由普通统计计算（趋势、离群值、恢复分），不依赖 AI 模型；可选本地 Ollama 模型生成每周摘要。默认拒绝外发数据，Docker 部署，支持 amd64/arm64。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多源健康数据写入自有服务器上的 TimescaleDB，设备记录相互分离
-- 发现（trends/outliers/links）由普通统计计算，无需 AI 模型
-- 默认拒绝外发（default-deny egress），原始读数不经 HealthSave 服务器
-- 通过 MCP 只读连接 Claude Code/Claude Desktop，可配 Ollama 生成简报
+- 多源数据聚合：Apple Health、Garmin、Samsung、Whoop、23andMe 基因数据等，各设备记录分开保留
+- 发现项用普通统计计算，不依赖 AI 模型
+- 数据输出可控：MCP 连接 Claude、Home Assistant、Grafana、REST API、CSV/JSON 导出
+- 默认拒绝外发（default-deny egress），原始读数不出自有数据库
 
 ## 适用场景
 
-- 把 Apple Health 健康数据导入自己的 Home Assistant 与 Grafana
-- 用自己的历史做基线查看睡眠、HRV、血液指标趋势与异常
-- 将 23andMe 基因数据与 ClinVar 在本地比对
-- 让本地 AI 只读查询自己的健康记录生成周报
+- 在自有服务器上集中管理 Apple Watch 和多品牌可穿戴的健康数据
+- 把健康信号接入 Home Assistant 或 Grafana 做自动化和图表
+- 用本地 LLM 对已计算的发现项生成每周摘要
+- 在本地比对 23andMe 基因数据与公开 ClinVar 记录
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:健康/自托管数据平台
 
 ## 证据(README 行号)
 
-> L155: The API stores every reading with the device it came from. The worker computes findings with plain statistics: tre
-> L149: - **A weekly brief, if you want one.** A local model (Ollama) can summarize findings that were already computed. A
-> L175: - Docker with Compose v2, installed and running. Docker Desktop includes both; on Linux, Docker Engine does.
+> L146: - **Your own AI.** In the Observatory folder on your server (`~/healthsave-observatory` if you followed Quick star
+> L151: - **A weekly brief, if you want one.** A local model (Ollama) can summarize findings that were already computed. A
+> L157: The API stores every reading with the device it came from. The worker computes findings with plain statistics: tre
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `64feb91c2115` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1ec48f9530a5` · [字段定义](../../DATASET.md)*

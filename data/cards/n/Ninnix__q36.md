@@ -2,15 +2,15 @@
 
 ⭐ 122 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
 
-**面向 AMD BC-250 与 Apple Silicon 的本地模型推理引擎**
+**面向 AMD BC-250 与 Apple Silicon 的特定模型本地推理引擎**
 
-QuarkStar（仓库名 q36）是针对特定模型的自包含本地推理引擎，运行 Qwen4-35B-A3B、Qwen3.8-27B、Muse Glimmer 1.5、Inkling 2 Mini 等项目自带的 GGUF 权重，明确表示不是通用 GGUF runner。提供 Vulkan（Linux，主测设备为 AMD BC-250）与 Metal（Apple Silicon M1+）两条图执行路径，附 CPU 参考运行时；包含 CLI 多轮对话、内置文件/搜索/shell/网页工具的原生编码 agent、OpenAI 兼容 HTTP server、SSD 流式读取、推测解码与视觉输入。从源码构建，Windows 目前不支持构建。
+QuarkStar 是一个自包含、刻意窄化的本地推理引擎，主推 Qwen4-35B-A3B，另支持 Qwen3.8-27B、Inkling 2 Mini、Muse Glimmer 1.5 等少数模型（L3-L7），明确声明不是通用 GGUF 运行器。提供模型专属的 Vulkan（Linux）与 Metal（Apple Silicon）图执行器，内置 HTTP 服务器、多轮 CLI、原生编码 Agent 与 MTP 投机解码；针对 BC-250 调优快路径，支持 SSD 流式加载与双卡分布式。项目自带 GGUF 下载脚本与校验，README 声明代码由 AI 编码代理深度参与开发（L76），当前为 alpha 阶段（L115）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ QuarkStar（仓库名 q36）是针对特定模型的自包含本地推理引擎�
 
 ## 能力要点
 
-- 针对 BC-250（Vulkan/RADV）与 Apple Silicon（Metal）的模型专用图执行路径
-- 内置编码 agent，工具覆盖文件、搜索、shell、进程与网页，会话可保存/恢复
-- SSD streaming 支持在 16 GB 内存甚至 8 GB Mac 上运行模型
-- 提供 q36-server（默认监听 127.0.0.1:8000）供 Pi、OpenCode、Claude Code 等客户端接入
+- Vulkan 与 Metal 两条原生 GPU 后端，BC-250 快路径按设备 ID 自动选择
+- 内置编码 Agent（文件/搜索/shell/进程/网页工具）与 OpenAI 兼容 HTTP 服务器
+- SSD 流式加载与双板分布式，可在 16 GB 统一内存设备运行
+- MTP 投机解码与压缩 KV 缓存，上下文最高 1,048,576 tokens
 
 ## 适用场景
 
-- 在 $150 的 BC-250 机器上本地运行 35B 级模型
-- 在 Apple Silicon 上运行同一套 CLI、agent 与评测/基准工具
-- 本地编码 agent 直接修改项目代码并执行 QA
-- 通过 HTTP server 为外部客户端提供 API 接入
+- 在 150 美元的 BC-250 主板上本地跑大模型
+- 在 Apple Silicon 上用同一套 CLI/Agent/服务器做本地推理
+- 本地运行编码 Agent 修测试、读代码
+- 无独立显卡预算时用 SSD 流式跑超上下文模型
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ QuarkStar（仓库名 q36）是针对特定模型的自包含本地推理引擎�
 
 > L3: **QuarkStar** is a small native inference engine for **Qwen4-35B-A3B**.
 > L9: The main paths are model-specific Vulkan and Metal graph executors with
-> L10: Q36-specific loading, prompt rendering, tool calls, KV state, HTTP server,
+> L34: * You can run a quite capable model on your very cheap hardware, a $150 machine,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `12518864e086` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9b9e56599f37` · [字段定义](../../DATASET.md)*

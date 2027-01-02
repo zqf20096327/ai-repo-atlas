@@ -2,9 +2,9 @@
 
 ⭐ 161 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/alkalescent/hyperdrive) · [官网](https://Algotrade.io) · 个人维护
 
-**用机器学习做算法交易的 Python 量化研究库**
+**面向量化研究者的算法交易 Python 库：数据采集、回测与 ML 预测**
 
-hyperdrive 是一个 Python 算法交易库，供量化研究团队 Algotrade.io 使用，定位偏向数据采集与量化研究而非通用回测。功能包括：聚合 Polygon、Alpaca、BLS 的市场数据并存入 S3；用 AutoGluon 做机器学习预测；用 vectorbt 回测策略；通过 Binance、Alpaca、Kraken 下单执行。需要各服务的 API key 作为前置条件；模型创建部分代码仍为闭源，示例回测信号使用事后价格，其收益不代表预测。MIT 许可，依赖 vectorbt（带 Commons Clause）等各自许可。
+为量化研究公司 Algotrade.io 提供支撑的算法交易库，定位区别于回测框架，专注于数据采集与量化研究。功能包括聚合 Polygon、Alpaca、BLS 等市场数据，计算新闻情绪、SEC 文件与 Wikipedia 页面浏览量指标（保证不使用未来数据），通过 S3 存储历史数据，配合 vectorbt 做策略回测，用 AutoGluon 生成机器学习预测，并支持在 Binance、Alpaca、Kraken 下单。提供 PyPI 安装与多个可选 extras（trade/backtest/ml/news 等），核心建模部分代码仍为闭源。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ hyperdrive 是一个 Python 算法交易库，供量化研究团队 Algotrade.io
 
 ## 能力要点
 
-- 聚合 Polygon、Alpaca、BLS 市场数据，S3 历史数据存储
+- 多源市场数据采集（Polygon/Alpaca/SEC/Wikipedia 等）与 S3 云存储
+- 无未来数据泄露的情绪指标与新闻评分模型（固定开源模型）
 - AutoGluon 机器学习预测与 vectorbt 策略回测
-- 支持在 Binance、Alpaca、Kraken 下单
-- GitHub Actions 自动化数据更新工作流
+- 支持 Binance、Alpaca、Kraken 交易所下单执行
 
 ## 适用场景
 
-- 采集 OHLC、日内、分红、拆分等历史行情数据
-- 用 AutoGluon 训练市场预测模型
-- 回测交易策略并评估收益指标
-- 通过交易所 API 下单执行订单
+- 采集并存储股票与加密货币的历史行情数据
+- 在回测框架中测试交易策略并分析指标
+- 为新闻与 SEC 文件生成情绪评分辅助研究
+- 通过交易所 API 执行交易订单
 
 ## 场景标签
 
@@ -39,8 +39,7 @@ hyperdrive 是一个 Python 算法交易库，供量化研究团队 Algotrade.io
 ## 证据(README 行号)
 
 > L13: **_hyperdrive_** is an algorithmic trading library that powers quant research firm **Algotrade.io**.
-> L19: - **Data Collection**: Aggregate market data from Polygon, Alpaca, and BLS
-> L22: - **AI/ML**: Machine learning predictions with AutoGluon
+> L23: - **AI/ML**: Machine learning predictions with AutoGluon
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b4c957333b60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3e2f2b62cdbb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 118 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · [官网](https://yuzhiqiang1993.github.io/antigravity-studio/) · 个人维护 · 中文 README
 
-**Google Antigravity 的本地 BYOK 网关与悬浮 HUD 工具**
+**为 Google Antigravity 客户端提供本地 BYOK 模型网关与 HUD**
 
-本地运行的 Go 桌面应用，为 Antigravity App/IDE/CLI/VS Code 四类客户端提供 BYOK 网关与 Composer HUD：接入 OpenAI/Anthropic/Gemini/DeepSeek/Ollama/vLLM 等 34 个预设模型通道，聊天中途切换模型不丢失上下文，提供配额显示、速度与上下文窗口分解、本地账号保险库与可选多账号池调度、跨客户端会话搜索与费用统计，100% 本地无中继服务器。提供 brew/安装包安装，支持 studioctl+MCP 让 AI 助手代为安装调试。
+以本地 Go 原生桌面应用形式运行，为 Antigravity App/IDE/CLI/VS Code 四类客户端提供 127.0.0.1 回环代理网关：将 OpenAI、Anthropic、Gemini、DeepSeek、Ollama 等 34 个预置提供商接入原生模型选择器，对话中切换模型不丢失上下文。附带 Composer HUD（路由、配额、TTFT/TPS、上下文窗口）、本地账户保险库与可选多账户池调度、跨客户端会话检索与花费统计、端到端加密备份同步。未经商业签名，首启需按平台说明放行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- BYOK 接入 34 个模型预设（含本地 Ollama/LM Studio/vLLM），中途换模型不丢上下文
-- Composer HUD 显示路由、配额、TTFT/TPS 与上下文窗口分解
-- 本地账号保险库与多账号池调度（Failover/轮询等策略）
-- 纯 Go 原生桌面应用，10 种 UI 语言，100% 本地无中继
+- 本地 BYOK 网关：34 个提供商预置 + Custom，接入原生模型选择器
+- 对话中切换模型不丢失上下文，可按角色路由 subagent/PolicyGuardian 到本地或低价模型
+- 本地账户保险库：密码、实时 TOTP 2FA、隔离浏览器配置，可选多账户池调度
+- 一键安装 studioctl + SKILL.md/MCP，由 AI 助手完成安装与调试
 
 ## 适用场景
 
-- 在 Antigravity 中使用 DeepSeek/Ollama 等自有模型通道
-- 管理多个 Gemini/Claude 账号并自动在配额间调度切换
-- 查看各客户端的会话、缓存命中与开销统计
+- 在 Antigravity 中使用 DeepSeek/Ollama 等自有模型而不丢上下文
+- 管理多个 Google 账户并在 5 小时/每周配额间自动切换
+- 跟踪多客户端的 token 花费、缓存命中率与路由轨迹
+- 跨设备端到端加密同步账户与 BYOK 规则
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L5: **Local BYOK Gateway & Composer HUD for Google Antigravity — App, IDE, CLI, and VS Code.**
 > L24: - **Bring your own models into native Antigravity (BYOK)** — Plug OpenAI, Anthropic, Gemini, Vertex AI (service acc
-> L27: - **All four clients, cross-client analytics & AI self-setup** — Auto-detects Antigravity App, IDE, CLI, and the VS
+> L130:                        ▼  Local requests to 127.0.0.1:8321 (loopback-only, configurable)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6dfaf8320c3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c528610d666a` · [字段定义](../../DATASET.md)*

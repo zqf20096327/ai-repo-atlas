@@ -2,9 +2,9 @@
 
 ⭐ 52 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
 
-**为 Claude Code 等 coding agent 接入 Atlas Cloud 300+ 图像/视频/LLM 模型的技能包**
+**为编码 Agent 接入 Atlas Cloud 的 300+ 图像/视频/LLM 模型技能集**
 
-一套面向 AI coding agent 的技能（Skills）集合，通过 npx 安装后，agent 内可读取 Atlas Cloud API 参考文档并调用图像生成、视频生成、TTS/ASR、3D 生成与 LLM chat 等端点。包含通用 atlas-cloud 技能（MCP 工具文档、Python/Node/cURL 模板、定价信息）、Seedance 视频专用子技能（分镜路由、参考素材分配）与模型无关的通用视频提示词规范技能。使用需注册 Atlas Cloud API key 并设置环境变量；计费按生成次数收取，每次收费前提供报价。
+面向 Claude Code、Codex、Gemini CLI 等 AI 编码工具的技能包：安装后通过 Atlas Cloud API 在编码 Agent 内调用 627 个模型（视频 299、图像 163、3D 14、LLM 66、音频 22），覆盖图像生成、视频生成、TTS/音乐/ASR、3D 生成与 LLM 聊天。含 OpenAI 兼容接口、MCP Server 接入、Python/Node.js/cURL 代码模板、25 个工作流示例，以及 Seedance 视频专用与跨模型通用 prompt 技能。使用需自备 Atlas Cloud API key，按用量计费。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 在 Claude Code、Codex、Gemini CLI 等 agent 中调用 622 个模型（视频 295、图像 163、LLM 65、3D 14、音频 22）
-- atlas-cloud 技能含完整 API 参考、Python/Node.js/TypeScript/cURL 模板与 OpenAI SDK 兼容指南
-- 提供 npx 一行安装、shell 脚本与手动复制三种安装方式
-- 附 25 个工作流配方（商品渲染转广告、多镜头短剧、横转竖等）
+- 一个 API key 调用 627 个模型，OpenAI 兼容接口
+- 提供 MCP Server 与技能两种接入方式，支持 20+ 客户端
+- atlas-cloud 技能含 MCP 工具文档、代码模板与错误处理最佳实践
+- 中英双语的 Seedance 分镜工作流与模型无关的通用 prompt 规格
 
 ## 适用场景
 
-- 在编码 agent 里直接生成产品图和宣传视频
-- 用统一 API key 在多个视频模型间跑同一提示词做对比
-- 给 agent 添加 TTS、语音转写、3D 资产生成能力
+- 在编码 Agent 里直接生成产品图和广告视频
+- 把长视频重排为竖屏短视频用于社交平台
+- 统一 prompt 规格在多个视频模型间做对比测试
+- 通过 API 搭建 TTS 与语音转写的自动化流程
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` `模型网关` · 领域:Agent 开发
+`图像生成` `视频生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: Use Atlas Cloud's 300+ image / video / LLM models inside Claude Code, Codex, Gemini CLI, and other AI coding agents
-> L47: - Complete API reference for image generation, video generation, LLM chat, media upload, and quick generation
 > L48: - Every Atlas MCP tool documented, with which clients get which: model discovery (`atlas_list_models`, including re
+> L120: |**Image Generation**|`POST /api/v1/model/generateImage`|Nano Banana 2, Seedream v5.0, Z-Image|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f7ac1c466ad8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c2f64088a423` · [字段定义](../../DATASET.md)*

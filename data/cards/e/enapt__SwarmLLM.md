@@ -2,9 +2,9 @@
 
 ⭐ 115 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
 
-**本地与互联网协作运行大模型的开源应用，提供 OpenAI/Anthropic 兼容 API**
+**本地运行开源聊天模型，并可跨设备组网分布式推理**
 
-用 Rust 编写的单文件应用：在个人电脑上运行 GGUF 开源模型（Llama、Qwen、Gemma、Mistral 等），内置浏览器聊天界面；同时提供 OpenAI 与 Anthropic 兼容的本地 API（chat completions、Responses、Messages、embeddings、tool calls、MCP server）。核心机制是基于 libp2p 的流水线并行：模型切分成分片分布到互联网上的多台计算机协同推理，支持推测解码与分片哈希校验。无账号、自动更新，支持 Windows/Mac/Linux 安装包、Docker 与 .deb/.rpm。
+Rust 编写的单二进制应用：既提供 ChatGPT 式聊天界面，又在 localhost:8800 提供 OpenAI/Anthropic 兼容 API（chat completions、Responses、Messages、embeddings、流式、工具调用、MCP server）。模型以 GGUF 分片形式从 Hugging Face 或其他节点获取，基于 libp2p 做节点发现与穿透，采用 pipeline-parallel 与推测解码；内置 Candle 推理引擎与自有 CUDA kernel。提供 Windows/Mac/Linux 安装包、Docker 与 .deb/.rpm，应用可自更新。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于 libp2p 的流水线并行分布式推理，多台计算机各持模型分片协作运行至 70B
-- OpenAI/Anthropic 兼容本地 API（localhost:8800），支持流式、tool calls、embeddings、MCP server
-- 自带基于 Candle 的推理引擎，含 CUDA 内核与 x86/Apple 处理器调优
-- 流行模型自动获取小型 helper 做推测解码加速
+- OpenAI 与 Anthropic 兼容的本地 API（含 embeddings、tool calls、MCP server）
+- 模型分片的多机协同运行，单模型最大支持到 70B
+- 基于 libp2p 的 P2P 组网，无中心服务器，含 hash 校验分片
+- 基于 Candle 的自有推理引擎，附 CPU/Apple 芯片调优
 
 ## 适用场景
 
-- 在本地电脑私密运行聊天助手，对话不出本机
+- 在自己的电脑上私密运行开源聊天模型
 - 把 Claude Code、Continue、Cline 等编码工具指向本地开源模型
-- 多台家用/办公电脑组网协同运行单机装不下的大模型
-- 接入 Home Assistant 等支持 OpenAI/Anthropic API 的应用
+- 让多台家用/办公设备组网共同运行超出单机容量的模型
+- 给家庭、办公室或学校的多台设备提供统一 AI 接口
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: A ChatGPT-style app for everyone, and an OpenAI- and Anthropic-compatible
-> L42: **Building something?** The same install is a drop-in API on `localhost:8800`:
-> L180: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
+> L44: **Building something?** The same install is a drop-in API on `localhost:8800`:
+> L65: Headless on a server? Run `swarmllm run`, or use Docker.
+> L219: - **Its own inference engine.** Built on Candle with CUDA kernels of our own
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fdc04034fa91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `819aec74c728` · [字段定义](../../DATASET.md)*

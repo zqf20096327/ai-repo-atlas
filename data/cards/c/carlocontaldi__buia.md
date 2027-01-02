@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/carlocontaldi/buia) · [官网](https://carlocontaldi.github.io/buia/) · 个人维护
 
-**本地单人 AI 工坊：llama.cpp+FastAPI 的个人助理，生成文本/图像/视频**
+**自有 NVIDIA GPU 上运行的本地个人 AI 助手**
 
-以 Docker Compose 编排的本地个人助理：llama.cpp 服务器（router 模式、CUDA，同一时间一个聊天模型驻留 VRAM）负责文本，FastAPI agent 与 Web UI 暴露在 127.0.0.1:8000（唯一发布端口），SearXNG 做网页搜索后端；可选启动 stable-diffusion.cpp（图像与 Wan 视频）和 CogVideoX 2B/5B（I2V）。Agent 通过文件工具读写笔记，记忆存于 BUIA.md 与 memory/，聊天记录为 JSON 文件，支持流式回复、多模态输入，可经 Tailscale 从手机访问。在 RTX 5050（8GB VRAM）/GTX 1650 两台机器上测试过。
+BUIA 是本地独立运行的个人助手：以 llama.cpp（router 模式、CUDA）为核心，配合 FastAPI agent 与 Web UI，在自有 NVIDIA GPU 上生成文本、图像与视频，通过文件工具读写笔记，经 SearXNG 搜索网页并读取页面，在 BUIA.md 中记录记忆，聊天历史存为 JSON 文件，可经 Tailscale 从手机访问。MIT 许可，无账号、API key 或订阅；定位是私有文件与客户工作留在本机。要求 NVIDIA GPU、Docker 与较新驱动；AMD/Intel/Apple GPU 不支持。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- llama.cpp router 模式管理多个 GGUF 聊天模型，一次一个驻留 VRAM
-- 文本、图像（stable-diffusion.cpp）、视频（Wan / CogVideoX）三类生成
-- 文件工具读写笔记，BUIA.md 与 memory/ 作持久记忆，Web UI 可下载 Hugging Face 量化模型
-- 唯一发布端口为 Web UI，可经 Tailscale 从手机访问
+- llama.cpp 路由模式下聊天模型一次加载一个到显存，配合 FastAPI agent 与 Web UI
+- stable-diffusion.cpp 与 CogVideoX（Diffusers/PyTorch）提供图像与视频生成
+- 文件工具读写笔记、SearXNG 网页搜索、BUIA.md 记忆、流式回复与 JSON 聊天历史
+- MIT 许可，无账号、API key、订阅或按 token 计费
 
 ## 适用场景
 
-- 在本地 GPU 机器上自建文本/图像/视频生成的个人助理
-- 通过 Web UI 管理与切换本地 Hugging Face 量化模型
-- 让助手读写本地笔记文件夹并联网搜索资料
-- 在手机上通过 Tailscale 访问家庭服务器上的助手
+- 在自有 GPU 上私密地使用聊天、图像与视频生成
+- 处理含客户隐私内容的工作而不上传到外部服务器
+- 从手机通过 Tailscale 访问本机助手
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: A local standalone personal assistant: llama.cpp (router mode, CUDA) plus a small FastAPI agent and a web UI. It
-> L10: generates text, images and videos, reads and writes your notes through file tools, searches the web and reads pages
-> L19: |`sd`, `sd-video`|`-Sd` / `--sd`|stable-diffusion.cpp: image generation and video generation (Wan)|
+> L15: BUIA is a local standalone personal assistant: llama.cpp (router mode, CUDA) plus a small FastAPI agent and a web U
+> L16: generates text, images and videos, reads and writes your notes through file tools, searches the web and reads pages
+> L29: - **No meter.** MIT-licensed, with no account, API key, subscription or per-token price. You supply the hardware an
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3f1096840c91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `fe5119669a63` · [字段定义](../../DATASET.md)*

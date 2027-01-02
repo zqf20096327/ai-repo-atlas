@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
 
-**让 AI agent 驱动 Godot/Blender 自动开发完整游戏的开源 harness**
+**让 AI agent 用 Godot/Blender 生成完整游戏的开源 harness**
 
-桌面应用形式的 agent harness：用户描述想做的游戏，由内置或自带的外部 agent 负责规划、写代码、生成模型/贴图/音乐/语音，并运行、试玩、调试后交付。底层使用 Godot 4（Unreal 可选），集成 Blender 3D 美术工具链，附带 56 个可由 agent 按需安装的游戏开发 add-on（地形、角色动画、物理、NPC 对话、UI、音频等）。提供版本历史、账号云备份、多人联机（玩家主机或专用服务器）与就近语音聊天。需 macOS 13+/Apple silicon 或 64 位 Windows。
+桌面应用形式的 agent harness：用户描述想要的游戏，AI agent 规划并编写代码、生成模型、贴图、音乐、语音与音效，自动运行和试玩以自查，并输出可玩的游戏。底层引擎为 Godot 4，Unreal Engine 5.9 为可选替代；内置 56 个游戏开发 add-on，agent 按需安装并学习使用。自带版本历史、账号云备份、多人联机服务器（玩家自建或专用服务器）与开发日志视频生成。桌面应用自动下载 Blender、MakeHuman 等依赖；另可从源码运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- agent 全流程生成游戏：规划、编码、美术、音频、试玩自检
-- 内置 AI 3D 美术（Blender）与 56 个按需安装的 Godot/Blender add-on
-- 支持接入用户自有的外部 agent，也可用内置游戏开发 AI
-- 版本历史自动保存、账号云备份、多人联机与语音聊天
+- AI agent 全流程生成游戏：代码、模型、贴图、音乐、语音、音效并自动试玩调试
+- 支持 Godot 4 与可选 Unreal Engine 5.9，内置 56 个游戏开发 add-on
+- 版本历史自动保存与账号云备份
+- 内置多人联机：玩家自建房间与专用服务器两种模式，含近距离语音聊天
 
 ## 适用场景
 
-- 用一段描述让 agent 生成一个可玩的完整游戏
-- 给已有付费订阅的 agent 接上游戏开发工具链
-- 为生成的游戏添加最多 8 人联机与就近语音
-- 自动产出带剪辑与解说的开发日志视频
+- 用自然语言描述让 AI 生成一个可玩的完整游戏
+- 让 agent 给现有游戏添加多人联机和语音聊天
+- 自动生成游戏开发日志视频用于发布
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8:  to build complete games in a single open-source agent harness.
+> L5:  WASD Engine lets any AI agent use
 > L27: Describe the game you want. Your agent plans it, writes the code, makes the models, textures, music, voices, and so
-> L30:  Godot 4 The game engine under the hood. Your agent runs, play-tests, and debugs your game, which speeds up every d
+> L53: The Desktop app downloads Blender, MakeHuman, the animation libraries, and the engine you pick, so there is nothing
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `f019a9a754ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `84e625128bc0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 124 · Python · AGPL-3.0 · 推送 2026-11-26 · [GitHub](https://github.com/AutoPTZ/autoptz) · 组织维护
 
-**AI 驱动的 PTZ 摄像头自动跟踪桌面应用**
+**为任意 PTZ 摄像头提供人物检测与自动跟随的桌面应用**
 
-基于 Qt Widgets / PySide6 的跨平台桌面应用，为每路摄像头运行实时视觉流水线（检测→跟踪→重识别→姿态→瞄准→PTZ 驱动），向 PTZ 摄像头发送云台/变焦指令使选定人物保持在画面内。支持多摄像头、遮挡后身份重绑定、模型或设备缺失时保留实时预览。推理使用 ONNX Runtime，按平台选择 CoreML/TensorRT/CUDA/DirectML/OpenVINO/CPU 加速器；PTZ 支持 VISCA over USB/IP、ONVIF、NDI。需 Python 3.12+，提供 macOS/Windows/Linux 预构建安装包与 GitHub Releases 应用内更新；许可为 AGPLv3。
+跨平台桌面应用（Qt Widgets / PySide6），每路摄像头运行独立的检测→跟踪→重识别→姿态→瞄准→云台驱动流水线，生成 pan/tilt/zoom 指令使 PTZ 摄像头保持框住选定的目标人物。点击画面中的人物即锁定目标，可通过人脸识别与外观 ReID 在遮挡后重新绑定身份；云台控制采用运动预测、one-euro 平滑与 PD+速度前馈。模型缺失时降级保留实时预览。提供源码运行与 macOS/Windows/Linux 安装包。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多摄像头并行，每路独立 worker，身份按相机保持稳定
-- 点击选人 + 人脸识别与外观 ReID 实现遮挡后重绑定
-- ONNX Runtime 自动选择平台加速器（CoreML/TensorRT/DirectML/OpenVINO/CPU）
-- VISCA over USB/IP、ONVIF、NDI 四种 PTZ 后端
+- 多摄像头并行：每路独立 worker，跨摄像头状态互不影响
+- 身份门控跟踪：可选人脸识别+外观 ReID 在遮挡后重新绑定目标
+- ONNX Runtime 多加速后端：CoreML、TensorRT/CUDA、DirectML、OpenVINO、CPU
+- PTZ 后端覆盖 VISCA over USB/IP、ONVIF 与 NDI，支持应用内更新
 
 ## 适用场景
 
-- 让 PTZ 摄像头自动跟拍选定人物，如直播或录制场景
-- 多机位环境下保持目标身份稳定跟踪
-- 在无独显设备上用 CPU/OpenVINO 等方式运行跟踪流水线
+- 让 PTZ 摄像头自动跟随拍摄演讲者或主持人
+- 多机位直播中锁定并稳定跟踪目标人物
+- 通过 VISCA/ONVIF/NDI 控制现有云台设备的场景
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **AI-driven PTZ camera tracking — detect people, lock onto a target, and move the camera to follow them automaticall
+> L9: AutoPTZ is a cross-platform desktop app (native Qt Widgets / PySide6) that runs
 > L10: a real-time vision pipeline per camera — **detect → track → re-identify → pose →
+> L26:  (Apple CoreML, NVIDIA TensorRT/CUDA, Windows DirectML, Intel OpenVINO, CPU)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `115bfc7d2a28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6a7d2b913bf7` · [字段定义](../../DATASET.md)*

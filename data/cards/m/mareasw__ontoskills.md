@@ -1,10 +1,10 @@
 # mareasw/ontoskills
 
-⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mareasw/ontoskills) · [官网](https://ontoskills.sh) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mareasw/ontoskills) · [官网](https://ontoskills.sh) · 组织维护
 
-**把技能与文档编译成确定性可查询知识库的 agent 工具链**
+**把 SKILL.md 与文档编译成 agent 可确定性查询的知识库**
 
-由三个组件构成的工具链：OntoCore（Python 编译器）将 SKILL.md 编译为带 SHACL 校验的 OWL 2 本体、将文档文件夹编译为带逐字引用与定位器的 claim graph；OntoMCP（Rust）作为本地 MCP 服务器以固定工具面（skill/skill_query/graph/documents_ask 等）供 agent 查询内存 SPARQL 图；OntoStore 提供版本化技能注册表。查询阶段不调用生成式模型或付费 API，答案确定且带引用；编译自有技能需 OpenAI 兼容 API key。检索默认 BM25，可选本地 MiniLM 混合排序。
+OntoSkills 将两类输入编译为结构化知识：SKILL.md 编译为带 SHACL 校验的 OWL 2 本体，文档文件夹编译为带逐字引文与定位符的 claim graph。OntoMCP 以本地 MCP 服务器提供固定工具面供 agent 查询，查询时不调用生成模型或付费 API，回答确定性且带引用；可选 --semantic 模式使用本地 MiniLM 编码器。组件含 Python 编译器 OntoCore、Rust MCP 服务器、Node.js CLI 与 GitHub 版本化技能注册表。自编技能编译需 OpenAI 兼容 API key，检索指标未全部通过自设门槛且已如实记录。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- SKILL.md → OWL 2 本体编译，SHACL 门控校验
-- 文档编译为带逐字引用与定位器的原子 claim，确定性验证器逐条把关（ok/weak/no）
-- 本地 MCP 服务器提供固定工具面，查询时不调用生成式模型与付费 API
-- BM25 检索，可选本地 MiniLM 混合排序（RRF），完全离线可用
+- SKILL.md → SHACL 校验的 OWL 2 本体，支持内存图上 SPARQL 查询
+- 文档编译为逐字引文 + 定位符的原子 claim，由确定性验证器把关（ok/weak/no 判定）
+- 查询时不调用生成模型与付费 API，BM25 与可选本地 MiniLM 混合排序
+- 跨文档数值冲突以 tension 形式双引用呈现，而非择一
 
 ## 适用场景
 
-- 让 agent 通过 MCP 精确查询编译后的技能与文档知识
-- 把大量技能/文档文件夹压成结构化知识库，避免上下文溢出
-- 需要答案可溯源、可复现的企业知识场景
+- 让 agent 以固定工具面确定性查询编译后的技能知识
+- 把一批 PDF/DOCX/HTML 文档建成带引用与定位的问答知识库
+- 压缩长技能文件的上下文占用，只取回所需知识节点
 
 ## 场景标签
 
-`知识图谱` `文档解析` · 领域:知识与检索
+`知识图谱` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `38b632ae3274` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `924473163faf` · [字段定义](../../DATASET.md)*

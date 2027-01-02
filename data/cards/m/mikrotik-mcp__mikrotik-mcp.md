@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
 
-**把 Claude、Codex 等 MCP 客户端接入 MikroTik 路由器做网络诊断与管理**
+**将 Claude/Codex 等 MCP 客户端接入 MikroTik 路由器的服务器**
 
-一个 MCP 服务器，连接 Claude Code、Codex 等 MCP 客户端到一个或多个 MikroTik 路由器，提供网络检查、连接排查、变更预览与结果验证；默认通过 SSH 与 RouterOS 通信，路由器上无需安装 agent。运行于 Bun，附带本地 127.0.0.1 仪表盘，覆盖设备管理、故障追踪、Safe Mode 变更、回滚、RBAC 与 OTel 追踪。提供 Codex/Claude Code/Gemini CLI/Cursor 等多种客户端安装方式，Docker 为可选。
+MCP 服务器实现，把 Claude、Codex、Cursor 等 MCP 客户端连接到一台或多台 MikroTik 路由器，用于网络检查、连接排查、变更预览与结果验证。运行于 Bun，默认经 SSH 连接路由器，无需在路由器上部署 agent。提供本地仪表盘（127.0.0.1）、Safe Mode 与回滚流程、RBAC 与 JWT 认证、OpenTelemetry 追踪，并内置含 10 个引导场景的 Learning Lab。安装以各客户端插件市场及 bun 全局包为主，Docker 为可选。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 通过 SSH 连接 RouterOS，路由器无需 agent
-- 本地仪表盘：网络操作、排查证据、受控变更与回滚、MCP 工具追踪
-- OAuth 2.1/OIDC JWT 认证与 RBAC 角色、Streamable HTTP 限流
-- Learning Lab 提供 10 个合成数据引导场景，可脱离真实路由器练习
+- 支持 Codex/Claude Code/Gemini CLI/Antigravity/Cursor 等多客户端插件安装方式
+- 默认 SSH 连接路由器，无需在路由器上运行 agent
+- 仪表盘覆盖网络操作、排查证据、受控变更与 MCP 工作区
+- 内置 Learning Lab：10 个合成数据引导场景，无需真实路由器
 
 ## 适用场景
 
-- 通过对话排查网络连接问题并获取证据
-- 用 Safe Mode 预览并执行路由器配置变更
-- 在合成数据的学习实验室中练习 RouterOS 诊断
-- 多路由器环境的集中管理与带宽测试
+- 通过对话排查网络连接问题并核验变更结果
+- 在变更前预览配置计划并使用 Safe Mode 与回滚
+- 无真实路由器时用合成数据练习 RouterOS 操作
 
 ## 场景标签
 
- · 领域:网络运维/AI 客户端接入
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L12: **MikroTik MCP** connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network,
-> L97: Import the matching **public** key into the intended RouterOS user, then verify connectivity with `auth-check` befo
+> L13: **MikroTik MCP** connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network,
+> L98: Import the matching **public** key into the intended RouterOS user, then verify connectivity with `auth-check` befo
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f2f00f62d528` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b00847d11035` · [字段定义](../../DATASET.md)*

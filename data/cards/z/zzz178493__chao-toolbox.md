@@ -2,9 +2,9 @@
 
 ⭐ 71 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zzz178493/chao-toolbox) · [官网](https://github.com/zzz178493/chao-toolbox/releases/latest) · 个人维护 · 中文 README
 
-**向 9 个 AI 客户端一键注入上下文并支持备份还原的 Windows 工具**
+**给 9 大 AI 客户端一键注入上下文与配置的 Windows 桌面工具箱**
 
-本产品是本地运行的 Electron 桌面配置工具，将 Markdown 上下文文件写入 Gemini CLI、Codex、Claude Code、Cursor、DeepSeek Harness 等 9 个 AI 客户端的指定配置路径（如 GEMINI.md、AGENTS.md、CLAUDE.md）。关键机制：独立标记区块写入、首次注入自动备份并记录 SHA-256、卸载时校验哈希后逐字节还原、UTF-8 编码校验；提供内置方案与自定义 .md 导入两种来源。仅提供 Windows x64 便携包，另附 PowerShell 命令行注入器与源码构建脚本。
+Electron x64 便携版桌面工作台，把多个 AI 编码客户端的配置管理收进同一界面：向 Gemini CLI、Codex、Claude Code、Cursor、ZCode、WorkBuddy、DeepSeek Harness 等客户端的配置文件写入带标记区块的 Markdown 上下文，提供 SHA-256 备份、状态徽标回读、零残留卸载。另含 Antigravity 界面汉化、代理写入与 DeepSeek Harness 插件安装功能。通过 GitHub Releases 分发 ZIP，提供 PowerShell 脚本独立注入/卸载途径，CI 自动跑回归脚本。README 声明仅供授权环境研究使用。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 9 个客户端配置路径的一键写入、状态检测与零残留卸载
-- 标记区块管理 + .chao-managed 备份 + SHA-256 校验还原
-- 自定义 UTF-8 .md 文件校验后替换注入
-- GitHub Actions 沙盒回归测试与自动打标签构建便携 ZIP
+- 9 大客户端配置文件的一键注入与无损还原，独立标记区块+SHA-256 备份
+- PowerShell 注入脚本可脱离桌面端独立运行
+- GitHub Actions 回归测试：安装器 34 动作/16 断言、GUI 沙盒 6 轮
+- 浅/深双主题磨砂界面，解压即用、内置零残留卸载脚本
 
 ## 适用场景
 
-- 给多个 AI 编码客户端统一配置同一套中文开发上下文
-- 切换注入方案后仍能无损还原客户端原始配置
-- 通过命令行脚本在 CI 或批量环境中执行注入/卸载
+- 给多个 AI 编码客户端统一写入全局上下文/提示词文件
+- 导入自定义 .md 提示词到指定客户端并保留原文件备份
+- 客户端升级后重新校验与恢复注入状态
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6: 核心提供 **GPT-6.3 Astra**、**Gemini Neon XHigh** 与 **Claude Sonnet 5.6（IrisCode）** 三旗舰全局上下文一键管理工作台，内置安全注入引擎 `install-con
-> L46: - 本项目为本地运行的开源桌面配置与 Markdown 上下文管理工具，所有读写、备份与恢复操作均在本机完成，不上传任何用户文件或配置。
-> L158: ## 安装入口列表
+> L15: 「chao 工具箱」把 9 大 AI 客户端的上下文与破甲能力收进同一个桌面工作台：**Antigravity 反重力装甲**、**DeepSeek Harness 全量破甲**、**反重力增强**、**热词降敏**、**账号保护
+> L236: ## 安装入口列表
+> L300: - 本项目为本地运行的开源桌面配置与 Markdown 上下文管理工具，所有读写、备份与恢复操作均在本机完成，不上传任何用户文件或配置。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5fb5f51dab46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4b2119cac075` · [字段定义](../../DATASET.md)*

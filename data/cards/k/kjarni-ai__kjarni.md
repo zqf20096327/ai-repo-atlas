@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kjarni-ai/kjarni) · [官网](https://kjarni.ai) · 组织维护
 
-**本地运行 AI 模型的 Rust 推理引擎，多语言绑定**
+**给开发者的本地 Rust 推理引擎：多语言绑定跑语音/NLP/LLM 模型**
 
-用 Rust 编写的推理引擎，以约 28 MB 的原生库在本机运行语音、语言与视觉模型，覆盖语音转写与说话人分离、文本转语音、嵌入、检索、分类、翻译、摘要和聊天，提供 Python、C#、Go、C++、Rust、WASM 与 CLI 七种接口，全部经过同一 C ABI。引擎自带内核、GPU shader 与分词器，不包装 llama.cpp 或 ONNX Runtime，每个模型在 CI 中与 PyTorch 输出对齐校验。`kjarni serve` 暴露 OpenAI 兼容 API，`kjarni mcp` 为本地 agent 提供工具。GPU 路径为 WebGPU shader，速度在 GPU 上不及 CUDA 引擎。
+用 Rust 编写的原生推理引擎，在本地机器上运行语音与语言模型，能力覆盖转录、说话人分离、语音合成、嵌入、搜索、分类、翻译、摘要与聊天，通过 Python、C#、Go、C++、Rust、CLI、浏览器及 OpenAI 兼容服务器（kjarni serve）与 MCP 工具（kjarni mcp）暴露。单一约 28 MB 原生库，不依赖 Python 运行时；每个模型在 CI 中与 PyTorch 参考实现比对输出。GPU 走自研 WebGPU 着色器，无需安装 CUDA。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 单库约 28 MB，无 Python 运行时，首次用后可离线运行
-- 同一 C ABI 支撑 Python/C#/Go/C++/Rust/WASM/CLI 七种接口
-- `kjarni serve` 提供 OpenAI 兼容 API（chat/embeddings/audio 等）
-- 模型输出与 PyTorch 参考实现在 CI 中对齐校验（嵌入误差 ≤1e-6 CPU）
+- 一套引擎覆盖语音识别/说话人分离/TTS/嵌入/分类/翻译/聊天等能力，统一 C ABI 保证各语言输出一致
+- 所有模型与 PyTorch 参考实现做 CI 级输出一致性校验
+- 自研 Rust 运行时与 WGSL 着色器，支持 NVIDIA/AMD/Intel/Apple GPU 且无需安装 CUDA
+- 提供 OpenAI 兼容服务器与面向 Claude Code/Cursor 等 MCP 客户端的本地工具
 
 ## 适用场景
 
-- 在无 Python 环境的程序里嵌入语音转写、嵌入或分类能力
-- 用 OpenAI 客户端改 base_url 接入本地聊天模型
-- 为 Claude Code/Cursor 等 MCP 客户端挂载本地文件搜索、转写工具
-- 在浏览器 WebAssembly 里运行模型（quickstart.html 无需安装）
+- 在本地离线转录音频并区分说话人
+- 在多语言项目中用同一引擎做嵌入/检索/分类
+- 通过 OpenAI 兼容 API 在本机跑聊天模型并约束 JSON 输出
+- 在浏览器端用 WebAssembly 运行模型
 
 ## 场景标签
 
-`推理引擎` `语音识别` `语音合成` · 领域:内容生成
+`推理引擎` `语音识别` `语音合成` `语义搜索` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0a1218dc46c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `16e9169495d7` · [字段定义](../../DATASET.md)*

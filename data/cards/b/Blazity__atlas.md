@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Blazity/atlas) · [官网](https://blazity.com/atlas) · 组织维护
 
-**一条命令为代码仓库生成各编码 agent 共享的文档结构与仓库记忆**
+**一条命令为任意仓库生成编码 agent 共享的文档与记忆结构**
 
-Atlas 是面向编码 agent 的仓库级上下文脚手架：`init` 命令生成 AGENTS.md、CLAUDE.md 及 `.ai/` 工作区（计划、研究、ADR、词汇表、记忆、评审结论），由 Claude Code、Codex、Cursor 等通过 AGENTS.md 标准共享，文件提交到 git 可在 PR 中审查。`doctor` 在 CI 中以冻结退出码做结构校验，`--fix` 确定性修复漂移，`status` 输出工作区健康与上下文预算。CLI 本地运行、无遥测、单一依赖；不执行测试、不是 agent 运行时、不生成代码。
+Atlas 是面向编码 agent 的仓库级文档脚手架 CLI：`atlas init` 生成 AGENTS.md、CLAUDE.md 与 `.ai/` 工作区（计划、研究、ADR、记忆、词汇表、评审结论），多个 agent 通过 `.ai/config.json` 路由产物位置；`atlas doctor` 在 CI 中以冻结退出码校验结构漂移并可确定性修复，`atlas status` 输出工作区健康与上下文预算。纯本地文件、不发送遥测。通过 npm 安装，支持 minimal 模板与可选技能（atlas-propose）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Atlas 是面向编码 agent 的仓库级上下文脚手架：`init` 命令生成
 
 ## 能力要点
 
-- 一条 npx 命令脚手架 AGENTS.md、CLAUDE.md 与 `.ai/` 工作区
-- `atlas doctor` 以冻结退出码（0/1/2）在 CI 中校验结构漂移
-- 多个编码 agent（Claude Code/Codex/Cursor/Copilot/Gemini CLI）共享同一仓库文件
-- 本地运行、无遥测、纯文件、仅一个依赖
+- 一条 init 命令生成 AGENTS.md、CLAUDE.md 与 `.ai/` 工作区
+- Claude Code、Cursor、Codex、Copilot、Gemini CLI 共享同一套仓库内文件
+- atlas doctor 提供冻结退出码的结构校验（CI 门禁）与确定性 --fix
+- 拒绝脏 worktree、幂等重跑、--dry-run 预览
 
 ## 适用场景
 
-- 让团队多个编码 agent 在同一仓库共享架构说明与术语约定
-- 在 CI 中拦截 agent 上下文文件的结构漂移
-- 把计划、ADR、评审结论沉淀为可提交的仓库工件而非散落在聊天记录
+- 为多 agent 协作的项目建立统一文档与记忆结构
+- 在 CI 中用 atlas doctor 门禁防止文档漂移
+- 保留既有工作流的同时渐进接入 agent 文档规范
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码工作流
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Atlas — repo-owned AI context for coding agents
+> L9:  One command gives every coding agent the same documentation structure, repo memory, and AGENTS.md —
 > L19: Atlas (by Blazity) gives the repository one place for all of it: a unified documentation structure and plain-files 
-> L128: Atlas writes the AGENTS.md standard as its entrypoint, so most agents need zero configuration:
+> L21: - ⚡ **One command** — `npx @blazity-atlas/core init` scaffolds AGENTS.md, CLAUDE.md, and a complete `.ai/` workspac
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `56c693572792` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fa633a7e6822` · [字段定义](../../DATASET.md)*

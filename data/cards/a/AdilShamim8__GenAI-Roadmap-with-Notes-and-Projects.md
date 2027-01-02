@@ -2,9 +2,9 @@
 
 ⭐ 123 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AdilShamim8/GenAI-Roadmap-with-Notes-and-Projects) · 个人维护
 
-**面向 GenAI 工程师的 12 阶学习路线图与项目集**
+**面向 GenAI 工程师的 12 阶学习路线图与笔记合集**
 
-按 12 级阶梯组织的生成式 AI 工程学习路线，覆盖 LLM 调用、上下文工程、RAG、工具与 MCP、单/多 Agent、评测、生产部署、微调自托管、安全与实时语音等主题，每主题一个文件夹并附预计学习时间。提供按背景（后端/前端/数据/零基础）选择的学习路径、15 个带代码/测试/评测的项目、决策指南与求职领域指南。声明所有事实性陈述在 LAST_VERIFIED.md 中标注核验日期。非教程，要求读者已会 Python 与 HTTP。
+以「生产级 GenAI 工程」为单一方向的文件式学习路线图：12 个按编号组织的主题文件夹（LLM 调用、上下文工程、RAG、多智能体、评测、微调与自托管、安全等），每个主题用统一模板编写。附带按背景（后端/前端/数据/零基础等 6 类）选择的学习路径、15 个含代码与测试的项目、决策指南（选 agent SDK、选向量库、微调与否等）与面试题库。每条事实性陈述在 LAST_VERIFIED.md 中标注核验日期。不含安装/运行命令，属内容型仓库。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 12 级技能阶梯，每主题独立文件夹并标注预计学习时间
-- 15 个作品集级项目，各含 src/tests/评测/部署文档
-- 提供 6 种背景的定制学习路径与 5 类职业指南
-- 决策指南覆盖 Agent SDK、向量库、微调与否等选型问题
+- 12 阶技能阶梯，按编号文件夹组织学习顺序
+- 15 个带代码、测试与评测套件的作品集项目
+- 6 种背景对应的定制学习路径
+- LAST_VERIFIED.md 记录每条事实性陈述的最后核验时间
 
 ## 适用场景
 
-- 系统学习生产级生成式 AI 工程技能
-- 按自身背景（如后端工程师、零基础）选择入门路径
-- 准备 AI 工程师面试与作品集项目
+- 按 12 阶阶梯系统学习生产级 GenAI 工程
+- 根据自身背景选择对应学习路径入门
+- 为求职准备作品集项目与面试题
+- 在技术选型时查阅决策指南（向量库/agent SDK/微调等）
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L14: A **rigorously-sourced, file-per-topic, evals-first** roadmap for becoming a production GenAI engineer. Every factu
-> L26: |Rung|Topic|Folder|Est. time|
+> L24: ## The 12-rung skill ladder
+> L41: Folders are numbered by rung — `00-foundations/` through `11-realtime-voice/` — so the order is always visible at a
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `25f6138f6e73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b54aff45d2d2` · [字段定义](../../DATASET.md)*

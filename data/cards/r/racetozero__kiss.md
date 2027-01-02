@@ -2,9 +2,9 @@
 
 ⭐ 26 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/racetozero/kiss) · 个人维护
 
-**Rust 编写的终端编码 Agent：接多模型、管会话与自动化**
+**给开发者的极简高性能终端编码 Agent 运行壳**
 
-一个运行在终端里的编码 Agent 工具（TUI），本地运行、不采集遥测。默认提供 read/write/edit/bash 四个工具，支持会话的恢复、分支、压缩、导入导出；内置 45 个模型 provider，可通过 Rust/Python/TypeScript/WASM/RPC 嵌入。自动化方面提供循环任务（/loop）、自研究（autoresearch，基于 .auto/ 目录的基准度量与回滚）和并行子 Agent。安装方式为脚本安装器（校验 SHA-256）或 Homebrew；autoresearch 要求干净的 Git 仓库。
+Rust 编写的终端编码 agent harness，灵感来自 Pi。提供 TUI 交互界面与无头（-p）单任务模式，管理会话的持久化、分支、压缩、导入导出；默认提供 read/write/edit/bash 四个工具，支持本地与远程 MCP 服务器（含 OAuth）。内置 45 个 provider 接入与 1,000+ 目录模型，另可添加 OpenAI 兼容 provider；带循环/autoresearch 自动化、决策模型、顾问模型、缓存效率统计，并可通过 Rust/Python/TypeScript/WASM/RPC 嵌入。本地运行、不收集遥测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 45 个 provider，含订阅登录（ChatGPT/Claude/Cursor OAuth）与 OpenAI 兼容自定义接入
-- 会话持久化：恢复、分支、压缩、导入导出，可接续 KISS/Pi/Claude Code/Codex 会话
-- /loop 定时循环与 autoresearch 基准驱动自动迭代（度量不提升即 Git 回滚）
-- 可配置决策模型（压缩方式/动态推理力度）与顾问模型（advisor 工具）
+- 内置 45 个 provider，可选 1,000+ 目录模型，支持自定义 OpenAI 兼容 provider
+- 会话管理：resume、branch、compact、import/export
+- 循环与 autoresearch 自动化任务，状态保存在 .auto/ 并基于 Git 回滚
+- 支持本地与远程 MCP 服务器及多语言 SDK 嵌入
 
 ## 适用场景
 
-- 在终端里用订阅或 API key 驱动编码 Agent 完成改代码任务
-- 长时间自动跑测试修复、依赖更新检查等循环任务
-- 在 SSH/无浏览器环境通过设备登录接入模型
-- 通过 SDK 把 Agent 能力嵌入自己的 Rust/Python/TS 项目
+- 在终端里用自有订阅或 API key 驱动编码 agent 改代码
+- 接续 Claude Code、Codex 等其他工具的历史会话
+- 用 /loop 反复修复测试或做基准驱动的自动优化
+- 通过 SDK/嵌入方式把 agent 能力接入自己的工具链
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L11: A ridiculously fast terminal coding agent that keeps the interface simple and gives you
-> L39: - **Build on it.** Embed KISS through Rust, Python, TypeScript, WebAssembly,
+> L14: KISS has 45 built-in providers. These include OpenAI Codex (ChatGPT
 > L41: - **Private by design.** The KISS harness runs locally and collects no
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `832a640c63a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `c6bc4b2dff88` · [字段定义](../../DATASET.md)*

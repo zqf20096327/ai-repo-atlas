@@ -2,9 +2,9 @@
 
 ⭐ 1,651 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/starixs/StarDive) · [官网](https://stardive.ai) · 组织维护 · 中文 README
 
-**跨平台原生语音桌面 AI agent：用语音/文字控制电脑屏幕**
+**macOS/Windows 开源语音桌面 AI 代理，语音或文字操控屏幕**
 
-从 Freefall 公开核心演化的开源语音桌面 agent，支持 macOS 与 Windows。默认 Foreground（Drive）模式直接接管鼠标键盘，可选 Background 模式经原生 AX/UIA 在不移动光标情况下执行；双击 Esc 随时停止。支持英文与普通话，BYOK 云模型 API key、自定义 OpenAI 兼容端点或本地 Ollama/vLLM，端侧 ASR（Qwen3-ASR/SenseVoice/Whisper），提供 Agent Island 浮动面板、单屏隔离、任务历史与 11 个 stdio MCP 工具。官方安装版走 Raixis 账号计费，源码构建免登录。
+StarDive 是跨平台原生语音桌面 AI 代理，用户通过语音（英语/普通话）或文字下达指令，代理在屏幕上执行点击、输入等桌面操作，由 Freefall 公开历史独立演化而来。默认前台 Drive 模式（真实鼠标键盘输入、随时移动鼠标接管、双 Esc 停止），可选后台模式（原生 macOS AX / Windows UIA，不动光标）。支持严格单屏隔离、任务历史、FastBrain 本地感知（Swift Metal / D3D11）与 11 个 stdio MCP 工具对接编码代理。官方发行版需 Raixis 登录，源码构建仅 BYOK/本地模型、无需登录。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Foreground(Drive)+Background(AX/UIA) 双执行模式，双击 Esc 即时停止
-- BYOK/本地模型：Ollama、LM Studio、llama-server、vLLM 及任意 OpenAI 兼容端点
-- 端侧语音识别：Qwen3-ASR / SenseVoice / 本地 Whisper，支持英文与普通话
-- 严格单屏隔离与任务历史审计，11 个 stdio MCP 工具对接 Claude Code/Cursor/Codex
+- 语音/文字操控桌面，Drive 前台真实输入 + Background 原生 AX/UIA 后台两种模式
+- BYOK 多模型：Ollama / LM Studio / llama-server / vLLM / OpenAI 兼容端点 / Codex CLI
+- 端侧 ASR：Qwen3-ASR / SenseVoice / 本地 Whisper，支持中英文
+- 11 个 stdio MCP 工具对接 Claude Code、Cursor、Codex，单屏隔离与双 Esc 急停
 
 ## 适用场景
 
-- 语音指令让 agent 代为操作桌面应用（如整理幻灯片、生成清单）
-- 本地模型环境下自托管语音桌面控制工作流
-- 开发者通过 MCP 工具将桌面操作接入编码 agent
-- 需要只共享单屏、随时可接管的安全试用场景
+- 双手离开键盘，用语音让代理操作屏幕完成幻灯片、清单等任务
+- 源码构建后接入自己的云端或本地模型做免登录桌面代理
+- 通过 MCP 让 Claude Code / Cursor 等编码代理具备桌面操作能力
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  One sentence. Hands free. Cross-platform native voice desktop AI agent for macOS &amp; Windows (evolved from Freefa
-> L61: |**Models, Local ASR &amp; Languages**|**English &amp; Mandarin**; BYOK, **Ollama / vLLM**, Codex CLI, on-device **
-> L102: StarDive supports two execution modes and defaults to **Foreground (Drive)** mode for direct, reliable control, wi
+> L53: Built on the public history of Freefall and independently engineered as a cross-platform open-source voice desktop 
+> L100: ## Operating Modes
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f48fd9d7096c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8cf8b8cefd90` · [字段定义](../../DATASET.md)*

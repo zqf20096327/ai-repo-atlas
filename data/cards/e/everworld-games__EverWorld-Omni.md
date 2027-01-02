@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/everworld-games/EverWorld-Omni) · [官网](https://everworld.games/omni/) · 组织维护 · 中文 README
 
-**面向创作者/开发者的 33B 音视频同生开源模型**
+**面向开发者的 33B 音视频联合生成模型：四种模式生成有声视频**
 
-EverWorld-Omni-1.0 是从 MiniMax-H3 微调的单一 33B transformer，支持四种生成模式（T2VA/I2VA/FL2VA/REF2VA）以及组合关键帧与图像、视频、音频引用的 Compose2VA，同时输出 24 fps 视频与 32 kHz 立体声。提供 50-step Base、6-step Turbo 权重、ComfyUI 单文件、GGUF 量化（最低约 11.97 GiB，面向 16–24 GB 消费级 GPU）及 SDK/CLI/Gradio。推理侧支持 vllm-omni 服务，权重下载附带校验脚本。
+EverWorld-Omni-1.0 是从 MiniMax-H3 微调的 33B transformer 模型权重仓库，从文本、关键帧或多模态参考生成 24 fps 视频与同步 32 kHz 立体声，涵盖 T2VA、I2VA、FL2VA、REF2VA 四种模式及 Compose2VA 组合模式。提供 6 步 Turbo 蒸馏权重（宣称 7.24× 提速）、ComfyUI 单文件与 5 个工作流 JSON、GGUF 量化权重（宣称可在 16–24 GB 消费级 GPU 运行）以及 vllm-omni 服务方案，配推理 SDK、CLI 与 Gradio Studio。附权重校验脚本与基准报告；50 步 Base 权重 61.73 GiB。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ EverWorld-Omni-1.0 是从 MiniMax-H3 微调的单一 33B transformer，支持四
 
 ## 能力要点
 
-- 单一 33B 模型统一四种音视频生成模式与 Compose2VA
-- 同步生成 24 fps 视频与 32 kHz 立体声（含语音克隆引用）
-- 提供 ComfyUI 单文件、GGUF 量化与 16–24 GB 显存配方
-- 发布 6-step Turbo 与 50-step Base 双版本权重
+- 单个 33B 模型统一四种生成模式，Compose2VA 支持零样本组合关键帧与参考
+- 同步生成 32 kHz 立体声（对白、动作音、环境声）
+- 提供 ComfyUI 单文件（约 19.68 GiB 剪枝 INT8）、GGUF 量化与 vllm-omni 服务多种运行形态
+- 附 SHA-256 权重校验脚本与 OmniVBench/MultiRef-Compass 基准报告
 
 ## 适用场景
 
-- 从文本或首帧生成带同步音频的视频
-- 用关键帧加独立语音/图像引用合成镜头
-- 在消费级 GPU 上用 GGUF 量化运行本地推理
-- 通过 ComfyUI 工作流 JSON 快速搭建生成管线
+- 从文本或静态图生成带同步音频的视频
+- 用首帧加参考图/参考音频合成指定人物开口说话的镜头
+- 在 ComfyUI 中用单文件工作流做本地音视频生成
+- 用 vllm-omni 部署 33B 模型对外提供生成服务
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ EverWorld-Omni-1.0 是从 MiniMax-H3 微调的单一 33B transformer，支持四
 
 ## 证据(README 行号)
 
-> L3: **Compose2VA · Set the frame. Cast the scene.** Combine a first frame or a pair of keyframes with image, video or au
-> L44: **EverWorld-Omni-1.0** is our first step in scaling video generation toward an open, real-time interactive world mo
-> L61: - **2026-12-29** · **Official GGUF (`stable-diffusion.cpp` & `ComfyUI-GGUF`) + `vllm-omni` Serving**: Published **E
+> L48: **EverWorld-Omni-1.0** is our first step in scaling video generation toward an open, real-time interactive world mo
+> L82: - **Compose2VA combines keyframes and references.** Set the opening frame or both endpoints. Add a cast photo, moti
+> L93: |**EverWorld-Omni-1.0** 50-step Base · unified backbone|33B dense 15 shards · 61.73 GiB|Compose2VA + text / first f
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ea068a4208c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0d96b247f0f5` · [字段定义](../../DATASET.md)*

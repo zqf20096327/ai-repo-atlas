@@ -2,9 +2,9 @@
 
 ⭐ 123 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Aero-by-AI/demiurge) · 个人维护
 
-**MCP 模型内部调试引擎：供 AI agent 检查与改写推理过程**
+**面向 AI agent 的 LLM 内部机制调试引擎：定位并测试注意力头与专家**
 
-用 C++20 从零编写的推理与调试引擎，读取磁盘上的 Qwen4-35B GGUF 文件，通过 MCP 服务器向 AI agent 暴露四个工具：读取候选词、定位可疑注意力头与专家、将其摘除后重跑、用随机片段做对照。模型文件只读不写，改动以可插拔 circuit 形式进行，退出后权重逐位还原。支持 Linux 上的 AMD/Intel CPU，无需 GPU，提供会话记忆 circuit 等机制。状态标注 experimental。
+用 C++20 从零编写的推理与调试引擎，读取磁盘上的 Qwen4-35B-A3B GGUF 模型，通过 MCP 向 AI agent 提供四个工具：读取候选词、定位推动某一词的注意力头/专家、将其移除后重跑决策、用随机片段做对照检验。模型文件只读不改，可手动接入 Pulse Core 语言编写的电路。定位为 CPU 路径，无需 GPU、无依赖，模型直接从 SSD 读取，声明状态为实验性。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 通过 MCP 暴露 trace_read/trace_word/trace_test/trace_status 四个调试工具
-- 注意力头与专家均有地址，可摘除后重跑并用随机片段对照验证
-- circuit 以临时方式叠加权重，模型文件永不写入，退出后逐位还原
-- CPU 推理直接读 SSD，无需 llama.cpp 与 gufo，已在 1 GB 内存环境运行
+- MCP 服务器提供 trace_read/trace_word/trace_test/trace_status 四个内省工具
+- C++20 无依赖实现，与 gufo CPU 参考代码位级一致，无需 GPU
+- 专家从 SSD 按需读取，声明曾以 1 GB 内存运行
+- 对 gufo 与 llama.cpp 给出速度与一致性对比数据
 
 ## 适用场景
 
-- 让 AI agent 追查模型为何偏好某个输出词并自我证伪
-- 在不改权重的前提下对模型做临时微调与行为抑制
-- 低内存 CPU 环境下本地运行 35B 级 MoE 模型
-- 把长对话压缩为记忆 circuit 以腾空上下文
+- 让 MCP 兼容的 agent 调查模型为何输出某个词
+- 对 35B 级 MoE 模型做注意力头与专家级的移除实验
+- 在无 GPU 的 CPU 机器上本地运行 Qwen4 35B
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L19: **Demiurge** gives it the tools to do that, over MCP, on a real 35B model:
-> L39: Any agent that speaks MCP can use it. The server runs on the Linux machine that has the model. Compile the engine o
-> L30: Underneath is an inference engine in C++, written from zero for the Qwen4 35B, whose sums give **the same bits** as
+> L1: Demiurge: an engine that runs, debugs and rewires a language model straight from the disk
+> L25: **Demiurge** gives it the tools to do that, over MCP, on a real 35B model:
+> L36: Underneath is an inference engine in C++, written from zero for the Qwen4 35B, whose sums give **the same bits** as
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `b1bf64e57462` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `e217283b1d06` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/qwwiwi/dashi-plugin-claude-code) · 个人维护
 
-**把 Claude Code 会话接入 Telegram 的插件，手机远程操控**
+**将运行中的 Claude Code 会话接入 Telegram 的插件**
 
-该插件将一个持续运行的 Claude Code 终端会话连接到 Telegram bot：用户从手机发消息、照片或语音，会话在同一聊天中执行并回复。保持单一交互会话而非每条消息新建 claude -p 进程，会话记住历史；提供实时进度消息、终端镜像、置顶状态卡、权限按钮、/stop /compact 等命令与多群聊支持。语音需外接识别服务（Loore/Groq key）。运行依赖 Claude Code v2.1.80+、Bun 1.3.9+ 与 tmux，仅支持 Linux/macOS，安装器默认 bypassPermissions，需用非 root 账户。
+Dashi 插件把正在运行的 Claude Code 会话连接到 Telegram bot：保持一个持续的交互会话，将手机端消息传入其中，替代每条消息启动一次 claude -p 的网关模式。功能包括多聊天、媒体文件收发、语音转写（本地或云服务）、实时进度消息、终端镜像、权限按钮与会话命令。会话在用户自己的 Linux/macOS 机器上运行，使用用户的 Claude 登录，无独立 API key。安装依赖 Bun 与 Claude Code，通过 git clone 下载后运行 install.sh，并以 systemd/launchctl 启动服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一持续会话接入 Telegram，免每条消息新建进程
-- 实时进度消息与 tmux 终端镜像
-- 权限按钮、会话对话框、按键面板等远程操控
-- 语音消息转文本（Loore 或 Groq key）
+- 单一持续会话传递消息，保留对话上下文，非逐消息启动进程
+- 语音消息转写（本地命令或云服务）、照片/文件收发（≤20MB）
+- 实时进度消息、终端镜像、权限确认按钮
+- 仅响应白名单用户，发送前隐藏疑似密钥/token 字符串
 
 ## 适用场景
 
-- 离开电脑时用手机继续指挥 Claude Code 干活
-- 在 Telegram 里远程查看终端输出与任务进度
-- 一个 bot 服务多个聊天，各自独立会话与规则
+- 用手机通过 Telegram 远程操控家里或服务器上的 Claude Code 会话
+- 多个群聊各自独立会话，每个会话有自己的规则
+- 在外出时通过语音消息向 agent 下达任务
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L16: **This plugin connects a running Claude Code session to a Telegram bot.** Claude Code is Anthropic's AI agent that 
 > L112: **What it does not do.** It is a connection, not an agent framework: it does not split work between agents and doe
-> L108: **A session instead of one-off runs.** A common way to connect Claude to Telegram is to start a separate `claude -
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3bac9556a1df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `026f25a3de2d` · [字段定义](../../DATASET.md)*

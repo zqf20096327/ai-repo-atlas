@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AIPMAndy/CEOskill) · 个人维护 · 中文 README
 
-**AI Agent 的 CEO 决策助手：战略取舍、去偏差与推演**
+**给 AI Agent 的 CEO 决策技能：拆解取舍、查偏差、推演竞争**
 
-以 SKILL.md 形式分发的 Agent 技能，面向 CEO/创始人/高管，将决策问题拆解为六步流程：决策分类（One-Way Door/Crisis 等）、强制生成至少 3 个选项加 do nothing、认知偏差检查（锚定/沉没成本/FOMO 等）、竞争推演、利益相关者映射、贝叶斯概率更新。附 Python 脚本提供 Monte Carlo、ICE、NPV 等定量分析。文本能力即可运行基本版，带 web search 与 Python 执行环境时定量分析可用；多数示例章节标注待补充。MIT 许可，通过 OpenClaw/Claude Code/Cursor 安装。
+以 SKILL.md 形式发布的决策辅助技能，供 OpenClaw / Claude Code / Cursor 等加载。核心机制包括：强制决策分类（One-Way Door / Crisis 等）、生成至少 3 个可比选项加 do nothing、五类认知偏差检查（锚定/沉没成本/确认/FOMO/可得性）、竞争推演与利益相关者映射，并附贝叶斯决策分析与 Monte Carlo/ICE/NPV 等 Python 分析脚本。文本能力即可跑基本版，具备 Python 执行时定量分析可用。MIT 许可，主要面向高管、创始人与企业决策者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六模块决策流程：分类、偏差检查、选项对比、竞争推演、利益相关者映射、贝叶斯分析
-- 附 Python 脚本：Monte Carlo 模拟、ICE 评分、NPV/IRR、贝叶斯计算器
-- 以 SKILL.md 分发，兼容 OpenClaw / Claude Code / Cursor 等 Agent Runtime
-- 含作者真实决策案例的完整流程展示
+- 结构化决策流程：决策分类、框架选择、强制 3+ 选项与 trade-off 分析
+- 五类认知偏差检查（锚定/沉没成本/确认/FOMO/可得性）
+- 竞争推演（war gaming）与利益相关者映射（董事会/投资人/管理层）
+- 贝叶斯分析与 Monte Carlo/ICE/NPV 脚本（scripts/ 目录）
 
 ## 适用场景
 
-- 判断该不该进入新市场、收购还是自建
-- 多个项目争资源时排优先级、做预算分配
-- 高管离职或线上事故等危机场景快速梳理行动
+- 决定该不该进入新市场、收购还是自建
+- 多个项目争资源时排优先级、分配预算
+- 危机场景下（高管离职、线上事故）快速梳理应对步骤
 - 预判降价或上新功能后竞争对手的反应
 
 ## 场景标签
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **AI 决策助手，专为高管设计。不只给建议，更会拆解 trade-off、识别认知偏差、预判竞争反应。**
+> L207: ## 📦 安装
 > L209: ### OpenClaw / Claude Code / Cursor
-> L224: - 文本能力就能跑基本版
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b781205d7c71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `92a3eba422c5` · [字段定义](../../DATASET.md)*

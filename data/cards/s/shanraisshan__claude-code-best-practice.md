@@ -2,9 +2,9 @@
 
 ⭐ 77,541 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
-**Claude Code 使用最佳实践与工作流策展清单**
+**Claude Code 使用最佳实践与工作流编目仓库**
 
-面向 Claude Code 用户的策展型知识仓库：以表格形式整理 Subagents、Commands、Skills、Hooks、MCP Servers、Memory 等概念的文件位置与最佳实践，收录 Orchestration Workflow（Command→Agent→Skill）实现方式、十余个社区开发工作流清单、跨模型协作机制（Plugin/MCP/Router）与 84 条技巧（含 prompt、规划、上下文管理）。内容来源于 Boris Cherny 等社区资源，并随 Claude Code GitHub Stars 更新。
+面向使用 Claude Code 的开发者，汇总官方特性说明、编排工作流（Command → Agent → Skill 模式）、开发工作流方法论清单、跨模型工作流方案、SKILL.md 与子代理定义的策展仓库列表，以及 84 条来自 Boris Cherny 等来源的使用技巧。内容以表格与链接形式组织，提供 weather-orchestrator 示例的运行命令；仓库本身不包含模型或推理运行时。
 
 ## 筛选速览
 
@@ -26,25 +26,26 @@
 
 ## 能力要点
 
-- 整理 Claude Code 各特性（agents/skills/hooks/MCP 等）的文件位置与最佳实践
-- 收录 Command→Agent→Skill 编排工作流的实现示例
-- 汇总十余个社区开发工作流与跨模型协作方法（Plugin/MCP/Router）
-- 84 条分类技巧（Prompting、Planning、Context 等）
+- Command → Agent → Skill 编排工作流的实现说明
+- 汇总 12+ 个社区开发工作流方法论（Research → Plan → Execute → Review → Ship 模式）
+- 跨模型机制：Plugin / MCP / Router 三种接入方式
+- 84 条使用技巧按 Prompting、Planning、Context 等分类整理
 
 ## 适用场景
 
-- 学习 Claude Code 的配置文件组织方式与特性用法
-- 参考社区工作流搭建 plan→implement→review 的开发流程
-- 通过 Router/MCP 让 Claude Code 配合其他模型使用
+- 学习 Claude Code 的 subagents、hooks、skills 等特性配置
+- 为团队挑选合适的 agent 开发工作流方法论
+- 配置 Claude Code 调用其他模型的跨模型工作流
+- 查阅上下文管理与提示词编写技巧
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L20: ## 🧠 CONCEPTS
-> L152: Repos primarily known as curated libraries of `SKILL.md` files (distinct from full workflow methodologies above). 
+> L85: See orchestration-workflow for implementation details of **Command** → **Agent** → **Skill** pattern.
 > L180: ## 💡 TIPS AND TRICKS (84)
 
 ## 星数曲线
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `37a31d499a22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fe87834c3508` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
 
-**在本地硬件上运行 agent 所需模型的推理服务器**
+**本地运行 LLM/视觉/语音推理服务器，为 agent 提供兼容 API**
 
-lunatic-local 以单一二进制在本地硬件上运行 agent 背后的模型，提供 OpenAI Responses 与 Anthropic Messages 兼容端点，支持工具调用流式传输、前缀缓存复用，以及同一模型权重上的生成与结构化决策两种推理模式。覆盖文本生成、视觉、翻译、语音转写、说话人分离与 TTS 任务，通过 catalog 与 probe 命令按硬件浏览和估算模型预设。引擎读取 GGUF 与部分原生 checkpoint，支持 Metal/CUDA/Vulkan 内核与推测解码。
+单二进制的本地推理服务器：在自己硬件上运行 agent 背后的模型，通过 OpenAI Responses 与 Anthropic Messages API 流式返回工具调用，供 Claude Code、Codex 等客户端接入。支持 Metal/CUDA/Vulkan 原生内核、前缀缓存、生成与结构化决策共用同一模型权重与 GPU 缓存，覆盖代码生成、翻译、语音转写、说话人分离与 TTS。提供 catalog/probe 命令按硬件浏览模型预设；超大模型可转向同公司 LunaRoute 托管服务。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ lunatic-local 以单一二进制在本地硬件上运行 agent 背后的模型�
 
 ## 能力要点
 
-- 提供 /v1/responses、/v1/messages、/v1/chat/completions 与 /v1/decisions 端点
-- 同一服务器上生成与决策共享模型权重和 GPU 前缀缓存
-- catalog 与 probe 命令按硬件浏览模型/量化预设并估算内存占用
-- 支持 Metal、CUDA、Vulkan 内核及 DFlash-2、MTP 等推测解码
+- 单二进制，原生 Metal、CUDA、Vulkan 内核
+- OpenAI Responses 与 Anthropic Messages API 兼容端点，支持工具调用流
+- 生成与决策两种模式共用模型权重与 GPU 前缀缓存
+- probe 命令按本机硬件估算内存占用
 
 ## 适用场景
 
-- 为 Claude Code、Codex 等本地 agent 提供自托管模型后端
-- 在本地 GPU 上跑代码生成、视觉与决策任务
-- 用语音转写、说话人分离与 TTS 构建语音 agent
+- 让 Claude Code/Codex 等 agent 使用本地模型执行文件读写与代码任务
+- 在无网络环境下运行语音转写、说话人分离与 TTS
+- 用同一模型对测试日志做诊断并输出结构化决策
+- 按自己 GPU/内存挑选合适的模型与量化方案
 
 ## 场景标签
 
-`推理引擎` `语音识别` `语音合成` · 领域:内容生成
+`推理引擎` `语音识别` `语音合成` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: `lunatic-local` runs the model behind your agent on your own hardware. Connect **Claude Code**, **Codex**, **Pi**, 
-> L19: - **Use your agent's tools.** Stream tool calls and send results back through the OpenAI Responses or Anthropic Mes
-> L99: |Generation|Code, explanations, or tool calls on supported models|`/v1/responses` · `/v1/messages` · `/v1/chat/comp
+> L22: - **Find a model that fits.** `lunatic-local probe` estimates memory use for your hardware. Native Metal, CUDA, and
+> L103: |Generation|Code, explanations, or tool calls on supported models|`/v1/responses` · `/v1/messages` · `/v1/chat/com
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `23552c70a18f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `afd76e570780` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/rojenwai/CompanyOS) · 个人维护
 
-**面向 AI 原生公司的开源运营手册与 agent 编排运行时**
+**给 AI-native 公司的开源操作系统：手册+107个AI agent运行时**
 
-一套完整公司运营框架：handbook/ 侧供人阅读，含 20 个部门手册、治理、20 阶段 SDLC、17 种文档模板、playbook 与 16 个行业起步套件；ai/ 侧供 AI 使用，含 107 个 agent 规格与编排内核。随附 runtime/ 读取 agent 规格并按需实例化、并行执行、审查汇总，无需依赖和 API key 即可运行（python -m companyos run）。面向创始人与团队，克隆后按指引删减定制。MIT 许可。
+仓库分两侧：handbook/ 是给人读的公司运营手册（使命愿景、20个部门手册、20阶段SDLC、17种文档模板、playbooks、创始人指南），ai/ 是给 agent 跑的部分（107个 agent 规格、编排内核、14类记忆系统），runtime/ 读取 agent 规格并按需实例化运行。默认离线使用 mock provider，编排真实但回答为模拟，接入模型后可得真实回答；试用无需 API key，仅需 Python 3.11+。Apache 2.0 许可，附脚手架与结构校验脚本并接入 CI。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 20 个部门手册 + 107 个 agent 规格 + 16 个行业起步套件
-- runtime 按需实例化 agent，并行执行并汇总结果，无需 API key
-- 提供 scaffold.py 脚本生成新部门/agent，及四个一致性检查脚本（CI 运行）
-- handbook 人类阅读 / ai 机器运行的分区结构
+- 107个 agent 规格的 AI C-suite 与 20 个部门，运行时按需实例化
+- 编排内核支持选择 agent、并行执行、审查与结果合成
+- 默认离线 mock provider，无依赖、无需 API key 即可运行
+- 16个 starter kit 覆盖 ai-startup、saas、robotics、fintech 等公司类型
 
 ## 适用场景
 
-- 克隆后定制为公司自身的组织与工程运营手册
-- 让 agent 编排运行时执行如“设计并实现认证”的开发任务
-- 按创业阶段（从 brainstorm 到规模化）找到对应文档与 playbook
+- 用预置手册和 agent 规格搭建 AI-native 公司的组织与流程
+- 让 runtime 编排多个 agent 协作完成工程/产品任务
+- 按公司类型选 starter kit 后裁剪部门与 agent 做定制
 
 ## 场景标签
 
-`Agent 框架` `精选清单` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L34: The runtime reads the agent specs in ai/agents/ and
-> L40: python -m companyos run "Design and implement authentication for a web application."
+> L29: **And it runs.** The runtime orchestrates those agents for real — see below.
+> L45: The runtime reads the agent specs in ai/agents/ and
+> L47: runs independent work in parallel, reviews it, and synthesizes the result. No dependencies, and no
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `c5798e9d05fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `aba90f2af231` · [字段定义](../../DATASET.md)*

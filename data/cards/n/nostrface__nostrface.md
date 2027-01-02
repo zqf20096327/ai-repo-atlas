@@ -2,9 +2,9 @@
 
 ⭐ 79 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nostrface/nostrface) · [官网](https://nostrface.co) · 组织维护
 
-**为开放权重模型与数据集提供抗审查的发现、验证与 P2P 分发层**
+**开源权重模型与数据集的去中心化发现、校验与 P2P 分发层**
 
-基于 Nostr 与 BitTorrent v1+v2 的开放权重 AI 模型/数据集归档系统：以 Schnorr 签名的 NIP-35 (kind:2003) 清单发布内容寻址的 BEP-52 混合种子，文件传输走 BitTorrent（tracker+DHT），HTTPS WebSeeds 与 IPFS 网关作后备，下载前强制逐文件 SHA-256 校验。提供 Rust/Go 零运行时单二进制 CLI（nf）、本地 Web UI 与 SQLite 中继、Docker 自动播种器、下载前权重检查（weight-xray）与浏览器端 Parquet 预览；目录 API 公开无需账号，界面支持 6 种语言与 Tor 镜像。
+面向开源权重 AI 模型、数据集与静态 Spaces 的 Nostr 原生分发层：通过 Schnorr 签名的 NIP-35 清单发布内容寻址的 BEP-52 混合 BitTorrent 种子，下载前执行逐文件 SHA-256 校验。提供 Rust/Go 零依赖单二进制 CLI（nf）、本地 Web UI、内嵌 SQLite 中继、权重文件预下载体检（weight-xray）与浏览器端 Parquet 预览。提供 docker 种子容器与源码构建路径，无中心账户与 KYC。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 4,360+ 已验证归档（约 445 TB），CLI 支持 Rust/Go 单二进制零运行时
-- 发布/下载均基于 NIP-35 签名清单 + BEP-52 混合种子 + SHA-256 逐文件校验
-- 下载前 weight-xray 检查：NaN/Inf 损坏、VRAM 适配、架构重标等 7 项检测
-- 公开无鉴权目录 API（NDJSON、Torznab、RSS）与 nf ui 一键本地中继
+- NIP-35 签名清单 + BEP-52 v1+v2 混合种子的发布与发现
+- 逐文件 SHA-256 校验作为下载信任边界
+- weight-xray 预下载权重体检（7 项检查、2300+ 检查点）
+- 零下载浏览器端 Parquet 数据集预览（520+ 数据集）
 
 ## 适用场景
 
-- 搭建抗审查的模型/数据集镜像并自动播种濒危种子
-- 下载大模型权重前做供应链检查（权重异常、pickle 风险）
-- 用脚本或 agent 通过公开目录 API 做跨目录哈希审计
-- 作为 hf 命令的替代流程拉取并播种 Hugging Face 模型
+- 备份和抢救种子数不足的开源模型权重
+- 下载大模型前先检查权重文件是否损坏
+- 通过公开 API 把目录接入自己的脚本或自动化播种
 
 ## 场景标签
 
- · 领域:AI 基础设施/去中心化分发
+ · 领域:模型分发基础设施/去中心化存储
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `64d57c5fd0d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `dcc06732fa1e` · [字段定义](../../DATASET.md)*

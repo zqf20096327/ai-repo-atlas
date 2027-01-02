@@ -2,9 +2,9 @@
 
 ⭐ 103 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 个人维护 · 中文 README
 
-**DeepSeek Harness 用户的 MCP 服务器管理控制台插件**
+**给 DeepSeek Harness 用户的 MCP 服务器管理控制台**
 
-以 dsh 插件形式为 DeepSeek Harness 提供 MCP 服务器管理面：/mcp 命令输出各服务器实时状态、健康诊断与自愈建议，Web UI 提供 Settings 驱动的服务器增删改、OAuth 授权、Resources 浏览与隔离工具试用台。写入默认关闭并强制审批，保留备份与回滚；工具试用经官方 ctx.tools.execute() 管线，结果不进入模型上下文。需 DSH >=0.3.0 与 Node ^24.22.3||>=26.13.1。
+以 dsh 插件形式提供的 MCP 管理面板：通过 /mcp 命令与 Web UI 查看各 MCP 服务器实时连接状态、工具清单与健康诊断，提供 Settings 页签下的服务器增删改（写入默认关闭、审批门控、自动备份回滚）、OAuth 授权与隔离工具试用台（经官方 ctx.tools.execute() 管线，结果不进入模型上下文）。要求 Node ^24.22.3 || >=26.13.1 与特定版本 DSH，零原生依赖，Apache-2.0 协议，README 明确声明为社区插件、与 DeepSeek 官方无关。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- /mcp 命令面：实时状态、健康诊断、连通性探测与隔离工具试用
-- Settings CRUD 双通道写入：revision 冲突检测、备份与回滚
-- 写入默认关闭，运行中 agent 时强制审批并脱敏凭据
-- 支持 MCP Apps（SEP-1865）能力探测与 11 语输出
+- /mcp 命令提供实时状态摘要、健康诊断与连通性探测
+- 服务器 CRUD 默认写入关闭，带 revision 冲突检测与备份回滚
+- 隔离工具试用台经官方管线触发宿主审批链，不污染模型上下文
+- 支持 MCP Apps（SEP-1865）能力探测与凭据引用脱敏
 
 ## 适用场景
 
-- 多 MCP 服务器场景下统一查看连接状态与健康诊断
-- 在 Web UI 中增删改 MCP 服务器配置并管理 OAuth 授权
-- 试用 MCP 工具而不污染模型上下文
+- 在不手改 cordis.yml 的情况下管理多个 MCP 服务器
+- 排查 MCP 服务器连接失败并获取自愈建议
+- 试用 MCP 工具而不影响正在进行的对话上下文
 
 ## 场景标签
 
- · 领域:LLM 基础设施/MCP 管理工具
+ · 领域:开发者工具/MCP 管理
 
 ## 证据(README 行号)
 
 > L3: **面向 DeepSeek Harness 的 MCP 管理控制台：实时状态观测、Settings 驱动的服务器 CRUD、OAuth 授权与隔离工具试用台**
-> L15: 直接手改 `cordis.yml` 维护多个 MCP 服务器不仅容易写错缩进和密钥，还缺乏实时连接状态与健康诊断，每次测试工具又容易污染模型上下文。`dsh-mcp-panel` 构建在官方 `@deepseek-ai/dsh-m
+> L24: 直接手改 `cordis.yml` 维护多个 MCP 服务器不仅容易写错缩进和密钥，还缺乏实时连接状态与健康诊断，每次测试工具又容易污染模型上下文。`dsh-mcp-panel` 构建在官方 `@deepseek-ai/dsh-m
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `91e0f55d93d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `237a1c287c1f` · [字段定义](../../DATASET.md)*

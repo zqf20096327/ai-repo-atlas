@@ -2,9 +2,9 @@
 
 ⭐ 160 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/todoforai/bridge) · [官网](https://todofor.ai) · 组织维护
 
-**把本地机器/沙箱/云 VM 接入 TODOforAI 后端的 C 边缘代理运行时**
+**将本机/沙箱/云 VM 接入 TODOforAI 后端的 C 语言边缘 agent**
 
-TODOforAI 生态的边缘运行时：用 C 编写，通过 Noise_NX 加密 WebSocket 连接用户机器、Firecracker 沙箱与云 VM 到 TODOforAI 后端，接受并执行后端下发的命令（PTY 会话的 exec/input/resize/signal/kill）。同一二进制内置 tfa-cat（让 agent 在终端查看图片/PDF）、实时 tail、adb 手机连接等 shell 助手，并通过扫描 .agents/skills 与 .claude/skills 目录发现 SKILL.md 技能。设计上默认只保证命令执行一条能力，其余按需配置；本机命令日志常开。依赖仅 libc/libutil，make 编译。
+原生 C 编写的桥接运行时，通过 Noise_NX 加密 WebSocket（无 TLS/OpenSSL，monocypher 内嵌）把用户机器、Firecracker 沙箱和云 VM 连接到 TODOforAI 后端，接受后端命令并在本地 PTY 中执行。同一二进制内含 tfa-cat（向模型展示图像/PDF）、实时 tail、adb 手机连接等 shell 助手，并扫描 .agents/.claude/skills 下的 SKILL.md 供 agent 发现。所有命令与输入在本地记录日志（0600 权限，20 MB 轮转），设备凭据经 login 流程配置，支持 workspace 限制与 Landlock 隔离。仅依赖 libc/libutil，make 构建约 190 KB。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ TODOforAI 生态的边缘运行时：用 C 编写，通过 Noise_NX 加密 WebSo
 
 ## 能力要点
 
-- Noise_NX（ChaChaPoly/BLAKE2b）加密 WebSocket 通道，无 TLS/OpenSSL 依赖
-- 单一二进制多平台（Linux/macOS/Windows ConPTY），仅依赖 libc
-- tfa-cat 让终端中的 AI agent 读取 PNG/JPEG/GIF/WebP/PDF 并附加到运行结果
-- 扫描 .agents/skills 与 .claude/skills 的 SKILL.md 技能发现机制
+- Noise_NX_25519_ChaChaPoly 加密 WebSocket 通道，无 TLS/OpenSSL 依赖
+- 同一二进制跨 Linux/macOS/Windows 运行，含 tfa-cat 图像/PDF 展示与 adb 中继
+- 本地命令日志不可被后端关闭，支持 Landlock 工作区隔离
+- 自动发现 .agents/.claude/skills 下的 SKILL.md 技能文件
 
 ## 适用场景
 
-- 让云端 AI agent 安全地在我的本地机器执行命令
-- 在 Firecracker 沙箱或云 VM 中部署受后端管理的 agent 执行环境
-- 通过 adb 中继让 agent 操作我的手机
+- 让远程 AI agent 在我的机器上执行 shell 命令
+- 让 agent 在终端中查看截图和 PDF 文件
+- 通过后端中继连接管理我的手机（adb）
+- 为 agent 配置本地 SKILL.md 技能目录
 
 ## 场景标签
 
- · 领域:AI 代理基础设施/远程执行
+ · 领域:AI Agent 基础设施/远程控制
 
 ## 证据(README 行号)
 
 > L6: Native bridge runtime. Connects user machines, Firecracker sandboxes, and
-> L18: Bridges are **islands by default.** One guaranteed capability: "accept
-> L141: Small tools the agent uses inside its bash, built into the bridge binary — no
+> L7: cloud VMs to the TODOforAI backend over an encrypted WebSocket channel.
+> L19: commands from the backend over WebSocket and execute them." Everything
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `ac3042aaa472` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `5cd865faa82c` · [字段定义](../../DATASET.md)*

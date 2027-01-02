@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yasir-mo/AI-watermark-remover-GUI) · [官网](https://yasir-mo.github.io/AI-watermark-remover-GUI/) · 个人维护
 
-**检测并清除 AI 文本水印与文档元数据的研究工具**
+**检测并清除文本与文件中 AI 水印及隐藏元数据的本地工具**
 
-本地运行的 AI 水印检查与清除工具，面向希望出版自署名作品的研究者与用户。分三层：Layer A 确定性删除不可见 Unicode 字符；Metadata 层清除 PNG/JPEG/WebP/SVG/PDF/Office 等 10 余种格式的 C2PA/EXIF/XMP/属性元数据；Layer B 通过第二模型改写文本以置换 KGW、SynthID-Text 等统计水印。核心仅用 Python 3.10+ 标准库，PDF 深度清除需可选的 exiftool/qpdf。提供 CLI、HTTP 服务、Web UI 与浏览器静态版本；README 明确声明不构成检测规避保证。
+本地运行的研究工具，分三层处理：Layer A 以确定性方式移除不可见 Unicode 字符（零宽字符、双向控制符等）；元数据层重建 PNG/JPEG/SVG/PDF/Office 等文件结构，清除 C2PA、EXIF、XMP 与文档属性；Layer B 通过调用外部模型改写文本以干扰统计水印（KGW、SynthID-Text 等），支持改写强度与多候选筛选。提供 CLI、HTTP 服务与 Web UI，附 SKILL.md 供编码 agent 驱动。核心仅依赖 Python 3.10+ 标准库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Layer A 无损确定性清除零宽字符、双向控制符、变体选择符等不可见字符
-- 覆盖 PNG/JPEG/WebP/SVG/PDF/DOCX/ODT/HTML/Markdown 等格式的 C2PA/EXIF/XMP 元数据清除
-- Layer B 用另一模型改写（paraphrase/humanize/code/backtranslate/structural 五种强度），支持 ollama 与 OpenAI 兼容端点后端
-- 浏览器版 Layer A 与 Python 版通过 CI 一致性向量钉合，分歧即阻断部署
+- 三层架构：不可见字符清除、元数据剥离、统计水印改写
+- 核心仅用 Python 3.10+ 标准库，可选工具与 ML 后端运行时检测
+- 保留功能性不可见字符（emoji 组合、波斯文/阿拉伯文正字法等）的上下文检查
+- 提供 SKILL.md 让 AI 编码 agent 通过 HTTP API 驱动服务
 
 ## 适用场景
 
-- 发布自己撰写编辑的文档前，清除附带的 AI 元数据与隐藏字符
-- 检测文本中是否存在统计水印或隐藏标记
-- 批量清洗文件的 AI 来源痕迹并对比前后差异
+- 发布文档前清除 AI 工具留下的隐藏字符与溯源元数据
+- 检查文本中是否存在零宽字符等隐形痕迹
+- 通过改写文本干扰统计水印模式
 
 ## 场景标签
 
- · 领域:AI 内容溯源/文本处理
+`网络安全` `图像视频处理` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L5: Finds and removes the marks that AI tools attach to text and files: invisible
-> L15: The core is **Python 3.10+ standard library only**. No Flask, no FastAPI, no
-> L186: So Layer B rewrites the text with a second model. That model samples from its
+> L11: The core needs only the Python 3.10+ standard library. Optional tools and ML
+> L174: The watermark is in the word choices, so there are no characters to remove.
+> L182: Backends: `print-prompt` (the default, which calls nothing and shows you the prompt),
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `527ec21f96a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d7dcb957027e` · [字段定义](../../DATASET.md)*

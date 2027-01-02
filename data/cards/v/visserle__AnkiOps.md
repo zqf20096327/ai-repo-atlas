@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
 
-**将 Anki 卡组镜像为 Markdown 文件并双向同步的工具**
+**给 Anki 用户的 Markdown 双向同步与 Git 协作工具**
 
-AnkiOps 在 Anki 与文件系统之间建立双向桥接：每个卡组对应一个 Markdown 文件，笔记以分隔符切分，标签自动推断笔记类型（问答/填空/选择/图片遮挡等），可自定义笔记类型。同步命令支持 Anki→文件与文件→Anki 双向操作，每次同步前自动创建 Git 快照；通过 GitHub 仓库与 pull request 实现卡组协作共享。内置可编程 LLM 任务模块，以 JSON 批量方式对笔记执行审校、翻译等编辑，仅支持 OpenAI response API。经 uv 从 PyPI 安装，运行需本机 Anki 与 Anki(Ops)Connect。
+AnkiOps 在 Anki 与文件系统之间建立双向桥接：每个卡组对应一个 Markdown 文件，笔记由分隔符划分，note_key 元数据在同步间追踪笔记。支持自定义笔记类型、媒体文件同步、双向同步命令（anki-to-files / files-to-anki），每次同步前自动创建 Git 快照。提供 GitHub 协作流程（publish/subscribe/pull request），以及可编程 LLM 任务对现有笔记做批量编辑（审校、翻译、修复 HTML）。通过 uv 从 PyPI 安装，需运行中的 Anki 与 Anki(Ops)Connect。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ AnkiOps 在 Anki 与文件系统之间建立双向桥接：每个卡组对应一
 
 ## 能力要点
 
-- 每个卡组对应一个 Markdown 文件，支持 Git 版本管理与双向同步
-- 标签自动推断笔记类型，6 种默认类型且完全可自定义
-- 基于 GitHub 仓库与 pull request 的卡组协作流程（publish/subscribe/submit）
-- 可编程 LLM 任务以 JSON 批量编辑笔记，同步前自动 Git 快照
+- Anki 卡组与 Markdown 文件的双向同步，数千条笔记亚秒级完成
+- 自定义笔记类型，按字段标签自动推断，支持 Mermaid 图内挖空
+- 每次同步前自动 Git 快照，可回滚
+- 可编程 LLM 任务以 JSON 批量方式编辑笔记，并支持 GitHub 卡组协作
 
 ## 适用场景
 
-- 在文本编辑器里管理 Anki 卡组并用 Git 追踪改动
-- 通过 GitHub 与他人协作维护共享卡组
-- 用 LLM 任务批量校对或翻译现有笔记
-- 把已有 Anki 笔记导出为 Markdown 迁移到文件系统工作流
+- 在文本编辑器里用 Markdown 管理和编辑 Anki 卡组
+- 用 Git 版本控制并跨机器同步卡片收藏
+- 在 GitHub 上与他人协作维护共享卡组
+- 用 LLM 批量审校、翻译或修复现有笔记内容
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+ · 领域:知识管理/学习工具
 
 ## 证据(README 行号)
 
 > L5: AnkiOps is a bidirectional bridge between Anki and the filesystem, where each deck becomes a Markdown file. This let
 > L96: LLM tasks apply programmable edits to existing notes, from content review and grammar fixes to translation. In cont
-> L102: For basic usage, you can use AnkiOps without the add-on. The add-on enables AnkiOpsConnect, which AnkiOps needs fo
+> L183: If you want it simple, just prompt an LLM (Codex, Claude Code, etc.) to edit your Markdown files. If you want it i
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9e5e482d1c91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1cd24aa62209` · [字段定义](../../DATASET.md)*

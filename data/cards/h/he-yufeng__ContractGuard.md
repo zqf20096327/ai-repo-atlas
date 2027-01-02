@@ -2,9 +2,9 @@
 
 ⭐ 156 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
 
-**给签约者秒级体检合同，输出红旗条款与修改建议**
+**上传合同，AI 秒级输出红旗条款与通俗解释**
 
-CLI 形式的合同分析 agent：读取 PDF/DOCX/RTF/TXT/MD 合同，先解析文本并自动识别合同类型，再调用 LLM 将条款分类为红旗、警告、保护条款与缺失保护，生成 A+ 至 F 的公平性评分；同时并行运行确定性法规核对清单，支持中国与加州等辖区的硬性规则校验。结果以 Rich 终端报告呈现，也可导出 Markdown/JSON/HTML。通过 OpenAI 兼容接口接入任意 LLM 提供商。声明为教育工具，不构成法律意见。
+CLI 优先的合同审阅工具：解析 PDF/DOCX/RTF/TXT/MD 文档后，调用任意 OpenAI 兼容 API 的 LLM 自动识别合同类型（租约、NDA、雇佣、SaaS 等），将条款归类为红旗、警告、保护、缺失保护四类并给出 A+~F 公平性评分。LLM 之外并行运行确定性的法条核对清单，支持按司法辖区（中国劳动法/加州民法典）校验试用期、押金上限、利率上限等。MIT 许可，Python 3.10+，支持 --json 供 CI 集成。FAQ 明确声明非法律意见。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ CLI 形式的合同分析 agent：读取 PDF/DOCX/RTF/TXT/MD 合同，先解析�
 
 ## 能力要点
 
-- 条款四分类输出（红旗/警告/保护/缺失保护）与公平性评分（A+~F）
-- 确定性法规清单与 LLM 并行校验，支持 cn/us-ca 辖区判定
-- 支持 PDF（含 OCR）、DOCX（含修订痕迹）、RTF、TXT、MD 输入
-- 任意 OpenAI 兼容 API 接入，含 Ollama 本地私有模式
+- 四类结构化条款分析（红旗/警告/保护/缺失保护）加公平性评分
+- 确定性法条核对清单，支持 cn / us-ca 司法辖区自动识别
+- 支持任意 OpenAI 兼容 API，含 Ollama 本地模式（数据不出本机）
+- --json 输出可解析，退出码规范，可用于 CI/CD
 
 ## 适用场景
 
-- 签约租房/工作合同前扫描红旗与不公平条款
-- 审查 NDA 或竞业限制条款的时长与补偿
-- 本地 Ollama 模式处理保密合同不上云
-- CI/CD 中用 --json 输出批量检查合同文件
+- 签约前扫描租房合同，查看隐藏罚则与押金条款
+- 审查 offer 的竞业限制与知识产权归属条款
+- 本地模型模式下分析涉密合同，数据不上传云端
+- 批处理合同文件并解析 JSON 结果做进一步分析
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ CLI 形式的合同分析 agent：读取 PDF/DOCX/RTF/TXT/MD 合同，先解析�
 
 ## 证据(README 行号)
 
-> L16: **ContractGuard** changes that. It's an open-source AI agent that reads every clause of your contract, flags proble
+> L3: Upload any contract → get red flags, unfair terms, and plain-English explanations in seconds.
 > L130: 3. **Analyze** — The AI agent reviews every clause and categorizes findings into four groups:
-> L138: 5. **Verify** — A deterministic statute checklist runs alongside the LLM, checking the rules where a wrong answer 
+> L146: ContractGuard uses the OpenAI-compatible API format, so it works with virtually any LLM provider:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0340145f04a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2b290da80c1d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 75 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bug-ops/zeph) · [官网](https://bug-ops.github.io/zeph/) · 组织维护
 
-**面向长期工作的记忆优先 AI agent，单 Rust 二进制可本地/云端运行**
+**记忆优先的长期运行 AI agent，单二进制支持本地/云运行**
 
-以记忆为核心的 CLI agent：内置分层记忆栈（工作上下文、情景、语义、类型化知识图谱），可跨会话回忆决策缘由而非仅最后消息。以约 12 MB 的单个 Rust 二进制分发，无 Python/Node/数据库依赖；支持 SQLite 持久化、多模型路由（5 种策略与自动降级）、SKILL.md 技能热加载与失败驱动自我改进，以及加密 vault、工具沙箱、提示注入检测与成本限额等安全机制。适合需要在本地或云端长期运行 agent 的开发者与团队。
+Zeph 是一个以记忆为核心的 AI agent，面向跨会话长期任务用户：分层记忆栈（工作上下文、情景、语义、类型化知识图谱）记录决策原因，SQLite 持久化历史，会话摘要与压缩探针校验。单个约 12 MB Rust 二进制，无 Python/Node/数据库依赖，官方提供 curl 脚本安装；可经 CLI/TUI、Telegram/Discord/Slack 机器人、ACP 接入编辑器、MCP 工具使用。技能为 SKILL.md 文件并支持失败后自动改写，含加密密钥库、沙箱与提示注入检测。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 分层记忆：工作上下文/情景/语义/类型化图谱四层并行
-- 8 种 provider 开箱即用：Ollama、Claude、OpenAI、Gemini、Candle、OpenAI 兼容端点及两个去中心化网络
-- 技能为 SKILL.md 文件，失败时由 LLM 重新生成并按 Wilson 分数排序
-- 安全机制：age 加密 vault、OS 级沙箱、提示注入检测、每日成本上限
+- 分层记忆栈：SQLite 历史、语义召回、类型化知识图谱、多跳召回
+- 八种 provider 类型开箱即用：Ollama/Claude/OpenAI/Gemini/OpenAI 兼容端点/Candle/Gonka/Cocoon
+- 五种路由策略（EMA、Thompson Sampling、Cascade 等）与自动回退
+- SKILL.md 技能热加载，失败检测后自动生成改进版本并回滚
 
 ## 适用场景
 
-- 让 agent 跨天、跨会话持续处理同一代码仓库的任务
-- 通过 Telegram/Discord/Slack 机器人向团队提供 AI 助手
-- 全离线环境下用本地模型运行 agent，数据不出本机
-- 在多 provider 间自动路由以降低运行成本
+- 跨多天会话的代码工作，记住决策原因
+- 团队聊天中部署 Telegram/Discord/Slack 机器人助手
+- 完全离线运行 Ollama 本地模型，数据不出机器
+- 长时研究循环、文档 RAG、定时任务与多步计划
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `模型网关` · 领域:Agent 开发
+`多智能体` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  **A memory-first AI agent for long-running work — local, cloud, or decentralized.**
-> L52: |An agent that survives long projects|SQLite conversation history, semantic recall, graph memory, session digests, 
-> L109: Declare every provider once in `[[llm.providers]]`, then let Zeph route each task to the cheapest option that can 
+> L55: |Provider freedom|Ollama, Claude, OpenAI, Gemini, Candle, any OpenAI-compatible endpoint, plus decentralized networ
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `10480e2f3459` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c4cf90600666` · [字段定义](../../DATASET.md)*

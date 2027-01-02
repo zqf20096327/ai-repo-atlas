@@ -2,9 +2,9 @@
 
 ⭐ 53 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/1picassoai/orochi) · 组织维护 · 中文 README
 
-**纯 C++17/Vulkan+Metal 本地推理引擎，跑前沿大模型**
+**单二进制 C++17 本地 LLM 推理引擎，CPU 无 GPU 可跑百亿级模型**
 
-以单一二进制形式分发的本地 LLM 推理引擎，基于 C++17 与 Vulkan 1.2 / Metal 4 后端，不依赖 CUDA。支持读取 GGUF 格式模型（Kimi-K2、DeepSeek、GLM、Qwen 等）并分层 MoE 路由与投机解码；内置 Web Chat UI，对外提供 OpenAI、Anthropic /v1/messages 与 Ollama 兼容 API，可直连 Claude Code。提供 Linux/Windows/macOS 构建与 Hugging Face Endpoints 容器部署，支持 --slots 1..32 连续批处理与 .orokv KV 缓存存取。
+纯 C++17 编写的独立推理引擎与服务器，无 Python 运行时依赖，单二进制内置 OpenAI /v1/chat/completions、Anthropic /v1/messages 与 Ollama 兼容 API 及 Web UI。CPU 路径要求 g++/clang++ 与 make 源码编译，支持 AVX-512/AVX2/NEON；GPU 路径支持 Vulkan 1.2 与 Metal 4 后端。README 提供多模型在各硬件组合上的实测解码速度表，模型以 GGUF 格式加载。Apache-2.0 许可，构建问题通过 GitHub issue 获取支持。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一二进制内置 Web Chat UI 与 OpenAI/Ollama/Anthropic 三套 API
-- 原生 Anthropic /v1/messages 端点，Claude Code 可直连本地模型
-- Vulkan 1.2（Linux/Windows NVIDIA/AMD）与 Metal 4（Apple Silicon）双后端
-- JIT 4-bit S4 量化与 .orokv KV 缓存冷恢复
+- 单二进制内置 OpenAI、Anthropic、Ollama 三种兼容 API 与 Web UI
+- CPU-only 路径 0 GB VRAM 运行 106B 模型（README 称 25-30 tok/s）
+- 支持 Vulkan 1.2（Linux/Windows）与 Metal 4（Apple Silicon）GPU 后端
+- Claude Code 可通过环境变量直接接入
 
 ## 适用场景
 
-- 在没有 CUDA 的 AMD GPU 或 Apple Silicon 上本地运行大模型
-- 把 Claude Code 指向本地或私有端点模型使用
-- 通过 HF Inference Endpoints 私有部署推理服务
-- 消费级 16 GB 显卡上运行 1M 上下文推理
+- 无 GPU 的服务器上本地运行大模型推理
+- 把 Claude Code 等客户端指向本地引擎替代云端 API
+- 在 Apple Silicon 或 AMD/RTX 显卡上跑 GGUF 模型
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` `编码 Agent` `模型量化` · 领域:编码与开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L7:  Pure C++17 · Vulkan 1.2 + Metal 4 · Single Binary Frontier Inference Engine
-> L107: Built-in **Web Chat UI**, **OpenAI (`/v1/chat/completions`)**, **Ollama (`/api/*`)**, and **Anthropic (`/v1/messag
+> L16: OROCHI is a standalone Pure C++17 inference engine and server with zero Python runtime dependencies. It ships with 
+> L22: ### 1. Pure CPU (`orochi-cpu`, 0 GB VRAM)
+> L37: ./build/orochi serve ./model.gguf --port 8080
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c90c2edbb743` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a8fda737e72b` · [字段定义](../../DATASET.md)*

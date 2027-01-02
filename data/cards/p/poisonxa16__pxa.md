@@ -2,9 +2,9 @@
 
 ⭐ 153 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/poisonxa16/pxa) · [官网](https://pxanetwork.com) · 个人维护
 
-**在旧款 NVIDIA 显卡上本地运行大模型的推理引擎**
+**在自有 NVIDIA 显卡上本地运行大模型的免费推理引擎**
 
-面向 NVIDIA Pascal/Volta 等旧架构显卡（Tesla P100、V100、GTX 10 系列、RTX 20-40）的本地 LLM 推理引擎，自带桌面控制端，提供一键选择模型、按显卡自动配置参数、OpenAI 兼容 API 与 Anthropic API，支持长上下文（官方称最高千万级 token）、双卡并行、ChatML 量化文件（gguf）与文件修改加速。提供 Linux、Windows 与 Docker 版本，模型文件发布在 Hugging Face。README 大量内容为各显卡型号的吞吐速度表与同类引擎的对比测量。
+PXA 是一个本地 LLM 推理引擎，面向拥有 Tesla P100/V100、GTX 10、RTX 20–40 等 NVIDIA 显卡的用户，支持从 Hugging Face 下载 GGUF 及自研模型文件，自动为显卡选择量化文件与设置，模型超出显存部分驻留 PC 内存。以桌面应用形式提供浏览器聊天页、文件读取、模型下载，并暴露 OpenAI 与 Anthropic 形式的接口供外部工具接入。支持 Linux、Windows 与 Docker，通过 Discord 提供帮助。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 针对 Tesla P100/V100、GTX 10、RTX 20-40 显卡提供逐卡型的配置与模型文件对照表
-- 提供 OpenAI 兼容接口（chat/completions/responses/embeddings）与 Anthropic 接口
-- 支持双卡并行（layer split）与单 16GB 卡运行 95B 模型（部分权重驻留内存）
-- 长上下文模式 Horizon：官方称最高百万级自动/千万级手动 token
+- 支持 Tesla P100/V100、GTX 10、RTX 20–40 系列显卡，单卡或多卡运行
+- 根据显卡自动选择模型文件与设置，并解释原因
+- 提供 OpenAI 与 Anthropic 形式的本地接口
+- 支持 Linux、Windows 和 Docker 运行
 
 ## 适用场景
 
-- 在只有 Tesla P100/V100 的旧工作站上本地跑 35B 级别模型
-- 本地起 OpenAI 兼容 API 给自己的工具或客户端接入
-- 在单卡上对整个代码库做长上下文阅读与代码修改
+- 在旧款 NVIDIA 显卡上本地运行 35B 级别模型
+- 为本地编码工具提供 OpenAI 兼容接口
+- 在离线环境中处理长文档聊天
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Your old NVIDIA card runs a 35B model at 81 to 190 tokens a second.** You read about 5 a second. PXA is a free eng
-> L66: |How you chat|Desktop app (Control)|Browser chat page|Desktop app and command line|Desktop app|Browser page|Command
-> L73: |Interfaces for your tools|OpenAI (chat, completions, responses, embeddings) and Anthropic|OpenAI and Anthropic|Ope
+> L5: **One free program for almost everything you want to run on your own NVIDIA card.** Pick a model, press Start. It ru
+> L10: - **In one window:** chat in your browser, pictures, your own files, model downloads, ready settings for coding too
+> L79: |NVIDIA cards|P100, V100, GTX 10, RTX 20, 30, 40. RTX 50 not yet|CUDA cards|GTX 9xx and up, P100 and RTX 50 (driver
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a6dadb6fdb5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `70ff966433b9` · [字段定义](../../DATASET.md)*

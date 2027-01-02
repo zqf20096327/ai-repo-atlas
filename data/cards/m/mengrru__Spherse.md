@@ -1,10 +1,10 @@
 # mengrru/Spherse
 
-⭐ 110 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mengrru/Spherse) · [官网](https://spherse.mengru.work) · 个人维护 · 中文 README
+⭐ 110 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mengrru/Spherse) · [官网](https://spherse.mengru.work) · 组织维护 · 中文 README
 
-**本地优先的个人 Agent 空间：文件+多Agent+自动化+界面同文件夹**
+**为个人用户提供多 Agent 共享空间与本地优先的运行时**
 
-Spherse 把文件数据、多个拥有独立提示词/工具/权限/记忆的 Agent、Cron 与事件自动化、沙箱 HTML 界面放进同一空间文件夹，形成可运行、可导入导出、可分发的整体。网页版在浏览器内完整运行并支持自带 API Key，桌面端（macOS/Windows/Linux 安装包）提供完整本地执行环境；空间文件夹可整体分享，打开即运行。AI 访问受路径策略约束，敏感操作默认需人工确认。
+Spherse 是一个本地优先、可编程的个人空间应用，将文件数据、多个拥有独立提示词与权限的 Agent、Cron 定时与事件自动化、沙箱 HTML 界面放进同一空间文件夹中运行。提供网页版（浏览器内完整运行时，可用自己的 API Key）与 macOS/Windows/Linux 桌面客户端，空间文件夹可作为数据+Agent+Skill+自动化的整体单位导入导出与分享。AI 访问受路径策略约束，敏感操作默认需人工确认。当前 macOS 版未签名，需手动移除隔离属性。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Spherse 把文件数据、多个拥有独立提示词/工具/权限/记忆的 Ag
 
 ## 能力要点
 
-- 多 Agent 共享空间：独立系统提示词、工具与文件权限、长期记忆、MCP 连接
-- HTML + UI SDK 交互闭环：沙箱页面可读写空间数据并调用 Agent
-- Cron 定时与自定义事件驱动 Agent 主动运行
-- 整空间（数据+Agent+Skill+自动化+界面）可复用分发
+- 多 Agent 共享空间，各自具备工具/文件权限与跨会话长期记忆
+- 沙箱 HTML + UI SDK 交互闭环，页面可读写空间数据并调用 Agent
+- Cron 定时与自定义事件驱动的 Agent 自动化，支持 MCP 连接
+- 整空间文件夹可导入导出、分发即运行
 
 ## 适用场景
 
-- 搭建沉浸式世界观 Playground 与角色扮演论坛
-- 生成风格统一的私人手账和生活小应用
-- 定时串联多个 Agent 主动产出定制内容
-- 打包分享完整 Agent Space 给他人运行
+- 搭建世界观与角色档案，让 Agent 在生成的论坛里自己发展剧情
+- 让 AI 按喜好生成待办、打卡、书影音等私人小应用
+- 用定时任务串联多个 Agent，每天自动生成定制日报
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c58271474ce6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3e6e92e4b1f9` · [字段定义](../../DATASET.md)*

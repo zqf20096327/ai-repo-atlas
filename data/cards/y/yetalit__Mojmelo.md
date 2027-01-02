@@ -2,9 +2,9 @@
 
 ⭐ 84 · Mojo · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/yetalit/Mojmelo) · [官网](https://yetalit.github.io/Mojmelo/) · 个人维护
 
-**给 Mojo 开发者的纯 Mojo 机器学习算法库**
+**纯 Mojo 实现的机器学习算法库，供开发者训练与预测**
 
-以纯 Mojo 从零实现多种机器学习算法：回归（线性/多项式/逻辑）、KNN、KMeans、HDBSCAN、DBSCAN、SVM、三种朴素贝叶斯、决策树、随机森林、GBDT、PCA，以及 normalize、MinMaxScaler、StandardScaler、KFold、GridSearchCV、LabelEncoder 等预处理工具。面向使用 Mojo 语言的开发者，安装后需运行 setup 流程，其中包含 CPU 缓存基准测试；README 附 AMD Zen 4 上与 sklearn 等库的耗时与指标对比表。要求 mojo-compiler 1.3.0 或更高版本。
+以纯 Mojo 从零实现的机器学习算法库：覆盖线性/多项式/逻辑回归、KNN、KMeans、HDBSCAN、DBSCAN、SVM、朴素贝叶斯、决策树、随机森林、GBDT、PCA 等算法，并提供归一化、MinMaxScaler、StandardScaler、KFold、GridSearchCV、LabelEncoder 等预处理工具。安装支持 Pixi CLI、PyPI 与源码三种途径，安装后需运行 setup 流程（含 CPU 缓存基准测试）。README 附 AMD Zen 4 平台与 sklearn 对比的基准数据，文档站点独立提供。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 纯 Mojo 实现的监督/无监督/降维算法集合
-- 提供 Pixi、PyPI、源码三种安装方式
-- setup 流程含 CPU 缓存基准测试
-- 附 AMD Zen 4 平台基准测试数据表
+- 纯 Mojo 从零实现回归、分类、聚类、降维等算法
+- 提供 normalize/Scaler/KFold/GridSearchCV/LabelEncoder 等预处理工具
+- 支持 Pixi、PyPI、源码三种安装方式，附 setup 流程
+- README 提供 AMD Zen 4 平台与 sklearn 的基准对比数据
 
 ## 适用场景
 
-- 在 Mojo 项目中直接调用经典机器学习算法
-- 需要不依赖 Python 运行时的 ML 算法实现
-- 作为 Mojo 语言实现 ML 算法的源码参考
+- 在 Mojo 项目中训练分类/回归/聚类模型
+- 使用纯 Mojo 实现做数据预处理与交叉验证调参
+- 参考其算法实现学习机器学习底层原理
 
 ## 场景标签
 
- · 领域:机器学习/算法库
+ · 领域:机器学习/数据科学
 
 ## 证据(README 行号)
 
 > L16: The name `Mojmelo` is derived from the "Mojo Machine Learning" expression. It includes the implementation of Machin
 > L17: Here is the list of the algorithms:
-> L51: * mojo-compiler 1.3.0 or later
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9ea4b56425ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `bb5379d680c2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_Vision_nodes) · 个人维护
 
-**ComfyUI 视觉助手节点包：本地 Qwen-VL 打标/修工作流**
+**为 ComfyUI 提供本地 Qwen-VL 视觉节点与工作流助手**
 
-面向 ComfyUI 的自定义节点包，含 9 个节点和 Vision Assistant 侧边栏：修复工作流、定位缺失模型与自定义节点、以引导方式讲解工作流，并提供本地 Qwen3-VL GGUF 节点做图像打标、提示词增强与多图参考。依赖 JamePeng fork 的 llama-cpp-python 视觉版 wheel（PyPI 版无法加载 Qwen3-VL），NVIDIA 环境由 install.py 自动选择匹配 Python×CUDA 组合的 wheel 并校验 sha256；非 NVIDIA GPU 需自行从源码编译（Vulkan/HIP/CPU）。模型常驻内存、自动从 HuggingFace 下载并固定 commit。
+一套 ComfyUI 自定义节点包（9 个节点加 Vision Assistant 侧边栏）：Loader 节点加载 Qwen-VL GGUF 模型与 mmproj，模型常驻显存，支持单次多参考图、自动补下载缺失 mmproj、按 commit 锁定并校验 sha256；内置对上游解码崩溃的自恢复。依赖 JamePeng fork 的 llama-cpp-python 视觉版（PyPI 版无法加载 Qwen3-VL），NVIDIA 上由 install.py 自动选 wheel，非 NVIDIA 后端需自行编译。作者注明仅在 NVIDIA 上测试过。
 
 ## 筛选速览
 
@@ -14,30 +14,31 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- install.py 按机器自动匹配 fork wheel 并校验 sha256
-- 模型常驻加载，一次调用支持多参考图
-- 自动处理上游 fork 的 Fatal Decode Error 状态 bug
-- 从 HuggingFace 自动下载 curated 模型并固定 commit 校验
+- 本地运行 Qwen3-VL/Qwen3.5 GGUF 模型做图像描述与提示词增强
+- Loader 提供模型自动下载（含 abliterated 版本）与 mmproj 缺失自动补齐
+- 针对复用模型的状态 bug 与 Fatal Decode Error 自行处理
+- Vision Assistant 侧边栏修复工作流、找缺失模型与节点、带导览讲解工作流
 
 ## 适用场景
 
-- 为 ComfyUI 工作流批量生成图像描述/提示词
-- 排查 ComfyUI 工作流中缺失的模型与节点
-- 在本机离线运行 Qwen3-VL 视觉模型
+- 在 ComfyUI 工作流里用本地视觉语言模型生成图像描述
+- 扩展提示词或引用多张参考图
+- 让助手查找缺失的模型与自定义节点、讲解陌生工作流
+- 离线私有环境下运行视觉 LLM
 
 ## 场景标签
 
-`提示工程` `图像生成` `多模态` · 领域:Agent 开发
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L9: - **Version:** 1.6.58 · **9 nodes** + the **Vision Assistant** sidebar
+> L9: - **Version:** 1.6.61 · **9 nodes** + the **Vision Assistant** sidebar
 > L19: LC Vision runs on the **vision build of `llama-cpp-python`** from the JamePeng fork. The one on PyPI can't load Qwe
 > L121: - **Model discovery:** scans every path registered under the `LLM` folder key (`models/LLM/GGUF` by default), pair
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `82549c6ae248` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1ade0bf2fcfa` · [字段定义](../../DATASET.md)*

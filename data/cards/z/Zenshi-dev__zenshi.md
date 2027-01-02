@@ -2,9 +2,9 @@
 
 ⭐ 95 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Zenshi-dev/zenshi) · [官网](https://github.com/Zenshi-dev) · 个人维护 · 中文 README
 
-**桌面编码 agent：多提供商 API 路由、密钥故障转移与多 agent Swarm**
+**跨平台桌面编程 Agent：多模型路由、故障切换与多 Agent 协作**
 
-在本地运行的编码 agent 桌面应用，支持 Windows/macOS/Linux，也可通过 CLI、JSON-RPC 2.0、ACP 或 TypeScript SDK 驱动同一引擎。核心机制：多提供商流式请求翻译（OpenAI Chat/Responses、Anthropic Messages、Gemini）、多 API 密钥池化与 429/5xx 自动故障转移、多种路由策略；支持并行子 agent 与共享消息板的 Swarm、git worktree 隔离、按 diff 预览回滚工作区编辑；通过插件 SDK、MCP 服务器与 16 个内置技能扩展。源码构建需 Node.js 22+ 与 pnpm 9+。
+面向 Windows/macOS/Linux 的桌面编程 Agent，用户打开项目、选择模型、审查并回滚改动。关键机制包括：多 provider 路由组在超时/限流时自动切换备份端点，同一 provider 可保存多个密钥；跨项目会话消息（只读消息与需审批的 Tasks）；会话内 subagents 与基于共享看板和 Git worktree 的 Swarm 多 Agent 模式；Computer Use 受控桌面操作；插件市场、TypeScript 扩展、skills 与 MCP 服务器支持。安装方式为下载安装包或源码构建。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多 API 密钥池化，429/5xx 自动故障转移与 6 种路由策略
-- 并行子 agent 与 Swarm 共享消息板、拓扑图、git worktree 隔离
-- 基于 Rust 的 OS 写入沙箱与文件回滚（diff 预览）
-- 插件 SDK、MCP 接入、16 个内置技能与 6 种 CLI 运行模式
+- 多 provider 路由与密钥故障切换，超时/限流时回退备份端点
+- 跨项目会话通信与基于 Git worktree 的 Swarm 多 Agent 协作
+- 文件编辑提供 diff 审查、回退到早期回合、还原预览
+- 插件市场、TypeScript 扩展、skills 与 MCP 服务器支持
 
 ## 适用场景
 
-- 在本地对多个提供商的 API key 做池化与故障转移路由
-- 并行运行多个子 agent 协作完成编码任务
-- 对 agent 的工作区修改做 diff 预览与回滚
+- 用一个桌面客户端接入多个模型 provider 并自动故障切换
+- 在多个项目会话间互发消息协调 API 与客户端的修改
+- 用 Swarm 在共享看板上并行执行多 Agent 编码任务
+- 在执行每步改动前审查 diff 并按需回滚
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `模型网关` · 领域:Agent 开发
+`编码 Agent` `多智能体` `模型网关` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Run a coding agent on your own machine across OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter, and Ollama.
-> L40: |Multi-provider router|Translates streaming requests across OpenAI Chat, OpenAI Responses, Anthropic Messages, and 
-> L50: - **Desktop app**: Native installers for Windows, macOS, and Linux, with system-proxy-aware streaming auto-updates.
+> L3:  A desktop coding agent for Windows, macOS and Linux. Open a project, choose a model, and review the changes before 
+> L40: Zenshi supports OpenAI Chat and Responses, Anthropic Messages, Gemini, and compatible endpoints. You can keep sever
+> L34: For a short parallel job inside one conversation, use **subagents**. For a team with a shared board and separate Gi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `c25759d24ade` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `d2ca8b51b097` · [字段定义](../../DATASET.md)*

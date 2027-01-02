@@ -2,9 +2,9 @@
 
 ⭐ 118 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yunwei37/modelos) · [官网](https://arxiv.org/abs/2612.35986) · 个人维护 · 中文 README
 
-**让 GPU 机器直接启动即提供 LLM HTTP 服务的裸机操作系统**
+**裸机 LLM 推理/训练操作系统：开机即以 HTTP 服务模型**
 
-用 Rust 编写的面向模型的操作系统：无进程、无用户态、无文件系统，内核直接管理的对象是模型权重、KV 缓存、专家与 GPU 程序，从 ring 0 驱动 GPU，并在单核上完成 NIC 轮询、TCP/HTTP 解析、tokenization、批调度与 GPU 发射，对外提供 HTTP/SSE 推理接口。核心机制包括以 Image/Instance 替代进程、以 Step 替代调度器、16 个可插拔 OS Unit、统一的 HTTP 调参 API 以及带回滚的可逆变更控制器，支持 Agent 对参数、策略乃至整个 OS 镜像的递归自改进实验。需要裸机或 GPU 直通的 KVM 虚拟机；仅见 NVIDIA 硬件上的实测数据。
+用 Rust 编写、面向模型的操作系统：无进程、无用户空间、无文件系统，内核直接管理模型权重、KV 缓存、专家与 GPU 程序，从 ring 0 驱动 GPU，并直接沿用 cuBLAS/SGLang 等生产二进制中的 GPU kernel，在单核上完成 tokenization、batching、GPU 启动并响应 HTTP/SSE 请求。针对 OS 级递归自我改进（RSI）设计：Agent 可通过 HTTP Control Interface 修改 16 个可插拔 OS Unit 的参数与策略、或整体替换 OS 镜像，每次更改可撤销。README 未给出构建与启动的安装步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单核 ring 0 完成 NIC/TCP/HTTP/tokenizer/GPU launch 全链路
-- 16 个可插拔 OS Unit 与统一 HTTP 调参 API（58 个参数）
-- 变更控制器先写 undo 步骤，实验失败可回滚
-- 支持 Agent 替换参数、策略与整 OS 镜像的可逆自改进
+- ring 0 直接驱动 GPU，HTTP/SSE 服务与 GPU 启动运行在同一核上
+- 16 个可插拔 OS Unit，经 HTTP Tuning API 与 Policy Loader 运行时修改
+- 更改控制器先写撤销步骤再应用更改，支持失败回滚与整体 OS 镜像替换
+- park/wake 机制：模型状态可驻留 host RAM 或冷 NVMe 后唤醒
 
 ## 适用场景
 
-- 在 GPU 机器上启动即获得模型推理服务
-- 让 Agent 在真实流量上做可回滚的调参实验
-- 单卡承载多个模型并按需借用显存
+- 在裸机或 GPU 直通的 KVM 虚机上直接启动并提供模型 HTTP 服务
+- 多模型共享单卡显存、按需借还 VRAM 的服务场景
+- 让 Agent 在真实流量上做可撤销的参数与策略调优实验
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L12: ModelOS is an operating system built for models, written in Rust. It has no
-> L16: unchanged from production binaries (cuBLAS, Strata, SGLang), and answers
-> L25:  RSI loop of four stages joined in a circle. Faster OS, so models run faster: a Control Interface over HTTP, with a
+> L13: ModelOS is an operating system built for models, written in Rust. It has no
+> L18: HTTP/SSE requests with tokenization, batching and GPU launch all on one core.
+> L26:  RSI loop of four stages joined in a circle. Faster OS, so models run faster: a Control Interface over HTTP, with a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `213170dc0422` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `75bdc12eea3e` · [字段定义](../../DATASET.md)*

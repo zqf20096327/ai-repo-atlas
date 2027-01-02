@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tscircuit/contribution-tracker) · [官网](https://contributions.tscircuit.com) · 组织维护
 
-**用 LLM 为 tscircuit 项目生成贡献者周报与赞助评分**
+**为 tscircuit 贡献者生成周度贡献概览与赞助评级的工具**
 
-tscircuit 组织的贡献追踪仓库：扫描组织内全部 PR，由 LLM 生成摘要并按属性分类打分，汇总为图表、贡献者表格与每周 Overview，另生成月度 Changelog。评分与赞助挂钩，每周 1-3 星，按月折算为 $70/$135/$200 赞助金额；PR 评分由 AI 自动给出 1-3 星，4-5 星需人工审核。可通过 GitHub Actions 发起赞助付款流程，本地运行需参见 Development 章节（README 未给出具体安装命令）。
+面向 tscircuit 组织的贡献追踪项目：扫描组织内所有 PR，经 LLM 生成摘要并将每个 Diff/PR 分类为若干评分属性，汇总为图表与表格发布到网站。贡献按周评 1-3 星，月中位数决定月度赞助金额（一星 $70 至三星 $200）。README 主体为自动生成的周度概览内容（贡献者表、按仓库/按贡献者的 PR 列表），含 AI 评分说明与运营付款流程；本地运行指向 Development 章节，README 未给出具体安装命令。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ tscircuit 组织的贡献追踪仓库：扫描组织内全部 PR，由 LLM 生�
 
 ## 能力要点
 
-- LLM 扫描并摘要组织内全部 PR，自动分类打分
-- AI 自动 1-3 星评级，4-5 星需人工审核
-- 评分与月度赞助金额直接挂钩（1/2/3 星对应 $70/$135/$200）
-- 生成周度 Overview（mermaid 图表、贡献者表）与月度 Changelog
+- 扫描 tscircuit 组织全部 PR 并由 LLM 生成摘要与分类
+- AI 自动给 PR 评 1-3 星，4-5 星需人工审核
+- 贡献评分与赞助金额挂钩并支持 Actions 一键批量付款
+- 输出按仓库与按贡献者组织的图表、表格与月度 changelog
 
 ## 适用场景
 
-- 跟踪 tscircuit 组织各仓库的每周贡献情况
-- 按贡献评分自动发放开源赞助
-- 查阅 AI 生成的月度项目变更日志
+- 查看我在 tscircuit 各仓库的每周贡献评分
+- 组织按贡献数据发放月度赞助
+- 浏览各仓库 PR 的 AI 摘要与影响分级
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:开源社区运营/开发者工具
 
 ## 证据(README 行号)
 
 > L9: - All PRs in the tscircuit org are scanned/summarized via an LLM
 > L10: - The LLM classifies each Diff/PR as into a set of attributes for scoring
-> L67: > Note: AI evaluates PRs and assigns 1-3 star ratings automatically. 4 and 5 star ratings require manual staff revi
+> L17: Contributions earn **one to three sponsorship stars per week**. The median rating across **four to five Wednesday–T
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `b99c94d828e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f8b47bf09f64` · [字段定义](../../DATASET.md)*

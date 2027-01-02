@@ -2,9 +2,9 @@
 
 ⭐ 106 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/BerryUIKI/Omera) · [官网](https://omera.berryuiki.com) · 个人维护 · 中文 README
 
-**本地 AI 生成图像的素材库与提示词管理工作台**
+**本地 AI 生图素材库与提示词工作室，索引与检索生成图**
 
-基于 Tauri 2/Rust/Vue 3/SQLite 的本地图像库应用：索引本磁盘上数万张生成图，从文件内嵌元数据读取提示词、采样器、seed 与工作流 JSON，支持评分、标签、堆叠、对比与导出；可将图像拖回 ComfyUI/WebUI 还原工作流。内置 CLIP/SigLIP 本地语义搜索与 WD14 自动打标（ONNX 本地推理），默认离线运行。提供 Windows/macOS/Linux 签名安装包，另有 omera-cli 与 stdio MCP server 供脚本和 agent 访问同一库。
+基于 Tauri 2/Rust/Vue 3/SQLite 的桌面应用，索引本地磁盘上的 AI 生成图像并从文件内读取提示词与生成参数（支持 AUTOMATIC1111/ComfyUI/NovelAI/Fooocus 等来源的元数据解析），提供虚拟化画廊、评分/标签/堆叠、CLIP 与 SigLIP 2 本地语义搜索、WD14 本地自动打标、模型管理、S3/WebDAV 备份导出；可将图像的 workflow 拖回 ComfyUI 或 WebUI 重建节点图。默认离线运行，Apache-2.0。1.1 版提供 omera-cli 与 stdio MCP 服务器供脚本与 agent 访问同一库。安装器覆盖 Windows/macOS/Linux，源码构建需 Node.js+Rust 工具链。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 从文件读取 AUTOMATIC1111/ComfyUI/NovelAI/Fooocus 等平台的提示词与完整工作流 JSON
-- 拖拽图像到 ComfyUI 画布可从该图元数据重建节点图
-- CLIP/SigLIP 本地 ONNX 语义搜索与 WD14 设备端自动打标
-- omera-cli 与 MCP server 以最小权限开放同一图库
+- 从 PNG/EXIF/JSON 读取提示词、sampler、seed、workflow 等元数据
+- 本地 ONNX 的 CLIP/SigLIP 2 语义搜索与 WD14 自动打标，无在线服务
+- 拖拽图像到 ComfyUI 画布重建节点图，或到 WebUI PNG Info 还原参数
+- omera-cli 与 MCP 服务器以最小权限开放库访问
 
 ## 适用场景
 
-- 整理与检索本地数万张 Stable Diffusion 生成图
-- 把历史生成图的参数和工作流还原回 ComfyUI/WebUI
-- 按语义描述在本地离线搜图并批量导出去元数据副本
+- 整理几十万张本地 AI 生图输出并按提示词参数检索
+- 找回旧图的 prompt 与参数直接送回 ComfyUI 复现
+- 离线环境下对图像库做语义搜索与自动打标
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`提示工程` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `c07450ced57f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `86fe20c6b972` · [字段定义](../../DATASET.md)*

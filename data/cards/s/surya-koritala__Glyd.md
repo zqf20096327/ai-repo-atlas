@@ -2,9 +2,9 @@
 
 ⭐ 187 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/surya-koritala/Glyd) · [官网](https://surya-koritala.github.io/Glyd/guide/) · 个人维护
 
-**面向开发者的开源 LLM 推理引擎，以无损压缩降低显存占用**
+**本地/多GPU 服务器运行开源 LLM 的 Rust 推理引擎**
 
-Rust 编写、自带 CUDA kernel 的开源大模型推理引擎：对模型权重做无损或可选有损压缩（penguin/kestrel/linnet/wren/hummingbird 五档），按本机 GPU、内存与磁盘规划模型分布，通过 OpenAI/Anthropic/Ollama 兼容 API 提供服务。支持单机多卡与多机集群（实验性），内置后台服务按请求加载/卸载模型，提供 Prometheus 指标、OpenTelemetry 追踪与 API key 安全机制。另含独立的对象文件压缩工具。基准数据为其自测结果，多数模型家族仅在小型模型上验证过布局。
+用 Rust 编写、自带 CUDA kernel 的开源 LLM 推理引擎：对模型权重做无损或可选的有损压缩（5 个压缩等级），按机器的 GPU/RAM/磁盘自动规划模型放置，并通过 OpenAI、Anthropic、Ollama 兼容 API 提供服务。支持单机多 GPU 切分、多机集群（实验性）、后台服务多模型共载与 LRU 卸载。安装脚本一键安装；Windows 与 AMD、Apple Silicon 路径处于 preview 状态；v0.29.0–v0.32.1 曾以 BUSL-1.1 发布，现为 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写、自带 CUDA kernel 的开源大模型推理引擎：对模型权�
 
 ## 能力要点
 
-- 五档权重压缩（含 MoE 专家 2-3 bit 的 hummingbird 档）与自动选档规划器
-- 提供 OpenAI、Anthropic、Ollama 三种兼容 API
-- 支持 40 余个模型家族，从 Hugging Face Hub 或 GGUF/AWQ/GPTQ 等检查点读取
-- glyd service 多模型共存与 LRU 卸载，glyd cluster 多机部署
+- 5 级权重压缩（penguin 无损至 hummingbird 2-3 bit MoE），规划器自动选级
+- OpenAI / Anthropic / Ollama 兼容 API 与结构化输出（GPU 端约束）
+- 单机多 GPU 与多机集群（glyd cluster，实验性）
+- glyd fit/run/serve/workflow：规划、终端聊天、API 服务与后台多模型调度
 
 ## 适用场景
 
-- 在笔记本 GPU 或多卡服务器上本地部署开源大模型
-- 为 LangChain、Claude Code、aider 等工具提供本地推理后端
-- 显存不足以放下完整模型时用压缩档位加载
-- 为多个应用统一提供模型服务并按需加载
+- 在显存不足的机器上通过压缩运行更大的开源模型
+- 为本地开发工具与 Agent 提供兼容 OpenAI/Ollama 的 API 端点
+- 单台多 GPU 服务器或多机集群上部署大参数模型
+- 运维场景：健康检查、Prometheus 指标、OpenTelemetry 追踪
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `1de26a91aad8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f625cd8d43a3` · [字段定义](../../DATASET.md)*

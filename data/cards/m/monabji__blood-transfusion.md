@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/monabji/blood-transfusion) · [官网](https://monabji.github.io/blood-transfusion/) · 个人维护
 
-**本地代理：为编码 agent 裁剪冗余上下文以降低 token 开销**
+**本地代理：为编码 agent 裁剪冗余上下文以降低 token 费用**
 
-运行在本地 127.0.0.1:7777 的代理程序，位于编码 agent 与 AI 提供方之间：裁剪重复的测试日志、lockfile、重复文件读取等冗余内容，同时保持工具输出一致性以维持 prompt cache 折扣；出错时回传原始消息。提供终端界面可连接 agent、开关过滤、查看请求与节省金额，支持 audit 离线检查历史用量。11 MB 原生程序，Apache 2.0 许可；底层 Blood 语言为 pre-alpha，TLS 无独立安全审计，超过 250 KiB 的请求 p95 处理时间超过 1 ms。
+运行于本机的代理程序，在编码 agent（Claude Code、Codex、OpenCode、Gemini）的消息发出前剔除重复文件读取、冗长测试日志等冗余内容，并保持每次工具输出一致以维持 prompt cache 生效。用 Blood 语言编写，Linux x86_64 下约 9.3 MB；提供 CLI 命令（audit/run）与终端界面，可在界面中连接 agent、开关过滤并查看节省金额，开/关切换基于 systemd/launchd。README 自述 Blood v0.0.24 为 pre-alpha，TLS 与密码学未经独立安全审计。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 本地代理裁剪上下文并保持 prompt cache 命中
-- 工具输出清理一次后按原文重发，避免静默缓存失效
-- 提供 audit/run 等命令与终端界面查看请求与节省金额
-- benchmark 表列出多模型的成本前后对比与解决率
+- 本地代理监听 127.0.0.1:7777，过滤后再发出请求
+- 工具输出只清洗一次并复用相同副本以保持 prompt cache
+- 提供 audit/run CLI、终端界面与按请求的成本/剔除内容统计
+- 支持安装包下载并校验 SHA-256，另提供 npx 与 Homebrew 安装
 
 ## 适用场景
 
-- 降低 Claude Code/Codex/OpenCode 会话的 API 费用
-- 排查 prompt cache 被打断导致重复计费的问题
-- 离线审计过往 agent 会话的 token 用量
+- 降低编码 agent 会话的 token 开销
+- 离线审计过往 API 用量
+- 查看每次请求的明细与节省情况
 
 ## 场景标签
 
-`编码 Agent` `LLM 可观测性` · 领域:编码与开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: Every time you message a coding agent, it resends the whole conversation to the AI. That includes old test logs, re
 > L14: Blood Transfusion runs on your computer and strips that clutter before the message leaves. It keeps your prompt cac
-> L16: It is a free, 11 MB native program written in Blood. It works with Claude Code, Codex, OpenCode, and Gemini.
+> L33: transfusion run -- claude   # Proxy one Claude Code session
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0084ffd86730` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f1a18197feb8` · [字段定义](../../DATASET.md)*

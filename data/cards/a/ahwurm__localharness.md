@@ -2,9 +2,9 @@
 
 ⭐ 99 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
 
-**本地 LLM 的自托管编码 agent 运行框架**
+**本地 LLM 的开源编码 agent harness（自托管）**
 
-面向本地模型的开源自托管 agent harness：连接 OpenAI 兼容 API（vLLM、llama.cpp、Ollama、LM Studio）或自行启动模型服务器，以 YAML 定义 agent，提供工具、MCP 服务器、每次工具调用前的权限门，以及各自运行在独立上下文的辅助 agent。核心运行 agentic 循环；memory、手机端、Discord、图像生成、自我改进循环与无头浏览器均为可一键启停的插件。支持 Docker 与二进制方式启动 vLLM，内存为本地 SQLite，MIT 许可。
+面向本地模型的 agent harness：通过 OpenAI 兼容 API 连接用户自服务的模型（vLLM、llama.cpp、Ollama、LM Studio）或代为启动模型，以 YAML 定义带工具、MCP 服务器与权限门控的 agent。核心 agentic 循环精简，记忆、手机端、Discord、图像生成、无头浏览器等以插件形式一键启停。会话与日志全部存于本地磁盘，无账号、零遥测，MIT 许可。需 Python 3.12+ 与 uv。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 支持 vLLM/llama.cpp/Ollama/LM Studio 四种运行时，统一走 OpenAI 兼容客户端
-- 每次工具调用前的权限门；读取不可信内容的 agent 不获得改动机器的工具
-- 按模型 GGUF 张量表与上下文窗口自动适配启动配置，MoE 专家可留驻 RAM
-- 兼容 Claude Code 插件布局的插件安装与适配报告
+- 连接 vLLM/llama.cpp/Ollama/LM Studio 四种运行时，统一走 OpenAI 兼容客户端
+- 每个工具调用前置权限门控，读不可信内容的 agent 不获变更性工具
+- 零遥测：会话与日志存本地，支持 --private 会话不留任何记录
+- 兼容 Claude Code 插件布局，可安装其插件并生成适配报告
 
 ## 适用场景
 
-- 在消费级硬件上运行本地编码/研究 agent
-- 为自定义 agent harness 获取事件流、日志与性能数据基础
-- 通过手机或 Discord 在本地网络驱动 agent 会话
+- 在自有机器上跑编码/研究 agent，数据不出本地
+- 为自建 harness 起步提供事件流、日志与性能数据参考
+- 替代闭源 agent harness 以获得成本优化与本地控制
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `48cd1297abae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8579cada0228` · [字段定义](../../DATASET.md)*

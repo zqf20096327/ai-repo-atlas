@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Lykhoyda/ask-llm) · [官网](https://lykhoyda.github.io/ask-llm/) · 个人维护
 
-**让编码助手调用其他厂商模型做代码评审与方案辩论的 MCP 服务/CLI**
+**让编码助手向其他厂商模型征询第二意见的 MCP 服务器与 CLI**
 
-Ask LLM 是一个 MCP server 与 CLI，运行在用户已有的编码助手（host）内，把请求路由到另一厂商的模型（provider）以获取代码评审或方案质疑的「第二意见」。复用用户已有的订阅账号（CLI 认证），无需 API key；setup 自动注册到各 host，评审以只读方式运行，宿主助手仍是编辑者。要求 Node.js 24+（Linux/macOS），需自行安装并登录各 provider CLI；Gemini 支持已标记弃用。
+在编码助手会话内接入另一个厂商的模型做代码评审或计划质疑：宿主（Claude Code/Codex/Cursor 等）通过 MCP 或技能文件调用，提供方复用用户已有的 CLI 登录订阅，无需 API key、无需复制粘贴。运行评审使用只读的 provider 控件，宿主仍是编辑者；调用消耗用户现有订阅配额。Gemini 支持已声明废弃，将于下个大版本移除。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Ask LLM 是一个 MCP server 与 CLI，运行在用户已有的编码助手（ho
 
 ## 能力要点
 
-- 复用已有订阅账号咨询其他厂商模型，无需 API key
-- 支持 8 种 host（Claude Code/Codex/Cursor/Gemini CLI 等）的自动 setup 与工作流安装
-- 评审以只读 provider 控制运行，Antigravity 自动进入 OS 沙箱
-- 可选 opt-in 的 pair review 提供逐编辑持续反馈
+- 跨厂商代码评审与计划辩论，复用已有 CLI 登录，无需 API key
+- 支持 8 类宿主与 6 类提供方，含本地 Ollama 模型
+- Antigravity 自动运行在 OS 沙箱（bubblewrap/sandbox-exec）
+- 可选拒绝遥测：不发任何 telemetry
 
 ## 适用场景
 
-- 让另一个厂商的模型评审我的暂存代码改动
-- 让不同模型挑战我的技术方案假设
-- 通过本地 Ollama 模型做不消耗云配额的评审
+- 在 Claude Code 里让 Codex 评审暂存的代码改动
+- 让另一个模型挑战自己的技术方案假设
+- 用本地 Ollama 模型做离线代码评审
 
 ## 场景标签
 
-`代码审查` `模型网关` · 领域:Agent 开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: Get a second opinion on your code or plan, inside your coding assistant, using the model subscriptions you already h
-> L7: For individual developers and small teams who already use a coding assistant and pay for another model subscription:
+> L3: **Second opinions for coding agents.**
 > L58: A host is the assistant you work in; a provider is the model you consult.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bc33897c17be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `007a46a0edab` · [字段定义](../../DATASET.md)*

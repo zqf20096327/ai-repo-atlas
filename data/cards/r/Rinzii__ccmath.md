@@ -2,15 +2,15 @@
 
 ⭐ 103 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Rinzii/ccmath) · [官网](https://ccmath.readthedocs.io/) · 个人维护
 
-**给 C++ 开发者的 constexpr 编译期数学库，可替代 <cmath>**
+**面向 C++ 开发者的 constexpr 数学库：替代 <cmath> 支持编译期计算**
 
-CCMath 是 header-only 的 C++ <cmath> 替代实现，基于 C++17，在编译期与运行时均自行实现数学函数而不调用系统 libm。提供可选的确定性模式（跨平台 float/double 位级一致结果）、x86 上的 AVX2/SSE2 与运行时 CPU 检测，并针对 MPFR 与标准库实现做精度验证，目标是在四种浮点舍入模式下正确舍入。通过复制头文件或 CMake/MSBuild/Meson/Premake/Bazel 集成，无需配置步骤；README 另给出各平台/编译器支持矩阵与基准数据。
+仅头文件的 C++17 及以上 <cmath> 替代库，API 仿照标准库，函数在编译期与运行时自行实现、不调用系统数学函数。支持 AVX2/SSE2/NEON SIMD 及运行时 CPU 检测，提供跨平台位级一致的确定性模式，以四种舍入模式的正确舍入为目标，并对照 MPFR 与标准库做精度验证。通过复制头文件、CMake、MSBuild、Meson、Premake、Bazel 等方式接入，支持 Windows/Linux/macOS 及多种模拟平台。采用 Apache-2.0 WITH LLVM-exception 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ CCMath 是 header-only 的 C++ <cmath> 替代实现，基于 C++17，在编译�
 
 ## 能力要点
 
-- header-only constexpr 实现，复制 include/ccmath 即可使用，无需配置
-- 编译期与运行时均不调用系统数学函数
-- 可选确定性模式实现跨平台位级一致结果
-- AVX2/SSE2 支持与可选的运行时 CPU 检测
+- 头文件式 constexpr 库，复制 include/ccmath 即可使用，无需配置步骤
+- 编译期与运行时双路径实现，不调用系统数学函数
+- SIMD（AVX2/SSE2/NEON）支持与可选运行时 CPU 检测
+- 确定性模式实现跨平台位级相同的 float/double 结果
 
 ## 适用场景
 
-- 在 C++ 项目中做 constexpr 编译期数学计算
-- 需要跨平台可复现浮点结果的数值程序
-- 嵌入式或跨架构（ARM64/wasm32/RISC-V 等）部署的 C++ 工程
+- 在 C++ 项目中做编译期数学常量计算与 static_assert 验证
+- 需要跨平台数值结果一致的 HPC/科学计算工程
+- 嵌入式或多平台项目中替换 <cmath> 的可移植数学函数
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ CCMath 是 header-only 的 C++ <cmath> 替代实现，基于 C++17，在编译�
 ## 证据(README 行号)
 
 > L11: CCMath is a header-only, `constexpr` drop-in replacement for the C++ standard mathematics library (`<cmath>`), supp
-> L16: - API modeled on the C++ standard library’s `<cmath>` to be a drop in replacement.
+> L18: - CCMath implements its math functions at compile time and at runtime without calling the system math functions.
+> L22: - Aims for correctly rounded results in all four standard floating-point rounding modes.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ebabf3112573` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `519a5eb86e70` · [字段定义](../../DATASET.md)*

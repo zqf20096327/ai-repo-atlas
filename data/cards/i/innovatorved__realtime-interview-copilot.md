@@ -2,9 +2,9 @@
 
 ⭐ 148 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/innovatorved/realtime-interview-copilot) · [官网](https://vedgupta.in/projects/realtime-interview-copilot-desktop/) · 个人维护
 
-**求职者本地密钥的桌面面试实时应答助手**
+**带本地密钥的实时面试助手桌面应用：转录系统音频并生成回答**
 
-Electron 桌面应用，捕获系统音频并实时转写，基于转写文本或截图生成面试回答；支持 VAD 检测说话人停顿后自动应答、会话记忆、截图解题、一键总结，以及悬浮窗、屏幕共享隐藏和系统级全局快捷键。API 密钥本地 AES-256-GCM 加密存储，请求从本机直连所选服务商；使用需注册 SSO 并等待人工账号审批。macOS（Apple Silicon, 11+）提供 Homebrew 安装，Windows x64 提供 WinGet 脚本安装。
+Electron 桌面应用，捕获系统音频实时转写，基于转写文本或屏幕截图生成回答，提供 VAD 检测说话人停顿后的自动回答、整场会话记忆、一键总结、画中画悬浮条与屏幕共享隐藏。AI 与语音识别请求由用户自备 API 密钥（BYOK），密钥以 AES-256-GCM 本地加密存储。使用前需 SSO 登录并等待管理员人工批准；提供 macOS（Homebrew）与 Windows（WinGet）安装包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Electron 桌面应用，捕获系统音频并实时转写，基于转写文本�
 
 ## 能力要点
 
-- 系统音频实时转写与免手操作 Auto-Answer 自动应答
-- BYOK 本地密钥：AES-256-GCM 加密，仅存于主进程
-- 支持 OpenAI 及任意 OpenAI 兼容格式端点（含本地运行时）
-- 屏幕共享隐藏、点击穿透悬浮窗与 OS 级全局快捷键
+- 实时系统音频转写与免手动自动回答（VAD 停顿检测）
+- BYOK：API 密钥 AES-256-GCM 本地加密，仅存于主进程
+- OS 级全局快捷键操控，不抢浏览器焦点
+- 屏幕共享隐藏与画中画紧凑悬浮条
 
 ## 适用场景
 
-- 在线面试中实时生成问题回答
-- 会议中截图提问并生成结构化总结
-- 不想点击窗口、用全局快捷键免打断地控制流程
+- 在线面试中实时获取问题回答
+- 会后一键生成通话结构化纪要
+- 使用自有 OpenAI 兼容密钥或本地运行时控制成本
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Electron 桌面应用，捕获系统音频并实时转写，基于转写文本�
 ## 证据(README 行号)
 
 > L3: Desktop app for live interview assistance. Captures system audio, transcribes speech in real time, and answers quest
-> L12: All AI and speech-to-text requests run directly from your computer to your chosen provider. In the desktop app, API
 > L79: - **AI Provider** — Choose **OpenAI** or **OpenAI-Compatible** (works with any OpenAI-format API or local runtime),
+> L95: - **Hands-Free Auto-Answer** — Toggle **Auto-Answer** (`OFF` / `ON`) in Full or Compact mode to detect when the spe
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5e197c0f214d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b02e0e8be6d8` · [字段定义](../../DATASET.md)*

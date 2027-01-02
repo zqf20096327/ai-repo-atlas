@@ -2,9 +2,9 @@
 
 ⭐ 25 · Shell · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://github.com/lufox-digital/skill-repo-skill) · 组织维护
 
-**规范 Agent Skill 仓库布局与发布流程的 Claude Code 技能**
+**规范 Agent Skill 仓库结构、分发与校验的 Claude Code 技能**
 
-这是一个面向 AI agent 的技能包（Agent Skill），用于标准化技能仓库的目录结构、打包、分发渠道与校验流程：提供标准目录模板、可复用 CI 工作流（validate.yml/release.yml）、拆分许可迁移与 validate-skill.sh 校验脚本。目标用户是维护多个 agent 技能仓库的团队；价值在于沉淀组织特定的仓库约定，校验脚本需 bash 4.3+ 与 Python 3.11+，不含模型调用。
+一个 Claude Code 兼容的 Agent Skill，用于将 Lufox 式技能仓库的目录布局、打包、发布流程与校验标准化：提供 validate-skill.sh 结构校验、可复用 CI 工作流（validate.yml/release.yml）、拆分许可迁移（LICENSE-MIT + LICENSE-CC-BY-SA-4.0）与仓库模板。遵循 Anthropic 发起的开放 Agent Skills 标准，支持 Claude Code、Cursor、GitHub Copilot 等兼容客户端。限制：面向 GitHub 托管、使用拆分许可与 Composer 类型 ai-agent-skill 的仓库；npx 安装方式不包含 hooks/agents/commands 等目录。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 定义统一的技能仓库目录模板与 plugin.json/composer.json 规范
-- 提供 validate-skill.sh 结构校验脚本与可复用 CI 工作流
-- 支持 Marketplace、skills 目录、npx、Composer、npm 等 6 种安装方式
-- 遵循 Agent Skills 开放标准，兼容多个支持该规范的客户端
+- validate-skill.sh 校验 SKILL.md、许可证、composer.json、plugin.json 结构
+- 6 种安装路径：marketplace、skills 目录克隆、npx、release 下载、Composer、npm
+- 提供可复用 CI 工作流与拆分许可迁移脚本
+- 扩展（非替代）Anthropic skill-creator，覆盖仓库级约定
 
 ## 适用场景
 
-- 从模板引导创建新的技能仓库
-- 排查 validate-skill.sh 或打包报错
-- 将仓库迁移到 MIT + CC-BY-SA-4.0 拆分许可
-- 为技能仓库接入可复用的校验与发布 CI
+- 为新技能仓库生成标准化目录与配置模板
+- 排查 validate-skill.sh 或 marketplace 打包报错
+- 将单 LICENSE 仓库迁移到 MIT + CC-BY-SA-4.0 拆分许可
+- 让团队仓库接入统一的校验与发布 CI
 
 ## 场景标签
 
- · 领域:AI 生态/开发工具
+ · 领域:AI 开发工具/工程规范
 
 ## 证据(README 行号)
 
-> L13: - **Value categories:** org/project-specific knowledge (Lufox repo shape, split licensing, composer type `ai-agent-
+> L3: A Claude Code skill for standardizing Lufox skill repository layout, distribution channels, packaging, and validatio
 > L19: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-pla
 > L28: > Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills sp
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `1775fd62f7b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e36fe5457d7c` · [字段定义](../../DATASET.md)*

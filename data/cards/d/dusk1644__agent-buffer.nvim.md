@@ -2,9 +2,9 @@
 
 ⭐ 160 · Lua · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dusk1644/agent-buffer.nvim) · 个人维护 · 中文 README
 
-**把任意 CLI agent 作为 Neovim 终端 buffer 运行的插件**
+**把任意 CLI Agent 作为 Neovim 原生终端 buffer 运行的插件**
 
-一个零依赖的 Neovim 插件：将 CLI agent 作为原生终端 buffer 运行，buffer/窗口/标签管理完全交给 Neovim 原生机制，不提供聊天 UI 或 agent 管理器。内置六个 agent profile（含 per-OS 命令解析与会话恢复），支持编辑器向 agent 发送行/选区/文件路径，并通过 Neovim 作为枢纽实现 agent 间消息传递（tell/read/broadcast/spawn），无需额外进程或 MCP。要求 Neovim 0.13+，MIT 许可，提供 Windows/macOS/Linux 支持。
+轻量 Neovim 插件（Lua，零外部依赖，MIT），将 CLI Agent 作为普通终端进程运行在 Neovim buffer 中，buffer/窗口/标签页管理交由 Neovim 原生机制。内置 6 个 Agent profile（pi/claude/opencode/codex/copilot/agy），支持按 OS 解析命令、自定义 profile、会话续接；Agent 之间可通过 Neovim 中枢互发消息、广播、读取输出、按键与互相 spawn，无需额外进程或 MCP。要求 Neovim 0.13+，通过 lazy.nvim 安装。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 任意 CLI agent 以纯终端 buffer 形式运行，零外部依赖
-- agent 间互发消息/广播/读取输出/spawn，经 Neovim 枢纽无 MCP
-- 六个内置 profile（pi/claude/opencode/codex/copilot/agy），支持自定义 profile 与会话恢复
-- Smart <Esc> 对话框识别与文件变更自动刷新（依赖 0.13 filewatcher autoread）
+- 任意 CLI Agent 作为纯终端 buffer，buffer/窗口/标签由 Neovim 原生机制管理
+- Agent 间消息/广播/读取输出/按键/spawn，无额外进程、无 MCP
+- 6 个内置 profile，按 OS 解析命令（Windows .cmd/.exe），支持自定义 profile 与会话续接
+- 依赖 Neovim 0.13 的 filewatcher autoread 自动刷新 Agent 修改的文件
 
 ## 适用场景
 
-- 在 Neovim 中直接与 claude/codex 等 CLI agent 交互而无需聊天 UI
-- 让多个 agent 通过 buffer 互相发消息协同工作
-- 向 agent 发送当前行、选区或文件路径作为上下文
+- 在 Neovim 中以原生终端方式运行和管理多个 CLI coding agent
+- 让多个 Agent 互相发消息协作（如一个 Agent 读取另一个的输出）
+- 从编辑器把当前行或可视选区发送给 Agent 处理
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `161668231b7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4b90825ccb20` · [字段定义](../../DATASET.md)*

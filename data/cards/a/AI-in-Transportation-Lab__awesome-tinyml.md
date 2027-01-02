@@ -2,9 +2,9 @@
 
 ⭐ 157 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/AI-in-Transportation-Lab/awesome-tinyml) · [官网](https://dl.acm.org/doi/10.1145/3776588) · 组织维护
 
-**TinyML 领域论文/库/教程资源策展清单**
+**TinyML 资源知识库：面向边缘开发者的论文/库/教程清单**
 
-面向在算力、内存与功耗受限的边缘设备上部署智能模型的研究者、工程师与开发者的资源清单：收录 87 篇 TinyML 相关论文、一组嵌入式推理框架与库（TensorFlow Lite Micro、CMSIS-NN、Edge Impulse、ONNX Runtime Mobile 等）、文字与视频教程条目。仓库声称通过自动同步 arXiv 更新最新 TinyML 论文，并附带维护团队发表的 ACM Computing Surveys 综述（含 BibTeX 引用）。
+围绕 TinyML（机器学习与超低功耗嵌入式系统的交叉领域）的精选资源清单，收录 87 篇论文、库（如 TensorFlow Lite for Microcontrollers、CMSIS-NN、Edge Impulse、ONNX Runtime Mobile）、教程与课程资源，面向在算力、内存与功耗受限的边缘设备上部署智能模型的研究者、工程师与开发者。仓库通过 arXiv 自动更新最新 TinyML 论文，并附带维护者团队发表在 ACM Computing Surveys 的综述论文引用信息。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 87 篇 TinyML 论文条目，含微控制器推理、量化、架构搜索、安全等方向
-- 收录 TFLite Micro、CMSIS-NN、uTensor、Edge Impulse 等框架与平台链接
-- 自动同步 arXiv 最新 TinyML 论文
-- 附带 HarvardX 课程与 Edge Impulse 实操教程链接
+- 收录 87 篇 TinyML 相关论文，经 arXiv 自动更新
+- 整理 TinyML 部署框架与推理引擎清单（TFLM/CMSIS-NN/uTensor/Edge Impulse 等）
+- 包含文字与视频教程、HarvardX 课程等学习资源
+- 附带 ACM Computing Surveys 综述论文的 BibTeX 引用
 
 ## 适用场景
 
-- 为微控制器/边缘设备上的 ML 部署查找论文与基准
-- 调研 TinyML 框架与推理运行时的选项
-- 入门学习 TinyML 课程与教程资源
+- 查找可在微控制器上运行的机器学习框架与库
+- 调研 TinyML 领域最新研究论文与方向
+- 入门学习边缘设备上的机器学习部署
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L11: A carefully curated collection of high-quality libraries, projects, tutorials, research papers, and other essential
+> L13: To keep pace with the fast-moving field, our repository is automatically updated with the latest TinyML-related res
 > L44: ## Papers (87)
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4822986d4cf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `cff4f4ad91d4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/zcweah1981/awesome-hermes-agent-zh) · [官网](https://hermes-zh.com/) · 个人维护 · 中文 README
 
-**Hermes Agent 的中文实战文档站：上手、国内落地与迁移排障入口**
+**Hermes Agent 中文实战文档站：上手、国内落地与迁移入口**
 
-围绕 Hermes Agent 组织的中文实战文档仓库，按 6 个固定模块组织：从这开始（安装与首次跑通）、现成方案（可下载工作流包）、国内落地（国内云部署、国内模型接入、消息平台入口）、OpenClaw 迁移（共存与迁移检查清单）、排障、命令与配置参考。文档本身不提供软件安装命令，README 负责入口分流，正文位于 docs/ 目录，并同步发布于 hermes-zh.com 支持在线阅读与全文检索；附带治理层说明页面来源与公开边界。
+围绕 Hermes Agent 的社区维护中文文档仓库，按 6 个固定模块组织：上手安装、现成方案包、国内部署与模型接入、OpenClaw 迁移、排障与命令参考。提供国内云部署、国内模型（DeepSeek、阿里云百炼、智谱 GLM 等）接入教程与消息平台入口说明，docs/ 存正文，packs/ 存可下载工作流包，governance/ 说明来源映射。含在线版站点 hermes-zh.com；未提供视频教程。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 6 模块中文实战路径：上手、方案、国内落地、迁移、排障、参考
-- 整理国内模型接入路线：DeepSeek、阿里云百炼、腾讯云、智谱 GLM、MiniMax、Kimi 及 OneAPI/NewAPI/Ollama 兼容接口
-- packs/ 目录提供现成方案的可下载资源与工作流包
-- governance 层说明仓库结构、来源映射与发布自检
+- 6 个固定模块：上手、方案、国内落地、迁移、排障、参考
+- 国内模型接入教程（DeepSeek、阿里云百炼、腾讯云、智谱 GLM、MiniMax、Kimi）
+- OpenClaw 共存与迁移判断、检查清单
+- packs/ 提供可下载方案包与工作流
 
 ## 适用场景
 
-- 第一次接触 Hermes Agent，按中文路径完成安装与首次跑通
-- 在国内环境理顺模型接入、部署与消息入口方式
-- 已在用 OpenClaw，需要判断是否迁移及如何共存
-- 卡在安装、CLI、Gateway、MCP 等问题时快速定位排障
+- 第一次接触 Hermes，想按中文路径跑通安装
+- 在国内环境接入国产大模型与消息平台
+- 从 OpenClaw 判断是否迁移及迁移路径
+- 按场景直接取现成工作流方案包
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L32: Hermes Agent 中文站，是一套围绕 Hermes Agent 的中文实战文档入口。
-> L47: - 文档保留 6 个固定模块：上手、方案、国内落地、迁移、排障、参考；个人 AI 助理是独立长期文章系列
-> L60: |我第一次接触 Hermes，想先跑通一次|01-从这开始|安装、第一次互动、开始上手、个性化与系统化扩展路径|
+> L4: **社区维护的 Hermes Agent 中文实战指南**
+> L33: Hermes Agent 中文站，是一套围绕 Hermes Agent 的中文实战文档入口。
+> L154: 当前已整理为接入教程的国内模型路线有：DeepSeek（按量计费接口）、阿里云百炼 Token Plan、腾讯云 Token Plan、智谱 GLM Coding Plan、MiniMax Token Plan、Kimi 登月计
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `fd0084dca6ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `71ab518349a0` · [字段定义](../../DATASET.md)*

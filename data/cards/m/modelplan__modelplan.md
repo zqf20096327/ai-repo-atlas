@@ -2,9 +2,9 @@
 
 ⭐ 79 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护 · 中文 README
 
-**macOS 菜单栏面板：管理 AI 编码订阅的额度、重置与模型档位选择**
+**为 AI 编码订阅用户提供 Mac 配额监测与耗尽预测面板**
 
-面向使用 AI 编码订阅（Claude Code、Codex 等）的开发者的 macOS 配额仪表盘：读取各工具的额度窗口、剩余量与重置时间，在本地处理个人用量记录；提供模型能力与各推理档位的成本/耗时对比，并以 ★ 标注推荐档位；日历汇总官方重置公告与高峰/低峰时段。原则声明为只读、匿名、无遥测，从不代用户切换模型或档位。另有网站、CLI、Skill 与 Claude Code/Codex 插件形态，数据发布为 MIT 许可、数据为 CC BY 4.0。
+macOS 菜单栏/面板应用，聚合本机多个 AI 编码工具订阅的配额：按近期用量预测何时耗尽、显示官方公告的重置时间（标注 unconfirmed）、按天/模型/项目/会话统计 token 用量，并基于公开基准给每个模型标注 ★ 推荐力度与能力/成本/速度对比。数据由维护方自建公开数据集，每小时更新。要求 macOS 15+ 与 Apple silicon；另有免费网站 modelplan.ai、CLI 与 agent 技能。官方声明数据不出本机、无遥测，且只提建议不改变工具设置。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Mac 菜单栏应用显示配额窗口、剩余量与重置时间，个人数据仅本地处理
-- 模型原生推理档位的能力/成本/耗时对比，★ 推荐档位标注
-- Claude Code 与 Codex 插件在编码会话中提供额度提示与模型选择建议
-- 开放只读 API（无需 key）、llms.txt 与 ICS 日历供自有工具使用
+- 聚合多订阅配额并预测耗尽时间与重置节点
+- token 用量按日/模型/项目/会话分维度统计
+- 公开数据集提供模型能力、价格与重置规则对比
+- 提供网站、CLI、agent 技能（npx skills add）三种使用形式
 
 ## 适用场景
 
-- 在订阅额度耗尽前规划接下来的编码任务节奏
-- 为具体任务选择合适的模型与推理档位以平衡成本
-- 跟踪各厂商的低峰时段与官方额外重置公告
-- 在 Claude Code 会话中询问剩余额度是否值得提高档位
+- 在同一面板查看 Claude Code、Codex 等订阅剩余配额
+- 提前知道本周配额会在何时用完
+- 对比各模型在推荐力度下的能力与成本
+- 让编码 agent 感知剩余配额以调整使用
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码辅助
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L4: See your remaining quota, reset times and model efforts on your Mac, and decide what to run next using checkable pub
-> L17: The ModelPlan Mac app (beta) brings your coding tools' quota, models and efforts together in one dashboard. It read
-> L108: Public benchmarks, vendor pages, plan rules and news feed a verified, content-hashed publication. The Mac app, web
+> L5: Track the quota of all your AI coding tools in one Mac panel. See when you'll run out, which effort to use, and when
+> L130:  Which tools does it support?
+> L132: Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, ZCode (GLM), Kimi Code, Antigravity and more. Full list an
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bd3d693cd4c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `2135fcf0ddad` · [字段定义](../../DATASET.md)*

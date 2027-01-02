@@ -2,9 +2,9 @@
 
 ⭐ 116 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/embedded-society/altium-designer-mcp) · [官网](https://github.com/embedded-society/altium-designer-mcp) · 组织维护
 
-**让 AI 助手读写 Altium 元件库的 MCP 服务器**
+**让 MCP AI 助手读写 Altium 元件库的 MCP 服务器**
 
-面向构建和维护 Altium Designer 元件库的工程师：提供 35 个 MCP 工具，供 Claude Code、Cursor 等 MCP 客户端读写 .PcbLib/.SchLib 二进制文件（OLE 复合格式），完成封装与原理图符号的创建、编辑、比较、合并、校验、修复与备份恢复。分工机制为 AI 负责工程决策（IPC-7351B 计算、数据手册解读），本工具负责文件 I/O 与图元放置，因此不限于预编程封装类型。提供 Linux/macOS/Windows 预编译二进制、Claude Desktop 一键扩展、Docker 镜像与源码构建。
+一个 MCP 服务器，向 Claude Code、Claude Desktop、Cursor 等 MCP 客户端提供对 Altium Designer .PcbLib/.SchLib 二进制文件的读写与图元放置工具，共 35 个工具，覆盖读取/写入/比对/就地编辑/组件管理/库合并导出/备份恢复。分工为 AI 负责工程决策（如 IPC-7351B 计算），本工具负责文件 I/O。提供 Linux/macOS/Windows 预编译二进制、Docker 容器与 cargo 源码构建，Linux 需 glibc 2.34+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 35 个 MCP 工具覆盖 .PcbLib/.SchLib 的读写、编辑、比较、合并、校验与备份
-- AI 负责工程推理、工具负责文件 I/O 的分工架构
-- 支持自动备份与还原、SLSA 构建来源证明
-- 支持 STEP 3D 模型提取与 JSON/CSV 导入导出
+- 35 个 MCP 工具，覆盖 .PcbLib/.SchLib 的读写、比对、编辑与备份恢复
+- 支持 PcbLib 焊盘/过孔/走线等与 SchLib 引脚/多边形等图元类型
+- 库合并、JSON 导入导出、校验与修复、自动备份/恢复
+- 提供预编译二进制、Claude Desktop 一键扩展（.mcpb）与 Docker 容器部署
 
 ## 适用场景
 
-- 让 AI 按数据手册自动生成 Altium 封装和符号库
-- 批量重命名、更新或合并现有元件库
-- 用正则/glob 搜索和比对多个库文件内容
+- 让 AI 助手根据数据手册生成任意封装的 .PcbLib 元件
+- 批量比对、重命名、合并或修复现有 Altium 元件库
+- 在 CI 容器中自动生成元件库文件
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:电子设计自动化/开发工具
 
 ## 证据(README 行号)
 
+> L8: **Let an AI build your Altium libraries — it does the engineering, this tool writes the files.**
 > L10: An MCP server that gives AI assistants (Claude Code, Claude Desktop, Cursor, Antigravity, VS Code Copilot — any MCP
-> L38: |Reading/writing Altium files|This tool|
-> L59: > **Client Setup** — verified configuration for Claude Code, Claude
+> L11: and primitive-placement tools for Altium Designer `.PcbLib` (footprint) and `.SchLib` (symbol)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `37781713935e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `429ac0c2655c` · [字段定义](../../DATASET.md)*

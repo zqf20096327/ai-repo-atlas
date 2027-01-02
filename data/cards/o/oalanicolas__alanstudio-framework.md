@@ -2,44 +2,44 @@
 
 ⭐ 59 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/oalanicolas/alanstudio-framework) · [官网](https://games.alanicolas.com/framework) · 个人维护
 
-**用 AI 对话创建与迭代游戏的轻量 harness（非游戏引擎）**
+**用 AI agent 创建与迭代游戏的过程框架（非引擎）**
 
-面向用 AI 开发游戏的 Python CLI harness（0.10），明确声明不是引擎、不单独发布、不测量趣味性。核心机制：通过 `game-dev` skill 让 agent（如 Claude Code）读取项目状态、补齐方向、实现一个可玩的切片并验证；CLI 提供 doctor/discover/next/start/guide/play/serve/note 等命令，输出 JSON 与下一步提示，按磁盘顺序列出游戏而不排序。要求 macOS/Linux、Python 3.10+，仅用标准库无依赖安装；测试用例另需 Node/npm，`doctor` 会检查 Python、Node、git、ffmpeg 等。
+葡萄牙语的轻量 harness，用于创建、演进和生产与 AI 协作的游戏。不包含引擎：每个游戏继续使用自己的引擎、规则、素材与验证器；框架共享概念、生产流程、上下文选择、里程碑与证据。提供 CLI（doctor/discover/start/play/serve/note/next 等）管理多工作区游戏实验室，并通过 `game-dev` skill 在对话中驱动 agent 实现可玩循环。macOS/Linux 运行，Python 3.10+，仅标准库、无安装依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 对话式工作流：一句想法经 agent 生成可玩的游戏切片
-- discover 命令读取每个游戏的状态信号（九个最小领域、验证器、音频声明等）
-- serve 管理后台服务器：记录 PID/端口/commit，自动重启并复用端口
-- 仅标准库实现，Python 3.10+，无依赖安装
+- 通过 `game-dev` skill 以自然语言对话驱动 agent 创建与改进游戏
+- CLI 工具链：doctor/discover/start/init/play/open/serve/note/next
+- 多工作区实验室结构：规则与证据本地，recipes/templates/测试共享
+- 仅 Python 标准库，无第三方依赖；serve 后台管理含 PID 与端口记录
 
 ## 适用场景
 
-- 用自然语言从想法直接起步一个新游戏项目
-- 在已有多个游戏的实验室里检视各项目进度与缺口
-- 启动/管理项目声明的开发服务器并记录游玩反馈
+- 用 AI 对话方式从想法生成可玩的游戏循环并持续迭代
+- 在已有游戏实验室中盘点每个项目的状态与缺口
+- 统一管理多个游戏项目的 serve 进程与端口
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Harness thin para criar, evoluir e produzir games com IA. Compartilha conceitos,
+> L13: Não é um motor. Não publica sozinho. Não mede diversão. Não promove marcos.
 > L23: Com a skill `game-dev` disponível, descreva o que quer criar ou melhorar:
-> L29: O agente consulta o projeto, resolve o que falta na direção, implementa o recorte
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `2df05af09554` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `a09150b522f8` · [字段定义](../../DATASET.md)*

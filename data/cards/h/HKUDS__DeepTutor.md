@@ -2,9 +2,9 @@
 
 ⭐ 70,251 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/HKUDS/DeepTutor) · [官网](http://arxiv.org/abs/2604.26962) · 组织维护 · 中文 README
 
-**面向学习者的终身个性化 AI 辅导工作区**
+**面向学习者的 agent 化个性化辅导工作区，集成知识库与 RAG**
 
-DeepTutor 定位为 agent 原生的学习工作区，将辅导、研究与练习置于同一上下文中，知识库、记忆与个人 Partners 在用户侧持续保留。桌面端提供 macOS/Windows/Linux 安装包，支持 Docker 与源码部署；检索侧集成 GraphRAG、LightRAG、PageIndex 等引擎与 FAISS 向量后端，支持 MCP、Zotero、Obsidian、GitHub 仓库等知识源；可连接 Claude Code/Codex 等本地编码代理作为 My Agents 成员，提供图书生成、题库练习、视频课程、Anki/日历导出等功能，界面支持十余种语言。
+DeepTutor 是 HKUDS 开源的学习工作区，将辅导、研究（Deep Research）与练习（题库、Mastery Path、测验）置于同一上下文中，知识库支持 GraphRAG/LightRAG/PageIndex 等检索引擎与 PDF/EPUB/Office 文档解析，并可通过 My Agents 接入 Claude Code、Codex 等外部编码代理进行对话咨询。提供 macOS/Windows/Linux 桌面安装包、Docker 部署与 pip 源码安装，支持多语言界面与多模型配置（含 OpenAI 兼容端点、故障转移、上下文压缩）。持续发版密集，README 主体为版本更新日志。
 
 ## 筛选速览
 
@@ -27,26 +27,25 @@ DeepTutor 定位为 agent 原生的学习工作区，将辅导、研究与练习
 
 ## 能力要点
 
-- 辅导/研究/练习共享上下文的 agent 原生学习工作区
-- 多 RAG 引擎（GraphRAG/LightRAG/PageIndex）与 FAISS 向量后端
-- 可连接本地 Claude Code / Codex 作为 My Agents 的 Partners
-- 桌面安装包覆盖 macOS/Windows/Linux，另有 Docker 与源码部署
+- 知识库支持 GraphRAG、LightRAG、PageIndex、FAISS 等多种检索引擎
+- MCP 服务、Zotero KB、浏览器/Kiwix/GitHub 等多种知识源接入
+- My Agents 可接入 Claude Code/Codex 等本地代理并在对话中调用
+- 桌面端（macOS/Windows/Linux）与 Docker、pip 多种部署方式
 
 ## 适用场景
 
-- 为学生提供跨学科的个性化辅导与题库练习
-- 把论文、教材、GitHub 仓库导入知识库后进行带引用的问答
-- 通过个人 Partners 保持长期记忆的持续学习
+- 为课程或文档建立知识库并做带引用的学习问答
+- 生成练习题与学习路径并跟踪掌握进度
+- 通过 Deep Research 生成带来源标注的研究报告
 
 ## 场景标签
 
-`文档问答` `多智能体` `Agent 记忆` · 领域:Agent 开发
+`RAG` `文档解析` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L35: DeepTutor is an **agent-native learning workspace** where tutoring, research, and practice share one context. Your 
-> L104: - **2026-06-18** v1.4.8 — Connect your own **Partners** under **My Agents** and consult them live in chat — answer
-> L106: - **2026-06-17** v1.4.6 — Four-surface consolidation: a Space learning dashboard with importable **My Agents** and
+> L92: - **2026-07-26** v1.5.5 — Sign in with your ChatGPT plan via **OpenAI Codex** OAuth, an **Eden AI** provider, knowl
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e4da24b00eed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `d478ad742100` · [字段定义](../../DATASET.md)*

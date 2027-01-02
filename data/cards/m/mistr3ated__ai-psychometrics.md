@@ -2,9 +2,9 @@
 
 ⭐ 25 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mistr3ated/ai-psychometrics) · [官网](https://psychometrics.ai) · 个人维护
 
-**心理学测量 AI 在线书的配套代码库（含 Seedling 模型套件）**
+**心理测量视角研究 AI 的在线书籍配套代码库**
 
-免费在线书籍 psychometrics.ai 的配套代码仓库，作者为心理学研究者。按书六部分组织：Transformer 编解码器复现、前向/反向传播逐步演算、从零编写的 PyTorch 小模型套件 Seedling（五种架构×四个权重种子，权重发布于 Hugging Face）、自动化评分与题目生成、嵌入伪因子分析、论文复现等。书文内容采用 CC BY-NC 4.0 许可，代码为 MIT 许可。仓库以代码示例集形式提供，无安装包或统一安装流程。
+一本免费在线书籍 psychometrics.ai 的配套代码仓库，按书的六个部分组织：Transformer 编解码器复现、前向/反向传播手算示例、Seedling 小型语言模型套件、LLM 项目生成与自动评分方法、嵌入驱动的伪因子分析，以及 IRT 与消融研究。面向心理测量与行为科学研究者，提供可复现的代码与 Hugging Face 模型权重；书籍内容采用 CC BY-NC 4.0 许可，代码采用 MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Seedling 套件：五种架构（GPT-2/Llama/Mamba-2/MoE 等）同数据同序训练，各四种种子
-- GPT-2 前向传播逐步手算并用代码与 PyTorch autograd 校验
-- 自动化评分、LLM 题目生成、嵌入伪因子分析等心理测量代码示例
-- 各架构训练成本与验证损失/WikiText-2 指标在 README 中逐一列出
+- Seedling 套件：五种架构各以 4 个初始权重种子在相同 200 亿 token 上训练，权重与训练中检查点发布于 Hugging Face
+- 复现 MiniLM 编码器与 GPT-2 解码器的逐层实现，含手算前向/反向传播示例
+- 覆盖 LLM 自动评分、项目生成、RAG 项目生成、嵌入伪因子分析等心理测量方法代码
+- 书籍内容 CC BY-NC 4.0，代码 MIT 双轨许可
 
 ## 适用场景
 
-- 跟随书籍章节复现深度学习与心理测量结合的代码示例
-- 研究同一数据与种子下不同模型架构的差异
-- 用嵌入方法做因子分析、信度与测量不变性检查
-- 用本地 LLM 或 RAG 生成心理测量题目
+- 从心理测量角度学习 Transformer 与语言模型的内部机制
+- 用 LLM 做测验项目生成与作文自动评分研究
+- 基于嵌入做量表效度与因子结构的前置检验
+- 用统一训练条件的 Seedling 模型做架构对比研究
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`模型训练` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: I am a psychologist interested in how artificial intelligence can improve psychometric assessment. This repository h
 > L9: The folders follow the six parts of the book. Each one links to the chapter it belongs to.
-> L25: |`seedling`|Seedling, an LLM written from the ground up (see below)|Seedling|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `75f6c524c54d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `de145f88c149` · [字段定义](../../DATASET.md)*

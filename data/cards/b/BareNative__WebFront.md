@@ -2,9 +2,9 @@
 
 ⭐ 60 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
 
-**C++ 应用的原生窗口 GUI 库：用 TypeScript/React 写界面，无 Node.js**
+**给 C++ 应用提供原生窗口 + TypeScript/React UI 的 header-only 库**
 
-Header-only 的 C++23 GUI 框架：应用引擎保留 GPU 设备与线程，在原生窗口内用 Vulkan 或 Metal 绘制场景，界面以 TypeScript/React 编写，由系统自带 web 引擎（WebView2/WKWebView/WebKitGTK）呈现，帧不经桥传输。通过 MCP 向编码 agent 开放创建、预览、类型检查、测试与嵌入的完整工作流，也支持纯终端开发。CI 覆盖 Windows/macOS/Linux/Android/iOS 模拟器；macOS 上页面只能置于场景旁而非覆盖。
+Header-only 的 C++23 UI 框架：应用在原生窗口（系统自带 WebView2/WKWebView/WebKitGTK）中运行，界面用 TypeScript、React 等 Web 技术编写，引擎以 Vulkan/Metal 直接绘制场景，帧不经过桥接编码。通过 wf 工具编译并锁定 UI 依赖版本，最终嵌入为单个可执行文件，无需 Node.js/npm。面向需要现代界面的 C++ 桌面、嵌入式与 headless 开发者，另经 MCP 支持编码代理创建、预览、测试并嵌入界面。macOS 上页面只能置于场景旁（公共 API 保持 web view 不透明）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Header-only 的 C++23 GUI 框架：应用引擎保留 GPU 设备与线程，在�
 
 ## 能力要点
 
-- Header-only C++23，无 Node.js/npm 依赖，界面资源嵌入单一可执行文件
-- 原生 GPU 呈现：帧不编码、不复制到 JavaScript、不经桥发送
-- 通过 MCP 支持编码 agent 创建、预览、类型检查、测试并嵌入界面
-- 二进制 WebSocket 桥直接传输类型化数据，无需 JSON/base64 转换
+- Header-only C++23，无 Node.js/npm 依赖，UI 资产嵌入单个可执行文件
+- 引擎保持 GPU 设备与线程，帧不经桥接，页面阻塞不影响场景绘制
+- 经 MCP 提供代理工作流：创建、预览、类型检查、Jasmine 测试、嵌入
+- 二进制 WebSocket 桥直接传输数值数组与标准容器，免 JSON/base64 转换
 
 ## 适用场景
 
-- 给现有 C++/CUDA/Vulkan 软件添加现代 UI
-- 让编码 agent 按自然语言描述生成并预览界面
-- 为嵌入式与无头设备以浏览器形式部署同一界面
+- 给现有 C++/Vulkan 或 Metal 引擎加一层现代透明 UI
+- 为嵌入式与 headless 设备交付离线单可执行应用
+- 让编码代理按自然语言描述生成并测试 C++ 应用的界面
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Header-only 的 C++23 GUI 框架：应用引擎保留 GPU 设备与线程，在�
 ## 证据(README 行号)
 
 > L5: Not a tool for making websites: a window for your C++ application. Your engine draws in it at its own pace, with Vul
-> L76: ## Describe the interface, your agent builds it
-> L105: - **Give existing C++ software a UI.** Keep your event loop, worker threads, device control and SIMD or CUDA workl
+> L72: - **Header-only.** Include `<webfront/WebFront.hpp>`, link `WebFront::WebFront`, and embed the finished interface i
+> L78: Coding agents already know TypeScript, CSS and React. WebFront gives them the rest of the loop through MCP: create,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `dae6229a1aba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `fcae9f5171a7` · [字段定义](../../DATASET.md)*

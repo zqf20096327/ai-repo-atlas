@@ -1,10 +1,10 @@
 # YuqingNicole/variant-design-skill
 
-⭐ 51 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/YuqingNicole/variant-design-skill) · [官网](https://variantdesign.xyz) · 个人维护
+⭐ 51 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/YuqingNicole/variant-design-skill) · [官网](https://variantdesign.xyz) · 个人维护 · 中文 README
 
-**面向 Codex/Claude Code 的设计 agent 技能：一份需求生成三个可对比方案**
+**为 Codex 与 Claude Code 提供一稿生成三个可比设计方向的 agent 技能**
 
-一个安装在用户项目内运行的 agent 技能，读取设计需求后生成三个共享同一任务与功能、各有取舍的 UI 方向（A/B/C），先快照再编辑并支持回滚。含生成模式（场景检测、设计系统参考加载、质量门检查、React/HTML 输出）、基于 Nielsen 启发式的 UX 审查模式（13 类检查）与既有站点分析模式（token 提取、风格报告、迁移计划）。安装时需完整仓库目录，agent 需具备文件访问与 Node.js 环境。
+一个安装到 Codex/Claude Code 等 agent 中的技能包：读取设计 brief 后生成 A/B/C 三个共享任务与数据、各有取舍说明的设计方向，生成前先做快照，可回滚。含三种模式：Generate（自动识别场景、加载设计系统参考、生成 .tsx 或零依赖 HTML）、UX Review（基于 Nielsen Norman Group 研究的 13 类可用性评估）、Analyze（扫描现有代码提取设计 token、生成风格报告与迁移计划）。附带免费的远程 MCP 服务器用于检索带出处的设计参考，另有 React+Vite 交互式网站。安装需保留完整目录结构，依赖 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一次需求生成三个方向，各自声明优化点与取舍，附推荐理由
-- 生成前快照、集成步骤可回滚，不覆盖未确认的用户修改
-- UX Review 模式提供 13 类检查（启发式、认知负担、无障碍、暗黑模式等）
-- 选中方向可派生完整设计系统并导出 DTCG design tokens
+- 一次 brief 生成三个可比设计方向，各声明优化点与取舍
+- UX Review 模式提供 13 类可用性评估（启发式、暗黑模式、WCAG 2.1 AA 等）
+- Analyze 模式扫描现有代码提取设计 token 并导出 DTCG 格式供 Figma 使用
+- 提供免费远程 MCP 服务器检索带出处与日期的设计参考
 
 ## 适用场景
 
-- 在现有项目中让 agent 产出多个可对比的 UI 方案再挑选
-- 对既有页面做可用性与风格一致性审查
-- 从选中方案派生设计系统并导出 tokens 到 Figma
+- 在既有项目中让 agent 并行探索三个 UI 设计方向再择一深化
+- 对现有页面做启发式与可访问性审计
+- 从不一致的代码库中整合设计 token 并制定迁移计划
 
 ## 场景标签
 
-`编码 Agent` `代码生成` `代码审查` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: > Open-source agent skill for Codex and Claude Code that turns one design brief into three complete, comparable dire
+> L33: ### Generate Mode (default)
 > L38: 4. **Runs mechanical and visual quality gates** — scans generated code, checks that the three recorded directions a
-> L90: To have your agent do it, tell it to read https://variantdesign.xyz/install/agent.md. It asks where to install, che
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bbed23b9ab23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a257670a9b3d` · [字段定义](../../DATASET.md)*

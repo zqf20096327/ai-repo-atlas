@@ -2,9 +2,9 @@
 
 ⭐ 134 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SikamikanikoBG/patzer) · [官网](https://sikamikanikobg.github.io/patzer/) · 个人维护
 
-**自托管国际象棋平台：对局复盘、对战与 AI 教练**
+**自托管的 Chess.com 替代品：棋局复盘与本地 LLM 教练**
 
-以单个 Docker 容器自托管的开源国际象棋平台，覆盖 Chess.com/Lichess 式工作流：导入公开对局后用内置 Stockfish 做逐步分类复盘（准确率、估算 Elo、评估曲线、关键时刻），提供 15 个带等级的机器人对战、同服实时 PvP、4,000 道谜题、71 节交互课程与开局训练器。AI 教练指向用户自己的 Ollama/LM Studio/vLLM 主机，引擎事实在服务端计算，教练只负责讲解。面向家庭多用户场景，含儿童模式与九种语言界面。
+Patzer 是一个单 Docker 容器的自托管国际象棋平台：从 Chess.com/Lichess 导入公开对局或粘贴 PGN，用内置 Stockfish 做逐步走子分类、准确率、估算 Elo 与评估曲线；提供 15 个风格化 bot 对弈、同服务器 WebSocket PvP、4,000 道 Lichess 谜题、71 节交互课程与开局训练器。AI Coach 将 LLM（Ollama/LM Studio/vLLM 自建主机，或 DeepSeek、Gemini、OpenRouter API）接入讲解，事实分析由 Stockfish 服务端完成以约束模型输出。支持多用户、儿童模式、9 种语言与 SSO。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Game Review：Stockfish 逐步分类、准确率、估算 Elo、评估曲线与关键局面
-- AI 教练接入自托管 Ollama/LM Studio/vLLM，教练不分析棋、引擎事实由服务端计算以抑制幻觉
-- 单容器运行于树莓派/NAS/旧笔记本，无云端依赖与遥测
-- 家庭多用户与儿童模式：blunder 警告、儿童课程地图、按档案语言
+- 内置 Stockfish 的走子分类复盘：Brilliant→Blunder 九级、准确率、估算 Elo、评估曲线
+- AI Coach 绑定自建 Ollama/LM Studio/vLLM 主机，引擎事实服务端计算以限制幻觉
+- 15 个带评分与风格的 bot、同服务器实时 PvP、4,000 道 Lichess 谜题、71 节课程
+- 多用户与儿童模式、九种语言界面与教练提示词、可选 OIDC 单点登录
 
 ## 适用场景
 
-- 在家自托管一个私有棋类网站，导入 Chess.com/Lichess 对局做复盘
-- 用本地大模型给孩子讲解失误但不泄露答案
-- 家庭成员间实时对战并追踪等级曲线与开局统计
-- 赛前查对手 Chess.com/Lichess 数据并生成模仿其风格的机器人练习
+- 把我在 Chess.com/Lichess 的公开对局导入本地做逐步复盘
+- 在家里的 Pi/NAS 上给全家搭一个无广告、可锁儿童模式的下棋站
+- 用本地小模型让 AI 教练讲解我为什么走错，而不用把棋谱传上云
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:游戏/自托管应用
 
 ## 证据(README 行号)
 
-> L146: > **What works without any extras:** play vs Stockfish, play vs friend on the same server,
-> L150: > **What needs an LLM:** the AI Coach commentary voice. Until you point Patzer at an Ollama, LM Studio or
+> L5:  Your private Chess.com. Self-hosted, AI-coached, family-friendly.
+> L6:  Stockfish + your own LLM (Ollama, LM Studio or vLLM), in one Docker container.
+> L33: Patzer is a tiny, self-hosted take on the Chess.com / Lichess workflow you actually use:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e0269074e9d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `9913f618c83d` · [字段定义](../../DATASET.md)*

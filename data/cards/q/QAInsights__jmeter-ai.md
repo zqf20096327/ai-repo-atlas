@@ -2,15 +2,15 @@
 
 ⭐ 67 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 个人维护
 
-**JMeter 插件：用 AI 对话构建、修复压测测试计划**
+**Apache JMeter 的 AI 插件：用对话构建和修复测试计划**
 
-Apache JMeter 的 AI 代理插件（Feather Wand）：在 JMeter 内通过对话生成与编辑测试计划，Agent Mode 经 27 个工具自主修改计划；支持接入 Claude、OpenAI、Gemini、DeepSeek、Ollama 等多家 API 或 CLI 型账号，提供提取器/参数化建议（离线可用）、@命令、OpenAPI/HAR 导入、Grafana/GitHub 等 MCP 连接器与无 UI 的 headless daemon。需 JMeter 5.6.3+ 与 Java 17+，经 Plugins Manager 或安装脚本装载；免费档每月 25 条消息。
+以 JMeter 插件形式提供的 AI 代理，嵌入在 JMeter 界面内：通过多模型聊天与 Agent Mode 自动编辑测试计划，支持 27 个工具调用、上下文相关命令（@fix/@lint/@optimize 等）、OpenAPI/HAR 导入、响应值提取与参数化（后两项离线免 API key）。提供 Headless 守护进程以 REST/SSE/MCP 供 IDE 集成，支持 Chaos Mesh 故障注入与 Grafana/GitHub/Slack/Jira 连接器。需 JMeter 5.6.3+ 与 Java 17+，经安装脚本或 Plugins Manager 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@ Apache JMeter 的 AI 代理插件（Feather Wand）：在 JMeter 内通过对话
 
 ## 能力要点
 
-- Agent Mode 以 27 个工具自主编辑测试计划，可经 Plan review 校验
-- Extract this / Parameterize this 在本地运行且无需 API key
-- 支持 OpenAPI 3 / Swagger 2 / HAR 导入生成 HTTP 采样器
-- headless daemon 提供 REST/SSE/Streamable MCP 服务供 IDE 集成
+- Agent Mode 通过 27 个工具自主编辑测试计划
+- Extract this / Parameterize this 离线工作，无需 API key
+- Headless 守护进程提供 REST、SSE 与 Streamable MCP 服务
+- 多模型聊天接入 Claude、OpenAI、Gemini、DeepSeek、Ollama 等
 
 ## 适用场景
 
-- 在 JMeter 里用自然语言生成多用户购物流程压测计划
-- 让 AI 修复失败的单用户冒烟测试并逐轮验证
-- 从浏览器 HAR 录制或 API 文档自动补齐请求采样器
-- 在 CI 中以 headless 方式运行与集成测试计划
+- 用一段提示生成多用户购物流程的 JMeter 压测计划
+- 让 AI 代理修复失败的单用户冒烟测试并逐轮验证
+- 在压测同时用 Chaos Mesh 破坏应用并检验 SLA
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Apache JMeter 的 AI 代理插件（Feather Wand）：在 JMeter 内通过对话
 ## 证据(README 行号)
 
 > L5: **Build, Debug, and Fix JMeter Tests with AI.**
-> L70: |🤖 **Agent Mode**|AI autonomously edits your test plan through 27 tools with API-backed Claude, OpenAI, Gemini, Dee
-> L74: |🧩 **Headless daemon**|Run Feather Wand without the Swing UI through a token-authenticated loopback REST, SSE and S
+> L58: |🤖 **Multi-Model Chat**|Talk to API-backed Claude, OpenAI, Google Gemini, DeepSeek, Ollama, Grok (xAI), OpenRouter,
+> L90: **Requirements:** Apache JMeter 5.6.3+ running on Java 17 or newer. Feather Wand is compiled for Java 17 (class ver
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `90efafb065ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `12369cff5a7b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/darkroomengineering/engine) · 组织维护
 
-**为 Claude Code/Codex/Antigravity 安装统一工程规范与工作流**
+**给 Claude Code/Codex 等编码工具统一配置工程规范与工作流的安装器**
 
-一个配置安装器：向 Claude Code、Codex CLI 和 Google Antigravity 写入共享的工程标准、任务工作流、安全检查与验证门槛，安装时保留个人配置并支持回滚。提供 fix/build/review/proof-of-work/land/handoff 等 skill，长任务分派给后台专项 agent（探索/实现/测试/审查/安全）。默认安装通用 Core 层，团队可选 --darkroom 层；通过 npx、shell 脚本或 PowerShell 安装。
+为 Claude Code、Codex CLI、Google Antigravity 安装统一的 agents、skills、hooks 与 settings：默认提供与栈无关的 Core 层，可选 --darkroom 启用工作室层。通过自然语言描述触发 27 个技能（explore/fix/build/review/proof-of-work/land/handoff 等），大任务拆分给后台专用 agent，发布前需通过真实构建与测试的证明门。支持 npx/npm、curl 脚本与 PowerShell 三种安装方式，Node 18+ 或无 Node 环境均可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 一条安装命令为 Claude Code、Codex CLI、Google Antigravity 写入共享配置
-- skill 工作流：/fix、/build、/dr-review、/proof-of-work、/land、/handoff
-- 多文件/安全敏感任务分派给后台专项 agent 并回报
-- 支持 --status 健康检查与 --rollback 回滚
+- 27 个技能覆盖探索、修复、构建、审查、验证、合并全流程
+- 向 explore/implement/test/review/security 等后台 agent 自动拆分任务
+- proof gate：发布前必须证明真实构建与测试通过
+- 支持 Claude Code/Codex/Antigravity 三目标，--target 可选
 
 ## 适用场景
 
-- 给团队的多台机器配置统一的 AI 编码助手规范
-- 让 'fix this bug' 走先定位原因再修复的工作流
-- 提交前强制跑真实 typecheck、lint 与测试作为验证门槛
+- 团队为多名成员的编码 agent 统一安装工程规范与工作流
+- 用 read-only 审查与 proof-of-work 门控 agent 的改动
+- 跨会话保存/恢复任务状态（handoff）
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码助手配置
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Engine gives Claude Code, Codex, and Google Antigravity shared engineering
-> L64: The default target starts with Claude Code and detects `codex` and `agy` on `PATH`.
+> L33: npx darkroom-settings
+> L108: You do not need to memorize commands. Describe the outcome in plain language and Engine picks
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f299ed00a457` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3f72720b69ec` · [字段定义](../../DATASET.md)*

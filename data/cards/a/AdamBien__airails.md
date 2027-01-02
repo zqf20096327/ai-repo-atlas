@@ -2,15 +2,15 @@
 
 ⭐ 82 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
 
-**为 Java/Web 开发安装 AI Agent 技能与规范包的工具**
+**为 Java 与 Web 项目安装 AI agent 编码技能包的向导**
 
-提供一套面向现代 Java 25 CLI、MicroProfile 服务、AWS CDK IaC 与无依赖静态 Web 开发的 Agent 技能包（SKILLS.md/AGENTS.md 约定），按 6 层组合组织（语言/语义/架构/技术/惯用法/判定）。自带安装向导可一次性选择、下载并安装到 claude、copilot、codex、goose、kiro、vibe 等支持的 Agent 技能目录，支持全局或项目级安装；无 JDK 时可下载预打包 zip 解压使用。安装向导需 JDK 25+ 运行。
+以 curl 一行命令运行的单文件安装向导（需 JDK 25+），从 GitHub release 选择并安装技能包（bundle）到全局或项目目录；技能以 SKILLS.md/AGENTS.md 形式提供给 claude、copilot、codex、goose 等 6 种 agent。内容为 Spec-Driven BCE（SBCE）规范驱动工作流、Java 25/MicroProfile/AWS CDK/无依赖静态 Web 的编码约定，按六层（语言/语义/架构/技术/习惯/判定）组合。无 JDK 时可直接下载预打包 zip 解压。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 安装向导一次选择并安装技能包，支持全局与项目级目录
-- 支持 claude/copilot/codex/goose/kiro/vibe 六种 Agent 的技能目录映射
-- 技能按 6 层组合（语言、语义、架构、技术、惯用法、判定）分层
-- 提供 java-server、web、fullstack、migrations 等多个 bundle 组合
+- 向导支持全局与项目级安装，项目技能优先于同名全局技能
+- 6 种 agent 目标目录与 per-agent 预打包 zip
+- 技能按六层组合，下层约定在组合层沉默处生效
+- bundle 清单：java-server/java-cli/web/migrations/fullstack/sbce 等
 
 ## 适用场景
 
-- 为团队 AI Agent 统一配置 Java/Web 开发规范与技能
-- 将遗留企业系统按规范迁移到 Java 25 技术栈
-- 为静态 Web 项目安装标准优先、零依赖的开发约定
+- 为团队 agent 统一安装 Java 25 与 Web 编码约定技能
+- 用 SBCE 规范驱动工作流分解能力并生成 EARS 测试
+- 从克隆安装 main 分支技能以参与贡献
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `59e4e6fec569` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7d05cd0043c3` · [字段定义](../../DATASET.md)*

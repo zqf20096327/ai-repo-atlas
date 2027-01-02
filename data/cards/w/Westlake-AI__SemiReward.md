@@ -1,10 +1,10 @@
 # Westlake-AI/SemiReward
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Westlake-AI/SemiReward) · [官网](https://arxiv.org/abs/2310.03013) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Westlake-AI/SemiReward) · [官网](https://arxiv.org/abs/2310.03013) · 组织维护 · 中文 README
 
-**给科研者：预测奖励分数以评估半监督伪标签质量的通用奖励模型**
+**为半监督学习筛选高质量伪标签的奖励模型框架**
 
-ICLR 2024 论文的官方实现，基于 USB（PyTorch 半监督学习代码库）。核心机制：训练一个奖励模型预测伪标签的奖励分数，用于在线评估并过滤高质量伪标签，可插拔接入 Pseudo Label、FlexMatch、Free/SoftMatch 等主流 SSL 方法；采用生成器模型与子采样策略的两阶段在线训练以缓解确认偏差。在 CV/NLP/Audio 三种模态 13 个基准上验证，覆盖分类与回归任务。默认 4GPU 训练，需先配置 USB 环境与数据集下载。
+ICLR 2024 论文的官方实现，基于 USB 代码库构建：训练奖励模型为伪标签预测分数，过滤高质量样本后供主流 SSL 算法（FlexMatch、FreeMatch、SoftMatch 等）使用，以缓解自训练中的确认偏差；采用生成器模型与子采样策略两阶段在线训练，覆盖 CV/NLP/Audio 三种模态的 13 个 SSL 基准。安装需先配置 PyTorch 环境，可通过 pip、源码或 Docker 运行，默认训练配置使用 4 张 GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ICLR 2024 论文的官方实现，基于 USB（PyTorch 半监督学习代码库�
 
 ## 能力要点
 
-- 预测奖励分数评估并过滤高质量伪标签，可插拔到主流 SSL 方法
-- 两阶段在线训练（生成器模型+子采样）缓解确认偏差
-- 覆盖 CV/NLP/Audio 三模态 13 个基准，支持分类与回归
-- 基于 USB 代码库，提供 pip 包 semilearn 与 Docker 训练路径
+- 预测奖励分数以评估并过滤高质量伪标签
+- 可插拔接入主流 SSL 方法，覆盖分类与回归任务
+- 三模态（CV/NLP/Audio）13 个 SSL 基准
+- 基于 USB（semilearn）代码库实现
 
 ## 适用场景
 
-- 在半监督训练中过滤低质量伪标签、缓解确认偏差
-- 将奖励模型接入 FlexMatch/Free/SoftMatch 等 SSL 基线提升性能
-- 复现或扩展 ICLR 2024 SemiReward 论文实验
+- 为半监督训练过滤低质量伪标签
+- 在 FlexMatch 等算法上加入奖励模型做对比实验
+- 在图像、文本、音频基准上复现论文结果
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L1: SemiReward: A General Reward Model for Semi-supervised Learning (ICLR 2024)
 > L14: Semi-supervised Reward framework (SemiReward) is designed to predict reward scores to evaluate and filter out high-
 > L37: Semi-supervised learning (SSL) has witnessed great progress with various improvements in the self-training framewor
+> L150: **Tips:** Semireward uses **4GPUs** for training by default. Also, for users in some areas of China, huggingface r
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `2334ff8ff8c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `a4d55eec1fd9` · [字段定义](../../DATASET.md)*

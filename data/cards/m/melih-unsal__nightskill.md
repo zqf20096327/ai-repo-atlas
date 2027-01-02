@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/melih-unsal/nightskill) · [官网](https://nightskill.web.app/) · 个人维护
 
-**把无 API 的网页/桌面应用探索后生成 MCP 工具供 agent 使用**
+**为 Claude Code 等 agent 减少重复发送、复用已完成任务的工具**
 
-通过屏幕（可访问性树或 DOM）探索应用，自动编写带类型参数的 MCP server 与 Agent Skills，并在真实应用上测试每个工具，只发布测试通过的工具；应用更新后可用 heal 修复失效工具。工具为纯 Python 代码，学成后运行无需调用模型。面向 Claude Code、Codex、Cursor 等 MCP 客户端用户。限制：Windows/macOS 为实验性，学习耗时耗钱（默认预算 $0.50），工具速度受限于应用本身，学习时屏幕文本会发给模型提供商（除非用本地模型）。
+以设置与 hooks 形式接入 Claude Code、Codex、Gemini CLI、Cursor 等 agent，读取本地会话、git 历史与代码，收起未使用的工具描述、按项目记忆定位代码位置、设置缓存时长，并把可重复的任务固化为无模型运行的脚本。附带的屏幕探索功能可将无 API 的网页与桌面应用转换为 MCP 工具。提供桌面版供非开发者使用；Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 探索应用屏幕（可访问性树/DOM）自动生成 MCP 工具与 Agent Skills
-- 工具须在真实应用上测试通过才发布，附失败原因报告
-- 学成的工具为纯 Python 代码，运行无需模型调用与 API 成本
-- hub 提供 23 个已学成的应用、369 个工具（GIMP、LibreOffice、OBS 等）
+- 读取本地会话后收起未用工具描述，按需自动恢复
+- 无模型的项目定位加 agent 小模型的两次检索
+- 重复任务固化为一次调用、无模型运行的脚本
+- 通过屏幕探索将无 API 的应用转为 MCP 工具，已提供 23 个应用的工具
 
 ## 适用场景
 
-- 反复使用某个无 API、无源码的应用并让 agent 操作它
-- 把 agent 完成过的任务保存为可重复运行、零模型成本的 job
-- 为 GIMP、HomeBank 等已学成的应用直接安装现成工具集
+- 降低 agent 编码会话的 token 消耗与步骤数
+- 把无 API 的内部管理面板接入 Claude Code 操作
+- 为 GIMP、LibreOffice 等桌面应用生成可调用工具
 
 ## 场景标签
 
-`GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`Agent 框架` `GUI 自动化` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  It explores an app through its screen, writes an MCP server and Agent Skills for it, and tests every tool on the re
-> L48: 2. **Write.** What they found becomes MCP tools with typed arguments, in plain Python you can read.
+> L3:  A copilot for Claude Code, Codex, Gemini CLI, Cursor and OpenClaw. It learns from your sessions, and the next ones 
+> L36: An agent sends everything so far again with each step. nightskill makes that less, and the steps fewer, from your o
+> L48: Nothing stands between your agent and its model. It is settings and hooks, and your sessions stay on your computer.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fca4f509608f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `817778e9ff36` · [字段定义](../../DATASET.md)*

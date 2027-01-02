@@ -2,9 +2,9 @@
 
 ⭐ 57 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Atlas-Inf/atlas) · [官网](https://atlasinference.dev) · 个人维护
 
-**在本地 NVIDIA/AMD 硬件上统一运行 LLM 的纯 Rust 推理引擎**
+**纯 Rust 无依赖本地 LLM 推理引擎，统一支持 NVIDIA/AMD**
 
-Atlas 是一个开源（AGPLv3）的纯 Rust 本地 LLM 推理引擎，以单个约 75 MB 二进制分发，无 Python、无 PyTorch 依赖。同一引擎与内核代码统一覆盖 NVIDIA DGX Spark/GB10 与 AMD Strix Halo/gfx1151，启动时按 config.json 自动选择针对硬件与模型组合预编译的内核。提供 OpenAI、Anthropic 与 Responses 三种 API 于同一端口，支持流式、视觉、工具调用与推理轨迹；模型通过 HuggingFace ID 或 sparkrun recipe 启动，另提供 Linux/Windows 源码构建路径与实验性 Apple Silicon 后端。
+Atlas 是一个开源、纯 Rust 编写的本地 AI 推理引擎，目标是让用户在自己的算力上运行 LLM。它以单个约 75 MB 的二进制分发，含预编译内核，无 Python 与 PyTorch 依赖；同一引擎代码覆盖 NVIDIA DGX Spark（GB10）与 AMD Strix Halo，启动时从 config.json 自动选择内核，支持 HuggingFace 模型 ID 直载与 sparkrun recipe 启动，并暴露 OpenAI/Anthropic/Responses 兼容 API。已发布于 MLPerf Inference v6.1。当前支持硬件为 GB10 与 Strix Halo，Apple Silicon 为实验性后端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Atlas 是一个开源（AGPLv3）的纯 Rust 本地 LLM 推理引擎，以单个
 
 ## 能力要点
 
-- 单二进制（~75 MB）、零 Python/PyTorch 依赖，一条命令启动服务
-- 统一引擎覆盖 NVIDIA GB10 与 AMD Strix Halo，含预编译内核
-- 同一端口提供 OpenAI/Anthropic/Responses API，支持流式、视觉与工具调用
-- 按硬件与模型组合提供定制内核，支持 sparkrun recipe 启动
+- 纯 Rust、零依赖、单二进制（约 75 MB）含预编译内核
+- 同一引擎统一支持 NVIDIA GB10 与 AMD Strix Halo
+- 同端口提供 OpenAI、Anthropic、Responses API，含流式、视觉与工具调用
+- 启动时从 config.json 自动选择平台与模型的预设参数
 
 ## 适用场景
 
-- 在 DGX Spark 或 Strix Halo 桌面硬件上本地运行大模型
-- 用兼容 OpenAI/Anthropic 的本地 API 替代云端调用
-- 在 64/128 GB 统一内存主机上部署 MoE 模型
+- 在 DGX Spark 或 Strix Halo 上一条命令本地部署大模型
+- 为本地模型提供 OpenAI 兼容 API 供应用接入
+- 在无 Python/PyTorch 依赖链的环境中运行推理
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ Atlas 是一个开源（AGPLv3）的纯 Rust 本地 LLM 推理引擎，以单个
 
 ## 证据(README 行号)
 
-> L6:  Pure Rust inference. Zero dependencies. One command.
 > L26: Atlas is an open source, pure Rust local AI inference engine built to run uniformly across NVIDIA (DGX Spark / GB10
 > L31: - **Drop-In Local API**: OpenAI, Anthropic, and Responses APIs on the same port with streaming, vision, tool callin
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c74fa594ee51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a791a6885a45` · [字段定义](../../DATASET.md)*

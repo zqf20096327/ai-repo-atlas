@@ -2,9 +2,9 @@
 
 ⭐ 146 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ThomasBury/arfs) · 个人维护
 
-**为数据科学家提供全相关特征选择的 Python 库**
+**给 ML 从业者的全相关特征选择 Python 库**
 
-ARFS 是一个 Python 特征选择库，实现多种 All Relevant Feature Selection 方法：Leshy（基于 Boruta/BorutaPy）、BoostAGroota（基于 BoostARoota）、GrootCV（用 LightGBM SHAP 跨折对比打乱副本的重要性）、MRMR 与 Lasso 选择，并支持数值分箱与类别变量成组保留的树预处理。以可复现的 sklearn 式管线组织编码器、选择器与模型，提供 PyPI 安装、教程文档与回归/分类示例。
+ARFS 提供 All Relevant Feature Selection 方法的 Python 实现，包含 Leshy、BoostAGroota、GrootCV（基于 LightGBM SHAP 贡献与打乱副本比较特征重要性）以及 MRMR、Lasso、逐步选择等方法，并支持树预处理离散化（autobinning）。以可复现的 sklearn 风格流水线形式组织编码器、选择器与模型，支持回归、分类及时间序列评估等场景。通过 PyPI 安装，提供教程文档。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ ARFS 是一个 Python 特征选择库，实现多种 All Relevant Feature Select
 
 ## 能力要点
 
-- 提供 Leshy、BoostAGroota、GrootCV 等多种全相关选择方法
-- GrootCV 使用 LightGBM SHAP 贡献跨折对比打乱副本
-- 支持 MRMR、Lasso、group lasso 与逐步选择
-- 可复现管线：克隆后以相同配置与种子重拟合
+- Leshy/BorutaPy、BoostAGroota、GrootCV 等全相关特征选择方法
+- GrootCV 使用 LightGBM 跨折比较 SHAP 贡献
+- MRMR、Lasso、组 Lasso、逐步选择与树预处理离散化
+- 可复现的 sklearn 风格流水线（fit/clone/固定种子）
 
 ## 适用场景
 
-- 回归或分类建模前筛选全相关特征
-- 为类别变量学习数值分箱与分组
-- 构建从编码到选择到建模的可复现管线
+- 建模前筛除噪声列、保留全部相关预测变量
+- 为回归或分类任务比较特征选择方法
+- 对类别变量做整体保留/剔除的选择
+- 数值分箱与类别合并的预处理学习
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e45167f764c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `84b2d01d4b68` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/dustalov/evalica) · [官网](https://evalica.readthedocs.io/latest/) · 个人维护
 
-**给模型评测者的排序统计工具包：从两两比较生成排行榜**
+**从成对比较与打分排序模型的多语言评测工具库**
 
-以 Rust 为核心、提供 Python/Rust/JavaScript 三语言绑定的评测工具包：从成对比较或逐项分数出发计算模型排名（Bradley-Terry、Elo、PageRank 等主题标签所示），用 covariance 度量分数不确定性，用 rank_intervals 判定排名是否稳定，并提供标注者一致性度量（alpha 置信区间）、LLM judge 与人工标签的一致性检验（judge_check）及数据量检查（lint）。提供 CLI、教程、公开数据复现案例与 Web demo，附 COLING 2025 论文。
+以 Rust 实现核心、提供 Python/Rust/JavaScript 三语言绑定的评测工具库：从成对比较或逐项得分出发排序模型，输出排名及其不确定性（covariance、rank_intervals 判定排名是否稳定），支持 Bradley-Terry、Elo、PageRank 等方法、排行榜构建、标注者一致性度量（alpha 置信区间）与 LLM judge 校验（judge_check），并提供 lint 数据检查与命令行接口。配套教程、公开数据复现案例、Web demo，另有发表在 COLING 2025 的论文。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 成对比较/逐项分数→带不确定性度量的排名
-- rank_intervals 判定哪些排名已稳定
-- judge_check 检验 LLM judge 是否可信并给出校正分数
-- 核心 Rust 实现，Python/Rust/JavaScript 三端可用
+- 核心为 Rust 实现，运行于 Python、Rust 与 JavaScript
+- Bradley-Terry、Elo、PageRank 等成对比较方法与不确定性估计
+- 标注者一致性度量与 LLM judge 可信度校验（judge_check）
+- 提供文档、教程、CLI 与 Web demo
 
 ## 适用场景
 
-- 把两两比较投票结果整理成带不确定性说明的排行榜
-- 评测 LLM judge 输出与人工标注的一致性
-- 多位标注者对同批条目标注时度量一致性
+- 由投票/对战数据构建带不确定性说明的模型排行榜
+- 评估多名标注者标签的一致程度
+- 检验 LLM judge 与人工标签的一致性并校正得分
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: **Evalica** [&#x025b;&#x02c8;&#x028b;alit&#x0361;sa] (eh-vah-lee-tsah) ranks models from pairwise comparisons or pe
-> L43: |an LLM judge and some human labels|whether to trust the judge, or corrected scores|`judge_check`, and `leaderboard
+> L16: **Evalica** [&#x025b;&#x02c8;&#x028b;alit&#x0361;sa] (eh-vah-lee-tsah) ranks models from pairwise comparisons or pe
+> L44: |an LLM judge and some human labels|whether to trust the judge, or corrected scores|`judge_check`, and `leaderboard
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `5fd069cc7c2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `299f49566cec` · [字段定义](../../DATASET.md)*

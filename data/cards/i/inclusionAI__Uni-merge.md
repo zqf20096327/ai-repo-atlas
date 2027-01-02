@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/inclusionAI/Uni-merge) · [官网](https://www.inclusion-ai.org/Uni-merge/) · 组织维护 · 中文 README
 
-**面向 LLM/MLLM 开发者的免训练模型合并工具包**
+**面向开发者的免训练 LLM/MLLM 模型合并工具包**
 
-Uni-merge 提供统一的 CLI，将多个通用或垂直领域专家模型合并为一个可部署模型，声明零重训、零推理开销。工具包含 19 种合并方法（13 个社区基线加 6 个自研算法如 CADS-Flow、CalibFlow、InvSpec、PythaFold），支持稠密模型与 6 个 Qwen Sparse-MoE 家族，提供零拷贝 Full+LoRA 混合加载与 SparseDelta 流式读取。附带 Auto-Merge Agent 技能（许可证审计、免答案校准数据构建）与 MergeBench-VL 验证数据包，并发布基于 Qwen 系列的合并后 checkpoint 与 GGUF 权重。
+Uni-merge 是一个开源、免训练的模型合并工具包，通过单一 CLI 将多个通用与垂直领域专家模型合并为一个可部署模型，宣称零重训、零推理开销。工具箱提供 19 种合并方法（13 个社区基线 + 6 个自研算法如 CADS-Flow、CalibFlow、InvSpec、PythaFold），支持稠密模型与 6 个 Qwen Sparse-MoE 家族，支持 BF16 全量权重、PEFT/3D MoE LoRA 与 SparseDelta 的零拷贝混合加载，并附带 Auto-Merge Agent 与 Pre-Merge 审计技能。同时发布多个已合并检查点与 MergeBench-VL 基准数据。
 
 ## 筛选速览
 
@@ -14,32 +14,31 @@ Uni-merge 提供统一的 CLI，将多个通用或垂直领域专家模型合并
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 CLI 运行 19 种合并方法，覆盖 PMB/SMB/EMPP 三类范式
-- 支持稠密 LLM/MLLM 与 6 个 Qwen Sparse-MoE 家族合并
-- 零拷贝 Full+3D MoE LoRA 混合加载，SparseDelta 无损流式读取
-- Auto-Merge Agent 技能自动审计许可证并构建免答案校准数据
+- 单一 CLI 提供 19 种合并方法（含自研 CADS-Flow、CalibFlow、InvSpec、PythaFold）
+- 支持稠密模型与 6 个 Qwen Sparse-MoE 家族的合并
+- 零拷贝混合加载全量 BF16 权重、LoRA 与 SparseDelta 流式输入
+- 提供 Auto-Merge Agent 与 6-Gate 预合并审计技能
 
 ## 适用场景
 
-- 把多个垂直领域专家模型合并进一个通用模型而不重训
-- 为 MoE 模型做稀疏专家合并与路由器共适应
-- 按基准表现选择不同规模模型的合并求解器与配方
+- 把多个垂直领域专家模型合并进一个通用基座模型
+- 在稀疏 MoE 模型上执行免训练合并
+- 用 MergeBench-VL 校准/验证集评估合并效果
 
 ## 场景标签
 
- · 领域:LLM 基础设施/模型合并
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L23: **Standing on the shoulders of open-source giants**, **Uni-merge** is an open-source, training-free model merging t
-> L167: - **19 merging methods** — Run InvSpec (RDR-8), PythaFold (0-GB Gram), CalibFlow (dense & Sparse-MoE), CADS-Flow, 
-> L168: - **Dense & Sparse-MoE LLM/MLLM merging** — Supports dense models (`Qwen3.5`, `Gemma-4`, etc.) and **6 Qwen Sparse
+> L208: - **19 merging methods** — Run InvSpec (RDR-8), PythaFold (0-GB Gram), CalibFlow (dense & Sparse-MoE), CADS-Flow, 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `212a665edca1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `31703de81ec7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 129 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Photoroom/datago) · 组织维护
 
-**面向图像 ML 训练的 Rust 实现高性能 Python 数据加载器**
+**给 Python 图像 ML 训练用的 Rust 并行 dataloader**
 
-以 Rust 编写、以 Python 模块使用的 dataloader，在 Python GIL 之外处理逐样本 IO、jpg/png 反序列化、可选视觉处理与序列化。支持本地文件、WebDataset、Zarr（alpha）与 DB（HTTP）四类数据源，经有界队列与多 Rust worker 并发供样，图像以 PIL 对象或共享 Rust 存储上的只读 NumPy 视图返回，覆盖 aspect ratio bucketing、crop/resize 等图像 ML 工作负载需求。面向训练图像模型的机器学习开发者，通过 pip 安装。
+以 Rust 编写、通过 Python 模块调用的 dataloader，在 Python GIL 之外处理逐样本 IO、jpg/png 反序列化、可选图像对齐处理与序列化。支持本地文件、WebDataset、DB（HTTP）与 Zarr（alpha）四类数据源，经有界队列由多个 Rust worker 并发加载，图像可输出为 PIL 对象或共享 Rust 存储的只读 NumPy 视图。提供种子化洗牌、跨 pass 磁盘缓存、分布式 rank/world-size 设置与取消机制；当前聚焦图像数据，DB 源暂不支持种子洗牌，共享缓存不支持 NFS 等网络文件系统。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Rust worker 在 GIL 之外完成 IO 与图像解码，多 worker 并发供样
-- 四类数据源（文件/WebDataset/Zarr/DB）均支持有界缓冲、取消与分布式 rank/world-size 设置
-- 图像可输出为 PIL 对象或共享存储上的只读 NumPy 视图
-- 支持种子化洗牌与磁盘缓存远程读取（LRU 淘汰）
+- Rust 多 worker 并发加载，逐样本 IO 与解码在 GIL 之外执行
+- 图像输出为 PIL 对象或共享 Rust 存储的只读 NumPy 视图
+- 支持文件/WebDataset/DB/Zarr 四类源与分布式 rank/world-size 设置
+- 种子化洗牌、跨 pass 磁盘缓存与有界队列、取消机制
 
 ## 适用场景
 
-- 为图像模型训练构建高吞吐数据管道
-- 从 S3 上的 Zarr 数组或 WebDataset 分片流式读取训练样本
-- 多 rank 分布式训练中做确定性洗牌与缓存复用
+- 为图像模型训练提供 torch 兼容的 IterableDataset 数据流
+- 从 WebDataset tar 分片或 S3 上的 Zarr 数组读取训练样本
+- 多机多卡训练中为各 rank 提供不重叠的数据切片与缓存共享
 
 ## 场景标签
 
- · 领域:机器学习基础设施/数据加载
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L6: A Rust-written data loader which can be used as a python module. Handles several data sources, from local files to w
 > L21: The selected source feeds a bounded queue. Multiple Rust workers load samples concurrently into a shared buffer. Py
+> L28: Please note that in all the of the following cases, you can directly get an IterableDataset (torch compatible) with
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bbd9bce40d70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4bddd170676a` · [字段定义](../../DATASET.md)*

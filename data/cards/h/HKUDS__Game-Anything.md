@@ -2,9 +2,9 @@
 
 ⭐ 10,284 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
-**用 AI 把任何学习主题变成可玩的浏览器互动游戏**
+**把想学的知识变成可玩的互动浏览器游戏**
 
-HKUDS 出品的寓教于乐项目：输入想学的主题，由 AI 生成可在浏览器中玩的互动游戏，知识嵌入游戏规则中（示例含算法复杂度、乐理、法庭证据等 22 个游戏）。覆盖数学、物理、生命科学、经济等 10 个学科。同时提供 `ga` CLI 与 Agent 工具集（文档记载扩展至 29/39 个可组合工具），支持编辑既有 Godot 4/Unity 6/Unreal 5 工程、多人联机、回放调试与 RL 环境打包。要求 Node.js 20.10+ 与 Python 3.10+，MIT 许可，通过 npx 一条命令初始化。
+由 HKUDS 维护的教育游戏生成平台：用 AI 将任意学习主题转化为互动游戏，内置 GameHub 提供 22 个覆盖数学、物理、生命科学、经济等 10 类学科的浏览器游戏示例。知识通过游戏规则与决策嵌入，玩家通过选择获得即时反馈并可重玩。附带 ga CLI 与游戏开发工具集（Harness），支持 Godot、Unity、Unreal 项目编辑与测试，并包含 Gymnasium 风格的 RL 环境接口。要求 Node.js 20.10+ 与 Python 3.10+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ HKUDS 出品的寓教于乐项目：输入想学的主题，由 AI 生成可在�
 
 ## 能力要点
 
-- 把任意学习主题生成为浏览器互动游戏，GameHub 提供 22 个现成游戏
-- `ga` CLI 提供 29+ 可组合的游戏开发与测试工具
-- 支持编辑 Godot 4、Unity 6、Unreal Engine 5 既有工程并回放输入复现 bug
-- `ga online init` 可发起跨网络实时多人游戏，`ga environment` 打包 RL 任务
+- npx 一条命令初始化，AI 将学习主题生成互动游戏
+- GameHub 提供 22 个浏览器游戏，覆盖 10 类学科
+- Harness 提供 39 个可组合的游戏开发工具与 ga CLI
+- 提供 Gymnasium 风格 RL 环境与 PPO 训练支持
 
 ## 适用场景
 
-- 把算法、乐理等知识做成游戏边玩边学
-- 用 Agent 工具在既有 Godot/Unity/Unreal 项目中生成和修改游戏内容
-- 和朋友跨网络联机玩 AI 生成的游戏
-- 把游戏场景打包成版本化任务用于强化学习训练
+- 把算法、乐理等概念做成互动游戏辅助学习
+- 在浏览器里体验 22 个学科游戏来练决策
+- 用 Agent 工具生成或改造 Godot/Unity 游戏项目
+- 搭建可训练的游戏 RL 环境做 agent 评测
 
 ## 场景标签
 
- · 领域:教育科技/游戏生成
+`模型评测` `强化学习` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L7:  npx --yes game-anything@latest init
 > L9:  Turn anything you want to learn into an interactive game—with AI.
-> L48: Explore these subjects in [22 browser games][gamehub].
-> L120: - **2026-12-27** 🧩 **Use one `ga` CLI to develop and test Godot 4, Unity 6 and Unreal Engine 5 projects.** Preview
+> L13:  AGX logo AGX: Agent-native Gaming Platform for Learning
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `293a049cf06c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `02dbd8bedae5` · [字段定义](../../DATASET.md)*

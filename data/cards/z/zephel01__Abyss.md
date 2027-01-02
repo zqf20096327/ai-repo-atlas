@@ -2,9 +2,9 @@
 
 ⭐ 105 · Cuda · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**单张消费级 GPU 上分层加载运行超大 MoE 模型的本地推理引擎**
+**单张消费级 GPU 运行 50-280 GB MoE 大模型的推理引擎**
 
-面向单机场景的 MoE 模型推理引擎：将常用专家置于 VRAM、次级专家置于锁页内存、其余放在 NVMe SSD，随对话按需搬运，使超出显存容量的模型可运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持 thinking 与工具调用。配套 setup 脚本按 GPU/RAM 组合自动选量化档位、下载 GGUF 并校验 SHA-256、编译引擎，另有校准与基准测试工具。要求 Linux（Ubuntu 测试）或 Windows 11，从源码编译 llama.cpp 引擎，支持 CUDA 与 ROCm（HIP）后端及 DGX Spark。
+面向个人 PC 的 MoE 大模型推理引擎：将高频专家驻留 VRAM、次级专家驻留固定 RAM、其余存放 NVMe SSD，并按对话需要搬运，使超出显存容量的模型可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考与工具调用。安装脚本会检查硬件、在 .venv 安装 Python 依赖、按 GPU 编译引擎、下载并校验模型 SHA-256，支持 Linux 与 Windows 11，CUDA 与 ROCm 后端。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 专家分层存储于 VRAM/RAM/SSD 并按需搬运
-- 浏览器聊天 + OpenAI/Anthropic 兼容 API，支持 thinking 与工具调用
-- setup 脚本按机器配置选档、下载校验、编译引擎
-- 支持 CUDA、ROCm（--backend hip）与 DGX Spark (ARM64)
+- 专家分层分布于 VRAM/RAM/NVMe SSD 的 offloading 机制
+- 提供 OpenAI/Anthropic 兼容 API 与浏览器聊天界面
+- 按 GPU 显存+内存组合给出模型量化文件选型表（KL 对比）
+- 支持 CUDA、ROCm 及 DGX Spark（ARM64）平台
 
 ## 适用场景
 
-- 在 12-32 GB 显存的单机上运行 50-280 GB 的 MoE 大模型
-- 本地提供 OpenAI/Anthropic 兼容接口给其他应用调用
-- 按显存与内存组合选择合适的 GGUF 量化档位
+- 在 12-32 GB 显存的单卡 PC 上本地运行超大 MoE 模型
+- 通过本地 OpenAI 兼容 API 接入自己的应用
+- AMD 显卡（ROCm）本地部署大模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5ffd711e47d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `311852750734` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/tfatykhov/awesome-agent-memory) · 个人维护
 
-**LLM Agent 记忆研究方向的经验证论文与代码清单**
+**为构建 LLM Agent 记忆的研究者核查论文与代码的清单**
 
-一份关于 LLM Agent 记忆的论文与代码精选清单，覆盖记忆写入、整合、遗忘、多存储架构与检索等 16 个研究分节。清单对收录内容做核验：会议收录情况经官方 proceedings/DOI/官网确认后标记，作者自报指标与未经独立确认的说法分别用符号标注，论文映射到已验证存在的代码实现并注明 star 数与许可证。共 237 行条目，含入门路径导航表与相邻研究方向。由个人维护者维护，附属其认知 Agent 项目 Nous。
+收录关于 LLM Agent 记忆的研究论文与实现代码，覆盖记忆写入、巩固、遗忘、多存储架构与检索机制等 16 个研究分区，共 246 条表格行。核心机制是声明核查：会议录用经官方 proceedings/DOI 确认才标注 ✅，作者自报指标标注 📄，未证实声明标注 ⚠️，论文映射到经 GitHub API 验证的代码实现。设有收录门槛：论文须同行评审、知名 workshop 或高引用预印本，代码须实现超越向量库 RAG 的记忆机制。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 会议信息经官方 proceedings/DOI/官网核验后标记 ✅
-- 作者自报指标标注 📄，未独立确认的说法标注 ⚠️
-- 论文映射到已验证存在的代码实现，注明 star 数与许可证
-- 收录门槛要求论文同行评审或高引用预印本，代码须实现超越向量 RAG 的记忆机制
+- 会议录用、自报数字、未证实声明分别用 ✅/📄/⚠️ 图例区分核查状态
+- Paper → Code 映射经 GitHub API 验证存在性与许可证
+- 246 行条目：16 个研究分区 161 行、实现表 76 行、相邻研究 9 行
+- 收录规则要求代码实现超越向量库 RAG 的记忆机制
 
 ## 适用场景
 
-- 为 Agent 记忆系统选型查找经核验的论文与开源实现
-- 了解 Agent 记忆研究的分类与前沿方向
-- 查找遗忘、整合、评估等具体机制的参考代码
+- 为 Agent 记忆系统设计查找经核实的论文与代码实现
+- 了解 agent memory 领域的研究版图与分类体系
+- 评估自己记忆系统时寻找评测基准相关论文
+- 按遗忘/巩固、隐私、安全等主题快速定位切入点
 
 ## 场景标签
 
-`精选清单` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A curated list of research papers and code on **memory for LLM agents**: admission, consolidation, forgetting, typed
-> L20: At a glance: 237 table rows — 156 in 16 research sections, 72 in the implementation tables (13 of them Paper → Code
+> L8: - **There is an inclusion bar.** Papers should be peer-reviewed, from reputable workshops, or highly cited preprints
+> L20: At a glance: 246 table rows — 161 in 16 research sections, 76 in the implementation tables (13 of them Paper → Code
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ab5036a54b5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3f486cff3f1c` · [字段定义](../../DATASET.md)*

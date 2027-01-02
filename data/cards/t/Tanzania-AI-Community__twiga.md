@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Tanzania-AI-Community/twiga) · [官网](https://ai.or.tz/) · 组织维护
 
-**面向坦桑尼亚教师的 WhatsApp 生成式 AI 聊天机器人**
+**面向坦桑尼亚教师的 WhatsApp 生成式 AI 教育聊天机器人**
 
-由 Tanzania AI Community 与开源贡献者构建的 WhatsApp 聊天机器人，使用 RAG 将 LLM 能力与坦桑尼亚教育研究院（TIE）的课程与教科书知识结合，供教师生成试题、编写教案、检索教材信息。项目获 2024 Meta Llama Impact Grant 创新奖，由 Meta、Neon、Modal 赞助；FastAPI 服务暴露 /metrics 端点，附带 Prometheus + Grafana 监控栈（docker compose 启动）。文档位于 docs/ 目录，社区通过 Discord 与 GitHub Discussions 协作。
+由 Tanzania AI Community 与开源贡献者开发的 WhatsApp 聊天机器人，面向坦桑尼亚教师，提供生成式 AI 访问。采用 RAG 机制，将 LLM 的自适应能力与坦桑尼亚教育研究院（TIE）的课程和教材知识结合，支持生成考试题、撰写教案、检索教材信息等教育应用。项目获 Meta Llama Impact Grant Innovation Award 2024，由 Meta、Neon、Modal 赞助，运行监控栈基于 Prometheus 与 Grafana，MIT 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 基于 RAG 结合 TIE 课程与教材知识回答教师提问
-- 支持生成试题、编写教案、检索教材信息等教育应用
-- FastAPI 暴露 /metrics，附带 Prometheus + Grafana 监控栈
-- 获 2024 Meta Llama Impact Grant Innovation Award
+- 基于 RAG，结合 TIE 课程与教材知识回答教师提问
+- 支持生成考试、撰写教案、检索教材信息等教育应用
+- 获得 Meta Llama Impact Grant Innovation Award 2024
+- 内置 Prometheus + Grafana 监控栈（FastAPI 与 LLM 性能仪表盘）
 
 ## 适用场景
 
-- 让教师通过 WhatsApp 生成考试题与教案
-- 在聊天中检索坦桑尼亚教材与课程信息
+- 教师通过 WhatsApp 生成考试题目
+- 辅助撰写课程教案
+- 检索坦桑尼亚教材与课程信息
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L11: Twiga is a WhatsApp chatbot designed specifically for Tanzanian teachers, and is being built by the Tanzania AI Com
-> L192: - The FastAPI service now exposes `GET /metrics`, backed by `prometheus-fastapi-instrumentator` and custom counter
+> L13: This project was awarded the Meta Llama Impact Grant Innovation Award 2024 for its use of Llama open source LLMs fo
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `e258391eea00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7cac25a87f3d` · [字段定义](../../DATASET.md)*

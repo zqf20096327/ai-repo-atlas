@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/riesbri/dshline) · [官网](https://dshline.xyz) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的终端原生 TUI 前端，带真实滚动回显**
+**为 DeepSeek Harness 提供终端原生 TUI 前端的开发者工具**
 
-以进程内插件形式运行的 DeepSeek Harness 终端前端：不创建并行 agent 运行时或状态层，而是通过标准 Harness 能力接口（ctx.jobs、ctx.subagents、ctx.sessionQuery 等）消费 Harness 的模型、会话、凭据与策略，仅负责终端呈现。完成的输出写入终端自身滚动区，仅重绘有限的活动区域；不内置 provider 列表与登录协议，模型经 Harness 配置。需 npm 全局安装且依赖 pnpm，同一时间仅支持一个 Harness 生成版；沙箱与工具权限由活动 Harness profile 控制，普通工具调用可能无逐次审查。
+dshline 是 DeepSeek Harness 的终端原生前端，以进程内方式直接消费 Harness 能力，不创建并行 agent 运行时或状态层。其机制：Harness 插件发布标准能力，dshline 通过能力契约呈现为原生终端 UI；已完成的输出提交到真实终端 scrollback，仅有限活动区重绘，滚动、选择、复制保持可用。通过 npm 全局安装，首次运行需要 PATH 中有 pnpm；一次只支持一个 Harness 版本世代。沙箱与工具权限由 Harness 配置决定。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 以标准能力接口消费 Harness，无需 provider 专属代码
-- 完成输出提交到真实终端滚动区，不重写、可选择可复制
-- 不内置 provider 列表与登录协议，经 /connect 由 Harness 配置
-- 提供 /sessions、/work、/subagents、/plugins、/profiles 等命令
+- 进程内消费 Harness 能力契约，不建独立运行时/状态层
+- 已完成输出写入真实终端 scrollback，仅有限活动区重绘
+- 通过标准 ctx 能力接口集成，Codex provider 已经由通用接口通过验收
+- 支持 /work、/subagents、/sessions、/connect 等 15+ 终端命令
 
 ## 适用场景
 
-- 在终端里操作已有的 DeepSeek Harness agent 会话
-- 让 agent 输出留在终端滚动区以便检索、选择与复制
-- 从终端统一管理 Harness 的 provider、插件与 profile
+- 在终端里操作 DeepSeek Harness 的会话与子代理
+- 同时跟踪多个子代理的执行并查看输出
+- 通过 /connect 经 Harness 统一配置模型与凭据
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发者工具/终端
 
 ## 证据(README 行号)
 
+> L5: **A terminal-native frontend for DeepSeek Harness.**
 > L9: dshline runs in-process as a direct consumer of Harness capabilities rather than creating a parallel agent runtime o
-> L38: Harness plugins publish capabilities; dshline presents supported capabilities natively in the terminal. It consumes
-> L42: Harness owns capabilities, state, runtime, persistence, and policy. dshline owns terminal presentation.
+> L42: `Harness plugin → standard capability → dshline presentation adapter → native terminal UI`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `9033cdbeb0a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ca2919778830` · [字段定义](../../DATASET.md)*

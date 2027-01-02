@@ -2,9 +2,9 @@
 
 ⭐ 79 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio/blob/main/docs/README.md) · 个人维护 · 中文 README
 
-**用自己的任务比较本地 LLM，复测旧失败再决定是否换模**
+**用自己的任务比较本地 LLM 并复测旧失败案例**
 
-一个本地运行的模型评估工作台：在同一组自有任务上对比两个模型、量化版本或 LoRA 适配器，记录每次回答与等待时间，并生成建议切换/保留/继续收集证据的报告。支持保存失败用例，在新模型发布后于同一项目与场景下复测。支持配对重试提升可比任务数、匿名评审后揭示模型身份、并发负载测试与首次出字延迟阈值重放。源码运行需 Git 与 Node.js 22.13+，示例无需模型权重或 API key。
+面向本地模型使用者的评测工作台：对同一组任务运行两个模型、量化版本或 LoRA 适配器，逐条检查答案与等待时间，输出是否建议切换、保留或补充证据的判定。支持导入已有回答与聊天导出离线核对、保存失败案例并在新模型到来时复测、分离熟悉/新见/公开任务、统计正确且按时完成的比例与延迟分布。以源码形式分发，本地检查覆盖构建与 99 条路由，示例无需模型权重或 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 保存失败用例并在新模型上自动复测，报告给出切换/保留/证据不足判定
-- 配对重试机制提升可比任务数（示例中 3/6 提升至 5/6）
-- 并发负载与延迟阈值测试，支持无推理重放已保存运行
-- 支持匿名对比评审写作/翻译/代码后再揭示模型身份
+- 在同一任务集上对比两个模型/量化/LoRA 配置并给出切换建议
+- 保存失败案例并在新候选模型上自动复测
+- 支持导入已有回答离线核对，无需重新推理
+- 附带负载与延迟窗口测试（并发、首字延迟、按时正确率）
 
 ## 适用场景
 
-- 在新模型或量化版本发布后决定是否替换现有本地模型
-- 评估 LoRA 适配器是改进了答案质量还是仅改变格式
-- 测试本机在并发请求下的延迟与吞吐是否达标
-- 复测此前保存的失败用例验证新模型是否修复
+- 换新模型前验证它是否修复了我保存的失败案例
+- 比较量化版本和 LoRA 适配器在我业务任务上的表现
+- 测试本地机器在不同并发下的吞吐与延迟
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **Should you switch local models?** Compare two models, quantizations or LoRA adapters on your own tasks. Inspect th
-> L30: 2. **Run your own comparison.** Open Evaluate an upgrade, connect your local server, and pick two configurations. U
+> L38: 2. **Run your own comparison.** Open Evaluate an upgrade, connect your local server, and pick two configurations. U
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0ac4b4faf9cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `336072746ce1` · [字段定义](../../DATASET.md)*

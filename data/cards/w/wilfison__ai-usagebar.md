@@ -1,10 +1,10 @@
 # wilfison/ai-usagebar
 
-⭐ 24 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wilfison/ai-usagebar) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wilfison/ai-usagebar) · 个人维护
 
-**GNOME 顶栏扩展：显示各家 AI 套餐用量余量**
+**在 GNOME 顶栏显示各家 AI 订阅额度用量的扩展**
 
-GNOME Shell 47-51 扩展，在顶栏以标签（如 `42% · 3h12m`）显示各 AI 提供商的套餐用量，颜色随接近限额变化；点击弹出详情面板，含桌面小组件、多提供商并排固定、限额前通知、预付余额转进度条等功能。Claude/Codex 无需配置即可读取已保存的登录凭据，其余提供商填 API key；密钥存入 GNOME Keyring，声明无遥测，刷新最短间隔 5 分钟。支持 9 种语言界面。
+面向 GNOME Shell（47-51）的扩展，在顶栏以标签形式显示 Anthropic、OpenAI、GLM、DeepSeek、Kimi、Ollama Cloud、MiniMax、Mistral、Grok、OpenRouter 等服务的套餐用量与余额，按阈值变色、临近限额时通知，支持桌面挂件、余额折算进度条与自定义 JSON 端点。无需伴随应用，凭已有登录或 API key 直接向各服务商查询；密钥存入 GNOME Keyring，无遥测。安装为 GitHub 发布的 zip，通过 gnome-extensions 加载。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ GNOME Shell 47-51 扩展，在顶栏以标签（如 `42% · 3h12m`）显示各 A
 
 ## 能力要点
 
-- 顶栏标签与弹出面板展示 11 类提供商的会话/周/月用量与余额
-- Claude 与 Codex 读取本机已有登录凭据，无需设置
-- 密钥存入 GNOME Keyring，声明无遥测与追踪
-- 自定义 JSON 端点可作为提供商接入
+- 顶栏标签显示用量百分比与重置倒计时，按 50%/75%/90% 阈值变色
+- 支持 11 家服务商与自定义 JSON 端点，可多服务商并列显示
+- Claude/Codex 无需配置，直接读取本机已有登录凭证
+- 密钥存入 GNOME Keyring，密钥仅发往所属服务商，无遥测
 
 ## 适用场景
 
-- 订阅了 Claude/Codex 等套餐，想在顶栏随时查看用量余量
-- 同时使用多个 AI API，统一监控余额与限额
-- 在周配额快被浪费前收到提醒
+- 随时查看 Claude Code、Codex 等订阅额度的剩余量与重置时间
+- 临近限额前收到通知，避免会话中断
+- 同时监控多个 API 账户的余额与用量
 
 ## 场景标签
 
- · 领域:桌面工具/AI 用量监控
+ · 领域:桌面工具/AI 服务用量监控
 
 ## 证据(README 行号)
 
-> L3: # AI Usage Bar
-> L8: GNOME Shell 47 to 51
-> L41: |**Anthropic (Claude)**|Session and weekly usage, model limits, extra usage, credits, plan|Be logged in to Claude C
+> L5: **See how much of your AI plan you have left, right in the GNOME top bar.**
+> L15: - 📊 Shows your usage as a small label in the top bar, like `42% · 3h12m`.
+> L46: ## 🤖 Supported providers
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a1296ca92824` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d4aa6eea73dc` · [字段定义](../../DATASET.md)*

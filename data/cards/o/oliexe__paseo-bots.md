@@ -2,9 +2,9 @@
 
 ⭐ 113 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护
 
-**Paseo 应用内的个人 AI 机器人插件：配置指令、记忆与定时任务**
+**Paseo 的个人 AI 机器人插件：可聊天、定时运行和组队**
 
-作为 Paseo 的插件运行，让用户在应用内创建并管理多个个人 bot：每个 bot 可配置指令、模型、权限与头像，具备 MEMORY.md 记忆与每日日志、cron/webhook 定时例程、Chief of Staff 团队分工、技能与 MCP 服务器按 bot 开关、Composio 连接应用接入。依赖宿主机上的 Paseo 0.18.0+ 与已配置的 agent provider；多机部署时记忆与技能不随 Host 设置迁移。UI 支持简体中文等语言。
+面向 Paseo 应用的插件，在 Paseo 内提供多个个人 AI 机器人：每个机器人可配置指令、模型、记忆、技能与工具，支持在 Bots 界面聊天或按计划（cron、间隔、webhook）运行例程。机器人可组成团队，由 Chief of Staff 分派任务；技能与 MCP 服务器可从 GitHub、Claude Code、Claude Desktop 或 Cursor 导入；连接应用经 Composio 接入 Gmail、Slack、Notion 等。安装需宿主机 Paseo 0.18.0 及以上并已配置 agent provider。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- bot 持久化 MEMORY.md 记忆与每日聊天日志
-- Routines 支持 cron、固定间隔、一次性运行与本地 webhook
-- 技能库与 MCP 服务器可从 GitHub、Claude Code、Claude Desktop、Cursor 导入
-- /learn 将任务过程自动写成技能
+- 每个机器人具备持久记忆（MEMORY.md 与每日日志）
+- 支持 cron、间隔、一次性与本地 webhook 的例程调度
+- 团队协作：Chief of Staff 将请求分派给其他机器人
+- 从 Claude Code / Claude Desktop / Cursor 导入 MCP 服务器
 
 ## 适用场景
 
-- 在 Paseo 侧边栏管理多个有独立记忆的个人 bot
-- 设置定时例程自动执行简报或提醒
-- 让多个 bot 组成团队分工处理请求
-- 接入 Gmail/Slack/Notion 等外部应用让 bot 操作
+- 让机器人定时执行简报或提醒任务
+- 为邮件分拣、调研等角色创建预设机器人
+- 把机器人组队协作处理复杂请求
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Personal bots for Paseo. Give each bot instructions, a model, memory, skills and tools, then chat with it in Bots or
-> L40: Requires Paseo **0.18.0 or later** on the host and connected clients, with plugins enabled and an agent provider co
+> L15: |**Skills & Tools**|One library of skills and MCP servers, switched on per bot. Import skills from GitHub and MCP s
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7eb5d5f76fff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `cd4e531d01f0` · [字段定义](../../DATASET.md)*

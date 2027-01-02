@@ -1,10 +1,10 @@
 # gemron/Termexo
 
-⭐ 132 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
+⭐ 132 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
 
-**给开发者集中管理多个编码 agent CLI 的本地工作台**
+**本地优先的 AI 编码代理工作台：统一管理多个 agent CLI**
 
-基于 Tauri 2 + Angular 22 的桌面工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 各分配一个项目终端，并提供全局工作中心（跨项目查看待输入/审批/失败状态）、项目记忆保存与跨 agent 会话交接、本地 MCP 服务器让 agent 相互操作、手机远程回复与任务队列、GitHub Issue 转发布草稿及多机 Fleet 配套应用。不含模型订阅，需自行安装配置所选 agent CLI 与模型访问；Windows/Mac/Linux 提供安装包，也可经 npx 运行 npm 包。
+Termexo 是一个本地优先的桌面工作台，为 Claude Code、Codex、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 等编码代理提供终端管理，覆盖 Windows/macOS/Linux。核心机制包括跨项目全局工作中心、跨代理项目记忆与交接、本地 MCP 服务器（让一个代理给另一个派任务）、手机远程回复与任务队列、GitHub Issue 转发与发布草稿生成。不附带模型订阅，需自行安装配置代理 CLI 与模型访问；Mac 构建未公证，Windows 签名尚在审批中。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 跨项目全局工作中心（Ctrl+ShiftK）与浮窗状态 HUD
-- 项目记忆、本地 transcript 搜索与跨 agent 会话交接
-- 内置本地 MCP 服务器，八种 CLI 自动连接无需配置
-- 手机经自建 relay/LAN/VPN 远程回复与队列非交互检查
+- 一个工作中心查看所有项目中等待输入/审批/失败的代理
+- 代理间会话交接：选择目标 CLI 与模型并携带上下文
+- 本地 MCP 服务器支持自然语言让代理互相派任务
+- 手机端通过自托管 relay/LAN/VPN 回复审批与排队检查
 
 ## 适用场景
 
-- 在一台开发机上并行跑多个编码 agent 并切换跟进
-- 从手机回复 agent 的审批请求并排队后续检查
-- 把一个 agent 的会话上下文交接给另一个 agent
-- 将 GitHub Issue 跟踪到本地 release 草稿与验证回执
+- 同时管理多个项目的多个编码代理终端
+- 让 Claude Code 实现变更、Codex 并排审查 diff
+- 外出时用手机查看进度、回复审批、下发指令
+- 把 GitHub Issue 转为任务并生成 beta 发布说明
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L25: One developer, multiple AI agents, shipping continuously from anywhere. Let Claude Code implement a change while Co
-> L102: MCP connects AI to Termexo. **Ask in everyday language; no tool names or code required.** Install and sign in to t
-> L104: 1. Open **Settings → AI control (MCP)**. Enable the local server, keep automatic connection checked, and allow ter
+> L23: Termexo is a local-first workbench for Claude Code, Codex, OpenCode, Pi Agent, Grok Build, Antigravity, Kimi Code C
+> L108: MCP connects AI to Termexo. **Ask in everyday language; no tool names or code required.** Install and sign in to t
+> L95: Install and configure your chosen agent CLI and model access; Termexo does not include a model subscription.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3d4492f1e7e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `cd035483bd2b` · [字段定义](../../DATASET.md)*

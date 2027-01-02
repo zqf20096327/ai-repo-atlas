@@ -2,9 +2,9 @@
 
 ⭐ 137 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
 
-**面向开发者的 pi 编码代理 Rust 移植，与上游 1:1 对等**
+**pi 编码代理 harness 的 Rust 移植，与上游 1:1 对齐**
 
-pi-rust 是 pi 编码代理（TypeScript）的 Rust 移植，目标是 1:1 对等：读取相同的 ~/.pi/agent 配置，会话文件、设置键、RPC 与 JSON 事件与上游逐字节一致，可与上游共用同一套配置。单个二进制内置多提供商 LLM 流式 API、调用工具的 agent 循环和 pi CLI。TypeScript 扩展、技能、提示模板无需改动即可运行在嵌入的 QuickJS 引擎上，无需 Node.js；也可切换到 Node 22+ 后端。每日 Parity 工作流对比上游并更新报告。
+将 TypeScript 版 pi 编码代理 harness 以 Rust 重写，目标是与上游 pi 完全对齐（1:1 parity）：相同的 `pi` 命令、相同的 `~/.pi/agent` 配置路径、逐字节一致的会话文件与 RPC/JSON 事件，可与上游共用一套配置。单个二进制内置多 provider 的 LLM 流式 API、调用工具的 agent 循环与编码代理 CLI。TypeScript 扩展、技能、提示模板与主题经内嵌 QuickJS 引擎（含 Node 内置模块）原样运行，无需 Node.js；也可切换到 Node 22+ 后端。每日 parity 工作流与差异清单公开，安装提供 shell/PowerShell 脚本、Homebrew 与源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ pi-rust 是 pi 编码代理（TypeScript）的 Rust 移植，目标是 1:1 对�
 
 ## 能力要点
 
-- 单一二进制包含多提供商 LLM 流式 API、agent 工具循环与 pi CLI
-- 扩展运行在嵌入 QuickJS 引擎上，无需 Node.js，可选 Node 22+ 后端
-- 与上游 pi 会话/设置/RPC 逐字节对等，每日自动对比并更新 parity 报告
-- 支持 MCP 服务器、ACP 模式（接入 Zed 等编辑器）与扩展市场
+- drop-in 替换：复用上游 pi 的配置、会话与 RPC 事件格式
+- 扩展经内嵌 QuickJS 运行，覆盖 Node 内置模块，无需 Node.js
+- 单一二进制包含 LLM 流式 API、agent 循环与 CLI
+- 每日 parity 报告与逐条差异清单
 
 ## 适用场景
 
-- 在已有 pi 配置和扩展的基础上换用 Rust 实现而不迁移配置
-- 在没有 Node.js 运行时的环境中运行 pi 编码代理
-- 通过 ACP 模式在 Zed 等编辑器中接入代理
-- 对比 pi-rust 与 Node 版 pi 的内存、CPU 与启动性能
+- 在保留现有 pi 配置与会话的前提下换用 Rust 实现
+- 在无 Node.js 环境运行 pi 及其 TypeScript 扩展
+- 为 Zed 等编辑器提供 ACP 模式代理
 
 ## 场景标签
 
@@ -39,8 +38,9 @@ pi-rust 是 pi 编码代理（TypeScript）的 Rust 移植，目标是 1:1 对�
 ## 证据(README 行号)
 
 > L7: pi-rust is a drop-in Rust port of the pi coding agent harness, built for 1:1 parity. "Upstream pi" means the origina
-> L13: One binary contains:
-> L17: - The `pi` coding agent command-line interface (CLI).
+> L9: - Drop-in replacement: the same `pi` command reads your `~/.pi/agent` setup. Session files, settings keys, config pa
+> L15: - A streaming API for large language models (LLMs) from many providers.
+> L16: - An agent loop that calls tools.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `455186cab869` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `4d35affde81d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sandbaseai/sandbase) · [官网](https://www.sandbase.ai) · 组织维护 · 中文 README
 
-**一个 API key 接入 8,568 模型与数据 API，构建个人 agent**
+**一个 API key 接入模型与数据 API 并运行个人 AI agent 的平台 SDK**
 
-SandBase 提供统一 API key 的模型与数据 API 聚合目录（890 个 AI 模型、7,678 个数据 API，来自 1,074 个平台），每日刷新目录快照并提供 Python/TypeScript/Go 三种 SDK。用户可创建在独立沙箱中运行的 agent，agent 默认自带 discover/inspect/run 工具，可检索目录并自行调用模型与 API；agent 遵循 OpenAI Agents API，沙箱兼容 E2B SDK。沙箱、agent 与每日 100 次数据 API 调用免费，其余按量付费。也支持 CLI/MCP 接入编码客户端，或经 new-api/one-api/LiteLLM 网关中转。
+SandBase 将 AI 模型、数据 API 与沙箱聚合在单一 API key 下：目录含 8,569 个模型与 API（891 个 AI 模型、7,678 个数据 API，来自 1,074 个平台），每日刷新快照。提供 Python/TypeScript/Go SDK 与 CLI，用户一次调用即可创建在隔离沙箱中运行的 agent，agent 默认带 discover/inspect/run 工具，可自动检索目录、检查模式与价格并调用工具；亦支持 MCP 连接、会话续传、HTTP Service 部署与定时调度。沙箱与 agent 免费，模型与 API 调用按量计费，每组织每日 100 次免费数据 API 调用。需 API key；许可证 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ SandBase 提供统一 API key 的模型与数据 API 聚合目录（890 个 AI �
 
 ## 能力要点
 
-- 单一 API key 覆盖 890 个 AI 模型与 7,678 个数据 API，目录每日刷新
-- 一次调用创建个人 agent：独立沙箱 + 自动发现与调用工具，遵循 OpenAI Agents API
-- 沙箱兼容官方 E2B SDK；Anthropic Messages 与 Gemini 格式端点均可调用
-- 提供 Python/TypeScript/Go SDK 与离线目录检索示例（无需 API key）
+- 聚合 8,569 个模型与数据 API，目录快照每日刷新
+- 一次调用创建个人 agent，自带沙箱与 discover/inspect/run 工具集
+- 沙箱兼容 E2B SDK，运行时经 OpenAI Agents API 调用
+- 接受 OpenAI、Anthropic Messages、Gemini 三种请求格式
 
 ## 适用场景
 
-- 在应用中通过统一接口调用 LLM、图像/视频/音频模型与各平台数据 API
-- 让 agent 自动检索 API 目录、检查价格与 schema 并代为调用获取结果
-- 在 Claude Code、Codex、Cursor 等客户端中通过 CLI/MCP 接入
-- 离线浏览目录快照比较模型价格与参数后再决定调用
+- 用一个 key 让 agent 自动检索并调用社交、搜索、电商等数据 API
+- 在个人应用中按量调用 LLM、图像、视频、音频模型
+- 用 CLI 把 Claude Code、Codex、Cursor 等客户端接到模型目录
+- 离线浏览目录快照并比较价格而不产生调用费用
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ SandBase 提供统一 API key 的模型与数据 API 聚合目录（890 个 AI �
 ## 证据(README 行号)
 
 > L11:  SandBase brings AI models, data APIs and sandboxes together under one API key.
-> L99: Create an agent, give it a job, get the answer. Each agent works in its own sandbox, searches the catalog of 8,568 
-> L123: Keep the conversation going with `sb.send(reply["session_id"], "...")`. When the agent is ready, deploy it as an H
+> L158: |🧰 **A toolkit**|8,569 models and APIs: LLMs, image, video and audio models, plus social, search, SEO, e-commerce 
+> L160: |🤖 **A job**|Sessions, HTTP Services and Schedules on the OpenAgentCore runtime, called through the OpenAI Agents 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `10c5dfa51c3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `7c7df9831895` · [字段定义](../../DATASET.md)*

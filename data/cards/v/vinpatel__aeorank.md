@@ -2,35 +2,34 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
 
-**扫描网站 AI 可见性的 CLI：0-100 打分并生成 8 个 AI 可读文件**
+**给开发者做的网站 AI 可见性扫描工具，评分并生成 AI 可读文件**
 
-面向站长与开发者的 AEO 扫描工具：对任意 URL 跑 36 个确定性维度（按 5 大支柱加权），输出 0-100 分与逐维度 JSON 报告，并生成 llms.txt、CLAUDE.md、schema.json、robots-patch.txt 等 8 个 AI 可读文件。提供 CLI、GitHub App（PR Check）与 GitHub Action 三种用法，Action/App 可在 GPTBot 等 AI 爬虫被封禁时使 PR 失败。附 11 个框架插件与实验性 SaaS 仪表盘；不承诺引用结果。
+AEOrank 是一个 CLI/CI 工具，扫描任意网站 URL，按 5 大支柱共 36 个确定性维度输出 0–100 分与等级，并生成 llms.txt、CLAUDE.md、JSON-LD 结构化数据等 8 个供 AI 爬虫读取的文件。提供 CLI、GitHub Action、GitHub App 三种使用方式，可在 robots.txt 屏蔽 GPTBot/ClaudeBot 等爬虫时使 PR 检查失败；另有 11 个框架插件与实验性托管面板。以 npm 包分发，MIT 许可，作者 Vin Patel。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 36 个确定性维度按 5 支柱加权评分（权重合计 100）
+- 36 维度（权重合计 100）的 0–100 评分与 A+–F 等级
 - 生成 llms.txt、llms-full.txt、CLAUDE.md、schema.json 等 8 个文件
-- CLI --fail-on-crawler-block / GitHub Action 在 GPTBot、ClaudeBot 等被封禁时使构建失败
-- 提供 Next.js、Astro、Nuxt 等 11 个框架插件与 compare 命令对比两次扫描
+- GitHub App 零配置 PR 检查，AI 爬虫被屏蔽时判定失败
+- 11 个框架插件（Next.js/Astro/Nuxt 等）生成同类文件
 
 ## 适用场景
 
-- 上线前检查网站对 AI 爬虫的可抓取性与可解析性
-- 在 CI/PR 流程中设置 AEO 分数与爬虫封禁门槛
-- 为 Next.js/Astro 等站点批量生成 llms.txt 与结构化数据
-- 优化前后用 compare 对比两次扫描的分数变化
+- 上线前检查网站内容能否被 AI 搜索引擎抓取和解析
+- 在 CI 流水线中把关 AI 爬虫访问配置
+- 为站点批量生成 llms.txt 等面向 LLM 的说明文件
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L29: More people now find answers in ChatGPT, Perplexity, Claude and Google AI Overviews instead of a list of links. Tho
-> L35: Profound, Peec, Otterly, Scrunch, and Athena are **closed monitoring SaaS** (prompt tracking, brand mentions), typi
-> L97: |`llms.txt`|Site summary for LLM crawlers (llmstxt.org spec). Agent-docs hygiene, not a citation guarantee.|
+> L20: npx aeorank-cli scan https://your-site.com
+> L66: Install the AEOrank GitHub App on your repo. Every PR automatically gets an AEO score as a Check Run — no YAML, no 
+> L77: ## 36 dimensions in 5 pillars
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `b5a33d76bacd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0e1a8dc5abe5` · [字段定义](../../DATASET.md)*

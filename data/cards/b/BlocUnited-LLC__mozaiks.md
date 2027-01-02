@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/BlocUnited-LLC/mozaiks) · 组织维护
 
-**自托管运行时：以 YAML+轻量代码定义并运行多租户 AI 应用**
+**给开发者的可自托管 AI 应用工厂运行时：YAML 定义、生成并验证多租户应用**
 
-Mozaiks 是一个自托管的 AI 应用工厂运行时，将 Studio（应用创建与管理界面）、基于 AG2 的 AI 工作流编排（规划、工具调用、人工审核、生成）以及带严格校验的生成应用文件（模块、页面、工作流、配置、品牌资产）组合在一起。应用生命周期分为 Genesis Build（首次完整构建）与 Refinement Run（增量变更），产物需通过类型化契约校验后才能激活。运行时内置订阅/权益门控、端口与适配器架构、多租户隔离，生成的应用为 provider-neutral 且可自托管，不依赖 BlocUnited 托管平台。
+Mozaiks 是一个可自托管的开源运行时，通过 Studio 创建与管理 AI 应用，借助 AG2 驱动的工作流编排完成规划、工具调用、人工审核与生成；生成的应用文件包含模块、页面、工作流、配置与品牌资产，并在激活前经契约校验。应用内建实时 UI、认证与计费，订阅权限门控作为运行时原语，基础设施以端口/适配器方式可替换。安装需 Python 3.11+、Node.js、MongoDB 与 Docker，从源码以可编辑方式安装，PyPI 上的 0.2.0 为旧版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Mozaiks 是一个自托管的 AI 应用工厂运行时，将 Studio（应用创�
 
 ## 能力要点
 
-- 由 AG2 驱动的 AI 工作流编排：规划、工具使用、人工审核与生成
-- Genesis Build / Refinement Run 生命周期与生成产物的严格契约校验
-- 运行时内建订阅计划到功能权益的门控（entitlement gate）与租户隔离
-- 端口/适配器架构：Entitlement、ArtifactStore、Backend、Sandbox 均可替换
+- AI 工作流编排基于 AG2，支持规划、工具调用与人工审核
+- Genesis Build/Refinement Run 生命周期管理应用生成与增量修改
+- 订阅→权限→功能门控为运行时原语，配置驱动适配器
+- 生成产物经严格契约校验后才激活
 
 ## 适用场景
 
-- 以 YAML 定义并以 AI 辅助迭代开发多租户 SaaS 应用
-- 自托管运行带认证、计费与实时 UI 的 AI 原生产品
-- 为应用添加可校验、可回溯的 AI 工作流与模块
+- 用自然语言描述需求，生成并迭代多租户 Web 应用
+- 自托管 AI 应用并内建认证、计费与权限门控
+- 在不丢弃已有产物的前提下对应用做增量修改
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Mozaiks 是一个自托管的 AI 应用工厂运行时，将 Studio（应用创�
 ## 证据(README 行号)
 
 > L17: Mozaiks is an open-source AI app factory for building, running, and iterating on
-> L23: - **AI workflow orchestration powered by AG2** for planning, tool use, human
-> L286: Generated apps are provider-neutral and self-hostable: a Dockerfile, a compose
+> L22: - **Mozaiks Studio** for creating apps, continuing builds, and managing them.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `fe9f759b43be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7d10662daf5c` · [字段定义](../../DATASET.md)*

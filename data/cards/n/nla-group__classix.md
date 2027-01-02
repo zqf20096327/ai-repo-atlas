@@ -1,10 +1,10 @@
 # nla-group/classix
 
-⭐ 133 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nla-group/classix) · [官网](https://classix.readthedocs.io/) · 组织维护
+⭐ 133 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nla-group/classix) · [官网](https://classix.readthedocs.io/) · 组织维护 · 中文 README
 
-**Python 快速可解释聚类库，输出带解释的聚类结果**
+**面向数据科学家的快速可解释聚类算法 Python 库**
 
-CLASSIX（CLustering by Aggregation with Sorting-based Indexing）是一个 Python 聚类算法库：先按第一主轴排序并聚合数据点形成分组，再将分组合并为簇；radius 控制分组大小、minPts 控制最小簇规模，支持 minPtsChange 复用已拟合结果做二次调参。提供 explain 方法生成文字与图形解释，说明数据点归入某簇的路径与原因，并支持对样本外数据的 predict()。依赖 NumPy/SciPy/Pandas/Matplotlib，可选 Cython 编译加速，提供 PyPI 与 conda-forge 安装。
+CLASSIX（CLustering by Aggregation with Sorting-based Indexing）是一个 Python 聚类算法库：先按第一主轴排序并将数据聚合为近邻组，再合并成簇；radius 控制组大小、minPts 控制最小簇规模，并支持 minPtsChange 复用聚合结果做二次调参。输出聚类标签的同时可生成文本与可视化解释，说明数据点为何归入同一簇。支持 DataFrame、scikit-learn pipeline 集成、Euclidean/Tanimoto/Manhattan 距离，可用 Cython 加速（无 C 编译器时自动回退、可能变慢）。面向数据分析与科研用户。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ CLASSIX（CLustering by Aggregation with Sorting-based Indexing）是一个 Pyth
 
 ## 能力要点
 
-- 两阶段算法：排序聚合成分组，再合并为簇
-- explain 方法提供文字与可视化聚类解释
-- minPtsChange 复用拟合结果，调参无需从头重算
-- 支持 Euclidean、Tanimoto、Manhattan 距离与 Cython 加速
+- 聚类结果附带文本与可视化解释（explain 方法）
+- 支持 fit 后对样本外数据 predict，可集成 scikit-learn pipeline
+- 支持 Euclidean、Tanimoto、Manhattan 距离与 Cython 编译加速
+- minPtsChange 复用拟合结果快速调参
 
 ## 适用场景
 
-- 对高维或任意形状数据做无监督聚类
-- 需要向他人解释为何两个数据点归入同一簇
+- 对低维或高维任意形状数据做无监督聚类
+- 需要向他人解释聚类划分依据的数据分析
+- 检测并处理数据中的离群点/噪声簇
 - 复现论文中的聚类实验结果
 
 ## 场景标签
@@ -38,7 +39,8 @@ CLASSIX（CLustering by Aggregation with Sorting-based Indexing）是一个 Pyth
 ## 证据(README 行号)
 
 > L19: __CLASSIX__ is a fast, memory-efficient, and explainable clustering algorithm. Here are a few highlights:
-> L96: CLASSIX clustering consists of two phases, namely a greedy aggregation phase of the data into groups of nearby data
+> L21: - Ability to cluster low and high-dimensional data of arbitrary shape efficiently
+> L23: - Ability to provide textual and visual explanations for the clusters
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c80a090309f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f8fa6052e957` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 136 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Wyh-4/secretgator) · [官网](https://github.com/Wyh-4/secretgator) · 个人维护 · 中文 README
 
-**本地脱敏工具：日志发送给 LLM 前先替换密钥与隐私**
+**本地脱敏桌面工具：日志送 LLM 前先抹掉密钥与隐私**
 
-本地优先的桌面应用，解决用户把错误日志粘贴进云端 LLM 前含 API key、内网 IP、密码、手机号等敏感信息的问题。核心机制：本地正则 + 软隐私词典两层流水线，将敏感值替换为带类型和稳定编号的占位符（如 <API_KEY_1>），保持上下文可读；脱敏 100% 离线运行，仅在用户显式点击分析时以 BYOK 方式将脱敏后文本发送到自配的 OpenAI 兼容端点。支持粘贴截图（内置 PP-OCRv4 本地 OCR）与 PDF/Word/TXT/Markdown 文档。另提供 Docker 部署的自托管网关中间件。限制：软隐私为词典+规则而非 NER 模型，发布版仅支持 Windows/Linux，构建未签名。
+本地优先的桌面应用（Electron + Python 后端），在文本进入云端 LLM 前于本机完成脱敏：regex 层先移除 API key、JWT、连接串、IP 等强格式机密，再用字典+线索规则处理人名/机构/地址等软隐私，替换为类型化稳定占位符并保留上下文；映射表仅存于本机内存。支持截图本地 OCR（PP-OCRv4，模型内置）、PDF/Word/Markdown 文件读取，用户自行配置 base URL/模型/API key（BYOK）后流式分析。另有 OpenAI 兼容的自托管网关模式供团队在服务器端脱敏。当前提供 Windows 安装包、Linux AppImage/deb 与 macOS Apple Silicon 包；软隐私非 NER 模型，罕见实体可能漏检。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地正则+软隐私两层脱敏，占位符保持类型与稳定编号
-- 内置 PP-OCRv4 本地 OCR，模型随安装包附带无需联网下载
-- BYOK 直连用户自配的 OpenAI 兼容端点，不经中间服务器
-- 自托管网关模式：OpenAI 兼容客户端指向网关，请求先脱敏再转发
+- regex + 软隐私双层管线，输出类型化稳定占位符，映射仅存本机内存
+- 内置 PP-OCRv4 本地 OCR（模型随安装包分发，无需联网下载），支持 PDF/Word/TXT/Markdown
+- BYOK 流式分析：自配 base URL/模型/key，不经中间服务器
+- 自托管 OpenAI 兼容网关：服务器端脱敏后转发，带网关 key、IP 白名单与审计日志
 
 ## 适用场景
 
-- 把报错日志粘贴给 ChatGPT 等模型前先抹掉 API key 和密码
-- 脱敏包含客户姓名、手机号的截图或简历文档
-- 小团队在服务器侧统一拦截发往模型提供商的请求中的敏感信息
+- 粘贴报错日志到 LLM 前抹掉 API key、内网 IP、数据库密码
+- 对截图日志本地 OCR 后逐项脱敏再送分析
+- 小团队部署网关，让机密不出公司网络
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L22: It replaces those values with typed placeholders (`<API_KEY_1>`, `<IP_ADDRESS_1>`, …) **on your machine,
-> L26: - 🔌 **Offline by design** — redaction runs 100% locally; unplug the network and it still works.
-> L61: - Any OpenAI-compatible client points `base_url` at `http://<your-server>:8766/v1`.
+> L18: SecretGator is a local-first desktop app for one very common, very risky moment: you want to paste an
+> L134: - **Two physically separated stages.** `/api/redact` accepts raw text and never talks to the network;
+> L128: paste log ──► regex layer ──► soft-privacy layer ──► placeholder map ──► safe text
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9ff82a079852` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a1a195defd79` · [字段定义](../../DATASET.md)*

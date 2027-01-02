@@ -2,15 +2,15 @@
 
 ⭐ 91 · CSS · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mgifford/ACCESSIBILITY.md) · [官网](https://mgifford.github.io/ACCESSIBILITY.md) · 个人维护
 
-**为编码 agent 提供无障碍规范的开放格式标准与模板**
+**指导编码 AI 生成无障碍代码的开放格式规范与模板集**
 
-定义 ACCESSIBILITY.md 开放格式（与 AGENTS.md 对齐）：一份人与机器可读的清单，记录项目的 WCAG 一致性状态、已知障碍、辅助技术测试情况、issue 分类与 PR 合并门槛等治理规则。提供模板、CI 工作流样例（axe-core/Lighthouse）、pre-commit 配置、可信来源 YAML 注册表与 Copilot 编码 agent 引导工作流。README 标注项目处于实验阶段，内容由 AI 辅助生成且未经充分实践验证。面向项目维护者与贡献者。
+提供 ACCESSIBILITY.md 这一人类与机器可读的清单格式（与 AGENTS.md 对齐），用于声明项目的无障碍承诺：包含 WCAG 2.2 AA 基线与 AAA 追加目标、已知障碍披露、issue 标签分类、CI/CD 强制检查等三个支柱。仓库提供可复制模板、AGENTS.md 代理指令、axe-core/Lighthouse 工作流示例、pre-commit 配置与可信来源注册表。面向项目维护者与贡献者；README 自述仍处于实验阶段，内容多由 AI 生成且未经充分实地验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 人机可读的无障碍承诺清单，覆盖透明披露、运营治理、自动化防护三支柱
-- 以 WCAG 2.2 AA 为基线，AAA 作为延伸目标
-- 提供 CI 工作流、pre-commit 样例与 Copilot 引导工作流（需订阅）
-- 配套 accessibility-skills 仓库提供可安装的 agent 技能
+- 提供可复制的 ACCESSIBILITY-template.md 与 AGENTS.md 代理指令
+- CI/CD 工作流示例在每次 PR 运行 axe-core 测试并在关键问题时使构建失败
+- GitHub Copilot coding agent 引导流程自动填写模板并开草稿 PR
+- 机器可读的可信来源注册表 TRUSTED_SOURCES.yaml
 
 ## 适用场景
 
-- 给开源项目添加无障碍承诺与披露文件
-- 在 CI/CD 中拦截无障碍回归
-- 配置 Copilot/Cursor 等编码助手遵守 WCAG 标准
+- 为我的开源项目添加无障碍承诺声明与贡献者守则
+- 在 CI 中加入 axe-core 无障碍检查防止回归
+- 让 Copilot/Cursor 等编码助手遵循 WCAG 规范生成代码
 
 ## 场景标签
 
- · 领域:软件工程/无障碍
+ · 领域:软件工程/无障碍标准
 
 ## 证据(README 行号)
 
 > L5: Just as `SECURITY.md` defines how to handle vulnerabilities, **`ACCESSIBILITY.md`** defines the inclusive state of a
 > L93: 3. **For AI Agents:** It provides explicit "System Instructions" for LLMs (like Copilot, Cursor, or GPT-4) to ensur
-> L110: ### 3. Automated guardrails (the AI bridge)
+> L134: This repository provides templates and guidance to help you implement `ACCESSIBILITY.md` in your own projects.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e5797d3df2f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d823cddaceea` · [字段定义](../../DATASET.md)*

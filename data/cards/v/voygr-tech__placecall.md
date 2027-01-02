@@ -2,9 +2,9 @@
 
 ⭐ 129 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
 
-**让 AI 代理打电话给商家的 MCP 连接器与技能插件**
+**给 AI agent 提供打电话能力的 MCP 连接器与技能**
 
-PlaceCall 通过电话拨打美英加澳等 31 国商家，完成订位、取消、询问、报价等任务，返回结果标签、完整通话转录与录音；无号码时可按文字描述查找商家并生成通话简报。以 MCP 服务器与 Claude 技能/插件形式分发，支持 Claude Code、claude.ai、ChatGPT、Codex、Cursor 等 MCP 客户端接入；需在 voygr.tech 获取 API key 或经浏览器 OAuth 登录，首次注册赠送免费通话额度。部分选项（关闭录音、修改开场提示、列出通话）只能用 key 启用。
+PlaceCall 是一个 MCP 连接器/插件/技能：agent 给出电话号码（或地点描述）与英文任务简报，它拨打美、英、加、澳等 35 国商家电话，处理订位、查询、报价， navigating IVR 与等待，返回结果标签、完整转写与录音（依国家法律），失败时返回原因。通过 Claude Code、Codex、Cursor 等 MCP 客户端经 OAuth 浏览器登录接入，或用 API key 调用；首次登录赠送免费额度。开发者来自前 Google Maps/Search 团队。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PlaceCall 通过电话拨打美英加澳等 31 国商家，完成订位、取消
 
 ## 能力要点
 
-- 拨打 31 国商家电话并返回结果标签、转录与录音
-- 无号码时按描述查找商家并撰写通话简报
-- 提供 MCP 服务器与 Claude/Codex 技能，多客户端可接入
-- 支持批量联系多家商家并逐项回收答案，通话中可转接给用户
+- 以 MCP server、Claude/Codex/Cursor 插件与 SKILL.md 技能多形态分发
+- 输入地点描述可自动查找候选商家并撰写通话简报
+- 返回通话结果标签、转写与录音，失败注明原因（占线/语音信箱/空号）
+- 支持转人工：商家需要用户时回拨并由用户按 1 接入
 
 ## 适用场景
 
-- 让代理代打餐厅订位、牙医预约等电话
-- 向多家商家批量询价并汇总结果
-- 需要人工接手时把通话转接到自己手机
+- 让 agent 代打电话订餐厅或牙医预约
+- 向多家商家并发询价并汇总各自的答复
+- 无法查到号码时按描述找到商家并致电
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+ · 领域:AI agent 基础设施/语音通话服务
 
 ## 证据(README 行号)
 
-> L5: PlaceCall makes AI phone calls for your agent: it calls businesses in the US, UK, Canada, Australia and 27 more coun
+> L3: PlaceCall MCP connector
 > L73: The Claude Code, Codex and Cursor plugins carry the skill and the PlaceCall
-> L207: Point the client at `https://api.voygr.tech/mcp` (streamable HTTP transport).
+> L74: MCP server (`https://api.voygr.tech/mcp`). You sign in once in a browser; the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `dec3ee63830d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `71d71a7e2260` · [字段定义](../../DATASET.md)*

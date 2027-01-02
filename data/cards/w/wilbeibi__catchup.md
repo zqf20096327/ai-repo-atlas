@@ -2,9 +2,9 @@
 
 ⭐ 97 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
-**编码 Agent 会话交接 CLI：跨工具迁移并续接工作**
+**开发者的跨 coding-agent 会话交接 CLI：换工具不用重讲任务**
 
-本地优先的命令行工具，读取 Claude Code、Codex、Cursor、Cline 等 13 个编码 Agent 的本地会话记录，转换为 Markdown，并通过 fork 命令在同一或不同 Agent 中续接会话，无需重新交代任务背景。支持按关键词跨项目搜索历史会话、配额用尽前的交接提示、保留失败工具调用的详细转写。MIT 许可，无账号、无托管服务；部分 Agent（如 Amp、Grok Bot）只读转写而不能作为交互式启动目标。
+本地运行的命令行工具，用于在 Claude Code、Codex、Cursor、Cline 等十多个 coding agent 之间转移会话：读取本地会话记录生成 Markdown，通过 `catchup fork` 在同一或另一 agent 中继续工作，支持关键词搜索历史会话、按 compaction 边界裁剪上下文、通过 Devin API 导入云端会话。免费开源（MIT），无账号、无托管服务。以 Homebrew 与 Windows 二进制分发，另提供 herdr 插件。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 跨 Agent 会话交接：fork --into 将转写种子注入另一 Agent
-- 关键词搜索跨项目、跨 Agent 的历史会话
-- Devin 网页会话经 API 导入，密钥仅发送至 api.devin.ai 不存储
-- 读操作只读，仅 fork 写入；配额可见性状态栏提示
+- `catchup fork --into` 将会话转录注入另一 agent 继续工作
+- 关键词跨项目、跨 agent 搜索历史会话
+- 支持从 Devin 网页会话经 API 导入对话与失败命令
+- Windows 二进制与 Homebrew 双渠道分发，MIT 开源
 
 ## 适用场景
 
-- Agent 用量配额触顶时，把会话交给另一个工具继续
-- 中途切换编码工具，不想重新解释任务背景
-- 按关键词找回并续接几周前的旧会话
+- agent 触发用量上限时把会话交给另一个 agent 接着干
+- 中途更换编码工具而不重新解释任务背景
+- 按关键词找回并继续旧的 agent 会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: `catchup` is a local-first CLI for cross-agent session handoff: move a coding session from Claude Code to Codex, Cur
 > L11: Works with **Claude Code**, **Codex**, **Copilot CLI**, **Cursor**, **Cline**, **Antigravity**, **OpenCode**, **Pi 
+> L46: Agents: `claude` (cc) · `codex` · `copilot` · `cursor` · `cline` · `agy` (Antigravity) · `opencode` · `pi-agent` · 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `75f2faa0d2f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `de90f74ffb7a` · [字段定义](../../DATASET.md)*

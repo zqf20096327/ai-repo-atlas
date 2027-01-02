@@ -1,10 +1,10 @@
 # fspinna/pyrregular
 
-⭐ 26 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/fspinna/pyrregular) · [官网](https://fspinna.github.io/pyrregular/) · 个人维护
+⭐ 26 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/fspinna/pyrregular) · [官网](https://fspinna.github.io/pyrregular/) · 组织维护
 
-**不规则时间序列的 Python 框架：34 个数据集与分类基准**
+**不规则时间序列的数据集、分类器与基准库**
 
-ICLR 2026 论文配套的 Python 框架，处理采样不均匀、缺失观测、变长序列的不规则时间序列。提供 34 个标准化数据集（按需从 Hugging Face 下载、版本固定）、保留不规则性的稀疏 xarray 表示（可转换为 sktime/aeon/tslearn/PyPOTS 的稠密数组），以及 13 个分类管线（含论文评估的 12 个分类器）。回归功能仍在开发中；管线封装第三方库，上游版本变化可能破坏复现，需固定版本。
+面向不规则采样时间序列的 Python 框架，发布于 ICLR 2026。提供 34 个天然不规则数据集的按需下载与统一稀疏 xarray 表示，可转换为 sktime、aeon、tslearn、PyPOTS 等库的稠密格式；内置 20 个即用的分类/回归管线（含论文评估的 12 个分类器），并提供 `pyrregular.paper` 模块按论文原始配置复现基准结果。数据托管在 Hugging Face 并按版本标签管理，回归任务仍在开发中。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ ICLR 2026 论文配套的 Python 框架，处理采样不均匀、缺失观测�
 
 ## 能力要点
 
-- 34 个天然不规则数据集统一格式，按需下载且版本固定
-- 稀疏 xarray 表示，支持转换到 sktime/aeon/tslearn/PyPOTS
-- 13 个即用分类管线，含论文评估的 12 个分类器
-- list_paper_models()/get_paper_model() 复现论文设置
+- 34 个不规则时间序列数据集，统一格式、按需下载、版本化管理
+- 保留不规则性的稀疏 xarray 表示，支持向 sktime/aeon/tslearn/PyPOTS 转换
+- 20 个分类/回归管线，含论文的 12 个分类器
+- pyrregular.paper 模块按 data-v1 与原始切分复现论文基准
 
 ## 适用场景
 
-- 用统一格式加载不规则时间序列数据集做分类实验
-- 复现或对比 ICLR 2026 基准中的分类器结果
-- 把不规则数据稠密化后接入 sktime/tslearn 等现有库
+- 为不规则采样/含缺失值的时间序列找到合适的分类管线
+- 加载 34 个公开数据集开展时间序列分类研究
+- 复现 ICLR 2026 论文的基准表格
+- 将不规则数据转换为 sktime/aeon 等库可用的格式
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: Pyrregular is a Python framework for irregular time series: irregularly sampled
 > L16: - **models and benchmarks**: ready-to-use classification and regression pipelines,
+> L155: The paper evaluates 12 classifiers on 34 datasets. `pyrregular.paper` gives that benchmark as it was run,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `17065597363c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d8873934d798` · [字段定义](../../DATASET.md)*

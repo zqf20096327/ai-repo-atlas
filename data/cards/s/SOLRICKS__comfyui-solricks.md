@@ -2,39 +2,39 @@
 
 ⭐ 26 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SOLRICKS/comfyui-solricks) · [官网](https://solricks.com/en) · 组织维护
 
-**给 ComfyUI 用户的 AI 视频生产与 GPU 优化节点包**
+**面向 ComfyUI 用户的开源视频制作与性能优化节点合集**
 
-一组 ComfyUI 自定义节点，面向 AI 视频生产、后处理与性能优化。包含：模型感知的 GPU 优化器（Fast/Optimize/Monitor 三模式，Triton 内核与显存感知内存管理）、NVIDIA GB10 系统上的 Sol-Attn 注意力后端接入、MiniMax H3 潜空间视频放大（时间分块、空间平铺、音频支持）、TAA+DLAA 反走样（独立 PyTorch 实现，无 NVIDIA 专有 SDK 依赖）、TrueHDR HDR10 增强、视频文字跟踪、人脸身份漂移修复与 CPU 端提示词安全检查。通过 ComfyUI Manager 或克隆到 custom_nodes 安装；节点代码 MIT 许可，模型权重各有独立许可。
+为 ComfyUI 提供一组自定义节点与配套工具，覆盖 AI 视频生产、后期处理和性能优化：含 GPU Optimizer（模型感知的推理优化与 VRAM 管理）、GB10-Attn、MiniMax H3 潜空间视频放大、电影感调色特效、GPU 加速的 SDR/HDR10 增强，以及基于 CPU 的多语言提示词过滤节点。另附带独立 Web 界面（Node.js 20+，npm run dev 启动），支持工作流发现、模型与 LoRA 选择和批量生成。通过 ComfyUI Manager 搜索安装或克隆至 custom_nodes 目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- GPU Optimizer：Fast/Optimize/Monitor 模式，Triton 内核与 VRAM 感知内存管理
-- MiniMax H3 潜空间放大：时间分块与空间平铺降低峰值显存，支持音频
-- TAA+DLAA 反走样，独立 PyTorch 实现，不含 NVIDIA 专有 DLAA/DLSS SDK
-- Shot Repair 自动检测并光流修复 1–4 帧人脸身份漂移
+- GPU Optimizer 节点提供模型感知的推理优化与 VRAM 管理
+- GB10-Attn 节点面向兼容的 NVIDIA GB10 系统提供 Sol-Attn 集成
+- TrueHDR 节点提供 GPU 加速的 SDR 与 HDR10 视频增强
+- 附带独立 Web 界面，支持工作流发现与批量生成
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中放大和增强 AI 生成视频
-- 减少视频闪烁、抖动与锯齿等后处理问题
-- 在 NVIDIA GB10 设备上启用 Sol-Attn 注意力后端
-- 生成前拦截受限提示词
+- 在 ComfyUI 中进行 AI 视频生成与后期处理
+- 优化本地 GPU 显存与推理性能
+- 为视频添加 HDR10/电影感调色效果
+- 过滤生成前的多语言提示词内容
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `9607eaf51ab8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ac3ba05528dd` · [字段定义](../../DATASET.md)*

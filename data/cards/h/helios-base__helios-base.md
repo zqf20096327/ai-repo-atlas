@@ -2,9 +2,9 @@
 
 ⭐ 52 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/helios-base/helios-base) · 组织维护
 
-**RoboCup 2D 足球仿真比赛的示例球队代码**
+**RoboCup 2D 足球仿真 teams 的示例队伍实现**
 
-helios-base 是 RoboCup 足球仿真 2D 联赛的示例球队实现，配合 rcssserver-16 运行。README 给出基于 CMake 的构建脚本 cmake-helper.sh，也支持 Autotools 编译；依赖 C++20 编译器与 librcsc 库，构建产物位于 build/bin 并附启动脚本 start.sh。面向参加或研究 RoboCup 仿真的开发者与科研人员，附多篇相关论文引用及打包到其他机器参赛的说明。
+面向 RoboCup Soccer 2D Simulator 的示例球队代码，可配合 rcssserver-16 运行。通过 cmake-helper.sh 或 Autotools 从源码构建，构建产物为可执行文件与 start.sh 启动脚本；依赖 librcsc 库并支持自定义其安装路径，提供测试命令与跨机器/锦标赛部署的打包说明。README 附相关论文列表（含 HELIOS2012/2018 冠军队伍文献），供研究者作为基线实现使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ helios-base 是 RoboCup 足球仿真 2D 联赛的示例球队实现，配合 rcs
 
 ## 能力要点
 
-- 提供 cmake-helper.sh 一键构建/测试脚本，支持 CMake 与 Autotools 两种编译方式
-- 依赖 librcsc 库，可通过 CMAKE_ARGS 指定自定义安装路径
-- 提供打包功能以便在其他计算机或锦标赛环境运行球队
-- 附 HELIOS Base 相关论文与系列研究成果引用
+- 与 rcssserver-16 配合运行的完整示例球队
+- cmake-helper.sh 一键构建/测试/打包
+- 支持 CMake 与 Autotools 两套构建方式
+- librcsc 安装路径可通过 CMAKE_ARGS 自定义
 
 ## 适用场景
 
-- 作为起点开发自己的 RoboCup 2D 仿真球队
-- 搭建本地仿真比赛环境进行多智能体实验
-- 在锦标赛机器上打包部署球队程序
+- 作为 RoboCup 2D 仿真球队的起步代码
+- 在锦标赛或另一台计算机上部署运行球队
+- 复现或引用 HELIOS 系列队伍的研究工作
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+ · 领域:机器人仿真/多智能体研究
 
 ## 证据(README 行号)
 
 > L4: helios-base is a sample team for the RoboCup Soccer 2D Simulator.
 > L5: All programs can work with rcssserver-16.
+> L15:  - librcsc 20270101.03 or later (the `develop` branch) https://github.com/helios-base/librcsc
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b37befd65434` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e3fc84beb320` · [字段定义](../../DATASET.md)*

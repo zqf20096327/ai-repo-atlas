@@ -1,10 +1,10 @@
 # dev-aly3n/aipager
 
-⭐ 27 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护
 
-**在手机 Telegram 上远程控制本机 Claude Code 会话的工具**
+**用 Telegram 在手机上远程控制本机 Claude Code 会话**
 
-aipager 是一个运行在用户自己电脑上的 Python 守护进程，把 Claude Code 终端会话接入 Telegram：用户在 Telegram 发送消息，由其注入到本机终端中的 Claude Code 会话；每个回合生成一张自编辑消息卡片，展示工具调用、上下文、成本与改动行。权限询问以按钮形式回流，支持 Ask/Auto/Full access 三种权限模式；可加入群组并为成员分配 owner/admin/user/read_only 角色，按角色限制可运行的工具与目录范围。依赖 Claude Code 与一个自建 Telegram bot，通过 hooks 与 dtach 保持会话存活，无需自建服务器或开放端口。提供 15 种界面语言与 Telegram Mini App 仪表盘。
+aipager 是一个运行在用户自己电脑上的守护进程，把 Claude Code 终端会话接入 Telegram：每轮生成一张自我更新的消息卡片，显示工具调用、上下文、成本与改动行；用户可在回合中途插入消息，权限提问以按钮形式回复。支持 Ask/Auto/Full access 三种权限模式、群组多成员角色（owner/admin/user/read_only）、审计日志、Mini App 仪表盘与 15 种界面语言。依赖本机已登录的 Claude Code 与自建 Telegram bot，会话在 dtach 中运行，关闭终端后仍持续。MIT 许可，支持 Linux/macOS。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ aipager 是一个运行在用户自己电脑上的 Python 守护进程，把 Cla
 
 ## 能力要点
 
-- Telegram 消息实时注入 Claude Code 会话，回合中可插话
-- 权限询问按钮化与 Ask/Auto/Full access 三种权限模式
-- 群组协作：按角色控制工具权限与成员根目录
-- 基于 dtach 的会话存活，关闭终端/SSH 断开不影响运行
+- 每轮一张自我编辑的卡片：工具调用、上下文、成本与改动行
+- 三种权限模式（Ask/Auto/Full access），/mode 随时切换
+- 群组协作：按成员角色执行，限制各自根目录，附审计日志
+- 会话运行于 dtach，关闭终端/断开 SSH 后继续运行
 
 ## 适用场景
 
-- 在外出时用手机继续操控家里电脑上的 Claude Code
-- 团队共享一个 bot，按角色协作运行编码任务
-- 在 VPS/NAS/树莓派上通过 Docker 跑远程会话
+- 离开电脑时用手机跟进并干预 Claude Code 的运行
+- 团队共享一个 bot，按角色分配执行权限并留审计记录
+- 在 VPS/NAS/树莓派上用 Docker 挂载工作区运行会话
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ aipager 是一个运行在用户自己电脑上的 Python 守护进程，把 Cla
 
 ## 证据(README 行号)
 
-> L22:  You write in Telegram. aipager types it into Claude Code on your computer, and one card edits itself as the turn r
 > L121: Claude Code runs in a real terminal, inside `dtach`, so nobody has to keep a window open. Each step fires a hook t
 > L125: Linux or macOS, any architecture. You need Claude Code, logged in on this computer, and a Telegram bot: create one
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `20afb7b875f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `844cfd7aeeb1` · [字段定义](../../DATASET.md)*

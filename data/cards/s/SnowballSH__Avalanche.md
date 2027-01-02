@@ -2,9 +2,9 @@
 
 ⭐ 114 · Zig · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/SnowballSH/Avalanche) · [官网](https://avalanche.snowballsh.com) · 个人维护 · 中文 README
 
-**Zig 编写的 UCI 国际象棋引擎，NNUE 评估**
+**为国际象棋棋手提供基于 NNUE 的 UCI 引擎**
 
-Avalanche 是首个用 Zig 语言编写的 UCI 国际象棋引擎，评估采用 NNUE（高效可更新神经网络），网络全部通过自对弈强化学习训练生成。引擎遵循 UCI 协议，需配合 UCI 图形界面使用，支持 Chess960、Double Fischer Random、MultiPV、Syzygy 残局库、NUMA 感知线程池与等级限制等特性。构建仅需 Zig 0.17.0，无其他依赖，发布版按 CPU 指令集分级提供多个二进制及 wasm 模块。
+以 Zig 编写的 UCI 国际象棋引擎，需配合 UCI 兼容 GUI 使用。评估采用 NNUE 神经网络，网络通过自我对弈生成数据并经强化学习训练，多代网络以中文代号命名；另有 HCE 仅在残局将杀时启用。支持 Chess960、MultiPV、Syzygy 残局库、强度限制等功能。构建仅依赖 Zig 0.17.0，发布二进制按 CPU 指令集分级提供（含 wasm）。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@ Avalanche 是首个用 Zig 语言编写的 UCI 国际象棋引擎，评估采用
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 首个以 Zig 语言编写并发布的国际象棋引擎，无外部依赖
-- NNUE 评估网络通过自对弈强化学习训练（多代网络迭代）
-- 支持 Chess960、MultiPV、Syzygy 残局库、 pondering、UCI_Elo 等级限制
-- 发布二进制按 CPU 指令集（v1–avx512、ARM dotprod）分级并提供 wasm 模块
+- NNUE 评估，网络全部由自我对弈数据强化学习训练
+- 支持 Chess960、MultiPV、Syzygy 残局库与 UCI_LimitStrength 强度限制
+- 发布二进制按 x86_64 v1-v3/AVX-512 与 aarch64 等指令集分级
+- 纯 Zig 实现，构建无第三方依赖
 
 ## 适用场景
 
-- 接入 UCI 图形界面进行人机或引擎对弈
-- 在国际象棋服务器（如 lichess）上运行引擎账号
-- 研究 NNUE 训练与自对弈数据生成流程
+- 在 UCI 兼容 GUI（如国际象棋分析界面）中接入对弈或分析
+- 在树莓派、Apple Silicon 等不同 CPU 平台运行引擎
+- 研究自对弈数据生成与 NNUE 训练流程（docs/DATAGEN.md、docs/NNUE.md）
 
 ## 场景标签
 
- · 领域:游戏/棋类 AI
+ · 领域:游戏/棋类引擎
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `991bc6af9f15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f1ed929399fc` · [字段定义](../../DATASET.md)*

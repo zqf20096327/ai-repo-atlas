@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Asem-D/arcgis-portal-mcp) · 个人维护
 
-**让 AI 助手用自然语言操作 ArcGIS Portal/Online 的 MCP 服务器**
+**让 AI 助手通过自然语言管理 ArcGIS 内容的 MCP 服务器**
 
-面向 ArcGIS Enterprise Portal 与 ArcGIS Online 的 Model Context Protocol 服务器，提供 81 个工具，使 Claude Desktop、Cursor、VS Code Copilot 等 MCP 客户端能搜索、检查、编辑、发布内容并执行门户管理：图层查询与要素增删、GP 工具执行、地图图片导出、用户/组/定时任务/Webhook 管理、内容治理（失效引用扫描、陈旧内容清理）等。通过原生 REST API 调用实现，不依赖 arcgis Python SDK；支持 token/用户名密码/client_credentials/OAuth2 多种认证与 2FA、自签名证书场景，并提供只读模式、工具白名单、审计日志等安全机制。以 pip 安装，经 .env 文件自动连接。项目独立于 Esri。
+一个 Model Context Protocol 服务器，向 AI 客户端暴露 81 个工具，覆盖 ArcGIS Enterprise Portal 与 ArcGIS Online 的内容搜索、图层描述与要素查询编辑、内容发布、用户/组/文件夹管理、门户管理与健康检查、损坏引用扫描与批量操作等。通过 .env 自动连接，支持 token、用户名密码、client_credentials 与 OAuth2 认证，提供只读模式、工具白名单与 JSONL 审计日志。经 pip 安装或 uvx 直接运行，配置到 Claude Desktop、Cursor 等 MCP 客户端使用。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 81 个工具覆盖搜索、要素编辑、发布服务、GP 执行与门户管理
-- 原生 REST API 调用，不依赖 arcgis Python SDK
-- 只读模式、工具白名单、作用域白名单与审计日志等安全机制
-- 支持 Claude Desktop / Cursor / VS Code Copilot / Windsurf 等 MCP 客户端
+- 81 个工具覆盖 ArcGIS Portal/ArcGIS Online 的搜索、编辑、发布与管理
+- 支持只读模式、工具白名单与审计日志等安全控制
+- 多种认证方式（token/密码/client_credentials/OAuth2）与 .env 自动连接
+- 损坏引用扫描、内容清点与批量治理操作
 
 ## 适用场景
 
-- 在 AI 编程助手中用自然语言查询和编辑 ArcGIS 托管要素图层
-- 扫描门户中的失效服务引用与陈旧内容做治理清理
-- 批量转移内容所有权与用户离职处理
-- 通过 AI 客户端发布数据文件为托管要素服务
+- 在 Claude Desktop 或 Cursor 中用自然语言查询和编辑门户要素
+- 批量清理过期内容、扫描损坏的服务引用
+- 管理员通过 AI 助手查看用量统计与门户日志
 
 ## 场景标签
 
- · 领域:GIS/AI 工具接入
+ · 领域:GIS/MCP 工具
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `fc296644c202` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `dc159c2ada77` · [字段定义](../../DATASET.md)*

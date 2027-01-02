@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/openscilab/memor) · 组织维护
 
-**面向开发者的 LLM 对话结构化记忆库：可复现地保存与迁移会话**
+**为开发者提供 LLM 会话历史的结构化存储与复用库**
 
-Python 库，将用户提示与模型回答抽象为 Prompt/Response/Session 三层结构，保存对话内容及温度、token 数、模型、seed、推理时间等元数据，形成可复现的结构化日志。采用模型无关设计，可在不同 LLM 间保持上下文切换与迁移会话片段。提供 PromptTemplate 模板类（支持 FORMAT/JINJA 引擎、版本化与 JSON 持久化）及预设模板集，用于将历史对话渲染为新提示注入上下文。通过 pip 安装，README 示例搭配 Mistral 使用。
+Python 库，将用户提示与模型响应抽象为 Prompt/Response/Session 对象，记录温度、token 数、随机种子、推理耗时等元数据，生成可复现的会话日志。采用模型无关设计，支持在不同 LLM 之间保持上下文迁移会话，并可筛选、序列化、保存与共享会话片段。附带 PromptTemplate 模板类，支持版本管理、Jinja/FORMAT 渲染引擎与预置模板。通过 PyPI 或源码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Python 库，将用户提示与模型回答抽象为 Prompt/Response/Session 三
 
 ## 能力要点
 
-- Prompt/Response/Session 三层抽象，记录温度、token、seed、推理时间等元数据
-- 模型无关设计，支持跨 LLM 保持上下文切换与选择性迁移会话片段
-- PromptTemplate 支持版本化、Jinja 引擎与 JSON 持久化
-- 提供预设模板集将历史对话渲染注入新提示
+- Prompt/Response/Session 三层抽象结构化存储会话历史
+- Response 记录温度、top-k/top-p、seed、GPU、推理时间等元数据
+- 模型无关设计支持跨 LLM 迁移会话上下文
+- PromptTemplate 支持 JSON 持久化与 Jinja/FORMAT 渲染
 
 ## 适用场景
 
-- 保存可复现的 LLM 对话日志并随时回顾
-- 跨模型迁移会话上下文（如检索用一模型、推理换另一模型）
-- 在 prompt 工程中管理与复用结构化提示模板
+- 为 LLM 应用保存可复现的对话日志
+- 在不同模型间转移并延续会话上下文
+- 管理可复用、可版本化的 prompt 模板
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Python 库，将用户提示与模型回答抽象为 Prompt/Response/Session 三
 
 ## 证据(README 行号)
 
-> L2:  Memor: Reproducible Structured Memory for LLMs
+> L11: With Memor, users can store their LLM conversation history using an intuitive and structured data format.
 > L15: Because of the model-agnostic design, users can begin a conversation with one LLM and switch to another keeping the
-> L18: Memor also lets users select, filter, and then share the specific parts of the past conversations across different 
+> L19: In a nutshell, Memor makes it easy and effective to manage and reuse conversations with large language models.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e67a37af0c5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a522e52817e6` · [字段定义](../../DATASET.md)*

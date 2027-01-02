@@ -2,9 +2,9 @@
 
 ⭐ 154 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
 
-**自托管 LLM 代理与 AI 网关：团队统一接入且不存任何提示词**
+**给团队自托管的 LLM 网关：不存提示词、可管密钥与用量**
 
-部署在应用与模型提供商之间的自托管代理/网关，以单个 Go 二进制分发。应用通过 OpenAI 兼容 API 调用，网关完成密钥鉴权、org/team/user 层级 RBAC、速率与 token/成本预算、模型别名路由、多部署负载均衡与故障转移；仅记录元数据（谁调用、哪个模型、token 数、延迟），提示词与响应内容不落盘。另提供 PII 伪名化过滤器（beta）与 MCP 网关（含 WASM 沙箱内的 Code Mode）。限制：不支持 MCP SSE 传输；需要提示词日志的 hosted SaaS 场景明确不适用。
+以 Go 单二进制形式提供的自托管 LLM 代理与 AI 网关，架设在应用与各服务商之间：应用以 OpenAI 兼容 API 调用，代理完成密钥认证、RBAC、限流与预算控制、模型别名解析、负载均衡与故障转移，仅记录元数据（调用者、模型、token 数、延迟），提示词与响应内容按架构设计不落盘。内置 PII 过滤（规则加自托管名称检测模型）、MCP 网关与 WASM 沙箱化的 Code Mode。社区版免费含核心功能，另有 Pro/Enterprise/Enterprise Plus 付费层级，许可证为 Apache 2.0 + Enterprise。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 零知识架构：不存储/记录任何提示词与响应内容，仅记录元数据
-- 虚拟密钥 + org/team/user/key 层级 RBAC 与速率、token/成本预算
-- 模型别名路由、4 策略负载均衡、自动故障转移与熔断
-- 内置 PII 伪名化过滤器（beta）与 MCP 网关 + Code Mode
+- 零知识代理架构：提示词与响应内容不写入磁盘，仅记录元数据
+- org/team/user/key 四级访问控制，每键/团队/组织的用量与成本追踪
+- 多部署负载均衡、故障转移与熔断，客户端经模型别名路由
+- MCP 网关：外部 MCP 服务器代理、访问控制与 QuickJS WASM 沙箱 Code Mode
 
 ## 适用场景
 
-- 给团队分发 LLM 访问而不外发提供商 API key
-- 切换或备份模型提供商时不改动各应用代码
-- 按 key/团队/组织追踪用量并控制预算
-- 对发送给提供商的内容做 PII 伪名化处理
+- 企业内部向团队分发 LLM 访问而不外发服务商 API 密钥
+- 按组织、团队、键追踪用量并执行 token/成本预算
+- 为发往服务商的请求做 PII 假名化以支持 GDPR 合规
+- 为编码 agent（Claude Code、Codex CLI）转发原生 API
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L9: VoidLLM is a self-hosted LLM proxy and AI gateway between your applications and your providers: OpenAI, Anthropic, A
 > L31: > **Privacy-First by Design:** VoidLLM is a zero-knowledge LLM proxy - it never stores, logs, or persists any promp
-> L106: |Routing|Model aliases, load balancing (4 strategies), failover, circuit breakers|
+> L44: Your apps speak the OpenAI API to VoidLLM. It authenticates the key, applies RBAC, rate limits and budgets, resolve
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9623bd0729eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e2abb4affc80` · [字段定义](../../DATASET.md)*

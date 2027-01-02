@@ -2,9 +2,9 @@
 
 ⭐ 156 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/dcostenco/prism-coder) · [官网](https://synalux.ai/prism-mcp) · 个人维护
 
-**给 AI 编码代理提供本地持久会话记忆的 MCP 服务器**
+**为 AI 编码代理提供持久会话记忆的 MCP 服务器**
 
-以 MCP 服务器形式为 Claude Code、Cursor、Codex、Gemini CLI 等代理主机提供跨会话的项目记忆：交接笔记、会话台账、知识图谱与搜索，通过 prism connect 一条命令为多个主机完成配置。推理路由优先使用本地 Ollama/oMLX 模型（按已安装模型、可用内存与上下文选择），按计划与设置决定是否回退云端；记忆、仪表盘与本地模型直用无需账号与 API key，托管式本地推理需一次 Synalux 免费登录。提供 prism savings 统计本地 token 估算，并以对比表列出定价层级。
+以 MCP 服务器形式运行，为 Claude Code、Cursor、Codex、Gemini CLI 等代理主机提供跨会话的项目记忆（交接笔记、会话台账、知识图谱与搜索）、按提示词触发的技能注入，以及本地模型路由：从已安装的 Ollama/oMLX 模型中按空闲内存与上下文自动选择，仅在计划与设置允许时才走云端。内存、仪表盘与本地模型直用无需账号与 API key；受管本地推理需一次性登录 Synalux 下载安全策略。本地免费，Pro/Team 为付费档。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 为多个代理主机共享同一份项目记忆，prism connect 一键配置
+- 一次 `prism connect` 为 Claude Code、Claude Desktop、Cursor、Gem CLI、Codex 统一配置
 - 本地优先推理：按已装模型、空闲内存与上下文自动选择 Ollama/oMLX 模型
-- prism savings / local_savings 查看本地调用份额与合格 token 估算
-- 自带仪表盘支持模型选择、连接测试与图像模型配置
+- `prism savings`/`local_savings` 查看本地调用占比与合格 token 估算
+- 记忆与仪表盘离线可用，无需账号与 API key
 
 ## 适用场景
 
-- 让 Claude Code 与 Cursor 等工具共享同一份项目会话记忆
-- 在本地机器上用已安装的 Ollama 模型承载代理的工具调用
-- 统计与审查代理的本地/云端 token 使用情况
+- 让多个编码代理共享同一份项目记忆与交接上下文
+- 在本地运行模型路由以处理部分编码请求
+- 查看哪些 token 由本地模型承担的用量统计
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L69: Prism is an MCP server: it adds memory, local model routing and skills to the
-> L93: Prism Coder is an MCP server that gives Claude, Cursor, and other AI tools long-term memory that survives across se
+> L68: Prism is an MCP server: it adds memory, local model routing and skills to the
+> L92: Prism Coder is an MCP server that gives Claude, Cursor, and other AI tools long-term memory that survives across se
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `494075bfe79d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `716f37fae0e1` · [字段定义](../../DATASET.md)*

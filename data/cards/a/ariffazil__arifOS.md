@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ariffazil/arifOS) · [官网](https://arif-fazil.com) · 个人维护
 
-**AI agent 行为的宪法式治理内核：执行前先裁决**
+**AI agent 的治理内核：执行前按宪法规则裁决动作**
 
-arifOS 是一个面向 AI agent 的治理内核，以 MCP 服务器形式运行：agent 提出行动提案，内核按 13 条宪法条款（F1–F13）评估并返回 SEAL/SABAR/HOLD/VOID 四种裁决，任何受治理行动只有获得 SEAL 才可执行，且最终否决权（F13）保留给人类。所有裁决记录写入只追加账本 VAULT999。系统显式区分智能、裁决与执行三重职责，并自带联邦架构（AAA、A-FORGE、GEOX 等组件）。README 明确自述部分环节尚未被独立验证。
+arifOS 是面向 AI agent 的独立策略内核，以 MCP 服务器形态运行：在已连接的执行器采取行动前，将提案对照 13 条宪法性地板（F1–F13）评估，返回 SEAL/SABAR/HOLD/VOID 四种裁决之一，人保留最终否决权（F13）。所有受治理动作在追加式账本 VAULT999 留痕。区分智能与权威、提案与执行，本体不生成内容、不执行工程变更，由人主导、A-FORGE 等联邦组件执行。README 明确列出尚未验证的部分。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@ arifOS 是一个面向 AI agent 的治理内核，以 MCP 服务器形式运行�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 13 条宪法条款的非补偿性裁决机制（SEAL/SABAR/HOLD/VOID）
-- 以 MCP 服务器运行，任何支持 MCP 的 agent/框架均可接入，提供公共端点
-- VAULT999 只追加账本记录每次受治理行动
-- 人类最终否决权（F13），agent 不得自我授权
+- 以 MCP 服务器运行，任何支持 MCP 的 agent 均可接入（公开端点提供 9 个工具）
+- 13 条非补偿性宪法地板与 SEAL/SABAR/HOLD/VOID 四级裁决
+- F13 人类最终否决权，agent 不得自行授权后果性行动
+- VAULT999 追加式账本与可见的诚实状态徽章（含未通过项）
 
 ## 适用场景
 
-- 为多 agent 系统加一道执行前的授权裁决层
-- 需要可审计决策记录（账本回执）的 agent 部署
-- 要求人类保留最终否决权的高后果自动化场景
+- 在 agent 执行部署/操作前做权限裁决与留痕
+- 为多 agent 协作系统建立人类保留否决的治理边界
+- 审计已授权动作的证据链与账本记录
 
 ## 场景标签
 
- · 领域:AI 治理/agent 基础设施
+ · 领域:AI 安全与治理基础设施
 
 ## 证据(README 行号)
 
-> L26: |**What arifOS does**|Checks a proposed action against thirteen rules and answers `SEAL`, `SABAR`, `HOLD` or `VOID`
-> L55: arifOS runs as a Model Context Protocol (MCP) server, so any agent that speaks MCP can call it, whatever model or f
+> L98: arifOS is a constitution with a codebase attached. It is the judging kernel of the arifOS Federation: before a cons
+> L110: arifOS runs as a Model Context Protocol (MCP) server, so any agent that speaks MCP can call it, whatever model or 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `62aff6a4c6d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6333dce43329` · [字段定义](../../DATASET.md)*

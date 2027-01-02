@@ -1,10 +1,10 @@
 # Perry2004/project-alice
 
-⭐ 26 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Perry2004/project-alice) · [官网](https://alice.perryz.net) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Perry2004/project-alice) · [官网](https://alice.perryz.net) · 个人维护
 
-**把 AI agent 放入可编排仿真世界进行评测的沙箱平台**
+**在可编排的模拟微 VM 环境中运行并评估 AI agent**
 
-Project ALICE 提供基于 microVM 的隔离 Linux 客户机环境，其中所有 DNS、TLS 和网页流量由 world.yaml 在运行时拦截并即时生成，用于让用户编排的世界与信息投放给被评测的 agent。支持暂停/推进客户机时钟、断点恢复运行，并实时检视 agent 的思考、工具调用与渲染页面，提供 Web UI 与 CLI 两种操作方式。当前仅支持 Apple Silicon macOS（darwin/arm64），需 Node 24 与 pnpm。
+Project ALICE 是一个 agent 沙箱/评估平台：在隔离的 Linux microVM 中运行 AI agent，guest 内提供真实 bash、工具与持久文件；所有 DNS、TLS 与网页流量依据 world.yaml 在本地实时拦截并生成，构成"真实环境、虚构信息"的可控世界；支持暂停/推进 guest 时钟、实时查看每次思考、工具调用与渲染页面。要求 Apple Silicon macOS 与 Node 24 + pnpm，通过 Web UI 或 CLI 配置 API、世界与运行，也可让 agent 依 SKILL.md 自行完成安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Project ALICE 提供基于 microVM 的隔离 Linux 客户机环境，其中所�
 
 ## 能力要点
 
-- 真实 microVM 内运行隔离 Linux 客户机，含 bash、工具与持久文件
-- 所有 DNS/TLS/网页流量由 world.yaml 拦截并即时生成
-- 客户机时钟可暂停、恢复与快进
-- Web UI 与 Trace Viewer 实时检视思考、工具调用与渲染页面
+- 真实 microVM 隔离环境，含 bash、工具与持久文件
+- 基于 world.yaml 动态拦截并生成全部 DNS/TLS/网页流量
+- 世界时间控制：暂停 guest 时钟、恢复运行、向前跳跃
+- 完整可观测：实时查看思考、工具调用与渲染页面
 
 ## 适用场景
 
-- 在可控仿真环境中评测 agent 的工具调用与决策行为
-- 构造虚构信息场景观察 agent 的反应与安全表现
-- 录制并回放 agent 运行的完整 trace 时间线
+- 评估 agent 在虚构但逼真的网页环境中的行为
+- 研究 agent 面对自指/安全类情境（如发现自身权重被召回）的决策
+- 以可复现、可回放的方式调试 agent 的工具调用轨迹
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Project ALICE 提供基于 microVM 的隔离 Linux 客户机环境，其中所�
 ## 证据(README 行号)
 
 > L5:  Drop an AI agent into a world you composed. Real environment, fake information.
-> L20:  All DNS, TLS, and web traffic is intercepted and generated on the fly from <code>world.yaml</code>.
-> L31: > **Requires:** Apple Silicon macOS ( darwin/arm64 ) and Node 24 + `pnpm`. Support for other OSes and architectures
+> L18:  🖥️ Real microVM
+> L22:  All DNS, TLS, and web traffic is intercepted and generated on the fly from <code>world.yaml</code>.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `3b8d44657409` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `270b78e40f99` · [字段定义](../../DATASET.md)*

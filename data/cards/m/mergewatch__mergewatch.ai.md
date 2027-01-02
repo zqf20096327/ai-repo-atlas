@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/mergewatch/mergewatch.ai) · [官网](https://mergewatch.ai) · 组织维护
 
-**自托管的 GitHub App：多 AI agent 并行评审每个 PR**
+**自托管的 GitHub App：多 AI agent 并行审查每个 Pull Request**
 
-MergeWatch 是一个可自托管（Docker 三服务）或使用 SaaS 的 GitHub App，对每个 pull request 运行 6 个专项评审 agent（安全、bug、风格、错误处理、测试覆盖、注释准确性）加 2 个工具 agent，由 orchestrator 去重、按严重度排序并给出 1-5 的合并就绪分。支持 Anthropic、LiteLLM、Bedrock、Ollama（实验性）作为 LLM 后端；agent 可读取 diff 之外的源码获取上下文，支持仓库级 .mergewatch.yml 与组织级自定义 agent 配置，附带 Next.js 仪表盘（分析、历史、设置）。
+MergeWatch 是一个 GitHub App，收到 PR webhook 后并行运行 6 个专项审查 agent（安全、bug、风格、错误处理、测试覆盖、注释准确性）加 2 个工具 agent（摘要与架构图），由 orchestrator 去重、按严重度排序并给出 1-5 的 merge readiness 评分，评论贴回 PR 并创建 Check Run。支持 Anthropic、LiteLLM、Amazon Bedrock、Ollama 四种 LLM 后端，可经 .mergewatch.yml 按仓库配置模型与 agent，org 管理员可在 dashboard 定义强制性自定义 agent。可通过 Docker Compose 三服务自托管（服务器、Next.js dashboard、PostgreSQL 16），代码不存储；SaaS 与自托管均可用。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ MergeWatch 是一个可自托管（Docker 三服务）或使用 SaaS 的 GitHub 
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 6 个评审 agent + 2 个工具并行运行，orchestrator 去重并输出 1-5 合并就绪分
-- 支持 Anthropic / LiteLLM(100+ providers) / Bedrock / Ollama 四类 LLM 后端
-- GitHub Checks 集成、@mergewatch 评论按需复审与问答、自动生成 Mermaid 架构图
-- 智能跳过琐碎 PR（锁文件、文档、配置）以节省成本
+- 6 个专项审查 agent 并行运行，orchestrator 去重并给出 1-5 merge 评分
+- LLM 后端可插拔：Anthropic / LiteLLM（100+ 供应商）/ Amazon Bedrock / Ollama 本地
+- PR 评论交互：@mergewatch review/summary/提问，支持按需重审
+- org 级自定义审查 agent，可设 advisory 或 blocking（critical 时 fail check 并请求变更）
 
 ## 适用场景
 
-- 在私有云/Docker 中自托管 AI 代码评审，代码不出本地
-- 为开源或团队仓库的每个 PR 自动获取结构化评审与合并评分
-- 组织管理员通过自定义 agent 在全组织强制执行评审规则
+- 给 GitHub 仓库安装后自动审查每个 PR 并在合并框显示通过/失败
+- 在自托管、无云账号的环境用本地 Ollama 模型跑代码审查
+- 组织管理员跨仓库统一强制执行安全或风格审查规则
+- 跳过锁文件/文档类琐碎 PR 以节省调用成本
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ MergeWatch 是一个可自托管（Docker 三服务）或使用 SaaS 的 GitHub 
 
 ## 证据(README 行号)
 
-> L15: MergeWatch is a GitHub App that reviews every pull request with a team of specialized AI agents running in parallel
-> L23: - **Any LLM** — Anthropic, AWS Bedrock, LiteLLM (100+ providers), or Ollama for fully local/air-gapped
+> L13: MergeWatch is a GitHub App that reviews every pull request with a team of specialized AI agents running in parallel
+> L21: - **Any LLM** — Anthropic, AWS Bedrock, LiteLLM (100+ providers), or Ollama for fully local/air-gapped
+> L38: docker compose up -d
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `d1f9c9e2998e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `95bc30b4c623` · [字段定义](../../DATASET.md)*

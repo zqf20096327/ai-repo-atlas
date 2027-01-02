@@ -2,9 +2,9 @@
 
 ⭐ 372 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/wangmiaozero/pi-harness) · [官网](https://wangmiaozero.github.io/pi-harness-website/) · 个人维护 · 中文 README
 
-**Pi Coding Agent 的桌面运维超集：可视化观测、治理与多 Agent 编排**
+**Pi Coding Agent 的桌面运维工作台：观测、治理与多 Agent 编排**
 
-基于 Electron 的桌面应用，在 Pi Coding Agent 之上提供工作台层：通过 Runs/Trace/Replay/Evaluation 记录并检查每次 agent 运行；Policy/Budget/Checkpoints/Recovery 设置工具权限、支出限额并支持恢复点后 resume/fork/retry；Agent Teams/Task DAG/Worktrees 实现多 Pi agent 的依赖任务编排与变更隔离；附带通用会话历史浏览（读取 Claude Code/Codex/Cursor/Gemini CLI 等历史）与本地项目架构图。安装器捆绑 Pi 与 Node.js，Agent 循环仍由 Pi 执行。
+面向在真实项目中使用 Pi Coding Agent 的开发者的桌面工作台，完整沿用 Pi 的执行引擎（agent loop、会话、模型、工具），在其上提供可视化能力：运行记录/Trace/Replay 与对比、评估与回归基线、工具策略与预算控制、检查点与故障恢复，以及基于任务依赖图的多 Agent 团队编排和 Worktree 隔离。还聚合 Claude Code、Codex、Cursor、Gemini CLI 等工具的会话历史，提供项目架构图与文件/Git 浏览。以 macOS/Windows/Linux 安装包分发，安装包内置 Pi 与 Node.js。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Runs/Trace/Replay/Evaluation 提供每次运行的记录、比较与失败调查
-- Policy/Budget/Checkpoints/Recovery 控制工具权限与支出限额并支持恢复
-- Agent Teams/Task DAG/Worktrees 多 agent 任务编排与 worktree 隔离
-- 统一浏览 Claude Code/Codex/Cursor/Gemini CLI/Pi 会话历史
+- 运行级可观测：Runs、Trace、Replay、Run Compare 与评估/回归基线
+- 治理与恢复：工具策略、每运行预算、检查点、恢复/分叉/重试
+- 多 Agent 编排：Task DAG、Handoff、Review Gates 与 Worktree 隔离
+- 聚合 Claude Code/Codex/Cursor/Gemini CLI 等会话历史统一浏览
 
 ## 适用场景
 
-- 在真实项目中查看每次 Pi agent 运行实际做了什么并调查失败
-- 为大型任务拆分依赖子任务并交给多个 Pi agent 协作
-- 给 agent 设置工具策略与预算上限，出错后从检查点恢复
-- 在桌面应用中统一管理多来源 AI 编码会话历史
+- 在真实项目上使用 Pi 时查看每次运行做了什么、排查失败
+- 为大任务拆分给多个 Pi agent 并按依赖调度
+- 设置工具权限与预算上限，出错后从检查点恢复
+- 统一搜索和续接来自多个编码助手的会话历史
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `LLM 可观测性` `模型评测` · 领域:Agent 开发
+`编码 Agent` `多智能体` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L33: **Observe, control, and orchestrate native Pi agents in one desktop workspace.**
-> L117: Pi owns execution and native sessions. Harness observes each run and applies policies, budgets, checkpoints, recov
-> L157: |Task DAG|—|Yes|
+> L6: Pi still runs every agent. Pi-Harness adds the workspace, run history, recovery and agent teams around it,
+> L30: - **Stay on native Pi**: Pi runs the agent loop, sessions, context, tools, models and thinking. Pi-Harness manages 
+> L89: Pi owns execution and native sessions. Harness observes each run and applies policies, budgets, checkpoints, recove
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `35a076b3493c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `c68af3414c3b` · [字段定义](../../DATASET.md)*

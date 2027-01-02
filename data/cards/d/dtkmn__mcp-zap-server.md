@@ -2,9 +2,9 @@
 
 ⭐ 72 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/dtkmn/mcp-zap-server) · [官网](https://danieltse.org/mcp-zap-server/) · 个人维护
 
-**自托管 MCP 服务器：让 AI 客户端操作 ZAP 进行引导式 Web 安全扫描**
+**自托管 MCP 服务器：让 AI 客户端安全驱动 ZAP 网站扫描**
 
-通过 MCP over Streamable HTTP 将 OWASP ZAP 暴露给 AI 客户端，使 agentic 工具能在自有基础设施上运行操作者受控的安全工作流：爬取、主动/被动扫描、读取发现结果与报告。内置扫描队列、API key/JWT 认证、运行时策略包、速率限制与审计事件等运营护栏；支持 Docker Compose、JVM 容器镜像与 Helm/Kubernetes 部署，多副本经 PostgreSQL 共享队列。声明为独立实现，与 ZAP 项目无隶属关系。
+通过 MCP over Streamable HTTP 暴露 OWASP ZAP，使 AI 客户端能在自有基础设施上执行操作员控制的安全扫描工作流：爬取、主动/被动扫描、读取发现结果与报告。提供扫描队列与历史（PostgreSQL 存储）、API key/JWT 认证、运行时策略包、限流与配额等运营护栏。部署路径包括源码构建、Docker Compose、JVM 容器镜像与 Helm/Kubernetes。v0.20.0 起强制要求 PostgreSQL，升级前需迁移数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 扫描工具覆盖爬取、主动/被动扫描、API 导入、发现结果与报告
-- 扫描队列与历史由 PostgreSQL 存储，支持多副本
-- API key 默认认证、可选 JWT，带运行时策略包与工具范围授权
-- 提供本地 Docker Compose、OCI 镜像与 Helm/Kubernetes 部署路径
+- 通过 MCP 暴露 ZAP 爬取、主动/被动扫描、发现结果与报告工具
+- PostgreSQL 扫描队列与历史，支持多副本部署
+- API key 默认认证、可选 JWT，运行时策略包支持 dry-run 与强制模式
+- 限流、配额、工具范围授权、审计事件等运营护栏
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端对授权站点执行爬取与扫描并读取报告
-- 在自己服务器上托管扫描基础设施，避免把扫描器直接暴露给 agent
-- 通过 Helm 在 Kubernetes 中部署可持久化的扫描队列与报告历史
+- 让 Codex/Claude Code 等 AI 客户端在自托管环境执行引导式网站安全扫描
+- 在自己基础设施上读取扫描发现与报告而不开放不安全的扫描器访问
+- 对授权目标应用执行认证爬取并生成 HTML 报告
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L14: `mcp-zap-server` exposes ZAP through MCP over streamable HTTP so agentic tools can run operator-controlled security
-> L147: Docker Compose remains the easiest installation path because the MCP server is designed to operate with a ZAP side
+> L161: - **Scan tools** for crawling, active and passive scanning, API imports, findings, reports and scan history.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a0b2ffac7023` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3209d5f6e515` · [字段定义](../../DATASET.md)*

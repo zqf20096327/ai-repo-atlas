@@ -1,10 +1,10 @@
 # nairiai/nairid
 
-⭐ 26 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 个人维护
+⭐ 26 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 组织维护
 
-**连接 AI 编码助手与 Slack/Discord 的守护进程**
+**开发者用：把本机编码 agent 接入 Nairi 平台的守护进程**
 
-nairid 是 Nairi 平台的守护进程，运行 AI 编码代理并将其接入 Slack、Discord 等团队协作平台。支持三种编码助手：Claude Code（默认）、Codex、OpenCode，可自主创建分支、修改代码并提交 PR。运行依赖 Git、GitHub CLI 与 Nairi 平台 API key，提供会话超时控制、日志管理、优雅关停（SIGTERM 排空）等运维配置。README 警告 bypass 权限模式下协作者可在宿主机执行任意命令，建议容器或隔离环境运行。
+nairid 是 Nairi 平台的 agent 守护进程：在用户自己的机器上运行编码 agent CLI（Claude Code/Codex/OpenCode），并连接到 Nairi，使团队可从 Slack、Discord 等渠道派发任务。机制包括：从 GitHub 克隆仓库、自动创建分支/提交/开 PR、git worktree 支持并发任务、两种权限模式（默认 secure，agent 不能自行 push；bypass 模式需隔离环境）、会话超时与空闲清理、多实例隔离建议。以二进制、Homebrew 或 Go 源码方式分发，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ nairid 是 Nairi 平台的守护进程，运行 AI 编码代理并将其接入 S
 
 ## 能力要点
 
-- 支持 Claude Code、Codex、OpenCode 三种编码代理，可通过 --agent 切换
-- 在 Slack/Discord 中触发代理，自主创建分支、修改代码并生成 PR
-- 提供单次会话超时、日志保留 7 天、SIGTERM 优雅关停等守护进程配置
-- 提供 macOS/Linux/Windows 的 Intel 与 ARM 原生二进制
+- 在自有机器运行 Claude Code/Codex/OpenCode 并接入 Nairi，经 Slack/Discord 派发任务
+- 自动完成分支、提交、push 与 PR 打开，支持最多 5 个仓库与 git worktree 并发
+- secure/bypass 两种权限模式，bypass 附带明确的安全警告
+- 会话超时、空闲回收、日志轮转与容器化部署说明
 
 ## 适用场景
 
-- 在 Slack 里让 AI 编码代理处理仓库任务并提交 PR
-- 团队为 AI 代理配置独立 GitHub 账号做自动化协作
-- 在容器或隔离服务器上以 bypass 模式运行编码代理
+- 团队从 Slack 给自托管编码 agent 派发仓库任务并收取 PR
+- 在自己的电脑上以安全模式跑 agent 而不放开权限
+- 在一台服务器上隔离运行多个 agent 实例处理多个仓库
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ nairid 是 Nairi 平台的守护进程，运行 AI 编码代理并将其接入 S
 
 ## 证据(README 行号)
 
-> L3: The Nairi daemon - runs your AI coding agents and connects them to the Nairi platform. nairid bridges AI assistants 
-> L5: ### Supported AI Assistants
-> L9: - **OpenCode**: Open-source AI coding agent with multi-provider model support
+> L3: nairid is the agent daemon of the Nairi platform. It runs a coding agent (Claude Code, Codex or OpenCode) on your ow
+> L104:   --agent=[claude|codex|opencode]   Coding agent to run (default: claude)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3469702243c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `84d8606ca0c1` · [字段定义](../../DATASET.md)*

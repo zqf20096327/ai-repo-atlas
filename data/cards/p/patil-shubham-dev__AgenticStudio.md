@@ -2,9 +2,9 @@
 
 ⭐ 25 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/patil-shubham-dev/AgenticStudio) · 个人维护 · 中文 README
 
-**为开发者复刻 Claude Desktop 界面的开源桌面 AI 工作台，可接自有模型核**
+**开源桌面 AI 工作区：复刻 Claude Desktop 界面并接入自选模型**
 
-以 Electron+React 将 Claude Desktop Code 界面按组件复刻运行的桌面应用，通过宿主层驱动用户自选的模型核（内置 DeepSeek Harness，另支持 Codex/Kimi/Qwen/Gemini 等 OpenAI 兼容端点），无需 Claude 账号，直接向所选服务商付费。保留侧栏、会话、工具行、diff、任务列表、MCP、技能、插件等完整交互。限制：仅支持 Apple Silicon Mac，构建需仓库外的 reference/ 资源。
+以 Electron + React 构建的 macOS 桌面应用，按 1:1 方式复用 Claude Desktop 官方界面组件（侧栏、composer、转录、任务列表、会话栏等），并通过一个 harness 层驱动用户选择的其他模型核心：内置 DeepSeek Harness，另支持 Codex、Kimi、Qwen、MiniMax、Gemini、OpenCode、ZCode、MiMo 或任意 OpenAI 兼容端点。保留权限模式、计划、侧聊、动态工作流、终端、MCP、skills、plugins 等功能。不使用 Claude 账号，费用直接付给所选模型提供商；设置与历史保存在本机。需要 Apple silicon Mac 与 Node.js 22.19+，从源码构建；构建依赖仓库外的 reference/ 资源。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 1:1 复刻 Claude Desktop Code 界面，官方组件由生成器切片直接运行
-- 可切换模型核：内置 DeepSeek Harness，及任何 OpenAI 兼容端点
-- 支持 MCP、skills、plugins、hooks、权限模式、动态工作流
-- 数据与设置留在本地，仅对话内容发送给所选服务商
+- 复刻 Claude Desktop 界面与功能（权限模式、MCP、skills、plugins、hooks 等）
+- 可切换模型核心：内置 DeepSeek Harness 及多种模型、任意 OpenAI 兼容端点
+- 设置与会话数据保留在本机，仅对话内容发送到所选提供商
+- 提供 new/old 两个版本的完整源码树
 
 ## 适用场景
 
-- 不用 Claude 账号，用自己的 DeepSeek/Kimi/Gemini API key 获得同款桌面编码工作台
-- 在桌面端以权限审批方式运行 agent 工具调用与代码 diff
-- 为多个模型核配置统一的会话与上下文管理界面
+- 在 macOS 上使用 Claude Desktop 同款界面但接入自己的模型 API
+- 直接向 DeepSeek 等提供商付费，不依赖 Claude 账号
+- 在同一桌面工作区使用 MCP、skills、动态工作流等 Agent 功能
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `df39319fd5db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `aa164b92eaf2` · [字段定义](../../DATASET.md)*

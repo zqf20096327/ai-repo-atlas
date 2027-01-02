@@ -2,9 +2,9 @@
 
 ⭐ 97 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
 
-**本地 AI API 网关：让多个 agent 共用你购买的全部模型订阅**
+**本地 AI API 网关：把你的多个订阅与密钥池化给所有 agent**
 
-基于 yetone/magpie 分支的本地网关应用（Tauri/Rust/TypeScript），在 127.0.0.1:9208 提供 OpenAI Chat、OpenAI Responses、Anthropic Messages 与 Gemini 四种协议并相互转换。将用户已付费的订阅、API key 和本地模型汇入统一池，供 Claude Code、Codex、Gemini CLI 等数十种 agent 使用；提供路由组故障切换、订阅账号发现、隐私脱敏（默认关闭）、SQLite 记账与 CLI。发布 macOS/Windows/Linux 安装包，应用内自动更新。
+基于 yetone/magpie 的本地网关应用，在 127.0.0.1:9208 提供 OpenAI Chat、OpenAI Responses、Anthropic Messages 与 Gemini 四种 API 并可互转（含流式、工具调用、推理）。用户把已付费的订阅账号、API key、本地模型统一接入，通过路由组按配额与优先级在账号/模型间故障转移，并为各 agent 改写配置文件。附带隐私脱敏（本机掩码占位符）、订阅账号发现、MCP/memory 共享库与 CLI（tpx）。发布 macOS/Windows/Linux 安装包，Linux 需 GTK 3 与 WebKitGTK；本分支不发布 Docker/Nix/Termux 发行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地网关在 127.0.0.1:9208 说话四种协议并相互翻译（含流式、工具调用、推理）
-- 订阅发现：读取 Claude Code/Codex 登录文件与系统钥匙串，跨 agent 复用订阅
-- 路由组在多账号/多模型间故障切换，配额耗尽时自动接管
-- 本地脱敏：密钥、邮箱等在请求离开本机前替换为占位符并回填
+- 单端口本地网关翻译 OpenAI/Anthropic/Gemini/Responses 四种 API 格式
+- 路由组在多账号、多模型间按 smart/order 策略故障转移
+- 本机隐私掩码：密钥/邮箱等在请求发出前替换为占位符并在回复中还原
+- 为 Claude Code、Codex 等 90+ agent 一键改写配置并共享 memory/skills/MCP
 
 ## 适用场景
 
-- 让 Claude Code 用上 ChatGPT Pro 订阅、Codex 用上 Claude Max 订阅
-- 一个账号配额用完自动切到下一个账号或模型，agent 不报错
-- 多 agent 共享 memory、skills 与 MCP 服务器配置
-- 在请求发出前在本机掩码提示词中的密钥与个人信息
+- 把 ChatGPT Pro、Claude Max、GLM Coding Plan 等订阅池化给任意 agent 使用
+- 某个订阅配额用尽时自动切换到下一账号或模型
+- 在不泄露本机密钥的前提下让 agent 访问云端模型
+- 用一个工具集中管理分散在各 agent 的模型、密钥与 base URL
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `17e243c10ccb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `56ca2d425b42` · [字段定义](../../DATASET.md)*

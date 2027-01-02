@@ -2,9 +2,9 @@
 
 ⭐ 139 · Ruby · MIT · 推送 2027-01-01 · [GitHub](https://github.com/r-uby-dev/llm) · 个人维护 · 中文 README
 
-**面向系统程序员的 Ruby agentic 运行时**
+**面向系统程序员的 Ruby 代理运行时**
 
-r.uby.dev 旗下的 agentic 运行时项目，使用 Ruby 编写，定位为面向系统程序员的 agent 运行环境。README 目前内容较简略，仅含项目简介、多语言文档入口（英文/简体中文）、徽章、赞助者与 MIT 许可证信息；主题标签显示其涉及 a2a（agent2agent）协议、LLM agent 与 LLM 框架等方向。具体安装方式与功能细节在可见 README 中未给出。
+r.uby.dev 项目下的 Ruby 语言代理运行时，主题标签覆盖 agent、agent2agent (a2a)、LLM 框架等。README 仅含项目简介、多语言文档入口（英文/简体中文）、徽章、赞助者与 MIT 许可证信息，未展开具体功能、安装方式与使用示例。目标用户为系统程序员。
 
 ## 筛选速览
 
@@ -21,18 +21,18 @@ r.uby.dev 旗下的 agentic 运行时项目，使用 Ruby 编写，定位为面�
 ## 能力要点
 
 - 以 Ruby 语言实现的 agentic runtime
-- 主题标签包含 a2a/a2a-client（agent2agent 协议）
+- 主题标签包含 a2a/agent2agent 互操作协议
+- 采用 MIT 许可证
 - 提供英文与简体中文文档入口
-- MIT 许可证
 
 ## 适用场景
 
-- 在 Ruby 项目中运行 agent
-- 使用 agent2agent（A2A）协议进行互操作
+- 用 Ruby 构建基于 LLM 的代理程序
+- 实现代理间的 A2A 互操作场景
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 框架
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `60ec46a76e55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `a1525e999a07` · [字段定义](../../DATASET.md)*

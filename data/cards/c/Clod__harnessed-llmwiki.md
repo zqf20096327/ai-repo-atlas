@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · [官网](https://youtu.be/8OdnzZdUU-U) · 个人维护
 
-**本地运行的 LLM 生成 Wiki 与 RAG 护栏试验台**
+**本地运行的 LLM Wiki 与 RAG 测试台：护栏与验证齐备**
 
-将 Karpathy 的 LLM Wiki 实现为本地应用：LLM 把用户文档转写为互相链接的 Markdown wiki 页，FastAPI + SQLite（FTS5、sqlite-vec）支持关键词、向量与混合检索，每句回答附引用并经护栏与验证检查。面向两类使用者：想在本地读 wiki 并提问的个人，以及构建前先在自己文档样本上试模型、护栏与 token 成本的 RAG 开发者。内置 agent 无需外部依赖，另提供可选 MCP server 供 Claude Desktop 等客户端查询。
+将 Karpathy 的 LLM Wiki 想法实现为本地应用：LLM 把文档转写为互链的 Markdown wiki，并提供聊天问答。检索支持关键词、向量与混合三种方式，每句回答附引用编号，代码层护栏在 LLM 前后检查输入与输出（黑名单、无引用句子标记、数字校验）。内嵌 agent、16 项 lint 自检、git 式历史、审计页与 token 记账，兼作 RAG 原型工作台，可外接 MCP 客户端查询。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 摄入与查询两阶段：LLM 写 wiki 页并建检索库，查询时混合检索后作答
-- 输入/输出护栏与逐句验证，每条回答附审计页显示检索片段与流程路径
-- 十六项 lint 检查发现矛盾、过期与无来源句子并自动修复安全项
-- 模型切换仅是设置项，兼容任何 OpenAI 端点，附 token 计量与评测脚本
+- 每句回答附引用编号，Verify 框标记无来源支撑的句子
+- 输入/输出护栏以 pydantic-graph 工作流实现，可自然语言请求新增规则
+- 支持 Ollama/LM Studio 本地模型与任意 OpenAI 兼容端点，切换模型不需重启
+- 向量搜索默认关闭；SQLite FTS5 + sqlite-vec 混合检索
 
 ## 适用场景
 
-- 把本地文档转成可提问、带引用的 wiki 知识库
-- 在正式开发前用自家文档原型测试不同模型与护栏
-- 通过 MCP 客户端（如 Claude Desktop）查询自己的 wiki
-- 对比关键词、向量与混合检索在同一批文档上的效果
+- 把本地文档转成可问答、带引用的 wiki 知识库
+- 在自建 RAG 系统前用样例文档试验模型、护栏与 token 成本
+- 通过 Claude Desktop 等 MCP 客户端查询 wiki
+- 对比关键词/向量/混合检索的命中差异
 
 ## 场景标签
 
-`RAG` `模型评测` · 领域:评测与运维
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L30: Harnessed LLM Wiki, called LLM Wiki in the rest of this page, is a wiki written by an LLM that runs inside a harnes
+> L35: - **Query** searches that database by keywords, by vectors or with both searches (hybrid), and the LLM answers from
 > L39: - **An implementation of Karpathy's LLM Wiki.** An LLM turns your documents into a wiki of interlinked Markdown pag
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `82cec1ca0e06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `54ca9f1777e9` · [字段定义](../../DATASET.md)*

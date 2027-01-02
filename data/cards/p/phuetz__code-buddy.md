@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/phuetz/code-buddy) · [官网](https://phuetz.github.io/code-buddy/) · 个人维护
 
-**本地优先的终端 AI 编程代理，支持多模型路由与故障切换**
+**本地优先的终端 AI 编码 agent，支持 64 家模型接入与桌面端**
 
-运行在终端的 AI 编程代理：读取仓库、编写代码、执行命令，支持云/网关/本地模型的按查询路由与自动故障切换，Ollama 或 ChatGPT 订阅可 $0 使用。提供 npm 安装的 CLI、从源码安装的 Electron 桌面应用 Cowork、以及对等节点组成的 fleet（互相观察事件、调用模型与只读工具）。220+ 工具、并行子代理、带实证门控的自改进循环，默认为 propose-only，需显式开启才应用。许可证为 Business Source License 1.1。
+以 npm 包分发、在终端运行的编码 agent：读取仓库、编辑代码、执行命令并可通过 `buddy loop` 以验证命令退出码判定任务成败。支持本地 Ollama、ChatGPT 订阅登录与 API key 三类模型通道，并带自动故障切换。另有 Electron 桌面应用 Cowork（独立分发）、`buddy server` 组成的对等 fleet、并行子代理与 propose-only 默认的自我改进层。需要 Node.js ≥ 22.23.4；许可为 Business Source License 1.1。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 64 个 LLM 提供方，其中 30 个免费或本地 $0，带自动故障切换
-- 对等 fleet：节点间 peer.chat 会话与经三道门控的远程只读工具调用
-- 自改进循环（lessons/tools/skills/strategies），提案默认 propose-only 且实证门控
-- 多模型 council 评分机制，judge 拒绝猜测
+- 64 家 LLM 接入，其中 30 家免费或本地 $0，带自动故障切换
+- 本地推理经 Ollama，或复用已有 ChatGPT 订阅免 API key 登录
+- 220+ 工具、`/batch` 并行子代理与 `buddy loop` 验证闭环
+- Peer-to-peer fleet：对等节点互相观察事件并调用对方模型（远程工具只读）
 
 ## 适用场景
 
-- 让 AI 在终端完成从规划到测试通过的任务循环
-- 用本地 Ollama 模型在无 API 账单下进行编码辅助
-- 多台机器组成 fleet 共享事件与模型调用
-- 从 Claude Code 插件调用本工具的 MCP 只读服务器
+- 让 agent 在本地仓库完成修测试、写代码等任务并用测试命令验证
+- 在无 API 账单的本地模型上运行终端编码助手
+- 多台机器组成 fleet 互相调用模型与只读工具
+- 在 Claude Code / Codex 中安装插件驱动 buddy
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **A local-first AI coding agent that can also run as a fleet, a desktop app, and a companion.**
-> L129: Code Buddy combines a terminal coding agent with cloud, gateway and local model routing,
-> L136: - **A multi-AI fleet hub.** Peers running `buddy server` observe each other's events and call each
+> L135: Code Buddy combines a terminal coding agent with cloud, gateway and local model routing,
+> L149: - **Cowork, a desktop GUI.** An Electron app with a visual workflow runner, a media library and a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f1b0d5ae6cbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `345da42548b0` · [字段定义](../../DATASET.md)*

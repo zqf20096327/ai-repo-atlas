@@ -2,9 +2,9 @@
 
 ⭐ 81 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/frink/) · 个人维护
 
-**纯 Rust 编写的 GGUF 本地推理引擎，供开发者运行大模型**
+**纯 Rust 的 GGUF 推理引擎，支持 CPU/Metal/CUDA 本地运行**
 
-以 Rust 实现加载器、内核、注意力与专家路由的 GGUF 推理引擎，覆盖 CPU、Apple Metal 与 CUDA 后端，不依赖 C/C++ 引擎。支持 120 种稠密与 MoE 架构、多种量化格式，提供 CLI 与兼容 OpenAI/Anthropic/Responses API 的服务器，含投机解码、连续批处理、前缀共享及 download/quantize/imatrix 等工具子命令。命令与参数与 llama.cpp 一致，并以逐 logit 对比校验一致性。预装二进制覆盖 macOS arm64 与 Linux x86_64，其他后端需自行编译。
+用 Rust 从加载器、内核到注意力与专家路由完整实现的 GGUF 推理引擎，可命令行运行模型或以 OpenAI/Anthropic/Responses 兼容 API 提供服务。支持 121 种稠密与 MoE 架构（对照参考实现做 logit 校验）、多种量化类型、投机解码、连续批处理与前缀共享；附带下载、量化、imatrix、切分与基准等工具，并提供 Rust 库 frink-inference。预编译包覆盖 macOS arm64 与 Linux x86_64，其他后端经 Cargo 按特性编译。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 120 种稠密与 MoE 架构，逐 logit 与参考实现对比验证
-- 服务器提供 OpenAI/Anthropic/Responses API、工具调用、JSON schema、GBNF、嵌入与重排序
-- 投机解码：draft 模型、MTP 头或无第二模型的 n-gram 方案
-- 提供 frink-inference Rust 库供程序嵌入
+- 纯 Rust 实现的 GGUF 推理引擎，无 C/C++ 底层引擎
+- 支持 K-quants、IQ、MXFP4、F16/BF16 量化，权重内存映射保持量化态
+- 服务器提供 OpenAI/Anthropic/Responses API、工具调用、JSON schema/GBNF 输出、嵌入与重排
+- 投机解码支持 draft 模型、DFlash/DSpark/EAGLE-3、MTP 头与 n-gram
 
 ## 适用场景
 
-- 在 Mac（Metal）或本地 CPU/CUDA 机器上运行 GGUF 模型
-- 部署 OpenAI 兼容的本地推理服务器供编码 agent 接入
-- 量化模型并检查与参考实现的输出一致性
+- 在本地 CPU/Mac/NVIDIA GPU 上运行 GGUF 模型
+- 本地起 OpenAI 兼容服务给编码 agent 使用
+- 批量量化与切分 GGUF 模型文件
+- 在 Rust 程序中嵌入流式文本生成
 
 ## 场景标签
 
@@ -38,7 +39,6 @@
 ## 证据(README 行号)
 
 > L21: Frink runs GGUF language models from the command line or behind an
-> L24: Commands and flags are the same as in llama.cpp, the reference it is
 > L32: - **Server.** OpenAI, Anthropic and Responses APIs, tool calls, JSON
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `792dca33e25b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1d3f3b5427f8` · [字段定义](../../DATASET.md)*

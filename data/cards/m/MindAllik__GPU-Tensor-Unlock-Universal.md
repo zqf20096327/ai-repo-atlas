@@ -1,16 +1,16 @@
 # MindAllik/GPU-Tensor-Unlock-Universal
 
-⭐ 60 · C · GPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/MindAllik/GPU-Tensor-Unlock-Universal) · 个人维护 · 中文 README
+⭐ 60 · C · GPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/MindAllik/GPU-Tensor-Unlock-Universal) · 个人维护
 
-**为 RTX 20/30/40 系显卡解锁 Tensor Core 全速率的驱动前工具**
+**解锁消费级 RTX GPU 半速率 FP16/BF16/TF32 张量核心的工具**
 
-针对消费级 GeForce RTX 显卡出厂固件将 FMLA32（FP16/BF16/TF32→FP32 累加）设为半速率的限制，提供在操作系统驱动绑定前以易失寄存器方式恢复 2.00x 吞吐的工具链：Windows 经 UEFI USB 预启动路径，Linux 经 gpu_unlock.ko 内核模块。提供 Win/Linux 桌面控制台、多源硬件自动检测与配置锁定、VBIOS 预检校验、内置 CUDA PTX JIT 基准（前后基线对比）以及离线自测套件。不写入 SPI flash，重启冷关机后失效。
+在操作系统驱动绑定前通过易失性寄存器移除 VBIOS 的 FMLA32 半速率限制（不写入 SPI flash），覆盖 Ada/Ampere/Turing 三代 GeForce 卡。Windows 路径经 UI 编译板卡匹配的 BOOTX64.EFI 并以 FAT32 USB 或内置磁盘启动执行；Linux 路径经 DKMS 构建 gpu_unlock.ko 并在早期启动或以 modprobe 热加载。内置硬件自动识别与 PCI ID 锁定、VBIOS ROM 预校验、CUDA PTX JIT 基准对比，以及离线自测试套件。效果持续到下一次冷断电。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Windows UEFI USB 与 Linux DKMS 内核模块两条解锁路径
-- NVML/CUDA Driver API/PCI 多源硬件自动检测与配置锁定
-- 内置 7 种 PTX kernel 基准，保存解锁前后基线对比
-- 英文/俄文/中文/印地文多语言 UI 与 Markdown 诊断报告导出
+- Windows UEFI 预启动与 Linux 内核模块双路径解锁，不改写 VBIOS ROM
+- NVML/CUDA Driver API/PCI 枚举三源交叉验证硬件并锁定芯片配置
+- 内置 7 个 PTX 内核的 BEFORE/AFTER 基准对比（runtime 随机输入）
+- 提供 Ada/Ampere/Turing 各自的 payload 链与多 GPU 链式解锁
 
 ## 适用场景
 
-- 在本地跑 ComfyUI/推理负载前解除显卡 FP16→FP32 半速率限制
-- 用内置基准验证解锁后的 Tensor Core 吞吐变化
-- 在 Linux 上对未绑定的副卡热加载 gpu_unlock.ko 无需重启
+- 在 RTX 4090/4070 Ti/3090/2080 Ti 上跑本地推理或训练前恢复完整 FMLA32 吞吐
+- 解锁后用内置 PTX 基准对比 STOCK 与 UNLOCKED 的 TFLOP/s
+- 多卡环境下对未绑定驱动的副卡热加载解锁
 
 ## 场景标签
 
- · 领域:GPU 硬件工具/AI 基础设施加速
+ · 领域:GPU 硬件/系统工具
 
 ## 证据(README 行号)
 
-> L5: **Pre-driver `FMLA32` Tensor Core unlocker and PTX benchmark console for GeForce RTX 40-series (Ada Lovelace), RTX 3
-> L38: 4. **Integrated CUDA PTX JIT Benchmark (`tensor_benchmark.py`)**
+> L9: **GPU-Tensor-Unlock-Universal** removes this limit in volatile GPU registers before the operating system display dri
+> L25:  - **Linux (`./Linux_Launch_UI.sh`)**: Builds and verifies the pinned `610.43.03` firmware assets, stages `gpu_unlo
+> L63: 3. In Section `[02]`, verify that `linux-headers`, `dkms` + C compiler (`gcc`/`clang`), and `zstd` are installed (o
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `12b96ccc29d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `75ed7d94971f` · [字段定义](../../DATASET.md)*

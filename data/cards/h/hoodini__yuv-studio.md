@@ -2,9 +2,9 @@
 
 ⭐ 106 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/hoodini/yuv-studio) · [官网](https://yuv.ai) · 个人维护
 
-**浏览器视频编辑器，AI agent 可经 128 个 MCP 工具实时驱动剪辑**
+**浏览器视频编辑器，AI agent 可通过 MCP 工具直接驱动剪辑**
 
-运行于本机 127.0.0.1 的浏览器视频编辑器，提供剪切、字幕（希伯来语+英语）、配音、竖屏重排、背景移除、模板、品牌套件与 MP4 导出等剪辑功能；同一套操作同时暴露为 REST API 与 128 个 MCP 工具，Claude Code、Codex、Cursor 等 agent 可实时驱动编辑器完成剪辑并逐项撤销。字幕可在本地用 faster-whisper 转写，或填入云端 key。本机运行的编辑器与全部 MCP 工具免费，AGPL-3.0，托管版另行收费。
+一个在浏览器本地运行的开源视频编辑器，提供剪辑、希伯来语/英语字幕、配音、竖屏重构图、背景移除与导出等功能。核心机制是把编辑器操作同时暴露为 REST API 与 140 个 MCP 工具，使 Claude Code、Codex、Cursor 等 agent 可以远程驱动编辑并实时看到时间线更新；也可用编辑器内置 AI 聊天（自带模型 key 或 Ollama/LM Studio 本地模型）。本地运行在 127.0.0.1，AGPL-3.0 许可，云端托管版本另行收费。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 128 个 MCP 工具与 REST API 覆盖与编辑器界面相同的操作
-- 本地 faster-whisper 转写生成希伯来语/英语逐词高亮字幕
-- 自动剪除静音与填充词、竖屏人脸跟随重排、本机 GPU 背景移除
-- 内置 AI 聊天可接 Claude/OpenAI/Groq 等 key 或本地 Ollama/LM Studio
+- 140 个 MCP 工具与 REST API 覆盖编辑器全部操作
+- 支持 Claude Code、Codex、Cursor、VS Code、Gemini CLI 等 agent 接入
+- 本地转写（faster-whisper）或云端 key 生成希伯来语/英语字幕
+- 本地功能全部免费（AGPL-3.0），仅云服务收费
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 按指令剪辑并导出短视频
-- 为长视频自动生成 Reels/Shorts 切片与希伯来语字幕
-- 长访谈的文字级剪辑：选中转写词句即剪切对应画面
-- 多客户品牌套件下的批量短视频制作与发布排队
+- 用自然语言让 agent 完成剪辑、加字幕、导出成片
+- 为长视频自动生成 Reels/Shorts/ TikTok 片段
+- 希伯来语内容的字幕与从右到左排版处理
 
 ## 场景标签
 
-`语音识别` `视频生成` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: Edit in the browser on your own machine. Or tell Claude, Codex or Cursor what you want, and watch it cut, caption an
-> L25: YUV.AI Studio makes **every edit an API call**. The same operations sit behind the editor, a REST API and 128 MCP t
-> L28: - **Agent-native.** Not a chat bolted onto an editor: the editor *is* the API.
+> L5: ### The open-source video editor your AI agent can drive.
+> L25: YUV.AI Studio makes **every edit an API call**. The same operations sit behind the editor, a REST API and 140 MCP t
+> L89: |🔌 **MCP + REST**|140 MCP tools and a REST API over the same operations. Claude Code, Claude Desktop, Codex, Cursor
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `7ef4340f0a04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `845849f9c056` · [字段定义](../../DATASET.md)*

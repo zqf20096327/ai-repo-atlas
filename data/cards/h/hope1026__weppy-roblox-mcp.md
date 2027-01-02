@@ -2,9 +2,9 @@
 
 ⭐ 102 · PowerShell · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
 
-**Roblox Studio 的 MCP 服务器与插件：让 AI 代理直接操控 Studio**
+**连接 AI agent 与 Roblox Studio 的 MCP 服务器与插件**
 
-由 MCP Server 与 Roblox Studio 插件两部分组成：MCP 服务器把外部 AI 代理接入 Studio，AI 可直接创建和修改实例、脚本、属性、地形、光照、资产、音频与动画，变更即时反映在 Studio 与仪表盘；支持最多五个 Studio 窗口按 Studio ID 路由的多 Place 协作、通过 Roblox Open Cloud 上传生成图像并应用到 Place、项目本地镜像与双向同步、自动化试玩测试。提供一条式安装脚本自动注册到支持的 AI 客户端，任意 MCP 兼容客户端也可手动配置。要求 Node.js 22+、Roblox Studio、Windows 10+ 或 macOS 12+；部分功能（Pro）为付费层级。
+包含 MCP Server 与 Roblox Studio 插件两部分：MCP Server 将 AI agent 接入 Studio 插件，使 AI 直接创建和修改 Studio 内的实例、脚本、属性、地形、光照、资源、音频与动画，变更即时反映在 Studio 与仪表盘。支持最多五个 Studio 窗口按 Studio ID 路由多 Place 协作；资源流程覆盖图像生成、本地资产库保存、经 Roblox Open Cloud 上传并应用返回的 URI。提供 Pro 功能层（碰撞组检查、上传作业审核、资产版本历史等），需 Node.js 22+、Roblox Studio、Windows 10+ 或 macOS 12+。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- AI 通过 MCP 直接在 Studio 中创建/修改脚本、实例、地形、光照、资产
-- 最多五个 Studio 窗口按 Studio ID 路由的多 Place 协作
-- 生成图像经 Roblox Open Cloud 上传并应用到 Studio 属性
-- 项目本地镜像双向同步与仪表盘连接状态可视化
+- MCP Server 使 AI agent 直接读写 Studio 内实例、脚本、地形、光照等
+- 最多五个 Studio 窗口接入同一 MCP 服务器，按 Studio ID 路由请求
+- 图像资产生成→本地资产库→Open Cloud 上传→应用到 Studio 属性的完整流程
+- 双向同步：每个 Studio 脚本对应一个可编辑本地文件，支持变更审查
 
 ## 适用场景
 
-- 用 Claude Code 或 Cursor 以自然语言在 Studio 中搭建地图与玩法
-- 多个 Place（大厅/商店/教程）一次性批量更新
-- 生成图标/贴图并直接上传应用到游戏内
-- 让 AI 读取完整项目上下文后再改动并人工审核
+- 用自然语言让 AI 在 Roblox Studio 中搭建场景、地形与脚本
+- 多 Place 项目（大厅/商店/教程）跨窗口批量修改
+- 生成图标或贴图并自动上传应用到 Studio
+- 保持游戏脚本与本地文件双向同步供 AI 使用完整项目上下文
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `图像生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `79ba10c2b192` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `967e0dbef129` · [字段定义](../../DATASET.md)*

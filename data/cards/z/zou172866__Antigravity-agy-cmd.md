@@ -2,9 +2,9 @@
 
 ⭐ 105 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
-**为 Google Antigravity IDE 提供工程规则与智能体自动路由的插件**
+**为 Antigravity 桌面端/IDE 提供工程规则注入与多智能体路由的插件**
 
-面向 Google Antigravity 桌面端/IDE 的 Node.js 20+ 插件：通过单一 SessionStart hook 注入 6 个默认关闭、可在右侧 Sidecar 面板实时切换的工程开关，包括修复前复现、防膨胀守卫、先确认需求、外部跨模型评审（auto/codex/claude/orca/custom）、计划批准后派发轻量模型执行、以及最终回复通俗化。提供 PowerShell/bash 一行式安装脚本与带 SHA-256 校验的离线 ZIP，自更新强制 Ed25519 签名与摘要验证并支持原子回滚。v5 移除了 per-tool 钩子与 transcript 扫描，不做 per-tool 硬阻断或 Stop 自动重试。
+面向 Google Antigravity 桌面端/IDE 的 Node.js 20+ 插件，通过单一 SessionStart 钩子注入工程规则并提供右侧 Sidecar 面板管理 7 个默认关闭的可选开关：修复前复现、防膨胀守卫、先确认需求、自动 git worktree 隔离、外部跨模型协作评审、计划批准后派工轻量模型、最终回复通俗化。更新走 Ed25519 签名与 SHA-256 校验，失败时原子回滚；提供 PowerShell/Shell 一行安装脚本与离线 ZIP 包，面板内或 CLI 均可升级。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 6 个默认关闭的工程开关，可在 Sidecar 面板实时切换
-- 跨模型评审支持 auto/codex/claude/orca/custom 选项
-- Ed25519 签名与 SHA-256 摘要验证的自更新与原子回滚
-- 单一 SessionStart hook，开关全关时零 token 开销
+- 7 个默认关闭的工程开关，在 Sidecar 面板实时切换，全关时零 token 开销
+- 外部跨模型协作评审，支持 codex/auto/orca/custom 通道并兼容旧 claude 配置
+- Ed25519+SHA-256 签名校验的自更新，含原子回滚
+- 单一 SessionStart 钩子，无逐工具热路径钩子与 transcript 扫描
 
 ## 适用场景
 
-- 让 Antigravity 智能体在改代码前先复现问题、确认需求
-- 计划批准后用轻量模型执行、主会话做验证
-- 对草稿计划引入外部模型评审
+- 给 Antigravity 内置智能体加一套可开关的工程约束规则
+- 在批准计划后将轻量执行任务路由给内置轻量模型
+- 需要隔离 worktree 并留存验证证据后再合并的代码修改流程
+- 接入 Codex 等外部编码智能体做只读评审与协作调试
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: **Minimalist engineering-rule & auto-router plugin for Google Antigravity Desktop / IDE (v5 · pure Node.js 20+)**
-> L17: - **6 opt-in engineering switches**: all default-off, toggled live in the right-hand Sidecar panel (`sidecar://agy-
-> L46: 4. **External Cross-Model Review**. Request feedback on the draft plan and during verification. Reviewers can run i
+> L17: - **7 opt-in engineering switches**: all default-off, toggled live in the right-hand Sidecar panel (`sidecar://agy-
+> L47: 5. **External Cross-Model Collaboration & Review**: read-only draft review, isolated pre-fix reproduction and post-
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `8fb23eb892e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fe429da19b7d` · [字段定义](../../DATASET.md)*

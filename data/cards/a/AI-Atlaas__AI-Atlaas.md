@@ -2,9 +2,9 @@
 
 ⭐ 60 · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/AI-Atlaas/AI-Atlaas) · [官网](https://ai.atlaas.net) · 个人维护
 
-**面向大众的网上 AI 工具分类目录清单**
+**面向全网用户的 AI 工具目录清单（免费与付费）**
 
-一个汇总网上可用 AI 工具的目录仓库，按 Assistance & Chat、Productivity、Text to Speech、Audio Generation、Design & Creativity 等类别组织，收录免费与付费工具，每条附一句话描述与跳转链接。覆盖对话助手、语音合成、图像生成等门类；条目来自官方介绍或简要描述，部分标注免费/付费与平台信息。定位为浏览与查找工具的清单，本身不提供工具功能。
+以目录形式收录网页上可用的 AI 工具，条目分为 Assistance & Chat、Productivity、Text to Speech、Audio Generation、Design & Creativity（含 Image Generator、UI & UX 子类）等类别，每条附一句第三方工具的简介与链接。收录对象既有闭源商业服务也有开源项目。README 本身不含安装与运行说明，仅为清单聚合，目录部分标注为 38 行。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按类别组织的 AI 工具目录，含免费与付费工具
-- 覆盖对话、生产力、语音合成、音频生成、设计等领域
-- 每条工具附一句描述与链接
+- 按用途分类的 AI 工具目录（对话、生产力、语音、图像等）
+- 同时收录免费与付费工具（L4）
+- 每个条目附一段工具简介
 
 ## 适用场景
 
-- 想找某类 AI 工具时按目录浏览候选
-- 了解各领域有哪些主流 AI 工具
-- 对比查找免费与付费的替代工具
+- 想按类别浏览网上有哪些 AI 工具可选
+- 为某类需求（如 TTS、图像生成）寻找候选工具
+- 收集免费与付费 AI 服务的入口链接
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 ## 证据(README 行号)
 
 > L4: This is an atlas of AI tools that are available on the web. This directory contains both free and paid tools.
-> L6: ## Category
 > L10: ## List of Tools
+> L6: ## Category
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `48a1c851a1ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `8bc45fae6880` · [字段定义](../../DATASET.md)*

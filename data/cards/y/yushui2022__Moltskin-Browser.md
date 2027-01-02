@@ -2,9 +2,9 @@
 
 ⭐ 3,343 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://moltskin.org/zh/) · 个人维护 · 中文 README
 
-**面向多账号与 AI Agent 的开源反检测指纹浏览器**
+**给多账号运营者与 AI agent 的本地反指纹隔离浏览器**
 
-基于补丁版 Chromium 159 的本地优先反检测指纹浏览器，MIT 许可。每个窗口运行在独立 profile 目录，拥有各自的 OS/GPU/字体/Canvas 等指纹、Cookie 与代理；提供代理池与前置代理链、批量操作、加密凭据 Vault、多窗口同步与 Excel/CSV/AdsPower 导入迁移。内置本地 FastAPI 守护进程（127.0.0.1），提供 CLI、MCP Server（75 个工具）与 Python/Node SDK，可将隔离 profile 交给 Claude Code、Codex、Cursor、Playwright 等 Agent 使用。三平台提供安装包，也可单独下载内核二进制。
+基于补丁版 Chromium 159 的本地优先开源反指纹浏览器：每个窗口以独立 profile 目录运行，各自携带一致的硬件/OS 指纹、cookie 与代理，支持 SOCKS5/HTTP(S) 代理池、前置代理链与 IP 轮换，以及批量操作、加密凭据 Vault 和多窗口同步。同时面向 AI agent 场景：提供 moltskin-mcp MCP 服务器（75 个工具）、CLI、Python/Node SDK，可将 Antigravity、Claude Code、Codex、Playwright 等接入隔离 profile；内置 FastAPI 本地守护进程，无云端账号。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 10 个 C++ 补丁实现每窗口指纹隔离（43/43 原生能力探测）
-- 代理池支持 SOCKS5/HTTP、Clash YAML、动态 IP 轮换与地理对齐
-- moltskin-mcp 提供 75 个 MCP 工具，含页面控制与社交排程
-- 提供独立 Chromium 内核二进制，可经 --moltskin-* 参数接入 Playwright/Puppeteer
+- 每窗口独立指纹/cookie/代理的 profile 隔离，10 个 C++ 补丁
+- MCP 服务器提供 75 个浏览器操作工具（页面控制、cookie、代理、社媒排程等）
+- 代理池解析支持 Clash YAML、curl 命令、端口段，含出口 IP 去重与时区/语言对齐
+- mit 提供 pip/npm SDK，3 行代码接入 Playwright/browser-use/Stagehand via CDP
 
 ## 适用场景
 
-- 管理多个账号的隔离浏览器环境与代理
-- 给 Claude Code/Codex 等 Agent 分配指纹隔离的浏览器 profile
-- 从 AdsPower/BitBrowser 迁移现有多账号配置
-- 通过 MCP 工具自动化网页操作与内容发布排程
+- 多账号运营中为每个环境分配独立指纹与代理
+- 让 Claude Code/Codex 等 agent 在隔离浏览器 profile 中执行自动化任务
+- 从 AdsPower/BitBrowser 批量迁移账号数据
+- 用 SDK 通过 CDP 驱动隔离浏览器做页面抓取/操作
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L28: **Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`.
-> L40: - **Built-In & External AI Control**: Multi-provider API switcher (`Import API-Key`) and Side Agent with human-appr
-> L41: - **100% Local-First & Permanently Free**: FastAPI local daemon on `127.0.0.1` (`23 Modular APIRouters`) backed by 
+> L36: - **C++ Kernel Fingerprint Isolation**: Built on Chromium `159.0.8154.113` with 10 orthogonal C++ patches (`43/43` 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2a31dda7702a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `58454634c096` · [字段定义](../../DATASET.md)*

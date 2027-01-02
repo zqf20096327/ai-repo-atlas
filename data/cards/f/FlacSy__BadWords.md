@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/FlacSy/BadWords) · [官网](https://badwords.flacsy.dev) · 个人维护
 
-**多语言脏话过滤库（Rust 核心，Python/JS/Rust），可选 ML 毒性评分**
+**给内容审核场景提供多语言脏话过滤与毒性评分的库**
 
-面向开发者的内容审核库：先对文本做规范化（NFKC、大小写折叠、同形字符、西里尔/拉丁转写），再在覆盖 25 种语言、20330 条词目的词典中查找，支持模糊匹配、短语匹配、子串匹配及 leetspeak/重复字符等规避手段检测。核心引擎用 Rust 编写，Python 经 PyO3 绑定并在每次调用时释放 GIL，JavaScript 经 WebAssembly，Rust 项目可直接依赖 crate。可选 ML 模式通过 ONNX Runtime 运行 INT8 量化的 XLM-RoBERTa，输出七个毒性维度概率，并提供规则优先、模型其次的 HybridFilter。各检测项默认关闭以控制误报。
+以 Rust 为核心的多语言亵渎过滤引擎，通过 PyO3 提供 Python 绑定、通过 WebAssembly 提供 JavaScript/TypeScript 绑定，Rust 项目可直接依赖核心 crate。先做文本规范化（NFKC、大小写折叠、同形字、西里尔/拉丁转写）再在 26 种语言、20356 条词典中查找，支持可选的模糊、短语与子串匹配及混淆规避检测。附带可选的 XLM-RoBERTa INT8 ONNX 毒性模型，输出 7 个维度的多标签概率，并提供 HybridFilter 将规则与模型串联。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 规范化后查词典：25 语言 20330 词条，含同形字符与混合脚本处理
-- Rust 核心 + PyO3（GIL 释放）+ WebAssembly 三端绑定共享同一词表
-- 可选 ONNX XLM-RoBERTa（INT8）输出七个毒性维度概率
-- 逐项可开关的规避检测（leetspeak/重复折叠/子串/模糊匹配）附误报率测量表
+- Rust 引擎 + PyO3/WASM 双绑定，批量调用释放 GIL
+- 26 种语言 20356 条词典与规范化规避检测（混淆字、变体拼写）
+- 可选 XLM-RoBERTa INT8 ONNX 模型输出 7 维毒性概率，无需 torch
+- 规则与模型组合的 HybridFilter 与各检测器的误报率/基准数据
 
 ## 适用场景
 
-- 在用户生成内容管道中检测并打码脏话
-- 对评论做多维度毒性评分（侮辱/威胁/身份攻击等）
-- 对抗用 Unicode 变体、leetspeak 等手段绕过的规避行为
+- 用户生成内容发布前过滤脏话并自动打码
+- 评论/弹幕系统做多维度毒性评分（侮辱、威胁、身份攻击等）
+- 按语言加载词典并自定义敏感词与白名单
 
 ## 场景标签
 
- · 领域:NLP/内容审核
+ · 领域:内容审核/NLP
 
 ## 证据(README 行号)
 
-> L35: `BadWords` cleans up user-generated content. Unlike plain keyword matching it normalizes text first — NFKC, case fo
+> L3: **High-performance profanity filter for Python, Rust, and JavaScript (WebAssembly)
 > L214: The optional model is XLM-RoBERTa, INT8-quantized, run through ONNX Runtime —
+> L242: The rules answer "is this word in the dictionary". The model answers "how
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `a9668e1ad1e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `59f37d900136` · [字段定义](../../DATASET.md)*

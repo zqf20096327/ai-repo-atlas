@@ -2,9 +2,9 @@
 
 ⭐ 64 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Fangyuan025/Chaty) · [官网](https://chaty.ca) · 个人维护 · 中文 README
 
-**本地开源模型桌面应用：聊天、编程Agent、图像音乐生成全在一个窗口**
+**本地开源模型的私有桌面应用：聊天、编码代理、图像/音乐生成**
 
-一款运行在 macOS/Windows/Linux 的桌面应用，把磁盘上的开源模型组织进六个功能：聊天、编码 Agent、图像工作室、音乐工作室、本地文档问答与语音对话。模型经 llama.cpp（GGUF，Metal/Vulkan）或 Apple Silicon 上的 MLX 运行，图像走 stable-diffusion.cpp，音乐走 audio.cpp，内置模型商店可搜索 Hugging Face。编码 Agent 针对小模型的工具调用格式、编辑校验与缓存复用做了适配。无账号、无云、无遥测，MIT 许可，提供 Release 安装包。
+一个运行在用户自己电脑上的桌面应用，整合六类功能：聊天、面向小模型设计的编码代理、文生图与文生音乐工作室、基于本地文档的问答检索，以及语音对话。模型推理在本地完成：GGUF 走 llama.cpp（Metal/Vulkan），Apple Silicon 上原生支持 MLX，图像用 stable-diffusion.cpp，音乐用 audio.cpp。应用内搜索并下载 Hugging Face 模型，无需账号、云服务或 API key，无遥测。提供 macOS（Apple Silicon）、Windows 10/11、Linux（AppImage）下载。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 六个功能共用同一批本地模型：聊天、编码 Agent、图像、音乐、文档问答、语音
-- GGUF 走 llama.cpp（Metal/Vulkan），Apple Silicon 上原生支持 MLX
-- 编码 Agent 按各模型训练时的格式处理工具调用，编辑边写边校验
-- MCP 服务器、Markdown 技能与浏览器驱动等可扩展工具
+- 面向小模型的编码代理：按模型各自训练格式处理工具调用，边写边校验编辑
+- GGUF（llama.cpp）与 MLX 双引擎，应用内搜索下载 Hugging Face 模型
+- 本地文档索引与引用式问答，支持 Deep Research 报告与双人播客生成
+- Live 语音模式：Whisper 语音识别、本地语音朗读，CPU 运行语音
 
 ## 适用场景
 
-- 在笔记本上离线运行开源模型聊天和写代码
-- 本地生成图片和音乐并管理自己的模型文件
-- 用本地模型索引和检索自己的 PDF/文档并引用出处
-- 免开服务器、无 API key 地搭建语音对话
+- 在笔记本上离线使用本地开源模型聊天和写代码
+- 本地生成图片和音乐并保留完整生成参数
+- 对本地 PDF/Word/幻灯片等文档做引用式问答
+- 无需云端、无账号的私有 AI 工作环境
 
 ## 场景标签
 
-`编码 Agent` `图像生成` `文档问答` `语音 Agent` · 领域:编码与开发
+`编码 Agent` `图像生成` `文档问答` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: Chat, a coding agent, image and music studios, answers from your own documents, and a voice to talk to —
-> L19:  macOS (Apple Silicon) · Windows 10/11 · Linux (AppImage) — GGUF on llama.cpp, MLX natively on Apple Silicon, text-
-> L29: - **GGUF and MLX, both native.** llama.cpp on Metal or Vulkan on every platform, MLX on Apple Silicon, and a model 
+> L27: - **One app, six jobs.** Chat, a coding agent, an image studio, a music studio, answers from your own documents, an
+> L50: A coding agent for the model you can actually run. Switch to **Code**, open a folder, describe the task. The agent 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `625429634ca9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `c3c9f5e16c41` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/velo4705/awesome-free-byok-models) · 个人维护
 
-**无需信用卡的免费 BYOK LLM API 清单**
+**给开发者整理无需信用卡的免费 BYOK LLM API 清单**
 
-以 Awesome 清单形式维护的免费文本生成 LLM API 目录：收录具有自续期免费额度、注册不需信用卡的 API 提供商，按配额、上下文长度、首 token 延迟制表，并用 scripts/verify.py 做在线核验并标注验证日期。面向开发者，用于将免费 API key 接入编码工具或自建项目。收录范围排除图像生成、试用后付费、需证件验证及逆向访问的通道，并声明了移除政策。
+一个 Awesome 清单，收录当前提供免费且自动补充额度的文本生成 LLM API 服务。收录标准：注册无需信用卡/账单信息、额度自动重置、可通过 OpenAI 兼容或原生端点标准 API 调用；排除图像生成、试用期后收费、需逆向访问的服务。每个供应商条目列出免费额度、Base URL、验证日期、免费模型清单（含上下文大小与延迟），数据来自供应商文档及 scripts/verify.py 实测，并声明免费额度变动时的移除政策。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按配额/上下文/延迟制表对比 41 个自续期免费提供商
-- 经 scripts/verify.py 在线核验并标注验证日期
-- 明确收录范围与免费层失效时的移除政策
-- 每个提供商给出 Base URL 与免费模型列表
+- 按免费额度、上下文、延迟实测整理供应商推荐表
+- 每个供应商标注验证日期、免费额度与 OpenAI 兼容 Base URL
+- 明确的收录范围与移除政策，免费额度失效即移除
+- 附 scripts/verify.py 用于配额与延迟的实机核验
 
 ## 适用场景
 
-- 为零成本的编码助手或自建项目找可用的免费 LLM API
-- 某免费层触发限流时快速切换到备用提供商
-- 注册前了解哪些 API 提供商不需信用卡与账单信息
+- 为编程工具或自建项目寻找免信用卡的免费 LLM API
+- 免费额度触发限流时切换备用供应商
+- 对比各供应商免费层的配额、上下文长度与延迟
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L9: Text‑generation LLM API models that are currently available as free and self‑replenishing from their API providers, 
 > L19: **Scope:** Text-generation LLM API models with a *currently available, self-replenishing free tier* -- without requ
+> L31: Providers offering the strongest verified free tiers across different trade-offs, tabulated based on quota, context
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8c0adc1e06da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `922c31a7c3af` · [字段定义](../../DATASET.md)*

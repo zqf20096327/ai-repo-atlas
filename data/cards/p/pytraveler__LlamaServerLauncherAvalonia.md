@@ -2,9 +2,9 @@
 
 ⭐ 91 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/pytraveler/LlamaServerLauncherAvalonia) · 个人维护
 
-**跨平台桌面工具：图形化管理 llama.cpp llama-server 实例**
+**跨平台桌面应用：图形化管理 llama.cpp llama-server 实例**
 
-基于 Avalonia UI 与 .NET 10 的桌面应用，用于启动和管理 llama.cpp llama-server 实例：提供启动配置（模型路径、HuggingFace 下载、网络/API Key）、模型与生成参数的图形化设置、基于 GGUF 元数据的显存占用估算与可行性提示、多实例并行管理与实时推理统计、基准测试运行与对比，以及为模型附加 MCP 服务器调用外部工具。通过解析 `llama-server --help` 自动检测当前构建支持的参数，内置帮助可离线使用。支持 Windows、Linux、macOS。
+基于 Avalonia UI 与 .NET 10 构建的桌面程序，用于启动和管理 llama.cpp 的 llama-server 实例：提供启动配置档案、llama.cpp 构建更新、HuggingFace 模型下载、基于 GGUF 元数据的显存占用估算与多实例管理。内置基准测试与自动参数优化器，按生成速度、吞吐或最小显存等目标试跑参数组合。通过解析 `llama-server --help` 检测当前二进制支持的参数，支持 Windows、Linux、macOS。使用本产品需自备 llama-server 二进制（可从应用内下载）与 .NET 10 运行环境。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 图形化配置并启动多个 llama-server 实例，支持启动/停止/自动重启/托盘控制
-- 读取 GGUF 元数据与张量表，给出 VRAM 占用分解与启动前适配判定
-- 从 HuggingFace 搜索并下载 .gguf 模型，支持断点续传与门控仓库 token
-- 基准测试记录 /metrics 与每秒 token 数，支持多运行对比并导出 Markdown
+- 读取 GGUF 元数据与张量表，给出分项显存估算与启动前适配判定
+- 多实例服务器管理：启停/重启/卸载、健康轮询、实时 token/s 统计
+- 基准测试优化器：按目标自动调参（GPU 层数、MoE 布局、缓存类型等）
+- 应用内 HuggingFace 下载器，支持断点续传与门控仓库 token
 
 ## 适用场景
 
-- 本地管理多个 llama-server 实例及其启动配置
-- 下载模型前估算显存占用，判断能否在当前显卡上运行
-- 对不同参数配置做基准测试并对比性能
-- 为本地模型配置 MCP 服务器以调用外部工具
+- 本地运行 llama.cpp 服务器并通过图形界面调整参数
+- 同时管理多个不同模型配置的服务器实例
+- 在下载模型前评估其能否装进当前显存
+- 对本地 LLM 服务做基准测试并对比不同配置的运行结果
 
 ## 场景标签
 
- · 领域:LLM 基础设施/本地推理管理
+ · 领域:本地 LLM 推理运行/桌面工具
 
 ## 证据(README 行号)
 
 > L14: A cross-platform desktop application for launching and managing llama.cpp server instances with an intuitive graphi
 > L16: Built with Avalonia UI and .NET 10.
-> L111: ### Multi-Instance Server Management
+> L25: - **Executable Path** — Select the `llama-server` binary, or download llama.cpp directly from the app
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `688e9f4986fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7bca44d8ff15` · [字段定义](../../DATASET.md)*

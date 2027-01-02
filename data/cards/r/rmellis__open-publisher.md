@@ -2,9 +2,9 @@
 
 ⭐ 57 · JavaScript · GPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/rmellis/open-publisher) · [官网](https://openpublisher.app) · 个人维护
 
-**免费开源的桌面排版工具，替代 Microsoft Publisher**
+**微软 Publisher 的开源替代：桌面排版与 .pub 导入**
 
-GNU GPL v2 授权的 WYSIWYG 桌面排版应用，定位为 Microsoft Publisher 的开源替代。支持从头创建通讯、传单、小册子、名片、海报，并打开编辑 .pub（1995-2021）、PDF、Word 文件；内置 30 种界面语言（含简繁中文与 RTL）、280+ 多层可编辑模板、129 个可变字体、384 DPI 打印与矢量文本 PDF 导出。提供 Windows/macOS/Linux/FreeBSD 安装包、浏览器 PWA，以及面向树莓派等设备的本地自托管方式；桌面包启动需联网加载工作区，100% 离线需克隆仓库本地运行。
+开源（GNU GPL v2）WYSIWYG 桌面排版应用，定位为 Microsoft Publisher 替代品：可从零创建或打开编辑 .pub（1995-2021）、PDF、Word 文件，提供 280+ 多层模板、多栏文本框、文字环绕、母版页、129 个可变字体、300/384 DPI 打印导出与 30 种内置语言界面。内置 AI Studio 支持自然语言生成版式与 FLUX.1 图像，无需注册或 API key。桌面版启动需联网加载工作区，完全离线需克隆仓库本地运行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ GNU GPL v2 授权的 WYSIWYG 桌面排版应用，定位为 Microsoft Publisher 
 
 ## 能力要点
 
-- 打开并编辑 .pub/.docx/PDF/Excel 等格式，.docx 与 PDF 处理 100% 本地离线
-- 内置 AI Studio：自然语言排版、FLUX.1 图像与 SVG 矢量生成，无需注册或 API key
-- 280+ 多层可编辑模板、129 可变字体、214 WordArt 样式与 3,403 透明剪贴画
-- 384 DPI 打印、 booklet imposition、矢量文本与可点击链接 PDF 导出
+- 打开编辑 .pub/.docx/PDF/TIFF 文件，本地处理无上传
+- 280+ 多层可编辑模板与内置 AI Studio（自然语言版式、FLUX.1 图像、SVG）
+- 多栏文本框、Wrap Text、母版页、 spreads 与装订排版
+- 30 种内置语言含简繁中文与全 RTL 支持
 
 ## 适用场景
 
-- 在没有订阅软件的环境下设计传单、小册子和名片
-- 打开和修改旧的 Microsoft Publisher .pub 文件
-- 打印高质量的 384 DPI 印刷品并导出可选择文本的 PDF
-- 在 iPad/Android 平板或浏览器中进行触控排版
+- 从 Publisher 迁移并继续编辑既有 .pub 文件
+- 设计传单、手册、贺卡、海报并按 384 DPI 打印
+- iPad/Android 平板上用触控与手写笔做页面排版
+- 无订阅无广告环境下的文档出版工作流
 
 ## 场景标签
 
- · 领域:桌面出版/设计工具
+ · 领域:桌面出版/办公工具
 
 ## 证据(README 行号)
 
 > L33: Open Publisher is a free, open-source (GNU GPL v2) WYSIWYG desktop publishing application built as a modern alterna
 > L151: |**Free AI Studio & Tablet Touch**|Built-in **AI Studio** (natural-language layouts, FLUX.1 raster images, and SVG
+> L108: > **Online vs. Offline Note:** The prebuilt Windows/Linux/macOS desktop packages use a **hybrid architecture** tha
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d9802913c614` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2f395e993e96` · [字段定义](../../DATASET.md)*

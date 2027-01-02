@@ -2,15 +2,15 @@
 
 ⭐ 78 · Pascal · MIT · 推送 2027-01-01 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护
 
-**Object Pascal 编写的个人 AI agent 框架，面向 Delphi/FPC 用户**
+**Object Pascal 编写的轻量个人 AI Agent 框架（CLI/网关/工具调用）**
 
-以 Delphi Object Pascal 编写、可经 Free Pascal 编译的个人 AI agent：提供命令行助手、工具调用、MCP 集成、HTTP 网关、OpenAI 兼容 API、内嵌 Web UI、定时任务、技能与渠道集成。内置约 26 个 provider 目录（覆盖三大协议族）、fallback 链与可选自动路由，工具含沙盒文件读写、shell 执行、网络搜索/抓取、SQLite BM25+本地向量混合记忆检索、子 agent 扇出等。支持 Docker、FPC make 构建（约 4–5 MB 单二进制）与 Delphi 交叉编译，另提供 DOS/Windows XP 构建。
+以 Delphi Object Pascal / FPC 实现的个人 AI Agent，受 picclaw 启发移植。核心机制包括命令行助手、工具调用（文件读写、shell、搜索、记忆、MCP 桥接）、HTTP 网关、OpenAI 兼容 API、内嵌 Web UI、定时任务、技能系统与渠道集成（Discord/Slack/Teams 等）。提供商目录约 26 项，支持降级链、按模型降级与可选的自动路由。原生二进制约 4–5 MB，除 SQLite 与 OpenSSL 外无运行时依赖；提供 Docker 镜像，并可构建 DOS 与 Windows XP 版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- ~26 个 provider 目录，覆盖 Anthropic/OpenAI/Gemini 三协议族，SSE 流式
-- fallback 链、per-model fallback 与可选离线结构评分 auto-router
-- FTS5 BM25 + 本地 MiniLM 向量的混合记忆/会话检索（embedding 不出主机）
-- 只读工具并行派发、子 agent 扇出（spawn 系列）与 MCP 工具渐进披露
+- 约 26 项 LLM 提供商目录，覆盖 Anthropic/OpenAI/Gemini 三类协议，支持 SSE 流式
+- 内置工具集：沙盒文件操作、shell 执行、6 家搜索源、SQLite FTS5+本地向量混合记忆检索
+- 多智能体：子代理 spawn、advisor 第二模型意见、多代理团队工作流编辑器
+- 支持 Docker 部署及 MS-DOS / Windows XP 构建产物
 
 ## 适用场景
 
-- 在 Delphi/FPC 项目中集成 agent 能力
-- 本地/容器化部署命令行 agent 助手
-- 通过 MCP 与技能扩展 agent 工具集
-- 在 DOS/Windows XP 等旧平台上运行 agent 客户端
+- 在终端里以对话方式让 Agent 读写文件、执行命令、搜索网页
+- 自托管一个带 Web UI 与 OpenAI 兼容 API 的 Agent 网关
+- 为多个 LLM 提供商配置降级链以应对限流
+- 让 Agent 通过 MCP 服务器扩展更多工具
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: PasClaw is an ultra-lightweight personal AI agent written in Delphi Object Pascal. It is a Delphi/FPC port inspired 
 > L65: **LLM providers** — ~26-entry catalog covering Anthropic Messages, OpenAI Chat Completions, Google Gemini `generate
-> L71: **Built-in tools** — exposed to the model on every turn:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `a879303239f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `79567cddb1ab` · [字段定义](../../DATASET.md)*

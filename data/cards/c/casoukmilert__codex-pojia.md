@@ -2,9 +2,9 @@
 
 ⭐ 433 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
 
-**为 Codex/Claude Code/Cursor 用户管理提示词模板的工具**
+**为 Codex/Claude Code 等客户端管理提示词模板开关的桌面工具**
 
-面向 Codex 等 AI 编程客户端的提示词模板管理器，流程为选客户端→选模板→一键开启。内置 Codex 的 9 个入口，接入三套技能包（逆向工程 / 游戏辅助开发 / 漏洞利用工程），支持多客户端切换模板。提供桌面版 desktop.py 与命令行安装器 install.py，源码包含 prompts/、skills/、tests/ 目录。采用 MIT 许可，通过 git clone 获取源码后以 Python 运行。
+面向 Codex / Claude Code 等 AI 编程客户端的提示词模板管理器：用户在桌面窗口选择客户端、选择模板、打开开关，程序将模板写入该客户端的本地指令位置，关闭开关则恢复原内容。内置 Codex 的 13 个入口，含 3 套技能包（逆向工程/游戏辅助开发/漏洞利用工程）与用户模板。提供 desktop.py 图形界面与 install.py 命令行安装器，附带 plugin.json 插件描述、tests/ 回归测试与 third_party/ 来源记录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 Codex / Claude Code / Cursor 多客户端的模板切换
-- 内置 Codex 9 个入口与三套技能包（逆向工程/游戏辅助开发/漏洞利用工程）
-- 提供桌面版 desktop.py 与命令行 install.py 两种使用方式
-- prompts/ · skills/ · tests/ 全套源码开放
+- 三步操作：选客户端 → 选模板 → 开开关
+- Codex 13 个入口（9 原有 + 3 技能包 + 人格婆家）
+- 关闭开关可恢复原内容，切客户端不影响已启用项
+- 桌面图形界面与命令行安装器双入口
 
 ## 适用场景
 
-- 为 Codex 客户端切换不同的提示词模板
-- 在逆向工程、游戏辅助开发、漏洞利用场景安装对应技能包
-- 通过桌面界面或命令行一键启用模板
+- 为 Codex / Claude Code 客户端切换提示词模板
+- 按技能包（逆向工程/游戏辅助/漏洞利用）配置客户端指令
+- 需要可回退地修改客户端本地指令文件
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L16: codex-pojia 是**面向 Codex 等 AI 编程客户端的破甲模板管理器**：选客户端 → 选提示词模板 → 一键开启。内置 Codex 的 9 个入口，并接入三套技能包（逆向工程 / 游戏辅助开发 / 漏洞利用工程）
-> L20: - 多客户端：Codex / Claude Code / Cursor …
+> L16: 面向 Codex / Claude Code 等客户端的破甲模板管理器：在桌面窗口里选客户端 → 选提示词模板 → 打开开关，程序直接写进该客户端自己的本地指令位置；关掉开关恢复原内容。仓库内置 Codex 的 13 个入口——原
+> L23: - desktop.py 图形界面 + install.py 命令行
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `025dfab12609` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c5f3c2afc17a` · [字段定义](../../DATASET.md)*

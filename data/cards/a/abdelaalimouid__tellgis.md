@@ -1,10 +1,10 @@
 # abdelaalimouid/tellgis
 
-⭐ 77 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/abdelaalimouid/tellgis) · [官网](https://abdelaalimouid.github.io/tellgis/) · 个人维护 · 中文 README
+⭐ 77 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/abdelaalimouid/tellgis) · [官网](https://abdelaalimouid.github.io/tellgis/) · 个人维护
 
-**让 AI agent 执行 QGIS 制图工作并检查常见隐性错误的技能**
+**QGIS agent 技能：让 AI agent 做制图并检查静默错误**
 
-一个面向 AI agent（如 Claude Code、Codex）的 QGIS 工作技能：用户用自然语言提出制图请求，agent 调用 QGIS 自带工具完成地图制作，流程为先出计划、经用户批准后执行，最后按 40 类常见错误清单做检查（坐标互换、单位/坐标系、面积统计、制图要素缺失等）并生成报告。卫星影像检查部分可脱离 QGIS 与 AI 独立运行，以 PyPI 包提供 CLI 与 Python 接口。需本机安装 QGIS 3/4 及可在本机执行命令的 agent。
+一个开源技能包（原 qgis-agent），安装到 Claude Code 或 Codex 等可执行命令的 AI agent 中，由 agent 规划并调用 QGIS 自带工具完成制图任务，每步经用户批准，结束后按 40 类已知错误清单检查坐标系、单位、计数、面积等问题并在结果可疑时中止。任务产出带报告的 QGIS 工程。卫星影像检查部分可脱离 QGIS 与 agent 单独以 Python 包运行（Python 3.10+）。需要本机安装 QGIS 3 或 4，浏览器聊天不可用。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个任务结束时按 40 类已知错误清单检查并阻止错误结果
-- 步骤编号并附 QGIS 菜单路径，可手动复现
-- 支持 Sentinel-2/Landsat 影像检查，可脱离 QGIS 与 agent 独立运行
-- 提供 Claude Code 插件与手动解压两种安装方式
+- 内置 40 类地理数据静默错误检查（类号重采样混类、坐标系平均、度数高程等）
+- 每步生成带菜单路径的编号脚本，可人工复现
+- 无需账号即可从开放目录检索并下载 Sentinel-2 影像
+- 影像检查可独立运行：pip install tellgis 后用 tellgis check 检查本地波段文件夹
 
 ## 适用场景
 
-- 用自然语言让 agent 完成 GIS 分析制图并自动核查结果
-- 检查 Sentinel-2/Landsat 波段文件夹的指数计算是否可靠
-- 为现有 QGIS 项目叠加 csv/Excel 数据并统计
+- 用一句自然语言生成植被、坡度、流域等专题地图
+- 检查 Sentinel-2/Landsat 波段文件夹的反射率公式与掩膜设置
+- 给 QGIS 制图流程加一道静默错误校验
+- 将 Excel/CSV 数据与行政区划图层连接制图并核对统计
 
 ## 场景标签
 
- · 领域:地理信息/遥感工具
+ · 领域:地理信息/遥感
 
 ## 证据(README 行号)
 
 > L4: An open source skill that lets AI agents do your QGIS work, and checks the result for the mistakes that never show a
-> L34: You need QGIS 3 or 4, and an AI agent that can run commands on your computer, such as Claude Code or Codex. A chat 
-> L96: 2. **It uses QGIS's own tools.** Each step is a numbered script with the menu path beside it, so you can redo it by
+> L45: ## Install
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `364e7da18479` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `deab2c767f4b` · [字段定义](../../DATASET.md)*

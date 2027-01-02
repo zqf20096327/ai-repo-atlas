@@ -2,9 +2,9 @@
 
 ⭐ 149 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/KazKozDev/book-translator) · 个人维护
 
-**用本地 LLM 翻译整本书的开源桌面应用**
+**本地 LLM 整本书翻译工具：术语表+逐章翻译+校对**
 
-Tolmach 是一个本地运行的 AI 图书翻译应用：用户上传 TXT/EPUB/PDF/DOCX，先扫描全书生成术语表供人工批准，再分块翻译并保持角色名与术语一致；润色模型的每处编辑由独立校验器对照原文检查。通过浏览器界面（Flask，localhost:5001）逐段审阅三栏对照文本，导出 TXT/PDF/EPUB。依赖同机 Ollama 与 Python 3.10+，全书本地翻译需 10–15 小时， scanned PDF 需先 OCR。AGPL-3.0 许可。
+运行在用户自己电脑上的书籍翻译应用，基于 Flask 提供浏览器界面。上传 EPUB/PDF/DOCX/TXT 后按 Prepare→Start→Continue→Review→Download 流程工作：先用 GLiNER 与 BGE-M3 抽取并归并术语生成术语表，再按约 1200 字符的分块结合语境翻译，细化模型提出编辑并由校验器对照原文核查，质量检查含回译 chrF、LaBSE、COMET-Kiwi。支持 11 种语言互译、任务与术语表存于本地 SQLite、断点续翻。依赖 Python 3.11+ 与 Ollama 模型服务，PDF 扫描件需先 OCR，排版与图片在导入时丢失。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Tolmach 是一个本地运行的 AI 图书翻译应用：用户上传 TXT/EPUB/P
 
 ## 能力要点
 
-- 全书扫描生成术语表，跨章节锁定人名、地名与术语
-- 润色编辑经独立校验器对照原文检查，拒绝漏译或删段
-- 源文、初稿、可编辑终稿三栏对照审阅界面
-- 本地 Ollama 模型运行，文本保留在本机（可选 Ollama Cloud）
+- 自动扫描人名/地名/组织生成可审阅术语表，支持跨章复用
+- 草稿与细化译文并排对照的可编辑审校台
+- 质量检查：遗漏、数字变更、术语违规、回译 chrF/COMET-Kiwi
+- 本地 SQLite 存储任务，支持暂停后从 Archive 恢复
 
 ## 适用场景
 
-- 把英文小说整本翻译成其他语言并保持人名一致
-- 手稿隐私敏感、希望文本不出本机的译者
-- 翻译后逐段对照原文审阅并人工修改
+- 把整本小说翻译成另一种语言并保持角色译名一致
+- 敏感书稿全程用本地模型翻译不上云
+- 审校时逐条核对编辑与原文再决定是否采纳
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:翻译/内容工具
 
 ## 证据(README 行号)
 
-> L4:  Open-source AI book translator powered by Ollama, with local models or Ollama Cloud.
-> L48: Upload → Prepare → Start → Continue → Review → Download
-> L88: - **Local models** keep the book on your computer. **Ollama Cloud models** (the `-cloud` ones) send text to Ollama'
+> L3: Translate a whole novel on your own computer. Tolmach builds a glossary, translates chapter by chapter, and checks p
+> L128: - **Prepare** — text harvesting and GLiNER collect candidates; BGE-M3 groups spelling variants; an instruct model 
+> L131: - **Quality checks** — deterministic checks plus optional LLM judge, backtranslation chrF, LaBSE alignment, and CO
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a8c34a5336a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `3b0783c920b8` · [字段定义](../../DATASET.md)*

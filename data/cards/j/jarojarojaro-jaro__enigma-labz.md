@@ -2,15 +2,15 @@
 
 ⭐ 65 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jarojarojaro-jaro/enigma-labz) · 个人维护
 
-**单张 RX 7900 XTX 上多个本地 LLM 的实测配置合集**
+**在单张 RX 7900 XTX 上快速运行本地 LLM 的配置与实测集**
 
-面向在 AMD Radeon RX 7900 XTX（24 GB、Linux）上本地运行 LLM 的用户，按模型给出经过测速的完整配置：每个文件夹包含构建方式、权重下载、启动脚本与原始测量数据。覆盖 Qwen4 35B、Muse Glimmer 1.5 30B、Qwen3.8 27B、Inkling 2 Mini 等，附代码/长文本/长上下文读取的 tok/s 与峰值显存表，标注无超频、单用户、T=0 等测量条件。部分大模型依赖把专家权重放进 64 GB 系统内存的引擎，且该引擎仅限非商业使用。脚本与补丁为 MIT 许可。
+针对一张未超频的 AMD RX 7900 XTX（24 GB，Linux）整理的多套本地 LLM 运行配置：每个模型目录内含构建产物、权重下载步骤、启动器与原始测量数据。README 提供代码/散文生成、长 prompt 读取的 tok/s 表格、上下文长度与峰值显存，并注明测量日期、次数与采样设置。部分配置依赖 CPU 卸载（需 64 GB 内存）且引擎仅限非商业使用；脚本与补丁为 MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 每个模型提供构建、权重下载、启动器与原始测量的完整文件夹
-- 单卡无超频条件下给出 tok/s、上下文窗口与峰值显存实测表
-- 基于 Citri、Pyroclast、llama.cpp、Project Maya、cpm5 等多种推理引擎
-- 含 8/12/16 GB NVIDIA 卡的 MiniCPM5 15B 配置
+- 8 个模型的吞吐、上下文窗口与峰值显存实测表
+- 每个配置目录含构建、权重下载、启动器与原始数据
+- 覆盖 3_XXS 至 Q4_K 等多种量化与 CPU 卸载方案
+- 基于 Citri、Pyroclast、llama.cpp、Project Maya 等多个推理引擎
 
 ## 适用场景
 
-- 在 RX 7900 XTX 上按实测速度选择并搭建本地 LLM
-- 查找各模型在此显卡上的权重下载与启动脚本
-- 参考长上下文（50 万 token 级）配置方案
+- 为单张 RX 7900 XTX 选择合适的本地模型与量化配置
+- 复现或对照 Linux 上 AMD GPU 的 LLM 吞吐数据
+- 按代码/长文阅读等用途挑选对应配置
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L1: # Enigma LABZ: fast local LLM setups for the Radeon RX 7900 XTX
 > L3: Our best setup for each model on one stock **RX 7900 XTX · 24 GB · Linux**. No overclock, no power tuning. Each fold
-> L35: Custom inference setups by **Enigma LABZ**, built on Citri by Kazuho Oku (Qwen4, Glimmer), Pyroclast by AlienTekOri
+> L37: Custom inference setups by **Enigma LABZ**, built on Citri by Kazuho Oku (Qwen4, Glimmer), Pyroclast by AlienTekOri
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `aca94b4f76b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `955b2c6a787c` · [字段定义](../../DATASET.md)*

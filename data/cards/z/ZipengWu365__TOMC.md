@@ -2,9 +2,9 @@
 
 ⭐ 265 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
-**为 AI 编码助手提供上下文压缩与任务记忆的 MCP 服务器**
+**给 AI 编码助手提供上下文压缩与任务记忆的 MCP 服务器**
 
-以 MCP 服务器形式运行的 Python 工具：对手动提供的历史与保存的笔记做任务导向记忆编译，事实变更时只返回最新值及其出处行。通过插件接入 Claude Code 与 Codex，经源码接入 Cursor、TRAE、WorkBuddy 等 MCP 客户端；Python API 可在调用前压缩历史消息。限制：不压缩助手自身当前会话、约 10K token 以下收益小、按词匹配可能漏改写更新，部分客户端配置未经真机验证。
+以 MCP 服务器形式接入 Codex、Claude Code、Cursor 等客户端：对手动提供的历史与保存的笔记做面向任务的上下文压缩，当同一事实多次变更时仅返回最新值及其出处行；笔记以 SQLite 存于本机。提供 Python API（prepare_context）、tomc CLI 与离线自检。限制：不压缩客户端当前会话，约 10K token 以下收益有限，匹配基于词面而非语义，Cursor/TRAE/WorkBuddy 等客户端未做真机验证，基准论文尚未公开。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 事实变更时输出最新值并附带出处行，歧义值标记 STATE? 待核查
-- 默认预算下 144 道离线检查题全部返回最新值，无需模型调用
-- 提供 Claude Code/Codex 插件与通用 MCP 客户端源码接入两条路径
-- 记忆存储于本地 ~/.tomc/memory.sqlite3，提供 forget_memory 与 tomc erase-all 删除手段
+- 事实变更时只返回最新值并附出处行，存疑值标记 STATE?
+- 通过 Claude Code 插件市场、Codex 安装包与通用 MCP 源码安装三种路径接入
+- prepare_context 纯本地运行、无依赖，离线示例可用 tomc try 查看
+- 笔记存于本机 ~/.tomc/memory.sqlite3，可单删或一键清除
 
 ## 适用场景
 
-- 在多个 AI 编码助手间切换时保留并迁移任务记忆
-- 向助手提供长项目历史时压缩输入且保留最新决策
-- 本地保存项目事实笔记供后续会话召回
+- 切换到新会话时不再重复向 AI 解释项目背景与决策
+- 长期项目聊天历史超过 10K token 时压缩请求输入
+- 在 Codex 与 Claude Code 之间迁移任务笔记
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7746b926538d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `87509ca47ced` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 117 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/G0ldd1/ruby-gfx906) · 个人维护
 
-**在 AMD MI50/MI60 等 gfx906 显卡上本地运行 LLM 的推理引擎**
+**面向 AMD MI50/MI60/Radeon VII (gfx906) 的本地 LLM 推理引擎**
 
-面向拥有 MI50、MI60、Radeon VII/Pro VII（gfx906）显卡的用户：以自带 GPU 内核运行 Qwen、Muse Glimmer、Inkling 等 GGUF 模型，支持文本、图片与视频输入，单卡最多 8 个并发会话，上下文最长 1M token，支持工具调用、结构化输出、嵌入与重排序。以约 2 GB 的 Docker 镜像分发，暴露 OpenAI、Ollama、Anthropic 和 Gemini 兼容 API；支持双卡行切分/张量切分/层切分与 LoRA 适配器。作者声明在 MI50 32 GB 上开发测试，MI60 与 Radeon VII 同芯片但未经本人测试。
+针对 AMD gfx906 系列 GPU（MI50、MI60、Radeon VII、Radeon Pro VII）的 GGUF 模型推理引擎，自带 GPU 内核，以 Docker 镜像分发，提供 OpenAI、Ollama、Anthropic、Gemini 四种 API 兼容接口，支持图像/视频输入、单卡最多 8 路并发聊天、最长 262K 上下文（Qwen4 可到 1M）、tool calls 与结构化输出、LoRA 适配器加载。README 给出与上游 llama.cpp 的速度对比数据及双卡分割策略；引擎部分支持用户替换为自研实现。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自带 GPU 内核运行 GGUF 模型，支持 MTP 头与 DFlash-2 drafter 加速解码
-- 单卡最多 8 个并发会话，长上下文至 262K/1M token
-- 兼容 OpenAI、Ollama、Anthropic、Gemini 四种 API
-- 双卡 row/tensor/layer split 与 LoRA 适配器加载
+- 兼容 OpenAI、Ollama、Anthropic、Gemini 四种 API，Open WebUI/SillyTavern/Claude Code 等客户端可直接连接
+- 支持 MTP/DFlash-2 投机解码、图像与视频输入、单卡最多 8 路并发聊天
+- 支持双卡 row/tensor/layer 分割与每卡副本策略
+- 提供 Bring-your-own-engine 机制：可替换底层引擎，保留 API、tool calls 与流式输出
 
 ## 适用场景
 
-- 在二手 MI50 上本地跑 Qwen 大模型做日常对话
-- 给 Open WebUI、SillyTavern、Claude Code 等客户端提供本地 OpenAI 兼容后端
-- 双卡环境下分层切分运行单卡装不下的模型
+- 在闲置的 MI50/MI60/Radeon VII 上跑本地 GGUF 模型推理
+- 用 OpenAI 兼容接口接入现有前端与编码 agent 工具
+- 双卡环境下运行超出单卡显存的模型或提升并发吞吐
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L18: **Ruby** is an inference engine for the AMD Instinct MI50 and MI60, Radeon VII and Radeon Pro VII (gfx906). It runs
-> L19: Nemotron Cascade and Inkling GGUF files with its own GPU kernels, and ships as a Docker image that speaks the OpenA
-> L169: - **Your apps:** OpenAI, Ollama, Anthropic and Gemini APIs, so Open WebUI, SillyTavern, Codex and Claude Code conn
+> L19: Nemotron Cascade, Inkling and Gemma 4 GGUF files with its own GPU kernels, and ships as a Docker image that speaks 
+> L181: - **Your apps:** OpenAI, Ollama, Anthropic and Gemini APIs, so Open WebUI, SillyTavern, Codex and Claude Code conn
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `30bf73d3ba80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6614ccdb74b7` · [字段定义](../../DATASET.md)*

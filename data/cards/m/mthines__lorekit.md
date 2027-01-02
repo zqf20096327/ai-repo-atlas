@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mthines/lorekit) · [官网](https://lorekit.io) · 个人维护
 
-**为 AI 编码 agent 提供本地/远程持久化记忆的 MCP 工具**
+**为 AI 编码 agent 提供持久记忆库：记录并复用踩坑经验**
 
-LoreKit 是面向编码 agent 的持久化记忆层：通过生命周期钩子监测会话中的失败与重复操作，让 agent 写下经验教训（markdown 文件），按 branch/repo/project/global 作用域存储，错误发生时检索并注入最多三条匹配教训；按复现次数提升为规则，按实际使用率归档不常用条目。检索确定性、推理留给模型。安装器接入 MCP 服务器与三个伴生技能，支持完全离线本地模式或托管/自托管团队共享。MIT 许可，可自托管到自有 Supabase 与 Vercel。
+面向编码 agent 的持久记忆工具：agent 在会话中遇到错误并解决后，通过 lifecycle hooks 写下经验教训（markdown 文件），后续会话或他人机器上遇到同类错误时按工具名与错误文本匹配注入最多三条教训。教训按 branch/repo/project/global 作用域组织，按重复次数排序并基于实际使用率归档。支持本地离线（无账号）与托管/自托管（Supabase+Vercel）两种模式，通过 MCP 接入 Claude Code、Cursor、Codex 等客户端。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ LoreKit 是面向编码 agent 的持久化记忆层：通过生命周期钩子�
 
 ## 能力要点
 
-- 生命周期钩子监测失败并促使 agent 写入教训，错误时注入最多三条匹配教训
-- 教训按 branch::/repo::/project::/global 四级作用域存储，markdown 文件可 grep/diff/commit
-- 按打开率与复现次数做提升与归档，Insights 估算 token 成本
-- 支持 Claude Code 插件、Cursor 规则+钩子、任意 MCP 客户端及 CI 只读 token
+- 错误匹配 recall：工具调用失败时注入匹配教训（Claude Code）
+- 教训按作用域存储，markdown 格式可 grep/diff/提交
+- 按实际打开率统计做晋升与归档的保留策略
+- 提供 dashboard、CLI（search/dedupe/lint 等）与自托管部署指南
 
 ## 适用场景
 
-- 让编码 agent 记住踩过的坑，避免团队成员反复遇到同样错误
-- 跨机器、跨工具共享同一套 agent 经验教训
-- 本地离线模式管理个人项目的 agent 记忆
-- 从代码评审评论中筛选候选教训沉淀为规则
+- 让团队多个 agent 共享同一套踩坑经验
+- 减少 agent 在同类错误上重复试错
+- 把反复出现的问题沉淀为 CLAUDE.md 规则前的验证阶段
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ LoreKit 是面向编码 agent 的持久化记忆层：通过生命周期钩子�
 ## 证据(README 行号)
 
 > L22: Works with **Claude Code** and **Cursor**, Codex (experimental), and any MCP
-> L30: LoreKit makes retrieval deterministic and leaves reasoning to the model.
+> L87: The installer wires the MCP server, three companion skills, and the lifecycle
 > L179: All integrations share one zero-dependency hook engine; each host only gets a
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0881aa2c23da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c3cf9bba7228` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 56 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/oguzeldereli/ttf-ternary) · 个人维护
 
-**TTF 训练器：低显存训练/转换三元 LLM，权重无需主权重**
+**无主权重训练/转换三值 LLM 的训练器**
 
-实现 two-timescale threshold flips（TTF）方法的训练器：权重全程以 1.6 比特（每字节 5 trits）打包，优化器状态为低秩形式（约每权重 1 字节），替代 12-16 字节的主权重加 Adam 状态。支持从零训练、从三元 checkpoint 续训、Qwen3.5/3.8 与 Llama 风格架构、BitNet b1.58 与全精度基线对比及评测；配套 ttf-conversion 转换预训练模型、ttf-home 提供带 ggml 运行时的一体化工具。README 附论文 LaTeX 源码，报告 110M 至 27B 规模的验证损失与显存数据。训练仅支持 Linux + NVIDIA GPU。
+实现 two-timescale threshold flips（TTF）方法的 PyTorch 训练器：权重全程以 1.6 比特打包（每字节 5 个 trit），优化器状态为低秩、约每权重 1 字节，替代 12-16 字节的主权重加 Adam。支持从头训练或从三值检查点继续训练 Llama 风格模型与 Qwen3.5/3.8，含 BitNet b1.58 与全精度基线对照、评估脚本，并可导出 .ttf（GGUF 容器）供 ttf-home 的 llama.cpp 运行时推理。仅支持 Linux + NVIDIA GPU 训练，macOS/Windows 不支持训练。配套仓库 ttf-conversion 与 ttf-home 分别负责预训练模型转换与家用一体流程。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 权重打包 1.6 比特、优化器状态约 1 字节/权重，23B 模型可在 16 GB 显存上训练
-- 支持从零训练与转换后恢复训练（配合 ttf-conversion 蒸馏）
-- 导出 .ttf（GGUF 容器）或标准 GGUF，供 llama.cpp 运行时推理
-- 支持 TTF 与 BitNet b1.58、全精度基线在同一数据与调度下对比评测
+- 权重保持 1.6-bit 打包训练，无浮点主权重副本
+- 23B 参数模型在单张 16 GB GPU 上训练（状态卸载至主机内存）
+- 支持 Llama 风格、Qwen3.5/3.8（dense 与 Flash-Next MoE）与 BitNet b1.58
+- 导出 .ttf（GGUF 容器）供无 Python 的 llama.cpp 运行时推理
 
 ## 适用场景
 
-- 在单张消费级 GPU 上训练或微调大参数量三元语言模型
-- 将 Hugging Face 预训练模型转换为三元格式并做恢复训练
-- 对比三元训练方法与 BitNet b1.58 基线的验证损失
-- 导出 GGUF 在本地运行、对话和部署训练好的模型
+- 在消费级显卡上从头训练三值语言模型
+- 把 Hugging Face 预训练模型转换为三值检查点后做恢复训练
+- 与 BitNet b1.58 / 全精度基线在相同数据与调度下对比验证损失
+- 导出 GGUF 模型在本地 llama.cpp 运行时上推理
 
 ## 场景标签
 
-`模型训练` `微调` `模型量化` `模型评测` · 领域:评测与运维
+`模型量化` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L6: Train ternary ({-1, 0, +1}) language models **without full-precision master weights**. The weights stay packed at 1.
 > L22: |**ttf-ternary** (this one)|the trainer: TTF from scratch or from a ternary checkpoint, Llama-style models and Qwen
-> L36: - Linux with an NVIDIA GPU (CUDA). The kernels are Triton and use the int8 tensor cores; measured on RTX 3090 Ti,
+> L46: pip install "ttf-ternary[data] @ git+https://github.com/oguzeldereli/ttf-ternary"
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d5c083f79c1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7f88a5e1851b` · [字段定义](../../DATASET.md)*

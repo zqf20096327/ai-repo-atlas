@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/krouter-memory/KRouter) · [官网](https://krouter-memory.github.io/KRouter/) · 个人维护 · 中文 README
 
-**面向编码 agent 的100%离线 Markdown 记忆与 MCP 服务器**
+**为个人 AI 工具提供 100% 离线的共享 Markdown+Git 永久记忆层**
 
-为 Claude Code、Codex、Cursor、Claude Desktop 等 MCP 客户端提供持久化记忆层：记忆以纯 Markdown 存于本地 Git/Obsidian，配合 SQLite FTS5 与链接图做检索，零 API key、零云端调用、零写入期 LLM token。读取时由本地 KRouter-Gate-2B（Gemma 基座 + 92MB LoRA GGUF，经 llama-server 环回运行）做 Top-1 判定与拒答，被取代规则默认隐藏，实体隔离；无内容时明确拒绝而非猜测。支持 CPU 模式与零模型关键词快速路径，提供基准复现脚本。README 自述为 solo-maintained early project。
+KRouter Memory 是一个本地优先的 MCP 服务器与记忆层：把所有记忆以纯 Markdown 文件存储在 Git 仓库中，供 Claude Code、Codex、Cursor、Claude Desktop 等宿主 AI 共享读取。核心机制是本地 KRouter-Gate-2B 1-token 分类门控（约 2.9 GB 模型 + 92 MB LoRA，约 2 GB RAM），每轮注入不超过 160 字符的要点并按需读取文件；默认写入路径不消耗生成式 LLM token。宿主 hook 原生覆盖 Claude Code 与 Codex，Cursor 走会话索引 + MCP，纯 MCP 应用用主动工具访问同一 vault。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Markdown + SQLite FTS5 本地存储，写入期 0 LLM token
-- 本地 KRouter-Gate-2B 环回判定，heldout3 96.0%、LoCoMo 81.57%（README 自述基准）
-- 实体隔离与 superseded 规则隐藏，无据可查时干净拒答
-- 一条命令启用本地栈（gate enable-2b / doctor / reproduce.py）
+- 本地 KRouter-Gate-2B 1-token 分类门控：静默、拒答或选页，不生成答案
+- 事件驱动被动召回：SessionStart 注入主题索引 + UserPromptSubmit 静默门控（中位约 0.65 s）
+- 被替代规则标记 status: superseded 并隐藏正文，历史仍可查询
+- 纯 Markdown + Git 存储，Obsidian 可作为可选可视化界面打开同一文件夹
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住项目规则且数据不出本机
-- 在 Git/Obsidian 中管理可被引用与追溯的 agent 记忆
-- air-gapped 或 CI 环境下运行带拒答能力的本地检索
+- 让多个 AI 工具（Claude Code、Codex、Cursor）共享同一份个人长期记忆
+- 在离线/无 API key 环境下给 agent 提供规则记忆与拒答门控
+- 用 Git 管理可回滚、可版本化的个人知识库
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: **KRouter v4.0** is a single-architecture, **100% offline, zero-API-key** persistent memory and MCP server for **Cla
-> L53: - **How to read the two benchmark tiers below:** Small-vault rule & blind suites (`heldout3`, `entity_isolation`, `
-> L72: - **Known limits:** Requires ~2.9 GB model storage + ~2 GB RAM for `KRouter-Gate-2B` (slower on CPU-only laptops; `
+> L9: **KRouter v4.0** is a **100% offline, zero-API-key permanent memory layer** and **shared federated brain** across al
+> L5:  by 菲戈传输 · Local-only federated Markdown memory layer &amp; MCP server (Claude Code, Codex, Cursor, OpenCode, Claude
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0b3c6a7517c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `602efc665815` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/adsorgcn/DeepSeekHarness) · [官网](https://dsh.ilang.guide/) · 组织维护 · 中文 README
 
-**面向 DeepSeek Harness 用户的工具包：本地记忆、教程、一键安装与技能库**
+**DeepSeek Harness 用户的本地记忆、安装与技能工具包**
 
-iLang 开发、面向 DeepSeek Harness（DSH）用户的开源工具包，由四部分组成：把用户习惯与决定写成带 git 哈希链的本地记忆文件、四句话式 iLang 新手教程、按系统选择 bootstrap 脚本的一键安装、以及随包内置与持续迭代的技能库。安装采用「粘贴一句话由本地 Agent 执行」的流程，只从官方源装软件，默认本机模式。README 标注在 DeepSeek Harness 0.2.2-rc.1（Developer Preview）上验证，官方提示可能存在破坏性变更。
+iLang 开发、面向 DeepSeek Harness 用户的开源工具包，围绕四块功能：本地记忆体（每笔记忆为一次 git 提交，哈希链防伪，支持备份到私有仓库）、四句话新手教程（含模型配置）、一键安装（bootstrap.ps1/.sh，只走官方源，每步确认）、技能库与工程书市场。接入方式包括向 Agent 粘贴安装指令、MCP 远程接入（5 个只读工具、28 项公开资源）与 WebMCP。默认本机模式，出网仅限模型 API 请求与用户配置的备份。已在 DeepSeek Harness 0.2.2-rc.1 上验证，官方标注该版本仍为 Developer Preview，可能有破坏性变更。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ iLang 开发、面向 DeepSeek Harness（DSH）用户的开源工具包，由四
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地记忆体：每笔记忆对应一次 git 提交，哈希链作防伪链，可备份到私有仓库
-- 一键安装：Windows 用 bootstrap.ps1、macOS/Linux 用 bootstrap.sh，只从官方源安装
-- 内置技能库与九本工程书（自媒体、出片、一稿多发、SEO 体检、论文链等）
-- 提供远程 MCP 接入（Streamable HTTP、无认证），公开只读 5 个工具
+- 本地记忆体：每笔记忆对应一次 git 提交，哈希链防伪，可备份到私有仓库
+- 一键安装脚本（Windows bootstrap.ps1 / macOS、Linux bootstrap.sh），只走官方源并逐步确认
+- MCP 远程接入：5 个只读工具（概览、安装指引、文档检索、读取、技能市场查询），无需账号或 API Key
+- 国内镜像：Gitee/GitCode/腾讯 CNB 与 GitHub 同步
 
 ## 适用场景
 
-- 新电脑上一句话装齐 DeepSeek Harness 环境与工具
-- 跨窗口、跨设备保留 AI 协作进度与个人偏好
-- 新手按四句话教程完成模型配置与人格设定
-- 通过 MCP 客户端查询安装指引与技能市场
+- 给 DeepSeek Harness 配置跨窗口持久的本地记忆
+- 新电脑上一句话装齐环境与可选工具
+- 通过技能市场获取工程书与官方插件
+- 微信、QQ 分享场景下使用国内镜像的指导站地址
 
 ## 场景标签
 
-`教程课程` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: iLang 开发、面向 DeepSeek Harness 用户的开源工具包，提供本地记忆、新手教程、一键安装和技能库。
-> L29: 剩下它全包：装环境先问你再动手，放好全套，问几个问题认识你。Windows 走 bootstrap.ps1，macOS 与 Linux 走 bootstrap.sh，由 DSH 按系统选；软件只从官方源装；默认本机模式，什么都不上
+> L43: **新手教程** · 第一句，先学 iLang。教程不教你用 DSH：第一句让它去读 iLang 运行文件，读完用三句话告诉你学到了什么；第二句让它把你跑起来；第三句配模型，新手默认 deepseek-flash；第四句把灵魂写进
+> L98: **Agent Ready 100/100 · Level 5 Agent-Native** — 2026-11-18 默认 All Checks 实测。查看完整结果 ↗
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `91959c22a649` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `15ce784e1e8c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/yinoni/verilays) · 个人维护
 
-**核验 agent 声称成功写入的动作是否真的落库的开源工具**
+**校验 agent 声称的数据库写入是否真实发生的审计工具**
 
-Verilays 针对 agent 工具调用只返回成功、实际却未生效的问题：通过装饰器记录每个工具声称做的动作，再由后台 worker 以只读连接回读数据库或外部服务，输出 verified/mismatch/missing/failed/ambiguous 五类判定。支持 Postgres、MySQL、MongoDB、Google Calendar、Stripe、Mews、Cal.com，支持自定义 verify= 检查与事务装饰器配合。密钥仅保存变量名不保存值，worker 只读。以 pip 包加 Docker 双容器（动作存储 Postgres + worker）方式部署。
+Verilays 记录每个 agent 工具声称的写入结果，再从用户自己的数据库读回比对，标记 verified/mismatch/missing/failed/ambiguous 五种状态。提供 check_now=True 在 agent 进程内最多 2 秒的即时检查，可在下一次模型调用前将纠错备注注入对话；后台 worker 持续核验并按配置的 webhook 告警。支持 Postgres、MySQL、MongoDB、Google Calendar、Stripe、Mews 六类动作的装饰器接入，经 LangChain middleware 或自建循环收集结果。要求 Python 与 Docker；凭证仅保存变量名，worker 只读。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Verilays 针对 agent 工具调用只返回成功、实际却未生效的问题�
 
 ## 能力要点
 
-- 装饰器记录 agent 动作声明，worker 只读回读数据库核验
-- 五类判定：verified/mismatch/missing/failed/ambiguous
-- 内置 Postgres/MySQL/MongoDB/Google Calendar/Stripe/Mews/Cal.com 适配与自定义检查
-- 密钥仅存变量名，worker 使用只读凭证
+- 装饰器声明式接入：声明表/字段/lookup 后自动读回比对
+- check_now=True 在下一次模型调用前注入纠错备注（≤2 秒）
+- 五种判定状态与 worker 持续核验 + webhook 告警
+- 支持 Postgres/MySQL/MongoDB/Google Calendar/Stripe/Mews 六类动作
 
 ## 适用场景
 
-- 核验预订类 agent 的写入是否真的落到数据库
-- 审计支付类工具调用是否真正完成扣款
-- 检测 agent 重试导致的重复写入（duplicate_window）
+- agent 预订/下单后核验数据确实写入了数据库
+- 拦截工具返回 success 但实际未落库的 agent 行为
+- 回溯检查 agent 过去 7 天的动作核验报告
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/Agent 可观测性
 
 ## 证据(README 行号)
 
 > L5: An agent's "done" is a self-report. Verilays is an open-source tool that checks your database to see if what the age
 > L24: Your agent tells a customer "you're booked for Tuesday at 10:00". The tool returned success, the trace looks fine, 
-> L66: Or skip the worker container and run the worker inside your agent: `verilays.init(dsn, worker_every=10)` checks pen
+> L57: **LangChain** (`pip install "verilays[langgraph]"`). The middleware collects outcomes and adds the note for you.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `16f9662b26aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e72870b3b352` · [字段定义](../../DATASET.md)*

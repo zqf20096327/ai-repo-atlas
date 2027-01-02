@@ -2,15 +2,15 @@
 
 ⭐ 86 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/BradPita/Win-AI-Wheelhouse) · [官网](https://huggingface.co/BradPita/Win-AI-Wheelhouse) · 个人维护 · 中文 README
 
-**给 Windows AI 开发者的预编译 wheel 链接聚合目录**
+**为 Windows AI 开发者集中收录预编译 Python wheel 的索引仓库**
 
-通过 GitHub Actions 定期自动抓取并整理 Windows 平台可用的 PyTorch、Torchaudio、Flash Attention、xformers、SageAttention、Nunchaku 等 Python wheel 的下载链接，按 Python/PyTorch/CUDA 版本与 CXX11 ABI 元数据以表格形式分类呈现，并给出 ABI 检测脚本与版本选择指引。用户用 pip 搭配 .whl 直链安装，免去自行编译；Python 需 3.9-3.14，wheel 与 PyTorch 的 ABI 必须一致。作者自述为个人学习项目，灵感来自 wildminder 的 AI-windows-whl。
+该项目以清单形式聚合面向 Windows 平台的 AI 相关库预编译 wheel：通过 GitHub Actions 自动抓取并更新链接，按库（PyTorch、Torchaudio、Flash Attention、xformers、SageAttention 等）、Python 版本、PyTorch 版本、CUDA 版本与 CXX11 ABI 组合成表格展示。README 给出 pip 直链安装示例与 ABI 检测/选择指南；PyTorch 部分建议优先走官方渠道，仓库本体不编译代码，仅链接来自 Wildminder、lldacing、mjun0812 等社区来源的 wheel。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GitHub Actions 定期自动抓取并更新 wheel 链接
-- 按 Python/PyTorch/CUDA 版本与 CXX11 ABI 表格化分类
-- 提供 torch._C._GLIBCXX_USE_CXX11_ABI 检测脚本与选择指南
-- 聚合 Wildminder、lldacing、mjun0812、Kijai 等多个社区编译源
+- GitHub Actions 自动抓取并更新 wheel 链接
+- 按 Python/PyTorch/CUDA/CXX11 ABI 版本分类的结构化表格
+- 提供 CXX11 ABI 检测脚本与 wheel 选择指南
+- 覆盖 Flash Attention、xformers、SageAttention、Triton、bitsandbytes 等库
 
 ## 适用场景
 
-- 在 Windows 上免编译安装 Flash Attention、xformers 等依赖
-- 为 ComfyUI / Stable Diffusion 环境配置匹配的 PyTorch 扩展库
-- 按本地 Python 与 CUDA 版本查找对应的预编译 wheel
+- 在 Windows 上无需自行编译即可安装 Flash Attention 等扩展
+- 按本地 Python/PyTorch/CUDA 版本查找匹配的 wheel
+- 排查 PyTorch 与扩展库 CXX11 ABI 不一致导致的安装问题
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5:  面向 Windows 平台的 AI 预编译 Python 轮子合集
 > L43: - 🤖 **自动化更新**：通过 GitHub Actions 定期自动抓取和更新 wheel 链接
 > L45: - 📖 **结构化呈现**：按版本和依赖关系分类展示，便于查找
-> L126: 以下是当前收录的轮子
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `dcb4e8758c73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fa95704ffeb0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 94 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kenz1117/dsh-engram) · [官网](https://kenz1117.github.io/dsh-engram/) · 个人维护 · 中文 README
 
-**DeepSeek Harness 编码 agent 的本地跨会话长期记忆插件**
+**DeepSeek Harness 的本地跨会话长期记忆插件**
 
-基于纯本地 SQLite 的 agent 跨会话记忆插件，随包嵌入引擎、零外部服务与 API Key。提供 24 个窄参数工具覆盖保存/检索/事实链/审计/导出/复习；混合检索用 FTS5（中文 2-gram）+ 本地向量 RRF 融合，嵌入失败降级纯关键词；带证据门（代码强制充足判定）、来源三级溯源、SM-2 间隔重复复习、入库脱敏与提示注入防护，附中英俄文 Web 管理面板。一条 npm/dsh 命令装完即用。
+基于纯本地 SQLite 的 agent 跨会话长期记忆插件，零外部服务、零 API Key、零 Docker，一条 dsh plugin 命令装完即用。提供 24 个窄参数 engram_* 工具覆盖保存/检索/事实链/审计/蒸馏/信念/复习；混合检索用 FTS5（中文 2-gram）与随包 WASM 本地嵌入模型 RRF 融合，嵌入失败降级纯关键词。关键机制包括证据门（engram_assess 代码强制三条件）、来源三级溯源审计、SM-2 间隔重复复习、提示注入防护与入库脱敏。默认自动摄取关闭，面板支持中英俄文。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 24 个窄参数工具覆盖记忆全生命周期
-- FTS5 + 本地向量 RRF 混合检索，嵌入模型离线运行
-- 证据门：engram_assess 三条件齐备才判充足
-- SM-2 间隔重复复习与 Obsidian/Logseq 友好镜像导出
+- 24 个窄参数 agent 工具覆盖记忆全生命周期
+- FTS5 + 本地向量（随包 WASM 引擎）RRF 混合检索，离线运行
+- 证据门由代码强制：声称充足+有效证据+nextStrategy=answer 三者齐备
+- SM-2 间隔重复复习：只给坐标与门牌线索，不给正文
 
 ## 适用场景
 
-- 让编码 agent 跨会话记住我的偏好与项目约定
-- 审计每条记忆的来源会话与取代链
-- 通过间隔重复练习维持 agent 的长期知识
+- 给 coding agent 加装跨会话记忆，让它记住用户偏好与项目约定
+- 把历史会话逐轮回填进记忆库并按作用域分库
+- 审计记忆来源链、取代链与矛盾边
+- 导出 Obsidian/Logseq 友好的 Markdown 镜像作为私人知识库
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: dsh-engram · 记忆宫殿 — DeepSeek Harness 跨会话长期记忆插件（位置当索引 · 固定路线定顺序 · 骨架长期复用 · 标记独一无二）
 > L5:  Local-first long-term memory for your coding agent.
-> L57: |agent 工具面|**24 个窄参数工具**，覆盖保存/检索/事实链/时间线/审计/导出/蒸馏/信念/复习全生命周期|常见 1–3 个（只给检索）|常见 0–1 个|
+> L6: 纯本地 SQLite 的跨会话长期记忆： 零外部服务 · 零 API Key · 零 Docker ，一条命令装完即用。
+> L117: - **跨会话记忆**：会话开始注入用户画像摘要（条数 + token 预算双重上限，可配；`engram_profile_edit` 维护的 curated 画像优先于派生事实），Agent 天然"记得"你是谁、在做什么；工具
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `25ce8a8ebcd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d598b1e2443e` · [字段定义](../../DATASET.md)*

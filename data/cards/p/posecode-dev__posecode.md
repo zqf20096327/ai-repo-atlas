@@ -1,10 +1,10 @@
 # posecode-dev/posecode
 
-⭐ 143 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 个人维护
+⭐ 143 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 组织维护
 
-**面向动画工具、LLM 与网页产品的可检视 3D 人体动作文本格式**
+**面向动画工具与 LLM 的 3D 人体动作文本 DSL 与渲染器**
 
-Posecode 提供一种 .posecode 文本 DSL，将人体动作表示为带关节动作、角度、时长与约束的阶段文档，配套解析器、校验器与 Three.js/WebGL 客户端渲染器，并含正/逆运动学、地面锁定与活动范围约束检查。供开发者与动画工具使用；人类可直接编写，工具或 LLM 也可生成文档，但解析、校验与渲染本身不需要 AI 模型。仓库还提供浏览器 Playground、示例文件、MCP 服务器（暴露生成/校验/评审/分享工具）。许可按层划分：规范、解析器等为 Apache-2.0，渲染、嵌入、MCP 等为 AGPL-3.0，并提供商业许可路径。
+提供 .posecode 文本语言、解析器、校验器与 Three.js/WebGL 渲染器，将关节动作、角度、时长与约束表达为可读文档并生成确定性 3D 人体动作。解析、校验与渲染不依赖 AI 模型；通过 MCP server 向 agent 暴露生成、校验、评审与分享工具，并附 LLM 编写指南、浏览器 playground 与 npm 包。仓库按 Apache-2.0（规范/解析器/LSP）与 AGPL-3.0（渲染/MCP/playground）分层，并提供商业许可路径。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Posecode 提供一种 .posecode 文本 DSL，将人体动作表示为带关节�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- .posecode DSL：关节动作、角度、时序与约束显式存储为可读文本
-- 客户端解析与 Three.js/WebGL 渲染，同输入产出确定性结果
-- MCP 服务器暴露生成、校验、评审与分享工具
-- 活动范围（ROM）限制约束编写与 IK 生成的关节角度
+- .posecode DSL 将关节、动作、角度、约束表达为可编辑文本
+- MCP server 暴露生成、校验、评审与分享工具
+- 解析与渲染在客户端完成，输出确定性结果
+- ROM 限制约束编写与 IK 生成的角度范围
 
 ## 适用场景
 
-- 以可编辑文本编写并渲染健身/训练动作动画
-- 在网页产品中嵌入可检视的 3D 动作展示
-- 让 agent 通过 MCP 工具生成与校验动作文档
+- 以文本形式编写并校验 3D 人体动作动画
+- 让 LLM 通过 MCP 工具起草与验证动作文档
+- 在网页产品中嵌入可编程的 3D 动作渲染
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Posecode 提供一种 .posecode 文本 DSL，将人体动作表示为带关节�
 
 ## 证据(README 行号)
 
+> L16:  MCP Server
 > L35: Posecode keeps those decisions in readable source. A human can write the document, an animation tool can emit it, o
 > L131: - **Agent-friendly:** the MCP server exposes generation, validation, critique, and sharing tools.
-> L171: 3. **Licensing restructure** — split the monorepo into an Apache-2.0 standard layer (spec, parser, share, language
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d4ef1df8ea9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1a82d177292f` · [字段定义](../../DATASET.md)*

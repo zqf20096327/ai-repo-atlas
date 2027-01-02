@@ -1,10 +1,10 @@
 # Smalldy/godot-bridge
 
-⭐ 71 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Smalldy/godot-bridge) · 个人维护 · 中文 README
+⭐ 71 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Smalldy/godot-bridge) · 个人维护
 
-**让 AI agent 通过 TCP 驱动 Godot 游戏开发的 DSH 插件**
+**DSH 插件：让 agent 通过 TCP 驱动并开发 Godot 4 游戏**
 
-GodotBridge 是 DeepSeek Harness (DSH) 的原生插件，含两个组件：GodotBridge 通过 Godot 4.x 游戏内置的 TCP 交互服务器（127.0.0.1:9090，换行分隔 JSON）让 agent 检查当前帧、操作游戏、验证改动，并提供脚本/场景/资源创建编辑与 headless 导出等约 20 个工具；Task Center 基于 DSH Agent Teams，把请求拆为需求对齐、实现、独立评审、测试、合并的任务流水线，每张卡运行在独立 git worktree，支持依赖排序与文件锁并行。要求 DSH Desktop/Web、node 在 PATH、已注册 McpInteractionServer 的 Godot 4.x 项目。
+面向 AI 辅助游戏开发的 DeepSeek Harness（DSH）原生插件，包含两个组件：GodotBridge 连接运行中的 Godot 4.x 游戏的内置 TCP 交互服务器（127.0.0.1:9090，换行分隔 JSON），提供 17 个 agent 工具，覆盖运行/停止项目、读取调试输出、截图、eval、场景与属性操作、无头静态编辑、脚本校验、导出预设管理等；Task Center 基于 DSH Agent Teams，把请求转为含对齐、实现、独立评审、测试、合并的任务流水线，每张卡在独立 git worktree 中运行并带依赖排序与文件锁。要求 DSH 0.2.2-rc.2+、PATH 中的 node 与 Godot 可执行文件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GodotBridge 是 DeepSeek Harness (DSH) 的原生插件，含两个组件：Godot
 
 ## 能力要点
 
-- 通过游戏内 TCP 服务器原生驱动 Godot 4.x，无需 MCP 协议、Python 服务器或编辑器插件
-- 提供 godot_run_project、godot_command、godot_export_project 等 20 个 agent 工具，含 16 种 headless 静态操作
-- Task Center 将请求转为含独立评审与测试的任务流水线，git worktree 隔离与文件锁支持并行
-- godot_run_project 可在缺失时自动安装 McpInteractionServer autoload
+- 17 个 godot_* 工具经游戏内 TCP 交互服务器操作运行中的 Godot 4.x 游戏
+- Task Center 任务流水线：对齐→实现→独立评审→测试→合并，worktree 隔离并行
+- 无 MCP 协议、无 Python server、无编辑器插件，游戏侧仅需 McpInteractionServer autoload
+- godot_run_project 缺失时自动安装交互服务器 autoload
 
 ## 适用场景
 
-- 在 DSH 中让 agent 检查运行中的 Godot 游戏画面并操作验证改动
-- 通过任务卡流水线自动完成 Godot 功能开发、评审、测试与合并
-- 用 headless 工具批量做 GDScript 编译检查、场景编辑与导出
+- 让 AI agent 检查游戏当前帧、操作并验证改动
+- 用任务卡并行推进多项 Godot 开发或调查任务
+- 无头模式下做脚本编译校验与项目导出
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ GodotBridge 是 DeepSeek Harness (DSH) 的原生插件，含两个组件：Godot
 
 ## 证据(README 行号)
 
-> L10: GodotBridge is a native **DeepSeek Harness (DSH)** plugin for AI-assisted game development. It ships as two compone
-> L27: Native **DeepSeek Harness (DSH)** plugin that launches and drives a running **Godot 4.x** game through its in-game 
-> L97: - **DSH 0.2.2-rc.2 or newer** on Desktop or Web (the named-subagent / AgentTeam refactor is the minimum); CLI-only 
+> L10: GodotBridge is a native **DeepSeek Harness (DSH)** plugin for AI-assisted game development. It includes two compone
+> L12: - **GodotBridge** connects to a running **Godot 4.x** game through its in-game TCP server, so the agent can inspect
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `5f1b4a9cbd07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d6d42fb345d1` · [字段定义](../../DATASET.md)*

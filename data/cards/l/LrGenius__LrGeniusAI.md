@@ -2,9 +2,9 @@
 
 ⭐ 74 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/LrGenius/LrGeniusAI) · [官网](https://lrgenius.com) · 个人维护
 
-**Lightroom Classic 插件：AI 打标、描述、语义搜索与编辑**
+**Lightroom Classic 插件：AI 打标、描述、语义搜索与修片**
 
-面向 Lightroom Classic 用户的插件，为照片自动生成标签与描述、支持自然语言语义搜索、AI 辅助 develop 编辑（beta）、照片分拣、人脸聚类与基于 BioCLIP 2 的端侧物种识别。内置本地后端服务器（Rust），macOS 走 MLX、Windows 走 llama.cpp，也支持 Ollama、LM Studio 及 OpenAI 兼容云端接口。安装方式为下载 release ZIP 并经 Plug-in Manager 加载；README 提示首次运行前备份目录，且安装包未做代码签名。
+面向摄影工作者的 Lightroom Classic 插件（Lua 插件 + Rust 后端服务器），为图库照片自动生成标签、详细描述与 AI 修片参数，支持自然语言语义搜索、相似图查找、照片挑选分组与人脸聚类。本地推理路径内建 MLX（macOS）与 llama.cpp（Windows），也可接入 Ollama、LM Studio 及 OpenAI/Gemini/Claude 等云端 API；物种识别用 BioCLIP 2 在设备端运行。AGPL-3.0 许可，安装包未经代码签名，首次运行会修改 Lightroom 目录，README 提示先备份。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 本地视觉模型打标/描述，macOS 用 MLX、Windows 用 llama.cpp（Vulkan）
-- 自然语言语义搜索并自动生成相关性排序的 Collection
-- BioCLIP 2 端侧物种识别，无 LLM 幻觉学名
-- MCP 接口让 Claude Code 等助手操作图库目录
+- 本地视觉模型推理内建：macOS 走 MLX，Windows 走 llama.cpp（GGUF/Vulkan）
+- 云端与本地多后端：Ollama、LM Studio、OpenAI、Gemini、Claude、任意 OpenAI 兼容服务器
+- BioCLIP 2 端侧物种识别（界门纲目科属种元数据）
+- MCP agent 桥接：Claude Code/Cursor 等可搜索并操作图库目录
 
 ## 适用场景
 
-- 给大量照片自动生成关键词与描述元数据
-- 用自然语言在图库中找回特定场景的照片
-- 在本地离线环境做隐私优先的照片分析
+- 批量给照片库自动打关键词与描述
+- 用自然语言语义搜索图库中的照片
+- 让 AI 按风格或自定义指令生成 Lightroom 修片参数
+- 在设备端识别照片中的动植物物种
 
 ## 场景标签
 
-`语义搜索` `目标检测` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: **LrGeniusAI** brings the power of modern Large Language Models (LLMs) directly into Adobe Lightroom Classic. It an
-> L24: - **🦋 Species Identification (on-device):** Identify animals, plants and fungi down to the species with **BioCLIP 2
+> L26: - **🏠 Built-In Local AI (no external app):** The backend runs vision models itself, using whichever engine suits th
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3819e151196e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `202e94f72f56` · [字段定义](../../DATASET.md)*

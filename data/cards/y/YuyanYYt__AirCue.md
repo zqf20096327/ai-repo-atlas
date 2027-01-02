@@ -2,9 +2,9 @@
 
 ⭐ 69 · Swift · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/YuyanYYt/AirCue) · 个人维护 · 中文 README
 
-**macOS/Android 实时语音视觉助手：听懂指令看懂屏幕替你操作**
+**面向 macOS/Android 用户的实时语音视觉桌面助手**
 
-开源多模态实时助手，提供 macOS 14+（Swift/Rust）桌面端与 Android 11–16（Kotlin/Compose）预览版。通过语音与屏幕视觉理解界面，规划并执行点击、输入、滑动、移动目标追踪、多步任务与屏幕标注协作，支持随时打断与人工接管。多模型接入架构：官方 GPT 订阅 OAuth 直连或任意 OpenAI 兼容视觉模型，语音通道可选 WebRTC、Realtime WebSocket、国内流式 ASR（豆包/百炼/Apple Speech）。本地 Rust 安全策略内核拦截高危操作，密钥仅存本机。macOS 需 Apple Silicon。
+AirCue 是运行于 macOS 14+（正式版）与 Android 11–16（预览版）的开源语音视觉助手，将实时语音与屏幕视觉结合，自主执行点击、输入、滑动、动态目标追踪与屏幕标注，支持随时语音打断。模型接入开放：可通过 OAuth 直连官方 GPT 订阅，或配置任意 OpenAI 兼容视觉模型（豆包、百炼、DeepSeek、Ollama 等），密钥仅存本机；macOS 端含本地 Rust 安全审查内核。macOS 提供安装包，Android 提供 APK，支持源码构建（Swift 5/Rust、JDK 21/Android SDK 35）。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 全双工实时交互：WebRTC/Realtime WebSocket 双通道，语音打断与全局急停
-- 屏幕操作执行：点击/输入/滑动/圈选标注，含 20Hz 移动目标持续追踪
-- 官方 GPT 订阅 OAuth 直连与任意 OpenAI 兼容视觉模型自由组合
-- 本地 Rust 安全策略内核：毫秒级高危操作拦截与双层脱敏
+- 全双工语音交互，开口即冻结旧动作并支持 Esc 全局急停
+- 桌面操控与透明屏幕标注组合，20Hz 移动追踪与 5 帧时间轴回溯
+- 开放模型接入：GPT 订阅 OAuth 直连 + OpenAI 兼容视觉模型自由混搭
+- 本地 Rust 安全审查（<1ms），凭据纯本机保存
 
 ## 适用场景
 
-- 在 Mac 上用语音让 AI 替我完成桌面点击、输入等多步操作
-- 在 Android 手机上通过无障碍服务执行语音下达的界面任务
-- 需要边说边做、随时叫停并人工接管的屏幕协作场景
+- 用语音指挥助手操作 macOS 桌面并追踪屏幕目标
+- 在 Android 设备上通过无障碍服务运行语音视觉代理
+- 搭配自有的 DeepSeek/Ollama 等模型凭据运行本机智能体
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L34: **AirCue** 是一款开放的多模态实时语音与屏幕操作助手，同时提供 **macOS 原生桌面端**（最新 `v0.7.1`）与 **Android 移动端**（最新预览版 `android-v0.1.1-preview.1`
-> L36: 两个客户端均采用开放的多模型接入架构，macOS 端支持 **官方 GPT 订阅直连** 与任意 OpenAI 兼容视觉模型，并可自由组合 WebRTC 音视频、Realtime WebSocket 或国内流式语音识别（豆包双向流
-> L60: - **全双工 Live 交互与 0ms 流式语义松手**：支持 WebRTC 音视频与 Realtime WebSocket 双向通道，也支持流式 ASR 边说边做、非 Live 提前分句与条件等待；检测到新语音或松手语义立即冻
+> L5:  你开口说话，它看懂屏幕并替你操作
+> L27: **AirCue** 将实时语音与屏幕视觉结合，自主完成点击、输入、滑动、动态目标追踪与屏幕标注协作，全程可随时开口打断。双端开放模型接入，支持官方 GPT 订阅直连与任意 OpenAI 兼容视觉模型，所有凭据仅保存在本机。
+> L47: |**macOS 桌面端**（正式版）|`v0.7.1`（`main`）|macOS 14+ · Apple Silicon|Swift 5 · AppKit · Rust|GitHub Releases · 安装与配置|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2fd61bbd6823` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8c0a7ff40904` · [字段定义](../../DATASET.md)*

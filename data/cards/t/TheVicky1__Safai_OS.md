@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TheVicky1/Safai_OS) · 个人维护
 
-**面向市政与市民的垃圾事件检测-派单-闭环核验系统**
+**面向市政与市民的垃圾检测与清运核验平台**
 
-SafaiOS 是一个开源的市政垃圾治理操作系统，围绕城市垃圾事件的完整处置流程组织：YOLO11s 视觉模型对市民上报照片做五类材质检测与预分析，系统将核实事件派单给清运司机，通过前后对比照片与市民/管理员双角色核验防止"幽灵清理"，验证通过后以幂等账本发放 Safai Coins 奖励，并记录只追加审计日志。数据层为 Supabase 托管的 PostgreSQL 17，16 张表全部启用 RLS，客户端仅作展示层，状态变更均由服务端校验。快速启动依赖 Python 3.11、Docker Desktop 与 Supabase CLI。
+开源的市政垃圾治理操作系统：以 YOLO11s 模型在 768px 分辨率下检测 5 类垃圾材料， citizen 上报后由系统派单给清运司机，需前后对比照片并经报告者或市政管理员双 actor 核验后发放 Safai Coins 奖励。后端为 FastAPI，数据层为 Supabase 上的 PostgreSQL 17，全部 16 张表启用 Row-Level Security，并提供追加式审计日志、防自我核验的反欺诈规则。需 Python 3.11、Docker 与 Supabase CLI 本地部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SafaiOS 是一个开源的市政垃圾治理操作系统，围绕城市垃圾事
 
 ## 能力要点
 
-- YOLO11s 检测引擎在 768px 分辨率下分类 5 类垃圾材质，配自建 10,000+ 图像数据集
-- 双角色清理核验与自我核验禁止机制，7 天无响应自动升级市政审查
-- 16 张表 100% RLS 覆盖、幂等奖励账本与只追加审计日志
-- Citizen/Driver/Admin 三端展示层加服务端权威工作流治理
+- YOLO11s 检测引擎：5 类材料分类，含 CoarseDropout 遮挡不变性训练实验
+- 自建 10,000+ 张标注图像数据集，划分间零泄漏，附印度街景独立基准集
+- 双 actor 清理核验与 7 天未响应自动升级市政审查机制
+- 100% 表覆盖的 RLS 策略与追加式防篡改审计日志
 
 ## 适用场景
 
-- 市民上报街头垃圾并追踪清理闭环
-- 市政部门派单清运车队并留存可核查证据
-- 用垃圾检测数据集与模型实验记录做环境视觉研究
+- 市民拍照上报露天垃圾堆并追踪处理进度
+- 市政部门向清运司机派发可核验的清运任务
+- 通过奖励账本激励经核验的垃圾清理行为
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ SafaiOS 是一个开源的市政垃圾治理操作系统，围绕城市垃圾事
 ## 证据(README 行号)
 
 > L30: SafaiOS is an open-source, server-authoritative **Civic Waste Intelligence & Municipal Operating System**. Built on
-> L32: 1. **Instant AI Detection**: High-resolution waste localization and classification across five material categories.
 > L61: |**YOLO11s Detection Engine**|Real-time object detection at 768px (`E002` baseline & `E004` CoarseDropout) classify
+> L32: 1. **Instant AI Detection**: High-resolution waste localization and classification across five material categories.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `88d786f2abb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `32bb15f30f64` · [字段定义](../../DATASET.md)*

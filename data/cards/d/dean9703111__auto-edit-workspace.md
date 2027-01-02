@@ -2,15 +2,15 @@
 
 ⭐ 119 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dean9703111/auto-edit-workspace) · [官网](https://deanlin.net/auto-edit-workspace/) · 个人维护 · 中文 README
 
-**给口播/教学影片创作者：用白话文指挥 AI Agent 自动剪片**
+**用白話文驅動 AI Agent 自動剪講解影片的開源工作區**
 
-免开源的工作区形态工具，专剪单人讲解类影片（教学、口播、课程、产品示范）。把素材放进文件夹后，通过 Claude Code、Codex、MiniMax Code、Cursor 等 AI Agent 用自然语言下达「剪干净」「做出完成影片」等指令，自动剪 NG、照讲稿上字幕、加字卡动画与音效。流程设七种停点让用户确认，提供浏览器剪辑台手动微调，规则与模板均为纯文本可复用。转档与渲染在本机完成，影片不需上传；依赖 git、Node.js 22+、ffmpeg、whisper、auto-editor、HyperFrames。
+免費開源（MIT）的 AI 自動剪輯工作區，針對「一個人講解」類影片（教學、口播、課程、產品示範）。本體是一個資料夾，用 Claude Code、Codex、MiniMax Code、Cursor 等 AI Agent 打開後，以自然語言下指令：剪 NG 句與贅字、照講稿上字幕、加字卡與情境動畫、配音效、輸出 MP4 或拆成剪映素材。流程設七種停點讓用戶在瀏覽器介面確認與手動修改；規則、模板、音效對照表皆為純文字檔可自行調整。轉檔與渲染在本機進行，影片不上傳。依賴 Node.js 22+、ffmpeg、whisper、auto-editor、HyperFrames。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 通过 AI Agent 用自然语言执行剪 NG、上字幕、加动画音效等剪辑任务
-- 七种停点确认机制＋浏览器剪辑台/构图台/补录台手动微调
-- 支持输出 MP4（1080p/4K、横式或直式）或拆解为剪映（CapCut）素材
-- 风格、字卡、模板等五层均为纯文本文件，可跨项目复用个人风格
+- 自然語言指令驅動：剪乾淨、上字幕、做動畫、輸出成片
+- 七種停點機制：剪輯清單、分鏡表、剪輯台、補錄台等瀏覽器介面供確認與修改
+- 五層純文字檔結構（風格/字卡/模組/片型/心法），改過的設定可跨集沿用
+- 可輸出 1080p/4K MP4、字幕檔、封面，或拆成剪映素材
 
 ## 适用场景
 
-- 常拍教学、口播、线上课程，剪 NG 和上字幕花很多时间
-- 讲解影片需大量搭配萤幕录影和字卡
-- 想把成品带去剪映（CapCut）继续剪辑
-- 用直式规格产出 Shorts、Reels、抖音短片
+- 常拍教學、口播、線上課程，想自動剪 NG 和上字幕
+- 講解影片需要配螢幕錄影、字卡與示意動畫
+- 把長片切成直式短影音（Shorts、Reels、抖音）
+- 把 AI 剪好的素材帶進剪映繼續手動剪
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`语音识别` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L27: **auto-edit-workspace 是免費開源的 AI 自動剪輯工具，專剪「一個人講解」的影片：教學、口播、線上課程、產品示範。** 它是一個資料夾，用 AI Agent 打開就能用。準備好影片、聲音、圖片這些素材，**用
-> L41: > **English** — An open-source AI video editing workspace for talking-head videos. Drop in your footage, voice-over
-> L84: 3. **說「幫我檢測環境」**：AI 照 setup/ 的手冊檢查 git、Node.js、ffmpeg、whisper、auto-editor、HyperFrames 和 10 支 Skill，先列清單問你，同意後一步一步裝好
+> L29: Claude Code、ChatGPT（Codex）、MiniMax Code、Cursor 都能用。轉檔、轉字幕、render 都在你自己的電腦上做，影片不用上傳。
+> L85: 3. **說「幫我檢測環境」**：AI 照 setup/ 的手冊檢查 git、Node.js、ffmpeg、whisper、auto-editor、HyperFrames 和 10 支 Skill，先列清單問你，同意後一步一步裝好
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `3e6740f3fbc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `05ab65b15460` · [字段定义](../../DATASET.md)*

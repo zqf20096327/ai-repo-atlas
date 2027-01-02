@@ -2,9 +2,9 @@
 
 ⭐ 1,073 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kennss/SiliconScope) · [官网](https://siliconscope.calidalab.ai/) · 个人维护
 
-**Apple Silicon 无 sudo 系统监视器：显示 ANE/媒体引擎/内存带宽**
+**无 sudo 的 Apple Silicon 系统监控器，含 ANE 与本地 LLM 负载追踪**
 
-macOS 上的原生 SwiftUI 系统监视器，提供仪表盘与菜单栏套件，无需 sudo 读取 Apple Silicon 专属指标：ANE（神经引擎）活跃度、Media Engine 带宽、按引擎拆分的内存带宽、E/P 核频率与每进程功耗。3.0 起支持录制/回放指标与进程检查器；4.0 起通过在远程机器安装 agent，将远程 Mac、Linux GPU 主机或云服务器纳入同一仪表盘，连接经 TLS 加密与证书固定。要求 macOS 14+ 且为 Apple Silicon 芯片，预发布版 macOS 不受支持。
+面向 Apple Silicon Mac 的原生 SwiftUI 仪表盘与菜单栏工具，无 sudo 读取 CPU（E/P 核）、GPU、内存带宽、功耗与温度；独有显示 Neural Engine 与 Media Engine 占用。AI Workload 卡片判定本地模型推理受限于带宽/算力/热量/内存压力，AI Runtime 卡片显示已加载模型与可容纳的最大模型，并可测量 tokens/s 与 tokens/Wh。通过 agent 将其他 Mac、Linux GPU 主机（含 Ollama 模型与 ComfyUI 队列）纳入同一窗口，Android 应用可远程查看。基于私有 IOReport 接口，无法上架 Mac App Store。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ macOS 上的原生 SwiftUI 系统监视器，提供仪表盘与菜单栏套件�
 
 ## 能力要点
 
-- 无需 sudo 读取 ANE 活跃度、Media Engine 与内存带宽指标
-- 菜单栏可固定任意指标卡片，支持多种显示样式
-- Record & Replay 将全部指标录成 .ssrec 文件并可回放
-- Fleet 功能经 TLS 与令牌认证接入远程 Mac/Linux/云主机
+- Neural Engine / Media Engine 占用与内存带宽追踪（Activity Monitor 不提供）
+- AI Workload 卡片判定本地模型瓶颈，Measure tok/s 输出 tokens/s 与 tokens/Wh
+- Fleet 跨机监控：Mac、Linux GPU 主机、服务器/NAS 经加密连接汇总，Android 应用远程查看
+- Record/Replay 将全部指标存盘并回放；SiliconScopeCore 可作为 Swift 库链接
 
 ## 适用场景
 
-- 查看本地 LLM 推理时哪个硬件成为瓶颈
-- 在菜单栏常驻查看 CPU/GPU/传感器读数
-- 录制指标并回放以排查已错过的性能尖峰
-- 从一台 Mac 监控局域网内多台机器的运行状态
+- 观察本地 LLM 推理跑在哪个引擎、瓶颈在带宽还是算力
+- 在菜单栏常驻 CPU/GPU/ANE 等单项指标
+- 集中监控多台 Mac 与 Linux GPU 主机的负载
+- 录制性能毛刺并事后回放分析
 
 ## 场景标签
 
- · 领域:系统工具/性能监控
+ · 领域:系统工具/硬件监控
 
 ## 证据(README 行号)
 
-> L15: A **sudoless Apple Silicon system monitor** — a native SwiftUI dashboard **and** a full
-> L206: - **AI Workload view** — a bottleneck classifier (*bandwidth-bound* / *compute-bound* /
-> L208:  ceiling — answers "what's limiting my local LLM right now?"
+> L20: **See what your Apple Silicon Mac is really doing, without `sudo`.** SiliconScope is a native
+> L80: The **AI Workload** card says which engine is working and what holds it back: memory bandwidth,
+> L22: what Activity Monitor and terminal monitors don't: the **Neural Engine**, the **Media Engine** and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `84b38a681601` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9bd33e2bfed6` · [字段定义](../../DATASET.md)*

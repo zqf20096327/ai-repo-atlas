@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/AltoRank/altorank) · [官网](https://altorank.co) · 组织维护
 
-**自托管 AI SEO 内容引擎：关键词研究到事实核查文章**
+**自托管 AI SEO 内容引擎：研究关键词并产出可核查文章**
 
-开源的 SEO 内容生产平台：对关键词做研究与 SERP 分析，生成文章并打分、事实核查（无来源的数字被标记给审阅者），支持 Markdown/HTML 导出与 13 个 CMS 适配器（未端到端验证）。核心机制是发布门禁：任何发布须经具名人员批准或其设置的自动批准规则，Agent 经 MCP/agent API 可起草但无批准或发布的调用。自托管需 Node 22+、Supabase、Anthropic API key 等，AGPL-3.0，另有托管版。
+面向内容营销者的开源自托管应用（AGPL-3.0，另有托管版）：输入关键词后执行研究→草稿→评分→事实核查流程，核查环节会到引用页面核对数字、标记无来源内容。发布设有单一门控：每篇文章须由具名成员手动批准，或由其设置的自批规则（含 24h 暂扣窗口与更严检查）批准；MCP 工具与 Agent API 均无批准/删除/发布的调用。支持 35 个语言区、13 个 CMS 适配器（尚未端到端验证）、排名追踪与 Search Console/Bing 同步；AI 可见性追踪已构建但未启用。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 关键词研究→草稿→打分→事实核查的文章生成流程
-- 发布须有具名人员批准记录，Agent 无法批准或发布
-- MCP server 与 agent API 供 AI 助手驱动研究与起草
-- 35 种语言区域与 10 个 CMS 平台的 13 个适配器
+- 关键词研究→草稿→评分→事实核查的文章生成流水线
+- 发布门控：批准须由具名成员手动或经其规则产生，Agent 无批准权限
+- 13 个 CMS 适配器（10 个平台）与 Markdown/HTML 导出
+- MCP 服务器（stdio 与 HTTP 端点）+ Agent API + 技能文件
 
 ## 适用场景
 
-- 自托管管理站点的 SEO 内容生产流程
-- 让 AI 助手通过 MCP 生成文章草稿进入人工审阅队列
-- 跟踪文章收录与排名并同步 Search Console/Bing 数据
+- 为关键词批量生成经过事实核查并留有审批记录的文章
+- 团队按规则自动放行草稿，但保留暂扣与人工把关入口
+- 通过 MCP 把 SEO 内容引擎接入 Claude Code/ChatGPT 等客户端
+- 追踪已发布文章的收录与排名并同步 Search Console 数据
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L3: **An open-source alternative to Outrank and Jasper.** AltoRank researches a
 > L96: |Article generation|research → draft → score → fact-check|
-> L182: - `ANTHROPIC_API_KEY`
+> L78: What cannot write an approval: an agent. **No MCP tool or agent API call
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `9c982784db76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0c7a7111820b` · [字段定义](../../DATASET.md)*

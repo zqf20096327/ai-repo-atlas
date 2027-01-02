@@ -2,9 +2,9 @@
 
 ⭐ 145 · JavaScript · CC-BY-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/Drix10/ai-resources) · [官网](https://blogs.drix10.com) · 个人维护
 
-**AI 新闻简报开源档案：给 agent 提供可溯源的 10 万条事实简报**
+**为开发者和 agent 提供按日更新的 AI 资讯简报存档**
 
-每日从人工挑选的 X 列表读取 41 个类别的强帖，为每条生成简报并经事实门校验数字/版本/名称与原帖一致后以 PR 提交。档案含 2024 年 11 月以来 10 万余条 Markdown 简报，CC BY 4.0 许可。提供 MCP server（npm 包）与 Agent Skill 供 Claude Code、Cursor、VS Code 等客户端检索，另支持 git clone 全量取用做 RAG/评测/离线索引，也可经博客、RSS、JSON API、Hugging Face 数据集读取。局限：机器撰写仍可能出错，2024 至 2026 年中的旧简报无源帖链接。
+一个开放的 AI 新闻存档：每日流水线读取人工挑选的 X 列表，覆盖 41 个类别，每条强帖生成一篇简报，并通过事实门校验数字、版本与名称是否出自原文，未通过即拒收。自 2024 年 11 月起累计 100,000+ 篇带日期的简报，以纯 Markdown 存放，采用 CC BY 4.0 许可。提供 MCP server（npm 包）与 Agent Skill，支持 search_briefings、latest、timeline、trending 等查询工具，Claude Code、Cursor、VS Code、Windsurf、Claude Desktop 的接入说明在 USE-WITH-AI.md。流水线与博客代码同仓 MIT 许可，可自行运行；旧简报（2024 至 2026 年中）无来源链接。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 100,000+ 条带日期简报，41 个类别，纯 Markdown，CC BY 4.0
-- 事实门校验：数字、单位、版本、名称须存在于源帖，否则退回
-- MCP server 提供 search_briefings/latest/timeline/trending 等 9 个工具，无需 key 或账号
-- pipeline 与博客代码以 MIT 许可同仓托管，可自建副本
+- 41 个类别、100,000+ 篇带日期简报，事实门校验后才入库
+- MCP server 提供 9 个查询工具，结果附带来源链接
+- git clone 可整体获取全部内容用于 RAG、评测或离线索引
+- 流水线与博客代码以 MIT 许可同仓发布
 
 ## 适用场景
 
-- 让 AI agent 检索本周各领域发布了什么模型与产品并给出可引用来源
-- 把全量档案 git clone 下来做 RAG、评测或离线索引
-- 跟踪某公司/实验室在指定时间窗内的动态
-- 通过 weekly/signals 查看本周上升的名称与报道量
+- 让 Claude 或 Cursor 等客户端查询最新 AI 发布与融资信息
+- 把简报存档用作 RAG、评测或离线索引的数据源
+- 按主题订阅 RSS 跟踪特定领域的 AI 动态
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L14: An open archive of AI news. A pipeline reads hand-picked X lists for 41 categories every day, writes one short brie
-> L50: |`search_briefings(query, category?, limit?, since?, until?, source?, page?)`|Keyword search, newest first. All wor
-> L66: Nobody types these. The pipeline and the blog both live in this repository under MIT, so you can run your own copy 
+> L64:  The pipeline: read hand-picked X lists for 41 categories, write one briefing per strong post, check it against the
+> L88: **12,088 digests in 41 categories.** Each row links the folder, then its newest briefing.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3e778452e1e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6b7206da2aea` · [字段定义](../../DATASET.md)*

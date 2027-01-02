@@ -2,9 +2,9 @@
 
 ⭐ 161 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://mference.app/) · 个人维护
 
-**Mac 本地隐私 AI 助手：文件检索、邮件草稿、会议转录**
+**面向 Apple silicon Mac 的本地隐私 AI 助手**
 
-面向 Apple silicon Mac 的本地 AI 助手应用，在设备上运行模型，无需账号。功能包括文件夹索引与语义文件搜索、带来源引用的文件问答、图片扫描、带编号来源的联网搜索（内置 SearXNG）、日历与提醒事项问答、带说话人标签的会议录音与音频转录、邮件草稿、订阅退订等 Skills，以及 MCP 工具连接。提供多档模型按内存选择（8/16/32 GB），另有离线安装器；开发者可用 Xcode/SwiftPM 从源码构建。
+运行在 Mac 上的开源 AI 助手应用：本地索引并检索文件内容、扫描收据与文档图像、转录会议并标注说话人、起草邮件回复、管理日历与提醒事项、支持带编号来源的联网搜索（内置 SearXNG）。首次启动按内存推荐模型（8GB 推荐 Pico 3.7B，16GB 推荐 Mezzo 12B），可选 15B/30B/35B 模型，模型文件经 GGUF 格式下载到本地。提供 .app 安装包与含模型的离线安装包，开发者可用 Swift/Xcode 从源码构建。需 macOS 26 及以上、Apple silicon、至少 8GB 内存。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地运行 GGUF 模型（基于 llama.cpp 引擎），索引与搜索模型留在本机
-- 按 Mac 内存提供 Pico 3.7B / Mezzo 12B / 15B / 35B / 30B 多档模型
-- 文件问答返回所用文件与编号来源，支持 CSV/TSV 行级核对
-- 内置 SearXNG 联网搜索与 MCP 工具连接，支持离线模式
+- 本地文件语义检索，回答附带来源文件与可核对引文
+- 内置 SearXNG 联网搜索并输出编号来源
+- 会议转录、邮件起草、日历与提醒事项集成
+- 按内存分级的本地模型选择（3.7B 至 35B，GGUF 格式）
 
 ## 适用场景
 
-- 在 Mac 上本地检索和问答自己的文件与笔记
-- 离线转录会议并生成决议与待办清单
-- 本地起草邮件回复并逐条审核后发送
-- 不联网状态下使用自带模型的助手功能
+- 在本地搜索文件内容并核对答案来源
+- 离线转录会议并生成决策与行动项
+- 起草邮件回复后人工审阅再发送
+- 断网环境下使用离线安装包运行助手
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  Truly private AI, on your Mac.
 > L7:  Mference runs the assistant on your Mac. You choose which folders to index,
-> L31: - **Chat with your files.** Ask about what's in your files, like a lease, a
+> L40:  model stay on your Mac.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `49c1d224e64e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ef6e521e9f3a` · [字段定义](../../DATASET.md)*

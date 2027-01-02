@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/crit-labs/crit) · [官网](https://crit-hub.dev) · 组织维护
 
-**面向开发者的推理引擎构建工具包：让 agent 为你的 GPU 与模型定制高性能推理引擎**
+**在自有 GPU 上为模型构建推理引擎的 agent 工具包**
 
-crit 是一个 agentic toolkit：用户给编码 agent 一段 prompt，agent 基于 crit 提供的 Core SDK、插件化推理策略、GPU kernel 模板与质量评估套件（crit-eval），从 Hugging Face checkpoint 构建专属推理引擎。用户预先设定质量预算（speed/preserve 与 relaxed/strict），引擎按 perplexity ratio、mean KL、p99 KL 指标认证后交付；多个引擎经 crit serve 以路由方式在同一地址下运行。README 未给出独立安装命令，使用方式为向 coding agent 提供仓库引用。
+crit 提供一套由编码 agent 驱动的工具包，用于为指定模型与 GPU 构建推理引擎：内置请求调度、内存管理等基础设施，将来自既有引擎的加速策略整理为带测试的插件条目，并自带在用户机器上构建与调优的 GPU kernel 模板。构建按候选迭代推进，crit-eval 按用户设定的质量预算（perplexity ratio、KL 等）校验产物；多个引擎可经 crit serve 在同一运行时按路由加载。使用方式是向编码 agent 给出提示词。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ crit 是一个 agentic toolkit：用户给编码 agent 一段 prompt，agent 基
 
 ## 能力要点
 
-- 插件化推理策略（attention、KV cache、drafter 等槽位）与消融评估机制
-- 自带 GPU kernel 模板，在本机按模型形状调优并对照 FP64 参考校验
-- 质量预算机制：speed/preserve 与 relaxed/strict 两维可配置并冻结记录
-- 多模型多路由统一运行时：crit serve 在同一地址后加载请求指定的模型
+- 加速策略以插件条目形式提供，含实现代码、测试与消融测量
+- GPU kernel 以模板形式在用户机器上按模型形状调优，不做预构建分发
+- crit serve 将多个自建引擎置于同一运行时按路由加载
+- 质量预算（perplexity ratio、mean KL、p99 KL）与 relaxed/strict 精确度模式可配置
 
 ## 适用场景
 
-- 为自己的模型和 GPU 构建一个可长期维护的专属推理引擎
-- 让 coding agent 在设定的质量预算内自动调优推理性能
-- 把多个自建引擎统一到单一服务地址下按路由加载
-- 按硬件物理极限评估引擎还有多少优化空间
+- 为自有模型在指定 GPU 上构建专属推理引擎
+- 在同一服务地址下运行与路由多个自建引擎
+- 为长提示 agent 负载选择速度优先的质量模式
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ crit 是一个 agentic toolkit：用户给编码 agent 一段 prompt，agent 基
 ## 证据(README 行号)
 
 > L14: **`crit` is an agentic toolkit for building an inference engine for your model, on your GPU.**
-> L44: **Curated high-impact inference strategies 📊**
-> L55: > Every bespoke engine you build would normally be one more server to run. In `crit` each model is a route with its
+> L29: Use github.com/crit-labs/crit to build an optimized inference engine for <huggingface_url>.
+> L55: > plugins, tuning and settings: `crit serve` runs them all behind one address and loads the one a request names.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `ec8e035f106a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e6a31729a93c` · [字段定义](../../DATASET.md)*

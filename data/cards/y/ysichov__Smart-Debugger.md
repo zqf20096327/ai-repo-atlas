@@ -2,9 +2,9 @@
 
 ⭐ 69 · ABAP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
 
-**SAP GUI ABAP 调试脚本：记录每步变量并可回溯调试**
+**给 SAP ABAP 开发者记录变量历史的调试器脚本**
 
-运行于 SAP GUI New Debugger 的 debugger script（Project ARIADNA），打开多窗口工作区一次性展示当前程序的全部变量、结构、内表与对象实例，并记录每一步的变量变更，支持向后步进、按条件搜索历史步骤、值来源追溯（Derivation/Formula）与 SELECT 重放。2.0 版新增 Flow 树、调用图回放与录制导出；另提供 MCP 脚本让 AI 助手驱动调试器。要求 SAP GUI 与 ABAP 7.40+，通过复制粘贴或 abapGit 安装。
+运行于 SAP GUI New Debugger 的调试器脚本（ABAP 7.40+），打开多窗口工作区一次性展示当前程序的全部变量、结构、内表与对象实例，并逐步记录变量变更，支持向后回放、按条件搜索历史、值溯源（Derivation/Formula）、SELECT 重放与调用图重放。通过第二个 MCP 脚本允许 AI 助手驱动同一录制器；整个录制可导出为文本供外部 LLM 或工单使用。安装方式为粘贴单个脚本文件或经 abapGit，不在系统中创建对象。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 记录每步变量变更，支持 Step back 与历史滑块回放
-- Derivation/Formula 追溯值来源，SELECT 以录制值重放
-- 多窗口同时查看多个内表（ALV），无数量限制
-- MCP 脚本 Z_SMART_DEBUGGER_MCP 让 AI 助手读取并操作录制
+- 记录每一步与每次变量变更，支持 Step back 与历史滑块回放
+- Derivation/Formula 将值回溯到赋值链、调用与 SELECT
+- MCP 脚本让 AI 助手步进调试器并读取录制
+- 双击任意内表值弹出独立 ALV 窗口，无表数量限制
 
 ## 适用场景
 
-- 分析深层结构与嵌套对象属性而无需反复点开
-- 步进过头后不重启事务，直接回退查看历史值
-- 排查字段何时被改成某值并设条件监视点
-- 导出整段录制文本发给外部 LLM 或工单
+- 回溯定位变量值在何时被改成错误值
+- 并排查看多个内表与深层结构
+- 把整段录制导出粘贴给外部 LLM 或工单分析
+- 让 AI 助手运行报表并解释录制结果
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L8: Smart Debugger is a **debugger script** for the SAP GUI New Debugger. It opens its own multi-window
-> L12: where it came from. An AI assistant can drive the same recorder over MCP.
 > L30: |**MCP**|A second script, `Z_SMART_DEBUGGER_MCP`, lets an AI assistant step the debugger and read the recording|
+> L67: |**abapMermaid**|*Optional.* WegnerDan/abapMermaid, needed only for Debug History. Without it the button is not sho
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `48966ef5a4bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3736ba41b5fe` · [字段定义](../../DATASET.md)*

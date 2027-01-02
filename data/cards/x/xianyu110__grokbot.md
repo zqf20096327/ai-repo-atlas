@@ -2,9 +2,9 @@
 
 ⭐ 122 · Python · 推送 2027-01-01 · [GitHub](https://github.com/xianyu110/grokbot) · [官网](https://grokbotai.asia) · 个人维护 · 中文 README
 
-**Grok Bot 的中文图文使用教程与资源聚合站**
+**Grok Bot 中文图文使用指南与每日同步的教程资源库**
 
-面向从零开始使用 Grok Bot 的中文用户，整理官方文档与社区资源（每日自动同步 117 条），覆盖订阅开通、桌面端安装登录、Bot 创建与 Profile 写法、任务下发的五要素方法、云端电脑接管、Plugins/Connector、Skill 与 Routine、审批与安全等内容。仓库本身是文档/教程，配合 GitHub Pages 提供在线版，截图收录在 docs/assets。使用门槛在于需要付费 Cursor 或 SuperGrok 资格。
+面向想把 Grok Bot 从零用到定时任务的中文用户，提供图文教程：覆盖订阅开通、桌面/移动端安装登录、Bot 创建与 Profile 写法、任务五要素、云端电脑接管、Connector 连接、Skill/Routine 固化流程以及审批安全边界。仓库另含每日自动同步去重的 Grok Bot 资源目录（117 条），并有 GitHub Pages 在线版本。内容以官方文档与社区实录截图为依据，标注随版本更新可能变化。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每日自动同步并去重检查链接，收录 117 条教程资源
-- 10 分钟上手流程：建窄职责 Bot→跑通→存 Skill→Routine
-- 覆盖审批边界、云电脑共享规则等安全要点
-- 提供 macOS/Windows/Linux/iOS 等平台支持信息
+- 10 分钟上手路径：装好登录→窄职责 Bot→五要素下任务→Skill→Routine
+- 每日 09:30 自动同步去重的资源目录（117 条：官方文档 53、GitHub 仓库 16 等）
+- 审批与安全机制说明：Auto Review、接管电脑处理密码/2FA、外发动作放审批边界
+- 2026 年 12 月新功能汇总：Point and Chat、Slack/Teams 协作、聊天内发布 Web App 等
 
 ## 适用场景
 
-- 从零开始学习开通并使用 Grok Bot
-- 查找 Grok Bot 的官方文档与社区教程资源
-- 了解 Routine、Skill、审批等功能的配置方法
+- 从零学会订阅、安装并上手 Grok Bot
+- 学习如何给 Bot 写 Profile、任务指令和审批边界
+- 查找 Grok Bot 相关的中文教程、配方库与社区资源
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # Grok Bot 完整使用指南（2026 图文版）
+> L6: > 适用：想从 0 把 Grok Bot 用到「能定时交作业」的人
 > L14: 当前收录 **117** 条有效资源：官方文档与指南 **53** 条 · 精选 GitHub 仓库 **16** 个 · 自动发现仓库 **40** 个 · 社区网站 **8** 个。
-> L16: 每天 09:30（日本时间 JST，北京时间 08:30）自动同步、去重并检查链接，有变更时直接更新本页和在线网站。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7fc87610348d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f581e6321905` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 119 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/octopusreview/octopus) · [官网](https://mergwell.ai) · 组织维护
 
-**面向 PR 的 AI 代码审查工具，支持四大代码托管平台**
+**给 PR 做 AI 代码审查，支持 GitHub/GitLab/Bitbucket/Forgejo**
 
-Mergwell 为 GitHub、GitLab、Bitbucket、Forgejo 的拉取请求提供 AI 审查：生成审查摘要、按严重度排序的发现项与建议修复，可在 PR 内联展示或通过 CLI 在终端执行。索引仓库上下文并读取 `.octopus.md`、`AGENTS.md`、`CLAUDE.md` 规则文件作为团队约定。提供云托管与自托管（Docker Compose 部署）两种形态，支持组织级模型配置与自带 API key。许可为 Modified MIT（含商业署名条件），Cloud 版按用量计费。
+Mergwell 提供 AI 代码审查服务：读取拉取请求并生成审查摘要、按严重程度排序的发现与建议修复，通过内联评论发布在 GitHub、GitLab、Bitbucket 和 Forgejo 上。提供 Cloud 托管、自托管（Docker Compose 部署）和原生 CLI 三种使用方式。审查结合仓库上下文索引、知识文档与 .mergwell.md/AGENTS.md/CLAUDE.md 规则文件；支持组织级模型配置与自带 API key。许可证为 Modified MIT，含商业署名条款。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Mergwell 为 GitHub、GitLab、Bitbucket、Forgejo 的拉取请求提供 AI 审�
 
 ## 能力要点
 
-- 支持 GitHub/GitLab/Bitbucket/Forgejo 四平台的内联审查与 CLI 审查
-- 索引仓库上下文与知识文档，读取 .octopus.md/AGENTS.md/CLAUDE.md 规则
-- 云托管与自托管（Docker Compose）两种部署方式
-- 输出严重度分级、类别评分与明确的审查覆盖说明
+- 生成审查摘要、严重级别排序的发现与内联建议修复
+- 基于仓库上下文索引与 .mergwell.md/AGENTS.md/CLAUDE.md 规则审查
+- Cloud / 自托管 / 原生 CLI 三种部署方式
+- 支持配置自有 AI provider 与 API key
 
 ## 适用场景
 
-- 团队 PR 合并前自动获得严重度分级的审查意见
-- 自托管部署以掌控代码与模型配置
-- 在终端工作流中用 CLI 对代码变更做审查
+- PR 合并前获得带严重级别的 AI 审查意见
+- 自托管在私有基础设施中审查企业代码库
+- 通过 CLI 在终端工作流中运行代码审查
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Mergwell 为 GitHub、GitLab、Bitbucket、Forgejo 的拉取请求提供 AI 审�
 ## 证据(README 行号)
 
 > L5: AI code review for your pull requests. Get a review summary, severity-ranked findings and suggested fixes in GitHub,
-> L58: - **Choose your AI provider:** organization-level model settings and support for your own API keys. See model disco
+> L52: Deploy Mergwell on infrastructure you manage, with control over configuration and model providers. Follow the self-
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `a26d620b2255` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5f079082efc6` · [字段定义](../../DATASET.md)*

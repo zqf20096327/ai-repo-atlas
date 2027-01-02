@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HongxinXiang/awesome-ai-bioinformatics) · 个人维护
 
-**面向生物研究者的 AI 生物信息学论文与资源清单**
+**面向生物学研究者的 AI 生物信息学论文与资源指南**
 
-一份 AI 与生物信息学交叉领域的论文/资源导览清单：覆盖 12 个领域、65 个任务，收录 760 篇论文、129 个数据资源、66 个模型与 66 个教程工具，并附评测指南（含数据划分建议与五组对比示例）。按分子、蛋白质、基因组、单细胞、药物发现、空间组学等任务组织，提供机器可读表格、TSV 文件与会议论文分组，支持社区贡献与本地筛选检索。
+以任务为组织单位的 AI 生物信息学导航清单：覆盖分子、蛋白质、基因组、药物发现、空间组学、生物医学影像等 12 个领域共 66 个任务，收录 1013 篇论文、142 个数据资源、94 个模型与 75 个教程工具，并提供评测指南说明各领域如何设计测试集切分（按 scaffold、染色体、患者等维度留出）。附会议论文集、原始阅读清单及可机读表格，支持筛选与本地检索，接受社区贡献。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 收录 760 篇论文、129 个数据资源、66 个模型与 66 个教程工具
-- 12 个领域 65 个任务的结构化任务索引
-- 评测指南：按任务给出输入/预测/数据划分（holdout）建议
-- 机器可读表格与 TSV 文件支持筛选和本地搜索
+- 12 个领域 66 个任务的 AI 生物信息学论文/模型/数据索引
+- 1013 篇论文、142 数据资源、94 模型、75 教程工具
+- 评测指南给出各领域的测试集切分建议
+- 提供可机读 TSV 表格与任务页交叉索引
 
 ## 适用场景
 
-- 为新的分子/蛋白/基因组预测问题查找相关论文与基准
-- 为模型评测选择合适的数据划分方式
-- 按领域查找组学数据资源与教程工具
+- 为某个分子性质预测课题查找相关论文与模型
+- 设计蛋白质/基因组任务的泛化性评测切分
+- 系统了解 AI 在生物学各子领域的资源分布
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` `教程课程` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: # Awesome AI Bioinformatics
-> L5: A field guide to AI in biology. Explore **65 tasks** across **12 fields**, from protein folding to spatial omics.
-> L7: **760 papers** · **129 data resources** · **66 models** · **66 tutorials and tools** · **Evaluation guide** · **Cont
+> L5: A field guide to AI in biology. Explore **66 tasks** across **12 fields**, from protein folding to spatial omics.
+> L7: **1013 papers** · **142 data resources** · **94 models** · **75 tutorials and tools** · **Evaluation guide** · **Con
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b65ecfa258e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6c648ea53265` · [字段定义](../../DATASET.md)*

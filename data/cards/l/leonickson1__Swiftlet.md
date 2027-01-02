@@ -2,9 +2,9 @@
 
 ⭐ 708 · Swift · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/leonickson1/Swiftlet) · [官网](https://monishsoundarraj.com) · 个人维护
 
-**在 Apple 设备低内存运行大型 Qwen MoE 模型的本地推理运行时**
+**让 Apple 设备本地运行 35B/80B Qwen MoE 模型的 Swift+Metal 推理运行时**
 
-用 Swift 与 Metal 实现的推理运行时，面向 Qwen3-Next/Qwen3.5/3.6/Qwen4 混合 MoE 模型家族。机制：仅将约 1.3 GB 的稠密核心常驻内存，路由专家权重重排为 .qpack 容器留在 SSD，按需经带 LRU 淘汰的专家缓存读取；75% 层用固定状态线性注意力，无增长 KV 缓存；前向全程用运行时编译的 Metal shader。提供 Swift 包、CLI、OpenAI 兼容回环服务器、Mac 聊天应用与 iPhone 应用五种使用方式。限制：仅支持 Apple Silicon、macOS 14+/iOS 17+，需要为模型容器预留 18–111 GB SSD 空间；180B 模型需源码构建。
+面向 Qwen3-Next、Qwen3.5/3.6、Qwen4 等 MoE 混合模型家族的 Swift + Metal 运行时：仅将小型稠密核心常驻内存，路由专家权重按需从 SSD 流式读取（.qpack 容器 + LRU 专家缓存），使 35B/80B 模型以数 GiB 峰值内存运行于 Mac 与 iPhone。提供 Swift 包、CLI、OpenAI 兼容的本地服务器、Mac 聊天应用（macai 改版）及嵌入 SwiftletCore 的 iPhone 应用五种使用方式。要求 Apple Silicon、macOS 14+/iOS 17+。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 稠密核心常驻 + SSD 专家流式读取，35B 模型约 3.5 GiB 内存运行，80B 约 3.6 GiB
-- 专家按 fixed-stride blob 重排，读取一次专家恰为一次 pread，无 mmap
-- 服务器实现 OpenAI chat-completions API，兼容任意 OpenAI 端点聊天 UI
-- 逐层对照 mlx-lm 参考实现验证正确性，输出位级一致
+- 稠密核心常驻 + 专家权重从 SSD 流式读取，80B 模型峰值内存约 3.6 GiB
+- 本地服务器实现 OpenAI chat-completions API，兼容现有聊天 UI
+- Metal 运行时编译 shader，同一代码可发布到 iOS
+- 每层前向传播对照 mlx-lm 参考实现做正确性验证
 
 ## 适用场景
 
-- 在 16 GB 内存 Mac 或 iPhone 上本地运行 35B 级 MoE 模型对话
-- 为本地模型起一个 OpenAI 兼容端点接入现有聊天界面
-- 把 SwiftletCore 嵌入自己的 macOS/iOS 应用实现流式生成
+- 在低内存 Mac 上运行 35B/80B 本地大模型
+- 为 iOS 应用嵌入本地 MoE 模型推理能力
+- 通过 OpenAI 兼容本地服务器接入现有聊天前端
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b9afd4ef317b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `955471bf30df` · [字段定义](../../DATASET.md)*

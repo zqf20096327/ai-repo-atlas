@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Mattral/FlashSpec) · [官网](https://pypi.org/project/flashspec/) · 个人维护
 
-**为 HuggingFace 因果语言模型提供无损投机解码推理库**
+**为开发者检测投机解码是否保持模型输出分布**
 
-包裹现有 HuggingFace 因果 LM 与共享 tokenizer 的小型 drafter，drafter 提议 token、目标模型一次前向验证，输出与原模型分布一致（无损）。支持三种 drafter（模型 drafter、prompt lookup、复合策略）与 bandit 在线选择，CUDA 下经 Triton 编译走 static-cache CUDA-graph 快路径。附带 advisor（预测 assisted generation 是否更快）与 conformance kit（统计检验解码器无损性）两个独立工具。局限：实测仅 batch 1 单设备，仅计时过 Qwen2.5 一对模型，CPU 上记录的端到端运行慢于普通解码。
+FlashSpec 是一个 Python 包，包含三个组件：conformance kit（在可精确计算分布的小模型上运行解码器，用统计检验判断投机解码采样是否符合目标模型分布）、advisor（重放 transformers assisted generation 以预测各 draft-length 设置的加速比）和 engine（包装 HuggingFace 因果 LM 与共享分词器的 drafter，实现单卡 batch 1 的无损投机解码，附 OpenAI 兼容 HTTP 服务器）。README 明确记录已复现 SGLang 1.0.1 的分布偏差 bug，且 engine 与 advisor 仅修 bug、不计划新功能。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 无损投机解码：采样保持目标模型分布，greedy 输出一致
-- 三种 drafter 与 bandit 在线选择策略（UCB1/Thompson）
-- 附 advisor 与 conformance kit 两个无需引擎的独立工具
-- OpenAI 兼容 HTTP 服务器与 GHCR 容器镜像
+- conformance kit 在可精确计算分布的小模型上统计检验解码器输出分布
+- 支持测试 transformers assisted generation、vLLM 与 SGLang 及自定义解码器
+- engine 提供模型 drafter、prompt lookup 与 composite/bandit 三类无损 draft 策略
+- advisor 在用户自己的 prompts 上预测 assisted generation 是否更快
 
 ## 适用场景
 
-- 在单卡 CUDA GPU 上以 batch 1 加速 HuggingFace 因果 LM 生成
-- 检验自研投机解码器是否真正无损
-- 评估 transformers assisted generation 在自己模型和提示上是否更快
+- 验证 vLLM/SGLang 等引擎的投机解码实现是否偏离目标模型分布
+- 决定在自己的模型与 prompts 上是否启用 transformers assisted generation
+- 单卡 batch 1 场景下为 HuggingFace 模型加速解码
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Lossless speculative decoding for HuggingFace causal language models, with a static-cache CUDA-graph fast path.
-> L14: FlashSpec wraps an existing HuggingFace causal LM and a smaller drafter that shares its tokenizer: the drafter prop
-> L166: |`flashspec.SpeculativeEngine`|Adaptive speculative-decoding inference engine.|
+> L14: Speculative decoding should give the same output distribution as sampling from the target model alone. A wrong samp
+> L99: The engine wraps an existing HuggingFace causal LM and a smaller drafter that shares its tokenizer: the drafter pro
+> L101: The measured scope is one Colab Tesla T4 running `Qwen/Qwen2.5-1.5B-Instruct` verified by `Qwen/Qwen2.5-0.5B-Instr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f9f7d8eab6e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `724d5a0037f7` · [字段定义](../../DATASET.md)*

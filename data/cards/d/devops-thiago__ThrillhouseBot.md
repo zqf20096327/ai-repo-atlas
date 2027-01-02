@@ -2,9 +2,9 @@
 
 ⭐ 42 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
 
-**自托管 GitHub App：用 AI 审查 PR 并内联提交建议**
+**自托管 GitHub App：用本地或云端模型审查 PR 并给出行内建议**
 
-以 Quarkus 构建并分发为 GraalVM 原生二进制的 GitHub App，向 OpenAI 兼容 chat API 发送 diff 并生成审查结果：按严重度标注问题、一键应用内联建议、二次校验 finding 与 diff 一致性、跟踪历史 finding 的修复状态、每轮原地编辑汇总评论。支持 /review、/summary、/generate-tests 等评论命令与 @提及对话，diff 按 token 预算分批并行审查，附 Next.js 实时仪表盘与 OpenTelemetry/Prometheus 可观测性。模型能力取决于所配置的模型。
+以 Quarkus 构建并分发为 GraalVM 原生二进制的 GitHub App，向任何 OpenAI 兼容 chat API（含 Ollama 本地模型）发送 diff，生成按 critical/high/medium/low 分级的审查发现、可一键应用的行内建议，并通过 WebSocket 活动流、成本图表与 token 统计的 Next.js 仪表盘实时展示。审查按 token 预算分批并行执行，第二轮检查对照 diff 校验发现与摘要；支持评论命令（/review、/fix、/generate-tests 等）、仓库级配置文件与 learnings 记忆。提供 OpenTelemetry 追踪与 Prometheus 指标。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 任意 OpenAI 兼容端点可用，DeepSeek 为默认 provider，支持 Ollama 本地模型
-- 分批并行审查 + token 预算控制，第二轮校验 finding 与 diff 一致性
-- 评论命令体系（/review /fix /remember 等）与写权限校验
-- Next.js 实时仪表盘，OTLP/Prometheus 指标导出
+- diff 审查发现按严重度分级，行内建议一键应用
+- 分批并行审查并设 token 预算，超限文件明确列出
+- 支持任意 OpenAI 兼容端点，含 Ollama 本地模型
+- 可选无模型调用的凭证泄露与 IaC 配置确定性扫描
 
 ## 适用场景
 
-- 自托管替代托管服务的 PR 自动审查机器人
-- 用本地 Ollama 模型审查私有仓库代码
-- 跟踪团队成员对审查 finding 的修复与驳回情况
-- 通过仪表盘统计审查成本与 token 消耗
+- 自托管替代托管服务为团队仓库做自动 PR 审查
+- 用本地 Ollama 模型在不外发代码的前提下审查 diff
+- 跟踪审查成本、token 用量与延迟指标
+- 用 /fix、/generate-tests 等命令在 PR 内生成补丁与测试
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L15: ThrillhouseBot is a GitHub App that reviews pull requests. It is built with
-> L16: Quarkus and distributed as a GraalVM native binary. It sends diffs to an
+> L53: ThrillhouseBot works with any endpoint that implements the OpenAI
 > L33: - Reviews diffs for correctness, security, regressions, stale comments and code quality, and tags every finding `cr
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `3cd2d42c3b1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `78eb798c00b6` · [字段定义](../../DATASET.md)*

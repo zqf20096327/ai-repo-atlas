@@ -1,10 +1,10 @@
 # vlang-science/llama.v
 
-⭐ 24 · V · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 组织维护
+⭐ 24 · V · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 个人维护
 
-**V 语言编写的 GGUF 本地推理工具：文本/图像/音频/嵌入**
+**用 V 编写的 GGUF 模型命令行推理引擎，提供 llama.cpp 兼容接口**
 
-用 V 语言实现的命令行工具，读取小型 GGUF 模型生成文本，支持 Llama、Qwen、Gemma、GPT-2、LFM2 等模型家族，后端覆盖 CPU、Vulkan、CUDA、Metal、OpenCL。功能包含 GBNF/JSON Schema 语法约束采样、多种投机解码策略、LoRA 适配器与控制向量加载、图像提示、音频转写、嵌入输出，以及 CPU/GPU 层级切分放置。通过 `v install --locked` 安装依赖并从源码编译，仓库附带 1.2 MB 示例模型。
+llama.v 是一个以 V 语言实现的命令行工具，读取 GGUF 格式的小型模型（Llama、Qwen、Gemma、GPT-2、LFM2）生成文本，支持 CPU、Vulkan、CUDA、Metal、OpenCL 后端。提供 llama.cpp 的 1:1 替换子命令（cli/server/bench/embedding/tokenize），llama-server 暴露 OpenAI 兼容与原生 HTTP/SSE 端点及共享前缀 KV 缓存。功能覆盖 GBNF/JSON Schema 约束采样、图像与音频输入、嵌入、投机解码、LoRA 适配器与控制向量。从源码用 v install 与 v -prod 构建，仓库内置 1.2 MB 示例模型。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 支持 CPU/Vulkan/CUDA/Metal/OpenCL 多后端推理
-- GBNF 与 JSON Schema 约束生成，含触发词延迟约束
-- 多种 ngram 投机解码模式，兼容 llama.cpp lookup 缓存格式
-- 图像提示、WAV/FLAC/MP3 音频转写与文本/多模态嵌入
+- 生成 GGUF 模型文本，支持 Llama/Qwen/Gemma/GPT-2/LFM2 与 CPU、Vulkan、CUDA、Metal、OpenCL 后端
+- 按 argv[0] 自动分发为 llama-cli/llama-server 等子命令，可零改动替换 llama.cpp 供 OpenWebUI、LangChain、Continue 等工具调用
+- llama-server 提供 OpenAI 兼容端点、SSE 流式、共享前缀 KV 缓存与 API key 常量时间校验
+- 支持 GBNF/JSON Schema 约束生成、图像/音频多模态输入、嵌入、投机解码与 LoRA 适配器
 
 ## 适用场景
 
-- 在本地命令行用小型 GGUF 模型生成文本
-- 在无 GPU 机器上运行量化小模型推理
-- 用语法约束让模型输出符合 JSON 结构
-- 为文本、图像、音频生成嵌入向量
+- 在本地用小型 GGUF 模型生成文本、嵌入或转录音频
+- 为已有 llama.cpp 脚本和客户端换用本推理引擎
+- 通过 llama-server 的 OpenAI 兼容接口接入现有工具链
 
 ## 场景标签
 
-`推理引擎` `语音识别` · 领域:感知与多模态
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L26: llama.v is a command-line tool written in V that generates text with small GGUF models, including Llama, Qwen, Gemm
+> L74: `llama-v` dispatches automatically by `argv[0]` basename or explicit subcommand (`cli`, `server`, `bench`, `embeddi
+> L92: - OpenAI-compatible: `POST /v1/chat/completions` (JSON + SSE `stream: true` + `response_format` JSON Schema to GBNF
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7d227c670a1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `30ded77c6007` · [字段定义](../../DATASET.md)*

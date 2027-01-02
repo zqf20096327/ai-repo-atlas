@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/xuxueli/xxl-ai) · [官网](http://www.xuxueli.com/xxl-ai/) · 个人维护 · 中文 README
 
-**云本结合的 AI Agent 开发平台：编排、RAG、MCP、一键发布**
+**面向团队与个人的云本结合 AI Agent 开发平台**
 
-XXL-AI 是一个 AI Agent 开发平台，提供两种交付形态：云版为 B/S Web 应用，面向团队，提供 Agent 编排、RAG 知识库、MCP 工具接入、SKILL 技能、多供应商模型接入、空间隔离与 RBAC 权限，支持集群部署与一键发布；本地版为跨平台桌面客户端，面向个人，围绕本机项目目录提供对话、文件读写、终端命令、Git 审核等能力，数据存于本地 SQLite，离线可用。云版依赖 MySQL、Redis 与可选 Milvus，随带 Docker Compose 部署栈；本地版提供 mac/Windows/Linux 安装包，零依赖。
+提供云版（B/S Web 应用）与本地版（跨平台桌面客户端）两种交付形态。云版以 Agent 编排为中枢，组合模型、系统指令、知识库、MCP 与 SKILL，支持一键发布、SSE 流式对话、RBAC 权限与集群部署，依赖 MySQL/Redis/Milvus（可选），带 Docker Compose 部署栈；本地版数据存于本地 SQLite，支持三档权限、工作区隔离与文件/浏览器/终端/Git 工具面板。面向团队编排发布 Agent 与个人本地工作台两类用户。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ XXL-AI 是一个 AI Agent 开发平台，提供两种交付形态：云版为 B/
 
 ## 能力要点
 
-- Agent 编排：模型 + 指令 + 知识库 + MCP + SKILL 组合，发布后生成公开访问地址
-- RAG 知识库：文档分片向量化入库，对话时检索上下文自动注入
-- 统一接入 OpenAI 兼容协议（Deepseek、智谱GLM、Ollama 等 70+ 厂商）
-- 本地版仅用 SQLite 存储，断网可用，提供三档权限模式与危险命令拦截
+- Agent 编排：模型+指令+知识库+MCP+SKILL 自由组合，一键发布生成公开访问地址
+- 标准化扩展 MCP + SKILL + RAG，文档分片向量化并自动注入对话上下文
+- 统一接入 OpenAI 兼容协议，覆盖 Deepseek、智谱GLM、Ollama 等 70+ 厂商
+- 本地版三档权限、危险命令拦截，数据存本地 SQLite，断网可用
 
 ## 适用场景
 
-- 团队搭建可一键发布、带权限治理的 Agent 应用
-- 接入多个模型供应商并统一管理模型与连通性
-- 个人在本地对项目目录进行对话、文件读写与 Git 审核
-- 通过 Cron 定时触发 Agent 自主执行任务
+- 团队快速搭建并发布带知识库的 Agent 应用
+- 通过 MCP 工具与 SKILL 技能扩展 Agent 能力
+- 本地桌面端操作本机项目文件与终端而不暴露数据
+- 多业务空间隔离下做权限治理与审计
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ XXL-AI 是一个 AI Agent 开发平台，提供两种交付形态：云版为 B/
 
 ## 证据(README 行号)
 
-> L25: XXL-AI is an AI Agent development platform delivered in two forms — **Cloud** (web / server) and **Desk** (desktop 
-> L29: > - **云版**：以 Agent 编排为中枢，标准化扩展「MCP + SKILL + RAG」，配套多供应商、空间隔离、RBAC 权限与流式对话等工程化底座，可快速构建并一键发布 Agent。开源、开箱即用，支持集群部署与生产
-> L30: > - **本地版**：跨平台桌面客户端：面向个人的本地工作台，围绕本机项目目录提供对话、文件读写、终端命令、Git 审核与文件 / 浏览器工具面板等能力；支持多 Agent 编排、项目记忆，安装即用、离线可用，数据仅落本地 SQ
+> L3:  XXL-AI, an AI Agent development platform.
+> L25: XXL-AI is a “Cloud-Local Integrated” AI Agent development platform, offering two complementary, same-brand delivery
+> L53: - 1、Agent 编排：模型 + 系统指令 + 知识库 + MCP + SKILL 自由组合为 Agent，各类资源均支持多选绑定；
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1ab710ef2a77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3738ff70870d` · [字段定义](../../DATASET.md)*
