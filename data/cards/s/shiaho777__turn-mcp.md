@@ -1,6 +1,6 @@
 # shiaho777/turn-mcp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/shiaho777/turn-mcp) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-10-13 · [GitHub](https://github.com/shiaho777/turn-mcp) · 个人维护 · 中文 README
 
 **自托管 MCP 服务器：让 agent 单次运行中实现人工介入循环**
 

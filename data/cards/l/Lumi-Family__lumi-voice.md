@@ -1,6 +1,6 @@
 # Lumi-Family/lumi-voice
 
-⭐ 39 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Lumi-Family/lumi-voice) · [官网](https://lumi-family.github.io/lumi-voice/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Lumi-Family/lumi-voice) · [官网](https://lumi-family.github.io/lumi-voice/) · 个人维护
 
 **自制 Home Assistant 语音卫星终端，带圆形 AMOLED 屏**
 

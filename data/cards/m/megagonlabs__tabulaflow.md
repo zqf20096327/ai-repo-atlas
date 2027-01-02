@@ -1,6 +1,6 @@
 # megagonlabs/tabulaflow
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/megagonlabs/tabulaflow) · [官网](https://megagonlabs.github.io/tabulaflow/) · 组织维护
+⭐ 13 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/megagonlabs/tabulaflow) · [官网](https://megagonlabs.github.io/tabulaflow/) · 组织维护
 
 **面向数据分析场景的数据 agent 应用与构建库**
 

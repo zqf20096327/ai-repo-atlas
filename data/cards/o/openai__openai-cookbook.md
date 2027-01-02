@@ -1,6 +1,6 @@
 # openai/openai-cookbook
 
-⭐ 78,881 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/openai/openai-cookbook) · [官网](https://cookbook.openai.com) · 组织维护
+⭐ 78,923 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/openai/openai-cookbook) · [官网](https://cookbook.openai.com) · 组织维护
 
 **面向开发者的 OpenAI API 可运行示例与指南合集**
 

@@ -1,6 +1,6 @@
 # google/ax
 
-⭐ 15,448 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google/ax) · [官网](https://agentexecutor.io) · 组织维护
+⭐ 15,450 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google/ax) · [官网](https://agentexecutor.io) · 组织维护
 
 **Google 的声明式 agent 编排运行时，规模化运行 agent 工作负载**
 

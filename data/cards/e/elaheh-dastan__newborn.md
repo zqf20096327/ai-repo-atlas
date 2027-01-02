@@ -1,6 +1,6 @@
 # elaheh-dastan/newborn
 
-⭐ 11 · Go · MIT · 推送 2026-08-28 · [GitHub](https://github.com/elaheh-dastan/newborn) · 个人维护
+⭐ 11 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/elaheh-dastan/newborn) · 个人维护
 
 **Go 泛型实现的经典机器学习算法库，供 Go 开发者使用**
 

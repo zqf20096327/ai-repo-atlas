@@ -1,10 +1,10 @@
 # lupinemachines/lupine
 
-⭐ 2,489 · C++ · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lupinemachines/lupine) · [官网](https://lupine.sh) · 组织维护
+⭐ 2,489 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lupinemachines/lupine) · [官网](https://lupine.sh) · 组织维护
 
-**GPU-over-IP 桥：让无 GPU 机器挂载远程 GPU**
+**让无 GPU 机器通过网络挂载远程 GPU 的桥接工具**
 
-LUPINE（前身 SCUDA）通过远程桥接将 GPU 机器上的 GPU 暴露给仅有 CPU 的机器。客户端实现 CUDA driver API（libcuda.so.1/nvcuda.dll）与 NVML 垫片，程序自带 CUDA runtime，仅 driver 调用经网络传输；支持多服务器多 GPU、跨服务器内存拷贝、TLS 代理、TCP keepalive 与 zstd 压缩保持长连接、SIGTERM 优雅排空与可选 checkpoint provider、Prometheus 指标与设备 printf 转发。以 GHCR 镜像与 Python wheel 分发，本地开发需先跑 codegen 再 cmake 构建。
+LUPINE（前身为 SCUDA）以客户端/服务端形式将远程机器上的 GPU 经 IP 挂载到仅 CPU 的机器：客户端实现 CUDA driver API（libcuda.so.1 等）与 NVML 的 shim，程序自带 CUDA runtime，仅 driver 调用跨网络传输。支持多服务器多 GPU、跨服务器设备间拷贝、TCP keepalive 与连接重试、zstd 压缩、Prometheus 指标、设备 printf 转发、可选 checkpoint provider。通过 GHCR 镜像部署，客户端 Linux 需 glibc 2.28+。README 中的示例为在 CPU 机器上运行 PyTorch 训练测试。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@ LUPINE（前身 SCUDA）通过远程桥接将 GPU 机器上的 GPU 暴露给仅�
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 客户端以 CUDA driver API 与 NVML 垫片形式工作，仅 driver 调用过网络
-- 多服务器 GPU 以单一本地序号列表暴露，支持跨服务器 DtoD/Peer 拷贝
-- TCP keepalive、连接重试与 zstd 压缩维持长时间空闲连接
-- RPC 端口暴露 Prometheus GPU 内存与利用率指标
+- 客户端实现 CUDA driver API 与 NVML shim，仅 driver 调用跨网络
+- 支持多服务器 GPU 聚合与跨服务器 device-to-device 拷贝
+- TCP keepalive、连接重试与 zstd 压缩保障长连接稳定性
+- 服务端在 RPC 端口暴露 Prometheus GPU 指标
 
 ## 适用场景
 
-- 让没有 GPU 的机器运行 CUDA 程序，访问远端 GPU
-- 将多台 GPU 服务器的设备聚合给单个客户端进程
-- 用 PyTorch 在 CPU-only 机器上跑远程 GPU 训练测试
+- 让只有 CPU 的机器使用远端机器上的 GPU 运行 CUDA 程序
+- 在无 GPU 的开发机上跑 PyTorch 训练脚本连远程 GPU
+- 跨多台 GPU 服务器聚合设备供单进程使用
 
 ## 场景标签
 
- · 领域:基础设施/GPU 计算
+ · 领域:基础设施/远程 GPU 访问
 
 ## 证据(README 行号)
 
 > L3: LUPINE (formerly SCUDA) is a GPU over IP bridge allowing GPUs on remote machines
-> L58: The client is the CUDA driver API (`libcuda.so.1` / `libcuda.dylib` /
-> L61: libraries against it, so only driver calls cross the wire. The Python
+> L257: This path derives a small PyTorch client image from the published LUPINE client
+> L258: image and runs the `microgpt_train` test against a remote GPU. It is
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3442a4a354f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `aaf6a55485cb` · [字段定义](../../DATASET.md)*

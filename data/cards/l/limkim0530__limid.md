@@ -1,6 +1,6 @@
 # limkim0530/limid
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/limkim0530/limid) · [官网](https://chromewebstore.google.com/detail/cfjamomfbjcjaajibieibjllpaifkmoj) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/limkim0530/limid) · [官网](https://chromewebstore.google.com/detail/cfjamomfbjcjaajibieibjllpaifkmoj) · 个人维护
 
 **划词翻译/查词/改写的 BYOK 浏览器扩展，可接本地模型**
 

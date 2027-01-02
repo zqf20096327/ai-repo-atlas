@@ -1,6 +1,6 @@
 # learnhouse/learnhouse
 
-⭐ 2,573 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/learnhouse/learnhouse) · [官网](https://learnhouse.app) · 组织维护
+⭐ 2,573 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/learnhouse/learnhouse) · [官网](https://learnhouse.app) · 组织维护
 
 **面向教育者的开源自托管学习平台，内置 AI 助教**
 

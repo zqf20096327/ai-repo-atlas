@@ -1,6 +1,6 @@
 # Codrihub/memora
 
-⭐ 51 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Codrihub/memora) · [官网](https://memora.codrihub.tech) · 组织维护
+⭐ 57 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Codrihub/memora) · [官网](https://memora.codrihub.tech) · 组织维护
 
 **自托管的 AI agent 长期记忆库，经 MCP 读写 markdown 笔记**
 

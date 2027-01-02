@@ -1,6 +1,6 @@
 # open-webui/portal
 
-⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/open-webui/portal) · 组织维护
+⭐ 98 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/open-webui/portal) · 组织维护
 
 **把家中任意屏幕设备变为 AI agent 的物理显示界面**
 

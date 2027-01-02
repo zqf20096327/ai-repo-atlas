@@ -1,6 +1,6 @@
 # kryvokhyzha/langgraph-agent-toolkit
 
-⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kryvokhyzha/langgraph-agent-toolkit) · [官网](https://kryvokhyzha.github.io/langgraph-agent-toolkit) · 个人维护
+⭐ 15 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kryvokhyzha/langgraph-agent-toolkit) · [官网](https://kryvokhyzha.github.io/langgraph-agent-toolkit) · 个人维护
 
 **面向开发者的 LangGraph Agent 构建与部署工具包**
 

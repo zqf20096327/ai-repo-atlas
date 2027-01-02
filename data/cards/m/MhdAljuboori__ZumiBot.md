@@ -1,6 +1,6 @@
 # MhdAljuboori/ZumiBot
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/MhdAljuboori/ZumiBot) · [官网](https://zumibot.run) · 个人维护
+⭐ 13 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/MhdAljuboori/ZumiBot) · [官网](https://zumibot.run) · 个人维护
 
 **自托管聊天应用：单独或群聊对话你的 Claude Code agent**
 

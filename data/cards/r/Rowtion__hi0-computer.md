@@ -1,6 +1,6 @@
 # Rowtion/hi0-computer
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Rowtion/hi0-computer) · [官网](https://hi0.app) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Rowtion/hi0-computer) · [官网](https://hi0.app) · 个人维护 · 中文 README
 
 **为 MCP agent 提供本地隔离 Linux 桌面沙箱**
 

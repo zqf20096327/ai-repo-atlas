@@ -1,6 +1,6 @@
 # NathanNT/AI-play-clash
 
-⭐ 6 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NathanNT/AI-play-clash) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NathanNT/AI-play-clash) · 个人维护
 
 **神经网络学习在部落冲突中进攻的研究论文与配套工具**
 

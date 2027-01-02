@@ -1,6 +1,6 @@
 # YawLabs/postgres-mcp
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/YawLabs/postgres-mcp) · [官网](https://yaw.sh/mcp-servers/postgres-mcp/) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/YawLabs/postgres-mcp) · [官网](https://yaw.sh/mcp-servers/postgres-mcp/) · 组织维护
 
 **面向 AI agent 的 PostgreSQL MCP 服务器：默认只读查询与诊断**
 

@@ -1,6 +1,6 @@
 # nunodonato/tinyleague
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nunodonato/tinyleague) · [官网](https://tinyleague.org) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nunodonato/tinyleague) · [官网](https://tinyleague.org) · 个人维护
 
 **近期小型开源权重模型的基准测试分数知识库**
 

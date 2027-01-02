@@ -1,6 +1,6 @@
 # tinyfizz/fizzjs
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/tinyfizz/fizzjs) · [官网](https://fizzjs.tinyfizz.com) · 组织维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/tinyfizz/fizzjs) · [官网](https://fizzjs.tinyfizz.com) · 组织维护 · 中文 README
 
 **面向 AI 编码代理与 H5/小游戏团队的轻量 2D 游戏引擎**
 

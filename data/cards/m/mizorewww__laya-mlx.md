@@ -1,6 +1,6 @@
 # mizorewww/laya-mlx
 
-⭐ 7,170 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mizorewww/laya-mlx) · [官网](https://pypi.org/project/laya-mlx/) · 个人维护 · 中文 README
+⭐ 7,172 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mizorewww/laya-mlx) · [官网](https://pypi.org/project/laya-mlx/) · 个人维护 · 中文 README
 
 **MLX 原生运行时：在 Apple Silicon 上做毫秒级类型化决策**
 

@@ -1,6 +1,6 @@
 # trycua/cua
 
-⭐ 37,557 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/trycua/cua) · [官网](https://cua.ai) · 组织维护
+⭐ 37,656 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/trycua/cua) · [官网](https://cua.ai) · 组织维护
 
 **给 agent 提供跨 OS 桌面自动化驱动、沙箱与基准的开源工具集**
 

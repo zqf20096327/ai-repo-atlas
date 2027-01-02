@@ -1,6 +1,6 @@
 # RafiHDW/Gokko
 
-⭐ 7 · Dart · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/RafiHDW/Gokko) · [官网](https://rafihdw.github.io/Gokko/) · 个人维护
+⭐ 8 · Dart · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/RafiHDW/Gokko) · [官网](https://rafihdw.github.io/Gokko/) · 个人维护
 
 **面向角色扮演用户的本地 AI 聊天应用（Android/Windows）**
 

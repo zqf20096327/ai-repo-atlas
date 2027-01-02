@@ -1,6 +1,6 @@
 # aigengame/BYORig
 
-⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aigengame/BYORig) · [官网](https://aigengame.xyz/byorig/) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aigengame/BYORig) · [官网](https://aigengame.xyz/byorig/) · 个人维护 · 中文 README
 
 **从多视图 2D 图生成游戏可用的 3D 资产与绑定流水线**
 

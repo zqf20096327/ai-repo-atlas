@@ -1,6 +1,6 @@
 # skyf0xx/gambit
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/skyf0xx/gambit) · [官网](https://gambit-notes.vercel.app/) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/skyf0xx/gambit) · [官网](https://gambit-notes.vercel.app/) · 个人维护
 
 **AI 战略笔记本：帮个人和企业理清决策、规划与执行**
 

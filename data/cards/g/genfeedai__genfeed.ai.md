@@ -1,6 +1,6 @@
 # genfeedai/genfeed.ai
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/genfeedai/genfeed.ai) · [官网](https://genfeed.ai/self-hosted) · 组织维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/genfeedai/genfeed.ai) · [官网](https://genfeed.ai/self-hosted) · 组织维护
 
 **面向创作者与团队的 AI 内容生成与发布自托管引擎**
 

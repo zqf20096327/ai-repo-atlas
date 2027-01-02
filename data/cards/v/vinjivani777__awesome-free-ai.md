@@ -1,6 +1,6 @@
 # vinjivani777/awesome-free-ai
 
-⭐ 14 · 推送 2026-12-31 · [GitHub](https://github.com/vinjivani777/awesome-free-ai) · [官网](https://www.freeairepo.com) · 个人维护
+⭐ 15 · 推送 2026-12-31 · [GitHub](https://github.com/vinjivani777/awesome-free-ai) · [官网](https://www.freeairepo.com) · 个人维护
 
 **可自托管免费开源 AI 工具的编目清单（含搭建难度与许可）**
 

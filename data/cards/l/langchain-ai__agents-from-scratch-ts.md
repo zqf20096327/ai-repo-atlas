@@ -1,6 +1,6 @@
 # langchain-ai/agents-from-scratch-ts
 
-⭐ 53 · Jupyter Notebook · 推送 2026-12-31 · [GitHub](https://github.com/langchain-ai/agents-from-scratch-ts) · 组织维护
+⭐ 53 · Jupyter Notebook · 推送 2027-01-01 · [GitHub](https://github.com/langchain-ai/agents-from-scratch-ts) · 组织维护
 
 **用 LangGraph.js 从零构建邮件助手的教程 notebooks**
 

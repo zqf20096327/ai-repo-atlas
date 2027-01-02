@@ -1,6 +1,6 @@
 # DeliciousBuding/metapi-go
 
-⭐ 28 · Go · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/DeliciousBuding/metapi-go) · 个人维护 · 中文 README
+⭐ 28 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/DeliciousBuding/metapi-go) · 个人维护 · 中文 README
 
 **AI API 聚合站的元聚合网关：多站点统一为一个 API 入口**
 

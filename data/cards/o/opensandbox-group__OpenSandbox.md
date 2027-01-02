@@ -1,10 +1,10 @@
 # opensandbox-group/OpenSandbox
 
-⭐ 18,720 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/opensandbox-group/OpenSandbox) · [官网](https://open-sandbox.ai) · 组织维护 · 中文 README
+⭐ 18,741 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/opensandbox-group/OpenSandbox) · [官网](https://open-sandbox.ai) · 组织维护 · 中文 README
 
-**在自有基础设施上给 AI agent 提供隔离沙箱运行时**
+**在自有基础设施上为 AI Agent 提供隔离沙箱运行时**
 
-OpenSandbox 为 AI 应用提供隔离执行环境，支持运行命令、执行代码、管理文件以及运行浏览器或桌面环境；本地通过 Docker 启动，可通过统一的沙箱 API 部署到 Kubernetes。架构分为生命周期编排（FastAPI server 配 Docker/Kubernetes/Fast Sandbox 后端）、数据面执行（execd）与出站安全控制（egress 策略、Credential Vault）。提供 Python、Java/Kotlin、TypeScript、C#/.NET、Go 五种 SDK、osb CLI 与 MCP server，附 Fast Sandbox 基准数据（Firecracker MicroVM 创建延迟、并发密度、暂停恢复）。
+OpenSandbox 为 AI 应用提供隔离执行环境，支持代码执行、命令运行、文件管理及浏览器/桌面操作，本地以 Docker 启动、可通过 Kubernetes 部署，由统一沙箱 API 编排生命周期。架构分为生命周期编排（FastAPI server + Docker/Kubernetes/Fast Sandbox 后端）、数据面执行（execd）与出站安全控制（egress 策略与 Credential Vault）。提供 Python、Java/Kotlin、TypeScript、C#/.NET、Go 五种 SDK，另有 osb CLI 与 MCP server。Fast Sandbox 模式基于 Firecracker MicroVM，README 给出创建延迟与并发密度的基准数字；标准容器与 VM 隔离运行时（Kata、PeerPods）可选。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@ OpenSandbox 为 AI 应用提供隔离执行环境，支持运行命令、执行�
 
 ## 能力要点
 
-- Firecracker + OverlayBD 的 Fast Sandbox 运行时，支持暂停/恢复与快照
-- 多层隔离：容器、Kata VM 隔离、机密 PeerPods 运行时
+- 统一沙箱 API：本地 Docker 起步，Kubernetes 扩展
+- Firecracker + OverlayBD 快速沙箱：65.3 ms P50 创建、每 Fastlet 至多 800 并发 MicroVM
 - 五种语言 SDK、osb CLI、MCP server 与可选 Developer Console
-- Credential Vault 通过出站 TLS 凭据注入调用外部服务而不暴露真实凭据
+- 出站网络策略与 Credential Vault 凭据注入
 
 ## 适用场景
 
-- 让 coding agent 在隔离沙箱中编辑文件并执行命令
-- 执行模型生成的代码做数据分析（Code Interpreter）
-- agent 自动化浏览器操作或使用桌面/IDE 环境
-- agent 评测时为每个 trial 分配独立沙箱
+- 在隔离环境中运行 coding agent 执行文件编辑与命令
+- 为 agent 提供代码解释器执行模型生成的代码
+- 为 agent 评测提供每 trial 独立沙箱
+- 让 agent 安全调用外部服务而不暴露真实凭据
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: **Run AI agents in sandboxes on your own infrastructure.**
+> L19: OpenSandbox gives AI applications isolated environments to execute code, run commands, manage files, and operate br
 > L33: |**SDKs, CLI, MCP, and Console**|Integrate with Python, Java/Kotlin, TypeScript/JavaScript, C#/.NET, or Go SDKs; op
-> L40: OpenSandbox separates **lifecycle orchestration** (FastAPI server + Docker, Kubernetes, or Fast Sandbox backends), 
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f1e0702f62ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b5c2860ae18b` · [字段定义](../../DATASET.md)*

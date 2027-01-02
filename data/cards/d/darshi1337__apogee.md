@@ -1,10 +1,10 @@
 # darshi1337/apogee
 
-⭐ 167 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
+⭐ 172 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
-**本地优先的浏览器 AI 摘要扩展，覆盖网页/视频/PDF**
+**浏览器扩展：为网页/视频/PDF/文档生成默认本地的 AI 摘要**
 
-Apogee 是一款离线优先的浏览器扩展（Chrome 商店与 Firefox Add-ons 均可安装），对文章、视频、PDF、DOCX 及粘贴文本生成本地摘要。浏览器内推理用 WebGPU（Chromium）或 WebAssembly（默认 Firefox），也可连接本机 127.0.0.1 上的 Ollama 或 llama-server；远程生成需单独授权并使用用户自己的 OpenRouter/OpenCode 密钥。支持 37 种输出语言翻译、带句级溯源高亮、问答检索与多种格式导出；本地生成无需账号、API key 或后端，无遥测。
+受 Mozilla Orbit 启发的浏览器扩展（Chrome Web Store 与 Firefox Add-ons 可安装），对文章、视频、PDF、DOCX 及粘贴文本做摘要。浏览器内推理用 WebGPU（Chromium）或 WebAssembly（Firefox 默认），无需后端、API key 或云账号；也可经 127.0.0.1 回环连接自建 Ollama 或 llama-server。另提供智能检索问答、依据句高亮、37 语言翻译、本地音视频转录与多格式导出。许可证为 MITNC-1.1（非 OSI 认证）。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Apogee 是一款离线优先的浏览器扩展（Chrome 商店与 Firefox Add-on
 
 ## 能力要点
 
-- 本地默认推理：WebGPU/WebAssembly，或回环连接本机 Ollama/llama-server
-- 摘要含溯源句高亮，点击跳转到原文段落（Chromium）
-- 支持 YouTube/Bilibili 时间线、播客与 RSS/Atom 摘要、音视频本地转录
-- 37 种输出语言翻译，可选 Helsinki-NLP Opus-MT 引擎
+- WebGPU/WebAssembly 浏览器内本地推理，首次缓存后可离线运行
+- 经 127.0.0.1 回环连接本地 Ollama/llama-server，拒绝其他主机
+- 依据句高亮与本地段落检索问答（Ask Q&A）
+- 37 输出语言翻译（Opus-MT 或 LLM）与本地音视频转录
 
 ## 适用场景
 
-- 在浏览器中本地总结文章、PDF 和文档而不上传内容
-- 为 YouTube/Bilibili 视频生成分段时间线并跳转关键点
-- 对长文档做本地检索问答
-- 离线环境下使用已缓存模型做摘要
+- 阅读长文章或 PDF 时生成离线摘要
+- 总结 YouTube/Bilibili 视频并跳转关键时间点
+- 用本地 Ollama 模型总结文档而不上传内容
+- 为播客与 RSS/Atom 订阅源生成条目摘要
 
 ## 场景标签
 
-`文档问答` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: A local-by-default AI summarizer in your browser for articles, videos, PDFs, DOCX files, and pasted text. It runs on
 > L19: Apogee is an AI browser assistant for articles, videos, emails, and more. In-browser generation uses your GPU with 
-> L23: For power users, Apogee also talks straight to a local Ollama instance over `127.0.0.1`. It also talks to a `llama-
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `58124aa1352c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fe4e93836794` · [字段定义](../../DATASET.md)*

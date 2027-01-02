@@ -1,6 +1,6 @@
 # lsliwko/session-master-kit
 
-⭐ 19 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lsliwko/session-master-kit) · 个人维护
+⭐ 19 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lsliwko/session-master-kit) · [官网](https://arxiv.org/abs/2612.39690) · 个人维护
 
 **多 AI 编码 agent 的会话编排工具：一主会话+共享任务账本**
 

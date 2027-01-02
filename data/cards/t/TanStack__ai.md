@@ -1,10 +1,10 @@
 # TanStack/ai
 
-⭐ 3,459 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TanStack/ai) · [官网](https://tanstack.com/ai/latest) · 组织维护
+⭐ 3,461 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/TanStack/ai) · [官网](https://tanstack.com/ai/latest) · 组织维护
 
-**TypeScript 类型安全多供应商 AI SDK：构建流式聊天/工具调用应用**
+**给 TypeScript 开发者的类型安全、多供应商流式 AI SDK**
 
-TanStack AI 是面向 TypeScript 的 provider-agnostic SDK，覆盖流式聊天、工具调用 agent、结构化输出、实时语音、媒体生成与多模态应用。架构由可组合的 activity 与 provider adapter 组成，按 activity tree-shake 引入；官方适配器覆盖 OpenRouter、OpenAI、Anthropic、Gemini、Vertex、Ollama、Grok、Groq、ElevenLabs 等，并随提供 React/Solid/Vue/Svelte/Preact 框架包与 headless 客户端。附 OpenTelemetry 追踪、middleware、devtools 与面向 coding agent 的技能安装入口。通过 pnpm/npm 安装各包。
+TanStack AI 是面向前端与全栈开发者的 TypeScript SDK，由可组合的活动与供应商适配器构成，覆盖流式聊天、工具调用、结构化输出、多模态生成、实时语音与 Code Mode 等。核心机制：通过 toolDefinition() 共享类型契约在服务端/客户端运行工具，适配器按活动 tree-shake，支持运行时切换供应商，并提供 React/Solid/Vue/Svelte/Preact 的框架绑定与 OpenTelemetry 可观测。通过 pnpm/npm 安装核心包与按需的适配器/框架包。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ TanStack AI 是面向 TypeScript 的 provider-agnostic SDK，覆盖流式聊天�
 
 ## 能力要点
 
-- 类型安全 toolDefinition() 契约，同一工具可挂服务端或客户端实现
-- 17 个官方 provider 适配器，支持运行时切换与按 activity tree-shaking
-- 结构化输出支持 JSON Schema/Zod/ArkType/Valibot
-- Code Mode：模型在隔离沙箱内写并执行 TypeScript 编排工具
+- 类型安全工具契约 toolDefinition()，服务端与客户端共用输入输出类型
+- 17 个官方供应商适配器，按活动 tree-shake、支持运行时切换
+- React/Solid/Vue/Svelte/Preact 框架绑定与 headless 客户端
+- Code Mode：模型在隔离沙箱中编写并执行 TypeScript 编排工具
 
 ## 适用场景
 
-- 在 React/Vue/Svelte 应用中接入流式聊天与工具调用
-- 通过 OpenRouter 单一 API key 调用 300+ 模型并按请求跟踪成本
-- 构建实时语音对话或多模态生成工作流
-- 为团队项目安装 agent skills 让编码代理使用该 SDK
+- 在 React/Vue/Svelte 应用里搭流式聊天与工具调用
+- 用一个 SDK 接多家模型供应商并可运行时切换
+- 构建图像/语音/视频等多模态生成工作流
+- 为聊天应用接入 OpenTelemetry 追踪与 devtools 调试
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 基础设施/AI 应用开发框架
 
 ## 证据(README 行号)
 
 > L37: Type-safe, provider-agnostic TypeScript SDK for building streaming chat,
 > L41: TanStack AI is built from composable activities and provider adapters. Use one
-> L186: |Package|Use it for|
+> L182: ## Providers
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f5947993b7d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fce6fbd393b5` · [字段定义](../../DATASET.md)*

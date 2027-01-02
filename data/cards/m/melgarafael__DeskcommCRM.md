@@ -1,6 +1,6 @@
 # melgarafael/DeskcommCRM
 
-⭐ 5,896 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/melgarafael/DeskcommCRM) · [官网](https://deskcomm.com.br) · 个人维护
+⭐ 5,905 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/melgarafael/DeskcommCRM) · [官网](https://deskcomm.com.br) · 个人维护
 
 **开源自托管 AI 销售 CRM：AI 代理在 WhatsApp 上接待与销售**
 

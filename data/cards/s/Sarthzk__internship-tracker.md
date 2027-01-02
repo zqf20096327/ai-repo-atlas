@@ -1,10 +1,10 @@
 # Sarthzk/internship-tracker
 
-⭐ 248 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Sarthzk/internship-tracker) · [官网](https://t.me/tech_internships) · 个人维护
+⭐ 250 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Sarthzk/internship-tracker) · [官网](https://t.me/tech_internships) · 个人维护
 
-**为印度学生自动汇总科技公司实习信息并推送 Telegram 提醒**
+**为印度学生聚合 190+ 公司技术实习信息并推送 Telegram 通知**
 
-通过 GitHub Actions 定时抓取 190+ 家公司官方招聘页，筛选印度地区技术类实习，与上次结果对比后将新职位写入 data/listings.json 并重新生成本页面。无服务器、无数据库，仓库本身即数据存储；岗位按软件工程、数据与 ML、量化、硬件等类别列出并标注发布天数，超过 90 天的条目标记警告且不推送。Telegram 提醒经由官方频道 t.me/tech_internships 发送，链接均指向公司官方招聘页。
+通过 GitHub Actions 定时抓取 190+ 家公司的官方招聘页，筛选位于印度的技术类实习岗位，与上次结果比对后写入 listings.json 并重新生成页面；无服务器、无数据库，仓库本身即数据。新岗位推送到 Telegram 频道，链接均指向公司官方页面；超过 90 天的条目标记警示并不再推送。README 未说明抓取中是否使用 LLM。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GitHub Actions 定时抓取 190+ 家公司招聘页并做增量对比
-- 无服务器无数据库架构，仓库即数据源
-- 岗位按类别组织并标注发布天数与警告标记
-- Telegram 官方频道推送新岗位提醒
+- GitHub Actions 定时抓取 190+ 公司官方招聘页，无服务器无数据库
+- 按 Software Engineering / Data & ML / Quant 等类别组织岗位列表
+- 新岗位自动推送到 Telegram 频道 t.me/tech_internships
+- 附 90 天已关闭岗位存档与被监控公司健康状态 STATUS.md
 
 ## 适用场景
 
-- 我想找印度地区的大厂技术实习并第一时间获知新岗位
-- 我要筛选软件工程、ML、量化等方向的实习列表
-- 我想确认某家公司目前是否有开放实习职位
+- 查找印度地区大厂与初创公司的在招技术实习
+- 订阅 Telegram 通知获取新发布的实习岗位
+- 核对岗位是否仍有效并跳转到官方页面申请
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `7c5b7abd573b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `51b4036dfc99` · [字段定义](../../DATASET.md)*

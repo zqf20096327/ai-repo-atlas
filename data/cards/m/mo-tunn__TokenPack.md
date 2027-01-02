@@ -1,6 +1,6 @@
 # mo-tunn/TokenPack
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/mo-tunn/TokenPack) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/mo-tunn/TokenPack) · 个人维护
 
 **把长文档/代码库按 token 预算压缩成证据密集的 LLM 上下文**
 

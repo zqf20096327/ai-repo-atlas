@@ -1,6 +1,6 @@
 # shorastes/sweat-harness
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/shorastes/sweat-harness) · 个人维护
+⭐ 3 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/shorastes/sweat-harness) · 个人维护
 
 **本地优先的多 AI 编码 agent 编排器与故障转移代理**
 

@@ -1,6 +1,6 @@
 # aiddevgen-dev/aidevgen-engine
 
-⭐ 61 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
+⭐ 61 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
 
 **在个人电脑上本地运行 Qwen4-35B-A3B 的免费 LLM 引擎**
 

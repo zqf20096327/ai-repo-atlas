@@ -1,6 +1,6 @@
 # civitai/civitai
 
-⭐ 7,345 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/civitai/civitai) · [官网](https://civitai.com) · 组织维护
+⭐ 7,345 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/civitai/civitai) · [官网](https://civitai.com) · 组织维护
 
 **Stable Diffusion 模型分享社区平台的开源代码**
 

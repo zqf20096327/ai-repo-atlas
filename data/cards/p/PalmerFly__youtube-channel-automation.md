@@ -1,6 +1,6 @@
 # PalmerFly/youtube-channel-automation
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PalmerFly/youtube-channel-automation) · [官网](https://palmerfly.github.io/youtube-channel-automation/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/PalmerFly/youtube-channel-automation) · [官网](https://palmerfly.github.io/youtube-channel-automation/) · 个人维护
 
 **自托管 YouTube 频道自动化工具：选题、写稿、制视频、排期上传**
 

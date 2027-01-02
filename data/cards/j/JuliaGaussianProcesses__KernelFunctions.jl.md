@@ -1,16 +1,16 @@
 # JuliaGaussianProcesses/KernelFunctions.jl
 
-⭐ 277 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JuliaGaussianProcesses/KernelFunctions.jl) · [官网](https://juliagaussianprocesses.github.io/KernelFunctions.jl/stable/) · 组织维护
+⭐ 277 · Julia · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JuliaGaussianProcesses/KernelFunctions.jl) · [官网](https://juliagaussianprocesses.github.io/KernelFunctions.jl/stable/) · 组织维护
 
-**Julia 机器学习核函数库：灵活构建与组合各类核函数**
+**Julia 机器学习核函数通用库：构建与操作核函数**
 
-Julia 生态的通用核函数包，提供创建与操作核函数的框架及大量实现。设计目标为：核间运算灵活且 API 友好；模型无关、可即插即用，与 ParameterHandling.jl、Funiors.jl 等参数处理包互操作；核函数与 ForwardDiff.jl、Zygote.jl 等自动微分包兼容。它取代已停止维护的 MLKernels.jl，吸收 GaussianProcesses.jl 等包的实现，被 AbstractGPs.jl、ApproximateGPs.jl、Stheno.jl 等下游包使用。面向 Julia 机器学习与高斯过程开发者。
+面向 Julia 生态的通用核函数（kernel）包，提供创建与操作核函数的灵活框架及大量现成实现。设计目标包括灵活的核间运算 API、与模型无关的即插即用结构（可与 ParameterHandling.jl、Functors.jl 等参数处理包互操作），以及与 ForwardDiff.jl、Zygote.jl 等自动微分包的兼容性。README 给出示例代码；该包取代已停止维护的 MLKernels.jl，被 AbstractGPs.jl、Stheno.jl 等下游包使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,24 @@ Julia 生态的通用核函数包，提供创建与操作核函数的框架及�
 
 ## 能力要点
 
-- 提供核函数创建、运算与组合的通用框架及大量实现
-- 模型无关设计，与参数处理包互操作
-- 核函数支持自动微分（ForwardDiff.jl / Zygote.jl）
-- 被 AbstractGPs.jl、ApproximateGPs.jl、Stheno.jl 等下游包使用
+- 提供创建与操作核函数的灵活框架及大量实现
+- 模型无关、即插即用，可与参数处理包互操作
+- 核函数支持 ForwardDiff.jl、Zygote.jl 等自动微分
 
 ## 适用场景
 
-- 在 Julia 中为高斯过程模型构建与组合核函数
-- 为机器学习模型提供可微分的核函数实现
-- 作为下游 GP 包的核函数基础设施
+- 为高斯过程模型提供核函数实现
+- 在机器学习管道中组合与变换核函数
+- 需要自动微分支持的可微核计算
 
 ## 场景标签
 
- · 领域:机器学习/高斯过程
+ · 领域:机器学习/科学计算
 
 ## 证据(README 行号)
 
-> L13: **KernelFunctions.jl** is a general purpose kernel package.
-> L31: This package replaces the now-defunct MLKernels.jl. It incorporates lots of excellent existing work from packages s
+> L12: ## Kernel functions for machine learning
+> L15: It provides a flexible framework for creating kernel functions and manipulating them, and an extensive collection o
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `d5920292d115` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `63fa3e30a68b` · [字段定义](../../DATASET.md)*

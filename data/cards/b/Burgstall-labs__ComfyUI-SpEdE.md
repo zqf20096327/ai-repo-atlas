@@ -1,6 +1,6 @@
 # Burgstall-labs/ComfyUI-SpEdE
 
-⭐ 48 · Python · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/Burgstall-labs/ComfyUI-SpEdE) · 组织维护
+⭐ 49 · Python · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/Burgstall-labs/ComfyUI-SpEdE) · 组织维护
 
 **高斯泼溅场景物体编辑引擎：点击后移除/替换/提取 3D 对象**
 

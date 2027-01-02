@@ -1,6 +1,6 @@
 # SharpAI/SwiftLM
 
-⭐ 817 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SharpAI/SwiftLM) · 组织维护
+⭐ 818 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SharpAI/SwiftLM) · 组织维护
 
 **Apple Silicon 上的原生 Swift MLX 推理服务器，兼容 OpenAI API**
 

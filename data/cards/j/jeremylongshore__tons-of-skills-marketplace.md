@@ -1,6 +1,6 @@
 # jeremylongshore/tons-of-skills-marketplace
 
-⭐ 3,015 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
+⭐ 3,015 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
 
 **面向 agent 用户的跨模型技能市场：433 插件、2645 技能**
 

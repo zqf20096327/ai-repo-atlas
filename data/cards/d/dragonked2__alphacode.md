@@ -1,16 +1,16 @@
 # dragonked2/alphacode
 
-⭐ 805 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dragonked2/alphacode) · [官网](https://alphacli.github.io/) · 个人维护
+⭐ 810 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dragonked2/alphacode) · [官网](https://alphacli.github.io/) · 个人维护
 
-**终端里的开源 AI 编码 agent，Rust 编写，可接 54+ 模型提供方**
+**终端里的开源 AI 编程 agent，免费起步、可切换 54+ 模型供应商**
 
-AlphaCode 是以 Rust 编写、运行于终端的开源 AI 编码 agent：读取代码库、编辑文件、执行命令与测试、驱动真实 Firefox 会话、控制桌面应用并自查结果，按理解-规划-执行-观察-验证的循环产出报告，支持会话持久化恢复、Swarm 多 agent 并行、Skills/MCP/hooks 扩展。内置 AlphaCloud 免费模型层无需 API key 即可启动，也可切换到 54+ 提供方或本地模型；MIT 许可，提供 macOS/Linux/Windows 一行安装脚本与 GUI 工作台。
+Rust 编写的终端 AI 编程 agent：读取代码库、规划任务、编辑文件、运行命令与测试、驱动真实 Firefox 会话、控制桌面应用，并以测试和 diff 自证结果。内置 AlphaCloud 免费模型层，安装后无需 API key 即可启动；也可通过 /model 切换到 54+ 供应商或本地模型。提供 Swarm 多 agent 并行、40+ 内置工具、会话持久化恢复，以及 Skills、MCP、hooks 扩展机制。MIT 许可，支持 Windows/macOS/Linux，另有桌面/Web GUI（--gui）与 JSON/NDJSON 脚本化输出模式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@ AlphaCode 是以 Rust 编写、运行于终端的开源 AI 编码 agent：读取
 
 ## 能力要点
 
-- 内置 AlphaCloud 免费模型层，安装即用无需 API key
-- 支持 54+ 提供方及本地模型（Ollama、LM Studio、OpenAI 兼容端点）
-- 40+ 内置工具覆盖文件、shell、web、浏览器与桌面自动化
-- Swarm 模式将大目标拆分给并行 agent，会话可跨重启恢复
+- 内置 AlphaCloud 免费模型层，启动无需 API key
+- 40+ agent 工具，覆盖文件、shell、web、浏览器与桌面自动化
+- Swarm 模式将大目标拆分给并行 agent
+- 会话持久化，可在重启/崩溃/SSH 断开后恢复
 
 ## 适用场景
 
-- 在终端里让 agent 修复失败测试并运行验证
-- 通过 Firefox 自动化操作网站或控制桌面应用
-- 用 Swarm 模式并行拆解大型编码目标
-- 在 CI 中以 JSON/NDJSON 输出模式运行编码任务
+- 不办账号不绑卡，免费体验终端 AI 编程 agent
+- 让 agent 修复失败测试并运行测试验证结果
+- 通过 Firefox 自动化批量操作网页
+- 多 agent 并行拆解大型重构任务
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` `模型网关` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **A free Claude Code alternative built in Rust.** AlphaCode reads your codebase, edits files, runs commands and test
-> L144: **AlphaCode is a free, open-source AI coding agent written in Rust that runs in your terminal.** Instead of only s
-> L163: An **AI coding agent** is different from an autocomplete tool or a chatbot. You describe a goal in plain English, 
+> L148: It is an open-source alternative to terminal coding agents such as **Claude Code, Codex CLI, Aider, OpenCode, Gemi
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `8fd8af2fb819` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `876a5b2c29f5` · [字段定义](../../DATASET.md)*

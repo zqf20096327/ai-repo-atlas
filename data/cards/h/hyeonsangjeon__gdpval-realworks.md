@@ -1,6 +1,6 @@
 # hyeonsangjeon/gdpval-realworks
 
-⭐ 30 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hyeonsangjeon/gdpval-realworks) · [官网](https://hyeonsangjeon.github.io/gdpval-realworks/) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hyeonsangjeon/gdpval-realworks) · [官网](https://hyeonsangjeon.github.io/gdpval-realworks/) · 个人维护 · 中文 README
 
 **评测 LLM 处理 220 项真实职业任务的可复现基准与证据看板**
 

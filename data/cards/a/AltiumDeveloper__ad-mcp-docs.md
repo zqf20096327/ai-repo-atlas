@@ -1,6 +1,6 @@
 # AltiumDeveloper/ad-mcp-docs
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AltiumDeveloper/ad-mcp-docs) · [官网](https://docs.developer.altium.com/ad-mcp-docs/) · 组织维护
+⭐ 3 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AltiumDeveloper/ad-mcp-docs) · [官网](https://docs.developer.altium.com/ad-mcp-docs/) · 组织维护
 
 **Altium Designer MCP Server 的官方文档站仓库**
 

@@ -1,10 +1,10 @@
 # termide/termide
 
-⭐ 205 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 个人维护
+⭐ 206 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 个人维护 · 中文 README
 
-**给桌面与服务器用户的零配置一体化终端工作区**
+**面向桌面与服务器的多合一终端工作台，内置编码 Agent**
 
-单一静态 Rust 二进制的 TUI 工作区，集成带 LSP 的代码编辑器、双栏文件管理器（SFTP/FTP/SMB/NFSv3）、终端、git 面板、数据库查看器、十六进制编辑器与资源监控。内置 coding agent：可接入任意 OpenAI 或 Anthropic 兼容端点，支持批准/自动模式、计划模式、子代理、MCP 服务器与 headless 脚本调用。未配置模型时 agent 保持关闭，其余功能可独立使用。支持 Linux/macOS/Windows 与 Termux，无遥测。
+以单一 Rust 静态二进制交付的终端工作台：带 LSP 的编辑器、双窗格文件管理器（SFTP/FTP/FTPS/SMB/NFSv3）、集成终端、git 面板、数据库查看器、十六进制编辑器与资源监视器。AI 部分为内置编码 Agent：接入任意 OpenAI/Anthropic 兼容端点，支持审批/自动模式、计划模式、子代理、MCP 服务器与 Agent Client Protocol 外接代理；未配置模型时其余功能照常使用。提供 headless 模式供脚本与 CI 调用，安装方式覆盖脚本、包管理器与预编译二进制。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个静态二进制集成编辑器/文件管理器/终端/git/数据库查看器，无运行时依赖
-- 内置 coding agent：支持 OpenAI/Anthropic 兼容端点、MCP 服务器、子代理与 headless 模式
-- SSH 断线后用 --detached/--attach 保持并恢复工作区
-- 加密密码库（Argon2/X25519/XChaCha20-Poly1305）托管连接密码与 agent API key
+- 单一静态二进制，无运行时依赖，支持 Alpine/distroless/Termux
+- 内置编码 Agent：自定义审批级别、计划模式、子代理、MCP 服务器
+- 任意 OpenAI/Anthropic 兼容端点，含本地 llama.cpp/Ollama/vLLM
+- Detached 实例在 SSH 断开后保持工作区运行（Unix）
 
 ## 适用场景
 
-- 在服务器上通过 SSH 进行代码编辑、文件传输与 git 操作，断线不丢工作区
-- 用本地模型让 agent 改代码，代码不出本机
-- 用双栏面板在本地与远程主机间批量复制文件
-- 在一个 TUI 里查看 SQLite/PostgreSQL/MySQL 数据
+- 在服务器上通过 SSH 进行代码编辑、文件传输与 git 操作
+- 让内置 Agent 修改代码并用审查模型把关
+- 用本地模型处理代码，数据不出机器
+- 在 CI/脚本中以 headless 方式运行编码 Agent
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L9: An all-in-one terminal workspace for your workstation and your servers: code editor with LSP, dual-pane file manager
 > L121: **Do I have to use the AI agent?** No. No provider or model is set by default, so the agent does nothing and sends
-> L76: - **Bring your own model** - Any OpenAI- or Anthropic-compatible endpoint: llama.cpp, Ollama, vLLM, omlx on your ma
+> L45: **Termide = Editor + File Manager + Terminal + Git + Agent in one TUI application.**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `2621b3f1d527` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `32f64089908b` · [字段定义](../../DATASET.md)*

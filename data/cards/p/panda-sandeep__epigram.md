@@ -1,6 +1,6 @@
 # panda-sandeep/epigram
 
-⭐ 401 · TypeScript · AGPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/panda-sandeep/epigram) · [官网](https://epigram.news) · 个人维护
+⭐ 400 · TypeScript · AGPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/panda-sandeep/epigram) · [官网](https://epigram.news) · 个人维护
 
 **开源 AI 新闻摘要应用：为读者提供个性化解的新闻简报**
 

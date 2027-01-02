@@ -1,6 +1,6 @@
 # ishaan-kumar0/circuitgen
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ishaan-kumar0/circuitgen) · [官网](https://ishaan-kumar0.github.io/circuitgen/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ishaan-kumar0/circuitgen) · [官网](https://ishaan-kumar0.github.io/circuitgen/) · 个人维护
 
 **从文本描述或网表生成电路原理图的 Python 库与 CLI**
 

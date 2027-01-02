@@ -1,6 +1,6 @@
 # FanBroWell/CryptoGAT
 
-⭐ 10 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/FanBroWell/CryptoGAT) · [官网](https://ypeng.online/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/FanBroWell/CryptoGAT) · [官网](https://ypeng.online/) · 个人维护
 
 **面向研究者的加密货币预测图注意力网络论文官方实现**
 

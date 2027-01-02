@@ -1,10 +1,10 @@
 # paipiange2/easygame
 
-⭐ 576 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/paipiange2/easygame) · [官网](https://paipiange2.github.io/easygame/) · 个人维护 · 中文 README
+⭐ 590 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/paipiange2/easygame) · [官网](https://paipiange2.github.io/easygame/) · 个人维护 · 中文 README
 
-**给游戏创作者用 AI Agent 一键发布小游戏到 18 个平台**
+**AI 小游戏 18 平台一键发布工具与本地可视化工作台**
 
-一个供 AI Agent（Claude Code、Codex、Cursor 等）调用的发布 Skill，附本地可视化工作台：自动识别 H5/Three.js/Roblox/Godot 等工程类型，按平台分三档处理——官方 CLI/API 直发、自动打合规 ZIP 配网页后台上传、生成云端工作台交接包；发布前先上传预览/草稿，经用户确认才正式提审。可选配置任意 OpenAI 兼容模型做模板汉化、改画风等二创，不配模型也能零代码改皮与上架。零第三方 npm 依赖，仅需 Node.js 18+，凭证只存本地。
+一个以 Agent Skill 形式安装的发布编排工具：让 Claude Code、Codex、Cursor 等 AI Agent 通过自然语言将 H5/3D 小游戏打包并发布到 18 个国内外平台，按官方 CLI/API 直发、自动打合规 ZIP、云端工作台交接包三档分级；同时内置本地可视化工作台，提供 400+ OpenGame 模板浏览、零代码改皮试玩、素材生成与二次确认发布门禁。需 Node.js 18+，零第三方 npm 依赖；图片生成需 Chromium，视频/GIF 需 FFmpeg。
 
 ## 筛选速览
 
@@ -15,32 +15,32 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 18 个国内外平台，按官方 CLI/API、合规打包、工作台交接三档自动化
-- 本地可视化工作台：浏览 400+ OpenGame 模板、零代码改皮试玩、勾选平台一键上架
-- 发布前预览上传加二次确认门禁，不静默送审
-- 通过 OpenAI Chat Completions 兼容协议可选接入多家模型，Key 仅存本地
+- 18 个平台一键发布，9 组预设（--preset）覆盖全选/国内/出海等组合
+- 内置可视化工作台：浏览 36 个精选与 400+ OpenGame 模板，零代码改皮试玩
+- 可选配置任意 OpenAI 兼容接口实现一句话二创改玩法
+- 预览上传 + 二次确认门禁，凭证仅存本地
 
 ## 适用场景
 
-- 把自己做的 H5 小游戏一键分发到抖音、B 站、TapTap 等多个平台
-- 不写代码，用模板改个名字换配色就上架试玩
-- 用一句话让 Agent 汉化模板、调难度后再发布
-- 为没有官方 CLI 的平台自动打好合规 ZIP 并直达上传后台
+- 把做好的 H5 小游戏同时上架抖音、B 站、TapTap 等多个平台
+- 不写代码，用模板改皮做出小游戏并直接发布
+- 通过 AI Agent 一句话完成打包、预览与上架流程
+- 为 YouTube Playables、CrazyGames 等海外平台打出合规 ZIP 包
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `图像生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L12: 装完这个 Skill，就能让你的 AI Agent（Antigravity、Claude Code、Codex、Cursor 等）**一键发布**或**按需勾选发布** AI 小游戏到 **18 个国内外主流平台**，并自带 **
-> L60: ### 可选加分项：可视化配置 AI 助手（不配也能正常发，配了能一句话改游戏）
-> L126: - **环境要求**：仅需 **Node.js 18+**，无任何第三方 npm 依赖。
+> L16: 装完这个 Skill，就能让你的 AI Agent（Antigravity、Claude Code、Codex、Cursor 等）**一键发布**或**按需勾选发布** AI 小游戏到 **18 个国内外主流平台**，并自带 **
+> L44: 选好游戏后，进入 **素材与体检**，可检查 18 个平台、编辑六语文案，生成五种配图、截图、MP4 和 GIF，下载素材包或确认应用。文案默认离线生成；图片和截图需 Chromium，视频和 GIF 还需 FFmpeg。
+> L66: ### 可选加分项：可视化配置 AI 助手（不配也能正常发，配了能一句话改游戏）
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `24e6ca57430c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2150d158d0b9` · [字段定义](../../DATASET.md)*

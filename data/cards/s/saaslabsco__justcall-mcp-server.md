@@ -1,6 +1,6 @@
 # saaslabsco/justcall-mcp-server
 
-⭐ 26 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saaslabsco/justcall-mcp-server) · [官网](https://justcall.io) · 组织维护
+⭐ 26 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/saaslabsco/justcall-mcp-server) · [官网](https://justcall.io) · 组织维护
 
 **让 LLM/agent 通过 MCP 直接打电话、发短信的官方服务器**
 

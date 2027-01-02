@@ -1,6 +1,6 @@
 # andreilungeanu/codex-delegate-mcp
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/andreilungeanu/codex-delegate-mcp) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/andreilungeanu/codex-delegate-mcp) · 个人维护
 
 **让编程 agent 通过 MCP 把任务委托给 Codex CLI 的桥接服务**
 

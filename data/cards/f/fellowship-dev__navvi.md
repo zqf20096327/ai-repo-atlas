@@ -1,6 +1,6 @@
 # fellowship-dev/navvi
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/fellowship-dev/navvi) · [官网](https://fellowship.dev/tools/navvi) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fellowship-dev/navvi) · [官网](https://fellowship.dev/tools/navvi) · 组织维护
 
 **把浏览器任务编译为可复用爬虫的 CLI**
 

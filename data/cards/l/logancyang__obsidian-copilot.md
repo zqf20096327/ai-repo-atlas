@@ -1,6 +1,6 @@
 # logancyang/obsidian-copilot
 
-⭐ 8,177 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/logancyang/obsidian-copilot) · [官网](https://www.obsidiancopilot.com) · 组织维护
+⭐ 8,179 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/logancyang/obsidian-copilot) · [官网](https://www.obsidiancopilot.com) · 组织维护
 
 **在 Obsidian 笔记库中运行 AI agent 的插件**
 

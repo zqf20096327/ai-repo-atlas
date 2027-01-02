@@ -1,6 +1,6 @@
 # Xwh630/ai-agent-handbook
 
-⭐ 87 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Xwh630/ai-agent-handbook) · [官网](https://xwh630.github.io/ai-agent-handbook/) · 个人维护 · 中文 README
+⭐ 87 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Xwh630/ai-agent-handbook) · [官网](https://xwh630.github.io/ai-agent-handbook/) · 个人维护 · 中文 README
 
 **中文 AI Agent 可靠性手册 + 给 Agent 项目打分的静态评估 CLI**
 

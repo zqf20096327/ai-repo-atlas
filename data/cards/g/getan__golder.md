@@ -1,6 +1,6 @@
 # getan/golder
 
-⭐ 170 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 组织维护 · 中文 README
+⭐ 170 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 组织维护 · 中文 README
 
 **给开发者用的开源 Go 编码 agent：GUI/终端/Android 三形态**
 

@@ -1,6 +1,6 @@
 # eunomia-bpf/KEN
 
-⭐ 44 · C · MIT · 推送 2026-12-14 · [GitHub](https://github.com/eunomia-bpf/KEN) · [官网](https://eunomia.dev/blogs/kgent/) · 组织维护
+⭐ 44 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/eunomia-bpf/KEN) · [官网](https://eunomia.dev/blogs/kgent/) · 组织维护
 
 **用 LLM 将自然语言转成 eBPF 程序的研究 agent**
 

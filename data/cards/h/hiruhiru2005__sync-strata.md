@@ -1,6 +1,6 @@
 # hiruhiru2005/sync-strata
 
-⭐ 171 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hiruhiru2005/sync-strata) · 个人维护
+⭐ 174 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hiruhiru2005/sync-strata) · 个人维护
 
 **家庭单卡电脑本地运行大模型的一键式 Windows/Linux 应用**
 

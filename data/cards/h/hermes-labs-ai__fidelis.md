@@ -1,6 +1,6 @@
 # hermes-labs-ai/fidelis
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hermes-labs-ai/fidelis) · [官网](https://hermes-labs.ai/fidelis) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hermes-labs-ai/fidelis) · [官网](https://hermes-labs.ai/fidelis) · 组织维护
 
 **为编码 agent 提供本地记忆：检索笔记原文并追溯带日期的更正**
 

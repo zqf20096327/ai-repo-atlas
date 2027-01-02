@@ -1,6 +1,6 @@
 # frankbria/auto-author
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/frankbria/auto-author) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/frankbria/auto-author) · 个人维护
 
 **面向非虚构作者的分章节访谈式 AI 写书平台**
 

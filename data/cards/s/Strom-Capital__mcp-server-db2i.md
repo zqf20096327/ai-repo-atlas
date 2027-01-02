@@ -1,6 +1,6 @@
 # Strom-Capital/mcp-server-db2i
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Strom-Capital/mcp-server-db2i) · [官网](https://db2i-mcp.com/) · 组织维护
+⭐ 32 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Strom-Capital/mcp-server-db2i) · [官网](https://db2i-mcp.com/) · 组织维护
 
 **让 Claude、Cursor 等 AI 助手安全查询 IBM Db2 for i 的只读 MCP 服务器**
 

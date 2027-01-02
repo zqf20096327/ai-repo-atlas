@@ -1,10 +1,10 @@
 # anush008/fastembed-rs
 
-⭐ 1,082 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/anush008/fastembed-rs) · [官网](https://docs.rs/fastembed) · 个人维护
+⭐ 1,083 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/anush008/fastembed-rs) · [官网](https://docs.rs/fastembed) · 个人维护 · 中文 README
 
-**Rust 本地嵌入向量与重排生成库**
+**Rust 开发者在本地生成向量嵌入与重排序的库**
 
-在本地生成文本/图像向量嵌入、稀疏嵌入、ColBERT 多向量与重排结果的 Rust 库。基于 ort 做 ONNX 推理，使用 huggingface/tokenizers 编码，同步调用无需 Tokio 运行时。内置数十个文本嵌入模型、稀疏/晚交互/图像模型与重排模型，部分模型提供量化变体；支持加载自导出的 ONNX 模型、Matryoshka 截短输出维度，并提供内存相似度检索辅助函数。通过 cargo 安装，可按 feature 启用 candle 后端（Qwen3、BERT、Metal/CUDA 设备）。
+以 Rust 库形式提供的本地嵌入与重排序工具：默认通过 ort（ONNX Runtime 的 Rust 封装）执行推理，配合 Hugging Face tokenizers 做编码，支持同步调用、无需 Tokio 运行时。内置数十个文本/图像/稀疏/延迟交互/重排序模型枚举，部分模型提供 int8/fp16/4-bit 量化变体，并支持 Matryoshka 截短输出向量。文档提示超过 max_length（默认 512 token）的文本会被截断，需自行分块。安装方式为 cargo add fastembed。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 本地生成文本/图像嵌入、稀疏嵌入、ColBERT 多向量与重排结果，基于 ONNX 推理
-- 支持量化（Q/Q4）与 GGUF 模型加载，Matryoshka 截短输出维度
-- query_embed/passage_embed 自动添加检索前缀，token_counts 辅助长文本分块
-- 通过 feature flag 启用 candle 后端与 Metal/CUDA 设备
+- 文本/稀疏/ColBERT/图像/重排序五类模型的本地推理
+- 基于 ort 的 ONNX 推理，同步使用无需 Tokio 运行时
+- 多个模型提供 int8/fp16/4-bit 量化与 Matryoshka 截短向量
+- token_counts 辅助检测超长文本并配合 text-splitter 分块
 
 ## 适用场景
 
-- 为 RAG 流水线在本地生成文档与查询向量
-- 对检索候选结果做本地重排
-- 在无 GPU 环境用 CPU 运行嵌入模型
+- 为 RAG 检索管道在本地生成文档与查询向量
+- 对检索结果用重排序模型二次排序
+- 图像到文本的跨模态搜索场景
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L2:  Rust library for generating vector embeddings, reranking locally!
 > L8: - Uses @pykeio/ort for performant ONNX inference.
-> L93: - **BAAI/bge-reranker-base** `RerankerModel::BGERerankerBase` - Default
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `67d795ed1ed0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `314fa8b34b73` · [字段定义](../../DATASET.md)*

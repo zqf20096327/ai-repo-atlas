@@ -1,6 +1,6 @@
 # NoPainNullGain/LocalEyes
 
-⭐ 28 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/NoPainNullGain/LocalEyes) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/NoPainNullGain/LocalEyes) · 个人维护
 
 **给 Claude Code 中的纯文本 LLM 接入本地视觉能力**
 

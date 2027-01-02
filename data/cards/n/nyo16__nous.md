@@ -1,6 +1,6 @@
 # nyo16/nous
 
-⭐ 14 · Elixir · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/nyo16/nous) · 个人维护
+⭐ 14 · Elixir · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/nyo16/nous) · 个人维护
 
 **给 Elixir 开发者的多 provider LLM agent 框架**
 

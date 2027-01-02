@@ -1,6 +1,6 @@
 # joeynyc/hermes-hud
 
-⭐ 962 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/joeynyc/hermes-hud) · 个人维护
+⭐ 961 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/joeynyc/hermes-hud) · 个人维护
 
 **Hermes AI agent 的终端 TUI 状态监控仪表盘**
 

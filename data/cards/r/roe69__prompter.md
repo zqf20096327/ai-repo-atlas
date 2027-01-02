@@ -1,6 +1,6 @@
 # roe69/prompter
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/roe69/prompter) · [官网](https://roe69.github.io/prompter/) · 个人维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/roe69/prompter) · [官网](https://roe69.github.io/prompter/) · 个人维护
 
 **给开发者的 AI 编码 agent 桌面客户端：统一管理与控制指令**
 

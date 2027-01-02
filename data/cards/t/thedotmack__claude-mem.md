@@ -1,6 +1,6 @@
 # thedotmack/claude-mem
 
-⭐ 124,785 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
+⭐ 124,880 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
 
 **为编码 agent 提供跨会话持久记忆的插件工具**
 

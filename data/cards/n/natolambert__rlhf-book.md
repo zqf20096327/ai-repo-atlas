@@ -1,6 +1,6 @@
 # natolambert/rlhf-book
 
-⭐ 2,639 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/natolambert/rlhf-book) · [官网](https://rlhfbook.com/) · 个人维护
+⭐ 2,644 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/natolambert/rlhf-book) · [官网](https://rlhfbook.com/) · 个人维护
 
 **RLHF 与后训练的开源教科书，供学习者阅读**
 

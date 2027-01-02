@@ -1,6 +1,6 @@
 # 1mrnewton/cutlass
 
-⭐ 155 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
+⭐ 156 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
 
 **跨平台开源时间线视频编辑器，内置可对话的 AI 助手**
 

@@ -1,6 +1,6 @@
 # Somnius/shadowrealms-ai
 
-⭐ 23 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
+⭐ 23 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
 
 **自托管的 World of Darkness AI 讲述人：本地 LLM 跑团**
 

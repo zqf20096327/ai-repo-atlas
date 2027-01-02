@@ -1,6 +1,6 @@
 # aweis89/pcode
 
-⭐ 11 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aweis89/pcode) · [官网](https://aweis89.github.io/pcode/) · 个人维护
+⭐ 11 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/aweis89/pcode) · [官网](https://aweis89.github.io/pcode/) · 个人维护
 
 **终端原生 AI 编码代理：并行运行多个 agent 会话**
 

@@ -1,6 +1,6 @@
 # bilimamaqiu/Drawork
 
-⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bilimamaqiu/Drawork) · [官网](https://github.com/bilimamaqiu/Drawork/releases/latest) · 组织维护 · 中文 README
+⭐ 4 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/bilimamaqiu/Drawork) · [官网](https://github.com/bilimamaqiu/Drawork/releases/latest) · 组织维护 · 中文 README
 
 **安卓端本地 AI 执行内核 + 三官方 CLI 编码代理宿主**
 

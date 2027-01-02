@@ -1,6 +1,6 @@
 # spaceml-org/STARCOP
 
-⭐ 74 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/spaceml-org/STARCOP) · 组织维护
+⭐ 75 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/spaceml-org/STARCOP) · 组织维护
 
 **遥感甲烷羽流分割模型：高光谱/多光谱数据语义分割检测甲烷泄漏**
 

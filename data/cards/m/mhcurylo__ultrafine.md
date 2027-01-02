@@ -1,6 +1,6 @@
 # mhcurylo/ultrafine
 
-⭐ 4 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mhcurylo/ultrafine) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mhcurylo/ultrafine) · 个人维护
 
 **Rust/Python 嵌入式向量库：确定性 top-k 检索**
 

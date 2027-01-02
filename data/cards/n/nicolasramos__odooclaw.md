@@ -1,6 +1,6 @@
 # nicolasramos/odooclaw
 
-⭐ 82 · Go · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/nicolasramos/odooclaw) · [官网](https://odooclaw.dev) · 个人维护
+⭐ 82 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/nicolasramos/odooclaw) · [官网](https://odooclaw.dev) · 个人维护
 
 **给 Odoo 用户在站内运行本地 AI 助手的 Agent**
 

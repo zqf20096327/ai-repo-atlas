@@ -1,6 +1,6 @@
 # zou-handy/threads-cli
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/zou-handy/threads-cli) · 个人维护 · 中文 README
+⭐ 8 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/zou-handy/threads-cli) · 个人维护 · 中文 README
 
 **只读 Meta Threads 命令行工具：为人类与 AI agent 读取并归档公开内容**
 

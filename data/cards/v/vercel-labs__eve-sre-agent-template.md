@@ -1,6 +1,6 @@
 # vercel-labs/eve-sre-agent-template
 
-⭐ 16 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/vercel-labs/eve-sre-agent-template) · [官网](https://vercel.com/kb/guide/eve-incident-sre-agent) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vercel-labs/eve-sre-agent-template) · [官网](https://vercel.com/kb/guide/eve-incident-sre-agent) · 组织维护
 
 **面向 Slack 的 SRE 事件响应 agent 模板，跨工具排查告警**
 

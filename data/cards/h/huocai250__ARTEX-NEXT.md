@@ -1,6 +1,6 @@
 # huocai250/ARTEX-NEXT
 
-⭐ 3 · Go · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/huocai250/ARTEX-NEXT) · 个人维护 · 中文 README
+⭐ 3 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/huocai250/ARTEX-NEXT) · 个人维护 · 中文 README
 
 **AI 驱动的授权安全测试与内网评估平台**
 

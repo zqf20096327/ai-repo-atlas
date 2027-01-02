@@ -1,6 +1,6 @@
 # tahadeab-ai/edge-modelops-registry
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tahadeab-ai/edge-modelops-registry) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/tahadeab-ai/edge-modelops-registry) · [官网](https://huggingface.co/tahadhiab) · 个人维护
 
 **面向边缘/端侧 AI 应用的模型注册与 OTA 分发仓库**
 

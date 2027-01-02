@@ -1,6 +1,6 @@
 # uviapp/uvi
 
-⭐ 60 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/uviapp/uvi) · [官网](https://uviapp.ai) · 个人维护
+⭐ 139 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/uviapp/uvi) · [官网](https://uviapp.ai) · 个人维护
 
 **开源桌面 3D 头像 AI 语音伴侣，支持语音对话与长期记忆**
 

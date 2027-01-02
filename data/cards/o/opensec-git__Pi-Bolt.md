@@ -1,6 +1,6 @@
 # opensec-git/Pi-Bolt
 
-⭐ 1,371 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/opensec-git/Pi-Bolt) · [官网](https://pi-bolt.opensec.in) · 组织维护
+⭐ 1,375 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/opensec-git/Pi-Bolt) · [官网](https://pi-bolt.opensec.in) · 组织维护
 
 **为开发者提供 Pi 编码代理的 AOT 原生可执行版本**
 

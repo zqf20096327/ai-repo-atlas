@@ -1,6 +1,6 @@
 # 18534516725/llm-api-setup-guides
 
-⭐ 62 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/18534516725/llm-api-setup-guides) · [官网](https://18534516725.github.io/llm-api-setup-guides/) · 组织维护 · 中文 README
+⭐ 62 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/18534516725/llm-api-setup-guides) · [官网](https://18534516725.github.io/llm-api-setup-guides/) · 组织维护 · 中文 README
 
 **面向中文用户的 AI API 中转站配置教程集（204 篇）**
 

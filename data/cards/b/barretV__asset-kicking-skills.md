@@ -1,6 +1,6 @@
 # barretV/asset-kicking-skills
 
-⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/barretV/asset-kicking-skills) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/barretV/asset-kicking-skills) · 个人维护
 
 **为编码 agent 提供本地游戏资产生成的技能集**
 

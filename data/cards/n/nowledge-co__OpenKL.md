@@ -1,6 +1,6 @@
 # nowledge-co/OpenKL
 
-⭐ 131 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/nowledge-co/OpenKL) · [官网](https://nowled.ge/kl) · 组织维护
+⭐ 132 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/nowledge-co/OpenKL) · [官网](https://nowled.ge/kl) · 组织维护
 
 **给个人 AI agent 的本地优先知识与记忆层**
 

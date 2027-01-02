@@ -1,6 +1,6 @@
 # emplio-app/emplio
 
-⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/emplio-app/emplio) · [官网](https://emplio.app) · 组织维护
+⭐ 24 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/emplio-app/emplio) · [官网](https://emplio.app) · 组织维护
 
 **给代理/事务所等团队用的自学习 AI 员工，可自托管**
 

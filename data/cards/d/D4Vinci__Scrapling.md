@@ -1,10 +1,10 @@
 # D4Vinci/Scrapling
 
-⭐ 111,218 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护
+⭐ 111,295 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/D4Vinci/Scrapling) · [官网](https://scrapling.readthedocs.io/en/latest/) · 个人维护
 
-**面向开发者的 Python 网页抓取框架，提供 MCP 接入**
+**Python 网页抓取框架，供开发者完成抓取与爬取全流程**
 
-Python 网页抓取框架，将快速 HTTP 请求、隐身浏览器、解析与并发爬取整合到一个库中。功能覆盖静态抓取、JavaScript 渲染、Cloudflare 挑战处理、持久会话、代理轮换、自动重试、暂停/恢复、断点续爬与 JSON/JSONL/CSV/XML 导出；提供类 Scrapy 的 Spider API、多种爬虫模板与自适应元素追踪。可通过 Python、CLI 或 MCP server/Agent Skill 使用，MCP 服务器允许 Claude、Cursor 等 AI agent 调用其抓取与浏览器能力。以 PyPI 包与 Docker 镜像分发。
+将 HTTP 请求、隐身浏览器、解析提取与并发爬取整合进单一 Python 库：支持静态页面抓取、JavaScript 渲染、Cloudflare Turnstile/Interstitial 处理、持久会话、代理轮换、自动重试与暂停/恢复，提供类 Scrapy 的 Spider API、多种爬虫模板及 JSON/JSONL/CSV/XML 导出。可通过 Python、终端 CLI 或交互式 shell 使用；另提供 MCP Server 与 Agent Skill，使 AI agent 能调用其抓取能力，并可将页面转为 Markdown 供 RAG 使用。使用 Playwright 浏览器时需另行安装浏览器。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@ Python 网页抓取框架，将快速 HTTP 请求、隐身浏览器、解析与�
 
 ## 能力要点
 
-- 类 Scrapy 的 Spider API 与并发爬取、AutoThrottle、暂停/恢复
-- StealthyFetcher 支持 Playwright 浏览器自动化与 Cloudflare Turnstile/Interstitial 处理
-- MCP Server 让 Claude/Cursor 等 AI agent 调用抓取、浏览器操作与截图
-- 提供可直接安装的 Agent Skill 使编码 agent 掌握当前 API
+- Fetcher/StealthyFetcher 双通道抓取：TLS 指纹伪装、HTTP/3、浏览器指纹伪装与反爬绕过
+- 类 Scrapy Spider API：并发爬取、AutoThrottle、暂停/恢复、流式输出、robots.txt 遵循选项
+- MCP Server 与 Agent Skill 接入 AI agent，支持截图、登录态与后台 API 捕获
+- page.markdown() 一行生成清洗后的 Markdown，ContentSpider 可将整站爬为语料
 
 ## 适用场景
 
-- 抓取静态页面、渲染 JavaScript 或捕获页面背后的 API 数据
-- 用可复用会话与代理轮换构建整站爬虫
-- 让 AI agent 通过 MCP 服务器浏览网页并提取数据
-- 把抓取结果导出为 JSON/JSONL/CSV/XML 供下游使用
+- 抓取含 JavaScript 渲染或 Cloudflare 防护的网页数据
+- 构建带并发限速与断点续爬的大规模站点爬虫
+- 让 AI agent/Claude/Cursor 通过 MCP 调用抓取工具
+- 将网页或整站转为 Markdown 语料供 RAG 使用
 
 ## 场景标签
 
-`网页抓取` `浏览器自动化` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L56: Scrapling is a Python Web Scraping framework that brings fast HTTP requests, stealth browsers, powerful parsing, an
-> L190: - 🤖 **MCP Server**: Let AI chatbots and agents (Claude/Cursor/etc) scrape through Scrapling with HTTP requests, br
+> L166: - 🤖 **MCP Server**: Let AI chatbots and agents (Claude/Cursor/etc) scrape through Scrapling with HTTP requests, br
+> L167: - 🧠 **Agent Skill**: A ready-to-install Agent Skill that teaches coding agents the whole library, so the code they
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bb29ed82b818` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `68c4538bbffe` · [字段定义](../../DATASET.md)*

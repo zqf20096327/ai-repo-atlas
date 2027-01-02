@@ -1,6 +1,6 @@
 # headroomlabs-ai/headroom
 
-⭐ 82,861 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/headroomlabs-ai/headroom) · [官网](https://docs.headroomlabs.ai/docs) · 组织维护
+⭐ 82,919 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/headroomlabs-ai/headroom) · [官网](https://docs.headroomlabs.ai/docs) · 组织维护
 
 **为 AI agent 压缩工具输出与日志、降低 LLM 输入 token 的库/代理**
 

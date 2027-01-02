@@ -1,6 +1,6 @@
 # octog/octog
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/octog/octog) · 个人维护 · 中文 README
+⭐ 19 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/octog/octog) · 个人维护 · 中文 README
 
 **Rust 编写的个人 Agent 运行时：管理 agent 执行生命周期与恢复**
 

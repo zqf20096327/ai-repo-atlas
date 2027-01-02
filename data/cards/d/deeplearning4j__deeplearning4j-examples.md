@@ -1,34 +1,35 @@
 # deeplearning4j/deeplearning4j-examples
 
-⭐ 2,501 · Java · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/deeplearning4j/deeplearning4j-examples) · [官网](http://deeplearning4j.konduit.ai) · 组织维护
+⭐ 2,501 · Java · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/deeplearning4j/deeplearning4j-examples) · [官网](http://deeplearning4j.konduit.ai) · 组织维护
 
-**Eclipse DL4J 官方示例集：演示 JVM 深度学习全流程用法**
+**JVM 深度学习库 DL4J 的官方示例代码集**
 
-Eclipse Deeplearning4J 生态的官方示例仓库，由多个独立 Maven Java 项目组成，覆盖 DL4J 高层 API 神经网络构建与训练、Keras h5 与 TensorFlow pb 模型导入、Apache Spark 分布式训练、多 GPU 数据并行训练、SameDiff 自动微分、DataVec 数据 ETL 管道、ND4J 数组操作、RL4J 强化学习及 Android 应用集成。示例分 quickstart 与 advanced 两级，各项目 README 附推荐阅读顺序，面向 JVM 深度学习初学者与进阶用户。
+Eclipse Deeplearning4J 生态的示例仓库，由多个独立 Maven 项目组成，覆盖 SameDiff/DSP 编译执行、经典层 API、ND4J 线性代数与 DataVec ETL。示例内容包括前馈/CNN/RNN/VAE 网络、目标检测、风格迁移、NLP（Word2Vec、文本生成）、序列模型等，新版还加入 LLM 文本生成、VLM 文档理解、语音转写/合成、扩散模型与 GGUF/SafeTensors 模型导入示例。通过切换 nd4j.backend 属性可在 CPU、CUDA、Vulkan、Metal、TPU 等后端间切换。需要 Java 11+ 与 Maven 构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按功能划分为 9 个独立 Maven 示例项目
-- 覆盖模型导入、Spark 分布式训练、多 GPU 训练、强化学习等场景
-- 示例分 quickstart 与 advanced，附推荐探索顺序
+- 覆盖 CNN/RNN/VAE/目标检测/NLP/序列模型等多类完整示例
+- 支持 GGUF、SafeTensors、TorchScript、ONNX、TensorFlow 模型导入示例
+- 通过 -Dnd4j.backend 切换 CPU/CUDA/Vulkan/Metal/ZLUDA/TPU/Hexagon 等后端
+- OmniHub 模型中心支持从 DL4J zoo 与 HuggingFace Hub 下载预训练模型
 
 ## 适用场景
 
-- 学习用 DL4J 高层 API 构建和训练神经网络
-- 了解如何在 Spark 上做分布式训练与多 GPU 数据并行
-- 参考 Keras/TensorFlow 模型导入与 DataVec ETL 管道写法
+- 学习在 JVM 环境中构建和训练各类深度学习网络
+- 为 Java 项目接入深度学习功能参考示例代码
+- 在多种硬件加速后端上运行 JVM 深度学习应用
 
 ## 场景标签
 
@@ -36,8 +37,9 @@ Eclipse Deeplearning4J 生态的官方示例仓库，由多个独立 Maven Java 
 
 ## 证据(README 行号)
 
-> L24: The **Eclipse Deeplearning4J** (DL4J) ecosystem is a set of projects intended to support all the needs of a JVM bas
-> L45: Projects are based on what functionality the included examples demonstrate to the user and not necessarily which li
+> L38: The **Eclipse Deeplearning4J** (DL4J) ecosystem is a set of projects intended to support all the needs of a JVM-bas
+> L40: The DL4J stack comprises of:
+> L41: - **SameDiff & DSP (Primary API)**: Automatic differentiation and compiled graph framework (Dynamic Shape Plans) po
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `108c7d7d6ca0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `38ae774b2cc4` · [字段定义](../../DATASET.md)*

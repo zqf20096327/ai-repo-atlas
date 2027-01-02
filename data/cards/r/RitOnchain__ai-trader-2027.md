@@ -1,6 +1,6 @@
 # RitOnchain/ai-trader-2027
 
-⭐ 26 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/RitOnchain/ai-trader-2027) · [官网](https://x.com/RitOnchain) · 个人维护
+⭐ 29 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/RitOnchain/ai-trader-2027) · [官网](https://x.com/RitOnchain) · 个人维护
 
 **AI 辅助交易的免费电子书与 13,237 条资源库，供 Claude/ChatGPT 使用**
 

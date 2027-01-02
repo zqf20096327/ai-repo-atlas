@@ -1,6 +1,6 @@
 # YakupEmreYerli/mcp-firefly-iii
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YakupEmreYerli/mcp-firefly-iii) · [官网](https://yakupemreyerli.github.io/mcp-firefly-iii/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YakupEmreYerli/mcp-firefly-iii) · [官网](https://yakupemreyerli.github.io/mcp-firefly-iii/) · 个人维护 · 中文 README
 
 **让 AI 助手安全操作自托管 Firefly III 记账数据的 MCP 服务器与 CLI**
 

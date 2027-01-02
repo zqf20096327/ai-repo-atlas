@@ -1,6 +1,6 @@
 # minipuft/claude-prompts-mcp
 
-⭐ 192 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/minipuft/claude-prompts-mcp) · [官网](https://github.com/minipuft/claude-prompts-mcp/tree/main/docs) · 组织维护
+⭐ 192 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/minipuft/claude-prompts-mcp) · [官网](https://github.com/minipuft/claude-prompts-mcp/tree/main/docs) · 组织维护
 
 **面向 AI 编码客户端的可复用提示词与工作流 MCP 服务器**
 

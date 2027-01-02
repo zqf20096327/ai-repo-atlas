@@ -1,6 +1,6 @@
 # trillion-labs/trida-stack
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/trillion-labs/trida-stack) · 组织维护 · 中文 README
+⭐ 51 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/trillion-labs/trida-stack) · 组织维护 · 中文 README
 
 **把自回归 LLM 转为块扩散模型并训练、部署的仓库**
 

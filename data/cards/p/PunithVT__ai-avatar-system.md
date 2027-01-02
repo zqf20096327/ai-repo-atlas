@@ -1,6 +1,6 @@
 # PunithVT/ai-avatar-system
 
-⭐ 618 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PunithVT/ai-avatar-system) · [官网](https://github.com/sponsors/PunithVT) · 个人维护
+⭐ 619 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PunithVT/ai-avatar-system) · [官网](https://github.com/sponsors/PunithVT) · 个人维护
 
 **自托管数字人平台：上传照片与克隆声音实时对话**
 

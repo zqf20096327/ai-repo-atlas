@@ -1,10 +1,10 @@
 # aimeos/prisma
 
-⭐ 253 · PHP · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aimeos/prisma) · [官网](https://php-prisma.org) · 组织维护
+⭐ 253 · PHP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/aimeos/prisma) · [官网](https://php-prisma.org) · 组织维护
 
-**PHP 多媒体/文本 LLM 统一接口库，接入 40+ 供应商**
+**PHP 多媒体 LLM 统一接入库：一套接口调用 40+ 提供商**
 
-轻量级 PHP 包，通过统一接口将多媒体与文本类大模型接入 PHP 应用。覆盖音频、图像、文本、视频四类 API：文本支持流式、结构化输出、翻译、嵌入、工具调用与 thinking budget；图像/音频/视频提供生成、编辑、转写、去噪、抠图等操作。支持异步任务轮询与取消、重试与响应大小限制等 HTTP 客户端配置。安装仅一条 composer 命令；OpenAI 兼容网关为 beta，且需手动指定 model 名称。
+面向 PHP 应用开发者的 LLM 集成包，将音频、图像、文本、视频四类模型能力收敛为统一接口：音频含转写/配音/去噪/分离音轨，图像含生成/抠图/OCR/放大/向量化，文本含流式生成/结构化输出/翻译/嵌入，视频含生成/擦除/扩帧等。支持工具调用、系统提示、思考预算、异步任务轮询与限流信息读取。通过 Composer 安装，文本生成可指向 OpenAI/Anthropic 兼容网关。各能力对提供商的支持程度以表格逐项标注（yes/beta/-）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 音频/图像/文本/视频四类统一 API，共 50+ 操作方法
-- 官方接入 47 个供应商，含各功能的逐项支持矩阵
-- 支持工具调用、人工审批、并发执行与异步任务轮询/取消
-- 支持 OpenAI/Anthropic 兼容网关的自定义 url 指向
+- 音频/图像/文本/视频四类 API，统一接口调用 40+ 提供商
+- 文本支持流式、结构化输出、citations、工具调用与思考预算
+- 支持 OpenAI-compatible 与 Anthropic-compatible 网关（Responses/Chat Completions）
+- 异步任务轮询、取消与 Guzzle 客户端重试配置
 
 ## 适用场景
 
-- 在 PHP 应用中统一调用多家 LLM 供应商生成文本与结构化输出
-- 为应用添加图像生成、OCR、音频转写、视频生成等多媒体 AI 能力
-- 通过工具调用与异步任务队列构建 agent 流程
+- 在 PHP 项目中生成图像/视频/语音内容
+- 为应用接入多家文本模型并保留可切换性
+- 用统一接口做图片 OCR、背景移除、放大等媒体处理
+- 通过兼容网关接入本地或自建推理服务
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L3: Light-weight PHP package for integrating multi-media and text related Large Language Models (LLMs) into your applica
 > L109: ## Supported providers
+> L298: ## Installation
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `698b67a164bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3309ad70a4bb` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # hacksider/Deep-Live-Cam
 
-⭐ 103,673 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hacksider/Deep-Live-Cam) · [官网](https://deeplivecam.net/) · 个人维护
+⭐ 103,695 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hacksider/Deep-Live-Cam) · [官网](https://deeplivecam.net/) · 个人维护
 
 **单张图片实现实时换脸与一键视频 deepfake 的桌面工具**
 

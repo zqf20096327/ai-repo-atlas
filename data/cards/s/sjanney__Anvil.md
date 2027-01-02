@@ -1,6 +1,6 @@
 # sjanney/Anvil
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sjanney/Anvil) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sjanney/Anvil) · 个人维护
 
 **用编码代理在本地训练开源模型的桌面工作台**
 

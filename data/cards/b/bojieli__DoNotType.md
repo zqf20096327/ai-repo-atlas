@@ -1,6 +1,6 @@
 # bojieli/DoNotType
 
-⭐ 58 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/bojieli/DoNotType) · 个人维护
+⭐ 58 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bojieli/DoNotType) · 个人维护
 
 **结合屏幕上下文的语音听写工具，多平台**
 

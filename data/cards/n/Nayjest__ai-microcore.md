@@ -1,6 +1,6 @@
 # Nayjest/ai-microcore
 
-⭐ 117 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Nayjest/ai-microcore) · 个人维护
+⭐ 118 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Nayjest/ai-microcore) · 个人维护
 
 **面向开发者的 LLM 与向量库 Python 适配层库**
 

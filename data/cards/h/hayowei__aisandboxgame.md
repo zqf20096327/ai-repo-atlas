@@ -1,6 +1,6 @@
 # hayowei/aisandboxgame
 
-⭐ 83 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/hayowei/aisandboxgame) · [官网](https://aisandboxgame.com) · 个人维护
+⭐ 84 · JavaScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/hayowei/aisandboxgame) · [官网](https://aisandboxgame.com) · 个人维护
 
 **本地优先、BYOK 的 LLM 驱动文字 RPG 框架**
 

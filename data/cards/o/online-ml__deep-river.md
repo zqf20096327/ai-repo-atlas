@@ -1,6 +1,6 @@
 # online-ml/deep-river
 
-⭐ 180 · Python · BSD-3-Clause · 推送 2026-12-02 · [GitHub](https://github.com/online-ml/deep-river) · [官网](https://online-ml.github.io/deep-river/) · 组织维护
+⭐ 180 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/online-ml/deep-river) · [官网](https://online-ml.github.io/deep-river/) · 组织维护
 
 **给流式数据的在线深度学习库：神经网络增量训练与预测**
 

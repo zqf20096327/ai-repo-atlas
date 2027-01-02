@@ -1,10 +1,10 @@
 # xberg-io/xberg
 
-⭐ 9,757 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xberg-io/xberg) · [官网](https://docs.xberg.io) · 组织维护
+⭐ 9,763 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xberg-io/xberg) · [官网](https://docs.xberg.io) · 组织维护
 
-**多语言绑定的文档智能抽取引擎：100+ 格式取文本/表格/元数据**
+**给开发者的多格式文档智能引擎：从144种格式提取文本/表格/元数据**
 
-以 Rust 为核心的文档抽取引擎，覆盖 139 种文档格式与 170 个扩展名，提供格式检测、读取、OCR、音视频转录、代码符号抽取与结构化 JSON 抽取，输出文本、Markdown、HTML、JSON 等 6 种格式。通过 FFI 提供 15 种语言绑定，可作为库、CLI、REST API 或 MCP 服务器运行，支持 Docker 与 Helm 部署。OCR 后端可选 Tesseract、PaddleOCR、Candle 或 VLM；部分能力（URL 抓取、转录、重排）需启用 Cargo feature。CPU 默认即可运行。
+以 Rust 为核心、通过 FFI 提供 15 种语言绑定的文档提取引擎，覆盖 PDF、Office、图片、HTML、邮件、电子书、压缩包、源码树与 URL 等 144 种格式（175 扩展名），输出文本、Markdown、HTML、JSON 等 6 种格式。内置 MIME 检测、OCR（Tesseract/PaddleOCR/Candle/VLM 后端）、Whisper ONNX 语音转录、版面与表格重建、代码符号提取与嵌入检索。可用作库、CLI、REST API 或 MCP 服务器，Docker/Helm 部署，CPU 默认运行。部分能力（URL 抓取、转录等）需启用 Cargo feature。前身为 Kreuzberg。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 139 种格式 / 170 扩展名的统一抽取，含 MIME 检测与嵌套归档递归解包
-- OCR 后端可插拔（Tesseract/PaddleOCR/Candle/VLM），支持置信度与语言自动检测
-- Whisper ONNX 音视频转录与 schema 驱动的 LLM 结构化抽取（本地或托管模型）
-- 15 种语言绑定，可用作库、CLI（14 条命令）、REST API 或 MCP 服务器
+- 144 种文档格式、175 个扩展名的统一提取，含嵌套压缩包遍历
+- 多后端 OCR（Tesseract/PaddleOCR/Candle/VLM）与 Whisper ONNX 语音转录
+- 版面与表格结构模型（PP-DocLayout-V3、RT-DETR、TATR、SLANet）重建阅读顺序
+- 15 种语言绑定，支持库/CLI/REST API/MCP 服务器/Docker/Helm 多形态运行
 
 ## 适用场景
 
-- 为 RAG 管线批量抽取 PDF/Office/网页/源码内容并切块
-- 把扫描件与图片经 OCR 转成干净的 Markdown 文本
-- 给 Claude Desktop/Cursor 等配置 MCP 服务器做文档抽取
-- 部署 REST API 服务统一处理多格式文档入库
+- 批量把 PDF/Office/扫描件转成 Markdown 供下游处理
+- 为 RAG 管道做文档解析、代码感知分块与嵌入
+- 通过 MCP 服务器让 AI 编码助手直接读取本地文档
+- 从音频/视频文件提取语音转录文本
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `OCR` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L87: **The fast, precise document-intelligence engine — for every language.**
-> L109: |**Audio & video transcription**|Speech-to-text from MP3, M4A, WAV, FLAC, Ogg, WebM, MPEG, and MP4 tracks via Whis
+> L89: Point Xberg at anything — a PDF, a scanned image, a spreadsheet, an audio file, a URL, a whole archive, or a source
 > L103: Point Xberg at anything — a PDF, a spreadsheet, a scanned image, an audio file, a URL, an archive, a source tree —
+> L109: |**Audio & video transcription**|Speech-to-text from MP3, M4A, WAV, FLAC, Ogg, WebM, MPEG, MP4, and standard Quick
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bad6b76e0b34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b828be440c5c` · [字段定义](../../DATASET.md)*

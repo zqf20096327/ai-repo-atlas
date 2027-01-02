@@ -1,6 +1,6 @@
 # QuackbackIO/quackback
 
-⭐ 438 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/QuackbackIO/quackback) · [官网](https://quackback.io) · 组织维护
+⭐ 441 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/QuackbackIO/quackback) · [官网](https://quackback.io) · 组织维护
 
 **开源客服与反馈平台，含工单、帮助中心与AI回复**
 

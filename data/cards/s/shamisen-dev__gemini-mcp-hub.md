@@ -1,6 +1,6 @@
 # shamisen-dev/gemini-mcp-hub
 
-⭐ 19 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/shamisen-dev/gemini-mcp-hub) · 个人维护 · 中文 README
+⭐ 18 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shamisen-dev/gemini-mcp-hub) · 个人维护 · 中文 README
 
 **让网页版/手机端 Gemini 通过 MCP 操控 Windows 本机的单文件 Hub**
 

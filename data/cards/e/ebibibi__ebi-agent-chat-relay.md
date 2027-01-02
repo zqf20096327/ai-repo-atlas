@@ -1,6 +1,6 @@
 # ebibibi/ebi-agent-chat-relay
 
-⭐ 69 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护
+⭐ 69 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护
 
 **一个控制台统一并行运行与监督 Claude Code、Codex 等编码 agent**
 

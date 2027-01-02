@@ -1,6 +1,6 @@
 # bharinosha/gnm
 
-⭐ 569 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bharinosha/gnm) · [官网](https://bharinosha.github.io/gnm/) · 个人维护
+⭐ 568 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/bharinosha/gnm) · [官网](https://bharinosha.github.io/gnm/) · 个人维护
 
 **面向数字人与具身机器人的三维人体重建研究框架**
 

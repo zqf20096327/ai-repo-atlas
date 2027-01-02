@@ -1,6 +1,6 @@
 # mindroom-ai/mindroom
 
-⭐ 516 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mindroom-ai/mindroom) · [官网](https://mindroom.chat) · 组织维护
+⭐ 522 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mindroom-ai/mindroom) · [官网](https://mindroom.chat) · 组织维护
 
 **自托管的个人/团队 AI agent 聊天应用，接日历邮件文档等工具**
 

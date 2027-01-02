@@ -1,6 +1,6 @@
 # TheAlgorithms/C-Plus-Plus
 
-⭐ 35,017 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TheAlgorithms/C-Plus-Plus) · [官网](https://thealgorithms.github.io/C-Plus-Plus) · 组织维护
+⭐ 35,020 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TheAlgorithms/C-Plus-Plus) · [官网](https://thealgorithms.github.io/C-Plus-Plus) · 组织维护
 
 **C++ 实现的教学用算法合集仓库**
 

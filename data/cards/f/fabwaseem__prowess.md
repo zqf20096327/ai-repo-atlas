@@ -1,6 +1,6 @@
 # fabwaseem/prowess
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/fabwaseem/prowess) · [官网](https://prowess.fabwaseem.com) · 个人维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/fabwaseem/prowess) · [官网](https://prowess.fabwaseem.com) · 个人维护
 
 **统一管理 AI agent 技能、MCP 服务器与插件的桌面应用与 CLI**
 

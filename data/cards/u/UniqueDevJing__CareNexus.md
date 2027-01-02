@@ -1,6 +1,6 @@
 # UniqueDevJing/CareNexus
 
-⭐ 10 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/UniqueDevJing/CareNexus) · [官网](http://182.92.240.104/CareNexus/) · 个人维护 · 中文 README
+⭐ 10 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/UniqueDevJing/CareNexus) · [官网](http://182.92.240.104/CareNexus/) · 个人维护 · 中文 README
 
 **面向门诊场景的 AI 分诊与六角色临床协同系统**
 

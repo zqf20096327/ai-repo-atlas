@@ -1,10 +1,10 @@
 # huggingface/AnyLanguageModel
 
-⭐ 1,005 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
+⭐ 1,008 · Swift · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
 
-**给 Swift 开发者的 Apple Foundation Models 兼容替代库，可接入自定义模型**
+**为 Swift 开发者提供兼容 Apple Foundation Models API 的多后端语言模型接入层**
 
-Swift 包，提供与 Apple Foundation Models 框架 API 兼容的替代实现，开发者只需替换 import 语句即可切换。通过 trait 机制按需启用后端：Core ML、MLX、llama.cpp 等本地模型，以及 Ollama、Anthropic、Google Gemini、OpenAI 等远程 API。在 Apple 原有 API 之上扩展了图片输入、文档 OCR（示例用 GLM-OCR）、引导生成等能力。README 详述 BYO 与代理服务器两种 API 凭据管理方式及其权衡，要求 Swift 6.3+ 并列出各平台的可用性限制。
+一个 Swift 包，是对 Apple Foundation Models framework 的 API 兼容替代品，开发者只需把 import 语句从 FoundationModels 改为 AnyLanguageModel 即可切换。支持多种模型后端，包括 Apple Foundation Models、Core ML、MLX、llama.cpp（GGUF）、Ollama、Anthropic、Gemini、OpenAI 等，通过 Swift 6.1 traits 按需启用后端依赖以控制二进制体积。提供引导式生成、图像输入、文档 OCR 等 API 能力，并给出 BYO key 与代理服务器两种 API 凭证管理方案。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Swift 包，提供与 Apple Foundation Models 框架 API 兼容的替代实现�
 
 ## 能力要点
 
-- 改一行 import 即可替换 Apple Foundation Models 框架
-- 支持 10 类模型提供方：Apple 本地/云端、Core ML、MLX、llama.cpp、Ollama、Anthropic、Gemini、OpenAI 等
-- Swift trait 按需启用后端，减小二进制体积与构建时间
-- 扩展图片输入与文档 OCR（GLM-OCR）能力
+- 支持 Apple Foundation Models、Core ML、MLX、llama.cpp、Ollama、OpenAI、Anthropic、Gemini 等多种后端
+- 通过 Swift 6.1 traits 按需启用后端依赖，控制二进制体积与构建时间
+- 支持 @Generable/@Guide 引导式生成与多提供方图像输入
+- 提供 BYO key 与代理服务器两种 API 凭证管理方案
 
 ## 适用场景
 
-- 让 iOS/macOS 应用突破单一系统模型限制，接入多模型后端
-- 用 @Generable/@Guide 获得强类型结构化输出
-- 在设备端用 MLX/GGUF 模型运行语言模型会话
-- 从文档图片读取文本、表格与公式
+- 将现有基于 Foundation Models 的 Swift 应用接入第三方或本地模型后端
+- 在 iOS/macOS 应用中按需启用 MLX 或 llama.cpp 本地模型推理
+- 在客户端应用中安全地管理多提供方 API 凭证
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A Swift package that provides a drop-in replacement for
-> L34: ## Features
+> L4: Apple's Foundation Models framework
 > L36: ### Supported Providers
+> L75: allowing you to opt-in only to the language model backends you need.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `9420a8cf3749` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6e99fe71f990` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # weaviate/weaviate-go-client
 
-⭐ 61 · Go · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/weaviate/weaviate-go-client) · 组织维护
+⭐ 61 · Go · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/weaviate/weaviate-go-client) · 组织维护
 
 **Weaviate 向量数据库的 Go 语言客户端库**
 

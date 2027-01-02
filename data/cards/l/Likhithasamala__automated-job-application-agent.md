@@ -1,6 +1,6 @@
 # Likhithasamala/automated-job-application-agent
 
-⭐ 10 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Likhithasamala/automated-job-application-agent) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Likhithasamala/automated-job-application-agent) · 个人维护
 
 **求职者自动化投递：每日抓取职位并生成定制申请邮件**
 

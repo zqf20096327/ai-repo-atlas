@@ -1,6 +1,6 @@
 # belingud/gptcomet
 
-⭐ 29 · Go · MIT · 推送 2026-11-01 · [GitHub](https://github.com/belingud/gptcomet) · 个人维护 · 中文 README
+⭐ 29 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/belingud/gptcomet) · 个人维护 · 中文 README
 
 **为开发者用 LLM 自动生成 Git 提交信息与代码审查的 CLI**
 

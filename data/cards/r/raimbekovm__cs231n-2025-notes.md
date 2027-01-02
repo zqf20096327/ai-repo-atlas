@@ -1,6 +1,6 @@
 # raimbekovm/cs231n-2025-notes
 
-⭐ 51 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/raimbekovm/cs231n-2025-notes) · [官网](https://raimbekovm.github.io/cs231n-2025-notes/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/raimbekovm/cs231n-2025-notes) · [官网](https://raimbekovm.github.io/cs231n-2025-notes/) · 个人维护
 
 **Stanford CS231n 2025 课程深度学习讲义（非官方续写）**
 

@@ -1,6 +1,6 @@
 # JeongSoonMin/herdr-llmon
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/JeongSoonMin/herdr-llmon) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JeongSoonMin/herdr-llmon) · 个人维护
 
 **Herdr 侧边栏 mod：监控并卸载本地已加载 LLM 模型**
 

@@ -1,6 +1,6 @@
 # ohackercego/blacktex
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ohackercego/blacktex) · [官网](https://juanmathewsrebellosantos.com/) · 个人维护
+⭐ 38 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ohackercego/blacktex) · [官网](https://juanmathewsrebellosantos.com/) · 个人维护
 
 **给红队人员的自主渗透测试 agent**
 

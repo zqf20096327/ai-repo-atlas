@@ -1,10 +1,10 @@
 # study8677/repobrain
 
-⭐ 1,395 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/study8677/repobrain) · [官网](https://github.com/study8677/repobrain/blob/main/docs/en/AGENT_CONTEXT.md) · 个人维护 · 中文 README
+⭐ 1,395 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/study8677/repobrain) · [官网](https://github.com/study8677/repobrain/blob/main/docs/en/AGENT_CONTEXT.md) · 个人维护 · 中文 README
 
-**为 AI 编码代理提供本地代码库知识层与溯源问答的引擎**
+**跨 IDE 的本地代码库知识引擎：为 AI 编码代理提供代码上下文**
 
-RepoBrain（前名 Antigravity Workspace Template）在项目内维护 .repobrain/ 知识层：rb-refresh 部署多 Agent 集群为每个模块生成知识文档，rb-ask 将问题路由到对应模块 Agent，回答附带文件路径与行号；rb-context 无需模型即可检索 HTTP/RPC/事件依赖。同一知识层被 Claude Code、Codex CLI 原生插件及 Cursor、Windsurf、Cline 等兼容环境共享。要求 Python 3.10+ 与至少一次提交的 Git 仓库，刷新前需干净工作树；首次构建大仓库需数分钟并消耗所配置模型的调用。
+以 Python CLI 形式提供的仓库知识引擎：索引 Git 提交构建本地知识库，提供六个核心命令——初始化编辑器指令、提交索引、上下文检索（含调用方影响分析）、模型生成带引用的解释、坑位记录与安装/配置体检。本地检索无需 API key、初始化或预建索引；模型问答需另行配置后端。通过原生插件、共享指令或 MCP 接入 Claude Code、Codex CLI、Cursor、Copilot 等多种宿主。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ RepoBrain（前名 Antigravity Workspace Template）在项目内维护 .repobrai
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,24 @@ RepoBrain（前名 Antigravity Workspace Template）在项目内维护 .repobrai
 
 ## 能力要点
 
-- 多 Agent 集群生成模块知识文档，rb-ask 按路由返回带文件路径与行号的回答
-- rb-context 无需模型调用，单次查询跨多仓库检索 HTTP/RPC/事件依赖
-- 一个 .repobrain/ 目录在多个 IDE/Agent 间共享，声明零厂商锁定
-- 更新分阶段生效，失败时保留既有可用知识版本
+- 本地上下文检索无需 API key 与预建索引，返回文件路径与行号
+- pitfall 机制记录症状与预防建议，从 Git 历史提取提示
+- 支持 MCP 与多 IDE 接入（Claude Code/Codex 原生插件）
 
 ## 适用场景
 
-- 接手陌生仓库时带源码引用地提问架构与调用链
-- 让 Claude Code/Codex 读取项目知识层而非全库 grep
-- 修改函数前检查受影响的 HTTP/RPC/事件消费方
-- 多 IDE 间切换时共享同一套项目约定与知识
+- 让编码代理查询功能所在位置与调用链
+- 跨编辑器复用同一项目的经验教训记录
+- 带引用的代码库问答与影响面分析
 
 ## 场景标签
 
-`多智能体` `知识图谱` `RAG` · 领域:Agent 开发
+`RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Cross-IDE repository knowledge engine for grounded codebase Q&A.
-> L30: `rb-refresh` deploys a multi-agent cluster that autonomously reads your code — each module gets its own Agent that 
-> L50: Architecture is **files + a live Q&A engine**, not plugins. Portable across any IDE, any LLM, zero vendor lock-in.
+> L64: |Claude Code, Codex CLI|Native plugins and slash commands|
 
 ## 星数曲线
 
@@ -56,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8f91cfdd5eb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `405e48ad4fc7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # moonoops/Kulo
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/moonoops/Kulo) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/moonoops/Kulo) · [官网](https://kulo.dev) · 个人维护 · 中文 README
 
 **自托管跨设备个人多智能体中枢：一处对话，多机执行**
 

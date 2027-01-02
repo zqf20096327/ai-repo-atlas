@@ -1,6 +1,6 @@
 # Cloto-dev/CPersona
 
-⭐ 167 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Cloto-dev/CPersona) · [官网](https://cpersona.cloto.dev/) · 组织维护
+⭐ 169 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Cloto-dev/CPersona) · [官网](https://cpersona.cloto.dev/) · 组织维护
 
 **为 MCP 客户端 agent 提供本地 SQLite 长期记忆的服务器**
 

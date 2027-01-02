@@ -1,6 +1,6 @@
 # jonidimo/sfoltire
 
-⭐ 43 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护
+⭐ 43 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护
 
 **本地 AI 编程会话的离线上下文网关与情景记忆层**
 

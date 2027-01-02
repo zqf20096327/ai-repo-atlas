@@ -1,6 +1,6 @@
 # ogham-mcp/ogham-mcp
 
-⭐ 120 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ogham-mcp/ogham-mcp) · [官网](https://ogham-mcp.dev) · 个人维护
+⭐ 121 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ogham-mcp/ogham-mcp) · [官网](https://ogham-mcp.dev) · 个人维护
 
 **MCP 记忆服务器：为 AI 编码 agent 提供跨客户端共享持久记忆**
 

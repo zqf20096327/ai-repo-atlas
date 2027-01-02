@@ -1,6 +1,6 @@
 # SYuan03/Skill-Anything
 
-⭐ 363 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SYuan03/Skill-Anything) · [官网](https://SYuan03.github.io/Skill-Anything/) · 个人维护 · 中文 README
+⭐ 364 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SYuan03/Skill-Anything) · [官网](https://SYuan03.github.io/Skill-Anything/) · 个人维护 · 中文 README
 
 **把 PDF/视频/网页等任意资料转成测验、闪卡与间隔重复学习包的 CLI**
 

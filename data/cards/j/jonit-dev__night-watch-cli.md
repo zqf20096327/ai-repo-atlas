@@ -1,6 +1,6 @@
 # jonit-dev/night-watch-cli
 
-⭐ 49 · TypeScript · MIT · 推送 2026-06-24 · [GitHub](https://github.com/jonit-dev/night-watch-cli) · [官网](https://www.npmjs.com/package/@jonit-dev/night-watch-cli) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-06-24 · [GitHub](https://github.com/jonit-dev/night-watch-cli) · [官网](https://www.npmjs.com/package/@jonit-dev/night-watch-cli) · 组织维护
 
 **夜间异步执行 PRD/看板任务并自动开 PR 的 CLI 工具**
 

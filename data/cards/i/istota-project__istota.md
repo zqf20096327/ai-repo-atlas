@@ -1,6 +1,6 @@
 # istota-project/istota
 
-⭐ 15 · Python · EUPL-1.2 · 推送 2026-12-31 · [GitHub](https://github.com/istota-project/istota) · [官网](https://istota.cynium.com) · 个人维护
+⭐ 15 · Python · EUPL-1.2 · 推送 2027-01-01 · [GitHub](https://github.com/istota-project/istota) · [官网](https://istota.cynium.com) · 个人维护
 
 **自托管的个人操作系统：AI agent 管理你的记录与日常事务**
 

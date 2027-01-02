@@ -1,6 +1,6 @@
 # hasyur/RefraTranslator
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hasyur/RefraTranslator) · [官网](https://github.com/hasyur/RefraTranslator/releases) · 个人维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hasyur/RefraTranslator) · [官网](https://github.com/hasyur/RefraTranslator/releases) · 个人维护 · 中文 README
 
 **给游戏玩家实时翻译屏幕日英文并叠加中文译文**
 

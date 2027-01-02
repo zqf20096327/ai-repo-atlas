@@ -1,6 +1,6 @@
 # GESS32/verso
 
-⭐ 5 · Rust · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/GESS32/verso) · 个人维护 · 中文 README
+⭐ 6 · Rust · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/GESS32/verso) · 个人维护 · 中文 README
 
 **本地 GPU 任务队列：让聊天模型与 ComfyUI 等工具共享一块 GPU**
 

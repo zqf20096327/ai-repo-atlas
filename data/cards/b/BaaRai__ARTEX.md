@@ -1,10 +1,10 @@
 # BaaRai/ARTEX
 
-⭐ 60,894 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
+⭐ 61,754 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/BaaRai/ARTEX) · 组织维护
 
-**自托管的 LLM 多智能体渗透测试平台，产出带证据的发现**
+**自托管自主渗透测试平台，绑定可复验证据**
 
-ARTEX 是一个自托管的 LLM 驱动渗透测试平台：规划器将目标分解为意图，工作器调用真实工具执行，结果写回资产图与探索图两条关联图谱；每条发现可绑定捕获的 HTTP 请求/响应作为证据，自主动作经过范围规则、审批门与预算控制。单 Go 二进制内嵌 Next.js UI，依赖 PostgreSQL，支持 Anthropic/OpenAI 兼容端点或本地 Ollama，提供 Docker 三命令部署、预构建镜像与二进制等多种安装路径，支持多提供商工作器轮换与故障转移。
+以 Go 编写的多智能体进攻性安全平台，自托管部署：规划器将目标拆解为意图，隔离的 Docker/Kubernetes worker 运行真实工具与确定性 Go 验证器（SQL 注入、时序差异、HTTP desync 等），发现结果绑定捕获的 HTTP 流量，导出可重放的 PoC 证据包以验证修复。支持 Web 之外的 AD/云/K8s 攻击路径图、源码与二进制分析，通过 Landlock、出口白名单与人工拦截控制执行边界。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@ ARTEX 是一个自托管的 LLM 驱动渗透测试平台：规划器将目标分
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 双图架构：共享资产图与每任务探索图，锚点关联支撑测试覆盖统计
-- 记录型 MITM 代理与浏览器扩展将发现绑定到真实请求/响应证据
-- 人机协同审批、argv 前缀规则、范围门与 token/轮次预算控制自主性
-- 多 LLM 工作器轮换：意图按序分配到不同提供商并支持故障转移
+- 可重放证据包与修复验证，判定 reproduced/not_reproduced/inconclusive 无需 LLM
+- 确定性 Go 验证器覆盖 SQL 注入、竞态、HTTP desync、GraphQL、JWT/OIDC 等
+- 单 Go 二进制内嵌 Next.js UI 与 PostgreSQL，模型无关（Anthropic/OpenAI/本地 Ollama）
+- 每任务临时容器隔离，含 Linux Landlock、出口白名单与人工拦截
 
 ## 适用场景
 
-- 对授权目标执行自主化渗透测试并留存每条发现的证据链
-- 通过 MITM 代理与浏览器扩展捕获带认证会话的真实流量
-- 用多个 LLM 提供商轮换执行 worker 意图以提高任务连续性
-- 在沙箱与审批门控下进行人机协同的自动化安全测试
+- 自托管运行自主渗透测试并留存可复验证据
+- 授权测试后将证据包重放验证漏洞是否已修复
+- 对 AD、云、源码与二进制构建离线攻击路径图
+- 通过人工拦截审批控制 Agent 的危险操作
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ ARTEX 是一个自托管的 LLM 驱动渗透测试平台：规划器将目标分
 
 ## 证据(README 行号)
 
-> L24: ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
-> L39:  your own Anthropic/OpenAI-compatible endpoint, or a local Ollama.
+> L9: Multi-agent offensive security built in Go. A planner breaks goals into targeted intents,
+> L34: ARTEX is not a chat wrapper around a scanner. It runs a closed exploration loop over two linked
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e723dc5c839b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `030a8460a581` · [字段定义](../../DATASET.md)*

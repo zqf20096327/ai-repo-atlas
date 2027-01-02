@@ -1,6 +1,6 @@
 # juanhuttemann/deep-research
 
-⭐ 11 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/juanhuttemann/deep-research) · [官网](https://drsh.app) · 个人维护
+⭐ 11 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/juanhuttemann/deep-research) · [官网](https://drsh.app) · 个人维护
 
 **终端与浏览器中的深度研究 CLI：生成可核查的引用报告**
 

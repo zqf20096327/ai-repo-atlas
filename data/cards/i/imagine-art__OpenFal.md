@@ -1,6 +1,6 @@
 # imagine-art/OpenFal
 
-⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/imagine-art/OpenFal) · [官网](https://imagine-art.github.io/OpenFal/) · 组织维护
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/imagine-art/OpenFal) · [官网](https://imagine-art.github.io/OpenFal/) · 组织维护
 
 **自托管的开源 fal.ai 替代：统一 AI 媒体推理网关**
 

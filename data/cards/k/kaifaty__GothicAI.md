@@ -1,6 +1,6 @@
 # kaifaty/GothicAI
 
-⭐ 32 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 组织维护
+⭐ 32 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 组织维护
 
 **为《哥特王朝2：黑夜乌鸦》提供 AI 对话 NPC 与语音交流的模组**
 

@@ -1,6 +1,6 @@
 # GetStream/agent-skills
 
-⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/GetStream/agent-skills) · 组织维护
+⭐ 37 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/GetStream/agent-skills) · 组织维护
 
 **为 AI 编码代理提供 Stream Chat/Video/Feeds/Moderation 技能包**
 

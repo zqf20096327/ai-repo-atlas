@@ -1,6 +1,6 @@
 # inclusionAI/GroovaMusic
 
-⭐ 124 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/inclusionAI/GroovaMusic) · [官网](https://www.inclusion-ai.org/GroovaMusic/) · 组织维护 · 中文 README
+⭐ 201 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/inclusionAI/GroovaMusic) · [官网](https://www.inclusion-ai.org/GroovaMusic/) · 组织维护 · 中文 README
 
 **音乐生成 agent：文本/图像转为完整歌曲，发布其 Producer 推理代码**
 

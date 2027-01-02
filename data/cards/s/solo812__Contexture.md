@@ -1,6 +1,6 @@
 # solo812/Contexture
 
-⭐ 10 · HTML · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/solo812/Contexture) · [官网](https://github.com/solo812/Contexture#readme) · 个人维护
+⭐ 10 · HTML · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/solo812/Contexture) · [官网](https://github.com/solo812/Contexture#readme) · 个人维护
 
 **为团队与 AI 编码代理共享单一产品知识库的开发工具**
 

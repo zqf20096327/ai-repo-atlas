@@ -1,6 +1,6 @@
 # langchain-ai/macaw-design-system
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/langchain-ai/macaw-design-system) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/langchain-ai/macaw-design-system) · 组织维护
 
 **LangChain 产品套件的共享 UI 设计系统，含组件与 agent 脚手架 CLI**
 

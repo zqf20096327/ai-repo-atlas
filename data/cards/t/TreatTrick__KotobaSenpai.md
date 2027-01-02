@@ -1,6 +1,6 @@
 # TreatTrick/KotobaSenpai
 
-⭐ 15 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TreatTrick/KotobaSenpai) · [官网](https://treattrick.github.io/KotobaSenpai/) · 个人维护 · 中文 README
+⭐ 15 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/TreatTrick/KotobaSenpai) · [官网](https://treattrick.github.io/KotobaSenpai/) · 个人维护 · 中文 README
 
 **给日语视觉小说读者的 AI 伴读浮层：注音/声调/释义/翻译**
 

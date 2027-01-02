@@ -1,6 +1,6 @@
 # srfrog/goldie-mcp
 
-⭐ 13 · Go · MIT · 推送 2026-09-28 · [GitHub](https://github.com/srfrog/goldie-mcp) · [官网](http://srfrog.dev/goldie-mcp/) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/srfrog/goldie-mcp) · [官网](http://srfrog.dev/goldie-mcp/) · 个人维护
 
 **多 agent 共享记忆的本地 MCP 服务器，SQLite 向量索引**
 

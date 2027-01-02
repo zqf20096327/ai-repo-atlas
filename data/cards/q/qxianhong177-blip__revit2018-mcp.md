@@ -1,6 +1,6 @@
 # qxianhong177-blip/revit2018-mcp
 
-⭐ 3 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/qxianhong177-blip/revit2018-mcp) · 个人维护 · 中文 README
+⭐ 3 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/qxianhong177-blip/revit2018-mcp) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 驱动 Revit 2018 建模的服务**
 

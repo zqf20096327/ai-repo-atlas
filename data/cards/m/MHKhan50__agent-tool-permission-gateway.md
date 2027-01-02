@@ -1,6 +1,6 @@
 # MHKhan50/agent-tool-permission-gateway
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MHKhan50/agent-tool-permission-gateway) · 个人维护
+⭐ 9 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/MHKhan50/agent-tool-permission-gateway) · 个人维护
 
 **为 AI agent 工具调用提供规则化权限网关与审计**
 

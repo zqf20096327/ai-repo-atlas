@@ -1,6 +1,6 @@
 # JSONbored/awesome-claude
 
-⭐ 312 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
+⭐ 312 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
 **Claude 生态资源目录：聚合 agent/MCP/技能等 1577+ 条目**
 

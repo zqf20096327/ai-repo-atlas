@@ -1,6 +1,6 @@
 # jjiantong/ElasticKV
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jjiantong/ElasticKV) · [官网](https://arxiv.org/abs/2609.33536) · 组织维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jjiantong/ElasticKV) · [官网](https://arxiv.org/abs/2609.33536) · 组织维护
 
 **面向 LLM 服务的混合保真 KV 缓存运行时**
 

@@ -1,6 +1,6 @@
 # zcweah1981/awesome-hermes-agent-zh
 
-⭐ 57 · Python · 推送 2026-12-29 · [GitHub](https://github.com/zcweah1981/awesome-hermes-agent-zh) · [官网](http://www.hermes-zh.com) · 个人维护 · 中文 README
+⭐ 57 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/zcweah1981/awesome-hermes-agent-zh) · [官网](https://hermes-zh.com/) · 个人维护 · 中文 README
 
 **Hermes Agent 的中文实战文档站：上手、国内落地与迁移排障入口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

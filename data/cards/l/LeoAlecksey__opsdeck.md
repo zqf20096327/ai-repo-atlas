@@ -1,6 +1,6 @@
 # LeoAlecksey/opsdeck
 
-⭐ 232 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LeoAlecksey/opsdeck) · [官网](https://leoalecksey.github.io/opsdeck/) · 个人维护
+⭐ 232 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LeoAlecksey/opsdeck) · [官网](https://leoalecksey.github.io/opsdeck/) · 个人维护
 
 **DevOps 工程师单窗口工作台：集成终端、K8s、SSH 等模块**
 

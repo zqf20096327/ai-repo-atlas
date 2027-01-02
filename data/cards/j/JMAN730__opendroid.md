@@ -1,6 +1,6 @@
 # JMAN730/opendroid
 
-⭐ 1,390 · Kotlin · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/JMAN730/opendroid) · [官网](https://jman730.github.io/opendroid/) · 个人维护
+⭐ 1,392 · Kotlin · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/JMAN730/opendroid) · [官网](https://jman730.github.io/opendroid/) · 个人维护
 
 **安卓本地自主 AI Agent：无障碍自动化执行手机任务**
 

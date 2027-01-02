@@ -1,6 +1,6 @@
 # piecarlos/muse-live-memory
 
-⭐ 4 · Python · 推送 2026-12-30 · [GitHub](https://github.com/piecarlos/muse-live-memory) · 个人维护 · 中文 README
+⭐ 8 · Python · 推送 2026-12-30 · [GitHub](https://github.com/piecarlos/muse-live-memory) · 个人维护 · 中文 README
 
 **Muse 助手的本地记忆库：SQLite 存储、单行索引与语义检索**
 

@@ -1,6 +1,6 @@
 # arcships/dim
 
-⭐ 714 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
+⭐ 737 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
 
 **插件化通用 agent 运行时：事件驱动 Timeline 驱动 agent 行动**
 

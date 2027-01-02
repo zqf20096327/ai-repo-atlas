@@ -1,6 +1,6 @@
 # mb77lol/espresso-mind
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mb77lol/espresso-mind) · [官网](https://mb77lol.github.io/espresso-mind/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mb77lol/espresso-mind) · [官网](https://mb77lol.github.io/espresso-mind/) · 个人维护
 
 **给 OpenCode V2 代理提供本地持久记忆的插件**
 

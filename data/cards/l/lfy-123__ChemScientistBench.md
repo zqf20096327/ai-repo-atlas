@@ -1,6 +1,6 @@
 # lfy-123/ChemScientistBench
 
-⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lfy-123/ChemScientistBench) · [官网](https://lfy-123.github.io/ChemScientistBench/) · 组织维护
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lfy-123/ChemScientistBench) · [官网](https://lfy-123.github.io/ChemScientistBench/) · 组织维护
 
 **面向计算化学的 AI agent 基准：40 道研究题评测**
 

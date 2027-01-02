@@ -1,6 +1,6 @@
 # overcuriousity/pdf2epub
 
-⭐ 407 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/overcuriousity/pdf2epub) · 个人维护
+⭐ 408 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/overcuriousity/pdf2epub) · 个人维护
 
 **PDF 转 Markdown/EPUB 工具：用 AI 布局检测保留文档结构**
 

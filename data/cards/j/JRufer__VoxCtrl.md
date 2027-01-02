@@ -1,6 +1,6 @@
 # JRufer/VoxCtrl
 
-⭐ 32 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JRufer/VoxCtrl) · [官网](https://jrufer.com/voxctrl/) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JRufer/VoxCtrl) · [官网](https://jrufer.com/voxctrl/) · 个人维护
 
 **Linux 桌面语音输入路由器：本地语音转文字并分发到任意应用**
 

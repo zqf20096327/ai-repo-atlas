@@ -1,6 +1,6 @@
 # EncodexLabs/ZeroLattice
 
-⭐ 3 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/EncodexLabs/ZeroLattice) · [官网](https://encodex.ai/zerolattice) · 组织维护
+⭐ 11 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/EncodexLabs/ZeroLattice) · [官网](https://encodex.ai/zerolattice) · 组织维护
 
 **在单张 RTX 5090 上运行 95B MoE 模型的零 PyTorch C++ 推理运行时**
 

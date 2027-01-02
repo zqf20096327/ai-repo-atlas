@@ -1,6 +1,6 @@
 # Mrkkew/Awesome-Loop-Transformers
 
-⭐ 69 · Jupyter Notebook · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Mrkkew/Awesome-Loop-Transformers) · [官网](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) · 个人维护 · 中文 README
+⭐ 70 · Jupyter Notebook · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Mrkkew/Awesome-Loop-Transformers) · [官网](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) · 个人维护 · 中文 README
 
 **循环/递归 Transformer 与潜空间推理的双语论文导读与教程**
 

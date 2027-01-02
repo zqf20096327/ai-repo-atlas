@@ -1,6 +1,6 @@
 # lzehrung/codegraph
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lzehrung/codegraph) · [官网](https://lzehrung.github.io/codegraph/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lzehrung/codegraph) · [官网](https://lzehrung.github.io/codegraph/) · 个人维护
 
 **给编码 agent 提供仓库结构地图的本地 CLI/TS 库/MCP 服务器**
 

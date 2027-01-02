@@ -1,6 +1,6 @@
 # Nongfsq/ftop
 
-⭐ 473 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Nongfsq/ftop) · [官网](https://github.com/Nongfsq/ftop/releases/latest) · 个人维护 · 中文 README
+⭐ 474 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Nongfsq/ftop) · [官网](https://github.com/Nongfsq/ftop/releases/latest) · 个人维护 · 中文 README
 
 **Apple Silicon Mac 上的悬浮玻璃面板系统监视器**
 

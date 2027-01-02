@@ -1,6 +1,6 @@
 # vlinx-io/VelaTerm
 
-⭐ 387 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vlinx-io/VelaTerm) · [官网](https://velaterm.com) · 组织维护 · 中文 README
+⭐ 388 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vlinx-io/VelaTerm) · [官网](https://velaterm.com) · 组织维护 · 中文 README
 
 **统一管理多个编码 agent 会话与分屏终端的桌面应用**
 

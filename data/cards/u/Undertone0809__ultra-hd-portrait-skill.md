@@ -1,6 +1,6 @@
 # Undertone0809/ultra-hd-portrait-skill
 
-⭐ 40 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Undertone0809/ultra-hd-portrait-skill) · 个人维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Undertone0809/ultra-hd-portrait-skill) · 个人维护 · 中文 README
 
 **供 Claude Code 等 agent 使用的人像超高清修复技能包**
 

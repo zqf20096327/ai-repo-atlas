@@ -1,6 +1,6 @@
 # Shannon-Tool/shannon-cli
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Shannon-Tool/shannon-cli) · [官网](https://shannon-ai.com) · 组织维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Shannon-Tool/shannon-cli) · [官网](https://shannon-ai.com) · 组织维护
 
 **终端里的 AI 编程助手：读项目、改文件、跑测试**
 

@@ -1,6 +1,6 @@
 # artlite-project/artlite
 
-⭐ 49 · Python · LGPL-2.1 · 推送 2026-12-30 · [GitHub](https://github.com/artlite-project/artlite) · [官网](https://artlite-project.github.io) · 组织维护
+⭐ 49 · Python · LGPL-2.1 · 推送 2027-01-01 · [GitHub](https://github.com/artlite-project/artlite) · [官网](https://artlite-project.github.io) · 组织维护
 
 **在 AMD Ryzen AI XDNA 2 NPU 上运行 LLM、视觉、语音与图像生成的推理引擎**
 

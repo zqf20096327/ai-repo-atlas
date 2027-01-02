@@ -1,6 +1,6 @@
 # codedogQBY/ReadAny
 
-⭐ 3,125 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/codedogQBY/ReadAny) · [官网](https://codedogqby.github.io/ReadAny/) · 个人维护 · 中文 README
+⭐ 3,129 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/codedogQBY/ReadAny) · [官网](https://codedogqby.github.io/ReadAny/) · 个人维护 · 中文 README
 
 **本地优先的 AI 电子书阅读器：语义搜索、RAG 问答与知识管理**
 

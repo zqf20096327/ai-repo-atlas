@@ -1,10 +1,10 @@
 # dyoshikawa/rulesync
 
-⭐ 1,790 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
+⭐ 1,793 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
 
-**为多款 AI 编程工具统一生成规则/MCP/技能配置的 CLI**
+**为多种 AI 编码工具统一生成配置文件的 CLI**
 
-Node.js CLI，从统一的 .rulesync 规则文件自动生成各类 AI 开发工具的配置文件，覆盖 rules、ignore、MCP、commands、subagents、skills、hooks、permissions 等特性；支持从既有配置（CLAUDE.md、.cursorrules 等）导入、一次性跨工具转换（convert），以及项目/全局/模拟三种模式。npm 包需 Node.js 22.x/24.x/26.x 指定版本，另有 Homebrew 与免 Node.js 的单二进制安装途径。
+Node.js CLI 工具，从统一的 AI 规则文件自动生成多种 AI 开发工具的配置文件，覆盖 rules、commands、MCP、ignore、subagents、skills、hooks、permissions 等特性。提供 import（从 CLAUDE.md、.cursorrules 等导入）、convert（工具间直接转换）与 init（生成样例）子命令；支持 project/global/simulated 三种模式及插件级打包。安装途径包括 npm、Homebrew tap 与单一二进制（后两者无需 Node.js）。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@ Node.js CLI，从统一的 .rulesync 规则文件自动生成各类 AI 开发工
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从统一源文件为 80+ AI 编程工具生成配置（rules/mcp/skills/hooks 等）
-- rulesync import 从既有配置导入到 .rulesync/ 目录
-- rulesync convert 无中间目录直接跨工具转换配置
-- 支持 AGENTS.md 等开放标准，npm/Homebrew/单二进制三种安装方式
+- 从统一源文件生成 70+ AI 编码工具的配置文件
+- import/convert 支持在工具间导入与互转配置
+- 覆盖 rules、MCP、skills、subagents、hooks、permissions 等特性
+- 提供 npm、Homebrew、单一二进制三种安装途径
 
 ## 适用场景
 
-- 团队在多个 AI 编程工具间共享同一份规则配置
-- 将 Cursor 规则一键转换为 Copilot 与 Claude Code 格式
-- 把现有 CLAUDE.md/.cursorrules 导入为统一规则源
+- 在多个 AI 编码工具间保持一套统一的规则配置
+- 将现有 Cursor 规则一键转换为 Copilot/Claude Code 格式
+- 团队为不同成员使用的 AI 工具同步 MCP 与技能配置
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编码基础设施
 
 ## 证据(README 行号)
 
 > L14: A Node.js CLI tool that automatically generates configuration files for various AI development tools from unified A
-> L82: |Tool|rules|ignore|mcp|models|commands|subagents|skills|hooks|permissions|checks|workflows|
+> L78: The tables below show whether each tool supports a given feature (✅ = supported, blank = not supported). A ✅ means 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fa86d70512f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b805b91c2733` · [字段定义](../../DATASET.md)*

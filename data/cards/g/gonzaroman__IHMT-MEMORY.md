@@ -1,6 +1,6 @@
 # gonzaroman/IHMT-MEMORY
 
-⭐ 39 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/gonzaroman/IHMT-MEMORY) · [官网](https://gonzaroman.github.io/IHMT-MEMORY/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gonzaroman/IHMT-MEMORY) · [官网](https://gonzaroman.github.io/IHMT-MEMORY/) · 个人维护
 
 **给 AI 编程 agent 提供跨会话长期记忆的本地文件树 MCP 服务器**
 

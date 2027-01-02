@@ -1,6 +1,6 @@
 # PlayzAe/arena.ai-desktop
 
-⭐ 64 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PlayzAe/arena.ai-desktop) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PlayzAe/arena.ai-desktop) · 个人维护
 
 **非官方 arena.ai 桌面客户端：聊天、模型对战与本地 Agent 编码**
 

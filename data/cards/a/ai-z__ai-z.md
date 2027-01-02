@@ -1,6 +1,6 @@
 # ai-z/ai-z
 
-⭐ 11 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ai-z/ai-z) · [官网](https://www.ai-z.org/) · 组织维护
+⭐ 11 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ai-z/ai-z) · [官网](https://www.ai-z.org/) · 组织维护
 
 **Linux/Windows 终端面板：实时监控 CPU/NPU/GPU 并跑 AI 基准测试**
 

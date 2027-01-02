@@ -1,6 +1,6 @@
 # TseringYuu/potto
 
-⭐ 13 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TseringYuu/potto) · [官网](https://potto.aiware.store) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/TseringYuu/potto) · [官网](https://potto.aiware.store) · 个人维护
 
 **供 AI agent 驱动构建跨平台应用的最小构建器与运行时**
 

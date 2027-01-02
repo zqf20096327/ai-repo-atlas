@@ -1,6 +1,6 @@
 # Seddik-Turki/minions
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Seddik-Turki/minions) · [官网](https://github.com/Seddik-Turki/minions/releases/tag/ci-starter-2026-12-10) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Seddik-Turki/minions) · [官网](https://github.com/Seddik-Turki/minions/releases/tag/ci-starter-2026-12-10) · 个人维护
 
 **让 Claude Code/Codex 将任务委派给免费托管或本地模型并追踪 token 用量**
 

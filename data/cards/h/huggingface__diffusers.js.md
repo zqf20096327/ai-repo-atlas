@@ -1,6 +1,6 @@
 # huggingface/diffusers.js
 
-⭐ 355 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/diffusers.js) · [官网](https://huggingface.co/spaces/webgpu-kernels/diffusers.js) · 组织维护
+⭐ 364 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/diffusers.js) · [官网](https://huggingface.co/spaces/webgpu-kernels/diffusers.js) · 组织维护
 
 **浏览器内本地运行扩散模型的 JS 库：图/视频/音乐/3D 生成**
 

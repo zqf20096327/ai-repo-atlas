@@ -1,10 +1,10 @@
 # mikeyobrien/ralph-orchestrator
 
-⭐ 3,242 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mikeyobrien/ralph-orchestrator) · 个人维护
+⭐ 3,242 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mikeyobrien/ralph-orchestrator) · 个人维护
 
-**让 AI 编码 agent 循环迭代直到任务完成的编排框架**
+**AI agent 循环编排器：驱动编码 agent 迭代直到任务完成**
 
-实现 Ralph Wiggum 技术的编排框架：将 Claude Code、Gemini CLI 等 AI 编码助手置于循环中持续迭代，直到输出 LOOP_COMPLETE 或达到迭代上限。通过"帽子"人格系统经事件协调分工，内置 tests/lint/typecheck 背压门拒绝不完整产出，提供持久化记忆与任务跟踪、5 个内置模式（code-assist/debug/research/review 等）。以 Rust CLI 分发，附带 Alpha 阶段的 Web 监控面板、MCP server 模式与 Telegram 人机交互通道。
+以 Rust CLI 形式提供的编排框架，实现 Ralph Wiggum 技术：将 AI 编码 agent 置于持续循环中直至任务完成（输出 LOOP_COMPLETE 或达迭代上限）。机制包括 hat 系统（专用 persona 通过事件协调）、backpressure 门（测试/lint/类型检查拒绝不完整产出）、持久记忆与任务跟踪、12 个内置 hat 集合。支持 11 种后端 CLI，可作 MCP server 运行，带 Alpha 阶段 web 仪表盘与 Telegram 人机交互通道。需 Rust 工具链与 Node.js >= 18（web 前端），并需至少一个 AI 编码助手 CLI。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多后端支持：Claude Code、Kiro、Gemini CLI、Codex、Forge、Amp 等 11 种 CLI
-- Hat 人格系统经事件协调，含 code-assist/debug/research/review 等 5 个内置模式
-- 背压门（tests/lint/typecheck）拒绝不完整工作，循环至完成或迭代上限
-- 可作为 MCP server 运行，并提供 Telegram 人机在环交互
+- hat 系统以事件协调专用 persona，12 个内置集合（software-factory、debug、review 等）
+- backpressure 门：测试/lint/类型检查拒绝不完整工作
+- 多后端：Claude Code、Kiro、Gemini CLI、Codex、Copilot CLI 等 11 种
+- MCP server 模式与 Telegram 人在回路（RObot）
 
 ## 适用场景
 
-- 让 AI 编码助手自主迭代完成一个开发任务而不是单轮对话
-- 通过 Telegram 在 agent 循环运行中回答提问或中途给指引
-- 用 MCP 客户端接入按工作区隔离的编排服务
+- 让编码 agent 自主迭代完成开发任务而非单次输出
+- 用 software-factory 工作流配合 SHA-256 不变量校验产出
+- 通过 Telegram 在编排过程中介入回答或给指导
+- 以 MCP server 接入兼容客户端管理编排循环
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: A hat-based orchestration framework that keeps AI agents in a loop until the task is done.
-> L133: - **Multi-Backend Support** — Claude Code, Kiro, Gemini CLI, Codex, Forge, Amp, Copilot CLI, OpenCode, Pi, Roo, OM
-> L184: Ralph is a hat-based orchestration framework that implements the Ralph Wiggum technique — autonomous task completi
+> L146: - **Multi-Backend Support** — Claude Code, Kiro, Gemini CLI, Codex, Forge, Amp, Copilot CLI, OpenCode, Pi, Roo, OM
+> L198: Ralph is a hat-based orchestration framework that implements the Ralph Wiggum technique — autonomous task completi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `fdef11a80b48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6fbff48728f6` · [字段定义](../../DATASET.md)*

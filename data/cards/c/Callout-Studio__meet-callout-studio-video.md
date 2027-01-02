@@ -1,6 +1,6 @@
 # Callout-Studio/meet-callout-studio-video
 
-⭐ 222 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Callout-Studio/meet-callout-studio-video) · [官网](https://youtu.be/_eY6uIqYdIQ?si=bTMRqtXEO6S1qTSV) · 个人维护
+⭐ 265 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Callout-Studio/meet-callout-studio-video) · [官网](https://youtu.be/_eY6uIqYdIQ?si=bTMRqtXEO6S1qTSV) · 个人维护
 
 **AI 辅助制作动效宣传视频的完整过程记录与 Remotion 素材库**
 

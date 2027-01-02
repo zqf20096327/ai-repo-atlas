@@ -1,6 +1,6 @@
 # Red-Hex-Consulting/Ankou
 
-⭐ 252 · TypeScript · BSD-3-Clause · 推送 2026-04-24 · [GitHub](https://github.com/Red-Hex-Consulting/Ankou) · [官网](https://ankou.ai) · 组织维护
+⭐ 253 · TypeScript · BSD-3-Clause · 推送 2026-04-24 · [GitHub](https://github.com/Red-Hex-Consulting/Ankou) · [官网](https://ankou.ai) · 组织维护
 
 **带 AI 助手的模块化 C2 框架，供红队与安全测试人员使用**
 

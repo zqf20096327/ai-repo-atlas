@@ -1,6 +1,6 @@
 # PGZXB/dsh-feishu
 
-⭐ 38 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/PGZXB/dsh-feishu) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/PGZXB/dsh-feishu) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 代理提供飞书聊天界面的插件**
 

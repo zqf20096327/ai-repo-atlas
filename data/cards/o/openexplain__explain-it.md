@@ -1,6 +1,6 @@
 # openexplain/explain-it
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/openexplain/explain-it) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/openexplain/explain-it) · 组织维护
 
 **自托管工具：把流程图转成交互讲解页与配音 MP4**
 

@@ -1,6 +1,6 @@
 # sune-org/sune
 
-⭐ 50 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/sune-org/sune) · [官网](https://sune.planetrenox.com) · 组织维护
+⭐ 50 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/sune-org/sune) · [官网](https://sune.planetrenox.com) · 组织维护
 
 **自带 API key 的多模型聊天前端，浏览器与 Android 可用**
 

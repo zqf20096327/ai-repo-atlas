@@ -1,6 +1,6 @@
 # toon-format/toon-java
 
-⭐ 167 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/toon-format/toon-java) · 组织维护
+⭐ 167 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/toon-format/toon-java) · 组织维护
 
 **TOON 格式的 Java 实现：为 LLM 上下文压缩 JSON 的序列化库**
 

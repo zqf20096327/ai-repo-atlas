@@ -1,6 +1,6 @@
 # iree-org/iree
 
-⭐ 4,074 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/iree-org/iree) · [官网](http://iree.dev/) · 组织维护
+⭐ 4,075 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/iree-org/iree) · [官网](http://iree.dev/) · 组织维护
 
 **面向数据中心到边缘部署的 MLIR 端到端机器学习编译器与运行时工具包**
 

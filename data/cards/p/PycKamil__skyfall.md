@@ -1,10 +1,10 @@
 # PycKamil/skyfall
 
-⭐ 3,439 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PycKamil/skyfall) · [官网](https://skyfallmac.github.io/) · 个人维护
+⭐ 3,470 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/PycKamil/skyfall) · [官网](https://skyfallmac.github.io/) · 个人维护
 
-**本地运行的 macOS 屏幕理解操作 agent，数据不出本机**
+**macOS 本地运行的 computer-use 代理，屏幕理解与操作全程端侧**
 
-面向 macOS（Apple silicon、macOS 27+）的本地优先 computer-use agent：驻留菜单栏，用户语音或文字下达请求，应用读取屏幕、经 LiteRT-LM 在 Apple Neural Engine 上用 Gemma 4 E2B 微调模型规划下一步操作，执行前逐应用请求授权，不可逆操作始终二次确认。设计上拒绝任何托管模型 API 与非 loopback 推理端点，屏幕帧、提示词与日志均留在本机。语音输入用 Parakeet TDT + Silero VAD 或 Apple SpeechAnalyzer（可选）。当前为 alpha，模型下载约 3.2 GB，依赖 nightly 构建。
+驻留菜单栏的 macOS computer-use 代理：读取屏幕、规划并逐条执行动作，规划与视觉理解经 LiteRT-LM 在 Apple Neural Engine 上用微调版 Gemma 4 E2B 端侧推理，语音可选 Parakeet TDT/Silero VAD 或 Apple SpeechAnalyzer。执行前按应用逐个征求许可，不可逆操作始终确认，设全局停止快捷键与动作历史隐私开关。要求 Apple silicon、macOS 27+，安装时下载约 3.2 GB 模型；README 明确标注为 alpha，基于 LiteRT-LM nightly 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 规划与屏幕理解经 LiteRT-LM 在 Apple Neural Engine 上本地推理
-- 决策级联：即时规则层、模型路由、元素选择与截图查看分层执行
-- 逐应用授权机制（Allow Once / Always Allow / Just Show Me）与全局停止快捷键
-- 可选本地语音输入（Parakeet TDT + Silero VAD）与模型管理（下载/暂停/校验）
+- 规划与屏幕理解在 Apple Neural Engine 端侧运行，拒绝托管推理端点
+- 决策级联：即时规则层→模型路由→元素选择→截图查看
+- 按应用的动作许可（Allow Once/Always/Just Show Me）与不可逆操作确认
+- 可选端侧语音输入，支持 "Hey Skyfall" 唤醒与按键说话
 
 ## 适用场景
 
-- 用语音或文字让 agent 代为操作 Mac 应用
-- 屏幕数据不能离开本机的自动化场景
-- 通过 CLI 预览模式检查任务执行计划
+- 用语音或文字让 Mac 代为完成窗口、标签页、菜单等操作
+- 不想把屏幕截图与提示词发到云端的本地自动化
+- 预览模式下先看代理计划的动作再允许执行
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5:  A local-first computer-use agent for macOS.
 > L41: run on the Apple Neural Engine through LiteRT-LM and Gemma 4 E2B; vision
-> L52:  reject hosted inference.
+> L54: - Never call a hosted model API or accept a non-loopback inference endpoint.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `00153099d3aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `8472d5a5b7d7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # leofuxiaohui/agent-classroom
 
-⭐ 8 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leofuxiaohui/agent-classroom) · [官网](https://agentclassroom.dev) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leofuxiaohui/agent-classroom) · [官网](https://agentclassroom.dev) · 个人维护
 
 **免费实操课程：用纯 Python 构建并验证一个 AI 客服 agent**
 

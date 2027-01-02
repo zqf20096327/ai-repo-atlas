@@ -1,6 +1,6 @@
 # livekit/agents
 
-⭐ 16,144 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/livekit/agents) · [官网](https://docs.livekit.io/agents) · 组织维护
+⭐ 16,155 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/livekit/agents) · [官网](https://docs.livekit.io/agents) · 组织维护
 
 **给开发者构建实时多模态语音 AI Agent 的框架**
 

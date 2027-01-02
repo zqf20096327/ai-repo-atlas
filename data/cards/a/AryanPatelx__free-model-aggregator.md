@@ -1,6 +1,6 @@
 # AryanPatelx/free-model-aggregator
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AryanPatelx/free-model-aggregator) · [官网](https://aryanpatelx.github.io/free-model-aggregator/) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AryanPatelx/free-model-aggregator) · [官网](https://aryanpatelx.github.io/free-model-aggregator/) · 个人维护
 
 **面向开发者的免费 LLM 本地故障转移代理与免费模型目录**
 

@@ -1,6 +1,6 @@
 # BrianV1981/aim
 
-⭐ 14 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/BrianV1981/aim) · [官网](https://x.com/BrianV1981) · 个人维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/BrianV1981/aim) · [官网](https://github.com/BrianV1981/aim-ecosystem) · 个人维护
 
 **面向编码 Agent 的外置记忆系统（已弃用）**
 

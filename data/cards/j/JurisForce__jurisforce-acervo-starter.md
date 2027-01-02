@@ -1,6 +1,6 @@
 # JurisForce/jurisforce-acervo-starter
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JurisForce/jurisforce-acervo-starter) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/JurisForce/jurisforce-acervo-starter) · [官网](https://jurisforce.com.br) · 组织维护
 
 **巴西法律数据开放数据的快速入门套件：模式、样本与 RAG 示例**
 

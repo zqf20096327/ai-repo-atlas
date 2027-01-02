@@ -1,6 +1,6 @@
 # ali-faraz-py/DiabetesDetector
 
-⭐ 27 · JavaScript · 推送 2026-09-07 · [GitHub](https://github.com/ali-faraz-py/DiabetesDetector) · [官网](https://diabetes-detector.vercel.app/) · 个人维护
+⭐ 28 · JavaScript · 推送 2026-09-07 · [GitHub](https://github.com/ali-faraz-py/DiabetesDetector) · [官网](https://diabetes-detector.vercel.app/) · 个人维护
 
 **面向大众的糖尿病风险预测 Web 应用（随机森林+FastAPI+Next.js）**
 

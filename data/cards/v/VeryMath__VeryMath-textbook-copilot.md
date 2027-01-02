@@ -1,6 +1,6 @@
 # VeryMath/VeryMath-textbook-copilot
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/VeryMath/VeryMath-textbook-copilot) · 组织维护 · 中文 README
+⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/VeryMath/VeryMath-textbook-copilot) · 组织维护 · 中文 README
 
 **个人部署的教材学习工作台，与 Copilot 对话生成讲解与课件**
 

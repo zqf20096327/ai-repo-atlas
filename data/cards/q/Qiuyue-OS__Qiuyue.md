@@ -1,6 +1,6 @@
 # Qiuyue-OS/Qiuyue
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Qiuyue-OS/Qiuyue) · [官网](https://qiuyue-os.github.io) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Qiuyue-OS/Qiuyue) · [官网](https://qiuyue-os.github.io) · 个人维护 · 中文 README
 
 **跨应用的持久数字生命 OS：一个心智连接 Discord/Telegram/QQ 等应用**
 

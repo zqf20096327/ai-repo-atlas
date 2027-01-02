@@ -1,6 +1,6 @@
 # shashankshashank4023-cmyk/vexor-ai
 
-⭐ 7 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/shashankshashank4023-cmyk/vexor-ai) · [官网](https://vexor-ui.vercel.app/) · 个人维护
+⭐ 7 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shashankshashank4023-cmyk/vexor-ai) · [官网](https://vexor-ui.vercel.app/) · 个人维护
 
 **给 PR 做安全/性能/架构自动评审的平台**
 

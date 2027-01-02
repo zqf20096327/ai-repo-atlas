@@ -1,6 +1,6 @@
 # Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni
 
-⭐ 44 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni) · [官网](https://convergeni.com/) · 个人维护
+⭐ 44 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni) · [官网](https://convergeni.com/) · 个人维护
 
 **数据科学教程手册：48+ Notebook 教数据工程到 Agentic AI**
 

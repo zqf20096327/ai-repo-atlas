@@ -1,6 +1,6 @@
 # adammpkins/llama-terminal-completion
 
-⭐ 194 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/adammpkins/llama-terminal-completion) · [官网](https://adammpkins.github.io/llamaterm/) · 个人维护
+⭐ 194 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/adammpkins/llama-terminal-completion) · [官网](https://adammpkins.github.io/llamaterm/) · 个人维护
 
 **终端里的 AI 助手：接任意 OpenAI 兼容 API 生成命令、答疑**
 

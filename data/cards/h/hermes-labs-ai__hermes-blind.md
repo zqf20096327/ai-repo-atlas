@@ -1,6 +1,6 @@
 # hermes-labs-ai/hermes-blind
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hermes-labs-ai/hermes-blind) · [官网](https://hermes-labs.ai/hermes-blind) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hermes-labs-ai/hermes-blind) · [官网](https://hermes-labs.ai/hermes-blind) · 组织维护
 
 **从长编码 agent 会话首轮恢复原始目标的 CLI 工具**
 

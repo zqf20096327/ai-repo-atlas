@@ -1,6 +1,6 @@
 # sipemu/anofox-regression
 
-⭐ 11 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sipemu/anofox-regression) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sipemu/anofox-regression) · 个人维护
 
 **Rust 回归分析统计库：带完整统计推断的 sklearn 风格估计器**
 

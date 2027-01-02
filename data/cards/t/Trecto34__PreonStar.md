@@ -1,6 +1,6 @@
 # Trecto34/PreonStar
 
-⭐ 26 · C++ · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Trecto34/PreonStar) · [官网](https://huggingface.co/Trecto) · 个人维护
+⭐ 29 · C++ · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Trecto34/PreonStar) · [官网](https://huggingface.co/Trecto) · 个人维护
 
 **面向 AMD BC-250 的 C+Vulkan 本地 LLM 推理引擎**
 

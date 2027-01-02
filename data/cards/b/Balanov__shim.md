@@ -1,6 +1,6 @@
 # Balanov/shim
 
-⭐ 87 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
+⭐ 87 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Balanov/shim) · [官网](https://balanov.pro/shim/) · 个人维护
 
 **给终端用户的本地优先 AI harness：统一接入任意模型、MCP 与技能**
 

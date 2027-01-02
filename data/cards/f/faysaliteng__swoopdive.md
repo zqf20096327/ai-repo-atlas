@@ -1,6 +1,6 @@
 # faysaliteng/swoopdive
 
-⭐ 4 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/faysaliteng/swoopdive) · [官网](https://swoopdive.com) · 组织维护
+⭐ 5 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/faysaliteng/swoopdive) · [官网](https://swoopdive.com) · 组织维护
 
 **让 AI 用真实鼠标键盘操控你的电脑的开源桌面自动化工具**
 

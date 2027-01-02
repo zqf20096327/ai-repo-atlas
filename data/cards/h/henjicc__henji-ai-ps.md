@@ -1,6 +1,6 @@
 # henjicc/henji-ai-ps
 
-⭐ 42 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/henjicc/henji-ai-ps) · [官网](https://henjicc.com/t/henji-ai-ps/) · 个人维护 · 中文 README
+⭐ 53 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/henjicc/henji-ai-ps) · [官网](https://henjicc.com/t/henji-ai-ps/) · 个人维护 · 中文 README
 
 **给 PS 用户的 AI 生图与局部精修插件，可接云端或本地 ComfyUI**
 

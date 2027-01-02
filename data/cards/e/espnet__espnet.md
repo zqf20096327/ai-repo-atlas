@@ -1,6 +1,6 @@
 # espnet/espnet
 
-⭐ 10,038 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/espnet/espnet) · [官网](https://espnet.github.io/espnet/) · 组织维护
+⭐ 10,040 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/espnet/espnet) · [官网](https://espnet.github.io/espnet/) · 组织维护
 
 **端到端语音处理工具包：识别/合成/翻译等任务的训练与推理**
 

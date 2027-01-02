@@ -1,6 +1,6 @@
 # zilliztech/milvus-operator
 
-⭐ 141 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/zilliztech/milvus-operator) · [官网](https://milvus.io) · 组织维护
+⭐ 141 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/zilliztech/milvus-operator) · [官网](https://milvus.io) · 组织维护
 
 **面向 Kubernetes 运维者的 Milvus 向量数据库部署管理器**
 

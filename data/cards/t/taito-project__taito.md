@@ -1,6 +1,6 @@
 # taito-project/taito
 
-⭐ 13 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/taito-project/taito) · [官网](https://taito-project.eu) · 组织维护
+⭐ 13 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/taito-project/taito) · [官网](https://taito-project.eu) · 组织维护
 
 **面向 AI 技能/Agent 的 OCI 包管理器**
 

@@ -1,6 +1,6 @@
 # smartcai87/agent-interview-guide
 
-⭐ 86 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/smartcai87/agent-interview-guide) · [官网](https://smartcai87.github.io/agent-interview-guide/) · 个人维护 · 中文 README
+⭐ 87 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/smartcai87/agent-interview-guide) · [官网](https://smartcai87.github.io/agent-interview-guide/) · 个人维护 · 中文 README
 
 **Agent 岗位求职者的高频面试题整理与逐题工程详解**
 

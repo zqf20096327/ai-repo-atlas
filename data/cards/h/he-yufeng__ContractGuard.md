@@ -1,6 +1,6 @@
 # he-yufeng/ContractGuard
 
-⭐ 156 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
+⭐ 156 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/he-yufeng/ContractGuard) · 个人维护 · 中文 README
 
 **给签约者秒级体检合同，输出红旗条款与修改建议**
 

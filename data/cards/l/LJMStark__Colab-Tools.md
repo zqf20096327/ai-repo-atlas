@@ -1,6 +1,6 @@
 # LJMStark/Colab-Tools
 
-⭐ 64 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/en/) · 个人维护 · 中文 README
+⭐ 65 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/en/) · 个人维护 · 中文 README
 
 **把 Google Colab 用作桌面端 AI 工作站的管理工具**
 

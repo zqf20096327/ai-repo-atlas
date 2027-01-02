@@ -1,6 +1,6 @@
 # khulnasoft/gpt-computer-agent
 
-⭐ 29 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/khulnasoft/gpt-computer-agent) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/khulnasoft/gpt-computer-agent) · 组织维护
 
 **跨平台计算机智能体开发框架：为产品嵌入可控 LLM 助手**
 

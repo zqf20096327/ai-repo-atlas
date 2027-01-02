@@ -1,10 +1,10 @@
 # modelscope/FunClip
 
-⭐ 6,753 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/modelscope/FunClip) · [官网](https://huggingface.co/spaces/FunAudioLLM/FunClip) · 组织维护 · 中文 README
+⭐ 6,759 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/modelscope/FunClip) · [官网](https://huggingface.co/spaces/FunAudioLLM/FunClip) · 组织维护 · 中文 README
 
-**本地视频转写与字幕、LLM 辅助剪辑工具**
+**本地运行的视频语音转写、字幕生成与 LLM 辅助剪辑工具**
 
-全本地部署的自动化视频剪辑工具：用 FunASR Paraformer 系列模型对视频做语音识别并生成带时间戳的转写与 SRT 字幕，用户从识别结果中选取文本片段或说话人 ID，点击即可裁出对应视频片段并烧录字幕。集成 SeACo-Paraformer 热词定制与 CAM++ 说话人识别；可选接入 GPT/Moonshot 等 LLM 按语义选取片段。通过 Gradio 提供本地 Web 界面，也可部署在服务器经浏览器访问；模型权重需另行下载，未包含在安装包中。
+FunClip 是全开源、本地部署的自动视频剪辑工具：使用 FunASR Paraformer 系列模型对视频做语音识别并生成时间戳与 SRT 字幕，用户从识别结果中选择文本片段或说话人 ID 即可剪出对应视频片段并烧录字幕。集成 SeACo-Paraformer 热词定制与 CAM++ 说话人识别；LLM 辅助剪辑为可选功能，需另配 API key，本地使用无需密钥。通过 Gradio 提供界面，也可部署到服务器经浏览器访问。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Paraformer-Large 中文语音识别与集成时间戳预测
-- SeACo-Paraformer 热词定制提升实体词识别
+- Paraformer-Large 中文语音识别与时间戳预测
+- SeACo-Paraformer 热词定制增强识别结果
 - CAM++ 说话人识别，可按说话人 ID 剪辑
-- 多段自由剪辑，自动输出整段与目标片段 SRT 字幕
+- 多段自由剪辑并输出全片与目标片段 SRT 字幕
 
 ## 适用场景
 
-- 从长视频中按台词文本剪出片段并烧录中文字幕
-- 按说话人 ID 剪出特定发言人的片段
-- 为已含字幕的视频按 SRT 编号一键剪辑
-- 接入 LLM 按语义自动选取要剪辑的片段
+- 从长视频里按一句台词剪出片段并加字幕
+- 按说话人挑选剪辑特定人物的发言段落
+- 为视频生成 SRT 字幕并烧录中文字幕
+- 用 LLM 依据字幕文本自动选取剪辑片段
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `74b3194573f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `8faf9fcc6766` · [字段定义](../../DATASET.md)*

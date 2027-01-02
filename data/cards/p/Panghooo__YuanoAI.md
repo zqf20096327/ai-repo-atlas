@@ -1,6 +1,6 @@
 # Panghooo/YuanoAI
 
-⭐ 6 · PowerShell · 推送 2026-12-31 · [GitHub](https://github.com/Panghooo/YuanoAI) · 个人维护 · 中文 README
+⭐ 6 · PowerShell · 推送 2027-01-01 · [GitHub](https://github.com/Panghooo/YuanoAI) · 个人维护 · 中文 README
 
 **给 PS 用户的即梦/ChatGPT 图片处理插件：改图、扩图、抠图免切软件**
 

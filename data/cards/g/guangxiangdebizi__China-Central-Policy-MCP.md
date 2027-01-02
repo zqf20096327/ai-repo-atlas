@@ -1,6 +1,6 @@
 # guangxiangdebizi/China-Central-Policy-MCP
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/guangxiangdebizi/China-Central-Policy-MCP) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/guangxiangdebizi/China-Central-Policy-MCP) · 个人维护 · 中文 README
 
 **面向 gov.cn 的中央政策检索与解析 MCP 服务器**
 

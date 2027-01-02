@@ -1,6 +1,6 @@
 # blaneart/chatporteur
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/blaneart/chatporteur) · 个人维护
+⭐ 11 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/blaneart/chatporteur) · 个人维护
 
 **在 48GB Mac 本地运行 Mistral 5 Nano/Flash 的原生聊天应用**
 

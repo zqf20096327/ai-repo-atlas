@@ -1,6 +1,6 @@
 # Yuan-ManX/open-motion
 
-⭐ 294 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Yuan-ManX/open-motion) · [官网](https://yuan-manx.github.io/open-motion/) · 个人维护 · 中文 README
+⭐ 293 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Yuan-ManX/open-motion) · [官网](https://yuan-manx.github.io/open-motion/) · 个人维护 · 中文 README
 
 **AI 原生动效与视频编辑器：用 Agent 生成并编辑动画**
 

@@ -1,6 +1,6 @@
 # AtomicBot-ai/Atomic-Chat
 
-⭐ 5,253 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) · [官网](atomic.chat) · 组织维护
+⭐ 5,351 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) · [官网](atomic.chat) · 组织维护
 
 **本地运行开源大模型的桌面 AI 应用与推理引擎，全程离线**
 

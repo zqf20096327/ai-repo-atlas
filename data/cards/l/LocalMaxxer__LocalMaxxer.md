@@ -1,6 +1,6 @@
 # LocalMaxxer/LocalMaxxer
 
-⭐ 1,529 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 个人维护
+⭐ 1,682 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 个人维护
 
 **本地 LLM 推理引擎：在 8 GB GPU 上离线运行大模型与 Agent**
 

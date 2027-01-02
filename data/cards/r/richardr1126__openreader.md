@@ -1,10 +1,10 @@
 # richardr1126/openreader
 
-⭐ 664 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/richardr1126/openreader) · [官网](https://openreader.richardr.dev) · 个人维护
+⭐ 664 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/richardr1126/openreader) · [官网](https://openreader.richardr.dev) · 个人维护
 
-**自托管多格式文档朗读阅读器：TTS 同步高亮与有声书导出**
+**自托管的朗读文档阅读服务器：为多格式文档生成同步高亮的 TTS 旁白与有声书**
 
-基于 Next.js 的文本转语音文档阅读器，支持 EPUB、PDF、TXT、MD、DOCX 五种格式的多语言同步跟读播放。多 TTS 提供商架构：本地 Kokoro 无需 API key，或自托管 OpenAI 兼容服务器与云端 API。PP-DocLayoutV3（ONNX）做版面感知 PDF 解析，逐词高亮依赖本地音素时长或 Whisper 对齐。提供 macOS/Windows/Linux 桌面应用安装包，也支持 Docker Compose 与 Vercel 自托管，内置 MCP 服务器与 REST API，可导出 M4B/MP3 有声书。
+OpenReader 是一个可自托管的开源阅读与朗读平台，读取 EPUB、PDF、TXT、MD、DOCX 文档，生成逐句/逐词同步高亮的 TTS 朗读，并支持导出 M4B/MP3 有声书。提供 macOS/Windows/Linux 桌面应用安装包、Docker 自托管部署、浏览器扩展（在原网页上收听）、内置 MCP 服务器与版本化 Public API 供外部客户端接入。TTS 支持本地 Kokoro（无 API key）、自托管 OpenAI 兼容服务及多家云端 API。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 本地 Kokoro TTS 无需 API key，另支持 OpenAI 兼容服务器与多家云 API
-- PP-DocLayoutV3（ONNX）版面感知 PDF 解析与跨页拼接高亮
-- 后台渐进式生成播放，缓存音频跨跳转、刷新与导出复用
-- M4B/MP3 有声书导出与内置 MCP 服务器、REST API
+- 支持 EPUB/PDF/TXT/MD/DOCX 五种格式的同步朗读
+- 多 TTS 后端：本地 Kokoro、自托管 OpenAI 兼容服务、云端 API
+- 基于 PP-DocLayoutV3 (ONNX) 的版面感知 PDF 解析与逐词高亮
+- 提供桌面应用、Docker 自托管、浏览器扩展与 Public API/MCP
 
 ## 适用场景
 
-- 把 EPUB/PDF 文档转成带逐词高亮的跟读阅读
-- 批量导出 M4B/MP3 格式有声书
-- 自托管给多人使用的文档朗读服务
-- 用录制的短样本语音朗读文档
+- 把 EPUB/PDF 文档转成带同步高亮的朗读页面收听
+- 批量生成 M4B/MP3 有声书
+- 自建多用户共享的朗读服务并同步阅读进度
+- 让 AI 助手通过 MCP 管理书库、选声音、生成有声书
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`语音合成` `文档解析` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L13: OpenReader is an open-source, self-host-friendly text-to-speech document reader built with Next.js for **EPUB, PDF,
+> L13: OpenReader is an open-source, self-hostable reading and narration platform for **EPUB, PDF, TXT, MD, and DOCX**. Li
 > L40: - 🎯 **Multi-provider TTS** — Kokoro running locally with no API key, self-hosted OpenAI-compatible servers (Kokoro-
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9a01a4c649a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5a7635a6e7c8` · [字段定义](../../DATASET.md)*

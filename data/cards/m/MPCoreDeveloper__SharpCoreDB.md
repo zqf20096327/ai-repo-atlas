@@ -1,6 +1,6 @@
 # MPCoreDeveloper/SharpCoreDB
 
-⭐ 47 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
+⭐ 47 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
 
 **面向 .NET 开发者的加密单文件 SQL 数据库**
 

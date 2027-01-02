@@ -1,6 +1,6 @@
 # spoisseroux/modellocker
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/spoisseroux/modellocker) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/spoisseroux/modellocker) · 个人维护
 
 **自托管开放权重模型管理与归档服务器，供局域网各机拉取**
 

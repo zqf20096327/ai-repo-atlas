@@ -1,6 +1,6 @@
 # targed/Awesome-Plugins
 
-⭐ 154 · JSON · MIT · 推送 2026-12-31 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
+⭐ 154 · JSON · MIT · 推送 2027-01-01 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
 
 **ChatGPT 等语言模型插件/扩展的资源清单及可用性监控页**
 

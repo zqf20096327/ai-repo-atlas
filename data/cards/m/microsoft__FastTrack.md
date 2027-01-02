@@ -1,6 +1,6 @@
 # microsoft/FastTrack
 
-⭐ 241 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/FastTrack) · [官网](https://microsoft.github.io/FastTrack/) · 组织维护
+⭐ 241 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/FastTrack) · [官网](https://microsoft.github.io/FastTrack/) · 组织维护
 
 **微软 FastTrack 的 Microsoft 365 Copilot 部署治理资源目录**
 

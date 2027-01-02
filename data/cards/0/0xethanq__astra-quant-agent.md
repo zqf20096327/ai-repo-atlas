@@ -1,35 +1,35 @@
 # 0xethanq/astra-quant-agent
 
-⭐ 436 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://okx.astraquant.top) · 个人维护 · 中文 README
+⭐ 436 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/0xethanq/astra-quant-agent) · [官网](https://okx.astraquant.top) · 个人维护 · 中文 README
 
-**自托管 OKX 永续合约交易终端：AI 交易模型审查、风控与只读面板**
+**自托管 OKX 永续合约交易终端：AI 复盘决策、风险检查与只读仪表盘**
 
-面向 OKX 永续合约的自托管交易系统，由三个部分构成：定时评估持仓的交易模型（可选多席位 council）、校验入场/止损/止盈价格、杠杆、敞口与日内亏损的执行层，以及用于核对决策、订单与成交的 Admin Agent。提供只读公共面板与 Docker Compose 自部署两条路径；Agent 对话不能直接下单，新安装默认暂停入场，执行为 fail-closed。技术栈为 FastAPI 后端与 Vue 3 前端，需要 Docker、Compose v2 与宿主机 Python 3.14 运行安装向导。
+面向 OKX 永续合约的自托管交易系统，由三部分构成：交易模型按计划周期用多周期 K 线、成交量、资金费率等提出等待/开仓/减仓/平仓建议；执行层做入场顺序、止盈止损、杠杆、敞口与日亏损等强制性检查；管理 Agent 用于排查仓位、模型调用、决策与版本差异，但不能直接下单。支持最多 5 个影子策略与主策略并行对比（影子不发真实订单）、策略套件导入回测、固定计划重放。通过 Docker Compose 部署，LLM 凭据可选配置，未配置完整 API 密钥前执行保持 fail-closed。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Admin Agent 核对持仓、模型调用、决策与版本差异，但不能直接开平仓
-- 执行层强制检查入场顺序、止损止盈、杠杆、敞口与日内亏损
-- 5 视图 Strategy Center 支持克隆策略版本、零 token 预检与影子评估
-- 只读公共面板无需 API key 即可浏览 AI 决策与交易台账
+- 主策略与最多 5 个影子策略并行对比，影子不发真实订单
+- 执行层的 enforced 风险检查（入场顺序/止损止盈/杠杆/敞口/日亏损）
+- 管理 Agent 排查未成交订单、拒绝原因与版本差异，不直接下单
+- 零 token 预算预检与固定计划重放隔离报价影响
 
 ## 适用场景
 
-- 自托管部署后追踪 AI 交易信号、风控拦截与订单执行全过程
-- 通过回放对比不同决策周期对订单与模型成本的影响
-- 无需接入交易所账户先浏览公共面板了解风控与复盘逻辑
+- 在切换策略前用影子模式观察候选策略对同一行情的响应
+- 排查某笔计划未成交是模型等待、执行层拦截还是订单未达交易所
+- 自托管部署后通过只读仪表盘复盘 AI 决策与交易台账
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7: AstraQuant is a self-hosted system for OKX perpetual futures. A trading model evaluates the portfolio on a schedule,
-> L148: For interactive exchange queries or order execution inside **Claude Code**, **Cursor**, **Codex**, or **Windsurf**
+> L72: |Trading model|Uses closed candles across timeframes, volume, funding and positions to propose waiting, opening, re
+> L141: |LLM credentials|OpenAI-compatible `LLM_API_KEY` (wizard presets: DeepSeek / OpenRouter / OpenAI / SiliconFlow / C
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `8380f63740ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `f3ded9e945da` · [字段定义](../../DATASET.md)*

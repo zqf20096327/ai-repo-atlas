@@ -1,6 +1,6 @@
 # Yorko/mlcourse.ai
 
-⭐ 10,832 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Yorko/mlcourse.ai) · [官网](https://mlcourse.ai) · 组织维护 · 中文 README
+⭐ 10,833 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/Yorko/mlcourse.ai) · [官网](https://mlcourse.ai) · 组织维护 · 中文 README
 
 **面向工程师的免费自学经典机器学习课程**
 

@@ -1,6 +1,6 @@
 # shubhamV123/crisp
 
-⭐ 25 · Shell · MIT · 推送 2026-05-21 · [GitHub](https://github.com/shubhamV123/crisp) · 个人维护
+⭐ 26 · Shell · MIT · 推送 2026-05-21 · [GitHub](https://github.com/shubhamV123/crisp) · 个人维护
 
 **AI agent 的简洁输出技能：减少回复冗词但保留技术细节**
 

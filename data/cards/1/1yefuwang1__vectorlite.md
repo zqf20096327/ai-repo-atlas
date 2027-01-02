@@ -1,6 +1,6 @@
 # 1yefuwang1/vectorlite
 
-⭐ 362 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
+⭐ 363 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
 
 **SQLite 可加载扩展：用 SQL 接口做进程内向量搜索**
 

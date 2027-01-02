@@ -1,6 +1,6 @@
 # Mohit-jpg-dot/AirDrop-LLM
 
-⭐ 12 · Rust · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Mohit-jpg-dot/AirDrop-LLM) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-10-22 · [GitHub](https://github.com/Mohit-jpg-dot/AirDrop-LLM) · 个人维护
 
 **将本地多台笔记本池化为分布式 LLM 推理集群的网关**
 

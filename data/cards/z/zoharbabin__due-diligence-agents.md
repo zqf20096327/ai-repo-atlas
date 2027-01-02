@@ -1,6 +1,6 @@
 # zoharbabin/due-diligence-agents
 
-⭐ 152 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/zoharbabin/due-diligence-agents) · [官网](https://zoharbabin.com/due-diligence-agents/) · 个人维护
+⭐ 152 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/zoharbabin/due-diligence-agents) · [官网](https://zoharbabin.com/due-diligence-agents/) · 个人维护
 
 **面向 M&A 尽调团队的 13 个 AI agent 数据室跨域审查工具**
 

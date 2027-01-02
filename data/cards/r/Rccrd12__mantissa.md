@@ -1,6 +1,6 @@
 # Rccrd12/mantissa
 
-⭐ 37 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Rccrd12/mantissa) · 个人维护
+⭐ 35 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Rccrd12/mantissa) · 个人维护
 
 **让 8 GB 显卡笔记本本地跑大 MoE 模型的 Windows 应用**
 

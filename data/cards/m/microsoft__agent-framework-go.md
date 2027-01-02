@@ -1,6 +1,6 @@
 # microsoft/agent-framework-go
 
-⭐ 737 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/agent-framework-go) · [官网](https://aka.ms/agent-framework) · 组织维护
+⭐ 737 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/agent-framework-go) · [官网](https://aka.ms/agent-framework) · 组织维护
 
 **微软 Go 版 Agent 框架：构建与编排生产级多智能体工作流**
 

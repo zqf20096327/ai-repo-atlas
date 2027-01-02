@@ -1,6 +1,6 @@
 # agentfront/frontmcp
 
-⭐ 155 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/agentfront/frontmcp) · [官网](https://frontmcp.dev) · 组织维护
+⭐ 156 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/agentfront/frontmcp) · [官网](https://frontmcp.dev) · 组织维护
 
 **TypeScript 框架：构建带鉴权与测试的 MCP 服务器**
 

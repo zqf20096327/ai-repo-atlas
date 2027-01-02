@@ -1,6 +1,6 @@
 # robbin/android-adb-control
 
-⭐ 105 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/robbin/android-adb-control) · 个人维护 · 中文 README
+⭐ 106 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/robbin/android-adb-control) · 个人维护 · 中文 README
 
 **让编码 Agent 经 ADB 观察、操作并验证 Android 手机的技能**
 

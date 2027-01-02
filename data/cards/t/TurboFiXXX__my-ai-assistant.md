@@ -1,6 +1,6 @@
 # TurboFiXXX/my-ai-assistant
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/TurboFiXXX/my-ai-assistant) · [官网](https://github.com/TurboFiXXX/my-ai-assistant/releases/latest) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/TurboFiXXX/my-ai-assistant) · [官网](https://github.com/TurboFiXXX/my-ai-assistant/releases/latest) · 个人维护
 
 **Windows 本地个人 AI 助手：本地模型+记忆+文档+语音**
 

@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-engineering-interview-questions
 
-⭐ 4,013 · Markdown · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 4,018 · Markdown · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI 工程面试问答速查表：面向求职者的知识清单**
+**AI 工程岗位面试题与答案速查清单**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试问答清单，覆盖 LLM 基础、Prompt Engineering、RAG、MCP、Agent、Fine-tuning、量化等主题，每条问题附指向视频/文章的解答链接。适用对象为 AI Engineer、LLM Engineer、MLOps 等岗位的面试准备者。声明会持续更新新问答；内容本身不包含可运行的代码或安装步骤。
+由 Outcome School 创始人 Amit Shekhar 维护的 AI 工程面试题集合，面向 AI Engineer、LLM Engineer、MLOps Engineer 等岗位的求职者。内容以问答列表组织，覆盖 LLM 基础（Transformer、注意力机制、KV cache、采样策略）、Prompt Engineering、RAG、MCP、Agent、微调与量化等主题；每题答案以外部视频或文章链接形式提供，仓库声明会持续更新新增问答。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 LLM 基础、注意力机制、采样、KV Cache、RLHF/DPO 等问答条目
-- 每条问题附解答视频或文章链接
-- 覆盖 12 类岗位的面试准备需求
-- 声明持续更新新问答
+- 覆盖 12 类 AI 工程岗位的面试问答清单
+- 主题包括 LLM 基础、Prompt Engineering、RAG、MCP、Agent、微调、量化
+- 每题答案以视频/文章链接形式给出
+- 声明持续更新新增问答
 
 ## 适用场景
 
 - 准备 AI Engineer / LLM Engineer 岗位面试
-- 按主题查阅 LLM、RAG、Agent 概念的解答资源
-- 面试前速查 Transformer、量化、微调知识点
+- 按主题系统梳理 Transformer、注意力、KV cache 等知识点
+- 了解 RLHF、DPO、GRPO 等训练与对齐技术的面试问法
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: # AI Engineering Interview Questions and Answers
-> L5: > AI Engineering Interview Questions and Answers - Your Cheat Sheet For AI Engineering Interviews
-> L46: - LLM
+> L44: ### Must Know
+> L55: ### LLM Fundamentals
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `76296923bafe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e3ff37415570` · [字段定义](../../DATASET.md)*

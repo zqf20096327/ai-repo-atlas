@@ -1,10 +1,10 @@
 # kirodotdev/KiroCrew
 
-⭐ 5,605 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
+⭐ 5,614 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kirodotdev/KiroCrew) · [官网](https://kiro.dev/crew/) · 组织维护
 
-**给开发者的持久化 AI Agent 工作区，跨会话自学习**
+**开发者可自托管的持久化 agent 工作区，跨会话记忆并持续运行**
 
-一个开源的开发工作区，可在本地或远程硬件上运行 Gateway，管理持久化的 agent 会话、记忆、定时任务与审批策略。核心机制包括：将纠正与任务失败转为持久 lessons、从重复模式合成可复用技能、无人值守的定时/长任务执行、子代理并行委派，以及桌面应用/Web 仪表盘/CLI/Slack/Discord 多入口接入。默认 agent 后端为其自带的 KAS 引擎，通过 Kiro 登录或 API key 认证，支持工具审批、OS 沙箱与敏感路径防护等安全层。
+一个开源的开发工作区，运行在用户自己的硬件（本地或远程）上：Gateway 管理会话、记忆、调度、审批与应用，agent 会话通过可选的 ACP 后端执行。任务可无人值守运行、按计划定时执行、以心跳监控系统；纠错与失败会固化为 lessons，重复模式会合成可复用技能。支持桌面应用、Web dashboard、CLI 以及 Slack/Discord 等消息面接入，内置工具审批、OS 沙箱、敏感路径检查等安全层。默认 agent 使用自带引擎与 Kiro 登录，也支持其他已验证的 ACP harness。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 会话、记忆、任务检查点跨 Gateway 重启持久化
-- 纠正与失败转为 lessons，重复模式合成为可编辑技能
-- 支持定时任务、无人值守长任务与子代理并行委派
-- 桌面应用/仪表盘/CLI/Slack/Discord 多表面接入同一 Gateway
+- 持久化会话与记忆，Gateway 重启后可恢复，任务带检查点
+- 自学习（corrections→lessons）与自进化（模式→可复用技能）
+- 定时/无人值守任务、子代理并行委派、MCP 工具扩展
+- 桌面/Web/CLI/Slack/Discord 多面接入同一 Gateway 状态
 
 ## 适用场景
 
-- 交给 agent 一份任务规格后离开，由其分步执行并在检查点恢复
-- 设定每天定时的开发工作汇总并推送到 Slack
-- 在自有服务器上常驻运行可积累经验的工作区
+- 给一个迁移计划让 agent 带检查点地无人值守执行
+- 按计划定时运行 agent 任务或确定性脚本并推送结果
+- 在桌面、终端和 Slack/Discord 之间延续同一开发工作
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` `多智能体` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `工作流自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L39: always-on servers, or a build from source. The default agent runs on KAS,
+> L9:  Kiro Crew is an open source development workspace that runs locally or remotely on
 > L187:     A["Agent sessions<br/>ACP runtime · selected harness · MCP tools · models"]
+> L191: The Gateway separates where the agent runs from where you work. Each
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `70ee0cb6fb95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `17f72688ead5` · [字段定义](../../DATASET.md)*

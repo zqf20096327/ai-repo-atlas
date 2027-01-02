@@ -1,6 +1,6 @@
 # gadlus/letronna
 
-⭐ 28 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gadlus/letronna) · [官网](https://letronna.ai) · 组织维护
+⭐ 29 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gadlus/letronna) · [官网](https://letronna.ai) · 组织维护
 
 **带自有云与加密钱包的 Rust agent：输入提示，产出可访问的在线链接**
 

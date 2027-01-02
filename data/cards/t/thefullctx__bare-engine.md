@@ -1,6 +1,6 @@
 # thefullctx/bare-engine
 
-⭐ 24 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/thefullctx/bare-engine) · [官网](https://bareengine.dev) · 组织维护
+⭐ 24 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/thefullctx/bare-engine) · [官网](https://bareengine.dev) · 组织维护
 
 **面向 NVIDIA DGX Spark (GB10) 的单二进制 LLM 推理引擎**
 

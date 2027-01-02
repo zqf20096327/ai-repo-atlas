@@ -1,10 +1,10 @@
 # MiniMax-AI/MFlashKV
 
-⭐ 3,554 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护 · 中文 README
+⭐ 3,564 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MiniMax-AI/MFlashKV) · 组织维护
 
-**GPU 发起的 NVMe SSD 块 I/O 库，支持多加速器后端**
+**GPU 直连 NVMe SSD 的 4 KiB 块读写 I/O 库**
 
-MFlashKV 是 C++17/CUDA 库，让加速器内核直接在 NVMe SSD 上读写 4 KiB 块，提供 NVIDIA CUDA、AMD HIP、摩尔线程 MUSA 与 Ascend AIV 四种发起端后端，通过 Linux 内核模块 mflashkv_target.ko 在 SSD 主机上导出队列与数据槽，支持 RoCEv2 远程与本地 SSD 两条数据路径。另含独立的 PureLRU GPU LRU 缓存管理器，不依赖推理框架。需源码 make 编译，各后端有各自的 SDK 与硬件要求。
+以 C++17/CUDA 库形式提供的 I/O 层，让 NVIDIA/AMD/摩尔线程/昇腾的加速器内核直接读写 NVMe SSD 上的 4 KiB 块，无需文件系统：通过 IoLink 持有 NVMe 队列对，按链接分组请求并经原生流提交/完成两阶段批处理。提供 CUDA、HIP、MUSA、昇腾 AIV 四种发起端后端与 Linux 内核态 target 模块（独占/共享两种模式），附带 PureLRU——独立于推理框架的 GPU LRU 缓存管理器。构建依赖各后端 SDK 与 RDMA 库，写入操作会覆盖所选块。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ MFlashKV 是 C++17/CUDA 库，让加速器内核直接在 NVMe SSD 上读写 4 K
 
 ## 能力要点
 
-- 四种加速器后端（CUDA/HIP/MUSA/Ascend AIV）共享同一批量描述符与 C++ API
-- 支持 RoCEv2 远程访问与 GPU 直驱本地 NVMe（含 Shared 共存模式）
-- PureLRU：独立于网络栈与推理框架的 GPU LRU 缓存管理器，支持 CUDA Graph 重放
+- 四种加速器后端（CUDA/HIP/MUSA/昇腾 AIV）共享同一 C++ API
+- 内核模块 mflashkv_target.ko 提供独占与共享两种 NVMe 接管模式
+- PureLRU：可独立构建、支持 CUDA Graph 回放的 GPU LRU 缓存管理器
+- 支持本地 NVMe 直写与 RoCEv2 远程传输两种路径
 
 ## 适用场景
 
-- 在 GPU 推理负载中由加速器直接读写 NVMe 上的数据块
-- 跨 NVIDIA/AMD/摩尔线程/昇腾硬件构建统一的 SSD I/O 路径
-- 为 GPU 工作负载管理整数键与物理槽位的 LRU 缓存
+- 为 GPU 推理系统提供绕过文件系统的 SSD 直读直写
+- 本地与远程（RoCEv2）SSD 作为加速器侧 KV 存储介质
+- GPU 工作负载中管理整数键到物理槽位的 LRU 缓存
 
 ## 场景标签
 
@@ -37,7 +38,7 @@ MFlashKV 是 C++17/CUDA 库，让加速器内核直接在 NVMe SSD 上读写 4 K
 ## 证据(README 行号)
 
 > L14: MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue p
-> L18: |NVIDIA CUDA|CUDA kernels drive local NVMe queues directly or use DOCA GPUNetIO for RoCEv2.|io.hpp|
+> L65: PureLRU is a standalone, high-performance LRU cache manager for GPU workloads. It tracks integer keys and physical 
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `51c83969f3ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `cd6bdcbd8fee` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Fangjiage-1/cv-research-handbook
 
-⭐ 3 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Fangjiage-1/cv-research-handbook) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给 CV 科研新手的学习手册：14 章覆盖阅读、复现到写作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

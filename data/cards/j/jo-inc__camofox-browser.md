@@ -1,10 +1,10 @@
 # jo-inc/camofox-browser
 
-⭐ 12,912 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jo-inc/camofox-browser) · [官网](https://github.com/jo-inc/camofox-browser#readme) · 组织维护
+⭐ 12,917 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jo-inc/camofox-browser) · [官网](https://github.com/jo-inc/camofox-browser#readme) · 组织维护
 
 **为 AI agent 提供反检测无头浏览器的 REST/MCP 服务**
 
-基于 Camoucat（原 Camoufox，C++ 层伪造指纹的 Firefox 分支）封装的浏览器服务器，通过 REST API 供 AI agent 调用：提供可访问性快照（约比原始 HTML 小 90%）、稳定元素引用、搜索宏、Cookie 导入、代理与 GeoIP、会话隔离与持久化、VNC 交互登录、下载捕获等。同时以 MCP/OpenClaw 工具形式暴露同一套 31 个浏览器操作，HTTP 与工具由共享契约保证一致。可选依赖 yt-dlp 用于 YouTube 字幕提取。支持 Docker、Fly.io、Railway 部署。
+基于 Camoucat（原 Camoufox，C++ 层指纹伪造的 Firefox 分支）封装的反检测浏览器服务，通过 REST API 与 MCP/OpenClaw 工具（31 个）供 AI agent 调用：提供可访问性快照、稳定元素引用、搜索宏、Cookie 导入、代理+GeoIP、文件上传、下载捕获、结构化抽取、会话隔离与 VNC 交互登录。空闲时内存约 40MB，支持 Docker/Fly.io/Railway 部署。YouTube 转录依赖可选的 yt-dlp；首次启动需下载约 1.3GB 的浏览器二进制。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- C++ 层指纹伪造，绕过 Cloudflare 及多数 bot 检测
-- 31 个 MCP/OpenClaw 工具与 HTTP API 由共享契约保持对齐
-- 可访问性快照节省 token，支持大页截断分页
-- 空闲内存约 40MB，支持 Raspberry Pi/VPS 等低配环境
+- C++ 层指纹伪造（WebGL、AudioContext、WebRTC 等），绕过 Cloudflare 与多数 bot 检测
+- HTTP API 与 MCP/OpenClaw 工具共享同一契约，31 个浏览器操作工具
+- 可访问性快照较原始 HTML 缩小约 90%，含稳定元素引用
+- 支持 Docker、Fly.io、Railway 部署及 noVNC 交互登录导出会话状态
 
 ## 适用场景
 
-- 让 AI agent 浏览被反爬机制拦截的真实网页
-- 通过 Cookie 导入让 agent 以登录态抓取站点
-- 在低配 VPS 或树莓派上与其他服务共用运行浏览器服务
-- 用 VNC 可视化登录后导出存储状态供 agent 复用
+- 让 AI agent 浏览被 bot 检测拦截的站点
+- 为 agent 提供低 token 消耗的网页快照与交互接口
+- 导入浏览器 Cookie 让 agent 以已登录状态访问站点
+- 在小内存 VPS 或树莓派上与既有服务共用部署
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 
 ## 证据(README 行号)
 
+> L3:  Anti-detection browser server for AI agents, powered by Camoucat (formerly Camoufox)
 > L36: This project wraps that engine in a REST API built for agents: accessibility snapshots instead of bloated HTML, sta
 > L78: **Full HTTP ↔ agent-tool parity.** Every browser action Camofox exposes over HTTP is also a first-class MCP / OpenC
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `1ffc970c9d60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `6205d73715cc` · [字段定义](../../DATASET.md)*

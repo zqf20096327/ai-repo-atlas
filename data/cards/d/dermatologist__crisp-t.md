@@ -1,6 +1,6 @@
 # dermatologist/crisp-t
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/dermatologist/crisp-t) · [官网](https://nuchange.ca/2025/10/crisp-t-ai-assisted-qualitative-research.html) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/dermatologist/crisp-t) · [官网](https://nuchange.ca/2025/10/crisp-t-ai-assisted-qualitative-research.html) · 个人维护
 
 **面向研究者的文本+数值混合数据分析工具包**
 

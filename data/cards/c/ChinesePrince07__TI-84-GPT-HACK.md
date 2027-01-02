@@ -1,6 +1,6 @@
 # ChinesePrince07/TI-84-GPT-HACK
 
-⭐ 10 · C · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/ChinesePrince07/TI-84-GPT-HACK) · [官网](https://api.andypandy.org/gpt/ask?question=HI) · 个人维护
+⭐ 11 · C · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/ChinesePrince07/TI-84-GPT-HACK) · [官网](https://api.andypandy.org/gpt/ask?question=HI) · 个人维护
 
 **给 TI-84 图形计算器加 Wi-Fi 与 GPT 聊天的 ESP32 扩展**
 

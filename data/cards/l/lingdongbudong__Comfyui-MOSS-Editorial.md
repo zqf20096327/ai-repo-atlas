@@ -1,6 +1,6 @@
 # lingdongbudong/Comfyui-MOSS-Editorial
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lingdongbudong/Comfyui-MOSS-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lingdongbudong/Comfyui-MOSS-Editorial) · [官网](https://space.bilibili.com/516891894) · 个人维护 · 中文 README
 
 **ComfyUI 节点：MOSS-Image 中文提示词与画框深度图自动装配**
 

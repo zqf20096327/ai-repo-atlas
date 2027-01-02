@@ -1,6 +1,6 @@
 # asterisk-labs/rumi
 
-⭐ 63 · C · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
+⭐ 63 · C · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
 
 **面向 AI4EO 的无状态栅格存储格式与多语言读写库**
 

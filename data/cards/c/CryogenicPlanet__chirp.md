@@ -1,6 +1,6 @@
 # CryogenicPlanet/chirp
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/CryogenicPlanet/chirp) · [官网](https://chirp.wiki) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CryogenicPlanet/chirp) · [官网](https://chirp.wiki) · 个人维护
 
 **供人类与 Claude/Codex 等 agent 共享上下文的自托管留言板**
 

@@ -1,6 +1,6 @@
 # techmoran/awesome-tpm-skills
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/techmoran/awesome-tpm-skills) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/techmoran/awesome-tpm-skills) · 个人维护
 
 **技术项目经理的 AI agent 技能集：生成决策就绪报告**
 

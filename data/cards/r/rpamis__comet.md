@@ -1,6 +1,6 @@
 # rpamis/comet
 
-⭐ 3,351 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rpamis/comet) · [官网](https://docs.comet.rpamis.com) · 组织维护 · 中文 README
+⭐ 3,351 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rpamis/comet) · [官网](https://docs.comet.rpamis.com) · 组织维护 · 中文 README
 
 **面向 agent 开发者的可恢复长任务工作流与 Skill 平台**
 

@@ -1,6 +1,6 @@
 # KenKaiii/skynoob
 
-⭐ 6 · Swift · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/KenKaiii/skynoob) · [官网](https://www.kenkais.com) · 个人维护
+⭐ 7 · Swift · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/KenKaiii/skynoob) · [官网](https://www.kenkais.com) · 个人维护
 
 **面向 Mac 用户的开源桌面 AI agent，代你点击操作应用**
 

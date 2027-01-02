@@ -1,6 +1,6 @@
 # hibalos/ComfyUI-MiniMaxH3-Looped
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/hibalos/ComfyUI-MiniMaxH3-Looped) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/hibalos/ComfyUI-MiniMaxH3-Looped) · 个人维护
 
 **给 ComfyUI 用户提供 MiniMax-H3 视频音频生成的低显存自定义节点与工作流**
 

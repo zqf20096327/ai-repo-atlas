@@ -1,6 +1,6 @@
 # Soren-ABT/dsh-knowledge
 
-⭐ 137 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Soren-ABT/dsh-knowledge) · 组织维护 · 中文 README
+⭐ 140 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Soren-ABT/dsh-knowledge) · 组织维护 · 中文 README
 
 **给 DeepSeek Harness 加本地知识库与 RAG 检索的插件**
 

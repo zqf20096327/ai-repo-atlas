@@ -1,6 +1,6 @@
 # anatoly505/ios-reverse-skills
 
-⭐ 22 · Shell · Unlicense · 推送 2026-05-06 · [GitHub](https://github.com/anatoly505/ios-reverse-skills) · 个人维护
+⭐ 23 · Shell · Unlicense · 推送 2026-05-06 · [GitHub](https://github.com/anatoly505/ios-reverse-skills) · 个人维护
 
 **多 LLM 适配的 iOS 逆向工程技能包：14 阶段工作流**
 

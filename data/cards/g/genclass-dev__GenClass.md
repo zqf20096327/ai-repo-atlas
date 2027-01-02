@@ -1,6 +1,6 @@
 # genclass-dev/GenClass
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/genclass-dev/GenClass) · [官网](https://genclass.dev) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/genclass-dev/GenClass) · [官网](https://genclass.dev) · 组织维护
 
 **给 web 应用实时发现并自动修复前端 bug 的浏览器端脚本**
 

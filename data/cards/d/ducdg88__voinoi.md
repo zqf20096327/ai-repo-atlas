@@ -1,6 +1,6 @@
 # ducdg88/voinoi
 
-⭐ 10 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/ducdg88/voinoi) · [官网](https://ducpt.com/bai-viet/vietnamese-voice-mic-coding-bang-giong-noi/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ducdg88/voinoi) · [官网](https://ducpt.com/bai-viet/vietnamese-voice-mic-coding-bang-giong-noi/) · 个人维护
 
 **越南语语音输入 Windows 工具：说话即出字到任意输入框**
 

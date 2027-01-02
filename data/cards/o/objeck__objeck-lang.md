@@ -1,16 +1,16 @@
 # objeck/objeck-lang
 
-⭐ 168 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
+⭐ 168 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
 
-**带内置 AI/MCP 库与 JIT VM 的通用编程语言**
+**自带编译器与JIT VM的通用编程语言，内置Agent/MCP/LLM库**
 
-Objeck 是自带编译器（obc）与运行时（obr）的通用编程语言，JIT 编译面向 AMD64/ARM64。语言特性含类、泛型、闭包、线程与反射；标准库覆盖 HTTP/1.1-3、WebSocket 等网络能力。AI 相关部分以内置库形式提供：@tool 声明可将函数暴露为 MCP 服务器供 Claude 等客户端调用，含 Agent 循环、预算与审批机制、RAG 工具包、Hugging Face 模型下载库及 Ollama 本地模型接入。提供 Windows .msi/.pkg、Linux .deb/.tgz 安装包与浏览器 Playground。
+Objeck是一门通用静态类型语言，兼具面向对象与函数式范式，自带obc编译器与JIT VM（AMD64/ARM64）。语言内建AI相关能力：通过@tool文档注释将函数声明为工具，程序可作为MCP服务器供Claude Code/Claude Desktop等客户端调用，并提供类型化MCP客户端、带预算与审批的Agent循环、RAG工具包。模型接入支持Anthropic/OpenAI/Gemini API及本地Ollama（无需key）、ONNX Runtime、本地Phi-3。标准库含HTTP/1.1-3、WebSocket、NLP、OpenCV、机器学习等。提供REPL、LSP插件、DAP调试器，Windows/macOS/Linux安装包，另有浏览器Playground。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@ Objeck 是自带编译器（obc）与运行时（obr）的通用编程语言，J
 
 ## 能力要点
 
-- @tool/@resource/@prompt 声明 + obr --mcp 构建 MCP 服务器，类型即 schema
-- 统一接口调用 Claude、OpenAI、Gemini、Ollama，本地模型无需 API key
-- 内置 ML、NLP、OpenCV、ONNX Runtime、人脸识别、Phi-3 本地模型库
-- REPL、LSP 插件（VSCode/Sublime/Kate）、DAP 调试器
+- @tool文档注释声明函数为工具，obr --mcp将程序变为MCP服务器
+- 统一AI API接入Anthropic/OpenAI/Gemini，Ollama本地模型无需key
+- 内置RAG工具包、机器学习、NLP、OpenCV、ONNX Runtime等库
+- JIT编译VM支持AMD64/ARM64，跨Linux/macOS/Windows（含树莓派64位）
 
 ## 适用场景
 
-- 把自己的函数暴露为 MCP 工具给 AI 助手调用
-- 用 Ollama 在本机跑聊天模型并记录/重放调用
-- 在自己文档上构建带出处的 RAG 问答
-- 计算机视觉与 ML 原型开发
+- 把自己的函数以MCP服务器形式提供给AI助手调用
+- 不依赖第三方包，在同一语言内做LLM调用、RAG与本地模型推理
+- 用带预算与审批机制的Agent循环让模型调用代码完成任务
+- 零安装地在浏览器Playground中体验示例程序
 
 ## 场景标签
 
-`RAG` `人脸识别` · 领域:知识与检索
+`RAG` `Agent 框架` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22: Objeck is a general-purpose programming language with its own compiler and runtime. You write a program in a `.obs`
-> L29: Objeck can give AI assistants your own code to use, through MCP (Model Context Protocol). A function is a tool, a p
-> L52: - 🏠 **Local or hosted models**: Ollama (no key), Anthropic, OpenAI, Gemini, ONNX, OpenCV — no third-party packages
+> L6: A general-purpose, statically typed language, object-oriented and functional, with its own compiler and JIT VM.
+> L30: Objeck can give AI assistants your own code to use, through MCP (Model Context Protocol). A function is a tool, a p
+> L63: - 🤖 **Agents built in** (programs where an AI model calls your code): `@tool`/`@resource`/`@prompt` declarations, `
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `4618b956f0e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4ee3a78c5de9` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # a-gun8591/Local-RAG-based-Research-Assistant
 
-⭐ 3 · Python · 推送 2026-11-16 · [GitHub](https://github.com/a-gun8591/Local-RAG-based-Research-Assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地离线 RAG 问答助手：对自己的 PDF/文本提问**
 

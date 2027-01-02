@@ -1,6 +1,6 @@
 # deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop) · [官网](https://github.com/deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop/releases/download/1214/deepseek-v4-1-flash-1214-desktop.zip) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop) · [官网](https://github.com/deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop/releases/download/1214/deepseek-v4-1-flash-1214-desktop.zip) · 个人维护
 
 **本地运行 DeepSeek V4.1 Flash 的桌面工作台与 API 分发器**
 

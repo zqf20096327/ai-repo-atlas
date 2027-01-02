@@ -1,6 +1,6 @@
 # idfkit/idfkit-mcp
 
-⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/idfkit/idfkit-mcp) · [官网](https://mcp.idfkit.com/) · 组织维护
+⭐ 16 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/idfkit/idfkit-mcp) · [官网](https://mcp.idfkit.com/) · 组织维护
 
 **让 AI 助手编写、校验并运行 EnergyPlus 建筑能耗模拟的 MCP 服务器**
 

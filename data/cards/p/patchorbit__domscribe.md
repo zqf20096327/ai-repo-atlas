@@ -1,6 +1,6 @@
 # patchorbit/domscribe
 
-⭐ 201 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 组织维护
+⭐ 202 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 组织维护
 
 **前端开发者的 DOM↔源码桥接工具：让编码 Agent 看见运行中的页面**
 

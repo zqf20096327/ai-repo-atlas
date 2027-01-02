@@ -1,6 +1,6 @@
 # Goodnight77/qdrant-resources
 
-⭐ 23 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Goodnight77/qdrant-resources)
+⭐ 23 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Goodnight77/qdrant-resources)
 
 **为 Qdrant 使用者聚合社区教程、项目、基准与集成资源**
 

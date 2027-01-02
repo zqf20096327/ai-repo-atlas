@@ -1,6 +1,6 @@
 # microsoft/olfaction
 
-⭐ 23 · Jupyter Notebook · MIT · 推送 2026-10-06 · [GitHub](https://github.com/microsoft/olfaction) · [官网](https://microsoft.github.io/olfaction/) · 组织维护
+⭐ 24 · Jupyter Notebook · MIT · 推送 2026-10-06 · [GitHub](https://github.com/microsoft/olfaction) · [官网](https://microsoft.github.io/olfaction/) · 组织维护
 
 **论文代码：深度学习建模嗅觉受体与气味感知的组合编码**
 

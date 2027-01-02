@@ -1,6 +1,6 @@
 # GRAAL-Research/deepparse
 
-⭐ 363 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GRAAL-Research/deepparse) · [官网](https://deepparse.org/) · 组织维护
+⭐ 363 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/GRAAL-Research/deepparse) · [官网](https://deepparse.org/) · 组织维护
 
 **深度学习地址解析库：解析多国街道地址成分**
 

@@ -1,6 +1,6 @@
 # CompleteTech-LLC/build-ai-workflows-in-5-steps
 
-⭐ 17 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/CompleteTech-LLC/build-ai-workflows-in-5-steps) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/CompleteTech-LLC/build-ai-workflows-in-5-steps) · 组织维护
 
 **Jupyter 教程：五步把目标图与源文档转化为可执行 AI 工作流**
 

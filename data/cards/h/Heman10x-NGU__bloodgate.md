@@ -1,6 +1,6 @@
 # Heman10x-NGU/bloodgate
 
-⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Heman10x-NGU/bloodgate) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Heman10x-NGU/bloodgate) · 个人维护
 
 **读取 LiteLLM 配置的 LLM 网关，以单二进制提供 OpenAI/Anthropic API**
 

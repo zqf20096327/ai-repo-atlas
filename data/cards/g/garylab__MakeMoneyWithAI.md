@@ -1,10 +1,10 @@
 # garylab/MakeMoneyWithAI
 
-⭐ 1,398 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/garylab/MakeMoneyWithAI) · 个人维护 · 中文 README
+⭐ 1,398 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/garylab/MakeMoneyWithAI) · 个人维护 · 中文 README
 
-**可用以变现收入的开源 AI 项目清单（54 条）**
+**面向想用开源 AI 项目创收者的项目清单**
 
-以表格形式维护的开源 AI 项目目录，每条列出名称、GitHub stars 与变现思路描述，覆盖 agent 框架、工作流编排、图像/视频生成、语音识别、推理服务、RAG 平台等类别。面向希望利用开源 AI 项目开展业务（SaaS、自动化服务、内容生产、咨询）的读者。README 声明 MIT 许可，展示 stars/forks/issues 等元数据占位。仅含目录条目与变现说明，不含各项目的安装或运行说明。
+以表格形式编目 50+ 个开源 AI 仓库，每条给出项目名、star 数和一条「如何用它赚钱」的说明，涵盖 agent 框架、工作流编排、图像/视频生成、语音识别、推理部署、RAG 等类别，并附带 GitHub stars/forks/issues/最近提交等元数据栏位。MIT 许可，读者为希望基于开源 AI 项目开展副业或商业化的开发者与创业者。内容仅为清单与一句话说明，不含安装或运行指引。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录 54 个开源 AI 项目并逐条给出变现思路
-- 条目按 GitHub stars 排序并展示许可信息
-- 覆盖 agent、编排、图像视频、语音、推理服务等多类项目
+- 50+ 开源 AI 仓库的表格化清单，含 star 数
+- 每条附「如何以此创收」的说明
+- 类别覆盖 agent、工作流、图像视频、语音、推理服务、RAG
+- 标注 MIT 许可与 GitHub 元数据栏位
 
 ## 适用场景
 
-- 浏览有哪些开源 AI 项目可结合商业用途参考
-- 寻找可自托管或集成的 agent/工作流/语音类项目
-- 了解各开源 AI 项目的热度（stars）与定位描述
+- 寻找可商业化的开源 AI 项目方向
+- 了解各类开源 AI 工具的热度排行
+- 为副业选型 agent、RAG、内容生成等类别的工具
 
 ## 场景标签
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6c6f218f8a4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c0973c36235c` · [字段定义](../../DATASET.md)*

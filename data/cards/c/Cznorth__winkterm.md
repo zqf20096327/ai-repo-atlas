@@ -1,6 +1,6 @@
 # Cznorth/winkterm
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Cznorth/winkterm) · [官网](https://cznorth.github.io/winkterm/) · 个人维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Cznorth/winkterm) · [官网](https://cznorth.github.io/winkterm/) · 个人维护 · 中文 README
 
 **AI 直接在你的终端里输入命令的开源 AI 终端**
 

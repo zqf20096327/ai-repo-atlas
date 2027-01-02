@@ -1,6 +1,6 @@
 # surmeliugur/VeloceRS
 
-⭐ 8 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/surmeliugur/VeloceRS) · [官网](https://github.com/surmeliugur/VeloceRS) · 个人维护
+⭐ 9 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/surmeliugur/VeloceRS) · [官网](https://github.com/surmeliugur/VeloceRS) · 个人维护
 
 **纯 Rust 本地 LLM 编排器：低显存硬件上运行大模型并接入编码 Agent**
 

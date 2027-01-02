@@ -1,6 +1,6 @@
 # sanidhyy/3d-website
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/sanidhyy/3d-website) · [官网](https://web-3d.netlify.app) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sanidhyy/3d-website) · [官网](https://web-3d.netlify.app) · 个人维护
 
 **Three.js 3D T 恤定制器，可生成 AI 纹理**
 

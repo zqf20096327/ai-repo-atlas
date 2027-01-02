@@ -1,6 +1,6 @@
 # henomis/phero
 
-⭐ 79 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/henomis/phero) · [官网](http://simonevellei.com/phero/) · 个人维护
+⭐ 80 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/henomis/phero) · [官网](http://simonevellei.com/phero/) · 个人维护
 
 **Go 多智能体系统构建框架，供开发者编排 agent**
 

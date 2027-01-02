@@ -1,6 +1,6 @@
 # MadJokerAI/Kexvyn
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/MadJokerAI/Kexvyn) · 个人维护
+⭐ 3 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/MadJokerAI/Kexvyn) · 个人维护
 
 **面向 AI 生成内容的 Windows/Mac/Linux 视频图片后期与分享工具**
 

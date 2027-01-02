@@ -1,6 +1,6 @@
 # DuongBaoNgocAI/youtube-machine
 
-⭐ 39 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/DuongBaoNgocAI/youtube-machine) · [官网](https://tool.aicong.vn/youtube-machine/) · 组织维护
+⭐ 40 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/DuongBaoNgocAI/youtube-machine) · [官网](https://tool.aicong.vn/youtube-machine/) · 组织维护
 
 **用本地 AI 助手（Claude Code/Codex）从零搭建 YouTube 频道的 29 个技能集**
 

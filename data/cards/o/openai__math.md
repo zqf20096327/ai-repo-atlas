@@ -1,10 +1,10 @@
 # openai/math
 
-⭐ 22,406 · Lean · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/openai/math) · 组织维护
+⭐ 22,933 · Lean · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/openai/math) · 组织维护
 
-**OpenAI 内部模型产出的数学手稿与证明集合（764 篇）**
+**OpenAI 内部模型产出的 821 篇数学手稿与证明材料集**
 
-OpenAI 发布的数学手稿与配套证明材料仓库，内容由未发布的内部模型在开放研究问题评估中生成。集合含 764 篇手稿、382 个按数学学科分类的家族，约 42% 顶线结果已提供 Lean 形式化证明，不同结果处于不同验证阶段。preprints/ 目录提供 PDF、源文件与引用构建说明，并发布部分结果的推理摘要；平均每项结果消耗约 3 小时 ChatGPT Pro 思考算力。定位为原始研究数据而非成熟论文，版本修订保留公开历史。
+该仓库收录由 OpenAI 未发布内部模型生成的数学手稿与配套证明材料，共 821 篇手稿组织为 386 个学科分类的家族（family），每个家族含主结果、伴随论证或替代证明。约 42% 顶线结果有 Lean 形式化，其余按验证阶段陆续补充。仓库定位为原始研究数据而非成稿论文，提供总览、手稿映射、推理摘要与 BibTeX 引用信息，版本修订以新版本形式保留公开发布历史。
 
 ## 筛选速览
 
@@ -25,26 +25,26 @@ OpenAI 发布的数学手稿与配套证明材料仓库，内容由未发布的�
 
 ## 能力要点
 
-- 764 篇手稿组织为 382 个按学科分类的家族
+- 821 篇手稿组织为 386 个按数学学科分类的家族
 - 约 42% 顶线结果附带 Lean 形式化证明
-- 发布 10 个家族的推理摘要
-- preprints/ 目录含 PDF、源文件与引用构建说明
+- 提供 10 个结果的模型推理摘要
+- 版本修订历史保留，各手稿附 BibTeX 引用
 
 ## 适用场景
 
-- 查阅模型在开放数学问题上产出的证明材料
-- 为个别手稿获取 BibTeX 引用
-- 跟踪 Lean 形式化的更新与版本修订
+- 按家族浏览和检索模型产出的数学研究结果
+- 查阅 Lean 形式化目录并使用 Comparator 验证证明
+- 引用具体手稿用于学术研究
 
 ## 场景标签
 
- · 领域:数学研究/知识资源
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal Ope
-> L16: The current catalogue contains 764 manuscripts organized into 382 families. A family groups related papers, which m
-> L21: - The Lean library and formalization catalogue describe the available formal proofs, their associated papers, and v
+> L12: In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic pa
+> L16: The current catalogue contains 821 manuscripts organized into 386 families. A family groups related papers, which m
 
 ## 星数曲线
 
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `11623464dbc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d2a97ef609dd` · [字段定义](../../DATASET.md)*

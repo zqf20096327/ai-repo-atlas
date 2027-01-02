@@ -1,10 +1,10 @@
 # songshikang0111/awesome-REA-cases
 
-⭐ 561 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/songshikang0111/awesome-REA-cases) · 个人维护 · 中文 README
+⭐ 563 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/songshikang0111/awesome-REA-cases) · 个人维护 · 中文 README
 
-**AI 辅助逆向工程案例清单，收录 4289 个项目与实验**
+**AI 辅助逆向工程案例清单：4309 个项目与实验策展**
 
-策展型案例集：汇总 AI 辅助逆向工程（REA）的项目、实验与想法，覆盖设备互操作、行为保持的应用重建与游戏保存，含失败尝试与作者勘误。每 4 小时更新一次（每日 6 次检索），按游戏保存/硬件互操作/应用客户端/算法恢复四类组织，共 4289 条；每条记录证据来源与项目状态，并声明未经独立复现。原文摘要与公开链接形式，MIT 许可。
+策展 AI 辅助逆向工程（REA）的项目、实验与想法合集，覆盖设备互操作性、保持行为的应用重建与游戏保存，也收录失败尝试与作者更正。条目按游戏保存、硬件互操作、应用客户端、算法恢复四类组织，每日六次更新检索；每条案例记录证据状态与作者报告，并标注是否经本清单独立复现，说明覆盖范围有边界而非穷尽。仅收录原创摘要与公开链接，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收录 4289 个 REA 与 AI 辅助逆向工程项目，每日 6 次更新
-- 按游戏保存（784）、硬件互操作（1081）、应用客户端（1693）、算法恢复（731）四类组织
-- 每条案例记录证据来源、日期与项目状态，标注未验证项
-- 中英双语版本
+- 收录 4309 个案例与项目，按四个类别组织
+- 每日六次更新，持续维护案例与证据截止时间
+- 每个案例记录证据与项目状态，标注未独立复现项
 
 ## 适用场景
 
-- 查找用 AI 辅助逆向旧软件/旧硬件的参考案例
-- 了解 AI 与 Ghidra/MCP 等逆向工具结合的工作流
-- 评估类似重建项目的可行性与已知局限
+- 查找 AI 辅助逆向工程的参考案例与工作流
+- 研究设备互操作性或旧软件重建的可行路径
+- 了解游戏保存领域的 AI 辅助项目进展
 
 ## 场景标签
 
@@ -37,9 +36,9 @@
 
 ## 证据(README 行号)
 
-> L3: # Awesome REA Cases
 > L9: A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperabi
-> L11: # 4289 cases & projects
+> L52: |Category|Entries|
+> L69: **Unofficial collection.** Original summaries and public links only; no proprietary software, game assets, keys, or
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `1f83e442c5fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2ab4b875cd91` · [字段定义](../../DATASET.md)*

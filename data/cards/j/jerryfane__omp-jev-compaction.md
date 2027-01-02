@@ -1,6 +1,6 @@
 # jerryfane/omp-jev-compaction
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/jerryfane/omp-jev-compaction) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/jerryfane/omp-jev-compaction) · 个人维护
 
 **omp 编码代理的上下文压缩插件：请求前丢弃陈旧工具输出**
 

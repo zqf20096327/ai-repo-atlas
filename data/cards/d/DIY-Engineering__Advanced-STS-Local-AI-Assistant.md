@@ -1,6 +1,6 @@
 # DIY-Engineering/Advanced-STS-Local-AI-Assistant
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/DIY-Engineering/Advanced-STS-Local-AI-Assistant) · [官网](https://www.youtube.com/@DIY_Engineering/featured) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/DIY-Engineering/Advanced-STS-Local-AI-Assistant) · [官网](https://www.youtube.com/@DIY_Engineering/featured) · 个人维护
 
 **全本地语音对话 AI 桌面助手：STT+LLM+TTS+RAG**
 

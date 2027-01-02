@@ -1,6 +1,6 @@
 # NCreeper233/endfield-baker-chat
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/NCreeper233/endfield-baker-chat) · [官网](https://chat.peilika.beer) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/NCreeper233/endfield-baker-chat) · [官网](https://chat.peilika.beer) · 个人维护 · 中文 README
 
 **《终末地》同人 AI 角色聊天客户端，本地优先多端运行**
 

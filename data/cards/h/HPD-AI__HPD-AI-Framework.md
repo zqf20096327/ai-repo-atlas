@@ -1,6 +1,6 @@
 # HPD-AI/HPD-AI-Framework
 
-⭐ 18 · C# · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/HPD-AI/HPD-AI-Framework) · [官网](https://hpd-ai.github.io/HPD-AI-Framework/) · 组织维护
+⭐ 18 · C# · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/HPD-AI/HPD-AI-Framework) · [官网](https://hpd-ai.github.io/HPD-AI-Framework/) · 组织维护
 
 **供开发者用 C#/.NET 构建生产级 AI 应用的框架包家族**
 

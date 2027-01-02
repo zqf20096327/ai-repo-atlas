@@ -1,6 +1,6 @@
 # mozilla-ai/any-llm
 
-⭐ 2,296 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mozilla-ai/any-llm) · [官网](https://docs.mozilla.ai/any-llm) · 组织维护
+⭐ 2,296 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mozilla-ai/any-llm) · [官网](https://docs.mozilla.ai/any-llm) · 组织维护
 
 **统一接口调用多家 LLM 提供商的 Python SDK**
 

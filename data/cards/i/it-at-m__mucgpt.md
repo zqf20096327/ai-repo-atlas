@@ -1,6 +1,6 @@
 # it-at-m/mucgpt
 
-⭐ 72 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/it-at-m/mucgpt) · [官网](https://ki.muenchen.de/ki-systeme/mucgpt) · 组织维护
+⭐ 72 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/it-at-m/mucgpt) · [官网](https://ki.muenchen.de/ki-systeme/mucgpt) · 组织维护
 
 **面向公共行政的 LLM 网页助手平台，可创建共享助手**
 

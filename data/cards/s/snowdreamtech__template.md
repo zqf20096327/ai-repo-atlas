@@ -1,6 +1,6 @@
 # snowdreamtech/template
 
-⭐ 14 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/snowdreamtech/template) · [官网](https://snowdreamtech.github.io/template/) · 组织维护 · 中文 README
+⭐ 14 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/snowdreamtech/template) · [官网](https://snowdreamtech.github.io/template/) · 组织维护 · 中文 README
 
 **多 AI IDE 协作的项目模板：经 MCP 提供 agent 规则与工作流**
 

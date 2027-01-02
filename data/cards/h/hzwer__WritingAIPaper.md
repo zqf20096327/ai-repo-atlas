@@ -1,6 +1,6 @@
 # hzwer/WritingAIPaper
 
-⭐ 4,299 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hzwer/WritingAIPaper) · 个人维护 · 中文 README
+⭐ 4,303 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hzwer/WritingAIPaper) · 个人维护 · 中文 README
 
 **面向科研人员的 17 个论文研究与写作 AI 技能文件**
 

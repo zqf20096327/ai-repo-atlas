@@ -1,6 +1,6 @@
 # SFDW-Cloud/x-intel
 
-⭐ 6 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SFDW-Cloud/x-intel) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SFDW-Cloud/x-intel) · 个人维护 · 中文 README
 
 **面向 AI 客户端的 X.com 情报采集与增长分析 MCP 引擎**
 

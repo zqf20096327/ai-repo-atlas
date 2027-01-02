@@ -1,6 +1,6 @@
 # iGerman00/spillover
 
-⭐ 82 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/iGerman00/spillover) · [官网](https://spillover.igerman.cc) · 个人维护
+⭐ 88 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/iGerman00/spillover) · [官网](https://spillover.igerman.cc) · 个人维护
 
 **桌面歌曲分离工具：拆出人声/鼓/贝斯/其他四轨**
 

@@ -1,6 +1,6 @@
 # TizenryA/drawing-studio-release
 
-⭐ 200 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/TizenryA/drawing-studio-release) · [官网](https://tizenrya.github.io/drawing-studio-release/) · 个人维护 · 中文 README
+⭐ 201 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/TizenryA/drawing-studio-release) · [官网](https://tizenrya.github.io/drawing-studio-release/) · 个人维护 · 中文 README
 
 **自托管控制面：按需调度 Colab GPU 跑 ComfyUI 生图与私有 LLM**
 

@@ -1,6 +1,6 @@
 # davide-troiani/moeshift
 
-⭐ 236 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/davide-troiani/moeshift) · 个人维护
+⭐ 238 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/davide-troiani/moeshift) · 个人维护
 
 **Apple Silicon 上用 SSD 流式加载 MoE 大模型的本地推理引擎**
 

@@ -1,6 +1,6 @@
 # OpenDataBox/OpenCook
 
-⭐ 35 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenDataBox/OpenCook) · [官网](https://code4db.github.io/hi-opencook/) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenDataBox/OpenCook) · [官网](https://code4db.github.io/hi-opencook/) · 组织维护
 
 **为编码 agent 提供项目级个性化层：技能、记忆与自纠流程**
 

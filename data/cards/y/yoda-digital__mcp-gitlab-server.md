@@ -1,6 +1,6 @@
 # yoda-digital/mcp-gitlab-server
 
-⭐ 66 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/yoda-digital/mcp-gitlab-server) · [官网](https://opensource.yoda.digital/en/projects/mcp-gitlab-server/) · 组织维护
+⭐ 67 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/yoda-digital/mcp-gitlab-server) · [官网](https://opensource.yoda.digital/en/projects/mcp-gitlab-server/) · 组织维护
 
 **面向 AI agent 的 GitLab MCP 服务器，86 个工具直连 GitLab API**
 

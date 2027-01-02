@@ -1,10 +1,10 @@
 # EricTechPro/jarvis
 
-⭐ 706 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/EricTechPro/jarvis) · 个人维护
+⭐ 711 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/EricTechPro/jarvis) · 个人维护
 
-**语音驱动的桌面 AI 助手：看屏、指点、画图、点击并调用工具**
+**语音桌面 AI 助手：看屏幕、点击画图并基于笔记库回答**
 
-以 Tauri 构建的桌面语音助手，用户按住快捷键对话，程序读取本地笔记目录（AGENTS.md 加 _context/_raw/_research 结构）作为记忆来源，语音回答并在屏幕上指点、画图或点击。支持 Gemini/Claude/ChatGPT 云端模型与 Ollama、LM Studio 本地模型；本地模型需具备视觉、工具调用与 32k+ 上下文。文件编辑、命令、应用控制等风险操作默认关闭，密钥存于系统 keychain。macOS/Linux/Windows 提供一键安装脚本，也可从源码构建（需 Rust、Node.js 22+、Tauri）。
+基于 Tauri 的桌面语音助手，按住快捷键对话，读取本地笔记文件夹（second brain）作为记忆，从 AGENTS.md 加载上下文规则后口头回答，并可在屏幕上指点、画图、点击和调用工具。支持 Gemini/Claude/ChatGPT/本地模型多后端，本地模型要求具备视觉、工具调用与 32k+ 上下文。危险操作默认关闭，数据仅发送到用户选定的模型。提供一键安装脚本与源码构建路径，构建需 Rust、Node.js 22+ 与 Tauri 前置条件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 读取本地笔记目录作为第二大脑记忆，每次对话以 AGENTS.md 开头
-- 屏幕感知与指点、画图、点击等计算机操作
-- 支持云端（Gemini/Claude/ChatGPT）与本地（Ollama/LM Studio）模型
-- 风险操作默认关闭，密钥存入 keychain
+- 按住 Ctrl+Alt 语音对话，读取笔记文件夹作为记忆
+- 屏幕指点、画图、点击与工具调用
+- 支持 Gemini/Claude/ChatGPT 及 Ollama、LM Studio 本地模型
+- 危险操作默认关闭，密钥存于系统 keychain
 
 ## 适用场景
 
-- 对着电脑语音提问并让它代为点击或标注屏幕
-- 基于个人笔记库做语音问答
-- 本地模型保证数据不出机的离线助手场景
+- 用语音让助手操作电脑上的应用和文件
+- 基于个人笔记库进行口头问答
+- 在本地模型上运行离线桌面助手
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` `语音 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Talk to your computer like Jarvis.
-> L97: - Local     Ollama, LM Studio
-> L37: cd jarvis/showcase/tauri
+> L7:  It sees your screen, points, draws, clicks and calls tools, all grounded in your second brain.
+> L98: - Local     Ollama, LM Studio
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `80f819a7929c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f9add40d37d8` · [字段定义](../../DATASET.md)*

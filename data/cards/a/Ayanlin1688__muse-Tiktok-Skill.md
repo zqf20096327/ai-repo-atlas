@@ -1,6 +1,6 @@
 # Ayanlin1688/muse-Tiktok-Skill
 
-⭐ 83 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Ayanlin1688/muse-Tiktok-Skill) · 个人维护 · 中文 README
+⭐ 90 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Ayanlin1688/muse-Tiktok-Skill) · 个人维护 · 中文 README
 
 **电商卖家用的带货视频提示词 Skill，双平台合规**
 

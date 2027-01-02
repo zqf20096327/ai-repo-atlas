@@ -1,6 +1,6 @@
 # FirePlank/infinite-chess-engine
 
-⭐ 31 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/FirePlank/infinite-chess-engine) · 个人维护
+⭐ 31 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/FirePlank/infinite-chess-engine) · 个人维护
 
 **为 Infinite Chess 网站编写的无限棋盘 Rust 国际象棋引擎**
 

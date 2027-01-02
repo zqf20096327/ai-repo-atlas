@@ -1,6 +1,6 @@
 # cnadler86/mp_esp_dl_models
 
-⭐ 16 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/cnadler86/mp_esp_dl_models) · 个人维护
+⭐ 16 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cnadler86/mp_esp_dl_models) · 个人维护
 
 **给 MicroPython/ESP32 开发者的端侧视觉模型绑定库**
 

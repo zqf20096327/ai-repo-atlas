@@ -1,6 +1,6 @@
 # virtual-path/virtual-path-mes
 
-⭐ 11 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/virtual-path/virtual-path-mes) · [官网](https://virtual-path.github.io/virtual-path-mes/) · 组织维护 · 中文 README
+⭐ 11 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/virtual-path/virtual-path-mes) · [官网](https://virtual-path.github.io/virtual-path-mes/) · 组织维护 · 中文 README
 
 **面向离散制造企业的开源 MES 平台，含3D数字孪生与AI助手**
 

@@ -1,6 +1,6 @@
 # youmeishiStore/blackwell-rtx50-p2p-unlock
 
-⭐ 3 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/youmeishiStore/blackwell-rtx50-p2p-unlock) · 个人维护 · 中文 README
+⭐ 4 · Shell · MIT · 推送 2026-12-27 · [GitHub](https://github.com/youmeishiStore/blackwell-rtx50-p2p-unlock) · 个人维护 · 中文 README
 
 **解锁 RTX 50 系异构双卡 GPU P2P 的驱动补丁与一键脚本**
 

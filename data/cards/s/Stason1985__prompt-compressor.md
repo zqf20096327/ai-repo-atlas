@@ -1,6 +1,6 @@
 # Stason1985/prompt-compressor
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Stason1985/prompt-compressor) · [官网](https://optimizator.spru.site/) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Stason1985/prompt-compressor) · [官网](https://optimizator.spru.site/) · 个人维护
 
 **为 AI agent 压缩冗长 prompt 的技能/MCP 服务，节省 20-60% tokens**
 

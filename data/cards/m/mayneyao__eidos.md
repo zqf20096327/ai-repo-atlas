@@ -1,6 +1,6 @@
 # mayneyao/eidos
 
-⭐ 3,225 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/mayneyao/eidos) · [官网](https://eidos.space) · 个人维护 · 中文 README
+⭐ 3,226 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/mayneyao/eidos) · [官网](https://eidos.space) · 个人维护 · 中文 README
 
 **个人与 agent 可用的单文件关系型表格与 Markdown 编辑器**
 

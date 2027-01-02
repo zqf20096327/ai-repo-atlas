@@ -1,6 +1,6 @@
 # oceanbase/oceanbase
 
-⭐ 10,502 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/oceanbase/oceanbase) · [官网](https://en.oceanbase.com) · 组织维护 · 中文 README
+⭐ 10,501 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/oceanbase/oceanbase) · [官网](https://en.oceanbase.com) · 组织维护 · 中文 README
 
 **为开发者提供分布式关系型数据库，支持 HTAP 与 MySQL 兼容**
 

@@ -1,6 +1,6 @@
 # cvg/Hierarchical-Localization
 
-⭐ 4,302 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cvg/Hierarchical-Localization) · 组织维护
+⭐ 4,303 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/cvg/Hierarchical-Localization) · 组织维护
 
 **视觉定位工具箱：研究者做 6-DoF 位姿估计与 SfM 重建**
 

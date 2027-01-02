@@ -1,6 +1,6 @@
 # MikkoParkkola/trvl
 
-⭐ 107 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
+⭐ 107 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
 
 **旅行搜索 MCP 服务器+CLI：让 AI 助手查真实机票酒店**
 

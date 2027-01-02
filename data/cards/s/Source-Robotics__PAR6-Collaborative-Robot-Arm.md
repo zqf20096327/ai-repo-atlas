@@ -1,6 +1,6 @@
 # Source-Robotics/PAR6-Collaborative-Robot-Arm
 
-⭐ 44 · G-code · CERN-OHL-S-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Source-Robotics/PAR6-Collaborative-Robot-Arm) · [官网](https://docs.source-robotics.com/par6/) · 组织维护
+⭐ 44 · G-code · CERN-OHL-S-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Source-Robotics/PAR6-Collaborative-Robot-Arm) · [官网](https://docs.source-robotics.com/par6/) · 组织维护
 
 **面向科研与教育的开源 3D 打印协作机械臂**
 

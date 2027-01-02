@@ -1,6 +1,6 @@
 # Mehedi-Hasan-Abir/ai-coding-harness-kit
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Mehedi-Hasan-Abir/ai-coding-harness-kit) · [官网](https://mhabir.dev/blog/ai-coding-harness/) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Mehedi-Hasan-Abir/ai-coding-harness-kit) · [官网](https://mhabir.dev/blog/ai-coding-harness/) · 个人维护
 
 **给 AI 编码代理提供跨会话持久记忆与技能的开发者工具包**
 

@@ -1,6 +1,6 @@
 # LearnPrompt/goodcase
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/LearnPrompt/goodcase) · [官网](https://goodcase.ai/?utm_source=goodcase-repo&utm_medium=github&utm_campaign=repo-home) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LearnPrompt/goodcase) · [官网](https://goodcase.ai/?utm_source=goodcase-repo&utm_medium=github&utm_campaign=repo-home) · 个人维护 · 中文 README
 
 **给 agent 用户的 AI 提示语案例合集与查询 skill 开源仓**
 

@@ -1,6 +1,6 @@
 # ZSeven-W/op-studio
 
-⭐ 8,181 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZSeven-W/op-studio) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
+⭐ 8,194 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ZSeven-W/op-studio) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
 
 **AI 原生矢量设计/原型/可编辑 3D 编辑器，内置 MCP server**
 

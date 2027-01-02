@@ -1,6 +1,6 @@
 # galilai-group/stable-pretraining
 
-⭐ 442 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/galilai-group/stable-pretraining) · [官网](https://galilai-group.github.io/stable-pretraining/) · 组织维护
+⭐ 444 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/galilai-group/stable-pretraining) · [官网](https://galilai-group.github.io/stable-pretraining/) · 组织维护
 
 **自监督学习预训练研究库：换目标函数，保留训练评估流程**
 

@@ -1,6 +1,6 @@
 # WSL043/DSH-Portable
 
-⭐ 134 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/WSL043/DSH-Portable) · [官网](https://wsl043.github.io/DSH-Portable/) · 个人维护 · 中文 README
+⭐ 136 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/WSL043/DSH-Portable) · [官网](https://wsl043.github.io/DSH-Portable/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的便携版发行：整个应用随文件夹迁移**
 

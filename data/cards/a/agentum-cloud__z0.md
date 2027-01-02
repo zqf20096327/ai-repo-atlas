@@ -1,6 +1,6 @@
 # agentum-cloud/z0
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/agentum-cloud/z0) · [官网](https://agentum.cloud) · 组织维护
+⭐ 3 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/agentum-cloud/z0) · [官网](https://agentum.cloud) · 组织维护
 
 **声明式 Go 全栈框架：让 AI 搭建可读的业务应用**
 

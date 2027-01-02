@@ -1,6 +1,6 @@
 # walkinglabs/awesome-harness-engineering
 
-⭐ 4,955 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/walkinglabs/awesome-harness-engineering) · 组织维护
+⭐ 4,961 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/walkinglabs/awesome-harness-engineering) · 组织维护
 
 **AI agent harness 工程的工具与指南策展清单**
 

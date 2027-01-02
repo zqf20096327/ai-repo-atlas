@@ -1,10 +1,10 @@
 # yologdev/yoagent
 
-⭐ 392 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yologdev/yoagent) · [官网](https://yologdev.github.io/yoagent/) · 组织维护 · 中文 README
+⭐ 394 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yologdev/yoagent) · [官网](https://yologdev.github.io/yoagent/) · 组织维护 · 中文 README
 
-**Rust 的 agent 循环库：接入 7 种 LLM 协议，运行工具直至完成**
+**Rust 的 agent 循环库：流式接入 7 种 LLM 协议，执行工具循环至完成**
 
-面向 Rust 开发者的 agent 循环库：封装提示、上下文、LLM 流式输出、工具调用、结束判定与限额的通用循环，提供 Extension 插件契约（工具策略、脱敏、预算、子代理）、树状会话历史、GASP 运行录制与离线可测试性。原生实现 7 种 wire 协议（Anthropic、OpenAI Completions/Responses、Azure、Gemini、Vertex、Bedrock），可编译为 wasm32 运行于 Cloudflare Worker。不含向量库与编排层，RAG/编排场景引导使用 rig 或 swiftide。
+面向 Rust 开发者的 agent 循环库，提供 prompt→LLM 流→工具调用→完成检查的可复用循环，支持 7 种原生协议（Anthropic、OpenAI 系、Azure、Gemini、Vertex、Bedrock）、Extension 插件契约、树状会话历史、子 agent 与离线测试（MockProvider）。以 cargo crate 发布，可编译为 wasm32 运行于 Cloudflare Worker。内置工具含 bash、文件读写、搜索、MCP。附带 22 个示例，其中 cli 示例构成一个小型编码 agent。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 7 种原生 wire 协议接入 20+ 提供商，保留提供商特性（thinking 预算、prompt-cache 断点）
-- Extension 单一插件契约：修改/拒绝工具调用、脱敏、子代理策略，hook fail closed
-- 会话历史为树状结构，支持分叉、检查点与重放；运行可录制为 git 事件日志
-- 可编译为 wasm32，最小 Worker 约 330 KiB gzipped，支持 Cloudflare Workers 与任意语言插件
+- 7 种原生 wire 协议实现，达 20+ 提供商
+- Extension 契约：工具调用可检查、修改、拒绝，fail-closed 钩子
+- 树状 Session 支持 fork、checkpoint、seek，运行可录制为 GASP 事件日志
+- 可编译为 wasm32，运行于 Cloudflare Worker
 
 ## 适用场景
 
-- 用 Rust 构建带工具调用的 coding agent（内置 cli 示例含文件读写、shell、搜索）
-- 在 Cloudflare Worker 中部署低启动开销的 agent 服务
-- 为 agent 运行配置工具策略、脱敏与预算等宿主级管控
-- 通过 MockProvider 在无网络无 key 环境离线测试 agent 循环
+- 在 Rust 项目中构建带工具调用的 agent
+- 用 MockProvider 离线测试 agent 的中断与转向路径
+- 把 agent 部署到 Cloudflare Worker 等边缘环境
+- 运行本地模型驱动的小型编码 agent
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L12: **The agent loop for Rust.** Stream from any LLM protocol, run tools and extensions, loop until done.
-> L14: A loop library, not an agent: it powers yoyo, a coding agent evolving its own source since March 2026. Your agent s
 > L101: - **7 native wire protocols**, not one OpenAI-compat shim with adapters bolted on. Anthropic
+> L87: So it ships **no** vector stores, embedding pipelines, or task-graph layer — if your problem is
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e162379c44c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `61a7fe851770` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # treeleaves30760/all-code
 
-⭐ 13 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/treeleaves30760/all-code) · [官网](https://treeleaves30760.github.io/all-code/) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/treeleaves30760/all-code) · [官网](https://treeleaves30760.github.io/all-code/) · 个人维护 · 中文 README
 
 **为 19 个编码 agent 统一配置 LLM 提供方的 CLI 启动器**
 

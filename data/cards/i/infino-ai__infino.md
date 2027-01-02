@@ -1,10 +1,10 @@
 # infino-ai/infino
 
-⭐ 246 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/infino-ai/infino) · [官网](http://infino.ai) · 组织维护
+⭐ 246 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/infino-ai/infino) · [官网](http://infino.ai) · 组织维护
 
-**基于 Parquet 的全文/向量/混合/SQL 搜索库，面向 RAG 与 agent**
+**嵌入式搜索库：在一份 Parquet 数据上做全文/向量/混合/SQL 检索**
 
-一个嵌入式搜索库（非集群服务）：将全文 BM25、向量、混合（RRF 融合）与 SQL 查询统一到普通 Parquet 文件之上，索引存于 S3/GCS/Azure 或本地磁盘，SQL 执行基于 Apache DataFusion，并由自建索引加速 WHERE 条件扫描。提供 Python/Rust/Node 三种接口，附带 MCP server 供 Claude Code、Cursor 等 agent 客户端做检索，以及 CLI、图搜索 feature 和可复现基准脚本。
+以库形式提供的搜索引擎，索引直接存于 Parquet 文件，可放在 S3/GCS/Azure 或本地磁盘，无需守护进程或集群；SQL 运行在 Apache DataFusion 之上，提供 bm25_search、vector_search、hybrid_search（RRF 融合）等 6 个搜索函数，结果可作为表进行过滤、join 与聚合。面向需要在同一份数据上同时做关键词、语义与 SQL 检索的开发者，另提供 MCP server、CLI 等组件供 agent 读取记忆与语料。支持 PyPI/npm/cargo 三种安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- bm25_search/vector_search/hybrid_search 以 SQL 表形式返回，可过滤连接聚合
-- 索引为普通 Parquet 文件，DuckDB/pyarrow/DataFusion 可读取同一份数据
-- 向量索引三模式 flat_ivf/ivf/hnsw_ivf，支持超出内存的 object storage 服务
-- 提供 MCP server、supergrep、hermes-infino 等 agent 集成组件
+- 全文/向量/混合/SQL 检索在单份 Parquet 文件上完成，DuckDB、pyarrow、DataFusion 可读同一文件
+- 提供 infino-mcp 组件，为 Claude Code、Cursor、VS Code 等 MCP 客户端提供检索能力
+- 无守护进程、无锁服务的嵌入式库形态，支持 s3:// 存储路径
+- 提供 flat_ivf/ivf/hnsw_ivf 三种向量索引模式，可在内存与延迟间权衡
 
 ## 适用场景
 
-- 为 RAG 应用在同一份数据上同时做关键词与语义检索
-- 把 agent 的记忆、语料和对话记录存成可检索的表
-- 在 S3 上对超过内存规模的数据做全文与 SQL 分析
-- 给编码类 agent 提供代码库的排序搜索
+- 为 RAG 应用在同一张表上做关键词、语义与混合检索
+- 为 agent 存储和检索记忆、语料与对话记录
+- 在对象存储上对超出内存规模的数据执行全文与 SQL 查询
 
 ## 场景标签
 
-`RAG` `语义搜索` `向量数据库` · 领域:知识与检索
+`语义搜索` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3:  Full-text, vector, hybrid and SQL search over one copy of your data.
-> L133: ## Built for agents
+> L135: Agents ask compound questions. With Infino, one SQL tool call answers a question that would
+> L140: - **infino-mcp**: keyword, semantic, hybrid and SQL
 > L51: - **Nothing to operate.** A library, not a cluster: no daemon, no lock service, and readers never
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb1290f26b15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8e582a9c488f` · [字段定义](../../DATASET.md)*

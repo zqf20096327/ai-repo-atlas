@@ -1,6 +1,6 @@
 # kaelusai/shard
 
-⭐ 49 · Kotlin · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/kaelusai/shard) · [官网](https://shard.ac) · 组织维护
+⭐ 49 · Kotlin · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/kaelusai/shard) · [官网](https://shard.ac) · 组织维护
 
 **Minecraft 服务器的开源 ML 反作弊插件，检测 killaura 与 aim assist**
 

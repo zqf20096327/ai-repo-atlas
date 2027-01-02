@@ -1,6 +1,6 @@
 # erikholmberg/ai-pm-toolkit
 
-⭐ 39 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/erikholmberg/ai-pm-toolkit) · 个人维护
+⭐ 39 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/erikholmberg/ai-pm-toolkit) · 个人维护
 
 **面向 AI/ML 产品经理的提示词、模板、脚本与框架合集**
 

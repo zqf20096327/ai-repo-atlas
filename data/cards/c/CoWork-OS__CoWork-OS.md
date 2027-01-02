@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 596 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
+⭐ 596 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
 
-**本地运行的桌面 AI Agent 应用，可接任意云端或本地模型**
+**开源桌面 AI agent 应用：在本地电脑上运行和编排多个 AI agent**
 
-基于 Electron 的桌面应用，运行在 macOS、Windows 和 Linux 上。用户给 Agent 描述任务（如整理发票生成表格），逐步审批命令与文件变更，结果在对话旁打开。核心机制包括：CoWork 自带 Agent 可接入 ChatGPT、OpenRouter、Grok、API key 或 Ollama/LM Studio 本地模型；可托管用户已装的 Claude Code、Codex 等外部 Agent；Studio 支持多 Agent 分工协作与消息频道；工作数据与历史存储在本地。部分特性依赖 macOS 或 Windows，Linux 功能有差异；应用未经 Apple/Microsoft 证书签名。
+基于 Electron 的桌面应用，支持 macOS/Windows/Linux。用户给 agent 指定文件夹任务（如整理发票生成表格），逐条审批命令后查看产出文件。核心机制：可接入自研 agent 或外部 agent（Claude Code、Codex 等 CLI），通过 OpenRouter/API key/本地模型（Ollama、LM Studio）提供模型；Studio 模块支持多 agent 分工协作、消息频道、文件版本审批；工作数据与历史本地存储。注意事项：应用未经 Apple/Microsoft 签名，部分功能仅限 macOS/Windows，外部 agent 在沙箱外以用户权限运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自带 Agent 支持云端模型、API key 与 Ollama/LM Studio 本地模型接入
-- 可运行用户已安装的 Claude Code、Codex、GitHub Copilot、Cursor 等 Agent 程序
-- Studio 多 Agent 分工协作：角色分配、共享频道、文件提交与审批流程
-- 支持浏览器接管、邮件日历审批、定时 Bots/Automations 与可编辑的本地记忆
+- 单应用编排多个 agent（Claude Code、Codex、GitHub Copilot 等 CLI）并统一审批与交付
+- Studio 多 agent 协作：角色分工、共享频道、文件提交与版本审批
+- 模型接入方式多样：订阅登录、API key、OpenRouter、Ollama/LM Studio 本地模型
+- 日常功能：邮件分类回复、浏览器接管、定时 bot 与自动化、可编辑的记忆文件
 
 ## 适用场景
 
-- 给 Agent 一个发票文件夹，让它生成按供应商汇总的表格并逐条审批
-- 在 Studio 中组建写作/研究团队，多 Agent 分章协作并人工审批成稿
-- 通过 WhatsApp/Slack/Discord 等聊天渠道向 Agent 下达任务
-- 用 Ollama 本地模型在桌面上处理文件而不依赖云端订阅
+- 让 agent 整理本地文件夹里的文件并生成表格、文档等交付物
+- 在 Studio 里组建多 agent 团队协作写报告并逐版本审批
+- 通过 WhatsApp/Telegram/Slack/Discord 等渠道远程给 agent 派任务
+- 在本地 Mac 上跑模型，离线或隐私场景下使用 agent
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  The free, open-source Claude Cowork alternative: one desktop app for your AI agents.
-> L17: Give an agent a folder of invoices and ask for totals by vendor. Review the command it wants to run, then open the 
-> L104: - **CoWork's own agent, with the model you choose.** Sign in with ChatGPT, OpenRouter or Grok, add an API key for 
+> L21: Use CoWork's own agent with a cloud or local model, or bring an agent you already use. CoWork stores your work and 
+> L106: - **CoWork's own agent, with the model you choose.** Sign in with ChatGPT, OpenRouter or Grok, add an API key for 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `d6818d33b11a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7fe43437d183` · [字段定义](../../DATASET.md)*

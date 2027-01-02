@@ -1,6 +1,6 @@
 # irecsys/DeepCARSKit
 
-⭐ 24 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/irecsys/DeepCARSKit) · [官网](https://carskit.github.io/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/irecsys/DeepCARSKit) · [官网](https://carskit.github.io/) · 个人维护
 
 **基于深度学习的上下文感知推荐系统库（Python/PyTorch）**
 

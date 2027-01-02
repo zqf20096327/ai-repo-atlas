@@ -1,6 +1,6 @@
 # HErkanuzun/AssetForge
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/HErkanuzun/AssetForge) · [官网](https://github.com/HErkanuzun/AssetForge/releases/latest) · 个人维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/HErkanuzun/AssetForge) · [官网](https://github.com/HErkanuzun/AssetForge/releases/latest) · 个人维护
 
 **给独立游戏开发者的 AI 游戏资产生产工作室，产出直接导入 UE5**
 

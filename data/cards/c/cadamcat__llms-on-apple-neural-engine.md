@@ -1,6 +1,6 @@
 # cadamcat/llms-on-apple-neural-engine
 
-⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cadamcat/llms-on-apple-neural-engine) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cadamcat/llms-on-apple-neural-engine) · 个人维护 · 中文 README
 
 **在 Apple Silicon 上对比 NPU 与 GPU 运行本地 LLM 的基准研究**
 

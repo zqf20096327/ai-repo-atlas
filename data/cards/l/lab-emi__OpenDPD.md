@@ -1,6 +1,6 @@
 # lab-emi/OpenDPD
 
-⭐ 187 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/lab-emi/OpenDPD) · [官网](https://www.tudemi.com) · 组织维护
+⭐ 188 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lab-emi/OpenDPD) · [官网](https://www.tudemi.com) · 组织维护
 
 **面向射频工程师的功放建模与数字预失真 PyTorch 训练框架**
 

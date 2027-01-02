@@ -1,10 +1,10 @@
 # 0xCoach/TaoSheng
 
-⭐ 655 · Kotlin · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/0xCoach/TaoSheng) · 个人维护 · 中文 README
+⭐ 658 · Kotlin · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/0xCoach/TaoSheng) · 个人维护 · 中文 README
 
-**给个人用户的全天收音 lifelog：转写、认人后由 AI 整理成待办与记忆**
+**安卓全天收音转写认人的个人记忆 App，无需硬件与账号**
 
-Android 应用（另有 iPhone TestFlight 测试版），以手机麦克风或蓝牙设备为音源做全天收音，离线 SenseVoice 转写、本机声纹分人，再由大模型整理成事件、待办、约定与记忆，支持睡眠/鼾声/梦话记录、环境音识别、足迹与屏幕时间。数据留在本机，无需账号；提供智能体链接、Markdown/JSON 增量推送等对接外部 Agent 的通道。通过 GitHub/魔搭下载 APK 安装，需 Android 10+ arm64。
+Android 语音记录应用：手机后台全天收音，本机 SenseVoice 离线转写（部分骁龙支持 QNN 加速、麒麟试用 HiAI），本机声纹区分说话人，再由大模型整理成事件、待办与记忆，支持问答反查原话出处。云端转写与整理模型需用户自配 API Key，可完全本地运行。数据全部留在本机，无官方账号。安装包发布于 GitHub 与魔搭镜像，需 Android 10+ arm64。iPhone 版在 TestFlight 开放测试。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ Android 应用（另有 iPhone TestFlight 测试版），以手机麦克风或�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 离线转写内置 SenseVoice，支持骁龙 QNN 加速与部分麒麟 HiAI，回退 CPU
-- 本机声纹区分说话人，支持热词纠错与声纹样本管理
-- 内置 DeepSeek、豆包、通义、Kimi、智谱等服务商，支持主备模型自动切换与局域网自建模型
-- 记录可推送 10 种通道（Markdown + JSON）并可复制给 Claude Code、Codex 等智能体
+- 内置 SenseVoice 本机离线转写，支持 QNN/HiAI 加速并回退 CPU
+- 本机声纹认人与热词纠错，夜间自动记录鼾声与梦话
+- 内置十多家模型服务商，主备自动容灾，可全链路本地运行
+- Markdown+JSON 增量推送至 10 种通道，可接 Claude Code 等智能体
 
 ## 适用场景
 
-- 记录开会答应的事，自动变成待办并强提醒
-- 手机放床头记录睡眠、鼾声和梦话并生成回顾
-- 直接用自然语言反查过去说过的话，答案附原话出处
-- 把每日记忆打包推给个人 AI 智能体再加工
+- 会议约定和待办自动记录并可反查原话出处
+- 夜间睡眠声音记录并生成带图表的报告
+- 把每日记忆推送给自己的 AI Agent 再加工
+- 用蓝牙耳机替代专用录音吊坠做随身记录
 
 ## 场景标签
 
-`知识库管理` `语音识别` · 领域:知识与检索
+`语音识别` `知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: 一部安卓手机就够：全天收音 → 自动转写 → 认出谁在说 → AI 整理成待办、约定和记忆。
 > L71: - 正式安装包内置 SenseVoice。支持六款骁龙的 QNN 加速，部分麒麟设备可自动试用 HiAI，不兼容时回退 CPU。
-> L141: - 内置 DeepSeek、豆包、通义、Kimi、智谱等十多家服务商，可查余额、低额提醒
+> L73: - 也支持豆包云端（普通 API，或火山方舟 Agent Plan 套餐的专属 Key）、阿里百炼千问（自带说话人区分）和自定义 OpenAI 兼容接口，可逐句看时间和说话人、点一下回听
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `683be72ca8fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e2fbe63b7204` · [字段定义](../../DATASET.md)*

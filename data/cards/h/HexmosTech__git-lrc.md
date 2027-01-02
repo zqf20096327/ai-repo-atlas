@@ -1,6 +1,6 @@
 # HexmosTech/git-lrc
 
-⭐ 1,499 · Go · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/HexmosTech/git-lrc) · [官网](https://hexmos.com/livereview/git-lrc/) · 组织维护 · 中文 README
+⭐ 1,499 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/HexmosTech/git-lrc) · [官网](https://hexmos.com/livereview/git-lrc/) · 组织维护 · 中文 README
 
 **在 git commit 时自动运行 AI 代码审查的钩子工具**
 

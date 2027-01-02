@@ -1,6 +1,6 @@
 # cattanisimone/memini
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/cattanisimone/memini) · [官网](https://memini.simone3-cattani.chatgpt.site/) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/cattanisimone/memini) · [官网](https://memini.simone3-cattani.chatgpt.site/) · 个人维护
 
 **自托管的 AI 助手共享记忆库：Markdown 知识库+MCP 接入**
 

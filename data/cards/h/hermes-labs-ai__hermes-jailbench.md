@@ -1,6 +1,6 @@
 # hermes-labs-ai/hermes-jailbench
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/hermes-labs-ai/hermes-jailbench) · [官网](https://github.com/hermes-labs-ai/hermes-jailbench/blob/main/docs/synthetic-release-decision.md) · 组织维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hermes-labs-ai/hermes-jailbench) · [官网](https://github.com/hermes-labs-ai/hermes-jailbench/blob/main/docs/synthetic-release-decision.md) · 组织维护 · 中文 README
 
 **面向发布流程的单轮越狱回归测试工具：比较模型更新的拒答变化**
 

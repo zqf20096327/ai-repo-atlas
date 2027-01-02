@@ -1,6 +1,6 @@
 # anbeime/ai-trend-publish
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/anbeime/ai-trend-publish) · [官网](https://ai-trend-publish.vercel.app) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/anbeime/ai-trend-publish) · [官网](https://ai-trend-publish.vercel.app) · 个人维护 · 中文 README
 
 **给自媒体创作者的热点采集与 AI 内容生成发布全栈平台**
 

@@ -1,6 +1,6 @@
 # AnanyaP-WDW/AdTestPro
 
-⭐ 18 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/AnanyaP-WDW/AdTestPro) · [官网](https://adtest.pro) · 个人维护
+⭐ 18 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/AnanyaP-WDW/AdTestPro) · [官网](https://adtest.pro) · 个人维护
 
 **用 AI 合成受众预测试广告创意，输出可溯源评分与 PDF 报告**
 

@@ -1,6 +1,6 @@
 # jjlien06/ai-memory-oss
 
-⭐ 6 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jjlien06/ai-memory-oss) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jjlien06/ai-memory-oss) · 个人维护
 
 **给多个编码助手共享本地记忆与指令的工具**
 

@@ -1,6 +1,6 @@
 # expectedparrot/edsl
 
-⭐ 529 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/expectedparrot/edsl) · [官网](https://docs.expectedparrot.com) · 组织维护
+⭐ 529 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/expectedparrot/edsl) · [官网](https://docs.expectedparrot.com) · 组织维护
 
 **科研与企业用 AI 代理模拟调查与实验的 Python DSL 库**
 

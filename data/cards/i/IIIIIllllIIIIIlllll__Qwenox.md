@@ -2,9 +2,9 @@
 
 ⭐ 179 · C++ · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/IIIIIllllIIIIIlllll/Qwenox) · 个人维护 · 中文 README
 
-**为 AMD Strix Halo APU 定制的本地 LLM 推理引擎**
+**面向 AMD AI MAX 395 的本地推理框架，部署 qwen3.8-flash-next**
 
-Qwenox 是面向 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151，128GB 统一内存）本地推理 Qwen3.8-Flash-Next（177B MoE）的引擎，Linux 与 Windows 均可运行。对外提供 OpenAI 兼容 API、Anthropic Messages API（流式、工具调用、图片输入）与网页控制台。关键技术包括路由专家 4-bit GPU kernel、PLE n-gram 表留盘按需读取、ngram/MTP 投机解码、分页 KV 页池与两级 prompt 缓存、1–8 路并发合批。项目已声明归档停止维护，仅供学习参考。源码需按平台编译（Linux 需 ROCm/HIP，Windows 需 Git Bash + TheRock）。
+为 AMD AI MAX 395（Strix Halo / gfx1151 架构）定制的推理框架，支持 Linux 和 Windows，仅支持部署 qwen3.8-flash-next 模型。README 可见部分为致谢章节，说明项目借鉴了 llama.cpp 的 GGUF 格式与量化方案、AMD ROCm/HIP 生态的开源工作以及社区算子库实现。项目声明为独立开发，与所列项目无官方隶属关系，且明确标注仅供参考学习使用。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@ Qwenox 是面向 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151，128GB 统一内�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 API 与 Anthropic Messages API，支持流式、工具调用、图片输入
-- ngram 起草 + MTP 兜底的投机解码，默认开启
-- 分页 KV 页池与两级 prompt 缓存，避免重复 prefill
-- Linux 需 ROCm（HIP 7.x+），Windows 只需显卡驱动不需 ROCm
+- 针对 AMD AI MAX 395（gfx1151）定制
+- Linux 与 Windows 双平台运行
+- 支持部署 qwen3.8-flash-next
+- 涉及 HIP 4-bit WMMA 加速路径等底层实现
 
 ## 适用场景
 
-- 在 128GB 统一内存 APU 上本地部署 177B MoE 模型
-- 本地搭建 OpenAI/Anthropic 兼容的推理 API 服务
-- 256K–512K 长上下文本地推理实验
+- 在 AI MAX 395 平台上本地运行 qwen3.8-flash-next
+- 学习 AMD GPU 上的 LLM 推理实现
+- 参考 Strix Halo 平台的推理工程实践
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L17: Qwenox 是 Qwen3.8-Flash-Next（177B MoE，qwen4_exp 架构）的本地推理引擎，为 AMD Strix Halo
-> L19: 对外提供 OpenAI 兼容 API 和 Anthropic Messages API（流式输出、工具调用、图片输入）以及网页控制台。
+> L7: - **llama.cpp** — 感谢其在 GGUF 格式规范、量化方案、Jinja 模板引擎、采样逻辑及评测方法上的开创性工作与开源贡献。
+> L9: - **radiance / libhalo** — 感谢开源社区针对 AMD `gfx1151` 架构构建的底层算子库，为本项目的硬件算子探索提供了宝贵参考。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `d431f6cf9f1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `a858fa91c49e` · [字段定义](../../DATASET.md)*

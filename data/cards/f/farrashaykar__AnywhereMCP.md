@@ -1,6 +1,6 @@
 # farrashaykar/AnywhereMCP
 
-⭐ 116 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/farrashaykar/AnywhereMCP) · [官网](https://farrashaykar.github.io/AnywhereMCP/) · 个人维护
+⭐ 118 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/farrashaykar/AnywhereMCP) · [官网](https://farrashaykar.github.io/AnywhereMCP/) · 个人维护
 
 **自托管 MCP 网关：让 AI 助手受控访问本机，带人工审批与审计**
 

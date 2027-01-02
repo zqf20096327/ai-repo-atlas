@@ -1,6 +1,6 @@
 # dcp-ai-protocol/dcp-ai
 
-⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dcp-ai-protocol/dcp-ai) · [官网](https://dcp-ai.org) · 组织维护 · 中文 README
+⭐ 23 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/dcp-ai-protocol/dcp-ai) · [官网](https://dcp-ai.org) · 组织维护 · 中文 README
 
 **为开放网络上的自主 AI agent 提供可移植问责协议与多语言 SDK**
 

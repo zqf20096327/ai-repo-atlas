@@ -1,6 +1,6 @@
 # shroomgaze/muse-app
 
-⭐ 41 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shroomgaze/muse-app) · [官网](https://www.npmjs.com/package/muse-app) · 个人维护
+⭐ 47 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shroomgaze/muse-app) · [官网](https://www.npmjs.com/package/muse-app) · 个人维护
 
 **在任何 agent 客户端中使用个人 Muse 账号的接入层**
 

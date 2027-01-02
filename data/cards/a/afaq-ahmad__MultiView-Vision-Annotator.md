@@ -1,6 +1,6 @@
 # afaq-ahmad/MultiView-Vision-Annotator
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/afaq-ahmad/MultiView-Vision-Annotator) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/afaq-ahmad/MultiView-Vision-Annotator) · 个人维护
 
 **给 CV 工程师的本地多相机跟踪标注工具**
 

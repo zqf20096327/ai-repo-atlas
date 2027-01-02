@@ -1,16 +1,16 @@
 # kaplanelad/shellfirm
 
-⭐ 957 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kaplanelad/shellfirm) · [官网](https://shellfirm.vercel.app/) · 个人维护
+⭐ 958 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kaplanelad/shellfirm) · [官网](https://shellfirm.vercel.app/) · 个人维护
 
-**为终端命令与 AI agent 拦截危险 shell 命令的安全护栏**
+**为终端命令与 AI coding agent 提供危险命令拦截的安全防护层**
 
-以 shell hook 与 agent hook 两种方式在命令执行前做风险拦截：内置 532 项检查覆盖文件系统、git、Kubernetes、云平台等 23 组，按严重程度分级，高危上下文（SSH、root、保护分支、生产集群）升级验证难度，deny 名单直接阻断；同时提供团队策略、JSONL 审计日志、影响面评估与更安全替代命令建议。对 AI 编码 agent 提供一键接入的 hook 与 MCP 工具，支持对历史会话做只读回放审计。通过 npm、Homebrew、Cargo 或二进制安装。
+shellfirm 在 shell 命令执行前进行检查，内置 23 组共 532 条规则，覆盖 git、Kubernetes、Docker、云平台、数据库、凭据外泄等场景；高危命令通过数学题/确认挑战拦截，deny 列表直接阻断。支持 8 种 shell 的 hook 集成，可按上下文（SSH、root、受保护分支、生产集群）提升挑战强度，并提供团队策略、审计日志与 agent 会话回放。AI 部分包括为 Claude Code、Cursor、Codex CLI 等九个 agent 安装阻断 hook 与 MCP server，另有实验性 LLM 命令审查。通过 npm、Homebrew、Cargo 或预编译二进制安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 532 项内置检查覆盖 23 组工具（git/K8s/云平台/数据库等），全部默认开启
-- 上下文感知升级：SSH、root、保护分支、生产集群时验证更严格
-- 为 9 个 AI 编码 agent 提供 hook 接入，4 个 agent 配套 MCP 服务器
-- 审计日志（JSONL、密钥脱敏）与 Claude Code/Codex CLI 会话只读回放
+- 532 条内置检查规则，覆盖 23 组命令风险场景
+- 支持 8 种 shell hook 与 9 个 AI agent 的阻断集成
+- 上下文感知升级：SSH/root/生产环境自动加强挑战
+- 审计日志（JSONL）与 agent 会话只读回放分析
 
 ## 适用场景
 
 - 防止 AI agent 执行 rm -rf、force push 等破坏性命令
-- 团队仓库统一提交 .shellfirm.yaml 强制安全策略
-- 接入 hook 前先回放历史 agent 会话，预览会拦截哪些命令
+- 拦截人工误操作的危险 shell 命令
+- 团队仓库内统一强制命令安全策略
+- 回放检查过往 agent 会话中被拦截的风险命令
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:开发者工具/终端安全
 
 ## 证据(README 行号)
 
-> L26: - **532 built-in checks across 23 groups** (filesystem, git, Kubernetes, Terraform, Docker, AWS, GCP, Azure, Heroku
 > L37: - **MCP server and agent hooks** — blocking hooks for Claude Code, Cursor, Codex CLI, Gemini CLI, Qwen Code, Copilo
-> L187: The shell hooks check what you type at the interactive prompt. AI agents
+> L88: `shellfirm connect <agent>` installs a hook that runs before the agent's
+> L26: - **532 built-in checks across 23 groups** (filesystem, git, Kubernetes, Terraform, Docker, AWS, GCP, Azure, Heroku
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `0de0dc58cd81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d135b2e50467` · [字段定义](../../DATASET.md)*

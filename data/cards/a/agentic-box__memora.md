@@ -1,6 +1,6 @@
 # agentic-box/memora
 
-⭐ 762 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/agentic-box/memora) · 组织维护
+⭐ 763 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/agentic-box/memora) · 组织维护
 
 **给 AI agent 提供持久集体记忆的 MCP 记忆层**
 

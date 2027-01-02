@@ -1,6 +1,6 @@
 # bretttolbert/verbecc
 
-⭐ 109 · Python · LGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/bretttolbert/verbecc) · [官网](http://verbe.cc) · 个人维护
+⭐ 109 · Python · LGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/bretttolbert/verbecc) · [官网](http://verbe.cc) · 个人维护
 
 **支持6种罗曼语动词变位的Python库，ML预测未知动词变位**
 

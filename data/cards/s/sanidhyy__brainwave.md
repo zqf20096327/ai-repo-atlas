@@ -1,6 +1,6 @@
 # sanidhyy/brainwave
 
-⭐ 172 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sanidhyy/brainwave) · [官网](https://app-brainwave.netlify.app/) · 个人维护
+⭐ 173 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sanidhyy/brainwave) · [官网](https://app-brainwave.netlify.app/) · 个人维护
 
 **生成式 AI 主题的动画 SaaS 落地页前端模板**
 

@@ -1,6 +1,6 @@
 # fingergohappy/pigeon
 
-⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/fingergohappy/pigeon) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/fingergohappy/pigeon) · 个人维护 · 中文 README
 
 **为人与 AI Agent 设计的 Rust 原生邮件客户端（常驻守护进程）**
 

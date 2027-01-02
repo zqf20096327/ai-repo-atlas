@@ -1,6 +1,6 @@
 # KyujinHan/DBL-Diffusion
 
-⭐ 15 · Python · 推送 2026-12-27 · [GitHub](https://github.com/KyujinHan/DBL-Diffusion) · 组织维护
+⭐ 15 · Python · 推送 2027-01-01 · [GitHub](https://github.com/KyujinHan/DBL-Diffusion) · 组织维护
 
 **视频对象插入与视频图层分解的扩散模型（ICLR 2027）**
 

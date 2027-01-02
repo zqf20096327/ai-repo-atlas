@@ -1,6 +1,6 @@
 # xberg-io/html-to-markdown
 
-⭐ 908 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xberg-io/html-to-markdown) · [官网](https://docs.html-to-markdown.xberg.io) · 组织维护
+⭐ 906 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xberg-io/html-to-markdown) · [官网](https://docs.html-to-markdown.xberg.io) · 组织维护
 
 **Rust 核心的 HTML→Markdown 转换库，提供 16 种语言绑定**
 

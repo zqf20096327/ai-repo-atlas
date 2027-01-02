@@ -1,6 +1,6 @@
 # grayslawson/exile-mcp
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/grayslawson/exile-mcp) · [官网](https://exilemcp.com) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/grayslawson/exile-mcp) · [官网](https://exilemcp.com) · 个人维护
 
 **为 PoE2 玩家提供 MCP server 与 CLI：制作计算、比价、词缀正则与配装数学**
 

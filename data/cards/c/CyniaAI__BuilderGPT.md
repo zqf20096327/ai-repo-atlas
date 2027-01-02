@@ -1,6 +1,6 @@
 # CyniaAI/BuilderGPT
 
-⭐ 166 · JavaScript · Apache-2.0 · 推送 2026-02-22 · [GitHub](https://github.com/CyniaAI/BuilderGPT) · [官网](https://cynia.dev) · 组织维护
+⭐ 167 · JavaScript · Apache-2.0 · 推送 2026-02-22 · [GitHub](https://github.com/CyniaAI/BuilderGPT) · [官网](https://cynia.dev) · 组织维护
 
 **用自然语言生成 Minecraft 建筑结构（.schem/.mcfunction）的组件**
 

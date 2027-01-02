@@ -1,6 +1,6 @@
 # microsoft/argos
 
-⭐ 46 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/argos) · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/argos) · 组织维护
 
 **用 LLM agent 自动生成可解释时序异常检测规则的系统**
 

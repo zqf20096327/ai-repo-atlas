@@ -1,6 +1,6 @@
 # FrozenAssassine/NeuralNetwork-Arduino
 
-⭐ 17 · C++ · 推送 2026-01-05 · [GitHub](https://github.com/FrozenAssassine/NeuralNetwork-Arduino) · [官网](https://medium.com/@FrozenAssassine/neural-network-from-scratch-on-esp32-2a53a7b65f9f) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 ESP32/Arduino 上运行神经网络的轻量 C++ 库**
 

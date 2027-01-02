@@ -1,6 +1,6 @@
 # amitshekhariitbhu/machine-learning-interview-questions
 
-⭐ 483 · Markdown · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 484 · Markdown · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/amitshekhariitbhu/machine-learning-interview-questions) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **机器学习面试题问答备忘单：备考 AI/ML 岗位**
 

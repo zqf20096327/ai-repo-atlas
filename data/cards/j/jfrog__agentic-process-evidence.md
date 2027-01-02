@@ -1,6 +1,6 @@
 # jfrog/agentic-process-evidence
 
-⭐ 19 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jfrog/agentic-process-evidence) · 组织维护
+⭐ 20 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jfrog/agentic-process-evidence) · 组织维护
 
 **为组织治理 AI agent 参与 SDLC 流程的取证标准**
 

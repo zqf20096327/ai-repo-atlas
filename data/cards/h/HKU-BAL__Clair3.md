@@ -1,6 +1,6 @@
 # HKU-BAL/Clair3
 
-⭐ 402 · Python · 推送 2026-12-29 · [GitHub](https://github.com/HKU-BAL/Clair3) · 组织维护
+⭐ 402 · Python · 推送 2027-01-01 · [GitHub](https://github.com/HKU-BAL/Clair3) · 组织维护
 
 **长读长测序的深度学习胚系变异检测工具**
 

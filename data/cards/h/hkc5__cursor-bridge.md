@@ -1,6 +1,6 @@
 # hkc5/cursor-bridge
 
-⭐ 70 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/hkc5/cursor-bridge) · 个人维护
+⭐ 69 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/hkc5/cursor-bridge) · 个人维护
 
 **用 Cursor 订阅后端运行 Claude Code 的 Rust 单二进制代理**
 

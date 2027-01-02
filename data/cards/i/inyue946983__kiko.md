@@ -1,6 +1,6 @@
 # inyue946983/kiko
 
-⭐ 4 · Python · 推送 2026-12-31 · [GitHub](https://github.com/inyue946983/kiko) · [官网](https://kiko.ainyue.com) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2027-01-01 · [GitHub](https://github.com/inyue946983/kiko) · [官网](https://kiko.ainyue.com) · 个人维护 · 中文 README
 
 **本地优先的原生 AI 编码 agent 协作工作台**
 

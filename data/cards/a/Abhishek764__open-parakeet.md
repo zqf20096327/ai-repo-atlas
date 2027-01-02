@@ -1,6 +1,6 @@
 # Abhishek764/open-parakeet
 
-⭐ 3 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Abhishek764/open-parakeet) · [官网](https://open-parakeet.vercel.app) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Abhishek764/open-parakeet) · [官网](https://open-parakeet.vercel.app) · 个人维护
 
 **Windows 悬浮 AI 面试辅助工具，复用已登录的 Claude Code/Codex 作答**
 

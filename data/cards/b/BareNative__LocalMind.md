@@ -1,6 +1,6 @@
 # BareNative/LocalMind
 
-⭐ 5 · C++ · EUPL-1.2 · 推送 2026-12-31 · [GitHub](https://github.com/BareNative/LocalMind) · 个人维护
+⭐ 4 · C++ · EUPL-1.2 · 推送 2027-01-01 · [GitHub](https://github.com/BareNative/LocalMind) · 个人维护
 
 **在任意硬件上本地运行 Mistral 5 的 C++23 推理引擎**
 

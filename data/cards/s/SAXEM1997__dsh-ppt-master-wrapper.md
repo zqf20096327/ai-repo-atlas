@@ -1,6 +1,6 @@
 # SAXEM1997/dsh-ppt-master-wrapper
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SAXEM1997/dsh-ppt-master-wrapper) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SAXEM1997/dsh-ppt-master-wrapper) · 个人维护 · 中文 README
 
 **把上游 ppt-master 技能集封装为 DeepSeek Harness 插件**
 

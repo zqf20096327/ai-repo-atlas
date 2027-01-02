@@ -1,6 +1,6 @@
 # vercel-labs/2txt
 
-⭐ 557 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/vercel-labs/2txt) · [官网](https://2txt.vercel.app) · 组织维护
+⭐ 558 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/vercel-labs/2txt) · [官网](https://2txt.vercel.app) · 组织维护
 
 **开发者快速图像转文字的 Web 应用示例**
 

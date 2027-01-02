@@ -1,6 +1,6 @@
 # jeffstric/ZJT
 
-⭐ 647 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jeffstric/ZJT) · [官网](http://ailive.perseids.cn) · 个人维护 · 中文 README
+⭐ 663 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jeffstric/ZJT) · [官网](http://ailive.perseids.cn) · 个人维护 · 中文 README
 
 **给营销团队与零基础创作者的多智能体营销视频生成平台**
 

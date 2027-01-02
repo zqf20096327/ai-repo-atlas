@@ -1,6 +1,6 @@
 # farilyaz/Stardust
 
-⭐ 51 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
+⭐ 51 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
 
 **开源 UCI 国际象棋引擎：神经网络评估+alpha-beta 搜索下棋**
 

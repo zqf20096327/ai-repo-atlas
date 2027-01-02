@@ -1,6 +1,6 @@
 # kamaludu/bash4llm
 
-⭐ 68 · Shell · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/kamaludu/bash4llm) · [官网](https://kamaludu.github.io/bash4llm/) · 个人维护
+⭐ 68 · Shell · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/kamaludu/bash4llm) · [官网](https://kamaludu.github.io/bash4llm/) · 个人维护
 
 **给开发者用 Bash 直接调用 LLM API 的安全命令行封装**
 

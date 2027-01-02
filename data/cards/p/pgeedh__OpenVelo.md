@@ -1,6 +1,6 @@
 # pgeedh/OpenVelo
 
-⭐ 44 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/pgeedh/OpenVelo) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/pgeedh/OpenVelo) · 个人维护
 
 **骑行者用 30 秒手机视频本地完成自行车 Fitting 测量**
 

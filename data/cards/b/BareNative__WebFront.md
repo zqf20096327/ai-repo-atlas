@@ -1,6 +1,6 @@
 # BareNative/WebFront
 
-⭐ 59 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
+⭐ 60 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
 
 **C++ 应用的原生窗口 GUI 库：用 TypeScript/React 写界面，无 Node.js**
 

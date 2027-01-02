@@ -1,6 +1,6 @@
 # wan-huiyan/agent-review-panel
 
-⭐ 41 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wan-huiyan/agent-review-panel) · 个人维护
+⭐ 42 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wan-huiyan/agent-review-panel) · 个人维护
 
 **Claude Code 多 Agent 代码与方案评审插件：评审团辩论、裁判裁决**
 

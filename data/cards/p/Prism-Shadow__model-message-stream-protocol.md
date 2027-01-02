@@ -1,6 +1,6 @@
 # Prism-Shadow/model-message-stream-protocol
 
-⭐ 128 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Prism-Shadow/model-message-stream-protocol) · [官网](https://mmsp.penguin.ooo/) · 组织维护 · 中文 README
+⭐ 128 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Prism-Shadow/model-message-stream-protocol) · [官网](https://mmsp.penguin.ooo/) · 组织维护 · 中文 README
 
 **统一多厂商 LLM 调用接口的 Python/TS SDK，零代码切换模型**
 

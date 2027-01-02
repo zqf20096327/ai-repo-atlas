@@ -1,6 +1,6 @@
 # sarthakrawool/shuttrr
 
-⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sarthakrawool/shuttrr) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sarthakrawool/shuttrr) · 个人维护
 
 **让 Mac 在低内存下运行大型视频/图像模型并生成视频**
 

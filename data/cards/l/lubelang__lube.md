@@ -1,6 +1,6 @@
 # lubelang/lube
 
-⭐ 5 · C · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lubelang/lube) · 个人维护
+⭐ 5 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lubelang/lube) · 个人维护
 
 **纯 C99 实现的通用系统编程语言，带 llm/nn 等插件**
 

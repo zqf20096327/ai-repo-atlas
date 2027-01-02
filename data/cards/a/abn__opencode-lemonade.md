@@ -1,6 +1,6 @@
 # abn/opencode-lemonade
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/abn/opencode-lemonade) · [官网](https://abn.is/void/lemonade-models-in-opencode/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/abn/opencode-lemonade) · [官网](https://abn.is/void/lemonade-models-in-opencode/) · 个人维护
 
 **OpenCode 插件：自动发现 Lemonade 本地模型并注册 provider**
 

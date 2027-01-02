@@ -1,6 +1,6 @@
 # reyamira/models
 
-⭐ 528 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/reyamira/models) · [官网](https://reyamira.github.io/models/) · 个人维护
+⭐ 528 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/reyamira/models) · [官网](https://reyamira.github.io/models/) · 个人维护
 
 **浏览 AI 模型、基准、编程 agent 与厂商状态的 TUI/CLI**
 

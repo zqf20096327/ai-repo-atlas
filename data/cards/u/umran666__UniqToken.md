@@ -1,6 +1,6 @@
 # umran666/UniqToken
 
-⭐ 18 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/umran666/UniqToken) · 个人维护
+⭐ 18 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/umran666/UniqToken) · 个人维护
 
 **面向研究实验的 Unigram/BPE 分词器工具包，含 Rust 加速**
 

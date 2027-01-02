@@ -1,6 +1,6 @@
 # estebanstifli/universal-local-tts
 
-⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/estebanstifli/universal-local-tts) · 个人维护
+⭐ 6 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/estebanstifli/universal-local-tts) · 个人维护
 
 **离线本地神经 TTS：任意应用中朗读选中文本并提供 OpenAI 兼容 API**
 

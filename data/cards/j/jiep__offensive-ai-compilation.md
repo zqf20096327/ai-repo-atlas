@@ -1,10 +1,10 @@
 # jiep/offensive-ai-compilation
 
-⭐ 1,457 · HTML · CC-BY-SA-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/jiep/offensive-ai-compilation) · [官网](https://jiep.github.io/offensive-ai-compilation/) · 个人维护
+⭐ 1,457 · HTML · CC-BY-SA-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/jiep/offensive-ai-compilation) · [官网](https://jiep.github.io/offensive-ai-compilation/) · 个人维护
 
-**面向安全研究者的攻击性 AI 资源清单**
+**面向 AI 安全研究者/红队的对抗性机器学习（Offensive AI）资源清单**
 
-以分类目录形式组织的攻击性 AI（Offensive AI）资源合集，核心为对抗机器学习部分：按提取、反演、投毒、逃逸四类攻击分节，每节给出攻击原理说明、防御措施条目与论文/工具链接，另含后续章节（目录共 46 行）。内容以论文引用、开源工具（如 BackdoorBox、Backdoor Toolbox）与其他清单的链接为主，附带 Anthropic 博客等来源。本身不提供可运行代码或安装途径，供安全与机器学习研究者查阅定位文献与工具。
+一份按攻击类型组织的 Offensive AI（对抗性机器学习）资源汇编：将 AI 模型滥用分为抽取、反转/推断、投毒、后门、规避五类攻击，每类给出原理解释、防御动作条目与论文/工具/清单链接（含 BadNets、FGSM、Carlini & Wagner、Neural Cleanse 等条目）。内容面向 AI 安全研究者与红队/防御工程师，用于查阅攻击面知识与对策。仓库为纯资源列表，不含可安装代码，未见安装与运行说明。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按提取/反演/投毒/逃逸四类攻击组织条目
-- 每类攻击附防御措施与防御工具链接
-- 收录论文、工具箱与其他专题清单的链接
+- 按抽取/反转/投毒/后门/规避五类攻击组织条目
+- 每类攻击附防御动作说明（差分隐私、对抗训练等）
+- 收录论文、工具库与相关 awesome 清单链接
 
 ## 适用场景
 
-- 查找对抗机器学习攻击与防御方向的论文入口
-- 为模型安全评估寻找投毒/后门检测工具
-- 了解提示注入防御相关资源
+- 查阅对抗性机器学习各类攻击的代表论文与工具
+- 为 AI 模型设计防御时参考防御对策清单
+- 红队调研 LLM 提示注入与越狱相关资源
 
 ## 场景标签
 
-`精选清单` `网络安全` `科研工具` · 领域:学习与行业
+`精选清单` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A curated list of useful resources that cover Offensive AI.
+> L12: ### 🧠 Adversarial Machine Learning 🧠
 > L18: It is organized into four types of attacks: extraction, inversion, poisoning and evasion.
-> L72:  * Awesome Data Poisoning And Backdoor Attacks: A curated list of papers & resources linked to data poisoning, back
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `eb442d299d28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `de713fd050b1` · [字段定义](../../DATASET.md)*

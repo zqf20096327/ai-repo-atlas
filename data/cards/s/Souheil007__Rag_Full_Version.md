@@ -1,6 +1,6 @@
 # Souheil007/Rag_Full_Version
 
-⭐ 11 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Souheil007/Rag_Full_Version) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Souheil007/Rag_Full_Version) · 个人维护
 
 **生产级文档 RAG 引擎：AST 解析、混合检索与多层护栏**
 

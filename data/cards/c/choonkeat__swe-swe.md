@@ -1,6 +1,6 @@
 # choonkeat/swe-swe
 
-⭐ 10 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/choonkeat/swe-swe) · [官网](https://swe-swe.netlify.app/) · 个人维护
+⭐ 10 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/choonkeat/swe-swe) · [官网](https://swe-swe.netlify.app/) · 个人维护
 
 **给开发者的容器化 AI 编码代理运行环境，多会话并行**
 

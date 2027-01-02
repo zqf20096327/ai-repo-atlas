@@ -1,6 +1,6 @@
 # Avci-farai413/openrouter-sdk
 
-⭐ 578 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Avci-farai413/openrouter-sdk) · [官网](https://avci-farai413.github.io/openrouter-sdk/) · 个人维护
+⭐ 671 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Avci-farai413/openrouter-sdk) · [官网](https://avci-farai413.github.io/openrouter-sdk/) · 个人维护
 
 **面向集成工程师的 OpenRouter 类型化流式聊天客户端 SDK**
 

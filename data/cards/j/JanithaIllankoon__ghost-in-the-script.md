@@ -1,6 +1,6 @@
 # JanithaIllankoon/ghost-in-the-script
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JanithaIllankoon/ghost-in-the-script) · [官网](https://janithaillankoon.dev/ghost-in-the-script/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JanithaIllankoon/ghost-in-the-script) · [官网](https://janithaillankoon.dev/ghost-in-the-script/) · 个人维护
 
 **Windows 隐藏提词器：对录屏工具不可见，语音/手势控制**
 

@@ -1,6 +1,6 @@
 # bbalouki/bbstrader
 
-⭐ 17 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bbalouki/bbstrader) · [官网](https://github.com/bbalouki/bbstrader) · 个人维护
+⭐ 17 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bbalouki/bbstrader) · [官网](https://github.com/bbalouki/bbstrader) · 个人维护
 
 **量化交易者的 Python/C++ 混合回测与 MT5 交易工具包**
 

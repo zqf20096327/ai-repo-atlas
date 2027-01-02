@@ -1,6 +1,6 @@
 # wx-chevalier/AI-Notes
 
-⭐ 786 · Jupyter Notebook · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/wx-chevalier/AI-Notes) · [官网](https://ng-tech.icu/books/AI-Series) · 个人维护 · 中文 README
+⭐ 785 · Jupyter Notebook · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/wx-chevalier/AI-Notes) · [官网](https://ng-tech.icu/books/AI-Series) · 个人维护 · 中文 README
 
 **人工智能与深度学习中文系列学习笔记与教程仓库**
 

@@ -1,6 +1,6 @@
 # smkamranqadri/llamaport
 
-⭐ 10 · Rust · MIT · 推送 2026-10-15 · [GitHub](https://github.com/smkamranqadri/llamaport) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-10-15 · [GitHub](https://github.com/smkamranqadri/llamaport) · 个人维护
 
 **macOS 图形界面：运行与下载本地 GGUF 模型并管理 llama-server**
 

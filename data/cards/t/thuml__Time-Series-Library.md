@@ -1,6 +1,6 @@
 # thuml/Time-Series-Library
 
-⭐ 13,195 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/thuml/Time-Series-Library) · 组织维护 · 中文 README
+⭐ 13,194 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/thuml/Time-Series-Library) · 组织维护 · 中文 README
 
 **面向深度学习研究者的高级时间序列深度模型代码库**
 

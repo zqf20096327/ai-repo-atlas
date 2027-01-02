@@ -1,6 +1,6 @@
 # kyonjova/hyperflare-core-catalogue
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kyonjova/hyperflare-core-catalogue) · [官网](https://kyonjova.github.io/hyperflare-core-catalogue/) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kyonjova/hyperflare-core-catalogue) · [官网](https://kyonjova.github.io/hyperflare-core-catalogue/) · 个人维护
 
 **社区维护的 Hyperflare 编译核心目录，按 NVIDIA GPU 目标检索**
 

@@ -1,6 +1,6 @@
 # indicozy/opencode-basalt
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/indicozy/opencode-basalt) · [官网](https://opencode.ai) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/indicozy/opencode-basalt) · [官网](https://opencode.ai) · 个人维护
 
 **OpenCode 插件：自动发现本地 Basalt 服务器并注册其模型**
 

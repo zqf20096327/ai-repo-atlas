@@ -1,6 +1,6 @@
 # uhysejitareco/glm-5-3-api
 
-⭐ 50 · 推送 2026-12-26 · [GitHub](https://github.com/uhysejitareco/glm-5-3-api) · [官网](https://nano-gpt.com/r/jJTHbNpp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **通过 NanoGPT 调用 GLM 5.3 模型的 API 使用文档与多语言示例**
 

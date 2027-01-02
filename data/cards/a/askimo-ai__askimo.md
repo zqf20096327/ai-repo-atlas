@@ -1,6 +1,6 @@
 # askimo-ai/askimo
 
-⭐ 672 · Kotlin · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护 · 中文 README
+⭐ 673 · Kotlin · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/askimo-ai/askimo) · [官网](https://askimo.chat) · 组织维护 · 中文 README
 
 **本地优先的 AI 桌面应用：多模型聊天、RAG、Skills 与 Agent**
 

@@ -1,6 +1,6 @@
 # Fancazista/colab-run-llm
 
-⭐ 4 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Fancazista/colab-run-llm) · [官网](https://samuele.lol/writing/colab-run-llm/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Fancazista/colab-run-llm) · [官网](https://samuele.lol/writing/colab-run-llm/) · 个人维护
 
 **在免费 Colab GPU 上以一行命令跑 GGUF 大模型并对外提供 API**
 

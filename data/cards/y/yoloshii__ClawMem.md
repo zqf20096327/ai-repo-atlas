@@ -1,10 +1,10 @@
 # yoloshii/ClawMem
 
-⭐ 216 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yoloshii/ClawMem) · 个人维护
+⭐ 216 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yoloshii/ClawMem) · 个人维护
 
-**面向 AI agent 的本机记忆层：检索、hooks 与 MCP 服务一体的本地系统**
+**为 AI 编码代理提供设备端记忆层：检索、钩子与 MCP 服务**
 
-以本地 SQLite 存储为统一 vault 的记忆层，面向 Claude Code、OpenClaw、Hermes 等 agent 运行时。集成方式包括 Claude Code hooks、MCP server（兼容任意 MCP 客户端）、OpenClaw 原生插件与 Hermes MemoryProvider 插件，各路径写入同一 vault。检索为多信号混合架构：BM25、向量搜索、倒数排序融合、查询扩展与 cross-encoder 重排，另含复合评分（时间衰减、置信度、共激活强化）、意图分类与语义/时间/因果多图遍历。使用本地 GGUF 模型从会话记录抽取决策与偏好，无需 API key 与云服务。TypeScript/Bun 编写，MIT 许可，支持 npm 或源码安装，Windows 建议经 WSL2 运行。
+面向 Claude Code、OpenClaw、Hermes 等 AI 代理的本地记忆层：将 markdown 笔记与项目文档转为可检索的持久记忆，融合 BM25+向量+重排序的多信号混合检索、复合评分、意图分类与多图遍历，通过本地 GGUF 模型从会话记录中抽取决策/偏好等事实。所有路径写入同一本地 SQLite 库，经 hooks、MCP 服务器或插件接入，全程无需 API key 与云服务。TypeScript/Bun 实现，MIT 许可；Windows 原生支持不推荐，建议 WSL2。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四条集成路径（Claude Code hooks / MCP server / OpenClaw 插件 / Hermes 插件）共享同一本地 vault
-- 混合检索：BM25 + 向量 + 倒数排序融合 + 查询扩展 + cross-encoder 重排
-- 本地 GGUF 观察模型抽取决策/偏好/里程碑，无 API key、无云依赖
-- 提示注入防护、矛盾检测与跨实体合并保护等安全机制
+- 混合检索：BM25+向量搜索+倒数排名融合+查询扩展+交叉编码器重排序
+- 通过 hooks、MCP 服务器、OpenClaw/Hermes 插件多路径接入，共享同一本地 SQLite 库
+- 本地 GGUF 观察模型从会话转录中捕获决策/偏好/里程碑
+- 支持意图分类、因果图遍历与自演化记忆笔记
 
 ## 适用场景
 
-- 让编码 agent 在多个会话间保留决策与偏好记忆
-- 导入 Claude Code/ChatGPT/Slack 对话导出并提取结构化事实
-- 为 MCP 兼容客户端提供本地记忆检索工具
-- 跨运行时（Claude Code/OpenClaw/Hermes）共享同一项目的记忆
+- 让编码代理跨会话记住项目决策与偏好
+- 导入 Claude Code/ChatGPT/Slack 对话导出并抽取结构化事实
+- 为多个代理运行时共享同一份本地记忆库
+- 无需云服务的本地优先代理记忆方案
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7ff3801b5435` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b5625979a1dd` · [字段定义](../../DATASET.md)*

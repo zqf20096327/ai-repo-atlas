@@ -1,6 +1,6 @@
 # pixel-easel/ComfyUI-PixelEasel
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/pixel-easel/ComfyUI-PixelEasel) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/pixel-easel/ComfyUI-PixelEasel) · 个人维护
 
 **ComfyUI 节点：读取视频中人脸并改写表演生成 3D 头视频**
 

@@ -1,6 +1,6 @@
 # condrdev/condr
 
-⭐ 124 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 组织维护
+⭐ 138 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 组织维护
 
 **多编码 Agent 统一窗口工作台：断线可续接**
 

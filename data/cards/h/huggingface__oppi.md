@@ -1,6 +1,6 @@
 # huggingface/oppi
 
-⭐ 489 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
+⭐ 526 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
 
 **Pi 编码 agent 的优化变体，源自 Harness Leaderboard 结论的 Pi 插件**
 

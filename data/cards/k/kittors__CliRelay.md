@@ -1,6 +1,6 @@
 # kittors/CliRelay
 
-⭐ 1,089 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kittors/CliRelay) · [官网](https://kittors.github.io/CliRelay/) · 组织维护 · 中文 README
+⭐ 1,089 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kittors/CliRelay) · [官网](https://kittors.github.io/CliRelay/) · 组织维护 · 中文 README
 
 **自托管 AI 网关：统一管理编程 CLI 的账号、密钥与用量**
 

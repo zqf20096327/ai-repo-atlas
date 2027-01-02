@@ -1,6 +1,6 @@
 # filipi86/drogonsec
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 226 · Go · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/filipi86/drogonsec) · [官网](https://cross-intel.com/opensource/drogonsec) · 组织维护
 
 **面向开发者与 CI/CD 的开源安全扫描器，含 AI 修复建议**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

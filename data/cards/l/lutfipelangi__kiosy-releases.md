@@ -1,6 +1,6 @@
 # lutfipelangi/kiosy-releases
 
-⭐ 3 · 推送 2026-12-30 · [GitHub](https://github.com/lutfipelangi/kiosy-releases) · [官网](https://kiosy.my.id) · 个人维护 · 中文 README
+⭐ 3 · 推送 2027-01-01 · [GitHub](https://github.com/lutfipelangi/kiosy-releases) · [官网](https://kiosy.my.id) · 个人维护 · 中文 README
 
 **把多个 AI 助手/编码 Agent 协调进一个桌面工作区**
 

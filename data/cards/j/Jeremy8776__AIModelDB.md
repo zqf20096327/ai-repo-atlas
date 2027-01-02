@@ -1,6 +1,6 @@
 # Jeremy8776/AIModelDB
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Jeremy8776/AIModelDB) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Jeremy8776/AIModelDB) · 个人维护
 
 **AI 模型目录桌面应用：聚合多源模型元数据并校验**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

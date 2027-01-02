@@ -1,6 +1,6 @@
 # muammar-yacoob/GMail-Manager-MCP
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/muammar-yacoob/GMail-Manager-MCP) · [官网](https://www.npmjs.com/package/@spark-apps/gmail-manager-mcp) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/muammar-yacoob/GMail-Manager-MCP) · [官网](https://www.npmjs.com/package/@spark-apps/gmail-manager-mcp) · 个人维护
 
 **让 Claude 管理邮箱的 MCP 服务器：批量清理/归档/退订**
 

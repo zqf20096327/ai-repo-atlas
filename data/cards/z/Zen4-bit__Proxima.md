@@ -1,6 +1,6 @@
 # Zen4-bit/Proxima
 
-⭐ 1,237 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Zen4-bit/Proxima) · [官网](https://www.proximamcp.in/) · 个人维护
+⭐ 1,239 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Zen4-bit/Proxima) · [官网](https://www.proximamcp.in/) · 个人维护
 
 **把网页版 AI 会话接入编码工具的本地 MCP 网关**
 

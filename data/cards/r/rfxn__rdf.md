@@ -1,6 +1,6 @@
 # rfxn/rdf
 
-⭐ 21 · Shell · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rfxn/rdf) · [官网](https://rfxn.github.io/rdf/) · 个人维护
+⭐ 22 · Shell · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rfxn/rdf) · [官网](https://rfxn.github.io/rdf/) · 个人维护
 
 **为 AI 编码 agent 建立项目规范治理的框架**
 

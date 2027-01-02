@@ -1,6 +1,6 @@
 # google/xrblocks
 
-⭐ 557 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/google/xrblocks) · [官网](https://xrblocks.github.io) · 组织维护
+⭐ 557 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/google/xrblocks) · [官网](https://xrblocks.github.io) · 组织维护
 
 **面向开发者的 WebXR + AI 快速原型开发库**
 

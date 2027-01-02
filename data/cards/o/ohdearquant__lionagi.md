@@ -1,10 +1,10 @@
 # ohdearquant/lionagi
 
-⭐ 412 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
+⭐ 412 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
 
-**面向与语言模型协作程序的 Python 编排库**
+**Python LLM 编排库：管理会话、调用模型与工具**
 
-lionagi 提供 Branch 与 Session 两层结构：Branch 保存一段会话、向模型发问并执行模型请求的函数调用；Session 持有多个 Branch 并运行操作图。核心机制包括：以 pydantic 模型约束回答格式并对错误格式自动重问、函数/MCP/文件/Web 工具接入、按轮次/时间/成本的运行限制、可并行的 flow 图、以及保存在内存或 SQLite 的完整调用记录。支持 OpenAI 等多家服务商及自定义函数作为模型来源。2.0 版本开发中，当前默认安装 1.x。
+lionagi 是一个与语言模型协作的 Python 库。核心抽象为 Branch（单次对话：保存消息、请求模型、按模型请求调用函数）与 Session（管理多个 Branch 并在其上运行操作图）。提供 pydantic 对象形式的结构化回答、函数与 MCP 工具调用、按轮次/时间/成本限制的运行、并行无依赖操作的流程编排，以及内存或 SQLite 的调用记录。当前默认发布 1.x 版本，2.0 版本处于开发中、尚无正式发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ lionagi 提供 Branch 与 Session 两层结构：Branch 保存一段会话、向
 
 ## 能力要点
 
-- pydantic 模型约束回答格式，错误格式自动重问
-- 支持任意标注函数、MCP 服务器、文件与 Web 工具
-- branch.run 支持按轮次、时间或成本设定运行上限
-- 操作图 flow 支持无依赖操作并行执行，调用记录可存 SQLite
+- Branch/Session 双层抽象，支持在多会话上运行操作图
+- pydantic 对象作为回答格式，格式不符时自动重试请求
+- 支持函数、MCP 服务器工具及文件/网页工具的按名启用
+- 调用记录可存内存或 SQLite，运行受轮次/时间/成本限制
 
 ## 适用场景
 
-- 构建需要函数调用与结构化输出的 LLM 程序
-- 编排多分支会话并按操作图并行执行
-- 需要留存完整模型调用记录用于回溯的场景
+- 构建需要多轮对话与函数调用的 LLM 程序
+- 以操作图方式并行编排多个模型调用流程
+- 接入多家模型服务商并统一记录每次调用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ lionagi 提供 Branch 与 Session 两层结构：Branch 保存一段会话、向
 ## 证据(README 行号)
 
 > L8: lionagi is a Python library for programs that work with language models. A `Branch` is one conversation: it keeps
-> L48: - **Objects as answers.** Give a pydantic model and get one back. An answer in the wrong form is asked for again.
-> L55: - **Many models.** OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, Groq, NVIDIA NIM, Perplexity, Ollama, any serve
+> L10: Branches and runs a graph of operations over them.
+> L56: - **Many models.** OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, Groq, NVIDIA NIM, Perplexity, Ollama, any serve
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `70bf3c36f89e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `318cab8ea89c` · [字段定义](../../DATASET.md)*

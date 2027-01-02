@@ -1,6 +1,6 @@
 # feiflyfly/SmartAppDrawer
 
-⭐ 3 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/feiflyfly/SmartAppDrawer) · 个人维护 · 中文 README
+⭐ 3 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/feiflyfly/SmartAppDrawer) · 个人维护 · 中文 README
 
 **Android 应用分类抽屉：AI 加本地规则自动细分应用标签**
 

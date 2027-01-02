@@ -1,6 +1,6 @@
 # Mil0s7/koordo
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Mil0s7/koordo) · [官网](https://koordo.dev) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Mil0s7/koordo) · [官网](https://koordo.dev) · 个人维护
 
 **Windows 桌面应用：把多个 AI 编码代理组成协作团队并自动质检**
 

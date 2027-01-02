@@ -1,6 +1,6 @@
 # xuxiaojiu0701-collab/jlc-fab-verify
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xuxiaojiu0701-collab/jlc-fab-verify) · [官网](https://xuxiaojiu0701-collab.github.io/jlc-fab-verify/) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xuxiaojiu0701-collab/jlc-fab-verify) · [官网](https://xuxiaojiu0701-collab.github.io/jlc-fab-verify/) · 个人维护 · 中文 README
 
 **给嘉立创 EDA 用户的 PCB 交付验真插件，可被 AI 遥控**
 

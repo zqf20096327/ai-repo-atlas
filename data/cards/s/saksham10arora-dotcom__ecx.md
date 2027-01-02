@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/ecx
 
-⭐ 217 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
+⭐ 217 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
 
 **为 Claude Code/Codex 等编码 agent 提供共享记忆库与危险命令防护**
 

@@ -1,6 +1,6 @@
 # WebWalker3D/Emergent-Worlds
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/WebWalker3D/Emergent-Worlds) · [官网](https://civ.kairo.icu/) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/WebWalker3D/Emergent-Worlds) · [官网](https://civ.kairo.icu/) · 个人维护
 
 **观看 100 个 LLM 居民自主演化文明并记录每次决策**
 

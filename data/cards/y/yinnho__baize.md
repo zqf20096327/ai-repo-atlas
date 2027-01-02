@@ -1,6 +1,6 @@
 # yinnho/baize
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/yinnho/baize) · [官网](https://aginx.net) · 个人维护 · 中文 README
+⭐ 36 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/yinnho/baize) · [官网](https://aginx.net) · 个人维护 · 中文 README
 
 **把旧手机刷成 Agent 原生个人操作系统的纯 Rust 系统**
 

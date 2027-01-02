@@ -1,6 +1,6 @@
 # Patdolitse/piia-engram
 
-⭐ 161 · Python · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Patdolitse/piia-engram) · [官网](https://pypi.org/project/piia-engram/) · 个人维护 · 中文 README
+⭐ 161 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Patdolitse/piia-engram) · [官网](https://pypi.org/project/piia-engram/) · 个人维护 · 中文 README
 
 **本地优先的个人 AI 工作身份层，跨 MCP 编码工具携带记忆**
 

@@ -1,6 +1,6 @@
 # RMNO21/daily-tech-digest
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RMNO21/daily-tech-digest) · 个人维护
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/RMNO21/daily-tech-digest) · 个人维护
 
 **自动生成并发布每日科技与 AI 新闻摘要的 GitHub Actions 项目**
 

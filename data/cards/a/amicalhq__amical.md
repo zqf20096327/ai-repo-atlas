@@ -1,6 +1,6 @@
 # amicalhq/amical
 
-⭐ 1,766 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/amicalhq/amical) · [官网](https://amical.ai) · 组织维护
+⭐ 1,769 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/amicalhq/amical) · [官网](https://amical.ai) · 组织维护
 
 **macOS/Windows 免费开源语音输入应用，本地离线转写**
 

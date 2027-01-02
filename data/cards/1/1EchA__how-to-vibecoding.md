@@ -1,6 +1,6 @@
 # 1EchA/how-to-vibecoding
 
-⭐ 953 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/1EchA/how-to-vibecoding) · 个人维护 · 中文 README
+⭐ 952 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/1EchA/how-to-vibecoding) · 个人维护 · 中文 README
 
 **Vibecoding 中文教程集：从环境搭建到多智能体协作**
 

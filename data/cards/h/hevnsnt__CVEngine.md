@@ -1,6 +1,6 @@
 # hevnsnt/CVEngine
 
-⭐ 977 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hevnsnt/CVEngine) · [官网](https://cvengine.live) · 个人维护
+⭐ 985 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/hevnsnt/CVEngine) · [官网](https://cvengine.live) · 个人维护
 
 **自托管外部攻击面评估平台：持续发现资产并验证漏洞**
 

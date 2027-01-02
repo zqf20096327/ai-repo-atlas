@@ -1,6 +1,6 @@
 # stevezau/shortlist
 
-⭐ 129 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/stevezau/shortlist) · [官网](https://shortlistapp.dev/) · 个人维护
+⭐ 129 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/stevezau/shortlist) · [官网](https://shortlistapp.dev/) · 个人维护
 
 **Plex 服务器自托管个性化推荐行工具，每人生成专属片单**
 

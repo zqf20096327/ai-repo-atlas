@@ -1,6 +1,6 @@
 # mattoddie/unifi-mcp
 
-⭐ 11 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mattoddie/unifi-mcp) · [官网](https://mcp.mattoddie.dev/unifi/) · 个人维护
+⭐ 11 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mattoddie/unifi-mcp) · [官网](https://mcp.mattoddie.dev/unifi/) · 个人维护
 
 **MCP server：让 Claude 等 AI 助手监控管理 UniFi 网络**
 

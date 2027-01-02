@@ -1,6 +1,6 @@
 # sattyamjjain/agent-audit-kit
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sattyamjjain/agent-audit-kit) · [官网](https://auditkit.sattyamjjain.in) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sattyamjjain/agent-audit-kit) · [官网](https://auditkit.sattyamjjain.in) · 个人维护
 
 **给 AI agent/MCP 流水线做离线安全扫描的 CLI 工具**
 

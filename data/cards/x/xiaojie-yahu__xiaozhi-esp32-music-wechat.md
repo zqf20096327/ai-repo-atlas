@@ -1,6 +1,6 @@
 # xiaojie-yahu/xiaozhi-esp32-music-wechat
 
-⭐ 12 · C++ · MIT · 推送 2026-02-04 · [GitHub](https://github.com/xiaojie-yahu/xiaozhi-esp32-music-wechat) · 个人维护 · 中文 README
+⭐ 13 · C++ · MIT · 推送 2026-02-04 · [GitHub](https://github.com/xiaojie-yahu/xiaozhi-esp32-music-wechat) · 个人维护 · 中文 README
 
 **ESP32 小智 AI 语音机器人的音乐播放与微信留言固件**
 

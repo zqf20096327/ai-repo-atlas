@@ -1,6 +1,6 @@
 # yashmehla/crushml-rs
 
-⭐ 3 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yashmehla/crushml-rs) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yashmehla/crushml-rs) · 个人维护
 
 **给开发者的 Rust 无依赖 ML 模型量化与 safetensors 压缩工具**
 

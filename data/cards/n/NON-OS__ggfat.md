@@ -1,6 +1,6 @@
 # NON-OS/ggfat
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NON-OS/ggfat) · [官网](https://nonos.software) · 组织维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NON-OS/ggfat) · [官网](https://nonos.software) · 组织维护
 
 **在 Apple Silicon 上运行超内存 MoE 模型并带内核沙箱编码 agent 的本地 AI 工具**
 

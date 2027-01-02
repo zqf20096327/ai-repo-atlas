@@ -1,6 +1,6 @@
 # fadersketch/Promaid-mod
 
-⭐ 35 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/fadersketch/Promaid-mod) · 个人维护 · 中文 README
+⭐ 35 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fadersketch/Promaid-mod) · 个人维护 · 中文 README
 
 **TLM 车万女仆扩展模组：排班建造战斗，可选 AI 记忆对话**
 

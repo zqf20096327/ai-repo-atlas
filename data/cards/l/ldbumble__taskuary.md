@@ -1,6 +1,6 @@
 # ldbumble/taskuary
 
-⭐ 162 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
+⭐ 162 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
 
 **本地运行的 AI 工作收件箱：邮件聊天工单合并由 agent 起草、人工审批**
 

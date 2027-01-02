@@ -1,6 +1,6 @@
 # Tideseed/eptr2
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Tideseed/eptr2) · [官网](https://robokami.com) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Tideseed/eptr2) · [官网](https://robokami.com) · 组织维护
 
 **土耳其电力和天然气市场数据的 Python API 客户端**
 

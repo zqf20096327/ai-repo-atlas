@@ -1,6 +1,6 @@
 # Kaspler/wavescribe
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/Kaspler/wavescribe) · [官网](https://wavescribe.org) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Kaspler/wavescribe) · [官网](https://wavescribe.org) · 个人维护
 
 **在本地转录并翻译广播电台内容，供听障、跨语言与 OSINT 用户使用**
 

@@ -1,6 +1,6 @@
 # hoeci/sort-play
 
-⭐ 189 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hoeci/sort-play) · 个人维护
+⭐ 189 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hoeci/sort-play) · 个人维护
 
 **为 Spotify 桌面端提供排序、过滤与播放列表生成的 Spicetify 扩展**
 

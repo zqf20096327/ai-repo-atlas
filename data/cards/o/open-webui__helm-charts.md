@@ -1,6 +1,6 @@
 # open-webui/helm-charts
 
-⭐ 297 · Go Template · 推送 2026-12-31 · [GitHub](https://github.com/open-webui/helm-charts) · 组织维护
+⭐ 297 · Go Template · 推送 2027-01-01 · [GitHub](https://github.com/open-webui/helm-charts) · 组织维护
 
 **Open WebUI 的 Helm Chart，用于 Kubernetes 部署**
 

@@ -1,6 +1,6 @@
 # zhixiangli/gomoku-battle
 
-⭐ 22 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/zhixiangli/gomoku-battle) · 个人维护
+⭐ 22 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/zhixiangli/gomoku-battle) · 个人维护
 
 **跨语言五子棋 AI 对战平台：接入任意语言 bot 参赛**
 

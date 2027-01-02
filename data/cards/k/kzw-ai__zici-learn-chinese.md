@@ -1,6 +1,6 @@
 # kzw-ai/zici-learn-chinese
 
-⭐ 25 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kzw-ai/zici-learn-chinese) · [官网](https://learnchinese.kzwbelieve.top) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kzw-ai/zici-learn-chinese) · [官网](https://learnchinese.kzwbelieve.top) · 个人维护 · 中文 README
 
 **面向中文学习者的 HSK 1-4 自适应词汇学习网站**
 

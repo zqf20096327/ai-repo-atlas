@@ -1,6 +1,6 @@
 # PRoX2011/PRoX-AI
 
-⭐ 196 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/PRoX2011/PRoX-AI) · 个人维护
+⭐ 203 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/PRoX2011/PRoX-AI) · 个人维护
 
 **在单张消费级 GPU 上从零训练小型 LLM 的训练与推理代码库**
 

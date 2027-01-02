@@ -1,6 +1,6 @@
 # Koko-boya/Comfyui-GeminiWeb
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-03-18 · [GitHub](https://github.com/Koko-boya/Comfyui-GeminiWeb) · 个人维护
+⭐ 52 · Python · NOASSERTION · 推送 2026-03-18 · [GitHub](https://github.com/Koko-boya/Comfyui-GeminiWeb) · 个人维护
 
 **让 ComfyUI 经 Gemini 网页接口生成/编辑图像的节点**
 

@@ -1,6 +1,6 @@
 # Arienax/gxworks-agent
 
-⭐ 151 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Arienax/gxworks-agent) · [官网](https://github.com/Arienax/gxworks-agent) · 个人维护
+⭐ 154 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Arienax/gxworks-agent) · [官网](https://github.com/Arienax/gxworks-agent) · 个人维护
 
 **让 AI agent 解析、生成、编译与测试三菱 PLC 工程的 MCP 工具链**
 

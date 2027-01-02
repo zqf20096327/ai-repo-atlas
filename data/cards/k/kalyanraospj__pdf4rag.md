@@ -1,6 +1,6 @@
 # kalyanraospj/pdf4rag
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kalyanraospj/pdf4rag) · [官网](https://kalyanraospj.github.io/pdf4rag/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kalyanraospj/pdf4rag) · [官网](https://kalyanraospj.github.io/pdf4rag/) · 个人维护
 
 **给 RAG 开发者的确定性 PDF 解析/分块库**
 

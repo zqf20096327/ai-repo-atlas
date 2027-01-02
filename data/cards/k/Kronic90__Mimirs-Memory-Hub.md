@@ -1,6 +1,6 @@
 # Kronic90/Mimirs-Memory-Hub
 
-⭐ 41 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/Kronic90/Mimirs-Memory-Hub) · [官网](https://kronic90.github.io/Mimirs-Memory-Hub/) · 个人维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/Kronic90/Mimirs-Memory-Hub) · [官网](https://kronic90.github.io/Mimirs-Memory-Hub/) · 个人维护
 
 **本地运行的 AI 陪伴/角色应用，跨会话持久记忆**
 

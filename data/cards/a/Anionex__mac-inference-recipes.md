@@ -1,6 +1,6 @@
 # Anionex/mac-inference-recipes
 
-⭐ 55 · Metal · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Anionex/mac-inference-recipes) · 个人维护 · 中文 README
+⭐ 55 · Metal · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Anionex/mac-inference-recipes) · 个人维护 · 中文 README
 
 **Apple Silicon 上本地运行 LLM 的配方与实测数据集**
 

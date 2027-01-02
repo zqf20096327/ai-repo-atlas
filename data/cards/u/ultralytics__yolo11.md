@@ -1,6 +1,6 @@
 # ultralytics/yolo11
 
-⭐ 62 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolo11) · [官网](https://platform.ultralytics.com/ultralytics/yolo11) · 组织维护 · 中文 README
+⭐ 63 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolo11) · [官网](https://platform.ultralytics.com/ultralytics/yolo11) · 组织维护 · 中文 README
 
 **开发者用 YOLO11 快速上手页：六类视觉任务的发现与安装入口**
 

@@ -1,6 +1,6 @@
 # taylorwilsdon/google_workspace_mcp
 
-⭐ 3,715 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · [官网](https://workspacemcp.com) · 个人维护
+⭐ 3,716 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/taylorwilsdon/google_workspace_mcp) · [官网](https://workspacemcp.com) · 个人维护
 
 **连接 AI 客户端操控 Google Workspace 十二项服务的 MCP 服务器**
 

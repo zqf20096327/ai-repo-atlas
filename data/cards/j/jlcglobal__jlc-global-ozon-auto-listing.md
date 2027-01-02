@@ -1,6 +1,6 @@
 # jlcglobal/jlc-global-ozon-auto-listing
 
-⭐ 147 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jlcglobal/jlc-global-ozon-auto-listing) · [官网](https://jlcglobal.me) · 组织维护 · 中文 README
+⭐ 148 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/jlcglobal/jlc-global-ozon-auto-listing) · [官网](https://jlcglobal.me) · 组织维护 · 中文 README
 
 **俄区跨境卖家的 OZON/WB/Yandex 自动上架流水线与离线核价 MCP 工具集**
 

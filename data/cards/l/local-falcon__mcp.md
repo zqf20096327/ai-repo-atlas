@@ -1,6 +1,6 @@
 # local-falcon/mcp
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/local-falcon/mcp) · [官网](https://www.localfalcon.com/features/mcp) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/local-falcon/mcp) · [官网](https://www.localfalcon.com/features/mcp) · 组织维护
 
 **让 MCP 客户端访问 Local Falcon 本地 SEO 与 AI 可见性平台的连接器**
 

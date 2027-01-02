@@ -1,6 +1,6 @@
 # ahzhangjing-maker/echoshelf
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ahzhangjing-maker/echoshelf) · [官网](https://ahzhangjing-maker.github.io/echoshelf/home/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ahzhangjing-maker/echoshelf) · [官网](https://ahzhangjing-maker.github.io/echoshelf/home/) · 个人维护 · 中文 README
 
 **本地优先的有声书工作区：听书、TTS 制作与 AI 伴读**
 

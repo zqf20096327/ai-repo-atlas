@@ -1,10 +1,10 @@
 # AgriciDaniel/claude-blog
 
-⭐ 3,270 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AgriciDaniel/claude-blog) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 3,279 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AgriciDaniel/claude-blog) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
-**给博主和内容团队的 Claude Code 博客写作插件**
+**Claude Code 博客写作技能集：调研、写作、评审后交付**
 
-以 Claude Code 插件形式安装的博客写作工具：给出话题后，由 researcher/writer/seo/reviewer/translator 五个子代理完成来源检索（tier 1-3 带日期）、answer-first 写作、SEO 检查、百分制评分（低于 90 或 P0 问题阻断交付）与翻译本地化。提供 32 个技能、30 个 /blog 子命令，覆盖策略、选题簇、审计、事实核查、配图与音频生成（Gemini，需确认费用）、多语言 hreflang。输出 Markdown、HTML、PDF 及多宽度截图。依赖 Claude Code 与 Python 3.11.5+；无渲染器时 gate 3 阻断交付而非跳过。
+以 Claude Code 插件形式提供的博客写作技能集合，含 32 个 skills、5 个 agent、30 个 /blog 子命令。给定主题后经网页调研、分层来源标注、写作、SEO 检查、独立评审打分（低于 90 分或存在 P0 问题则阻断）及五道交付门控后输出 Markdown、HTML 与 PDF 成品。要求 Claude Code 与 Python 3.11.5+，可选渲染依赖通过 pip 安装。面向博主、内容/SEO 团队与多语言多客户的代理机构。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 独立 reviewer 代理按 100 分制评分并阻断不达标稿件
-- /blog factcheck 逐条抓取引用页核实声明
-- 五个代理均不直接写文件，由主会话验证路径后保存
-- 自动检测 Next.js/Astro/Hugo/Jekyll 等 11 种平台并适配 frontmatter 与 schema
+- 32 个 skills、5 个 agent、30 个 /blog 命令覆盖策略、写作、质检、多语言与媒体
+- blog-reviewer 独立打分（满分 100），低于 90 或 P0 问题即阻断交付
+- /blog factcheck 逐条抓取引用页面核验声明来源
+- 自动检测 Next.js/Astro/Hugo/WordPress 等 11 种平台并匹配 frontmatter 与 schema
 
 ## 适用场景
 
-- 一句话生成经过来源核查和评分的博客文章
-- 内容团队用统一评分与五道交付关卡把控稿件质量
-- 多语言市场一次性写作、翻译并加 hreflang 标签
-- 审计已有博客的关键词自相竞争与流量衰减
+- 一句话生成经过来源核验与评审的博客文章
+- 为多个客户、多种语言统一管理和交付内容
+- 对已有文章做 SEO 打分与事实核查
+- 规划选题簇与编辑日历并做内容衰减分析
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L24: **Claude Blog is a free blog writing skill for Claude Code.** Give it a topic and it researches current sources, wr
-> L34: Claude Blog is built from 32 skills and 5 specialist agents, with 30 `/blog` commands for everything around the pos
+> L30: **Claude Blog is a free blog writing skill for Claude Code.** Give it a topic and it researches current sources, wr
+> L40: Claude Blog is built from 32 skills and 5 specialist agents, with 30 `/blog` commands for everything around the pos
+> L186: **Who it is for:**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `19ffeea6f489` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `4f9255618be4` · [字段定义](../../DATASET.md)*

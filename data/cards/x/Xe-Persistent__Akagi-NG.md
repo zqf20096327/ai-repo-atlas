@@ -1,6 +1,6 @@
 # Xe-Persistent/Akagi-NG
 
-⭐ 90 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Xe-Persistent/Akagi-NG) · 个人维护
+⭐ 90 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Xe-Persistent/Akagi-NG) · 个人维护
 
 **日本麻将在线对局的实时 AI 局势分析与出牌建议助手**
 

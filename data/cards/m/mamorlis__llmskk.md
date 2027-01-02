@@ -1,6 +1,6 @@
 # mamorlis/llmskk
 
-⭐ 3 · Swift · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mamorlis/llmskk) · 个人维护
+⭐ 3 · Swift · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/mamorlis/llmskk) · 个人维护
 
 **macOS 用的 SKK 日语输入法，LLM 按上下文重排候选**
 

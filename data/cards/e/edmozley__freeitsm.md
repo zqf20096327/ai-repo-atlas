@@ -1,6 +1,6 @@
 # edmozley/freeitsm
 
-⭐ 157 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/edmozley/freeitsm) · [官网](https://freeitsm.co.uk) · 个人维护
+⭐ 158 · PHP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/edmozley/freeitsm) · [官网](https://freeitsm.co.uk) · 个人维护
 
 **给 IT 团队的自托管免费 ITSM 平台，内置 AI 功能**
 

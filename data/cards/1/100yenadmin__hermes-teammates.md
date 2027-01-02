@@ -1,6 +1,6 @@
 # 100yenadmin/hermes-teammates
 
-⭐ 219 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/100yenadmin/hermes-teammates) · 个人维护
+⭐ 219 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/100yenadmin/hermes-teammates) · 个人维护
 
 **为 Hermes agent 提供固定命名队友、上下文延续与 Kanban 审核泳道的插件**
 

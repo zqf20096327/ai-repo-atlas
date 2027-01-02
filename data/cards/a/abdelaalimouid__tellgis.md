@@ -1,6 +1,6 @@
 # abdelaalimouid/tellgis
 
-⭐ 77 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/abdelaalimouid/tellgis) · [官网](https://abdelaalimouid.github.io/tellgis/) · 个人维护 · 中文 README
+⭐ 77 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/abdelaalimouid/tellgis) · [官网](https://abdelaalimouid.github.io/tellgis/) · 个人维护 · 中文 README
 
 **让 AI agent 执行 QGIS 制图工作并检查常见隐性错误的技能**
 

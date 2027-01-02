@@ -1,10 +1,10 @@
 # guoqingbao/xinfer
 
-⭐ 367 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/guoqingbao/xinfer) · [官网](http://guoqingbao.github.io/xinfer/) · 个人维护 · 中文 README
+⭐ 367 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/guoqingbao/xinfer) · [官网](http://guoqingbao.github.io/xinfer/) · 个人维护 · 中文 README
 
-**纯 Rust 的 LLM 推理引擎：无需 PyTorch/Python 运行模型**
+**纯 Rust 的本地 LLM 推理运行时：加载开源模型并输出推理结果**
 
-以 Rust 实现的 LLM 推理运行时，提供 OpenAI/Anthropic 兼容 API、聊天界面、编码 agent 工作区、MCP 工具调用、结构化输出与嵌入端点。支持 Llama、Qwen、DeepSeek、GLM、Mistral、Gemma、Phi 等模型系列，读取 Safetensors/GGUF/ISQ 格式，提供 KV 缓存压缩、推测解码、MoE 专家卸载、LoRA 按请求切换与多机张量并行。面向需要本地/自托管 LLM 推理服务的开发者。Linux/macOS 提供安装脚本、npm 与 Python 包，Windows 提供安装脚本；CUDA（Linux/Windows）与 Metal（macOS）后端。
+xInfer 是纯 Rust 编写的 LLM 推理引擎与服务器，无 Python/PyTorch 依赖，支持 CUDA（Linux/Windows）与 Metal（macOS）后端。提供 OpenAI/Anthropic 兼容 API、Chat UI、Agent UI 编码工作区、MCP 工具调用、结构化输出与嵌入端点。支持 Safetensors/GGUF/ISQ 格式的多种开源模型（Qwen、LLaMa、DeepSeek、GLM、Gemma 等），提供 KV cache 2-4 bit 压缩、MoE 专家卸载、投机解码与多 GPU 张量并行。安装途径包括安装脚本、npm 包与 macOS 桌面应用。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 后端，无 PyTorch 与 Python 运行时依赖，核心调度/注意力逻辑小于 5000 行
-- KV 缓存压缩（2–4 bit TurboQuant）与推测解码（draft model + 多 token 预测）
-- OpenAI/Anthropic 兼容 API，附带聊天界面与编码 agent 工作区
-- 支持多 GPU 张量并行与基于 TCP NCCL 的多节点并行，MoE 专家权重可卸载到主机内存
+- 纯 Rust 后端，零 Python 依赖，核心调度与注意力逻辑少于 5000 行
+- 支持 CUDA/Metal 双后端，同一二进制与 API，多 GPU 张量并行
+- TurboQuant KV cache 压缩（2-4 bit）与 MoE 专家卸载到主机内存
+- 内置 Chat UI、Agent UI 与 MCP 工具调用，提供 OpenAI/Anthropic 兼容 API
 
 ## 适用场景
 
-- 在自有 GPU 服务器上部署 OpenAI 兼容的本地推理 API
-- 用内置聊天界面与 agent 工作区进行编码辅助
-- 在显存有限的消费级 GPU 上以低比特 KV 缓存运行大上下文 MoE 模型
+- 在本地 GPU 或 Apple Silicon 上运行开源大模型推理服务
+- 为编码 agent 搭配本地推理 API 与代码工作区
+- 在有限显存的单卡上运行大参数 MoE 模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L2:  Blazing-fast LLM inference in pure Rust. No PyTorch. No Python runtime. Just fast, portable, production-ready infer
 > L13: |**🏭**|Production-ready|OpenAI/Anthropic-compatible APIs, coding agent, chat and server monitoring, MCP tool callin
+> L152: ## 🧠 Supported Models
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2f7e4a39c78d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `9c0d99eb6ddf` · [字段定义](../../DATASET.md)*

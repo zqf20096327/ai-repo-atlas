@@ -1,6 +1,6 @@
 # newt239/ginga-ui
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/newt239/ginga-ui) · [官网](https://ginga-ui.vercel.app) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/newt239/ginga-ui) · [官网](https://ginga-ui.vercel.app) · 个人维护
 
 **React UI 组件库：用 LLM 按内容或提示生成主题样式**
 

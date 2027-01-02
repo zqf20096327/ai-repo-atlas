@@ -1,6 +1,6 @@
 # brokspace/brok
 
-⭐ 15 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/brokspace/brok) · [官网](https://brokspace.org) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/brokspace/brok) · [官网](https://brokspace.org) · 组织维护
 
 **本地优先的开发工作区搜索与编码 agent 工具集**
 

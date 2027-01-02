@@ -1,6 +1,6 @@
 # EndemicMedia/claudecoder
 
-⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/EndemicMedia/claudecoder) · [官网](https://endemicmedia.github.io/claudecoder/) · 组织维护
+⭐ 24 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/EndemicMedia/claudecoder) · [官网](https://endemicmedia.github.io/claudecoder/) · 组织维护
 
 **用 Claude/OpenRouter 模型自动处理 GitHub PR 并生成代码修改**
 

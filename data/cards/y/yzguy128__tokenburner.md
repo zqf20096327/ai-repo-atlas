@@ -1,6 +1,6 @@
 # yzguy128/tokenburner
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yzguy128/tokenburner) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yzguy128/tokenburner) · 个人维护
 
 **Linux 本地 LLM 引擎统一管理窗口：启停切换与版本跟进**
 

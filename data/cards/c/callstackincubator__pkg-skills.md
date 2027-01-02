@@ -1,6 +1,6 @@
 # callstackincubator/pkg-skills
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/callstackincubator/pkg-skills) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/callstackincubator/pkg-skills) · 组织维护
 
 **按项目依赖推荐并管理 React Native agent 技能的 CLI**
 

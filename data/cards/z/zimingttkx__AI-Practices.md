@@ -1,6 +1,6 @@
 # zimingttkx/AI-Practices
 
-⭐ 458 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zimingttkx/AI-Practices) · [官网](https://zimingttkx.github.io/AI-Practices/) · 个人维护 · 中文 README
+⭐ 458 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zimingttkx/AI-Practices) · [官网](https://zimingttkx.github.io/AI-Practices/) · 个人维护 · 中文 README
 
 **机器学习与深度学习系统化实战教程库（14 模块）**
 

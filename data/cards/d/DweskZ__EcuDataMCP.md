@@ -1,6 +1,6 @@
 # DweskZ/EcuDataMCP
 
-⭐ 16 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DweskZ/EcuDataMCP) · 个人维护
+⭐ 16 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/DweskZ/EcuDataMCP) · 个人维护
 
 **将厄瓜多尔开放政府数据接入 AI 助手的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # yehuoshun/yuque-ai-mcp
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yehuoshun/yuque-ai-mcp) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yehuoshun/yuque-ai-mcp) · 个人维护 · 中文 README
 
 **面向 AI 客户端的语雀 MCP Server，65 个工具覆盖全功能**
 

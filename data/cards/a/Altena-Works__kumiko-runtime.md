@@ -1,6 +1,6 @@
 # Altena-Works/kumiko-runtime
 
-⭐ 5 · Cuda · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Altena-Works/kumiko-runtime) · 个人维护
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Altena-Works/kumiko-runtime) · 个人维护
 
 **单 GPU 运行 PCLQ 量化 LLM 检查点的推理运行时**
 

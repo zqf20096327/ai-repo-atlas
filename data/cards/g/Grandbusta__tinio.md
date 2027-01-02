@@ -1,6 +1,6 @@
 # Grandbusta/tinio
 
-⭐ 11 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Grandbusta/tinio) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Grandbusta/tinio) · 个人维护
 
 **给个人用户的 Telegram 常驻人格 agent：自主规划日常并做事**
 

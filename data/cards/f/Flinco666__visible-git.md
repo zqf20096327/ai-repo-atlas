@@ -1,6 +1,6 @@
 # Flinco666/visible-git
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Flinco666/visible-git) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Flinco666/visible-git) · 个人维护 · 中文 README
 
 **DSH 插件：把自然语言需求拆成 Git 分支路线图并行开发**
 

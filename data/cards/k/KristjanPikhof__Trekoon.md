@@ -1,6 +1,6 @@
 # KristjanPikhof/Trekoon
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KristjanPikhof/Trekoon) · [官网](https://www.npmjs.com/package/trekoon) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/KristjanPikhof/Trekoon) · [官网](https://www.npmjs.com/package/trekoon) · 个人维护
 
 **AI agent 与人共享任务图的执行工作流 CLI 任务管理器**
 

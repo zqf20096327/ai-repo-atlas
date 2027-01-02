@@ -1,10 +1,10 @@
 # tongchen126/LiteNPU
 
-⭐ 180 · Python · BSD-2-Clause · 推送 2026-12-31 · [GitHub](https://github.com/tongchen126/LiteNPU) · 个人维护
+⭐ 180 · Python · BSD-2-Clause · 推送 2027-01-01 · [GitHub](https://github.com/tongchen126/LiteNPU) · 个人维护
 
-**开源端到端 NPU 设计：量化模型编译部署到 FPGA 加速器**
+**给开发者在 FPGA 上部署量化神经网络的开源 NPU 设计**
 
-基于 LiteX 构建的可配置神经网络加速器与部署栈，由 Migen/LiteX tile 引擎、ONNX 编译器和 C99 运行时组成；一次综合 FPGA 比特流后，可通过编译加载 .pkg.bin 模型包切换不同量化模型（INT8/UINT8/W4A8）。提供裸机 FPGA、RISC-V Linux、PCIe 主机、Zynq 等部署方式，无板卡时可用 Python 模拟器与 mock 后端做位精确验证。面向 FPGA/嵌入式推理开发与研究者。
+基于 LiteX 的可配置神经网络加速器与部署栈：固定 tile 引擎（SIMD MAC 阵列、CommandRing、2D TensorDMA）配合 ONNX 编译器与 C99 运行时，支持一次综合比特流后通过编译加载 .pkg.bin 包切换不同量化模型（INT8/UINT8/W4A8）。提供裸机 FPGA SoC、RISC-V Linux、PCIe 主机、Zynq AXI IP 四种部署方式，并含无板模拟与 bit-exact 验证路径。安装需 Python 3.10+、RISC-V GCC、dtc 及厂商 FPGA 工具链（如 Vivado），BSD 2-Clause 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一次综合比特流，秒级换载量化模型包（v6 .pkg.bin）
-- 静态量化 ONNX 编译支持 INT8/UINT8（QDQ/QLinear）与 W4A8
-- GoldenTileEmulator、mock://、RTL 仿真与硬件结果位精确一致
-- 提供 AGENTS.md 使项目可被 AI agent 操作
+- 量化 ONNX 到 FPGA 硅片的端到端栈，模型包切换无需重新综合
+- 可选拟合特性块（POINTWISE/SPATIAL2D/TRANSFORMER/LOWBIT）与 CPU 回退
+- Python 模拟器、主机 C 运行时、RTL 仿真与硬件间 bit-exact 一致
+- 无板 host-only 路径可在无 FPGA 硬件下编译验证模型包
 
 ## 适用场景
 
-- 在 FPGA 上部署量化神经网络的端到端推理
-- 无板卡时先在模拟器/mock 后端验证模型包
-- 通过 add_litenpu 将 NPU 集成到自定义 LiteX SoC
+- 在 FPGA 上部署量化 ONNX 模型做推理加速
+- 为 SoC 集成一个可复用的 NPU 加速器 IP
+- 没有 FPGA 板卡时先做编译、模拟与验证
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L15: LiteNPU is a configurable neural-network accelerator and deployment stack built on LiteX. It pairs a reusable Migen
-> L29: - **Integer-only quantized dataflow:** Statically quantized ONNX graphs — `INT8`/`UINT8` (QDQ / QLinear) and `W4A8`
-> L59: LiteNPU requires Python 3.10+, standard build tools, RISC-V GCC (for BIOS/firmware), and `dtc` (for Linux device tr
+> L25: LiteNPU provides the full stack from quantized ONNX to FPGA silicon:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2df80012bc14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `04aca6b1b774` · [字段定义](../../DATASET.md)*

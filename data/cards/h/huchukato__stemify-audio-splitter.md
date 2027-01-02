@@ -1,6 +1,6 @@
 # huchukato/stemify-audio-splitter
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/huchukato/stemify-audio-splitter) · [官网](https://huchukato.dev/) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/huchukato/stemify-audio-splitter) · [官网](https://huchukato.dev/) · 个人维护
 
 **用 Demucs v4 将歌曲拆分成人声/鼓/贝斯等音轨**
 

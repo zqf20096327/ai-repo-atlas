@@ -1,6 +1,6 @@
 # JosssphZhou/poki
 
-⭐ 2,979 · Swift · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护
+⭐ 2,986 · Swift · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护
 
 **让 iPhone 替你操作手机的 iOS GUI Agent 应用**
 

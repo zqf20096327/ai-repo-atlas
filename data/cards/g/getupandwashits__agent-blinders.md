@@ -1,6 +1,6 @@
 # getupandwashits/agent-blinders
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/getupandwashits/agent-blinders) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给多智能体编码工作流提供上下文隔离与冷审计的工程化 harness**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

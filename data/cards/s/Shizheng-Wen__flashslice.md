@@ -1,6 +1,6 @@
 # Shizheng-Wen/flashslice
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Shizheng-Wen/flashslice) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Shizheng-Wen/flashslice) · 个人维护 · 中文 README
 
 **为 Transolver 物理注意力提供融合 Triton 核的 PDE 求解加速库**
 

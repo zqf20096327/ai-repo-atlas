@@ -1,6 +1,6 @@
 # samber/the-great-gpt-firewall
 
-⭐ 102 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/samber/the-great-gpt-firewall) · 个人维护
+⭐ 102 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/samber/the-great-gpt-firewall) · 个人维护
 
 **汇总用 robots.txt 屏蔽 AI 爬虫的网站清单，按月更新**
 

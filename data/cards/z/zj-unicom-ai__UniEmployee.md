@@ -1,16 +1,16 @@
 # zj-unicom-ai/UniEmployee
 
-⭐ 1,041 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zj-unicom-ai/UniEmployee) · 组织维护 · 中文 README
+⭐ 1,042 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zj-unicom-ai/UniEmployee) · 组织维护 · 中文 README
 
-**企业用大模型构建与运行可审批、可观测的数字员工平台**
+**企业构建、运行与发布数字员工的平台**
 
-面向企业的数字员工构建与运行平台，通过 Employee → Workflow/SOP → Skill → Connector → Tool 五层能力模型，将大模型编排为可承担客服、销售、数据分析、HR 等岗位的数字员工。关键机制包括 SKILL.md 技能规程播种、StateGraph 状态机固化流程、HITL 人工审批、跨会话长期记忆、超长对话自动压缩与全链路 Trace。后端 FastAPI + PostgreSQL，前端 Vue，另提供桌面工作区与 10 种 IM 渠道接入。
+UniEmployee 是面向企业的数字员工构建、运行与发布平台：管理员在页面化界面配置人设、模型、技能（SKILL.md 规程）、知识库、SOP 状态机与 MCP 连接器，编译为可运行 agent。成员经 Web 工作台、飞书/钉钉等 IM 或第三方 MCP 客户端调用已发布员工；含 HITL 审批、SQL 只读校验、工具白名单、长期记忆落盘与全链路 Trace。运行需 Python 3.12+ 与 PostgreSQL，无 GPU 要求。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 五层能力模型：员工配置编译为可运行 agent（create_deep_agent）
-- HITL 审批、SQL AST 只读校验、工具白名单等多层护栏
-- 跨会话长期记忆按 (user_id, employee_id) 落盘隔离
-- 10 种 IM 原生接入与 MCP 连接器/入站网关
+- 技能以 SKILL.md 规程播种，关键流程可用 StateGraph 状态机固化并含人工审批节点
+- /mcp/agent 入站网关：Claude Code、Cursor 等第三方客户端按发布范围调用数字员工
+- 按 (user_id, employee_id) 隔离的跨会话长期记忆与超长对话自动压缩
+- 内置 8 个示例员工（售前客服、数据分析、算网运营、保险分析等）
 
 ## 适用场景
 
-- 把售前客服、HR、经营分析等岗位流程固化为可审批的数字员工
-- 为企业知识库搭建带来源溯源与本体管理的检索体系
-- 通过飞书/钉钉/企微等 IM 渠道部署员工机器人
-- 开放 MCP 网关让 Claude Code、Cursor 调用企业数字员工
+- 为客服、HR、经营分析等岗位配置可分配给成员的数字员工
+- 在 IM 或第三方 MCP 客户端按个人账号权限查询工单与业务数据
+- 高风险动作需人工审批后才继续执行的企业流程
+- 带来源溯源与审计要求的知识问答与分析报告
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `RAG` `工作流自动化` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `工作流自动化` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: UniEmployee 是一套面向企业的**数字员工构建与运行平台**：把专业员工的工作经验、业务流程和判断标准，固化为可随时上岗、可配置、可审批、可观测的 AI 数字员工。通过 **Employee → Workflow/SOP
-> L160: 编译期 `compiler.compile_agent()` 读取 catalog 中的员工配置，按需装配工具与连接器、拼接 system_prompt，最终经 `create_deep_agent()` 生成可运行 agent
-> L24: - 🔐 **HITL + 多层安全护栏**：高风险动作触发流程中途中断，等待人工批准后自动继续；敏感词、工具白名单、内置文件/命令工具裁剪、SQL 只读校验和审计日志共同限制越权执行。
+> L12: UniEmployee 是面向企业的**数字员工构建、运行与发布平台**。团队在管理界面为员工配置模型、岗位职责、知识库、技能、SOP 和业务连接器。成员可以在 Web 工作台和已接入的 IM 渠道使用员工，也可以从 Codex 
+> L41: - 🔌 **连接器与工具生态**：通过 MCP 标准接入 CRM、新闻、Playwright 浏览器自动化和远程 OAuth 服务；另提供独立的 `/mcp/agent` 入站网关，第三方客户端（Claude Code、Curso
+> L182: 编译期 `compiler.compile_agent()` 读取 catalog 中的员工配置，按需装配工具与连接器、拼接 system_prompt，最终经 `create_deep_agent()` 生成可运行 agent
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `190daa6b962b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7216dbf5a6c1` · [字段定义](../../DATASET.md)*

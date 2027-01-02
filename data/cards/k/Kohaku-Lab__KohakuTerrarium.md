@@ -1,6 +1,6 @@
 # Kohaku-Lab/KohakuTerrarium
 
-⭐ 600 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
+⭐ 604 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
 
 **让 AI agent 团队独立运行的框架：生物、生态箱与宿主机**
 

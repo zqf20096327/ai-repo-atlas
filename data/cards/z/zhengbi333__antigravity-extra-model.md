@@ -1,6 +1,6 @@
 # zhengbi333/antigravity-extra-model
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zhengbi333/antigravity-extra-model) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zhengbi333/antigravity-extra-model) · 个人维护 · 中文 README
 
 **为 Google Antigravity 接入自有 OpenAI/Claude/DeepSeek/Ollama API 的插件**
 

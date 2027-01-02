@@ -1,6 +1,6 @@
 # xcisxc29/dsh-qq-plugin
 
-⭐ 48 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xcisxc29/dsh-qq-plugin) · 个人维护 · 中文 README
+⭐ 47 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xcisxc29/dsh-qq-plugin) · 个人维护 · 中文 README
 
 **通过 QQ 在手机上远程操控本机 DSH agent 的插件**
 

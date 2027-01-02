@@ -1,10 +1,10 @@
 # irsdl/webhacklist
 
-⭐ 933 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/irsdl/webhacklist) · [官网](https://webhacklist.com/) · 个人维护
+⭐ 935 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/irsdl/webhacklist) · [官网](https://webhacklist.com/) · 组织维护
 
-**为安全研究者保存 2006 年以来 Web 黑客十大技术研究档案**
+**2006 年以来 Web 黑客技术研究独立存档（Top 10 提名与获奖）**
 
-独立维护的 Web 黑客研究存档：完整收录 2006 年以来官方 Top 10 Web Hacking Techniques 的全部提名与获奖条目（1,136 条原始记录），并补充 647 条官方轮次之外的研究，共 19 个年度合集、1,783 条记录。每年一个 Markdown 文件按获奖排序组织，另以可复现工具生成 PDF 快照、保留原文链接与英文翻译，通过 Wayback Machine 恢复失效页面。AI 辅助收集的临时条目单独存放、不参与排名；网站 webhacklist.com 在线提供按年浏览与检索。
+独立维护的 Web 黑客研究存档：完整收录 2006 年以来 PortSwigger 主办的 Top 10 Web Hacking Techniques 官方提名与获奖名单，每年一个 Markdown 文件，共 19 个已定稿年度合集、1,783 条记录，另含官方轮次之外补充发现的研究（647 条，单独标注不参与排名）。通过 PDF 快照与 Wayback Machine 恢复已失效的公告页与原文，提供可复现的 PDF 捕获工具。官方轮次结束后继续通过社区建议与 AI 辅助检索补充收录，AI 收集的条目保持独立、不排名、明确标注。面向 Web 安全研究者，可克隆仓库离线检索或通过网站在线浏览。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 19 个年度合集共 1,783 条记录，覆盖 2006–2025 全部官方提名与获奖
-- PDF 快照由 headless Chrome 工具生成并记录来源、HTTP 状态等出处信息
-- AI 辅助收集的条目单独标注、不排名、不混入官方名单
-- git clone 后可离线检索全部 Markdown 与 PDF 存档
+- 收录 2006–2025 全部官方 Top 10 提名与获奖记录（1,136 条原始记录）
+- PDF 快照存档带可复现捕获工具（tools/capture_pdf.py）与来源记录
+- 英文翻译与原文并列，失效文章经 Wayback Machine 恢复并保留溯源
+- AI 收集的候选研究（如 2026 年 496 条）独立存放、不排名、明确标注
 
 ## 适用场景
 
-- 按年份浏览历年 Top 10 Web 黑客技术的获奖与提名研究
-- 查阅已下线或失效的研究文章的存档副本与英文翻译
-- 检索某项技术（如 SSRF、请求走私）的历史研究脉络
-- 在本地离线检索安全研究资料
+- 按年份查阅历年 Web 黑客技术的官方 Top 10 与全部提名
+- 离线检索已失效的原始研究文章与公告页存档
+- 寻找某年度官方名单之外被遗漏的 Web 安全研究
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: **WebHackList — Web hacking research lists and archive. An independent archive of web hacking research — all offici
+> L40: WebHackList's role is **preservation, accessibility and discovery**, alongside
 > L55: - **One Markdown file per annual collection**, including the combined **2016/17**
-> L172: A further **477** AI-collected leads for 2026 sit in `2026-ai.md`, unranked,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ad6b68c00aab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9f3ff6be5e01` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # EndoTheDev/OMeter
 
-⭐ 25 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/EndoTheDev/OMeter) · 个人维护
+⭐ 25 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/EndoTheDev/OMeter) · 个人维护
 
 **Ollama 模型性能基准测试 CLI：跨本地与云端测 TTFT/TPS**
 

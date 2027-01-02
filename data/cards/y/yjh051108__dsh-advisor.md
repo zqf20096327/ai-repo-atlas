@@ -1,6 +1,6 @@
 # yjh051108/dsh-advisor
 
-⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/yjh051108/dsh-advisor) · [官网](https://github.com/yjh051108/dsh-advisor#readme) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/yjh051108/dsh-advisor) · [官网](https://github.com/yjh051108/dsh-advisor#readme) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 加第二模型审阅的顾问插件**
 

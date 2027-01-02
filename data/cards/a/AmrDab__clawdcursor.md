@@ -1,6 +1,6 @@
 # AmrDab/clawdcursor
 
-⭐ 415 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AmrDab/clawdcursor) · [官网](https://clawdcursor.com) · 个人维护
+⭐ 415 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AmrDab/clawdcursor) · [官网](https://clawdcursor.com) · 个人维护
 
 **本地 MCP 服务器：让 AI 代理安全操控桌面 GUI**
 

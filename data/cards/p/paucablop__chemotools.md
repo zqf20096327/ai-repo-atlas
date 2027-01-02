@@ -1,6 +1,6 @@
 # paucablop/chemotools
 
-⭐ 88 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/paucablop/chemotools) · [官网](https://chemotools.org/) · 个人维护
+⭐ 89 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/paucablop/chemotools) · [官网](https://chemotools.org/) · 个人维护
 
 **scikit-learn 生态的光谱化学计量学预处理库**
 

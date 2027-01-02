@@ -1,6 +1,6 @@
 # saikiran-rs/tridem
 
-⭐ 4 · Cuda · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saikiran-rs/tridem) · 个人维护
+⭐ 8 · Cuda · MIT · 推送 2027-01-01 · [GitHub](https://github.com/saikiran-rs/tridem) · 个人维护
 
 **在多张平价 NVIDIA 游戏卡上运行 Mistral 95B 的推理引擎**
 

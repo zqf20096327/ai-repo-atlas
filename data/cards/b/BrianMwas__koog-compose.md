@@ -1,6 +1,6 @@
 # BrianMwas/koog-compose
 
-⭐ 16 · Kotlin · 推送 2026-12-26 · [GitHub](https://github.com/BrianMwas/koog-compose) · 个人维护
+⭐ 16 · Kotlin · 推送 2027-01-01 · [GitHub](https://github.com/BrianMwas/koog-compose) · 个人维护
 
 **Kotlin Multiplatform 库：在 Compose 中构建端上 AI agent**
 

@@ -1,6 +1,6 @@
 # asf0/libstrix
 
-⭐ 31 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/asf0/libstrix) · [官网](https://asf0.dev/libstrix/) · 个人维护
+⭐ 32 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/asf0/libstrix) · [官网](https://asf0.dev/libstrix/) · 个人维护
 
 **让 vLLM 在 AMD Strix Halo APU 上本地跑 LLM 的加速插件与配方集**
 

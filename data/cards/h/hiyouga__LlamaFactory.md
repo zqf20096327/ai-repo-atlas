@@ -1,6 +1,6 @@
 # hiyouga/LlamaFactory
 
-⭐ 76,760 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hiyouga/LlamaFactory) · [官网](https://llamafactory.readthedocs.io) · 组织维护 · 中文 README
+⭐ 76,771 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hiyouga/LlamaFactory) · [官网](https://llamafactory.readthedocs.io) · 组织维护 · 中文 README
 
 **微调 100+ 大模型与多模态模型的低代码训练框架**
 

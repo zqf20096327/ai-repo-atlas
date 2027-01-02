@@ -1,6 +1,6 @@
 # elboletaire/family-tree-kit
 
-⭐ 10 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/elboletaire/family-tree-kit) · [官网](https://elboletaire.github.io/family-tree-kit/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/elboletaire/family-tree-kit) · [官网](https://elboletaire.github.io/family-tree-kit/) · 个人维护
 
 **用 AI coding agent 搭建家谱：每人一条笔记，事实皆有出处**
 

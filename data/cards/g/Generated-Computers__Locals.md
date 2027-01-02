@@ -1,6 +1,6 @@
 # Generated-Computers/Locals
 
-⭐ 926 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Generated-Computers/Locals) · [官网](https://generatedcomputers.com) · 组织维护
+⭐ 926 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Generated-Computers/Locals) · [官网](https://generatedcomputers.com) · 组织维护
 
 **面向 agent 场景的 Mac 本地模型推理服务器，支持多 agent 并行**
 

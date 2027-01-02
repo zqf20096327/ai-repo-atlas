@@ -1,6 +1,6 @@
 # gustavoeenriquez/MakerAi
 
-⭐ 222 · Pascal · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gustavoeenriquez/MakerAi) · [官网](https://www.youtube.com/@cimamaker3945) · 个人维护
+⭐ 223 · Pascal · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gustavoeenriquez/MakerAi) · [官网](https://www.youtube.com/@cimamaker3945) · 个人维护
 
 **给 Delphi/FPC 开发者的原生 AI 应用框架：RAG、Agent、MCP**
 

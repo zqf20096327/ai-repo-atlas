@@ -1,6 +1,6 @@
 # mnemosyne-systems/orangu
 
-⭐ 61 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mnemosyne-systems/orangu) · [官网](https://mnemosyne-systems.github.io/orangu/) · 组织维护
+⭐ 61 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/mnemosyne-systems/orangu) · [官网](https://mnemosyne-systems.github.io/orangu/) · 组织维护
 
 **终端内的本地离线 AI 编码环境：自带 Rust 推理引擎全栈**
 

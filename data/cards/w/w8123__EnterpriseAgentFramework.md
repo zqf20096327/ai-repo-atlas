@@ -1,6 +1,6 @@
 # w8123/EnterpriseAgentFramework
 
-⭐ 1,182 · Java · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · [官网](https://reachai.w8123.com:9443/) · 组织维护 · 中文 README
+⭐ 1,193 · Java · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/w8123/EnterpriseAgentFramework) · [官网](https://reachai.w8123.com:9443/) · 组织维护 · 中文 README
 
 **给企业业务系统接入 AI 智能体的开源开发平台**
 

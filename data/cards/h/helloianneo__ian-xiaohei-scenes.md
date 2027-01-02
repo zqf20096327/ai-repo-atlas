@@ -1,6 +1,6 @@
 # helloianneo/ian-xiaohei-scenes
 
-⭐ 571 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/helloianneo/ian-xiaohei-scenes) · [官网](https://www.ianneo.xyz) · 个人维护 · 中文 README
+⭐ 572 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/helloianneo/ian-xiaohei-scenes) · [官网](https://www.ianneo.xyz) · 个人维护 · 中文 README
 
 **给中文内容创作者的 Codex Skill，生成小黑实物场景配图**
 

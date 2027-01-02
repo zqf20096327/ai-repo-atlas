@@ -1,6 +1,6 @@
 # AlephantAI/AIephant-AI-Agent-Gateway
 
-⭐ 120 · Rust · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/AlephantAI/AIephant-AI-Agent-Gateway) · [官网](https://openany.si) · 组织维护 · 中文 README
+⭐ 119 · Rust · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/AlephantAI/AIephant-AI-Agent-Gateway) · [官网](https://openany.si) · 组织维护 · 中文 README
 
 **为 AI 应用提供统一 OpenAI 兼容接口的自托管 LLM 网关**
 

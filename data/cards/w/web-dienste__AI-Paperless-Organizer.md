@@ -1,6 +1,6 @@
 # web-dienste/AI-Paperless-Organizer
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/web-dienste/AI-Paperless-Organizer) · [官网](https://hub.docker.com/r/webdienste/ai-paperless-organizer) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/web-dienste/AI-Paperless-Organizer) · [官网](https://hub.docker.com/r/webdienste/ai-paperless-organizer) · 个人维护 · 中文 README
 
 **Paperless-ngx 的本地 AI 维护工具：清理、分类、重 OCR 与归档问答**
 

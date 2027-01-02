@@ -1,6 +1,6 @@
 # Nitjsefnie/claudit
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Nitjsefnie/claudit) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Nitjsefnie/claudit) · 个人维护
 
 **自托管仪表盘：统计 Claude Code 会话成本与用量**
 

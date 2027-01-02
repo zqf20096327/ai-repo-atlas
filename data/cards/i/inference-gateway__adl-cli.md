@@ -1,6 +1,6 @@
 # inference-gateway/adl-cli
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/inference-gateway/adl-cli) · [官网](https://github.com/inference-gateway) · 组织维护
+⭐ 16 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/inference-gateway/adl-cli) · [官网](https://github.com/inference-gateway) · 组织维护
 
 **从 ADL YAML 文件生成与管理 A2A 协议 AI Agent 项目的 CLI 脚手架**
 

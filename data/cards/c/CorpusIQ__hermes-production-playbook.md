@@ -1,6 +1,6 @@
 # CorpusIQ/hermes-production-playbook
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CorpusIQ/hermes-production-playbook) · [官网](https://www.corpusiq.io/docs/hermes/?utm_source=github&utm_medium=social&utm_campaign=hermes-playbook) · 组织维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/CorpusIQ/hermes-production-playbook) · [官网](https://www.corpusiq.io/docs/hermes/?utm_source=github&utm_medium=social&utm_campaign=hermes-playbook) · 组织维护
 
 **给运维者的 Hermes Agent 生产部署手册与生态目录**
 

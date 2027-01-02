@@ -1,6 +1,6 @@
 # amazon-science/Spherical_Diffusion_Policy
 
-⭐ 46 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/amazon-science/Spherical_Diffusion_Policy) · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/amazon-science/Spherical_Diffusion_Policy) · 组织维护
 
 **科研用 SE(3) 等变机器人操作视觉运动策略的训练实现**
 

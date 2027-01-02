@@ -1,6 +1,6 @@
 # Project-Ptolemy/ProjectUAI
 
-⭐ 51 · Lua · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 个人维护
+⭐ 53 · Lua · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 个人维护
 
 **运行在 Roblox 内的通用 AI agent 工作区，支持自选模型**
 

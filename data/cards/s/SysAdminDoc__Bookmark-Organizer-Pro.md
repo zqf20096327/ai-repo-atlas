@@ -1,6 +1,6 @@
 # SysAdminDoc/Bookmark-Organizer-Pro
 
-⭐ 12 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SysAdminDoc/Bookmark-Organizer-Pro) · 个人维护
+⭐ 12 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SysAdminDoc/Bookmark-Organizer-Pro) · 个人维护
 
 **本地优先的书签与研究资料管理桌面工具，AI 分类可选启用**
 

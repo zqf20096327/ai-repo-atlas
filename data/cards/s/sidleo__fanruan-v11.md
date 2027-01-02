@@ -1,6 +1,6 @@
 # sidleo/fanruan-v11
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sidleo/fanruan-v11) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sidleo/fanruan-v11) · 个人维护 · 中文 README
 
 **用 CLI 与 AI Agent 操作帆软报表 FineReport V11 的工具集**
 

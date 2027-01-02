@@ -1,6 +1,6 @@
 # jorgepb96/nodus-for-zotero
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jorgepb96/nodus-for-zotero) · [官网](https://nodusresearch.com/zotero-plugin/) · 个人维护
+⭐ 3 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/jorgepb96/nodus-for-zotero) · [官网](https://nodusresearch.com/zotero-plugin/) · 个人维护
 
 **Zotero 插件：文献阅读、本地离线朗读、引文问答与翻译**
 

@@ -1,6 +1,6 @@
 # morethanrealio/brambit
 
-⭐ 25 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/morethanrealio/brambit) · 组织维护
+⭐ 25 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/morethanrealio/brambit) · 组织维护
 
 **自托管多用户个人 AI 助手引擎，支持网页与多渠道聊天**
 

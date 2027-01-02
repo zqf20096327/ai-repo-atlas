@@ -1,6 +1,6 @@
 # anything-that-has-blood/blooddesign
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/anything-that-has-blood/blooddesign) · [官网](https://anything-that-has-blood.github.io/blooddesign/) · 组织维护
+⭐ 6 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/anything-that-has-blood/blooddesign) · [官网](https://anything-that-has-blood.github.io/blooddesign/) · 组织维护
 
 **自托管设计工具：人与 AI 模型在同一画布协作**
 

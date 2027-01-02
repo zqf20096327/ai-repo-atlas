@@ -1,6 +1,6 @@
 # naxhq/NexQ
 
-⭐ 258 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/naxhq/NexQ) · [官网](https://getnexq.com) · 组织维护
+⭐ 259 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/naxhq/NexQ) · [官网](https://getnexq.com) · 组织维护
 
 **Windows 端 AI 会议助手：实时转写双方通话并基于笔记作答**
 

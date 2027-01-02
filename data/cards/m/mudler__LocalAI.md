@@ -1,6 +1,6 @@
 # mudler/LocalAI
 
-⭐ 51,253 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mudler/LocalAI) · [官网](https://localai.io) · 组织维护
+⭐ 51,265 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mudler/LocalAI) · [官网](https://localai.io) · 组织维护
 
 **本地运行多类开源模型的推理服务器，OpenAI/Anthropic 兼容 API**
 

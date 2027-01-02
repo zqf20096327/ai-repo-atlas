@@ -1,6 +1,6 @@
 # JKHeadley/instar
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
+⭐ 88 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
 
 **把 Claude Code/Codex 会话变成带记忆与调度的持久个人 agent**
 

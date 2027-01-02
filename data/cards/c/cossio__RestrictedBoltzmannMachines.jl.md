@@ -1,6 +1,6 @@
 # cossio/RestrictedBoltzmannMachines.jl
 
-⭐ 25 · Julia · MIT · 推送 2026-12-01 · [GitHub](https://github.com/cossio/RestrictedBoltzmannMachines.jl) · 个人维护
+⭐ 25 · Julia · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cossio/RestrictedBoltzmannMachines.jl) · 个人维护
 
 **Julia 研究者训练与采样 RBM 的程序库**
 

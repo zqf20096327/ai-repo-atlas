@@ -1,6 +1,6 @@
 # jaredrhod/fullstack-agent
 
-⭐ 1,322 · Shell · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jaredrhod/fullstack-agent) · [官网](https://jaredrhod.com) · 个人维护
+⭐ 1,326 · Shell · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jaredrhod/fullstack-agent) · [官网](https://jaredrhod.com) · 个人维护
 
 **为个人用户一键装配有记忆、语音、可视界面的 AI agent**
 

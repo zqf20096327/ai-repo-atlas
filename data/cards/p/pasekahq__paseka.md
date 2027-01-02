@@ -1,6 +1,6 @@
 # pasekahq/paseka
 
-⭐ 13 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/pasekahq/paseka) · 组织维护 · 中文 README
+⭐ 13 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/pasekahq/paseka) · 组织维护 · 中文 README
 
 **自托管在私人服务器、经 Telegram 对话的个人 AI 助手**
 

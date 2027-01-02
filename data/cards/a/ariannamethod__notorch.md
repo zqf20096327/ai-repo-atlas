@@ -1,6 +1,6 @@
 # ariannamethod/notorch
 
-⭐ 31 · C · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ariannamethod/notorch) · [官网](https://ariannamethod.com) · 组织维护
+⭐ 32 · C · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ariannamethod/notorch) · [官网](https://ariannamethod.com) · 组织维护
 
 **纯 C 语言实现的神经网络框架：训练并运行 GGUF 模型**
 

@@ -1,6 +1,6 @@
 # 1038lab/ComfyUI-GNM
 
-⭐ 70 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/1038lab/ComfyUI-GNM) · 组织维护 · 中文 README
+⭐ 86 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/1038lab/ComfyUI-GNM) · 组织维护 · 中文 README
 
 **ComfyUI 节点套件：把 Google GNM v4 引入 3D 面部捕捉与动捕工作流**
 

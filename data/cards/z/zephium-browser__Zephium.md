@@ -1,6 +1,6 @@
 # zephium-browser/Zephium
 
-⭐ 1,446 · Rust · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zephium-browser/Zephium) · [官网](https://zephium.app) · 组织维护
+⭐ 1,450 · Rust · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/zephium-browser/Zephium) · [官网](https://zephium.app) · 组织维护
 
 **面向用户与 AI agent 的开源浏览器与工作画布**
 

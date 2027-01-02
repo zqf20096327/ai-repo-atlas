@@ -1,6 +1,6 @@
 # TencentCloudBase/CloudBase-AI-Toolkit
 
-⭐ 1,187 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) · [官网](https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/) · 组织维护 · 中文 README
+⭐ 1,187 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) · [官网](https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/) · 组织维护 · 中文 README
 
 **让 AI 编码工具在对话中操作 CloudBase 后端的 MCP/插件工具集**
 

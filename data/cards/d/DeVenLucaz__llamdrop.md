@@ -1,6 +1,6 @@
 # DeVenLucaz/llamdrop
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/DeVenLucaz/llamdrop) · [官网](https://devenlucaz.github.io/DevLuz/llamdrop/) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/DeVenLucaz/llamdrop) · [官网](https://devenlucaz.github.io/DevLuz/llamdrop/) · 个人维护
 
 **面向低端设备的一键运行本地 AI 模型工具**
 

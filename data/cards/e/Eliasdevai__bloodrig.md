@@ -1,6 +1,6 @@
 # Eliasdevai/bloodrig
 
-⭐ 5 · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Eliasdevai/bloodrig) · [官网](https://eliasdevai.github.io/bloodrig/) · 个人维护
+⭐ 12 · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Eliasdevai/bloodrig) · [官网](https://eliasdevai.github.io/bloodrig/) · 个人维护
 
 **AI 写配方、秒级生成带骨骼动画的游戏 3D 模型的工具**
 

@@ -1,6 +1,6 @@
 # ReSerendipity/TTS-MultiModel
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ReSerendipity/TTS-MultiModel) · 个人维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ReSerendipity/TTS-MultiModel) · 个人维护 · 中文 README
 
 **自托管多引擎 TTS 工作台：克隆/设计/配音一站式**
 

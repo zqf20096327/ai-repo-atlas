@@ -1,6 +1,6 @@
 # netlify/axis
 
-⭐ 73 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/netlify/axis) · [官网](https://axis.run) · 组织维护
+⭐ 73 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/netlify/axis) · [官网](https://axis.run) · 组织维护
 
 **评测 AI agent 使用服务体验的评分框架与工具**
 

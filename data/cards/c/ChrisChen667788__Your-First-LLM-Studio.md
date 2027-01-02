@@ -1,6 +1,6 @@
 # ChrisChen667788/Your-First-LLM-Studio
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio/blob/main/docs/README.md) · 个人维护 · 中文 README
+⭐ 79 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ChrisChen667788/Your-First-LLM-Studio) · [官网](https://github.com/ChrisChen667788/Your-First-LLM-Studio/blob/main/docs/README.md) · 个人维护 · 中文 README
 
 **用自己的任务比较本地 LLM，复测旧失败再决定是否换模**
 

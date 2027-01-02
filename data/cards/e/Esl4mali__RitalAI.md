@@ -1,6 +1,6 @@
 # Esl4mali/RitalAI
 
-⭐ 4 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Esl4mali/RitalAI) · 个人维护
+⭐ 7 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Esl4mali/RitalAI) · 个人维护
 
 **macOS/Windows/Android 划词翻译与 AI 写作助手**
 

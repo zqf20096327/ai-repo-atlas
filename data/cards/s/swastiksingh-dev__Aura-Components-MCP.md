@@ -1,6 +1,6 @@
 # swastiksingh-dev/Aura-Components-MCP
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/swastiksingh-dev/Aura-Components-MCP) · [官网](https://aura-mcp-web.vercel.app/) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/swastiksingh-dev/Aura-Components-MCP) · [官网](https://aura-mcp-web.vercel.app/) · 个人维护
 
 **面向 AI agent 的 Aura 组件目录 MCP 服务器：检索与核查设计资源**
 

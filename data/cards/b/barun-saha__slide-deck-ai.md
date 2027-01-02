@@ -1,10 +1,10 @@
 # barun-saha/slide-deck-ai
 
-⭐ 382 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/barun-saha/slide-deck-ai) · [官网](https://barunsaha-slide-deck-ai.hf.space/) · 个人维护
+⭐ 382 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/barun-saha/slide-deck-ai) · [官网](https://barunsaha-slide-deck-ai.hf.space/) · 个人维护
 
-**用 LLM 生成 PowerPoint 幻灯片的应用**
+**面向演示制作者的 AI 生成 PowerPoint 幻灯片工具**
 
-输入主题后由 LLM 生成结构化 JSON 的幻灯片内容，按关键词检索图片，再经 python-pptx 组装为 PPTX，支持多轮指令迭代修改与即时下载；也可基于 PDF 或 JSON 文件生成演示文稿。支持 Claude/Gemini/GPT 等多个在线服务商模型，并可经 Ollama 使用本地离线 LLM（需 RUN_IN_OFFLINE_MODE 开启）。以 PyPI 包发布，提供 Python API、CLI 与 Streamlit Web 界面，模型需相应 API key。
+SlideDeck AI 依据主题描述调用 LLM 生成结构化 JSON 幻灯内容，用 python-pptx 组装为 PPTX，并按概率下载 Pexels 图片插入；支持基于 PDF 生成、按指令迭代修改、预定义模板与即时下载。提供 Python API、CLI 与 Streamlit Web 界面三种使用方式，也支持从 JSON 文件不经 LLM 直接生成。LLM 通过 [前缀]模型名 格式指定，覆盖多家在线服务及 Ollama 离线模式。运行需 Python 3.11+ 与相应 API key（离线模式需本地安装 Ollama）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- LLM 生成结构化 JSON 内容，python-pptx 组装 PPTX，支持多模板
-- 支持多轮指令迭代修改并保留指令历史
-- 支持 PDF 转 PPTX 与无 LLM 的 JSON 文件直生成
-- 经 Ollama 支持本地离线 LLM（离线模式仍需联网取图）
+- LLM 生成结构化 JSON 后经 python-pptx 组装 PPTX，可选预定义模板
+- 支持 PDF 输入生成幻灯片，以及指令式迭代修改与历史记录
+- 支持 OpenAI/Azure/Google/SambaNova/Together/OpenRouter 等在线服务与 Ollama 离线模式
+- 提供 Python API、CLI（slidedeckai）与 Streamlit Web 界面三种入口
 
 ## 适用场景
 
-- 输入主题快速产出一份完整 PPT 初稿
-- 把 PDF 文档转成演示文稿
-- 在内网/本地自托管 LLM 环境下生成幻灯片
-- 通过 JSON 文件不调用 LLM 直接生成 PPTX
+- 输入主题快速生成一整套 PowerPoint 幻灯片
+- 把已有的 PDF 文档转换为演示文稿
+- 通过追加指令逐步修改幻灯片内容
+- 隐私场景下用本地 Ollama 模型离线生成幻灯内容
 
 ## 场景标签
 
- · 领域:办公/演示文稿生成
+ · 领域:办公/内容生成
 
 ## 证据(README 行号)
 
-> L22: **SlideDeck AI is your powerful AI assistant** for presentation generation. Co-create stunning, professional slide 
-> L32: 1. **AI Content Generation:** Given a topic description, a Large Language Model (LLM) generates the *initial* slide
-> L81: SlideDeck AI stands out by supporting a wide array of LLMs from several online providers—Azure/ OpenAI, Google, Sam
+> L25: **SlideDeck AI is your powerful AI assistant** for presentation generation. Co-create stunning, professional slide 
+> L35: 1. **AI Content Generation:** Given a topic description, a Large Language Model (LLM) generates the *initial* slide
+> L37: 3. **PPTX Assembly:** Subsequently, the powerful `python-pptx` library is used to generate the slides based on the 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3c29e5454704` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f1e44d212d99` · [字段定义](../../DATASET.md)*

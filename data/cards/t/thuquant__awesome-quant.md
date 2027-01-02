@@ -1,6 +1,6 @@
 # thuquant/awesome-quant
 
-⭐ 5,794 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/thuquant/awesome-quant) · 组织维护 · 中文 README
+⭐ 5,796 · MIT · 推送 2026-12-28 · [GitHub](https://github.com/thuquant/awesome-quant) · 组织维护 · 中文 README
 
 **面向中文量化开发者的资源索引：数据、平台、回测、交易 API**
 

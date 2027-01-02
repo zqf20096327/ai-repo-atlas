@@ -1,6 +1,6 @@
 # fmind/mlops-coding-skills
 
-⭐ 24 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/fmind/mlops-coding-skills) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
+⭐ 24 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fmind/mlops-coding-skills) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
 
 **MLOps 编码课程的 Agent 技能集，供 AI 编码助手加载**
 

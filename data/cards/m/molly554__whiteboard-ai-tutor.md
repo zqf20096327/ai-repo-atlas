@@ -1,6 +1,6 @@
 # molly554/whiteboard-ai-tutor
 
-⭐ 677 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
+⭐ 681 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/molly554/whiteboard-ai-tutor) · [官网](https://molly554.github.io/whiteboard-ai-tutor/) · 个人维护 · 中文 README
 
 **在交互白板上逐步绘图讲解数理的 AI 导师与模型评测**
 

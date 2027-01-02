@@ -1,6 +1,6 @@
 # mag123c/toktrack
 
-⭐ 200 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mag123c/toktrack) · [官网](https://www.npmjs.com/package/toktrack) · 个人维护
+⭐ 200 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mag123c/toktrack) · [官网](https://www.npmjs.com/package/toktrack) · 个人维护
 
 **为 AI 编码 CLI 用户持久追踪 token 用量与成本的 TUI 工具**
 

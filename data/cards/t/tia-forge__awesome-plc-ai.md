@@ -1,6 +1,6 @@
 # tia-forge/awesome-plc-ai
 
-⭐ 27 · Shell · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/tia-forge/awesome-plc-ai) · 组织维护 · 中文 README
+⭐ 29 · Shell · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/tia-forge/awesome-plc-ai) · 组织维护 · 中文 README
 
 **面向 PLC 工程师的 AI 工具/MCP 网关策展清单**
 

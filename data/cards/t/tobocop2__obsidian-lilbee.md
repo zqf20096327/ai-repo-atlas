@@ -1,6 +1,6 @@
 # tobocop2/obsidian-lilbee
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/tobocop2/obsidian-lilbee) · [官网](https://obsidian.lilbee.sh) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tobocop2/obsidian-lilbee) · [官网](https://obsidian.lilbee.sh) · 个人维护
 
 **Obsidian 插件：把笔记库变成可对话的本地自托管知识引擎**
 

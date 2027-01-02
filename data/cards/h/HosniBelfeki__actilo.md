@@ -1,6 +1,6 @@
 # HosniBelfeki/actilo
 
-⭐ 19 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
+⭐ 22 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
 
 **桌面语音/屏幕 agent：用自然语言让 PC 替你操作**
 

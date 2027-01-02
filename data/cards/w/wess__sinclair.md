@@ -1,6 +1,6 @@
 # wess/sinclair
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wess/sinclair) · [官网](https://wess.io/sinclair/) · 个人维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wess/sinclair) · [官网](https://wess.io/sinclair/) · 个人维护
 
 **面向编码 agent 团队的 GPU 渲染终端（macOS/Linux）**
 

@@ -1,6 +1,6 @@
 # lijunzh/koda
 
-⭐ 18 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lijunzh/koda) · [官网](https://lijunzh.github.io/koda/) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lijunzh/koda) · [官网](https://lijunzh.github.io/koda/) · 个人维护
 
 **沙盒默认开启的开源 AI 编码 agent，支持多模型与本地模型**
 

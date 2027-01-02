@@ -1,6 +1,6 @@
 # whanyu1212/Krill.jl
 
-⭐ 30 · Julia · MIT · 推送 2026-12-30 · [GitHub](https://github.com/whanyu1212/Krill.jl) · [官网](https://whanyu1212.github.io/Krill.jl/) · 个人维护
+⭐ 33 · Julia · MIT · 推送 2026-12-30 · [GitHub](https://github.com/whanyu1212/Krill.jl) · [官网](https://whanyu1212.github.io/Krill.jl/) · 个人维护
 
 **Julia 编写的开源 LLM agent 运行时，接入 Telegram/Discord**
 

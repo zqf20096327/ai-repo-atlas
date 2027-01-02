@@ -1,6 +1,6 @@
 # chenshi723/hachineo
 
-⭐ 33 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
 
 **把 Android 设备变成本地 AI 编码工作站（无 root）**
 

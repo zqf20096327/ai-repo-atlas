@@ -1,6 +1,6 @@
 # mkurman/llama-pruning
 
-⭐ 11 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mkurman/llama-pruning) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mkurman/llama-pruning) · 个人维护
 
 **面向模型压缩开发者的 LLM 结构化剪枝工具包**
 

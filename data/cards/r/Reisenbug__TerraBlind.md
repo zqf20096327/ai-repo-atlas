@@ -1,6 +1,6 @@
 # Reisenbug/TerraBlind
 
-⭐ 90 · C# · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Reisenbug/TerraBlind) · 个人维护 · 中文 README
+⭐ 92 · C# · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Reisenbug/TerraBlind) · 个人维护 · 中文 README
 
 **给泰拉瑞亚玩家提供可自然语言指挥的 AI 队友模组**
 

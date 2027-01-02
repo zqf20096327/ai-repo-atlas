@@ -1,6 +1,6 @@
 # traceroost/core
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/traceroost/core) · [官网](https://marketplace.visualstudio.com/items?itemName=agentlens.agentlens-dashboard) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/traceroost/core) · [官网](https://marketplace.visualstudio.com/items?itemName=agentlens.agentlens-dashboard) · 组织维护
 
 **给 AI 编码 agent 做本地监控与可观测性的仪表盘**
 

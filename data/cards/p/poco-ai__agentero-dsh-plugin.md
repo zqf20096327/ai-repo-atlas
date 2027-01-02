@@ -1,16 +1,16 @@
 # poco-ai/agentero-dsh-plugin
 
-⭐ 314 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/poco-ai/agentero-dsh-plugin) · [官网](https://agentero.app) · 组织维护 · 中文 README
+⭐ 316 · TypeScript · 推送 2027-01-01 · [GitHub](https://github.com/poco-ai/agentero-dsh-plugin) · [官网](https://agentero.app) · 组织维护 · 中文 README
 
-**给 DeepSeek Harness 加科研文献库的插件：检索、引用与笔记协作**
+**给 DeepSeek Harness 用的本地科研文献库插件**
 
-将 Agentero 的本地文献库、笔记与 PDF 阅读器接入 DeepSeek Harness（dsh）会话。支持按 DOI/arXiv/链接/BibTeX 导入论文、文件夹与标签筛选、多选对比、导出 BibTeX/RIS/CSL-JSON 及 GB/T 7714 等引用格式；PDF 支持原文/译文/对照三种阅读模式与划词摘录到笔记。Agent 可检索本地文献与笔记、按格式导出参考文献、整理结论为笔记，供同会话其他插件使用。数据存于本地 Vault，需 dsh 0.2.x/0.3.x、Node.js 24.9+ 与 Agentero CLI 0.20+。
+把 Agentero 的文献库、笔记与 PDF 阅读器接入 DeepSeek Harness（dsh）：支持按 DOI/arXiv/链接导入论文、本地 Vault 存储文献与笔记、多模式 PDF 阅读（原文/译文/对照）、划词摘录与高亮批注，并让会话中的 Agent 查询文献、引用本地论文、整理笔记与导出多种引用格式（BibTeX/RIS/CSL-JSON/GB/T 7714 等）。依赖 dsh 0.2–0.4、Node.js 24.9+、Agentero CLI 0.20+ 与一个 Vault；扫描件需先在桌面端或 CLI 做 OCR 与版面分析。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 按 arXiv/DOI/链接/PDF/BibTeX 导入，导出多种引用格式含 GB/T 7714
-- PDF 原文/译文/对照三模式阅读，内置多引擎免配置翻译
-- Agent 可查本地文献与笔记并在回答中引用真实论文
-- 文献与笔记存于本地 Vault，与 Agentero 桌面端共用
+- 文献与笔记存本地 Vault，插件只在本机运行、不另建数据库
+- PDF 原文/原位重排译文/双栏对照三种阅读模式，保留公式与版面
+- 内置免配置翻译（Index-Translate、腾讯、火山、Google、Bing、CNKI）
+- 导出 BibTeX/BibLaTeX/RIS/CSL-JSON 及 GB/T 7714、APA、MLA、IEEE、Chicago 引用
 
 ## 适用场景
 
-- 在 dsh 会话里让 Agent 检索并导入某方向近两年论文
-- 对照阅读 PDF 时划词摘录、翻译并整理证据笔记
-- 按学校要求的引用格式批量导出参考文献
+- 在 dsh 会话里让 Agent 帮我检索并导入近两年论文
+- 读外文 PDF 时对照译文划词摘录到笔记
+- 按学校要求格式批量导出参考文献
+- 跨论文整理阅读笔记并引用真实本地文献
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L3: Agentero 是本地优先的科研工作台。这个插件把它的文献库、笔记和 PDF 阅读器带进 DeepSeek Harness（下称 dsh），让 Agent 和你坐在同一个窗口里做科研：你读论文、做判断，Agent 帮你查资料、翻笔
 > L19: - Agent 能查你已经有的文献和笔记，回答时引用真实的本地论文。
-> L73: 论文、PDF、笔记和标注都留在 Vault 里，和 Agentero 桌面端 共用。插件只在本机运行，不另建数据库。
+> L37: - **让 Agent 动手**：查文献、按指定格式导出参考文献、检索与导入论文、读写论文多笔记与知识库笔记。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5f43930b1bf9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e99ffc8ad900` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # gburd/pg_turbovec
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/gburd/pg_turbovec) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/gburd/pg_turbovec) · 个人维护
 
 **Postgres 向量相似检索扩展：量化压缩存储与近邻搜索**
 

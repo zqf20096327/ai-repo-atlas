@@ -1,18 +1,18 @@
 # voocel/ainovel-cli
 
-⭐ 2,526 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/voocel/ainovel-cli) · 个人维护
+⭐ 2,530 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/voocel/ainovel-cli) · 个人维护 · 中文 README
 
-**多模型接入配置与本地运行时支持的工具（依据候选标注编目）**
+**给写作者的多 agent AI 小说生成 CLI 工具**
 
-可见内容中未提供 README 正文，仅有候选清单行号标注。可确认仓库在候选范围内涉及 openrouter、deepseek、xai、bedrock、ollama、anthropic 等模型接入或相关词汇的配置，并存在 docker 相关安装途径行号。无法从可见内容验证项目的功能描述、目标用户、安装命令原文与系统依赖，以下编目仅基于候选清单标注，置信度低。
+Go 编写的命令行小说生成工具，通过 TUI 或 --headless 两种交互形态运行。内置规划（architect）、写作（writer）、改稿（reviser）、审阅（editor）、主编（chief）等角色分工的多 agent 流程，支持一句话自动写书与带 Intent/Plan/Canon 的详细创作两种模式。提供章节字数约束、长线约定核验、逐弧/逐卷审读暂停、创作包（.novelpack）安装与分享、模型按角色配置、TXT/EPUB 导出、SQLite 作品库备份与版本升级机制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,22 +20,27 @@
 
 ## 能力要点
 
-- 配置中涉及多家模型提供方（openrouter/deepseek/xai/bedrock/ollama/anthropic）
-- 存在 docker 相关安装行号标注
+- 一句话模式自动规划并连续写出指定章数，中断后按稳定 ID 恢复
+- architect/writer/reviser/editor/chief 多角色 agent，可按角色绑定不同连接与模型
+- 创作包（.novelpack）安装、分享、eval 与 AI 制包
+- 导出 TXT/EPUB，支持章节范围与历史 revision 选择
 
 ## 适用场景
 
-- 需要在多家模型提供方之间切换的场景
-- 基于候选标注推测，其余场景无法确认
+- 输入一句话前提让 AI 自动写完整本小说
+- 分弧/分卷审读长篇并逐步放行续写
+- 安装或自制创作包固化个人写作风格与核对规则
+- 从阅读笔记或作品选段提炼创作方法
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`多智能体` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: - **多 LLM 支持** — OpenRouter / Anthropic / Gemini / OpenAI 等等随意切换
-> L407: 支持的 Provider：`openrouter` / `anthropic` / `gemini` / `openai` / `deepseek` / `qwen` / `glm` / `grok` / `mimo` / `o
+> L13: - 一句话模式：创建只含 Intent 的 Project，由同一 Operation/Change 内核规划并连续写出指定章数；中断后按稳定 ID 恢复，不重复提交。
+> L43: 规划、写作、改稿、审阅、主编分别使用 `architect`、`writer`、`reviser`、`editor`、`chief`。改稿默认跟随写手的连接、模型和推理强度，其他角色默认沿用全局设置。可以在工作台设置，也可以先用 
+> L34: go run ./cmd/ainovel-cli                 # 人类主入口：进入 TUI
 
 ## 星数曲线
 
@@ -51,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `a2599c00859a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fa6ed0c5d0f3` · [字段定义](../../DATASET.md)*

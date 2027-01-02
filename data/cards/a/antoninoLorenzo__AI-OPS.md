@@ -1,6 +1,6 @@
 # antoninoLorenzo/AI-OPS
 
-⭐ 182 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/antoninoLorenzo/AI-OPS) · [官网](https://antoninolorenzo.github.io/AI-OPS/) · 个人维护
+⭐ 182 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/antoninoLorenzo/AI-OPS) · [官网](https://antoninolorenzo.github.io/AI-OPS/) · 个人维护
 
 **自带 LLM 的渗透测试 AI agent，API+CLI 驱动**
 

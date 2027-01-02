@@ -1,6 +1,6 @@
 # honestTai/hsocial
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/honestTai/hsocial) · [官网](https://hsocial.app) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/honestTai/hsocial) · [官网](https://hsocial.app) · 个人维护 · 中文 README
 
 **开源 AI Agent 工作台：多设备加密协同运行多个编码 Agent**
 

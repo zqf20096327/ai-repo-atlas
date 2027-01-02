@@ -1,6 +1,6 @@
 # HuszarosMark/flintbox
 
-⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HuszarosMark/flintbox) · [官网](https://github.com/HuszarosMark/flintbox/releases/latest) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HuszarosMark/flintbox) · [官网](https://huszarosmark.github.io/flintbox/) · 个人维护
 
 **Windows 本地运行/微调/构建开源大模型的桌面套件**
 

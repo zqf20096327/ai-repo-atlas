@@ -1,6 +1,6 @@
 # morettt/my-neuro
 
-⭐ 1,481 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/morettt/my-neuro) · 个人维护 · 中文 README
+⭐ 1,484 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/morettt/my-neuro) · 个人维护 · 中文 README
 
 **可定制的 AI 桌面陪伴角色：语音对话、Live2D 形象与长期记忆**
 

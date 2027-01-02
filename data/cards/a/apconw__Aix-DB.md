@@ -1,6 +1,6 @@
 # apconw/Aix-DB
 
-⭐ 2,273 · JavaScript · 推送 2026-11-06 · [GitHub](https://github.com/apconw/Aix-DB) · [官网](https://db.aixhub.top/) · 个人维护 · 中文 README
+⭐ 2,272 · JavaScript · 推送 2026-11-06 · [GitHub](https://github.com/apconw/Aix-DB) · [官网](https://db.aixhub.top/) · 个人维护 · 中文 README
 
 **对话式数据分析（ChatBI）系统，自然语言转 SQL 与可视化**
 

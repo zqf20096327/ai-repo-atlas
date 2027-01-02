@@ -1,6 +1,6 @@
 # MinishLab/vicinity
 
-⭐ 352 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/vicinity) · [官网](https://minish.ai/packages/vicinity/introduction) · 组织维护
+⭐ 353 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/vicinity) · [官网](https://minish.ai/packages/vicinity/introduction) · 组织维护
 
 **统一接口的轻量向量近邻检索库，可切换多种索引后端**
 

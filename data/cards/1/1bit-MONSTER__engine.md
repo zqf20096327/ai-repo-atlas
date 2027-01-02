@@ -1,6 +1,6 @@
 # 1bit-MONSTER/engine
 
-⭐ 17 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/1bit-MONSTER/engine) · [官网](https://1bit.gg/) · 个人维护
+⭐ 18 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/1bit-MONSTER/engine) · [官网](https://1bit.gg/) · 个人维护
 
 **为 AMD Strix Halo 提供本地 LLM 推理的一体化引擎与系统镜像**
 

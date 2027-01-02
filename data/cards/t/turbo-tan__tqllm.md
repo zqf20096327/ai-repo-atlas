@@ -1,6 +1,6 @@
 # turbo-tan/tqllm
 
-⭐ 239 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/turbo-tan/tqllm) · [官网](https://tqllm.com) · 个人维护
+⭐ 239 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/turbo-tan/tqllm) · [官网](https://tqllm.com) · 个人维护
 
 **本地 GPU 上的 C++ LLM 推理引擎，提供 OpenAI 兼容 API**
 

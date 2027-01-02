@@ -1,6 +1,6 @@
 # cofin/litestar-mcp
 
-⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cofin/litestar-mcp) · [官网](https://cofin.github.io/litestar-mcp/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cofin/litestar-mcp) · [官网](https://cofin.github.io/litestar-mcp/) · 个人维护
 
 **把 Litestar 路由暴露为 MCP 工具与资源的插件**
 

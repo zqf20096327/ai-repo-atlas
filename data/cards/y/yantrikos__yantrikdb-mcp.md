@@ -1,6 +1,6 @@
 # yantrikos/yantrikdb-mcp
 
-⭐ 25 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/yantrikos/yantrikdb-mcp) · [官网](https://yantrikdb.com) · 个人维护
+⭐ 25 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yantrikos/yantrikdb-mcp) · [官网](https://yantrikdb.com) · 个人维护
 
 **给 MCP 兼容 AI 代理提供跨会话持久认知记忆的服务器**
 

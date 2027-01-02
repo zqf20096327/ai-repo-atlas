@@ -1,6 +1,6 @@
 # porokka/jarvis-os
 
-⭐ 26 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/porokka/jarvis-os) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/porokka/jarvis-os) · 个人维护
 
 **全本地多模型 AI 助手系统，带技能模块与家庭自动化**
 

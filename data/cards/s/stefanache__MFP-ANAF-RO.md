@@ -1,6 +1,6 @@
 # stefanache/MFP-ANAF-RO
 
-⭐ 55 · PHP · 推送 2026-12-31 · [GitHub](https://github.com/stefanache/MFP-ANAF-RO) · [官网](https://github.com/stefanache/MFP-ANAF-RO/blob/main/README.md) · 个人维护
+⭐ 55 · PHP · 推送 2027-01-01 · [GitHub](https://github.com/stefanache/MFP-ANAF-RO) · [官网](https://github.com/stefanache/MFP-ANAF-RO/blob/main/README.md) · 个人维护
 
 **罗马尼亚税务当局（MFP/ANAF）标准与数据集编目知识库**
 

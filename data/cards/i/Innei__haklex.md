@@ -1,6 +1,6 @@
 # Innei/haklex
 
-⭐ 53 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Innei/haklex) · [官网](https://haklex.innei.dev) · 个人维护 · 中文 README
+⭐ 53 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Innei/haklex) · [官网](https://haklex.innei.dev) · 个人维护 · 中文 README
 
 **面向开发者的 AI 原生 Lexical 富文本编辑器生态**
 

@@ -1,6 +1,6 @@
 # FrederikRogalski/tinycoral
 
-⭐ 24 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/FrederikRogalski/tinycoral) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/FrederikRogalski/tinycoral) · 个人维护
 
 **让 tinygrad 模型直接跑在 Coral Edge TPU 上的编译器与驱动**
 

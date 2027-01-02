@@ -1,6 +1,6 @@
 # MigoXLab/awesome-data-quality
 
-⭐ 36 · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/MigoXLab/awesome-data-quality) · 组织维护
+⭐ 36 · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/MigoXLab/awesome-data-quality) · 组织维护
 
 **面向研究人员与从业者的数据质量资源、工具与论文清单**
 

@@ -1,6 +1,6 @@
 # Kobar-Project/KoBar
 
-⭐ 97 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Kobar-Project/KoBar) · [官网](https://kobar.org) · 个人维护
+⭐ 97 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Kobar-Project/KoBar) · [官网](https://kobar.org) · 个人维护
 
 **模块化置顶桌面工具条：笔记+按需插件**
 

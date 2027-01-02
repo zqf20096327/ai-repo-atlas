@@ -1,6 +1,6 @@
 # DenisovAV/litetune
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DenisovAV/litetune) · [官网](https://litetune.dev) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/DenisovAV/litetune) · [官网](https://litetune.dev) · 个人维护
 
 **小模型端侧微调 CLI：转换并核验可在设备上运行的模型文件**
 

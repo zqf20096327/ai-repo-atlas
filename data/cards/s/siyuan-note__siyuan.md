@@ -1,6 +1,6 @@
 # siyuan-note/siyuan
 
-⭐ 47,924 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/siyuan-note/siyuan) · [官网](https://b3log.org/siyuan) · 组织维护 · 中文 README
+⭐ 47,938 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/siyuan-note/siyuan) · [官网](https://b3log.org/siyuan) · 组织维护 · 中文 README
 
 **让个人与 AI 智能体协作记录知识的自托管笔记工作空间**
 

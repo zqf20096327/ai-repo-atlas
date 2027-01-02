@@ -1,6 +1,6 @@
 # gAI-ventures/pilotfish-ai
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gAI-ventures/pilotfish-ai) · [官网](https://pilotfish.gai.ventures/docs/open) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 MCP agent 提供本机真实 Chrome 的浏览器自动化 MCP 服务器**
 
@@ -11,7 +11,7 @@ pilotfish 是浏览器自动化 MCP 服务器与 SDK 集合：本地版在本机
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

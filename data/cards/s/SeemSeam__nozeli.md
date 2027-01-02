@@ -1,6 +1,6 @@
 # SeemSeam/nozeli
 
-⭐ 22 · JavaScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/SeemSeam/nozeli) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/SeemSeam/nozeli) · 个人维护 · 中文 README
 
 **本地文档 AI 协作编辑工作台：批注讨论与 Agent 审阅**
 

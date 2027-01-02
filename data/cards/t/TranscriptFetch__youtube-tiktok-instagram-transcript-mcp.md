@@ -1,6 +1,6 @@
 # TranscriptFetch/youtube-tiktok-instagram-transcript-mcp
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · [官网](https://transcriptfetch.com/?utm_source=github&utm_medium=mcp&utm_campaign=youtube-tiktok-instagram-transcript-mcp) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · [官网](https://transcriptfetch.com/?utm_source=github&utm_medium=mcp&utm_campaign=youtube-tiktok-instagram-transcript-mcp) · 组织维护
 
 **给 Claude/Cursor 等 MCP 客户端提供视频转录的 MCP 服务器**
 

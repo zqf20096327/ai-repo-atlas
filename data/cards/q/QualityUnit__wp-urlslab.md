@@ -1,6 +1,6 @@
 # QualityUnit/wp-urlslab
 
-⭐ 12 · PHP · GPL-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/QualityUnit/wp-urlslab) · [官网](https://www.urlslab.com) · 组织维护
+⭐ 12 · PHP · GPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/QualityUnit/wp-urlslab) · [官网](https://www.urlslab.com) · 组织维护
 
 **面向 WordPress 的 SEO/性能优化插件，含 AI 内容生成功能**
 

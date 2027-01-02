@@ -1,6 +1,6 @@
 # tebjan/autobahn
 
-⭐ 37 · Python · 推送 2026-12-31 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://autolocal.app/) · 组织维护
+⭐ 40 · Python · 推送 2027-01-01 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://autolocal.app/) · 组织维护
 
 **本地 AI 工作站与个人助理：在桌面运行本地 LLM**
 

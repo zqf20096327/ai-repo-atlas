@@ -1,6 +1,6 @@
 # iyulab/lm-supply
 
-⭐ 13 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/iyulab/lm-supply) · 组织维护
+⭐ 13 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/iyulab/lm-supply) · 组织维护
 
 **.NET 本地模型推理库：按需下载模型并按硬件选 GPU/CPU 运行**
 

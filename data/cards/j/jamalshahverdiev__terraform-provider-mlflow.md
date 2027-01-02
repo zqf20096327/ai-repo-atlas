@@ -1,6 +1,6 @@
 # jamalshahverdiev/terraform-provider-mlflow
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/jamalshahverdiev/terraform-provider-mlflow) · [官网](https://registry.terraform.io/providers/jamalshahverdiev/mlflow/latest) · 个人维护
+⭐ 3 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/jamalshahverdiev/terraform-provider-mlflow) · [官网](https://registry.terraform.io/providers/jamalshahverdiev/mlflow/latest) · 个人维护
 
 **用 Terraform/OpenTofu 以代码方式管理自托管 MLflow 资源**
 

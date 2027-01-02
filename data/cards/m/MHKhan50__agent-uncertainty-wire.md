@@ -1,6 +1,6 @@
 # MHKhan50/agent-uncertainty-wire
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MHKhan50/agent-uncertainty-wire) · 个人维护
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MHKhan50/agent-uncertainty-wire) · 个人维护
 
 **可复现的多智能体置信度校准合成基准与研究代码**
 

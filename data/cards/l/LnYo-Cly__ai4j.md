@@ -1,6 +1,6 @@
 # LnYo-Cly/ai4j
 
-⭐ 442 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/LnYo-Cly/ai4j) · [官网](https://lnyo-cly.github.io/ai4j/) · 个人维护 · 中文 README
+⭐ 442 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/LnYo-Cly/ai4j) · [官网](https://lnyo-cly.github.io/ai4j/) · 个人维护 · 中文 README
 
 **给 Java 开发者的统一 LLM 接入与 Agent 开发框架**
 

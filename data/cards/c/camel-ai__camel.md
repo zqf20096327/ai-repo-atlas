@@ -1,6 +1,6 @@
 # camel-ai/camel
 
-⭐ 18,176 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/camel-ai/camel) · [官网](https://docs.camel-ai.org/)
+⭐ 18,180 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/camel-ai/camel) · [官网](https://docs.camel-ai.org/)
 
 **多智能体系统研究框架：构建、模拟并评估大规模 agent 社会**
 

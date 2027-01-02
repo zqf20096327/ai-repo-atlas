@@ -1,10 +1,10 @@
 # gavinkhung/machine-learning-visualized
 
-⭐ 2,228 · TeX · MIT · 推送 2026-08-19 · [GitHub](https://github.com/gavinkhung/machine-learning-visualized) · [官网](https://ml-visualized.com/) · 个人维护
+⭐ 2,230 · TeX · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gavinkhung/machine-learning-visualized) · [官网](https://ml-visualized.com/) · 个人维护
 
-**用 NumPy 从第一性原理推导并可视化 ML 算法的 Jupyter Book**
+**从第一性原理讲解 ML 算法的 Jupyter Book 教程**
 
-一个 Jupyter Book 构建工程：通过 SH 脚本从各算法独立仓库下载 Jupyter Notebook，再用 jupyter-book CLI 或 Docker 构建成网站，内容包括神经网络、自编码器、逻辑回归、感知机、PCA、K-Means、梯度下降等算法的数学推导与训练过程可视化，另有 Marimo 交互式 Notebook 展示权重对损失函数的影响，并支持生成 EPUB。本仓库不含 Notebook 本体，仅包含构建配置，网站经 GitHub Action 自动更新。
+一个 Jupyter Book 形式的机器学习教程项目，各算法（神经网络、自编码器、逻辑回归、感知机、PCA、K Means、梯度下降、优化器）在独立仓库中以 Jupyter Notebook 实现并做数学推导，本仓库只负责下载这些 notebook 并构建成网站。可视化展示算法训练过程中权重收敛至最优的过程，另有基于 Marimo 的交互式 notebook 观察权重对损失函数的影响。支持本地构建网站，并可导出 EPUB。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 7 类机器学习算法的数学推导与训练可视化 Notebook
-- Marimo 交互式 Notebook 观察权重对损失函数的影响
-- 支持 jupyter-book CLI / Docker Compose / Docker 三种构建方式，可产出 EPUB
+- 8 个算法各占独立仓库，notebook 内含实现与数学推导
+- 可视化每个算法训练全程直至权重收敛
+- Marimo 交互式 notebook 观察权重与损失函数关系
+- 支持构建网站与导出 EPUB
 
 ## 适用场景
 
-- 通过可视化与推导笔记学习机器学习算法原理
-- 本地构建并浏览交互式算法演示网站
-- 下载合并 Notebook 生成离线 EPUB 电子书
+- 想从数学原理理解机器学习算法的推导过程
+- 观看算法训练过程中权重逐步收敛的可视化
+- 交互式调节参数观察损失函数变化
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7: Machine Learning Visualized is a Jupyter Book containing Jupyter Notebooks that implement and mathematically derive 
-> L11: The output of each notebook is a visualization of the machine learning algorithm throughout its training phase, ult
+> L13: There is a separate Github Repository for each machine learning algorithm. Thus, this repository is simply the code
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `30125a83f869` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f7426ca9e3a6` · [字段定义](../../DATASET.md)*

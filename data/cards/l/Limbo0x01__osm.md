@@ -1,10 +1,10 @@
 # Limbo0x01/osm
 
-⭐ 187 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
+⭐ 189 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Limbo0x01/osm) · [官网](https://limbo0x01.github.io/osm/) · 个人维护
 
-**终端里的 AI bug bounty 代理：自动侦察、找洞并给出实证**
+**终端里的 AI bug bounty agent：自动侦察并取证漏洞**
 
-osm 是运行在终端的开源漏洞赏金代理（bugbounty、pentesting、CTF），Go 编写、零 Go 模块依赖。用户给定范围内目标后，它执行真实命令做侦察、抓取请求并测试漏洞，对 IDOR、XSS、SSRF、SQL 注入、命令执行等类型自行验证证据而非仅由模型判断；另含 94 个 playbook、离线 CVE 搜索与 50+ CTF 工具调用。命令在沙箱内运行，默认只触达 scope，支持 yolo/auto/ask 模式、kill switch 与全量调用日志。报告可导出为 .md/.json/.sarif，浏览器端 /graph 可视化攻击面图谱并审批代理请求。
+osm 是运行在终端的开源渗透测试 agent，覆盖 bug bounty、pentesting 与 CTF：读取目标范围后执行侦察（域名、主机、端口）、爬取测试并产出带证据的结论，可证明 IDOR、XSS、SSRF、SQL 注入、命令执行等漏洞类型，判定由 osm 自行校验而非模型决定。沙箱限制命令只能触达授权范围并隔离 API key，支持 HackerOne 等平台的范围导入与报告生成。Go 编写、无第三方模块依赖，203 个 playbook 与 86 个集成工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ osm 是运行在终端的开源漏洞赏金代理（bugbounty、pentesting、CTF
 
 ## 能力要点
 
-- 对 IDOR/XSS/SSRF/SQLi/命令执行等漏洞用真实证据自证，不止依赖模型判断
-- 支持 Anthropic/OpenAI/OpenRouter/Gemini/DeepSeek 等 API 与本地 llama.cpp/Ollama/LM Studio/vLLM 模型服务器
-- 沙箱限制写入范围与网络访问，带 kill switch 与运行记录
-- 94 个 playbook 与 50+ CTF 工具，结果可导出 .md/.json/.sarif
+- 203 个 playbook（skills）与 86 个集成工具
+- 自行校验证据：PROVEN/NOT PROVEN 判定不依赖模型
+- 沙箱隔离：范围外主机被防火墙阻断，API key 不可见
+- 支持 Claude Code 通过 MCP 引导其工作
 
 ## 适用场景
 
-- 在授权的 bug bounty 范围内做自动化侦察与漏洞验证
-- CTF 练习中按类别安装工具并自动找 flag
-- 接入 Burp Suite 项目文件做攻击面图谱与导出报告
+- 对 bug bounty 项目范围内的目标自动侦察与漏洞验证
+- 用 /fast-hunt 对单个域名做快速狩猎并出报告
+- 打 CTF 时让 agent 以拿 flag 为目标运行对应工具
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ osm 是运行在终端的开源漏洞赏金代理（bugbounty、pentesting、CTF
 
 ## 证据(README 行号)
 
-> L37: osm is an open-source bug bounty agent (bugbounty, pentesting and CTF). It runs real commands, reads what comes bac
-> L43: ## Setup
-> L87: The model doesn't decide what counts as a bug. osm checks the evidence itself:
+> L45: osm is an open-source bug bounty agent (bugbounty, pentesting and CTF). It runs real commands, reads what comes bac
+> L5:  Give it a target that's in scope. It does the recon, hunts for bugs and proves them with real evidence.
+> L6:  Any model: Claude, GPT, Gemini, OpenRouter, or one on your own machine.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `630d3e8ac597` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2c79b81bb334` · [字段定义](../../DATASET.md)*

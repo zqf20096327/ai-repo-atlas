@@ -1,6 +1,6 @@
 # microsoft/Agensh
 
-⭐ 2,281 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/Agensh) · [官网](https://aka.ms/Agensh) · 组织维护
+⭐ 2,363 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/Agensh) · [官网](https://aka.ms/Agensh) · 组织维护
 
 **去中心化多 agent 协作框架：让 agent 团队协作完成任务**
 

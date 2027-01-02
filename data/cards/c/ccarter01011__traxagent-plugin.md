@@ -1,6 +1,6 @@
 # ccarter01011/traxagent-plugin
 
-⭐ 244 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ccarter01011/traxagent-plugin) · [官网](https://ccarter01011.github.io/traxagent-plugin/) · 个人维护
+⭐ 243 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ccarter01011/traxagent-plugin) · [官网](https://ccarter01011.github.io/traxagent-plugin/) · 个人维护
 
 **让团队在 AI 工具内查询 AI 开销并扫描 agent 安全配置的 MCP 服务与插件**
 

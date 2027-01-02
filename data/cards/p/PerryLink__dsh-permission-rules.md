@@ -1,6 +1,6 @@
 # PerryLink/dsh-permission-rules
 
-⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-permission-rules) · [官网](https://www.npmjs.com/package/dsh-permission-rules) · 个人维护 · 中文 README
+⭐ 142 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/PerryLink/dsh-permission-rules) · [官网](https://www.npmjs.com/package/dsh-permission-rules) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 加声明式 allow/deny/ask 权限规则的插件**
 

@@ -1,6 +1,6 @@
 # CorvinLabs/CorvinOS
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/CorvinLabs/CorvinOS) · [官网](https://corvin-labs.com) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/CorvinLabs/CorvinOS) · [官网](https://corvin-labs.com) · 组织维护
 
 **为 Claude Code 提供跨会话记忆与步骤门控的自托管 agentic 平台**
 

@@ -1,6 +1,6 @@
 # huggingface/lerobot-humanoid
 
-⭐ 286 · 推送 2026-12-28 · [GitHub](https://github.com/huggingface/lerobot-humanoid) · 组织维护
+⭐ 287 · 推送 2026-12-28 · [GitHub](https://github.com/huggingface/lerobot-humanoid) · 组织维护
 
 **可复现低成本人形机器人的多仓库工作区（设计到部署）**
 

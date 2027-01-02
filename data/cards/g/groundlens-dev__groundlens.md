@@ -1,6 +1,6 @@
 # groundlens-dev/groundlens
 
-⭐ 260 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
+⭐ 260 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
 
 **对 LLM 回答做确定性核验的引擎：比对来源并留存签名证据**
 

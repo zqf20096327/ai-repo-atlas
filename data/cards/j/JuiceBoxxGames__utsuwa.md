@@ -1,6 +1,6 @@
 # JuiceBoxxGames/utsuwa
 
-⭐ 176 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/JuiceBoxxGames/utsuwa) · [官网](https://www.utsuwa.ai) · 组织维护
+⭐ 178 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/JuiceBoxxGames/utsuwa) · [官网](https://www.utsuwa.ai) · 组织维护
 
 **开源 AI 虚拟伴侣平台：3D 头像+聊天+养成系统**
 

@@ -1,6 +1,6 @@
 # Madisonkoc/llamabot
 
-⭐ 583 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Madisonkoc/llamabot) · [官网](https://madisonkoc.github.io/llamabot/) · 个人维护
+⭐ 674 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Madisonkoc/llamabot) · [官网](https://madisonkoc.github.io/llamabot/) · 个人维护
 
 **Windows 桌面应用：把聊天消息路由到本地大模型**
 

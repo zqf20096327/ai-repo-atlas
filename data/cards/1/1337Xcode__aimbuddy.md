@@ -1,6 +1,6 @@
 # 1337Xcode/aimbuddy
 
-⭐ 121 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/1337Xcode/aimbuddy) · [官网](https://1337xcode.github.io/aimbuddy) · 个人维护
+⭐ 122 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/1337Xcode/aimbuddy) · [官网](https://1337xcode.github.io/aimbuddy) · 个人维护
 
 **Android 端全离线触屏射击游戏瞄准辅助应用**
 

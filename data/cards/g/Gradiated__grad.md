@@ -1,6 +1,6 @@
 # Gradiated/grad
 
-⭐ 1,751 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
+⭐ 1,759 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
 **面向开发者的开源后训练栈：训练、评测并交付任务专用小模型**
 

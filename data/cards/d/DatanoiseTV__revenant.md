@@ -1,6 +1,6 @@
 # DatanoiseTV/revenant
 
-⭐ 103 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/DatanoiseTV/revenant) · 个人维护
+⭐ 113 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/DatanoiseTV/revenant) · 个人维护
 
 **面向被厂商弃维固件/二进制的 LLM 自动逆向工程引擎**
 

@@ -1,6 +1,6 @@
 # monarch-initiative/namo
 
-⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-28 · [GitHub](https://github.com/monarch-initiative/namo) · [官网](https://monarch-initiative.github.io/namo/) · 组织维护
+⭐ 18 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/monarch-initiative/namo) · [官网](https://monarch-initiative.github.io/namo/) · 组织维护
 
 **面向毒理学与生物医学研究的模型系统本体与模式**
 

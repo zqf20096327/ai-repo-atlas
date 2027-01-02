@@ -1,6 +1,6 @@
 # avirtual/clodex
 
-⭐ 143 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/avirtual/clodex) · [官网](https://github.com/avirtual/clodex/releases/latest) · 个人维护
+⭐ 143 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/avirtual/clodex) · [官网](https://github.com/avirtual/clodex/releases/latest) · 个人维护
 
 **给开发者管理多机 Claude Code/Codex agent 会话的桌面终端管理器**
 

@@ -1,6 +1,6 @@
 # FareedKhan-dev/all-rl-algorithms
 
-⭐ 2,016 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/all-rl-algorithms) · 个人维护
+⭐ 2,017 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/all-rl-algorithms) · 个人维护
 
 **强化学习算法的教学性 Notebook 实现集合（19 个算法）**
 

@@ -1,6 +1,6 @@
 # VirtusLab/orca
 
-⭐ 228 · Scala · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/VirtusLab/orca) · [官网](https://orca.virtuslab.com) · 组织维护
+⭐ 229 · Scala · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/VirtusLab/orca) · [官网](https://orca.virtuslab.com) · 组织维护
 
 **用 Scala 脚本编排 AI 编码代理的开发工作流工具**
 

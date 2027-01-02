@@ -1,6 +1,6 @@
 # Alaa-Eldeen-Essam/hibr
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Alaa-Eldeen-Essam/hibr) · [官网](https://alaa-eldeen-essam.github.io/hibr/) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Alaa-Eldeen-Essam/hibr) · [官网](https://alaa-eldeen-essam.github.io/hibr/) · 个人维护
 
 **本地拉取、运行并对比 25+ OCR 引擎的多语言 OCR 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

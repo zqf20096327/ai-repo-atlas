@@ -1,6 +1,6 @@
 # ZipengWu365/TOMC
 
-⭐ 265 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
+⭐ 265 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
 **为 AI 编码助手提供上下文压缩与任务记忆的 MCP 服务器**
 

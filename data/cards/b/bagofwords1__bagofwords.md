@@ -1,16 +1,16 @@
 # bagofwords1/bagofwords
 
-⭐ 468 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/bagofwords1/bagofwords) · [官网](https://bagofwords.com) · 组织维护
+⭐ 468 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/bagofwords1/bagofwords) · [官网](https://bagofwords.com) · 组织维护
 
-**给团队的数据智能体分析平台：连 LLM 与数据源，内置记忆、规则与可观测性**
+**开源 agentic 数据分析平台：用自然语言查询和分析企业数据**
 
-开源 agentic 分析平台，把任意 LLM 接入用户数据，为每个 agent 配置独立的数据、工具、凭证、指令与权限，同一上下文可在聊天、报告、仪表盘、定时任务、团队频道与 MCP 客户端中运行。提供 evals 与自改进循环、缓存查询加速（宣称 10–1000×）、RBAC/审批/审计日志等治理能力，并支持 60+ 数据源连接器、MCP 网关、无头浏览器工具。默认以 SQLite 运行，可切换 PostgreSQL，另有 Docker Compose 与 Kubernetes 部署方式。
+BOW 将任意 LLM 连接到企业数据，为每个 agent 配置独立的数据、工具、凭证、指令和权限，使分析从对话扩展到报告、仪表盘、定时任务和消息渠道。核心机制包括 text2sql 查询生成、自动更新缓存加速分析查询、evals 驱动的自我改进循环、LLM-as-judge 可观测性评分，以及 MCP 网关治理。通过 Docker 部署，支持 SQLite 默认或 PostgreSQL 后端，企业版提供 SSO、RBAC 与审计。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每个 agent 独立配置数据、工具、凭证、指令与权限
-- evals 失败时可起草指令修正并重跑，通过后可自动晋升
-- 查询缓存加速与行级安全过滤，缓存按计划自动刷新
-- LLM-as-judge 评分与全链路可观测（消息/查询/工具调用/成本）
+- 每个 agent 拥有独立的数据、工具、凭证、指令与权限配置
+- evals 驱动的自我改进循环：失败时起草指令修改并重跑测试
+- 自动更新缓存加速分析查询，管理员可按表或查询选择缓存
+- LLM-as-judge 评分与全链路可观测性（消息、查询、延迟、成本）
 
 ## 适用场景
 
-- 用自然语言查询数据库并生成图表、报告与根因分析
-- 把定时分析任务推送到 Slack/Teams/邮件等频道
-- 通过 MCP 网关在 Claude Code 等客户端中无头运行数据 agent
-- 为数据团队统一管理带权限与审计的 agent 队列
+- 用自然语言对数据库和数仓提问并生成报告仪表盘
+- 定时或事件触发（webhook）运行数据调查任务
+- 在 Teams/Slack/Excel 等渠道中获得治理下的数据分析
+- 通过 MCP 客户端（如 Claude Code）无头运行分析 agent
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5: BOW connects any LLM to your data and gives agents the context they need to do useful work.
-> L52: Ask questions across your data and get queries, charts, reports, dashboards, deep analysis, and root cause analysis
+> L3: ## The open-source agentic analytics platform
+> L98: BOW sits between your models, enterprise data, tools, and channels. It builds a governed analysis context for each 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a8950cd8784a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4270e9fb743a` · [字段定义](../../DATASET.md)*

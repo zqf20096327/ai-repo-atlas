@@ -1,6 +1,6 @@
 # HaD0Yun/CozyClay
 
-⭐ 1,859 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护
+⭐ 1,868 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护
 
 **给编码 Agent 用的 3D 场景编辑器，内置 MCP 服务器**
 

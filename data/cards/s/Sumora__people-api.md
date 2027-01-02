@@ -1,6 +1,6 @@
 # Sumora/people-api
 
-⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Sumora/people-api) · [官网](https://trysumora.com/people-api) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Sumora/people-api) · [官网](https://trysumora.com/people-api) · 个人维护
 
 **给开发者查公司信息的 API/MCP/CLI：回答附出处链接**
 

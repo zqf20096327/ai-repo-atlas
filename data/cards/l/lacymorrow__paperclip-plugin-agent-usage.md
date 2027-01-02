@@ -1,6 +1,6 @@
 # lacymorrow/paperclip-plugin-agent-usage
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lacymorrow/paperclip-plugin-agent-usage) · [官网](https://www.npmjs.com/package/paperclip-plugin-agent-usage) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lacymorrow/paperclip-plugin-agent-usage) · [官网](https://www.npmjs.com/package/paperclip-plugin-agent-usage) · 个人维护
 
 **Paperclip 插件：追踪 AI 提供商用量配额并暴露给 agent**
 

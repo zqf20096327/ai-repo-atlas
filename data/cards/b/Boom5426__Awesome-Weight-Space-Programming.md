@@ -1,6 +1,6 @@
 # Boom5426/Awesome-Weight-Space-Programming
 
-⭐ 63 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Boom5426/Awesome-Weight-Space-Programming) · [官网](https://boom5426.github.io/Awesome-Weight-Space-Programming/) · 个人维护 · 中文 README
+⭐ 64 · HTML · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Boom5426/Awesome-Weight-Space-Programming) · [官网](https://boom5426.github.io/Awesome-Weight-Space-Programming/) · 个人维护 · 中文 README
 
 **面向研究者的权重空间编程论文精选清单（350+ 条，双语）**
 

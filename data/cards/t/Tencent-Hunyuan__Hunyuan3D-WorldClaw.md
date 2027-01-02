@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hunyuan3D-WorldClaw
 
-⭐ 1,519 · 推送 2026-12-30 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/) · 组织维护 · 中文 README
+⭐ 1,522 · 推送 2026-12-30 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) · [官网](https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/) · 组织维护 · 中文 README
 
 **腾讯混元：Agent 驱动的交互式 3D 开放世界生成**
 

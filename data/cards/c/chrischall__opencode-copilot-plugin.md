@@ -1,6 +1,6 @@
 # chrischall/opencode-copilot-plugin
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chrischall/opencode-copilot-plugin) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/chrischall/opencode-copilot-plugin) · 个人维护
 
 **把组织的 M365 Copilot 作为 opencode 模型后端的插件**
 

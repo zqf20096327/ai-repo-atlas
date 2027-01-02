@@ -1,6 +1,6 @@
 # xingkaixin/yomitomo
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xingkaixin/yomitomo) · [官网](https://yomitomo.app) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xingkaixin/yomitomo) · [官网](https://yomitomo.app) · 个人维护 · 中文 README
 
 **本地优先的 PDF/EPUB/网页 AI 阅读伴侣桌面应用**
 

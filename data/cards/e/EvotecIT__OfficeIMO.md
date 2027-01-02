@@ -1,10 +1,10 @@
 # EvotecIT/OfficeIMO
 
-⭐ 790 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
+⭐ 792 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
 
-**给 .NET 开发者的免 Office/COM 文档创建、读取与转换库**
+**免 COM 的 .NET Office 文档创建/读取/转换库，供开发者与 AI agent 调用**
 
-OfficeIMO 是 MIT 许可的 .NET 库族，用于创建、读取、编辑、转换 Word、Excel、PowerPoint、PDF 及 Visio、OneNote、邮件、电子书等 103 种格式，提供 380 条转换路线并返回转换损失报告。引擎为纯托管代码，不依赖 Microsoft Office、COM 或原生依赖，可在 Windows、macOS、Linux、容器与 WebAssembly 中运行。使用方式包括 NuGet 包、PowerShell 模块、CLI 工具（需 .NET 10 SDK）、面向 AI agent 的 MCP server、桌面应用与浏览器工具；读取器可将文档输出为文本、表格、元数据与分块，供索引或 AI 管线使用。
+一组 MIT 许可、不依赖 Microsoft Office 与 COM 的 .NET 托管代码库，覆盖 Word/Excel/PowerPoint/PDF 等 103 种格式的创建、读取、编辑与 380 条转换路由，转换时输出丢失内容报告并可配置 LossPolicy 阻止有损写入。同一引擎可经 NuGet 包、PowerShell 模块、officeimo 命令行、MCP server（供 Claude Code/Codex/VS Code/Cursor 等 agent 使用）、桌面应用与浏览器 WASM 工具运行。OfficeDocumentReader 可将文档读取为文本/表格/分块供索引或 AI 管线使用；OCR 为可选 provider；提供安全清理、可访问性检查与签名功能。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OfficeIMO 是 MIT 许可的 .NET 库族，用于创建、读取、编辑、转�
 
 ## 能力要点
 
-- 103 种格式、380 条转换路线，转换返回损失报告，可设 Fail 策略阻止有损写出
-- 免 Microsoft Office、免 COM、免原生依赖，支持 NativeAOT 与 WebAssembly
-- 读取器输出带来源位置的分块文本，适配搜索索引与 AI 管线
-- 同一 CLI 可作为 MCP server 供 AI agent 调用
+- 103 格式、380 条转换路由，转换返回丢失报告并支持 LossPolicy.Fail
+- MCP server 与 Document Tools 插件接入 Claude Code/Codex/VS Code/Cursor 等 agent
+- OfficeDocumentReader 输出带来源位置的分块，供搜索与 AI 管线
+- NativeAOT 与 WebAssembly 构建，浏览器工具本地运行不上传文件
 
 ## 适用场景
 
-- 在 .NET 应用或 CI 中批量生成与转换 Office 文档
-- 为搜索或 RAG 管线批量提取文档文本与表格
-- 给 AI agent 接入文档读写与转换的 MCP 工具
-- 在无 Office 的 Linux 服务器上处理文档格式转换
+- 在 .NET 服务中生成/转换 Word、Excel、PPT、PDF 而不装 Office
+- 为 RAG/索引管线批量抽取文档文本与分块
+- 让 AI agent 通过 MCP server 读写和转换文档
+- 批量文档的元数据清理、可访问性检查与签名
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ OfficeIMO 是 MIT 许可的 .NET 库族，用于创建、读取、编辑、转�
 
 > L9: OfficeIMO creates, edits, reads and converts Word, Excel, PowerPoint and PDF files, plus Visio, Project, Access, Ope
 > L18: |An AI agent|The same tool as an MCP server, with the Document Tools plugin for Claude Code, Codex, VS Code and Cur
-> L79: `OfficeDocumentReader` from OfficeIMO.Reader.All reads any supported format into text, tables, metadata and chunks 
+> L55: 103 formats and 380 conversion routes. Every route runs from .NET; 103 run from the `officeimo` CLI, 103 in Studio,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f4325c08a5c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `305d7b1b1940` · [字段定义](../../DATASET.md)*

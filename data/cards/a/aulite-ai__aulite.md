@@ -1,6 +1,6 @@
 # aulite-ai/aulite
 
-⭐ 254 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aulite-ai/aulite) · 组织维护
+⭐ 255 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aulite-ai/aulite) · 组织维护
 
 **自托管 LLM 代理：记录防篡改审计日志并标记 EU AI Act/GDPR 风险**
 

@@ -1,6 +1,6 @@
 # janosh/diagrams
 
-⭐ 723 · Typst · MIT · 推送 2026-12-29 · [GitHub](https://github.com/janosh/diagrams) · [官网](https://janosh.github.io/diagrams) · 个人维护
+⭐ 724 · Typst · MIT · 推送 2026-12-29 · [GitHub](https://github.com/janosh/diagrams) · [官网](https://janosh.github.io/diagrams) · 个人维护
 
 **科研人员可检索的 139 个物理/化学/ML 概念图表集**
 

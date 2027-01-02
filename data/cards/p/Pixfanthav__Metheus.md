@@ -1,6 +1,6 @@
 # Pixfanthav/Metheus
 
-⭐ 104 · Kotlin · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Pixfanthav/Metheus) · 个人维护
+⭐ 110 · Kotlin · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Pixfanthav/Metheus) · 个人维护
 
 **在安卓手机 NPU 上离线运行图像与音乐生成模型**
 

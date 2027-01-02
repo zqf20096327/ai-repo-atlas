@@ -1,6 +1,6 @@
 # bybrooklyn/Zinc
 
-⭐ 43 · Zig · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bybrooklyn/Zinc) · 个人维护
+⭐ 43 · Zig · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/bybrooklyn/Zinc) · 个人维护
 
 **在 8 GB 显卡的个人电脑上本地运行 35B 模型的推理内核**
 

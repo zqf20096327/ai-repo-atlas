@@ -1,6 +1,6 @@
 # open-net-worth-ai/open-net-worth
 
-⭐ 1,095 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/open-net-worth-ai/open-net-worth) · [官网](https://opennetworth.ai) · 组织维护
+⭐ 1,095 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/open-net-worth-ai/open-net-worth) · [官网](https://opennetworth.ai) · 组织维护
 
 **自托管个人理财 AI agent：管理预算、投资并可下单交易**
 

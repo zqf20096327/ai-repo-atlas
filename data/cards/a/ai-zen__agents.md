@@ -1,6 +1,6 @@
 # ai-zen/agents
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ai-zen/agents) · 组织维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ai-zen/agents) · 组织维护 · 中文 README
 
 **自托管的 Node.js LLM agent 工具包：运行 agent 会话与工具循环**
 

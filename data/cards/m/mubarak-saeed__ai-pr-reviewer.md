@@ -1,6 +1,6 @@
 # mubarak-saeed/ai-pr-reviewer
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mubarak-saeed/ai-pr-reviewer) · [官网](https://github.com/mubarak-saeed/ai-pr-reviewer#readme) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mubarak-saeed/ai-pr-reviewer) · [官网](https://github.com/mubarak-saeed/ai-pr-reviewer#readme) · 个人维护
 
 **给开发者提供零服务器 AI 代码评审的 GitHub Action**
 

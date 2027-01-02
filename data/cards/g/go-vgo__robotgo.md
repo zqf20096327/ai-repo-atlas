@@ -1,6 +1,6 @@
 # go-vgo/robotgo
 
-⭐ 10,918 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/go-vgo/robotgo) · [官网](https://atomai.cc) · 个人维护 · 中文 README
+⭐ 10,919 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/go-vgo/robotgo) · [官网](https://atomai.cc) · 个人维护 · 中文 README
 
 **Go 跨平台桌面自动化/RPA 库，支持 AI computer use**
 

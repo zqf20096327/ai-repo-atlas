@@ -1,6 +1,6 @@
 # gtrabanco/pi-nan-provider
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gtrabanco/pi-nan-provider) · [官网](https://cloud.nan.builders/r/7GK06FX8) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gtrabanco/pi-nan-provider) · [官网](https://cloud.nan.builders/r/7GK06FX8) · 个人维护
 
 **为 pi agent 接入 NaN.builders API 的模型提供方插件**
 

@@ -1,6 +1,6 @@
 # explAIn-channel/bratan-robot
 
-⭐ 10 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/explAIn-channel/bratan-robot) · [官网](https://www.youtube.com/@explAIn_ru) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/explAIn-channel/bratan-robot) · [官网](https://www.youtube.com/@explAIn_ru) · 个人维护
 
 **用二手扫地机+安卓手机+3D打印柯基外壳做的自主家庭机器人**
 

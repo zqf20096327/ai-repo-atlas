@@ -1,6 +1,6 @@
 # csarigoz/best-ai-newsletters
 
-⭐ 11 · 推送 2026-12-18 · [GitHub](https://github.com/csarigoz/best-ai-newsletters) · 个人维护
+⭐ 11 · 推送 2027-01-01 · [GitHub](https://github.com/csarigoz/best-ai-newsletters) · 个人维护
 
 **面向 AI 爱好者与从业者的活跃 AI Newsletter 分类清单**
 

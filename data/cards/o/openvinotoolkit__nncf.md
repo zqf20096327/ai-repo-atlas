@@ -1,6 +1,6 @@
 # openvinotoolkit/nncf
 
-⭐ 1,228 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/openvinotoolkit/nncf) · 组织维护
+⭐ 1,230 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/openvinotoolkit/nncf) · 组织维护
 
 **面向开发者的神经网络压缩框架：优化 OpenVINO 推理**
 

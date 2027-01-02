@@ -1,6 +1,6 @@
 # sehoon787/my-codex
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sehoon787/my-codex) · [官网](https://sehoon787.github.io/my-codex/) · 个人维护 · 中文 README
+⭐ 32 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sehoon787/my-codex) · [官网](https://sehoon787.github.io/my-codex/) · 个人维护 · 中文 README
 
 **Codex CLI 的多 agent 编排套件：一个安装器配齐 20 个 agent 与技能库**
 

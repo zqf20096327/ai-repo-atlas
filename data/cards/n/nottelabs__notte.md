@@ -1,6 +1,6 @@
 # nottelabs/notte
 
-⭐ 2,157 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/nottelabs/notte) · [官网](https://console.notte.cc) · 组织维护
+⭐ 2,158 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/nottelabs/notte) · [官网](https://console.notte.cc) · 组织维护
 
 **给 AI agent 提供浏览器基础设施与网页自动化平台**
 

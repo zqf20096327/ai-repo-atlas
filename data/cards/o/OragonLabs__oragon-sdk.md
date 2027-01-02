@@ -1,6 +1,6 @@
 # OragonLabs/oragon-sdk
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OragonLabs/oragon-sdk) · [官网](https://sdk-app.oragonlabs.com/docs) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OragonLabs/oragon-sdk) · [官网](https://sdk-app.oragonlabs.com/docs) · 组织维护
 
 **自托管 CPU/GPU 上的 LLM 与语音推理引擎及 Python SDK**
 

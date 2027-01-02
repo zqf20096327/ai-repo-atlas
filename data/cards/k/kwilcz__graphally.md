@@ -1,6 +1,6 @@
 # kwilcz/graphally
 
-⭐ 31 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kwilcz/graphally) · 个人维护
+⭐ 32 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/kwilcz/graphally) · 个人维护
 
 **让 AI agent 生成可编辑 SVG 技术图的技能与引擎**
 

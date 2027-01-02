@@ -1,6 +1,6 @@
 # php/tamis
 
-⭐ 17 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/php/tamis) · 组织维护
+⭐ 18 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/php/tamis) · 组织维护
 
 **GitHub 安全公告的 LLM 初筛工具：为维护者预处理漏洞报告**
 

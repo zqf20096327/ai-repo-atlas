@@ -1,6 +1,6 @@
 # roboflow/inference
 
-⭐ 2,528 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/roboflow/inference) · [官网](https://inference.roboflow.com) · 组织维护
+⭐ 2,529 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/roboflow/inference) · [官网](https://inference.roboflow.com) · 组织维护
 
 **自托管计算机视觉推理服务器：让任意设备运行视觉模型与工作流**
 

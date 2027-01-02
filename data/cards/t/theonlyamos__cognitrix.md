@@ -1,6 +1,6 @@
 # theonlyamos/cognitrix
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/theonlyamos/cognitrix) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/theonlyamos/cognitrix) · 个人维护
 
 **个人 AI Agent 应用：对话中把任务交给带工具与沙盒电脑的 Agent**
 

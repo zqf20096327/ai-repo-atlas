@@ -1,10 +1,10 @@
 # alokemajumder/Wazuh-MCP-Server
 
-⭐ 312 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/alokemajumder/Wazuh-MCP-Server) · [官网](https://wazuhmcp.alokemajumder.com) · 个人维护
+⭐ 312 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/alokemajumder/Wazuh-MCP-Server) · [官网](https://wazuhmcp.alokemajumder.com) · 个人维护
 
-**给 SOC 团队用自然语言查询 Wazuh SIEM 的 MCP 服务器**
+**把 Wazuh SIEM 接入 LLM 的 MCP 服务器，供 SOC 安全运营使用**
 
-面向 Wazuh SIEM 的 Model Context Protocol 服务器，将 Claude、Open WebUI 后面的本地模型或自建 agent 接入告警分诊、威胁狩猎、漏洞盘点、合规（PCI DSS/HIPAA/GDPR/NIST/ISO 27001）与主动响应工具。默认只读、按 token 限定范围、审计日志；带数据脱敏、结果完整性提示、写操作回滚与确认机制。兼容 Wazuh 4.8–4.14 与 5.0，自动检测版本；提供 stdio 与 Streamable HTTP 两种运行方式。
+面向 Wazuh SIEM 的 Model Context Protocol 服务器：通过 stdio 或 Streamable HTTP 向 Claude、Open WebUI 本地模型或自定义 agent 提供 56+ 个工具，覆盖告警分诊、威胁狩猎、漏洞清单、合规视图（PCI DSS/HIPAA/GDPR/NIST/ISO 27001）与主动响应。默认只读、按 token 限定 scope、写操作需确认并审计。支持 Wazuh 4.8–5.0 自动版本检测、输出脱敏、结果完整性提示，提供 Docker Compose、PyPI 与 Kubernetes 部署方式。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 56 个工具覆盖告警分诊、威胁狩猎、漏洞、合规与主动响应
-- 内部 IP/主机名/用户名以稳定 token 掩码后送入模型
-- 主动响应带回滚、验证、范围限制与 confirm 确认机制
-- 支持 vLLM + Open WebUI 离线本地模型栈，默认不外呼网络
+- 56+ 类型化 MCP 工具，覆盖分诊、狩猎、漏洞、合规与响应
+- 12 个命名威胁狩猎、ATT&CK 攻击链排序与信标评分
+- 主动响应工具带回滚、验证、受保护目标拒绝与审计日志
+- 结果带完整性提示，防止把"查不到"误读为"无异常"
 
 ## 适用场景
 
-- 以对话方式对告警做时间线梳理与 ATT&CK 攻击链追踪
-- 离线网络中用本地模型查询 SIEM 数据
-- 生成并验证 Sigma 检测规则草案
-- 按 CISA KEV/EPSS 排序主机待补丁漏洞
+- SOC 分析师在对话中查询告警时间线与攻击链
+- 无外网环境下用 vLLM+Open WebUI 本地模型做威胁狩猎
+- 按 CISA KEV/EPSS 证据排序待修补的主机漏洞
+- 生成 PCI DSS、ISO 27001 等合规差距分析报告
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L5: An open-source Model Context Protocol server for the Wazuh SIEM. It gives Claude, a local model behind Open WebUI, o
 > L29: |**A developer building agents**|Connect over stdio or Streamable HTTP and list the tools|77 typed tools with close
-> L41: - **Runs the way you work.** `wazuh-mcp-server --stdio` for a desktop client or an editor. HTTP with OAuth and Open
+> L42: - **Runs the way you work.** `wazuh-mcp-server --stdio` for a desktop client or an editor. HTTP with OAuth and Open
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `65d9731a0955` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f58e063ea314` · [字段定义](../../DATASET.md)*

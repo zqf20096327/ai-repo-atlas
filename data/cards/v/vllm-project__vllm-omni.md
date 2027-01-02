@@ -1,10 +1,10 @@
 # vllm-project/vllm-omni
 
-⭐ 8,761 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/vllm-project/vllm-omni) · [官网](https://docs.vllm.ai/projects/vllm-omni) · 组织维护
+⭐ 8,781 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/vllm-project/vllm-omni) · [官网](https://docs.vllm.ai/projects/vllm-omni) · 组织维护
 
-**vLLM 社区的全模态模型推理服务框架**
+**为多模态全模态模型提供高效推理与服务的框架**
 
-vLLM 社区发布的框架，将 vLLM 的支持范围从文本自回归生成扩展到全模态模型推理与服务：处理文本、图像、音频、视频与动作数据，把 AR 支持延伸到 Diffusion Transformer 等非自回归架构。机制包括基于 OmniConnector 的流水线阶段执行与全分解、跨阶段的 KV 与多模态数据传输、张量/流水线/数据/专家并行、流式输出与 OpenAI 兼容 API 服务器，另提供全双工实时服务。覆盖 Hugging Face 上的全模态、TTS、扩散与机器人策略模型；具体安装步骤需查阅文档。
+vLLM 官方社区于 2025/11 发布的子项目，将 vLLM 的推理能力从文本自回归生成扩展至全模态：覆盖文本、图像、音频、视频与动作数据处理，支持扩散 Transformer 等非自回归架构。提供分阶段流水线执行、AR/DiT 统一分页 KV cache、跨阶段解耦与异步数据传输、张量/流水线/数据/专家并行、流式输出与全双工实时服务，并内置 OpenAI 兼容 API server。以 Python 框架形式发布，版本号与上游 vLLM 对齐。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ vLLM 社区发布的框架，将 vLLM 的支持范围从文本自回归生成扩
 
 ## 能力要点
 
-- 将 vLLM 扩展至 Diffusion Transformer 等非自回归架构
-- OmniConnector 流水线阶段分解与动态资源分配
-- OpenAI 兼容 API 服务器与全双工实时流式服务
-- 张量/流水线/数据/专家并行分布式推理
+- 扩展 vLLM 至全模态：文本/图像/音频/视频/动作的推理与服务
+- AR 与 DiT 统一分页 KV cache 运行时，跨阶段解耦与动态资源分配
+- OpenAI 兼容 API server 与全双工实时流式音频服务
+- 支持 HuggingFace 上的全模态、TTS、扩散与机器人策略模型
 
 ## 适用场景
 
-- 为全模态模型（文本/图像/音频/视频）搭建推理服务
-- 部署 TTS、扩散模型或机器人策略模型的服务端
-- 需要全双工实时语音输入输出的交互式应用后端
+- 为全模态实时语音对话模型搭建流式推理服务
+- 用统一运行时部署图像/视频/音频生成类扩散模型
+- 部署机器人策略与动作生成模型进行推理
+- 多节点分布式执行大规模多模态推理
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `多模态` `图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L22: - [2025/11] vLLM community officially released vllm-project/vllm-omni in order to support omni-modality models serv
 > L26: vLLM was originally designed to support large language models for text-based autoregressive generation tasks. vLLM-
+> L29: - **Non-autoregressive Architectures**: extend the AR support of vLLM to Diffusion Transformers (DiT) and other par
 > L46: - OpenAI-compatible API server
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `1b1e46f945a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `33ee659bbafd` · [字段定义](../../DATASET.md)*

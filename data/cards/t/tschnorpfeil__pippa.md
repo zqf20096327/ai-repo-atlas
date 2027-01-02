@@ -1,6 +1,6 @@
 # tschnorpfeil/pippa
 
-⭐ 13 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tschnorpfeil/pippa) · [官网](https://heypippa.app) · 个人维护
+⭐ 15 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tschnorpfeil/pippa) · [官网](https://heypippa.app) · 个人维护
 
 **Mac 上的开源离线 AI 智能体：本地执行文件、邮件、日历等任务**
 

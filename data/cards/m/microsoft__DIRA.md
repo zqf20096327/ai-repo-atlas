@@ -1,6 +1,6 @@
 # microsoft/DIRA
 
-⭐ 58 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/DIRA) · [官网](https://arxiv.org/abs/2612.19155) · 组织维护
+⭐ 59 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/DIRA) · [官网](https://arxiv.org/abs/2612.19155) · 组织维护
 
 **让 AI agent 从卫星影像生成地图，无需标注数据**
 

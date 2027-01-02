@@ -1,6 +1,6 @@
 # aetna000/atmem
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 组织维护
 
 **为多个 AI 编码代理提供带治理的共享本地记忆**
 

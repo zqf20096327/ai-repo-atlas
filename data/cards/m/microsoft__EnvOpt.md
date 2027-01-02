@@ -1,6 +1,6 @@
 # microsoft/EnvOpt
 
-⭐ 70 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/EnvOpt) · [官网](https://microsoft.github.io/EnvOpt/) · 组织维护
+⭐ 71 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/microsoft/EnvOpt) · [官网](https://microsoft.github.io/EnvOpt/) · 组织维护
 
 **为 agent 策略自动构建训练环境并用在线 RL 提升其表现的框架**
 

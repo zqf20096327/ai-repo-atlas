@@ -1,6 +1,6 @@
 # sufirehman/carbon-aware-ml-scheduler
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sufirehman/carbon-aware-ml-scheduler) · [官网](https://carbon-aware-ml-scheduler.vercel.app) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sufirehman/carbon-aware-ml-scheduler) · [官网](https://carbon-aware-ml-scheduler.vercel.app) · 个人维护
 
 **按英国电网碳强度与电价为 GPU 训练任务找低碳低价执行窗口**
 

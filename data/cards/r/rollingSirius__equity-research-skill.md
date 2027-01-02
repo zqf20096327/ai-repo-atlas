@@ -1,10 +1,10 @@
 # rollingSirius/equity-research-skill
 
-⭐ 509 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/rollingSirius/equity-research-skill) · [官网](https://x.com/rollingSirius) · 个人维护 · 中文 README
+⭐ 509 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rollingSirius/equity-research-skill) · [官网](https://x.com/rollingSirius) · 个人维护 · 中文 README
 
-**给 AI 工具的股票深度研报技能：九章单股与财报深挖**
+**面向投资者的 AI 单只股票深度研报技能**
 
-一个面向支持 skills/agent 指令的 AI 工具的股票研究技能，输出九章结构的单股深度报告与财报深度分析，围绕预期差组织内容，估值环节由 scripts/dcf.py 脚本执行 DCF、反向 DCF、EPV、EVA、SOTP 等方法，关键假设以 JSON 存档并可做 Monte Carlo；含 A–D 盈利可信度评级与 20 个行业附录，覆盖美股、港股与 A 股。安装方式为将仓库链接发给 AI 工具，无 SoSoValue 账户或 API key 亦可运行。
+一个供 AI 工具加载的股票研究技能：以机构研究纪律输出九章个股深度报告与财报深度解读，报告围绕预期差组织，估值前先做盈余质量审查（应计质量、Beneish M-Score 等给出 A–D 评级，C/D 级否决买入动作）。附带的 dcf.py、industry_valuation.py 等脚本以 JSON 输入输出执行 DCF/EPV/EVA 等，保留假设与计算过程以支持复现。覆盖美股、港股与 A 股，含 20 个行业附录，提供中英文文档。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 九章深度报告与九章财报深挖两种模式
-- DCF/反向 DCF/EPV/EVA/SOTP 等估值由 dcf.py 脚本执行，假设以 JSON 存档
-- 盈利质量审查输出 A–D 评级，C/D 级否决买入动作
-- 20 个行业附录按价值链路由加载，覆盖美/港/A 股市场
+- 九章节单股深度报告与财报深度解读两种模式
+- 脚本化估值：DCF、反向 DCF、EPV、EVA、蒙特卡洛，JSON 输入输出可复现
+- A–D 盈余质量评级，C/D 级否决买入动作
+- 覆盖美/港/A 三地市场与 20 个行业专属附录
 
 ## 适用场景
 
-- 系统研究一家公司并产出可追溯的深度研报
-- 财报发布后评估业绩改变了什么并更新模型
-- 用多方法交叉验证估值并做敏感性检验
+- 系统性研究一家首次覆盖的公司并产出深度报告
+- 财报发布后评估业绩真正改变了什么
+- 对估值结论做可复现的校准与反向 DCF 验算
 
 ## 场景标签
 
-`金融量化` `数据分析` · 领域:效率与自动化
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: **Possibly the deepest AI equity-research skill.**
 > L13: The goal of this skill is not to generate a few paragraphs of stock summary, but to make AI tools follow something 
-> L145: Copy this repo link and send it to any AI tool that supports skills or agent instructions:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d60b7596fb7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `99d403f6e4fa` · [字段定义](../../DATASET.md)*

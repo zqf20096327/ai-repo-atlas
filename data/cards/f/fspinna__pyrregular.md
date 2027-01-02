@@ -1,6 +1,6 @@
 # fspinna/pyrregular
 
-⭐ 26 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/fspinna/pyrregular) · [官网](https://fspinna.github.io/pyrregular/) · 个人维护
+⭐ 26 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/fspinna/pyrregular) · [官网](https://fspinna.github.io/pyrregular/) · 个人维护
 
 **不规则时间序列的 Python 框架：34 个数据集与分类基准**
 

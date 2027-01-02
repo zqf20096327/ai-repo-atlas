@@ -1,6 +1,6 @@
 # srvskr1/stellenpilot
 
-⭐ 22 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/srvskr1/stellenpilot) · [官网](https://stellenpilot.dev) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/srvskr1/stellenpilot) · [官网](https://stellenpilot.dev) · 个人维护
 
 **面向德国求职者的本地 AI 岗位匹配与求职分析平台**
 

@@ -1,6 +1,6 @@
 # fxai666/fxai-toolkit
 
-⭐ 52 · Python · 推送 2026-12-29 · [GitHub](https://github.com/fxai666/fxai-toolkit) · [官网](http://www.fxai.site) · 个人维护 · 中文 README
+⭐ 52 · Python · 推送 2027-01-01 · [GitHub](https://github.com/fxai666/fxai-toolkit) · [官网](http://www.fxai.site) · 个人维护 · 中文 README
 
 **面向低配设备的 ComfyUI AI 长视频生成节点包**
 

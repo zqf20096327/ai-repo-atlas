@@ -1,6 +1,6 @@
 # robertknight/rten
 
-⭐ 386 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/robertknight/rten) · 个人维护
+⭐ 387 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/robertknight/rten) · 个人维护
 
 **面向 Rust 开发者的 ONNX 模型推理运行时**
 

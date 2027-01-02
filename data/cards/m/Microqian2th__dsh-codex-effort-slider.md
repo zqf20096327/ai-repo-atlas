@@ -1,6 +1,6 @@
 # Microqian2th/dsh-codex-effort-slider
 
-⭐ 322 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Microqian2th/dsh-codex-effort-slider) · 个人维护 · 中文 README
+⭐ 327 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Microqian2th/dsh-codex-effort-slider) · 个人维护 · 中文 README
 
 **DSH 插件：用滑条调节模型推理档位并带动效**
 

@@ -1,6 +1,6 @@
 # DevVettel/turkish-humanizer
 
-⭐ 34 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DevVettel/turkish-humanizer) · 个人维护
+⭐ 34 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/DevVettel/turkish-humanizer) · 个人维护
 
 **面向土耳其语使用者的 AI 文本去机器痕迹改写 Skill**
 

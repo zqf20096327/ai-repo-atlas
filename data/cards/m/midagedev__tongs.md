@@ -1,6 +1,6 @@
 # midagedev/tongs
 
-⭐ 7 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/midagedev/tongs) · 个人维护
+⭐ 8 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/midagedev/tongs) · 个人维护
 
 **Rust 编写的终端编码 agent 框架：对接本地模型服务器**
 

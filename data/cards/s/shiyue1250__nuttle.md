@@ -1,6 +1,6 @@
 # shiyue1250/nuttle
 
-⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/shiyue1250/nuttle) · [官网](https://nuttle.dev/en/) · 个人维护 · 中文 README
+⭐ 15 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/shiyue1250/nuttle) · [官网](https://nuttle.dev/en/) · 个人维护 · 中文 README
 
 **把群聊与浏览内容存成本地知识库并经 MCP 供 AI 客户端使用的桌面应用**
 

@@ -1,6 +1,6 @@
 # patterns-ai-core/langchainrb
 
-⭐ 2,008 · Ruby · MIT · 推送 2026-11-30 · [GitHub](https://github.com/patterns-ai-core/langchainrb) · [官网](https://rubydoc.info/gems/langchainrb) · 个人维护
+⭐ 2,009 · Ruby · MIT · 推送 2026-11-30 · [GitHub](https://github.com/patterns-ai-core/langchainrb) · [官网](https://rubydoc.info/gems/langchainrb) · 个人维护
 
 **Ruby 开发者的 LLM 应用构建框架：统一接口接入多家模型**
 

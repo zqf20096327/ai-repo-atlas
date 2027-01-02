@@ -1,6 +1,6 @@
 # InvolutionHell/involutionhell
 
-⭐ 168 · MDX · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/InvolutionHell/involutionhell) · [官网](https://involutionhell.com) · 组织维护 · 中文 README
+⭐ 168 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/InvolutionHell/involutionhell) · [官网](https://involutionhell.com) · 组织维护 · 中文 README
 
 **学生共享学习资料与课程笔记的开源网站**
 

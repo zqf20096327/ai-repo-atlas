@@ -1,6 +1,6 @@
 # zhangyyy-ai-rs/GazeEarth
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/zhangyyy-ai-rs/GazeEarth) · [官网](https://zhangyyy-ai-rs.github.io/GazeEarth/) · 组织维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/zhangyyy-ai-rs/GazeEarth) · [官网](https://zhangyyy-ai-rs.github.io/GazeEarth/) · 组织维护 · 中文 README
 
 **训练-free 的超高分辨率遥感影像理解框架，服务科研评测**
 

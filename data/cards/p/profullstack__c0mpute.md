@@ -1,6 +1,6 @@
 # profullstack/c0mpute
 
-⭐ 15 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/profullstack/c0mpute) · [官网](https://c0mpute.com) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/profullstack/c0mpute) · [官网](https://c0mpute.com) · 组织维护
 
 **去中心化算力网络：一条命令跑节点，贡献 CPU/GPU 做 AI 推理与转码**
 

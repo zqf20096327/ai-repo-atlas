@@ -1,6 +1,6 @@
 # SOLRICKS/comfyui-solricks
 
-⭐ 26 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/SOLRICKS/comfyui-solricks) · [官网](https://solricks.com/en) · 组织维护
+⭐ 26 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SOLRICKS/comfyui-solricks) · [官网](https://solricks.com/en) · 组织维护
 
 **给 ComfyUI 用户的 AI 视频生产与 GPU 优化节点包**
 

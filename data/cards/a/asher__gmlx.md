@@ -1,6 +1,6 @@
 # asher/gmlx
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/asher/gmlx) · [官网](https://asher.github.io/gmlx/) · 个人维护
+⭐ 60 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/asher/gmlx) · [官网](https://asher.github.io/gmlx/) · 个人维护
 
 **Apple Silicon 本地运行 GGUF 模型的推理平台**
 

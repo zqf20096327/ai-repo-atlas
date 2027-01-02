@@ -1,6 +1,6 @@
 # ankit373/hydra
 
-⭐ 13 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ankit373/hydra) · [官网](https://hydra.uvansa.com/) · 个人维护
+⭐ 13 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ankit373/hydra) · [官网](https://hydra.uvansa.com/) · 个人维护
 
 **开发者的本地模型路由与答案校验控制平面**
 

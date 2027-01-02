@@ -1,6 +1,6 @@
 # small-dream/AIProxy
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/small-dream/AIProxy) · [官网](https://github.com/small-dream/AIProxy) · 个人维护 · 中文 README
+⭐ 14 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/small-dream/AIProxy) · [官网](https://github.com/small-dream/AIProxy) · 个人维护 · 中文 README
 
 **开发者的本地抓包代理调试工具，让 AI Agent 分析真实流量**
 

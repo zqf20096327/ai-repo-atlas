@@ -1,6 +1,6 @@
 # HatsyRei/maid-native
 
-⭐ 48 · Kotlin · MIT · 推送 2026-12-27 · [GitHub](https://github.com/HatsyRei/maid-native) · 个人维护 · 中文 README
+⭐ 50 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HatsyRei/maid-native) · 个人维护 · 中文 README
 
 **直连 OpenAI 兼容端点的轻量原生 Android 聊天客户端**
 

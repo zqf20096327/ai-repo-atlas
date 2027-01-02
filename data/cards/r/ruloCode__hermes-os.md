@@ -1,6 +1,6 @@
 # ruloCode/hermes-os
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ruloCode/hermes-os) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ruloCode/hermes-os) · 个人维护
 
 **西语界面的本地优先个人 AI 操作系统，基于 Claude Agent SDK**
 

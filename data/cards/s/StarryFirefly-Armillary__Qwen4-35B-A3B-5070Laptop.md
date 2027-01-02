@@ -1,6 +1,6 @@
 # StarryFirefly-Armillary/Qwen4-35B-A3B-5070Laptop
 
-⭐ 12 · Python · 推送 2026-12-31 · [GitHub](https://github.com/StarryFirefly-Armillary/Qwen4-35B-A3B-5070Laptop) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2027-01-01 · [GitHub](https://github.com/StarryFirefly-Armillary/Qwen4-35B-A3B-5070Laptop) · 个人维护 · 中文 README
 
 **在 8GB 显存笔记本上跑通 Qwen4-35B-A3B 的部署记录与调参指南**
 

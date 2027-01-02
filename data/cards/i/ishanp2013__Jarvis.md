@@ -1,6 +1,6 @@
 # ishanp2013/Jarvis
 
-⭐ 3 · Python · 推送 2026-12-31 · [GitHub](https://github.com/ishanp2013/Jarvis) · [官网](https://ishanp2013.github.io/Jarvis/) · 个人维护
+⭐ 4 · Python · 推送 2027-01-01 · [GitHub](https://github.com/ishanp2013/Jarvis) · [官网](https://ishanp2013.github.io/Jarvis/) · 个人维护
 
 **面向 Windows 11 学生与个人用户的语音 AI 助手**
 

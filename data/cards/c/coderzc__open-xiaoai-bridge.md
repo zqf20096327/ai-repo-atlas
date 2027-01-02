@@ -1,6 +1,6 @@
 # coderzc/open-xiaoai-bridge
 
-⭐ 536 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/coderzc/open-xiaoai-bridge) · 个人维护 · 中文 README
+⭐ 538 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/coderzc/open-xiaoai-bridge) · 个人维护 · 中文 README
 
 **让小爱音箱接入自有 AI 服务的桥接器**
 

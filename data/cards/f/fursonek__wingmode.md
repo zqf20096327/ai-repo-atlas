@@ -1,6 +1,6 @@
 # fursonek/wingmode
 
-⭐ 94 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/fursonek/wingmode) · [官网](https://fursonek.github.io/wingmode/) · 个人维护
+⭐ 98 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/fursonek/wingmode) · [官网](https://fursonek.github.io/wingmode/) · 个人维护
 
 **Windows 桌面语音/视觉 computer-use agent，本地优先**
 

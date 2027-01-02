@@ -1,6 +1,6 @@
 # BlockRunAI/ClawRouter
 
-⭐ 6,683 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BlockRunAI/ClawRouter) · [官网](https://www.npmjs.com/package/@blockrun/clawrouter) · 组织维护
+⭐ 6,682 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/BlockRunAI/ClawRouter) · [官网](https://www.npmjs.com/package/@blockrun/clawrouter) · 组织维护
 
 **给自主 agent 用的本地 LLM 路由器，支持 USDC 微支付**
 

@@ -1,6 +1,6 @@
 # getway/tingyin-canvas
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/getway/tingyin-canvas) · [官网](https://demo.oneops.top/) · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/getway/tingyin-canvas) · [官网](https://demo.oneops.top/) · 个人维护 · 中文 README
 
 **给 AI 视频创作者的无限画布：逐镜头留痕可核验**
 

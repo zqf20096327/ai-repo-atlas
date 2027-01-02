@@ -1,6 +1,6 @@
 # Aero-by-AI/demiurge
 
-⭐ 104 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Aero-by-AI/demiurge) · 个人维护
+⭐ 123 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Aero-by-AI/demiurge) · 个人维护
 
 **MCP 模型内部调试引擎：供 AI agent 检查与改写推理过程**
 

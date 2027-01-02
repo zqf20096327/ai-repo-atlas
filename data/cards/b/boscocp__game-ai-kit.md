@@ -1,6 +1,6 @@
 # boscocp/game-ai-kit
 
-⭐ 32 · GDScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/boscocp/game-ai-kit) · 个人维护
+⭐ 33 · GDScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/boscocp/game-ai-kit) · 个人维护
 
 **游戏 AI 教学套件：Godot 4 插件与可读小游戏演示决策算法**
 

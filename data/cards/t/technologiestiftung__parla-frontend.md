@@ -1,6 +1,6 @@
 # technologiestiftung/parla-frontend
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/technologiestiftung/parla-frontend) · [官网](https://www.parla.berlin/) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/technologiestiftung/parla-frontend) · [官网](https://www.parla.berlin/) · 组织维护
 
 **柏林州议会公文 RAG 问答系统的前端应用**
 

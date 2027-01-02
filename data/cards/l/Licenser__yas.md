@@ -1,6 +1,6 @@
 # Licenser/yas
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Licenser/yas) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Licenser/yas) · 个人维护
 
 **自调优 Rust 推理引擎：跨 VRAM/RAM 运行 MoE 大模型**
 

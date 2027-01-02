@@ -1,6 +1,6 @@
 # cubxxw/blog
 
-⭐ 58 · JavaScript · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/cubxxw/blog) · [官网](https://cubxxw.com/zh) · 个人维护 · 中文 README
+⭐ 58 · JavaScript · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/cubxxw/blog) · [官网](https://cubxxw.com/zh) · 个人维护 · 中文 README
 
 **个人博客：记录把 AI 变成个人能力与工作流的实践**
 

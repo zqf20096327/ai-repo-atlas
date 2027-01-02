@@ -1,6 +1,6 @@
 # Lykhoyda/ask-llm
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Lykhoyda/ask-llm) · [官网](https://lykhoyda.github.io/ask-llm/) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Lykhoyda/ask-llm) · [官网](https://lykhoyda.github.io/ask-llm/) · 个人维护
 
 **让编码助手调用其他厂商模型做代码评审与方案辩论的 MCP 服务/CLI**
 

@@ -1,6 +1,6 @@
 # kylezhu88/TriDrake
 
-⭐ 12 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kylezhu88/TriDrake) · [官网](https://x.com/KylezResearch) · 个人维护
+⭐ 14 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kylezhu88/TriDrake) · [官网](https://x.com/KylezResearch) · 个人维护
 
 **骁龙 X2 笔记本上 NPU+GPU+CPU 协同运行 Qwen 35B 本地模型**
 

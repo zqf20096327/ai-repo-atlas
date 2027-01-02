@@ -1,6 +1,6 @@
 # orbitnorth/lumind
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/orbitnorth/lumind) · [官网](https://lumind.si) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/orbitnorth/lumind) · [官网](https://lumind.si) · 个人维护
 
 **给 AI agent 提供可审计、带预算的记忆层：账本+上下文编译器**
 

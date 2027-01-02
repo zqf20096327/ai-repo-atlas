@@ -1,6 +1,6 @@
 # vercel-labs/eve-data-analyst-template
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/vercel-labs/eve-data-analyst-template) · [官网](https://vercel.com/templates/other/eve-data-analyst) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vercel-labs/eve-data-analyst-template) · [官网](https://vercel.com/templates/other/eve-data-analyst) · 组织维护
 
 **基于 eve 的 Slack 数据分析 Agent 模板，用自然语言查询 Postgres**
 

@@ -1,6 +1,6 @@
 # alkalescent/hyperdrive
 
-⭐ 161 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alkalescent/hyperdrive) · [官网](https://Algotrade.io) · 个人维护
+⭐ 161 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/alkalescent/hyperdrive) · [官网](https://Algotrade.io) · 个人维护
 
 **用机器学习做算法交易的 Python 量化研究库**
 

@@ -1,6 +1,6 @@
 # zilliztech/knowhere
 
-⭐ 398 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zilliztech/knowhere) · [官网](https://github.com/milvus-io/milvus) · 组织维护
+⭐ 398 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/zilliztech/knowhere) · [官网](https://github.com/milvus-io/milvus) · 组织维护
 
 **Milvus 内部向量检索核心库：提供近邻搜索索引实现**
 

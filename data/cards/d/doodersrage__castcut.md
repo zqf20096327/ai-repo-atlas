@@ -1,6 +1,6 @@
 # doodersrage/castcut
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/doodersrage/castcut) · [官网](https://doodersrage.github.io/castcut/) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/doodersrage/castcut) · [官网](https://doodersrage.github.io/castcut/) · 个人维护
 
 **本地优先的 AI 电影制作工作台，基于 ComfyUI 保持角色一致性**
 

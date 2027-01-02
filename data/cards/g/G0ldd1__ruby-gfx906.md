@@ -1,6 +1,6 @@
 # G0ldd1/ruby-gfx906
 
-⭐ 115 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/G0ldd1/ruby-gfx906) · 个人维护
+⭐ 117 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/G0ldd1/ruby-gfx906) · 个人维护
 
 **在 AMD MI50/MI60 等 gfx906 显卡上本地运行 LLM 的推理引擎**
 

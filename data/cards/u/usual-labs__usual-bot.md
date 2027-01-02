@@ -1,6 +1,6 @@
 # usual-labs/usual-bot
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/usual-labs/usual-bot) · [官网](https://github.com/usual-labs/usual-bot/releases/latest) · 组织维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/usual-labs/usual-bot) · [官网](https://github.com/usual-labs/usual-bot/releases/latest) · 组织维护
 
 **为 Hermes Bot 提供的原生 Mac/iPhone 聊天客户端**
 

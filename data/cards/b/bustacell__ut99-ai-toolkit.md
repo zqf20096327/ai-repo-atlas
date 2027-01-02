@@ -1,6 +1,6 @@
 # bustacell/ut99-ai-toolkit
 
-⭐ 5 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bustacell/ut99-ai-toolkit) · [官网](https://bustacell.github.io) · 个人维护
+⭐ 5 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bustacell/ut99-ai-toolkit) · [官网](https://bustacell.github.io) · 个人维护
 
 **让 Claude Code 为 UT99 制作 frag 电影、渲染 Blender 场景并从代码生成地图的工具包**
 

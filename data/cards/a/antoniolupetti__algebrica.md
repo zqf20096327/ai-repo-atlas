@@ -1,6 +1,6 @@
 # antoniolupetti/algebrica
 
-⭐ 1,257 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/antoniolupetti/algebrica) · [官网](https://algebrica.org) · 个人维护
+⭐ 1,259 · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/antoniolupetti/algebrica) · [官网](https://algebrica.org) · 个人维护
 
 **大学级数学知识库：Markdown/LaTeX 条目与语义结构开放发布**
 

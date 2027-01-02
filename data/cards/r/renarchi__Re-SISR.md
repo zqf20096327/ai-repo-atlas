@@ -1,6 +1,6 @@
 # renarchi/Re-SISR
 
-⭐ 32 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/renarchi/Re-SISR) · [官网](https://renarchi.github.io/Re-SISR/) · 个人维护
+⭐ 33 · JavaScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/renarchi/Re-SISR) · [官网](https://renarchi.github.io/Re-SISR/) · 个人维护
 
 **面向动漫/图像放大的超分辨率模型集合**
 

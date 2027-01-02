@@ -1,6 +1,6 @@
 # seangalliher/ProbOS
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/seangalliher/ProbOS) · [官网](https://probos.dev) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/seangalliher/ProbOS) · [官网](https://probos.dev) · 个人维护
 
 **把操作系统内核重新设计为多智能体共识运行时**
 

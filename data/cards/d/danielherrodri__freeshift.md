@@ -1,6 +1,6 @@
 # danielherrodri/freeshift
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/danielherrodri/freeshift) · [官网](https://danielherrodri.tech/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/danielherrodri/freeshift) · [官网](https://danielherrodri.tech/freeshift/) · 个人维护
 
 **给开发者的编码代理夜间任务队列：逐任务提交、测试把关**
 

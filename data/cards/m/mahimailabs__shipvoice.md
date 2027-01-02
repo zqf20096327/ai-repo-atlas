@@ -1,6 +1,6 @@
 # mahimailabs/shipvoice
 
-⭐ 31 · TypeScript · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/mahimailabs/shipvoice) · [官网](https://docs.shipvoice.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **浏览器语音 agent 全栈启动模板：worker+令牌服务+前端**
 
@@ -11,7 +11,7 @@ MIT 许可的实时语音 agent 起步工程，包含三块可独立运行、部
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

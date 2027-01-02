@@ -1,6 +1,6 @@
 # khalid-src/corv-client
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/khalid-src/corv-client) · [官网](https://corvlayer.com) · 个人维护
+⭐ 10 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/khalid-src/corv-client) · [官网](https://corvlayer.com) · 个人维护
 
 **供 AI agent 与人使用的 SSH 执行层，按名连接远程执行命令**
 

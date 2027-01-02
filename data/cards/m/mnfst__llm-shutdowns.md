@@ -1,6 +1,6 @@
 # mnfst/llm-shutdowns
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mnfst/llm-shutdowns) · [官网](https://manifest.build/models/) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mnfst/llm-shutdowns) · [官网](https://manifest.build/models/) · 组织维护
 
 **追踪各服务商即将停用的 LLM 模型清单及替代建议**
 

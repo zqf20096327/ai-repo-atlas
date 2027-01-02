@@ -1,10 +1,10 @@
 # Manina-AI/manina
 
-⭐ 330 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/cli) · 组织维护 · 中文 README
+⭐ 332 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Manina-AI/manina) · [官网](https://manina.ai/cli) · 组织维护 · 中文 README
 
-**让 AI agent 控制真实 iPhone/Android 的手机操作 CLI**
+**让 AI agent 控制真实 iPhone/Android 手机的 CLI 与手机操作模型**
 
-在 Windows/macOS/Linux 上运行的 CLI，通过 H.264 视频流读取手机屏幕（iPhone 走 AirPlay 镜像，Android 走 adb/scrcpy），并用自研 phone-use 模型定位点击点、以 UHID 触摸方式操作真机。任务由 Manina 账号托管模型执行并计费，另有开放的 4B grounding 权重可在 transformers/vLLM/llama.cpp/Ollama 运行。提供 Locate HTTP API、`manina skill install`/`manina mcp` 两种方式接入 Claude Code、Codex 等 agent，支持 iOS Simulator 与文件推送。
+Manina 是一个运行于 Windows/macOS/Linux 的 CLI，通过 AirPlay 镜像（iPhone）或 adb/scrcpy 视频流（Android）驱动真实手机，屏幕读取为约 40 ms/帧的 H264 视频流，触控通过 UHID 自有触摸屏注入。核心定位模型为自研 Manina-4B 系列（账号托管），另有开放权重的 4B grounding 模型可在 transformers/vLLM/llama.cpp/Ollama/LM Studio 本地运行。提供 Locate HTTP API（按调用计费）、`manina skill install` 与 `manina mcp` 两种接入 agent 的方式，任务按 Manina 账户计费，新账户有注册赠金。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- `manina skill install` 与 `manina mcp` 将手机控制接入 Claude Code、Codex 等 agent
-- 自研 Manina-4B 系列模型：开放权重含 GGUF Q4_K_M，ScreenSpot-v2 mobile 96.81%
-- iPhone 经 AirPlay 镜像 + 蓝牙配对获取触摸，无需 Mac/越狱/开发者模式
-- Locate API：发送截图与文字目标，100~300ms 返回点击坐标
+- iPhone 经 AirPlay 镜像、蓝牙配对一次即用，无需 Mac/越狱/开发者模式
+- Android 屏幕经 scrcpy 服务器的 H264 视频流（约 40 ms/帧）读取
+- 开放权重 Manina-4B-HD 模型支持 transformers/vLLM/llama.cpp/Ollama/LM Studio 本地运行
+- 通过 `manina skill install` 或 MCP server 接入 Claude Code/Codex 等 agent
 
 ## 适用场景
 
-- 让 Claude Code/Codex 通过自然语言操作我的真实手机完成任务
-- 在自动化测试中让 agent 直接点按真机 App
-- 批量对比商品价格并代为加购下单
-- 自托管 4B 模型做手机/桌面屏幕元素定位
+- 用自然语言让 agent 在真机上执行打开设置、比价加购等手机操作
+- 对手机截图调用 Locate API 获取元素点击坐标
+- 通过 AirPlay/adb 把真机作为 agent 的执行环境
+- 在本地用开放权重模型做手机屏幕 grounding
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: No Mac required, no jailbreak, no board: Manina CLI runs on Windows or macOS and drives one real phone or many with 
+> L46: Manina looks at a live video of the phone's screen, not at screenshots, and acts with a model trained for phones.
 > L55: |**Coding agents**|`manina skill install` for Claude Code and Codex, or the MCP server `manina mcp`|Varies|
-> L64: |**Manina&#8209;4B&#8209;HD&#8209;2.0**|Open-weight 4B grounding model on Qwen3.5-4B, for phone, web and 4K desktop
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `cb782bb22dbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9cdabbc6e87a` · [字段定义](../../DATASET.md)*

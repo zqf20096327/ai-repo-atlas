@@ -1,6 +1,6 @@
 # butttons/dora
 
-⭐ 122 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
+⭐ 125 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/butttons/dora) · [官网](https://dora-cli.dev) · 个人维护
 
 **给 AI agent 用的零配置代码库图谱查询 CLI**
 

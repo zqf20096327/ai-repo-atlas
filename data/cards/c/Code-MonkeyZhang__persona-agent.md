@@ -1,6 +1,6 @@
 # Code-MonkeyZhang/persona-agent
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Code-MonkeyZhang/persona-agent) · [官网](https://code-monkeyzhang.github.io/persona-agent/) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Code-MonkeyZhang/persona-agent) · [官网](https://code-monkeyzhang.github.io/persona-agent/) · 个人维护 · 中文 README
 
 **结合 AI 角色扮演的全平台 Personal Agent 桌面/移动应用**
 

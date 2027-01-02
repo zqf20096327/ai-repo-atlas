@@ -1,10 +1,10 @@
 # SeriousOldMan/Simulator-Controller
 
-⭐ 472 · AutoHotkey · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/SeriousOldMan/Simulator-Controller) · 个人维护
+⭐ 472 · AutoHotkey · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/SeriousOldMan/Simulator-Controller) · 个人维护
 
-**模拟赛车玩家的 AI 车组助手与模拟器控制套件**
+**模拟赛车玩家的模块化控制与 AI 车队助手套件**
 
-面向模拟赛车（Sim Racing）的模块化、可扩展的管理与控制应用：核心是一套插件化自动化框架，可接入 Button Box 等外部控制器硬件，控制 SimHub、SimFeedback 等模拟器组件。内置多个语音对话 AI 助手：Race Engineer 处理进站与天气监测、Race Strategist 依比赛态势调整策略、Race Spotter 提示附近车辆风险、Driving Coach 提供驾驶指导。使用 AutoHotkey 构建，提供 Windows 安装器与手动安装包，另含车队赛管理、遥测数据库、调校工作台等功能。
+面向模拟赛车的模块化管理与控制器应用：核心是插件化自动化框架，可接入 Button Box 等外部硬件控制器操作 SimHub、SimFeedback 等模拟器组件。内置多个基于人工智能技术、支持语音对话的助手——AI 比赛工程师（进站准备、天气、损伤影响计算）、AI 策略师、AI 位置观察员与 AI 驾驶教练，使用 GPT 技术生成指令与讲解。Windows 平台通过自动安装器或手动安装包分发，基于 AutoHotkey 构建，另含遥测数据库、Setup Workbench 等工具与 900 页文档。
 
 ## 筛选速览
 
@@ -21,16 +21,16 @@
 ## 能力要点
 
 - 四类语音对话 AI 助手：工程师、策略师、观察员、驾驶教练
-- 插件化自动化框架，可接入 Button Box 等外部控制器硬件
-- 车队赛管理与遥测数据共享（Team Center/Team Server）
-- 900+ 页文档与视频教程、开发者插件指南
+- 插件化自动化框架，接入 Button Box 等硬件控制模拟器组件
+- Setup Workbench 根据操控问题给出调校建议并回写设置文件
+- 支持团队赛事数据共享（Team Server）与策略开发
 
 ## 适用场景
 
-- 比赛中通过语音让 AI 工程师自动处理进站与策略
-- 用 Button Box 等硬件控制模拟器各项功能
-- 组织车队赛事并共享遥测数据制定团队策略
-- 通过 Setup Workbench 分析并修正车辆调校问题
+- 比赛中由 AI 工程师自动处理进站、天气与损伤分析
+- 通过语音指令控制模拟器与游戏功能
+- 用 Setup Workbench 解决车辆操控调校问题
+- 组织多人团队赛事并共享遥测数据
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `84099a765961` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2217eacaa2de` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ntars/ondra
 
-⭐ 12 · Dart · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ntars/ondra) · [官网](https://ai.ntars.cn/) · 组织维护 · 中文 README
+⭐ 12 · Dart · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ntars/ondra) · [官网](https://ai.ntars.cn/) · 组织维护 · 中文 README
 
 **本地运行的 AI 长期陪伴桌面应用，面向孤独人群**
 

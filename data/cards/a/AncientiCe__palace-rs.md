@@ -1,6 +1,6 @@
 # AncientiCe/palace-rs
 
-⭐ 22 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AncientiCe/palace-rs) · [官网](https://palacememory.com/) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AncientiCe/palace-rs) · [官网](https://palacememory.com/) · 个人维护
 
 **给编程 Agent 的本地记忆 MCP 服务器，单 SQLite 文件本地嵌入**
 

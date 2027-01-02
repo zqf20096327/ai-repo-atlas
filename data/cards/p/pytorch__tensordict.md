@@ -1,6 +1,6 @@
 # pytorch/tensordict
 
-⭐ 1,051 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/pytorch/tensordict) · [官网](https://docs.pytorch.org/tensordict) · 组织维护
+⭐ 1,051 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/pytorch/tensordict) · [官网](https://docs.pytorch.org/tensordict) · 组织维护
 
 **PyTorch 张量组容器：把一组张量当作一个张量操作**
 

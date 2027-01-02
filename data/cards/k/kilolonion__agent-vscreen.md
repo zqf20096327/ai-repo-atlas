@@ -1,10 +1,10 @@
 # kilolonion/agent-vscreen
 
-⭐ 420 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
+⭐ 435 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
 
-**给 AI agent 一个安卓后台副屏，代为操作应用不占主屏**
+**给手机/电脑/云端 AI agent 用的安卓后台虚拟副屏**
 
-在 Android 11+ 手机上创建不可见的虚拟显示屏，手机、电脑或云端的 AI agent 可在其上打开并操作应用（点击、滑动、输入、按键并校验），用户同时正常使用手机。接入方式为 vscan CLI、MCP 或 HTTP，模型无关，应用本身不调用模型；权限来自 Shizuku 或 root。提供浮窗实时查看与接管、按 agent 的 token 与权限表、高风险操作需生物识别/PIN 确认；本机感知用只读无障碍加 PP-OCRv6/ML Kit OCR。分发以 APK 为主，另可从源码构建（需 JDK 21 与 Android SDK）。
+Android 应用，在手机上创建不可见的虚拟显示器，让 AI agent 在其上独立打开并操作应用（点击、滑动、输入、逐步校验），用户主屏幕不受影响；悬浮窗显示 agent 动作并可随时接管或停止。通过 CLI、MCP 或 HTTP 接入任意 agent，应用自身不调用模型。需 Android 11+ 与 Shizuku/Root 权限。提供 APK 安装与源码构建两种路径；本地模式仅监听 127.0.0.1，远程接入走 Tailscale/SSH，云端公共 MCP 默认关闭。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 隔离虚拟显示屏上的后台应用操作，支持接管与停止浮窗
-- CLI / MCP / HTTP 三种传输接入，模型无关
-- 按 agent 的 token 与 6 行权限表，支付等操作需生物识别/PIN
-- 只读无障碍+本机 OCR（PP-OCRv6 / ML Kit）的感知与时间线回放
+- 隔离虚拟显示器上的后台应用操作与逐步校验
+- CLI / MCP / HTTP 三种接入方式，模型无关
+- 每 agent 独立令牌与 6 行权限表，高风险操作需生物识别/PIN 确认
+- 设备端 OCR（PP-OCRv6 / ML Kit）与屏幕变化感知、回放、后台监视
 
 ## 适用场景
 
-- 让电脑或云端的 agent 代我在手机上操作应用，同时继续看自己的内容
-- 给不同 agent 分配不同操作权限并随时接管
-- 通过 Tailscale 或 SSH 从私有网络远程驱动手机任务
+- 让 agent 在后台设置闹钟或计时器，同时我继续用手机
+- 把手机应用操作任务交给电脑或云端的 agent 执行
+- 通过 Tailscale 私有网络远程连接家中手机的 agent
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L11: **A background second screen on your Android phone, for any AI agent: on the phone, on a computer or in the cloud.*
-> L20: Agent-VScreen opens and drives other apps on an invisible virtual display so your main screen stays untouched. A sm
 > L32: - **Any agent, any model**: anything speaking CLI, MCP, or HTTP can connect; the app itself calls no model for them
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fb9e7f5cf68e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fc4d5152bef3` · [字段定义](../../DATASET.md)*

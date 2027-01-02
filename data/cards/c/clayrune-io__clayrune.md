@@ -1,6 +1,6 @@
 # clayrune-io/clayrune
 
-⭐ 23 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/clayrune-io/clayrune) · [官网](https://clayrune.io) · 个人维护
+⭐ 23 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/clayrune-io/clayrune) · [官网](https://clayrune.io) · 个人维护
 
 **为多项目 Claude Code agent 提供统一看板与调度的本地控制台**
 

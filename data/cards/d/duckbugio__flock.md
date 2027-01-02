@@ -1,10 +1,10 @@
 # duckbugio/flock
 
-⭐ 454 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/duckbugio/flock) · [官网](https://roost.duckbug.io) · 组织维护 · 中文 README
+⭐ 454 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/duckbugio/flock) · [官网](https://roost.duckbug.io) · 组织维护 · 中文 README
 
-**自托管聊天驱动的 AI 开发团队机器人：对话描述需求即产出 PR**
+**自托管聊天机器人：从 Telegram/VK/LO 驱动 Claude Code 开发团队产出 PR**
 
-以 Go 编写、经 Docker 镜像分发的自托管机器人：在 Telegram/VK/LO 聊天中描述功能，由五个 Claude Code 子代理（planner→coder→tester→reviewer→arbiter）在分支上规划、实现、测试、评审并开出 PR，每个聊天使用独立沙箱工作区。支持 Claude Pro/Max 订阅令牌或 Anthropic API key 认证，提供运行后自检、/goal 独立评审、定时任务、CI watch 四种可选自治循环（每聊天有每日预算与成本上限），并含 Telegram Secretary Mode 代回复（需审批或自动发送）。托管区域需在 Anthropic 支持地区。
+以 Go 编写、以预构建 Docker 镜像分发的自托管机器人：用户在 Telegram、VK 或 LO 聊天中描述功能，bot 调用 Claude Code 的五个子代理（planner→coder→tester→reviewer→arbiter）在隔离工作区分支上规划、实现、测试、评审并开出 PR。支持 Claude Pro/Max 订阅令牌或 Anthropic API Key 两种认证；提供自动验证、/goal 独立评估器、/schedule 定时任务与 CI watch 四种可选自治循环，均带停止条件与每日预算限制。每个聊天对应独立沙箱工作区。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 五个 Claude Code 子代理组成的开发流水线（planner/coder/tester/reviewer/arbiter）
-- Telegram/VK/LO 三种传输适配器共用同一核心，每聊天独立沙箱工作区
-- 四种自治循环：运行后自检、/goal 独立评审、/schedule 定时任务、CI watch
--  Secretary Mode 代回复，支持审批（Send/Discard）或自动发送
+- 五个 Claude Code 子代理组成的开发流水线，每个聊天独立沙箱工作区
+- 四种自治循环：运行后自验证、/goal 评估器、/schedule 定时任务、CI watch
+- Telegram/VK/LO 三种传输适配器共用同一核心
+- 可用 Claude Pro/Max 订阅令牌认证，无按 token 计费
 
 ## 适用场景
 
-- 在聊天里描述功能，让机器人在分支上实现并开出 PR 供合并
-- 用 /goal 设定验收标准，让独立评审循环驱动团队直至达标
-- 微服务仓库中跨多个服务协调分支与 PR
-- 让 bot 代替回复私人聊天消息，并由主人审批草稿
+- 在聊天里描述功能需求，bot 自动开分支实现并提交 PR
+- 让 bot 轮询 CI 状态并在构建失败时自动返修
+- 通过 Telegram Secretary Mode 让 AI 代拟并审批回复
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L12: **Run a Claude Code AI dev team on your server and drive it from chat.** Describe a feature in Telegram, VK or LO; 
-> L135: - **The conversation is the task source** — describe what you want in chat and review the PR that comes back; the 
-> L152: The five subagents — **planner → coder → tester → reviewer → arbiter** — run as native Claude Code subagents in `c
+> L154: The five subagents — **planner → coder → tester → reviewer → arbiter** — run as native Claude Code subagents in `c
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `ebf5003791c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5cbf9828a191` · [字段定义](../../DATASET.md)*

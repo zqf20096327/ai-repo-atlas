@@ -1,46 +1,44 @@
 # Blave-TW/blave-agent
 
-⭐ 414 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Blave-TW/blave-agent) · [官网](https://blave.org) · 组织维护 · 中文 README
+⭐ 414 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Blave-TW/blave-agent) · [官网](https://blave.org) · 组织维护 · 中文 README
 
-**让 AI agent 把交易想法变成回测与实盘策略的桌面量化工作台**
+**让 Claude Code/Codex 代理完成策略回测与实盘的量化桌面工作台**
 
-面向 macOS 与 Windows 的开源 Electron 桌面应用：用户选择 Claude Code、Codex、DeepSeek key 或内置 AI，用自然语言描述策略想法，由 agent 生成可在应用内回测的策略。提供回测、参数扫描、look-ahead 检查、MCPT p 值、walk-forward 验证，默认计入手续费；接入 Binance、OKX、Bybit 等十余家交易所与台湾期货商的自动下单，并支持无需 key 的模拟盘。资金分配与恢复交易仅由用户操作，agent 只能停止。Windows 安装包尚未代码签名。
+面向个人交易者的开源桌面工作区（macOS/Windows，Electron），将 Claude Code、Codex、DeepSeek key 或内置 AI 接入量化流程：代理读取网页构思策略，用统一校验流程（look-ahead 检查、MCPT p-value、参数平台与 walk-forward）做回测，并对接 12 家以上加密货币交易所与台湾期货商执行模拟盘和实盘下单。资金分配与恢复交易仅限用户操作，代理只能停止；每笔订单与交易所核对并记录审计日志。支持内置安装包下载或 Node.js 22.12+ 源码运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言描述策略，agent 生成并回测（SMA 交叉等示例）
-- look-ahead 检查、MCPT p 值、参数平台与 walk-forward 验证
-- 接入 Binance/OKX/Bybit 等 10+ 交易所与台湾期货商实盘下单，支持 paper trading
-- 订单与交易所核对并记录到 state/audit.jsonl
+- 接入 Claude Code、Codex、DeepSeek key 或内置 AI 作为策略生成代理
+- 统一策略校验：look-ahead 检查、MCPT p-value、参数平台、walk-forward
+- 对接 Binance、OKX、Bybit 等 11 家加密交易所及群益、永丰等台湾期货商
+- 模拟盘无需 API key，订单记录到 state/audit.jsonl 审计日志
 
 ## 适用场景
 
-- 把一段 BTC 突破策略想法交给 AI 生成并回测
-- 对策略做参数扫描与 walk-forward 验证后接交易所实盘
-- 用模拟盘在无需 API key 的情况下测试策略
-- 下班关机后在云端继续运行策略并经 Telegram 对话
+- 用自然语言把交易想法变成经过校验的回测策略
+- 在模拟盘上先验证策略再接入交易所实盘
+- 把加密货币与台湾期货策略集中在一个桌面应用里管理
 
 ## 场景标签
 
-`编码 Agent` `金融量化` · 领域:编码与开发
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L4: Use Claude Code, Codex or the built-in AI, with paper trading and live orders ready. Free and open source.
-> L21: - **Auto-trading already wired up.** Binance, OKX, Bybit, BingX, Gate.io, Bitget, StockCoin, Bitunix, CoinW, Hyperl
-> L34: 3. Describe an idea:
+> L3: **Quant Infrastructure for AI Agents**
+> L24: - **Pick your AI.** Claude Code, Codex, a DeepSeek key, or Blave AI.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `e1237683f850` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5dcbbfea4683` · [字段定义](../../DATASET.md)*

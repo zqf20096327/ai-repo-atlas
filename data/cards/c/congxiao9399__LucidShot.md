@@ -1,6 +1,6 @@
 # congxiao9399/LucidShot
 
-⭐ 3 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/congxiao9399/LucidShot) · [官网](https://congxiao9399.github.io/LucidShot/) · 个人维护 · 中文 README
+⭐ 5 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/congxiao9399/LucidShot) · [官网](https://congxiao9399.github.io/LucidShot/) · 个人维护 · 中文 README
 
 **macOS/Windows 原生截图录屏工具，含离线 PII 抹除与 OCR**
 

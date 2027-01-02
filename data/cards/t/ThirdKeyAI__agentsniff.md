@@ -1,6 +1,6 @@
 # ThirdKeyAI/agentsniff
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ThirdKeyAI/agentsniff) · [官网](https://docs.agentsniff.org) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ThirdKeyAI/agentsniff) · [官网](https://docs.agentsniff.org) · 组织维护
 
 **Rust 网络扫描器：发现网络中的 AI agent 基础设施**
 

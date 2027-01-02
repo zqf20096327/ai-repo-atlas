@@ -1,6 +1,6 @@
 # binkljinokef/claude-code-skills
 
-⭐ 330 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/claude-code-skills) · [官网](https://binkljinokef.github.io/claude-code-skills/) · 个人维护 · 中文 README
+⭐ 329 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/claude-code-skills) · [官网](https://binkljinokef.github.io/claude-code-skills/) · 个人维护 · 中文 README
 
 **给编剧与漫剧工作室的 Claude Code 短剧/漫剧创作技能包**
 

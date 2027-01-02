@@ -1,6 +1,6 @@
 # jackwener/Kaze
 
-⭐ 451 · JavaScript · 推送 2026-12-29 · [GitHub](https://github.com/jackwener/Kaze) · [官网](https://kaze.build) · 组织维护 · 中文 README
+⭐ 453 · JavaScript · 推送 2026-12-29 · [GitHub](https://github.com/jackwener/Kaze) · [官网](https://kaze.build) · 组织维护 · 中文 README
 
 **macOS/Windows 浏览器：内置 Agent 在独立标签页代操作网页**
 

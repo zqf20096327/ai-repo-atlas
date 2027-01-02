@@ -1,6 +1,6 @@
 # weaviate/weaviate
 
-⭐ 17,023 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/weaviate/weaviate) · [官网](https://weaviate.io/developers/weaviate/) · 组织维护
+⭐ 17,023 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/weaviate/weaviate) · [官网](https://weaviate.io/developers/weaviate/) · 组织维护
 
 **云原生向量数据库：面向 AI 应用的向量检索与 RAG 存储**
 

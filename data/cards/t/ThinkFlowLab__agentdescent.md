@@ -1,10 +1,10 @@
 # ThinkFlowLab/agentdescent
 
-⭐ 219 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ThinkFlowLab/agentdescent) · [官网](https://thinkflowlab.github.io/agentdescent/) · 组织维护
+⭐ 219 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ThinkFlowLab/agentdescent) · [官网](https://thinkflowlab.github.io/agentdescent/) · 组织维护
 
-**并行自进化 agent 优化框架：用演化循环改进技能与提示词**
+**以梯度下降方式并行进化 agent 提示与技能的框架**
 
-以「梯度下降类比」组织的 agent 自进化框架：N 个 worker 并行异步地针对用户自备样例提出编辑（diff 即梯度），聚合器将合并结果提交到 git 版本化账本，held-out 验证门决定保留项。演化对象覆盖多文件技能库、提示词、agent 目录、agent 代码与宿主插件。可经 Python 的 evolve() 调用、CLI 命令或嵌入 Claude Code 等宿主使用；凭据从环境变量读取，apply 前先备份。README 自述为研究参考实现而非生产系统，需 Python ≥3.10 支持 MCP 高级功能。
+AgentDescent 将提示、技能库、agent 目录、agent 代码与宿主插件作为可优化参数：N 个 worker 并行异步提出 diff，单一聚合器在 git 版本化账本上做多文件合并，held-out 数据门控决定保留哪些改动。提供 Python 的 evolve() 接口、CLI（doctor/plan/start/apply 流程）与 MCP 服务器，可在 Claude Code、Codex、OpenCode 等宿主内调用。README 自述为研究参考实现而非生产系统，套件离线且确定性运行，pytest 无需 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- N worker 并行 + 单聚合器的 diff 级合并管线，提交至 git 版本化账本
-- 演化对象支持多文件技能库（不止单条 prompt）
-- 提供离线确定性 demo（agentdescent demo，无需 API key）
-- evolve() 三函数契约：跑任务、打分、失败时提议
+- N worker 并行提出 diff、单聚合器五阶段合并、held-out 门控保留机制
+- 支持多文件技能库进化（--kind skill_library），非单一 prompt
+- git 版本化账本，apply 前自动备份
+- 内置离线确定性 demo，无需 API key 约 10 秒完成一次进化
 
 ## 适用场景
 
-- 用自己的数据集迭代优化 agent 技能库与提示词
-- 在 Claude Code 等宿主内调用演化能力
-- 并行运行带成本上限与版本回滚的 prompt 优化实验
+- 用自己的任务数据集自动优化 agent 的提示与技能文件
+- 在 Claude Code/Codex 等宿主内以 MCP 工具驱动 agent 进化
+- 对 prompt 优化算法做可复现的基准测量
 
 ## 场景标签
 
-`Agent 框架` `提示工程` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: > **Gradient descent — but the parameters are agents.** AgentDescent evolves
 > L11: > kept. Use it from Python with one `evolve()` call, from the CLI, or from inside
-> L119: A **research reference implementation**, not a production system. The novelty is
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1f1d4ff404f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5acc6f85a1e2` · [字段定义](../../DATASET.md)*

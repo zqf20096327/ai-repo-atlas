@@ -1,6 +1,6 @@
 # PeterCha90/tarry
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/PeterCha90/tarry) · [官网](https://tarry.here) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/PeterCha90/tarry) · [官网](https://tarry.here) · 个人维护
 
 **个人 AI 助手：在自家 PC 上运行 Claude Code/Codex/Ollama 并整理为待办/书签/日程**
 

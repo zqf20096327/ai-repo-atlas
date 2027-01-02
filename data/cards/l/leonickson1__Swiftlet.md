@@ -1,6 +1,6 @@
 # leonickson1/Swiftlet
 
-⭐ 708 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/leonickson1/Swiftlet) · [官网](https://monishsoundarraj.com) · 个人维护
+⭐ 708 · Swift · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/leonickson1/Swiftlet) · [官网](https://monishsoundarraj.com) · 个人维护
 
 **在 Apple 设备低内存运行大型 Qwen MoE 模型的本地推理运行时**
 

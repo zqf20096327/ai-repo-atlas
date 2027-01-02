@@ -1,6 +1,6 @@
 # versyxdigital/versyxdesk
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/versyxdigital/versyxdesk) · [官网](https://versyx.digital/versyxdesk) · 组织维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/versyxdigital/versyxdesk) · [官网](https://versyx.digital/versyxdesk) · 组织维护
 
 **给 Windows 用户的局域网加密远程桌面，可选 AI 协作侧栏**
 

@@ -1,6 +1,6 @@
 # CacinieP/TeXada-the-Math-Agent
 
-⭐ 81 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/CacinieP/TeXada-the-Math-Agent) · 个人维护 · 中文 README
+⭐ 81 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/CacinieP/TeXada-the-Math-Agent) · 个人维护 · 中文 README
 
 **本地运行的数学公式识别排版桌面应用：转写为 LaTeX 并预览**
 

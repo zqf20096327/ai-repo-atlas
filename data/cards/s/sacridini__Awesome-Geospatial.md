@@ -1,6 +1,6 @@
 # sacridini/Awesome-Geospatial
 
-⭐ 5,435 · Astro · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/sacridini/Awesome-Geospatial) · [官网](https://sacridini.github.io/Awesome-Geospatial/) · 个人维护
+⭐ 5,441 · Astro · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/sacridini/Awesome-Geospatial) · [官网](https://sacridini.github.io/Awesome-Geospatial/) · 个人维护
 
 **面向 GIS/遥感从业者的地理空间分析工具资源清单**
 

@@ -1,10 +1,10 @@
 # yassinsolim/caldera
 
-⭐ 216 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yassinsolim/caldera) · 个人维护
+⭐ 242 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yassinsolim/caldera) · 个人维护
 
-**面向 AMD Radeon GPU 的本地 LLM 推理引擎与 OpenAI 兼容服务器**
+**AMD Radeon GPU 的本地 LLM 推理引擎与 OpenAI 兼容服务器**
 
-从 Basalt fork 而来的单二进制、零依赖推理引擎，通过原生 HIP/ROCm 后端在 AMD Radeon GPU（RDNA 2/3/3.5/4）上运行 LLM，支持 Linux 与 Windows。提供 OpenAI 兼容 API 服务器与内嵌 web 聊天 UI，附带 basalt-bench 基准工具与推测解码；模型以 .caldera/.basalt 预打包格式从 Hugging Face 集合下载。面向在 Radeon 卡上做本地推理的开发者；需从源码以 CMake（3.30+、Ninja）构建，依赖 ROCm/HIP SDK。README 含与 Strata、Radiance、llama.cpp 的对比基准与已知问题变通方案。
+从 Basalt fork 而来的单二进制、零依赖 AMD ROCm/HIP 推理引擎，面向 RDNA 2/3/3.5/4 系列 Radeon GPU，提供 OpenAI 兼容 API 服务器与内嵌网页聊天界面。包含架构定制 HIP/WMMA 内核、NVFP4 与亚 4-bit STQ 量化包、投机解码、多模态视频输入（FFmpeg CPU 解码）。Linux 需 CMake/Ninja 及 hipcub/rocprim 头文件从源码构建，Windows 使用 AMD HIP SDK。模型以预打包 .caldera/.basalt 格式从 Hugging Face 获取。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 原生 HIP/WMMA 内核覆盖 RDNA 2/3/3.5/4 多架构
-- OpenAI 兼容服务器与内嵌 web 聊天 UI，单二进制零依赖
-- 预打包 .caldera 模型格式，向后兼容 .basalt
-- 支持多模态视觉/视频输入（FFmpeg CPU 解码）与推测解码
+- RDNA 2/3/3.5/4 多架构原生 HIP/WMMA 内核，Linux 与 Windows 支持
+- 单二进制零依赖，内置 OpenAI 兼容服务器与网页聊天 UI
+- NVFP4 与亚 4-bit STQ 量化包，122B MoE 混合 GPU+DRAM 推理
+- 投机解码与多模态视觉/视频输入支持
 
 ## 适用场景
 
-- 在 AMD Radeon 显卡上本地运行 LLM 并通过 API 服务
-- 在 16 GB 显存卡片上运行 35B MoE 量化模型
-- 对 RDNA 2 老 Radeon 卡做 HIP 后端推理
+- 在没有 NVIDIA 显卡的 AMD Radeon GPU 上本地运行 LLM
+- 通过 OpenAI 兼容 API 在本地部署推理服务
+- 在 16 GB 显存卡上运行 35B MoE 模型
+- 对本地模型进行基准测试（basalt-bench）
 
 ## 场景标签
 
-`推理引擎` `多模态` · 领域:感知与多模态
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `76b3dd367268` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `59a4fe891751` · [字段定义](../../DATASET.md)*

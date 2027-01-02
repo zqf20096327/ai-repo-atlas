@@ -1,6 +1,6 @@
 # lutfur-rahman-build/ai-talking-head-reel-editor
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor) · 个人维护
+⭐ 167 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor) · 个人维护
 
 **面向卖家的 AI Agent 视频剪辑技能：口播素材转竖版带货短片**
 

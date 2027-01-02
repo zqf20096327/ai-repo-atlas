@@ -1,6 +1,6 @@
 # isundahl/LLM_Plugin
 
-⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/isundahl/LLM_Plugin) · [官网](https://github.com/isundahl/LLM_Plugin/releases) · 个人维护
+⭐ 11 · C++ · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/isundahl/LLM_Plugin) · [官网](https://github.com/isundahl/LLM_Plugin/releases) · 个人维护
 
 **UE5 离线本地 LLM/语音插件：构建可对话 NPC**
 

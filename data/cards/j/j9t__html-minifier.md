@@ -1,6 +1,6 @@
 # j9t/html-minifier
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/j9t/html-minifier) · [官网](https://htmlminifier.org/) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/j9t/html-minifier) · [官网](https://htmlminifier.org/) · 个人维护
 
 **面向前端开发者的可配置 HTML/CSS/JS/SVG 页面压缩工具**
 

@@ -1,6 +1,6 @@
 # sgl-project/sgl-learning-materials
 
-⭐ 911 · MIT · 推送 2026-01-05 · [GitHub](https://github.com/sgl-project/sgl-learning-materials) · [官网](https://www.sglang.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SGLang 学习资料汇编：幻灯片、博客、视频与论文索引**
 
@@ -11,7 +11,7 @@ SGLang 官方团队维护的学习材料合集，按幻灯片、博客、视频�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

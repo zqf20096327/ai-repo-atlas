@@ -1,6 +1,6 @@
 # corpdock-ai/corpdock
 
-⭐ 1,030 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/corpdock-ai/corpdock) · 组织维护 · 中文 README
+⭐ 1,033 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/corpdock-ai/corpdock) · 组织维护 · 中文 README
 
 **中小企业自托管 AI Agent 工作台：知识库+审批+三端融合**
 

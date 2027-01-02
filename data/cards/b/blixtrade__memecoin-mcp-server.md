@@ -1,6 +1,6 @@
 # blixtrade/memecoin-mcp-server
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/blixtrade/memecoin-mcp-server) · [官网](https://memecoinapi.com) · 组织维护
+⭐ 17 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/blixtrade/memecoin-mcp-server) · [官网](https://memecoinapi.com) · 组织维护
 
 **给 AI agent 提供 memecoin 数据查询工具的 MCP 服务器**
 

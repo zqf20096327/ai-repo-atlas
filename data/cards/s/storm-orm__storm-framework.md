@@ -1,6 +1,6 @@
 # storm-orm/storm-framework
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/storm-orm/storm-framework) · [官网](https://orm.st) · 组织维护
+⭐ 14 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/storm-orm/storm-framework) · [官网](https://orm.st) · 组织维护
 
 **面向 Kotlin/Java 开发者的类型安全 SQL-first ORM**
 

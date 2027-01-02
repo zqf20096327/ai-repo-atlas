@@ -1,6 +1,6 @@
 # pytholic/Machine-Learning-Curriculum
 
-⭐ 72 · 推送 2026-01-13 · [GitHub](https://github.com/pytholic/Machine-Learning-Curriculum) · 个人维护
+⭐ 73 · 推送 2026-01-13 · [GitHub](https://github.com/pytholic/Machine-Learning-Curriculum) · 个人维护
 
 **机器学习 A 到 Z 学习路线清单：课程、书籍与资源策展**
 

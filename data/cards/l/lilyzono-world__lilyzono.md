@@ -1,6 +1,6 @@
 # lilyzono-world/lilyzono
 
-⭐ 59 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lilyzono-world/lilyzono) · 个人维护
+⭐ 61 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lilyzono-world/lilyzono) · 个人维护
 
 **给漫画读者的本地漫画翻译 Windows 应用：浏览器内实时看译文**
 

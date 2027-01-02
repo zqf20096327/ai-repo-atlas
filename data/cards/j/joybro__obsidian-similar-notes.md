@@ -1,6 +1,6 @@
 # joybro/obsidian-similar-notes
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/joybro/obsidian-similar-notes) · 个人维护
+⭐ 109 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/joybro/obsidian-similar-notes) · 个人维护
 
 **Obsidian 插件：为笔记提供语义相似推荐与搜索**
 

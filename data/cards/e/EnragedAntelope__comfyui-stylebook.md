@@ -1,6 +1,6 @@
 # EnragedAntelope/comfyui-stylebook
 
-⭐ 19 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/EnragedAntelope/comfyui-stylebook) · [官网](https://enragedantelope.github.io/comfyui-stylebook/docs/gallery/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/EnragedAntelope/comfyui-stylebook) · [官网](https://enragedantelope.github.io/comfyui-stylebook/docs/gallery/) · 个人维护
 
 **给 ComfyUI 用户的 800+ 风格提示词条目库，带渲染预览**
 

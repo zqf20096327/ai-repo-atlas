@@ -1,6 +1,6 @@
 # scottblydotcom/hermia
 
-⭐ 14 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/scottblydotcom/hermia) · 个人维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/scottblydotcom/hermia) · 个人维护
 
 **对本地 LLM 推理栈做结构化安全行为评测的工具**
 

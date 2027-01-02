@@ -1,6 +1,6 @@
 # iamsamyiok/freehand-rs
 
-⭐ 3 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/iamsamyiok/freehand-rs) · 个人维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/iamsamyiok/freehand-rs) · 个人维护 · 中文 README
 
 **极简 Rust 编程智能体：单工具+模型自管理上下文，免费 API 可用**
 

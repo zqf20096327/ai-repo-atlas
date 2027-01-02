@@ -1,6 +1,6 @@
 # thomaswantstobeaskeleton/BallonsTranslator-Pro
 
-⭐ 108 · Python · GPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/thomaswantstobeaskeleton/BallonsTranslator-Pro) · 个人维护 · 中文 README
+⭐ 108 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/thomaswantstobeaskeleton/BallonsTranslator-Pro) · 个人维护 · 中文 README
 
 **面向漫画汉化/翻译工作流的 AI 辅助翻译工具（BallonsTranslator 分支）**
 

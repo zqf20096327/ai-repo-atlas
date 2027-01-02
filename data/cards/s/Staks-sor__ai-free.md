@@ -1,6 +1,6 @@
 # Staks-sor/ai-free
 
-⭐ 235 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Staks-sor/ai-free) · [官网](https://stas-sor.ru/) · 个人维护 · 中文 README
+⭐ 236 · JavaScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Staks-sor/ai-free) · [官网](https://stas-sor.ru/) · 个人维护 · 中文 README
 
 **给开发者的本地 AI 客户端：把网页版聊天接入项目/API/CLI/IDE**
 

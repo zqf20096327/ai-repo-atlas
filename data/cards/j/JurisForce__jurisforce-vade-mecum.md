@@ -1,6 +1,6 @@
 # JurisForce/jurisforce-vade-mecum
 
-⭐ 4 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/JurisForce/jurisforce-vade-mecum) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 4 · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/JurisForce/jurisforce-vade-mecum) · [官网](https://jurisforce.com.br) · 组织维护
 
 **按条文结构化编排的巴西联邦法律数据集，供检索/RAG 使用**
 

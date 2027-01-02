@@ -1,6 +1,6 @@
 # xuzhougeng/WispStudy
 
-⭐ 131 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xuzhougeng/WispStudy) · [官网](https://citebox.app/) · 个人维护 · 中文 README
+⭐ 131 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xuzhougeng/WispStudy) · [官网](https://citebox.app/) · 个人维护 · 中文 README
 
 **面向研究者的本地优先文献管理阅读工具，支持 AI 辅助筛选与写作**
 

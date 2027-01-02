@@ -1,6 +1,6 @@
 # sanidhyy/genius-ai
 
-⭐ 86 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sanidhyy/genius-ai) · [官网](https://ai-genius.netlify.app/) · 个人维护
+⭐ 86 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sanidhyy/genius-ai) · [官网](https://ai-genius.netlify.app/) · 个人维护
 
 **开发者的 Next.js SaaS 模板：对话/图像/代码/音乐生成**
 

@@ -1,6 +1,6 @@
 # olostep/olostep-mcp-server
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/olostep/olostep-mcp-server) · [官网](https://www.olostep.com/integrations/mcp-server) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/olostep/olostep-mcp-server) · [官网](https://www.olostep.com/integrations/mcp-server) · 组织维护
 
 **面向 MCP 兼容 AI agent 的网页抓取/搜索服务器**
 

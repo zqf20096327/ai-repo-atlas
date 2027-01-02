@@ -1,6 +1,6 @@
 # voidmind-io/voidllm
 
-⭐ 154 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
+⭐ 154 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
 
 **自托管 LLM 代理与 AI 网关：团队统一接入且不存任何提示词**
 

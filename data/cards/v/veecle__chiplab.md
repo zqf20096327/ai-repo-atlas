@@ -1,6 +1,6 @@
 # veecle/chiplab
 
-⭐ 19 · Nix · MIT · 推送 2026-12-14 · [GitHub](https://github.com/veecle/chiplab) · [官网](https://veecle.ai/) · 组织维护
+⭐ 19 · Nix · MIT · 推送 2027-01-01 · [GitHub](https://github.com/veecle/chiplab) · [官网](https://veecle.ai/) · 组织维护
 
 **给 AI 编码 agent 提供虚拟芯片硬件的 MCP 服务**
 

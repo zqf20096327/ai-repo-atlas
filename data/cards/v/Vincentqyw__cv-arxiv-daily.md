@@ -1,10 +1,10 @@
 # Vincentqyw/cv-arxiv-daily
 
-⭐ 1,526 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Vincentqyw/cv-arxiv-daily) · [官网](https://papers.vincentqin.tech) · 个人维护
+⭐ 1,526 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Vincentqyw/cv-arxiv-daily) · [官网](https://papers.vincentqin.tech) · 个人维护
 
-**为 CV 研究者每日自动更新 arXiv 论文清单**
+**CV 方向 arXiv 论文每日自动更新清单（SLAM/3D 重建等）**
 
-通过 GitHub Actions 每日自动抓取 arXiv 上计算机视觉相关论文，按 SLAM、SFM、视觉定位、关键点检测、图像匹配、NeRF、高斯泼溅、3D 重建、世界模型、VLA/VLN 等 10 个关键词分类整理，以 Markdown 表格呈现标题、作者、PDF 链接及可用代码链接，并按年份归档（2021-2026 年累计数千条记录）。使用方式为查看仓库 README 或 Archive 目录，使用者配置后可自动运行更新。
+通过 GitHub Actions 每日自动抓取计算机视觉领域 arXiv 论文，按 SLAM、SFM、视觉定位、关键点检测、图像匹配、NeRF、Gaussian Splatting、3D 重建、世界模型、VLA/VLN 等类别组织，README 中以表格列出发布日期、标题、作者、PDF 链接与代码链接，并按年份维护归档页（每年每关键词一份 markdown）。面向需要跟踪 CV 论文动态的研究者。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - GitHub Actions 每日自动更新论文列表
-- 10 个 CV 关键词分类（SLAM/NeRF/3D 重建等）
-- 按年份归档全量论文，单年单关键词一份 Markdown
-- 每条记录附 PDF 与 Code 链接
+- 10 个 CV 细分方向分类组织（SLAM/NeRF/3D 重建等）
+- 每条目含发布日期、作者、PDF 与代码链接
+- 按年份提供归档统计与 markdown 存档
 
 ## 适用场景
 
-- 每天浏览 SLAM、NeRF 等方向的最新 arXiv 论文
-- 按年份检索某关键词方向的历史论文
-- 跟踪论文是否已放出开源代码
+- 每日跟进 SLAM 与三维重建方向的最新 arXiv 论文
+- 查找某篇论文是否有开源代码实现
+- 按年份回顾某 CV 子领域论文数量与脉络
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L1: ## Updated on 2026.12.31
+> L1: ## Updated on 2027.01.01
 > L22: |Year|SLAM|SFM|Visual Localization|Keypoint Detection|Image Matching|NeRF|Gaussian Splatting|3D Reconstruction|Worl
 > L31: ## SLAM
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8dae1798e262` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `975355f61fe1` · [字段定义](../../DATASET.md)*

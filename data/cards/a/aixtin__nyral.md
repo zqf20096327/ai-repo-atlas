@@ -1,6 +1,6 @@
 # aixtin/nyral
 
-⭐ 14 · Kotlin · MIT · 推送 2026-12-29 · [GitHub](https://github.com/aixtin/nyral) · [官网](https://atin.asia/nyral/) · 个人维护 · 中文 README
+⭐ 14 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/aixtin/nyral) · [官网](https://atin.asia/nyral/) · 个人维护 · 中文 README
 
 **Android 本地个人 AI 代理：长期记忆+自写日记+25+工具**
 

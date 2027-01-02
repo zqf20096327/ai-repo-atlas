@@ -1,6 +1,6 @@
 # jsboige/CoursIA
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jsboige/CoursIA) · 个人维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jsboige/CoursIA) · 个人维护
 
 **多语言 Jupyter 教程课程：动手实践学习 AI**
 

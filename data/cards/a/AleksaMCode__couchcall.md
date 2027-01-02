@@ -1,6 +1,6 @@
 # AleksaMCode/couchcall
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AleksaMCode/couchcall) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AleksaMCode/couchcall) · 个人维护
 
 **自托管 Telegram 机器人：发消息即可把影视加入媒体库**
 

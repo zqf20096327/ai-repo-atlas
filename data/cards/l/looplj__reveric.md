@@ -1,6 +1,6 @@
 # looplj/reveric
 
-⭐ 1,290 · Dart · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/looplj/reveric) · [官网](https://reveric.app/) · 个人维护 · 中文 README
+⭐ 1,295 · Dart · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/looplj/reveric) · [官网](https://reveric.app/) · 个人维护 · 中文 README
 
 **面向创作者的本地优先 AI 小说与短剧桌面创作工作台**
 

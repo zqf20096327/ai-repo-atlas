@@ -1,6 +1,6 @@
 # oalanicolas/alanstudio-framework
 
-⭐ 59 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oalanicolas/alanstudio-framework) · [官网](https://games.alanicolas.com/framework) · 个人维护
+⭐ 59 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/oalanicolas/alanstudio-framework) · [官网](https://games.alanicolas.com/framework) · 个人维护
 
 **用 AI 对话创建与迭代游戏的轻量 harness（非游戏引擎）**
 

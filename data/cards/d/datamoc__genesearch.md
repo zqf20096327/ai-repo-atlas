@@ -1,6 +1,6 @@
 # datamoc/genesearch
 
-⭐ 17 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/datamoc/genesearch) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/datamoc/genesearch) · 个人维护
 
 **供 AI 助手使用的家谱研究技能与工具包**
 

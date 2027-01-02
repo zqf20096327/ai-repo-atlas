@@ -1,6 +1,6 @@
 # aaronrussell/omni
 
-⭐ 17 · Elixir · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/aaronrussell/omni) · [官网](https://omni.hexdocs.pm) · 个人维护
+⭐ 17 · Elixir · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/aaronrussell/omni) · [官网](https://omni.hexdocs.pm) · 个人维护
 
 **面向 Elixir 开发者的多 LLM API 统一客户端库**
 

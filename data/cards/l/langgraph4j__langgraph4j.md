@@ -1,10 +1,10 @@
 # langgraph4j/langgraph4j
 
-⭐ 2,155 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 个人维护
+⭐ 2,155 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/langgraph4j/langgraph4j) · [官网](https://langgraph4j.github.io/langgraph4j/) · 个人维护
 
-**Java 版 LangGraph：构建有状态多 Agent 图工作流**
+**Java 版图编排库：构建多 Agent 有状态工作流**
 
-LangGraph4j 是 Java 生态的库，用于以图方式构建有状态的 LLM 多 Agent 应用。核心机制：StateGraph 定义节点/边与共享 AgentState，支持循环图、条件边、异步与流式执行；Checkpoints 提供状态持久化与恢复（含 MySQL/Postgres/Redis/MongoDB/文件等 saver 模块）；可用 PlantUML/Mermaid 可视化，并提供 Studio Web UI 调试图。与 Langchain4j、Spring AI 集成，通过 Maven 依赖引入，要求 Java 17+。
+受 Python LangGraph 启发的 Java 库，用于在 Java 生态中构建有状态、多 Agent 的 LLM 应用。核心机制包括 StateGraph 图结构定义、共享 AgentState 与 reducer 状态合并、支持环路的条件边控制流、编译期图校验、Checkpoint 持久化（提供 MySQL/PostgreSQL/Redis/MongoDB/文件系统 saver 模块）以及基于 PlantUML/Mermaid 的图可视化。与 Langchain4j 和 Spring AI 集成，需 Java 17+，通过 Maven 依赖引入，附带可嵌入的 Studio Web UI 用于可视化调试。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ LangGraph4j 是 Java 生态的库，用于以图方式构建有状态的 LLM 多
 
 ## 能力要点
 
-- 支持循环图与条件边的有状态执行模型
-- Checkpoint 持久化与恢复，提供多种存储后端 saver
-- PlantUML/Mermaid 图可视化与 Studio 可视化调试 UI
+- 支持含环路的图结构（区别于 DAG），适配 Agent 迭代与任务交接
+- Checkpoint 持久化支持内存及 MySQL/PostgreSQL/Redis/MongoDB/文件系统后端
 - 与 Langchain4j 和 Spring AI 内置集成
+- Studio 网页端可视化运行与调试图
 
 ## 适用场景
 
-- 在 Java/Spring 项目中构建多 Agent 协作流程
-- 需要检查点恢复的长时运行 Agent 工作流
-- 用条件路由实现动态控制流的 Agent 编排
-- 可视化调试和迭代图结构
+- 在 Java/Spring 项目中搭建多 Agent 协作与任务交接流程
+- 需要断点恢复的长时 LLM 工作流（如审批、多轮任务）
+- 用 Studio 可视化调试复杂图的节点流转
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: LangGraph for Java is a library for Graph Engineering, designed to build sophisticated AI agentic architectures with
 > L33: LangGraph4j is a Java library for building stateful, multi-agent applications with Large Language Models (LLMs). It
-> L45: * **Flexibility:** Integrate with various LLM providers and custom Java logic.
+> L42: * **Cyclical Graphs:** Unlike traditional DAGs, LangGraph4j supports cycles, essential for agent-based architecture
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `11d899b76bec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `79cb2793c2fb` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # modelscope/entropack
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/modelscope/entropack) · 组织维护 · 中文 README
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/modelscope/entropack) · 组织维护 · 中文 README
 
 **PyTorch 张量/模型权重的 GPU 熵编码压缩库**
 

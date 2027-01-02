@@ -1,6 +1,6 @@
 # bat/BAT.jl
 
-⭐ 231 · Julia · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/bat/BAT.jl) · 组织维护
+⭐ 231 · Julia · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/bat/BAT.jl) · 组织维护
 
 **Julia 贝叶斯分析工具包：后验采样、众数估计与积分**
 

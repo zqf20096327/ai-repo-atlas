@@ -1,6 +1,6 @@
 # Atlas-Inf/atlas
 
-⭐ 57 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Atlas-Inf/atlas) · [官网](https://atlasinference.dev) · 个人维护
+⭐ 57 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Atlas-Inf/atlas) · [官网](https://atlasinference.dev) · 个人维护
 
 **在本地 NVIDIA/AMD 硬件上统一运行 LLM 的纯 Rust 推理引擎**
 

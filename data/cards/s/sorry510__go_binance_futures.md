@@ -1,6 +1,6 @@
 # sorry510/go_binance_futures
 
-⭐ 266 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sorry510/go_binance_futures) · 个人维护 · 中文 README
+⭐ 267 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sorry510/go_binance_futures) · 个人维护 · 中文 README
 
 **面向加密交易者的币安合约量化、回测与 AI Agent 系统**
 

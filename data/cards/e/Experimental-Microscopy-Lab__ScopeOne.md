@@ -1,6 +1,6 @@
 # Experimental-Microscopy-Lab/ScopeOne
 
-⭐ 10 · C++ · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/Experimental-Microscopy-Lab/ScopeOne) · 组织维护
+⭐ 10 · C++ · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/Experimental-Microscopy-Lab/ScopeOne) · 组织维护
 
 **面向显微成像社区的 C++/Qt 显微镜控制平台**
 

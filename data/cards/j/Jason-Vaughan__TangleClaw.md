@@ -1,6 +1,6 @@
 # Jason-Vaughan/TangleClaw
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Jason-Vaughan/TangleClaw) · [官网](https://tangle-claw.vercel.app) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Jason-Vaughan/TangleClaw) · [官网](https://tangle-claw.vercel.app) · 个人维护
 
 **本机运行的多 AI 编码 agent 编排平台，供开发者管理 agent 舰队**
 

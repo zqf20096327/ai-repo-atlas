@@ -1,6 +1,6 @@
 # shivatmax/hey-mint
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/shivatmax/hey-mint) · [官网](https://hey-mint.pages.dev) · 个人维护
+⭐ 20 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/shivatmax/hey-mint) · [官网](https://hey-mint.pages.dev) · 个人维护
 
 **Mac 刘海 AI 语音助手：说句话即代你点击、打字、浏览**
 

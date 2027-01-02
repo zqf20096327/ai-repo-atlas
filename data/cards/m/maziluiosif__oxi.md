@@ -1,6 +1,6 @@
 # maziluiosif/oxi
 
-⭐ 37 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
+⭐ 38 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
 
 **统一使用多个编码 agent 订阅的 Rust 桌面客户端**
 

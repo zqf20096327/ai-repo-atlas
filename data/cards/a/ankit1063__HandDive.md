@@ -1,6 +1,6 @@
 # ankit1063/HandDive
 
-⭐ 5 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ankit1063/HandDive) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ankit1063/HandDive) · 个人维护
 
 **手势+语音全本地方案：用摄像头手势和本地模型操控 Windows 电脑**
 

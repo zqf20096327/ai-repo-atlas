@@ -1,6 +1,6 @@
 # JustasMonkev/mcp-accessibility-scanner
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JustasMonkev/mcp-accessibility-scanner) · [官网](https://www.npmjs.com/package/mcp-accessibility-scanner) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JustasMonkev/mcp-accessibility-scanner) · [官网](https://www.npmjs.com/package/mcp-accessibility-scanner) · 个人维护
 
 **让编码代理运行 axe 无障碍审计的 MCP 服务器**
 

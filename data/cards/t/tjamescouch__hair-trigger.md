@@ -1,6 +1,6 @@
 # tjamescouch/hair-trigger
 
-⭐ 3 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tjamescouch/hair-trigger) · [官网](https://tjamescouch.github.io/hair-trigger/) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tjamescouch/hair-trigger) · [官网](https://tjamescouch.github.io/hair-trigger/) · 个人维护
 
 **浏览器岛屿火炮游戏：由小型视觉语言模型在 WebGPU 上客户端运行对战**
 

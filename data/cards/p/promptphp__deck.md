@@ -1,6 +1,6 @@
 # promptphp/deck
 
-⭐ 126 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/promptphp/deck) · [官网](https://deck.promptphp.com/) · 个人维护
+⭐ 126 · PHP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/promptphp/deck) · [官网](https://deck.promptphp.com/) · 个人维护
 
 **Laravel/PHP 的 AI 提示词版本管理包：模板变量、A/B 测试**
 

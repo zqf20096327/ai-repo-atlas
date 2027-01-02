@@ -1,6 +1,6 @@
 # veasel-labs/veasel
 
-⭐ 10 · V · MIT · 推送 2026-12-30 · [GitHub](https://github.com/veasel-labs/veasel) · [官网](https://www.veasel.dev) · 组织维护
+⭐ 10 · V · MIT · 推送 2027-01-01 · [GitHub](https://github.com/veasel-labs/veasel) · [官网](https://www.veasel.dev) · 组织维护
 
 **V 语言编写的开源终端 AI 编码代理，本地运行、审批生效**
 

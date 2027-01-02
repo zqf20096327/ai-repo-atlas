@@ -1,6 +1,6 @@
 # gaffo/jorb
 
-⭐ 17 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gaffo/jorb) · [官网](https://pkg.go.dev/github.com/gaffo/jorb) · 个人维护
+⭐ 17 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gaffo/jorb) · [官网](https://pkg.go.dev/github.com/gaffo/jorb) · 个人维护
 
 **给 Go 开发者的单机批处理/工作流引擎**
 

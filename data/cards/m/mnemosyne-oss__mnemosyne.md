@@ -1,10 +1,10 @@
 # mnemosyne-oss/mnemosyne
 
-⭐ 3,887 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mnemosyne-oss/mnemosyne) · [官网](https://mnemosyne.site) · 组织维护
+⭐ 3,887 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mnemosyne-oss/mnemosyne) · [官网](https://mnemosyne.site) · 组织维护
 
-**给 AI agent 提供本地 SQLite 记忆层的库**
+**给 AI Agent 提供本地 SQLite 记忆层的 Python 库**
 
-以 Python 包形式提供的 agent 记忆层：通过 pip 安装后使用单个 SQLite 数据库存储记忆，无需外部服务。提供 MCP 服务器（stdio/SSE）与 Python SDK（remember/recall）两种接入方式，覆盖 Cursor、Claude Code、Codex、Windsurf、OpenWebUI、OpenClaw、Hermes Agent 等平台。架构包含工作记忆、情景记忆（sqlite-vec + FTS5 混合检索）与 TripleStore 时序知识图，混合评分为向量相似度、FTS5 排名与重要度的加权组合。基准结果标注版本与评判模型差异，并撤回过无方法论的数值；支持可选双向同步与客户端加密。
+Mnemosyne 是一个面向 Agent 框架的通用记忆层，以单一 SQLite 文件存储，pip 安装即用、无外部服务依赖。通过 MCP 服务器、Python SDK、OpenWebUI 桥接文件或 OpenClaw provider 等方式接入 Cursor、Claude Code、Codex、Windsurf 等 8 类以上平台。内部 BEAM 架构包含工作记忆、情景记忆（sqlite-vec+FTS5 混合检索）与时间知识图三元组库，混合打分为 50% 向量相似度+30% FTS5+20% 重要性；嵌入经二值化压缩为 48 字节 Hamming 距离检索，无需外部向量库。支持可选端到端加密的双向同步、CLI 与基准测试报告。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单 SQLite 文件、零外部服务的本地记忆层（pip 一个纯 Python 依赖）
-- 内置 MCP 服务器（stdio/SSE）+ Python SDK，适配 Cursor/Claude Code/Codex/OpenWebUI 等多平台
-- BEAM 三层架构：工作记忆、sqlite-vec+FTS5 混合检索情景记忆、时序知识图 TripleStore
-- 可选双向同步支持 Fernet/PyNaCl 客户端加密，远端仅见元数据
+- MCP 服务器（stdio/SSE）与 Python SDK 双接入方式，适配任意 MCP 客户端或 Python Agent
+- BEAM 三层记忆架构：工作记忆、sqlite-vec+FTS5 混合检索情景记忆、时间知识图
+- 二值化嵌入压缩 384 维向量至 48 字节，检索全程在 SQLite 内完成
+- 可选同步服务支持客户端加密（Fernet/PyNaCl），密钥不出本机
 
 ## 适用场景
 
-- 给我的 agent 框架接入跨会话的长期记忆
-- 用 MCP 配置一行接入现有编码助手工具链
-- 在离线/本地环境下存储用户偏好与事实并检索
-- 多设备间加密同步 agent 记忆数据
+- 为自建 Python Agent 添加持久记忆能力
+- 在 Cursor/Claude Code 等客户端中通过 MCP 挂载记忆服务
+- 在无云端依赖的本地环境运行记忆系统
+- 多设备间加密同步 Agent 记忆数据
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L18: **Mnemosyne** is a universal, Hermes-first memory layer that works with any agent framework (Claude Code, Cursor, C
-> L34: |**Any MCP client**|MCP (stdio/SSE)|One config line|
-> L35: |**Any Python agent**|Direct SDK|`import mnemosyne`|
+> L189: - **Working memory** -- Hot context, auto-injected before LLM calls, size-capped
+> L193: **Hybrid scoring:** 50% vector similarity + 30% FTS5 rank + 20% importance, all inside SQLite.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7ed4d5a3db54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `78cf5f919a63` · [字段定义](../../DATASET.md)*

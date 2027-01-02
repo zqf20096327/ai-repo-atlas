@@ -1,6 +1,6 @@
 # cloudguruab/modsysML
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/cloudguruab/modsysML) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/cloudguruab/modsysML) · 组织维护
 
 **LLM 输出评测与提示调优的 Python SDK/CLI 框架**
 

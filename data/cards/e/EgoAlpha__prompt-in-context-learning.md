@@ -1,10 +1,10 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,261 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
+⭐ 2,261 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**面向 LLM 学习者与开发者的提示工程与上下文学习论文资源清单**
+**面向 LLM 学习者的提示工程与上下文学习资源清单**
 
-EgoAlpha Lab 维护的 Awesome 类资源清单：按 Survey、Prompt Engineering（Prompt Design、Chain of Thought、In-context Learning、RAG、Evaluation）、Agent、Multimodal Prompt、Prompt Application 等类别收录论文条目并附 arXiv/PDF 链接，另设每日更新的 Trending Research Papers 区块。内容还包括 prompt 实验 Playground、ChatGPT Prompt 示例集，以及基于 LangChain 的大语言模型快速上手使用指南。仓库为文档与链接组织形式，本身不含可安装的软件组件。
+EgoAlpha Lab 维护的 Awesome 类资源清单，每日更新，收录四类内容：关于上下文学习、提示工程、Agent 与基础模型的最新论文（按 Survey、提示设计、思维链、RAG、评估、多模态提示等分类组织并附完整列表链接）；可做提示实验的大语言模型 Playground；提示工程技巧；可用于工作与日常的 ChatGPT 提示示例。另提供基于 LangChain 快速上手大语言模型的使用指南。面向希望掌握 ChatGPT、GPT-3、FlanT5 等模型的读者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ EgoAlpha Lab 维护的 Awesome 类资源清单：按 Survey、Prompt Engineering
 
 ## 能力要点
 
-- 按 In-context Learning、Prompt Engineering、Agent、Foundation Models 主题组织论文清单
-- 每日更新的 Trending Research Papers 区块（AI Spotlight）
-- 收录 ChatGPT Prompt 应用示例与基于 LangChain 的 LLM 使用指南
-- 提供 prompt 实验 Playground 资源入口
+- 按 Survey/Prompt Design/CoT/ICL/RAG/Evaluation/Agent/Multimodal Prompt 分类组织的论文列表
+- 可做提示实验的大语言模型 Playground 入口
+- 面向工作与日常场景的 ChatGPT 提示示例集
+- 基于 LangChain 的大语言模型快速上手指南
 
 ## 适用场景
 
-- 查找上下文学习与思维链方向的最新论文
-- 为提示工程学习挑选入门资料与示例
-- 了解 agent 与多模态提示方向的研究进展
+- 查找上下文学习与提示工程方向的最新论文
+- 学习思维链等提示工程技巧
+- 获取可直接套用的 ChatGPT 提示示例
+- 借助 LangChain 指南快速入门大语言模型
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`精选清单` `教程课程` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **An Open-Source Engineering Guide for Prompt-in-context-learning from EgoAlpha Lab.**
 > L14: > **⭐️ Shining ⭐️:** This is fresh, daily-updated resources for in-context learning and prompt engineering. As Arti
-> L76: # 📜 Papers
+> L18: *🎉Papers🎉*: The latest papers about *In-Context Learning*, *Prompt Engineering*, *Agent*, and *Foundation Models*.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bcfe989fa8f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `305c9e30f593` · [字段定义](../../DATASET.md)*

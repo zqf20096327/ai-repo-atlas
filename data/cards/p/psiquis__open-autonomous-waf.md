@@ -1,6 +1,6 @@
 # psiquis/open-autonomous-waf
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/psiquis/open-autonomous-waf) · [官网](https://ciberseguridad.blog/autonomous-waf-cloudflare-cualquier-waf/) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/psiquis/open-autonomous-waf) · [官网](https://ciberseguridad.blog/autonomous-waf-cloudflare-cualquier-waf/) · 个人维护
 
 **从自有 Web 日志为 10 种 WAF 生成规则提案，人工审批**
 

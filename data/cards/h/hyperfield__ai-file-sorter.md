@@ -1,6 +1,6 @@
 # hyperfield/ai-file-sorter
 
-⭐ 2,019 · C++ · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/hyperfield/ai-file-sorter) · [官网](https://filesorter.app) · 个人维护
+⭐ 2,023 · C++ · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/hyperfield/ai-file-sorter) · [官网](https://filesorter.app) · 个人维护
 
 **跨平台桌面应用：用本地或远程 LLM 整理文件并生成重命名建议**
 

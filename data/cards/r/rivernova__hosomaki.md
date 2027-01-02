@@ -1,6 +1,6 @@
 # rivernova/hosomaki
 
-⭐ 16 · Go · MPL-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/rivernova/hosomaki) · 个人维护
+⭐ 16 · Go · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/rivernova/hosomaki) · 个人维护
 
 **面向 Linux 的本地 AI 系统诊断 CLI，用自然语言解释系统状态**
 

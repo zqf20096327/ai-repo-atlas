@@ -1,6 +1,6 @@
 # mzafram2001/f1-fantasy
 
-⭐ 24 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mzafram2001/f1-fantasy) · 个人维护
+⭐ 24 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mzafram2001/f1-fantasy) · 个人维护
 
 **面向分析者的 F1 Fantasy 历史数据自动更新数据集**
 

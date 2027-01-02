@@ -1,6 +1,6 @@
 # lobehub/lobehub
 
-⭐ 87,037 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/lobehub/lobehub) · [官网](https://lobehub.com) · 组织维护 · 中文 README
+⭐ 87,046 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/lobehub/lobehub) · [官网](https://lobehub.com) · 组织维护 · 中文 README
 
 **团队聊天中接入自主执行任务的超级 Agent 平台**
 

@@ -1,6 +1,6 @@
 # kyegomez/LFM
 
-⭐ 235 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kyegomez/LFM) · [官网](https://discord.com/servers/agora-999382051935506503) · 个人维护
+⭐ 235 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kyegomez/LFM) · [官网](https://discord.com/servers/agora-999382051935506503) · 个人维护
 
 **Liquid AI 液态基础模型（LFM）的开源 PyTorch 实现**
 

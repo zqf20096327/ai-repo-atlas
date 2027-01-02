@@ -1,6 +1,6 @@
 # SudoKrondor/EliteIntel
 
-⭐ 160 · Java · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/SudoKrondor/EliteIntel) · 组织维护
+⭐ 160 · Java · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/SudoKrondor/EliteIntel) · 组织维护
 
 **面向 Elite Dangerous 玩家的语音 AI 助手，用自然语音操控飞船**
 

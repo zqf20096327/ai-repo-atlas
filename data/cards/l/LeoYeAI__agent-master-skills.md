@@ -1,10 +1,10 @@
 # LeoYeAI/agent-master-skills
 
-⭐ 2,296 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LeoYeAI/agent-master-skills) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
+⭐ 2,296 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LeoYeAI/agent-master-skills) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
 
-**面向 AI agent 用户的 3000+ 技能策展清单，按 SKILL.md 规范多运行时可用**
+**面向 AI agent 的 3000+ 技能策展清单，跨多种 harness 使用**
 
-由 MyClaw.ai 维护的 agent 技能聚合清单，收录 3245+ 个（索引标注 388 个精选）SKILL.md 格式技能，涵盖 AI 与 LLM 工具、搜索与网页、生产力办公等类别。每个技能为符合 Agent Skills 规范的文件夹，可在任何读取该格式的运行时使用；README 提供 clawhub 一键安装、git clone 源码复制，并列出 OpenClaw、Claude Code、Codex、Cursor、Gemini CLI 等十余种 harness 的项目级与全局技能目录位置。清单每日更新，提供多语言版本。
+从生态上游仓库每日重收录的 agent 技能集合，每个技能为符合 Agent Skills 规范的 SKILL.md 文件夹，宣称 harness 无关，附各 harness 的项目级/全局技能目录对照表。每次更新运行自动化审计门（frontmatter 校验、恶意软件检测、密钥扫描、规范符合性等硬门与报告门），曾移除六个含木马的技能并维护 blocklist。对全部技能做 harness 兼容性分级扫描（universal/host-tools/harness-bound），并提供自行运行审计脚本的命令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3245+ 技能按 SKILL.md 规范组织，harness-agnostic 可跨运行时使用
-- 提供 14 个 harness 的项目/全局技能目录对照表
-- clawhub install 一键安装，或 git clone 后按目录复制单个技能
-- 多语言说明（英文/中文/法语/德语/日语等 8 种）
+- 每个技能为符合 Agent Skills 规范的 SKILL.md 文件夹，兼容多个 agent 运行时
+- 每次更新运行自动化审计门，含恶意软件与硬编码密钥检测
+- 对技能做 harness 兼容性分级扫描并输出统计报告
+- 提供 clawhub 安装与 git clone 拷贝两种获取方式
 
 ## 适用场景
 
-- 为 Claude Code 或 Cursor 等 agent 添加浏览器自动化、搜索类技能
-- 按目录位置将技能配置到自己的 agent 运行时
-- 寻找文档解析、网页抓取、图片生成等即装即用的 agent 技能
+- 为 Claude Code、Cursor、Gemini CLI 等工具批量获取可用技能
+- 审查引入的第三方技能是否有恶意代码或密钥泄漏
+- 查找 AI 写作去痕、浏览器自动化、图像生成等类目的技能
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L14: **MyClaw.ai** is an AI personal assistant platform that gives every user a fully-featured AI agent running on a ded
-> L20: This is a **harness-agnostic** collection: every skill is a plain `SKILL.md`
-> L64: ## 📦 Skill Index (388 curated skills)
+> L15: **MyClaw.ai** is an AI personal assistant platform that gives every user a fully-featured AI agent running on a ded
+> L21: This is a **harness-agnostic** collection: every skill is a plain `SKILL.md`
+> L68: Every skill here is re-hosted from an upstream repository, so the collection
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `12a22a19946d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0d1b1ff5051f` · [字段定义](../../DATASET.md)*

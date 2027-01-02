@@ -1,6 +1,6 @@
 # yuzhiqiang1993/antigravity-studio
 
-⭐ 117 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · [官网](https://yuzhiqiang1993.github.io/antigravity-studio/) · 个人维护 · 中文 README
+⭐ 118 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yuzhiqiang1993/antigravity-studio) · [官网](https://yuzhiqiang1993.github.io/antigravity-studio/) · 个人维护 · 中文 README
 
 **Google Antigravity 的本地 BYOK 网关与悬浮 HUD 工具**
 

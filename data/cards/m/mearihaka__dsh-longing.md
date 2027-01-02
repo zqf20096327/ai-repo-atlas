@@ -1,6 +1,6 @@
 # mearihaka/dsh-longing
 
-⭐ 28 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/mearihaka/dsh-longing) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-11-21 · [GitHub](https://github.com/mearihaka/dsh-longing) · 个人维护 · 中文 README
 
 **给 AI 角色加七维动态欲望状态机的 DSH 插件**
 

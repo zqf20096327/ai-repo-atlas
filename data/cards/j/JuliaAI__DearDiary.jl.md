@@ -1,6 +1,6 @@
 # JuliaAI/DearDiary.jl
 
-⭐ 27 · Julia · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JuliaAI/DearDiary.jl) · [官网](https://juliaai.github.io/DearDiary.jl/) · 组织维护
+⭐ 30 · Julia · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JuliaAI/DearDiary.jl) · [官网](https://juliaai.github.io/DearDiary.jl/) · 组织维护
 
 **Julia 的机器学习实验追踪库，记录训练参数、指标与环境**
 

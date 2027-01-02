@@ -1,10 +1,10 @@
 # WenyuChiou/awesome-agentic-ai-zh
 
-⭐ 9,435 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/WenyuChiou/awesome-agentic-ai-zh) · [官网](https://wenyuchiou.github.io/awesome-agentic-ai-zh/) · 个人维护 · 中文 README
+⭐ 9,441 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/WenyuChiou/awesome-agentic-ai-zh) · [官网](https://wenyuchiou.github.io/awesome-agentic-ai-zh/) · 个人维护 · 中文 README
 
-**中文 AI Agent 三语学习路线图：从 LLM 基础到多智能体**
+**三语 AI Agent 初学者学习路线图与资源清单**
 
-面向初学者的 agentic AI 学习地图，提供繁中/简中/英文三语版本，配有线上文档站。内容按 Stage 0–3 共用基础加三条路线组织：A 路线用现成 Personal Agent 不写代码，B 路线用 Claude Code、Codex 等 Coding Agent 做网页项目，C 路线用 Python、JSON、Git 自己实现 Agent（含 RAG、Eval、Workflow）。附名词表、可执行示例、Cookbook、240+ 资源清单与课程认证地图，MIT 授权，接受社区投稿并由维护者审核收录。
+以三语（繁中/简中/英文）编写的 agentic AI 学习地图，从语言模型基础到多智能体系统组织内容。结构分为共用基础（Stage 0–3：认识 Agent、语言模型、提示词设计、工具与记忆）和三条路线：A 用现成 Personal Agent、B 用 Coding Agent 做项目、C 用 Python 自己实现 Agent（含 RAG、Eval 等）。描述称收录 240+ 资源，提供可执行示例、名词表、设定指南、CLI 助手指南与课程认证地图，采用 MIT 授权。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 三条学习路线（用现成 Agent / 用 Coding Agent / 自己写 Agent），标注各路线所需学习时长
-- 三语版本与线上文档站，附名词表与学习进度表
-- 整理开源项目、免费课程等 240+ 资源与十个常用入口
-- 提供可执行示例与离线测试，按角色（研究者/开发者/学生等）设计六种练习
+- 三条学习路线：A 用现成 Agent、B 用 Coding Agent、C 自己写 Agent
+- 240+ 精选资源与可执行示例，含离线测试
+- 提供名词表、零基础设定指南、学习进度表等十个常用入口
+- 繁中/简中/English 三语内容
 
 ## 适用场景
 
-- 零基础自学 AI Agent，从提示词一路学到多智能体工作流
-- 按工作或日常角色挑选一个练习上手
-- 为中文学习者查找 agent 相关的免费课程与开源项目
-- 用 Coding Agent 做出第一个可用的小网页项目
+- 零基础开始系统学习 AI Agent 概念与实践
+- 按研究者、开发者、学生等角色挑一个练习上手
+- 查找中文的 Agent 相关开源项目、课程与官方文档
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L5: # awesome-agentic-ai-zh
 > L7: **一張引導初學者從零到一學習 AI Agent 的地圖。**
-> L22: 這裡也整理了**開源專案**和**免費課程**，讓你參考別人的做法，解決工作或生活中遇到的問題。
-> L154: ## 常用學習資源
+> L41: ## 課程地圖
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8684af9af5ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `002b54ada6c1` · [字段定义](../../DATASET.md)*

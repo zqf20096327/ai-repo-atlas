@@ -1,6 +1,6 @@
 # PFund-Software-Ltd/pfund
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.ai) · 组织维护
+⭐ 71 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.ai) · 组织维护
 
 **面向交易者的 Polars 算法交易框架，覆盖回测到实盘**
 

@@ -1,6 +1,6 @@
 # srcterm/streamlx
 
-⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/srcterm/streamlx) · 个人维护
+⭐ 18 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/srcterm/streamlx) · 个人维护
 
 **Apple Silicon 上 MoE 模型的 SSD 流式推理引擎**
 

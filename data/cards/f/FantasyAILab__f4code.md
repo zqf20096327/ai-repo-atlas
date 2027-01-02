@@ -1,6 +1,6 @@
 # FantasyAILab/f4code
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/FantasyAILab/f4code) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **给已有编码 agent 订阅者的多端 GUI，优先接入本地模型**
 
@@ -11,7 +11,7 @@ F4Code 是 T3 Code 的非官方分支（MIT 许可），通过 Node WebSocket �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

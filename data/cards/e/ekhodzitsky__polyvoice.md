@@ -1,6 +1,6 @@
 # ekhodzitsky/polyvoice
 
-⭐ 24 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ekhodzitsky/polyvoice) · [官网](https://docs.rs/polyvoice) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ekhodzitsky/polyvoice) · [官网](https://docs.rs/polyvoice) · 个人维护
 
 **Rust 说话人分离库/CLI：CPU 上原生 INT8 内核输出说话人时间戳**
 

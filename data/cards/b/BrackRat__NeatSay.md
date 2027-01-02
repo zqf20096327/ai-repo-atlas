@@ -1,6 +1,6 @@
 # BrackRat/NeatSay
 
-⭐ 34 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
+⭐ 35 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
 
 **给 Windows/macOS 用户的语音输入与本地 Agent 任务分发工具**
 

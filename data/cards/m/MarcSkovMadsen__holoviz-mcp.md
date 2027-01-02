@@ -1,6 +1,6 @@
 # MarcSkovMadsen/holoviz-mcp
 
-⭐ 34 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/MarcSkovMadsen/holoviz-mcp) · [官网](https://marcskovmadsen.github.io/holoviz-mcp/) · 个人维护
+⭐ 34 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/MarcSkovMadsen/holoviz-mcp) · [官网](https://marcskovmadsen.github.io/holoviz-mcp/) · 个人维护
 
 **为 AI 助手提供 HoloViz 生态文档与组件检索的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # RavanaYogan/kumbha
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/RavanaYogan/kumbha) · [官网](https://ravanayogan.github.io/projects/#kumbha) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/RavanaYogan/kumbha) · [官网](https://ravanayogan.github.io/projects/#kumbha) · 个人维护
 
 **Windows 离线语音助手：唤醒词+本地 Qwen3 执行语音命令**
 

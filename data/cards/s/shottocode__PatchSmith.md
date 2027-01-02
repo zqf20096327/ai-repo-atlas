@@ -1,6 +1,6 @@
 # shottocode/PatchSmith
 
-⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shottocode/PatchSmith) · [官网](https://shottocode.github.io/PatchSmith/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shottocode/PatchSmith) · [官网](https://shottocode.github.io/PatchSmith/) · 个人维护
 
 **面向 Windows 玩家的游戏文本原生翻译工具**
 

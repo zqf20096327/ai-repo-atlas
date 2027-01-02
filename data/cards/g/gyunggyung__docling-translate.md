@@ -1,6 +1,6 @@
 # gyunggyung/docling-translate
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-01-05 · [GitHub](https://github.com/gyunggyung/docling-translate) · [官网](https://gyunggyung.github.io/docling-translate/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **保留版式的文档翻译工具：原文与译文逐句对照输出**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # zamin-naqvi/mote
 
-⭐ 11 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zamin-naqvi/mote) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zamin-naqvi/mote) · 个人维护
 
 **Windows/Linux 离线本地 AI 应用：聊天、语音、图像全在本机**
 

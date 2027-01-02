@@ -1,6 +1,6 @@
 # folke/zaly
 
-⭐ 290 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/folke/zaly) · [官网](https://zaly.dev) · 个人维护
+⭐ 290 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/folke/zaly) · [官网](https://zaly.dev) · 个人维护
 
 **为开发者提供可扩展的终端编程 agent**
 

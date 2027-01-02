@@ -1,6 +1,6 @@
 # nicedreamzapp/nicedreamzapp
 
-⭐ 32 · Swift · 推送 2026-12-31 · [GitHub](https://github.com/nicedreamzapp/nicedreamzapp) · [官网](https://github.com/nicedreamzapp) · 个人维护
+⭐ 32 · Swift · 推送 2027-01-01 · [GitHub](https://github.com/nicedreamzapp/nicedreamzapp) · [官网](https://github.com/nicedreamzapp) · 个人维护
 
 **个人开发者主页：聚焦 Apple Silicon 本地 AI 工具与端侧应用**
 

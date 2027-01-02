@@ -1,6 +1,6 @@
 # Rannichan/Tavern-Harness
 
-⭐ 51 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Rannichan/Tavern-Harness) · [官网](https://rannichan.github.io/Tavern-Harness/) · 个人维护
+⭐ 56 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Rannichan/Tavern-Harness) · [官网](https://rannichan.github.io/Tavern-Harness/) · 个人维护
 
 **本地运行的 AI 角色扮演与跑团游戏环境，接入自有模型即玩**
 

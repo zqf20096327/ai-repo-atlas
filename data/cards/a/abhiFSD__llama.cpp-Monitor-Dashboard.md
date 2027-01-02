@@ -1,6 +1,6 @@
 # abhiFSD/llama.cpp-Monitor-Dashboard
 
-⭐ 12 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/abhiFSD/llama.cpp-Monitor-Dashboard) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/abhiFSD/llama.cpp-Monitor-Dashboard) · 个人维护
 
 **llama.cpp 服务器的单文件实时监控仪表盘**
 

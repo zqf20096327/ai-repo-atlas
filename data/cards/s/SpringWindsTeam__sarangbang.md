@@ -1,6 +1,6 @@
 # SpringWindsTeam/sarangbang
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/SpringWindsTeam/sarangbang) · [官网](https://pypi.org/project/sarangbang/) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/SpringWindsTeam/sarangbang) · [官网](https://pypi.org/project/sarangbang/) · 组织维护
 
 **面向研究者的韩语群聊 LLM 舆论模拟引擎**
 

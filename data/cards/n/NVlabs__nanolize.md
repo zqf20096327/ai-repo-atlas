@@ -1,6 +1,6 @@
 # NVlabs/nanolize
 
-⭐ 4,733 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护
+⭐ 4,842 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护
 
 **让编码 agent 写精简代码并把文字简介生成影片的工具集**
 

@@ -1,6 +1,6 @@
 # umutkeltek/healthsave-observatory
 
-⭐ 117 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/?utm_source=github-observatory) · 个人维护
+⭐ 117 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/?utm_source=github-observatory) · 个人维护
 
 **自托管健康数据观测台：汇聚 Apple Health 等数据入自有服务器**
 

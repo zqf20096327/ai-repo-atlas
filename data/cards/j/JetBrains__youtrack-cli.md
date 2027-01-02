@@ -1,6 +1,6 @@
 # JetBrains/youtrack-cli
 
-⭐ 26 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/JetBrains/youtrack-cli) · 组织维护
+⭐ 26 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/JetBrains/youtrack-cli) · 组织维护
 
 **给终端用户与 AI agent 的 YouTrack 命令行客户端**
 

@@ -1,6 +1,6 @@
 # sid732/citation-needed
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sid732/citation-needed) · [官网](https://pypi.org/project/citation-needed/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sid732/citation-needed) · [官网](https://pypi.org/project/citation-needed/) · 个人维护
 
 **为 LangGraph 多智能体运行做声明溯源与无出处标记的库**
 

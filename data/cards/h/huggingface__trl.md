@@ -1,6 +1,6 @@
 # huggingface/trl
 
-⭐ 20,138 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/trl) · [官网](http://hf.co/docs/trl) · 组织维护
+⭐ 20,146 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/trl) · [官网](http://hf.co/docs/trl) · 组织维护
 
 **开发者用强化学习等方法后训练语言模型的库**
 

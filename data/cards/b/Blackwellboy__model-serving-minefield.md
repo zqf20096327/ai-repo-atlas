@@ -1,45 +1,44 @@
 # Blackwellboy/model-serving-minefield
 
-⭐ 184 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Blackwellboy/model-serving-minefield) · 组织维护
+⭐ 184 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Blackwellboy/model-serving-minefield) · 组织维护
 
-**LLM 部署链路陷阱登记库：按症状定位产生错误测量的 serving bug**
+**LLM 推理服务链路陷阱登记册：按症状定位测量错误**
 
-收录 172 条 LLM serving 路径上的陷阱条目（chat template、tool parser、reasoning 字段、量化 kernel 路径、容器工具链、KV 分配、评测框架、版本漂移等），每条按症状先行组织：观察到的现象、机制、受影响的栈与构建、用于捕获的检查项与修复方法，并带五级证据状态（reproduced here / contributor-measured / reported by others 等）。配套 pipx 可安装的 CLI（msmf），提供症状匹配、配置文件离线扫描、有界只读 live doctor、MCP server 与 agent 引导文件，172 条中 131 条有自动检查。
+收录 189 条 LLM serving 链路故障条目（chat template、tool parser、reasoning 字段、量化 kernel 路径、KV 分配、评测 harness 等），每条以症状开头，说明成因、出处、检查方法与修复方式。条目带来源状态标签（本仓库复现/贡献者测量/他人报告/测试中等）区分可信度。附 pipx 安装的 msmf 命令行工具：按症状描述匹配陷阱、离线扫描配置文件与日志，133 条陷阱有自动检查。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 172 条症状先行的陷阱条目，五级证据状态标签区分可复现与仅报告
-- CLI 支持症状匹配、本地配置/日志/模型文件离线扫描与只读端点 doctor
-- 提供 MCP server、agent 引导文件与 Hermes 插件接入 AI agent 工作流
-- 负面证据公开：未复现、被阻塞的候选单独归档并标注
+- 189 条症状优先的故障条目，含检查与修复方法
+- 条目状态闭集标签区分是否独立复现
+- msmf CLI 离线匹配症状并扫描 compose/模型 config/日志
+- 133/189 条陷阱具备至少一项自动检查
 
 ## 适用场景
 
-- 发布 A/B 基准前按 playbook 逐项检查 serving 配置
-- 端点行为异常（空回复、thinking 单轮失效）时按症状快速定位陷阱
-- 让 AI agent 读取日志后按登记库做分诊与确认检查
+- 模型变慢、输出空白或工具失效时排查是否为链路问题
+- 发布 benchmark 数字前核验 prompt 装配与版本信息
+- 用 scan 工具离线检查自己的启动配置与评测结果
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `推理引擎` `模型量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L61: 131 of the 172 traps have at least one automatic check
-> L121: **MCP user:** run `minefield-mcp` over stdio. It exposes search,
-> L156:  vLLM, llama.cpp and GGUF,
+> L7: This is a registry of those faults: **All 189 entries** lead with what you see, then
+> L48: 133 of the 189 traps have at least one automatic check
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4499e7ddeb82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `3e96d87a0e11` · [字段定义](../../DATASET.md)*

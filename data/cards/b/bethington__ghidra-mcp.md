@@ -1,6 +1,6 @@
 # bethington/ghidra-mcp
 
-⭐ 6,610 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bethington/ghidra-mcp) · 个人维护
+⭐ 6,623 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/bethington/ghidra-mcp) · 个人维护
 
 **给逆向工程师提供连接 Ghidra 与 AI 客户端的 MCP 服务器**
 

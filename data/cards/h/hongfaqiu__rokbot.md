@@ -1,10 +1,10 @@
 # hongfaqiu/rokbot
 
-⭐ 432 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 组织维护 · 中文 README
+⭐ 433 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 组织维护 · 中文 README
 
-**自托管多 Bot AI 工作台：6 平台原生客户端+沙箱电脑**
+**自托管多机器人 AI 工作区，六端原生客户端可用**
 
-自托管的多 Bot AI 工作台：每个 Bot 可配置独立人设、Markdown 持久记忆与模型路由（API key + OAuth 热更新，最多 12 级 fallback），可挂载沙箱 Linux 桌面（Chromium/Playwright、noVNC 接管、最多 8 个并发桌面）。客户端覆盖 Web、Electron 桌面、SwiftUI iOS 与 Jetpack Compose Android，提供实时语音、屏幕视觉 CallBar、Teach by Demo 录制技能草稿、后台 CUA、MCP 统一桥接面板与插件平台。控制面（@rokbot/host）与执行后端（box）分离，支持容器/宿主/远程池/无 Box 四种部署模式，最低 1C/512M VPS 可运行纯聊天语音模式。
+RokBot 是一个自托管的多机器人 AI 工作区，控制平面（@rokbot/host）与执行后端（box）分离，支持本地容器、宿主机、远程机器池与 No-Box 四种部署模式。每个机器人可配置独立人设、Markdown 持久记忆与模型路由（API key + OAuth 2.1 热重载，最多 12 级回退）。客户端覆盖 Web、Electron 桌面、SwiftUI iOS 与 Jetpack Compose Android。提供实时语音、屏幕视觉 CallBar、后台 CUA、MCP Bridge、Teach by Demo 与插件市场。许可为 AGPL-3.0-or-later 附加 No Claude 条款，另有商业授权。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 多 Bot 各自人设、Markdown 记忆与 API key+OAuth 2.1 模型路由（最多 12 级 fallback）
-- 沙箱 Linux 桌面（boxd）：Chromium/Playwright、noVNC 接管、最多 8 个并发 Fork 桌面
-- Teach by Demo：录制屏幕操作+语音讲解生成可运行技能草稿
-- Web/macOS/Win/Linux/iOS/Android 六端原生客户端与 delta OTA 更新
+- 自托管四种部署模式（容器/宿主机/远程池/No-Box），核心 AI 能力各模式均可用
+- 模型路由支持 API key 与 OAuth 2.1 DCR 混合，最多 12 级回退
+- 六端客户端：Web、macOS/Windows/Linux、原生 iOS 与 Android，38 种语言
+- 内置基准测试套件（bench:host / bench:arch / bench:competitor）
 
 ## 适用场景
 
-- 在自己服务器上部署私人 AI Bot 团队并跨设备使用
-- 让 Bot 在沙箱桌面里操作浏览器完成表单类任务
-- 通过录制演示教 Bot 学会可复用的操作流程
-- 在手机上远程查看和操控编码会话终端
+- 在自己服务器上搭建私有多机器人 AI 团队
+- 通过桌面与移动端远程操控编码会话与工具
+- 在后台窗口自动执行点击、填表等计算机操作
+- 录制屏幕操作生成可运行的技能草稿
 
 ## 场景标签
 
-`多智能体` `浏览器自动化` `GUI 自动化` `AI 助手` · 领域:Agent 开发
+`多智能体` `AI 助手` `语音 Agent` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L17:  A private, always-on AI team on your own server — with real computers, flagship polish, and six true native apps.
 > L19: **RokBot** isn't another thin chat wrapper. It's a cleanroom, self-hosted **multi-bot AI operating system** built f
 > L85: RokBot cleanly separates its control plane (`@rokbot/host`) from its execution backend (`box`), scaling from a tiny
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `25a68eaba0b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `629171fc1cad` · [字段定义](../../DATASET.md)*

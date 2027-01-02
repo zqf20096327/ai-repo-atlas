@@ -1,6 +1,6 @@
 # newmoon-ai/loom
 
-⭐ 9 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/newmoon-ai/loom) · [官网](https://newmoonai.org/#projects) · 组织维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/newmoon-ai/loom) · [官网](https://newmoonai.org/#projects) · 组织维护 · 中文 README
 
 **面向 agent 数据管线的可验证编程任务合成与复放系统**
 

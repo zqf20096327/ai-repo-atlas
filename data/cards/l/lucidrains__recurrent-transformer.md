@@ -1,6 +1,6 @@
 # lucidrains/recurrent-transformer
 
-⭐ 26 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/recurrent-transformer) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/recurrent-transformer) · 个人维护
 
 **哈佛提出的 Recurrent Transformer 的 PyTorch 探索实现（wip）**
 

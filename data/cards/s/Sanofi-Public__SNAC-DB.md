@@ -1,6 +1,6 @@
 # Sanofi-Public/SNAC-DB
 
-⭐ 38 · Python · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/Sanofi-Public/SNAC-DB) · 组织维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-06-08 · [GitHub](https://github.com/Sanofi-Public/SNAC-DB) · 组织维护
 
 **抗体/NANOBODY VHH 复合物结构数据整编流水线：从 PDB 构建机器学习就绪数据集**
 

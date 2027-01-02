@@ -1,6 +1,6 @@
 # querymt/querymt
 
-⭐ 15 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/querymt/querymt) · [官网](https://query.mt) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/querymt/querymt) · [官网](https://query.mt) · 组织维护
 
 **开发者可配置文件的编码 agent 工作区，接云端或本地模型**
 

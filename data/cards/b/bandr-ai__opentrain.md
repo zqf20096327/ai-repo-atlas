@@ -1,6 +1,6 @@
 # bandr-ai/opentrain
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bandr-ai/opentrain) · [官网](https://bandr.ai/write-up/opentrain/) · 组织维护
+⭐ 87 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bandr-ai/opentrain) · [官网](https://bandr.ai/write-up/opentrain/) · 组织维护
 
 **让 agent 一句话完成开源模型后训练的工具：自选数据与方法并交付权重**
 

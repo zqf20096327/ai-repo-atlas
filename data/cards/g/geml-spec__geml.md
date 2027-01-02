@@ -1,6 +1,6 @@
 # geml-spec/geml
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/geml-spec/geml) · [官网](https://geml-spec.github.io/) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/geml-spec/geml) · [官网](https://geml-spec.github.io/) · 个人维护 · 中文 README
 
 **面向人机协作的块级可寻址轻量标记语言与 CLI**
 

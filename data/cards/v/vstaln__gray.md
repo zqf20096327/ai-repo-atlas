@@ -1,6 +1,6 @@
 # vstaln/gray
 
-⭐ 32 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vstaln/gray) · [官网](https://gray.alignment.id) · 组织维护
+⭐ 32 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vstaln/gray) · [官网](https://gray.alignment.id) · 组织维护
 
 **终端 AI 编码 agent：单 Rust 二进制，可换任意模型**
 

@@ -1,6 +1,6 @@
 # dovvnloading/Cortex
 
-⭐ 37 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dovvnloading/Cortex) · [官网](https://dovvnloading.github.io/Cortex/) · 个人维护
+⭐ 37 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dovvnloading/Cortex) · [官网](https://dovvnloading.github.io/Cortex/) · 个人维护
 
 **Windows 本地优先 AI 工作台：本地模型聊天与可控编码 Agent**
 

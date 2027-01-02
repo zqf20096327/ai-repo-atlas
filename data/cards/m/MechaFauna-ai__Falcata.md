@@ -1,6 +1,6 @@
 # MechaFauna-ai/Falcata
 
-⭐ 46 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MechaFauna-ai/Falcata) · [官网](https://docs.mechafauna.ai/Falcata/) · 组织维护
+⭐ 46 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MechaFauna-ai/Falcata) · [官网](https://docs.mechafauna.ai/Falcata/) · 组织维护
 
 **面向 NVIDIA/Apple GPU 的梯度提升树与随机森林库**
 

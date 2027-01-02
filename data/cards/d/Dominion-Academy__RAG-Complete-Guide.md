@@ -1,6 +1,6 @@
 # Dominion-Academy/RAG-Complete-Guide
 
-⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Dominion-Academy/RAG-Complete-Guide) · [官网](https://dominion-academy.github.io/RAG-Complete-Guide/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Dominion-Academy/RAG-Complete-Guide) · [官网](https://dominion-academy.github.io/RAG-Complete-Guide/) · 个人维护
 
 **面向开发者的 RAG 多路径实战教程课程**
 

@@ -1,10 +1,10 @@
 # FuRongJun-1999/dsh-memory
 
-⭐ 832 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FuRongJun-1999/dsh-memory) · [官网](https://github.com/FuRongJun-1999/dsh-memory/blob/portal/INSTALL.md) · 个人维护 · 中文 README
+⭐ 836 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/FuRongJun-1999/dsh-memory) · [官网](https://github.com/FuRongJun-1999/dsh-memory/blob/portal/INSTALL.md) · 个人维护 · 中文 README
 
-**给 AI 助手提供本地可追溯长期记忆的 MCP 服务**
+**为 AI Agent 提供本地可追溯长期记忆的 MCP 服务**
 
-灵枢是一个通用 MCP 记忆服务，将对话中值得保留的内容以 Markdown 原文加 SQLite 索引的方式存于本机，支持分层写入复核（默认需人类批准）、带证据的召回以及联系人/日记/图书馆等视图。面向使用 AI 助手的个人用户，官方实测了 DeepSeek Harness（DSH）与 Codex 两类宿主的一键接入，其他助手走标准 MCP。提供 Windows x64 便携包与 Python 3.11+ 安装包，记忆以明文保存，程序未签名。
+灵枢是一个面向 AI 助手的通用 MCP 记忆服务：以 Markdown 在本机保存记忆原文与订正记录，SQLite 管理索引、版本和回执；写入默认需人类批准，召回时附带原话、来源与修改记录。记忆按日记、联系人、图书馆等分类组织，支持关系网查看与跨聊天检索。提供 Windows x64 便携包免 Python 直接运行，也可经 Python 3.11+ 安装包部署；通过一键按钮接入 DSH 与 Codex，其他助手按标准 MCP 接入。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 记忆以本机 Markdown 保存原文与订正，SQLite 管理索引、版本和回执
-- 写入默认需人类批准，召回可回溯原话、来源和修改记录
-- DSH 与 Codex 一键接入，兼容标准 MCP 宿主
-- 联系人/日记/图书馆三视图关联同一事项
+- 记忆以本机 Markdown 文件保存原文与订正，SQLite 管理索引与版本
+- 分层写入复核：默认需人类批准后记忆才生效
+- 带证据召回：可查回原话、来源与修改记录
+- 支持导出加密备份与跨电脑恢复
 
 ## 适用场景
 
-- 让 AI 助手在新聊天中找回之前批准过的约定原话
-- 按人格分别保存私有记忆库
-- 核对助手实际调用了哪些记忆工具与内容
+- 让个人 AI 助手在新聊天中记起之前聊过的事
+- 核对助手记住了什么、依据哪句原话
+- 为不同 AI 人格分别维护独立记忆库
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: 灵枢是面向 AI 助手的**通用 MCP 记忆服务**。记忆保存在你的电脑上，随时可以查回原话、来源和修改记录。
-> L23: **目前只实测了 DSH 和 Codex**，两者都可一键接入。使用其他助手时，请看通用 MCP 接入。
-> L168: **记忆放在哪里？** 原文和订正保存在本机 Markdown 文件中。SQLite 管理索引、版本和回执。请通过工作台修订，直接改原件会触发完整性检查。停写后请备份整个目录。
+> L25: **目前只实测了 DSH 和 Codex**，两者都可一键接入。使用其他助手时，请看通用 MCP 接入。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e6d3cb844837` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `697ad63c031f` · [字段定义](../../DATASET.md)*

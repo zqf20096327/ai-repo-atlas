@@ -1,6 +1,6 @@
 # Nukumori-0741/mcpscope
 
-⭐ 4 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Nukumori-0741/mcpscope) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Nukumori-0741/mcpscope) · 个人维护 · 中文 README
 
 **给 AI 客户端的 MCP 服务器做检查、监控与管控的 CLI**
 

@@ -1,6 +1,6 @@
 # jshsakura/awesome-opencode-skills
 
-⭐ 36 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jshsakura/awesome-opencode-skills) · [官网](https://github.com/VoltAgent/awesome-codex-subagents) · 个人维护
+⭐ 36 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jshsakura/awesome-opencode-skills) · [官网](https://github.com/VoltAgent/awesome-codex-subagents) · 个人维护
 
 **面向 OpenCode 用户的 Codex 子代理技能集移植清单（179+ 个）**
 

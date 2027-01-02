@@ -1,6 +1,6 @@
 # Bronya0/ally-agent
 
-⭐ 163 · Go · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Bronya0/ally-agent) · [官网](https://bronya0.github.io/ally-agent/) · 个人维护 · 中文 README
+⭐ 163 · Go · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Bronya0/ally-agent) · [官网](https://bronya0.github.io/ally-agent/) · 个人维护 · 中文 README
 
 **轻量原生桌面 AI 编程助手，对话式开发本地与远程项目**
 

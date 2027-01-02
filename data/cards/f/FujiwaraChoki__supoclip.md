@@ -1,6 +1,6 @@
 # FujiwaraChoki/supoclip
 
-⭐ 4,677 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/FujiwaraChoki/supoclip) · [官网](https://www.supoclip.com/) · 组织维护
+⭐ 4,687 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/FujiwaraChoki/supoclip) · [官网](https://www.supoclip.com/) · 组织维护
 
 **自托管的 AI 长视频切条工具，生成带字幕短视频**
 

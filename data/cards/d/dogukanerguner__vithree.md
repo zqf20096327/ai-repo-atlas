@@ -1,6 +1,6 @@
 # dogukanerguner/vithree
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dogukanerguner/vithree) · [官网](https://dogukanerguner.github.io/vithree/) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dogukanerguner/vithree) · [官网](https://dogukanerguner.github.io/vithree/) · 个人维护 · 中文 README
 
 **用 three.js 代码逐帧渲染成 mp4 的 3D 视频工具**
 

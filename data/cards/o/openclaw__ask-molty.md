@@ -1,6 +1,6 @@
 # openclaw/ask-molty
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/openclaw/ask-molty) · [官网](https://docs.openclaw.ai) · 组织维护
+⭐ 31 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/openclaw/ask-molty) · [官网](https://docs.openclaw.ai) · 组织维护
 
 **基于文档与源码回答 OpenClaw 问题的文档问答 Worker**
 

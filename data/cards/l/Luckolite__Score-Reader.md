@@ -1,6 +1,6 @@
 # Luckolite/Score-Reader
 
-⭐ 21 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Luckolite/Score-Reader) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 个人维护
+⭐ 21 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Luckolite/Score-Reader) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 个人维护
 
 **将乐谱图像/PDF 离线识别为 MusicXML、MIDI、JSON、MP3 的 OMR 工具**
 

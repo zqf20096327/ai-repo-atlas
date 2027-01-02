@@ -1,6 +1,6 @@
 # xiaodou-official/xiaodou-open-platform
 
-⭐ 740 · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/xiaodou-official/xiaodou-open-platform) · [官网](https://xdfair.cn/) · 组织维护 · 中文 README
+⭐ 741 · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/xiaodou-official/xiaodou-open-platform) · [官网](https://xdfair.cn/) · 组织维护 · 中文 README
 
 **个人开发者的支付宝/微信聚合收款接口接入资料**
 

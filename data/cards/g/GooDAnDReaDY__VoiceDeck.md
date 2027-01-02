@@ -1,6 +1,6 @@
 # GooDAnDReaDY/VoiceDeck
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/GooDAnDReaDY/VoiceDeck) · [官网](https://voicedeck.dev) · 个人维护
+⭐ 13 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/GooDAnDReaDY/VoiceDeck) · [官网](https://voicedeck.dev) · 个人维护
 
 **Windows/Linux 离线语音输入工具：本地识别+翻译+润色，数据不出机**
 

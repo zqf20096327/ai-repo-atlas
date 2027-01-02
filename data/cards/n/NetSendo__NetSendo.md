@@ -1,6 +1,6 @@
 # NetSendo/NetSendo
 
-⭐ 21 · PHP · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/NetSendo/NetSendo) · [官网](https://netsendo.com) · 组织维护
+⭐ 21 · PHP · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/NetSendo/NetSendo) · [官网](https://netsendo.com) · 组织维护
 
 **自托管邮件/SMS 营销自动化平台，含 CRM、Webinar 与 AI 套件**
 

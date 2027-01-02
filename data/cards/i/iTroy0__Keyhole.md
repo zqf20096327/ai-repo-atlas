@@ -1,6 +1,6 @@
 # iTroy0/Keyhole
 
-⭐ 85 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
+⭐ 90 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
 
 **给游戏 PC 玩家：在显存放不下的 MoE 大模型上跑本地 LLM**
 

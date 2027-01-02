@@ -1,6 +1,6 @@
 # varunvasudeva1/llm-server-docs
 
-⭐ 863 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/varunvasudeva1/llm-server-docs) · 个人维护
+⭐ 864 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/varunvasudeva1/llm-server-docs) · 个人维护
 
 **在 Debian 上自建完全私有本地 LLM 服务器的端到端文档**
 

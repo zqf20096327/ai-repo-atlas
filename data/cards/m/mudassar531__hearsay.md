@@ -1,6 +1,6 @@
 # mudassar531/hearsay
 
-⭐ 19 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/mudassar531/hearsay) · [官网](https://pypi.org/project/hearsay/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-09-03 · [GitHub](https://github.com/mudassar531/hearsay) · [官网](https://pypi.org/project/hearsay/) · 个人维护
 
 **把视频/播客转成带时间戳的 markdown 或可验证 TTS/STT 数据集的本地 CLI**
 

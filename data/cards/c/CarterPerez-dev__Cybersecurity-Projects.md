@@ -1,10 +1,10 @@
 # CarterPerez-dev/Cybersecurity-Projects
 
-⭐ 10,633 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/CarterPerez-dev/Cybersecurity-Projects) · [官网](https://angelamos.com) · 个人维护
+⭐ 10,662 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/CarterPerez-dev/Cybersecurity-Projects) · [官网](https://angelamos.com) · 组织维护
 
-**为网络安全学习者提供 70 个分级实战项目与认证路线图**
+**70 个网络安全实战项目与认证路线图的学习资源清单**
 
-面向网络安全学习者的项目合集仓库：收录 70 个带完整源码的实战项目，按 Foundations（零基础）、Beginner、Intermediate、Advanced 四级组织，每个项目标注耗时、语言与知识点；另提供 SOC Analyst、Pentester、Security Engineer 等 10 条认证路线图及工具/课程/社区学习资源。项目源码附带教学注释与 learn/ 概念讲解文件夹，涵盖哈希破解、端口扫描、SIEM、密钥检测等方向，商业推广指向维护者自有平台 CertGames。
+以教学为目的的网络安全项目合集：70 个带完整源码的项目按 Foundations/Beginner/Intermediate/Advanced 四级组织，每条列出预计耗时、所用语言与学习要点（如端口扫描、哈希破解、SIEM 面板、LLM 提示注入防火墙等）；另提供 SOC Analyst、Pentester、Security Engineer 等 10 条认证路线图及工具/课程/社区资源汇总。Foundations 级面向零基础者，源码含逐行教学注释与 learn/ 文件夹。由作者所属网络安全公司维护。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 70 个分级项目含完整源码、学习要点与文档
-- Foundations 级面向首次编程者，源码逐行注释教学
-- 10 条结构化认证职业路线图（SOC/渗透/安全工程等）
-- 项目横跨 Python/C++/Go/Rust/Nim/Crystal 等语言
+- 70 个项目按四级难度组织，附源码、文档与预计耗时
+- Foundations 级为单文件 Python 项目，含重注释与 learn/ 讲解目录
+- 10 条认证职业路线图（SOC Analyst、Pentester、Security Engineer 等）
+- 部分项目提供 Docker 与在线演示站点
 
 ## 适用场景
 
-- 按分级路线系统学习网络安全工具开发
-- 为求职作品集寻找可参考或复用的安全项目
-- 规划 SOC 分析师/渗透测试员等认证路径
+- 按难度路径系统学习网络安全编程实战
+- 构建求职用的网络安全作品集
+- 备考各类安全认证时参考路线图与学习资源
 
 ## 场景标签
 
-`网络安全` `教程课程` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3:  70 Cybersecurity Projects, Certification Roadmaps & Resources
 > L37: Hands-on cybersecurity projects with full source code, organized in four tiers — **Foundations** (pre-beginner, fir
-> L43: Tools, courses, certifications, communities, and frameworks for cybersecurity professionals.
+> L40: 10 structured career paths with certification guides for SOC Analyst, Pentester, Security Engineer, and more.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `4b4df02d3740` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `466f30162a63` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # suiyuebaobao/C-SSH
 
-⭐ 189 · Rust · 推送 2026-12-24 · [GitHub](https://github.com/suiyuebaobao/C-SSH) · [官网](https://c-ssh.com) · 个人维护 · 中文 README
+⭐ 188 · Rust · 推送 2026-12-24 · [GitHub](https://github.com/suiyuebaobao/C-SSH) · [官网](https://c-ssh.com) · 个人维护 · 中文 README
 
 **跨平台 SSH 客户端，集成 AI 助手、文件管理与服务器监控**
 

@@ -1,6 +1,6 @@
 # Surajmaurya1/anti-slop-ui
 
-⭐ 3 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Surajmaurya1/anti-slop-ui) · [官网](http://easyui.site/skill) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Surajmaurya1/anti-slop-ui) · [官网](http://easyui.site/skill) · 个人维护
 
 **给 AI 编码 agent 的前端设计技能，避免通用 AI 风格 UI**
 

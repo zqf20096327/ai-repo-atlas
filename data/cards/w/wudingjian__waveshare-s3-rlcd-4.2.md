@@ -1,6 +1,6 @@
 # wudingjian/waveshare-s3-rlcd-4.2
 
-⭐ 93 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wudingjian/waveshare-s3-rlcd-4.2) · [官网](https://study.laowu.de) · 个人维护 · 中文 README
+⭐ 97 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wudingjian/waveshare-s3-rlcd-4.2) · [官网](https://study.laowu.de) · 个人维护 · 中文 README
 
 **家长下发作业、孩子打卡完成的 ESP32-S3 桌面伴学终端固件**
 

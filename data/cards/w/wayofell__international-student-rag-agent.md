@@ -1,6 +1,6 @@
 # wayofell/international-student-rag-agent
 
-⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wayofell/international-student-rag-agent) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wayofell/international-student-rag-agent) · 个人维护
 
 **面向韩国留学生高校指南的双语 RAG 问答助手**
 

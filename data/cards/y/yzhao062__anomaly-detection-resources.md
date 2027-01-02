@@ -1,6 +1,6 @@
 # yzhao062/anomaly-detection-resources
 
-⭐ 9,481 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/yzhao062/anomaly-detection-resources) · [官网](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection) · 个人维护
+⭐ 9,482 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/yzhao062/anomaly-detection-resources) · [官网](https://viterbi-web.usc.edu/~yzhao010/#anomaly-detection) · 个人维护
 
 **面向研究者的异常检测资源清单：论文、书课、数据集与工具箱**
 

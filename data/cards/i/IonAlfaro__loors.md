@@ -1,16 +1,16 @@
 # IonAlfaro/loors
 
-⭐ 237 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/IonAlfaro/loors) · [官网](https://loors.dev) · 个人维护
+⭐ 237 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/IonAlfaro/loors) · [官网](https://loors.dev) · 个人维护
 
-**本地优先的 AI agent 与可复用工作流平台（桌面端+CLI+自托管面板）**
+**本地优先的 AI agent 与可复用工作流平台：桌面端+CLI+自托管面板**
 
-Loors 提供 Agent Mode 与 Workflow Studio 两种核心模式：前者读取、编辑并测试项目，带实时 diff、共享浏览器、子代理、后台命令与四级权限控制，完成后运行项目自身测试并可回退未通过的改动；后者以可视化方式编排带检查与重试上限的工作流，可由自然语言描述生成。模型侧支持内嵌 llama.cpp 运行本地 GGUF（CUDA/Vulkan/Metal/CPU），或接入多家云端与兼容端点。同一引擎可通过 CLI、cron、webhook、Telegram、email 触发，并支持 HTTP API 与 Docker 部署。Alpha 阶段，安装为免 root 脚本或安装包。
+提供三种形态：桌面 Studio（Tauri）、命令行与自托管 Web 面板，引擎基于 Rust 并内嵌 llama.cpp。核心功能包括 Agent Mode（读取、编辑、测试项目，带实时 diff、共享浏览器、子代理与四级权限，完成后自动运行项目测试并回滚失败结果）和 Workflow Studio（可视化工作流，支持检查、重试上限与自然语言生成）。支持本地 GGUF 模型或多家云端提供商；无头模式可由 cron、webhook、Telegram 或 email 触发。当前处于 alpha 阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,24 +20,24 @@ Loors 提供 Agent Mode 与 Workflow Studio 两种核心模式：前者读取、
 
 ## 能力要点
 
-- Agent Mode：读取/编辑/测试项目，四级权限与沙箱执行
-- Workflow Studio：可视化工作流，测试通过前自动重试
-- 内嵌 llama.cpp 运行本地 GGUF（CUDA/Vulkan/Metal/CPU）
-- Headless：CLI、cron、webhook、Telegram/email 触发，HTTP API
+- 内嵌 llama.cpp 支持 GGUF 本地模型（CUDA/Vulkan/Metal/CPU 后端）
+- Agent Mode 自动运行项目测试并可回滚未通过的工作
+- 同一引擎支持终端、CI/CD、服务器无头运行
+- Linux/macOS 命令沙箱与四级代理权限控制
 
 ## 适用场景
 
-- 让 agent 修复失败测试并在本地验证结果
-- 把可复用工作流接入 CI/CD 或服务器定时触发
-- 本地模型推理，数据不出机器
+- 让 agent 自动修复失败测试并验证结果
+- 本地运行模型处理私有代码，推理不出机器
+- 用可视化工作流封装可重复的开发任务并在 CI 中执行
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L2:  Local-first AI agents and repeatable workflows.
+> L17: - **Agent Mode.** An agent that reads, edits and tests your project, with a live diff, a shared browser, subagents,
 > L19: - **Your models.** GGUF models on an embedded `llama.cpp` (CUDA, Vulkan, Metal or CPU), or OpenAI, Anthropic, Gemin
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `083c9cc43946` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `71fbdc256bb0` · [字段定义](../../DATASET.md)*

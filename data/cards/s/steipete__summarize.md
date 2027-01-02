@@ -1,6 +1,6 @@
 # steipete/summarize
 
-⭐ 6,930 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
+⭐ 6,933 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
 
 **对 URL/视频/播客/文件生成摘要的 CLI 与浏览器扩展**
 

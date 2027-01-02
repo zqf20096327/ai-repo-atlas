@@ -1,6 +1,6 @@
 # abdulmominsakib/localmind
 
-⭐ 391 · Dart · MIT · 推送 2026-12-30 · [GitHub](https://github.com/abdulmominsakib/localmind) · 个人维护
+⭐ 391 · Dart · MIT · 推送 2027-01-01 · [GitHub](https://github.com/abdulmominsakib/localmind) · 个人维护
 
 **Android/iOS 本地与自托管 LLM 聊天客户端**
 

@@ -1,6 +1,6 @@
 # mirror29/openfinclaw-cli
 
-⭐ 24 · TypeScript · 推送 2026-05-27 · [GitHub](https://github.com/mirror29/openfinclaw-cli) · [官网](https://hub.openfinclaw.ai/) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · 推送 2026-05-27 · [GitHub](https://github.com/mirror29/openfinclaw-cli) · [官网](https://hub.openfinclaw.ai/) · 个人维护 · 中文 README
 
 **量化研究 AI agent 的 MCP 工具集：一句话完成研究·策略·回测·模拟**
 

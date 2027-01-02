@@ -1,6 +1,6 @@
 # V0val0x/DroidPath
 
-⭐ 17 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/V0val0x/DroidPath) · [官网](https://v0val0x.github.io/DroidPath/) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/V0val0x/DroidPath) · [官网](https://v0val0x.github.io/DroidPath/) · 个人维护
 
 **让 AI agent 通过无障碍树控制 Android 手机的 MCP 服务器**
 

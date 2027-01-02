@@ -1,6 +1,6 @@
 # dharmeshgurnani/codeotter
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
 
 **自托管的 AI 代码评审工具：本地模型打分并设合并门槛**
 

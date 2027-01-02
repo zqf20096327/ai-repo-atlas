@@ -1,6 +1,6 @@
 # wufufu770/reArtex
 
-⭐ 30 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/wufufu770/reArtex) · 个人维护 · 中文 README
+⭐ 30 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/wufufu770/reArtex) · 个人维护 · 中文 README
 
 **面向安全测试人员的 AI 辅助渗透测试与攻击面验证平台**
 

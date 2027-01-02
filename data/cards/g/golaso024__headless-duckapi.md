@@ -1,6 +1,6 @@
 # golaso024/headless-duckapi
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/golaso024/headless-duckapi) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/golaso024/headless-duckapi) · [官网](https://golaso024.github.io/headless-duckapi/) · 个人维护
 
 **把 duck.ai 免费模型封装为 OpenAI 兼容 API 与多端客户端**
 

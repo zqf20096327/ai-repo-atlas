@@ -1,6 +1,6 @@
 # psyb0t/docker-claudebox
 
-⭐ 24 · Shell · WTFPL · 推送 2026-12-18 · [GitHub](https://github.com/psyb0t/docker-claudebox) · [官网](https://ciprian.51k.eu/docker-claude-code-your-ai-dev-agent-containerized-and-unhinged/) · 个人维护
+⭐ 24 · Shell · WTFPL · 推送 2026-12-31 · [GitHub](https://github.com/psyb0t/docker-claudebox) · [官网](https://ciprian.51k.eu/docker-claude-code-your-ai-dev-agent-containerized-and-unhinged/) · 个人维护
 
 **在 Docker 中运行 Claude Code 并提供 HTTP/MCP/Telegram 等接口的封装**
 

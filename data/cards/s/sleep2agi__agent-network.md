@@ -1,6 +1,6 @@
 # sleep2agi/agent-network
 
-⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sleep2agi/agent-network) · [官网](https://anet.sh) · 组织维护 · 中文 README
+⭐ 140 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sleep2agi/agent-network) · [官网](https://anet.sh) · 组织维护 · 中文 README
 
 **自托管多智能体编排：把多台机器上的编码 agent 连成协作网络**
 

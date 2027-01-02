@@ -1,6 +1,6 @@
 # thinksmart-systems/alan
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/thinksmart-systems/alan) · [官网](https://alanworks.app) · 组织维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/thinksmart-systems/alan) · [官网](https://alanworks.app) · 组织维护
 
 **把 agent 当作文件与进程的可编程个人计算环境**
 

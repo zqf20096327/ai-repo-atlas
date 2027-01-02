@@ -1,6 +1,6 @@
 # FabioFiorita/porcelain
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/FabioFiorita/porcelain) · [官网](https://porcelain.fabiofiorita.com) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FabioFiorita/porcelain) · [官网](https://porcelain.fabiofiorita.com) · 个人维护
 
 **由新 agent 逐行走读代码变更的开发者代码评审工具**
 

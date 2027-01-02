@@ -1,6 +1,6 @@
 # openai/openai-go
 
-⭐ 3,582 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/openai/openai-go) · 组织维护
+⭐ 3,583 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/openai/openai-go) · 组织维护
 
 **Go 应用的 OpenAI API 官方 SDK：接入 Responses/Realtime 等接口**
 

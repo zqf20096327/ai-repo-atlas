@@ -1,6 +1,6 @@
 # mw00/MayaEngine
 
-⭐ 4,622 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mw00/MayaEngine) · [官网](https://mayaengine.dev) · 个人维护
+⭐ 4,635 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mw00/MayaEngine) · [官网](https://mayaengine.dev) · 个人维护
 
 **在自有 NVIDIA/AMD/Intel GPU 上本地运行大模型的推理引擎**
 

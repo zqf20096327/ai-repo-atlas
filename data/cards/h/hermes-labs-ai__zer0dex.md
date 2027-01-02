@@ -1,6 +1,6 @@
 # hermes-labs-ai/zer0dex
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hermes-labs-ai/zer0dex) · [官网](https://hermes-labs.ai/zer0dex) · 组织维护
+⭐ 65 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hermes-labs-ai/zer0dex) · [官网](https://hermes-labs.ai/zer0dex) · 组织维护
 
 **给本地 AI agent 提供双层长期记忆：Markdown 索引+语义检索**
 

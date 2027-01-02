@@ -1,6 +1,6 @@
 # DIAGNijmegen/rse-grand-challenge-metrics
 
-⭐ 23 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/DIAGNijmegen/rse-grand-challenge-metrics) · [官网](https://grand-challenge.org) · 组织维护
+⭐ 23 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/DIAGNijmegen/rse-grand-challenge-metrics) · [官网](https://grand-challenge.org) · 组织维护
 
 **医学影像场景下评估机器学习模型的指标库**
 

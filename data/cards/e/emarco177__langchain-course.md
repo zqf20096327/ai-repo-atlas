@@ -1,10 +1,10 @@
 # emarco177/langchain-course
 
-⭐ 1,862 · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/emarco177/langchain-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
+⭐ 1,863 · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/emarco177/langchain-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
-**面向开发者的 LangChain/LangGraph 实战课程项目仓库**
+**面向开发者的 LangChain/LangGraph AI Agent 项目式课程仓库**
 
-以项目式教学组织的课程仓库，围绕 LangChain v1+ 与 LangGraph 构建多个 AI agent 项目，覆盖 hello-world、搜索 agent（Tavily 集成）、RAG、reflection/reflexion agent、agentic RAG 等，其中部分项目位于外部仓库。学习路径按分支（branch）与提交（commit）推进，环境使用 Python 3.10+ 与 uv 包管理器搭建，需具备 git、Python 等基础工程知识，定位为非初学者课程。
+以项目驱动的课程仓库，通过 7 个真实 AI Agent 项目教授 LangChain v1+ 与 LangGraph：搜索 Agent、RAG 系统、反思/Reflexion Agent、文档助手等，按分支组织并按提交顺序跟随学习。前置要求 Python 3.10+ 与 uv 包管理器，需具备 git、Python、环境变量等基础工程知识，声明非零基础课程；需自备 LLM 访问（Ollama 或云服务商）。另附配套 Udemy 课程链接。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 7 个项目式 agent 项目，按分支组织并通过提交推进学习
-- 涵盖搜索 agent、RAG、reflection/reflexion 与 agentic RAG 等模式
-- 技术栈含 LangChain v0.3+、LangGraph、Pinecone、FAISS、Streamlit
-- 课程环境基于 Python 3.10+ 与 uv 包管理器
+- 7 个按分支组织的实战项目，从 Hello World 到 Agentic RAG
+- 按提交顺序（commit-by-commit）逐步跟随的学习方式
+- 技术栈覆盖 LangChain v1+、LangGraph、Pinecone、FAISS、Streamlit
+- 支持用 Ollama 本地开源模型或 OpenAI/Anthropic/Gemini 云端模型
 
 ## 适用场景
 
-- 想通过动手构建项目学习 LangChain 与 LangGraph
-- 学习 tool calling、RAG 与向量数据库的实践方法
-- 按提交记录逐步跟学 agent 开发流程
+- 系统学习用 LangChain 构建带工具调用的 Agent
+- 动手实现 RAG 与向量数据库检索系统
+- 学习反思型、自我纠错的 Agent 工作流模式
 
 ## 场景标签
 
-`RAG` `教程课程` · 领域:知识与检索
+`教程课程` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **Learn LangChain and LangGraph by building real world AI Agents (Python, Latest Version V.1.0+)**
 > L17: This course takes you through building 7 real-world AI agent projects, from simple hello-world applications to adva
+> L56: - **This is not a beginner course** - Basic software engineering concepts needed
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `edb9e4c19612` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `009b7360055a` · [字段定义](../../DATASET.md)*

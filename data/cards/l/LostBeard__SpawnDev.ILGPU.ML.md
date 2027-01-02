@@ -1,6 +1,6 @@
 # LostBeard/SpawnDev.ILGPU.ML
 
-⭐ 28 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LostBeard/SpawnDev.ILGPU.ML) · [官网](https://lostbeard.github.io/SpawnDev.ILGPU.ML/) · 个人维护
+⭐ 28 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LostBeard/SpawnDev.ILGPU.ML) · [官网](https://lostbeard.github.io/SpawnDev.ILGPU.ML/) · 个人维护
 
 **.NET 跨后端神经网络推理与训练引擎，浏览器/桌面可用**
 

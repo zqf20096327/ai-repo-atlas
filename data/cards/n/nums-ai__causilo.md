@@ -1,6 +1,6 @@
 # nums-ai/causilo
 
-⭐ 161 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/nums-ai/causilo) · 组织维护
+⭐ 162 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/nums-ai/causilo) · 组织维护
 
 **表格数据基础模型：分类与回归预测，scikit-learn API**
 

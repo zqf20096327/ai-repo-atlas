@@ -1,6 +1,6 @@
 # cortexkit/magic-context
 
-⭐ 2,757 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cortexkit/magic-context) · [官网](https://discord.gg/DSa65w8wuf) · 组织维护 · 中文 README
+⭐ 2,760 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cortexkit/magic-context) · [官网](https://discord.gg/DSa65w8wuf) · 组织维护 · 中文 README
 
 **给编码 agent 提供自管理上下文与长期记忆的插件**
 

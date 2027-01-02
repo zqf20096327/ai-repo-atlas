@@ -1,6 +1,6 @@
 # wolfjkd/tradex-hub
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wolfjkd/tradex-hub) · 个人维护 · 中文 README
+⭐ 77 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wolfjkd/tradex-hub) · 个人维护 · 中文 README
 
 **本地运行的 A 股金融数据中台：供 AI Agent 统一调用数据接口**
 

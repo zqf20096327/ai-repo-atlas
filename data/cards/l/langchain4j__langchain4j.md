@@ -1,6 +1,6 @@
 # langchain4j/langchain4j
 
-⭐ 13,585 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/langchain4j/langchain4j) · [官网](https://docs.langchain4j.dev) · 组织维护
+⭐ 13,588 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/langchain4j/langchain4j) · [官网](https://docs.langchain4j.dev) · 组织维护
 
 **Java 开发者在 JVM 上构建 LLM 应用的开源库**
 

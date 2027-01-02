@@ -1,6 +1,6 @@
 # Sky01-demon/DictaScript
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Sky01-demon/DictaScript) · 个人维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Sky01-demon/DictaScript) · 个人维护 · 中文 README
 
 **Windows 本地优先可视化 RPA 流程平台，附带语音助手**
 

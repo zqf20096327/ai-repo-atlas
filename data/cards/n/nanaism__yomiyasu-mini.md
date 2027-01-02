@@ -1,6 +1,6 @@
 # nanaism/yomiyasu-mini
 
-⭐ 32 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/nanaism/yomiyasu-mini) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/nanaism/yomiyasu-mini) · 个人维护
 
 **精简版日语 AI 文风推敲技能，适配字数受限的 agent 环境**
 

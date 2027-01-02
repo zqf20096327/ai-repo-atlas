@@ -1,6 +1,6 @@
 # dr-mushtaq/Machine-Learning
 
-⭐ 63 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dr-mushtaq/Machine-Learning) · [官网](https://coursesteach.com/) · 个人维护
+⭐ 63 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dr-mushtaq/Machine-Learning) · [官网](https://coursesteach.com/) · 个人维护
 
 **机器学习与数据科学入门者的 A-Z 教程笔记本合集**
 

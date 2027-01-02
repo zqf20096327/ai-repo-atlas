@@ -1,6 +1,6 @@
 # dathere/qsv
 
-⭐ 3,942 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/dathere/qsv) · [官网](https://qsv.dathere.com) · 组织维护
+⭐ 3,943 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/dathere/qsv) · [官网](https://qsv.dathere.com) · 组织维护
 
 **面向数据工作者的表格数据清洗、转换与分析 CLI 工具集**
 

@@ -1,6 +1,6 @@
 # imshaikot/browsentic
 
-⭐ 343 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/imshaikot/browsentic) · [官网](https://browsentic.com) · 个人维护
+⭐ 344 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/imshaikot/browsentic) · [官网](https://browsentic.com) · 个人维护
 
 **在已登录浏览器中驱动 agent CLI 的侧边栏浏览器自动化工具**
 

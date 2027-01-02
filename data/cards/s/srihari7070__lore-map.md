@@ -1,6 +1,6 @@
 # srihari7070/lore-map
 
-⭐ 79 · JavaScript · MIT · 推送 2026-06-21 · [GitHub](https://github.com/srihari7070/lore-map) · 个人维护
+⭐ 80 · JavaScript · MIT · 推送 2026-06-21 · [GitHub](https://github.com/srihari7070/lore-map) · 个人维护
 
 **把代码库变成可缩放架构图、编辑图后让 Claude 写代码的 CLI 工具**
 

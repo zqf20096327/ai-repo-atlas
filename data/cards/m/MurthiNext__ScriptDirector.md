@@ -1,6 +1,6 @@
 # MurthiNext/ScriptDirector
 
-⭐ 55 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MurthiNext/ScriptDirector) · [官网](https://www.bilibili.com/video/BV1mzXVBmE9J) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MurthiNext/ScriptDirector) · [官网](https://www.bilibili.com/video/BV1mzXVBmE9J) · 个人维护 · 中文 README
 
 **给需要台本校正 ASR 字幕的创作者：用参考台本生成带时间轴字幕**
 

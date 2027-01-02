@@ -1,6 +1,6 @@
 # muhammadibrahim313/btaji-crew-research-lab
 
-⭐ 26 · TeX · 推送 2026-12-07 · [GitHub](https://github.com/muhammadibrahim313/btaji-crew-research-lab) · [官网](https://www.youtube.com/playlist?list=PLJPlXj5tLhiE) · 个人维护
+⭐ 27 · TeX · 推送 2026-12-07 · [GitHub](https://github.com/muhammadibrahim313/btaji-crew-research-lab) · [官网](https://www.youtube.com/playlist?list=PLJPlXj5tLhiE) · 个人维护
 
 **面向学生的 ML/AI 科研入门系列课程与资料库**
 

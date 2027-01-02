@@ -1,6 +1,6 @@
 # AdsPower/adspower-browser
 
-⭐ 176 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AdsPower/adspower-browser) · [官网](https://www.adspower.com/) · 组织维护 · 中文 README
+⭐ 177 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AdsPower/adspower-browser) · [官网](https://www.adspower.com/) · 组织维护 · 中文 README
 
 **为 AI agent 提供 AdsPower 浏览器 Local API 的 Skill/MCP/CLI 接入工具**
 

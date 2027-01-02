@@ -1,6 +1,6 @@
 # Nikhil-creat/dictionary
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Nikhil-creat/dictionary) · [官网](https://nikhil-creat.github.io/dictionary/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向多语学习者的多模态词典：AI 释义、词源与姓名含义**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

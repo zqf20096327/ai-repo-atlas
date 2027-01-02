@@ -1,6 +1,6 @@
 # SimpliGen/SimpliJutsu
 
-⭐ 42 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SimpliGen/SimpliJutsu) · [官网](https://simplijutsu.com) · 组织维护
+⭐ 44 · JavaScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/SimpliGen/SimpliJutsu) · [官网](https://simplijutsu.com) · 组织维护
 
 **ComfyUI 本地视频换人/换物/重绘/运动迁移工具**
 

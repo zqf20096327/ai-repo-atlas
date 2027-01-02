@@ -1,6 +1,6 @@
 # azzazrachid/statflow-studio
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/azzazrachid/statflow-studio) · [官网](https://azzazrachid.github.io/statflow-studio/) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/azzazrachid/statflow-studio) · [官网](https://azzazrachid.github.io/statflow-studio/) · 个人维护
 
 **给非技术用户的 AI 引导式可视化统计分析桌面应用**
 

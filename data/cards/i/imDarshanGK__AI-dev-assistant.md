@@ -1,6 +1,6 @@
 # imDarshanGK/AI-dev-assistant
 
-⭐ 99 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/imDarshanGK/AI-dev-assistant) · [官网](https://qyverixai.onrender.com/app) · 个人维护
+⭐ 100 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/imDarshanGK/AI-dev-assistant) · [官网](https://qyverixai.onrender.com/app) · 个人维护
 
 **面向开发者的代码理解与 bug 分析助手，规则引擎为主、LLM 可选**
 

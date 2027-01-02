@@ -1,6 +1,6 @@
 # detreaba/unbuild
 
-⭐ 10 · TypeScript · 推送 2026-04-08 · [GitHub](https://github.com/detreaba/unbuild) · [官网](https://unbuild.tech) · 个人维护
+⭐ 11 · TypeScript · 推送 2026-04-08 · [GitHub](https://github.com/detreaba/unbuild) · [官网](https://unbuild.tech) · 个人维护
 
 **反向工程任意产品，为 AI 编码工具生成实施蓝图与配置**
 

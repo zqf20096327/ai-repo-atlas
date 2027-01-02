@@ -1,6 +1,6 @@
 # coldiceh/ocg-ruling-assistant
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/coldiceh/ocg-ruling-assistant) · [官网](https://coldiceh.github.io/ocg-ruling-assistant/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/coldiceh/ocg-ruling-assistant) · [官网](https://coldiceh.github.io/ocg-ruling-assistant/) · 个人维护 · 中文 README
 
 **游戏王 OCG 裁定问答助手：检索卡文与官方 Q&A 后带引用作答**
 

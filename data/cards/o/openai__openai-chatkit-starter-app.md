@@ -1,6 +1,6 @@
 # openai/openai-chatkit-starter-app
 
-⭐ 904 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/openai/openai-chatkit-starter-app) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
+⭐ 905 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/openai/openai-chatkit-starter-app) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
 
 **开发者用 OpenAI ChatKit 构建聊天前端与 Python agent 的启动模板**
 

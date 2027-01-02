@@ -1,6 +1,6 @@
 # albertwujj/agent-term
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/albertwujj/agent-term) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/albertwujj/agent-term) · 个人维护
 
 **为 CLI 编码 agent 设计的终端与桌面应用，macOS/Windows WSL 运行**
 

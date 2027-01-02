@@ -1,6 +1,6 @@
 # microsoft/AgentHosting.Cli
 
-⭐ 27 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/AgentHosting.Cli) · 组织维护
+⭐ 27 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/AgentHosting.Cli) · 组织维护
 
 **开发者用 CLI：以代码方式定义和管理 Copilot Studio 代理**
 

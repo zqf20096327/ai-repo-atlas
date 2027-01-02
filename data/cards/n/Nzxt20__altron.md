@@ -1,6 +1,6 @@
 # Nzxt20/altron
 
-⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Nzxt20/altron) · [官网](https://github.com/Nzxt20/altron/releases/tag/v3.0.0) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Nzxt20/altron) · [官网](https://github.com/Nzxt20/altron/releases/tag/v3.0.0) · 个人维护
 
 **macOS 刘海处的语音 AI 助手，可离线控制 Mac**
 

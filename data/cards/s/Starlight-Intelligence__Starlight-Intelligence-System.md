@@ -1,6 +1,6 @@
 # Starlight-Intelligence/Starlight-Intelligence-System
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Starlight-Intelligence/Starlight-Intelligence-System) · [官网](https://starlightintelligence.org/protocol) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Starlight-Intelligence/Starlight-Intelligence-System) · [官网](https://starlightintelligence.org/protocol) · 个人维护
 
 **为多个 AI 编码工具提供共享持久记忆与治理的 MCP 服务器**
 

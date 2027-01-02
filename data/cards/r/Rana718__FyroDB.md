@@ -1,10 +1,10 @@
 # Rana718/FyroDB
 
-⭐ 231 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Rana718/FyroDB) · [官网](https://fyrodb.vercel.app/) · 个人维护
+⭐ 234 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Rana718/FyroDB) · [官网](https://fyrodb.vercel.app/) · 个人维护
 
-**给需要 Redis 兼容缓存与 Postgres 查询加速的开发者的内存数据库**
+**给开发者提供 Redis 兼容内存 KV 存储与 PostgreSQL 缓存代理**
 
-用 Rust 编写的内存多模型数据库与查询加速缓存，实现 Redis RESP2/RESP3 线协议，可配合现有 Redis 客户端使用。采用 thread-per-core 模型、分片无锁哈希表、seqlock 乐观读与 EBR 内存回收。除键值操作外内置 HNSW 向量检索、JSON 文档存储、概率数据结构，以及支持 PostgreSQL 线协议的缓存代理（默认关闭，需配置开启）。关键限制：仅支持其声明的命令子集，HyperLogLog 内部格式与 Redis 不互通。提供 Docker 镜像与源码构建两种部署方式，核心并发不变量使用 Verus 做形式化验证。
+FyroDB 是 Rust 编写的内存多模型数据库与查询加速缓存，讲 Redis RESP2/RESP3 协议，可配合现有 Redis 客户端使用。支持 KV、列表、哈希、流、Geo、Lua 事务等命令集，并原生集成 HNSW 向量搜索、JSON 文档存储、概率草图与 AI 语义缓存命令，以及表感知失效的 PostgreSQL wire 协议缓存代理。持久化提供 RDB 快照与 AOF，集群支持 16,384 槽位的主从复制。安装提供 Docker 镜像与源码构建两条路径，代理模式默认关闭。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Redis RESP2/RESP3 协议兼容，支持 redis-py/ioredis/go-redis/redis-rs 等标准客户端
-- HNSW 向量检索（cosine/L2/IP 距离，SIMD 加速，SQ8 标量量化）与 JSON 文档存储
-- PostgreSQL 线协议缓存代理，表感知缓存失效，可直接对接现有 Postgres 驱动
-- RDB 快照与 AOF 双持久化，16,384 槽位分布式集群
+- Redis RESP2/RESP3 协议兼容，支持 redis-py、ioredis、go-redis、redis-rs 客户端
+- HNSW 向量搜索（cosine/L2/IP，SIMD 加速）与 RFC-8259 JSON 文档命令
+- PostgreSQL 缓存代理：写穿透与表感知失效，零代码接入标准驱动
+- RDB v5 + AOF 双持久化；thread-per-core 与分片无锁哈希表
 
 ## 适用场景
 
-- 作为现有 Redis 客户端的后端替换缓存层
-- 为 PostgreSQL 数据库前置只读/读写查询缓存加速
+- 在 PostgreSQL 前部署读缓存代理加速 SQL 查询
+- 用现有 Redis 客户端接入内存 KV 存储
 - 存储并检索向量做相似度搜索
-- 需要 JSON 文档与概率结构（Bloom/Cuckoo/Top-K）的内存数据场景
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L37: - **📄 Native JSON, Probabilistic & AI Primitives**: RFC-8259 JSON documents (`JSON.*`), Bloom/Cuckoo/CMS/Top-K sket
-> L29: - **PostgreSQL Acceleration Proxy**: An intelligent read-through/write-through caching layer that speaks the Postgr
+> L24: **FyroDB** is a high-performance in-memory database and caching layer built in Rust. It speaks the Redis® RESP2 and
+> L31: - **PostgreSQL Acceleration Proxy**: An intelligent read-through/write-through caching layer that speaks the Postgr
+> L41: - **🐘 PostgreSQL Query Cache Proxy**: Transparently intercepts SQL queries in front of Postgres, returning cache hi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `67820b281060` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3425d4207fa0` · [字段定义](../../DATASET.md)*

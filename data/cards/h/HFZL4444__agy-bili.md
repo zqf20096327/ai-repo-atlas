@@ -1,6 +1,6 @@
 # HFZL4444/agy-bili
 
-⭐ 120 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HFZL4444/agy-bili) · [官网](https://glama.ai/mcp/servers/HFZL4444/agy-bili) · 个人维护 · 中文 README
+⭐ 153 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HFZL4444/agy-bili) · [官网](https://glama.ai/mcp/servers/HFZL4444/agy-bili) · 个人维护 · 中文 README
 
 **给 AI 编码代理读取 B 站视频的插件与 MCP 服务器**
 

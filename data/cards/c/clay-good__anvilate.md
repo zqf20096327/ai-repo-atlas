@@ -1,6 +1,6 @@
 # clay-good/anvilate
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/clay-good/anvilate) · 个人维护
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/clay-good/anvilate) · 个人维护
 
 **本地机械工程检查工具：经 MCP 供 AI agent 调用出 STEP/DXF**
 

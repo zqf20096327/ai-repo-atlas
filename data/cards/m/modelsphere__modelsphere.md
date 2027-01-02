@@ -1,6 +1,6 @@
 # modelsphere/modelsphere
 
-⭐ 834 · Shell · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/modelsphere/modelsphere) · [官网](https://modelsphere.tech) · 组织维护 · 中文 README
+⭐ 834 · Shell · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/modelsphere/modelsphere) · [官网](https://modelsphere.tech) · 组织维护 · 中文 README
 
 **面向生产的 LLM 推理基础设施：异构加速器上一键部署与调度**
 

@@ -1,6 +1,6 @@
 # CodeWithCJ/SparkyFitness
 
-⭐ 7,699 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/CodeWithCJ/SparkyFitness) · [官网](https://codewithcj.github.io/SparkyFitness/) · 个人维护
+⭐ 7,707 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/CodeWithCJ/SparkyFitness) · [官网](https://codewithcj.github.io/SparkyFitness/) · 个人维护
 
 **自托管家庭健康追踪平台，可选 AI 聊天记录饮食运动**
 

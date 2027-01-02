@@ -1,6 +1,6 @@
 # rayl15/OpenListen
 
-⭐ 7 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rayl15/OpenListen) · 个人维护
+⭐ 7 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rayl15/OpenListen) · 个人维护
 
 **iPhone 上的 Bee 可穿戴本地伴侣：转写、笔记与语音助手**
 

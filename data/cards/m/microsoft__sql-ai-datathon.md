@@ -1,6 +1,6 @@
 # microsoft/sql-ai-datathon
 
-⭐ 28 · Jupyter Notebook · MIT · 推送 2026-02-20 · [GitHub](https://github.com/microsoft/sql-ai-datathon) · [官网](https://microsoft.github.io/sql-ai-datathon/) · 组织维护
+⭐ 29 · Jupyter Notebook · MIT · 推送 2026-02-20 · [GitHub](https://github.com/microsoft/sql-ai-datathon) · [官网](https://microsoft.github.io/sql-ai-datathon/) · 组织维护
 
 **微软 SQL AI Datathon 竞赛教程仓库：教你在 SQL 上构建 AI 应用**
 

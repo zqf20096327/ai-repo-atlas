@@ -1,6 +1,6 @@
 # Rosynb666/Baton
 
-⭐ 4 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Rosynb666/Baton) · [官网](https://github.com/Rosynb666/Baton/releases/latest) · 个人维护 · 中文 README
+⭐ 14 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Rosynb666/Baton) · [官网](https://github.com/Rosynb666/Baton/releases/latest) · 个人维护 · 中文 README
 
 **给 AI 编码 Agent 用的本地工作流画布：worktree 改码、跑测试、人工审 Diff**
 

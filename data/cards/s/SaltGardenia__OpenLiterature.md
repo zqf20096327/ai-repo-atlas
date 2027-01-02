@@ -1,6 +1,6 @@
 # SaltGardenia/OpenLiterature
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/SaltGardenia/OpenLiterature) · [官网](https://saltgardenia.github.io/OpenLiterature/) · 个人维护 · 中文 README
+⭐ 20 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/SaltGardenia/OpenLiterature) · [官网](https://saltgardenia.github.io/OpenLiterature/) · 个人维护 · 中文 README
 
 **融合 AI Agent 的开源文献管理器与科研工作台**
 

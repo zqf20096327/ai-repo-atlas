@@ -1,6 +1,6 @@
 # thetinyfoundry/gpu-taxi-cloud
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/thetinyfoundry/gpu-taxi-cloud) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/thetinyfoundry/gpu-taxi-cloud) · 个人维护
 
 **为 Unsloth 等 OpenAI 兼容应用提供自账户 Colab GPU 的本地地址**
 

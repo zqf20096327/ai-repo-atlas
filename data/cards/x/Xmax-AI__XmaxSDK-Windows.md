@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-Windows
 
-⭐ 22 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Windows) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 34 · C++ · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-Windows) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **面向开发者的实时交互式视频生成 Windows SDK**
 

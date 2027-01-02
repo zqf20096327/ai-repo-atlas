@@ -1,6 +1,6 @@
 # unstablebuild/rune
 
-⭐ 2,003 · Go · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/unstablebuild/rune) · [官网](https://rune.build) · 组织维护
+⭐ 2,007 · Go · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/unstablebuild/rune) · [官网](https://rune.build) · 组织维护
 
 **面向开发者的 GPU 加速 IDE 与终端复用器，含内置 agent**
 

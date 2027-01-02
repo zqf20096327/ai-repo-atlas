@@ -1,6 +1,6 @@
 # k3scat/ComfyUI-MOSS-Lite
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/k3scat/ComfyUI-MOSS-Lite) · [官网](https://huggingface.co/k3scat/MOSS-Image-Lite-Encoder-2B-4B) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/k3scat/ComfyUI-MOSS-Lite) · [官网](https://huggingface.co/k3scat/MOSS-Image-Lite-Encoder-2B-4B) · 个人维护 · 中文 README
 
 **ComfyUI 插件：用 2B/4B 编码器运行 MOSS-Image 以降显存**
 

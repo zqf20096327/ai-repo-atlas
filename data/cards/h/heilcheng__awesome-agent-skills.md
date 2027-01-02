@@ -1,6 +1,6 @@
 # heilcheng/awesome-agent-skills
 
-⭐ 6,549 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/heilcheng/awesome-agent-skills) · [官网](http://agent-skill.co) · 个人维护
+⭐ 6,554 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/heilcheng/awesome-agent-skills) · [官网](http://agent-skill.co) · 个人维护
 
 **面向 AI 助手用户的 Agent Skills 社区目录与入门指南**
 

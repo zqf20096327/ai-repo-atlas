@@ -1,16 +1,16 @@
 # OrderG-X/dsh-design-studio
 
-⭐ 421 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
+⭐ 424 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
 
-**给 Agent 用户的 AI 设计工作台：画布生成设计并逐像素比对转代码**
+**面向 AI 编码代理的开源设计工作台：画布生成设计并转代码**
 
-以 npm 包分发的开源设计工作台，可脱离 DSH 独立运行，通过 npx 安装命令接入 Codex、Claude Code、Cursor/Grok Build、Antigravity、VS Code、OpenCode、Windsurf 等宿主（原生插件或 MCP 两种方式）。用户在画布上描述需求获得三个设计方向，可点选、画笔标注或本地调参，再由模型按 HANDOFF.md 逐屏转成 React/Vue/Flutter/uni-app/LVGL 等 9 类代码目标，并用 compare_design 标出像素差异。素材库含模板、风格卡、组件、CC0 博物馆素材等，部分离线内置。截图与体检功能依赖本机 Chrome/Edge。
+以 MCP/插件形式接入 Codex、Claude Code、Grok Build（原 Cursor）等 AI 编码工具的设计工作台：用户描述需求后由模型生成三个设计方向，在画布上点选、画笔标注或零 Token 手动调参，选定方向生成整套多屏设计；支持改版现有项目、转成 React/Flutter/uni-app/LVGL 等 9 个代码目标，并用 compare_design 做设计稿与实现的逐像素比对。内置 130 模板、54 风格卡、168 组件、199 件 CC0 博物馆素材。通过 npx 一键安装，需 Node.js 20+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 通过 npx install 接入多种 Agent 宿主（原生插件或 MCP）
-- 画布三方向设计对比、点选标注与零 Token 本地调参
-- 9 类代码目标转码并用 compare_design 做逐像素比对
-- 130 模板、54 风格卡、168 组件、199 件 CC0 博物馆素材，部分离线可用
+- 画布原生嵌入 Codex / Antigravity / Grok Build 右侧面板，改动要求回传当前对话
+- 设计转 9 个代码目标（React/Vue/Flutter/uni-app/LVGL/Qt Quick 等），逐像素比对验收
+- 素材库含 199 件 CC0 博物馆真素材、1,506 图标、18 款字体，支持离线开关
+- 14 种载体（网页/App/小程序/海报/数据大屏等）与自定义外壳
 
 ## 适用场景
 
-- 从描述需求快速产出多屏 App/网页设计并转成前端代码
-- 把本地旧项目拖入画布做改版并对比改前改后
-- 制作海报、幻灯片、简历、数据大屏等非界面载体内容
-- 在 Codex/Grok Build 等工具侧边面板里直接操作设计画布
+- 给 AI 编码代理装上设计画布，从需求生成多屏 App 设计再转代码
+- 把本地 HTML 旧项目拖入画布改版并对比改前效果
+- 导出 PNG/PDF/PPT/离线 HTML 或扫码手机试用原型交付设计稿
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **开源 AI 设计工作台 · 支持 DSH 与 Codex / Claude Code / Grok Build / Antigravity 等全主流 Agent** 一句话看三个方向，选中一版做全套。在画布上改细节、改现有旧项目
-> L38: ### 方式一：独立版（无需 DSH，Codex / Claude Code / Grok Build 等全主流 Agent）
-> L101: 在 **转成代码** 里选目标、目录和页面。模型按 `HANDOFF.md` 逐屏实现，用 `compare_design` 标出设计稿和实现之间的像素差异。
+> L14:  描述需求 → 三选一 → 点选、画笔标注或零 Token 调参 → 自动体检、转代码并逐像素比对
+> L130: 在 **转成代码** 里选目标、目录和页面。模型按 `HANDOFF.md` 逐屏实现，用 `compare_design` 标出设计稿和实现之间的像素差异。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `f1371a510035` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b936ee3ee785` · [字段定义](../../DATASET.md)*

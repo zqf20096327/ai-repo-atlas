@@ -1,6 +1,6 @@
 # ZGMFX01A/OrigRead
 
-⭐ 55 · Kotlin · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ZGMFX01A/OrigRead) · [官网](https://zgmfx01a.github.io/OrigRead/) · 个人维护 · 中文 README
+⭐ 56 · Kotlin · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/ZGMFX01A/OrigRead) · [官网](https://zgmfx01a.github.io/OrigRead/) · 个人维护 · 中文 README
 
 **Android RSS 阅读器：全文阅读与可溯源的 AI 引用**
 

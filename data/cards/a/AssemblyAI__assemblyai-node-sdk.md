@@ -1,6 +1,6 @@
 # AssemblyAI/assemblyai-node-sdk
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AssemblyAI/assemblyai-node-sdk) · [官网](https://www.assemblyai.com) · 组织维护
+⭐ 77 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AssemblyAI/assemblyai-node-sdk) · [官网](https://www.assemblyai.com) · 组织维护
 
 **AssemblyAI 语音转写 API 的 JavaScript SDK**
 

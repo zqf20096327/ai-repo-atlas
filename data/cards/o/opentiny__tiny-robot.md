@@ -1,6 +1,6 @@
 # opentiny/tiny-robot
 
-⭐ 123 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/opentiny/tiny-robot) · [官网](https://opentiny.design/tiny-robot) · 组织维护 · 中文 README
+⭐ 124 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/opentiny/tiny-robot) · [官网](https://opentiny.design/tiny-robot) · 组织维护 · 中文 README
 
 **给开发者的 Vue3 AI 对话 UI 组件库与聊天应用套件**
 

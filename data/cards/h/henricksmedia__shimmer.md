@@ -1,6 +1,6 @@
 # henricksmedia/shimmer
 
-⭐ 35 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/henricksmedia/shimmer) · [官网](https://treqmusic.com/tools/shimmer) · 个人维护
+⭐ 36 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/henricksmedia/shimmer) · [官网](https://treqmusic.com/tools/shimmer) · 个人维护
 
 **给 Suno/Udio 等 AI 音乐去伪影并做母带的离线工具**
 

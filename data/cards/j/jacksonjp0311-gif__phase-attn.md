@@ -1,6 +1,6 @@
 # jacksonjp0311-gif/phase-attn
 
-⭐ 32 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jacksonjp0311-gif/phase-attn) · [官网](https://jacksonjp0311-gif.github.io/phase-attn/) · 个人维护
+⭐ 41 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jacksonjp0311-gif/phase-attn) · [官网](https://jacksonjp0311-gif.github.io/phase-attn/) · 个人维护
 
 **超长上下文 KV 压缩引擎：零重训压缩注意力缓存并挂载记忆包**
 

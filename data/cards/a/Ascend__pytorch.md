@@ -1,6 +1,6 @@
 # Ascend/pytorch
 
-⭐ 628 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Ascend/pytorch) · [官网](https://www.hiascend.com/eng/developer/software/ai-frameworks/pytorch) · 组织维护 · 中文 README
+⭐ 628 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Ascend/pytorch) · [官网](https://www.hiascend.com/eng/developer/software/ai-frameworks/pytorch) · 组织维护 · 中文 README
 
 **让 PyTorch 直接调用华为昇腾 NPU 的适配插件**
 

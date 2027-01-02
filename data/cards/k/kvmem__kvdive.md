@@ -1,6 +1,6 @@
 # kvmem/kvdive
 
-⭐ 5 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kvmem/kvdive) · [官网](https://kvmem.github.io/kvdive/) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kvmem/kvdive) · [官网](https://kvmem.github.io/kvdive/) · 个人维护 · 中文 README
 
 **Windows/Linux 本地语音桌面 agent，用自然语言操控电脑**
 

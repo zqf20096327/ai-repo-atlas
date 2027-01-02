@@ -1,6 +1,6 @@
 # linyshdhhcb/PigHealthSmartMedicine
 
-⭐ 201 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/linyshdhhcb/PigHealthSmartMedicine) · 个人维护 · 中文 README
+⭐ 202 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/linyshdhhcb/PigHealthSmartMedicine) · 个人维护 · 中文 README
 
 **面向生猪养殖场的 RAG 智慧健康管理诊疗协作平台**
 

@@ -1,6 +1,6 @@
 # torrentclaw/torrentclaw-mcp
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/torrentclaw/torrentclaw-mcp) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/torrentclaw/torrentclaw-mcp) · 组织维护
 
 **给 AI 助手接入 TorrentClaw 种子与流媒体搜索的 MCP 服务器**
 

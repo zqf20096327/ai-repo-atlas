@@ -1,6 +1,6 @@
 # AIScientists-Dev/academic-humanizer
 
-⭐ 8,267 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AIScientists-Dev/academic-humanizer) · [官网](https://morphmind.ai) · 个人维护 · 中文 README
+⭐ 8,278 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AIScientists-Dev/academic-humanizer) · [官网](https://morphmind.ai) · 个人维护 · 中文 README
 
 **学术草稿去 AI 痕迹的编辑技能，服务论文与基金申请作者**
 

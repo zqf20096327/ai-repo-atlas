@@ -1,6 +1,6 @@
 # RhythrosaLabs/DuoGPT
 
-⭐ 24 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/RhythrosaLabs/DuoGPT) · 组织维护
+⭐ 24 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/RhythrosaLabs/DuoGPT) · 组织维护
 
 **接入 OpenAI GPT 与 DALL-E 的双 Agent 桌面对话应用**
 

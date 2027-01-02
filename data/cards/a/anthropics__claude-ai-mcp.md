@@ -1,6 +1,6 @@
 # anthropics/claude-ai-mcp
 
-⭐ 693 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/anthropics/claude-ai-mcp) · 组织维护
+⭐ 698 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/anthropics/claude-ai-mcp) · 组织维护
 
 **Claude.ai MCP 集成的问题反馈与公告沟通中心**
 

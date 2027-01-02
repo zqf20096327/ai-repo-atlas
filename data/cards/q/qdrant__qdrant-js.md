@@ -1,6 +1,6 @@
 # qdrant/qdrant-js
 
-⭐ 475 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/qdrant/qdrant-js) · [官网](https://qdrant.tech) · 组织维护
+⭐ 475 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/qdrant/qdrant-js) · [官网](https://qdrant.tech) · 组织维护
 
 **Qdrant 向量数据库的 JavaScript/TypeScript 客户端 SDK**
 

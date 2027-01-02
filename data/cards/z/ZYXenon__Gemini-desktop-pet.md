@@ -1,6 +1,6 @@
 # ZYXenon/Gemini-desktop-pet
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ZYXenon/Gemini-desktop-pet) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/ZYXenon/Gemini-desktop-pet) · 个人维护 · 中文 README
 
 **桌面宠物：联动 Antigravity/Gemini CLI 会话状态显示动画**
 

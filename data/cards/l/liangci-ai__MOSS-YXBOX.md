@@ -1,6 +1,6 @@
 # liangci-ai/MOSS-YXBOX
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/liangci-ai/MOSS-YXBOX) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/liangci-ai/MOSS-YXBOX) · 个人维护 · 中文 README
 
 **ComfyUI 中文画布排版节点：可视化拖框控制图像布局**
 

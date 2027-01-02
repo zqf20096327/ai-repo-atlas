@@ -1,6 +1,6 @@
 # microsoft/FLAML
 
-⭐ 4,447 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/FLAML) · [官网](https://microsoft.github.io/FLAML/) · 组织维护
+⭐ 4,449 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/FLAML) · [官网](https://microsoft.github.io/FLAML/) · 组织维护
 
 **面向开发者的轻量 AutoML 与超参调优 Python 库**
 

@@ -1,6 +1,6 @@
 # Vurzumm/Aegis
 
-⭐ 3 · Go · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Vurzumm/Aegis) · 个人维护
+⭐ 5 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Vurzumm/Aegis) · [官网](https://orclabs.io) · 个人维护
 
 **网站与 HTTP API 的自主 AI 安全防护中间件**
 

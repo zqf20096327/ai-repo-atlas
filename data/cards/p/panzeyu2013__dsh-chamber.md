@@ -1,6 +1,6 @@
 # panzeyu2013/dsh-chamber
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/panzeyu2013/dsh-chamber) · [官网](https://github.com/panzeyu2013/dsh-chamber/releases) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/panzeyu2013/dsh-chamber) · [官网](https://github.com/panzeyu2013/dsh-chamber/releases) · 个人维护 · 中文 README
 
 **DeepSeek Harness 桌面连接管理器：统一管理本地与远程 dsh 实例**
 

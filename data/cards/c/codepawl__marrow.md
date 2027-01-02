@@ -1,6 +1,6 @@
 # codepawl/marrow
 
-⭐ 20 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/codepawl/marrow) · 个人维护
+⭐ 93 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/codepawl/marrow) · 个人维护
 
 **Blood 语言编写的 PyTorch 兼容张量与推理运行时框架**
 

@@ -1,16 +1,16 @@
 # fcwu/deskduet
 
-⭐ 4,221 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/fcwu/deskduet) · 个人维护 · 中文 README
+⭐ 4,221 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/fcwu/deskduet) · 个人维护 · 中文 README
 
-**浏览器里的 Ubuntu/Debian 桌面容器，AI agent 与人共用同一屏幕**
+**浏览器中的 Ubuntu/Debian 桌面容器，供人与 AI 代理共用**
 
-把 Ubuntu 或 Debian 桌面放进 Docker 容器，通过浏览器访问：Wayland 桌面经 WebRTC 推视频与声音，VNC 通道承载键鼠输入，用户可随时接管鼠标。AI agent 通过 MCP 或 HTTP API 在同一桌面操作——截图、鼠标、键盘、窗口与经 DevTools 协议的浏览器控制；提供 MODE=agent 模式、操作前截图一致性检查（OBSERVATION_CHECK）、按工具的审批列表（APPROVAL_REQUIRED）与 agent 输入录制/活动日志。支持多语言输入法、剪贴板双向同步、反向代理与子路径部署。核心是一个 Rust 程序 vncd 作为入口。
+将 Ubuntu/Debian 桌面装入 Docker 容器，通过浏览器访问：支持 VNC 画面与 WebRTC 视频音频流（Wayland 风格），提供 CJK 输入、剪贴板同步、文件拖拽与 HTTPS 反向代理部署。面向 AI 代理的部分：通过 MCP 或 HTTP API 暴露截图、鼠标、键盘、窗口与浏览器控制，支持 MODE=agent、输入审批、动作日志与屏幕录制等机制。容器入口为 Rust 程序 vncd；图像发布到 ghcr.io，含 amd64/arm64 多标签，提供 xfce4/gnome/labwc 三种桌面形态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Agent 经 MCP 或 HTTP API 操作同一桌面：截图、鼠标、键盘、窗口与浏览器（DevTools）
-- OBSERVATION_CHECK 拒绝针对过期截图的输入，APPROVAL_REQUIRED 支持按工具人工审批
-- Wayland 桌面（labwc/gnome 26.04）经 WebRTC 输出 H.264 视频与 Opus 声音
-- agent 输入录制、活动日志与顶栏可见化，用户随时接管
+- 通过 MCP 或 HTTP API 提供截图、鼠标、键盘、窗口与 DevTools 浏览器控制
+- WebRTC 传输 H.264 视频与 Opus 音频，无需宿主声卡设备
+- MODE=agent 模式含输入审批（APPROVAL_REQUIRED）、旧屏输入拒绝与动作日志
+- 三种桌面形态（xfce4/gnome/labwc），镜像覆盖 amd64 与 arm64
 
 ## 适用场景
 
-- 给 computer-use agent 提供可观察、可接管的桌面运行环境
-- 远程在浏览器中使用带声音的 Linux 桌面
-- 在隔离容器中让 agent 操作浏览器完成网页任务
+- 在浏览器中随时查看并接管 AI 代理正在操作的桌面
+- 为 computer-use 代理提供带审批与录制的隔离运行环境
+- 远程访问带声音的 Linux 桌面而无需在宿主机装桌面环境
 
 ## 场景标签
 
-`GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: DeskDuet puts an Ubuntu or Debian desktop in a Docker container and opens it in your browser. Look in whenever you l
 > L11: Your AI agent works on the same desktop at the same time, through MCP or an HTTP API: screenshots, mouse, keyboard,
-> L64: - **Agent API and MCP**: screenshots, mouse, keyboard, windows and the browser; see Agent API and MCP.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `5b92151d3c58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `98208ac555c8` · [字段定义](../../DATASET.md)*

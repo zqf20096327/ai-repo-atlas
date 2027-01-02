@@ -1,6 +1,6 @@
 # gradetwo/yeban
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/gradetwo/yeban) · [官网](https://yeban.wangda.today) · 个人维护 · 中文 README
+⭐ 10 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/gradetwo/yeban) · [官网](https://yeban.wangda.today) · 个人维护 · 中文 README
 
 **开源 Rust DAW，内置 MCP 工具供 AI 编曲混音**
 

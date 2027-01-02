@@ -1,6 +1,6 @@
 # ZackO2o/XyzCode
 
-⭐ 75 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZackO2o/XyzCode) · [官网](https://github.com/ZackO2o/dsh-focusdeck#readme) · 个人维护 · 中文 README
+⭐ 97 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZackO2o/XyzCode) · [官网](https://github.com/ZackO2o/dsh-focusdeck#readme) · 个人维护 · 中文 README
 
 **9.5 MB 纯 Rust 原生 AI 编码工作台，带后台代理与审批驾驶舱**
 

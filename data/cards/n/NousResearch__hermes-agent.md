@@ -1,6 +1,6 @@
 # NousResearch/hermes-agent
 
-⭐ 278,556 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/NousResearch/hermes-agent) · [官网](https://hermesagent.com) · 组织维护
+⭐ 278,772 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/NousResearch/hermes-agent) · [官网](https://hermesagent.com) · 组织维护
 
 **跨 CLI/手机/聊天平台的个人 AI Agent，记忆与技能可累积**
 

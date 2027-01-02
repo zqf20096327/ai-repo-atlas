@@ -1,6 +1,6 @@
 # borenchan/sdkmate
 
-⭐ 218 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/borenchan/sdkmate) · 个人维护 · 中文 README
+⭐ 220 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/borenchan/sdkmate) · 个人维护 · 中文 README
 
 **全栈开发者的 SDK 版本管理器，CLI+桌面端，可由 AI Agent 代管**
 

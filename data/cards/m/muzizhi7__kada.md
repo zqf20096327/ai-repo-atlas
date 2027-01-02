@@ -1,6 +1,6 @@
 # muzizhi7/kada
 
-⭐ 38 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/muzizhi7/kada) · [官网](https://muzizhi7.github.io/kada/) · 个人维护 · 中文 README
+⭐ 40 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/muzizhi7/kada) · [官网](https://muzizhi7.github.io/kada/) · 个人维护 · 中文 README
 
 **本地跨工具 Memory 中枢：让新 Agent 开场即认识你**
 

@@ -1,10 +1,10 @@
 # simplexai-labs/PolyStrata
 
-⭐ 3,372 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 个人维护
+⭐ 3,396 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/simplexai-labs/PolyStrata) · [官网](https://heylinger.com/docs/models/polystrata) · 组织维护
 
-**本地 PC 运行大模型的推理引擎与 API 服务器**
+**在个人 PC 本地运行大型 MoE 模型的推理引擎，提供本地 API**
 
-PolyStrata 在普通 PC 上运行大型开源模型，提供模型引擎（strata-poly 与基于 Strata 的引擎）、本地 API 服务器与 CLI，在 localhost 暴露 OpenAI/Anthropic 格式 API。支持 MoE 与稠密模型的 GGUF 量化权重，数据不出本机。提供 Windows/Linux/macOS 一键安装脚本与 Docker 镜像、硬件自动调优（benchmark 并保存 profile）、一条命令以隔离环境启动 Claude Code/Codex/OpenCode 等编码 agent，并配套桌面聊天应用 Linger。不同模型对显存/RAM/平台有明确要求。
+从零实现的 C++/CUDA/HIP/Metal 推理引擎（自称非 llama.cpp 封装），面向大型 MoE 模型及 /v1/realtime 语音+视觉场景，运行于普通 PC 与 Apple Silicon Mac，内置 CUDA 而无需外部安装，MIT 许可。安装后通过 polystrata setup 下载并后台启动模型，在 127.0.0.1:8080 暴露 OpenAI/Anthropic 兼容 API，支持连接 Claude Code、Codex CLI、OpenCode 等编码代理，并提供 benchmark、doctor、status/stop 等子命令；附 18 个模型的兼容性与显存/内存需求表。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@ PolyStrata 在普通 PC 上运行大型开源模型，提供模型引擎（strat
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 OpenAI/Anthropic API 服务器，可在运行中切换已安装模型
-- 一条命令启动 Claude Code/Codex/OpenCode 且不改全局配置
-- 硬件自动调优：基准测试、T=0 验证并按硬件指纹保存 profile
-- 覆盖 CUDA/HIP/Metal 与 Docker 镜像（cuda13/cuda12/ROCm）
+- 自研 C++/CUDA/HIP/Metal 推理引擎，支持 MoE 模型与 /v1/realtime 语音+视觉
+- 本地提供 OpenAI/Anthropic 兼容 API（/v1/messages、/v1/realtime）
+- 一键连接 Claude Code / Codex CLI / OpenCode 并自动启动模型
+- Windows/Linux/macOS 安装脚本，附 polystrata benchmark 与 doctor 诊断
 
 ## 适用场景
 
-- 在自己的电脑上本地运行并对话/写代码，不依赖云端
-- 让本地模型作为 Claude Code 等编码 agent 的后端
-- 在游戏本等受限硬件上按显存/内存选型并自动调优参数
+- 在自己的 Windows/Linux/Mac PC 上离线运行大模型
+- 让 Claude Code 等编码代理调用本地模型
+- 在 8GB 显存笔记本上跑 35B 级 MoE 模型
+- 本地部署全双工语音+视觉实时服务
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ PolyStrata 在普通 PC 上运行大型开源模型，提供模型引擎（strat
 
 ## 证据(README 行号)
 
-> L14: |**PolyStrata**|Local MoE & dense model engine, API server, and CLI|Latest Releases (macOS / Linux / Windows)|
-> L83: PolyStrata runs large AI models on a normal PC, models that usually need a server. They chat, write code and work
-> L111: - **Qwen3.8-Flash-Next** on an NVIDIA or AMD graphics card with
+> L5:  A standalone C++/CUDA/HIP/Metal inference engine built from first principles (not a <code>llama.cpp</code> wrapper)
+> L44: Check or stop anytime with `polystrata status` and `polystrata stop`. API listens on `http://127.0.0.1:8080/v1` (lo
+> L54: Because `-d` keeps the server running in the background, you stay in the same terminal. If a model is installed but
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `56e2f55a9d85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `37c2fcea46c5` · [字段定义](../../DATASET.md)*

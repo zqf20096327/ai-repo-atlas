@@ -1,6 +1,6 @@
 # MinniAI-com/minnicode-cli
 
-⭐ 5 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MinniAI-com/minnicode-cli) · [官网](https://minniai.com/minnicode) · 组织维护
+⭐ 5 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MinniAI-com/minnicode-cli) · [官网](https://minniai.com/minnicode) · 组织维护
 
 **终端里的开源低成本编码 agent，可用自己的模型密钥**
 

@@ -1,6 +1,6 @@
 # Danuzco/bayesian-modelling-notes
 
-⭐ 63 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Danuzco/bayesian-modelling-notes) · [官网](https://doctoradoia.cl/cuerpo-academico/daniel-uzcategui/) · 个人维护
+⭐ 63 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Danuzco/bayesian-modelling-notes) · [官网](https://doctoradoia.cl/cuerpo-academico/daniel-uzcategui/) · 个人维护
 
 **智利人工智能博士项目的贝叶斯建模课程手写讲义与代码**
 

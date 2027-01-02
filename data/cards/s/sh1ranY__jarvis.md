@@ -1,6 +1,6 @@
 # sh1ranY/jarvis
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sh1ranY/jarvis) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sh1ranY/jarvis) · 个人维护 · 中文 README
 
 **从个人文件库回答问题的语音助手，带来源核验**
 

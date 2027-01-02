@@ -1,6 +1,6 @@
 # deemo0666/pallas-phone-control
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/deemo0666/pallas-phone-control) · [官网](https://pallas-agent.com/features/iphone-app-control) · 个人维护 · 中文 README
+⭐ 23 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/deemo0666/pallas-phone-control) · [官网](https://pallas-agent.com/features/iphone-app-control) · 个人维护 · 中文 README
 
 **让 AI 操控 iPhone/iPad 应用的 Pallas Agent 可选插件**
 

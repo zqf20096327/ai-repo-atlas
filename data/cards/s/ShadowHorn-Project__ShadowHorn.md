@@ -1,6 +1,6 @@
 # ShadowHorn-Project/ShadowHorn
 
-⭐ 18 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/ShadowHorn-Project/ShadowHorn) · [官网](https://shadowhorn-project.github.io/) · 组织维护
+⭐ 18 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ShadowHorn-Project/ShadowHorn) · [官网](https://shadowhorn-project.github.io/) · 组织维护
 
 **开源 OSINT 与网络威胁情报平台：聚合侦察、图谱与 AI 分析**
 

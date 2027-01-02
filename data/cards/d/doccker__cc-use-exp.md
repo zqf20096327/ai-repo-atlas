@@ -1,6 +1,6 @@
 # doccker/cc-use-exp
 
-⭐ 1,061 · Shell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/doccker/cc-use-exp) · 个人维护 · 中文 README
+⭐ 1,062 · Shell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/doccker/cc-use-exp) · 个人维护 · 中文 README
 
 **六款 AI 编码工具共用的规则与技能配置集（已停止更新）**
 

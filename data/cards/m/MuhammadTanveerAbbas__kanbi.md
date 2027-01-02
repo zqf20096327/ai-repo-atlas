@@ -1,6 +1,6 @@
 # MuhammadTanveerAbbas/kanbi
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MuhammadTanveerAbbas/kanbi) · [官网](https://kanbi.vercel.app) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MuhammadTanveerAbbas/kanbi) · [官网](https://kanbi.vercel.app) · 个人维护
 
 **给个人开发者/小团队的 AI 看板：从笔记/PDF/URL 抽取任务**
 

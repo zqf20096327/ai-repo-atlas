@@ -1,10 +1,10 @@
 # vitali87/code-graph-rag
 
-⭐ 5,493 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vitali87/code-graph-rag) · [官网](https://code-graph-rag.com) · 个人维护
+⭐ 5,496 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vitali87/code-graph-rag) · [官网](https://code-graph-rag.com) · 个人维护
 
-**开发者用知识图谱查询、理解与安全重构多语言代码库**
+**给开发者用知识图谱查询、理解与重构多语言代码库的工具**
 
-面向 monorepo 的代码知识图谱工具：用 Tree-sitter 解析多语言代码库（可选 libclang/go/types 等编译器前端与运行时追踪补充），将函数、类、模块及其关系存入内嵌 SQLite 图数据库，并提供确定性 Cypher 查询、语义搜索与图校验的 AST 安全重构。通过 cgr CLI、Python SDK 与 MCP server 三种接口暴露，MCP 模式下 Claude Code 等 AI 助手可直接查询和编辑代码库。需 Python 3.12+ 与 ripgrep，支持 15 种语言的完整解析。
+面向 monorepo 的代码知识图谱工具：用 Tree-sitter（辅以 libclang、go/types 等编译器前端）解析多语言代码库，将函数、类、模块及调用关系存入内嵌 SQLite 图数据库，无需图数据库服务器。通过 cgr CLI、Python SDK 和 MCP 服务器提供确定性的图查询（调用者/被调用者/实现者）、语义检索与图校验的 AST 安全重构，并支持死代码检测、运行时调用追踪合并、消息主题追踪与数据库模式溯源。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Tree-sitter 解析 15 种语言，统一图 schema 覆盖 monorepo
-- 图校验的代码重构：rename/change-signature/move/extract 等
-- 内嵌 SQLite 图数据库，无需数据库服务器；Memgraph/Neo4j 可选后端
-- 以 MCP server 形式供 Claude Code 等 AI 助手查询与编辑代码库
+- Tree-sitter 多语言解析，15 种语言完全支持，另有多语言结构级支持
+- 内嵌 SQLite 图存储，Memgraph/Neo4j 为可选后端
+- 图校验的代码重构（rename/change-signature/move/extract/inline）
+- 以 MCP 服务器形式向 Claude Code 等 AI 助手暴露查询与编辑工具
 
 ## 适用场景
 
-- 在大型 monorepo 中确定性查询符号的调用者、实现者与测试
-- 让 Claude Code 通过 MCP 直接查询和编辑代码库
-- 从入口点遍历调用边定位死代码与结构重复
-- 追踪测试运行或 eBPF 剖析，把实际调用合并进静态图
+- 在 monorepo 中查找符号的调用者、实现者与相关测试
+- 通过 AI 助手（MCP 客户端）直接查询和编辑代码库
+- 从入口点追踪调用边以发现死代码与结构重复
+- 追踪 SQL/ORM 读写到数据库列并跨服务比对迁移
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L32: Code-Graph-RAG parses a multi-language codebase with Tree-sitter, sharpened by compiler-grade frontends and runtime
-> L64: 2. **Query, refactoring, and MCP layer** (`codebase_rag/`). Serves deterministic Cypher and graph queries, semantic
-> L153: Code-Graph-RAG runs as an MCP server so Claude Code and other MCP clients can query and edit your codebase directl
+> L66: 2. **Query, refactoring, and MCP layer** (`codebase_rag/`). Serves deterministic Cypher and graph queries, semantic
+> L124: You also need Python 3.12+. The graph lives in an embedded SQLite file by default, so there is no database server 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7386d572186c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `89284939afcd` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # oracle-devrel/oracle-ai-developer-hub
 
-⭐ 4,529 · Jupyter Notebook · 推送 2026-12-31 · [GitHub](https://github.com/oracle-devrel/oracle-ai-developer-hub) · [官网](https://oracle-devrel.github.io/oracle-ai-developer-hub/) · 组织维护
+⭐ 4,528 · Jupyter Notebook · 推送 2027-01-01 · [GitHub](https://github.com/oracle-devrel/oracle-ai-developer-hub) · [官网](https://oracle-devrel.github.io/oracle-ai-developer-hub/) · 组织维护
 
-**面向开发者的 Oracle AI Database RAG/Agent/记忆示例集**
+**为开发者提供 Oracle 数据库上构建 RAG、Agent 与记忆的示例集**
 
-Oracle 官方维护的可运行示例目录（非 SDK/框架），收录参考应用、Jupyter notebook、引导式 workshop 与会议幻灯片，内容覆盖 RAG、向量与混合检索、AI agent 及 agent 记忆，基于 Oracle AI Database 与 OCI Generative AI，并配合 LangChain/LangGraph、OpenAI Agents SDK、Claude Agent SDK 等框架。Quick start 仅需 Docker 一条命令即可在本地数据库上运行首个示例，数据库内嵌 ONNX 模型生成嵌入，无需注册或 API key；notebook 也可在 Google Colab 中连接 Autonomous AI Database 运行。
+Oracle 官方维护的可运行示例目录，自我定位为目录而非 SDK 或框架。内容涵盖参考应用、Jupyter notebook、动手工作坊和会议材料，演示在 Oracle AI Database（向量搜索、混合搜索、JSON Duality、Select AI）与 OCI Generative AI 上构建 RAG、AI agent 与 agent 记忆。快速启动路径仅依赖 Docker，数据库内置 ONNX 模型生成嵌入，本地运行无需注册或 API key；也可通过 Google Colab 连接 Always Free 自治数据库运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Oracle 官方维护的可运行示例目录（非 SDK/框架），收录参考�
 
 ## 能力要点
 
-- 自包含的可运行示例：参考应用、notebook、workshop、会议 deck
-- 本地 quick start 无需注册与 API key，数据库内 ONNX 模型生成嵌入
-- Agent 记忆资源按概念→实现→完整示例组织，含六种记忆类型讲解
-- 提供 LangGraph 状态持久化（OracleSaver/OracleStore）与 OAMP 记忆包示例
+- 本地快速启动仅依赖 Docker，一条 docker compose 命令运行首个示例
+- 数据库内 ONNX 模型生成嵌入，本地路径无需 API key
+- Agent 记忆体系覆盖六种记忆类型，提供 OAMP（oracleagentmemory）包教程与基准测试
+- 提供 LangChain/LangGraph/OpenAI Agents SDK/Claude Agent SDK 多框架示例
 
 ## 适用场景
 
-- 从可运行代码起步构建基于 Oracle 数据库的 RAG 应用
-- 为 LangGraph agent 添加持久化状态与长期记忆
-- 按 step-by-step workshop 学习检索增强生成与 agent 记忆
-- 让编码 agent 按分级 Build Path 脚手架项目
+- 我想构建第一个 RAG 应用，从可运行代码起步
+- 我想给 agent 加持久记忆并跨会话恢复工作
+- 我想在 Oracle 数据库上做向量与混合搜索
+- 我想让编码 agent 按分步路径搭建一个项目
 
 ## 场景标签
 
-`RAG` `Agent 记忆` `Agent 框架` `教程课程` · 领域:Agent 开发
+`RAG` `Agent 记忆` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Reference applications, notebooks, and hands-on workshops for building RAG applications, AI agents, and agent memory
 > L7: The Oracle AI Developer Hub is a catalogue of runnable examples, not an SDK or a framework. Every entry is self-cont
 > L9: The examples show how to build retrieval-augmented generation (RAG), AI agents, and agent memory with Oracle AI Data
+> L11: It is for developers and AI engineers who want working code to start from. If you are looking for a library rather 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `39e8c933a81a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `722324a40b5e` · [字段定义](../../DATASET.md)*

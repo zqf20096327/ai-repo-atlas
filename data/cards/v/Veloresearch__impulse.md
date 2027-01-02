@@ -1,6 +1,6 @@
 # Veloresearch/impulse
 
-⭐ 42 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Veloresearch/impulse) · [官网](https://veloresearch.com/impulse) · 组织维护
+⭐ 42 · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Veloresearch/impulse) · [官网](https://veloresearch.com/impulse) · 组织维护
 
 **本地运行 LLM 的一站式 AI 桌面应用：聊天/文档/代码/设计**
 

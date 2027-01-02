@@ -1,6 +1,6 @@
 # atharva9167j/preso
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/atharva9167j/preso) · [官网](https://preso-ai.vercel.app/) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/atharva9167j/preso) · [官网](https://preso-ai.vercel.app/) · 个人维护
 
 **浏览器内 BYOK AI 幻灯片生成与编辑工具**
 

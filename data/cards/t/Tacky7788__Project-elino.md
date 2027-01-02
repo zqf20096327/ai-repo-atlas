@@ -1,6 +1,6 @@
 # Tacky7788/Project-elino
 
-⭐ 10 · TypeScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/Tacky7788/Project-elino) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/Tacky7788/Project-elino) · 个人维护 · 中文 README
 
 **桌面 Live2D/VRM AI 陪伴应用：带长期记忆与语音对话**
 

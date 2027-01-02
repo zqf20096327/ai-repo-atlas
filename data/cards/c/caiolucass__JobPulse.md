@@ -1,6 +1,6 @@
 # caiolucass/JobPulse
 
-⭐ 5 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/caiolucass/JobPulse) · [官网](https://www.jobpulse.com.br) · 个人维护
+⭐ 5 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/caiolucass/JobPulse) · [官网](https://www.jobpulse.com.br) · 个人维护
 
 **求职者聚合职位、匹配简历并生成岗位定制 PDF 简历的应用**
 

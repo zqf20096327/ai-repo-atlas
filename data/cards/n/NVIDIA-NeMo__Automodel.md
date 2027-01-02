@@ -1,6 +1,6 @@
 # NVIDIA-NeMo/Automodel
 
-⭐ 1,197 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NVIDIA-NeMo/Automodel) · [官网](https://docs.nvidia.com/nemo/automodel/nightly) · 组织维护
+⭐ 1,200 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/NVIDIA-NeMo/Automodel) · [官网](https://docs.nvidia.com/nemo/automodel/nightly) · 组织维护
 
 **面向 LLM/VLM 的 PyTorch 原生分布式微调训练库**
 

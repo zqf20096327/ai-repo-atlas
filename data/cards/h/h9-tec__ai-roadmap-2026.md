@@ -1,6 +1,6 @@
 # h9-tec/ai-roadmap-2026
 
-⭐ 289 · Python · CC-BY-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/h9-tec/ai-roadmap-2026) · 个人维护
+⭐ 292 · Python · CC-BY-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/h9-tec/ai-roadmap-2026) · 个人维护
 
 **面向程序员的 25 周 LLM 应用工程学习路线图**
 

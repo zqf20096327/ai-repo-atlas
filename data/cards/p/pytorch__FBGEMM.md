@@ -1,6 +1,6 @@
 # pytorch/FBGEMM
 
-⭐ 1,611 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/pytorch/FBGEMM) · 组织维护
+⭐ 1,611 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/pytorch/FBGEMM) · 组织维护
 
 **低精度矩阵乘与卷积内核库，服务服务器端深度学习推理**
 

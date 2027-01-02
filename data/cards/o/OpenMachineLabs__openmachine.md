@@ -1,6 +1,6 @@
 # OpenMachineLabs/openmachine
 
-⭐ 60 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OpenMachineLabs/openmachine) · [官网](https://openmachine.app/) · 组织维护 · 中文 README
+⭐ 60 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/OpenMachineLabs/openmachine) · [官网](https://openmachine.app/) · 组织维护 · 中文 README
 
 **为开发者提供跨机器的 AI agent 记忆与技能共享基础设施**
 

@@ -1,6 +1,6 @@
 # mochyai/mochy
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mochyai/mochy) · [官网](https://app.mochyai.com) · 组织维护 · 中文 README
+⭐ 13 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mochyai/mochy) · [官网](https://mochyai.com) · 组织维护 · 中文 README
 
 **纯 Go 云原生 Agent Harness：会话云端托管、多设备接力**
 

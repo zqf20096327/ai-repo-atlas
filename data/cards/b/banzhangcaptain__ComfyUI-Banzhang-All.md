@@ -1,35 +1,35 @@
 # banzhangcaptain/ComfyUI-Banzhang-All
 
-⭐ 298 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
+⭐ 303 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
 
-**ComfyUI 的 MiniMax H3/MAGI-2 视频生成节点插件包**
+**给 ComfyUI 用户的 MiniMax H3/MAGI-2 视频生成节点包**
 
-面向 ComfyUI 的中文视频生成自定义节点包，围绕 MiniMax H3 与 MAGI-2 模型提供三段式采样工作流、多段无缝续接、Director Studio、AI Producer Hub、音频驱动与多图驱动一键 MV 等功能，另含多角色换脸（SAM3 追踪）、超分（UltraVSR/ReCaVSR）、插帧、LiveVAE 流式加速与显存预算管理。节点通过放入 custom_nodes 目录安装，需重启 ComfyUI；模型权重与 NVIDIA/Topaz 专有引擎不随仓库分发，缺失时相关节点不启用。
+面向 ComfyUI 的中文自定义节点包，围绕 MiniMax H3 与 MAGI-2 模型做视频生成：提供三段式采样流程（宣称 6GB 显存可跑高清视频）、多段无缝续接、Director Studio 与 AI Producer Hub 工作台、音频驱动与多图驱动一键 MV、多角色换脸、超分与插帧等节点。安装方式为放入 ComfyUI/custom_nodes 目录并重启；模型权重按 MiniMax H3 Community License 需另行获取，仓库本体采用 GPL-3.0-or-later，闭源集成需与作者另立协议。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三段式采样工作流，可在 6GB 显存 GPU 上生成高清视频
-- 多段无缝续接、音频驱动与多图驱动一键 MV（MAGI-2 Studio）
-- SAM3 追踪的多角色换脸、UltraVSR/ReCaVSR 超分与插帧
-- Omni Model Loader 单节点加载 UNet/CLIP/视频与音频 VAE，支持 GGUF 路由
+- 三段式采样工作流，支持 6GB 显存环境生成高清视频
+- 多段无缝续接与音频驱动、多图驱动一键 MV 节点
+- 多角色换脸（SAM3 跟踪）与超分、插帧工具集
+- 内置 MAGI-2 纯推理引擎与自适应显存/内存规划（16G–128G RAM 配置文件）
 
 ## 适用场景
 
-- 在低显存 GPU 上用 ComfyUI 生成高清视频
-- 制作多段续接的长视频短剧或音乐 MV
-- 给生成视频做换脸、超分与插帧后期处理
+- 在低显存消费级 GPU 上跑 H3 高清视频生成流程
+- 用多段续接制作长视频或短剧成片
+- 音频驱动生成分镜 MV 并做换脸、超分、插帧后期
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: A Chinese-language ComfyUI custom node pack for video generation with the MiniMax H3 model. Built around the "three-
-> L20: 1. Put this repository into `ComfyUI/custom_nodes/ComfyUI-Banzhang-All`.
-> L84: - New: **MAGI-2 Studio** — all-in-one audio/video engine with adaptive GPU/VRAM scheduling, text/image/audio-guided
+> L7: Includes multi-segment continuation, Director Studio, the AI Producer Hub, pin-frame drift control, VRAM management,
+> L91: - New: **MAGI-2 Studio** — all-in-one audio/video engine with adaptive GPU/VRAM scheduling, text/image/audio-guided
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `1233ee92a789` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1fc1246419ce` · [字段定义](../../DATASET.md)*

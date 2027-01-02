@@ -1,6 +1,6 @@
 # MisterBooo/llm-interview-questions
 
-⭐ 87 · CC-BY-SA-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/MisterBooo/llm-interview-questions) · [官网](https://www.wushixiongai.com/questions) · 个人维护 · 中文 README
+⭐ 88 · CC-BY-SA-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/MisterBooo/llm-interview-questions) · [官网](https://www.wushixiongai.com/questions) · 个人维护 · 中文 README
 
 **大模型面试备读者的图解题库：100 题配 100 张 SVG 概念图**
 

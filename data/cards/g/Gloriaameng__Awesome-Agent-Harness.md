@@ -1,10 +1,10 @@
 # Gloriaameng/Awesome-Agent-Harness
 
-⭐ 474 · Python · CC-BY-4.0 · 推送 2026-12-27 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 个人维护 · 中文 README
+⭐ 474 · Python · CC-BY-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 组织维护 · 中文 README
 
-**LLM Agent 运行时层的首份综述：定义、框架与 34 系统证据库**
+**面向研究者的 LLM Agent Harness 综述：定义、框架与系统对比**
 
-这是一篇关于 LLM agent harness（模型外围运行时治理层）的学术论文官方仓库。论文提出 ETCSLV 分析框架（执行、工具、上下文、状态、生命周期、评估六个治理函数），梳理从测试 harness、RL 环境到 agent 运行时的历史脉络，以证据编码矩阵比较 34 个系统，并收录 168 篇文献与 30 条基准评测条目。仓库作为论文的证据索引持续维护，提供 Preprints.org v4 预印本与 BibTeX 引用，README 按论文论证顺序组织为概念框架、历史演化、系统版图、评估版图与研究文献库五个部分。
+LLM agent harness 主题的学术综述官方仓库，定义研究对象为包裹模型的运行时层，提出 ETCSLV（执行/工具/上下文/状态/生命周期/评估）分析框架，梳理从测试 harness 到持久 agent 运行时的历史脉络，并以证据编码矩阵对比 34 个系统、收录 168 篇文献与 30 条评估条目。论文发布于 Preprints.org（v4），仓库以资源索引形式在论文版本间维护证据更新。用户为研究人员与工程师。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- ETCSLV 六函数分析框架：模型–harness–环境的联合分析单元
-- 34 个系统的证据编码组件矩阵与 4 个锚定案例（Claude Code、Codex、DeepSeek Harness、OpenClaw）
-- 168 篇文献按工程问题组织的研究文献库
-- 30 条直接针对 harness 的基准与评估条目
+- 提出 ETCSLV 六函数 harness 分析框架（H=(E,T,C,S,L,V)）
+- 34 个系统的证据编码对比矩阵与 4 个锚定案例（Claude Code、Codex、DeepSeek Harness、OpenClaw）
+- 168 篇文献按工程问题组织的研究库
+- 30 条 harness 评估基准与评估基础设施地图
 
 ## 适用场景
 
-- 为 agent 运行时研究寻找概念框架与系统对比证据
-- 设计或评估 agent harness 时查阅相关基准与文献
-- 了解 harness 层从测试框架到持久化运行时的演化脉络
+- 了解 agent harness 的概念框架与历史演化
+- 对比不同 agent 系统的运行时架构组件覆盖
+- 查找 harness 评估基准与相关研究文献
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `601de04a78e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `38f711d7b6a8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # AI-Hub-Admin/Craftsman-Agent
 
-⭐ 54 · Python · 推送 2026-12-28 · [GitHub](https://github.com/AI-Hub-Admin/Craftsman-Agent) · [官网](https://craftsman-agent.aiagenta2z.com) · 组织维护 · 中文 README
+⭐ 57 · Python · 推送 2026-12-28 · [GitHub](https://github.com/AI-Hub-Admin/Craftsman-Agent) · [官网](https://craftsman-agent.aiagenta2z.com) · 组织维护 · 中文 README
 
 **面向 AI Agent 的设计到制造定制商品平台**
 

@@ -1,6 +1,6 @@
 # dstrml/wu
 
-⭐ 972 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/dstrml/wu) · [官网](https://wu.dstrml.org) · 个人维护 · 中文 README
+⭐ 977 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/dstrml/wu) · [官网](https://wu.dstrml.org) · 个人维护 · 中文 README
 
 **内置编码 agent 的 Rust 原生代码编辑器（Zed 分支）**
 

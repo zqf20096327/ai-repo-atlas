@@ -1,10 +1,10 @@
 # erdogant/bnlearn
 
-⭐ 650 · Jupyter Notebook · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/erdogant/bnlearn) · [官网](https://erdogant.github.io/bnlearn) · 个人维护
+⭐ 650 · Jupyter Notebook · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/erdogant/bnlearn) · [官网](https://erdogant.github.io/bnlearn) · 个人维护
 
-**贝叶斯网络因果发现的 Python 包**
+**基于贝叶斯网络的因果发现 Python 库**
 
-bnlearn 是用于因果发现的 Python 包：从数据中学习贝叶斯网络的图结构，支持参数学习、推理与采样方法。包内封装了结构学习、因果预测、干预与反事实分布计算、贝叶斯采样生成合成数据、连续数据离散化等常用流程，支持离散、连续和混合数据集，并提供绘图、模型保存/加载与多种图结构转换函数。安装需 Python 3.10 以上，支持 uv/pip/conda 与源码安装，附示例笔记本与文档站点，另提供 npx 技能安装方式。维护者为个人开发者 Erdogan Taskesen。
+用于因果发现的 Python 包：从数据学习贝叶斯网络结构（打分搜索、约束搜索、混合搜索、树方法、LiNGAM 等），估计参数（概率表/线性高斯/条件高斯），支持精确推断与采样推断、do-演算反事实问答、预测与合成数据生成，并包含缺失值填补、边强度检验、交叉验证、网络比较与图可视化。支持离散、连续和混合数据并自动检测类型；需 Python 3.12+，通过 pip/uv/conda 安装。README 提示学习到的网络不构成因果证明，需结合领域知识与自举检验。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ bnlearn 是用于因果发现的 Python 包：从数据中学习贝叶斯网络�
 
 ## 能力要点
 
-- 结构学习、参数学习、推理、采样四类核心流程
-- 支持离散、连续和混合数据集建模
-- 提供合成数据生成与连续数据离散化
-- 提供绘图、网络比较与多种图结构转换函数
+- 结构学习/参数学习/推断/采样全流程函数集
+- do-演算回答 what-if 与反事实问题
+- 离散、连续、混合数据支持且自动检测类型
+- 支持导出 BIF/NET 以配合 R、Hugin、GeNIe
 
 ## 适用场景
 
-- 从观测数据学习变量间的因果图结构
-- 用贝叶斯网络做干预与反事实推断
-- 基于贝叶斯采样生成合成数据
-- 对比不同因果发现方法找隐藏因果关系
+- 从观测数据学习变量间的因果网络结构
+- 对干预效果做 what-if 概率问答
+- 基于学到的网络生成合成数据
+- 填补缺失值并做网络交叉验证比较
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ bnlearn 是用于因果发现的 Python 包：从数据中学习贝叶斯网络�
 
 ## 证据(README 行号)
 
-> L23: ``bnlearn`` is Python package for causal discovery by learning the graphical structure of Bayesian networks, parame
-> L31: |**Structure Learning**|Learn the model structure from data or with expert knowledge.|link|Podcast|
+> L29: ``bnlearn`` is a Python package for causal discovery with Bayesian networks. It learns which variables influence ea
+> L37: |Your data|[Structure learning][sl]|[Parameter learning][pl]|[Inference][inf]|[Do-calculus (what if)][do]|[Predict]
+> L102: |[Learn the structure][sl]|`structure_learning.fit` `structural_em` `tiers2blacklist`|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e8e695daf671` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `2278f2deac1e` · [字段定义](../../DATASET.md)*

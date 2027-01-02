@@ -1,6 +1,6 @@
 # adamdoesroblox/adam-does-roblox-vault
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/adamdoesroblox/adam-does-roblox-vault) · [官网](https://adamroblox.com/vault) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/adamdoesroblox/adam-does-roblox-vault) · [官网](https://adamroblox.com/vault) · 个人维护
 
 **教 AI 编码工具开发 Roblox 游戏的 Obsidian 知识库（1,480+ 笔记）**
 

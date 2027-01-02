@@ -1,6 +1,6 @@
 # HongTin2104/VietNam-Travel-Recommendation-System
 
-⭐ 10 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/HongTin2104/VietNam-Travel-Recommendation-System) · [官网](https://vietnam-travel-recsys.streamlit.app/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HongTin2104/VietNam-Travel-Recommendation-System) · [官网](https://vietnam-travel-recsys.streamlit.app/) · 个人维护 · 中文 README
 
 **用自然语言描述匹配越南旅游目的地的推荐应用**
 

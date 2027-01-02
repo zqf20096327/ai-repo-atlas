@@ -1,10 +1,10 @@
 # Gentleman-Programming/gentle-shell-gpui
 
-⭐ 898 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护
+⭐ 908 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护
 
-**AI 编码 agent 的原生桌面工作区：多机管理、平铺面板与生成式 UI**
+**AI 编码 agent 的原生桌面工作区：终端、文件、Git 与预览合一**
 
-基于 Rust + GPUI 的桌面应用，为 Gentle Shell 编码 agent 提供原生宿主环境。每个 agent 标签页以 `gentle-shell --mode rpc` 启动并通过 Pi RPC 协议通信，不重实现 agent 本身。功能包括：跨多台机器的 Command center 统一收发消息、Hyprland 风格平铺面板、文件/Git/终端集成、流式对话与工具卡片、生成式 UI（图表/表单/画布）、内置浏览器与移动/模拟器预览，以及通过 gentle-shell-server 实现的远程会话与手机 Web 应用。提供 macOS/Windows/Linux 下载与源码构建。
+用 Rust 与 GPUI 构建的桌面应用，为 AI 编码 agent 提供原生宿主界面：每个 agent 标签页通过 RPC 协议启动并连接 Gentle Shell，而非重新实现它。提供 Command center 统一查看与回复多机器上的 agent 会话、平铺窗格、PTY 终端、文件树与 Git 图形操作、生成式 UI 面板（图表/表单/画布）、权限与配置档管理，以及 in-app 浏览器与移动/模拟器预览。agent 运行在 gentle-shell-server，关闭应用后继续运行，可经 SSH/Tailscale 从手机访问。跨 macOS/Windows/Linux，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每个标签页经 RPC 协议连接 Gentle Shell，agent 功能在终端与桌面保持一致
-- Command center 汇总本机与远程机器的全部会话，统一作答
-- 生成式 UI：agent 可在对话中输出可编辑的图表、表单与面板
-- agent 运行于 gentle-shell-server，应用关闭后会话继续
+- Command center 汇总多机器 agent 会话并从单一输入框回复
+- 经 Pi RPC 协议承载 Gentle Shell，权限、记忆、review 等能力原样运行
+- 生成式 UI：agent 在对话中绘制图表/表单/看板并可回传编辑
+- agent 运行于独立 server，支持手机 Web 应用远程查看与批准
 
 ## 适用场景
 
-- 在多个项目与多台机器上并行管理编码 agent 会话
-- 在原生窗口中同时查看对话、终端、文件与 Git 变更
-- 通过手机在 tailnet 内远程查看并批准 agent 的提问
+- 在一个窗口集中管理多台机器上的编码 agent 会话
+- 边写代码边让 agent 修改文件、跑测试并审查改动
+- 离开电脑后用手机继续跟进和批准 agent 任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  The Gentle Shell desktop app: a native workspace for AI coding agents, with your terminals, files, Git and previews
 > L82: The app does not reimplement Gentle Shell. Each agent tab starts `gentle-shell --mode rpc` and talks to it over Pi'
-> L205: Agents run in `gentle-shell-server`, not in the window: close the app, sleep the laptop, and they keep working. Re
+> L177: - **Providers (🔑)**: sign in with a subscription or an API key from the app, as `/login` does.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bb121e7e97fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `becdadb1ca6c` · [字段定义](../../DATASET.md)*

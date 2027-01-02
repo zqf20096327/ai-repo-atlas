@@ -1,6 +1,6 @@
 # Lourdle/cosyvoice.cpp
 
-⭐ 71 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Lourdle/cosyvoice.cpp) · 个人维护
+⭐ 71 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Lourdle/cosyvoice.cpp) · 个人维护
 
 **CosyVoice3 TTS 的 C++/GGML 推理移植，支持多后端与流式输出**
 

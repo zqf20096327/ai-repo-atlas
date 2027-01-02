@@ -1,6 +1,6 @@
 # cardmagic/classifier
 
-⭐ 751 · Ruby · LGPL-2.1 · 推送 2026-12-31 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 个人维护
+⭐ 751 · Ruby · LGPL-2.1 · 推送 2027-01-01 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 个人维护
 
 **Ruby 本地文本分类库：训练并运行朴素贝叶斯/LSI/KNN 等模型**
 

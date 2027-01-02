@@ -1,6 +1,6 @@
 # AnimaLogica/ex_datalog
 
-⭐ 31 · Elixir · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AnimaLogica/ex_datalog) · 个人维护
+⭐ 33 · Elixir · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AnimaLogica/ex_datalog) · 个人维护
 
 **Elixir 逻辑推理库：规则推导、溯源与分层取反**
 

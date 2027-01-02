@@ -1,6 +1,6 @@
 # lufox-digital/retro-skill
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/lufox-digital/retro-skill) · 组织维护
+⭐ 38 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/lufox-digital/retro-skill) · 组织维护
 
 **为 AI 编码 agent 做会话复盘的 /retro 技能：沉淀经验到合适文件**
 

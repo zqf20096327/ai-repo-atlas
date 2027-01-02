@@ -1,6 +1,6 @@
 # sontoriyama/mcp-code-mode
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sontoriyama/mcp-code-mode) · [官网](https://www.npmjs.com/package/@sontoriyama/mcp-code-mode) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sontoriyama/mcp-code-mode) · [官网](https://www.npmjs.com/package/@sontoriyama/mcp-code-mode) · 个人维护
 
 **把 N 个 MCP/CLI 调用合并为一轮的零依赖代码桥，削减上下文 token**
 

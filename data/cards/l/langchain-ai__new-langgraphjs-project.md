@@ -1,6 +1,6 @@
 # langchain-ai/new-langgraphjs-project
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/langchain-ai/new-langgraphjs-project) · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/langchain-ai/new-langgraphjs-project) · 组织维护
 
 **LangGraph.js 聊天机器人项目模板，供快速起步开发**
 

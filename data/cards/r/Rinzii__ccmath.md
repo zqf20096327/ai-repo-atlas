@@ -1,6 +1,6 @@
 # Rinzii/ccmath
 
-⭐ 104 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Rinzii/ccmath) · [官网](https://ccmath.readthedocs.io/) · 个人维护
+⭐ 103 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Rinzii/ccmath) · [官网](https://ccmath.readthedocs.io/) · 个人维护
 
 **给 C++ 开发者的 constexpr 编译期数学库，可替代 <cmath>**
 

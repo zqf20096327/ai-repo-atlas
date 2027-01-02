@@ -1,6 +1,6 @@
 # Puzzaks/PAIOS
 
-⭐ 181 · Dart · Unlicense · 推送 2026-12-31 · [GitHub](https://github.com/Puzzaks/PAIOS) · [官网](https://puzzak.page) · 个人维护 · 中文 README
+⭐ 181 · Dart · Unlicense · 推送 2027-01-01 · [GitHub](https://github.com/Puzzaks/PAIOS) · [官网](https://puzzak.page) · 个人维护 · 中文 README
 
 **Android 离线 AI 助手：本地运行 Gemini Nano 与 GGUF 模型**
 

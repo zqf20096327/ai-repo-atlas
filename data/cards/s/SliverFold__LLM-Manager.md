@@ -1,6 +1,6 @@
 # SliverFold/LLM-Manager
 
-⭐ 21 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SliverFold/LLM-Manager) · [官网](https://sliverfold.github.io/LLM-Manager/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SliverFold/LLM-Manager) · [官网](https://sliverfold.github.io/LLM-Manager/) · 个人维护
 
 **本地 LLM 全栈管理面板：一键安装/启停模型服务、监控 GPU、浏览器聊天**
 

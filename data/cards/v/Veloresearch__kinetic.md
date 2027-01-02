@@ -1,6 +1,6 @@
 # Veloresearch/kinetic
 
-⭐ 326 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Veloresearch/kinetic) · [官网](https://veloresearch.com/research/kinetic) · 组织维护
+⭐ 327 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Veloresearch/kinetic) · [官网](https://veloresearch.com/research/kinetic) · 组织维护
 
 **在本机运行 AI 的开源推理引擎：读 GGUF，精确输出**
 

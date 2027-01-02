@@ -1,6 +1,6 @@
 # shunte88/eomoe
 
-⭐ 24 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shunte88/eomoe) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shunte88/eomoe) · 个人维护
 
 **单二进制本地推理服务器：8 GB NVIDIA GPU 上跑大 MoE 模型**
 

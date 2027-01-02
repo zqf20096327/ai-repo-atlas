@@ -1,6 +1,6 @@
 # DedInc/gamma-ai-watermark-remover
 
-⭐ 174 · HTML · MIT · 推送 2026-06-24 · [GitHub](https://github.com/DedInc/gamma-ai-watermark-remover) · 个人维护
+⭐ 175 · HTML · MIT · 推送 2026-06-24 · [GitHub](https://github.com/DedInc/gamma-ai-watermark-remover) · 个人维护
 
 **本地网页工具：去除 gamma.app 导出文件中的水印**
 

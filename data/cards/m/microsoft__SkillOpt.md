@@ -1,6 +1,6 @@
 # microsoft/SkillOpt
 
-⭐ 20,424 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/SkillOpt) · [官网](https://aka.ms/skillopt) · 组织维护 · 中文 README
+⭐ 20,445 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/SkillOpt) · [官网](https://aka.ms/skillopt) · 组织维护 · 中文 README
 
 **为冻结 LLM agent 训练可复用自然语言技能的文本空间优化器**
 

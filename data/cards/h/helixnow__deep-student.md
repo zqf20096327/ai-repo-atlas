@@ -1,6 +1,6 @@
 # helixnow/deep-student
 
-⭐ 545 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/helixnow/deep-student) · [官网](https://www.deepstudent.cn) · 组织维护 · 中文 README
+⭐ 545 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/helixnow/deep-student) · [官网](https://www.deepstudent.cn) · 组织维护 · 中文 README
 
 **本地优先的 AI 学习工作台，面向学生的 13 个内置学习应用**
 

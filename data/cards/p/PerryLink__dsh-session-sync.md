@@ -1,6 +1,6 @@
 # PerryLink/dsh-session-sync
 
-⭐ 57 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
+⭐ 58 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
 
 **DeepSeek Harness 跨设备会话同步插件：git 镜像、冲突双留**
 

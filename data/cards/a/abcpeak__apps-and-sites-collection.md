@@ -1,6 +1,6 @@
 # abcpeak/apps-and-sites-collection
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/abcpeak/apps-and-sites-collection) · [官网](https://github.com/abcpeak/apps-and-sites-collection) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/abcpeak/apps-and-sites-collection) · [官网](https://github.com/abcpeak/apps-and-sites-collection) · 个人维护 · 中文 README
 
 **跨平台应用与网站推荐合集：按类别收录软件、网站与资源**
 

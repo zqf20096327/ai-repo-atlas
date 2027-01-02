@@ -1,6 +1,6 @@
 # KyleNesium/AIBattery
 
-⭐ 26 · Swift · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/KyleNesium/AIBattery) · [官网](https://aibattery.dev) · 个人维护
+⭐ 26 · Swift · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/KyleNesium/AIBattery) · [官网](https://aibattery.dev) · 个人维护
 
 **macOS 菜单栏显示 Claude Code 与 Codex 用量、限额与上下文健康**
 

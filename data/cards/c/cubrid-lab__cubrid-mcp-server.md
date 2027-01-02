@@ -1,6 +1,6 @@
 # cubrid-lab/cubrid-mcp-server
 
-⭐ 36 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cubrid-lab/cubrid-mcp-server) · [官网](https://cubrid-lab.github.io/cubrid-mcp-server/) · 组织维护
+⭐ 36 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cubrid-lab/cubrid-mcp-server) · [官网](https://cubrid-lab.github.io/cubrid-mcp-server/) · 组织维护
 
 **让 LLM 通过 MCP 只读检查 CUBRID 数据库的 server**
 

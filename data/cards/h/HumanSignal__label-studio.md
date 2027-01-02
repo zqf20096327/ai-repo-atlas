@@ -1,6 +1,6 @@
 # HumanSignal/label-studio
 
-⭐ 28,957 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/HumanSignal/label-studio) · [官网](https://labelstud.io) · 组织维护
+⭐ 28,956 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/HumanSignal/label-studio) · [官网](https://labelstud.io) · 组织维护
 
 **开源多类型数据标注工具：为 ML 训练标注音视频文本图像**
 

@@ -1,6 +1,6 @@
 # DivitMittal/CARLA-Autonomous-Driving
 
-⭐ 34 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DivitMittal/CARLA-Autonomous-Driving) · 个人维护
+⭐ 34 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/DivitMittal/CARLA-Autonomous-Driving) · 个人维护
 
 **CARLA 仿真中的自动驾驶系统：深度语义分割感知**
 

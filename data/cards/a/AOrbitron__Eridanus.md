@@ -1,6 +1,6 @@
 # AOrbitron/Eridanus
 
-⭐ 226 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/AOrbitron/Eridanus) · [官网](https://eridanus-doc.vercel.app) · 个人维护 · 中文 README
+⭐ 227 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/AOrbitron/Eridanus) · [官网](https://eridanus-doc.vercel.app) · 个人维护 · 中文 README
 
 **面向QQ等平台的OneBot协议多功能bot框架**
 

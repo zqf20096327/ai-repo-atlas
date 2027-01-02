@@ -1,6 +1,6 @@
 # HannJia/Mobish
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HannJia/Mobish) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HannJia/Mobish) · 个人维护 · 中文 README
 
 **给小说作者的本地 AI 长篇写作软件，AI 批注按章节记忆**
 

@@ -1,6 +1,6 @@
 # fuzionix/muse-os
 
-⭐ 461 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fuzionix/muse-os) · 个人维护
+⭐ 491 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/fuzionix/muse-os) · 个人维护
 
 **给 Muse AI 用户提供网页版虚拟桌面：文件、终端与系统状态管理**
 

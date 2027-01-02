@@ -1,10 +1,10 @@
 # tribgames/mixdog
 
-⭐ 503 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tribgames/mixdog) · [官网](https://mixdog.ai/) · 组织维护
+⭐ 512 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/tribgames/mixdog) · [官网](https://mixdog.ai/) · 个人维护
 
-**多模型编码 agent 编排桌面应用：主力模型规划、廉价模型执行**
+**编排多模型编程 agent 的桌面应用：主模型规划、廉价模型执行**
 
-基于 Electron 的开源桌面应用，编排多模型编码 agent：用户提交一个提示后，由主力模型负责规划，较便宜的模型并行执行搜索、编辑与验证，并内置编辑器、终端、Git、浏览器与桌面控制。内置 Rust harness，无需外部 CLI 与配置文件；支持按角色配置模型与回退、常驻机器人与 cron/webhook 例程、SSH 直连与扫码手机接管会话。提供 Windows/macOS/Linux 安装包与 npm CLI；本地模型运行仅限 Windows x64 + NVIDIA GPU。基准数据在 benchmarks/ 目录公开。
+Mixdog 是一个桌面编程 agent 编排应用，由主模型负责规划与验证，多个子 agent 并行处理检索、编辑、评审与测试，支持 Git worktree 隔离。内置原生 Rust harness，可为不同角色分配不同模型与推理档位，provider 故障或额度耗尽时自动回退。另提供 token 用量与成本统计、SSH 远程连接与手机扫码接力、常驻 bot 与定时任务、编辑器/终端/Git 集成及 MCP 扩展。桌面端提供 Windows/macOS/Linux 安装包，CLI 需 Node.js 22.19+。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多模型编排：主力规划 + 并行子 agent 搜索/编辑/验证
-- 内置 Rust harness，按角色设置模型与回退
-- 常驻机器人、Goals、cron 调度与 webhook
-- Terminal-Bench 2.1 基准记录与脚本公开
+- 多 agent 并行：主模型规划验证，子 agent 检索/编辑/评审/测试
+- 角色级模型与推理档位配置，provider 停摆时自动回退
+- Terminal-Bench 2.1 基准数据与 token/成本实时统计面板
+- SSH 远程、手机扫码接力会话、常驻 bot 与 cron 定时任务
 
 ## 适用场景
 
-- 用一个提示让多模型团队并行完成代码修改
-- 配置常驻机器人定时/事件驱动处理仓库任务
-- 通过 SSH 远程管理服务器上的编码会话
-- 手机扫码接管桌面上的 agent 会话
+- 让多个子 agent 并行处理一个开发任务并实时跟踪进度
+- 按角色搭配订阅账号与 API key 模型，降低 token 成本
+- 通过 SSH 或手机接力远程管理长时间运行的 agent 会话
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  The all-in-one desktop app to orchestrate multi-model coding agents.
-> L34: Give one prompt. A strong lead plans while faster workers search, edit, and verify in parallel — alongside a built-
-> L42: No external CLIs or config files. Sign in with Claude, ChatGPT, Grok, or Muse Code (or connect Gemini, API keys, or
+> L37: Run multiple workers in parallel from one prompt and track every step live. A strong lead plans and verifies while 
+> L157: - **Subscriptions (OAuth):** OpenAI (ChatGPT / Codex), Anthropic (Claude), Grok, Muse Code, Command Code, OpenCode
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `081c953be222` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8edbaeb17507` · [字段定义](../../DATASET.md)*

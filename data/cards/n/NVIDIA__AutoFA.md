@@ -1,6 +1,6 @@
 # NVIDIA/AutoFA
 
-⭐ 1,063 · HTML · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/NVIDIA/AutoFA) · [官网](https://nvidia.github.io/AutoFA/) · 组织维护
+⭐ 1,068 · HTML · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/NVIDIA/AutoFA) · [官网](https://nvidia.github.io/AutoFA/) · 组织维护
 
 **面向评测者的 agent 失败原因分析工具包**
 

@@ -1,6 +1,6 @@
 # 0xMassi/webclaw
 
-⭐ 2,544 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护
+⭐ 2,551 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/0xMassi/webclaw) · [官网](https://webclaw.io) · 个人维护
 
 **给 AI agent 与 RAG 管道的本地网页内容提取 CLI/API**
 

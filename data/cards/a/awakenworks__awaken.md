@@ -1,6 +1,6 @@
 # awakenworks/awaken
 
-⭐ 105 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/awakenworks/awaken) · [官网](https://awakenworks.com) · 组织维护 · 中文 README
+⭐ 106 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/awakenworks/awaken) · [官网](https://awakenworks.com) · 组织维护 · 中文 README
 
 **自托管持久化 AI agent 运行时，多协议接入共享会话**
 

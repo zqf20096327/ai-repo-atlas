@@ -1,10 +1,10 @@
 # mehmetkahya0/AI-Catalog
 
-⭐ 517 · HTML · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
+⭐ 517 · HTML · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
 
-**面向 AI 工具使用者的跨领域工具发现清单（500+ 条目）**
+**面向大众的 500+ AI 工具清单，按 40+ 类别编目**
 
-以 Markdown 清单形式组织的 AI 工具目录，收录 500+ 条目并按 40+ 类别划分，涵盖文本生成图像、多模态助手、LLM、开发者工具、教育与商业工具等；每条条目标注 Free/Paid/Freemium/New/Popular 标签，另提供可搜索、可过滤的 GitHub Pages 在线版本。条目由维护者浏览网络收集，通过 GitHub Discussions/Issues 接受反馈与 PR 贡献。
+以 awesome-list 形式维护的 AI 工具聚合清单，覆盖文本生成图像、聊天助手、LLM、开发者工具、教育、商业、娱乐等 40+ 类别，共收录 500+ 条目，每条标注 Free/Paid/Freemium 等图例。作者自行浏览网络收集条目并标注更新日期，另提供可搜索、可过滤的在线站点浏览。仓库本身不含可运行的软件，仅提供条目列表、贡献指南与联系渠道。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 500+ 条目按 40+ 类别组织，覆盖创意、助手、LLM、开发者工具等领域
-- 每条工具带 Free/Paid/Freemium/New/Popular 五类标签
-- 提供 GitHub Pages 在线浏览版本，支持搜索与过滤
-- 开放 PR 贡献与 GitHub Discussions 反馈渠道
+- 收录 500+ AI 工具，覆盖 40+ 类别
+- 每条标注 Free/Paid/Freemium 等价格图例
+- 提供 GitHub Pages 在线站点，支持搜索与过滤
+- 面向社区开放 PR 贡献
 
 ## 适用场景
 
-- 按类别浏览查找某类 AI 工具的候选选项
-- 筛选免费或开源的替代方案
-- 了解某领域内 AI 工具的收录情况
+- 按类别浏览和发现各领域的 AI 工具
+- 为写文章或调研寻找特定类型的 AI 工具
+- 了解 LLM 与图像生成模型的生态现状
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: > **A comprehensive, curated collection of 500+ AI tools, platforms, and resources across 40+ categories**
 > L59: Welcome to the most comprehensive AI tools catalog! This repository contains **500+ carefully curated AI tools** ac
+> L102: - **Stable Diffusion 3.5** 🆕🆓 - Latest open-source foundation model
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2a7118338c8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f609a5f827ae` · [字段定义](../../DATASET.md)*

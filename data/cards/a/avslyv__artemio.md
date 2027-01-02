@@ -1,6 +1,6 @@
 # avslyv/artemio
 
-⭐ 9 · JavaScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/avslyv/artemio) · [官网](https://avslyv.github.io/getartemio/) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/avslyv/artemio) · [官网](https://avslyv.github.io/getartemio/) · 个人维护 · 中文 README
 
 **会议与面试场景的实时 AI 助手桌面应用，自述为 Cluely 的开源替代品**
 

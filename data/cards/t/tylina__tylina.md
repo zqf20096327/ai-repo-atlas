@@ -1,6 +1,6 @@
 # tylina/tylina
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tylina/tylina) · [官网](https://tylina.github.io/) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tylina/tylina) · [官网](https://tylina.github.io/) · 个人维护 · 中文 README
 
 **网页与桌面端 Typst 可视化文档编辑器，内置 AI 助手**
 

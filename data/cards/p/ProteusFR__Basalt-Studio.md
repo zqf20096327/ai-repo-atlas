@@ -1,6 +1,6 @@
 # ProteusFR/Basalt-Studio
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ProteusFR/Basalt-Studio) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ProteusFR/Basalt-Studio) · 个人维护
 
 **Windows 桌面 GUI：让 RTX 50 系用户免命令行本地运行 LLM**
 

@@ -1,6 +1,6 @@
 # wiltodelta/ComfyUI-remove-ai-watermarks
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks) · [官网](https://registry.comfy.org/nodes/remove-ai-watermarks) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks) · [官网](https://registry.comfy.org/nodes/remove-ai-watermarks) · 个人维护
 
 **ComfyUI 节点集：检测 AI 生成内容、去水印、剥离元数据与修复区域**
 

@@ -1,6 +1,6 @@
 # xingbofeng/HearthPilot-Client
 
-⭐ 98 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/xingbofeng/HearthPilot-Client) · 个人维护 · 中文 README
+⭐ 105 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/xingbofeng/HearthPilot-Client) · 个人维护 · 中文 README
 
 **面向 AI 研究者的炉石模型训练、配对评测与复盘工作台**
 

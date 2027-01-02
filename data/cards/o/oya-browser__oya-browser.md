@@ -1,6 +1,6 @@
 # oya-browser/oya-browser
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/oya-browser/oya-browser) · 组织维护
+⭐ 7 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/oya-browser/oya-browser) · [官网](https://oyabrowser.com) · 组织维护
 
 **面向医疗等合规场景的 AI agent 浏览器，任务可录制并无需模型回放**
 

@@ -1,6 +1,6 @@
 # omesser/fidget
 
-⭐ 13 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/omesser/fidget) · [官网](https://omesser.github.io/fidget/) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/omesser/fidget) · [官网](https://omesser.github.io/fidget/) · 个人维护
 
 **桌面宠物应用，可接入已有 AI Agent 进行对话与执行任务**
 

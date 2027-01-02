@@ -1,6 +1,6 @@
 # shuxiachai/academic-commercialization-agent
 
-⭐ 835 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shuxiachai/academic-commercialization-agent) · [官网](https://academic-agent.cc) · 个人维护 · 中文 README
+⭐ 859 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shuxiachai/academic-commercialization-agent) · [官网](https://academic-agent.cc) · 个人维护 · 中文 README
 
 **把研究论文转为带引用的商业化/技术转移评估报告**
 

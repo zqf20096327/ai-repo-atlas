@@ -1,6 +1,6 @@
 # pccr10001/comfyui-gfx1151-fa
 
-⭐ 21 · Dockerfile · 推送 2026-01-12 · [GitHub](https://github.com/pccr10001/comfyui-gfx1151-fa) · 个人维护
+⭐ 22 · Dockerfile · 推送 2026-01-12 · [GitHub](https://github.com/pccr10001/comfyui-gfx1151-fa) · 个人维护
 
 **面向 AMD Ryzen AI MAX+ 395 的 ComfyUI Flash Attention 方案**
 

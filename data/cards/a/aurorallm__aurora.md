@@ -1,6 +1,6 @@
 # aurorallm/aurora
 
-⭐ 45 · Go · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/aurorallm/aurora) · [官网](http://aurorallm.online) · 组织维护
+⭐ 44 · Go · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/aurorallm/aurora) · [官网](http://aurorallm.online) · 组织维护
 
 **自托管企业 AI 网关：单一 API 路由多家 LLM 提供商流量**
 

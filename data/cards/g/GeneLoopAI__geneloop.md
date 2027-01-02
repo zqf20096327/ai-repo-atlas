@@ -1,6 +1,6 @@
 # GeneLoopAI/geneloop
 
-⭐ 6 · 推送 2026-12-30 · [GitHub](https://github.com/GeneLoopAI/geneloop) · [官网](https://geneloop.ai) · 组织维护 · 中文 README
+⭐ 7 · 推送 2026-12-30 · [GitHub](https://github.com/GeneLoopAI/geneloop) · [官网](https://geneloop.ai) · 组织维护 · 中文 README
 
 **从已完成任务中沉淀可复用流程的自我改进 agent 平台**
 

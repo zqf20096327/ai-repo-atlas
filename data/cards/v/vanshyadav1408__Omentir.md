@@ -1,6 +1,6 @@
 # vanshyadav1408/Omentir
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
 
 **自托管 LinkedIn 自动化与 AI SDR 工作区**
 

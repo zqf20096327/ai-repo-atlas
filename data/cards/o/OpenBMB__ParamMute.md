@@ -1,6 +1,6 @@
 # OpenBMB/ParamMute
 
-⭐ 65 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OpenBMB/ParamMute) · [官网](https://passionate11.github.io/ParamMute-project-page/) · 组织维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OpenBMB/ParamMute) · [官网](https://passionate11.github.io/ParamMute-project-page/) · 组织维护 · 中文 README
 
 **研究者的 RAG 知识冲突方法与评测基准工具包**
 

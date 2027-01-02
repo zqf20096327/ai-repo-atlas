@@ -1,6 +1,6 @@
 # Cvar1984/sussyfinder
 
-⭐ 78 · PHP · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Cvar1984/sussyfinder) · 个人维护
+⭐ 78 · PHP · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Cvar1984/sussyfinder) · 个人维护
 
 **单文件 PHP 网页版 webshell 扫描器：检测服务器上的恶意 PHP 后门**
 

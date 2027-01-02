@@ -1,6 +1,6 @@
 # lifeidle/qwen4-35b-a3b-benchmarks
 
-⭐ 41 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/lifeidle/qwen4-35b-a3b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
+⭐ 43 · HTML · 推送 2027-01-01 · [GitHub](https://github.com/lifeidle/qwen4-35b-a3b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
 **Qwen4-35B-A3B 量化×硬件×引擎本地推理基准数据集**
 

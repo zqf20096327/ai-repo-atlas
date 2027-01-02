@@ -1,6 +1,6 @@
 # dcefferty/OpenGEO
 
-⭐ 243 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/dcefferty/OpenGEO) · [官网](https://dcefferty.github.io/OpenGEO/) · 个人维护
+⭐ 283 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/dcefferty/OpenGEO) · [官网](https://dcefferty.github.io/OpenGEO/) · 个人维护
 
 **可复现因果基准：测试页面改动是否提高 AI 答案引用率**
 

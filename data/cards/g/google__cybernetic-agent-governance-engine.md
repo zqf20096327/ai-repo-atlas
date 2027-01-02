@@ -1,6 +1,6 @@
 # google/cybernetic-agent-governance-engine
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
+⭐ 80 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
 
 **AI Agent 动作治理运行时：策略管道裁决每次工具调用**
 

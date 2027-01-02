@@ -1,6 +1,6 @@
 # e2bgateway/e2bgateway
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/e2bgateway/e2bgateway) · [官网](https://deepwiki.com/e2bgateway/e2bgateway) · 组织维护 · 中文 README
+⭐ 13 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/e2bgateway/e2bgateway) · [官网](https://deepwiki.com/e2bgateway/e2bgateway) · 组织维护 · 中文 README
 
 **面向 AI agent 的 E2B 兼容沙箱网关：一套 API 接多个后端**
 

@@ -1,6 +1,6 @@
 # ArcadeAI/arcade-mcp
 
-⭐ 1,129 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ArcadeAI/arcade-mcp) · [官网](https://docs.arcade.dev) · 组织维护
+⭐ 1,131 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ArcadeAI/arcade-mcp) · [官网](https://docs.arcade.dev) · 组织维护
 
 **面向开发者的 Python 框架：构建 MCP 服务器与 agent 工具**
 

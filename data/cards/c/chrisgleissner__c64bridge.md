@@ -1,6 +1,6 @@
 # chrisgleissner/c64bridge
 
-⭐ 55 · JavaScript · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/chrisgleissner/c64bridge) · 个人维护
+⭐ 55 · JavaScript · GPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/chrisgleissner/c64bridge) · 个人维护
 
 **MCP 服务器：让编码 agent 连接并控制 C64 模拟器/硬件**
 

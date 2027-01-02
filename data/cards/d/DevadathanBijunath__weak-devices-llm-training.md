@@ -1,6 +1,6 @@
 # DevadathanBijunath/weak-devices-llm-training
 
-⭐ 3 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/DevadathanBijunath/weak-devices-llm-training) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/DevadathanBijunath/weak-devices-llm-training) · 个人维护
 
 **衡量无 GPU 弱设备在去中心化 LLM 训练中作用的测量研究**
 

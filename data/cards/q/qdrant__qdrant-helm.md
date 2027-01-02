@@ -1,6 +1,6 @@
 # qdrant/qdrant-helm
 
-⭐ 200 · Go · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/qdrant/qdrant-helm) · 组织维护
+⭐ 200 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/qdrant/qdrant-helm) · 组织维护
 
 **Qdrant 向量数据库的 Helm Chart 仓库**
 

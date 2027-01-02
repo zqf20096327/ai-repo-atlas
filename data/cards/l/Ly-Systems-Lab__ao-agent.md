@@ -1,6 +1,6 @@
 # Ly-Systems-Lab/ao-agent
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Ly-Systems-Lab/ao-agent) · 个人维护 · 中文 README
+⭐ 7 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Ly-Systems-Lab/ao-agent) · 个人维护 · 中文 README
 
 **本地优先的个人 AI 伙伴：聊天、记忆与设备控制**
 

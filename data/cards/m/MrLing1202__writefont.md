@@ -1,6 +1,6 @@
 # MrLing1202/writefont
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/MrLing1202/writefont) · [官网](https://github.com/MrLing1202/writefont) · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/MrLing1202/writefont) · [官网](https://github.com/MrLing1202/writefont) · 个人维护 · 中文 README
 
 **拍照生成个人手写字体文件的字体生成工具**
 

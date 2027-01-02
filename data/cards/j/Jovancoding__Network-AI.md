@@ -1,6 +1,6 @@
 # Jovancoding/Network-AI
 
-⭐ 96 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
+⭐ 96 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Jovancoding/Network-AI) · [官网](https://network-ai.org/) · 个人维护
 
 **给多智能体系统加共享状态、护栏与预算的编排库**
 

@@ -1,6 +1,6 @@
 # NeuralNomadsAI/CodeNomad
 
-⭐ 2,750 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NeuralNomadsAI/CodeNomad) · [官网](https://codenomad.neuralnomadsai.org/) · 组织维护
+⭐ 2,752 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NeuralNomadsAI/CodeNomad) · [官网](https://codenomad.neuralnomadsai.org/) · 组织维护
 
 **为开发者提供的 OpenCode 原生 Rust 客户端与工作区**
 

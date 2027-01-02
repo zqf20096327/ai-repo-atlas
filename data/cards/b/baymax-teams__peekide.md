@@ -1,6 +1,6 @@
 # baymax-teams/peekide
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/baymax-teams/peekide) · 组织维护 · 中文 README
+⭐ 24 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/baymax-teams/peekide) · 组织维护 · 中文 README
 
 **为审查 AI 写的代码提供的轻量 IDE，看改动、跑服务、断点调试**
 

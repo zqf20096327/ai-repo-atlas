@@ -1,6 +1,6 @@
 # oy-ai/konyok
 
-⭐ 817 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/oy-ai/konyok) · [官网](https://oy-ai.dev/) · 个人维护
+⭐ 819 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/oy-ai/konyok) · [官网](https://oy-ai.dev/) · 个人维护
 
 **面向 Apple Silicon Mac 的本地 LLM 推理引擎**
 

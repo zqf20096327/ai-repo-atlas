@@ -1,6 +1,6 @@
 # udayj/visiongrep
 
-⭐ 27 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/udayj/visiongrep) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/udayj/visiongrep) · 个人维护
 
 **面向编码 agent 的本地语义图片搜索 CLI，基于 CLIP**
 

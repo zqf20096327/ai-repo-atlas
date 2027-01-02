@@ -1,10 +1,10 @@
 # emarco177/langgraph-course
 
-⭐ 772 · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/emarco177/langgraph-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
+⭐ 771 · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/emarco177/langgraph-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
-**面向开发者的 LangGraph 实战课程，动手构建生产级 LLM Agent**
+**开发者的 LangGraph 实战课程仓库，逐课构建 LLM Agent**
 
-Udemy 课程配套的实战代码仓库：每个分支是一个项目、每个 commit 是一节课，覆盖 Agentic RAG（自纠错与自适应路由）、ReAct Agent、Reflection/Reflexion Agent 及多步骤图。学习者通过 git clone 后切换分支、逐 commit 跟随课程；需配置 OPENAI_API_KEY、TAVILY_API_KEY 等环境变量，并可选启用 LangSmith 追踪。配套 Discord 社区与课程更新。
+Udemy 付费课程的配套实战仓库，按分支组织为五个项目：Agentic RAG（带文档评分、网页搜索与自适应路由）、ReAct Agent、Reflection、Reflexion 与多步图工作流。每个分支对应一个项目、每个提交对应一节课，支持通过 git checkout 回看课程演进。课程内容覆盖数据摄取、图状态、节点编排、自纠错与动态工具选择，依赖 OpenAI API Key 运行，附 Discord 社区与课程校友模板仓库。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Udemy 课程配套的实战代码仓库：每个分支是一个项目、每个 c
 
 ## 能力要点
 
-- 六个项目分支：Agentic RAG、ReAct、Reflection/Reflexion 等
-- 11 节 Agentic RAG 课程含文档评分、Tavily 网络搜索、自适应路由
-- 以 commit 粒度组织课程，可 cherry-pick 或回退实验
+- 五个按分支组织的 Agent 项目（Agentic RAG / ReAct / Reflection / Reflexion / 多步图）
+- 按提交划分课程结构，可用 git 逐课回放
+- 课程覆盖文档评分、自适应路由与自纠错 RAG 机制
+- 集成 Tavily 网页搜索与 LangSmith 追踪（可选）
 
 ## 适用场景
 
-- 我想系统学习用 LangGraph 搭建 Agent 工作流
-- 我想动手实现带自纠错和路由的 Agentic RAG 管线
-- 我想通过逐 commit 跟练掌握 ReAct 与反思式 Agent
+- 跟着课程逐分支学习用 LangGraph 构建 LLM Agent
+- 克隆仓库作为 Agentic RAG 与 ReAct 模式的代码参考
+- 为掌握 Agent/RAG 开发技能做职业准备
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: > **Build production-grade AI agents—fast.** This repository is the hands-on companion to my Udemy bestseller. Ever
-> L19: ## 🗂️ Repository Map
 > L31: ## 📚 Lesson-By-Lesson: *Agentic RAG* Branch
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `05ea07efb2f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2119fcac5ed1` · [字段定义](../../DATASET.md)*

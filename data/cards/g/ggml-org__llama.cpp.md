@@ -1,6 +1,6 @@
 # ggml-org/llama.cpp
 
-⭐ 141,437 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ggml-org/llama.cpp) · [官网](https://llama.app) · 组织维护
+⭐ 141,566 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ggml-org/llama.cpp) · [官网](https://llama.app) · 组织维护
 
 **C/C++ 实现的本地 LLM 推理运行时与工具集**
 

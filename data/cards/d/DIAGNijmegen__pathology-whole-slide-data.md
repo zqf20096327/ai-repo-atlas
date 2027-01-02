@@ -1,6 +1,6 @@
 # DIAGNijmegen/pathology-whole-slide-data
 
-⭐ 121 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/DIAGNijmegen/pathology-whole-slide-data) · [官网](https://diagnijmegen.github.io/pathology-whole-slide-data/) · 组织维护
+⭐ 122 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/DIAGNijmegen/pathology-whole-slide-data) · [官网](https://diagnijmegen.github.io/pathology-whole-slide-data/) · 组织维护
 
 **病理全切片数据处理库：高效采样 patch 训练深度学习模型**
 

@@ -1,6 +1,6 @@
 # elsyegvirre/TokenPulse
 
-⭐ 277 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/TokenPulse) · 个人维护
+⭐ 276 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/TokenPulse) · 个人维护
 
 **给 AI API 用户提供的系统托盘实时开销追踪与预算熔断工具**
 

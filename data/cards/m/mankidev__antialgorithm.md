@@ -1,6 +1,6 @@
 # mankidev/antialgorithm
 
-⭐ 2,757 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mankidev/antialgorithm) · 个人维护
+⭐ 2,818 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mankidev/antialgorithm) · 个人维护
 
 **让 agent 创作时避开平庸首选的技能：命名/创意/海报/UI**
 

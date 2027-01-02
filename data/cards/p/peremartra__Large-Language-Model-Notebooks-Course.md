@@ -1,6 +1,6 @@
 # peremartra/Large-Language-Model-Notebooks-Course
 
-⭐ 1,827 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/peremartra/Large-Language-Model-Notebooks-Course) · [官网](https://medium.com/@peremartra/list/large-language-models-practical-course-66b4ce5943ce) · 个人维护
+⭐ 1,826 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/peremartra/Large-Language-Model-Notebooks-Course) · [官网](https://medium.com/@peremartra/list/large-language-models-practical-course-66b4ce5943ce) · 个人维护
 
 **面向工程师与研究者的大模型实践课程配套 Notebook 仓库**
 

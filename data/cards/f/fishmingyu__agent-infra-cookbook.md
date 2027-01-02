@@ -1,6 +1,6 @@
 # fishmingyu/agent-infra-cookbook
 
-⭐ 58 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/fishmingyu/agent-infra-cookbook) · [官网](https://fishmingyu.github.io/agent-infra-cookbook/) · 个人维护
+⭐ 60 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fishmingyu/agent-infra-cookbook) · [官网](https://fishmingyu.github.io/agent-infra-cookbook/) · 个人维护
 
 **逐层构建 agent 运行时的交互式教学库与课程**
 

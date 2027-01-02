@@ -1,6 +1,6 @@
 # vllm-project/vllm-gr
 
-⭐ 284 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/vllm-project/vllm-gr) · 组织维护 · 中文 README
+⭐ 284 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/vllm-project/vllm-gr) · 组织维护 · 中文 README
 
 **为生成式推荐模型提供 vLLM 高效推理的扩展框架**
 

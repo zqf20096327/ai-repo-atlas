@@ -1,6 +1,6 @@
 # ijaidev/gojent
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ijaidev/gojent) · [官网](gojent.com) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ijaidev/gojent) · [官网](gojent.com) · 个人维护
 
 **Go 开发者的轻量 AI agent 运行时：流式循环、类型化工具、多模型适配**
 

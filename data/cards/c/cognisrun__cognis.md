@@ -1,6 +1,6 @@
 # cognisrun/cognis
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/cognisrun/cognis) · [官网](https://docs.cognis.run/) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/cognisrun/cognis) · [官网](https://docs.cognis.run/) · 组织维护
 
 **自托管的多智能体工作平台：让 Agent 执行、协作、产出可审阅成果**
 

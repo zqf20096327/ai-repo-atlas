@@ -1,6 +1,6 @@
 # aphp/edsnlp
 
-⭐ 169 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/aphp/edsnlp) · [官网](https://aphp.github.io/edsnlp/) · 组织维护
+⭐ 169 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/aphp/edsnlp) · [官网](https://aphp.github.io/edsnlp/) · 组织维护
 
 **面向法语临床笔记的信息抽取 NLP 框架**
 

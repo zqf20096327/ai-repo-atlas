@@ -1,6 +1,6 @@
 # ReksarGames/RN_AI
 
-⭐ 52 · Python · 推送 2026-02-24 · [GitHub](https://github.com/ReksarGames/RN_AI) · 组织维护
+⭐ 53 · Python · 推送 2026-02-24 · [GitHub](https://github.com/ReksarGames/RN_AI) · 组织维护
 
 **基于 YOLO 的 FPS/TPS 游戏自瞄助手（Python/GUI）**
 

@@ -1,6 +1,6 @@
 # zach0028/oxil
 
-⭐ 394 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/zach0028/oxil) · [官网](https://oxil.dev) · 个人维护
+⭐ 403 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/zach0028/oxil) · [官网](https://oxil.dev) · 个人维护
 
 **Apple Silicon 本地 LLM 推理引擎：Mac 离线跑编码 Agent**
 

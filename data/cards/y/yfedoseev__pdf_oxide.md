@@ -1,10 +1,10 @@
 # yfedoseev/pdf_oxide
 
-⭐ 1,262 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/yfedoseev/pdf_oxide) · [官网](https://oxide.fyi) · 个人维护
+⭐ 1,263 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/yfedoseev/pdf_oxide) · [官网](https://oxide.fyi) · 个人维护
 
-**Rust 核心 PDF 工具库，为 20 种语言提供文本/图像提取与 PDF 编辑**
+**给开发者的多语言 PDF 处理库：文本/图片提取、Markdown 转换与 PDF 编辑**
 
-以 Rust 为核心的 PDF 处理库，通过绑定支持 19 种语言（Python、Go、JS/TS、C#/.NET、Java 等），并提供 CLI 与 MCP server。功能覆盖文本提取、图像提取、markdown/HTML 转换、PDF 创建与编辑（注释、表单、书签）。README 给出在 3,830 个合规测试 PDF 上的性能与通过率数据，并说明该语料以小体积 PDF/A 固件为主、不代表真实文档场景，另附真实文档面板结果与五项注意事项。各语言经包管理器分发预编译包。
+以 Rust 为核心、提供 19 种语言绑定的 PDF 工具库，功能覆盖文本与布局提取、图片提取、Markdown/HTML 转换、PDF 创建与编辑（标注、表单、书签、链接），另附 CLI 工具与面向 AI 助手的 MCP 服务器。基准基于 3,830 个一致性测试 PDF 报告数据，README 同时给出了基准语料构成、长文档场景、真实文档面板的局限说明。分发覆盖 PyPI、Crates.io、npm、Homebrew、Cargo 及各语言包管理器，MIT/Apache-2.0 双许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Rust 核心 + 19 种语言绑定，另有 CLI 与 MCP server
-- 文本/图像提取、markdown 与 HTML 转换、PDF 创建与编辑
-- 在 3,830 个合规测试 PDF 上报告 100% 通过率
-- MIT / Apache-2.0 双 SPDX 许可
+- Rust 核心 + 19 种语言绑定（Python/Go/JS/C#/Java 等）及 CLI、MCP 服务器
+- 文本/图片提取、Markdown 与 HTML 转换、PDF 创建与编辑集成于一个库
+- 在 3,830 个一致性测试 PDF 上报告 100% 通过率，并附基准方法与局限说明
+- 支持区域级（within 坐标）提取与按文档类型预设的提取 profile
 
 ## 适用场景
 
-- 在 Python/Rust 项目中提取 PDF 文本、图像与表单字段
-- 将 PDF 批量转换为 markdown 或 HTML
-- 通过 CLI 合并、编辑 PDF 文档
-- 为支持 MCP 的 AI 助手提供 PDF 读取工具
+- 为 LLM 流水线批量把 PDF 转成 Markdown/文本
+- 从 PDF 中提取图片、表单字段、书签等结构化内容
+- 通过 MCP 服务器让 AI 助手读取和处理 PDF 文档
+- 在多种语言的项目中统一使用同一 PDF 处理核心
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `07654fc3ea65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b08a0eb22de6` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # bpx03/QEngine
 
-⭐ 538 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
+⭐ 558 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
 
 **在消费级 NVIDIA RTX 卡上本地运行 LLM 的推理引擎**
 

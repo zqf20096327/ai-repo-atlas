@@ -1,6 +1,6 @@
 # sahilprasad-sudo/Matchday-One-Click-Score
 
-⭐ 98 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/sahilprasad-sudo/Matchday-One-Click-Score) · [官网](https://apps.apple.com/us/app/matchday-one-click-score/id6851380205) · 个人维护
+⭐ 100 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/sahilprasad-sudo/Matchday-One-Click-Score) · [官网](https://apps.apple.com/us/app/matchday-one-click-score/id6851380205) · 个人维护
 
 **iOS 球迷应用：赛程/积分榜/战术板与内置 AI 赛事分析**
 

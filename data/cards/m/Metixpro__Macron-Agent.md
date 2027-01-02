@@ -1,6 +1,6 @@
 # Metixpro/Macron-Agent
 
-⭐ 36 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Metixpro/Macron-Agent) · 组织维护
+⭐ 38 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Metixpro/Macron-Agent) · 组织维护
 
 **面向个人用户的本地运行 AI 助手：桌面/TUI/Telegram 三端执行真实工具任务**
 

@@ -1,6 +1,6 @@
 # visoire/workcraft
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/visoire/workcraft) · [官网](https://workcraft.cc/) · 组织维护 · 中文 README
+⭐ 14 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/visoire/workcraft) · [官网](https://workcraft.cc/) · 组织维护 · 中文 README
 
 **本地优先的文档/表格/幻灯/PDF 一体化工作台，内置可私有部署的 AI 助手**
 

@@ -1,6 +1,6 @@
 # sgl-project/sgl-amd-mono
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sgl-project/sgl-amd-mono) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sgl-project/sgl-amd-mono) · 组织维护
 
 **SGLang 的 AMD GPU 单核插件：加速小批量解码与验证**
 

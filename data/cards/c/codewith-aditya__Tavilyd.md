@@ -1,6 +1,6 @@
 # codewith-aditya/Tavilyd
 
-⭐ 45 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/codewith-aditya/Tavilyd) · [官网](https://codewith-aditya.github.io/Tavilyd/) · 个人维护
+⭐ 71 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/codewith-aditya/Tavilyd) · [官网](https://codewith-aditya.github.io/Tavilyd/) · 个人维护
 
 **自托管 Tavily 兼容搜索/抓取 API，供 AI agent 使用**
 

@@ -1,6 +1,6 @@
 # sanidhyy/meet-ai
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sanidhyy/meet-ai) · [官网](https://app-meetai.vercel.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sanidhyy/meet-ai) · [官网](https://app-meetai.vercel.app) · 个人维护
 
 **给需要视频会议与纪要的用户提供 AI 聊天助手与会议摘要应用**
 

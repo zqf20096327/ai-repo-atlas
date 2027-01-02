@@ -1,6 +1,6 @@
 # qode-tech/qode.cli
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/qode-tech/qode.cli) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/qode-tech/qode.cli) · 个人维护 · 中文 README
 
 **终端里的 AI 辅助开发工作区：并行编码代理与变更讲解**
 

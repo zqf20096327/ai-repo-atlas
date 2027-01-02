@@ -1,6 +1,6 @@
 # gerdr-dev/gerdr
 
-⭐ 18 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gerdr-dev/gerdr) · [官网](https://gerdr.dev) · 个人维护 · 中文 README
+⭐ 18 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gerdr-dev/gerdr) · [官网](https://gerdr.dev) · 个人维护 · 中文 README
 
 **多编码代理的统一桌面/浏览器窗口：分屏会话与远程操控**
 

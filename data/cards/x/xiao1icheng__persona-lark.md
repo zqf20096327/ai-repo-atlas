@@ -1,6 +1,6 @@
 # xiao1icheng/persona-lark
 
-⭐ 4 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/xiao1icheng/persona-lark) · [官网](https://xiao1icheng.github.io/persona-lark/) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xiao1icheng/persona-lark) · [官网](https://xiao1icheng.github.io/persona-lark/) · 个人维护 · 中文 README
 
 **在飞书里指挥本机 AI 编程工具的桥接与多角色协作中枢**
 

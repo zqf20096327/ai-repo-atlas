@@ -1,6 +1,6 @@
 # francesco-gaglione/teach_me
 
-⭐ 4 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/francesco-gaglione/teach_me) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/francesco-gaglione/teach_me) · 个人维护
 
 **自托管 AI 家教：协商学习目标并生成 Android 课程与复习**
 

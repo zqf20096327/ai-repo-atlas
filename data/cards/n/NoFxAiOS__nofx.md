@@ -1,6 +1,6 @@
 # NoFxAiOS/nofx
 
-⭐ 13,506 · Go · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/NoFxAiOS/nofx) · [官网](http://vergex.trade/prop) · 组织维护 · 中文 README
+⭐ 13,509 · Go · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/NoFxAiOS/nofx) · [官网](http://vergex.trade/prop) · 组织维护 · 中文 README
 
 **本地自托管的 AI 交易终端：规划并执行多市场交易**
 

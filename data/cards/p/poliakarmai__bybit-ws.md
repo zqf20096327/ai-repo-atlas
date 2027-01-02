@@ -1,6 +1,6 @@
 # poliakarmai/bybit-ws
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/poliakarmai/bybit-ws) · [官网](https://t.me/Gridbolbot) · 个人维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/poliakarmai/bybit-ws) · [官网](https://t.me/Gridbolbot) · 个人维护
 
 **面向交易者与 AI agent 的 Bybit 合约自动交易引擎**
 

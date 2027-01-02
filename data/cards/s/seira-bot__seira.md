@@ -1,6 +1,6 @@
 # seira-bot/seira
 
-⭐ 134 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
+⭐ 136 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/seira-bot/seira) · [官网](https://seira.bot) · 组织维护
 
 **把 30+ AI 编码代理聚合成一个聊天应用的桌面客户端**
 

@@ -1,6 +1,6 @@
 # specdd/specdd
 
-⭐ 53 · HTML · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/specdd/specdd) · [官网](https://specdd.ai) · 组织维护
+⭐ 54 · HTML · Apache-2.0 · 推送 2026-11-07 · [GitHub](https://github.com/specdd/specdd) · [官网](https://specdd.ai) · 组织维护
 
 **给人类与 AI agent 共用的规格驱动开发框架（.sdd 文件）**
 

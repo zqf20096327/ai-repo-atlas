@@ -1,6 +1,6 @@
 # labtether/labtether
 
-⭐ 119 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/labtether/labtether) · [官网](https://labtether.com) · 个人维护
+⭐ 119 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/labtether/labtether) · [官网](https://labtether.com) · 个人维护
 
 **homelab 自托管中枢：统一管理机器/VM/容器监控**
 

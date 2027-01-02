@@ -1,6 +1,6 @@
 # anuhya-7842/Self-Healing-RAG
 
-⭐ 12 · Python · 推送 2026-11-05 · [GitHub](https://github.com/anuhya-7842/Self-Healing-RAG) · [官网](https://anuhya-self-healing-rag.streamlit.app) · 个人维护
+⭐ 13 · Python · 推送 2026-11-05 · [GitHub](https://github.com/anuhya-7842/Self-Healing-RAG) · [官网](https://anuhya-self-healing-rag.streamlit.app) · 个人维护
 
 **PDF 问答的 RAG 应用：回答经校验自动重试**
 

@@ -1,6 +1,6 @@
 # microsoft/typescript-skills
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/typescript-skills) · 组织维护
+⭐ 28 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/typescript-skills) · 组织维护
 
 **为 AI 编码代理提供 TypeScript/JS/Node 技能的插件库**
 

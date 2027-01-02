@@ -1,10 +1,10 @@
 # junhoyeo/tokscale
 
-⭐ 6,143 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
+⭐ 6,149 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
 
-**给 AI 编码工具用户的终端用量追踪 CLI 与仪表盘**
+**在终端追踪多个 AI 编码代理 token 用量与成本的 CLI 工具**
 
-Tokscale 是一个高性能 CLI 工具与可视化仪表盘（含 TUI 视图、3D 贡献图前端、Wrapped 2025 页面），通过读取各 AI 编码 agent 在本地的会话与用量数据文件（SQLite/JSONL/日志等）来统计 token 用量与成本，覆盖 OpenCode、Claude Code、Codex CLI、Gemini CLI、Cursor、Cline、Kiro、Devin、LM Studio、vLLM 等数十种客户端。用户可通过 `tokscale submit` 将用量数据提交到全球排行榜并生成公开主页。支持多语言 README。
+Tokscale 是一个高性能 CLI 工具与可视化仪表盘，用于追踪多个 AI 编码代理的 token 用量与成本。它通过读取各代理客户端在本地磁盘写入的会话数据（SQLite、JSONL、日志等）来汇总统计，覆盖 Claude Code、Codex CLI、Gemini CLI、Cursor、Copilot、Cline、Kimi、Qwen、Devin 等数十种客户端。提供 TUI 视图（概览、模型、日汇总、会话详情、小时分布）与 3D 贡献图前端，并可运行 submit 命令将用量数据提交至全球排行榜生成公开档案。工具本身不产生模型输出，仅做本地用量数据的读取、统计与展示。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Tokscale 是一个高性能 CLI 工具与可视化仪表盘（含 TUI 视图、3
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取数十种 AI 编码 agent 的本地数据文件统计 token 用量与成本
-- 提供 TUI 视图：总览、模型、每日汇总、会话详情、按小时统计
-- 提交数据到全球排行榜并生成公开个人主页
-- README 提供英/韩/日/中四种语言版本
+- 读取数十种 AI 编码代理的本地会话数据并统一统计 token 用量
+- 提供 TUI 仪表盘：概览、模型分布、日汇总、会话详情、小时视图
+- 可通过 bunx tokscale submit 将用量提交至全球排行榜并生成公开档案
+- 提供 npm 发布与多语言 README
 
 ## 适用场景
 
-- 在终端汇总多个 AI 编码工具的 token 消耗与费用
-- 查看按模型、按天、按小时的用量明细
-- 将自己的用量数据提交到排行榜生成公开主页
+- 在终端查看自己在各 AI 编码代理上的 token 消耗与费用
+- 按日/小时/会话维度分析个人 AI 编码用量
+- 将用量数据提交至公开排行榜生成个人主页
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/AI 编码用量分析
 
 ## 证据(README 行号)
 
 > L3: > A high-performance CLI tool and visualization dashboard for tracking token usage and costs across multiple AI codi
-> L47: **Tokscale** helps you monitor and analyze your token consumption from:
 > L43: > **Run `bunx tokscale@latest submit` to submit your usage data to the leaderboard and create your public profile!*
+> L47: **Tokscale** helps you monitor and analyze your token consumption from:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `de599947ccdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `bc7dccdb9e13` · [字段定义](../../DATASET.md)*

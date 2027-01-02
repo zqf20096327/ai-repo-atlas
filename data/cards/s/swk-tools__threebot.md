@@ -1,10 +1,10 @@
 # swk-tools/threebot
 
-⭐ 174 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://threebot.dev/) · 组织维护
+⭐ 179 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://threebot.dev/) · 组织维护
 
-**自托管个人 AI agents 应用：用已有订阅跑本机机器人**
+**自托管的个人 AI agent 消息应用，运行在本地与已有订阅上**
 
-基于 T3 Code 构建的开源、自托管个人 AI agents 应用，MIT 许可。每个 Bot 是一个长期存活的 T3 线程，提供 Markdown 记忆、定时例程（routines）、加密登录 Vault、连接的应用、多 Bot 房间、交互式 HTML 可视化和手机端消息应用（8 种语言）。模型侧不转售 AI：直接使用用户已有的 Claude、Codex、Gemini 等订阅登录或本地模型，声明 $0 加价；每个 Bot 可指定模型并配置限流时的回退链。macOS/Linux 一行脚本安装（自动获取 Node.js），Windows 提供安装包与便携版，也支持源码运行。
+Threebot 是一个自托管的个人 AI agent（Bot）消息应用，构建在开源编码代理运行器 T3 Code 之上。每个 Bot 以 T3 Code 线程形式存在，具备 Markdown 记忆与指令、后台运行、完成时通知等能力；支持英文自然语言定时例程、可实时查看并接管的浏览器操作、经 MCP 连接 GitHub/Linear/Notion/Gmail/Slack 等应用、多 Bot 房间、手机 Web 应用推送与审批。模型使用用户已有的 Claude/Codex/Gemini/Grok 等订阅或 Ollama 等本地模型。安全方面默认无沙箱、Bot 以本机用户身份执行，提供 Always Ask 列表与自动审查机制。macOS/Linux 一键脚本安装，Windows 提供安装包与 PowerShell 脚本，另支持 Docker 与源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每个 Bot 是可随时接管的真实 T3 Code 线程
-- 复用已有 Claude/Codex/Gemini 订阅登录，无需 API key
-- 定时 routines、多 Bot 房间、AES-256-GCM 加密登录 Vault
-- macOS/Linux 一行命令安装，Windows 提供安装包与便携版
+- 每个 Bot 是可随时在 T3 Code 中打开接管的真实线程
+- 英文自然语言调度定时例程，空闲执行不消耗 token
+- 通过 MCP 与目录连接 GitHub、Linear、Notion、Gmail、Slack 等应用
+- iPhone/Android Web 应用提供推送、审批与远程浏览器控制
 
 ## 适用场景
 
-- 用自己的 AI 订阅在本机跑常驻个人助理
-- 设置每日定时执行的自动化 Bot 例程
-- 在手机上通过配套应用随时与 Bot 对话
-- 把已有的 OpenClaw/Hermes agents 迁移导入
+- 在本机用已有 AI 订阅运行个人 agent 处理日常任务
+- 定时执行如工作日 GitHub 摘要等自动化例程
+- 通过手机远程审批和监控 agent 的执行
+- 让 agent 自动操作浏览器完成登录类流程
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L23: **Threebot** is an open-source, self-hosted personal AI agents app built on T3 Code. It is a free, MIT-licensed **G
-> L101: |**Models & pricing**|Bring any T3 Code provider (Claude, Codex, Gemini/Antigravity, Cursor, Grok Build, OpenCode,
+> L5:  Personal AI agents that live as T3 Code threads, on your own machine and your own subscriptions.
+> L23: Threebot is a self-hosted messaging app for personal AI agents called Bots. It runs locally on T3 Code, an open-sou
+> L72: Every Bot is a real T3 Code thread you can open and take over in T3 Code anytime. Bots use any T3 Code provider (Cl
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c0fa72717f3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fd1536ef5880` · [字段定义](../../DATASET.md)*

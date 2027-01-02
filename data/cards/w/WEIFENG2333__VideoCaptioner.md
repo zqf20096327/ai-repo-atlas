@@ -1,6 +1,6 @@
 # WEIFENG2333/VideoCaptioner
 
-⭐ 16,922 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/WEIFENG2333/VideoCaptioner) · [官网](https://www.videocaptioner.cn) · 个人维护 · 中文 README
+⭐ 16,927 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/WEIFENG2333/VideoCaptioner) · [官网](https://www.videocaptioner.cn) · 个人维护 · 中文 README
 
 **基于 LLM 的视频字幕生成、优化与翻译处理工具**
 

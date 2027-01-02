@@ -1,6 +1,6 @@
 # ai-dvps/comate
 
-⭐ 59 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ai-dvps/comate) · [官网](https://ai-dvps.github.io/comate/) · 组织维护 · 中文 README
+⭐ 59 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ai-dvps/comate) · [官网](https://ai-dvps.github.io/comate/) · 组织维护 · 中文 README
 
 **把 Claude Code 等 Agent 装进桌面工作区的任务管理应用**
 

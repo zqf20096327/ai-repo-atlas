@@ -1,6 +1,6 @@
 # probelabs/visor
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/probelabs/visor) · [官网](https://probelabs.com/visor) · 组织维护
+⭐ 28 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/probelabs/visor) · [官网](https://probelabs.com/visor) · 组织维护
 
 **YAML 定义多步 AI 流水线的工作流引擎，支持多种运行方式**
 

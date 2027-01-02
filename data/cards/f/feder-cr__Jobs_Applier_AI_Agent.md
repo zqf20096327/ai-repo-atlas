@@ -1,6 +1,6 @@
 # feder-cr/Jobs_Applier_AI_Agent
 
-⭐ 32,987 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/feder-cr/Jobs_Applier_AI_Agent) · [官网](https://aihawk.app) · 个人维护
+⭐ 32,991 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/feder-cr/Jobs_Applier_AI_Agent) · [官网](https://aihawk.app) · 个人维护
 
 **求职者用：AI 匹配职位并代填申请表，人工确认后发送**
 

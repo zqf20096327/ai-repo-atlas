@@ -1,6 +1,6 @@
 # beiyuii/personal-api-skill
 
-⭐ 84 · Shell · MIT · 推送 2026-05-15 · [GitHub](https://github.com/beiyuii/personal-api-skill) · [官网](https://github.com/NousResearch/hermes-agent.git) · 个人维护 · 中文 README
+⭐ 85 · Shell · MIT · 推送 2026-05-15 · [GitHub](https://github.com/beiyuii/personal-api-skill) · [官网](https://github.com/NousResearch/hermes-agent.git) · 个人维护 · 中文 README
 
 **把 Obsidian 仓库变成 AI 代理可读的个人身份层**
 

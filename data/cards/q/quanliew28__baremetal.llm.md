@@ -1,6 +1,6 @@
 # quanliew28/baremetal.llm
 
-⭐ 376 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
+⭐ 389 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
 
 **无操作系统直接在手机上运行 GGUF 大模型的 Rust 推理内核**
 

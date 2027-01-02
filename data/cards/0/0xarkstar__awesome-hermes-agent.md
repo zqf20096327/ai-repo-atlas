@@ -1,6 +1,6 @@
 # 0xarkstar/awesome-hermes-agent
 
-⭐ 62 · CC0-1.0 · 推送 2026-03-24 · [GitHub](https://github.com/0xarkstar/awesome-hermes-agent) · 个人维护
+⭐ 63 · CC0-1.0 · 推送 2026-03-24 · [GitHub](https://github.com/0xarkstar/awesome-hermes-agent) · 个人维护
 
 **Hermes Agent 周边资源策展清单：模型/部署/技能/教程**
 

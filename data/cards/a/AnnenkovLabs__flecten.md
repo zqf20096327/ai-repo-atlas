@@ -1,6 +1,6 @@
 # AnnenkovLabs/flecten
 
-⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/AnnenkovLabs/flecten) · 组织维护 · 中文 README
+⭐ 22 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/AnnenkovLabs/flecten) · 组织维护 · 中文 README
 
 **给编程 agent 用的桌面 harness：边聊边干活加内置 IDE**
 

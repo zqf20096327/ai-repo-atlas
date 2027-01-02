@@ -1,6 +1,6 @@
 # bcgov/crow
 
-⭐ 13 · PowerShell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bcgov/crow) · 组织维护
+⭐ 13 · PowerShell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bcgov/crow) · 组织维护
 
 **面向开发者的 agentic 软件开发 agent 与技能包**
 

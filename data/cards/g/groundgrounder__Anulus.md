@@ -1,6 +1,6 @@
 # groundgrounder/Anulus
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/groundgrounder/Anulus) · 个人维护 · 中文 README
+⭐ 3 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/groundgrounder/Anulus) · 个人维护 · 中文 README
 
 **给开发者在 macOS/Linux 上编排本机 CLI Agent 的原生宿主**
 

@@ -1,6 +1,6 @@
 # saswattulo/NoMem
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/saswattulo/NoMem) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/saswattulo/NoMem) · 个人维护
 
 **为 agent 与 RAG 应用提供无 LLM、token 预算可控的记忆层**
 

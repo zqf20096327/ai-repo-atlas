@@ -1,6 +1,6 @@
 # node9-ai/node9-proxy
 
-⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
+⭐ 233 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
 
 **为 AI agent 的工具调用提供访问控制与审计的安全网关**
 

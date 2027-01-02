@@ -1,6 +1,6 @@
 # lobehub/lobe-mygo
 
-⭐ 346 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lobehub/lobe-mygo) · [官网](https://mygo.lobehub.com) · 组织维护
+⭐ 348 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lobehub/lobe-mygo) · [官网](https://mygo.lobehub.com) · 组织维护
 
 **给 Go 原生桌面应用提供 Lobe UI 设计语言的 GPU 绘制组件库**
 

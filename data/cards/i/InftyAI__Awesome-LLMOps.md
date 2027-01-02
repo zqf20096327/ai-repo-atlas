@@ -1,10 +1,10 @@
 # InftyAI/Awesome-LLMOps
 
-⭐ 278 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/InftyAI/Awesome-LLMOps) · [官网](https://awesome-llmops.inftyai.com) · 组织维护
+⭐ 278 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/InftyAI/Awesome-LLMOps) · [官网](https://awesome-llmops.inftyai.com) · 组织维护
 
-**面向开发者的 LLMOps 工具精选清单**
+**LLMOps 工具分类清单：为开发者索引推理、网关等工具**
 
-按运维环节分类的 LLMOps 项目聚合清单，目录结构覆盖推理引擎、推理平台、中间件、LLM 路由与 AI 网关等类别，每条以项目名加一句话描述与仓库元数据（Stars/Contributors/LastCommit）形式呈现。清单通过 issue 接收社区投稿，面向需要为 LLM 应用选型运维工具链的开发者与平台团队。README 本身不含安装与使用文档，仅提供条目索引与导航。
+一个收录 LLMOps 工具的 awesome 类清单，按推理引擎、推理平台、中间件、LLM 路由、AI 网关等类别组织条目，每条附一句话简介及 Stars/Contributors/LastCommit 元数据。面向需要为 LLM 应用选型部署、服务与运维工具的开发者，可通过提交 issue 申请收录新项目。README 声明由社区维护、欢迎补充，属于导航型知识聚合而非工具本身。
 
 ## 筛选速览
 
@@ -20,23 +20,22 @@
 
 ## 能力要点
 
-- 按推理引擎、推理平台、中间件、路由器、AI 网关等类别组织的条目索引
-- 条目附 Stars/Contributors/LastCommit 元数据
-- 通过 opening issue 接收社区新增项目
+- 按推理引擎/推理平台/中间件/路由器/AI 网关等类别组织 LLMOps 工具条目
+- 每条收录项附 Stars、Contributors、LastCommit 元数据
+- 通过 issue 开放社区补充收录
 
 ## 适用场景
 
-- 为 LLM 服务化选型推理引擎或 Kubernetes 推理平台
-- 对比可自托管的 AI 网关与 LLM 路由器
-- 寻找 KV cache 优化、权重更新等中间件项目
+- 为 LLM 部署与服务选型推理引擎或 Kubernetes 推理平台
+- 挑选 LLM 网关与路由器统一接入多家模型 API
+- 了解 LLMOps 生态各类工具的覆盖范围
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `推理引擎` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # Awesome-LLMOps Awesome
 > L3: 🎉 An awesome &amp; curated list of best LLMOps tools.
 > L9: ## Inference
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `369f4314c3ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d1eae513a550` · [字段定义](../../DATASET.md)*

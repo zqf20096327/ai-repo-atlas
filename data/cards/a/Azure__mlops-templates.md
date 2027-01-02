@@ -1,6 +1,6 @@
 # Azure/mlops-templates
 
-⭐ 146 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Azure/mlops-templates) · [官网](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-management-and-deployment) · 组织维护
+⭐ 146 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Azure/mlops-templates) · [官网](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-management-and-deployment) · 组织维护
 
 **微软 Azure 平台的 MLOps（v2）解决方案加速模板集合**
 

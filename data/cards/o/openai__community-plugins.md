@@ -1,6 +1,6 @@
 # openai/community-plugins
 
-⭐ 87 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/openai/community-plugins) · 组织维护
+⭐ 88 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/openai/community-plugins) · 组织维护
 
 **面向开发者与企业团队的 Codex 插件 Git 市场目录**
 

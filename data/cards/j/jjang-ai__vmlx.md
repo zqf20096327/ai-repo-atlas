@@ -1,6 +1,6 @@
 # jjang-ai/vmlx
 
-⭐ 947 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 个人维护
+⭐ 948 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 个人维护
 
 **面向 Apple Silicon 的本地 LLM/VLM 自托管推理引擎与桌面应用**
 

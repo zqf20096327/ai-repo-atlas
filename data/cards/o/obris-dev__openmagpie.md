@@ -1,6 +1,6 @@
 # obris-dev/openmagpie
 
-⭐ 137 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
+⭐ 137 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
 **开源自托管社媒监听：LLM 过滤帖子并推送匹配**
 

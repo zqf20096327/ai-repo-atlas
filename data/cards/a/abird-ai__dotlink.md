@@ -1,6 +1,6 @@
 # abird-ai/dotlink
 
-⭐ 16 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/abird-ai/dotlink) · 组织维护
+⭐ 16 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/abird-ai/dotlink) · 组织维护
 
 **让 ChatGPT Web 通过 MCP 安全访问本地文件与工具的隧道服务器**
 

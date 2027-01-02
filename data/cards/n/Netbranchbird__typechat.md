@@ -1,6 +1,6 @@
 # Netbranchbird/typechat
 
-⭐ 575 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Netbranchbird/typechat) · [官网](https://netbranchbird.github.io/typechat/) · 个人维护
+⭐ 673 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Netbranchbird/typechat) · [官网](https://netbranchbird.github.io/typechat/) · 个人维护
 
 **面向 Windows 团队的线程化实时聊天桌面客户端**
 

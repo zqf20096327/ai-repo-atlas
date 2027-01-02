@@ -1,10 +1,10 @@
 # Xpropel/Pi-Remote
 
-⭐ 350 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Xpropel/Pi-Remote) · 组织维护 · 中文 README
+⭐ 350 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Xpropel/Pi-Remote) · 组织维护 · 中文 README
 
-**在浏览器/手机上远程查看并控制 pi 编码 agent 会话**
+**为 pi 编码代理提供手机/浏览器远程查看与控制的镜像工具**
 
-Pi-Remote 通过 pi 的官方扩展 API 附加到正在运行的 pi 编码 agent 会话，不修改 pi 源码、不接管终端，将输出、思考、工具调用与 diff 实时镜像到 Web、Android 或 iOS 端。用户可在远端回答模型提问、批准工具调用、切换模型、执行命令与启动会话；流量经自托管 relay 中继并端到端加密，文件预览存于 5 分钟内存缓存。要求本机先安装 pi（Node.js 22.18+），移动端提供 Capacitor 原生应用。
+通过 pi 的官方扩展 API 附加到本机运行的 pi 会话，把输出、思考、工具调用与 diff 实时镜像到浏览器、Android 或 iOS 客户端；用户可在远程端读取回复、回答模型提问、批准工具调用、切换模型、运行命令与启动新会话。架构分同步扩展、设备守护进程、自托管 relay 服务器与 React Web UI 四部分，端到端加密，支持断线增量追赶、会话归档文件预览与六种界面语言。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Pi-Remote 通过 pi 的官方扩展 API 附加到正在运行的 pi 编码 agent
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 通过 pi 官方扩展 API 附加会话，实时镜像输出、思考与 diff
-- Web/Android/iOS 多端远端输入：回答提问、批准工具、切模型、执行命令
-- 自托管 relay 端到端加密，支持多机多设备接入与 QR 配对
-- 统一云端语音转文字（DashScope/DeepSeek ASR/自定义 provider）与按键说话
+- 经 pi 官方扩展 API 附加，不修改 pi 源码、不接管终端
+- 远程应答 ask_user 提问与工具审批，支持排队与追问
+- Android Live Updates 与 iOS 灵动岛实时任务状态
+- 内置云端语音转文字（DashScope/DeepSeek ASR/自定义提供商）与按住说话
 
 ## 适用场景
 
-- 在手机上查看和回应编码 agent 的运行提问
-- 同时管理多台机器上运行的 pi 会话
-- 离开工位时通过浏览器继续批准工具调用与发送指令
+- 在手机上远程查看并回复家中/服务器上运行的 pi 会话
+- 出门时回答模型的提问并批准工具调用
+- 跨多台主机通过二维码配对到一个 relay 统一管理
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Pi-Remote 通过 pi 的官方扩展 API 附加到正在运行的 pi 编码 agent
 
 > L30: Pi-Remote attaches to a running pi session through pi's official extension API. It never modifies pi's source code 
 > L32: > **Relationship to pi**: Pi-Remote is a companion tool built for pi, Earendil's terminal coding agent, using pi's 
-> L97: |Sync extension|`extension/src/` → `extension/pi-remote-sync.ts`|Runs inside the local `pi` process. Streams sessio
+> L98: |Component|Location|Role|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `72bf4b9d88c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `5ac1ed24b91e` · [字段定义](../../DATASET.md)*

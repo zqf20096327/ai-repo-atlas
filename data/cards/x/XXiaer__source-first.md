@@ -1,39 +1,40 @@
 # XXiaer/source-first
 
-⭐ 227 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/XXiaer/source-first) · [官网](https://xxiaer.github.io/source-first/) · 个人维护 · 中文 README
+⭐ 226 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/XXiaer/source-first) · [官网](https://xxiaer.github.io/source-first/) · 个人维护 · 中文 README
 
 **给 AI Agent 的事实核验技能：先查前提再回答**
 
-一个面向 AI Agent 的通用事实核验技能包，帮助 Agent 区分已知事实、推断与缺失信息；用户坚持错误前提时指出矛盾，交付前逐项对照必答项，操作完成后回读结果。提供多个技能入口（完整入口 T、简短入口 N）与可选增强包，配套 Python 离线审计脚本，使用标准库无需 API Key。支持六类宿主接入，以 MIT 许可开源，附多轮实测对照数据。
+以 SKILL.md 技能包形式分发，供 Claude Code、Codex 等六类宿主接入，帮助 Agent 区分已知事实、推断与缺失信息，检查错误前提、跨轮记忆、引用、代码与工具执行结果。附离线审计脚本（task_check.py、audit_output.py 等），用 Python 3.8+ 标准库运行，无需 API Key。附带 240/192 题等宿主实测对比数据；作者注明不同模型表现有差异，不能外推为通用幻觉率，高风险任务仍需独立复核。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 六类宿主接入，SKILL.md 放入技能目录即可使用
-- 离线审计脚本基于 Python 3.8+ 标准库，无需 API Key
-- 附 240/192/320 题等多组原生与入口对照实测数据
-- 覆盖对话记忆、数据分析、编程调研、操作执行等核查场景
+- 技能包形式接入六类宿主，一次只启用一个入口
+- 离线审计脚本仅依赖 Python 3.8+ 标准库，无需 API Key
+- 提供 240 题独立复现与多模型（Qwen2.5、LFM2.5）补测数据
+- 附文献选题检索与本地引文排版脚本 paper.py
 
 ## 适用场景
 
-- 让 Agent 在回答前核查跨轮记忆与用户前提
-- 审计 Agent 输出中的缺项与无依据断言
-- 对操作类任务检查授权与执行回读
+- 让 Agent 在用户坚持错误前提时指出矛盾再作答
+- 审计 Agent 输出中的必答项缺漏与无依据断言
+- 写作或数据分析前核对材料边界与指标一致性
+- 为论文写作筛选文献并生成引文排版
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `0a4aa09cb266` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9d9630a30172` · [字段定义](../../DATASET.md)*

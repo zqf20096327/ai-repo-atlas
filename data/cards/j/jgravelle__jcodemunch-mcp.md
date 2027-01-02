@@ -1,6 +1,6 @@
 # jgravelle/jcodemunch-mcp
 
-⭐ 2,935 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
+⭐ 2,938 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
 
 **MCP 服务器：按符号检索代码，减少 agent 的 token 消耗**
 

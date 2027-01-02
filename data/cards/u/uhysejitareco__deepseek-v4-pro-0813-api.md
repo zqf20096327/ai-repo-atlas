@@ -1,6 +1,6 @@
 # uhysejitareco/deepseek-v4-pro-0813-api
 
-⭐ 51 · 推送 2026-12-26 · [GitHub](https://github.com/uhysejitareco/deepseek-v4-pro-0813-api) · [官网](https://nano-gpt.com/r/jJTHbNpp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 NanoGPT 上调用 DeepSeek V4 Pro 0813 API 的接入示例集**
 

@@ -1,6 +1,6 @@
 # celoyd/potato
 
-⭐ 91 · Python · NOASSERTION · 推送 2026-01-17 · [GitHub](https://github.com/celoyd/potato) · 个人维护
+⭐ 92 · Python · NOASSERTION · 推送 2026-01-17 · [GitHub](https://github.com/celoyd/potato) · 个人维护
 
 **小型卫星影像全色锐化（pansharpening）模型，生成高分辨率彩色影像**
 

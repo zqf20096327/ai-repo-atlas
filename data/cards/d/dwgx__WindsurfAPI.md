@@ -1,6 +1,6 @@
 # dwgx/WindsurfAPI
 
-⭐ 3,162 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dwgx/WindsurfAPI) · [官网](https://dwgx.github.io/WindsurfAPI/) · 个人维护 · 中文 README
+⭐ 3,163 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dwgx/WindsurfAPI) · [官网](https://dwgx.github.io/WindsurfAPI/) · 个人维护 · 中文 README
 
 **把 Windsurf/Devin 云端模型转为 OpenAI/Anthropic/Gemini 兼容 API 的自托管网关**
 

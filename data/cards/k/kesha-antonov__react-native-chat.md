@@ -1,6 +1,6 @@
 # kesha-antonov/react-native-chat
 
-⭐ 114 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kesha-antonov/react-native-chat) · [官网](https://kesha-antonov.com/react-native-chat) · 个人维护
+⭐ 113 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kesha-antonov/react-native-chat) · [官网](https://kesha-antonov.com/react-native-chat) · 个人维护
 
 **React Native/Expo/Web 聊天 UI 组件库，支持流式 AI 消息**
 

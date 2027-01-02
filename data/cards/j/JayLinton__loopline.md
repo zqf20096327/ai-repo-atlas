@@ -1,6 +1,6 @@
 # JayLinton/loopline
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/JayLinton/loopline) · [官网](https://loopline.thelinai.com/) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/JayLinton/loopline) · [官网](https://loopline.thelinai.com/) · 个人维护 · 中文 README
 
 **BYOK 跨平台 AI 聊天客户端，同一对话内切换多模型**
 

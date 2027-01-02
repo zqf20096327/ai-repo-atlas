@@ -1,6 +1,6 @@
 # eduardo-de-bastiani/slideshow-skill
 
-⭐ 76 · HTML · MIT · 推送 2026-12-28 · [GitHub](https://github.com/eduardo-de-bastiani/slideshow-skill) · 个人维护
+⭐ 77 · HTML · MIT · 推送 2026-12-28 · [GitHub](https://github.com/eduardo-de-bastiani/slideshow-skill) · 个人维护
 
 **为 AI agent 生成单文件 HTML 幻灯片的技能包**
 

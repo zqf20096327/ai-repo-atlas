@@ -1,6 +1,6 @@
 # niatheelf777/xiaofeiyu
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/niatheelf777/xiaofeiyu) · [官网](https://xfy.tospeak.top) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地运行 Gemma 人格气泡对话引擎：保留原始智力同时输出真人短气泡口吻**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

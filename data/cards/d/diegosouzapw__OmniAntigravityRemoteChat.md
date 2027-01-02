@@ -1,6 +1,6 @@
 # diegosouzapw/OmniAntigravityRemoteChat
 
-⭐ 250 · HTML · NOASSERTION · 推送 2026-05-23 · [GitHub](https://github.com/diegosouzapw/OmniAntigravityRemoteChat) · [官网](https://www.npmjs.com/package/omni-antigravity-remote-chat) · 个人维护
+⭐ 251 · HTML · NOASSERTION · 推送 2026-05-23 · [GitHub](https://github.com/diegosouzapw/OmniAntigravityRemoteChat) · [官网](https://www.npmjs.com/package/omni-antigravity-remote-chat) · 个人维护
 
 **手机浏览器远程镜像与操控 Antigravity AI 编程会话的工具**
 

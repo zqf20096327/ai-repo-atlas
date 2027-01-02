@@ -1,6 +1,6 @@
 # suhendararyadi/prabu-code
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/suhendararyadi/prabu-code) · 个人维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/suhendararyadi/prabu-code) · 个人维护
 
 **在 Android ARM64 手机上原生运行多个编程 agent CLI 的移动开发环境**
 

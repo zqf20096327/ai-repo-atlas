@@ -1,10 +1,10 @@
 # Innei/Yohaku
 
-⭐ 230 · TypeScript · 推送 2026-12-29 · [GitHub](https://github.com/Innei/Yohaku) · [官网](https://yohaku.innei.dev) · 个人维护 · 中文 README
+⭐ 230 · TypeScript · 推送 2027-01-01 · [GitHub](https://github.com/Innei/Yohaku) · [官网](https://yohaku.innei.dev) · 个人维护 · 中文 README
 
-**面向个人写作的跨端出版产品：iOS 客户端与设计系统（MIT 开源）**
+**面向个人写作的跨端排版出版产品（iOS 客户端 + 设计系统）**
 
-Yohaku 是以 mx-core 为内容后端的跨端出版产品，本仓库公开三部分：面向单一站点的 iOS 原生阅读客户端（iOS 18+，MIT，可自行换 bundle id 后上架 App Store）、设计系统（色彩/字体/间距/动效/模板及面向 AI 助手的 AI Skill 契约）、跨端富文本渲染包。完整 Web 版闭源，需赞助获取访问权限，要求 mx-core v12+。本地运行需 Node.js 22+、pnpm、Xcode。推送依赖仓库外自建 APNs 中转服务。
+Yohaku 是一套面向个人写作的跨端出版产品，以 mx-core（v12+）为内容后端，在 Web 与 iOS 上统一呈现文章、手记、思考与时间线。本仓库开源 iOS 客户端（MIT，可自行编译上架 App Store）、设计系统（含 AI Skill 契约）与跨端富文本渲染包；完整 Web 实现闭源，需赞助后获取访问权限。本地运行需 Node.js 22+、pnpm 与 Xcode。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Yohaku 是以 mx-core 为内容后端的跨端出版产品，本仓库公开三�
 
 ## 能力要点
 
-- iOS 客户端完整源码以 MIT 开源，可自行配置后上架 App Store
-- 设计系统含色彩/字体/间距/动效模板与 AI Skill 契约
-- 跨端富文本渲染包 packages/rich-content
-- 提供设计系统 Showcase 与 PDF 排版范例生成命令
+- iOS 客户端以 MIT 开源，可自行编译并上架 App Store，无需额外授权
+- 设计系统定义单一强调色、三档中性层级与留白的排版规范
+- 提供设计系统 Showcase、长文 PDF 范例生成与 Token 漂移校验命令
+- Web 与 iOS 共用内容模型，支持文章、手记、思考与时间线
 
 ## 适用场景
 
-- 用自己的 mx-core 站点编译并上架个人 iOS 阅读客户端
-- 复用排版设计系统与 Token 规范做长文阅读产品
-- 生成简历、报告等排版 PDF 范例
+- 用自己的 mx-core 站点搭建个人 iOS 阅读客户端
+- 为个人写作站点套用统一的排版设计系统
+- 生成长文、简历、单页报告的 PDF 排版范例
 
 ## 场景标签
 
- · 领域:内容出版/设计系统
+`AI 写作` `知识库管理` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `e19dfc9704ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `5a7fe5c98273` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # codecoradev/cora-code
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/codecoradev/cora-code) · [官网](https://codecora.dev) · 组织维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/codecoradev/cora-code) · [官网](https://codecora.dev) · 组织维护
 
 **开发者终端 AI 代码审查 CLI：自带 API key 即可出审查结论**
 

@@ -1,6 +1,6 @@
 # bydtesla1609/intent-debugger
 
-⭐ 131 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bydtesla1609/intent-debugger) · 个人维护 · 中文 README
+⭐ 131 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bydtesla1609/intent-debugger) · 个人维护 · 中文 README
 
 **需求澄清 Skill：把模糊想法整理成可核对的需求清单**
 

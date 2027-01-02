@@ -1,6 +1,6 @@
 # kanaworksai-hue/kanaworks-blender-addons
 
-⭐ 25 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kanaworksai-hue/kanaworks-blender-addons) · [官网](https://x.com/KanaWorks_AI) · 组织维护
+⭐ 26 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/kanaworksai-hue/kanaworks-blender-addons) · [官网](https://x.com/KanaWorks_AI) · 组织维护
 
 **8 款 Blender 免费插件：一键将 3D 转为漫画/绘画/线画等风格**
 

@@ -1,6 +1,6 @@
 # askdkc/lispect
 
-⭐ 3 · Common Lisp · MIT · 推送 2026-12-31 · [GitHub](https://github.com/askdkc/lispect) · 个人维护
+⭐ 3 · Common Lisp · MIT · 推送 2027-01-01 · [GitHub](https://github.com/askdkc/lispect) · 个人维护
 
 **为 coding agent 定约束规则的静态类型 Lisp 编译器**
 

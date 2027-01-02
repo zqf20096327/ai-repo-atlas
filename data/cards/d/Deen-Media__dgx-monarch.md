@@ -1,6 +1,6 @@
 # Deen-Media/dgx-monarch
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Deen-Media/dgx-monarch) · 组织维护
+⭐ 77 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Deen-Media/dgx-monarch) · 组织维护
 
 **在两台 NVIDIA DGX Spark 上跨机分布式生成图像与视频的 ComfyUI 扩展**
 

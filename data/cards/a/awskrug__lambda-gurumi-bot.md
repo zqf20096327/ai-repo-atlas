@@ -1,6 +1,6 @@
 # awskrug/lambda-gurumi-bot
 
-⭐ 33 · Python · 推送 2026-04-13 · [GitHub](https://github.com/awskrug/lambda-gurumi-bot) · 组织维护
+⭐ 32 · Python · 推送 2026-04-13 · [GitHub](https://github.com/awskrug/lambda-gurumi-bot) · 组织维护
 
 **基于 AWS Lambda 与 Bedrock 的 Slack RAG 聊天机器人**
 

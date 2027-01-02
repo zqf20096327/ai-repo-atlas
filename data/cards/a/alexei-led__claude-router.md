@@ -1,6 +1,6 @@
 # alexei-led/claude-router
 
-⭐ 101 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alexei-led/claude-router) · 个人维护
+⭐ 101 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/alexei-led/claude-router) · 个人维护
 
 **为 Claude Code 每轮对话自动选模型与力度的插件**
 

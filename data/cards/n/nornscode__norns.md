@@ -1,6 +1,6 @@
 # nornscode/norns
 
-⭐ 15 · Elixir · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nornscode/norns) · [官网](https://nornscode.com) · 个人维护
+⭐ 15 · Elixir · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nornscode/norns) · [官网](https://nornscode.com) · 个人维护
 
 **持久化 agent 的运行时：长时间运行、可中断恢复**
 

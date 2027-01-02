@@ -1,6 +1,6 @@
 # yingjian666/dsh-zh-thinking
 
-⭐ 27 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yingjian666/dsh-zh-thinking) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yingjian666/dsh-zh-thinking) · 个人维护 · 中文 README
 
 **让 DeepSeek Harness Agent 思维链保持简体中文的插件**
 

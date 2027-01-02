@@ -1,6 +1,6 @@
 # aieng-abdullah/production-rag-assistant
 
-⭐ 54 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aieng-abdullah/production-rag-assistant) · [官网](https://groundedai-frontend.onrender.com) · 个人维护
+⭐ 54 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/aieng-abdullah/production-rag-assistant) · [官网](https://groundedai-frontend.onrender.com) · 个人维护
 
 **引用强制校验的 RAG 研究助手：每句回答附可核验出处**
 

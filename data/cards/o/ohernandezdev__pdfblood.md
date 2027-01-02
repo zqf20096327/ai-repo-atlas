@@ -1,6 +1,6 @@
 # ohernandezdev/pdfblood
 
-⭐ 64 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ohernandezdev/pdfblood) · [官网](https://pdfblood.com) · 个人维护
+⭐ 73 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ohernandezdev/pdfblood) · [官网](https://pdfblood.com) · 个人维护
 
 **给个人、流水线与 AI agent 的单文件 PDF 读取/编辑/生成 CLI**
 

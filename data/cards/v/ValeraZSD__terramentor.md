@@ -1,6 +1,6 @@
 # ValeraZSD/terramentor
 
-⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ValeraZSD/terramentor) · [官网](https://terramentor.com) · 个人维护
+⭐ 13 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ValeraZSD/terramentor) · [官网](https://terramentor.com) · 个人维护
 
 **开源 AI 导师桌面应用：按目标或资料生成课程并安排复习**
 

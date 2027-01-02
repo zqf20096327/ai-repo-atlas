@@ -1,6 +1,6 @@
 # lifeidle/qwen4-27b-flash-air-forecast
 
-⭐ 51 · Python · 推送 2026-12-30 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
+⭐ 51 · Python · 推送 2027-01-01 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
 
 **追踪未发布 Qwen4 27B/Flash/Air 档位的证据分级情报页**
 

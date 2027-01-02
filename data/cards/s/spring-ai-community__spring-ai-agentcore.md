@@ -1,6 +1,6 @@
 # spring-ai-community/spring-ai-agentcore
 
-⭐ 73 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/spring-ai-community/spring-ai-agentcore) · 组织维护
+⭐ 73 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/spring-ai-community/spring-ai-agentcore) · 组织维护
 
 **把 Amazon Bedrock AgentCore 接入 Spring AI 的集成库**
 

@@ -1,6 +1,6 @@
 # Erikote04/Swift-API-Design-Guidelines-Agent-Skill
 
-⭐ 35 · MIT · 推送 2026-02-18 · [GitHub](https://github.com/Erikote04/Swift-API-Design-Guidelines-Agent-Skill) · 个人维护
+⭐ 36 · MIT · 推送 2026-02-18 · [GitHub](https://github.com/Erikote04/Swift-API-Design-Guidelines-Agent-Skill) · 个人维护
 
 **面向 AI 编码工具的 Swift API 设计规范技能包**
 

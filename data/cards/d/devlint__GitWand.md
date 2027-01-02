@@ -1,6 +1,6 @@
 # devlint/GitWand
 
-⭐ 211 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 组织维护
+⭐ 213 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 组织维护
 
 **面向开发者的原生 Git 客户端：冲突自动消解与 AI agent 工作区**
 

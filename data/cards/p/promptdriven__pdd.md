@@ -1,6 +1,6 @@
 # promptdriven/pdd
 
-⭐ 1,870 · Markdown · MIT · 推送 2026-12-31 · [GitHub](https://github.com/promptdriven/pdd) · [官网](https://promptdriven.ai) · 组织维护
+⭐ 1,916 · Markdown · MIT · 推送 2026-12-31 · [GitHub](https://github.com/promptdriven/pdd) · [官网](https://promptdriven.ai) · 组织维护
 
 **开发者用提示词作源代码、由 agent 生成并验证代码的 CLI 工作流**
 

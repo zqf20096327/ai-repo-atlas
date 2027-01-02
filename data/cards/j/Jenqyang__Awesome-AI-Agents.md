@@ -1,10 +1,10 @@
 # Jenqyang/Awesome-AI-Agents
 
-⭐ 1,301 · JavaScript · 推送 2026-12-29 · [GitHub](https://github.com/Jenqyang/Awesome-AI-Agents) · [官网](https://jenqyang.github.io/Awesome-AI-Agents/) · 个人维护
+⭐ 1,302 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/Jenqyang/Awesome-AI-Agents) · [官网](https://jenqyang.github.io/Awesome-AI-Agents/) · 个人维护
 
-**面向开发者的 LLM 自主 Agent 项目收录清单**
+**LLM 驱动的自主智能体项目清单，供查找与选型**
 
-以 Awesome 清单形式收录 LLM 驱动的自主 Agent 项目，按应用类别（任务求解、编码、研究、个人助理、视频创作等）组织条目，每个条目附一句功能描述与 GitHub 仓库链接，并提供可搜索网站入口。内容为策展汇编，不含安装步骤与运行说明；条目随社区维护持续追加，维护者接受打赏与社交渠道关注。
+以清单形式收录由 LLM 驱动的自主智能体开源项目，按 Applications 等类别组织，覆盖任务求解、编码、研究、个人助理、浏览器操作、桌面控制等方向；每条含一句话简介与 GitHub 仓库链接，并提供可检索网站。条目中标注支持 OpenAI 兼容端点、多 provider、本地模型、自托管、Docker 部署等事实。仅收录整理，不含自身安装与运行步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按用途分类收录数十个自主 Agent 开源项目
-- 每条含功能摘要、仓库与 star 链接
-- 提供可搜索网站入口
-- 覆盖编码、科研、个人助理、内容创作等方向
+- 收录数十个 LLM 驱动的自主智能体开源项目
+- 提供可检索的网站版本
+- 条目按类别组织，含简介与仓库链接
+- 覆盖编码、研究、个人助理、浏览器/桌面操作等方向
 
 ## 适用场景
 
-- 寻找可用的自主 Agent 开源项目做选型参考
-- 了解 LLM Agent 生态中有哪些类别的项目
-- 为自己做 Agent 项目时查找同类实现
+- 寻找可自主完成任务的 LLM 智能体项目
+- 调研编码智能体生态并对比候选
+- 查找可自托管的个人 AI 助理项目
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `132a54d72746` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `26f918b539bf` · [字段定义](../../DATASET.md)*

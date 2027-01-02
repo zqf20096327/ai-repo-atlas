@@ -1,6 +1,6 @@
 # probml/pyprobml
 
-⭐ 7,217 · Jupyter Notebook · MIT · 推送 2026-10-27 · [GitHub](https://github.com/probml/pyprobml) · 个人维护
+⭐ 7,218 · Jupyter Notebook · MIT · 推送 2026-10-27 · [GitHub](https://github.com/probml/pyprobml) · 个人维护
 
 **《Probabilistic Machine Learning》两卷教材插图复现代码集**
 

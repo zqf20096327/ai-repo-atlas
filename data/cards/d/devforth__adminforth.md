@@ -1,6 +1,6 @@
 # devforth/adminforth
 
-⭐ 392 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/devforth/adminforth) · [官网](https://adminforth.dev) · 组织维护
+⭐ 392 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/devforth/adminforth) · [官网](https://adminforth.dev) · 组织维护
 
 **让 AI agent 通过 MCP 以团队权限操作业务后台数据的开源管理面板框架**
 

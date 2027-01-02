@@ -1,6 +1,6 @@
 # rayyume/RayNews-Reader
 
-⭐ 25 · Python · 推送 2026-12-31 · [GitHub](https://github.com/rayyume/RayNews-Reader) · [官网](https://news.rayyu.me/) · 个人维护 · 中文 README
+⭐ 25 · Python · 推送 2027-01-01 · [GitHub](https://github.com/rayyume/RayNews-Reader) · [官网](https://news.rayyu.me/) · 个人维护 · 中文 README
 
 **自托管新闻聚合阅读器：把 Telegram 频道变成个人新闻站**
 

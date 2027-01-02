@@ -1,6 +1,6 @@
 # cyborg-garden/swarm-map
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/cyborg-garden/swarm-map) · [官网](https://nimbleco.ai) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cyborg-garden/swarm-map) · [官网](https://nimbleco.ai) · 组织维护
 
 **自托管仪表盘：为团队统一管理与编排多类 agent 运行时**
 

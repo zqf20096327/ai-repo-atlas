@@ -1,6 +1,6 @@
 # kuhung/minimax-h3-colab-workflow
 
-⭐ 17 · Jupyter Notebook · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/kuhung/minimax-h3-colab-workflow) · [官网](https://kuhung.me) · 个人维护 · 中文 README
+⭐ 18 · Jupyter Notebook · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/kuhung/minimax-h3-colab-workflow) · [官网](https://kuhung.me) · 个人维护 · 中文 README
 
 **在 Colab L4 上本地运行 MiniMax H3 视频/图像生成的笔记本工作流**
 

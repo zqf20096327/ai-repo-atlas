@@ -1,6 +1,6 @@
 # httpsphl/botloft
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/httpsphl/botloft) · [官网](https://github.com/httpsphl/botloft/releases/latest) · 组织维护
+⭐ 17 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/httpsphl/botloft) · [官网](https://github.com/httpsphl/botloft/releases/latest) · 组织维护
 
 **在自己电脑上常驻运行并编排多个 AI agent 的桌面应用**
 

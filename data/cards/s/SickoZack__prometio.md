@@ -1,6 +1,6 @@
 # SickoZack/prometio
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/SickoZack/prometio) · 个人维护
+⭐ 3 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/SickoZack/prometio) · 个人维护
 
 **统一的 AI 桌面/移动客户端：连接 Colab GPU、API 或本地模型进行聊天与代理任务**
 

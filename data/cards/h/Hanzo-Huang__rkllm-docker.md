@@ -1,6 +1,6 @@
 # Hanzo-Huang/rkllm-docker
 
-⭐ 26 · Python · 推送 2026-12-31 · [GitHub](https://github.com/Hanzo-Huang/rkllm-docker) · 个人维护
+⭐ 26 · Python · 推送 2027-01-01 · [GitHub](https://github.com/Hanzo-Huang/rkllm-docker) · 个人维护
 
 **在 Docker 中一键运行 RKLLM 模型的 Rockchip NPU 推理镜像集**
 

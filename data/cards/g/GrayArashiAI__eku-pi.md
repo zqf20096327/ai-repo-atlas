@@ -1,6 +1,6 @@
 # GrayArashiAI/eku-pi
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/GrayArashiAI/eku-pi) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/GrayArashiAI/eku-pi) · 个人维护 · 中文 README
 
 **把 AI 角色变成 QQ 群友的自托管聊天机器人**
 

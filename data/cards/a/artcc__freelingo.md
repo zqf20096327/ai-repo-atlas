@@ -1,10 +1,10 @@
 # artcc/freelingo
 
-⭐ 418 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/artcc/freelingo) · [官网](https://www.arturocarreterocalvo.com/freelingo) · 组织维护
+⭐ 426 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/artcc/freelingo) · [官网](https://www.arturocarreterocalvo.com/freelingo) · 组织维护
 
-**自托管 AI 语言学习平台：A1–C2 课程与语音 AI 导师**
+**自托管 AI 语言学习平台：课程计划+AI 口语导师 Lingu**
 
-开源语言学习平台，含结构化 A1–C2 课程、自适应定级测验、按 4–16 周排期的学习计划，以及 AI 语音/文本导师 Lingu。课程内容由 LLM 在课程边界内生成，附带 SM-2 间隔重复卡片、50 个语音情景角色扮演、语法练习与学习游戏，支持 25 种学习语言。Next.js 前端 + FastAPI 后端，Docker Compose 部署，数据存 PostgreSQL 与 Redis。自托管版为 AGPL-3.0，另提供商业许可与托管云服务；本地语音容器需 NVIDIA GPU。
+开源语言学习平台，提供 A1–C2 结构化课程、自适应分级测验与 4–16 周学习计划；课程内容由 LLM 在课程边界内生成，AI 导师 Lingu 支持文本与语音对话、用户可控记忆、50 个语音情景角色扮演、SM-2 间隔重复闪卡与语法练习。架构为 Next.js 前端 + FastAPI 后端，PostgreSQL/Redis 存储，Docker Compose 部署，支持 Ollama 本地或云 LLM。官方移动端 App 目前仅连接 FreeLingo Cloud；商业许可另行提供。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 导师 Lingu 支持文本与语音对话，用户可控记忆
-- SM-2 间隔重复闪卡与语法/词汇/听力/口语练习
-- 50 个日常情景语音角色扮演与 3 种学习游戏
-- 25 种学习语言，各配 A1–C2 课程与定级测验
+- AI 导师 Lingu 支持文本/语音对话与用户可控记忆
+- 25 种学习语言，各配 A1–C2 课程与分级测试
+- SM-2 间隔重复闪卡与生成式听力/阅读练习
+- LLM 可选 Ollama 本地运行或 OpenAI/Anthropic/DeepSeek
 
 ## 适用场景
 
-- 按结构化课程计划系统学一门新语言
-- 与 AI 导师做语音对话练习口语
-- 用闪卡与间隔重复复习词汇
-- 企业内网自建语言学习平台
+- 在家自托管一套带 AI 口语陪练的语言学习环境
+- 用本地 LLM 生成 A1–C2 课程与练习内容
+- 通过语音情景角色扮演练习日常对话
+- 为团队或机构做私有化/白标部署
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L18: FreeLingo is an open-source language learning platform with a structured A1–C2 curriculum and an AI
-> L106: - **Backend:** business logic, authentication, persistence, and all LLM, TTS, and STT integrations.
-> L213: - **Language model:** `LLM_PROVIDER` selects `ollama`, `openai`, `anthropic`, or `deepseek`.
+> L25:  Lesson content is AI-generated within those boundaries, with native-language explanations and
+> L135: - **LLM:** Ollama, OpenAI, Anthropic, or DeepSeek
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c637bdd75e7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d148b9f8f84d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # lien0219/trademind-ai
 
-⭐ 161 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/lien0219/trademind-ai) · 个人维护 · 中文 README
+⭐ 175 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lien0219/trademind-ai) · 个人维护 · 中文 README
 
 **给跨境卖家的开源 AI 运营平台：采集、生成、刊登、订单库存一体**
 

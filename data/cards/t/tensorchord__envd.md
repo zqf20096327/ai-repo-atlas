@@ -1,6 +1,6 @@
 # tensorchord/envd
 
-⭐ 2,255 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/tensorchord/envd) · [官网](https://envd.tensorchord.ai/) · 组织维护 · 中文 README
+⭐ 2,255 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/tensorchord/envd) · [官网](https://envd.tensorchord.ai/) · 组织维护 · 中文 README
 
 **为 AI/ML 开发者声明式构建容器化开发环境的 CLI 工具**
 

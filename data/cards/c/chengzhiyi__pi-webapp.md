@@ -1,6 +1,6 @@
 # chengzhiyi/pi-webapp
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chengzhiyi/pi-webapp) · [官网](https://pi.emath.top/) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/chengzhiyi/pi-webapp) · [官网](https://pi.emath.top/) · 个人维护 · 中文 README
 
 **本地优先的个人 Agent 工作台：插件化画布上与 AI 协作创作**
 

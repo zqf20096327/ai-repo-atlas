@@ -1,6 +1,6 @@
 # HaoW-Tao/AlongDesk
 
-⭐ 87 · C# · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/HaoW-Tao/AlongDesk) · 个人维护 · 中文 README
+⭐ 89 · C# · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/HaoW-Tao/AlongDesk) · 个人维护 · 中文 README
 
 **给 AI Agent 用的 Windows 第二桌面：后台会话独立运行自动化**
 

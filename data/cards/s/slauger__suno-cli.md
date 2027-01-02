@@ -1,6 +1,6 @@
 # slauger/suno-cli
 
-⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/slauger/suno-cli) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/slauger/suno-cli) · 个人维护
 
 **调用 Suno AI 生成音乐的命令行工具**
 

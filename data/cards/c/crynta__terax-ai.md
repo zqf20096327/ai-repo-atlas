@@ -1,6 +1,6 @@
 # crynta/terax-ai
 
-⭐ 9,539 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/crynta/terax-ai) · [官网](https://terax.app) · 个人维护
+⭐ 9,544 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/crynta/terax-ai) · [官网](https://terax.app) · 个人维护
 
 **面向多 agent 编码的终端优先开发环境，带审查与编辑器**
 

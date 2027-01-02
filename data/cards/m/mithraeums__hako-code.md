@@ -1,6 +1,6 @@
 # mithraeums/hako-code
 
-⭐ 16 · C · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mithraeums/hako-code) · [官网](https://mithraeum.studio) · 个人维护
+⭐ 16 · C · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/mithraeums/hako-code) · [官网](https://mithraeum.studio) · 个人维护
 
 **单 C 文件的终端编码 Agent，支持 14 家云厂商与本地模型**
 

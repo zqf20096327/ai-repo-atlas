@@ -1,6 +1,6 @@
 # shreyvaughn/osmodive
 
-⭐ 126 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
+⭐ 128 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
 
 **macOS 语音控制的计算机操作 agent，免费开源替代 Skydive**
 

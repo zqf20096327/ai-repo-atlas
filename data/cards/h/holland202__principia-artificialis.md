@@ -1,6 +1,6 @@
 # holland202/principia-artificialis
 
-⭐ 16 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/holland202/principia-artificialis) · [官网](https://holland202.github.io/principia-artificialis/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/holland202/principia-artificialis) · [官网](https://holland202.github.io/principia-artificialis/) · 个人维护
 
 **面向研究者与协作者的 AI 数学基础开放研究计划**
 

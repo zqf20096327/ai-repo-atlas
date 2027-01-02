@@ -1,10 +1,10 @@
 # jfarcand/mirroir-mcp
 
-⭐ 626 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
+⭐ 629 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
 
-**让 MCP agent 通过 iPhone Mirroring 操作真实 iPhone 的 MCP 服务器**
+**让 MCP agent 通过 iPhone Mirroring 操作真实 iPhone**
 
-通过 macOS iPhone Mirroring 让 Claude、Codex、Cursor 等 MCP agent 点击、输入、滑动并读取真实 iPhone 屏幕，手机端无需安装任何软件。提供 47 个 MCP 工具、以 SKILL.md 形式的技能生成，以及无 AI 参与的编译回放测试（CI 判定 pass/fail/DRIFT）。屏幕默认由本地 OCR 读取，也可用 agent 的视觉模型。默认只开放 15 个只读工具，支持 blockedApps、kill switch，无遥测。
+以 MCP 服务器形式提供的工具，使 Claude、Codex、Cursor 等 agent 通过 macOS 的 iPhone Mirroring 对实体 iPhone 执行点击、输入、滑动与读屏，手机端无需安装任何东西。提供 47 个 MCP 工具、由 agent 探索生成的 SKILL.md 技能、无 AI 参与的编译回放测试（CI 中输出 DRIFT 判定）、跨 iPhone/浏览器/HTTP 的场景执行，以及 VNC/浏览器实时画面。默认只暴露 15 个只读工具，支持 blockedApps、密码不代答、无遥测与暂停开关。需要 macOS 15+ 与通过 iPhone Mirroring 连接的 iPhone，另有菜单栏 Mac 应用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 47 个 MCP 工具：tap、type、swipe、读屏、listen 与 run_steps
-- 探索一次即生成技能，可编译为无模型参与的回放测试
-- 默认本地 OCR 读屏，可选 agent 视觉模型
-- 只读默认权限、blockedApps、暂停开关与无遥测设计
+- 47 个 MCP 工具：tap/type/swipe/读屏/听音/批量 run_steps
+- agent 探索生成 SKILL.md 技能，可编译为无 LLM 的回放测试
+- 本地 OCR 默认读屏，可选 agent 视觉模型
+- VNC（RFB 3.3-3.8）与浏览器画面流，支持远程/CI 访问
 
 ## 适用场景
 
-- 让 agent 在 iPhone 上代为收发邮件、短信、管理日程
-- 在真实 iPhone 上自动化测试 App 登录界面
-- 跨 iPhone、浏览器与 HTTP 运行同一场景并给出 DRIFT 判定
-- 用 VNC 客户端或浏览器观看并操控手机画面
+- 让 agent 在 Spotify/邮件/提醒事项/日历等已登录应用中代为操作
+- 用真实 iPhone 做 App 自动化测试并在 CI 回放
+- 让 agent 跨设备驱动手机（MCP Streamable HTTP/VNC）
+- 让 agent 玩 iOS 游戏（如 Chess.com 对局）
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `808ac9f8f5c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e11471a0c0dd` · [字段定义](../../DATASET.md)*

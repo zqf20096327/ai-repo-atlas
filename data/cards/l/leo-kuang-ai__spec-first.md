@@ -1,6 +1,6 @@
 # leo-kuang-ai/spec-first
 
-⭐ 120 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 个人维护 · 中文 README
+⭐ 120 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 个人维护 · 中文 README
 
 **给 AI 编程宿主补上规格驱动、可验证交付的 CLI 工作流**
 

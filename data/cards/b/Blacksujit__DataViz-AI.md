@@ -1,6 +1,6 @@
 # Blacksujit/DataViz-AI
 
-⭐ 14 · Jupyter Notebook · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Blacksujit/DataViz-AI) · [官网](https://dataviz.sujit.top) · 个人维护
+⭐ 14 · Jupyter Notebook · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Blacksujit/DataViz-AI) · [官网](https://dataviz.sujit.top) · 个人维护
 
 **把销售 CSV/Excel 转成带旁白的视频的浏览器端工具**
 

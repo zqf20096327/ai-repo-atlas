@@ -1,6 +1,6 @@
 # MugdhoAI/ai-agents-guide
 
-⭐ 19 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MugdhoAI/ai-agents-guide) · [官网](https://mugdhoai.github.io/ai-agents-guide/) · 个人维护
+⭐ 21 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MugdhoAI/ai-agents-guide) · [官网](https://mugdhoai.github.io/ai-agents-guide/) · 个人维护
 
 **面向开发者的 AI 编码 agent 使用指南（Codex/Claude Code 等 4 个）**
 

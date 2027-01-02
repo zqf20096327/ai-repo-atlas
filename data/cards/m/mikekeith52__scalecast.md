@@ -1,6 +1,6 @@
 # mikekeith52/scalecast
 
-⭐ 357 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mikekeith52/scalecast) · 个人维护
+⭐ 357 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mikekeith52/scalecast) · 个人维护
 
 **面向实践者的 Python 时间序列预测库，统一多库模型接口**
 

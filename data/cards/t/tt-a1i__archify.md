@@ -1,6 +1,6 @@
 # tt-a1i/archify
 
-⭐ 116,269 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI agent 把想法、文档或代码库生成为可交互可编辑的 HTML 图表**
 
@@ -11,7 +11,7 @@ Archify 以 Agent Skill 形式接入 Claude Code、Codex、Cursor 等编码代�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

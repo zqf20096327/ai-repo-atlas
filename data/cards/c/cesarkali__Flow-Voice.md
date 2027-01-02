@@ -1,6 +1,6 @@
 # cesarkali/Flow-Voice
 
-⭐ 11 · HTML · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/cesarkali/Flow-Voice) · [官网](https://flowvoice.caliberda.com.br) · 个人维护
+⭐ 12 · HTML · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/cesarkali/Flow-Voice) · [官网](https://flowvoice.caliberda.com.br) · 个人维护
 
 **Windows 全局语音听写工具：按快捷键说话，文本落到光标处**
 

@@ -1,6 +1,6 @@
 # gustavorubim/proatc
 
-⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gustavorubim/proatc) · [官网](https://github.com/gustavorubim/proatc/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 X-Plane 12 飞行员的语音 AI 空管模拟应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

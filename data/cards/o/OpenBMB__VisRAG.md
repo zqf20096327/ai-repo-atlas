@@ -1,6 +1,6 @@
 # OpenBMB/VisRAG
 
-⭐ 994 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/OpenBMB/VisRAG) · 组织维护 · 中文 README
+⭐ 995 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/OpenBMB/VisRAG) · 组织维护 · 中文 README
 
 **研究团队的免解析视觉文档 RAG 框架与模型**
 

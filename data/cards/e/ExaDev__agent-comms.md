@@ -1,6 +1,6 @@
 # ExaDev/agent-comms
 
-⭐ 56 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
+⭐ 55 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
 
 **让不同 harness 的 LLM agent 在本机互发消息的 TCP 通信网格**
 

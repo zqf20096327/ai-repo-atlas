@@ -1,6 +1,6 @@
 # zzstar101/ComfyUI-Krea2Studio
 
-⭐ 3 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zzstar101/ComfyUI-Krea2Studio) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zzstar101/ComfyUI-Krea2Studio) · 个人维护 · 中文 README
 
 **面向 ComfyUI 用户的 Krea 2 图像生成节点包与工作流套件**
 

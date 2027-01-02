@@ -1,6 +1,6 @@
 # mir-group/allegro
 
-⭐ 508 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/mir-group/allegro) · [官网](https://nequip.readthedocs.io/projects/allegro) · 组织维护
+⭐ 509 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/mir-group/allegro) · [官网](https://nequip.readthedocs.io/projects/allegro) · 组织维护
 
 **面向计算化学的 E(3) 等变机器学习原子间势模型包**
 

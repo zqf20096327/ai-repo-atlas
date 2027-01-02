@@ -1,6 +1,6 @@
 # qybaihe/skyphone
 
-⭐ 1,394 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护
+⭐ 1,413 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护
 
 **用语音/文本让 ChatGPT 实时操控 Android 手机屏幕的 Rust 客户端**
 

@@ -1,6 +1,6 @@
 # chuang44-tiff/optivibe-mcp
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/chuang44-tiff/optivibe-mcp) · [官网](https://github.com/chuang44-tiff/optivibe-mcp/blob/main/demos/demo-0-2-8/README.md) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/chuang44-tiff/optivibe-mcp) · [官网](https://github.com/chuang44-tiff/optivibe-mcp/blob/main/demos/demo-0-2-8/README.md) · 个人维护
 
 **给 Claude Code 接入 Zemax OpticStudio 镜头设计工具的 MCP 服务器**
 

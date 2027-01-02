@@ -1,6 +1,6 @@
 # riccont/crai
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/riccont/crai) · 个人维护
+⭐ 9 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/riccont/crai) · 个人维护
 
 **用 PPO 自博弈离线训练皇室战争 Hog 2.6 卡组 AI 模型**
 

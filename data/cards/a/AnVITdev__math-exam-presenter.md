@@ -1,6 +1,6 @@
 # AnVITdev/math-exam-presenter
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/AnVITdev/math-exam-presenter) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AnVITdev/math-exam-presenter) · 个人维护
 
 **面向高校数学题解的 Agent Skill，产出带书签的 XeLaTeX 试卷 PDF**
 

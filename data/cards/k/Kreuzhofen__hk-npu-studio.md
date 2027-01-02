@@ -1,6 +1,6 @@
 # Kreuzhofen/hk-npu-studio
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/Kreuzhofen/hk-npu-studio) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Kreuzhofen/hk-npu-studio) · 个人维护
 
 **Snapdragon PC 上本地 NPU 图像生成桌面应用**
 

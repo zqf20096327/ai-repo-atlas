@@ -1,6 +1,6 @@
 # dhaupin/vant
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dhaupin/vant) · [官网](https://vant.creadev.org) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dhaupin/vant) · [官网](https://vant.creadev.org) · 个人维护
 
 **面向长期自主 agent 的记忆优先 OS：文件化记忆+MCP 接入**
 

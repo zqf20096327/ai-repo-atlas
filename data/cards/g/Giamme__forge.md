@@ -1,6 +1,6 @@
 # Giamme/forge
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Giamme/forge) · [官网](https://giamme.github.io/forge/) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Giamme/forge) · [官网](https://giamme.github.io/forge/) · 个人维护
 
 **多模型编码编排工具：一个模型实现、另一个模型审查真实 diff**
 

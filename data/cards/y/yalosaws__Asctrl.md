@@ -1,6 +1,6 @@
 # yalosaws/Asctrl
 
-⭐ 3 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/yalosaws/Asctrl) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yalosaws/Asctrl) · 个人维护 · 中文 README
 
 **让任意 AI agent 经 MCP/HTTP 操控 Windows 电脑的框架**
 

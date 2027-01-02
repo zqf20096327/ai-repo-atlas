@@ -1,6 +1,6 @@
 # lightgbm-org/LightGBM
 
-⭐ 19,151 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lightgbm-org/LightGBM) · [官网](https://lightgbm.readthedocs.io/en/latest/) · 组织维护
+⭐ 19,151 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lightgbm-org/LightGBM) · [官网](https://lightgbm.readthedocs.io/en/latest/) · 组织维护
 
 **梯度提升框架，用于排序、分类等机器学习任务**
 

@@ -1,6 +1,6 @@
 # FeijiangHan/PaperForge
 
-⭐ 950 · 推送 2026-12-20 · [GitHub](https://github.com/FeijiangHan/PaperForge) · 个人维护 · 中文 README
+⭐ 949 · 推送 2026-12-20 · [GitHub](https://github.com/FeijiangHan/PaperForge) · 个人维护 · 中文 README
 
 **面向 LLM 用户的论文深度阅读 Prompt 与 Agent 技能集**
 

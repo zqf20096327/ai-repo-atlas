@@ -1,6 +1,6 @@
 # kunickiaj/codemem
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
+⭐ 87 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
 
 **为 OpenCode/Claude Code 等编码 agent 提供跨会话持久记忆**
 

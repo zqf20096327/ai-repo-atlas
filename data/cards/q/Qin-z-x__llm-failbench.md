@@ -1,6 +1,6 @@
 # Qin-z-x/llm-failbench
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/Qin-z-x/llm-failbench) · [官网](https://space.bilibili.com/3546588788033730) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Qin-z-x/llm-failbench) · [官网](https://space.bilibili.com/3546588788033730) · 个人维护
 
 **给 LLM 开发者的无评审、证据可查失败探测基准**
 

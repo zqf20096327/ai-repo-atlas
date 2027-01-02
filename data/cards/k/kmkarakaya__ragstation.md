@@ -1,6 +1,6 @@
 # kmkarakaya/ragstation
 
-⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kmkarakaya/ragstation) · 个人维护
+⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kmkarakaya/ragstation) · 个人维护
 
 **自托管多租户 RAG 服务器：文档索引、检索与有据回答**
 

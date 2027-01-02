@@ -1,6 +1,6 @@
 # Luce-Org/lucebox
 
-⭐ 3,100 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Luce-Org/lucebox) · [官网](https://www.lucebox.com) · 组织维护
+⭐ 3,103 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Luce-Org/lucebox) · [官网](https://www.lucebox.com) · 组织维护
 
 **面向 AMD 异构消费级硬件的本地 LLM 推理引擎**
 

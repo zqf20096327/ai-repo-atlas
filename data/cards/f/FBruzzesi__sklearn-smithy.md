@@ -1,6 +1,6 @@
 # FBruzzesi/sklearn-smithy
 
-⭐ 19 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/FBruzzesi/sklearn-smithy) · [官网](https://sklearn-smithy.streamlit.app/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/FBruzzesi/sklearn-smithy) · [官网](https://sklearn-smithy.streamlit.app/) · 个人维护
 
 **生成 scikit-learn 兼容估计器样板代码的工具**
 

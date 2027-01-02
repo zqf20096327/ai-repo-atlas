@@ -1,6 +1,6 @@
 # carlocontaldi/buia
 
-⭐ 35 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/carlocontaldi/buia) · [官网](https://carlocontaldi.github.io/buia/) · 个人维护
+⭐ 37 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/carlocontaldi/buia) · [官网](https://carlocontaldi.github.io/buia/) · 个人维护
 
 **本地单人 AI 工坊：llama.cpp+FastAPI 的个人助理，生成文本/图像/视频**
 

@@ -1,6 +1,6 @@
 # browser-use/browser-harness
 
-⭐ 19,649 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/browser-use/browser-harness) · [官网](https://browser-harness.com) · 组织维护
+⭐ 19,657 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/browser-use/browser-harness) · [官网](https://browser-harness.com) · 组织维护
 
 **让 Claude Code/Codex/Cursor 驱动你已登录的真实 Chrome**
 

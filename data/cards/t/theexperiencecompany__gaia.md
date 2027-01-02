@@ -1,6 +1,6 @@
 # theexperiencecompany/gaia
 
-⭐ 348 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/theexperiencecompany/gaia) · [官网](https://heygaia.io) · 组织维护
+⭐ 350 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/theexperiencecompany/gaia) · [官网](https://heygaia.io) · 组织维护
 
 **面向个人用户的日常自动化 AI 助理：管理邮件、日历与待办**
 

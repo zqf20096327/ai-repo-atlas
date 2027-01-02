@@ -1,6 +1,6 @@
 # ArcReel/ArcReel
 
-⭐ 7,902 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ArcReel/ArcReel) · [官网](https://arc-reel.com) · 个人维护 · 中文 README
+⭐ 7,911 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ArcReel/ArcReel) · [官网](https://arc-reel.com) · 个人维护 · 中文 README
 
 **Agent 驱动的开源 AI 视频创作工作台：小说剧本转成片**
 

@@ -1,6 +1,6 @@
 # ocbe-uio/imml
 
-⭐ 42 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/ocbe-uio/imml) · [官网](https://imml.readthedocs.io) · 组织维护
+⭐ 43 · Python · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/ocbe-uio/imml) · [官网](https://imml.readthedocs.io) · 组织维护
 
 **面向研究者的不完整多模态数据机器学习 Python 库**
 

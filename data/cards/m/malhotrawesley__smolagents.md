@@ -1,6 +1,6 @@
 # malhotrawesley/smolagents
 
-⭐ 579 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/malhotrawesley/smolagents) · [官网](https://malhotrawesley.github.io/smolagents/) · 个人维护
+⭐ 676 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/malhotrawesley/smolagents) · [官网](https://malhotrawesley.github.io/smolagents/) · 个人维护
 
 **面向开发者的代码生成型 AI agent Python 库**
 

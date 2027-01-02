@@ -1,6 +1,6 @@
 # antvis/mcp-server-chart
 
-⭐ 4,457 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/antvis/mcp-server-chart) · [官网](https://github.com/antvis/mcp-server-chart) · 组织维护 · 中文 README
+⭐ 4,458 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/antvis/mcp-server-chart) · [官网](https://github.com/antvis/mcp-server-chart) · 组织维护 · 中文 README
 
 **基于 AntV 的 MCP 服务器：让 AI 客户端生成 26+ 种图表**
 

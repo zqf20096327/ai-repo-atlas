@@ -1,6 +1,6 @@
 # intelligencedev/manifold
 
-⭐ 507 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/intelligencedev/manifold) · [官网](https://intelligence.dev) · 个人维护
+⭐ 507 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/intelligencedev/manifold) · [官网](https://intelligence.dev) · 个人维护
 
 **单人桌面应用：用 AI 助手团队自动化长周期工作流**
 

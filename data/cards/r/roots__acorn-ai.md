@@ -1,6 +1,6 @@
 # roots/acorn-ai
 
-⭐ 29 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/roots/acorn-ai) · [官网](https://roots.io/announcing-acorn-ai/) · 组织维护
+⭐ 29 · PHP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/roots/acorn-ai) · [官网](https://roots.io/announcing-acorn-ai/) · 组织维护
 
 **在 WordPress 中使用 laravel/ai 并接入 Abilities API 的 Acorn 包**
 

@@ -1,6 +1,6 @@
 # JosephHampton/awesome-gemini-cli-subagents
 
-⭐ 175 · Shell · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/JosephHampton/awesome-gemini-cli-subagents) · [官网](https://josephhampton.github.io/awesome-gemini-cli-subagents/) · 个人维护
+⭐ 177 · Shell · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/JosephHampton/awesome-gemini-cli-subagents) · [官网](https://josephhampton.github.io/awesome-gemini-cli-subagents/) · 个人维护
 
 **为 Gemini CLI/Antigravity CLI 提供子代理预设清单**
 

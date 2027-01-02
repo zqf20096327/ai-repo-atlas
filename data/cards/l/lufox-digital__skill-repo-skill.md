@@ -1,6 +1,6 @@
 # lufox-digital/skill-repo-skill
 
-⭐ 25 · Shell · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://github.com/lufox-digital/skill-repo-skill) · 组织维护
+⭐ 25 · Shell · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://github.com/lufox-digital/skill-repo-skill) · 组织维护
 
 **规范 Agent Skill 仓库布局与发布流程的 Claude Code 技能**
 

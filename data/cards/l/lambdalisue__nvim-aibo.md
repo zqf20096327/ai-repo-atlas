@@ -1,6 +1,6 @@
 # lambdalisue/nvim-aibo
 
-⭐ 86 · Lua · MIT · 推送 2026-12-27 · [GitHub](https://github.com/lambdalisue/nvim-aibo) · 个人维护
+⭐ 86 · Lua · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lambdalisue/nvim-aibo) · 个人维护
 
 **Neovim 内的 AI CLI 助手集成插件，统一管理 claude/codex/ollama 等交互式工具**
 

@@ -1,6 +1,6 @@
 # cpulvermacher/lgtm
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cpulvermacher/lgtm) · [官网](https://marketplace.visualstudio.com/items?itemName=cpulvermacher.lgtm) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cpulvermacher/lgtm) · [官网](https://marketplace.visualstudio.com/items?itemName=cpulvermacher.lgtm) · 个人维护
 
 **用 GitHub Copilot Chat 审查 PR 与 git 变更的 VS Code 扩展**
 

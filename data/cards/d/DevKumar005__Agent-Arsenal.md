@@ -1,6 +1,6 @@
 # DevKumar005/Agent-Arsenal
 
-⭐ 3 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/DevKumar005/Agent-Arsenal) · 个人维护
+⭐ 3 · PowerShell · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/DevKumar005/Agent-Arsenal) · [官网](https://devkumar005.github.io/Agent-Arsenal/) · 个人维护
 
 **AI 编程 agent 技能目录：按需发现、安装与管理技能**
 

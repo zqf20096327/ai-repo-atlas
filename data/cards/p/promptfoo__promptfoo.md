@@ -1,6 +1,6 @@
 # promptfoo/promptfoo
 
-⭐ 29,094 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/promptfoo/promptfoo) · [官网](https://promptfoo.dev) · 组织维护
+⭐ 29,140 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/promptfoo/promptfoo) · [官网](https://promptfoo.dev) · 组织维护
 
 **面向开发者的 LLM 提示、Agent 与 RAG 评测与红队测试工具**
 

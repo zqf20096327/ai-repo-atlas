@@ -1,6 +1,6 @@
 # TsukumoHQ/trovex
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-10-14 · [GitHub](https://github.com/TsukumoHQ/trovex) · [官网](https://trovex.dev) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/TsukumoHQ/trovex) · [官网](https://trovex.dev) · 组织维护
 
 **为编码 agent 按问题返回唯一权威文档的 MCP 文档路由器**
 

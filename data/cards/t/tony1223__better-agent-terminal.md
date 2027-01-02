@@ -1,6 +1,6 @@
 # tony1223/better-agent-terminal
 
-⭐ 525 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tony1223/better-agent-terminal) · 个人维护 · 中文 README
+⭐ 525 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tony1223/better-agent-terminal) · 个人维护 · 中文 README
 
 **开发者的多工作区终端聚合器，内置 Claude Code/Codex 面板**
 

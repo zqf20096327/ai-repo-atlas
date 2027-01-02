@@ -1,6 +1,6 @@
 # McReaper/t7_companion
 
-⭐ 11 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/McReaper/t7_companion) · 个人维护
+⭐ 12 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/McReaper/t7_companion) · 个人维护
 
 **给 AI agent 提供 BO3 模组知识、技能与工具链的 MCP 伴侣**
 

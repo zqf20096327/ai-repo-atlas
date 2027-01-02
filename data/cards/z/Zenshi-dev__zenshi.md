@@ -1,6 +1,6 @@
 # Zenshi-dev/zenshi
 
-⭐ 52 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Zenshi-dev/zenshi) · [官网](https://github.com/Zenshi-dev) · 个人维护 · 中文 README
+⭐ 95 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Zenshi-dev/zenshi) · [官网](https://github.com/Zenshi-dev) · 个人维护 · 中文 README
 
 **桌面编码 agent：多提供商 API 路由、密钥故障转移与多 agent Swarm**
 

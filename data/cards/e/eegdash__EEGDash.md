@@ -1,6 +1,6 @@
 # eegdash/EEGDash
 
-⭐ 99 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/eegdash/EEGDash) · [官网](http://eegdash.org/) · 组织维护
+⭐ 98 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/eegdash/EEGDash) · [官网](http://eegdash.org/) · 组织维护
 
 **面向脑电研究者的 950+ 数据集目录与 PyTorch 加载库**
 

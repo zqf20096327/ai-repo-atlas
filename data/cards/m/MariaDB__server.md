@@ -1,6 +1,6 @@
 # MariaDB/server
 
-⭐ 8,866 · C++ · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MariaDB/server) · [官网](https://mariadb.org) · 组织维护
+⭐ 8,869 · C++ · GPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/MariaDB/server) · [官网](https://mariadb.org) · 组织维护
 
 **开源关系型数据库：MySQL 兼容分支，含原生向量检索**
 

@@ -1,6 +1,6 @@
 # minitap-ai/mobile-use
 
-⭐ 3,504 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/minitap-ai/mobile-use) · [官网](https://minitap.ai) · 组织维护
+⭐ 3,506 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/minitap-ai/mobile-use) · [官网](https://minitap.ai) · 组织维护
 
 **用自然语言操控真实 Android/iOS 设备完成任务的 AI agent**
 

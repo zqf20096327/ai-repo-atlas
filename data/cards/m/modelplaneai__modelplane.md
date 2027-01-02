@@ -1,6 +1,6 @@
 # modelplaneai/modelplane
 
-⭐ 273 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/modelplaneai/modelplane) · [官网](https://modelplane.ai) · 组织维护
+⭐ 274 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/modelplaneai/modelplane) · [官网](https://modelplane.ai) · 组织维护
 
 **Kubernetes 上的 AI 推理控制平面：编排模型部署与服务**
 

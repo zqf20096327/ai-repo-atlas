@@ -1,10 +1,10 @@
 # Shpigford/nurb
 
-⭐ 757 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 组织维护
+⭐ 757 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 组织维护
 
-**面向创作者的 AI 设计应用：描述需求，生成可用自有工具制作的实物**
+**面向创客的免费桌面应用：用 AI 生成可实际制作的设计**
 
-nurb 是一款免费的 Mac/Windows/Linux 桌面应用：用户用一句话（或照片/PDF/3D 扫描）描述想做的物品，应用调用用户已有的 ChatGPT、Claude 等云上 AI 账号生成设计，并把设计写成小程序在本地运行绘制。输出按用户拥有的工具适配：锯子出切割清单 PDF、3D 打印机出 3MF（内置 125 种打印机布局）、激光切割机/Cricut/CNC 出 SVG、切割服务出 DXF，并给出组装步骤与电子小制作的接线与代码。零件数据留在本地，无需账号，仅在发布设计或调用云端 AI 时需联网。
+nurb 是一个 Mac/Windows/Linux 桌面应用，用户用自然语言描述要做的物品，应用调用用户已有账号的 AI（ChatGPT、Claude 等）生成设计，并输出与用户所持工具匹配的产物：锯子的切割清单 PDF、3D 打印机的 3MF、激光切割机与 Cricut 的 SVG、切割服务的 DXF，以及装配步骤。设计以小程序形式生成并在本地运行绘制；部件可组合成可分享的系统，也支持电子小装置的接线与代码生成。发布设计需账号，设计需联网。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ nurb 是一款免费的 Mac/Windows/Linux 桌面应用：用户用一句话（�
 
 ## 能力要点
 
-- 按自有工具生成对应格式：切割清单 PDF/3MF/SVG/DXF
-- 设计以沙盒化小程序在本地运行绘制，零件数据不上传
-- 支持迭代修改：点选部位说明改动，保留每个版本
-- 电子制作给出采购清单、接线图与代码
+- 按用户拥有的工具输出对应格式：切割清单 PDF、3MF、SVG、DXF
+- 内置 125 种打印机型号的打印床排版
+- 设计以本地运行的小程序形式呈现，限制其可访问范围
+- 支持家具、墙面置物、电子小装置等实物设计
 
 ## 适用场景
 
-- 只用圆锯和电钻，按尺寸定制家具并拿到切割清单
-- 为 3D 打印机生成可直接上打印床的物件布局
-- 设计小电子装置并获取接线步骤与代码
+- 只有圆锯和电钻也能获得家具切割清单与装配步骤
+- 为 3D 打印机生成已排版的 3MF 文件
+- 让 AI 设计小电子装置并生成接线与代码
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: nurb is a free app for Mac, Windows and Linux. Say what you want to make, and nurb designs it with an AI like ChatGP
-> L45: 1. **Say it.** Type it, or add a photo, a PDF or a 3D scan. When a size matters and you haven’t given it, your AI a
+> L65: |**3D printer**|A 3MF for your slicer, laid out on your printer’s bed. 125 printers are built in|
+> L73: nurb works with ChatGPT, Claude, Antigravity, Cursor and Grok, on the account you already have. A free ChatGPT acco
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `edcd2fe3d4db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b7f145697c8b` · [字段定义](../../DATASET.md)*

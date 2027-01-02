@@ -1,6 +1,6 @@
 # dropps07/forkcast
 
-⭐ 83 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/dropps07/forkcast) · [官网](https://forkcast-frontend.onrender.com) · 个人维护
+⭐ 84 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/dropps07/forkcast) · [官网](https://forkcast-frontend.onrender.com) · 个人维护
 
 **用 AI 生成个性化多日膳食计划并生成购物清单的应用**
 

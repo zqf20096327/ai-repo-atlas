@@ -1,10 +1,10 @@
 # alexsergivan/kwant
 
-⭐ 751 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
+⭐ 751 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的 AI bot 团队：分派、审批与例行任务**
+**自托管的 AI bot 团队：多账号、审批与例行任务**
 
-单二进制自托管应用，在一台笔记本或服务器上运行多个 AI bot 组成的团队：lead bot 将任务分派给其他 bot，风险步骤（如支付、部署命令）等待用户批准，任务需通过检查才标记为 Verified 并保留凭据。支持 spaces 隔离工作与个人账号，可复用已有的 Claude/ChatGPT/Grok 登录或 API key，额度用尽自动切换。提供 routines 定时任务、手机端审批、MCP 工具与浏览器操作，AGPL-3.0 许可，无遥测。
+以单个 Rust 二进制加 React 界面交付的自托管多 bot 系统：主 bot 将任务分派给其他 bot，第二 bot 复核结果，风险步骤需用户批准，任务经检查通过才标记 Verified。支持空间隔离工作与个人账号，接入 Claude/Codex/Grok 登录或 API key 并自动切换；提供例行任务、二维码 Pocket 应用、手机 Home Screen 访问与 Helm/Kubernetes 部署。安装方式含安装脚本、桌面应用与源码构建。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- lead bot 分派任务给其他 bot，完成后由 kwant/队友/用户检查才标记 Verified
-- Dev mode 检查密钥泄漏、虚构包与被削弱的测试，第二个 bot 复审代码变更
-- 复用已有的 Claude/Codex/Grok 登录或 API key，账号额度用尽自动切换下一个
-- 自然语言设置例行任务（如每天早上检查错误），支持 Helm 部署到 Kubernetes
+- 主 bot 分派任务并复核，任务需通过检查才标记 Verified 并留存证据
+- Dev mode 检查密钥、编造依赖包与被削弱的测试，支付等风险步骤必须审批
+- 支持 Claude/Codex/Grok 账号与 API key，用量耗尽自动切换下一账号
+- 安装脚本、桌面应用（macOS/Linux/Windows beta）、Docker 与 Helm chart 多种部署形式
 
 ## 适用场景
 
-- 让 bot 团队代为处理开发、研究、写作类任务并在关键步骤人工审批
-- 在手机上集中处理各 bot 等待你决策的事项
-- 把工作和个人账号分开，各自维护独立的 bot 与频道
-- 在自有服务器或 Kubernetes 上自托管替代托管类 AI bot 服务
+- 在一台笔记本或服务器上运行自己的 AI bot 团队处理日常任务
+- 要求 bot 执行命令和部署前逐条人工审批
+- 将工作与个人账号分空间隔离，并复用已付费的 AI 订阅
+- 通过手机浏览器在 Home Screen 上审批与查看待办
 
 ## 场景标签
 
-`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  A team of AI bots on your laptop or server. The lead bot hands work to the others, risky steps wait for your OK, an
-> L58: **Your spaces, your accounts.** Keep work and home apart, each with its own bots. Use the Claude, Codex or Grok log
+> L38: **A team, and “done” means checked.** The lead bot hands the job to the bot that fits and checks the answer. A task
+> L63: **Private by default.** kwant sends nothing to us, and its interface loads nothing from other servers. Your message
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a80ce46a958f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `cabb67222ea5` · [字段定义](../../DATASET.md)*

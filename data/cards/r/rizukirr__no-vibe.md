@@ -1,6 +1,6 @@
 # rizukirr/no-vibe
 
-⭐ 56 · Shell · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rizukirr/no-vibe) · 个人维护
+⭐ 55 · Shell · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rizukirr/no-vibe) · 个人维护
 
 **把 AI 编码助手变成自适应私人导师的学习插件**
 

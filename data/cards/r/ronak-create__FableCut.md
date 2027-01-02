@@ -1,6 +1,6 @@
 # ronak-create/FableCut
 
-⭐ 881 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ronak-create/FableCut) · [官网](fablecut.space) · 个人维护
+⭐ 883 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ronak-create/FableCut) · [官网](fablecut.space) · 个人维护
 
 **浏览器内视频编辑器：时间线暴露为 JSON，可由 AI agent 驱动**
 

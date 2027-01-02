@@ -1,6 +1,6 @@
 # rastian/design-thinking-skills
 
-⭐ 23 · 推送 2026-08-31 · [GitHub](https://github.com/rastian/design-thinking-skills) · 个人维护
+⭐ 24 · 推送 2026-08-31 · [GitHub](https://github.com/rastian/design-thinking-skills) · 个人维护
 
 **Claude Code 设计思维技能包：引导团队完成六阶段设计流程**
 

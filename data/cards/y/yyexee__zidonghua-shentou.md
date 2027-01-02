@@ -1,10 +1,10 @@
 # yyexee/zidonghua-shentou
 
-⭐ 514 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/zidonghua-shentou) · [官网](https://yyexee.github.io/zidonghua-shentou/) · 个人维护 · 中文 README
+⭐ 521 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yyexee/zidonghua-shentou) · [官网](https://yyexee.github.io/zidonghua-shentou/) · 个人维护 · 中文 README
 
-**面向安全测试者的 AI 自动化渗透测试 Agent，发现带可复现证据**
+**开源 AI 渗透测试 Agent：发现需代码验证、可复现**
 
-开源的 AI 自动化渗透测试工具，以多 Agent 协作方式执行侦察、验证、利用、报告流程，每个发现附带可复现证据。仓库包含 agents/（多 Agent 协作）、engine/（执行引擎）、playbooks/（攻击剧本）、mcp_server/、cli/、api/、benchmarks/ 等模块。安装提供 pipx 安装 ptai 或 Docker Compose 一键部署两种途径，采用 MIT 许可。
+以 AI Agent 执行渗透测试流程（侦察→验证→利用→报告）的开源框架，同时作为 MCP Server 提供。关键机制是发现分级：AI 找到的可疑点只有在模型之外的代码验证通过后才标记为 VERIFIED，以产出可复现证据为目标。提供 agents（分工）、engine（执行引擎）、playbooks（剧本）等模块，入口有 MCP Server、REST API 与 CLI 三种，附 benchmarks 基准与 GitHub Action CI 集成。安装支持 pipx 与 docker compose。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多 Agent 协作的渗透小队：侦察→验证→利用→报告
-- 每个发现附带可复现证据
-- 提供 MCP server、CLI 与 API 多种接入方式
-- Docker 一键部署并内置 benchmarks 基准
+- 发现需经模型外代码验证后才标为 VERIFIED
+- 多 Agent 分工 + playbook 驱动
+- 三入口：MCP Server / REST API / CLI
+- 提供 Dockerfile、docker-compose 与 CI action.yml 集成
 
 ## 适用场景
 
-- 自动化执行渗透测试的侦察与验证环节
-- 生成带可复现证据的渗透测试报告
-- 通过 MCP server 将渗透能力接入 agent 工作流
+- 对目标环境执行自动化的侦察、验证、利用与报告流程
+- 通过 MCP Server 将渗透测试能力接入支持 MCP 的客户端
+- 在 CI/CD 流水线中集成渗透测试
+- 用 benchmarks 量化测试效果
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L16: zidonghua-shentou 是**开源的 AI 自动化渗透测试工具**：一支由自主 Agent 组成的渗透小队——侦察、验证、利用、报告，每个发现都带可复现证据。仓库含 `agents/`、`engine/`、`playb
-> L20: - agents/ 多 Agent 协作
-> L40: 开源的 AI 自动化渗透测试 Agent：侦察 → 验证 → 利用 → 报告，发现可复现。
+> L5: # zidonghua-shentou — 开源 AI 自动化渗透测试 Agent
+> L16: 开源 AI 渗透测试框架与 MCP Server：AI 负责找可疑点，但一个发现只有在「模型之外的代码」验证通过后，才被标为 VERIFIED——产出是能复现的证据而不是猜测。框架提供 agents/（分工）、engine/（执行
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `cd6202593d0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e93cba470928` · [字段定义](../../DATASET.md)*

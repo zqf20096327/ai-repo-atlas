@@ -1,6 +1,6 @@
 # gznnk/jiscribe
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gznnk/jiscribe) · [官网](https://beta.jiscribe.dev) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gznnk/jiscribe) · [官网](https://beta.jiscribe.dev) · 个人维护
 
 **人与 AI agent 共同绘制的 SVG 画布：图表、原型、海报、文档**
 

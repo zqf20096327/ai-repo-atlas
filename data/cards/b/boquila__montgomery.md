@@ -1,6 +1,6 @@
 # boquila/montgomery
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/boquila/montgomery) · [官网](https://boquila.org/montgomery) · 个人维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/boquila/montgomery) · [官网](https://boquila.org/montgomery) · 个人维护
 
 **Rust 计算机视觉训练与推理 CLI：GPU 上训练检测分割模型**
 

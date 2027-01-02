@@ -1,10 +1,10 @@
 # xerj-org/xerj
 
-⭐ 28,091 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
+⭐ 27,857 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
 
-**面向 agent 的本地搜索引擎与 MCP 服务器，单二进制提供检索、记忆与 RAG**
+**给 AI agent 用的本地搜索引擎与 MCP 服务器**
 
-以单个 Rust 静态二进制分发的本地优先搜索引擎与 MCP 服务器：自动索引文件夹中的代码（36 种语言的 tree-sitter）、文档、日志、JSONL/CSV 与 PDF，提供 BM25、HNSW 向量与混合搜索及内置离线嵌入器（all-MiniLM-L6-v2），并带每 agent 记忆接口 /_memory 与 Elasticsearch 兼容 API。面向使用 Claude Code、Cursor 等 MCP 客户端的开发 agent，主要用途为参考编码、agent 记忆与本地 RAG。附带 Query-1/1.5 事实模型，仅存在于发布的二进制中，源码不含该部分。
+单个 Rust 二进制的本地优先搜索引擎与 MCP 服务器，索引代码、文档、日志、JSONL/CSV 与 PDF，支持 BM25 全文、向量与混合搜索、代码搜索、agent 记忆（/_memory）与本地 RAG。提供 Elasticsearch 兼容 API，通过 xerj init 一条命令接入 Claude Code、Cursor 等 MCP 客户端；Corpus Hub 提供离线参考语料包。Apache-2.0 许可，无需云注册或外部 API key。内置 Query-1/1.5 事实问答模型随 release 二进制分发，源码仓库不含该模型。
 
 ## 筛选速览
 
@@ -14,33 +14,34 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 Rust 静态二进制，零 Docker 零 JVM，覆盖 Linux/macOS/Windows
-- BM25 全文、向量与混合搜索及 36 语言代码索引
-- 每 agent 记忆（/_memory）与 MCP 服务器，适配 Claude Code/Cursor
-- Elasticsearch 兼容 API 并通过 ES-YAML 一致性测试
+- 单 Rust 二进制：BM25、向量与混合搜索、代码搜索、agent 记忆
+- Elasticsearch 兼容 API，1574 项 ES-YAML 一致性测试通过
+- xerj init 一条命令接入 Claude Code/Cursor（MCP + skill）
+- 内置离线 embedder（all-MiniLM-L6-v2）与可选 Query-1.5 本地问答模型
 
 ## 适用场景
 
-- 为编码 agent 索引开源仓库做参考编码，减少读文件和输出 token
-- 给 agent 添加本地记忆与检索（MCP 接入）
-- 本地/内网部署 RAG 与日志分析
-- 作为 Elasticsearch 的兼容替代部署搜索服务
+- 让 coding agent 用搜索替代逐文件读代码以减少 token 消耗
+- 作为 Elasticsearch 的本地替代做全文/混合检索
+- 为 agent 添加本地持久记忆与本地 RAG 知识库
+- 在本地日志与 JSONL/CSV 数据上做检索分析
 
 ## 场景标签
 
-`Agent 记忆` `RAG` `语义搜索` `向量数据库` · 领域:Agent 开发
+`Agent 记忆` `RAG` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L35: A new way for AI to search for data. XERJ is a local-first search engine and MCP server for AI agents (https://xerj
-> L128: **Local-first search engine and MCP server for AI agents.** One Rust binary indexes code, docs,
-> L130: memory, behind an Elasticsearch-compatible API. Works with Claude Code, Cursor and any MCP client.
+> L37: A new way for AI to search for data. XERJ is a local-first search engine and MCP server for AI agents (https://xerj
+> L40: 2. **Use cases (https://xerj.org/use-cases):** Local MCP search for 16 coding-agent harnesses with native grep-rewr
+> L130: **Local-first search engine and MCP server for AI agents.** One Rust binary indexes code, docs,
+> L157: xerj init                                        # wire XERJ into Claude Code/Cursor (MCP + skill), one command
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6f5df22ce14e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `10fe099817c7` · [字段定义](../../DATASET.md)*

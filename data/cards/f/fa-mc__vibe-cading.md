@@ -1,6 +1,6 @@
 # fa-mc/vibe-cading
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/fa-mc/vibe-cading) · [官网](https://vibe-cading.ai) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/fa-mc/vibe-cading) · [官网](https://vibe-cading.ai) · 个人维护
 
 **面向 AI agent 的参数化 Code-CAD 零件生成库**
 

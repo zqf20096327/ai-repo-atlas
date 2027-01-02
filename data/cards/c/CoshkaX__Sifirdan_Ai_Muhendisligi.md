@@ -1,6 +1,6 @@
 # CoshkaX/Sifirdan_Ai_Muhendisligi
 
-⭐ 5 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/CoshkaX/Sifirdan_Ai_Muhendisligi) · [官网](https://coshkax.github.io/Sifirdan_Ai_Muhendisligi/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/CoshkaX/Sifirdan_Ai_Muhendisligi) · [官网](https://coshkax.github.io/Sifirdan_Ai_Muhendisligi/) · 个人维护
 
 **土耳其语零基础动手写代码的 AI 工程免费课程系列**
 

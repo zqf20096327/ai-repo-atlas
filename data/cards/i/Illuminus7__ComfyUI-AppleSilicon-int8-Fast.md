@@ -1,6 +1,6 @@
 # Illuminus7/ComfyUI-AppleSilicon-int8-Fast
 
-⭐ 13 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Illuminus7/ComfyUI-AppleSilicon-int8-Fast) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Illuminus7/ComfyUI-AppleSilicon-int8-Fast) · 个人维护
 
 **Apple Silicon 上 ComfyUI 的 int8 加速自定义节点包**
 

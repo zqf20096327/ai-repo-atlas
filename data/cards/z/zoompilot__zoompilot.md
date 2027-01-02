@@ -1,6 +1,6 @@
 # zoompilot/zoompilot
 
-⭐ 47 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zoompilot/zoompilot) · [官网](https://zoompilot.ai) · 个人维护
+⭐ 48 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zoompilot/zoompilot) · [官网](https://zoompilot.ai) · 个人维护
 
 **面向马自达 CX-5/CX-9 的开源驾驶辅助系统（sunnypilot 分支）**
 

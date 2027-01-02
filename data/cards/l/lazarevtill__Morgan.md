@@ -1,6 +1,6 @@
 # lazarevtill/Morgan
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lazarevtill/Morgan) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lazarevtill/Morgan) · 个人维护
 
 **自托管个人 agent 记忆内核：SQLite 本地优先存储，经 MCP/CLI 接入**
 

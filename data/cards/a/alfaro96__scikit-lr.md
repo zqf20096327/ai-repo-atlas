@@ -1,6 +1,6 @@
 # alfaro96/scikit-lr
 
-⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alfaro96/scikit-lr) · [官网](https://alfaro96.github.io/scikit-lr/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/alfaro96/scikit-lr) · [官网](https://alfaro96.github.io/scikit-lr/) · 个人维护
 
 **兼容 scikit-learn 的标签排序与部分标签排序 Python 库**
 

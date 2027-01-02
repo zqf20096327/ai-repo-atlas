@@ -1,6 +1,6 @@
 # ansumanshah/noodle
 
-⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ansumanshah/noodle) · [官网](https://getnoodle.dev) · 个人维护 · 中文 README
+⭐ 3 · Swift · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ansumanshah/noodle) · [官网](https://getnoodle.dev) · 个人维护 · 中文 README
 
 **给 Mac 开发者的容器运行与本地模型管理一体化应用**
 

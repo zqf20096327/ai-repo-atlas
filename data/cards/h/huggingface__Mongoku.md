@@ -1,6 +1,6 @@
 # huggingface/Mongoku
 
-⭐ 1,429 · Svelte · MIT · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/Mongoku) · 组织维护
+⭐ 1,430 · Svelte · MIT · 推送 2026-12-16 · [GitHub](https://github.com/huggingface/Mongoku) · 组织维护
 
 **团队自托管的 MongoDB 网页图形客户端**
 

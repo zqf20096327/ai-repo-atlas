@@ -1,6 +1,6 @@
 # everhush/nixship
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/everhush/nixship) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/everhush/nixship) · 个人维护
 
 **给自托管开发者的 Nix flake 应用部署控制台**
 

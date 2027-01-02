@@ -1,6 +1,6 @@
 # couchbase-examples/rag-demo
 
-⭐ 26 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/couchbase-examples/rag-demo) · 组织维护
+⭐ 26 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/couchbase-examples/rag-demo) · 组织维护
 
 **基于 Couchbase 向量检索的 PDF 对话 RAG 演示应用**
 

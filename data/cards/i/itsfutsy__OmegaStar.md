@@ -1,6 +1,6 @@
 # itsfutsy/OmegaStar
 
-⭐ 24 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/itsfutsy/OmegaStar) · [官网](https://abramindustries.com/#omega-star) · 个人维护
+⭐ 24 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/itsfutsy/OmegaStar) · [官网](https://abramindustries.com/#omega-star) · 个人维护
 
 **把 Claude Code 变成可排班 AI 员工团队的桌面应用**
 

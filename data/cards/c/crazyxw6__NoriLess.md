@@ -1,6 +1,6 @@
 # crazyxw6/NoriLess
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/crazyxw6/NoriLess) · [官网](https://noriless.thevibehosting.com/) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/crazyxw6/NoriLess) · [官网](https://noriless.thevibehosting.com/) · 个人维护 · 中文 README
 
 **BYOK 用户的本地多模型聊天客户端，带隐私脱敏**
 

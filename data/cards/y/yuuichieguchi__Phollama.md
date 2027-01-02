@@ -1,6 +1,6 @@
 # yuuichieguchi/Phollama
 
-⭐ 67 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
+⭐ 67 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
 
 **本地 LLM 推理服务器：在 RAM 之外运行大型 MoE 模型**
 

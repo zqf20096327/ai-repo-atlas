@@ -1,6 +1,6 @@
 # SubhanHakverdiyev/OptimizeQL
 
-⭐ 37 · TypeScript · MIT · 推送 2026-03-28 · [GitHub](https://github.com/SubhanHakverdiyev/OptimizeQL) · [官网](https://optimizeql.com) · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-03-28 · [GitHub](https://github.com/SubhanHakverdiyev/OptimizeQL) · [官网](https://optimizeql.com) · 个人维护
 
 **AI 驱动的 SQL 查询优化器：分析 EXPLAIN 计划并给出索引与改写建议**
 

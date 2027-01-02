@@ -1,6 +1,6 @@
 # pudge-studio/pudge-ui
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pudge-studio/pudge-ui) · [官网](https://ui.pudgestudio.com) · 组织维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/pudge-studio/pudge-ui) · [官网](https://ui.pudgestudio.com) · 组织维护
 
 **写给编码代理的 2000 年代拟物化 UI 设计规范**
 

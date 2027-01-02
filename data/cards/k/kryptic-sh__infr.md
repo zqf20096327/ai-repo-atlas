@@ -1,6 +1,6 @@
 # kryptic-sh/infr
 
-⭐ 47 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kryptic-sh/infr) · 个人维护
+⭐ 49 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kryptic-sh/infr) · 个人维护
 
 **本地运行模型的推理引擎：为开发者和本地工具提供 OpenAI/Anthropic 兼容服务**
 

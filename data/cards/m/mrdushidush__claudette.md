@@ -1,6 +1,6 @@
 # mrdushidush/claudette
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mrdushidush/claudette) · [官网](https://mrdushidush.github.io/claudette/) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mrdushidush/claudette) · [官网](https://mrdushidush.github.io/claudette/) · 个人维护
 
 **单文件 Rust 离线 AI 编程代理，驱动本地模型**
 

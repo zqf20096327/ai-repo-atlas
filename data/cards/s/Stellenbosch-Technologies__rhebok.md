@@ -1,6 +1,6 @@
 # Stellenbosch-Technologies/rhebok
 
-⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Stellenbosch-Technologies/rhebok) · [官网](https://stelltec.com/rhebok/) · 组织维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Stellenbosch-Technologies/rhebok) · [官网](https://stelltec.com/rhebok/) · 组织维护
 
 **为编码 agent 提供本地知识库检索与跨会话记忆**
 

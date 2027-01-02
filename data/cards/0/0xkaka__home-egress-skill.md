@@ -1,6 +1,6 @@
 # 0xkaka/home-egress-skill
 
-⭐ 47 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xkaka/home-egress-skill) · [官网](https://vpsding.com/ip/) · 个人维护 · 中文 README
+⭐ 50 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xkaka/home-egress-skill) · [官网](https://vpsding.com/ip/) · 个人维护 · 中文 README
 
 **住宅出口 IP 核验 CLI 与 Agent 技能：验证出口 IP、审计 VPN 配置并导出代理路由**
 

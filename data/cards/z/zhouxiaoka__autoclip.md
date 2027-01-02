@@ -1,10 +1,10 @@
 # zhouxiaoka/autoclip
 
-⭐ 25,803 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
+⭐ 25,853 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zhouxiaoka/autoclip) · [官网](https://autoclip.tv/) · 个人维护 · 中文 README
 
-**本地优先的 AI 长视频切短视频桌面工具，含 MCP 服务**
+**面向创作者的本地优先 AI 视频剪辑工具，长视频自动出短视频**
 
-开源桌面工具，将播客、访谈、直播回放、课程等长视频自动剪成适配抖音、小红书、TikTok、Reels、Shorts、Bilibili 的竖屏/横屏短视频：选取片段、说话人跟踪、9:16 重构图、烧录字幕、生成封面与发布文案，并提供发布日历排期。剪辑与渲染在本机运行，支持自带 API key 或配合 Ollama / LM Studio + Whisper / SenseVoice 完全离线；另提供 CLI 与 MCP server 供 AI 编码代理调用。macOS 提供 Homebrew Cask 安装包，Windows 提供未签名安装包，也支持 Docker 自托管。
+开源桌面应用，将链接、本地视频或直播回放自动切分为适配抖音、小红书、TikTok、Reels、YouTube Shorts 等平台的短视频，生成字幕、封面、标题与发布文案，支持 9:16 智能重构图、翻译、100+ 字幕样式库与发布日历排期。本地优先，切割与渲染在本机运行；LLM 可自带 API key 或完全离线（Ollama/LM Studio + Whisper/SenseVoice）。另提供 CLI 与 MCP server（uvx autoclip-mcp）供 AI 编码代理调用，Docker 部署提供 Web UI。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地优先剪辑渲染，无需上传队列与订阅费
-- 支持 Ollama / LM Studio + Whisper / SenseVoice 离线运行与无 key 示例模式
-- MCP server 与 Claude Code 插件，可供 AI 代理在终端直接剪辑
-- 100+ 字幕样式库、Style Cloner 风格克隆与 .autoclip-style.zip 便携样式包
+- 一键从链接/本地文件/直播回放生成带字幕、封面、文案的短视频
+- 本地优先运行，支持 100% 离线（Ollama/LM Studio + Whisper/SenseVoice）
+- 内置 MCP server，Claude Code、Cursor 等代理可经终端直接剪片
+- 100+ 免费字幕样式库与 Style Cloner 样式克隆/移植
 
 ## 适用场景
 
-- 把播客/访谈长视频一键切成竖屏短视频并生成字幕封面
-- 直播回放导入或连接 OBS 批量产出高光切片
+- 把播客、访谈、课程长视频批量剪成短视频发布
+- 为抖音/小红书/TikTok 等平台生成 9:16 竖版切片与字幕
 - 通过 Claude Code 等 AI 代理在终端自动化剪辑流程
-- 为不同平台生成多语言翻译字幕并排期发布
+- 用发布日历排期多平台内容
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:内容创作/视频工具
 
 ## 证据(README 行号)
 
 > L7: **The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** 
-> L26: Drop in a link, local video, or **live stream replay** — AutoClip finds the best moments, tracks the speaker, burns
 > L28: **Local-first by design:** cutting and rendering run directly on your computer with no upload queues and no monthly
+> L201: Let AI coding agents clip videos directly from your terminal (`claude mcp add autoclip -- uvx autoclip-mcp`). Full
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bfced327bb44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `09f5701dde82` · [字段定义](../../DATASET.md)*

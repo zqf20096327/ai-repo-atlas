@@ -1,6 +1,6 @@
 # wenhanting/iphone-ble-agent
 
-⭐ 5 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wenhanting/iphone-ble-agent) · [官网](https://wenhanting.github.io/iphone-ble-agent/) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/wenhanting/iphone-ble-agent) · [官网](https://wenhanting.github.io/iphone-ble-agent/) · 个人维护 · 中文 README
 
 **让任何 Vision LLM 驱动 ESP32-S3 蓝牙键鼠，操控真实 iPhone**
 

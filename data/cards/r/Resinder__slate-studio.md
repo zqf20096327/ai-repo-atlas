@@ -1,6 +1,6 @@
 # Resinder/slate-studio
 
-⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Resinder/slate-studio) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Resinder/slate-studio) · 个人维护
 
 **在本地电脑把几句话生成完整影片的 AI 工作室**
 

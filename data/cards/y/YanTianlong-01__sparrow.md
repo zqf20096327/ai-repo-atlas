@@ -1,6 +1,6 @@
 # YanTianlong-01/sparrow
 
-⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/YanTianlong-01/sparrow) · 个人维护 · 中文 README
+⭐ 43 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/YanTianlong-01/sparrow) · 个人维护 · 中文 README
 
 **在 16GB Apple Silicon Mac 上本地运行 Qwen4-35B-A3B 的低内存推理引擎与 Web UI**
 

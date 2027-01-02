@@ -1,6 +1,6 @@
 # wq2012/SpeakerRecognitionFromScratch
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wq2012/SpeakerRecognitionFromScratch) · 个人维护 · 中文 README
+⭐ 48 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wq2012/SpeakerRecognitionFromScratch) · 个人维护 · 中文 README
 
 **面向课程学员的声纹识别从零实现参考代码**
 

@@ -1,6 +1,6 @@
 # matteocelani/quock
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/matteocelani/quock) · [官网](https://www.quock.app) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/matteocelani/quock) · [官网](https://www.quock.app) · 个人维护
 
 **面向 Ollama Cloud 的 iOS 聊天客户端：云端推理、本地存对话**
 

@@ -1,6 +1,6 @@
 # pardnchiu/Agenvoy
 
-⭐ 793 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
+⭐ 799 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
 
 **本地运行的 Go 单文件 AI Agent：自动化工作流并经 MCP 共享工具**
 

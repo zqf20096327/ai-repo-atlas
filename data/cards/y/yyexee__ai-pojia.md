@@ -1,10 +1,10 @@
 # yyexee/ai-pojia
 
-⭐ 278 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/ai-pojia) · [官网](https://yyexee.github.io/ai-pojia/) · 个人维护 · 中文 README
+⭐ 289 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yyexee/ai-pojia) · [官网](https://yyexee.github.io/ai-pojia/) · 个人维护 · 中文 README
 
-**面向 Claude/GPT/Codex/Cursor 的多客户端破甲工具集**
+**面向 Claude/GPT 用户的越狱提示客户端，含 Codex/Cursor 通道**
 
-ai-pojia 自述为 Claude 与 GPT 的双破甲客户端，版本 3.16.3，附带针对 Codex 与 Cursor 的破甲。仓库包含 clients/、packages/、scripts/ 目录与文档，自带 DSH runtime，下载即运行。安装方式为 git clone 后 npm install 与 npm run build，需 Node 环境执行 npm 命令。许可为 MIT，附 LICENSE 与 NOTICE 文件，并另提供使用文档站点。
+README 自述为 Claude & GPT 双越狱客户端（版本 3.16.3），一个引擎运行 Claude 破甲与 GPT 破甲两条通道，并附 Codex 与 Cursor 通道。机制上挂在本地官方 DeepSeek Harness 之上：敏感词网关决定是否前置被动层，拒答在同一条路上判定并抢救，交付前移除包装，未命中敏感词的请求原样通过。自带 DSH runtime，下载即运行；仓库含 clients/packages/scripts 目录，MIT 许可，提供 Telegram/Discord 联系渠道与在线文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ai-pojia 自述为 Claude 与 GPT 的双破甲客户端，版本 3.16.3，附带
 
 ## 能力要点
 
-- Claude 与 GPT 两套破甲
-- Codex 破甲与 Cursor 破甲
+- 单引擎运行 Claude 破甲与 GPT 破甲双通道
 - 自带 DSH runtime，下载即运行
-- git clone + npm install + npm run build 安装
+- 敏感词网关：命中才前置被动层，未命中原样通过
+- 附 Codex 破甲与 Cursor 破甲
 
 ## 适用场景
 
-- 对 Claude 与 GPT 的输出进行破甲处理
-- 结合 Codex 或 Cursor 使用配套破甲功能
-- 本地克隆仓库后构建运行
+- 获取该工具的 Claude/GPT/Codex/Cursor 越狱通道
+- 在本地通过官方 DeepSeek Harness 运行该工具
+- 查阅其文档与第三方声明以了解仓库结构
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ ai-pojia 自述为 Claude 与 GPT 的双破甲客户端，版本 3.16.3，附带
 
 ## 证据(README 行号)
 
-> L16: ai-pojia 是 **Claude 与 GPT 的双破甲客户端**（3.16.3）：Claude jailbreak + GPT jailbreak 两套，附带 Codex 破甲与 Cursor 破甲；自带 DSH runti
-> L30: npm install
+> L16: Claude & GPT Jailbreak 3.16.3：一个引擎跑「Claude 破甲」与「GPT 破甲」两条通道，自带 DSH runtime，下载即运行。它挂在本地官方 DeepSeek​​​ Harness 上：敏感词网
+> L21: - 自带 DSH runtime，下载即跑
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `078267906e1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `34c6c929360f` · [字段定义](../../DATASET.md)*

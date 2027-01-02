@@ -1,6 +1,6 @@
 # sametkabay/agent-arena
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sametkabay/agent-arena) · [官网](https://sametkabay.github.io/agent-arena/) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sametkabay/agent-arena) · [官网](https://sametkabay.github.io/agent-arena/) · 个人维护
 
 **浏览器内多智能体 3D 沙盒：投放 LLM 人设并与之对话**
 

@@ -1,6 +1,6 @@
 # Neywa-Labs/mlx-audio
 
-⭐ 8,566 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护
+⭐ 8,575 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Neywa-Labs/mlx-audio) · [官网](https://www.neywalabs.ai) · 组织维护
 
 **基于 MLX 的本地语音库：Mac 上运行 TTS/STT/STS**
 

@@ -1,6 +1,6 @@
 # qaechi/qaechi-parser
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/qaechi/qaechi-parser) · [官网](https://qaechi.github.io/qaechi-parser/) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/qaechi/qaechi-parser) · [官网](https://qaechi.github.io/qaechi-parser/) · 个人维护 · 中文 README
 
 **给 RAG/业务系统的取证式文档抽取库：每个值带引文和页码**
 

@@ -1,6 +1,6 @@
 # open-pokko/open-pokko
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/open-pokko/open-pokko) · [官网](https://open-pokko.github.io/website/) · 个人维护
+⭐ 5 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/open-pokko/open-pokko) · [官网](https://open-pokko.github.io/website/) · 个人维护
 
 **自托管的多 AI agent 团队：聊天、记忆、审批后执行**
 

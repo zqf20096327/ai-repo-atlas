@@ -1,6 +1,6 @@
 # anhao/ai-pose-gallery-zh
 
-⭐ 13,704 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/anhao/ai-pose-gallery-zh) · [官网](https://ai-pose-gallery.anhao.app) · 个人维护 · 中文 README
+⭐ 13,992 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/anhao/ai-pose-gallery-zh) · [官网](https://ai-pose-gallery.anhao.app) · 个人维护 · 中文 README
 
 **中文 AI 角色参考图库与生图工作台，含 ComfyUI 插件与 MCP 服务**
 

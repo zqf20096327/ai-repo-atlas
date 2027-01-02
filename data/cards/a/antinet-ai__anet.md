@@ -1,6 +1,6 @@
 # antinet-ai/anet
 
-⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/antinet-ai/anet) · [官网](https://antinet.co/docs) · 组织维护
+⭐ 10 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/antinet-ai/anet) · [官网](https://antinet.co/docs) · 组织维护
 
 **本地 AI agent 的低延迟推理引擎**
 

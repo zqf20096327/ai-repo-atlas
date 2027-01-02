@@ -1,6 +1,6 @@
 # tirthajyoti/Machine-Learning-with-Python
 
-⭐ 3,347 · Jupyter Notebook · BSD-2-Clause · 推送 2026-12-31 · [GitHub](https://github.com/tirthajyoti/Machine-Learning-with-Python) · [官网](https://machine-learning-with-python.readthedocs.io/en/latest/) · 个人维护
+⭐ 3,346 · Jupyter Notebook · BSD-2-Clause · 推送 2026-12-31 · [GitHub](https://github.com/tirthajyoti/Machine-Learning-with-Python) · [官网](https://machine-learning-with-python.readthedocs.io/en/latest/) · 个人维护
 
 **Python 机器学习教程笔记本合集：覆盖回归到深度学习**
 

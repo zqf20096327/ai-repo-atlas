@@ -1,6 +1,6 @@
 # rekog-labs/MCP-Nest
 
-⭐ 738 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rekog-labs/MCP-Nest) · 组织维护
+⭐ 739 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rekog-labs/MCP-Nest) · 组织维护
 
 **NestJS 模块：将应用暴露为 MCP 服务器（工具/资源/提示词）**
 

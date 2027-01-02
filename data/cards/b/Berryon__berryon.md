@@ -1,6 +1,6 @@
 # Berryon/berryon
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Berryon/berryon) · [官网](https://berryon.ai) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Berryon/berryon) · [官网](https://berryon.ai) · 组织维护 · 中文 README
 
 **自托管 AI 设计工具：无限画布设计 Agent 与节点式视频创作**
 

@@ -1,6 +1,6 @@
 # mikeoliphant/neural-amp-modeler-lv2
 
-⭐ 566 · C++ · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/mikeoliphant/neural-amp-modeler-lv2) · 个人维护
+⭐ 567 · C++ · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/mikeoliphant/neural-amp-modeler-lv2) · 个人维护
 
 **给吉他手/音乐人：用神经网络模型回放音箱音色的 LV2 插件**
 

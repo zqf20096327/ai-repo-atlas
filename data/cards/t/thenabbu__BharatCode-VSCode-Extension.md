@@ -1,6 +1,6 @@
 # thenabbu/BharatCode-VSCode-Extension
 
-⭐ 77 · TypeScript · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/thenabbu/BharatCode-VSCode-Extension) · [官网](https://bharatcode.ai) · 个人维护
+⭐ 77 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/thenabbu/BharatCode-VSCode-Extension) · [官网](https://bharatcode.ai) · 个人维护
 
 **接入 bharatcode.ai 的 VS Code 编码 Agent 扩展**
 

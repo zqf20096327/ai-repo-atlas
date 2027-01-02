@@ -1,6 +1,6 @@
 # cicikat/PresenceKit
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/cicikat/PresenceKit) · 个人维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/cicikat/PresenceKit) · 个人维护 · 中文 README
 
 **单用户 AI 陪伴后端：人格、长期记忆、主动联系运行时**
 

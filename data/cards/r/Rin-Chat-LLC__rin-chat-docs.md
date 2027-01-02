@@ -1,6 +1,6 @@
 # Rin-Chat-LLC/rin-chat-docs
 
-⭐ 7 · 推送 2026-12-30 · [GitHub](https://github.com/Rin-Chat-LLC/rin-chat-docs) · [官网](https://rin.chat) · 组织维护
+⭐ 7 · 推送 2027-01-01 · [GitHub](https://github.com/Rin-Chat-LLC/rin-chat-docs) · [官网](https://rin.chat) · 组织维护
 
 **AI 角色扮演桌面应用 Rin Chat 的文档仓库与 issue 提交入口**
 

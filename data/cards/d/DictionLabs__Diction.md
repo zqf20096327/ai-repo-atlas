@@ -1,6 +1,6 @@
 # DictionLabs/Diction
 
-⭐ 270 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DictionLabs/Diction) · [官网](https://diction.one) · 组织维护
+⭐ 272 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/DictionLabs/Diction) · [官网](https://diction.one) · 组织维护
 
 **自托管语音转文字服务器，为 iPhone 语音键盘提供本地转录**
 

@@ -1,6 +1,6 @@
 # lithegreat/sts2-ai
 
-⭐ 3 · C# · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/lithegreat/sts2-ai) · 个人维护 · 中文 README
+⭐ 3 · C# · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/lithegreat/sts2-ai) · 个人维护 · 中文 README
 
 **《杀戮尖塔2》游戏内 AI 顾问与自动出牌模组及联机 RL 训练管线**
 

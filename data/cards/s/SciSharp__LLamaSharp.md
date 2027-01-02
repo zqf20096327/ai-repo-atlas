@@ -1,6 +1,6 @@
 # SciSharp/LLamaSharp
 
-⭐ 3,842 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SciSharp/LLamaSharp) · [官网](https://scisharp.github.io/LLamaSharp) · 组织维护 · 中文 README
+⭐ 3,844 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SciSharp/LLamaSharp) · [官网](https://scisharp.github.io/LLamaSharp) · 组织维护 · 中文 README
 
 **在 .NET 应用中本地运行 LLaMA 类模型的 C# 库**
 

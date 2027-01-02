@@ -1,6 +1,6 @@
 # jolokia/jolokia-mcp-server
 
-⭐ 18 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jolokia/jolokia-mcp-server) · [官网](https://jolokia.org/mcp.html) · 组织维护
+⭐ 18 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/jolokia/jolokia-mcp-server) · [官网](https://jolokia.org/mcp.html) · 组织维护
 
 **让 LLM 通过 MCP 管理 Java 应用的 JMX 服务器**
 

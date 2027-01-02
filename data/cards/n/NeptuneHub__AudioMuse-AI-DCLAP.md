@@ -1,6 +1,6 @@
 # NeptuneHub/AudioMuse-AI-DCLAP
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-06-17 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-DCLAP) · 个人维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/NeptuneHub/AudioMuse-AI-DCLAP) · 个人维护
 
 **7M 参数蒸馏版 CLAP，轻量快速的文本搜音乐模型**
 

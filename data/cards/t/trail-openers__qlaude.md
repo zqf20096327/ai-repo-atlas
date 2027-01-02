@@ -1,6 +1,6 @@
 # trail-openers/qlaude
 
-⭐ 3 · Shell · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/trail-openers/qlaude) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **一键配置启动器：用自己的模型服务器运行 Claude Code**
 
@@ -11,7 +11,7 @@ qlaude 是一个 POSIX sh 单脚本启动器，用于将 Claude Code（Anthropic
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

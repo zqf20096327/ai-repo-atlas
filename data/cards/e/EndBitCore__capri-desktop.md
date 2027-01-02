@@ -1,6 +1,6 @@
 # EndBitCore/capri-desktop
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/EndBitCore/capri-desktop) · 个人维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/EndBitCore/capri-desktop) · 个人维护
 
 **Windows 桌面 AI 伴侣：本地/云模型驱动的动画角色与 PC 工具**
 

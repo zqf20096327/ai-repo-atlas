@@ -1,6 +1,6 @@
 # jasperan/agent-reasoning
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jasperan/agent-reasoning) · 个人维护
+⭐ 18 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jasperan/agent-reasoning) · [官网](https://jasperan.github.io/agent-reasoning/) · 个人维护
 
 **为开源 LLM 提供 17 种推理架构的 Python 库与代理网关**
 

@@ -1,6 +1,6 @@
 # Reh1t/reel-pipeline
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Reh1t/reel-pipeline) · [官网](https://reh1t.github.io/reel-pipeline/) · 个人维护
+⭐ 4 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Reh1t/reel-pipeline) · [官网](https://reh1t.github.io/reel-pipeline/) · 个人维护
 
 **本地运行的产 品发布视频生成流水线：写稿、配音并动画化**
 

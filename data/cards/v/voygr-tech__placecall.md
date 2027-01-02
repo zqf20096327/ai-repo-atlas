@@ -1,6 +1,6 @@
 # voygr-tech/placecall
 
-⭐ 128 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
+⭐ 129 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
 
 **让 AI 代理打电话给商家的 MCP 连接器与技能插件**
 

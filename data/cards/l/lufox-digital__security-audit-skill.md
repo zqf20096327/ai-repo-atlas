@@ -1,6 +1,6 @@
 # lufox-digital/security-audit-skill
 
-⭐ 87 · Shell · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/lufox-digital/security-audit-skill) · 组织维护
+⭐ 87 · Shell · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/lufox-digital/security-audit-skill) · 组织维护
 
 **面向 AI agent 的 PHP 安全审计技能包，供开发者做漏洞检测**
 

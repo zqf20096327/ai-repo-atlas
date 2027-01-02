@@ -1,10 +1,10 @@
 # AgriciDaniel/claude-seo
 
-⭐ 37,418 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/AgriciDaniel/claude-seo) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 37,471 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AgriciDaniel/claude-seo) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
-**Claude Code 上的 SEO 审计插件：30 技能 20 agent 出站点审计**
+**给 SEO 从业者的 Claude Code 审计插件：自动出站点优化方案**
 
-Claude Code 的免费开源 SEO 插件：输入任意网址后并行运行最多 18 个专项 agent，覆盖技术 SEO（爬取、索引、robots.txt、Core Web Vitals）、E-E-A-T 内容质量、Schema.org 结构化数据、AI 搜索引用（GEO）、agent 就绪度（llms.txt、WebMCP）、外链、本地与电商 SEO 等检查项，输出按优先级排序的行动计划，报告保存为 Markdown/PDF/HTML/Excel。依赖 Claude Code 1.0.33+，数据在本地运行。
+Claude Code 的免费开源 SEO 插件：输入任意网址，10-15 分钟内并行调度最多 18 个子 agent 完成全站审计，覆盖技术 SEO、E-E-A-T、Schema 结构化数据、GEO/AI 搜索引用、本地与电商 SEO 等 30 个子技能，输出按优先级排序的行动计划，报告保存为 Markdown/PDF/HTML/Excel。内置 20 个专职 agent 与 30 条 /seo 命令，支持 SQLite 快照做漂移监控；可选扩展接入 DataForSEO、PostHog、Bing 等。需 Claude Code 1.0.33+，Codex 安装路径受限。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@ Claude Code 的免费开源 SEO 插件：输入任意网址后并行运行最多
 
 ## 能力要点
 
-- 30 个子技能 + 20 个专项 agent，最多 18 个并行审计
-- 覆盖 GEO/AEO：检测 Google AI Overviews、ChatGPT、Perplexity、Gemini 引用可能性
-- 报告输出 Markdown/PDF/HTML/Excel，本地运行不外传数据
-- 附带 Codex 插件清单，但子 agent 与 guard hooks 在 Codex 下不运行
+- 30 个子技能 + 20 个专职 agent，最多 18 个并行审计
+- 覆盖技术 SEO、E-E-A-T、Schema、GEO/AI 搜索、本地/电商/国际化 SEO
+- 审计结果输出为按优先级排序的行动计划并附验证方式
+- 报告支持 Markdown、PDF、交互式 HTML 与 Excel 导出
 
 ## 适用场景
 
-- SEO 代理为每个客户做每周定期审计与变更监控
-- SaaS/电商内部 SEO 团队在评审前做二次检查
-- 自由顾问在首次沟通时现场跑审计并给出分数
+- SEO 代理机构为客户站点做周期性审计
+- SaaS/电商团队在评审前做第二遍 SEO 检查
+- 自由顾问在首次通话中现场出审计分数与修复清单
 
 ## 场景标签
 
- · 领域:营销/SEO 工具
+ · 领域:营销/SEO 自动化
 
 ## 证据(README 行号)
 
-> L26: **Claude SEO is a free SEO plugin for Claude Code.** Give it any website and it runs a full SEO audit in 10 to 15 m
-> L36: Claude SEO is built from 30 sub-skills and 20 specialist agents, and up to 18 agents work on your site at the same 
-> L163: You need Claude Code 1.0.33 or newer. Run these three commands inside it:
+> L32: **Claude SEO is a free SEO plugin for Claude Code.** Give it any website and it runs a full SEO audit in 10 to 15 m
+> L42: Claude SEO is built from 30 sub-skills and 20 specialist agents, and up to 18 agents work on your site at the same 
+> L169: You need Claude Code 1.0.33 or newer. Run these three commands inside it:
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `aa5d03910a18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `70c9f366801a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # tale-project/tale
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tale-project/tale) · [官网](https://tale.dev) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tale-project/tale) · [官网](https://tale.dev) · 组织维护
 
 **团队与 AI agent 共用的项目工作区：派任务、协调与评审**
 

@@ -1,6 +1,6 @@
 # keerzzz/Omnixa
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/keerzzz/Omnixa) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/keerzzz/Omnixa) · 个人维护 · 中文 README
 
 **开源多 Agent AI 工作台：编码、工作流与自定义 Agent 编排**
 

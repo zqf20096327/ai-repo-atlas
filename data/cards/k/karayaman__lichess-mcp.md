@@ -1,6 +1,6 @@
 # karayaman/lichess-mcp
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/karayaman/lichess-mcp) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/karayaman/lichess-mcp) · 个人维护
 
 **让 Claude Desktop 用自然语言操作 Lichess 国际象棋平台的 MCP 服务器**
 

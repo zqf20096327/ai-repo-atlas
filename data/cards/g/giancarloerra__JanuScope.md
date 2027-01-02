@@ -1,6 +1,6 @@
 # giancarloerra/JanuScope
 
-⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/giancarloerra/JanuScope) · [官网](https://januscope.com) · 个人维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/giancarloerra/JanuScope) · [官网](https://januscope.com) · 个人维护
 
 **本地 MCP 策略代理：为任意 MCP 服务器加护栏与审计**
 

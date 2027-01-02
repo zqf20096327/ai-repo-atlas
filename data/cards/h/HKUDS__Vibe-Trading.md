@@ -1,10 +1,10 @@
 # HKUDS/Vibe-Trading
 
-⭐ 45,080 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 45,149 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
 
-**个人量化交易 Agent：自然语言做研究、回测与模拟交易**
+**个人量化交易 Agent：用自然语言完成研究、回测与模拟交易**
 
-由 HKUDS 维护的个人交易 Agent，提供桌面/Web/手机多端入口，通过自然语言完成基本面研究、量化策略构建、历史回测与模拟交易。关键机制包括：把投资论点转为可测试规则并核对当时点可得信息、Shadow Account 用独立模拟复盘交易决策的首个分歧点、因子生成与滚动再训练、组合限额下的可行持仓计算。通过 pip 安装，支持桌面与手机配对（同一可信 Wi-Fi、QR 码加证书指纹验证）；语音听新闻默认关闭，语音输入需 API 服务器安装 Whisper。
+HKUDS 出品的个人交易 Agent，提供 Web/Desktop 界面与 API/MCP 接口，通过 pip 安装。功能覆盖基本面研究、量化研究、回测、模拟交易与组合管理：可将投资论点转为可测策略、在历史数据上检验并防止前视偏差、用 Shadow Account 独立模拟重放交易决策；Agent 支持自然语言构建策略、因子生成与预测模型训练、图表内提问、手机与桌面跨设备接续任务，语音功能依赖服务器安装 Whisper。附 arXiv 技术报告。
 
 ## 筛选速览
 
@@ -27,28 +27,27 @@
 
 ## 能力要点
 
-- 自然语言构建并回测策略，只用当时点可得信息避免前视偏差
-- Shadow Account 对交易历史做独立模拟复盘，定位首个分歧点
-- 基本面与量化研究打通：财报/电话会转可测试信号
-- Desktop 与手机配对（QR 码+证书指纹），无需 VPS
+- 自然语言构建与编辑交易策略，回测含缺失价格与前视偏差检查
+- Shadow Account 独立模拟，定位与实盘的第一个分歧点并可重放
+- 因子表达生成、模型漂移监控与滚动再训练
+- 提供 API 与 MCP 接口，支持手机扫码连接桌面设备
 
 ## 适用场景
 
-- 把投资想法写成策略并跑历史回测验证
-- 复盘实际交易与模拟执行的差异原因
-- 跨财报季追踪公司并挑战自己的估值论点
-- 在组合限额内计算可行的调仓份额
+- 把投资想法转成规则并回测验证
+- 用已有历史 K 线回测币安永续合约
+- 跨财报季跟踪公司并挑战自己的投资论点
+- 回测后接入模拟交易对比执行差异
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Vibe-Trading: Your Personal Trading Agent
-> L50:  pip install vibe-trading-ai
-> L79:  - **Build and test strategies in natural language.** Describe your investment logic, edit the generated rules and 
-> L81:  - **Move from backtesting to paper trading.** Carry the same strategy version into supported paper trading workflo
+> L89:  - **Build and test strategies in natural language.** Describe your investment logic, edit the generated rules and 
+> L90:  - **Discover factors and train predictive models.** Generate and evaluate factor expressions within a research bud
 
 ## 星数曲线
 
@@ -64,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `b4079fe25d76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `6dc359bb88ac` · [字段定义](../../DATASET.md)*

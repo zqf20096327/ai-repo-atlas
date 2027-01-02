@@ -1,6 +1,6 @@
 # eequaled/GLMproxy
 
-⭐ 38 · JavaScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/eequaled/GLMproxy) · 个人维护 · 中文 README
+⭐ 39 · JavaScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/eequaled/GLMproxy) · 个人维护 · 中文 README
 
 **本地代理：把 AutoClaw 内的智谱 GLM 模型暴露为 OpenAI/Anthropic API**
 

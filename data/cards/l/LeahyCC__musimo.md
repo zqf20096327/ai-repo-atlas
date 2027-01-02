@@ -1,6 +1,6 @@
 # LeahyCC/musimo
 
-⭐ 191 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/LeahyCC/musimo) · [官网](https://musimo.app) · 个人维护
+⭐ 191 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LeahyCC/musimo) · [官网](https://musimo.app) · 个人维护
 
 **自托管音乐库：管理收藏、补全下载并播放**
 

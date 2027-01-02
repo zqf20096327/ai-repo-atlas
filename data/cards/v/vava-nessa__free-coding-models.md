@@ -1,6 +1,6 @@
 # vava-nessa/free-coding-models
 
-⭐ 3,025 · HTML · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/vava-nessa/free-coding-models) · [官网](https://freecodingmodels.vercel.app) · 个人维护 · 中文 README
+⭐ 3,030 · HTML · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/vava-nessa/free-coding-models) · [官网](https://freecodingmodels.vercel.app) · 个人维护 · 中文 README
 
 **帮开发者在 CLI 中实时测速并安装 188 个免费编程模型**
 

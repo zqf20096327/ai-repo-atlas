@@ -1,6 +1,6 @@
 # parvvaresh/SnappFood
 
-⭐ 25 · Python · 推送 2026-01-29 · [GitHub](https://github.com/parvvaresh/SnappFood) · [官网](https://parvvaresh.github.io/SnappFood/) · 个人维护
+⭐ 25 · Python · 推送 2027-01-01 · [GitHub](https://github.com/parvvaresh/SnappFood) · [官网](https://parvvaresh.github.io/SnappFood/) · 个人维护
 
 **波斯语评论情感分析 Flask Web 应用（经典 ML 与 LSTM 对比）**
 

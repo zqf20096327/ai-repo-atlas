@@ -1,6 +1,6 @@
 # Picovoice/picollm
 
-⭐ 320 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Picovoice/picollm) · [官网](https://picovoice.ai/) · 组织维护
+⭐ 321 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Picovoice/picollm) · [官网](https://picovoice.ai/) · 组织维护
 
 **面向开发者的跨平台本地 LLM 推理 SDK（100% 离线生成）**
 

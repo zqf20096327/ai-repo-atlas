@@ -1,6 +1,6 @@
 # eduardperreca/undoc
 
-⭐ 20 · Elixir · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/eduardperreca/undoc) · 个人维护
+⭐ 21 · Elixir · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/eduardperreca/undoc) · 个人维护
 
 **供 LLM 读取的文档转 Markdown 的纯 Elixir 库**
 

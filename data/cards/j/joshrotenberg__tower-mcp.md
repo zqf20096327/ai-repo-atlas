@@ -1,6 +1,6 @@
 # joshrotenberg/tower-mcp
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/joshrotenberg/tower-mcp) · [官网](https://docs.rs/tower-mcp) · 个人维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/joshrotenberg/tower-mcp) · [官网](https://docs.rs/tower-mcp) · 个人维护
 
 **Rust 的 MCP 协议实现库：基于 Tower 构建服务器与客户端**
 

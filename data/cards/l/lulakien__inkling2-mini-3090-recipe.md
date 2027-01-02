@@ -1,6 +1,6 @@
 # lulakien/inkling2-mini-3090-recipe
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/lulakien/inkling2-mini-3090-recipe) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/lulakien/inkling2-mini-3090-recipe) · 个人维护
 
 **在 1-2 张 RTX 3090 上运行 Inkling-2-Mini 的 vLLM 配方**
 

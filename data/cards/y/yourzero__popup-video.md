@@ -1,6 +1,6 @@
 # yourzero/popup-video
 
-⭐ 3 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/yourzero/popup-video) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yourzero/popup-video) · 个人维护
 
 **家庭媒体库的 Pop-Up Video：本地 LLM 在播放时弹出无剧透花絮气泡**
 

@@ -1,16 +1,16 @@
 # ftooling/fcode
 
-⭐ 370 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
+⭐ 374 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
 
-**本地优先的 Rust 编码 agent：终端/TUI/桌面三形态**
+**Rust 编写的本地优先编码代理工具：CLI/TUI/桌面端**
 
-用 Rust 编写的开源编码 agent，提供 CLI、Ratatui TUI 与 Tauri v2 桌面应用三种形态，会话默认存储在本机。命令通过操作系统沙箱执行（Linux Landlock、macOS Seatbelt、Windows AppContainer），编辑基于 LINE#HASH 锚点防冲突并支持 /undo 回退；支持 MCP 客户端/服务器、ACP 协议扩展，/swarm 可将任务拆分给多个 agent，并在独立 worktree 中试运行。通过 npm、Homebrew、Scoop、安装脚本或源码安装，AGPL-3.0 许可。
+fcode 是用 Rust 编写的开源本地优先编码代理，可在终端、桌面应用或编辑器中使用，会话默认存储在本机。支持多形态入口（CLI、Ratatui TUI、Tauri v2 桌面应用），命令在 OS 级沙箱中运行（Linux Landlock、macOS Seatbelt、Windows AppContainer），编辑基于 LINE#HASH 锚点可撤销，/swarm 支持多 agent 协作，扩展机制包括 Skills、插件、MCP 服务器，编辑器经 ACP 接入。提供 npm/Homebrew/Scoop/安装脚本等多种安装方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- CLI/TUI/桌面共享同一 daemon 与 SQLite 会话记录
-- Landlock/Seatbelt/AppContainer 三平台命令沙箱
-- LINE#HASH 编辑锚点、/undo 回退与 worktree 试运行
-- MCP/ACP 协议与 Skills、插件扩展机制
+- CLI、TUI 与桌面端共享同一 daemon 与会话
+- 命令在 OS 沙箱中运行：Landlock/Seatbelt/AppContainer
+- /swarm 多 agent 协作：计划-批评-分工
+- 本地模型经 Ollama/LM Studio/llama.cpp/vLLM 接入，/connect 提供商列表
 
 ## 适用场景
 
-- 在终端或桌面中用编码 agent 修改代码并逐条审阅 diff
-- 本地模型（Ollama/llama.cpp 等）离线运行编码助手
-- 用 /swarm 将开发任务拆给多个 agent 协作
+- 在终端中对当前工作区运行编码代理
+- 在沙箱中安全执行代理生成的命令
+- 用本地模型离线运行编码代理
+- 多 agent 分工处理复杂改动
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: fcode is an open source, local-first coding agent written in Rust. Use it in the terminal, as a desktop app, or fro
-> L82: - **Any model you like.** Local ones through Ollama, LM Studio, llama.cpp or vLLM, or your own key for a provider f
-> L83: - **More than one agent.** `/swarm` makes a plan, lets a critic question it, then splits the work between several a
+> L85: - **Extend it.** Skills, plugins and MCP servers. Editors connect through ACP.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `0afb330b9c86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9e5e6ea5d857` · [字段定义](../../DATASET.md)*

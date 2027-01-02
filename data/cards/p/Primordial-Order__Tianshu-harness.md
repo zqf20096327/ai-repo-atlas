@@ -1,10 +1,10 @@
 # Primordial-Order/Tianshu-harness
 
-⭐ 1,440 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Primordial-Order/Tianshu-harness) · [官网](https://tianshuharness.com/) · 组织维护 · 中文 README
+⭐ 1,440 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Primordial-Order/Tianshu-harness) · [官网](https://tianshuharness.com/) · 组织维护 · 中文 README
 
-**面向开发者的编程 agent 终端运行时，带 CVM 确定性监督外环**
+**给开发者的终端编程智能体运行时，用 CVM 保证交付可验证**
 
-TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端与 VS Code 插件共用同一内核。核心机制是认知执行环境 CVM：将目标、状态、证据、权限与终止条件从对话历史外部化为 TaskContract，由 75 个运行时 hook 在五个阶段做观测与纠偏，deliver_task 交付门按验证证据给出 RED/YELLOW/GREEN。另有前缀缓存引擎、多代理编排、LSP/MCP 集成与三档权限控制。CLI 需 Node 24.22.1+ 或 26.12.1+，桌面端免 Node。
+TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端与 VS Code 插件共用同一内核。核心机制是认知执行环境 CVM：把目标、状态、证据、权限与终止条件从对话历史外部化为 TaskContract，由 75 个运行时 hook 模块在五个阶段做确定性监督外环，deliver_task 交付门按证据给出 RED/YELLOW/GREEN。面向需要让模型在真实工程会话中稳定交付的开发者。CLI 需 Node 24/26 特定版本，桌面端免 Node，另有前缀缓存引擎与多代理编排。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端与 VS Code �
 
 ## 能力要点
 
-- CVM 认知执行环境：任务契约外部化目标与终止条件，运行时持续持有
-- deliver_task 交付门：无测试证据时 RED 拒绝交付，验证/审查/提交分离
-- 前缀缓存优先设计：README 记录 5 个会话缓存命中率 99.3–99.6% 与 jq 复算命令
-- 内置 25 项服务商预设与任意 OpenAI 兼容端点接入
+- CVM 外部化目标/状态/证据，交付门按证据输出 RED/YELLOW/GREEN
+- 75 个运行时 hook 模块构成确定性监督外环，含空转检测与纠偏
+- 前缀缓存引擎：5 个实测会话缓存命中率 99.3–99.6%
+- 支持 25 项服务商预设与任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 在终端让 agent 完成多步修复任务并获得验证闭环的交付报告
-- 长会话下控制模型成本（前缀缓存与 Token 账本）
-- 通过无头模式 -p/--stream-json 把 agent 集成进脚本与 CI
-- 用 /scout、/team 等命令做多代理并行开发与审查
+- 让 coding agent 修复测试并要求验证证据后才交付
+- 长会话中防止目标漂移与局部信号导致的错误执行
+- 通过 --stream-json 把 agent 集成到脚本与 CI
+- 多服务商 API key 统一接入的终端编程助手
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` `AI 助手` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L35: **天枢**是一个 TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端和 VS Code 插件共用同一个内核。它在模型和真实世界之间加了一层**认知执行环境 CVM**（Cognitive Virtual 
-> L222: 内置 25 项服务商预设，会话内 `/model` 随时切换，也支持任意 OpenAI 兼容端点（Ollama、vLLM、one-api 中转等）。
+> L39: **天枢**是一个 TypeScript 编写的编程 agent 运行时，终端 TUI、桌面端和 VS Code 插件共用同一个内核。它在模型和真实世界之间加了一层**认知执行环境 CVM**（Cognitive Virtual 
+> L226: 内置 25 项服务商预设，会话内 `/model` 随时切换，也支持任意 OpenAI 兼容端点（Ollama、vLLM、one-api 中转等）。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `49e74ea3fb44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0ceafac6186d` · [字段定义](../../DATASET.md)*

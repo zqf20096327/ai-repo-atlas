@@ -1,6 +1,6 @@
 # forge-town/ordine
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/forge-town/ordine) · [官网](https://ordine.ai) · 组织维护 · 中文 README
+⭐ 28 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/forge-town/ordine) · [官网](https://ordine.ai) · 组织维护 · 中文 README
 
 **多智能体工作流编排框架：DAG 流水线+任意 agent 执行器**
 

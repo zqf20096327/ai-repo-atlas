@@ -1,6 +1,6 @@
 # agentkube/agentkube
 
-⭐ 42 · TypeScript · Apache-2.0 · 推送 2026-03-01 · [GitHub](https://github.com/agentkube/agentkube) · [官网](https://agentkube.siddhant.pro/) · 组织维护
+⭐ 42 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/agentkube/agentkube) · [官网](https://agentkube.com) · 组织维护
 
 **AI 驱动的 Kubernetes IDE，用自然语言管理集群**
 

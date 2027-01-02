@@ -1,10 +1,10 @@
 # lymvista/DeskDive
 
-⭐ 7,457 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://deskdive.dev/) · 组织维护 · 中文 README
+⭐ 7,588 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://deskdive.dev/) · 个人维护 · 中文 README
 
-**给编码 agent 提供桌面屏幕捕获与输入控制的开源 Rust 工具**
+**给已付费 coding agent 加桌面视与操作能力的 Rust 桌面自动化工具**
 
-以单个 Rust 原生二进制（官方发布包 14.8–19.5 MiB）形式提供桌面捕获、输入注入与 HUD 能力，支持 Linux（X11/Wayland）、macOS、Windows。通过 stdio MCP 向 Claude Code、Codex、Cursor 等 6 类编码 agent 暴露 6 个工具，也可反向启动 14 种已安装的 agent CLI，或经 Ollama 等本地模型运行。安全机制包括物理输入触发暂停、本地 Confirm 门（MCP 工具不可批准）与 Standard/Reduced/Unattended/Guide/Watch 五种模式。Wayland 当前仅支持捕获，macOS 未签名。
+用 Rust 编写的桌面自动化工具（单二进制 ≤25 MiB），支持 Linux（X11/Wayland）、macOS（Apple Silicon/Intel）与 Windows。三种用法：通过 `deskdive connect` 让 Claude Code、Codex 等 7 种 coding CLI 获得屏幕读取、点击输入能力；用 `deskdive agent` 启动已装 CLI 并附加桌面工具；用 `deskdive run` 直连本地或云端语音/视觉模型。带 OS 输入钩子的物理接管机制、可排除截图的浮动 HUD、[boundaries] 隐私边界，以及覆盖三平台的黑盒端到端测试。MIT OR Apache-2.0 双许可。
 
 ## 筛选速览
 
@@ -14,33 +14,32 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- stdio MCP 接入 6 类编码 agent，6 个工具与 workflow_v1（最多 12 步）
-- 物理输入移动即暂停自动化并立即释放按住的按键
-- 高风险动作经本地 HUD Confirm 门，MCP 工具无法点击或绕过
-- 单二进制 ≤25 MiB，默认无 GPU、离线自检
+- 一条命令将桌面视与操作能力接入 Claude Code、Codex 等 7 种 coding agent，无需新 API key
+- 支持 OpenAI Realtime、Gemini Live、Qwen Omni、MiniCPM-o 实时语音模型与任意 OpenAI 兼容端点
+- OS 输入钩子物理接管：移动鼠标或按键立即停止自动化并释放按键
+- stdio MCP 服务器 + 四 crate 架构，单 Linux 二进制同时支持 X11 与 Wayland
 
 ## 适用场景
 
-- 让编码 agent 查看屏幕上的浏览器或应用并据此修改代码
-- 让 agent 走查本地应用的设置与导出流程并报告问题
-- 用 Guide 模式在屏幕上标注目标而不注入任何输入
-- 通过 Ollama 在本地离线运行桌面自动化并设零成本上限
+- 让已有的 Claude Code / Codex 订阅直接操控我的桌面 GUI
+- 用实时语音模型通过对话指挥电脑完成操作
+- 自动化操作时划定隐私应用与屏幕区域禁区
+- Linux Wayland 环境下的桌面 agent 自动化
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L6:  Native Rust open-source alternative to OpenAI Skydive. Give any AI model or coding agent desktop eyes and hands in 
-> L23: - **Built for your coding agent and any model.** Connect `Claude Code`, `Codex`, `OpenCode`, `Cursor`, `Antigravity
-> L88: 1. **Give your coding agent desktop tools over MCP**: `deskdive connect claude-code` (also `codex`, `opencode`, `cu
+> L87: 1. **Inside your coding agent**: run `deskdive connect <host>` once. Your agent keeps its own subscription and gain
+> L109: |`crates/deskdive-adapters`|Model wire protocols, tool parsing, SQLite memory, stdio MCP, local IPC, config, crede
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `5cfab37ee16a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `7777d1ec8fdb` · [字段定义](../../DATASET.md)*

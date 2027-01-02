@@ -1,6 +1,6 @@
 # helllo-shijie/Nexling
 
-⭐ 4 · Python · 推送 2026-11-16 · [GitHub](https://github.com/helllo-shijie/Nexling) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向技术人才的本地桌面 LLM 翻译工作台**
 

@@ -1,6 +1,6 @@
 # hpmicro/hpm_sdk
 
-⭐ 257 · C · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/hpmicro/hpm_sdk) · [官网](https://hpm-sdk.readthedocs.io/) · 组织维护 · 中文 README
+⭐ 258 · C · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/hpmicro/hpm_sdk) · [官网](https://hpm-sdk.readthedocs.io/) · 组织维护 · 中文 README
 
 **为 HPMicro MCU 开发者提供驱动、中间件与 RTOS 的 SDK**
 

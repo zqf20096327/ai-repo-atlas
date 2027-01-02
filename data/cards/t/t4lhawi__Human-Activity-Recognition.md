@@ -1,6 +1,6 @@
 # t4lhawi/Human-Activity-Recognition
 
-⭐ 4 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/t4lhawi/Human-Activity-Recognition) · 个人维护
+⭐ 4 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/t4lhawi/Human-Activity-Recognition) · 个人维护
 
 **KNN 识别智能手机传感器六类人体活动的教学项目**
 

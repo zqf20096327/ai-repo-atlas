@@ -1,6 +1,6 @@
 # aimacode/aima-exercises
 
-⭐ 1,113 · TeX · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/aimacode/aima-exercises) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 1,113 · TeX · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/aimacode/aima-exercises) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材习题在线站点：按章节组织并收录社区答案**
 

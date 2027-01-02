@@ -1,6 +1,6 @@
 # Oremif/deepseek-kotlin
 
-⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Oremif/deepseek-kotlin) · [官网](https://oremif.github.io/deepseek-kotlin/) · 个人维护
+⭐ 11 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Oremif/deepseek-kotlin) · [官网](https://oremif.github.io/deepseek-kotlin/) · 个人维护
 
 **面向 Kotlin 开发者的 DeepSeek REST API 多平台 SDK**
 

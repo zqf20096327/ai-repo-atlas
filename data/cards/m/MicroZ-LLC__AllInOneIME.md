@@ -1,6 +1,6 @@
 # MicroZ-LLC/AllInOneIME
 
-⭐ 92 · Swift · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护
+⭐ 92 · Swift · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护
 
 **macOS 输入法：任意文本框中调用 AI 润色/翻译/问答/代理**
 

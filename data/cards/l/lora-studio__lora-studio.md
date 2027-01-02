@@ -1,6 +1,6 @@
 # lora-studio/lora-studio
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lora-studio/lora-studio) · [官网](https://github.com/lora-studio/lora-studio/releases) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lora-studio/lora-studio) · [官网](https://github.com/lora-studio/lora-studio/releases) · 组织维护
 
 **本地优先桌面工作台：准备图像数据集并配置 LoRA 训练**
 

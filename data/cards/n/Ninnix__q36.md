@@ -1,6 +1,6 @@
 # Ninnix/q36
 
-⭐ 119 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
+⭐ 122 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
 
 **面向 AMD BC-250 与 Apple Silicon 的本地模型推理引擎**
 

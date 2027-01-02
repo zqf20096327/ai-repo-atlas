@@ -1,6 +1,6 @@
 # NickYangSX/chat-audit-mcp
 
-⭐ 8 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/NickYangSX/chat-audit-mcp) · [官网](https://pypi.org/project/chat-audit-mcp/) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NickYangSX/chat-audit-mcp) · [官网](https://pypi.org/project/chat-audit-mcp/) · 个人维护 · 中文 README
 
 **给 Agent 检索本地聊天记录并提供完整性证据的 MCP 服务**
 

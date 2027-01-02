@@ -1,6 +1,6 @@
 # kantan-kanto/ComfyUI-LLM-Session
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/kantan-kanto/ComfyUI-LLM-Session) · 个人维护 · 中文 README
+⭐ 44 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/kantan-kanto/ComfyUI-LLM-Session) · 个人维护 · 中文 README
 
 **在 ComfyUI 内运行本地 GGUF 模型的会话节点集**
 

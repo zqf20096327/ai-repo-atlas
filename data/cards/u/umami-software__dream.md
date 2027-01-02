@@ -1,6 +1,6 @@
 # umami-software/dream
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/umami-software/dream) · [官网](https://dream.umami.is) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/umami-software/dream) · [官网](https://dream.umami.is) · 组织维护
 
 **将多款 AI agent CLI 汇入统一桌面工作区的应用**
 

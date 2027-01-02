@@ -1,6 +1,6 @@
 # netobasilio/claude-for-alexa
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/netobasilio/claude-for-alexa) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/netobasilio/claude-for-alexa) · 个人维护
 
 **用已有 Claude 订阅在 Amazon Echo 上对话 Claude 的自托管 Alexa Skill**
 

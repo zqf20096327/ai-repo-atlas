@@ -1,6 +1,6 @@
 # cihataykas/OpenGrammar
 
-⭐ 12 · Swift · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/cihataykas/OpenGrammar) · [官网](https://opengrammar.cihataykas.com) · 个人维护
+⭐ 12 · Swift · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/cihataykas/OpenGrammar) · [官网](https://opengrammar.cihataykas.com) · 个人维护
 
 **macOS 本地写作助手：任意应用内纠错、翻译与改语气**
 

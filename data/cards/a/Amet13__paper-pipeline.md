@@ -1,6 +1,6 @@
 # Amet13/paper-pipeline
 
-⭐ 27 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Amet13/paper-pipeline) · 个人维护
+⭐ 27 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Amet13/paper-pipeline) · 个人维护
 
 **三个论文处理工具共享的 Rust 库与规范仓库**
 

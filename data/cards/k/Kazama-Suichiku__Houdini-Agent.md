@@ -1,6 +1,6 @@
 # Kazama-Suichiku/Houdini-Agent
 
-⭐ 392 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent) · [官网](https://houdini-agent.com/) · 个人维护 · 中文 README
+⭐ 393 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent) · [官网](https://houdini-agent.com/) · 个人维护 · 中文 README
 
 **在 Houdini/UE/Unity/Blender 中按描述搭建场景的 AI agent**
 

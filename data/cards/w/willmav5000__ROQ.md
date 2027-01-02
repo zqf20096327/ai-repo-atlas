@@ -1,6 +1,6 @@
 # willmav5000/ROQ
 
-⭐ 3 · HIP · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/willmav5000/ROQ) · 个人维护
+⭐ 3 · HIP · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/willmav5000/ROQ) · 个人维护
 
 **面向 AMD ROCm 的 LLM 量化与推理引擎**
 

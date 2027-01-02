@@ -1,6 +1,6 @@
 # Wehuman01/aweswitch
 
-⭐ 28 · Python · MPL-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Wehuman01/aweswitch) · 个人维护 · 中文 README
+⭐ 29 · Python · MPL-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/Wehuman01/aweswitch) · 个人维护 · 中文 README
 
 **本地 CLI 启动器：切换 AI agent 的 API/模型配置档案**
 

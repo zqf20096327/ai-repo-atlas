@@ -1,6 +1,6 @@
 # ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4) · [官网](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4) · 个人维护
+⭐ 48 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4) · [官网](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4) · 个人维护
 
 **在八张 32GB V100 上本地运行 DeepSeek V4.1 Flash 的推理部署套件**
 

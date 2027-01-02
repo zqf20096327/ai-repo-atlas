@@ -1,6 +1,6 @@
 # cgaspart/opentruffle
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/cgaspart/opentruffle) · 个人维护
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/cgaspart/opentruffle) · 个人维护
 
 **把家用主机变成完全本地运行、每晚自训练的私人 AI 助手**
 

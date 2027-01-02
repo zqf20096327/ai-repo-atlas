@@ -1,6 +1,6 @@
 # dwim-sh/dwim
 
-⭐ 67 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dwim-sh/dwim) · [官网](https://dwim.sh) · 组织维护
+⭐ 68 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/dwim-sh/dwim) · [官网](https://dwim.sh) · 组织维护
 
 **本地默认、可切换云端的终端编码 agent**
 

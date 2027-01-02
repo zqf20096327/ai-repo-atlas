@@ -1,6 +1,6 @@
 # selfhosted-agents/openassist
 
-⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/selfhosted-agents/openassist) · [官网](https://selfhosted-agents.github.io/openassist/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/selfhosted-agents/openassist) · [官网](https://selfhosted-agents.github.io/openassist/) · 个人维护
 
 **面向个人用户的自托管安全隔离型 AI 助手**
 

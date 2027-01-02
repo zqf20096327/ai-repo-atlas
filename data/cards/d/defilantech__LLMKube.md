@@ -1,6 +1,6 @@
 # defilantech/LLMKube
 
-⭐ 287 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/defilantech/LLMKube) · [官网](https://llmkube.com) · 组织维护
+⭐ 286 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/defilantech/LLMKube) · [官网](https://llmkube.com) · 组织维护
 
 **面向平台/AIOps 团队的自托管 LLM 推理 Kubernetes operator**
 

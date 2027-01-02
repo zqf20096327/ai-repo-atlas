@@ -1,10 +1,10 @@
 # Link2theWorld/Myntra
 
-⭐ 453 · Dart · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 个人维护 · 中文 README
+⭐ 462 · Dart · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 组织维护 · 中文 README
 
-**防止 AI 编码代理泄露真实 IP 的开源防护应用**
+**防止 AI 编码代理泄露真实 IP 的开源桌面应用**
 
-面向 Windows/macOS/Linux/Android/iOS 的桌面与移动应用，为运行 AI 编码代理的设备提供 IP 泄露防护：流量默认经由用户自租的服务器转发，未走隧道的数据由系统防火墙阻断（kill switch 与严格模式）。提供一键部署服务器端（VLESS+REALITY、可选 NaiveProxy 与 Hysteria2 线路）、DNS 与 IPv6 处理、指纹查看与系统时区/语言伪装、代理会话计数与网络日志。禁止用于中国大陆使用、账号池、模型蒸馏及欺诈滥用。
+一款面向 Windows 与 macOS 的免费开源应用，为运行 AI 编码代理的电脑提供 IP 泄露防护。核心机制是不依赖程序自觉：连接后系统防火墙阻止一切不经自建服务器隧道的流量，包括 kill switch（开机即生效、核心崩溃仍保留）、strict mode（仅管理员可放行直连）、服务器端 DNS 解析、IPv6 关闭与 UDP/ WebRTC 强制走同一出口。附带指纹查看（时区/输入法/根证书/62 类风控可见软件）、Claude/Codex 并发计数与流量网络日志。需要用户自备 VPS，内置部署流程，禁止大陆使用等场景。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 系统级 kill switch 与严格模式：未走隧道的流量被防火墙阻断
-- 一键部署自有服务器，生成 VLESS+REALITY 线路，可选 NaiveProxy/Hysteria2
-- 服务端 DNS 解析、封禁隧道外 53 端口明文 DNS、默认关闭 IPv6
-- 指纹查看：时区/语言伪装、根证书管理、风险软件列表
+- 系统防火墙级 kill switch：开机即阻断，核心崩溃仍保留
+- strict mode：未连接时全阻断，仅管理员可放行直连
+- 服务器端 DNS 解析、明文 53 端口与 IPv6 阻断
+- 指纹面板：查看时区/输入法/根证书与 62 类风控可见软件
 
 ## 适用场景
 
-- 运行 Claude Code 等 AI 编码代理时避免真实 IP 暴露
-- 管理自租 VPS 并为家人设备添加访客线路
-- 检查本机指纹、根证书与被风控关注的软件列表
+- 运行 Claude Code 等 AI 编码代理时防止真实 IP 暴露
+- 为全家设备统一提供经自建服务器的出口
+- 检查本机可能被风控读取的软件与指纹信息
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: Myntra is a free, open-source app for Windows and macOS that helps keep AI coding agents from leaking your real IP a
-> L28: So Myntra doesn't count on programs to behave. While it's connected, whatever doesn't go through the tunnel is bloc
 > L185:  Leak protection : the system firewall blocks what doesn't go through your server
+> L207:  Conversations at work : how many Claude, Codex and Antigravity are running at once
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c9436a74d9ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d3c0088f1e39` · [字段定义](../../DATASET.md)*

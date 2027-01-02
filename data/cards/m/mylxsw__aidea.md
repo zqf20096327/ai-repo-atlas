@@ -1,6 +1,6 @@
 # mylxsw/aidea
 
-⭐ 6,926 · Dart · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mylxsw/aidea) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
+⭐ 6,925 · Dart · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mylxsw/aidea) · [官网](https://aidea.gulu.ai) · 个人维护 · 中文 README
 
 **面向个人用户的多模型 AI 客户端与个人 Agent 应用**
 

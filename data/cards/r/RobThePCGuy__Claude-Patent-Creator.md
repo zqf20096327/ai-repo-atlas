@@ -1,10 +1,10 @@
 # RobThePCGuy/Claude-Patent-Creator
 
-⭐ 231 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/RobThePCGuy/Claude-Patent-Creator) · [官网](https://github.com/RobThePCGuy/Claude-Patent-Creator) · 个人维护
+⭐ 231 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/RobThePCGuy/Claude-Patent-Creator) · [官网](https://github.com/RobThePCGuy/Claude-Patent-Creator) · 个人维护
 
-**给专利申请人用的 AI 专利起草与检索系统（Claude Code 插件+桌面应用）**
+**为 Claude Code 提供专利检索、起草与合规检查的系统**
 
-面向非律师、非程序员的发明者，把专利流程封装为 MCP 服务器与 Claude Code 插件：用自然语言查询 MPEP/USC/CFR 规则并附引用，做现有技术检索（SerpApi/Google Patents、EPO OPS、BigQuery、USPTO ODP 等可选通道），按审查员视角做 35 USC 112 合规性与形式检查，生成专利风格附图（Graphviz），并通过引导式工作流从想法产出可交付律师审阅的申请草稿。另有免费的 Mac/Windows 桌面应用免终端运行整套系统，需 Claude 付费套餐或含 Codex 的 ChatGPT 套餐。工具明确声明不代为提交申请、不提供法律意见。
+面向发明人与专利从业者的 AI 专利工具：通过 MCP Server 与 Claude Code 插件接入，用混合 RAG 检索 MPEP 规则手册及专利法规并附引文；可检索全球 1 亿+专利做现有技术搜索（SerpApi/EPO/BigQuery 可选），对权利要求做 35 USC 112 等形式检查并报告跳过项，从描述生成附图与可送审的申请草案（支持美国与欧洲申请）。输出定位为供注册专利代理人审阅的草稿，不提供法律意见、不代为提交。另提供 Mac/Windows 免终端桌面应用 Patent Creator Studio。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 混合 RAG 检索 MPEP/USC/CFR 规则并返回带出处的原文摘录
-- 多通道现有技术检索：SerpApi(Google Patents)、EPO OPS、BigQuery、USPTO ODP
-- 35 USC 112 合规检查并报告未运行的检查项
-- 提供 Mac/Windows 桌面应用 Patent Creator Studio 免终端使用
+- MPEP/USC/CFR 规则检索，返回带出处的规则条文
+- 1 亿+专利的现有技术检索（SerpApi/EPO OPS/BigQuery 可选）
+- 自动化 35 USC 112 合规检查并声明未运行的检查项
+- 从描述生成专利风格附图（依赖可选安装的 Graphviz）
 
 ## 适用场景
 
-- 起草专利前检索现有技术判断新颖性
-- 让 AI 按审查员视角检查权利要求措辞与格式问题
-- 根据发明描述生成专利附图和流程图
-- 查询专利规则条文并获取引用出处
+- 提交申请前检索是否存在相近的现有技术
+- 用自然语言查询专利规则并获取带引文的答案
+- 在付费咨询律师前生成可审阅的申请草稿
+- 从发明描述生成专利附图与流程图
 
 ## 场景标签
 
-`RAG` `文档问答` `科研工具` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: **An AI-powered patent creation and analysis system for Claude Code.**
-> L17: - **Ask patent-rule questions in plain English.** "Do my claims have to be numbered?" "How long can the abstract be
-> L21: - **Go from "here is my idea" to a reviewable draft application.** A guided workflow takes your description (or eve
+> L19: - **Ask patent-rule questions in plain English.** "Do my claims have to be numbered?" "How long can the abstract be
+> L21: - **Get your draft checked before a human ever bills you an hour.** The tool reads your claims and application the 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `8d070074988b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5d6abf339352` · [字段定义](../../DATASET.md)*

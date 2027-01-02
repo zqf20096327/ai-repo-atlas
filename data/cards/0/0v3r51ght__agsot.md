@@ -1,6 +1,6 @@
 # 0v3r51ght/agsot
 
-⭐ 3 · JavaScript · CC-BY-4.0 · 推送 2026-12-29 · [GitHub](https://github.com/0v3r51ght/agsot) · 个人维护
+⭐ 3 · JavaScript · CC-BY-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/0v3r51ght/agsot) · 个人维护
 
 **渗透测试/红队人员的 agentic 攻防安全终端工具集**
 

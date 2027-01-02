@@ -1,6 +1,6 @@
 # developer0hye/anytomd-rs
 
-⭐ 62 · Rust · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/developer0hye/anytomd-rs) · 个人维护
+⭐ 62 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/developer0hye/anytomd-rs) · 个人维护
 
 **纯 Rust 文档转 Markdown 工具/库，面向 LLM 输入场景**
 

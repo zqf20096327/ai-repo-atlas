@@ -1,6 +1,6 @@
 # Mars1314/codingBot
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Mars1314/codingBot) · [官网](https://maban.opengg.site/) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Mars1314/codingBot) · [官网](https://maban.opengg.site/) · 个人维护 · 中文 README
 
 **本地 AI 编程桌面应用：班头拆解派工，工人在隔离 worktree 并行写码**
 

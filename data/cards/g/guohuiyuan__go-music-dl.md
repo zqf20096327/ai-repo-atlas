@@ -1,6 +1,6 @@
 # guohuiyuan/go-music-dl
 
-⭐ 7,937 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/guohuiyuan/go-music-dl) · [官网](https://music.zkkp.nyc.mn) · 个人维护 · 中文 README
+⭐ 7,959 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/guohuiyuan/go-music-dl) · [官网](https://music.zkkp.nyc.mn) · 个人维护 · 中文 README
 
 **多平台音乐搜索下载工具，Web/TUI/桌面三形态**
 

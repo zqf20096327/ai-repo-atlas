@@ -1,6 +1,6 @@
 # sudolulo/winnow
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/sudolulo/winnow) · [官网](https://github.com/sudolulo/winnow/wiki) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/sudolulo/winnow) · [官网](https://github.com/sudolulo/winnow/wiki) · 个人维护
 
 **从 Immich 相库自动挑选照片，作为 Frigate 人脸识别训练数据**
 

@@ -1,10 +1,10 @@
 # supercli-site/xiaobai-kanban
 
-⭐ 587 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/supercli-site/xiaobai-kanban) · [官网](https://xiaobai.supercli.site) · 个人维护 · 中文 README
+⭐ 587 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/supercli-site/xiaobai-kanban) · [官网](https://xiaobai.supercli.site) · 个人维护 · 中文 README
 
-**中文零基础用户用 Agent 写代码的入门教程站**
+**面向零基础中文用户的 AI 编程 Agent 入门教程站**
 
-面向不懂代码和命令行的中文读者的教程站点，按学习路径组织内容：认识 Agent、如何向 Agent 表达需求、安装 Git 与 GitLab/GitHub CLI、Git 工作流、环境自检脚本，以及 vibe coding 的小步迭代与验收方法。附带一个工具箱栏目，按场景分类介绍本站作者及他人开发的 CLI、插件与 skill，并给出免费模型（智谱）等省钱配置建议。内容为文档而非软件，仓库本身无安装运行需求。
+以教程文章为主的内容仓库，按学习路径组织：认识 Agent、如何表达需求、安装 CLI 工具（Git/GitLab CLI/GitHub CLI）、Git 工作流、环境自检脚本等；另含 vibe coding 方法论文章与每周实战案例。附「配套工具箱」，按场景列出第三方 CLI、DSH 插件与作者自建的 npm/cargo 工具及安装命令。内容以中文撰写，通过公众号提供答疑。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 按阶段组织的学习路径：认识 Agent→动手→装工具→看全貌→实战
-- 提供环境自检 bash 脚本与 GitLab/GitHub CLI 安装登录步骤
-- 需求表达模板：背景+目标+范围+验收四句式
-- 按场景分类的工具箱与 DSH 插件清单
+- 按学习路径分六步的中文入门教程：Agent 概念、需求表达、CLI 安装与 Git 工作流
+- 提供环境自检 bash 脚本与 CLI 手动安装步骤
+- vibe coding 方法论主线：轮次粒度、验收信号、人机分工
+- 按场景分类的工具清单，含安装命令与已弃用工具列表
 
 ## 适用场景
 
-- 我完全不懂代码，想第一次用 Agent 做出网页
-- 我想知道 AI 编程要花多少钱、哪些模型免费
-- 我想学 Git 工作流和 CLI 工具的基础操作
-- 我已经会用 AI 写代码，想学怎么验收和把控节奏
+- 不懂代码和命令行，想开始用 Agent 写代码
+- 想知道 AI 编程各模型的免费与付费情况
+- 装好 CLI 后不知道日常 Git 协作流程怎么走
+- 已能用 AI 写代码但想学小步迭代与验收方法
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: # 🧭 小白看板 — 让 Agent 帮你写代码
-> L27: ## 🗺️ 学习路径
-> L84: > 想给 Agent 加本事 → Skills 清单，按你要做的事分好了类。
+> L29: ### 🌱 第一步：认识 Agent
+> L65: |认识 CLI：AI 的手脚|5 分钟|CLI 是什么、为什么 AI 离不了它、GitLab/GitHub/飞书三个 CLI 各管什么|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `826882968613` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `0d5bd1f1d71e` · [字段定义](../../DATASET.md)*

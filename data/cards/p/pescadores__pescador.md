@@ -1,6 +1,6 @@
 # pescadores/pescador
 
-⭐ 80 · Python · ISC · 推送 2026-12-01 · [GitHub](https://github.com/pescadores/pescador) · [官网](https://pescador.readthedocs.io) · 组织维护
+⭐ 80 · Python · ISC · 推送 2027-01-01 · [GitHub](https://github.com/pescadores/pescador) · [官网](https://pescador.readthedocs.io) · 组织维护
 
 **机器学习场景的数值数据流式采样库**
 

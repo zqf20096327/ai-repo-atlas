@@ -1,6 +1,6 @@
 # ameencfw/NoryxGUI
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ameencfw/NoryxGUI) · [官网](https://www.amtixdev.xyz/NoryxGUI) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ameencfw/NoryxGUI) · [官网](https://www.amtixdev.xyz/NoryxGUI) · 个人维护
 
 **OpenCode 编码引擎的桌面图形客户端，无需终端**
 

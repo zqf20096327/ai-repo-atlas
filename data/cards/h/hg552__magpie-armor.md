@@ -1,6 +1,6 @@
 # hg552/magpie-armor
 
-⭐ 926 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://github.com/hg552/magpie-armor/releases) · 个人维护 · 中文 README
+⭐ 929 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://github.com/hg552/magpie-armor/releases) · 个人维护 · 中文 README
 
 **Magpie 的模型插件：为已有模型提供注入、拒答重试与回退链路**
 

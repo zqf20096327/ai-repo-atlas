@@ -1,6 +1,6 @@
 # HilbertraumAI/HilbertRaum
 
-⭐ 165 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/HilbertraumAI/HilbertRaum) · [官网](https://hilbertraum.ai/) · 组织维护
+⭐ 165 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/HilbertraumAI/HilbertRaum) · [官网](https://hilbertraum.ai/) · 组织维护
 
 **本地离线运行的私有 AI 工作区：聊天、文档问答与离线维基**
 

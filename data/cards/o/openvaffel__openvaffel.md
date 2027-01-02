@@ -1,6 +1,6 @@
 # openvaffel/openvaffel
 
-⭐ 21 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/openvaffel/openvaffel) · [官网](https://OpenVaffel.com) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/openvaffel/openvaffel) · [官网](https://OpenVaffel.com) · 个人维护
 
 **用自然语言描述即生成并安装桌面应用的工具**
 

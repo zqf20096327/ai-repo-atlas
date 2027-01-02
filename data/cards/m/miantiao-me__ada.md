@@ -1,6 +1,6 @@
 # miantiao-me/ada
 
-⭐ 384 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/miantiao-me/ada) · [官网](https://ada.agi.li) · 个人维护
+⭐ 385 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/miantiao-me/ada) · [官网](https://ada.agi.li) · 个人维护
 
 **终端/编辑器/CI 用的无头编码 Agent CLI**
 

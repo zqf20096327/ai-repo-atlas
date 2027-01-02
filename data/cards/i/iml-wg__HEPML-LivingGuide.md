@@ -1,6 +1,6 @@
 # iml-wg/HEPML-LivingGuide
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/iml-wg/HEPML-LivingGuide) · [官网](https://iml-wg.github.io/HEPML-LivingGuide/) · 组织维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/iml-wg/HEPML-LivingGuide) · [官网](https://iml-wg.github.io/HEPML-LivingGuide/) · 组织维护
 
 **粒子物理机器学习文献社区策展指南（活文档）**
 

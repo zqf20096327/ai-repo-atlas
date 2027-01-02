@@ -1,6 +1,6 @@
 # kdeps/kdeps
 
-⭐ 40 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 个人维护
+⭐ 40 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 个人维护
 
 **在自有硬件上用 YAML 声明式编排 AI 工作流的开源运行时**
 

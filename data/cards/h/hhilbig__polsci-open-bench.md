@@ -1,6 +1,6 @@
 # hhilbig/polsci-open-bench
 
-⭐ 17 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/hhilbig/polsci-open-bench) · [官网](https://www.hannohilbig.com/llm-benchmark/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hhilbig/polsci-open-bench) · [官网](https://www.hannohilbig.com/llm-benchmark/) · 个人维护
 
 **政治学文本分类任务上 25 个 LLM 的基准数据集**
 

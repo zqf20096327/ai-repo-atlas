@@ -1,6 +1,6 @@
 # Silentzx2/ForMesh3D
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Silentzx2/ForMesh3D) · [官网](https://silentzx2.github.io/ForMesh3D/) · 个人维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Silentzx2/ForMesh3D) · [官网](https://silentzx2.github.io/ForMesh3D/) · 个人维护
 
 **自托管 AI 3D 资产工作台：生成、处理、绑定并导出 3D 模型**
 

@@ -1,6 +1,6 @@
 # wxy11117/Deep-Learning-and-AI-Agent-Development
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/wxy11117/Deep-Learning-and-AI-Agent-Development) · [官网](https://wxy11117.github.io/Deep-Learning-and-AI-Agent-Development/) · 组织维护 · 中文 README
+⭐ 34 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/wxy11117/Deep-Learning-and-AI-Agent-Development) · [官网](https://wxy11117.github.io/Deep-Learning-and-AI-Agent-Development/) · 组织维护 · 中文 README
 
 **中文深度学习与 AI Agent 开发教材及其配套代码**
 

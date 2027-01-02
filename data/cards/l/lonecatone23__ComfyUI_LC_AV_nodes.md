@@ -1,6 +1,6 @@
 # lonecatone23/ComfyUI_LC_AV_nodes
 
-⭐ 24 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_AV_nodes) · 个人维护
+⭐ 24 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_AV_nodes) · 个人维护
 
 **ComfyUI 音视频节点套件：分镜到 AI 电影与音频处理**
 

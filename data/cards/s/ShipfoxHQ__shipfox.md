@@ -1,6 +1,6 @@
 # ShipfoxHQ/shipfox
 
-⭐ 95 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ShipfoxHQ/shipfox) · [官网](https://www.shipfox.io) · 组织维护
+⭐ 95 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ShipfoxHQ/shipfox) · [官网](https://www.shipfox.io) · 组织维护
 
 **给工程团队的开源自托管 AI 编码代理工作流平台**
 

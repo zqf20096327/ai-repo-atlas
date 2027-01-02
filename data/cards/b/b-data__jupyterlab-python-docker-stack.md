@@ -1,6 +1,6 @@
 # b-data/jupyterlab-python-docker-stack
 
-⭐ 41 · Dockerfile · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/b-data/jupyterlab-python-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/python/docker-stack) · 组织维护
+⭐ 41 · Dockerfile · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/b-data/jupyterlab-python-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/python/docker-stack) · 组织维护
 
 **多架构 JupyterLab Python Docker 镜像：开箱即用的数据科学环境**
 

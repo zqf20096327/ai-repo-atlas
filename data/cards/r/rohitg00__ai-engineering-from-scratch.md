@@ -1,6 +1,6 @@
 # rohitg00/ai-engineering-from-scratch
 
-⭐ 84,790 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch) · [官网](https://aiengineeringfromscratch.com) · 个人维护
+⭐ 84,835 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch) · [官网](https://aiengineeringfromscratch.com) · 个人维护
 
 **542 课时的 AI 工程从零实现课程，可作 coding agent 教程安装**
 

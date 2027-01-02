@@ -1,6 +1,6 @@
 # dolev31/TabAgent
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/dolev31/TabAgent) · [官网](https://dolev31.github.io/TabAgent/) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/dolev31/TabAgent) · [官网](https://dolev31.github.io/TabAgent/) · 组织维护
 
 **将 LLM Agent 的封闭集决策蒸馏为廉价分类器的工具库**
 

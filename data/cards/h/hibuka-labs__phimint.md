@@ -1,6 +1,6 @@
 # hibuka-labs/phimint
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hibuka-labs/phimint) · [官网](https://hibuka-labs.github.io/phimint/) · 组织维护 · 中文 README
+⭐ 18 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hibuka-labs/phimint) · [官网](https://hibuka-labs.github.io/phimint/) · 组织维护 · 中文 README
 
 **终端里的 Rust 单二进制 AI 编码 agent，读写改码自测**
 

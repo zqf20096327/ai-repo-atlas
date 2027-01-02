@@ -1,6 +1,6 @@
 # askdba/mysql-mcp-server
 
-⭐ 48 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/askdba/mysql-mcp-server) · 个人维护
+⭐ 48 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/askdba/mysql-mcp-server) · 个人维护
 
 **面向 AI 客户端的 MySQL/MariaDB 只读 MCP 服务器**
 

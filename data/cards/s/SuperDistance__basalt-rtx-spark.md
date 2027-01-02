@@ -1,6 +1,6 @@
 # SuperDistance/basalt-rtx-spark
 
-⭐ 9 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SuperDistance/basalt-rtx-spark) · 个人维护
+⭐ 9 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SuperDistance/basalt-rtx-spark) · 个人维护
 
 **在 RTX Spark N1X 笔记本上本地运行 Qwen 大模型的推理引擎**
 

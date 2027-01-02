@@ -1,6 +1,6 @@
 # Mervew2003/langgraph
 
-⭐ 575 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Mervew2003/langgraph) · [官网](https://mervew2003.github.io/langgraph/) · 个人维护
+⭐ 667 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Mervew2003/langgraph) · [官网](https://mervew2003.github.io/langgraph/) · 个人维护
 
 **面向 LLM agent 开发者的有状态多智能体编排框架文档**
 

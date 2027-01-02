@@ -1,6 +1,6 @@
 # dkedar7/langstage
 
-⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dkedar7/langstage) · [官网](https://dkedar7.github.io/langstage-docs/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dkedar7/langstage) · [官网](https://dkedar7.github.io/langstage-docs/) · 个人维护
 
 **为 LangGraph agent 提供自托管聊天工作台的 Web 界面**
 

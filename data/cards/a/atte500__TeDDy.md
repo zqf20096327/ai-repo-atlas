@@ -1,6 +1,6 @@
 # atte500/TeDDy
 
-⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/atte500/TeDDy) · [官网](https://pypi.org/project/teddy-cli) · 个人维护
+⭐ 37 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/atte500/TeDDy) · [官网](https://pypi.org/project/teddy-cli) · 个人维护
 
 **本地优先的 agent 软件工程流程框架：覆盖 SDLC 全周期**
 

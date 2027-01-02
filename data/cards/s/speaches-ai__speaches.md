@@ -1,6 +1,6 @@
 # speaches-ai/speaches
 
-⭐ 3,841 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/speaches-ai/speaches) · [官网](https://speaches.ai/) · 组织维护
+⭐ 3,843 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/speaches-ai/speaches) · [官网](https://speaches.ai/) · 组织维护
 
 **OpenAI API 兼容的语音转录/翻译/TTS 推理服务器**
 

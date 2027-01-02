@@ -1,10 +1,10 @@
 # lukaizj/gzh-article-pipeline
 
-⭐ 192 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lukaizj/gzh-article-pipeline) · 个人维护 · 中文 README
+⭐ 194 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lukaizj/gzh-article-pipeline) · [官网](https://qidianforge.com/) · 个人维护 · 中文 README
 
-**给 Claude Code/Codex 等 Agent 用的公众号写作发布流水线 Skill**
+**为公众号创作者提供选题到推草稿箱的 AI 写作流水线 Skill**
 
-以 Agent Skill 形式安装到 Claude Code、Codex、Antigravity 的微信公众号内容流水线：选题环节联动 aihot 热点与 last30days 社区讨论，写作环节提供去 AI 味改写与标题审改（模式 E），配图生成 21:9 封面与 3:4 图卡并支持 API 限流时切网页端兜底；内置 3 套排版皮肤、9 项离线质检、免密钥 Chrome 后台数据复盘，以及小红书图文与抖音口播稿改写。只推送草稿箱、不自动群发，密钥全程本地保存；提供一键安装脚本，仅推草稿需配置微信 AppID/AppSecret 与 IP 白名单。
+以 Claude Code / Codex / Antigravity Skill 形式安装的微信公众号内容流水线，覆盖选题、写稿、封面配图、排版质检、推送草稿箱与数据复盘。选题联动 aihot 24h 热点、last30days 社区讨论与 X 热门贴一次给出 6～8 个方案；生成 21:9 封面（含 1:1 中央安全区）与 3:4 小绿书图卡，API 429 时切 Chrome 网页端兜底；自带 3 套排版皮肤与 9 项离线质检。只推草稿不自动群发，全程本地运行，直推草稿箱需配置微信 AppID/AppSecret 与 IP 白名单。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 三引擎选题：aihot 24h 热点、last30days 社区讨论、X 热门贴
+- 三引擎选题：aihot 24h 热点 + last30days 近 30 天社区讨论 + X 热门贴
 - 21:9 封面与 3:4 小绿书图卡生成，API 429 自动切 Chrome 网页端兜底
-- 9 项离线质检与 3 套排版皮肤，支持 DIY 透明底行内贴纸
-- 只推草稿不群发，全程本地运行、密钥不离机
+- 9 项离线质检脚本与 3 套排版皮肤、DIY 透明底行内贴纸
+- 免密钥经 Chrome 后台拉取完读率与推荐占比，支持改写小红书图文和抖音口播稿
 
 ## 适用场景
 
-- 让 Claude Code 帮我从选题到成稿一条龙产出公众号文章
-- 写完后自动做排版质检并推到公众号草稿箱待我确认
-- 复盘公众号完读率数据并改写成小红书/抖音版本
+- 让 AI 助手按指令完成公众号选题、写稿、封面制作与推送草稿箱
+- 对旧稿进行去 AI 味的批改重写
+- 用质检脚本离线校验文章排版与标题质量
+- 拉取公众号后台数据做复盘并改写成多平台内容
 
 ## 场景标签
 
-`AI 写作` `工作流自动化` · 领域:效率与自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L14:  一句话让 Claude Code / Codex / Antigravity 帮你选题、写稿、做封面、质检排版，并推到微信公众号草稿箱。
-> L40: - **三引擎选题**：联动 `aihot`（24h 热点）、`last30days`（近 30 天社区讨论）和 X 热门原贴，一次给出 6～8 个带切角方案。
-> L43: - **排版与离线质检**：内置 **3 套独立排版皮肤**（默认推荐 **`center_editorial` 居中短句风** / `olive_journal` 橄榄刊物风 / `tool_review` 裸感实测风），支持 
+> L41: - **三引擎选题**：联动 `aihot`（24h 热点）、`last30days`（近 30 天社区讨论）和 X 热门原贴，一次给出 6～8 个带切角方案。
+> L119: - **没有 `AppID` / `AppSecret` 能用吗？** 能。选题、写稿、离线质检和排版都不需要微信凭据，只有直推草稿箱时需要。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `dffaefe5cabc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f8e1580ec6f2` · [字段定义](../../DATASET.md)*

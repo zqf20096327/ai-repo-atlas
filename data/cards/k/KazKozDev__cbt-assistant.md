@@ -1,6 +1,6 @@
 # KazKozDev/cbt-assistant
 
-⭐ 28 · JavaScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/KazKozDev/cbt-assistant) · 个人维护
+⭐ 28 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/KazKozDev/cbt-assistant) · 个人维护
 
 **本地运行的 CBT 心理健康聊天机器人与自助日志应用**
 

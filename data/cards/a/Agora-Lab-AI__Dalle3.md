@@ -1,6 +1,6 @@
 # Agora-Lab-AI/Dalle3
 
-⭐ 192 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Agora-Lab-AI/Dalle3) · [官网](https://discord.gg/qUtxnK2NMf) · 组织维护
+⭐ 192 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Agora-Lab-AI/Dalle3) · [官网](https://discord.gg/qUtxnK2NMf) · 组织维护
 
 **通过 Bing Image Creator 生成图像的 DALL-E 3 非官方 API**
 

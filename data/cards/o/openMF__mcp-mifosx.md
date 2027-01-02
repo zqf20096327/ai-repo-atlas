@@ -1,6 +1,6 @@
 # openMF/mcp-mifosx
 
-⭐ 34 · Java · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/openMF/mcp-mifosx) · [官网](https://ai.mifos.community/)
+⭐ 34 · Java · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/openMF/mcp-mifosx) · [官网](https://ai.mifos.community/)
 
 **让 AI 代理通过 MCP 访问 Mifos X/Fineract 银行数据与操作**
 

@@ -1,6 +1,6 @@
 # nekyialabs/resonant
 
-⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/nekyialabs/resonant) · 个人维护
+⭐ 67 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/nekyialabs/resonant) · 个人维护
 
 **为 Claude Code 用户提供浏览器/手机端自托管 Web UI**
 

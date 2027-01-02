@@ -1,6 +1,6 @@
 # lhz3791/PiDesk
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lhz3791/PiDesk) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lhz3791/PiDesk) · 个人维护 · 中文 README
 
 **在单一桌面/手机应用中运行并切换 Pi、Codex CLI、OpenCode 编码代理**
 

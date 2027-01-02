@@ -1,16 +1,16 @@
 # docling-project/docling.rs
 
-⭐ 205 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
+⭐ 206 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
-**docling 的 Rust 移植：为 LLM/RAG 管线转换 PDF、Office、音频等文档**
+**面向 LLM/RAG 用户把多格式文档转成 Markdown/JSON 的 Rust 转换器**
 
-IBM docling 的 Rust 实现，单静态二进制将 PDF、Office、HTML、扫描件、音频视频转换为 Markdown、docling JSON、HTML、LaTeX、RAG chunks 等格式，内置版面分析、表格识别（TableFormer）与 OCR（ONNX 模型，含 Whisper 转录），声明不依赖 Python/PyTorch。提供 CLI、Rust crate、Python/Node 包、wasm 浏览器版、HTTP 服务及 MCP server，另含兼容 MarkItDown、Marker、MinerU 的导入迁移路径。模型下载需单独执行一次；视频帧采样为可选依赖 ffmpeg。
+Python docling 的 Rust 移植，源自 IBM Research、现为 LF AI & Data 项目：将 PDF、Office、HTML、扫描件、音视频等转换为 Markdown、docling JSON 及 RAG chunks 等输出，单个静态二进制运行，无需 Python/PyTorch。PDF、图像、音频转换需下载 ONNX 模型（布局、OCR、TableFormer、Whisper）。提供 CLI、Rust/Python/Node/wasm 等多语言绑定、HTTP 服务器及 MCP 服务器，并兼容 MarkItDown、Marker、MinerU 的 API 以便迁移。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@ IBM docling 的 Rust 实现，单静态二进制将 PDF、Office、HTML、扫描
 
 ## 能力要点
 
-- 单二进制支持文档/音频/视频到 Markdown、JSON、chunks 等多格式转换
-- 内置 ONNX 模型：版面分析、TableFormer、OCR、Whisper/Parakeet 转录
-- 多语言接入面：CLI、Rust、Python、Node.js、wasm、C 头文件、HTTP 服务
-- MCP server 与 LangChain/AutoGen/Agent Framework 集成包
+- 单静态二进制支持 PDF/Office/HTML/音视频转 Markdown、JSON、chunks
+- 提供 MarkItDown、Marker、MinerU 三种导入替换迁移路径
+- MCP 服务器接入 Claude Desktop/Cursor/VS Code；LangChain/LlamaIndex 集成包
+- 浏览器端 wasm 运行（OCR 含），数据不出设备
 
 ## 适用场景
 
-- 为 RAG 管线批量解析 PDF/Office 文档为可检索 chunks
-- 本地无 Python 环境时用单二进制做文档转换与 OCR
-- 通过 MCP 让 Claude Desktop/Cursor 等 agent 读取文档
-- 浏览器端离线转换文档（wasm，数据不出本机）
+- 为 RAG 管线批量转换文档目录并生成 chunks
+- 替代 Python docling 栈做无需 PyTorch 的文档转换
+- 给 agent 框架（AutoGen/Microsoft Agent Framework）提供文档读取工具
 
 ## 场景标签
 
-`文档解析` `RAG` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: **docling.rs** converts documents — PDF, Office, HTML, scans, audio — into
-> L17: Markdown, docling JSON and the other shapes an LLM or a RAG pipeline can
-> L26: recognition and OCR. docling has the models for that, and a Python stack to
+> L28: match. docling.rs runs the same models from a single binary: a PDF converts
+> L148: - **LangChain and LlamaIndex:** `pip install langchain-docling-rs` —
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `9e8955511036` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `93f800c10179` · [字段定义](../../DATASET.md)*

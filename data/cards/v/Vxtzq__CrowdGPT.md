@@ -1,6 +1,6 @@
 # Vxtzq/CrowdGPT
 
-⭐ 713 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Vxtzq/CrowdGPT) · [官网](https://www.crowdgpt.net/) · 个人维护
+⭐ 713 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Vxtzq/CrowdGPT) · [官网](https://www.crowdgpt.net/) · 个人维护
 
 **用志愿者闲置电脑协作训练语言模型的分布式客户端**
 

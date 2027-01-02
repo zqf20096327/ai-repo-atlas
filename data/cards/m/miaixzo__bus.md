@@ -1,10 +1,10 @@
 # miaixzo/bus
 
-⭐ 792 · Java · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/miaixzo/bus) · [官网](https://miaixz.org) · 个人维护 · 中文 README
+⭐ 792 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/miaixzo/bus) · [官网](https://miaixz.org) · 个人维护 · 中文 README
 
-**Java 企业级应用/服务总线框架，提供全套业务组件与中间件**
+**面向 Java 企业的应用/服务总线框架，含 AI 模块**
 
-基于 Java 17+（8.x 编译于 Java 21）的企业级应用/服务框架与组件套件，覆盖统一认证（OIDC/OAuth2/SAML）、分布式缓存、加密、限流、任务调度、API 网关、对象存储、支付聚合、OCR 图像处理、OpenCV 封装等 30+ 模块；其中 bus-cortex 提供 API/MCP/Prompt 的注册与配置中心，bus-metrics 含 LLM 可观测性。通过 Maven/Gradle 依赖或 Maven Central 下载 JAR 使用，支持 GraalVM 相关元数据配置。
+基于 Java 21+ 的轻量级企业应用/服务框架，提供 30+ 可单独采用、按需组合的模块：统一认证（OIDC/OAuth2/SAML）、分布式缓存、限流、任务调度、网关、支付聚合、对象存储、文档处理等。AI 相关能力包括：将 LLM、MCP 与 Prompt 管理纳入服务治理（bus-cortex 注册/配置中心提供 API/MCP/Prompt 条目）、bus-metrics 的 LLM 可观测性、bus-opencv 封装 OpenCV 的图像识别/人脸检测。通过 Maven/Gradle 依赖或直接下载 JAR 使用；bus-tracer 模块尚在开发中。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 30+ 模块：认证、缓存、限流、网关、支付、调度、存储等标准化套件
-- bus-cortex 统一注册 API/MCP/Prompt 条目，含健康探测与空间隔离
+- 30+ 可独立采用的企业级 Java 服务组件（bus-all 聚合或按模块引入）
+- bus-cortex 统一注册/配置中心，管理 API/MCP/Prompt 条目
 - bus-opencv 封装 OpenCV 提供图像识别/人脸检测/视频分析
-- bus-auth 集成 15+ 第三方登录平台，支持 OIDC/OAuth2/SAML
+- 支持 Java 8/17/21 多版本线（5.x/6.x/8.x），含 GraalVM 元数据模块
 
 ## 适用场景
 
-- 快速搭建分布式微服务架构的企业业务系统
-- 统一管理 API/MCP/Prompt 入口的注册与配置
-- Java 项目中集成支付、缓存、限流、对象存储等通用能力
+- 为 Java 企业应用补充认证、缓存、限流、支付等通用服务能力
+- 在现有业务服务中接入 LLM/MCP 与 Prompt 治理
+- 需要图像识别与 OCR 能力的 Java 后端项目
+- 构建 Spring Boot 微服务并统一依赖与配置管理
 
 ## 场景标签
 
- · 领域:企业应用开发/Java 基础框架
+`LLM 可观测性` `人脸识别` `OCR` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L24: Bus (Enterprise Application/Service Bus) is a foundational framework and service suite; a lightweight enterprise-le
-> L54: |[√]|bus-cortex|Unified registry and configuration center for API/MCP/Prompt entries, with health probing and space
-> L68: |[√]|bus-opencv|Computer vision library, wrapping OpenCV to provide image recognition/face detection/video analysis
+> L26: Bus (Enterprise Application/Service Bus) is a lightweight Java framework for enterprise applications and services.
+> L32: Bus brings large language models (LLMs), the Model Context Protocol (MCP), and prompt management into enterprise
+> L60: |[√]|bus-cortex|Unified registry and configuration center for API/MCP/Prompt entries, with health probing and space
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `7505907104dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `397509a590ec` · [字段定义](../../DATASET.md)*

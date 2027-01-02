@@ -1,6 +1,6 @@
 # NguyenQuocDat06-AI/kaggle-shell-mcp
 
-⭐ 48 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/NguyenQuocDat06-AI/kaggle-shell-mcp) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/NguyenQuocDat06-AI/kaggle-shell-mcp) · 个人维护
 
 **把 Kaggle 免费 GPU 变成 AI Agent 可用的远程终端**
 

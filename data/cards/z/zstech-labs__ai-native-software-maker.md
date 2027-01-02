@@ -1,6 +1,6 @@
 # zstech-labs/ai-native-software-maker
 
-⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zstech-labs/ai-native-software-maker) · [官网](https://www.workbuddy.cn/share/asset?shareCode=Uemn6IGLp8vAo3WLnDiipw&sig=ZTRPDGfmrebfr_u3) · 组织维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zstech-labs/ai-native-software-maker) · [官网](https://www.workbuddy.cn/share/asset?shareCode=Uemn6IGLp8vAo3WLnDiipw&sig=ZTRPDGfmrebfr_u3) · 组织维护 · 中文 README
 
 **把一句模糊需求变成可交付软件的六阶段 agent 技能包**
 

@@ -1,6 +1,6 @@
 # ConcordDev/concord-cognitive-engine
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ConcordDev/concord-cognitive-engine) · [官网](https://concord-os.org) · 组织维护
+⭐ 13 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/ConcordDev/concord-cognitive-engine) · [官网](https://concord-os.org) · 组织维护
 
 **可验证计算的知识引擎与应用套件：可算就给计算过程**
 

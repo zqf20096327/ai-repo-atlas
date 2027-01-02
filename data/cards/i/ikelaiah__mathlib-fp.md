@@ -1,6 +1,6 @@
 # ikelaiah/mathlib-fp
 
-⭐ 15 · Pascal · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ikelaiah/mathlib-fp) · [官网](https://ikelaiah.github.io/mathlib-fp/) · 个人维护
+⭐ 15 · Pascal · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ikelaiah/mathlib-fp) · [官网](https://ikelaiah.github.io/mathlib-fp/) · 个人维护
 
 **Free Pascal 的科学统计与工程数学函数库**
 

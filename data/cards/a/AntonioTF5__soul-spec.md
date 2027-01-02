@@ -1,6 +1,6 @@
 # AntonioTF5/soul-spec
 
-⭐ 15 · JavaScript · MIT · 推送 2026-04-21 · [GitHub](https://github.com/AntonioTF5/soul-spec) · 组织维护
+⭐ 16 · JavaScript · MIT · 推送 2026-04-21 · [GitHub](https://github.com/AntonioTF5/soul-spec) · 组织维护
 
 **AI agent 持久身份的开放文件格式规范与校验工具**
 

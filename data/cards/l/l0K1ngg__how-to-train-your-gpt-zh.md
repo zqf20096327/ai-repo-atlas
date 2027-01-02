@@ -1,6 +1,6 @@
 # l0K1ngg/how-to-train-your-gpt-zh
 
-⭐ 845 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) · [官网](https://space.bilibili.com/20607571) · 个人维护 · 中文 README
+⭐ 848 · Jupyter Notebook · MIT · 推送 2026-12-28 · [GitHub](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) · [官网](https://space.bilibili.com/20607571) · 个人维护 · 中文 README
 
 **给有 Python 基础的开发者：从零手写并训练 GPT 的中文教程**
 

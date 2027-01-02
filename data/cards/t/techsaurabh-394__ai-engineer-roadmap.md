@@ -1,6 +1,6 @@
 # techsaurabh-394/ai-engineer-roadmap
 
-⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/techsaurabh-394/ai-engineer-roadmap) · [官网](https://mernstackdev.com/ai-roadmap/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/techsaurabh-394/ai-engineer-roadmap) · [官网](https://mernstackdev.com/ai-roadmap/) · 个人维护
 
 **面向 AI 工程学习者的 132 主题路线图教程库**
 

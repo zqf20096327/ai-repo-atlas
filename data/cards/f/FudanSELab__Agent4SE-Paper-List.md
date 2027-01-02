@@ -1,6 +1,6 @@
 # FudanSELab/Agent4SE-Paper-List
 
-⭐ 562 · 推送 2026-12-30 · [GitHub](https://github.com/FudanSELab/Agent4SE-Paper-List) · [官网](https://arxiv.org/pdf/2409.02977) · 组织维护
+⭐ 563 · 推送 2026-12-30 · [GitHub](https://github.com/FudanSELab/Agent4SE-Paper-List) · [官网](https://arxiv.org/pdf/2409.02977) · 组织维护
 
 **软件工程领域 LLM 智能体论文清单，持续更新**
 

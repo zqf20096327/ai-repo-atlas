@@ -1,6 +1,6 @@
 # lilhammerfun/swartz
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/lilhammerfun/swartz) · [官网](https://openswartz.dev/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/lilhammerfun/swartz) · [官网](https://openswartz.dev/) · 个人维护 · 中文 README
 
 **面向学习者的 AI 学习平台：分支对话与私有教科书**
 

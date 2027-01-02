@@ -1,6 +1,6 @@
 # leeoisaboy/cosyvoice-lora-finetune-framework
 
-⭐ 14 · Python · 推送 2026-01-05 · [GitHub](https://github.com/leeoisaboy/cosyvoice-lora-finetune-framework) · [官网](https://www.bilibili.com/video/BV1Sti7B9ENN/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **CosyVoice LoRA 微调框架：少量音频定制音色实现无 Prompt 语音合成**
 

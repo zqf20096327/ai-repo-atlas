@@ -1,6 +1,6 @@
 # x5427876/dsh-opencode-free
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/x5427876/dsh-opencode-free) · [官网](https://www.npmjs.com/package/dsh-opencode-free) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/x5427876/dsh-opencode-free) · [官网](https://www.npmjs.com/package/dsh-opencode-free) · 个人维护 · 中文 README
 
 **在 DeepSeek Harness 中使用 OpenCode Zen 免费模型的插件**
 

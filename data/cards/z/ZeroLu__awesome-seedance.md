@@ -1,10 +1,10 @@
 # ZeroLu/awesome-seedance
 
-⭐ 2,956 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZeroLu/awesome-seedance) · [官网](https://cyberbara.com/seedance2.0?utm_source=awesome-seedance) · 个人维护 · 中文 README
+⭐ 2,957 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ZeroLu/awesome-seedance) · [官网](https://cyberbara.com/seedance2.0?utm_source=awesome-seedance) · 个人维护 · 中文 README
 
-**面向视频创作者的 Seedance 2.0 提示词与资源合集**
+**Seedance 2.0 视频生成提示词与资源聚合清单**
 
-一个 awesome 类策展仓库：收录从 X (Twitter)、微信公众号与提示词工程师处收集的 Seedance 2.0 视频生成提示词，按电影风格、广告品牌、社交媒体梗图、UGC、动画、短剧、特效实验等分类组织，每条附提示词全文与示例视频链接，部分条目标注来源作者或 Replicate 博客。目录第 8 节预留 API 与使用教程资源。仓库本身不含代码或可安装产品，MIT 许可，提供多语言 README 入口。
+围绕 Seedance 2.0 视频生成模型的提示词合集仓库：从 X（Twitter）、微信公众号与提示词工程师处收录电影级、动画、广告、UGC、社交媒体等类别的提示词示例，多数附生成视频链接与来源标注；按电影风格、广告、社交梗图、动画、短剧、特效等 8 个章节组织，并设 Resources 章节收录 API 指南与使用教程（Replicate 博客等）。README 本身含赞助商广告。提供多语言版本入口。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按 7+1 类场景组织的电影级视频生成提示词合集
-- 每条提示词附示例视频链接与来源标注
-- 收录 Replicate 博客的带时间轴分段提示词（15 秒分镜）
-- 预留 API 与使用教程资源章节
+- 收录多个类别的 Seedance 2.0 提示词示例并附生成视频链接与来源
+- 按电影风格、广告、社交媒体、UGC、动画、短剧、特效等类别组织
+- Resources 章节收录 API 指南与 How-to-use 教程
+- 提供英/中/德/法/西/日多语言版本入口
 
 ## 适用场景
 
-- 查找电影感、动画或 UGC 风格的 Seedance 提示词模板
-- 参考时间轴分段提示词写长镜头分镜
-- 为广告与社交媒体内容寻找可复用的视频生成输入
+- 查找视频生成的提示词模板改写成自己需要的镜头脚本
+- 按时间戳分段控制 15 秒视频的镜头推进与剪辑节奏
+- 寻找 Seedance API 与使用教程类资源
 
 ## 场景标签
 
-`提示工程` `视频生成` `精选清单` · 领域:Agent 开发
+`视频生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: > A curated collection of the **best Seedance 2.0 prompts**, video generation techniques, and resources for advanced
-> L21: 1. Cinematic Film Styles
+> L11: This repository focuses on **high-fidelity Seedance 2.0 prompts** sourced from X (Twitter), WeChat, and top prompt 
 > L28: 8. Resources (API & How-to-use)
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `366e2aa33397` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9a38b07b3bb2` · [字段定义](../../DATASET.md)*

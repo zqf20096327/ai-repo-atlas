@@ -1,6 +1,6 @@
 # AIcivilization/dsh-model
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AIcivilization/dsh-model) · [官网](https://www.npmjs.com/package/dsh-model) · 个人维护 · 中文 README
+⭐ 58 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AIcivilization/dsh-model) · [官网](https://www.npmjs.com/package/dsh-model) · 个人维护 · 中文 README
 
 **面向使用多家 AI 编码服务的开发者，自动签到领积分并聚合中转模型**
 

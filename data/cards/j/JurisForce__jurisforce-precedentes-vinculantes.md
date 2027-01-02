@@ -1,6 +1,6 @@
 # JurisForce/jurisforce-precedentes-vinculantes
 
-⭐ 4 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JurisForce/jurisforce-precedentes-vinculantes) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 4 · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/JurisForce/jurisforce-precedentes-vinculantes) · [官网](https://jurisforce.com.br) · 组织维护
 
 **面向法律研究与 RAG 的巴西司法判例与 súmula 结构化数据集**
 

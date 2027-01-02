@@ -1,6 +1,6 @@
 # gymcoach-app/gymcoach
 
-⭐ 219 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gymcoach-app/gymcoach) · [官网](https://demo-gymcoach.mesureprivee.com) · 个人维护
+⭐ 220 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gymcoach-app/gymcoach) · [官网](https://demo-gymcoach.mesureprivee.com) · 个人维护
 
 **自托管健身训练追踪应用，带基于个人训练数据的 AI 教练**
 

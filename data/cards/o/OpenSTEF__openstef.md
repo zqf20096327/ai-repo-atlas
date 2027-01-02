@@ -1,6 +1,6 @@
 # OpenSTEF/openstef
 
-⭐ 195 · Python · MPL-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OpenSTEF/openstef) · [官网](https://openstef.github.io/openstef) · 组织维护
+⭐ 195 · Python · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/OpenSTEF/openstef) · [官网](https://openstef.github.io/openstef) · 组织维护
 
 **电力行业短期负荷预测的机器学习流水线 Python 框架**
 

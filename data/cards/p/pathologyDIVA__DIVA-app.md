@@ -1,6 +1,6 @@
 # pathologyDIVA/DIVA-app
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/pathologyDIVA/DIVA-app) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/pathologyDIVA/DIVA-app) · 个人维护
 
 **病理研究者的全切片图像查看分析工具：免代码训练 AI 模型**
 

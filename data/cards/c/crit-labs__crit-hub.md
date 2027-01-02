@@ -1,6 +1,6 @@
 # crit-labs/crit-hub
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/crit-labs/crit-hub) · [官网](https://crit-hub.dev) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/crit-labs/crit-hub) · [官网](https://crit-hub.dev) · 组织维护
 
 **定制推理引擎的注册表：按 GPU 和模型查找现成引擎**
 

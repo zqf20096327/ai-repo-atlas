@@ -1,6 +1,6 @@
 # pingdotgg/t3code
 
-⭐ 119,408 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
+⭐ 120,380 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
 
 **在电脑/手机上统一控制 Claude Code、Codex 等 coding agents**
 

@@ -1,6 +1,6 @@
 # Kololu777/onnx-sea-raft
 
-⭐ 15 · Python · 推送 2026-01-05 · [GitHub](https://github.com/Kololu777/onnx-sea-raft) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 SEA-RAFT 光流模型转为 ONNX 并提供推理示例**
 

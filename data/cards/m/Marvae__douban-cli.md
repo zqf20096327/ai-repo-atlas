@@ -1,6 +1,6 @@
 # Marvae/douban-cli
 
-⭐ 261 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Marvae/douban-cli) · [官网](https://www.npmjs.com/package/@marvae24/douban-cli) · 个人维护 · 中文 README
+⭐ 261 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Marvae/douban-cli) · [官网](https://www.npmjs.com/package/@marvae24/douban-cli) · 个人维护 · 中文 README
 
 **在终端和 AI 助手里查豆瓣评分并备份个人记录的 CLI**
 

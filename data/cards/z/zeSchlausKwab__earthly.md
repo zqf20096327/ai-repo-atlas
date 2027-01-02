@@ -1,6 +1,6 @@
 # zeSchlausKwab/earthly
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/zeSchlausKwab/earthly) · [官网](https://earthly.city) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zeSchlausKwab/earthly) · [官网](https://earthly.city) · 个人维护
 
 **基于 Nostr 的协作地图编辑器，含 AI 制图助手与离线能力**
 

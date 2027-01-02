@@ -1,6 +1,6 @@
 # ZackO2o/Hy4.1-Flash-4x2080Ti
 
-⭐ 56 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ZackO2o/Hy4.1-Flash-4x2080Ti) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **在 4×RTX 2080 Ti 上本地推理 Hunyuan Hy4.1-Flash 的 C++/CUDA 引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

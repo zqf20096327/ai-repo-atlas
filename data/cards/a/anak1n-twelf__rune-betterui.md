@@ -1,6 +1,6 @@
 # anak1n-twelf/rune-betterui
 
-⭐ 59 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/anak1n-twelf/rune-betterui) · 个人维护
+⭐ 59 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/anak1n-twelf/rune-betterui) · 个人维护
 
 **OpenCode Rune 插件：以原生卡片呈现图表/表单等可交互回答**
 

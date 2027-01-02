@@ -1,6 +1,6 @@
 # seehiong/autonomous-hdb-deepagents
 
-⭐ 30 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/seehiong/autonomous-hdb-deepagents) · [官网](https://seehiong.github.io/posts/2026/09/revamping-autonomous-hdb-agents/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/seehiong/autonomous-hdb-deepagents) · [官网](https://seehiong.github.io/posts/2026/09/revamping-autonomous-hdb-agents/) · 个人维护
 
 **新加坡 HDB 转售房搜索的多智能体系统：地理分析+XGBoost 估值**
 

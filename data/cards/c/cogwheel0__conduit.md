@@ -1,6 +1,6 @@
 # cogwheel0/conduit
 
-⭐ 2,714 · Dart · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/cogwheel0/conduit) · [官网](https://conduit.mobile) · 个人维护
+⭐ 2,721 · Dart · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/cogwheel0/conduit) · [官网](https://conduit.mobile) · 个人维护
 
 **连接 Open WebUI/LibreChat/本地模型端点的原生移动与桌面 LLM 客户端**
 

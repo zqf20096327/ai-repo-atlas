@@ -1,6 +1,6 @@
 # alisson-anjos/ComfyUI-H3-Hourglass
 
-⭐ 93 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/alisson-anjos/ComfyUI-H3-Hourglass) · 个人维护
+⭐ 96 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/alisson-anjos/ComfyUI-H3-Hourglass) · 个人维护
 
 **ComfyUI 插件：免训练加速 MiniMax-H3 视频采样**
 

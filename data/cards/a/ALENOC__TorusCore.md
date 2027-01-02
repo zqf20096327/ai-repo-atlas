@@ -1,6 +1,6 @@
 # ALENOC/TorusCore
 
-⭐ 7 · KiCad Layout · CERN-OHL-S-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ALENOC/TorusCore) · 个人维护
+⭐ 7 · KiCad Layout · CERN-OHL-S-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ALENOC/TorusCore) · 个人维护
 
 **容纳四枚 Axera AI 模块的 PCIe 开源硬件载卡设计**
 

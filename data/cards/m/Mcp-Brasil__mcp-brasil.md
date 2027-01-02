@@ -1,6 +1,6 @@
 # Mcp-Brasil/mcp-brasil
 
-⭐ 1,914 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mcp-Brasil/mcp-brasil) · 组织维护
+⭐ 1,915 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mcp-Brasil/mcp-brasil) · 组织维护
 
 **把 AI Agent 接入 70 个巴西公共 API 的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # OuterSpacee/free-ai-apis
 
-⭐ 665 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OuterSpacee/free-ai-apis) · 个人维护
+⭐ 670 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OuterSpacee/free-ai-apis) · 个人维护
 
 **开发者的免费 AI API 清单：100+ 项、15 类**
 

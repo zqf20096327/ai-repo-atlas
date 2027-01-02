@@ -1,6 +1,6 @@
 # noResign/paboot
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/noResign/paboot) · 个人维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/noResign/paboot) · 个人维护
 
 **本地自托管的个人 Agent：记忆知识库+AI 智囊团+多助手群聊**
 

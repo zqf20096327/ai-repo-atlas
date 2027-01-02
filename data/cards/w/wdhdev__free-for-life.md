@@ -1,6 +1,6 @@
 # wdhdev/free-for-life
 
-⭐ 1,832 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wdhdev/free-for-life) · [官网](https://free.hrsn.dev/) · 个人维护
+⭐ 1,834 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wdhdev/free-for-life) · [官网](https://free.hrsn.dev/) · 个人维护
 
 **收录可长期免费使用的服务与开发者资源清单**
 

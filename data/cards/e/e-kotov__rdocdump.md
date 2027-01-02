@@ -1,6 +1,6 @@
 # e-kotov/rdocdump
 
-⭐ 19 · R · NOASSERTION · 推送 2026-05-31 · [GitHub](https://github.com/e-kotov/rdocdump) · [官网](http://www.ekotov.pro/rdocdump/) · 个人维护
+⭐ 20 · R · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/e-kotov/rdocdump) · [官网](http://www.ekotov.pro/rdocdump/) · 个人维护
 
 **将 R 包源码、文档与 vignette 汇总为单文件的导出工具**
 

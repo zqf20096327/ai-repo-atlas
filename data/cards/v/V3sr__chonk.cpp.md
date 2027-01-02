@@ -1,6 +1,6 @@
 # V3sr/chonk.cpp
 
-⭐ 397 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/V3sr/chonk.cpp) · [官网](https://huggingface.co/collections/V3sr/chonkcpp-verified-single-gpu-moe-packs-6b2c3c4862fe30a887bae8be) · 个人维护
+⭐ 403 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/V3sr/chonk.cpp) · [官网](https://huggingface.co/collections/V3sr/chonkcpp-verified-single-gpu-moe-packs-6b2c3c4862fe30a887bae8be) · 个人维护
 
 **单 GPU 稀疏 MoE 推理引擎：本地运行 95B-754B 级 GGUF 模型**
 

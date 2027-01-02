@@ -1,6 +1,6 @@
 # adriangrantdotorg/Raycast-AI-Skill
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/adriangrantdotorg/Raycast-AI-Skill) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/adriangrantdotorg/Raycast-AI-Skill) · 个人维护
 
 **教 AI 编码助手正确生成 Raycast 命令与扩展的技能包**
 

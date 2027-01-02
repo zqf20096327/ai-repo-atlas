@@ -1,6 +1,6 @@
 # Jrgil20/contextreel
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Jrgil20/contextreel) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Jrgil20/contextreel) · 个人维护
 
 **本地运行的 audio-first 视频生成器：一个 brief 产出 MP4**
 

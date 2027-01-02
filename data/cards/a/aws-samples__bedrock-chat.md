@@ -1,6 +1,6 @@
 # aws-samples/bedrock-chat
 
-⭐ 1,326 · TypeScript · MIT-0 · 推送 2026-12-30 · [GitHub](https://github.com/aws-samples/bedrock-chat) · 组织维护
+⭐ 1,326 · TypeScript · MIT-0 · 推送 2027-01-01 · [GitHub](https://github.com/aws-samples/bedrock-chat) · 组织维护
 
 **面向企业的 Amazon Bedrock 生成式 AI 聊天平台**
 

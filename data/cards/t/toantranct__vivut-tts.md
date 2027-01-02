@@ -1,6 +1,6 @@
 # toantranct/vivut-tts
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/toantranct/vivut-tts) · [官网](https://vivut.org) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/toantranct/vivut-tts) · [官网](https://vivut.org) · 个人维护
 
 **在 CPU 上离线运行的越南语文本转语音库与服务**
 

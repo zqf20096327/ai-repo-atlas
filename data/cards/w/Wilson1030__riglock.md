@@ -1,6 +1,6 @@
 # Wilson1030/riglock
 
-⭐ 181 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Wilson1030/riglock) · [官网](https://wilson1030.github.io/riglock/) · 个人维护 · 中文 README
+⭐ 188 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Wilson1030/riglock) · [官网](https://wilson1030.github.io/riglock/) · 个人维护 · 中文 README
 
 **为编码 Agent 提供 8 层任务路由、冷启动防自审与零 token Git 门禁**
 

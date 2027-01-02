@@ -1,6 +1,6 @@
 # satyendra2013/mira-app
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/satyendra2013/mira-app) · [官网](https://www.mira-app.dev) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/satyendra2013/mira-app) · [官网](https://www.mira-app.dev) · 个人维护
 
 **桌面端开源 agent 框架：双推理引擎、MCP 工具与评测，数据本地化**
 

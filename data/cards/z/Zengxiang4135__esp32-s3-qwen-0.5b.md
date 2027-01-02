@@ -1,6 +1,6 @@
 # Zengxiang4135/esp32-s3-qwen-0.5b
 
-⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Zengxiang4135/esp32-s3-qwen-0.5b) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Zengxiang4135/esp32-s3-qwen-0.5b) · 个人维护 · 中文 README
 
 **让 Qwen2.5-0.5B 在单片 ESP32-S3 上自行完成推理**
 

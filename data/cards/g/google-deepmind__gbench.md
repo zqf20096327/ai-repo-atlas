@@ -1,10 +1,10 @@
 # google-deepmind/gbench
 
-⭐ 366 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://google-deepmind.github.io/gbench/) · 组织维护
+⭐ 369 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://google-deepmind.github.io/gbench/) · 组织维护
 
-**面向 Gemma 及开源权重 LLM/VLM 的性能与能力基准测试工具**
+**为开源权重 LLM/VLM 提供性能与能力基准评测的测试工具**
 
-面向开源大模型与视觉语言模型的基准测试与评测套件：测量所在硬件上的推理服务性能（含开环压力扫描、投机解码/MTP 基准、可重复性统计），并按三层评估模型能力——学术/领域评测套件（9 大能力支柱）、49 项 Golden Set 确定性冒烟测试、GemmaClaw/OppenClaw agentic 质量套件。通过 --remote-endpoint 接入任意 OpenAI 兼容 /v1 服务器，或自行启动/停止本地 vLLM 服务器；按模型规模给出 GPU 档位建议与不适配拒绝机制。提供 CLI、本地 Web UI、MCP 只读服务器与 Docker/Cloud Run 部署。
+gBench 是一个面向开源 LLM 与 VLM 的基准与评测套件：在本地硬件上测量推理服务性能，并在三层能力体系上评测模型——学术/领域评测套件（9 个能力支柱）、49 项确定性 Golden Set 冒烟测试、基于 GemmaClaw 场景的 agentic 质量套件。通过 --remote-endpoint 连接任意 OpenAI 兼容 /v1 服务，或自行启停本地 vLLM 服务器；提供开环压力测试、投机解码基准、GPU 规模建议与可重复性统计（均值/P95/CV 校验）。以 Python 包分发，附 Web UI、TUI、MCP server 与 Colab 笔记本示例。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三层能力评测：学术评测套件、Golden Set 冒烟测试、agentic 质量套件
-- 开环压力扫描按 SLO（P99 TTFT/ITL）认证速率上限
-- 投机解码/MTP 基准（tau、吞吐、成对加速比）与可重复性 CV 校验
-- 提供 gbench-web 本地 Web UI 与 gbench-mcp MCP 服务器
+- 三层能力评测：学术套件、Golden Set 冒烟测试、agentic 质量套件
+- 支持任意 OpenAI 兼容 /v1 端点或自启本地 vLLM 服务器
+- 开环压力扫描与 P99 SLO 认证、P50/P95/P99/CV 可重复性统计
+- 投机解码/MTP 基准（eagle3、mtp、ngram 等）与 GPU 规模检查
 
 ## 适用场景
 
-- 部署前测量模型在自有 GPU 上的服务性能极限
-- 对开源模型做跨 9 大支柱的学术评测打分
-- 用 Golden Set 冒烟测试区分 chat template 问题与模型能力问题
-- 评测多轮工具调用与插件路由的 agent 质量
+- 部署前测量模型在自己硬件上的服务性能与吞吐极限
+- 对新模型跑冒烟测试排查聊天模板与 API 合同问题
+- 按 9 个能力支柱对模型做学术评测与打分
+- 评测多轮工具调用与 agentic 行为质量
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7e1f217bd731` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `945e2039b43e` · [字段定义](../../DATASET.md)*

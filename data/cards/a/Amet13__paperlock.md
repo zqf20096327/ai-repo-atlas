@@ -1,6 +1,6 @@
 # Amet13/paperlock
 
-⭐ 58 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
+⭐ 58 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
 
 **科研论文数字一致性校验 CLI：锁定正文数值与实验结果一致**
 

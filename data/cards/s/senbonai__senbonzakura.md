@@ -1,6 +1,6 @@
 # senbonai/senbonzakura
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/senbonai/senbonzakura) · [官网](https://www.senbon.dev) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/senbonai/senbonzakura) · [官网](https://www.senbon.dev) · 组织维护
 
 **测量开放权重模型拒绝行为的开源评测引擎**
 

@@ -1,6 +1,6 @@
 # Tuik-AI/tuikbrain
 
-⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Tuik-AI/tuikbrain) · [官网](https://tuik.ai) · 组织维护
+⭐ 6 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Tuik-AI/tuikbrain) · [官网](https://tuik.ai) · 组织维护
 
 **自托管多模态第二大脑 MCP 服务器：统一管理笔记/邮件/日程/跟进**
 

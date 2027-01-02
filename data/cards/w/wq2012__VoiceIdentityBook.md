@@ -1,6 +1,6 @@
 # wq2012/VoiceIdentityBook
 
-⭐ 175 · 推送 2026-12-31 · [GitHub](https://github.com/wq2012/VoiceIdentityBook) · [官网](https://item.jd.com/12970526.html) · 个人维护 · 中文 README
+⭐ 175 · 推送 2027-01-01 · [GitHub](https://github.com/wq2012/VoiceIdentityBook) · [官网](https://item.jd.com/12970526.html) · 个人维护 · 中文 README
 
 **声纹技术学习者的系统性中文教材及配套资源**
 

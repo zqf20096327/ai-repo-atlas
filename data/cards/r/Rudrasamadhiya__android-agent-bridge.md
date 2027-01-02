@@ -1,6 +1,6 @@
 # Rudrasamadhiya/android-agent-bridge
 
-⭐ 12 · Kotlin · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Rudrasamadhiya/android-agent-bridge) · [官网](https://rudrasamadhiya.github.io/android-agent-bridge/) · 个人维护
+⭐ 12 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Rudrasamadhiya/android-agent-bridge) · [官网](https://rudrasamadhiya.github.io/android-agent-bridge/) · 个人维护
 
 **让 AI agent 通过 MCP 控制真实 Android 手机**
 

@@ -1,6 +1,6 @@
 # imagine-art/cli
 
-⭐ 95 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/imagine-art/cli) · [官网](https://www.imagine.art/mcp/cli) · 组织维护
+⭐ 95 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/imagine-art/cli) · [官网](https://www.imagine.art/mcp/cli) · 组织维护
 
 **面向开发者的终端 AI 图像/视频/音乐生成 CLI 及 MCP 接入工具**
 

@@ -1,6 +1,6 @@
 # PerIPan/OpenWhisperer
 
-⭐ 10 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/PerIPan/OpenWhisperer) · [官网](https://www.openwhisperer.com) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/PerIPan/OpenWhisperer) · [官网](https://www.openwhisperer.com) · 个人维护
 
 **给 Mac 上的 AI 编码 CLI 加上本地语音输入与朗读的语音层**
 

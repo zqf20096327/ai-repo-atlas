@@ -1,6 +1,6 @@
 # weisser-dev/awesome-opencode
 
-⭐ 61 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/weisser-dev/awesome-opencode) · [官网](https://www.npmjs.com/package/@weisser-dev/awesome-opencode) · 个人维护
+⭐ 61 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/weisser-dev/awesome-opencode) · [官网](https://www.npmjs.com/package/@weisser-dev/awesome-opencode) · 个人维护
 
 **为 OpenCode 用户提供 agent/技能/MCP 配置的交互式安装 CLI**
 

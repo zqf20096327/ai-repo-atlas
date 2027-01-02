@@ -1,6 +1,6 @@
 # cryskai/crysk
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/cryskai/crysk) · [官网](https://crysk.dev) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/cryskai/crysk) · [官网](https://crysk.dev) · 组织维护
 
 **多智能体 PR 代码审查引擎，基于 Claude Code CLI 运行**
 

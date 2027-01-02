@@ -1,6 +1,6 @@
 # attogram/llm-council
 
-⭐ 24 · Shell · MIT · 推送 2026-07-06 · [GitHub](https://github.com/attogram/llm-council) · 个人维护
+⭐ 25 · Shell · MIT · 推送 2026-07-06 · [GitHub](https://github.com/attogram/llm-council) · 个人维护
 
 **单文件 Bash 脚本：让本地 Ollama 上的多个模型互相群聊**
 

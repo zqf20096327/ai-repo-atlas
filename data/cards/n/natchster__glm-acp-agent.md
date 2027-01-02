@@ -1,6 +1,6 @@
 # natchster/glm-acp-agent
 
-⭐ 98 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/natchster/glm-acp-agent) · [官网](https://www.npmjs.com/package/glm-acp-agent) · 个人维护
+⭐ 98 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/natchster/glm-acp-agent) · [官网](https://www.npmjs.com/package/glm-acp-agent) · 个人维护
 
 **让 ACP 兼容 IDE/客户端接入 Z.AI GLM Coding Plan 模型的 agent**
 

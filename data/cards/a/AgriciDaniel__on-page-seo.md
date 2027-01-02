@@ -1,10 +1,10 @@
 # AgriciDaniel/on-page-seo
 
-⭐ 290 · TypeScript · MIT · 推送 2026-06-06 · [GitHub](https://github.com/AgriciDaniel/on-page-seo) · [官网](https://agricidaniel.com/blog/free-seo-audit-tools) · 个人维护
+⭐ 291 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AgriciDaniel/on-page-seo) · [官网](https://agricidaniel.com/blog/free-seo-audit-tools) · 个人维护
 
-**网站页面 SEO 审计工具：批量分析最多 500 页的 74 项指标**
+**给网站管理员批量审计页面 SEO 的开源分析工具**
 
-自托管的 On-Page SEO 分析应用：通过 Firecrawl API 自动发现网站页面，调用 DataForSEO API 对每页分析 74 项 SEO 指标，并跟踪 LCP/FID/CLS 等 Core Web Vitals，单次审计最多 500 页。前端 React 19 + TypeScript + Vite，后端 Node.js + Express + SQLite，支持实时进度（SSE）、CSV/JSON 导出与暗色模式。需自备 Firecrawl 与 DataForSEO API key，通过 git clone 源码安装运行。
+On-Page SEO 分析工具，单次最多审计 500 个页面，每页输出 74 项 SEO 指标。页面发现经由 Firecrawl API，SEO 分析数据来自 DataForSEO API，两者均需用户自备 API key。前端为 React 19 + TypeScript + Vite，后端 Node.js + Express + SQLite，通过 git clone 源码并以 npm 运行，提供 CSV/JSON 导出、实时进度 SSE 流与生产部署脚本。README 未描述内嵌 AI 生成能力。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Firecrawl 页面发现 + DataForSEO 74 项指标分析，单次最多 500 页
-- Core Web Vitals（LCP/FID/CLS）跟踪
-- SSE 实时审计进度，CSV/JSON 报告导出
-- 前后端一体部署，生产模式同端口服务页面与 API
+- 单次审计最多 500 页，每页 74 项 SEO 指标
+- 通过 DataForSEO API 获取页面数据、Firecrawl API 发现页面
+- Core Web Vitals（LCP/FID/CLS）追踪与 CSV/JSON 报告导出
+- SSE 实时审计进度与 API 端点管理
 
 ## 适用场景
 
-- 批量审计自己网站的页面 SEO 表现
-- 导出 CSV/JSON 报告做 SEO 优化跟踪
-- 自托管部署做团队共用的 SEO 检查工具
+- 对自己的网站做整站 on-page SEO 审计
+- 批量导出 SEO 检查报告（CSV/JSON）
+- 追踪 Core Web Vitals 性能指标
 
 ## 场景标签
 
- · 领域:SEO/营销工具
+ · 领域:营销/SEO 工具
 
 ## 证据(README 行号)
 
-> L3: A comprehensive on-page SEO analysis tool that helps you audit and optimize your website's SEO performance. Analyze 
-> L15: - **Page Discovery**: Automatically discover pages on your website using Firecrawl
-> L16: - **Comprehensive Analysis**: Analyze 74 SEO metrics per page using DataForSEO
+> L9: A comprehensive on-page SEO analysis tool that helps you audit and optimize your website's SEO performance. Analyze 
+> L41: - Firecrawl API for page discovery
+> L42: - DataForSEO API for SEO analysis
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `78e3b6dd7d49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `4a69b34d86d0` · [字段定义](../../DATASET.md)*

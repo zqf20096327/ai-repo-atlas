@@ -1,6 +1,6 @@
 # decrypthub/WebDecryptHub
 
-⭐ 75 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/decrypthub/WebDecryptHub) · [官网](https://decrypthub.com/) · 组织维护 · 中文 README
+⭐ 88 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/decrypthub/WebDecryptHub) · [官网](https://decrypthub.com/) · 组织维护 · 中文 README
 
 **给 AI Agent 提供浏览器取证与 Web 逆向分析的 MCP/CLI 运行时**
 

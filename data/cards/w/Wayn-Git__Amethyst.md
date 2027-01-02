@@ -1,6 +1,6 @@
 # Wayn-Git/Amethyst
 
-⭐ 59 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Wayn-Git/Amethyst) · [官网](https://vault-silk-nine.vercel.app) · 个人维护
+⭐ 59 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Wayn-Git/Amethyst) · [官网](https://vault-silk-nine.vercel.app) · 个人维护
 
 **本地优先的个人 AI 助手系统：一个 agent 管理文件、任务与日历**
 

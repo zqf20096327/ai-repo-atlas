@@ -1,6 +1,6 @@
 # esmworks/openrustbot
 
-⭐ 20 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/esmworks/openrustbot) · [官网](https://www.openrustbot.com) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/esmworks/openrustbot) · [官网](https://www.openrustbot.com) · 个人维护
 
 **自托管 AI 机器人团队应用：多端触达、Claude Code 等驱动**
 

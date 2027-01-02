@@ -1,6 +1,6 @@
 # fantacola/Agentarium
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/fantacola/Agentarium) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fantacola/Agentarium) · 个人维护
 
 **本地运行的多智能体实验平台：观察 AI 群体行为与决策**
 

@@ -1,6 +1,6 @@
 # srose69/optiq
 
-⭐ 9 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/srose69/optiq) · 个人维护
+⭐ 10 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/srose69/optiq) · 个人维护
 
 **面向量化工作者的 GGUF 模型 GPU 逐行量化搜索工具**
 

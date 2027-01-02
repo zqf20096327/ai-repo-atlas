@@ -1,10 +1,10 @@
 # mearlhq/mearl
 
-⭐ 167 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mearlhq/mearl) · [官网](https://mearlhq.github.io/mearl/) · 组织维护 · 中文 README
+⭐ 168 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mearlhq/mearl) · [官网](https://mearlhq.github.io/mearl/) · 组织维护 · 中文 README
 
-**让 AI Agent 操作并验证网页、桌面与手机的工具**
+**让 AI Agent 验证网页/桌面/手机的本地操作工具**
 
-Mearl 提供 CLI、Skill 与 MCP 三种接入方式，复用用户已登录的 Chrome/Edge，让 AI Agent 执行网页操作、网络抓包、接口实时 Mock、带 Cookie 发请求等任务；桌面原生 App 与 Android/iOS 真机通过可选 Provider 扩展连接。默认走本机 IPC 与 Native Messaging 通信，支持人工接管暂停；通过 `mearl run` 脚本与 TS SDK 复用流程，仓库另附多个工具箱（AI 油猴、设计稿对比等）。源码构建要求 Node.js ≥ 22.23.4 与 pnpm 10.34.5。
+Mearl 通过 CLI/Skill/MCP 三种接入方式，复用用户已登录的 Chrome/Edge 浏览器，让 AI Agent 进行网页操作、网络抓包与实时 Mock，并可通过可选 Provider 扩展到桌面原生 App 与手机真机。默认本机 IPC + Native Messaging 通信，数据不经第三方中转，支持随时人工接管。支持 Claude Code、Codex 等 Agent 接入，提供 TS SDK 与可沉淀重复流程的 Skill 机制，附带用户脚本管理、设计稿对比等工具箱扩展。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Mearl 提供 CLI、Skill 与 MCP 三种接入方式，复用用户已登录的 C
 
 ## 能力要点
 
-- CLI / Skill / MCP 一套接口覆盖网页操作、抓包与实时 Mock
-- 复用已登录浏览器 Cookie 免标签页发 HTTP 请求
-- 通过 Desktop/Mobile Provider 连接桌面原生 App 与 Android/iOS 真机
-- 检查点只抓本次新增请求，可原地 Mock 响应验证异常分支
+- 复用已登录浏览器，无需另下浏览器
+- 免开页带 Cookie 直调 HTTP 接口并实时 Mock 响应
+- 可选 Provider 扩展桌面原生 App 与 Android/iOS 真机
+- 沉淀抓包与重复流程为可复用 Skill（CLI/TS SDK/MCP）
 
 ## 适用场景
 
-- 让 Agent 在已登录的浏览器里代为点表单、截图、抓报错请求
-- Mock 接口响应以验证页面空态与异常分支
-- 在手机真机上让 Agent 打开页面并截图
+- 让 Agent 自动操作网页完成表单提交与截图验证
+- 临时 Mock 接口响应验证空态与异常分支 UI
+- 在手机真机上让 Agent 操作应用并截屏检查
+- 将重复操作流程封装为 Skill 供后续复用
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ Mearl 提供 CLI、Skill 与 MCP 三种接入方式，复用用户已登录的 C
 
 > L22: 直接复用你日常已登录的 Chrome / Edge，无需另下浏览器；一套 CLI / Skill / MCP 即可覆盖网页操作、网络抓包与实时 Mock，并按需扩展到桌面原生 App 与手机真机。
 > L24: 支持 **Claude Code、Codex、Antigravity、WorkBuddy** 等任意 Agent；默认全本地通信（本机 IPC + Native Messaging），数据不经第三方中转，随时可暂停由人工接管。
-> L35: - **低上下文复用流程**：默认使用 CLI、Skill 与 `mearl run` 批量脚本（亦提供 TS SDK 与可选 MCP），可将重复流程沉淀为带工具箱界面的 Skill。
+> L41: Claude Code / Codex / Antigravity 等（需 Node.js ≥ 20.18.0）：
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c8482d2ba5bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `241e56c1a2e1` · [字段定义](../../DATASET.md)*

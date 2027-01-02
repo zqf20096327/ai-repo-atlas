@@ -1,6 +1,6 @@
 # raydeStar/framewright
 
-⭐ 15 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/raydeStar/framewright) · [官网](https://github.com/raydeStar/framewright/releases/latest) · 个人维护
+⭐ 16 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/raydeStar/framewright) · [官网](https://github.com/raydeStar/framewright/releases/latest) · 个人维护
 
 **给导演和小团队的本地优先分镜与电影前期制作工作台**
 

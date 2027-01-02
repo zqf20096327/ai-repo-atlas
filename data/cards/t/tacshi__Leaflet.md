@@ -1,6 +1,6 @@
 # tacshi/Leaflet
 
-⭐ 13 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/tacshi/Leaflet) · [官网](https://leaflet.capyvibe.app) · 个人维护 · 中文 README
+⭐ 13 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tacshi/Leaflet) · [官网](https://leaflet.capyvibe.app) · 个人维护 · 中文 README
 
 **人与 AI agent 共写文档的原生跨平台笔记应用**
 

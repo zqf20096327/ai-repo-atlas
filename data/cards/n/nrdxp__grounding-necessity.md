@@ -1,6 +1,6 @@
 # nrdxp/grounding-necessity
 
-⭐ 81 · Lean · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/nrdxp/grounding-necessity) · 个人维护
+⭐ 83 · Lean · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/nrdxp/grounding-necessity) · 个人维护
 
 **面向 AI 安全研究者的信息论对齐形式化论文与 Lean 4 证明库**
 

@@ -1,6 +1,6 @@
 # apache/gravitino-mcp-gateway
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/apache/gravitino-mcp-gateway) · [官网](https://gravitino.apache.org) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/apache/gravitino-mcp-gateway) · [官网](https://gravitino.apache.org) · 组织维护
 
 **MCP 服务器的安全认证网关：统一登录、访问控制与审计**
 

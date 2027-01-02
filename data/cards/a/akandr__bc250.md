@@ -1,10 +1,10 @@
 # akandr/bc250
 
-⭐ 462 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/akandr/bc250) · 个人维护
+⭐ 463 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/akandr/bc250) · 个人维护
 
-**在 AMD BC-250 APU 上用 Vulkan 跑本地 LLM 的完整搭建指南**
+**在 AMD BC-250 矿板上运行本地 LLM 的安装与评测指南**
 
-一份将矿板 BC-250（Cyan Skillfish APU，Zen 2 + GFX1013，16 GB GDDR6）改造为无头 AI 服务器的完整教程：覆盖硬件规格、Vulkan 计算路径与内核 GTT/TTM 参数调优、40 CU 社区补丁解锁、Ollama/llama.cpp 安装与模型基准（31–32 模型 tok/s、TTFT、上下文扫描），另含 Signal 聊天机器人、FLUX 图像生成管线、监控与职业情报系统等附属章节。代码 AGPL v3，文档 CC BY-SA 4.0。
+面向 AMD BC-250（Cyan Skillfish APU，Zen 2 + GFX1013，16 GB 统一 GDDR6）的系统化文档：覆盖 BIOS 设置、社区内核补丁解锁 40 个计算单元、Vulkan 推理路径（ROCm 需补丁）、Ollama 与 llama.cpp 安装调优、GPU 降压超频（oberon governor）、内存参数配置，并收录 29 个模型的 tok/s 基准、长上下文检索测试、roofline 分析与图像生成（FLUX.2-klein-9B）章节。代码 AGPL v3，文档 CC BY-SA 4.0。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 40-CU 社区内核补丁解锁及 11 模型 A/B 基准（生成中位提速 1.32×）
-- GFX1013 上 Vulkan 推理栈的完整搭建步骤与内核参数调优
-- 31–32 个模型的吞吐、TTFT、上下文扩展与质量基准数据
-- 附带 Signal 聊天机器人与 FLUX.2-klein-9B 图像生成章节
+- 40-CU 社区内核补丁解锁与 Vulkan 推理配置流程
+- 29 个模型的生成速度、上下文上限与量化对比基准
+- 长上下文 needle 检索测试与 roofline/内存带宽分析
+- 附带 Signal 聊天机器人与图像生成服务章节
 
 ## 适用场景
 
-- 手里有 BC-250 矿板想改造成本地 LLM 服务器
-- 在 RDNA1.5 架构 GPU 上寻找可用的推理后端方案
-- 参考低成本硬件上的模型基准数据选型
+- 手上有 BC-250 矿板想跑本地 LLM 的玩家
+- 需要统一显存小卡片的 Vulkan 推理调优参考
+- 查询低量化 MoE 模型在 16 GB 显存下的实测速度
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `教程课程` `推理引擎` · 领域:对话与助手
+`模型评测` `图像生成` `推理引擎` `教程课程` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L21: > A complete guide to running large language models on the AMD BC-250 — a crypto-mining board built around AMD's Cy
-> L23: > This document covers everything found so far: the hardware, the software stack, all benchmark data including thin
-> L98: ## ░░ Contents
+> L21: > A guide to running large language models on the AMD BC-250, a crypto-mining board built around AMD's Cyan Skillfi
+> L91: ## ░░ Contents
+> L96: |1|Hardware Overview|Specs, memory architecture, 40 physical CUs|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ab9aeff37070` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0e8e00f468dc` · [字段定义](../../DATASET.md)*

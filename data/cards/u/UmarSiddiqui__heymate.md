@@ -1,6 +1,6 @@
 # UmarSiddiqui/heymate
 
-⭐ 13 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/UmarSiddiqui/heymate) · [官网](https://sayheymate.com) · 个人维护
+⭐ 13 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/UmarSiddiqui/heymate) · [官网](https://sayheymate.com) · 个人维护
 
 **macOS 开源 AI 桌面助手：语音问屏、听写、委派 AI 代理任务**
 

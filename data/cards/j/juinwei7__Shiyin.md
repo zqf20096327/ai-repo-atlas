@@ -1,6 +1,6 @@
 # juinwei7/Shiyin
 
-⭐ 265 · C# · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/juinwei7/Shiyin) · [官网](https://shiyin.weibuilds.com) · 个人维护 · 中文 README
+⭐ 265 · C# · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/juinwei7/Shiyin) · [官网](https://shiyin.weibuilds.com) · 个人维护 · 中文 README
 
 **macOS 会议笔记应用：本地转写录音、识别说话人并用自有 AI 生成笔记**
 

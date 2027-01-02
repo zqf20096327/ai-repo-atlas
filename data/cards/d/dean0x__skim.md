@@ -1,6 +1,6 @@
 # dean0x/skim
 
-⭐ 32 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dean0x/skim) · [官网](https://dean0x.github.io/x/skim/) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dean0x/skim) · [官网](https://dean0x.github.io/x/skim/) · 个人维护
 
 **为 AI 编码代理压缩代码上下文、降低 token 消耗的 CLI 工具**
 

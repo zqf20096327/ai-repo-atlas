@@ -1,6 +1,6 @@
 # huggingface/accelerate
 
-⭐ 10,000 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/accelerate) · [官网](https://huggingface.co/docs/accelerate) · 组织维护
+⭐ 10,005 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/accelerate) · [官网](https://huggingface.co/docs/accelerate) · 组织维护
 
 **为 PyTorch 开发者简化分布式与混合精度训练的库**
 

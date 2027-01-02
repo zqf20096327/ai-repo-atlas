@@ -1,6 +1,6 @@
 # alpertarhan/pi-smart-compact
 
-⭐ 42 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
+⭐ 42 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
 
 **Pi 编码代理的有状态上下文压缩扩展**
 

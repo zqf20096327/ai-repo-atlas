@@ -1,6 +1,6 @@
 # Shishir435/ollama-client
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Shishir435/ollama-client) · [官网](https://www.ollamaclient.in) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Shishir435/ollama-client) · [官网](https://www.ollamaclient.in) · 个人维护
 
 **浏览器侧边栏 AI 助手，连接本地模型随时提问当前网页**
 

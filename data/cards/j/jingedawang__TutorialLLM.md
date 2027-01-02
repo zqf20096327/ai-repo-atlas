@@ -1,6 +1,6 @@
 # jingedawang/TutorialLLM
 
-⭐ 91 · Jupyter Notebook · 推送 2026-08-18 · [GitHub](https://github.com/jingedawang/TutorialLLM) · [官网](https://jingedawang.gitbook.io/tutorialllm) · 个人维护 · 中文 README
+⭐ 92 · Jupyter Notebook · 推送 2026-08-18 · [GitHub](https://github.com/jingedawang/TutorialLLM) · [官网](https://jingedawang.gitbook.io/tutorialllm) · 个人维护 · 中文 README
 
 **从零训练 LLM 的中文教程：教材文本与可运行代码**
 

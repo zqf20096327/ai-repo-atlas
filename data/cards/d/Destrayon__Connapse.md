@@ -1,6 +1,6 @@
 # Destrayon/Connapse
 
-⭐ 24 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Destrayon/Connapse) · [官网](https://www.connapse.com) · 组织维护
+⭐ 24 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Destrayon/Connapse) · [官网](https://www.connapse.com) · 组织维护
 
 **自托管的 AI 代理知识库：MCP 接入、混合检索与代理记忆**
 

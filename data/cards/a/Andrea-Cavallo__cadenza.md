@@ -1,6 +1,6 @@
 # Andrea-Cavallo/cadenza
 
-⭐ 16 · Go · MIT · 推送 2026-08-03 · [GitHub](https://github.com/Andrea-Cavallo/cadenza) · 个人维护
+⭐ 17 · Go · MIT · 推送 2026-08-03 · [GitHub](https://github.com/Andrea-Cavallo/cadenza) · 个人维护
 
 **面向渐进浩室/旋律 Techno 的 MIDI 生成器，输入 BPM+调性输出多轨 MIDI**
 

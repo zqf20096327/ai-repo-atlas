@@ -1,6 +1,6 @@
 # antgroup/agentic-ai-landscape
 
-⭐ 573 · HTML · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/antgroup/agentic-ai-landscape) · [官网](https://insights.inclusion-ai.org/) · 组织维护 · 中文 README
+⭐ 574 · HTML · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/antgroup/agentic-ai-landscape) · [官网](https://insights.inclusion-ai.org/) · 组织维护 · 中文 README
 
 **蚂蚁开源的 agentic AI 生态项目图谱与研究报告集**
 

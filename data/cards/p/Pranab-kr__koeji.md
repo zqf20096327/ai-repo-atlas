@@ -1,6 +1,6 @@
 # Pranab-kr/koeji
 
-⭐ 3 · Rust · 推送 2026-12-28 · [GitHub](https://github.com/Pranab-kr/koeji) · [官网](https://pranab-kr.github.io/koeji/) · 个人维护
+⭐ 3 · Rust · 推送 2027-01-01 · [GitHub](https://github.com/Pranab-kr/koeji) · [官网](https://pranab-kr.github.io/koeji/) · 个人维护
 
 **给桌面用户的离线语音听写工具：按键说话即转文字**
 

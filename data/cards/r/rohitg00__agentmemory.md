@@ -1,10 +1,10 @@
 # rohitg00/agentmemory
 
-⭐ 31,217 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护
+⭐ 31,236 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护
 
-**为 AI 编码 agent 提供跨会话持久记忆的本地服务器**
+**给 AI 编码 agent 提供跨会话持久记忆的本地服务器**
 
-以本地服务器形式运行的 agent 记忆层：通过 MCP、hooks、插件或 REST 捕获编码 agent 的决策与事件，经隐私过滤后以带版本的记忆存入本地数据目录，默认无需独立数据库；后续会话可在 token 预算内检索记忆并回溯来源，检索结合关键词与知识图谱，嵌入与重排为可选开关。内置 localhost 查看器用于搜索记忆、查看会话与对比修订，支持自托管 Docker 镜像、多种语言的客户端示例与跨机器迁移备份。
+一个本地优先的记忆服务器：编码 agent 通过 hooks、MCP 或 REST 将决策保存到本地服务，其他会话可按 token 预算召回并回溯到来源会话；默认无独立数据库，关键词搜索与图检索结合，嵌入与外部重排为可选开关。提供 localhost 查看器（端口 3113）浏览记忆、会话回放与修订对比，附带 54 个 MCP 工具、REST API（端口 3111）与 TypeScript/Python/Go/Rust 跨语言示例。支持 20 余个 agent 客户端的接入指南，自报 LongMemEval-S 92.6% 等基准结果。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 通过 MCP/hooks/插件/REST 接入 20 余种编码 agent 客户端，支持自动捕获
-- 默认本地优先存储，绑定 loopback，无需独立数据库
-- 54 个 MCP 工具、6 资源、3 提示与 18 技能的个人注册表
-- 提供 LongMemEval-S、LoCoMo、BEAM 等记忆基准测试结果
+- 通过 MCP/hooks/REST 在本地服务器保存与召回 agent 决策，可回溯来源会话
+- 本地优先：默认绑定 loopback、数据存于仓库外，无需独立数据库
+- 54 个 MCP 工具、6 资源、3 prompts、18 skills，支持 skills/list 与 skills/get
+- 可配置 EMBEDDING_PROVIDER=local 实现端侧嵌入推理
 
 ## 适用场景
 
-- 让编码 agent 在新会话中回忆之前项目决策及其理由
-- 多个 agent（如 Claude Code 与 Codex）共享同一项目记忆
-- 自托管为团队提供带工作区 token 的记忆服务
-- 跨语言 worker 通过 REST/MCP 共享记忆 ID 传递状态
+- 在 Claude Code 保存项目决策，次日切换到 Codex 时召回
+- 多 agent 团队共享同一项目记忆库
+- 自托管持久化记忆并保留数据在本地
 
 ## 场景标签
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `aaf106db94a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a0de55ba17b9` · [字段定义](../../DATASET.md)*

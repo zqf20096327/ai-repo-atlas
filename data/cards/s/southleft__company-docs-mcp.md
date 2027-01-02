@@ -1,6 +1,6 @@
 # southleft/company-docs-mcp
 
-⭐ 52 · TypeScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/southleft/company-docs-mcp) · [官网](https://southleft.com) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-09-10 · [GitHub](https://github.com/southleft/company-docs-mcp) · [官网](https://southleft.com) · 个人维护
 
 **把公司文档变成 AI 可检索知识库的 MCP 服务器**
 

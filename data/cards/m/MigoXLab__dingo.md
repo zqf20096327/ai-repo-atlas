@@ -1,6 +1,6 @@
 # MigoXLab/dingo
 
-⭐ 774 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MigoXLab/dingo) · [官网](https://dingo.openxlab.org.cn/) · 组织维护 · 中文 README
+⭐ 775 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/MigoXLab/dingo) · [官网](https://dingo.openxlab.org.cn/) · 组织维护 · 中文 README
 
 **面向 ML 从业者的 AI 数据/模型/应用质量评估工具**
 

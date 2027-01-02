@@ -1,6 +1,6 @@
 # MakazhanAlpamys/Soup
 
-⭐ 11,494 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MakazhanAlpamys/Soup) · [官网](https://trysoup.dev) · 个人维护
+⭐ 11,525 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MakazhanAlpamys/Soup) · [官网](https://trysoup.dev) · 个人维护
 
 **一条命令微调 LLM 的 CLI：4 GB GPU 上训练 8B 模型**
 

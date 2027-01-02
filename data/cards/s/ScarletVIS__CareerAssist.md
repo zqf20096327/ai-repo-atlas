@@ -1,6 +1,6 @@
 # ScarletVIS/CareerAssist
 
-⭐ 15 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ScarletVIS/CareerAssist) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ScarletVIS/CareerAssist) · 个人维护
 
 **本地优先的桌面求职助手：追踪申请、匹配简历素材**
 

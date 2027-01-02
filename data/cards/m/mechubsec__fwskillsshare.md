@@ -1,6 +1,6 @@
 # mechubsec/fwskillsshare
 
-⭐ 13 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/mechubsec/fwskillsshare) · [官网](https://mechub.org/projects/fwskillsshare/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mechubsec/fwskillsshare) · [官网](https://mechub.org/projects/fwskillsshare/) · 组织维护
 
 **面向网络与安全工程师的 36 个防火墙 agent 技能集**
 

@@ -1,6 +1,6 @@
 # aw3703/batchin-public
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
 
 **为编码 agent 提供开源模型统一 API 网关及 SDK、收据、评测工具**
 

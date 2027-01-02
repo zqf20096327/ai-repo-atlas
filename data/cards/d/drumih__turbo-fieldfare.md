@@ -1,6 +1,6 @@
 # drumih/turbo-fieldfare
 
-⭐ 7,516 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/drumih/turbo-fieldfare) · 个人维护
+⭐ 7,514 · Swift · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/drumih/turbo-fieldfare) · 个人维护
 
 **让 8GB 内存 Apple Silicon Mac 运行 Gemma 4 26B 推理的 Swift+Metal 运行时**
 

@@ -1,6 +1,6 @@
 # bitrefill/agents
 
-⭐ 33 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bitrefill/agents) · [官网](https://www.bitrefill.com) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bitrefill/agents) · [官网](https://www.bitrefill.com) · 组织维护
 
 **让 AI agent 检索并购买 Bitrefill 礼品卡/充值/eSIM 的技能插件**
 

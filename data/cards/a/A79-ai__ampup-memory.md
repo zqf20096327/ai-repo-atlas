@@ -1,6 +1,6 @@
 # A79-ai/ampup-memory
 
-⭐ 82 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/) · 组织维护
+⭐ 86 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/) · 组织维护
 
 **给 AI agent 加跨会话长期记忆，数据存在你自己的存储里**
 

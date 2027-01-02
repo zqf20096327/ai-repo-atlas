@@ -1,6 +1,6 @@
 # heenljy/tan-memory
 
-⭐ 29 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/heenljy/tan-memory) · 个人维护 · 中文 README
+⭐ 35 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/heenljy/tan-memory) · 个人维护 · 中文 README
 
 **给 AI Agent 的本地长期记忆：零依赖、可溯源到原句**
 

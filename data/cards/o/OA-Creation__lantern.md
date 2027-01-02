@@ -1,6 +1,6 @@
 # OA-Creation/lantern
 
-⭐ 15 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/OA-Creation/lantern) · [官网](https://www.bilibili.com/video/BV1Rf2wzYESh/) · 组织维护 · 中文 README
+⭐ 15 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/OA-Creation/lantern) · [官网](https://www.bilibili.com/video/BV1Rf2wzYESh/) · 组织维护 · 中文 README
 
 **面向中文读者的英语原著 AI 阅读器，查词翻译讲解**
 

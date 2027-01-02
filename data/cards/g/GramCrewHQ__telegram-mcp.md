@@ -1,6 +1,6 @@
 # GramCrewHQ/telegram-mcp
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/GramCrewHQ/telegram-mcp) · [官网](https://gramcrew.com) · 组织维护
+⭐ 3 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/GramCrewHQ/telegram-mcp) · [官网](https://gramcrew.com) · 组织维护
 
 **让 Claude 等 MCP 客户端读取并回复 Telegram 聊天的本地网关**
 

@@ -1,6 +1,6 @@
 # 3h0ll7/scriptforge-ai
 
-⭐ 14 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/3h0ll7/scriptforge-ai) · [官网](https://scriptforgeaii.lovable.app) · 个人维护
+⭐ 14 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/3h0ll7/scriptforge-ai) · [官网](https://scriptforgeaii.lovable.app) · 个人维护
 
 **为视频创作者把一个想法生成可拍摄脚本的网络应用**
 

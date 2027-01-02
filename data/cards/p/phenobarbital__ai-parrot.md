@@ -1,6 +1,6 @@
 # phenobarbital/ai-parrot
 
-⭐ 34 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/phenobarbital/ai-parrot) · [官网](https://phenobarbital.github.io/ai-parrot/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/phenobarbital/ai-parrot) · [官网](https://phenobarbital.github.io/ai-parrot/) · 个人维护
 
 **给开发者的多厂商 Agent/Chatbot 编排框架，统一接入各家 LLM**
 

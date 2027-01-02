@@ -1,6 +1,6 @@
 # maziyarpanahi/openmed
 
-⭐ 6,356 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/maziyarpanahi/openmed) · [官网](https://openmed.life/) · 个人维护
+⭐ 6,363 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/maziyarpanahi/openmed) · [官网](https://openmed.life/) · 个人维护
 
 **本地医疗文本 AI：临床实体识别与 PII 脱敏**
 

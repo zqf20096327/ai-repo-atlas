@@ -1,6 +1,6 @@
 # ys-ll/uniterm
 
-⭐ 1,506 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
+⭐ 1,507 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
 
 **内置 AI Agent 的一体化终端，支持 SSH/SFTP/RDP/VNC 等 40+ 协议**
 

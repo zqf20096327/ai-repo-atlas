@@ -1,6 +1,6 @@
 # uulicom/uuli
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/uulicom/uuli) · [官网](https://uuli.com) · 组织维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/uulicom/uuli) · [官网](https://uuli.com) · 组织维护
 
 **本地运行多 AI agent 团队的个人 AI 工作区**
 

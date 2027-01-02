@@ -1,6 +1,6 @@
 # digitaldemocracy2030/idobata
 
-⭐ 94 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/digitaldemocracy2030/idobata) · 组织维护
+⭐ 94 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/digitaldemocracy2030/idobata) · 组织维护
 
 **面向政党与自治体的 AI 意见收集与论点整理开源系统**
 

@@ -1,6 +1,6 @@
 # Fish-under-sea/Prismux
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Fish-under-sea/Prismux) · [官网](https://github.com/Fish-under-sea/Prismux#readme) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Fish-under-sea/Prismux) · [官网](https://github.com/Fish-under-sea/Prismux#readme) · 个人维护 · 中文 README
 
 **纯本地的多 Coding Agent CLI 编排工作台，24 小时闭环运行**
 

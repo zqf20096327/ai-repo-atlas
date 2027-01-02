@@ -1,6 +1,6 @@
 # mqttsnet/thingprism
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mqttsnet/thingprism) · 组织维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mqttsnet/thingprism) · 组织维护 · 中文 README
 
 **自托管的 AI 账号集中管理器与网关：配额、账号池、代理统一管理**
 

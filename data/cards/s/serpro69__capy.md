@@ -1,6 +1,6 @@
 # serpro69/capy
 
-⭐ 17 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/serpro69/capy) · 个人维护
+⭐ 17 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/serpro69/capy) · 个人维护
 
 **本地 MCP 服务器：帮编码 agent 处理大输出而不撑爆上下文窗口**
 

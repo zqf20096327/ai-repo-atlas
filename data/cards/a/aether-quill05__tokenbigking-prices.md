@@ -1,6 +1,6 @@
 # aether-quill05/tokenbigking-prices
 
-⭐ 3 · 推送 2026-12-31 · [GitHub](https://github.com/aether-quill05/tokenbigking-prices) · [官网](https://www.tokenbigking.com/?from=github) · 个人维护 · 中文 README
+⭐ 3 · 推送 2027-01-01 · [GitHub](https://github.com/aether-quill05/tokenbigking-prices) · [官网](https://www.tokenbigking.com/?from=github) · 个人维护 · 中文 README
 
 **面向 AI 使用者的 API 商家价格对比网站，每日更新**
 

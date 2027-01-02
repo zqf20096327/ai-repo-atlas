@@ -1,6 +1,6 @@
 # MuseLinn/MusePi
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MuseLinn/MusePi) · [官网](https://muselinn.github.io/MusePi/) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/MuseLinn/MusePi) · [官网](https://muselinn.github.io/MusePi/) · 组织维护 · 中文 README
 
 **面向开发者的桌面优先 AI 编程助手：Electron 工作台+TUI/CLI+守护进程**
 

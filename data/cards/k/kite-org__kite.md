@@ -1,6 +1,6 @@
 # kite-org/kite
 
-⭐ 3,279 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kite-org/kite) · [官网](https://kitehq.dev/) · 组织维护 · 中文 README
+⭐ 3,280 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/kite-org/kite) · [官网](https://kitehq.dev/) · 组织维护 · 中文 README
 
 **多集群 Kubernetes 管理工作台，含 AI 辅助排障**
 

@@ -1,6 +1,6 @@
 # jo32/DeepDeck
 
-⭐ 26 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/jo32/DeepDeck) · [官网](https://deepdeck.getmegaportal.com/) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/jo32/DeepDeck) · [官网](https://deepdeck.getmegaportal.com/) · 个人维护
 
 **macOS 桌面端 DeepSeek Harness 工作台：构建复用网站 WebMCP 工具**
 

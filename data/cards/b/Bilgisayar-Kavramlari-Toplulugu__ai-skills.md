@@ -1,6 +1,6 @@
 # Bilgisayar-Kavramlari-Toplulugu/ai-skills
 
-⭐ 5 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Bilgisayar-Kavramlari-Toplulugu/ai-skills) · 组织维护
+⭐ 5 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Bilgisayar-Kavramlari-Toplulugu/ai-skills) · 组织维护
 
 **面向 AI 编码 agent 的社区技能库（SKILL.md，7 条）**
 

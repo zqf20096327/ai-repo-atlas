@@ -1,6 +1,6 @@
 # vadimchernets/poly-duo
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/vadimchernets/poly-duo) · [官网](https://polyhelper.ai/duo) · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/vadimchernets/poly-duo) · [官网](https://polyhelper.ai/duo) · 个人维护 · 中文 README
 
 **让手机上自有 ChatGPT 与 Claude 应用一键同题作答并比对**
 

@@ -1,6 +1,6 @@
 # fboiero/MIESC
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/fboiero/MIESC) · [官网](https://fboiero.github.io/MIESC/) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/fboiero/MIESC) · [官网](https://fboiero.github.io/MIESC/) · 个人维护
 
 **为以太坊智能合约提供多层安全审计与修复建议的 CLI 工具**
 

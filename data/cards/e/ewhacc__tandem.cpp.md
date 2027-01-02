@@ -1,6 +1,6 @@
 # ewhacc/tandem.cpp
 
-⭐ 316 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ewhacc/tandem.cpp) · 个人维护
+⭐ 315 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ewhacc/tandem.cpp) · 个人维护
 
 **本地运行超显存/内存 MoE 模型的 llama.cpp fork**
 

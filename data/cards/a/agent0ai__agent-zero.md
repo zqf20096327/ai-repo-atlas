@@ -1,6 +1,6 @@
 # agent0ai/agent-zero
 
-⭐ 20,257 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/agent0ai/agent-zero) · [官网](https://agent-zero.ai) · 组织维护
+⭐ 20,262 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/agent0ai/agent-zero) · [官网](https://agent-zero.ai) · 组织维护
 
 **给用户一个带完整 Linux 沙盒工作环境的开源 AI Agent**
 

@@ -1,6 +1,6 @@
 # rhaist/machinery-learning
 
-⭐ 3 · MDX · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rhaist/machinery-learning) · [官网](https://machinerylearning.eu/) · 组织维护
+⭐ 3 · MDX · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rhaist/machinery-learning) · [官网](https://machinerylearning.eu/) · 组织维护
 
 **面向大众与工程师的 AI 工作原理在线科普指南**
 

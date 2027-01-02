@@ -1,6 +1,6 @@
 # gregordinary/ggml-rocket
 
-⭐ 30 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gregordinary/ggml-rocket) · 个人维护
+⭐ 31 · C++ · MIT · 推送 2026-12-29 · [GitHub](https://github.com/gregordinary/ggml-rocket) · 个人维护
 
 **为 Rockchip RK3588 NPU 提供 ggml 后端，加速 llama.cpp/whisper.cpp prefill**
 

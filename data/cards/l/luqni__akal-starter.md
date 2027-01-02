@@ -1,6 +1,6 @@
 # luqni/akal-starter
 
-⭐ 20 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/luqni/akal-starter) · [官网](https://huggingface.co/akal-lm) · 个人维护
+⭐ 39 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/luqni/akal-starter) · [官网](https://huggingface.co/akal-lm) · 个人维护
 
 **离线运行 Akal 印尼语轻量模型生态的入门安装包与指南**
 

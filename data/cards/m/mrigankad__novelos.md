@@ -1,6 +1,6 @@
 # mrigankad/novelos
 
-⭐ 77 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/mrigankad/novelos) · [官网](https://ai.lounge.ai/p/a3cf92bd-693b-44b8-a88e-31b79da752bd) · 个人维护
+⭐ 78 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/mrigankad/novelos) · [官网](https://ai.lounge.ai/p/a3cf92bd-693b-44b8-a88e-31b79da752bd) · 个人维护
 
 **为小说作者提供多 agent 写作工作室：规划、起草与连续性检查**
 

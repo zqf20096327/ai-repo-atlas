@@ -1,6 +1,6 @@
 # Rogala/FrugalSDCPP
 
-⭐ 5 · Go · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/Rogala/FrugalSDCPP) · 个人维护
+⭐ 5 · Go · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Rogala/FrugalSDCPP) · 个人维护
 
 **弱配置电脑（纯 CPU 或 2-4GB 显卡）的本地图像生成界面**
 

@@ -1,6 +1,6 @@
 # partarstu/agentic-qa-framework
 
-⭐ 39 · Java · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/partarstu/agentic-qa-framework) · 组织维护
+⭐ 40 · Java · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/partarstu/agentic-qa-framework) · 组织维护
 
 **用多智能体自动执行软件测试流程的 QA 框架**
 

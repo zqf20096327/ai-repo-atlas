@@ -1,6 +1,6 @@
 # KilledByAPixel/LittleJS-AI
 
-⭐ 94 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/KilledByAPixel/LittleJS-AI) · 个人维护
+⭐ 94 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/KilledByAPixel/LittleJS-AI) · 个人维护
 
 **为 AI 编码工具制作 HTML5 游戏的 LittleJS 工具包**
 

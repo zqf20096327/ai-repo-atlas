@@ -1,6 +1,6 @@
 # FBR65/TechRAG
 
-⭐ 13 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/FBR65/TechRAG) · 个人维护
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/FBR65/TechRAG) · 个人维护
 
 **面向技术文档的本体驱动混合检索 RAG 引擎**
 

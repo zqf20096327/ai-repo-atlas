@@ -1,6 +1,6 @@
 # apache/hertzbeat
 
-⭐ 7,716 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/apache/hertzbeat) · [官网](https://hertzbeat.apache.org/) · 组织维护 · 中文 README
+⭐ 7,723 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/apache/hertzbeat) · [官网](https://hertzbeat.apache.org/) · 组织维护 · 中文 README
 
 **企业级实时监控告警平台，内置 AI 分析能力**
 

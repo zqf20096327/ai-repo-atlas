@@ -1,6 +1,6 @@
 # komluk/scaffolding
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/komluk/scaffolding) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/komluk/scaffolding) · 个人维护
 
 **给 Claude Code 用户的 spec 驱动多 Agent 编排插件**
 

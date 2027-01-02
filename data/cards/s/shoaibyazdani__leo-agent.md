@@ -1,6 +1,6 @@
 # shoaibyazdani/leo-agent
 
-⭐ 6 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shoaibyazdani/leo-agent) · 个人维护
+⭐ 7 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shoaibyazdani/leo-agent) · 个人维护
 
 **模块化自主智能体平台：持久任务、分层记忆、多智能体协作**
 

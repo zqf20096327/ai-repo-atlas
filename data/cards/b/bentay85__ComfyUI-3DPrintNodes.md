@@ -1,6 +1,6 @@
 # bentay85/ComfyUI-3DPrintNodes
 
-⭐ 7 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bentay85/ComfyUI-3DPrintNodes) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/bentay85/ComfyUI-3DPrintNodes) · [官网](https://printpromptplay.com/2026/12/25/image-to-3d-workflow.html) · 个人维护
 
 **把 AI 生成的 3D 网格修整为可打印模型的 ComfyUI 节点集**
 

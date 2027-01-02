@@ -1,10 +1,10 @@
 # NVIDIA/auto-ontology
 
-⭐ 21,219 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
+⭐ 21,234 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
 
-**给 agent/数据团队从 schema 起草语义本体，提供可解释 text-to-SQL 上下文**
+**为 agent 生成并托管语义本体层的服务端库**
 
-NVIDIA 开源的 Python 框架，从数据库 schema、元数据与查询历史自动起草本体（概念、映射、关系、SQL 度量、血缘、认证六类元素），经专家在 UI/MCP 中测试、修订与认证后，通过 MCP、REST API 与 agent skills 提供给任意 agent 使用；回答返回 SQL 与推理步骤。支持 10 种数据源，用 pgvector 存嵌入，可按 Apache Ossie YAML 导入导出。官方评测仓库在有无本体两种条件下对比同一模型的准确率提升；部署需 Postgres 17，认证密钥 AUTH_SECRET 为必填。
+NVIDIA 开源的 Python 框架：从数据库 schema、元数据与查询历史自动起草本体（概念/映射/关系/指标/血缘/认证六类元素），经专家在 UI 中测试、修订与认证后，通过 MCP 服务器、REST API 与 agent skills 提供给任意 agent 使用，每个回答附带 SQL 与步骤。含 Build/Answer/Evaluate/Exchange 四个工具包，评估模块测量有无本体时模型准确率差异。当前首个用例为 text-to-SQL，需 Postgres+pgvector 存储本体。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ NVIDIA 开源的 Python 框架，从数据库 schema、元数据与查询历史�
 
 ## 能力要点
 
-- Build/Answer/Evaluate/Exchange 四个工具包：起草、服务、评测、Ossie 互操作
-- MCP server 提供只读工具（search_terms/get_term/ask_question 等），按用户权限运行
-- 每条答案附 SQL 与步骤，SQL 名字在运行前对照 catalog 校验
-- 支持 PostgreSQL/MySQL/Oracle/Databricks/Snowflake/ClickHouse 等 10 种数据源
+- 从 schema、键与查询历史自动起草本体，专家认证闭环
+- MCP 服务器提供 search_terms、ask_question 等只读工具
+- 每条回答返回其 SQL、行数据与执行步骤
+- 兼容 Apache Ossie 标准，YAML 导入导出语义模型
 
 ## 适用场景
 
-- 为多源、定义冲突的企业数据建统一语义层供 agent 查询
-- 在 agent 工作流中用 MCP 检索业务术语与复核过的 SQL 度量
-- 用公开基准或自有问题集评测本体带来的准确率提升
+- 为 text-to-SQL agent 提供业务术语到数据表的受治理映射
+- 跨多个数据源统一有冲突的业务指标定义
+- 在 BIRD 等基准上测量本体带来的准确率提升
 
 ## 场景标签
 
-`数据分析` `知识图谱` `模型评测` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `08ba542c3d98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `be73b5f8671b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # puranikyashaswin/ferrotensor
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
 
 **在本地 GPU 上预训练、LoRA 微调并运行语言模型的 Rust CLI**
 

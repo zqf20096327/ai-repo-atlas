@@ -1,6 +1,6 @@
 # pionxzh/chatgpt-exporter
 
-⭐ 3,003 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/pionxzh/chatgpt-exporter) · 个人维护
+⭐ 3,004 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/pionxzh/chatgpt-exporter) · 个人维护
 
 **导出 ChatGPT 对话记录的浏览器用户脚本**
 

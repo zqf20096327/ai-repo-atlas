@@ -1,6 +1,6 @@
 # sakurawwwxh/qq-agent-plus
 
-⭐ 113 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sakurawwwxh/qq-agent-plus) · 个人维护 · 中文 README
+⭐ 113 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sakurawwwxh/qq-agent-plus) · 个人维护 · 中文 README
 
 **给 Linux 服务器的 QQ 群聊机器人：LLM 对话、贴纸与主动发言**
 

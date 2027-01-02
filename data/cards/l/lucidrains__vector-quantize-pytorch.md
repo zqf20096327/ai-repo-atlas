@@ -1,6 +1,6 @@
 # lucidrains/vector-quantize-pytorch
 
-⭐ 4,039 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/vector-quantize-pytorch) · 个人维护
+⭐ 4,040 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/vector-quantize-pytorch) · 个人维护
 
 **PyTorch 向量/标量量化方法库，供建模者集成**
 

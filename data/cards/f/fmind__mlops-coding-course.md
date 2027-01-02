@@ -1,10 +1,10 @@
 # fmind/mlops-coding-course
 
-⭐ 749 · CC-BY-4.0 · 推送 2026-12-31 · [GitHub](https://github.com/fmind/mlops-coding-course) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
+⭐ 749 · CC-BY-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/fmind/mlops-coding-course) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
 
-**教开发者用 Python 构建 MLOps 代码库的实践课程**
+**面向开发者的 Python MLOps 编码实践课程**
 
-一个聚焦软件开发与数据科学交汇点的开源 MLOps 编码课程，面向从初学者到有经验的专业人员。内容覆盖环境初始化、notebook 原型、代码包化、质量验证（类型/lint/测试）、CI/CD 与容器、模型注册与可观测性七个章节，每章附检查点与理解题。课程站点基于 mkdocs 类静态站点工具构建，通过 mise/uv 驱动依赖与任务管理，附两个可运行的本地实验，无需数据集下载或云账号。另提供配套示例包、Cookiecutter 模板与可加入 AI 编码助手的 Agent Skills。
+一门开源教程课程，内容覆盖从环境初始化、Jupyter 原型、Python 包化、代码质量验证、CI/CD 与容器化到文档与模型可观测性的完整 MLOps 编码流程。每章以可检验的 checkpoint 与思考题收尾，附带两个可本地运行的实验（合成数据、无需云账号），并提供 mentoring 付费辅导。课程站点基于 MkDocs/Zensical 构建，仓库通过 mise 驱动 uv 管理依赖，另有配套的 Cookiecutter 模板、LLMOps 示例与可加入 AI 编码助手的 Agent Skills 仓库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 七个章节覆盖从原型到部署、可观测性的 MLOps 编码实践
-- 每章末尾附可观察检查点与理解题
-- 两个本地可运行实验，无需数据集下载或云账号
-- 提供配套示例包、Cookiecutter 模板与 Agent Skills
+- 6 章课程覆盖原型到可观测性的 MLOps 编码流程
+- 每章含 checkpoint 与 interpretation question
+- 内置两个可本地运行的实验（无需数据集下载或云账号）
+- 配套 Cookiecutter 模板、LLMOps 示例与 AI 编码助手技能包
 
 ## 适用场景
 
-- 系统学习用 Python 编写可维护的 MLOps 代码库
-- 了解从 notebook 原型到生产级 Python 包的转化流程
-- 掌握 CI/CD、容器、模型注册等 MLOps 工作流实践
+- 系统学习如何组织可维护的 ML 项目代码库
+- 将 notebook 原型转化为规范 Python 包并搭建 CI/CD
+- 为团队采购 MLOps 编码培训（付费 group training）
 
 ## 场景标签
 
-`教程课程` `MLOps` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # MLOps Coding Course
 > L5: This course is designed to dive deep into the intersection of software development and data science, focusing on the
-> L19: - **Project-Driven Learning**: Each chapter ends with an observable checkpoint and an interpretation question to he
-> L49: 1. Serve the documentation locally (from that directory) to see course material in your browser:
+> L36: ## Installation
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `15f8d5134ab0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b9bb0deaf05c` · [字段定义](../../DATASET.md)*

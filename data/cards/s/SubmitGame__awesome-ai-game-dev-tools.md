@@ -1,6 +1,6 @@
 # SubmitGame/awesome-ai-game-dev-tools
 
-⭐ 111 · Python · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
+⭐ 112 · Python · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
 **AI 游戏开发与游戏逆向改造工具的收录清单（143 条）**
 

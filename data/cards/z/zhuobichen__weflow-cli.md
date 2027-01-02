@@ -1,10 +1,10 @@
 # zhuobichen/weflow-cli
 
-⭐ 364 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zhuobichen/weflow-cli) · 个人维护 · 中文 README
+⭐ 366 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zhuobichen/weflow-cli) · 个人维护 · 中文 README
 
-**本地优先微信数据工具箱：导出记录并接入 AI Agent**
+**把本地微信数据接入 AI Agent 的 CLI/MCP 工具箱**
 
-以 CLI + MCP + Agent Skill 三种形式提供微信本地数据处理能力：只读打开微信数据库，支持聊天记录查询与多格式导出、收藏与朋友圈读取、公众号日报生成与内置阅读器、知识库构建、交互式年度报告。默认本地运行、无内置遥测；调用云端模型（日报摘要、语义检索、问答）时需经 --dry-run/--yes 或 MCP confirm 确认。要求 Node.js 22.13+ 与 Python 3.11+，通过 npm 全局安装，亦支持源码运行样例。
+本地优先的微信数据工具箱：以只读方式打开微信数据库，提供 CLI + JSON、MCP（47 个工具）、Agent Skill 与内置助手四种入口，覆盖聊天记录查询与多格式导出、收藏与朋友圈整理、公众号日报、知识库（含 Obsidian Vault 同步）、年度报告。导出带增量续传与覆盖检查点；AI 调用（摘要、语义检索、草稿回复）默认需 --dry-run 预览后 --yes 确认，可 --no-ai/--skip-ai 关闭。要求 Node.js 24+ 与 Python 3.11+，面向想把微信数据交给助手处理的个人用户。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 聊天记录多格式导出（html/json/md/csv/excel），支持增量导出与续传、覆盖检查
-- MCP 接口提供 47 个工具，含权限与联网边界说明
-- 知识库 wiki compile/graph/lint 与本地全文检索，可同步 Obsidian Vault
-- 年度报告内置六套交互版式，--skip-ai 可纯本地统计
+- MCP 提供 47 个工具，写文件与联网调用需显式 confirm
+- 导出支持 html/json/md/csv/excel 等格式与增量续传、覆盖检查点
+- 内置助手 43 个工具，记忆与场景跨终端/面板复用
+- 本地优先、微信数据库只读、默认无内置遥测
 
 ## 适用场景
 
-- 把微信聊天记录导出为网页或表格做备份归档
-- 让支持 MCP 的助手查询本机微信数据
-- 整理公众号文章生成日报和知识库
-- 生成个人年度聊天报告并分享截图
+- 让 Claude Code/Cursor 等助手通过 MCP 查询和导出我的微信聊天记录
+- 把订阅号文章生成本地日报并离线阅读、写笔记
+- 把聊天、收藏与笔记整理成知识库并在 Obsidian 中检索
+- 生成交互式年度聊天报告并导出海报分享
 
 ## 场景标签
 
-`语义搜索` `文档问答` `知识库管理` `知识图谱` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L4:  weflow-cli 是一套本地微信数据工具箱，支持 CLI、MCP 和 Agent Skill。 查询和导出聊天记录，整理收藏与朋友圈，阅读公众号日报，构建知识库，生成年度报告。
-> L15: 能运行本机命令的助手可以直接用 **CLI + JSON**。支持 MCP 的客户端可用 `weflow-cli mcp-config` 查看配置，核对启动命令为 `weflow-cli mcp`。加载 Skill 后，助手可以参
-> L52: |MCP|✅ 47 个工具|客户端通过工具调用访问本机数据|
+> L16: 能运行本机命令的助手可以直接用 **CLI + JSON**。支持 MCP 的客户端可用 `weflow-cli mcp-config` 查看配置，核对启动命令为 `weflow-cli mcp`。加载 Skill 后，助手可以参
+> L221: 接入已有助手时可以直接选 CLI 或 MCP。内置助手有 **43 个助手工具**；MCP 接口共 47 个工具（35 个由助手工具派生 + 12 个手写），两者有重叠：共用 35 个，内置独有 8 个（含权限与内部控制），MC
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `3571f1aaf546` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `4c10fb5a6891` · [字段定义](../../DATASET.md)*

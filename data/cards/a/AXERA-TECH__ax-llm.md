@@ -1,6 +1,6 @@
 # AXERA-TECH/ax-llm
 
-⭐ 175 · C++ · BSD-3-Clause · 推送 2026-12-28 · [GitHub](https://github.com/AXERA-TECH/ax-llm) · 组织维护 · 中文 README
+⭐ 175 · C++ · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/AXERA-TECH/ax-llm) · 组织维护 · 中文 README
 
 **爱芯元智芯片上的 LLM/VLM 推理运行时，提供 OpenAI 兼容 API**
 

@@ -1,6 +1,6 @@
 # sniklaus/revisiting-sepconv
 
-⭐ 93 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/revisiting-sepconv) · 个人维护
+⭐ 92 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/revisiting-sepconv) · 个人维护
 
 **视频帧插值的 PyTorch 参考实现，两帧生成中间帧**
 

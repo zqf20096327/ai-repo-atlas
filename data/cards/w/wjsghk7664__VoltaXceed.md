@@ -1,6 +1,6 @@
 # wjsghk7664/VoltaXceed
 
-⭐ 30 · Cuda · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wjsghk7664/VoltaXceed) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护
+⭐ 32 · Cuda · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wjsghk7664/VoltaXceed) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护
 
 **面向 NVIDIA Volta (sm_70) GPU 的三层卸载 LLM 推理引擎**
 

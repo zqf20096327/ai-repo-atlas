@@ -1,6 +1,6 @@
 # ultralytics/ultralytics
 
-⭐ 64,666 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护
+⭐ 64,676 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护
 
 **面向开发者的 YOLO 系列视觉模型库，覆盖检测、分割、姿态等任务**
 

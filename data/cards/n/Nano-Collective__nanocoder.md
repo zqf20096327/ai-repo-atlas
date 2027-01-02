@@ -1,6 +1,6 @@
 # Nano-Collective/nanocoder
 
-⭐ 2,631 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Nano-Collective/nanocoder) · [官网](https://docs.nanocollective.org/nanocoder) · 组织维护 · 中文 README
+⭐ 2,634 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Nano-Collective/nanocoder) · [官网](https://docs.nanocollective.org/nanocoder) · 组织维护 · 中文 README
 
 **终端内的开源编码 Agent：自带模型、代码留在本机**
 

@@ -1,10 +1,10 @@
 # ginobefun/BestBlogs
 
-⭐ 4,156 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/ginobefun/BestBlogs) · [官网](https://bestblogs.dev) · 个人维护 · 中文 README
+⭐ 4,157 · TypeScript · 推送 2027-01-01 · [GitHub](https://github.com/ginobefun/BestBlogs) · [官网](https://bestblogs.dev) · 组织维护 · 中文 README
 
-**AI 驱动的中英文内容阅读助手：筛选、评分、翻译并接入你的工具**
+**AI 驱动的中英文内容阅读助手，为读者筛选摘要评分**
 
-BestBlogs.dev 聚合 RSS、Newsletter、X、YouTube 和播客来源的中英文内容，通过 AI 生成六维评分、摘要与沉浸式翻译，辅助用户筛选值得阅读的内容。产品分公共策展层（无需登录）与个人空间（Pro 解锁完整工作流）。提供 OpenAPI v2、npm CLI 与 8 个 Agent Skills，供开发者与 AI Agent 以 JSON/自然语言方式调用内容发现、阅读与笔记能力。附 25 份 OPML 订阅源包与文档。
+BestBlogs.dev 是一个内容策展与阅读服务：从 RSS、Newsletter、X、YouTube、播客采集中英文内容，经大模型做六维评分、摘要、关键观点提取与中英双向沉浸式翻译，再经编辑精审形成公开质量池。产品分公共策展层（无需登录）与个人空间（登录/Pro），并提供 OpenAPI v2、CLI（npm 包）与 8 个 Agent Skills 供开发者或 AI Agent 接入。Free/Pro 双档，Pro 解锁个人早报、私人专栏等；v1 API 已停止接入。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ BestBlogs.dev 聚合 RSS、Newsletter、X、YouTube 和播客来源的中英文�
 
 ## 能力要点
 
-- AI 生成六维评分（选题/内容/深度/实用/创新/表达）与摘要
+- 六维评分（选题/内容/深度/实用/创新/表达）+ 摘要 + 金句的 AI 内容分析
 - 中英双向沉浸式翻译，覆盖文章/推文/播客/视频
-- OpenAPI v2 + CLI + 8 个 SKILL.md Agent Skills（38 个原语）
-- 分享 3,257 个来源、25 份 OPML 订阅包
+- 提供 OpenAPI v2、CLI 与 8 个 SKILL.md Agent Skills（38 个原语）
+- 开放 25 份 OPML 订阅包，共 3,257 个来源
 
 ## 适用场景
 
-- 管理大量 RSS 源并让 AI 初筛高分内容
-- 在 Claude Code 等工具中用自然语言查询今日值得读的内容
-- 为团队或个人定制定期更新的阅读专栏
-- 导入 OPML 订阅包快速搭建自己的信息源
+- 订阅 RSS/Newsletter 并让 AI 每日筛出高分内容做早报
+- 用 Claude Code/Codex/Cursor 等通过 Skills 查询今日值得读的内容
+- 导入 OPML 订阅包搭建自己的中英文信息源
+- 通过 OpenAPI 把内容发现与阅读能力接入自己的工具
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 助手` `AI 写作` `精选清单` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L4: > 发现真正适合你的高质量内容 —— BestBlogs 是 AI 驱动的私人阅读助手。
-> L66: |**AI 内容分析**|六维评分（选题 / 内容 / 深度 / 实用 / 创新 / 表达）+ 摘要 + 关键观点 + 金句|
-> L267: 一组 `SKILL.md` 文件（共 **8 个 Skills、38 个稳定原语**），让 Claude Code / Codex / Cursor / OpenClaw 等 Agent 主动触发 BestBlogs 能力：
+> L36: BestBlogs.dev 是 **AI 驱动的私人阅读助手**。产品结构上分两端：
+> L67: |**AI 内容分析**|六维评分（选题 / 内容 / 深度 / 实用 / 创新 / 表达）+ 摘要 + 关键观点 + 金句|
+> L344: 多源采集 → 初筛过滤 → AI 深度分析（六维评分/摘要/标签） → 多语言翻译 → 入库 → 个人早报 / 读见专栏选编
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4afd18d0f527` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3de55376233a` · [字段定义](../../DATASET.md)*

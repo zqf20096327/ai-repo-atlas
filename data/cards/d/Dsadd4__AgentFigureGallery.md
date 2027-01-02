@@ -1,6 +1,6 @@
 # Dsadd4/AgentFigureGallery
 
-⭐ 869 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Dsadd4/AgentFigureGallery) · [官网](https://dsadd4.github.io/AgentFigureGallery/) · 个人维护 · 中文 README
+⭐ 917 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Dsadd4/AgentFigureGallery) · [官网](https://dsadd4.github.io/AgentFigureGallery/) · 个人维护 · 中文 README
 
 **为编程 agent 提供科研绘图参考库与自我演化的审美偏好记忆**
 

@@ -1,6 +1,6 @@
 # Manavarya09/design-extract
 
-⭐ 5,449 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Manavarya09/design-extract) · [官网](https://www.designlang.app) · 个人维护
+⭐ 5,456 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Manavarya09/design-extract) · [官网](https://www.designlang.app) · 个人维护
 
 **从任意网站提取设计系统 token 的 CLI，供 AI 编辑器使用**
 

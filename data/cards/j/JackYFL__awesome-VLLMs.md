@@ -1,6 +1,6 @@
 # JackYFL/awesome-VLLMs
 
-⭐ 223 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/JackYFL/awesome-VLLMs) · [官网](https://jackyfl.github.io/awesome-VLLMs/) · 组织维护
+⭐ 223 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/JackYFL/awesome-VLLMs) · [官网](https://jackyfl.github.io/awesome-VLLMs/) · 组织维护
 
 **视觉大语言模型论文目录：571 条条目的可检索文献库**
 

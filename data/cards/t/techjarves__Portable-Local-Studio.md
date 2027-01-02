@@ -1,6 +1,6 @@
 # techjarves/Portable-Local-Studio
 
-⭐ 2,276 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/techjarves/Portable-Local-Studio) · [官网](https://youtu.be/u89EoYOkA6U?si=AjTHc6zO8TYaIDcP) · 个人维护
+⭐ 2,281 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/techjarves/Portable-Local-Studio) · [官网](https://youtu.be/u89EoYOkA6U?si=AjTHc6zO8TYaIDcP) · 个人维护
 
 **零配置本地离线 AI 工作室：图像生成、LLM 对话、语音转文字与文字转语音**
 

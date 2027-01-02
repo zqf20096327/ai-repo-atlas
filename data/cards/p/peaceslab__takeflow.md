@@ -1,6 +1,6 @@
 # peaceslab/takeflow
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/peaceslab/takeflow) · [官网](https://www.takeflow.ai) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/peaceslab/takeflow) · [官网](https://www.takeflow.ai) · 个人维护 · 中文 README
 
 **开源 AI 无限画布：本机生成图片视频与分镜创作**
 

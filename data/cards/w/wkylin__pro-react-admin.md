@@ -1,6 +1,6 @@
 # wkylin/pro-react-admin
 
-⭐ 949 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wkylin/pro-react-admin) · [官网](https://pro-react-admin.vercel.app/) · 个人维护 · 中文 README
+⭐ 949 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wkylin/pro-react-admin) · [官网](https://pro-react-admin.vercel.app/) · 个人维护 · 中文 README
 
 **给前端团队的可插拔企业 React 后台底座**
 

@@ -1,6 +1,6 @@
 # rishabkumar7/twilio-cr-gemini-python
 
-⭐ 36 · Python · 推送 2026-11-13 · [GitHub](https://github.com/rishabkumar7/twilio-cr-gemini-python) · 个人维护
+⭐ 37 · Python · 推送 2026-11-13 · [GitHub](https://github.com/rishabkumar7/twilio-cr-gemini-python) · 个人维护
 
 **开发者：用 Twilio 通话+Gemini 构建电话语音 AI 助手**
 

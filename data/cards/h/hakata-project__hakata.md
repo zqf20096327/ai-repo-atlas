@@ -1,6 +1,6 @@
 # hakata-project/hakata
 
-⭐ 4 · C# · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hakata-project/hakata) · [官网](https://gethakata.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **使用自带 OpenAI 兼容 API Key 的开源跨平台桌面翻译器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

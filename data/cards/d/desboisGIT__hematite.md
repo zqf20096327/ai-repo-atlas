@@ -1,6 +1,6 @@
 # desboisGIT/hematite
 
-⭐ 7 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/desboisGIT/hematite) · [官网](https://desboisgit.github.io/hematite/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/desboisGIT/hematite) · [官网](https://desboisgit.github.io/hematite/) · 个人维护
 
 **Blood 语言的 NumPy：受检的 ndarray/张量与梯度库**
 

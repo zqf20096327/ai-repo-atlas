@@ -1,6 +1,6 @@
 # linshenkx/prompt-optimizer
 
-⭐ 44,343 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/linshenkx/prompt-optimizer) · [官网](https://prompt.always200.com) · 个人维护 · 中文 README
+⭐ 44,365 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/linshenkx/prompt-optimizer) · [官网](https://prompt.always200.com) · 个人维护 · 中文 README
 
 **为写 AI 提示词的用户提供优化、测试与多模型对比**
 

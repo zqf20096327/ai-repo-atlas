@@ -1,6 +1,6 @@
 # georgedouzas/sports-betting
 
-⭐ 888 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/georgedouzas/sports-betting) · [官网](https://georgedouzas.github.io/sports-betting) · 个人维护
+⭐ 888 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/georgedouzas/sports-betting) · [官网](https://georgedouzas.github.io/sports-betting) · 个人维护
 
 **体育博彩建模 Python 工具箱：下载数据并预测价值投注**
 

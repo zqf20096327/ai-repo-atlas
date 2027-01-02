@@ -1,6 +1,6 @@
 # 0x0021/Linkora
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/0x0021/Linkora) · [官网](https://0x0021.github.io/Linkora/) · 个人维护 · 中文 README
+⭐ 17 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/0x0021/Linkora) · [官网](https://0x0021.github.io/Linkora/) · 个人维护 · 中文 README
 
 **把企业 AI 助手接入钉钉/飞书/企微的 IM 连接中枢**
 

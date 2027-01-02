@@ -1,6 +1,6 @@
 # AURORAL793/AURORAL-Nostalgia
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AURORAL793/AURORAL-Nostalgia) · [官网](https://civitai.com/models/3001800) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AURORAL793/AURORAL-Nostalgia) · [官网](https://civitai.com/models/3001800) · 个人维护 · 中文 README
 
 **面向 Krea 2 出图的风格 LoRA：加电影感光影与胶片调**
 

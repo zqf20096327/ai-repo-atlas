@@ -1,6 +1,6 @@
 # LrGenius/LrGeniusAI
 
-⭐ 74 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/LrGenius/LrGeniusAI) · [官网](https://lrgenius.com) · 个人维护
+⭐ 74 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/LrGenius/LrGeniusAI) · [官网](https://lrgenius.com) · 个人维护
 
 **Lightroom Classic 插件：AI 打标、描述、语义搜索与编辑**
 

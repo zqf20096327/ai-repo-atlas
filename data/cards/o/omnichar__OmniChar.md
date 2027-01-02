@@ -1,6 +1,6 @@
 # omnichar/OmniChar
 
-⭐ 642 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 组织维护
+⭐ 642 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 组织维护
 
 **角色 LoRA/LoKr 训练与生成工作室：一次构建角色多模型复用**
 

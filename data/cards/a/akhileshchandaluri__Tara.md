@@ -1,6 +1,6 @@
 # akhileshchandaluri/Tara
 
-⭐ 19 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/akhileshchandaluri/Tara) · [官网](https://akhileshchandaluri.github.io/Tara/) · 个人维护
+⭐ 19 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/akhileshchandaluri/Tara) · [官网](https://akhileshchandaluri.github.io/Tara/) · 个人维护
 
 **Android 端开源语音助手，代用户操作手机应用**
 

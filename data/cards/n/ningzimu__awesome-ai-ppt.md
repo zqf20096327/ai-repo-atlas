@@ -1,10 +1,10 @@
 # ningzimu/awesome-ai-ppt
 
-⭐ 214 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/ningzimu/awesome-ai-ppt) · [官网](https://ningzimu.github.io/awesome-ai-ppt/) · 个人维护 · 中文 README
+⭐ 214 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ningzimu/awesome-ai-ppt) · [官网](https://ningzimu.github.io/awesome-ai-ppt/) · 个人维护 · 中文 README
 
-**为开发者与 agent 精选 AI PPT 与幻灯片自动化工具的清单**
+**面向 agent 与开发者的 AI PPT 工具精选清单**
 
-精选列表性质的仓库，按三条技术路线组织收录条目：HTML/Web 幻灯片生成后转换导出、图像模型整页生成后打包、以及通过 PptxGenJS/python-pptx/Office XML 直接生成原生 PPTX。每个条目标注简介、标签、可编辑性与是否附带 agent Skill，并提供一个 awesome-ai-ppt skill，可由 agent 安装后基于清单为用户个性化推荐工具、辅助提交 PR 参与贡献。以 CC0 发布，另有 GitHub Pages 站点。
+收录 AI PPT、PowerPoint 自动化、PPTX 编辑与幻灯片工作流相关的 GitHub 项目，按 HTML 风格、图片生成式、PPTX 库生成式三类组织，每条含简介、可编辑性、是否带 Skill 及 Star 数。仓库自带 awesome-ai-ppt skill，可通过 npx 安装到 codex 等 agent，由 AI 结合清单推荐合适工具或辅助贡献条目。声明为精选列表而非链接大全。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 HTML-first、图片生成式、PPTX 库生成式三类组织条目
-- 每条目标注可编辑性与是否附带 agent Skill
-- 提供可由 npx 安装的 awesome-ai-ppt skill，供 agent 基于清单做推荐
-- 附带 GitHub Pages 网站与 CC0 许可
+- 按 HTML-first、图片式、PPTX 原生三类组织条目
+- 提供 awesome-ai-ppt skill，可通过 npx 安装到 agent
+- 每条标注可编辑性、Skill 支持与 Star 数
+- 附带网站文档 https://ningzimu.github.io/awesome-ai-ppt/
 
 ## 适用场景
 
-- 为把文章或论文做成 PPT 挑选合适的开源工具
-- 给 coding agent 安装 skill 后获取针对场景的 PPT 工具推荐
-- 排查某个 GitHub 项目是否适合收录进清单
+- 让 agent 根据我的场景推荐合适的 AI PPT 工具
+- 查找能把文档或论文转成可编辑 PPTX 的项目
+- 评估某个 AI PPT 项目是否适合加入清单
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `fee0176fb5ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `bf3892d1d60d` · [字段定义](../../DATASET.md)*

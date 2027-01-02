@@ -1,6 +1,6 @@
 # chukwudir63/huggingface-trl
 
-⭐ 579 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/chukwudir63/huggingface-trl) · [官网](https://chukwudir63.github.io/huggingface-trl/) · 个人维护
+⭐ 675 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/chukwudir63/huggingface-trl) · [官网](https://chukwudir63.github.io/huggingface-trl/) · 个人维护
 
 **面向 ML 工程师的 Huggingface TRL Windows 参考页**
 

@@ -1,6 +1,6 @@
 # video-db/call.md
 
-⭐ 2,744 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/video-db/call.md) · [官网](https://docs.videodb.io/examples-and-tutorials/ai-copilots/call-md) · 组织维护
+⭐ 2,751 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/video-db/call.md) · [官网](https://docs.videodb.io/examples-and-tutorials/ai-copilots/call-md) · 组织维护
 
 **一键录制会议并生成转录，接入 Claude/ChatGPT 追问**
 

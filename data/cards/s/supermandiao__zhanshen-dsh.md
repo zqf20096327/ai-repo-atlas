@@ -1,6 +1,6 @@
 # supermandiao/zhanshen-dsh
 
-⭐ 5 · 推送 2026-11-16 · [GitHub](https://github.com/supermandiao/zhanshen-dsh) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Android 端本地代理对话应用，内置破甲系统提示词**
 

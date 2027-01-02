@@ -1,6 +1,6 @@
 # aerovato/keyscan
 
-⭐ 69 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/aerovato/keyscan) · 个人维护
+⭐ 70 · Python · GPL-3.0 · 推送 2026-08-18 · [GitHub](https://github.com/aerovato/keyscan) · 个人维护
 
 **扫描 GitHub Gist 泄露 API key 的 LLM 分类工具**
 

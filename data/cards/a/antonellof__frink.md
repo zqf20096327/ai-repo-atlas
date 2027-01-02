@@ -1,6 +1,6 @@
 # antonellof/frink
 
-⭐ 81 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/frink/) · 个人维护
+⭐ 81 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/frink/) · 个人维护
 
 **纯 Rust 编写的 GGUF 本地推理引擎，供开发者运行大模型**
 

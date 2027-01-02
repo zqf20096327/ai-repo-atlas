@@ -1,6 +1,6 @@
 # foisalislambd/all-ai-provider-list
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/foisalislambd/all-ai-provider-list) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/foisalislambd/all-ai-provider-list) · 个人维护
 
 **759 家 AI/LLM 提供商目录，带 MCP 服务器供 agent 查询**
 

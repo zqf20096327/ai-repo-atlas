@@ -1,45 +1,45 @@
 # Eynzof/Hermes-CN-Desktop
 
-⭐ 1,850 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Eynzof/Hermes-CN-Desktop) · [官网](https://hermesagent.org.cn) · 组织维护 · 中文 README
+⭐ 1,850 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Eynzof/Hermes-CN-Desktop) · [官网](https://hermesagent.org.cn) · 组织维护 · 中文 README
 
-**Hermes Agent 中文社区的 Windows/macOS 桌面客户端**
+**Hermes Agent 中文社区的跨平台桌面客户端**
 
-基于 Tauri v2、Rust、React 和 TypeScript 构建的桌面端外壳，包含 Hermes-CN-Core 中文社区修改版内核。提供原生窗口、本地进程管理、托管运行时安装、运行时诊断与 REST 代理/WS 中继；界面覆盖多 Agent 群聊、看板任务流转、Bot 模式名册、Skills/Memory 管理、飞书接入和用量统计。安装包预置内核 runtime，配置 API Key 或本地模型端点后使用；由 Hermes Agent 中文社区维护，商业使用需单独授权。
+基于 Tauri v2、Rust、React 与 TypeScript 构建的桌面外壳，内置 Hermes-CN-Core 社区内核与本地记忆引擎 WanderMemory，提供原生窗口、本地进程管理、运行时安装与诊断、REST 代理层与 WS 中继。功能涵盖流式对话、MCP 工具与 Skills、多 Agent 群聊与看板、飞书/Telegram 等消息平台接入、电脑操控、内置终端与 Git Diff 审阅。四平台安装包预置内核，无需手动配置 Python 环境；非商业使用采用 PolyForm NC 许可，商业使用需单独授权。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 Agent 群聊协作与应用内原生看板任务流转
-- 一键接入飞书、微信、钉钉的 Bot 模式与常驻后台网关
-- 覆盖云端服务商及 Ollama、vLLM、LM Studio、llama.cpp 本地部署方案
-- 内置内核支持 Ed25519 签名校验、健康检查与回滚
+- 四平台安装包预置 Hermes-CN-Core 内核与 WanderMemory，安装后开箱即用
+- 内置零显存本地长期记忆引擎 WanderMemory，提供记忆星图可视化与离线导出
+- 支持飞书、个人微信、企业微信、钉钉、QQ 机器人与 Telegram 图形化接入
+- 多 Agent 群聊、Swarm 蜂群协作、原生看板与电脑操控（cua-driver）
 
 ## 适用场景
 
-- 在 Windows/macOS 上以图形界面运行和管理 Hermes Agent
-- 多个智能体进群聊协作并可视化看板管理任务
-- 将 Agent 接入飞书等国内办公平台
+- 在 Windows/macOS/Linux 桌面端运行 Hermes Agent 并管理多智能体档案
+- 通过飞书、Telegram 等消息平台接入 Agent 机器人
+- 让 Agent 执行电脑操控与命令行任务并审阅改动
+- 用本地记忆引擎追踪和回溯长期对话事实
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`AI 助手` `多智能体` `Agent 记忆` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L92: Hermes Agent 已经提供本地 Dashboard。本仓库专注于 Dashboard 之外的桌面体验：原生窗口、本地进程管理、文件对话框、托管运行时安装、运行时诊断，以及生产模式下更安全的 REST 代理层与必要时的 WS
-> L94: 本仓库是桌面端外壳。Agent runtime 和 Dashboard 源码位于 Hermes-CN-Core。
-> L104: - **中文模型与平台生态**：覆盖主流云端模型服务商（含火山方舟 Ark 等）和 Ollama、vLLM、LM Studio、llama.cpp 等本地部署方案；更多中文生态内容见 Hermes Agent 中文社区。
+> L11: Hermes Agent CN Desktop 是 Hermes Agent 中文社区推出的桌面客户端，原生支持 Windows、macOS 与 Linux x64 系统。项目基于 Tauri v2、Rust、React 和 Ty
+> L108: - **面向 Agent 的完整 UI**：支持按回合编号合并的流式聊天、附件、MCP 工具、Skills、Memory、Profiles、定时任务（含新结果通知）、模型收藏、LaTeX/Mermaid 渲染、`/analyti
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `68c82486b0a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3ea1b06acde8` · [字段定义](../../DATASET.md)*

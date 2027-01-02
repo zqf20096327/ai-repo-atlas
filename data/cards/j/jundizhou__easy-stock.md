@@ -1,6 +1,6 @@
 # jundizhou/easy-stock
 
-⭐ 2,219 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jundizhou/easy-stock) · [官网](https://easy-stock.org) · 个人维护 · 中文 README
+⭐ 2,221 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jundizhou/easy-stock) · [官网](https://easy-stock.org) · 个人维护 · 中文 README
 
 **给 A 股/港股个人投资者的本地 AI 投研工作台**
 

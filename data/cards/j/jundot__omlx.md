@@ -1,10 +1,10 @@
 # jundot/omlx
 
-⭐ 26,650 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护 · 中文 README
+⭐ 26,678 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护 · 中文 README
 
-**macOS 菜单栏管理的 Apple Silicon 本地 LLM 推理服务器**
+**面向 Apple Silicon 的本地 LLM 推理服务器，从菜单栏管理**
 
-面向 Apple Silicon Mac 的本地 LLM 推理服务器，通过 macOS 应用（菜单栏）或 CLI/Homebrew 服务运行。核心机制包括连续批处理、热内存+SSD 两级 KV 缓存（前缀共享、重启后可恢复）、多模型共载（LLM/VLM/嵌入/重排）与 LRU 驱逐、内存上限控制。对外暴露 OpenAI 兼容 API（localhost:8000/v1），内置 Web 管理面板与聊天界面，支持从 HuggingFace 搜索下载模型，可一键配置多个编码工具接入。要求 macOS 15+、Python 3.11–3.13、Apple Silicon。
+运行在 macOS（Apple Silicon M1-M5）上的 LLM 推理服务器，支持文本 LLM、VLM、OCR、嵌入与重排模型的连续批处理与热内存+SSD 分层 KV 缓存（前缀共享、重启后可复用）。提供 OpenAI 兼容 API（localhost:8000/v1）、内置管理面板（监控/聊天/基准/按模型设置）、HuggingFace 模型下载与一键集成 OpenClaw、Codex、Copilot CLI 等客户端。要求 macOS 15.0+、Python 3.11-3.14；自定义 Metal 内核需完整 Xcode。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 热内存+SSD 两级 KV 缓存，前缀跨请求复用且重启后仍可恢复
-- OpenAI 兼容 API 与内置 /admin 监控、聊天、模型管理 Web 面板
-- 同一服务器加载 LLM/VLM/OCR/嵌入/重排模型，支持 LRU、钉住与 TTL 管理
-- 实验性多 Mac 流水线推理与跨机 Prefill 加速（辅助机可为 NVIDIA GPU Linux 机）
+- 连续批处理与热 RAM/冷 SSD 分层 KV 缓存（safetensors 落盘，重启后可复用）
+- OpenAI 兼容 API + Web 管理面板，多模型 LRU 淘汰/固定/TTL 管理
+- macOS 菜单栏应用与 brew services 后台服务两种托管方式
+- 实验性多 Mac 流水线分布式推理与 Prefill 加速（可配 Linux+NVIDIA 辅助机）
 
 ## 适用场景
 
-- 在 Mac 上本地运行 LLM 给编码工具（Claude Code、Codex、Copilot CLI 等）当后端
-- 用菜单栏应用管理多个模型的加载、卸载与内存占用
-- 本地跑 VLM/OCR 模型做图像与文档输入的推理
-- 用多台内存不等的 Mac 组合跑单个大模型
+- 在 Mac 上本地运行 LLM 并通过 OpenAI 兼容 API 接入编码工具
+- 用菜单栏/管理面板管理多个模型的加载、卸载与显存占用
+- 长上下文编码场景下复用 KV 缓存减少重复计算
 
 ## 场景标签
 
@@ -47,7 +46,7 @@
 
 > L4:  LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu ba
 > L100: The server discovers LLMs, VLMs, embedding models, and rerankers from subdirectories automatically. Any OpenAI-com
-> L121: Supports text LLMs, vision-language models (VLM), OCR models, embeddings, and rerankers on Apple Silicon.
+> L156: Block-based KV cache management inspired by vLLM, with prefix sharing and Copy-on-Write. The cache operates across
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `7367fab5e6ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `c193a2310684` · [字段定义](../../DATASET.md)*

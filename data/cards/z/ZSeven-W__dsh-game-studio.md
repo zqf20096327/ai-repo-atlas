@@ -1,6 +1,6 @@
 # ZSeven-W/dsh-game-studio
 
-⭐ 1,377 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ZSeven-W/dsh-game-studio) · [官网](https://finiking.github.io/dsh-games/wall/) · 个人维护 · 中文 README
+⭐ 1,383 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ZSeven-W/dsh-game-studio) · [官网](https://finiking.github.io/dsh-games/wall/) · 个人维护 · 中文 README
 
 **一句话生成小游戏并在侧边栏试玩、发布到 Web 的 MCP 工具包**
 

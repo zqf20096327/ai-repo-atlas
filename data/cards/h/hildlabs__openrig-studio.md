@@ -1,6 +1,6 @@
 # hildlabs/openrig-studio
 
-⭐ 37 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hildlabs/openrig-studio) · [官网](https://hildlabs.github.io/openrig-studio/) · 个人维护
+⭐ 38 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hildlabs/openrig-studio) · [官网](https://hildlabs.github.io/openrig-studio/) · 个人维护
 
 **用已订阅的 AI 为 Roblox R15/R6 生成动画的工具**
 

@@ -1,6 +1,6 @@
 # anthropics/rattle
 
-⭐ 34,731 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/anthropics/rattle) · 组织维护
+⭐ 34,854 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/anthropics/rattle) · 组织维护
 
 **面向开发者的可验证 Rust 类依赖类型编程语言与研究预览**
 

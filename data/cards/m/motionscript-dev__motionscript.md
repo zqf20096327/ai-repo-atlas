@@ -1,6 +1,6 @@
 # motionscript-dev/motionscript
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/motionscript-dev/motionscript) · [官网](https://motionscript.dev/) · 组织维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/motionscript-dev/motionscript) · [官网](https://motionscript.dev/) · 组织维护
 
 **面向开发者和教育者的 2D/3D 动效图形渲染引擎**
 

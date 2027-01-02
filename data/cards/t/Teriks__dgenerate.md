@@ -1,6 +1,6 @@
 # Teriks/dgenerate
 
-⭐ 48 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/Teriks/dgenerate) · [官网](https://dgenerate.readthedocs.io) · 个人维护
+⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-29 · [GitHub](https://github.com/Teriks/dgenerate) · [官网](https://dgenerate.readthedocs.io) · 个人维护
 
 **脚本化命令行工具：用扩散模型生成与编辑图像和视频**
 

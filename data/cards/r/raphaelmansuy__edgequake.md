@@ -1,6 +1,6 @@
 # raphaelmansuy/edgequake
 
-⭐ 2,349 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/raphaelmansuy/edgequake) · [官网](https://edgequake.com) · 个人维护
+⭐ 2,350 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/raphaelmansuy/edgequake) · [官网](https://edgequake.com) · 个人维护
 
 **Rust 实现的 GraphRAG 服务：文档转知识图谱并带来源回答**
 

@@ -1,6 +1,6 @@
 # julienkay/tools.doji.midas
 
-⭐ 65 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.midas) · 组织维护
+⭐ 66 · C# · MIT · 推送 2026-12-02 · [GitHub](https://github.com/julienkay/tools.doji.midas) · 组织维护
 
 **Unity 开发者在设备端用 MiDaS 从单张图估计深度**
 

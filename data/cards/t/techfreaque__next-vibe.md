@@ -1,6 +1,6 @@
 # techfreaque/next-vibe
 
-⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/techfreaque/next-vibe) · [官网](https://unbottled.ai) · 个人维护
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/techfreaque/next-vibe) · [官网](https://unbottled.ai) · 个人维护
 
 **端点复用为 Web/CLI/MCP/AI 工具的自托管 TypeScript 框架**
 

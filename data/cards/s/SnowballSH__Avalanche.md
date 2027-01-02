@@ -1,6 +1,6 @@
 # SnowballSH/Avalanche
 
-⭐ 114 · Zig · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/SnowballSH/Avalanche) · [官网](https://avalanche.snowballsh.com) · 个人维护 · 中文 README
+⭐ 114 · Zig · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/SnowballSH/Avalanche) · [官网](https://avalanche.snowballsh.com) · 个人维护 · 中文 README
 
 **Zig 编写的 UCI 国际象棋引擎，NNUE 评估**
 

@@ -1,6 +1,6 @@
 # CoolThingsInc/intersection
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/CoolThingsInc/intersection) · [官网](https://coolthingsinc.github.io/intersection) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/CoolThingsInc/intersection) · [官网](https://coolthingsinc.github.io/intersection) · 个人维护
 
 **自托管 LLM 网关：密钥、限额、用量与 SSO**
 

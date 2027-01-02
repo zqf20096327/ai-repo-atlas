@@ -1,6 +1,6 @@
 # polatmelissa81/synapse-audio-the-legend-hz
 
-⭐ 567 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/polatmelissa81/synapse-audio-the-legend-hz) · [官网](https://polatmelissa81.github.io/synapse-audio-the-legend-hz/) · 个人维护
+⭐ 667 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/polatmelissa81/synapse-audio-the-legend-hz) · [官网](https://polatmelissa81.github.io/synapse-audio-the-legend-hz/) · 个人维护
 
 **面向声音设计师的 Windows 复古模拟合成器插件参考页**
 

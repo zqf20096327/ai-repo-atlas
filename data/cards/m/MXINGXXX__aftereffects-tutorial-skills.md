@@ -1,6 +1,6 @@
 # MXINGXXX/aftereffects-tutorial-skills
 
-⭐ 172 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MXINGXXX/aftereffects-tutorial-skills) · 个人维护 · 中文 README
+⭐ 175 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MXINGXXX/aftereffects-tutorial-skills) · 个人维护 · 中文 README
 
 **为 AI 智能体提供的 AE 动效教程技能库（157 份）**
 

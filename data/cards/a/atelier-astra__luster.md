@@ -1,6 +1,6 @@
 # atelier-astra/luster
 
-⭐ 3 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/atelier-astra/luster) · [官网](https://atelier-astra.github.io/luster/) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/atelier-astra/luster) · [官网](https://atelier-astra.github.io/luster/) · 个人维护
 
 **给 macOS 用户的系统清理器：清理磁盘、开发者缓存与本地 LLM 残留**
 

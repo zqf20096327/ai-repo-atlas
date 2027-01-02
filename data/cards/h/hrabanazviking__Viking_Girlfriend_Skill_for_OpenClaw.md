@@ -1,6 +1,6 @@
 # hrabanazviking/Viking_Girlfriend_Skill_for_OpenClaw
 
-⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hrabanazviking/Viking_Girlfriend_Skill_for_OpenClaw) · [官网](https://volmarrsheathenism.com/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hrabanazviking/Viking_Girlfriend_Skill_for_OpenClaw) · [官网](https://volmarrsheathenism.com/) · 个人维护
 
 **为 OpenClaw 提供本地运行的 AI 陪伴角色技能 Sigrid**
 

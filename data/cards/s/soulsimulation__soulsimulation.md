@@ -1,6 +1,6 @@
 # soulsimulation/soulsimulation
 
-⭐ 10 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/soulsimulation/soulsimulation) · [官网](https://soul.game) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/soulsimulation/soulsimulation) · [官网](https://soul.game) · 个人维护
 
 **多人 3D 模拟世界：每个角色由所有者自己的 AI agent 驱动**
 

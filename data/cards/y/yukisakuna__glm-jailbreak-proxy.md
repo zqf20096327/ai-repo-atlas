@@ -1,6 +1,6 @@
 # yukisakuna/glm-jailbreak-proxy
 
-⭐ 3 · Python · 推送 2026-12-30 · [GitHub](https://github.com/yukisakuna/glm-jailbreak-proxy) · 个人维护
+⭐ 4 · Python · 推送 2026-12-30 · [GitHub](https://github.com/yukisakuna/glm-jailbreak-proxy) · 个人维护
 
 **为 GLM 模型提供 OpenAI 兼容代理与拒绝重试流水线**
 

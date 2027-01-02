@@ -1,6 +1,6 @@
 # Ryson-32/AI-Magnet-Assistant
 
-⭐ 209 · Vue · MIT · 推送 2026-06-14 · [GitHub](https://github.com/Ryson-32/AI-Magnet-Assistant) · 个人维护 · 中文 README
+⭐ 208 · Vue · MIT · 推送 2026-06-14 · [GitHub](https://github.com/Ryson-32/AI-Magnet-Assistant) · 个人维护 · 中文 README
 
 **聚合多引擎磁力链接并用 AI 筛选整理的桌面工具**
 

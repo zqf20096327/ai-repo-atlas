@@ -1,6 +1,6 @@
 # apljacob/travel-agent
 
-⭐ 19 · NOASSERTION · 推送 2026-05-05 · [GitHub](https://github.com/apljacob/travel-agent) · [官网](https://github.com/apljacob/travel-agent) · 个人维护
+⭐ 20 · NOASSERTION · 推送 2026-05-05 · [GitHub](https://github.com/apljacob/travel-agent) · [官网](https://github.com/apljacob/travel-agent) · 个人维护
 
 **把 Claude 变成旅行规划师的 Claude Code 技能**
 

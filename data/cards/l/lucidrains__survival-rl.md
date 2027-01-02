@@ -1,6 +1,6 @@
 # lucidrains/survival-rl
 
-⭐ 14 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/survival-rl) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/survival-rl) · 个人维护
 
 **面向强化学习研究者的生存分析 RL 算法 PyTorch 实现**
 

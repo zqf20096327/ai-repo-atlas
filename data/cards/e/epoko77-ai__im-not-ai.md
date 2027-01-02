@@ -1,6 +1,6 @@
 # epoko77-ai/im-not-ai
 
-⭐ 7,240 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/epoko77-ai/im-not-ai) · [官网](https://imnotai.kr) · 个人维护
+⭐ 7,246 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/epoko77-ai/im-not-ai) · [官网](https://imnotai.kr) · 个人维护
 
 **把韩文 AI 文本润色得更像人写的 Claude/Codex/Gemini CLI 技能**
 

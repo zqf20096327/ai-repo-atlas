@@ -1,6 +1,6 @@
 # daniil-shmelev/pySigLib
 
-⭐ 28 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/daniil-shmelev/pySigLib) · [官网](https://pysiglib.readthedocs.io) · 个人维护
+⭐ 28 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/daniil-shmelev/pySigLib) · [官网](https://pysiglib.readthedocs.io) · 个人维护
 
 **面向时序/数学计算的路径签名加速计算库**
 

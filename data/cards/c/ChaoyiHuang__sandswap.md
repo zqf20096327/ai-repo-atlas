@@ -1,6 +1,6 @@
 # ChaoyiHuang/sandswap
 
-⭐ 33 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ChaoyiHuang/sandswap) · [官网](https://chaoyihuang.github.io/sandswap/) · 个人维护
+⭐ 33 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/ChaoyiHuang/sandswap) · [官网](https://chaoyihuang.github.io/sandswap/) · 个人维护
 
 **为 AI Agent 提供计算-磁盘解耦的 tinyVM 沙箱池**
 

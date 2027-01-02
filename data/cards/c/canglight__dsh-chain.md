@@ -1,6 +1,6 @@
 # canglight/dsh-chain
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/canglight/dsh-chain) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/canglight/dsh-chain) · 个人维护 · 中文 README
 
 **给 DSH 用的思维链记忆插件：记住决策依据并按遗忘曲线分级衰减**
 

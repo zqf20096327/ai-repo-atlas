@@ -1,10 +1,10 @@
 # EXXETA/exxperts
 
-⭐ 548 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/EXXETA/exxperts) · [官网](https://exxperts.ai) · 组织维护
+⭐ 548 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/EXXETA/exxperts) · [官网](https://exxperts.ai) · 组织维护
 
-**桌面 AI 工作区：按项目分房间，带本地长期记忆**
+**给个人与团队的桌面 AI 工作区：按项目分房间管理任务与记忆**
 
-开源桌面 AI 工作区（Electron，macOS/Windows/Linux），核心是“房间”机制：每个项目一个房间，聊天后几分钟内自动保存笔记到本地记忆文件，后续回答读取笔记并按需检索历史对话，用户可查看、编辑、撤销与删除笔记。支持接入自有 AI 订阅（ChatGPT Plus/Pro、Claude Pro/Max、GitHub Copilot）或 API key，换模型不丢记忆；提供定时任务、文件协作、Web 搜索、命令执行、MCP 服务器与 GitHub 技能导入，数据存于 ~/.exxperts，无账号无遥测。
+基于 Electron 的开源桌面应用，为每个项目/客户提供独立"房间"，房间内 AI 基于该项目的文件工作，并以可读可改的 Markdown 笔记记录决策。支持起草邮件、生成报告/表格/幻灯片、填写网页表单、定时任务、读写 Slack/Google/Notion/Linear 等（经 MCP 连接器）。权限逐房间配置，命令在系统沙箱中运行；数据全部存本地，无云端账号。可用已有订阅登录或 API key，模型可切换。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 房间级长期记忆：自动存笔记，可查看/编辑/撤销/遗忘
-- 切换模型保留记忆，支持 ChatGPT/Claude/Copilot 订阅或 API key
-- 定时任务（单次/每日/每周）与 @ 跨房间提问
-- 可执行命令、连接 MCP 服务器、导入 GitHub 技能，分级权限（Ask/Semi/Auto）
+- 每项目一个房间，房间笔记为本地 Markdown 文件且可撤销文件改动（30 天）
+- 跨房间提问与来源定位（点击答案中的数字可打开对应表格行）
+- 命令经本地服务器按房间规则校验，保护开启时在系统沙箱运行
+- 支持 ChatGPT/Claude 订阅登录、多家 API key、公司服务器及本地模型
 
 ## 适用场景
 
-- 为每个客户或项目建独立房间，积累上下文
-- 用已有 ChatGPT/Claude 订阅管理本地文件与笔记
-- 定时自动起草周报等重复性任务
-- 本地保存记忆文件、无账号的隐私要求场景
+- 按客户/项目隔离管理 AI 协作与上下文记忆
+- 让 AI 在后台做供应商比较、整理发票等定时任务
+- 让 AI 操作文件夹与常用办公应用并保留撤销能力
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` `知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Make a room for a client, a trip or your finances. It learns as you chat, and you see and edit the notes it keeps.
-> L32: A few minutes after an answer, the room saves short notes and shows what changed. It uses those notes in later answ
-> L181: exxperts is free, and it needs no account with us. You pay only your AI provider, if it charges you. Learning coun
+> L3:  Each room has an AI that works from one project’s files and remembers what you’ve decided.
+> L120: Each room can use a different one. ChatGPT Plus or Pro and Claude Pro or Max connect with a sign-in, both still ex
+> L80: - **Made with** TypeScript, Node.js, Fastify, React, Vite and Electron. Connectors speak MCP. The engine is our for
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ccdd94da6c78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4340f6e022ac` · [字段定义](../../DATASET.md)*

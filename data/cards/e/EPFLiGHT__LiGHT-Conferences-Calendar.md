@@ -1,6 +1,6 @@
 # EPFLiGHT/LiGHT-Conferences-Calendar
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/EPFLiGHT/LiGHT-Conferences-Calendar) · [官网](https://conferences.light-laboratory.org/) · 组织维护
+⭐ 17 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/EPFLiGHT/LiGHT-Conferences-Calendar) · [官网](https://conferences.light-laboratory.org/) · 组织维护
 
 **全球健康/人道/AI 会议与截稿日历：倒计时、ICS 导出、Slack 提醒**
 

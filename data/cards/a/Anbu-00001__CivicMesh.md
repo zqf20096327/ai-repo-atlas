@@ -1,6 +1,6 @@
 # Anbu-00001/CivicMesh
 
-⭐ 25 · Jac · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Anbu-00001/CivicMesh) · [官网](https://huggingface.co/spaces/Anbu-00001/CivicMesh) · 个人维护
+⭐ 25 · Jac · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Anbu-00001/CivicMesh) · [官网](https://huggingface.co/spaces/Anbu-00001/CivicMesh) · 个人维护
 
 **为危机人群匹配住房、食品、医疗、法律援助资格的图规则引擎**
 

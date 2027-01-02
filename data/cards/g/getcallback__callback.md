@@ -1,6 +1,6 @@
 # getcallback/callback
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/getcallback/callback) · [官网](https://getcallback.xyz) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/getcallback/callback) · [官网](https://getcallback.xyz) · 个人维护
 
 **面向软硬件工程师的求职 agent：筛选职位并备好申请材料**
 

@@ -1,6 +1,6 @@
 # ppradyoth/prompt-injection-ctf
 
-⭐ 105 · HTML · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ppradyoth/prompt-injection-ctf) · [官网](https://knowyourai.live/ctf) · 个人维护
+⭐ 105 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ppradyoth/prompt-injection-ctf) · [官网](https://knowyourai.live/ctf) · 个人维护
 
 **免费的提示注入 CTF 与 AI 红队练习场：65 个安全实验**
 

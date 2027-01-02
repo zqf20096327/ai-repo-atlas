@@ -1,6 +1,6 @@
 # alexfrih/qwen4-cpu
 
-⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alexfrih/qwen4-cpu) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alexfrih/qwen4-cpu) · 个人维护
 
 **在纯 CPU 上以 13-85 tok/s 运行 Qwen4-35B-A3B 的本地推理方案**
 

@@ -1,6 +1,6 @@
 # Zul-Qarnain/blood-instructor
 
-⭐ 3 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Zul-Qarnain/blood-instructor) · [官网](https://zul-qarnain.github.io/blood-instructor/) · 个人维护
+⭐ 3 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Zul-Qarnain/blood-instructor) · [官网](https://zul-qarnain.github.io/blood-instructor/) · 个人维护
 
 **为 Blood 语言 agent 提供带校验重试的 LLM 结构化抽取库**
 

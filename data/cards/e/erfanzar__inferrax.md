@@ -1,6 +1,6 @@
 # erfanzar/inferrax
 
-⭐ 1,156 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/erfanzar/inferrax) · 个人维护
+⭐ 1,174 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/erfanzar/inferrax) · 个人维护
 
 **面向 Apple Silicon 的 Rust+Metal 本地 LLM 推理与 OpenAI/Anthropic 服务引擎**
 

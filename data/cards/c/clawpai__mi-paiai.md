@@ -1,6 +1,6 @@
 # clawpai/mi-paiai
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/clawpai/mi-paiai) · 个人维护 · 中文 README
+⭐ 51 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/clawpai/mi-paiai) · 个人维护 · 中文 README
 
 **把小爱音箱接入任意 OpenAI 兼容大模型的网关**
 

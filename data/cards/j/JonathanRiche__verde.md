@@ -1,6 +1,6 @@
 # JonathanRiche/verde
 
-⭐ 41 · Zig · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JonathanRiche/verde) · [官网](https://verdeai.dev) · 个人维护
+⭐ 41 · Zig · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JonathanRiche/verde) · [官网](https://verdeai.dev) · 个人维护
 
 **为 AI 编码代理提供原生平铺桌面工作区，多代理并排运行**
 

@@ -1,6 +1,6 @@
 # CanReader/FastNN
 
-⭐ 16 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/CanReader/FastNN) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/CanReader/FastNN) · 个人维护
 
 **Rust 单 crate 深度学习库：张量、autograd、训练与 CUDA 推理训练**
 

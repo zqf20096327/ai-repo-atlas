@@ -1,6 +1,6 @@
 # Derrors/iphone-control
 
-⭐ 847 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Derrors/iphone-control) · [官网](https://derrors.github.io/iphone-control/en/) · 个人维护 · 中文 README
+⭐ 856 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Derrors/iphone-control) · [官网](https://derrors.github.io/iphone-control/en/) · 个人维护 · 中文 README
 
 **让 AI agent 通过 MCP 控制 USB/Wi-Fi 连接的真机 iPhone/iPad**
 

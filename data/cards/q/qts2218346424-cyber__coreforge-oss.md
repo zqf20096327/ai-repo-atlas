@@ -1,6 +1,6 @@
 # qts2218346424-cyber/coreforge-oss
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/qts2218346424-cyber/coreforge-oss) · [官网](https://qts2218346424-cyber.github.io/coreforge-oss/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/qts2218346424-cyber/coreforge-oss) · [官网](https://qts2218346424-cyber.github.io/coreforge-oss/) · 个人维护 · 中文 README
 
 **考研 408/数学/英语/政治备考的本地错题本与 AI 伴学工作台**
 

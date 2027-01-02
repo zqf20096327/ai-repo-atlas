@@ -1,6 +1,6 @@
 # hugimuni-labs/brnrd
 
-⭐ 18 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hugimuni-labs/brnrd) · [官网](https://brnrd.dev) · 组织维护
+⭐ 18 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hugimuni-labs/brnrd) · [官网](https://brnrd.dev) · 组织维护
 
 **让 CLI 编码代理常驻本机、可从聊天软件远程驱动的持久化守护层**
 

@@ -1,6 +1,6 @@
 # janosh/matbench-discovery
 
-⭐ 273 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/janosh/matbench-discovery) · [官网](https://matbench-discovery.materialsproject.org) · 组织维护
+⭐ 272 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/janosh/matbench-discovery) · [官网](https://matbench-discovery.materialsproject.org) · 组织维护
 
 **ML 原子间势的交互式排行榜，助选材料模拟模型**
 

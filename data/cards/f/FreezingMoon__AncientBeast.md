@@ -1,6 +1,6 @@
 # FreezingMoon/AncientBeast
 
-⭐ 1,903 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/FreezingMoon/AncientBeast) · [官网](https://AncientBeast.com) · 组织维护
+⭐ 1,904 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/FreezingMoon/AncientBeast) · [官网](https://AncientBeast.com) · 组织维护
 
 **回合制策略对战网游：收集单位组建军团击败对手**
 

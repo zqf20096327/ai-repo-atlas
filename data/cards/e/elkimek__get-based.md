@@ -1,6 +1,6 @@
 # elkimek/get-based
 
-⭐ 174 · TypeScript · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/elkimek/get-based) · [官网](https://getbased.health) · 个人维护
+⭐ 174 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/elkimek/get-based) · [官网](https://getbased.health) · 个人维护
 
 **本地优先的个人健康数据仪表盘，可选 AI 分析**
 

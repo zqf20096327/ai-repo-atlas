@@ -1,6 +1,6 @@
 # JulianCodespoti/omp-pulse
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JulianCodespoti/omp-pulse) · [官网](https://juliancodespoti.github.io/omp-pulse/) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JulianCodespoti/omp-pulse) · [官网](https://juliancodespoti.github.io/omp-pulse/) · 个人维护
 
 **在手机上远程查看与操控 omp 编码 agent 的移动应用**
 

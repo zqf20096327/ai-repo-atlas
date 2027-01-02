@@ -1,6 +1,6 @@
 # oumi-ai/oumi
 
-⭐ 9,456 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/oumi-ai/oumi) · [官网](https://oumi.ai) · 组织维护
+⭐ 9,458 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/oumi-ai/oumi) · [官网](https://oumi.ai) · 组织维护
 
 **开源基础模型全生命周期平台：微调、评测、部署**
 

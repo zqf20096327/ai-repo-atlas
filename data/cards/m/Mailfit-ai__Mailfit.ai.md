@@ -1,6 +1,6 @@
 # Mailfit-ai/Mailfit.ai
 
-⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Mailfit-ai/Mailfit.ai) · [官网](https://mailfit.ai) · 组织维护
+⭐ 8 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Mailfit-ai/Mailfit.ai) · [官网](https://mailfit.ai) · 组织维护
 
 **面向团队的自托管 AI 邮件工具：按读者分组生成个性化邮件**
 

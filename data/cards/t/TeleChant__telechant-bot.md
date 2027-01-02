@@ -1,6 +1,6 @@
 # TeleChant/telechant-bot
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TeleChant/telechant-bot) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/TeleChant/telechant-bot) · 个人维护 · 中文 README
 
 **在 Telegram 话题群里运行本地 ComfyUI 出图流程的机器人**
 

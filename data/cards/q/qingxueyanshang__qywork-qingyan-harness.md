@@ -1,6 +1,6 @@
 # qingxueyanshang/qywork-qingyan-harness
 
-⭐ 39 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/qingxueyanshang/qywork-qingyan-harness) · [官网](https://qywork.io) · 组织维护 · 中文 README
+⭐ 39 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/qingxueyanshang/qywork-qingyan-harness) · [官网](https://qywork.io) · 组织维护 · 中文 README
 
 **面向终端用户的多模型多 Agent 协作桌面 Agent 工作台**
 

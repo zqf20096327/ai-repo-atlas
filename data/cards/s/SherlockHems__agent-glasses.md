@@ -1,6 +1,6 @@
 # SherlockHems/agent-glasses
 
-⭐ 45 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SherlockHems/agent-glasses) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SherlockHems/agent-glasses) · 个人维护 · 中文 README
 
 **以智能眼镜为感知与显示的自主唤醒开源 AI agent**
 

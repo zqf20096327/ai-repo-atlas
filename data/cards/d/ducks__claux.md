@@ -1,6 +1,6 @@
 # ducks/claux
 
-⭐ 21 · Rust · 推送 2026-12-28 · [GitHub](https://github.com/ducks/claux) · 个人维护
+⭐ 21 · Rust · 推送 2027-01-01 · [GitHub](https://github.com/ducks/claux) · 个人维护
 
 **Rust 终端 AI 编码助手：多供应商模型、工具执行与会话管理**
 

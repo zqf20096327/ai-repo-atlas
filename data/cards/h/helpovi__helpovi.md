@@ -1,6 +1,6 @@
 # helpovi/helpovi
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/helpovi/helpovi) · [官网](https://helpovi.ai) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/helpovi/helpovi) · [官网](https://helpovi.ai) · 个人维护
 
 **自托管的多 Bot 协作工作区：让一队 AI 代理分担公司工作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

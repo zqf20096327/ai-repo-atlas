@@ -1,6 +1,6 @@
 # sujay2306/mcp-orbit
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sujay2306/mcp-orbit) · [官网](https://mcp-orbit-docs.vercel.app) · 个人维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sujay2306/mcp-orbit) · [官网](https://mcp-orbit-docs.vercel.app) · 个人维护
 
 **MCP 网关：把多个 MCP 服务器收敛到一个端点和 3 个工具**
 

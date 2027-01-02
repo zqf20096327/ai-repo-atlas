@@ -1,6 +1,6 @@
 # CATMIAOZHI/Orbit
 
-⭐ 5 · Kotlin · LGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/CATMIAOZHI/Orbit) · [官网](https://orbit.waterraincat.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Android 本地优先的个人 AI 伴侣：记忆在你手机上并随日常成长**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | LGPL-3.0 |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

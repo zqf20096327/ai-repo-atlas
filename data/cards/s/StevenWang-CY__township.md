@@ -1,6 +1,6 @@
 # StevenWang-CY/township
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/StevenWang-CY/township) · [官网](https://stevenwang-cy.github.io/township/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/StevenWang-CY/township) · [官网](https://stevenwang-cy.github.io/township/) · 个人维护
 
 **让 AI 居民在像素小镇中推演公民议题的模拟引擎**
 

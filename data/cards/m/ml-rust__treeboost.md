@@ -1,6 +1,6 @@
 # ml-rust/treeboost
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ml-rust/treeboost) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ml-rust/treeboost) · 个人维护
 
 **面向表格数据的 Rust 梯度提升树训练与推理库**
 

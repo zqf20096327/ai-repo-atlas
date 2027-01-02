@@ -1,6 +1,6 @@
 # rishavm713-create/token-zombie
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rishavm713-create/token-zombie) · [官网](https://rishavm713-create.github.io/token-zombie/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/rishavm713-create/token-zombie) · [官网](https://rishavm713-create.github.io/token-zombie/) · 个人维护
 
 **Claude Code 本地插件：裁剪工具输出、成本预警与会话交接以省 token**
 

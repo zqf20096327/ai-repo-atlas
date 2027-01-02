@@ -1,6 +1,6 @@
 # fishfinger44/MatteDesk
 
-⭐ 60 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/fishfinger44/MatteDesk) · 个人维护
+⭐ 61 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/fishfinger44/MatteDesk) · 个人维护
 
 **给 VFX 从业者的浏览器内抠像/roto 工具，批量生成 alpha 遮罩**
 

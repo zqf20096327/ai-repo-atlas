@@ -1,6 +1,6 @@
 # metaspartan/RAD
 
-⭐ 14 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/metaspartan/RAD) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/metaspartan/RAD) · 个人维护
 
 **面向本地 GPU/CPU 的 Rust 多模态推理引擎与服务器**
 

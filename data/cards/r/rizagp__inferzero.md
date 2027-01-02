@@ -1,6 +1,6 @@
 # rizagp/inferzero
 
-⭐ 225 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rizagp/inferzero) · [官网](https://rizagp.github.io/inferzero/) · 个人维护
+⭐ 227 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/rizagp/inferzero) · [官网](https://rizagp.github.io/inferzero/) · 个人维护
 
 **Intel 核显/Arc 显卡上的本地 LLM 推理引擎**
 

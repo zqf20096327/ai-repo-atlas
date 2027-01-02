@@ -1,6 +1,6 @@
 # bitbytelabio/noruma
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bitbytelabio/noruma) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Rust 编写的 Agent 运行框架 SDK 与多账号 OAuth 网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

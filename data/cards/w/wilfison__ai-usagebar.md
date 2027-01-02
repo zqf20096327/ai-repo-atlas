@@ -1,6 +1,6 @@
 # wilfison/ai-usagebar
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wilfison/ai-usagebar) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wilfison/ai-usagebar) · 个人维护 · 中文 README
 
 **GNOME 顶栏扩展：显示各家 AI 套餐用量余量**
 

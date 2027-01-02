@@ -1,6 +1,6 @@
 # Mocas-12/ai-model-rankings
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Mocas-12/ai-model-rankings) · [官网](https://ai-model-rankings.streamlit.app/) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Mocas-12/ai-model-rankings) · [官网](https://ai-model-rankings.streamlit.app/) · 个人维护 · 中文 README
 
 **基于 OpenRouter 数据的实时大模型战力榜水墨风仪表盘**
 

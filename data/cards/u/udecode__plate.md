@@ -1,6 +1,6 @@
 # udecode/plate
 
-⭐ 16,753 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/udecode/plate) · [官网](https://platejs.org) · 组织维护 · 中文 README
+⭐ 16,754 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/udecode/plate) · [官网](https://platejs.org) · 组织维护 · 中文 README
 
 **给 React/前端开发者提供带 AI 能力的文档编辑器 SDK**
 

@@ -1,6 +1,6 @@
 # ryuhemingway/Ghost-App
 
-⭐ 20 · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ryuhemingway/Ghost-App) · [官网](https://integratedagentics.com/ghost) · 个人维护
+⭐ 21 · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/ryuhemingway/Ghost-App) · [官网](https://integratedagentics.com/ghost) · 个人维护
 
 **macOS 刘海常驻 AI 工作台：聊天、文件、代理会话合一**
 

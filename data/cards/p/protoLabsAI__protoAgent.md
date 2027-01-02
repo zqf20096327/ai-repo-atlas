@@ -1,6 +1,6 @@
 # protoLabsAI/protoAgent
 
-⭐ 20 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/protoLabsAI/protoAgent) · [官网](https://agent.protolabs.studio) · 组织维护
+⭐ 20 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/protoLabsAI/protoAgent) · [官网](https://agent.protolabs.studio) · 组织维护
 
 **本地桌面 agent，把编码任务交给 Claude Code 与 Codex**
 

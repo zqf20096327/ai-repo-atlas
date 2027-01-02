@@ -1,6 +1,6 @@
 # nullkelvin/mascaron
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/nullkelvin/mascaron) · [官网](https://mascaron.dev) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/nullkelvin/mascaron) · [官网](https://mascaron.dev) · 个人维护
 
 **将人像照片转为可说话 3D 点云头像，供 AI agent 与应用使用**
 

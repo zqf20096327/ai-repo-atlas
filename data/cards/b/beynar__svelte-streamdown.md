@@ -1,6 +1,6 @@
 # beynar/svelte-streamdown
 
-⭐ 113 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/beynar/svelte-streamdown) · [官网](https://svelte-streamdown.beynar.workers.dev/) · 个人维护
+⭐ 113 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/beynar/svelte-streamdown) · [官网](https://svelte-streamdown.beynar.workers.dev/) · 个人维护
 
 **面向 AI 流式应用的开源 Svelte Markdown 渲染组件库**
 

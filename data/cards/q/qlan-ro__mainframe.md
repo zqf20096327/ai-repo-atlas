@@ -1,6 +1,6 @@
 # qlan-ro/mainframe
 
-⭐ 45 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/qlan-ro/mainframe) · [官网](https://github.com/qlan-ro/mainframe) · 个人维护
+⭐ 45 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/qlan-ro/mainframe) · [官网](https://github.com/qlan-ro/mainframe) · 个人维护
 
 **统一管理多个 AI 编码 agent 的桌面开发环境**
 

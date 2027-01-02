@@ -1,6 +1,6 @@
 # stas00/ml-engineering
 
-⭐ 19,919 · Python · CC-BY-SA-4.0 · 推送 2026-12-31 · [GitHub](https://github.com/stas00/ml-engineering) · [官网](https://stasosphere.com/machine-learning/) · 个人维护
+⭐ 19,926 · Python · CC-BY-SA-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/stas00/ml-engineering) · [官网](https://stasosphere.com/machine-learning/) · 个人维护
 
 **LLM 训练/推理工程方法论与脚本的开源手册**
 

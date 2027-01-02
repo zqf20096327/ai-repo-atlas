@@ -1,6 +1,6 @@
 # atlas-comstock/hikabase-public
 
-⭐ 6 · 推送 2026-12-31 · [GitHub](https://github.com/atlas-comstock/hikabase-public) · [官网](https://hikabase.hika.fyi) · 组织维护 · 中文 README
+⭐ 9 · 推送 2027-01-01 · [GitHub](https://github.com/atlas-comstock/hikabase-public) · [官网](https://hikabase.hika.fyi) · 组织维护 · 中文 README
 
 **本地优先的 AI 笔记、白板与阅读应用，面向知识工作者**
 

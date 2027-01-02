@@ -1,6 +1,6 @@
 # triody-ai/trio-engine
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/triody-ai/trio-engine) · [官网](https://triody-ai.github.io/trio-engine/) · 组织维护
+⭐ 48 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/triody-ai/trio-engine) · [官网](https://triody-ai.github.io/trio-engine/) · 组织维护
 
 **实时原生推理引擎：在单 GPU 上调度多路实时语音/视频会话**
 

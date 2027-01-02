@@ -1,6 +1,6 @@
 # storyicon/comfyui_segment_anything
 
-⭐ 1,126 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/storyicon/comfyui_segment_anything) · 个人维护
+⭐ 1,127 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/storyicon/comfyui_segment_anything) · 个人维护
 
 **ComfyUI 节点：用语义文本描述分割图像任意元素**
 

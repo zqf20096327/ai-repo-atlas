@@ -1,6 +1,6 @@
 # Alan5168/fapiao-clipper
 
-⭐ 17 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Alan5168/fapiao-clipper) · [官网](https://i.laoli.site) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Alan5168/fapiao-clipper) · [官网](https://i.laoli.site) · 个人维护 · 中文 README
 
 **中国发票自动识别与报销管理工具：收票、识别、验真、导出**
 

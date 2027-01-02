@@ -1,6 +1,6 @@
 # neomjs/neo-agent-institution
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/neomjs/neo-agent-institution) · [官网](https://neomjs.com/) · 组织维护
+⭐ 15 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/neomjs/neo-agent-institution) · [官网](https://neomjs.com/) · 组织维护
 
 **为开发者提供多模型 AI 团队的运营驾驶舱与管理界面**
 

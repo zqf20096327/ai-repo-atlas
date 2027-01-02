@@ -1,6 +1,6 @@
 # CVCUDA/CV-CUDA
 
-⭐ 2,741 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/CVCUDA/CV-CUDA) · [官网](https://cvcuda.github.io) · 组织维护 · 中文 README
+⭐ 2,742 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/CVCUDA/CV-CUDA) · [官网](https://cvcuda.github.io) · 组织维护 · 中文 README
 
 **GPU 加速的云规模图像处理库，服务 AI 视觉管线**
 

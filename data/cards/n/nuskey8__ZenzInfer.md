@@ -1,6 +1,6 @@
 # nuskey8/ZenzInfer
 
-⭐ 11 · Zig · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nuskey8/ZenzInfer) · 个人维护
+⭐ 13 · Zig · MIT · 推送 2026-12-29 · [GitHub](https://github.com/nuskey8/ZenzInfer) · 个人维护
 
 **面向日语 IME zenz 模型的专用推理引擎，多语言绑定**
 

@@ -1,6 +1,6 @@
 # hukukca-cloud/baran-dogan-makaleler
 
-⭐ 30 · Python · 推送 2026-12-20 · [GitHub](https://github.com/hukukca-cloud/baran-dogan-makaleler) · 个人维护
+⭐ 30 · Python · 推送 2027-01-01 · [GitHub](https://github.com/hukukca-cloud/baran-dogan-makaleler) · 个人维护
 
 **土耳其律师文章的 AI 友好法律档案，按法律领域分类**
 

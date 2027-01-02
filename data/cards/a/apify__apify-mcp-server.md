@@ -1,6 +1,6 @@
 # apify/apify-mcp-server
 
-⭐ 23,379 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/apify/apify-mcp-server) · [官网](https://mcp.apify.com) · 组织维护
+⭐ 23,484 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/apify/apify-mcp-server) · [官网](https://mcp.apify.com) · 组织维护
 
 **让 AI agent 通过 MCP 接入 Apify 平台数千个抓取工具的服务器**
 

@@ -1,6 +1,6 @@
 # fraiseql/fraiseql-python
 
-⭐ 23 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fraiseql/fraiseql-python) · [官网](https://fraiseql.dev) · 个人维护
+⭐ 23 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fraiseql/fraiseql-python) · [官网](https://fraiseql.dev) · 个人维护
 
 **以 PostgreSQL 为中心的 Python GraphQL 框架，面向后端开发者**
 

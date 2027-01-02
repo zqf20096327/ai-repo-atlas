@@ -1,6 +1,6 @@
 # elsyegvirre/ClipBrain
 
-⭐ 281 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/ClipBrain) · 个人维护
+⭐ 279 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/elsyegvirre/ClipBrain) · 个人维护
 
 **本地离线 AI 剪贴板管理器，一键清洗与改写文本**
 

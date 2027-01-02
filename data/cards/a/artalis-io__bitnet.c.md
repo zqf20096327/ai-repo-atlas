@@ -1,6 +1,6 @@
 # artalis-io/bitnet.c
 
-⭐ 31 · C · MIT · 推送 2026-11-18 · [GitHub](https://github.com/artalis-io/bitnet.c) · 组织维护
+⭐ 32 · C · MIT · 推送 2026-11-18 · [GitHub](https://github.com/artalis-io/bitnet.c) · 组织维护
 
 **纯 C11 的 GGUF LLM CPU 推理引擎，零依赖**
 

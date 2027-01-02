@@ -1,6 +1,6 @@
 # xiaoranlingfeng/ppt-master-zit
 
-⭐ 195 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaoranlingfeng/ppt-master-zit) · 个人维护 · 中文 README
+⭐ 194 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaoranlingfeng/ppt-master-zit) · 个人维护 · 中文 README
 
 **ppt-master 分支：本地 ComfyUI 为 PPT 配图，无需 API Key**
 

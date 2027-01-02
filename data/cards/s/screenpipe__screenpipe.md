@@ -1,6 +1,6 @@
 # screenpipe/screenpipe
 
-⭐ 22,927 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/screenpipe/screenpipe) · [官网](https://screenpipe.com) · 组织维护
+⭐ 22,935 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/screenpipe/screenpipe) · [官网](https://screenpipe.com) · 组织维护
 
 **本地持续录屏工具，把屏幕/音频历史交给 AI agent 使用**
 

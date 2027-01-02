@@ -1,6 +1,6 @@
 # zrt-ai-lab/ViNote
 
-⭐ 510 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/zrt-ai-lab/ViNote) · 个人维护 · 中文 README
+⭐ 511 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/zrt-ai-lab/ViNote) · 个人维护 · 中文 README
 
 **本地优先的视频知识库：视频转原文并 AI 总结、问答**
 

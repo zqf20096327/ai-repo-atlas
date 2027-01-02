@@ -1,6 +1,6 @@
 # vincere-mori/ml-engineer-roadmap
 
-⭐ 26 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-29 · [GitHub](https://github.com/vincere-mori/ml-engineer-roadmap) · 个人维护
+⭐ 26 · HTML · CC-BY-SA-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/vincere-mori/ml-engineer-roadmap) · 个人维护
 
 **俄语市场 ML 工程师求职路线图与 AI 模拟面试技能**
 

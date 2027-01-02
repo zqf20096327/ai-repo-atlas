@@ -1,6 +1,6 @@
 # bayesflow-org/bayesflow
 
-⭐ 798 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/bayesflow-org/bayesflow) · [官网](https://bayesflow.org/) · 组织维护
+⭐ 798 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bayesflow-org/bayesflow) · [官网](https://bayesflow.org/) · 组织维护
 
 **给科研人员做仿真推断的深度学习贝叶斯库**
 

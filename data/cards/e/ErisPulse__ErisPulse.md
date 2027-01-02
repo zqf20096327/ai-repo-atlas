@@ -1,6 +1,6 @@
 # ErisPulse/ErisPulse
 
-⭐ 67 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ErisPulse/ErisPulse) · [官网](https://www.erisdev.com) · 组织维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ErisPulse/ErisPulse) · [官网](https://www.erisdev.com) · 组织维护 · 中文 README
 
 **多平台机器人框架：业务代码写一次适配 15+ 平台**
 

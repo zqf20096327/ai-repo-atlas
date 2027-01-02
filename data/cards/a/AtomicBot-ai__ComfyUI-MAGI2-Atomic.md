@@ -1,6 +1,6 @@
 # AtomicBot-ai/ComfyUI-MAGI2-Atomic
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AtomicBot-ai/ComfyUI-MAGI2-Atomic) · 组织维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/AtomicBot-ai/ComfyUI-MAGI2-Atomic) · 组织维护
 
 **在 ComfyUI 中单卡本地运行 MAGI-2 482B 视频+立体声生成**
 

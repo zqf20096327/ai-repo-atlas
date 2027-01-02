@@ -1,10 +1,10 @@
 # mahimairaja/voiceai
 
-⭐ 369 · Astro · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护
+⭐ 370 · Astro · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护 · 中文 README
 
-**构建实时语音 AI Agent 的分级学习资源清单**
+**实时语音 AI Agent 开发的分阶段学习资源清单**
 
-面向从零开始构建实时语音代理的开发者的精选学习路径：按 STT→LLM→TTS 管道、框架选择、组件（STT/TTS/VAD/turn detection）、电话传输、评测与生产化的顺序组织资源，每条标注初/中/高级难度，并提示作者商业利益关联。维护者另提供 ShipVoice 工具包、Voice Agents Handbook 书籍与 ShipVoice Pro 白标商业套件。清单 MIT 许可，接受 PR。
+按学习顺序组织的语音 AI Agent 资源清单：从 STT-LLM-TTS 管线基础、框架选型（LiveKit Agents、Pipecat、托管平台、实时 API）、到组件、电话接入与生产化议题。资源按初/中/高级打标，披露作者商业利益；附三种架构（级联管线、语音到语音、双工前后端）的权衡说明。作者另提供付费手册与基于 LiveKit 的白标套件（核心闭源），与本清单分开披露。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按学习顺序组织的分区结构：基础概念→框架→组件→电话→生产
-- 资源按 🟢🟡🔴 三级难度标签分类
-- 总结三种语音代理架构（级联管道、speech-to-speech、全双工前后端）的权衡
-- 标注资源作者的商业利益关联
+- 资源按 🟢🟡🔴 初/中/高级分级并标注作者商业利益
+- 梳理三种语音 Agent 架构及延迟权衡
+- 覆盖开源框架、托管平台与实时/语音到语音 API 多类资源
+- 提供中文版本
 
 ## 适用场景
 
-- 从零入门实时语音代理开发，按路径系统学习
-- 为项目选型开源框架或托管平台时查阅对比
-- 查找 STT/TTS 各组件的学习材料
+- 入门语音 Agent 开发时按路径系统学习
+- 选型时查阅各框架与 STT/TTS 提供商清单
+- 了解实时语音到语音 API 生态现状
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: **A curated, developer-friendly learning path for building real-time voice AI agents, from your first STT call to sc
-> L5: Awesome
-> L28: Voice AI has moved from research demos into shipping product in under three years. **The modern stack is converging
+> L30: Learning resources are tagged **🟢 Beginner**, **🟡 Intermediate**, or **🔴 Advanced** (blogs, podcasts, communities, 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `0f5406de325a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `0a8c1a61c03a` · [字段定义](../../DATASET.md)*

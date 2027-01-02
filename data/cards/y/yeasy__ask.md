@@ -1,6 +1,6 @@
 # yeasy/ask
 
-⭐ 28 · Go · MIT · 推送 2026-12-28 · [GitHub](https://github.com/yeasy/ask) · 个人维护
+⭐ 28 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yeasy/ask) · 个人维护
 
 **为多 AI agent 统一发现、扫描与安装技能的包管理器**
 

@@ -1,6 +1,6 @@
 # fkiene/llmtrim
 
-⭐ 283 · Rust · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/fkiene/llmtrim) · [官网](https://www.npmjs.com/package/@llmtrim/cli) · 个人维护
+⭐ 284 · Rust · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/fkiene/llmtrim) · [官网](https://www.npmjs.com/package/@llmtrim/cli) · 个人维护
 
 **本地代理压缩 LLM API 请求，降低 token 费用**
 

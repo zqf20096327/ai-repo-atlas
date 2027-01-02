@@ -1,6 +1,6 @@
 # Kwaai-AI-Lab/KwaaiNet
 
-⭐ 28 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Kwaai-AI-Lab/KwaaiNet) · [官网](https://www.kwaai.org) · 组织维护
+⭐ 28 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Kwaai-AI-Lab/KwaaiNet) · [官网](https://www.kwaai.org) · 组织维护
 
 **给想贡献闲置算力的用户：加入去中心化 LLM 推理网络**
 

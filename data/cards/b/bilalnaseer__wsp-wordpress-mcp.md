@@ -1,6 +1,6 @@
 # bilalnaseer/wsp-wordpress-mcp
 
-⭐ 83 · PHP · GPL-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/bilalnaseer/wsp-wordpress-mcp) · [官网](https://wspmcp.com) · 组织维护
+⭐ 83 · PHP · GPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/bilalnaseer/wsp-wordpress-mcp) · [官网](https://wspmcp.com) · 组织维护
 
 **WordPress MCP 插件：让 AI 客户端经聊天管理站点**
 

@@ -1,10 +1,10 @@
 # Sagargupta16/awesome-mcp-servers
 
-⭐ 1,224 · Python · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
+⭐ 1,261 · Python · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](https://sagargupta.online/awesome-mcp-servers/) · 个人维护
 
-**MCP 服务器与工具的策展清单，供 AI 应用接入者检索**
+**MCP 服务器策展清单：收录经核验的服务器、工具与框架资源**
 
-一份按类别组织的 MCP（Model Context Protocol）服务器、工具、框架与资源清单，收录前对每个条目做核查：真实实现 MCP、声明开源许可、近 180 天有推送且未归档、文档化安装配置，并由 CI 强制执行这些规则，另有月度复审清理失效条目。提供 npx skills 安装的 finder skill 供 agent 检索清单，以及每小时从 README 重建的在线浏览站点（搜索、分类/语言过滤、实时星标）。接受任何项目的提交，无最低星数要求。
+一份 MCP（Model Context Protocol）生态的策展清单，收录服务器、工具、框架与官方资源，按数据/数据库、开发者工具等类别以表格组织。每条入选条目需通过 CI 校验：真实实现 MCP、声明开源许可、180 天内有提交且未归档、文档化安装配置、单一分类不重复；每月复审清理失效条目。提供 npm 安装的 finder skill 供 agent 检索，并有由 README 每小时重建的网页版浏览界面。Remote 条目为无公开源码的托管服务，单独标注。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每个条目录入前经核查并由 CI 强制执行收录规则
-- npx skills 安装的 finder skill 供 agent 检索清单
-- 每小时重建的浏览站点，支持搜索与分类/语言过滤
-- 分类覆盖数据库、开发者工具等多个领域
+- 每条目经 CI 自动校验：真实 MCP 实现、开源许可、180 天内活跃
+- 提供 npx 安装的 finder skill，可在 Claude Code/Codex/Cursor 中让 agent 检索
+- 网页版支持搜索、分类与语言过滤，每小时由 README 重建
+- 收录官方 MCP 规范、参考实现、注册表与测试套件等资源
 
 ## 适用场景
 
-- 为 Claude/Cursor 等 AI 客户端查找可用的 MCP 服务器
-- 将自己开发的 MCP 服务器提交到清单获得曝光
-- 通过 agent 的 finder skill 快速确认是否存在某类 MCP 服务器
+- 查找特定数据源或工具的现成 MCP 服务器
+- 在 agent 环境中用自然语言询问是否有对应 MCP 服务器
+- 开发者提交自己构建的 MCP 服务器收录（无最低星数要求）
+- 了解 MCP 官方规范与配套工具链入口
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `227be8e42b23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1e4a2eda1fdb` · [字段定义](../../DATASET.md)*

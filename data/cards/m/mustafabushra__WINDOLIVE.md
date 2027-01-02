@@ -1,6 +1,6 @@
 # mustafabushra/WINDOLIVE
 
-⭐ 6 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mustafabushra/WINDOLIVE) · 个人维护
+⭐ 6 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mustafabushra/WINDOLIVE) · 个人维护
 
 **Windows 语音+屏幕的 computer-use agent，可换任意模型**
 

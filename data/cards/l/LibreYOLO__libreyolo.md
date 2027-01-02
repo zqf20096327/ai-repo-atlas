@@ -1,6 +1,6 @@
 # LibreYOLO/libreyolo
 
-⭐ 1,215 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/LibreYOLO/libreyolo) · [官网](https://www.libreyolo.com/) · 个人维护 · 中文 README
+⭐ 1,225 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LibreYOLO/libreyolo) · [官网](https://www.libreyolo.com/) · 个人维护 · 中文 README
 
 **统一接口训练/推理/导出视觉模型的 MIT 开源库**
 

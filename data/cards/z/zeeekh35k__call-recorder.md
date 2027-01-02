@@ -1,6 +1,6 @@
 # zeeekh35k/call-recorder
 
-⭐ 154 · Kotlin · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/call-recorder) · [官网](https://zeeekh35k.github.io/call-recorder/) · 个人维护 · 中文 README
+⭐ 153 · Kotlin · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/call-recorder) · [官网](https://zeeekh35k.github.io/call-recorder/) · 个人维护 · 中文 README
 
 **免 root 的 Android 通话录音 App（Shizuku/ADB 授权）**
 

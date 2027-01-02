@@ -1,6 +1,6 @@
 # dp-web4/SAGE
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/dp-web4/SAGE) · 个人维护
+⭐ 30 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/dp-web4/SAGE) · 个人维护
 
 **给持久化本地 AI 实体提供身份、记忆与治理回路的认知内核**
 

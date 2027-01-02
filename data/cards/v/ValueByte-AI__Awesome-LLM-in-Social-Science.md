@@ -1,10 +1,10 @@
 # ValueByte-AI/Awesome-LLM-in-Social-Science
 
-⭐ 660 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ValueByte-AI/Awesome-LLM-in-Social-Science) · 组织维护
+⭐ 660 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ValueByte-AI/Awesome-LLM-in-Social-Science) · 组织维护 · 中文 README
 
-**面向社科研究者的 LLM 论文与数据集策展清单**
+**给社科研究者整理的 LLM 社会科学论文清单**
 
-以学术论文清单形式组织的资源汇总，按四条线索分类收录：从社会科学视角评估 LLM、从社会科学视角对齐 LLM、用 LLM 辅助社科研究与工具开发，以及相关综述、观点与数据集。清单以心理学与内在价值为侧重点，条目标注发表会议/期刊与论文链接，维护者贡献的条目以星标标识并附 BibTeX 引用，接受社区贡献与讨论。
+一份按社会科学视角组织的 LLM 论文聚合清单，收录标准包括：从社科视角评估 LLM、从社科视角对齐 LLM、用 LLM 辅助社科研究与工具建设，以及相关综述、观点与数据集。条目按 Survey、Dataset、Evaluating LLM 等类别编排，并特别聚焦心理学与内在价值方向。维护者以 ⭐️ 标记自己贡献的条目，同时给出配套综述论文的引用信息，并欢迎社区贡献与讨论。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按评估、对齐、研究应用、综述/数据集四类组织条目
-- 覆盖 ACL、AAAI、ICLR、NeurIPS、PNAS、Nature 等发表来源
-- 提供 BibTeX 引用信息与维护者星标条目
+- 四类收录标准：评估、对齐、辅助研究、综述/数据集
+- 聚焦心理学与内在价值观方向
+- 维护者贡献条目以 ⭐️ 标记并附引用 BibTeX
+- 含 Survey/Dataset/Evaluating LLM 等分类目录
 
 ## 适用场景
 
-- 为社科研究课题查找相关 LLM 论文
-- 了解 LLM 价值评估与对齐研究的论文分布
-- 查找价值对齐、心理健康等方向的数据集资源
+- 查找社会科学视角评估 LLM 的论文
+- 调研 LLM 价值观对齐与心理测量相关资源
+- 寻找社会模拟与 LLM agent 研究的数据集
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: Below we compile *awesome* papers that
-> L11: - contribute **surveys**, **perspectives**, and **datasets** on the above topics.
 > L13: The above taxonomies are by no means orthogonal. For example, evaluations require simulations. We categorize these 
+> L28: ## 1. 📚 Survey
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `fec249834a94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `dff0c4eb1951` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Ashfaaq98/awesome-genai-cyberhub
 
-⭐ 76 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Ashfaaq98/awesome-genai-cyberhub) · 个人维护
+⭐ 76 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Ashfaaq98/awesome-genai-cyberhub) · 个人维护
 
 **网络安全领域 LLM 资源清单：论文/模型/基准按主题编目**
 

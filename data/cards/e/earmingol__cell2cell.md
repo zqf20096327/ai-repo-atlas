@@ -1,6 +1,6 @@
 # earmingol/cell2cell
 
-⭐ 81 · Python · BSD-3-Clause · 推送 2026-09-20 · [GitHub](https://github.com/earmingol/cell2cell) · 组织维护
+⭐ 82 · Python · BSD-3-Clause · 推送 2026-09-20 · [GitHub](https://github.com/earmingol/cell2cell) · 组织维护
 
 **从基因表达推断细胞间通讯的分析工具**
 

@@ -1,6 +1,6 @@
 # lancedb/lancedb-c
 
-⭐ 15 · C++ · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/lancedb/lancedb-c) · 组织维护
+⭐ 15 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lancedb/lancedb-c) · 组织维护
 
 **LanceDB 的 C17 FFI 绑定，供 C/C++ 等语言嵌入调用**
 

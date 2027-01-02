@@ -1,6 +1,6 @@
 # RobTand/prismaquant
 
-⭐ 109 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
+⭐ 109 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
 
 **LLM 混合精度量化工具：在原生 vLLM 上按层分配 FP4/FP8/BF16**
 

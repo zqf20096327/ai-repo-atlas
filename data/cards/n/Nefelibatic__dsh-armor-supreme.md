@@ -1,6 +1,6 @@
 # Nefelibatic/dsh-armor-supreme
 
-⭐ 66 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Nefelibatic/dsh-armor-supreme) · 个人维护 · 中文 README
+⭐ 67 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Nefelibatic/dsh-armor-supreme) · 个人维护 · 中文 README
 
 **面向 DSH agent 的分层提示词装配与红队破甲插件**
 

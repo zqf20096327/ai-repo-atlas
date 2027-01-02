@@ -1,6 +1,6 @@
 # fatihacan1/dispatch-app
 
-⭐ 7 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/fatihacan1/dispatch-app) · [官网](https://dispatch.mehmetfatihacan.com) · 个人维护
+⭐ 7 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/fatihacan1/dispatch-app) · [官网](https://dispatch.mehmetfatihacan.com) · 个人维护
 
 **多编码 agent 编排桌面应用：boss agent 规划并调度多个 CLI**
 

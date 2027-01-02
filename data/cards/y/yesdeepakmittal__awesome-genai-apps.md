@@ -1,6 +1,6 @@
 # yesdeepakmittal/awesome-genai-apps
 
-⭐ 21 · Jupyter Notebook · 推送 2026-04-14 · [GitHub](https://github.com/yesdeepakmittal/awesome-genai-apps) · [官网](https://www.youtube.com/@yesdeepakmittal) · 个人维护
+⭐ 22 · Jupyter Notebook · 推送 2026-04-14 · [GitHub](https://github.com/yesdeepakmittal/awesome-genai-apps) · [官网](https://www.youtube.com/@yesdeepakmittal) · 个人维护
 
 **全栈生成式 AI 应用与 Agent 的教程/示例项目合集**
 

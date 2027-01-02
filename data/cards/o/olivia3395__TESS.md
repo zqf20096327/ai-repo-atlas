@@ -1,6 +1,6 @@
 # olivia3395/TESS
 
-⭐ 25 · Python · 推送 2026-12-24 · [GitHub](https://github.com/olivia3395/TESS) · 个人维护
+⭐ 25 · Python · 推送 2027-01-01 · [GitHub](https://github.com/olivia3395/TESS) · 个人维护
 
 **面向时序预测研究者的文本增强预测模型（ICML 2026 Oral）**
 

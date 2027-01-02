@@ -1,6 +1,6 @@
 # GiulioDER/RE-call
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/GiulioDER/RE-call) · [官网](https://re-call.dev/) · 个人维护
+⭐ 12 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/GiulioDER/RE-call) · [官网](https://re-call.dev/) · 个人维护
 
 **给 Claude Code/Codex 等 AI 编码代理提供本地持久记忆的 MCP 服务器**
 

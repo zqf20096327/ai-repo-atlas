@@ -1,6 +1,6 @@
 # RABI46/droidisland
 
-⭐ 5 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RABI46/droidisland) · [官网](https://github.com/RABI46/droidisland/releases/latest/download/Droidisland.apk) · 个人维护
+⭐ 6 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/RABI46/droidisland) · [官网](https://github.com/RABI46/droidisland/releases/latest/download/Droidisland.apk) · 个人维护
 
 **Android 浮岛/侧边栏与系统快捷工具应用，APK 侧载安装**
 

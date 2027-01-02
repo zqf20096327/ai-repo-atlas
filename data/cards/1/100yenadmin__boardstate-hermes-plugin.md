@@ -1,6 +1,6 @@
 # 100yenadmin/boardstate-hermes-plugin
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/100yenadmin/boardstate-hermes-plugin) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/100yenadmin/boardstate-hermes-plugin) · 个人维护
 
 **Hermes agent 的看板插件：一句指令生成并持续维护 KPI 看板**
 

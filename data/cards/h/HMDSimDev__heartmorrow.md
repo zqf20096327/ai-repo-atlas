@@ -1,6 +1,6 @@
 # HMDSimDev/heartmorrow
 
-⭐ 186 · TypeScript · Unlicense · 推送 2026-08-18 · [GitHub](https://github.com/HMDSimDev/heartmorrow) · [官网](https://heartmorrow.com/) · 组织维护
+⭐ 187 · TypeScript · Unlicense · 推送 2026-08-18 · [GitHub](https://github.com/HMDSimDev/heartmorrow) · [官网](https://heartmorrow.com/) · 组织维护
 
 **本地优先的 AI 约会模拟游戏：用自有语言模型扮演角色谈恋爱**
 

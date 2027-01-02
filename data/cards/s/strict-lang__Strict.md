@@ -1,6 +1,6 @@
 # strict-lang/Strict
 
-⭐ 15 · LLVM · MIT · 推送 2026-12-30 · [GitHub](https://github.com/strict-lang/Strict) · [官网](https://strict-lang.org) · 组织维护
+⭐ 15 · LLVM · MIT · 推送 2027-01-01 · [GitHub](https://github.com/strict-lang/Strict) · [官网](https://strict-lang.org) · 组织维护
 
 **面向人类与 AI 可读写的自举编程语言**
 

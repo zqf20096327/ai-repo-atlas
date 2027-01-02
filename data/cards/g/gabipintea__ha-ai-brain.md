@@ -1,6 +1,6 @@
 # gabipintea/ha-ai-brain
 
-⭐ 17 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gabipintea/ha-ai-brain) · [官网](https://github.com/gabipintea/ha-ai-brain) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gabipintea/ha-ai-brain) · [官网](https://github.com/gabipintea/ha-ai-brain) · 个人维护
 
 **Home Assistant 的自学习自动化大脑：本地习惯挖掘 + 多智能体 LLM 辅助**
 

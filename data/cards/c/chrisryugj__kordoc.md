@@ -1,10 +1,10 @@
 # chrisryugj/kordoc
 
-⭐ 3,441 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
+⭐ 3,442 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
 
-**让 AI 读写韩国公文：HWP/HWPX/PDF 与 Markdown 互转**
+**让 AI 读写韩国公文：HWP/HWPX/PDF 等转 Markdown 及回写**
 
-面向韩国公文场景的文档转换工具，以库、CLI、HTTP API 和 MCP 服务器四种形式提供。读取 HWP 3.x/5.x、HWPX、HWPML、PDF、Office 格式及扫描图片并输出 Markdown 与结构化数据（含本地 OCR 与 RAG 分块），同时支持 Markdown 生成 HWPX/HWP、格式填充、新旧对照与保留版式的补丁编辑。需要 Node.js 20+，支持 KORDOC_OFFLINE=1 离线运行与 gVisor 沙箱，MIT 许可。
+由韩国地方公务员开发的文档解析与生成工具：读取 HWP 3.x/5.x、HWPX、HWPML、PDF、Office 文档与扫描图片，输出 Markdown、结构化数据与 RAG 分块；并可将 Markdown 生成 HWPX/HWP 公文，支持模板填充、新旧文对照、版式保留编辑。以 npm 库、CLI、HTTP API、MCP 服务器四种形式提供，本地内置 OCR 引擎（含手写识别），无需外部 API。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 读取 HWP/HWPX/PDF/Office/扫描图为 Markdown、IR 与 RAG 分块
-- Markdown 生成 HWPX/HWP，支持公文预设、模板填充与盖章
-- MCP 服务器提供 23 个工具，已上架 ChatGPT/Claude 插件目录
-- KORDOC_OFFLINE=1 封闭网离线运行，OCR 无需 API key
+- 支持 HWP/HWPX/PDF/Office/扫描图到 Markdown 及结构化数据的解析
+- Markdown 回写 HWPX/HWP 公文，支持模板填充、格式保留补丁、新旧对照
+- 本地 OCR 引擎（含手写识别），KORDOC_OFFLINE=1 支持断网内网运行
+- 提供 MCP 服务器（23 个工具）、CLI、JS/TS/Python/Java SDK 四类接入方式
 
 ## 适用场景
 
-- 把 HWP/HWPX/PDF 公文批量转成 Markdown 供 RAG 检索
-- 让 ChatGPT/Claude 通过插件读取并填写韩文公文模板
-- 按原有版式生成新公文并做新旧文对照
+- 把 HWP/HWPX/PDF 公文批量转成 Markdown 供 RAG 索引
+- 让 ChatGPT/Claude 等 agent 读取并填写韩文公文模板
+- 公文版式保留编辑与新旧条文对照
+- 内网封闭环境下离线解析扫描公文
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`文档解析` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `43c0a4bebe39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b11c3ed4345f` · [字段定义](../../DATASET.md)*

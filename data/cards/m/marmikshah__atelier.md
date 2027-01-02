@@ -1,6 +1,6 @@
 # marmikshah/atelier
 
-⭐ 120 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
+⭐ 121 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
 
 **供游戏开发者与编码代理使用的离线像素画编辑器**
 

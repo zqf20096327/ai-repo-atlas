@@ -1,6 +1,6 @@
 # bytedance/DreamLite2
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bytedance/DreamLite2) · [官网](https://arxiv.org/abs/2612.12225) · 组织维护
+⭐ 57 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bytedance/DreamLite2) · [官网](https://arxiv.org/abs/2612.12225) · 组织维护
 
 **0.39B 端侧文生图与指令编辑模型，移动端秒级生成**
 

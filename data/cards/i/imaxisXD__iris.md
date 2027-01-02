@@ -1,6 +1,6 @@
 # imaxisXD/iris
 
-⭐ 143 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/imaxisXD/iris) · [官网](https://iris.imabhishek.fyi/) · 个人维护
+⭐ 163 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/imaxisXD/iris) · [官网](https://iris.imabhishek.fyi/) · 个人维护
 
 **给写作者的离线本地 AI 语法检查与语气改写工具**
 

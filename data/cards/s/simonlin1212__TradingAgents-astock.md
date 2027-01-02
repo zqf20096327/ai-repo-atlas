@@ -1,10 +1,10 @@
 # simonlin1212/TradingAgents-astock
 
-⭐ 4,295 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/simonlin1212/TradingAgents-astock) · [官网](https://arxiv.org/pdf/2412.20138) · 个人维护 · 中文 README
+⭐ 4,298 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/simonlin1212/TradingAgents-astock) · [官网](https://arxiv.org/pdf/2412.20138) · 个人维护 · 中文 README
 
-**A股多Agent投研框架：7位AI分析师辩论生成个股研究报告**
+**A股多Agent投研框架，7位AI分析师辩论生成个股分析报告**
 
-基于 TauricResearch/TradingAgents 深度改造的 A 股多 Agent 投研框架：在原版 4 个分析师外新增政策分析师、游资追踪师、解禁监控师，报告流入 Bull/Bear 辩论与三方风险辩论后输出 Buy/Hold/Sell 信号。数据层接 mootdx、腾讯、东方财富、新浪、同花顺等免费源，含东财节流防封与历史日期复盘逻辑。提供 CLI、Streamlit Web UI 与决策绩效统计（方向正确率按 alpha 口径判定），声明面向研究与教学，不构成投资建议。每次分析需 30-50 次 LLM 调用，默认按 API Key 计费。
+基于 TauricResearch/TradingAgents 深度改造的 A 股投研框架：在原版 4 个分析师（市场/舆情/新闻/基本面）上新增政策分析师、游资追踪师、解禁监控师共 7 个角色，报告流入 Bull/Bear 辩论与三方风险辩论后输出 Buy/Hold/Sell 信号与中文报告。数据源为 mootdx/腾讯/东财/新浪/同花顺等免费直连接口，内置东财请求限流防封。支持 CLI、Streamlit Web UI 与决策绩效统计，README 声明仅面向研究与教学，不构成投资建议。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 7 个分析师角色：原版 4 角色 + 政策/游资/解禁 3 个 A 股特化角色
-- Bull/Bear 辩论与风险三方辩论决策链，12 阶段 pipeline 实时展示
-- 免费 A 股数据源直连（mootdx/东财/新浪/同花顺等），无需 API Key
-- 决策绩效统计：记忆日志回填真实行情，输出方向正确率与评级区分度检验
+- 7 个分析师角色，含游资龙虎榜追踪与限售解禁监控等 A 股特化角色
+- 免费数据源直连（mootdx/腾讯/东财/新浪/同花顺等），无需 API Key
+- 内置决策绩效统计（方向正确率，基于真实行情回填）
+- Web UI 支持 10 家 LLM 供应商切换与 OpenAI 兼容自定义网关
 
 ## 适用场景
 
-- 输入 6 位 A 股代码一键生成多空辩论与风控评估报告
-- 复盘历史日期的个股分析并回填后续行情检验判断
-- 国内网络环境下免积分墙获取龙虎榜、解禁、资金流数据用于投研
+- 输入 6 位 A 股代码一键生成个股多维度分析报告
+- 研究多 Agent 辩论架构在量化投研场景的落地
+- 通过 CLI 统计历史分析决策的方向正确率
+- 教学场景复现 TradingAgents 论文框架的 A 股适配
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L30: **本 Fork 的目标**：把 TradingAgents 的多 Agent 辩论架构真正落地到 A 股，不是简单翻译，而是从数据层、Agent 角色、交易规则三个维度做深度特化。
-> L37: |**Analyst 角色**|4 个（市场/情绪/新闻/基本面）|**7 个**（+政策分析师/游资追踪/解禁监控）|
-> L84: 所有 7 个 Analyst 的报告会流入后续的 Bull/Bear 辩论和三方风险辩论，确保 A 股特色因素贯穿整条决策链。
+> L8:  ⚠️ 本项目是 TradingAgents 论文框架的工程实现与研究复现，面向研究与教学。
+> L28: 原版 TradingAgents 是一个出色的多 Agent 投研框架，但它针对美股设计：数据走 Yahoo Finance / Alpha Vantage，分析师不懂 A 股制度，辩论和决策完全面向美股市场。
+> L201: - **模型自选**：侧边栏支持 10 个 LLM 供应商切换（MiniMax/DeepSeek/Qwen/GLM/OpenAI/Anthropic/Google/xAI/OpenRouter/Ollama），外加 **「Ope
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b8e37d7c4c40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `abcb1a881b74` · [字段定义](../../DATASET.md)*

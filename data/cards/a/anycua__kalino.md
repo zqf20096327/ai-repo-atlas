@@ -1,6 +1,6 @@
 # anycua/kalino
 
-⭐ 372 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/anycua/kalino) · [官网](https://heykalino.com) · 组织维护 · 中文 README
+⭐ 391 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/anycua/kalino) · [官网](https://heykalino.com) · 组织维护 · 中文 README
 
 **全双工语音桌面代理：说话即可点击、输入与打开应用**
 

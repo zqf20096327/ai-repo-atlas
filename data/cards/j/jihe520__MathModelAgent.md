@@ -1,6 +1,6 @@
 # jihe520/MathModelAgent
 
-⭐ 6,516 · TeX · 推送 2026-12-31 · [GitHub](https://github.com/jihe520/MathModelAgent) · [官网](https://mathmodel.top/home) · 个人维护 · 中文 README
+⭐ 6,519 · TeX · 推送 2026-12-31 · [GitHub](https://github.com/jihe520/MathModelAgent) · [官网](https://mathmodel.top/home) · 个人维护 · 中文 README
 
 **面向数学建模参赛者的自动建模并生成可提交论文的 Agent**
 

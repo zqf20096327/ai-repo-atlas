@@ -1,6 +1,6 @@
 # SmooAI/smooth
 
-⭐ 29 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/SmooAI/smooth) · [官网](https://smoo.ai) · 组织维护
+⭐ 35 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SmooAI/smooth) · [官网](https://smoo.ai) · 组织维护
 
 **单机多 AI 编码代理的协调 CLI：共享任务与队列**
 

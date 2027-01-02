@@ -1,6 +1,6 @@
 # ChatGPTNextWeb/NextChat
 
-⭐ 88,969 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ChatGPTNextWeb/NextChat) · [官网](https://nextchat.club) · 组织维护 · 中文 README
+⭐ 88,968 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ChatGPTNextWeb/NextChat) · [官网](https://nextchat.club) · 组织维护 · 中文 README
 
 **给个人与企业用户的多模型 AI 聊天客户端，跨平台部署**
 

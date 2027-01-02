@@ -1,6 +1,6 @@
 # whthomas/china-laws
 
-⭐ 28 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/whthomas/china-laws) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/whthomas/china-laws) · 个人维护 · 中文 README
 
 **为 Agent/RAG 提供每日同步的中国法律法规全文数据集**
 

@@ -1,6 +1,6 @@
 # sesori-ai/sesori_apps_monorepo
 
-⭐ 149 · Dart · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
+⭐ 149 · Dart · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
 
 **在电脑上通过一个聊天入口编排运行多个 AI 编码 agent 的工具**
 

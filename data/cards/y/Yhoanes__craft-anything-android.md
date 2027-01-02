@@ -1,6 +1,6 @@
 # Yhoanes/craft-anything-android
 
-⭐ 6 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Yhoanes/craft-anything-android) · [官网](https://yhoanes.github.io/craft-anything-android/) · 个人维护
+⭐ 7 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Yhoanes/craft-anything-android) · [官网](https://yhoanes.github.io/craft-anything-android/) · 个人维护
 
 **ARM64 Android 端逆向工程与自主构建工作室 APK**
 

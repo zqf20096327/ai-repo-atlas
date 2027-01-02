@@ -1,6 +1,6 @@
 # DamRsn/NeuralNote
 
-⭐ 3,802 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/DamRsn/NeuralNote) · [官网](https://neuralnote.co/) · 个人维护
+⭐ 3,810 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/DamRsn/NeuralNote) · [官网](https://neuralnote.co/) · 个人维护
 
 **将音频转录为 MIDI 的本地深度学习音频插件（VST3/AU）**
 

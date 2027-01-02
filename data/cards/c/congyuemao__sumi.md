@@ -1,6 +1,6 @@
 # congyuemao/sumi
 
-⭐ 4 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/congyuemao/sumi) · [官网](https://congyuemao.github.io/sumi/) · 个人维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/congyuemao/sumi) · [官网](https://congyuemao.github.io/sumi/) · 个人维护 · 中文 README
 
 **带 SAI 2 风格工作流的 Windows 绘画软件，AI 可通过 MCP 持笔作画**
 

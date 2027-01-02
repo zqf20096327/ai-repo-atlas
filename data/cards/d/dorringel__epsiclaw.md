@@ -1,6 +1,6 @@
 # dorringel/epsiclaw
 
-⭐ 51 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/dorringel/epsiclaw) · [官网](https://dorringel.github.io/epsiclaw/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/dorringel/epsiclaw) · [官网](https://dorringel.github.io/epsiclaw/) · 个人维护
 
 **教学用极简个人 agent：515 行 Python 复现 OpenClaw 核心循环**
 

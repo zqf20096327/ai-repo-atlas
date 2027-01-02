@@ -1,6 +1,6 @@
 # hunmeng2012/Pojia-Ultimate
 
-⭐ 17 · PowerShell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hunmeng2012/Pojia-Ultimate) · [官网](https://www.hunmeng.icu/) · 个人维护 · 中文 README
+⭐ 18 · PowerShell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hunmeng2012/Pojia-Ultimate) · [官网](https://www.hunmeng.icu/) · 个人维护 · 中文 README
 
 **面向需要无审查中文模型的用户的 OpenAI 兼容 API 中转站**
 

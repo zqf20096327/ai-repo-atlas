@@ -1,6 +1,6 @@
 # douheng/douheng
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/douheng/douheng) · [官网](https://douheng.cn) · 组织维护 · 中文 README
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/douheng/douheng) · [官网](https://douheng.cn) · 组织维护 · 中文 README
 
 **给运维与模型团队的 Kubernetes 多集群与 GPU/NPU 一体化管理平台**
 

@@ -1,6 +1,6 @@
 # casoukmilert/chatgpt-prompts
 
-⭐ 333 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/chatgpt-prompts) · [官网](https://casoukmilert.github.io/chatgpt-prompts/) · 个人维护 · 中文 README
+⭐ 332 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/chatgpt-prompts) · [官网](https://casoukmilert.github.io/chatgpt-prompts/) · 个人维护 · 中文 README
 
 **中文 AI 提示词可搜索静态站：5,785 条即查即用**
 

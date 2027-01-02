@@ -1,6 +1,6 @@
 # youssofal/MTPLX
 
-⭐ 3,078 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/youssofal/MTPLX) · [官网](https://mtplx.com) · 个人维护
+⭐ 3,081 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/youssofal/MTPLX) · [官网](https://mtplx.com) · 个人维护
 
 **Apple Silicon 上的本地 LLM 推理引擎：Mac 应用+CLI+API**
 

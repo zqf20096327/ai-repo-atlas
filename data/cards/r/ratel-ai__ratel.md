@@ -1,6 +1,6 @@
 # ratel-ai/ratel
 
-⭐ 611 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ratel-ai/ratel) · [官网](https://www.ratel.sh?utm_source=github&utm_campaign=repo&utm_content=repo_about) · 组织维护
+⭐ 612 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ratel-ai/ratel) · [官网](https://www.ratel.sh?utm_source=github&utm_campaign=repo&utm_content=repo_about) · 组织维护
 
 **AI agent 的持续改进平台：读取 trace、发现问题并给出修复**
 

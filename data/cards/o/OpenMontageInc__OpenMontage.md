@@ -1,6 +1,6 @@
 # OpenMontageInc/OpenMontage
 
-⭐ 92,256 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/OpenMontageInc/OpenMontage) · [官网](https://openmontage.video/) · 组织维护
+⭐ 92,518 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/OpenMontageInc/OpenMontage) · [官网](https://openmontage.video/) · 组织维护
 
 **把自然语言提示交给 AI 编码助手，生成完整视频的开源制作系统**
 

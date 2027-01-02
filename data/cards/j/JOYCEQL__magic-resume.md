@@ -1,6 +1,6 @@
 # JOYCEQL/magic-resume
 
-⭐ 11,831 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/JOYCEQL/magic-resume) · [官网](https://magicv.art) · 个人维护 · 中文 README
+⭐ 11,841 · TypeScript · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/JOYCEQL/magic-resume) · [官网](https://magicv.art) · 个人维护 · 中文 README
 
 **在线 AI 简历编辑器：AI 辅助写简历并导出 PDF**
 

@@ -1,6 +1,6 @@
 # microsoft/Huabu
 
-⭐ 217 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/Huabu) · [官网](https://microsoft.github.io/Huabu/) · 组织维护 · 中文 README
+⭐ 219 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/Huabu) · [官网](https://microsoft.github.io/Huabu/) · 组织维护 · 中文 README
 
 **让个人与多个 AI agent 在共享画布上协作思考的工作空间**
 

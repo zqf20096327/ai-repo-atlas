@@ -1,6 +1,6 @@
 # MntDew1031/fusion
 
-⭐ 8 · Swift · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/MntDew1031/fusion) · [官网](https://getfusionstack.com) · 个人维护
+⭐ 8 · Swift · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/MntDew1031/fusion) · [官网](https://getfusionstack.com) · 个人维护
 
 **面向本地模型的本地优先 AI 代理桌面/网页应用**
 

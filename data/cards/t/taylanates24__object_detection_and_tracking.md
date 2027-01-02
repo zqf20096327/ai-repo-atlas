@@ -1,6 +1,6 @@
 # taylanates24/object_detection_and_tracking
 
-⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/taylanates24/object_detection_and_tracking) · 个人维护
+⭐ 11 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/taylanates24/object_detection_and_tracking) · 个人维护
 
 **面向自动驾驶的实时目标检测与跟踪流水线**
 

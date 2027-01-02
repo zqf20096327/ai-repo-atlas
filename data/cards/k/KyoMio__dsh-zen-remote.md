@@ -1,6 +1,6 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
+⭐ 47 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
 **为 DSH 提供手机 PWA 远程操控与多机加密互联的插件**
 

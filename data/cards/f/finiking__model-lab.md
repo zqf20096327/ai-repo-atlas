@@ -1,6 +1,6 @@
 # finiking/model-lab
 
-⭐ 18 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/finiking/model-lab) · [官网](https://lab.finiyang.com/) · 个人维护 · 中文 README
+⭐ 18 · HTML · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/finiking/model-lab) · [官网](https://lab.finiyang.com/) · 个人维护 · 中文 README
 
 **个人维护的 LLM 3D 生成基准作品集：同提示词对比各模型产出**
 

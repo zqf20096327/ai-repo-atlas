@@ -1,6 +1,6 @@
 # 4thd1m/asitpofborscht
 
-⭐ 100 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/4thd1m/asitpofborscht) · [官网](https://sitp.ai) · 个人维护
+⭐ 100 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/4thd1m/asitpofborscht) · [官网](https://sitp.ai) · 个人维护
 
 **深度学习教学仓库：边训模型边动手实现框架**
 

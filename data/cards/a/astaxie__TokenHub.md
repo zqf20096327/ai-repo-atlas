@@ -1,10 +1,10 @@
 # astaxie/TokenHub
 
-⭐ 1,506 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/astaxie/TokenHub) · [官网](https://thinkinai-labs.github.io/tokenhome/) · 个人维护 · 中文 README
+⭐ 1,506 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/astaxie/TokenHub) · [官网](https://thinkinai-labs.github.io/tokenhome/) · 个人维护 · 中文 README
 
-**企业级 AI 模型访问治理网关：路由、权限、成本归因**
+**企业 AI 模型访问统一网关：路由、权限、成本归因与账单对账**
 
-TokenHub 是面向企业的 AI Token 治理基础设施，在每次模型调用前加入治理控制层：按场景、成本、健康度做模型路由与回退，按人员/团队/项目分配项目级 API key、配额与并发控制，将用量归因到用户、项目、模型与成本中心，并对账上游服务商账单。支持 OAuth/OIDC 企业登录、RBAC 与审计。提供 OpenAI 兼容与 Anthropic Messages 风格 API。默认 SQLite 私有部署，可选 PostgreSQL 多实例。通过 systemd 原生安装脚本或 Docker Compose 部署，控制台支持英/中/日/俄切换。
+TokenHub 面向企业场景，在模型调用前插入治理层，覆盖模型路由、按人/团队/项目/应用分配 token 权限、配额与并发控制、用量归因分析、预算控制及供应商账单对账。采用用户/团队负责人/管理员三角色工作区设计，提供 OpenAI 兼容与 Anthropic Messages API 端点，内置原生 Provider 适配器与 150+ 模板，默认 SQLite 私有化部署，支持 PostgreSQL 多实例水平扩展，控制台支持中英日俄四语切换。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TokenHub 是面向企业的 AI Token 治理基础设施，在每次模型调用�
 
 ## 能力要点
 
-- 模型路由：按场景、成本、性能、健康度与回退策略选择模型
-- 项目级 key 管理：团队归属、成员权限、配额与并发控制
-- 用量归因与上游账单对账（provider reconciliation）
-- 150+ provider 模板与 OpenAI/Anthropic 兼容 API 端点
+- 模型路由：按场景、成本、性能、健康与故障转移策略选型
+- 项目级 key 管理与配额/并发控制，避免复制原始供应商 key
+- 内部用量与供应商账单对账，成本按用户/项目/团队/模型归因
+- OpenAI 兼容 API 与 Anthropic Messages API，含 embeddings/rerank/图像生成端点
 
 ## 适用场景
 
-- 企业统一管理各团队对模型服务的访问与配额
-- 财务与平台团队核对 AI 实际支出与上游账单
-- 私有化部署网关接入 OpenAI、Anthropic、本地模型等上游
+- 企业内部统一各团队对多家模型供应商的接入与管控
+- 财务与平台团队核对 AI 实际支出并与内部归属对账
+- 管理员不改动客户端代码即可调整模型路由与权限策略
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ TokenHub 是面向企业的 AI Token 治理基础设施，在每次模型调用�
 ## 证据(README 行号)
 
 > L5:  TokenHub is enterprise Token Governance infrastructure for AI: model routing, access control, token cost optimizati
-> L28: The core problem is what happens after every team, application, and workflow starts consuming more models and more 
+> L26: TokenHub gives enterprises a governance layer for the AI model lifecycle, from provider access and project keys to 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bd2a8d211b91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `05e66745f5af` · [字段定义](../../DATASET.md)*

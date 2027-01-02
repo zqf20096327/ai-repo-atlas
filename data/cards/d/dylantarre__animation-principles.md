@@ -1,6 +1,6 @@
 # dylantarre/animation-principles
 
-⭐ 837 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dylantarre/animation-principles) · [官网](https://dylantarre.github.io/animation-principles/examples/pips-leap.html) · 个人维护 · 中文 README
+⭐ 841 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dylantarre/animation-principles) · [官网](https://dylantarre.github.io/animation-principles/examples/pips-leap.html) · 个人维护 · 中文 README
 
 **教 AI 编码代理何时并如何应用迪士尼动画 12 原则的技能集**
 

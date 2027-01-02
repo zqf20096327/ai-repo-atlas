@@ -1,10 +1,10 @@
 # jacklandrin/OnlySwitch
 
-⭐ 6,136 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
+⭐ 6,137 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
 
-**macOS 菜单栏一体化工具：聚合系统开关并内置 AI 助手**
+**macOS 菜单栏一站式工具箱：开关、监控、语音 AI 助手**
 
-将隐藏桌面图标、暗色模式、保持唤醒、刘海管理等日常 macOS 控件集中到一个可自定义的菜单栏应用，支持增删排序开关、绑定快捷键、放置桌面小组件，并提供定时任务、每应用音量混音器、系统监控、浏览器书签、远程控制（iOS 端 OnlyRemote）等功能。AI 部分包括：语音/文本询问屏幕内容的 Skywalk（需 macOS 26+）、可跨应用执行任务的 Agent、AI 生成皮肤的桌面宠物，以及 Codex/Claude 用量监控标签。通过 Homebrew 或 DMG 安装。
+面向 Mac 用户的菜单栏工具集，提供 30 余个系统开关（隐藏桌面图标、保持唤醒、暗色模式、番茄钟等）、分应用音量混音器与均衡器、外接显示器亮度控制、系统监控、定时任务、桌面宠物与浏览器标签。AI 部分：Skywalk 助手可语音/文字询问屏幕内容并跨应用执行任务（需 macOS 26+），支持 Codex、Ollama 等模型后端，语音在本地识别；桌面宠物支持 AI 生成皮肤，并在 Codex/Claude Code 运行时显示动画。通过 Homebrew 或 DMG 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 30+ 内置开关（暗色模式、Keep Awake、静音麦克风、番茄钟等）支持搜索与排序
-- Skywalk 屏幕问答与跨应用操作，逐步确认并识别密码/支付等风险后停止
-- 语音在本地识别，录音不保存不上传；屏幕截图不保存
-- 每应用音量、10 段均衡器与多输出路由（macOS 14.4+）
+- Skywalk 屏幕问答与跨应用任务执行，每步需确认，识别密码/支付等风险步骤时停止
+- 语音在本机识别，录音不保存不上传，可自选模型提供方
+- 分应用音量混音器与 10 段均衡器、十二种 EQ 预设（macOS 14.4+）
+- 桌面宠物支持 AI 生成皮肤，并可联动 Codex/Claude Code 工作状态
 
 ## 适用场景
 
-- 把常用的 macOS 系统开关集中到一个菜单栏面板管理
-- 用语音或文本询问屏幕内容并让 AI 代为操作应用
-- 从 iPhone/iPad 远程控制 Mac 的开关与媒体播放
-- 定时自动化重复的 Mac 操作（如定时清空废纸篓）
+- 从菜单栏一键切换暗色模式、静音、保持唤醒等系统状态
+- 用语音问屏幕上的内容并让助手代为操作应用
+- 按日程自动定时执行开关与快捷指令
+- 用 iPhone/iPad 远程控制 Mac
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L13: OnlySwitch puts everyday macOS controls—such as hiding desktop icons, changing appearance, keeping the Mac awake, a
+> L13: OnlySwitch is a customizable toolkit for your Mac. Start with a few switches to hide desktop icons or keep your Mac
 > L55: - Ask Skywalk about what is on your screen by voice or text, get step-by-step guidance, or let it carry out tasks a
-> L77: - **Tasks:** Turn on **Operate Apps by Asking** and grant Accessibility permission to let Skywalk press buttons, ch
+> L73: Skywalk answers questions about what is on your screen. It requires macOS 26 or later, Screen Recording permission,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `6902dc1e0d36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0061eec0b260` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # KKingZero/Zypheron-CLI
 
-⭐ 180 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/KKingZero/Zypheron-CLI) · [官网](https://zypheron.net/cli) · 个人维护
+⭐ 181 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/KKingZero/Zypheron-CLI) · [官网](https://zypheron.net/cli) · 个人维护
 
 **面向授权安全测试的本地优先 CLI，集成 AI 辅助工作流**
 

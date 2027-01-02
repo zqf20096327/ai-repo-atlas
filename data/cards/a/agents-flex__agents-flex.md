@@ -1,6 +1,6 @@
 # agents-flex/agents-flex
 
-⭐ 1,074 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/agents-flex/agents-flex) · [官网](https://agentsflex.com) · 组织维护
+⭐ 1,074 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/agents-flex/agents-flex) · [官网](https://agentsflex.com) · 组织维护
 
 **Java 生态的轻量级 AI 应用开发框架，整合 LLM/RAG/Agent 模块**
 

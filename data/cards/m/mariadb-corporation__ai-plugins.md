@@ -1,6 +1,6 @@
 # mariadb-corporation/ai-plugins
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/mariadb-corporation/ai-plugins) · [官网](https://mariadb.com) · 组织维护
+⭐ 10 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/mariadb-corporation/ai-plugins) · [官网](https://mariadb.com) · 组织维护
 
 **为 AI 编码 agent 提供 MariaDB 一等支持的技能与 MCP 服务器插件集**
 

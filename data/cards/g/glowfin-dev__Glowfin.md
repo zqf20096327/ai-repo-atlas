@@ -1,6 +1,6 @@
 # glowfin-dev/Glowfin
 
-⭐ 55 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/glowfin-dev/Glowfin) · [官网](https://glowfin-dev.github.io/Glowfin/) · 组织维护
+⭐ 56 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/glowfin-dev/Glowfin) · [官网](https://glowfin-dev.github.io/Glowfin/) · 组织维护
 
 **本地优先 RAG 代码问答工具：逐句引用核验并揪出漂移文档**
 

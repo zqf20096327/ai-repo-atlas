@@ -1,6 +1,6 @@
 # sunnypatneedi/claude-starter-kit
 
-⭐ 13 · Shell · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/sunnypatneedi/claude-starter-kit) · 个人维护
+⭐ 13 · Shell · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/sunnypatneedi/claude-starter-kit) · 个人维护
 
 **面向 Claude Code/Cowork 的 70+ agents、skills、hooks 与 MCP 配置套件**
 

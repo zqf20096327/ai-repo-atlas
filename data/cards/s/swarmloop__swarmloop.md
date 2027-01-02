@@ -1,6 +1,6 @@
 # swarmloop/swarmloop
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/swarmloop/swarmloop) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/swarmloop/swarmloop) · 组织维护
 
 **自托管的编码 agent 编排服务：按里程碑跑数天并审查每次变更**
 

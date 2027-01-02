@@ -1,6 +1,6 @@
 # tungg-it/autopost-skill
 
-⭐ 3 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/tungg-it/autopost-skill) · 个人维护
+⭐ 3 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tungg-it/autopost-skill) · 个人维护
 
 **让 Claude Code/Codex 通过真实浏览器自动发帖到三大社交平台的技能集**
 

@@ -1,6 +1,6 @@
 # goodspb/piji
 
-⭐ 57 · Java · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/goodspb/piji) · 组织维护
+⭐ 60 · Java · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/goodspb/piji) · 组织维护
 
 **终端里的 Java 编码 agent CLI 与可复用的 agent 库**
 

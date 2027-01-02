@@ -1,6 +1,6 @@
 # lifan-builds/poe2brain
 
-⭐ 465 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
+⭐ 467 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
 **为 PoE2 agent 提供 15 个 MCP 工具的市场与构筑伴生包**
 

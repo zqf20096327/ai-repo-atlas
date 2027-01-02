@@ -1,6 +1,6 @@
 # YuqingNicole/variant-design-skill
 
-⭐ 51 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/YuqingNicole/variant-design-skill) · [官网](https://variantdesign.xyz) · 个人维护
+⭐ 51 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/YuqingNicole/variant-design-skill) · [官网](https://variantdesign.xyz) · 个人维护
 
 **面向 Codex/Claude Code 的设计 agent 技能：一份需求生成三个可对比方案**
 

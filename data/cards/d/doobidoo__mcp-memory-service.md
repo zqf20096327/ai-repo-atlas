@@ -1,10 +1,10 @@
 # doobidoo/mcp-memory-service
 
-⭐ 2,253 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/doobidoo/mcp-memory-service) · [官网](https://mcpmemory.services) · 个人维护
+⭐ 2,257 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/doobidoo/mcp-memory-service) · [官网](https://mcpmemory.services) · 个人维护
 
-**AI agent 管线的自托管持久记忆服务（REST+MCP+知识图谱）**
+**为 AI agent 流水线与 Claude 提供自托管持久记忆服务**
 
-面向 AI agent 管线与 AI 客户端的自托管记忆后端：通过 REST API 与 MCP 两种接口存储、检索跨会话记忆，支持 SQLite/Cloudflare/Hybrid/Milvus 四种后端；嵌入模型经 ONNX 本地运行，语义检索结合 BM25 与向量搜索，提供类型边知识图谱、自主整理（聚类/压缩/遗忘）、矛盾检测与 Web 仪表盘。默认仅绑定 127.0.0.1；可选 LLM 功能需自行配置提供方。
+自托管的 AI agent 记忆后端，通过 REST API、MCP、CLI、OAuth 与 Web dashboard 提供服务。agent 可跨会话存取决策与上下文，支持带类型边的因果知识图、X-Agent-ID 按身份隔离检索、SSE 实时事件与自主整理（聚类、压缩、遗忘）。嵌入经 ONNX 本地运行，存储后端可选 SQLite、Cloudflare、Hybrid 或 Milvus。以 PyPI 包和 Docker 镜像分发，Apache 2.0 许可。可选 LLM 功能需自行配置 provider。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- REST API 与 MCP 双通道，X-Agent-ID 头按 agent 身份做范围检索
-- ONNX 本地嵌入 + SQLite 存储，语义检索结合 BM25
-- 知识图谱带类型化因果边，支持自主整理与矛盾检测
-- 可从 mem0 导出迁移，提供 JSON 导入/导出与定时备份
+- REST API + MCP 多通道接入，LangGraph/CrewAI/AutoGen 等框架可直接经 HTTP 调用
+- 带类型边（causes/fixes/contradicts）的因果知识图与 3D 可视化
+- 嵌入经 ONNX 本地运行，支持 SQLite/Cloudflare/Hybrid/Milvus 存储后端
+- 自主整理：聚类、压缩、关联发现与受控遗忘
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 AI 客户端跨会话保留项目决策与上下文
-- 给 LangGraph/CrewAI/AutoGen 多 agent 管线加共享记忆层
-- 在本地基础设施内管理长期知识库并跨设备同步
+- 让 Claude Code 或 Codex 跨会话记住项目决策与代码模式
+- 多个 agent 之间共享带因果关系的知识图谱
+- 自托管部署，避免云端记忆服务的锁定与 API 费用
+- 在手机上通过 iOS 应用读取自家服务器上的记忆
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Open-source memory backend for AI agents — **REST API, MCP, OAuth, CLI, dashboard**. One self-hosted service, every 
 > L54: - **Framework-agnostic REST API** — no MCP client library needed; the live endpoint list is at `/api/docs`
-> L117:  Agent pipelines (REST API — LangGraph, CrewAI, AutoGen, any HTTP client)
+> L12: **REST API** · LangGraph · CrewAI · AutoGen · OpenClaw · Nanobot · any HTTP client
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `516f6a9ece76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2d260e1db6bc` · [字段定义](../../DATASET.md)*

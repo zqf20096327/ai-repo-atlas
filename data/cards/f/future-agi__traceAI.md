@@ -1,10 +1,10 @@
 # future-agi/traceAI
 
-⭐ 284 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/future-agi/traceAI) · [官网](https://app.futureagi.com) · 组织维护
+⭐ 284 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/future-agi/traceAI) · [官网](https://app.futureagi.com) · 组织维护
 
-**面向 AI 应用的 OpenTelemetry 链路追踪框架**
+**基于 OpenTelemetry 的 AI 应用调用链追踪框架**
 
-基于 OpenTelemetry 的 AI 应用链路追踪框架：追踪 LLM 调用、Agent、工具与检索过程，以 span 串联模型调用、检索与工具执行。提供零代码接入（Node.js 预加载及 Python/Java/Go/.NET/Ruby 自动探针）与显式 SDK 插桩两种方式，覆盖 80 个集成家族、5 种语言，Apache 2.0 许可。默认捕获提示词与响应内容，可通过环境变量隐藏输入、输出与错误详情，并支持内容掩码与自建 OpenTelemetry 导出管道。追踪结果发送至 Future AGI 平台，也可使用自备 tracer provider 与 exporter。
+为 AI 应用提供基于 OpenTelemetry 的追踪能力，覆盖 LLM 调用、agent、工具与检索过程，以 span 和 context 串联请求链路。提供 Node.js 及多语言的零代码接入（preload/javaagent/启动钩子等方式）和显式 SDK 插桩两种路径，支持内容脱敏与自建 OpenTelemetry 导出管道，示例将 trace 发送至 Future AGI 平台。提供 Python/TypeScript/Java/Go/C# 五种语言的 SDK，含 80 个集成族。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于 OpenTelemetry span 与 context 追踪 LLM/Agent/工具/检索调用
-- 零代码接入：Node.js 预加载及 Python/Java/Go/.NET/Ruby 自动探针
-- 80 个集成家族，覆盖模型提供商、Agent 框架、向量库、网关等类别
-- 内容掩码与 FI_HIDE_* 环境变量控制捕获内容
+- 零代码接入：Node.js preload、Python CLI、Java javaagent、Go import、.NET 启动钩子、Ruby RUBYOPT
+- 80 个集成族，覆盖模型提供商、agent 框架、向量数据库、网关、coding agent 等类别
+- OpenTelemetry 原生，可自带 tracer provider 与 exporter
+- 内容脱敏开关（FI_HIDE_INPUTS/OUTPUTS/ERROR_DETAILS）
 
 ## 适用场景
 
-- 为 LLM 应用接入分布式链路追踪
-- 排查 Agent 与 RAG 流水线中各环节调用
-- 将既有 OpenTelemetry 观测栈与 AI 调用追踪打通
+- 为 LLM/agent 应用补充调用链可观测性而不改业务代码
+- 排查多 span 嵌套的 agent/tool/检索链路问题
+- 将既有 OpenTelemetry 管道接入 AI 调用追踪
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `176ab6948329` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `79a380446697` · [字段定义](../../DATASET.md)*

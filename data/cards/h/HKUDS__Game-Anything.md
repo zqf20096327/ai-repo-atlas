@@ -1,6 +1,6 @@
 # HKUDS/Game-Anything
 
-⭐ 10,191 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
+⭐ 10,284 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
 **用 AI 把任何学习主题变成可玩的浏览器互动游戏**
 

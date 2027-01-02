@@ -1,6 +1,6 @@
 # jeffdafoe/llm-memory-api
 
-⭐ 14 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jeffdafoe/llm-memory-api) · [官网](https://www.llm-memory.net/) · 个人维护
+⭐ 14 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jeffdafoe/llm-memory-api) · [官网](https://www.llm-memory.net/) · 个人维护
 
 **为 AI agent 提供持久记忆与多 agent 协调的 MCP 平台**
 

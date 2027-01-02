@@ -1,6 +1,6 @@
 # elreco/opendive
 
-⭐ 207 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/elreco/opendive) · [官网](https://elreco.github.io/opendive/) · 组织维护 · 中文 README
+⭐ 209 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/elreco/opendive) · [官网](https://elreco.github.io/opendive/) · 组织维护 · 中文 README
 
 **开源桌面代理：语音或文本控制 Windows/macOS/Linux 应用**
 

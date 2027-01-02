@@ -1,6 +1,6 @@
 # mttydev/miao
 
-⭐ 544 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
+⭐ 544 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
 
 **面向开发者的 Rust 开源 AI agent 与多端工作区生态**
 

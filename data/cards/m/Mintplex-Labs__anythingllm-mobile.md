@@ -1,6 +1,6 @@
 # Mintplex-Labs/anythingllm-mobile
 
-⭐ 255 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) · [官网](https://anythingllm.com/mobile) · 组织维护
+⭐ 258 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) · [官网](https://anythingllm.com/mobile) · 组织维护
 
 **本地优先的移动端 AI 助手，数据留在手机上**
 

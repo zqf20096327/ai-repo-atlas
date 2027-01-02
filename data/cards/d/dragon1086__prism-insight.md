@@ -1,10 +1,10 @@
 # dragon1086/prism-insight
 
-⭐ 824 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/dragon1086/prism-insight) · [官网](https://prism-insight-landing.vercel.app/) · 个人维护
+⭐ 824 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/dragon1086/prism-insight) · [官网](https://prism-insight-landing.vercel.app/) · 个人维护 · 中文 README
 
-**面向韩美股市投资者的多 agent 股票分析与自动交易系统**
+**面向韩美股市的多智能体选股分析与自动交易系统**
 
-开源的 AI 股票分析与交易系统，覆盖韩国（KOSPI/KOSDAQ）与美国（NYSE/NASDAQ）市场：多组专用 AI agent 协作完成异动股检测、生成技术面/资金面/新闻等分节分析报告、模拟买卖决策，并可通过韩国投资证券 API 执行实盘下单。核心机制包括基于规则的市场状态判定、交易日志反馈回路将历史胜率纳入买入决策、Telegram 多语言推送与 ETF 问答。支持 OpenAI API key 或 ChatGPT Plus/Pro 订阅（Codex OAuth）运行，README 明确声明模拟结果不构成投资建议，且韩国第二季收益落后于 KOSPI 指数。
+覆盖韩国（KOSPI/KOSDAQ）与美国（NYSE/NASDAQ）市场的开源股票分析与交易系统：13+ 个专职 AI agent 按执行路径分组，负责异动股检测、技术面/资金面/行业/新闻等多节分析报告生成、买卖决策评分、模拟盘组合管理与交易日志反馈闭环。支持通过 OpenAI API key 或 ChatGPT Plus/Pro 订阅（Codex OAuth 代理）运行，报告输出多语言 PDF，可经韩国投资证券 API 实盘执行，并通过 Telegram 推送警报。README 自述交易表现为模拟账户结果，非投资建议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多组专用 AI agent 按执行路径分组：宏观、个股分析、策略、交易、日志与沟通
-- 交易日志反馈回路：历史触发胜率自动影响后续买入决策
-- 通过 Korea Investment & Securities API 执行真实下单
-- 支持 ChatGPT Plus/Pro 订阅经 Codex OAuth 代理运行，无需 API key
+- 13+ 个专职 AI agent 协作：异动检测、分析报告、买卖决策、交易日志复盘
+- 支持 ChatGPT Plus/Pro 订阅经 Codex OAuth 代理运行，无需单独 API 计费
+- 交易日志反馈闭环：历史触发胜率自动影响后续买入决策
+- 提供快速启动脚本、Docker 部署与移动端 App（Google Play/App Store）
 
 ## 适用场景
 
-- 每日自动检测韩美市场异动股并生成分析报告
-- 用 AI agent 做模拟盘买卖决策与组合管理
-- 通过 Telegram 机器人接收多语言异动推送与 ETF 问答
+- 每日自动扫描韩美市场异动股并生成多语言分析报告
+- 用 AI agent 体系做模拟盘买卖决策与组合管理
+- 通过 Telegram 接收实时警报并就 ETF 提问
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L23: > **AI-Powered Stock Market Analysis & Trading System**
-> L25: > 13+ specialized AI agents collaborate to detect surge stocks, generate analyst-grade reports, and execute trades 
 > L172: PRISM-INSIGHT is a **completely open-source, free** AI-powered stock analysis system for **Korean (KOSPI/KOSDAQ)**
+> L175: - **Surge Stock Detection** — Automatic detection of stocks with unusual volume/price movements
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `42f87a1af404` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `a30ed2929f67` · [字段定义](../../DATASET.md)*

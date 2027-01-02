@@ -1,6 +1,6 @@
 # Atypical-Consulting/Cronlyn
 
-⭐ 3 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Atypical-Consulting/Cronlyn) · [官网](https://atypical-consulting.github.io/Cronlyn/) · 组织维护
+⭐ 3 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Atypical-Consulting/Cronlyn) · [官网](https://atypical-consulting.github.io/Cronlyn/) · 组织维护
 
 **.NET 的任务调度器：定时/后台任务、LLM 任务与 MCP 服务器**
 

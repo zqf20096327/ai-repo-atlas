@@ -1,6 +1,6 @@
 # nao1215/rosier
 
-⭐ 43 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nao1215/rosier) · [官网](https://rosierviewer.com/) · 个人维护
+⭐ 43 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nao1215/rosier) · [官网](https://rosierviewer.com/) · 个人维护
 
 **跨平台大型图片/视频/漫画文件夹的快速查看器**
 

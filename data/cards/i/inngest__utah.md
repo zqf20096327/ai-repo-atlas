@@ -1,6 +1,6 @@
 # inngest/utah
 
-⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/inngest/utah) · 组织维护
+⭐ 140 · TypeScript · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/inngest/utah) · 组织维护
 
 **基于 Inngest 的持久化个人 AI agent，多渠道触发自扩展技能**
 

@@ -1,6 +1,6 @@
 # xerrors/Yuxi
 
-⭐ 7,923 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xerrors/Yuxi) · [官网](https://xerrors.github.io/Yuxi/) · 组织维护 · 中文 README
+⭐ 7,924 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xerrors/Yuxi) · [官网](https://xerrors.github.io/Yuxi/) · 组织维护 · 中文 README
 
 **企业团队私有部署的智能体基座：知识问答与多智能体任务**
 

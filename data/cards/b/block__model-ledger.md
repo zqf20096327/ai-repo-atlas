@@ -1,6 +1,6 @@
 # block/model-ledger
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/block/model-ledger) · [官网](https://block.github.io/model-ledger/) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/block/model-ledger) · [官网](https://block.github.io/model-ledger/) · 组织维护
 
 **组织级模型资产清单与治理账本：跨平台盘点模型并记录变更**
 

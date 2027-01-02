@@ -1,10 +1,10 @@
 # liampetti/fulloch
 
-⭐ 179 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liampetti/fulloch) · 个人维护
+⭐ 179 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/liampetti/fulloch) · 个人维护
 
-**全本地家庭语音助手：离线对话控制家居、笔记与搜索**
+**全本地家庭语音助手：语音+本地 LLM 控制家居、笔记与音乐**
 
-以 Docker 镜像分发的自托管语音助手，默认离线运行，语音、笔记、事实与对话历史留在本机。提供浏览器仪表盘与语音卫星两种使用方式，支持多轮上下文与唤醒词打断。通过 HassIL 快速路径让常见指令不经语言模型即时执行；复杂请求交给可配置的本地或 OpenAI 兼容端点模型。集成 Obsidian 语义笔记检索、Home Assistant 设备控制与 HACS 自动化、SearXNG 搜索摘要、Spotify 播放。按 GPU 容量提供 Max/Lite 五档模型预设，Lite 档无需 GPU。
+以 Docker 镜像分发的本地语音助手，默认离线运行。通过浏览器仪表盘或语音卫星接收语音，本地完成识别、LLM 推理与 TTS；支持 HassIL 快速命令路径在无需语言模型的情况下执行常见家居指令。可连接 Home Assistant 控制灯光、门锁、窗帘、媒体等设备，读写并语义搜索 Obsidian 笔记，经自托管 SearXNG 获取网页答案，连接 Music Assistant 播放音乐。提供按 GPU 显存/内存分层的 5 档模型预设，并支持 HACS 集成实现状态传感器与主动播报。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CPU/GPU 两套 Docker 镜像，五档预设按显存容量选择模型
-- HassIL 快速路径：常见命令跳过语言模型即时执行
-- Obsidian 仓库语音读写与语义搜索，记忆跨重启持久化
-- 支持 Ollama、LM Studio 等 OpenAI 兼容端点并自动故障转移
+- 语音识别、TTS、LLM、唤醒词全部本地运行，默认离线
+- HassIL 快速命令路径跳过语言模型，实现即时家居控制
+- 5 档硬件预设（Max/Pro/Premium/Economy/Lite），Lite 无 GPU 可运行
+- Obsidian 笔记语音读写与语义搜索，记忆跨重启保留
 
 ## 适用场景
 
-- 在家庭局域网内离线语音控制灯光、门锁、窗帘与媒体
-- 通过语音对 Obsidian 笔记进行检索、追加与事实记忆
-- 为 Home Assistant 配置主动播报与定时研究任务
+- 在本地服务器上部署不依赖云端的家用语音助手
+- 用自然语言控制 Home Assistant 灯光、门锁、温控与媒体
+- 通过语音管理 Obsidian 笔记并让助手记住家庭事实
+- 为语音卫星设备提供本地语音处理层
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: _The **Ful**ly **Loc**al **H**ome Voice Assistant, a private voice layer for your notes, your home, and the web._
-> L20: - **Local processing** - speech, notes, facts, and conversation history stay on your machine unless you enable an i
-> L22: - **Smart-home control** - control Home Assistant lights, locks, covers, climate, media, calendars, todos, weather,
+> L9: Fulloch is a private voice assistant that runs locally, works offline by default and can connect to your Home and Mu
+> L17: - **Local processing** - speech, notes, facts, and conversation history stay on your machine unless you enable an i
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `623c1993c9f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `71ea02bbd9e0` · [字段定义](../../DATASET.md)*

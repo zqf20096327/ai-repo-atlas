@@ -1,6 +1,6 @@
 # orbi-build/orbi
 
-⭐ 276 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/orbi-build/orbi) · [官网](https://orbi.build) · 组织维护 · 中文 README
+⭐ 295 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/orbi-build/orbi) · [官网](https://orbi.build) · 组织维护 · 中文 README
 
 **自托管的 GitHub Issue 自动交付流水线：打标签即得已评审合并的 PR**
 

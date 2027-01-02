@@ -1,6 +1,6 @@
 # Kamlesh-s-Organization/ai-engineering-dotnet
 
-⭐ 7 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Kamlesh-s-Organization/ai-engineering-dotnet) · 组织维护
+⭐ 9 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Kamlesh-s-Organization/ai-engineering-dotnet) · 组织维护
 
 **用 C#/.NET 免费学习 AI 工程的 12 周课程**
 

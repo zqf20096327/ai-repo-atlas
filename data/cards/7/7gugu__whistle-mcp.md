@@ -1,6 +1,6 @@
 # 7gugu/whistle-mcp
 
-⭐ 47 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/7gugu/whistle-mcp) · [官网](https://www.npmjs.com/package/whistle-mcp-tool) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/7gugu/whistle-mcp) · [官网](https://www.npmjs.com/package/whistle-mcp-tool) · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 直接管理本地 Whistle 代理服务器**
 

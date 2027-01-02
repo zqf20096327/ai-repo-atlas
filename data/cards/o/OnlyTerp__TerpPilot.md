@@ -1,6 +1,6 @@
 # OnlyTerp/TerpPilot
 
-⭐ 695 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/OnlyTerp/TerpPilot) · [官网](https://onlyterp.github.io/TerpPilot/) · 个人维护
+⭐ 695 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/OnlyTerp/TerpPilot) · [官网](https://onlyterp.github.io/TerpPilot/) · 个人维护
 
 **Windows 开源语音助手：用语音操控真实应用与 AI 代理**
 

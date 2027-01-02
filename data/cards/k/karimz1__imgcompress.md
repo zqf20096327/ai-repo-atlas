@@ -1,6 +1,6 @@
 # karimz1/imgcompress
 
-⭐ 395 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/karimz1/imgcompress) · [官网](https://imgcompress.karimzouine.com) · 个人维护
+⭐ 396 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/karimz1/imgcompress) · [官网](https://imgcompress.karimzouine.com) · 个人维护
 
 **自托管图像工具箱：压缩、格式转换与 AI 抠图/放大**
 

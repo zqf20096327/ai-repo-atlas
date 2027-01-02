@@ -1,6 +1,6 @@
 # mokksy/mokksy
 
-⭐ 57 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
+⭐ 57 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
 
 **LLM/Agent API 的本地 mock 服务器：无 API key 测试集成**
 

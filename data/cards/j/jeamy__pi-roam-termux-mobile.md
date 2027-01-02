@@ -1,6 +1,6 @@
 # jeamy/pi-roam-termux-mobile
 
-⭐ 22 · Java · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jeamy/pi-roam-termux-mobile) · 个人维护
+⭐ 23 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jeamy/pi-roam-termux-mobile) · 个人维护
 
 **在 Android 手机侧载运行 Pi Roam 编码代理的实验性 App，SSH 与电脑配对**
 

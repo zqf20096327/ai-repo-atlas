@@ -1,6 +1,6 @@
 # ai-swiss/base
 
-⭐ 75 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ai-swiss/base) · [官网](https://a-i.swiss/en/base) · 组织维护
+⭐ 75 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ai-swiss/base) · [官网](https://a-i.swiss/en/base) · 组织维护
 
 **让个人与团队在 Markdown 中自有、验证并传承与 AI 协作的方法知识**
 

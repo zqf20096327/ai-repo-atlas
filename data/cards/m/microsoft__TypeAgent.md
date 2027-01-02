@@ -1,6 +1,6 @@
 # microsoft/TypeAgent
 
-⭐ 757 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/TypeAgent) · 组织维护
+⭐ 757 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/TypeAgent) · 组织维护
 
 **微软的示例代码：用 LLM 构建统一自然语言个人 agent 架构**
 

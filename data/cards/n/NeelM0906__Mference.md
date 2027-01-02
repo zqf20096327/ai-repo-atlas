@@ -1,6 +1,6 @@
 # NeelM0906/Mference
 
-⭐ 133 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://mference.app/) · 个人维护
+⭐ 161 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://mference.app/) · 个人维护
 
 **Mac 本地隐私 AI 助手：文件检索、邮件草稿、会议转录**
 

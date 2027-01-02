@@ -1,6 +1,6 @@
 # mantou132/AgentDeck
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mantou132/AgentDeck) · [官网](https://agentdeck.xianqiao.wang) · 个人维护 · 中文 README
 
 **在手机上远程启动、操控与审批电脑上的 AI 编码 agent**
 

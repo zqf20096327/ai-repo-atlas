@@ -1,6 +1,6 @@
 # qdrant/vector-db-benchmark
 
-⭐ 377 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/qdrant/vector-db-benchmark) · [官网](https://qdrant.tech/benchmarks/) · 组织维护
+⭐ 378 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/qdrant/vector-db-benchmark) · [官网](https://qdrant.tech/benchmarks/) · 组织维护
 
 **向量搜索引擎性能基准测试框架：统一硬件下对比多种引擎**
 

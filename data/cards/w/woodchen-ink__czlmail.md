@@ -1,6 +1,6 @@
 # woodchen-ink/czlmail
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/woodchen-ink/czlmail) · [官网](https://www.czl.net/en/czl-mail) · 个人维护 · 中文 README
+⭐ 10 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/woodchen-ink/czlmail) · [官网](https://www.czl.net/en/czl-mail) · 个人维护 · 中文 README
 
 **跨平台 Stalwart JMAP 原生客户端：邮件/日历/通讯录/文件/笔记，带 MCP 与 AI 助手**
 

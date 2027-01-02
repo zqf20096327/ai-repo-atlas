@@ -1,6 +1,6 @@
 # nanbo0ne/O.R.C.A-for-Windows
 
-⭐ 13 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nanbo0ne/O.R.C.A-for-Windows) · [官网](https://orca-agent.io) · 个人维护 · 中文 README
+⭐ 13 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nanbo0ne/O.R.C.A-for-Windows) · [官网](https://orca-agent.io) · 个人维护 · 中文 README
 
 **给 Windows 用户的本地 AI 工作区：对话、编程、自动化合一**
 

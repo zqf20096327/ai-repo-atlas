@@ -1,6 +1,6 @@
 # wise-vision/ros2_mcp
 
-⭐ 104 · Python · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wise-vision/ros2_mcp) · [官网](https://wisevision.tech) · 组织维护
+⭐ 105 · Python · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wise-vision/ros2_mcp) · [官网](https://wisevision.tech) · 组织维护
 
 **让 AI agent 直接操作 ROS 2 机器人的 MCP 服务器**
 

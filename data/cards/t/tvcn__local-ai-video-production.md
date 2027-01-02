@@ -1,6 +1,6 @@
 # tvcn/local-ai-video-production
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/tvcn/local-ai-video-production) · [官网](https://ai.tvcn.org/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/tvcn/local-ai-video-production) · [官网](https://ai.tvcn.org/) · 个人维护 · 中文 README
 
 **面向视频创作者的本地 AI 视频制作中英双语开放课程与片场**
 

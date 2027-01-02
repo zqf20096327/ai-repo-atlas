@@ -1,6 +1,6 @@
 # bluesky-social/diderot
 
-⭐ 73 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bluesky-social/diderot) · [官网](https://diderot.dev) · 组织维护
+⭐ 73 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/bluesky-social/diderot) · [官网](https://diderot.dev) · 组织维护
 
 **自托管企业知识搜索问答：接入 Slack 与 agent 会话带引用回答**
 

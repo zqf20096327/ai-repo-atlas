@@ -1,6 +1,6 @@
 # k48561276-a11y/Perk-Radar
 
-⭐ 17 · JavaScript · GPL-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/k48561276-a11y/Perk-Radar) · [官网](https://k48561276-a11y.github.io/Perk-Radar/) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · GPL-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/k48561276-a11y/Perk-Radar) · [官网](https://k48561276-a11y.github.io/Perk-Radar/) · 个人维护 · 中文 README
 
 **面向开发者与学生的 AI 免费额度与优惠追踪看板**
 

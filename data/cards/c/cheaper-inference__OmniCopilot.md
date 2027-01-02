@@ -1,6 +1,6 @@
 # cheaper-inference/OmniCopilot
 
-⭐ 257 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cheaper-inference/OmniCopilot) · [官网](https://github.com/diegosouzapw/OmniRoute) · 个人维护
+⭐ 260 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cheaper-inference/OmniCopilot) · [官网](https://github.com/diegosouzapw/OmniRoute) · 个人维护
 
 **把 OmniRoute 数百模型接入 Copilot Chat 的 VS Code 扩展**
 

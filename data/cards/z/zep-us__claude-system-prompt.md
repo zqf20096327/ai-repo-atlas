@@ -1,6 +1,6 @@
 # zep-us/claude-system-prompt
 
-⭐ 20 · HTML · 推送 2026-02-15 · [GitHub](https://github.com/zep-us/claude-system-prompt) · 组织维护
+⭐ 21 · HTML · 推送 2026-02-15 · [GitHub](https://github.com/zep-us/claude-system-prompt) · 组织维护
 
 **逆向提取的 Claude 全量系统提示词资料库，供安全研究参考**
 

@@ -1,6 +1,6 @@
 # Egzakta-AILab/kvark-cocoon
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Egzakta-AILab/kvark-cocoon) · 组织维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Egzakta-AILab/kvark-cocoon) · 组织维护
 
 **面向 NVIDIA GPU 的确定性 Rust LLM 推理引擎**
 

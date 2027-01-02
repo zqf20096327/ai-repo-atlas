@@ -1,6 +1,6 @@
 # StarTrail-org/PixelRAG
 
-⭐ 11,485 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/StarTrail-org/PixelRAG) · [官网](https://arxiv.org/pdf/2606.28344) · 组织维护
+⭐ 11,486 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/StarTrail-org/PixelRAG) · [官网](https://arxiv.org/pdf/2606.28344) · 组织维护
 
 **像素级视觉 RAG：用截图而非文本解析检索网页与文档**
 

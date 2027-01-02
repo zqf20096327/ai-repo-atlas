@@ -1,6 +1,6 @@
 # dextermiguel/brood
 
-⭐ 18 · Elixir · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
+⭐ 19 · Elixir · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
 
 **单守护进程管理多编码 agent 协作的开源 harness**
 

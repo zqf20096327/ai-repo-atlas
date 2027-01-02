@@ -1,6 +1,6 @@
 # FoundationVision/Infinity
 
-⭐ 1,598 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/FoundationVision/Infinity) · 组织维护
+⭐ 1,597 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/FoundationVision/Infinity) · 组织维护
 
 **逐位自回归文生图模型，生成高分辨率图像**
 

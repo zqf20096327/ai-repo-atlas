@@ -1,6 +1,6 @@
 # token03/bobert
 
-⭐ 20 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/token03/bobert) · [官网](https://bobert.hiyu.dev/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/token03/bobert) · [官网](https://bobert.hiyu.dev/) · 个人维护
 
 **为 osu! 玩家生成谱面嵌入向量的模型，用于相似搜索与推荐**
 

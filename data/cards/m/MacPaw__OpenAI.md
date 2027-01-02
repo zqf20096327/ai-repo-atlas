@@ -1,6 +1,6 @@
 # MacPaw/OpenAI
 
-⭐ 2,972 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MacPaw/OpenAI) · 组织维护
+⭐ 2,973 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/MacPaw/OpenAI) · 组织维护
 
 **为 Swift 开发者提供 OpenAI 公共 API 的社区 SDK**
 

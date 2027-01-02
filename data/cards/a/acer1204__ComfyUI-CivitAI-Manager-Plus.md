@@ -1,6 +1,6 @@
 # acer1204/ComfyUI-CivitAI-Manager-Plus
 
-⭐ 6 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/acer1204/ComfyUI-CivitAI-Manager-Plus) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/acer1204/ComfyUI-CivitAI-Manager-Plus) · 个人维护 · 中文 README
 
 **ComfyUI 的模型管理插件：浏览 CivitAI 下载 LoRA 并一键接入工作流**
 

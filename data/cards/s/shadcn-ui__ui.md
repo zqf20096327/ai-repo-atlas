@@ -1,6 +1,6 @@
 # shadcn-ui/ui
 
-⭐ 132,164 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shadcn-ui/ui) · [官网](https://ui.shadcn.com) · 组织维护
+⭐ 132,247 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shadcn-ui/ui) · [官网](https://ui.shadcn.com) · 组织维护
 
 **给开发者的可定制 React 组件集合，用于构建自己的组件库**
 

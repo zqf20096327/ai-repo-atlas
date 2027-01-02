@@ -1,10 +1,10 @@
 # DIYgod/pinky
 
-⭐ 3,735 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
+⭐ 3,741 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
 
-**让 AI agent 在你审批下操作 iPhone/Android 手机**
+**让 AI Agent 通过 MCP 操作 iPhone/Android 手机，人审批关键步骤**
 
-Pinky 通过 MCP 协议把真实手机暴露给任意 agent（Claude Code、Claude Desktop、Codex、Cursor 等）：用户在电脑端观看手机镜像、批准付款等风险步骤、随时接管并查看带截图与录屏的运行记录。审批规则在 Pinky 网关层强制执行，agent 无法自我批准。手机端 App 可脱离电脑独立执行任务，模型可选 DeepSeek、Qwen、Kimi、GLM、Claude、GPT、Gemini 或 Ollama/LM Studio 本地模型。桌面端为原生应用，支持 macOS/Windows/Linux，自带 adb。当前为 pre-alpha 状态。
+Pinky 是一个桌面应用（macOS/Windows/Linux），把任意支持 MCP 的 Agent（Claude Code、Codex、Cursor 等）接入真实手机：在电脑上镜像屏幕、由网关强制执行审批规则，付款/发送/删除等步骤需用户点击放行，Agent 无法自我批准。支持 Android 13+ 隐藏副屏运行、随时接管、每步生成截图与录屏报告，手机端 App 也可选模型独立执行任务。当前状态为 pre-alpha。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pinky 通过 MCP 协议把真实手机暴露给任意 agent（Claude Code、Clau
 
 ## 能力要点
 
-- MCP 网关层强制审批：付款、发送、删除等步骤由用户点击放行，agent 不能自我批准
-- 支持 Android 10–17 与 iOS 16+，电脑端覆盖 macOS/Windows/Linux
-- 手机端 App 可选 DeepSeek/Qwen/Kimi/GLM/Claude/GPT/Gemini 及 Ollama、LM Studio 本地模型独立运行
-- 每步任务的文字记录、截图与录屏可导出 HTML 报告，数据留在本机
+- 审批规则在 Pinky 网关执行，Agent 无法自行通过
+- 支持 Android 10–17 与 iOS 16+，手机端 App 可脱离电脑独立运行
+- Android 13+ 上 Agent 在隐藏副屏工作，主屏可继续使用
+- 每次运行生成文字步骤、截图与录屏的 HTML 报告
 
 ## 适用场景
 
-- 让 agent 代我在手机上完成下单、发消息等操作，风险步骤由我逐个批准
-- 在手机端直接下达语音或文字任务，无需电脑
-- 定时执行手机任务或在满足条件时收到通知
+- 让 Claude Code 在手机上代发消息，发送前我点击确认
+-  payments/删除等风险操作设为需审批后交 Agent 跑任务
+- 手机不在身边时用电脑解锁并操作它
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Pinky 通过 MCP 协议把真实手机暴露给任意 agent（Claude Code、Clau
 
 > L7: Pinky lets any agent (Claude Code, Claude Desktop, Codex, Cursor or a script) operate a real iPhone or Android phone
 > L11: - **Any agent, one click.** Settings › Agents connects Claude Code, Claude Desktop, Codex, Cursor and more, and any
-> L12: - **Pinky on the phone, no computer needed.** Pinky's app on Android and iPhone does tasks by itself with a model y
+> L26: **Status:** pre-alpha. Claude Code has used real phones through it end to end (an Android phone over USB, an iPhone
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c79d31e1f2d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `afa9b73e759a` · [字段定义](../../DATASET.md)*

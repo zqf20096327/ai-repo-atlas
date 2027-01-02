@@ -1,6 +1,6 @@
 # kingcharleslzy-ai/deepfall
 
-⭐ 47 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kingcharleslzy-ai/deepfall) · [官网](https://github.com/kingcharleslzy-ai/deepfall/releases/latest) · 个人维护 · 中文 README
+⭐ 48 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kingcharleslzy-ai/deepfall) · [官网](https://github.com/kingcharleslzy-ai/deepfall/releases/latest) · 个人维护 · 中文 README
 
 **Mac/Windows 双端开源桌面 AI 助手，用语音指挥 DeepSeek 跨应用操作**
 

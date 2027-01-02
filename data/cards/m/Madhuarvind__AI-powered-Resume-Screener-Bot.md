@@ -1,6 +1,6 @@
 # Madhuarvind/AI-powered-Resume-Screener-Bot
 
-⭐ 30 · JavaScript · MIT · 推送 2026-01-05 · [GitHub](https://github.com/Madhuarvind/AI-powered-Resume-Screener-Bot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **招聘方使用的 AI 简历筛选系统：分析评分并检测偏见**
 
@@ -11,7 +11,7 @@ Flask 后端加 React 前端的简历筛选 Web 应用：上传 PDF/DOCX 简历�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

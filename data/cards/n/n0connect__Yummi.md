@@ -1,6 +1,6 @@
 # n0connect/Yummi
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/n0connect/Yummi) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/n0connect/Yummi) · 个人维护
 
 **给红队/渗透测试人员：自然语言驱动的自主渗透测试平台**
 

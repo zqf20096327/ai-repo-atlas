@@ -1,6 +1,6 @@
 # animaquill/animaquill
 
-⭐ 59 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/animaquill/animaquill) · [官网](https://animaquill.com) · 组织维护 · 中文 README
+⭐ 61 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/animaquill/animaquill) · [官网](https://animaquill.com) · 组织维护 · 中文 README
 
 **AI 写时间轴代码生成动画视频，用户可随时编辑的网页剪辑器**
 

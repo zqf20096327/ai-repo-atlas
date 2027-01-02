@@ -1,6 +1,6 @@
 # quickchatai/quickreview
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/quickchatai/quickreview) · [官网](https://www.npmjs.com/package/@quickchatai/quickreview) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/quickchatai/quickreview) · [官网](https://www.npmjs.com/package/@quickchatai/quickreview) · 组织维护
 
 **AI 代码审查工具：审查 coding agent、终端与 GitHub PR 的代码变更**
 

@@ -1,6 +1,6 @@
 # DaoyuanLi2816/can-i-finetune-this
 
-⭐ 798 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DaoyuanLi2816/can-i-finetune-this) · [官网](https://daoyuanli2816.github.io/can-i-finetune-this/) · 个人维护
+⭐ 799 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DaoyuanLi2816/can-i-finetune-this) · [官网](https://daoyuanli2816.github.io/can-i-finetune-this/) · 个人维护
 
 **单卡 LLM 微调显存预估器：给出预算分解与可运行配方**
 

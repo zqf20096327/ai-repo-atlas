@@ -1,10 +1,10 @@
 # WSL043/dsh-codex-subscription
 
-⭐ 674 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
+⭐ 680 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
 
-**把 ChatGPT Plus/Pro 订阅接入 DSH 的插件，无需 API Key**
+**把 ChatGPT Plus/Pro 订阅接入 DSH 使用 Codex 模型的插件**
 
-DeepSeek Harness（DSH）的插件，通过 ChatGPT 订阅登录调用 Codex 模型、推理档位、订阅联网搜索、图片生成与编辑、额度查看与提醒，无需 OpenAI API Key，也不依赖 Codex CLI。支持多账号管理、自动切号、草图画板与 Agent 绘图、语音对话，以及 ChatGPT 手机 App 配对远程控制电脑上的 DSH（Beta）。通过 DSH 插件页面或 dsh plugin 终端命令安装，需要拥有 Codex 访问权限的 ChatGPT 账户。维护者声明近期降低维护频率。
+DeepSeek Harness（DSH）的插件，通过 ChatGPT 浏览器登录复用 ChatGPT Plus/Pro 订阅的 Codex 模型额度，无需 OpenAI API Key。功能包括账号与额度管理（多账号切换、阈值提醒、失败自动切号）、订阅联网搜索、图片生成与编辑、草图画板（Beta）、ChatGPT 手机 App 远程控制（Beta）、语音对话与模型目录同步。需先安装 DSH 宿主并通过插件页面或 dsh 命令安装。作者声明已降低维护频率。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ DeepSeek Harness（DSH）的插件，通过 ChatGPT 订阅登录调用 Codex 模
 
 ## 能力要点
 
-- 订阅登录使用 Codex 模型，无需 API Key
-- 多账号管理、额度查看、提醒与自动切号
-- 图片生成/编辑与草图画板，Agent 绘图（Beta）
-- ChatGPT 手机 App 配对远程控制 DSH（Beta，默认关闭）
+- 用 ChatGPT 订阅登录调用 Codex 模型，无需 OpenAI API Key
+- 多账号额度管理：额度显示、提醒、失败自动切换账号
+- 订阅出图与草图画板，支持 Agent 以 SVG 笔画绘图
+- ChatGPT 手机 App 配对远控电脑上的 DSH（Beta，默认关闭）
 
 ## 适用场景
 
-- 在 DSH 中用已有 ChatGPT 订阅聊天与联网搜索
-- 通过手机 App 远程操作电脑上的 DSH 会话
-- 管理多个 ChatGPT 账号的额度与重置时间
-- 用订阅生成和编辑图片、手绘草图
+- 已有 ChatGPT Plus/Pro 订阅，想在 DSH 里用 Codex 模型
+- 在输入框实时查看订阅额度并按阈值自动切换账号
+- 用订阅能力生成和编辑图片、在画板上让 Agent 作画
+- 通过手机 App 远程查看和推进电脑上运行的对话
 
 ## 场景标签
 
-`聊天机器人` `图像生成` · 领域:对话与助手
+`图像生成` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: 用 ChatGPT Plus / Pro 订阅登录，即可在 DSH 中使用 GPT-6 等 Codex 模型、查额度、联网搜索和生图。无需 OpenAI API Key，也不依赖 Codex CLI。
-> L62: ## 安装
-> L83: dsh plugin --profile web add dsh-codex-subscription@3.7.3
+> L51: 请使用官方 DSH 的兼容版本。插件发布前会验证 DSH 在 npm 上的 `latest` 和 `next` 渠道。可安装的 DSH 版本范围见插件清单中的 `engines.dsh`。
+> L61: ## 安装
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `bb28a11103e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2293dba1bcd6` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ifocus9/PopTrans
 
-⭐ 216 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ifocus9/PopTrans) · 个人维护 · 中文 README
+⭐ 217 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ifocus9/PopTrans) · 个人维护 · 中文 README
 
 **Windows 本地离线划词/截图翻译工具，文本不出本机**
 

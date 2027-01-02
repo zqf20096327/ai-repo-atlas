@@ -1,6 +1,6 @@
 # ls1intum/Pyris
 
-⭐ 13 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ls1intum/Pyris) · [官网](https://ls1intum.github.io/Pyris/) · 组织维护
+⭐ 13 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ls1intum/Pyris) · [官网](https://ls1intum.github.io/Pyris/) · 组织维护
 
 **连接 Artemis 学习平台与多种 LLM 的 REST 微服务**
 

@@ -1,6 +1,6 @@
 # isaacus-dev/legal-rag-bench
 
-⭐ 10 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/isaacus-dev/legal-rag-bench) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/isaacus-dev/legal-rag-bench) · 组织维护
 
 **法律领域 RAG 系统端到端评测基准及其评估代码**
 

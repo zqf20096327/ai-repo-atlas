@@ -1,6 +1,6 @@
 # Comfy-Org/ComfyUI
 
-⭐ 154,127 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · 组织维护
+⭐ 154,275 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · 组织维护
 
 **节点图界面的扩散模型运行引擎，本地生成图像/视频/音频/3D**
 

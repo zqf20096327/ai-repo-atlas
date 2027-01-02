@@ -1,6 +1,6 @@
 # runkids/skillshare-hub
 
-⭐ 24 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/runkids/skillshare-hub) · 个人维护
+⭐ 25 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/runkids/skillshare-hub) · 个人维护
 
 **AI agent 技能策展目录：搜索发现并安装 221 个技能**
 

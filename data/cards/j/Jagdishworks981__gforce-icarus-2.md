@@ -1,6 +1,6 @@
 # Jagdishworks981/gforce-icarus-2
 
-⭐ 569 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Jagdishworks981/gforce-icarus-2) · [官网](https://jagdishworks981.github.io/gforce-icarus-2/) · 个人维护
+⭐ 671 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Jagdishworks981/gforce-icarus-2) · [官网](https://jagdishworks981.github.io/gforce-icarus-2/) · 个人维护
 
 **面向声音设计师的 Windows 复音合成器插件参考页**
 

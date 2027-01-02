@@ -1,6 +1,6 @@
 # Lumacodes/obsidianShe
 
-⭐ 29 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lumacodes/obsidianShe) · [官网](https://github.com/Lumacodes/obsidianShe) · 个人维护
+⭐ 37 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Lumacodes/obsidianShe) · [官网](https://github.com/Lumacodes/obsidianShe) · 个人维护
 
 **Obsidian 用户：本地 AI 笔记助手 + AES-256-GCM 加密工作区**
 

@@ -1,6 +1,6 @@
 # Diao-Ling-Jian/LumiMeter
 
-⭐ 4 · C# · 推送 2026-12-31 · [GitHub](https://github.com/Diao-Ling-Jian/LumiMeter) · [官网](https://github.com/Diao-Ling-Jian/LumiMeter) · 个人维护 · 中文 README
+⭐ 5 · C# · 推送 2026-12-31 · [GitHub](https://github.com/Diao-Ling-Jian/LumiMeter) · [官网](https://github.com/Diao-Ling-Jian/LumiMeter) · 个人维护 · 中文 README
 
 **跟随 ChatGPT 窗口的 Windows 浮窗：查看 Codex 额度与任务动态**
 

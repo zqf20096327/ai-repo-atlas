@@ -1,6 +1,6 @@
 # RayenMlayeh/gsearch
 
-⭐ 11 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/RayenMlayeh/gsearch) · 个人维护
+⭐ 11 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/RayenMlayeh/gsearch) · 个人维护
 
 **给 AI agent 提供真实 Google 搜索结果的 MCP 服务器**
 

@@ -1,46 +1,46 @@
 # JoasASantos/NeuroSploit
 
-⭐ 1,723 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JoasASantos/NeuroSploit) · [官网](https://neurosploitai.github.io/) · 个人维护
+⭐ 1,730 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/JoasASantos/NeuroSploit) · [官网](https://neurosploitai.github.io/) · 个人维护
 
-**给安全团队的 Rust 自主渗透测试框架，多模型驱动自动出报告**
+**授权渗透测试的 AI agent 框架：规划工作流并出报告**
 
-以 Rust 引擎为核心编排器的 CLI 渗透测试框架：指向目标后自动完成侦察、利用、链式攻击、验证并生成报告，规划器调度专家 agent 并行执行，每次发现经线上重放确认并由第二模型交叉投票。支持黑盒/白盒/灰盒/主机/移动/容器等 8 种模式，内置 230+ 工具箱、MCP 配置档、C2 会话复用与操作员检查点门控。安装脚本自动补齐 git、Node.js、nmap 等依赖，提供 Web 控制台与 SARIF/PDF 报告输出。
+面向授权进攻性安全测试的 agentic 框架：用户以自然语言描述一次测试任务，规划器生成由专职 agent 组成的工作流，在授权边界内执行并输出仅含可证明结论的报告。提供 Web 控制台（自托管，含聊天、canvas、findings、攻击路径）与 CLI 两种入口，内置 529 个按发现类别组织的 playbook，agent 可调用 nmap、ffuf、sqlmap、impacket 等已安装工具，命令中每个目标主机在执行前都会对照授权范围校验；每次侵入性调用写入 append-only 记录链。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Rust 编排引擎：侦察→选 agent→并行利用→线上重放→跨模型投票→报告
-- 支持 28 个 LLM 提供商，包括 AWS Bedrock 与 ollama/llama.cpp/vllm 本地运行时
-- 8 种测试模式与 MCP 配置档（Web/移动/二进制/C2/Kali 80+ 工具）
-- 高影响操作默认禁用，由操作员检查点门控并记录审计
+- planner 生成专职 agent 工作流，在授权边界内执行
+- 529 个 playbook，按发现类别定义证据规则，支持 /skill 指定
+- agent 可调用本机已有的 nmap/ffuf/sqlmap/impacket 等工具，主机级范围校验
+- 三重检查：授权凭证、目标边界（服务端强制）、append-only 记录链
 
 ## 适用场景
 
-- 对授权目标执行端到端自动化渗透测试并输出报告
-- 对源码仓库做白盒 SAST 审查并给出 file:line 证据
-- 对 AI 应用做越狱与提示注入测试（OWASP LLM Top 10）
-- 红队授权场景下复用 C2 会话与内网横向链路
+- 对授权范围内的主机执行自动化渗透测试流程
+- CTF 与红队演练中编排多 agent 执行攻击链
+- 以 engagement 为单位记录、审计并复用历史测试发现
+- 为移动应用做 APK/IPA 分析与 Frida 动态调试
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`Agent 框架` `多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: **The harness is the pentester, not the model.** A Rust engine runs the methodology: picks specialist agents for wh
-> L146: 28 LLM providers supported — API key, local subscription, or AWS Bedrock:
-> L95: - **Toolbox (230+ tools):** nmap, rustscan, httpx, nuclei, ffuf, netexec, impacket, bloodhound, trivy, apktool, ghi
+> L3: **An agentic offensive framework.** Describe an engagement; a planner designs a workflow of specialist
+> L18: |**The web console →**|Plan, gate and watch an engagement. Chat, canvas, findings, attack path, evidence. Self-host
+> L86: The built-ins are a floor. Agents run nmap, ffuf, sqlmap, impacket — whatever is installed — through the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `3677a2108d88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6f3cab536d30` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # nutstore/eo2weave
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nutstore/eo2weave) · [官网](https://weave.eo2suite.com) · 组织维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nutstore/eo2weave) · [官网](https://weave.eo2suite.com) · 组织维护 · 中文 README
 
 **浏览器端本地优先 AI 工作区：多智能体创作与知识管理**
 

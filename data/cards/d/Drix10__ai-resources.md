@@ -1,6 +1,6 @@
 # Drix10/ai-resources
 
-⭐ 145 · JavaScript · CC-BY-4.0 · 推送 2026-12-25 · [GitHub](https://github.com/Drix10/ai-resources) · [官网](https://blogs.drix10.com) · 个人维护
+⭐ 145 · JavaScript · CC-BY-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/Drix10/ai-resources) · [官网](https://blogs.drix10.com) · 个人维护
 
 **AI 新闻简报开源档案：给 agent 提供可溯源的 10 万条事实简报**
 

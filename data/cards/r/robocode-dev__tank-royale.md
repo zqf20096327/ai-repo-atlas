@@ -1,6 +1,6 @@
 # robocode-dev/tank-royale
 
-⭐ 283 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/robocode-dev/tank-royale) · [官网](https://robocode.dev/) · 个人维护
+⭐ 283 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/robocode-dev/tank-royale) · [官网](https://robocode.dev/) · 个人维护
 
 **编程游戏平台：写代码控制坦克与他人对战**
 

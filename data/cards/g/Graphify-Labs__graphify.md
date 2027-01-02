@@ -1,6 +1,6 @@
 # Graphify-Labs/graphify
 
-⭐ 167,535 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Graphify-Labs/graphify) · [官网](graphify.com) · 组织维护
+⭐ 168,023 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Graphify-Labs/graphify) · [官网](graphify.com) · 组织维护
 
 **把代码库与文档建成可查询知识图谱的编码助手技能**
 

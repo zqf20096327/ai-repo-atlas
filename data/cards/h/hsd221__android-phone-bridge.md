@@ -1,6 +1,6 @@
 # hsd221/android-phone-bridge
 
-⭐ 69 · Kotlin · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/hsd221/android-phone-bridge) · 个人维护 · 中文 README
+⭐ 69 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hsd221/android-phone-bridge) · 个人维护 · 中文 README
 
 **免 Root 的安卓 MCP 桥：让桌面 AI Agent 读取并控制手机**
 

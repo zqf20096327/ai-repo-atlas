@@ -1,6 +1,6 @@
 # mxsm/iEvolve
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mxsm/iEvolve) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mxsm/iEvolve) · 个人维护
 
 **本地优先、带持久记忆与自演化的 AI 编码 agent harness**
 

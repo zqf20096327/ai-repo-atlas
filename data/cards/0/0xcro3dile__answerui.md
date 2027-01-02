@@ -1,6 +1,6 @@
 # 0xcro3dile/answerui
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/0xcro3dile/answerui) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/0xcro3dile/answerui) · 个人维护
 
 **开源生成式 UI 聊天前端：以图表/3D 场景等界面回答提问**
 

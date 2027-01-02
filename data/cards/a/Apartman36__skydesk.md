@@ -1,6 +1,6 @@
 # Apartman36/skydesk
 
-⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Apartman36/skydesk) · [官网](https://apartman36.github.io/sarychev-web/en/work/skydesk/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Apartman36/skydesk) · [官网](https://apartman36.github.io/sarychev-web/en/work/skydesk/) · 个人维护
 
 **让 AI agent 通过 MCP/CLI 控制 Windows 桌面的 222KB 驱动**
 

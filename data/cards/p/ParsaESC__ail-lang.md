@@ -1,6 +1,6 @@
 # ParsaESC/ail-lang
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ParsaESC/ail-lang) · [官网](https://agentlanguages.dev) · 个人维护
+⭐ 3 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/ParsaESC/ail-lang) · [官网](https://agentlanguages.dev) · 个人维护
 
 **面向 AI Agent 编程场景的编译型系统语言**
 

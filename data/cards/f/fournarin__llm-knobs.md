@@ -1,6 +1,6 @@
 # fournarin/llm-knobs
 
-⭐ 4 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/fournarin/llm-knobs) · [官网](https://fournarin.github.io/llm-knobs/) · 个人维护 · 中文 README
+⭐ 4 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fournarin/llm-knobs) · [官网](https://fournarin.github.io/llm-knobs/) · 个人维护 · 中文 README
 
 **浏览器里交互式学 LLM 推理原理的教学站**
 

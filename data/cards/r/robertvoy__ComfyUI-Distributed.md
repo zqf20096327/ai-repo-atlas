@@ -1,10 +1,10 @@
 # robertvoy/ComfyUI-Distributed
 
-⭐ 669 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/robertvoy/ComfyUI-Distributed) · 个人维护
+⭐ 669 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/robertvoy/ComfyUI-Distributed) · 个人维护
 
-**ComfyUI 扩展：跨多 GPU 与多机分布式并行处理工作流**
+**ComfyUI 扩展：跨多 GPU 与多机并行分发图像视频生成任务**
 
-ComfyUI 的 custom nodes 扩展，将工作流分发到本地多 GPU、局域网远程机器或云端（如 Runpod）上的 worker 并行执行，结果回收到主节点。支持多 seed 并行出图/出视频、Ultimate SD Upscale 分块分布式放大、图片列表并行处理，并提供 10 个节点、UI 配置面板与编程 API。要求已有 ComfyUI 与 NVIDIA GPU，单图/单视频生成速度不提升，也不合并多卡 VRAM。
+以 ComfyUI 自定义节点形式提供分布式并行处理：通过 Distributed Seed/Collector 等节点把工作流拆分到本地、远程、云端与 Serverless 四类 worker 上并行执行，主节点回收结果。支持多 GPU 不同 seed 并行生成、Ultimate SD Upscale 分片加速、图像列表并行处理与负载均衡。不合并多卡显存，也不加速单张图/视频的生成（除 upscale 分片外）。安装需克隆仓库到 custom_nodes 目录并重启 ComfyUI；Docker 环境需自行配置。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ ComfyUI 的 custom nodes 扩展，将工作流分发到本地多 GPU、局域网
 
 ## 能力要点
 
-- 本地/远程/云/Serverless 四类 worker，本地 GPU 首次启动自动配置
-- 两个节点即可把任意工作流转为分布式，支持 load_balance 负载分配
-- Ultimate SD Upscale 分块跨 GPU 加速，支持图片与视频
-- 提供 POST /distributed/queue 编程接口与 orchestrator-only 模式
+- 提供约 10 个自定义节点将现有工作流转为分布式执行
+- 支持本地、远程、云（Runpod）与 Serverless 四类 worker
+- Distributed Collector 带 load_balance，任务自动路由到空闲 GPU
+- 提供 Developer API（POST /distributed/queue）以编程方式派发任务
 
 ## 适用场景
 
-- 用多张 GPU 同时生成更多图片和视频
-- 分布式分块加速大图放大工作流
-- 把闲置家用机与云 GPU 组成渲染集群
-- 主机器只做调度不渲染的无卡编排
+- 用多张显卡并行批量生成图像或视频
+- 把 Ultimate SD Upscale 的分片分发到多台机器加速放大
+- 主机器只做协调调度、渲染全部交给远程 worker
+- 在 Runpod 云端 GPU 上搭建 worker 扩展本地算力
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: > **A powerful extension for ComfyUI that enables distributed and parallel processing across multiple GPUs and machi
-> L37: ComfyUI Distributed supports four types of workers:
-> L48: - ComfyUI
+> L54: - ComfyUI
+> L55: - Multiple NVIDIA GPUs
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `357040c3324a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d29d3a362bae` · [字段定义](../../DATASET.md)*

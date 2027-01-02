@@ -1,6 +1,6 @@
 # enclavum/otaku
 
-⭐ 198 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/enclavum/otaku) · [官网](https://play.otaku.sh) · 组织维护
+⭐ 199 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/enclavum/otaku) · [官网](https://play.otaku.sh) · 组织维护
 
 **本地运行的 LLM 角色扮演前端：连接本地后端与云端供应商**
 

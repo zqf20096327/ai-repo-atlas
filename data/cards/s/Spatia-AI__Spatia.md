@@ -1,6 +1,6 @@
 # Spatia-AI/Spatia
 
-⭐ 5 · C · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Spatia-AI/Spatia) · 个人维护
+⭐ 5 · C · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Spatia-AI/Spatia) · [官网](https://spatia-ai.github.io/Spatia/) · 个人维护
 
 **从零用 C 写的收缩映射语言模型：训练与评分工具集**
 

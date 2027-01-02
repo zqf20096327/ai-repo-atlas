@@ -1,10 +1,10 @@
 # xiayu1987/noobot
 
-⭐ 197 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xiayu1987/noobot) · 个人维护 · 中文 README
+⭐ 197 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xiayu1987/noobot) · 个人维护 · 中文 README
 
-**自托管 AI agent 工作区：工具调用、多模型路由、3D角色动画**
+**自托管通用 AI agent 工作区，覆盖 Android/桌面/Web**
 
-基于 Node.js、Vue 3 与 Electron 构建的开源 Web 与桌面 AI agent 应用，从单一自托管部署提供隔离的用户工作区、持久会话、可扩展工具（文件操作、脚本执行、浏览器自动化、LibreOffice、FFmpeg）、多模型族路由、MCP 连接器与多 agent 编排。特色功能为通过自然语言生成 3D 角色动画并以 Three.js 渲染，无需动画代码。安装方式包括 Windows 安装包、macOS 包（未签名，需绕过 Gatekeeper）与 Linux/macOS 的 ./start.sh 脚本部署；执行隔离可选 Docker 沙箱（默认）或主机直跑。要求 Node.js 24/26、npm 12，仅支持 Linux/macOS 服务端部署。
+开源自托管的通用 AI agent 工作区：给定目标后 agent 可编辑文件、运行命令并根据结果决定下一步；大任务通过 Workflow 拆分给多个 agent，Harness 负责规划与结果核对。支持多 provider 模型路由与按技能覆盖默认模型、MCP 服务器连接、Docker 沙箱或主机两种执行隔离模式、浏览器自动化，以及用 Three.js 渲染 LLM 编排的 GLB 角色动画。分发形态包括 Android APK（内置 Ubuntu 与 Node.js）、Windows/macOS 安装包与源码部署，界面支持中英文。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 多用户工作区与会话隔离，含持久附件与执行历史
-- 多模型族路由、工具调用、流式与多模态能力配置
-- MCP 服务器与数据库/终端/邮件/自定义服务连接器
-- 自然语言创建 3D 角色动画，无需动画代码
+- 多 provider 模型路由，默认模型可按技能覆盖，适配模型家族并支持流式、工具调用与多模态输入
+- Workflow 插件拆分任务给多 agent，Harness 负责规划、指导与审查
+- sandbox（Docker）与 host 两种执行隔离模式，MCP 服务器与数据库/终端/邮件连接器
+- Android 端独立运行：APK 内置 Node.js 与 Ubuntu，无需单独服务器
 
 ## 适用场景
 
-- 自托管团队共享的多用户 agent 工作区
-- 多模型路由与工具调用的统一接入
-- 用对话方式生成和迭代 3D 角色动画
-- 多 agent 任务委派与语义工作流编排
+- 在 Android 手机上本地运行 AI agent 完成文件与命令任务
+- 自托管多 agent 工作区处理长时任务并实时监控执行
+- 用自然语言指挥 GLB 角色生成并调整 3D 动画场景
 
 ## 场景标签
 
-`模型网关` `多智能体` `浏览器自动化` · 领域:Agent 开发
+`多智能体` `浏览器自动化` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Cheap Money-Saving Self-hosted AI agent workspace for tool calling, multi-model routing, MCP, and multi-agent work
-> L18: Noobot is an open-source Web and desktop AI agent application built with Node.js, Vue 3, and Electron. It provides 
-> L99: - The wizard lets you pick the model from the built-in model library. `api_key` and `base_url` are optional; when l
+> L5: Noobot is an open-source, self-hosted workspace for general-purpose AI agents. Run it on your desktop, host it on yo
+> L17: Give Noobot a goal. It can edit files, run commands, and use the results to decide what to do next. For larger task
+> L96: - `MODEL` Choose models from multiple providers and override the default per skill. Noobot adapts requests to the m
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3c53529d0d2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `39b3c8cf3e2d` · [字段定义](../../DATASET.md)*

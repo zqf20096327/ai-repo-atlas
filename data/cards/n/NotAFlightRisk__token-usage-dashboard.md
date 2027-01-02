@@ -1,6 +1,6 @@
 # NotAFlightRisk/token-usage-dashboard
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NotAFlightRisk/token-usage-dashboard) · [官网](https://www.npmjs.com/package/token-usage-dashboard) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NotAFlightRisk/token-usage-dashboard) · [官网](https://www.npmjs.com/package/token-usage-dashboard) · 个人维护
 
 **本地读取 AI 编程工具会话记录，展示 token 用量与成本**
 

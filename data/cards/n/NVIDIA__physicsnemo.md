@@ -1,6 +1,6 @@
 # NVIDIA/physicsnemo
 
-⭐ 4,568 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NVIDIA/physicsnemo) · [官网](https://developer.nvidia.com/physicsnemo) · 组织维护
+⭐ 4,577 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NVIDIA/physicsnemo) · [官网](https://developer.nvidia.com/physicsnemo) · 组织维护
 
 **科学/工程研究者的物理机器学习 PyTorch 框架**
 

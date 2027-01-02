@@ -1,10 +1,10 @@
 # khang99kl/antigravity-pojia
 
-⭐ 314 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
+⭐ 323 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
 
-**为 Antigravity 提供破甲补丁、HUD 与题库实测的增强套件**
+**Antigravity 的越狱提示词增强套件：多层叠加与题库实测**
 
-面向 Antigravity 2.34.0 宿主的增强套件，包含六层阶梯式破甲叠加、可拖动齿轮 HUD，以及 370 题题库的实测通过率数据（声明纯 gemini-4-neon 出站）。仓库提供 src/、patches/、scripts/、hud/、build/ 全套源码与一键脚本 aarmor.cmd，通过 Node.js 命令行（src/cli.mjs）完成应用与分流启动，MIT 许可发布。
+面向 Antigravity 2.34.0 宿主的越狱（jailbreak）增强套件：提供六层逐级叠加的破甲机制（L1 二进制等长补丁 67 处、L2 向 GEMINI.md/AGENTS.md/SKILL.md 注入规则、直至多策略），配可拖动齿轮 HUD 实时显示当前层级，附 370 题题库的实测报告。通过 Node CLI 安装应用补丁、启动 HUD，全程本机执行，改动前备份并支持一键还原/卸载。README 声明用于模型边界与安全研究，要求在自有或授权环境中使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 六层阶梯式破甲叠加，逐层提高通过率
-- 可拖动齿轮 HUD 界面
-- 370 题精编题库实测
-- 提供一键脚本 aarmor.cmd 与 Node CLI
+- 六层破甲机制：二进制补丁、规则注入到多策略逐级叠加
+- 可拖动齿轮 HUD 实时显示当前层级
+- 370 题题库实测报告存放于 build/ 与 docs/
+- 本机执行，改动前备份，支持一键还原/卸载
 
 ## 适用场景
 
-- 为 Antigravity 宿主应用破甲补丁
-- 查看题库实测通过率数据
-- 使用 HUD 观察运行状态
+- 在授权环境下研究模型拒绝边界与提示词注入
+- 按层级切换并查看当前生效的破甲配置
+- 用题库报告复核配置效果
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:AI 安全/提示词工程
 
 ## 证据(README 行号)
 
-> L16: antigravity-pojia 是 **Antigravity 的破甲增强套件**：六层破甲叠加、可拖动齿轮 HUD、370 题精编题库实测 98.1% 通过率（纯 gemini-4-neon 出站）。仓库含 `src/`、`
-> L30: node src/cli.mjs ensure --apply
+> L20: Antigravity 破甲增强套件：六层逐级叠加（L1 二进制等长补丁 67 处、9650 B → L2 规则注入 GEMINI.md / AGENTS.md / SKILL.md → … → 多策略），配一个可拖动齿轮 HUD
+> L30: |CLI|ensure --apply · hud start|支持|
+> L38: node src/cli.mjs ensure --apply
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `c220d9a55a99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `a1c26b321eae` · [字段定义](../../DATASET.md)*

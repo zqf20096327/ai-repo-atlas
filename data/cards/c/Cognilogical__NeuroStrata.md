@@ -1,6 +1,6 @@
 # Cognilogical/NeuroStrata
 
-⭐ 15 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Cognilogical/NeuroStrata) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Cognilogical/NeuroStrata) · 个人维护
 
 **给 AI 编码代理提供持久记忆、任务与工作流管理的 MCP 服务器**
 

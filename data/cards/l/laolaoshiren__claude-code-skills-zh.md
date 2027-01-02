@@ -1,10 +1,10 @@
 # laolaoshiren/claude-code-skills-zh
 
-⭐ 954 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
+⭐ 954 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
 
-**面向中文开发者的 Claude Code 等 AI 编程技能精选集**
+**中文开发者的 Claude Code 等 AI 编程技能精选集与汉化技能库**
 
-以清单+技能库形式组织：收录 452+ 经核验的 Claude Code / Codex / Cursor / Gemini CLI 技能资源，按 8 大分类整理，并附 49 篇第三方项目中文深度指南。仓库另含 24 个 MIT 许可的原创中文技能（代码审查、防过度工程、英文 SKILL.md 汉化体检、README 生成等），支持 /plugin marketplace 一键安装、npx skills 按需单装、git clone 手动复制，并给出多款 AI Harness 的技能目录路径对照表。
+面向中文开发者的 AI 编程技能聚合仓库：收录并核验 452+ 条 Claude Code Skills / Agents / Plugins 资源，按场景分类，并附 24 个原创中文技能（代码审查、防过度工程、省 Token、英文 Skill 汉化体检等）。安装通过 Claude Code 的 /plugin marketplace 命令、npx skills CLI、git clone 复制或 ZIP 下载完成，README 提供 14 款 AI Harness 的技能目录路径对照表，并编写 49 篇第三方项目中文实战指南。限制：内容依附 Claude Code 及兼容 SKILL.md 标准的客户端使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 收录 452+ 核验技能资源，按 8 大分类组织
-- 24 个原创中文技能，MIT 开源
-- 支持 /plugin 一键安装与 npx skills 按需单装
-- 提供 49 篇第三方项目中文深度实战指南
+- 收录 452+ 条经核验的技能资源，附官网跨分类实时搜索
+- 24 个 MIT 开源的原创中文技能，含汉化体检与省 Token 模式
+- 14 款 AI Harness 的技能目录路径速查表与跨端安装命令
+- 49 篇第三方项目中文深度实战指南
 
 ## 适用场景
 
-- 为 Claude Code 查找并安装中文技能
-- 将英文 SKILL.md 汉化为中文触发版
-- 按场景挑选代码审查、省 Token、文档生成等技能组合
+- 为 Claude Code 快速安装中文代码审查、防瞎改等起步技能
+- 将高星英文 SKILL.md 无损汉化为中文触发版并做安全预检
+- 按自媒体、研发、创作等场景查找适配的技能组合
 
 ## 场景标签
 
-`精选清单` `代码审查` `提示工程` · 领域:Agent 开发
+`代码审查` `精选清单` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L20: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 500+ | 按场景分类 | 复制即装 | 持续更新
+> L3:  Claude Code Skills 中文精选集 — 面向中文开发者的 AI 编程技能与原创技能库
+> L20: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 502+ | 按场景分类 | 复制即装 | 持续更新
 > L131: ## 🎁 原创中文技能（24 个 · 本仓库独有）
-> L212: 很多十万星海外神级项目只有英文文档、上手门槛高。我们在官网覆盖全部 8 大分类，共编写了 **49 篇第三方项目中文深度指南**（连同 24 篇原创技能详解与 8 个分类专题聚合页，共 **81 个独立页**，内置交互命令生成器
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `e5ac3f3007e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `972321decdf6` · [字段定义](../../DATASET.md)*

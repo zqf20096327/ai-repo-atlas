@@ -1,6 +1,6 @@
 # botpress/botpress
 
-⭐ 15,043 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/botpress/botpress) · [官网](https://botpress.com) · 组织维护
+⭐ 15,042 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/botpress/botpress) · [官网](https://botpress.com) · 组织维护
 
 **客服 AI agent 平台的集成、SDK、CLI 与插件仓库**
 

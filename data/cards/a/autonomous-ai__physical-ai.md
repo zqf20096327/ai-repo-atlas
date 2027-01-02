@@ -1,6 +1,6 @@
 # autonomous-ai/physical-ai
 
-⭐ 701 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
+⭐ 702 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
 
 **开源机器人操作系统：让 AI agent 控制实体机器人**
 

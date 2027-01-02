@@ -1,6 +1,6 @@
 # stuttlepress/ComfyUI-Wan-VACE-Prep
 
-⭐ 103 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/stuttlepress/ComfyUI-Wan-VACE-Prep) · 个人维护
+⭐ 102 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/stuttlepress/ComfyUI-Wan-VACE-Prep) · 个人维护
 
 **ComfyUI 节点集：为 Wan VACE 等视频生成模型准备编辑控制输入**
 

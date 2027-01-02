@@ -1,6 +1,6 @@
 # decionis/docker
 
-⭐ 143 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/decionis/docker) · [官网](https://www.decionis.com) · 组织维护
+⭐ 144 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/decionis/docker) · [官网](https://www.decionis.com) · 组织维护
 
 **给 AI agent 的高风险操作加策略门禁：放行/人工审批/拦截**
 

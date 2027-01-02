@@ -1,10 +1,10 @@
 # OpenQML-org/OpenQML
 
-⭐ 307 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/OpenQML-org/OpenQML) · [官网](https://openqml.org) · 组织维护
+⭐ 341 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/OpenQML-org/OpenQML) · [官网](https://openqml.org) · 组织维护
 
-**量子机器学习 Python 库：量子态 AI、混合训练与电路互操作**
+**面向量子 AI 研究者的量子-经典混合模型训练 Python 库**
 
-OpenQML 是一个用于量子 AI 研究的 Python 库，包含四个模块：quantumai 将文本编码为量子态、以 MPS 作为可训练权重；qml/autodiff 提供可嵌入 PyTorch/JAX/Flax 的参数化量子层与梯度工具；finance 提供组合优化与期权定价；ir/interop 支持电路在 Qiskit、PennyLane、Cirq、OpenQASM 3 间的导出与等价性验证。核心安装仅依赖 NumPy/SciPy/packaging/psutil，CPU 扩展与 CUDA 后端为可选，子包按需懒加载。
+OpenQML 是用于原生量子态 AI、量子-经典混合深度学习、量化金融与跨框架量子线路转换的 Python 库。核心依赖仅 NumPy、SciPy、packaging、psutil，子包按需懒加载；提供 MPS 量子态权重训练、量子线路模拟路由、参数化量子层嵌入 PyTorch/JAX/Flax、组合优化与期权定价等模块，并支持向 Qiskit、PennyLane、Cirq、OpenQASM 3 导出线路。目前实验主要在模拟量子态空间进行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OpenQML 是一个用于量子 AI 研究的 Python 库，包含四个模块：qua
 
 ## 能力要点
 
-- 量子态原生 AI：文本编码为量子态、MPS 状态作为权重、Born-rule 读出
-- 量子层可嵌入 PyTorch/JAX/Flax 并统一训练，含自然梯度等几何优化器
-- 电路 IR 跨 Qiskit/PennyLane/Cirq/OpenQASM 3 导出与语义等价验证
-- 多后端模拟路由（statevector/密度矩阵/张量网络/Clifford 等）与 ZNE、PEC 等误差缓解
+- 原生量子态 AI：文本直接编码为量子态，权重以 MPS 矩阵乘积态存储
+- 量子层可直接嵌入 PyTorch/JAX/Flax 模型统一训练
+- 跨框架线路 IR：导出到 Qiskit、PennyLane、Cirq、OpenQASM 3、OpenFermion
+- 多引擎模拟路由（statevector/密度矩阵/张量网络/Clifford 等）
 
 ## 适用场景
 
-- 在自己的文本或向量数据上训练量子态分类/序列模型
-- 在现有深度学习模型中插入参数化量子层做混合训练
-- 将一套符号电路转换并验证到多个量子框架
-- 用量子幅度估计与定价器做量化金融研究
+- 研究量子态表示的学习与推理
+- 在现有 PyTorch/JAX 模型中加入参数化量子层
+- 量化金融中的组合优化与期权定价实验
+- 在 Qiskit/PennyLane/Cirq 之间转换量子线路
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ OpenQML 是一个用于量子 AI 研究的 Python 库，包含四个模块：qua
 
 > L7: OpenQML (Open Quantum Machine Learning) is a Python library for native quantum-state AI, quantum-classical hybrid de
 > L36: We pioneered a research and development approach to native quantum AI in which text is encoded directly into quantu
-> L54: `NativeQuantumStateAI` encodes text or numeric vectors into normalized `n`-qubit Matrix Product States (MPS) and st
+> L66: `NativeQuantumStateAI` encodes text or numeric vectors into normalized `n`-qubit Matrix Product States (MPS) and st
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `1198b46bb99f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `047bfd303eeb` · [字段定义](../../DATASET.md)*

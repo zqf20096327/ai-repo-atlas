@@ -1,6 +1,6 @@
 # strands-agents/harness-sdk
 
-⭐ 9,592 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/strands-agents/harness-sdk) · [官网](http://strandsagents.com/) · 组织维护
+⭐ 9,593 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/strands-agents/harness-sdk) · [官网](http://strandsagents.com/) · 组织维护
 
 **Python/TypeScript/Rust 开源 AI agent 构建与运行 SDK**
 

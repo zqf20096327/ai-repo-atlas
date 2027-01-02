@@ -1,6 +1,6 @@
 # RiccardoRiccio/Fitness-AI-Trainer-With-Automatic-Exercise-Recognition-and-Counting
 
-⭐ 173 · Python · 推送 2026-02-28 · [GitHub](https://github.com/RiccardoRiccio/Fitness-AI-Trainer-With-Automatic-Exercise-Recognition-and-Counting) · 个人维护
+⭐ 174 · Python · 推送 2026-02-28 · [GitHub](https://github.com/RiccardoRiccio/Fitness-AI-Trainer-With-Automatic-Exercise-Recognition-and-Counting) · 个人维护
 
 **基于姿态估计与 BiLSTM 的实时健身动作识别与计数 Web 应用**
 

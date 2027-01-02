@@ -1,10 +1,10 @@
 # hugohe3/ppt-master
 
-⭐ 87,939 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
+⭐ 88,040 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hugohe3/ppt-master) · [官网](https://hugohe3.github.io/ppt-master-examples/) · 个人维护 · 中文 README
 
-**在任意 AI Agent 工具中将文档或主题生成原生可编辑 PPTX 的工作流**
+**在 AI Agent 中把文档或主题生成原生可编辑 PPTX 的开源工作流**
 
-以本地工作流（skill）形式运行在具备 Agent 能力的 AI 工具内：输入主题或源文件（PDF/DOCX/网页），Agent 直接手写原生 SVG 幻灯片，配合本地 Python 工具做文本测量、图表/表格生成与渲染校验，导出可在 PowerPoint 中继续编辑的原生 .pptx（含主题、母版、原生形状、数据图表、公式与动画旁白）。默认 Quick Mode 一次完成，可选 Guided Mode 先确认约束。数据本地处理，无平台锁定；安装仅需 Python 3.10–3.14 与一行 pip 依赖。
+以「skill」形式运行于任意具备 Agent 能力的 AI 工具中的本地工作流：输入主题或 PDF/DOCX/网页等源材料，由 Agent 直接手写原生 SVG 幻灯片，本地 Python 工具完成 CJK/Latin 文本测量、图表/表格/地图生成、源数据到 OOXML 的核对与渲染预览校验，最终在本机导出可编辑的 .pptx。输出包含原生形状、母版与主题、数据驱动图表/表格、OMML 公式及 OOXML 动画/转场/旁白，支持复用自有 .pptx 模板样式。Quick Mode 一次直通生成，Guided Mode 可先确认约束；可选接入网络搜索与 AI 图像。数据本地处理，无平台锁定。
 
 ## 筛选速览
 
@@ -26,25 +26,23 @@
 
 ## 能力要点
 
-- 生成原生 PowerPoint 对象：形状、数据图表/表格、OMML 公式、OOXML 动画与旁白
-- 在任意 Agent 工具内运行，支持自带模型（DeepSeek、Kimi、Gemini、GPT、Claude）
-- 可借用现有 PPTX/PDF/图片的风格与版式，或填充已有 .pptx 保留设计
-- 本地流水线，数据留在本机；含渲染预览校验步骤
+- 生成原生 PowerPoint 对象：母版/主题、原生形状、数据图表表格、OMML 公式
+- 支持复用 .pptx/PDF/图片的样式与布局，可向现有 .pptx 添加转场、动画与旁白
+- 本地流水线运行，数据不出本机，可自选 Agent 与模型
+- Quick Mode 一遍直通 / Guided Mode 约束确认两种工作模式
 
 ## 适用场景
 
-- 把 PDF 或 DOCX 报告转成可继续编辑的汇报 PPT
-- 用现有 PPTX 模板风格生成新演示文稿
-- 为成品幻灯片补充原生切换、动画与语音旁白
-- 为品牌构建可复用的样式/版式工作区
+- 把 PDF 报告或主题一句话生成可在 PowerPoint 里继续编辑的演示文稿
+- 按公司自有 .pptx 模板/品牌风格批量产出幻灯片
+- 为成品 deck 添加原生动画、转场与旁白朗读
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:办公自动化/AI 生成演示文稿
 
 ## 证据(README 行号)
 
-> L3: # PPT Master — AI generates native PowerPoint from any document
 > L51: > **Editable is already table stakes — what sets PPT Master apart is native depth.** It delivers a real PowerPoint:
 > L86: It runs as a workflow ("skill") inside any agent-capable AI tool. Ask in chat — "make a deck from this PDF" — and *
 
@@ -62,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `6aa2f75b4f17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `74e84a72a074` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # JurisForce/jurisforce-enunciados-juridicos
 
-⭐ 4 · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JurisForce/jurisforce-enunciados-juridicos) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 4 · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/JurisForce/jurisforce-enunciados-juridicos) · [官网](https://jurisforce.com.br) · 组织维护
 
 **面向法律研究者与开发者的巴西官方法律条文陈述开放数据集**
 

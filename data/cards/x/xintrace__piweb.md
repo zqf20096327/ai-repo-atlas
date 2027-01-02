@@ -1,6 +1,6 @@
 # xintrace/piweb
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xintrace/piweb) · [官网](https://xintrace.github.io/piweb/) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xintrace/piweb) · [官网](https://xintrace.github.io/piweb/) · 个人维护 · 中文 README
 
 **pi coding agent 的本地轻量 Web 客户端**
 

@@ -1,6 +1,6 @@
 # svenjacobs/claude-cage
 
-⭐ 18 · Dockerfile · 推送 2026-07-06 · [GitHub](https://github.com/svenjacobs/claude-cage) · 个人维护
+⭐ 19 · Dockerfile · 推送 2026-07-06 · [GitHub](https://github.com/svenjacobs/claude-cage) · 个人维护
 
 **在隔离的 Podman 沙箱中运行 Claude Code**
 

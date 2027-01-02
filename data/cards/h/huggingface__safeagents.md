@@ -1,6 +1,6 @@
 # huggingface/safeagents
 
-⭐ 478 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/safeagents) · 组织维护
+⭐ 479 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/huggingface/safeagents) · 组织维护
 
 **给 coding agent 加本地代理：检查每个工具调用再放行**
 

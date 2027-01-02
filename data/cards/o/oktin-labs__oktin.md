@@ -1,6 +1,6 @@
 # oktin-labs/oktin
 
-⭐ 134 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
+⭐ 141 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
 
 **纯 Rust 轻量无头 LLM 推理引擎，本地私有运行**
 

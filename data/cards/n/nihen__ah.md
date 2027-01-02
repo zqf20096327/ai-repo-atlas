@@ -1,6 +1,6 @@
 # nihen/ah
 
-⭐ 16 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nihen/ah) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nihen/ah) · 个人维护
 
 **统一 CLI：搜索、检查并恢复多种 AI 编码 agent 的会话**
 

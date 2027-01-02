@@ -1,6 +1,6 @@
 # visionpilot-project/VisionPilot
 
-⭐ 48 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/visionpilot-project/VisionPilot) · [官网](https://visionpilot-project.github.io/visionpilot-page/) · 组织维护
+⭐ 48 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/visionpilot-project/VisionPilot) · [官网](https://visionpilot-project.github.io/visionpilot-page/) · 组织维护
 
 **自动驾驶研究者的模块化仿真感知平台：车道检测+MPC 控制**
 

@@ -1,6 +1,6 @@
 # lightagent-lab/web-llm-gateways
 
-⭐ 15 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lightagent-lab/web-llm-gateways) · 个人维护 · 中文 README
+⭐ 16 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lightagent-lab/web-llm-gateways) · 个人维护 · 中文 README
 
 **把豆包/DeepSeek/Kimi 网页版会话包装成 OpenAI 兼容接口的网关**
 

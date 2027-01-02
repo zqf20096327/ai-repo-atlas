@@ -1,6 +1,6 @@
 # Lightning-Learning-Studios/yochai-kg
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Lightning-Learning-Studios/yochai-kg) · [官网](https://yochai.lightningstudios.ai/open-kg) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Lightning-Learning-Studios/yochai-kg) · [官网](https://yochai.lightningstudios.ai/open-kg) · 组织维护
 
 **面向 AI agent 的犹太典籍知识图谱只读 MCP 网关**
 

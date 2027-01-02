@@ -1,6 +1,6 @@
 # BBuf/how-to-optim-algorithm-in-cuda
 
-⭐ 3,389 · Cuda · 推送 2026-12-26 · [GitHub](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) · 个人维护 · 中文 README
+⭐ 3,390 · Cuda · 推送 2026-12-26 · [GitHub](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) · 个人维护 · 中文 README
 
 **面向 GPU 开发者的 CUDA kernel 实验与推理优化学习笔记**
 

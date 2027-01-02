@@ -1,6 +1,6 @@
 # mxxm-t/llmx
 
-⭐ 23 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mxxm-t/llmx) · 个人维护
+⭐ 23 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mxxm-t/llmx) · 个人维护
 
 **零依赖 C++ LLM 推理运行时：本地跑 GGUF 并提供 OpenAI 兼容服务**
 

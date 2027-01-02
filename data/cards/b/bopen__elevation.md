@@ -1,6 +1,6 @@
 # bopen/elevation
 
-⭐ 358 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bopen/elevation) · [官网](http://elevation.bopen.eu) · 组织维护
+⭐ 359 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bopen/elevation) · [官网](http://elevation.bopen.eu) · 组织维护
 
 **为 GIS/遥感用户下载、缓存并裁剪全球数字高程模型数据**
 

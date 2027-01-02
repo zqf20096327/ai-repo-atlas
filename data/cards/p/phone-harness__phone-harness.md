@@ -1,6 +1,6 @@
 # phone-harness/phone-harness
 
-⭐ 7,998 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/phone-harness/phone-harness) · [官网](phone-harness.com) · 组织维护
+⭐ 8,009 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/phone-harness/phone-harness) · [官网](phone-harness.com) · 组织维护
 
 **让 AI agent 操作真实手机的 CLI/MCP 工具**
 

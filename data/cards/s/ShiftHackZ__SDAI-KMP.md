@@ -1,6 +1,6 @@
 # ShiftHackZ/SDAI-KMP
 
-⭐ 1,322 · Kotlin · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ShiftHackZ/SDAI-KMP) · [官网](https://sdai.moroz.cc) · 组织维护
+⭐ 1,323 · Kotlin · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ShiftHackZ/SDAI-KMP) · [官网](https://sdai.moroz.cc) · 组织维护
 
 **Android/iOS 端 Stable Diffusion 图像生成客户端，接入自托管与托管服务**
 

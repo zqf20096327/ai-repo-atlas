@@ -1,6 +1,6 @@
 # vahapogut/antigravity-add-model
 
-⭐ 378 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vahapogut/antigravity-add-model) · [官网](https://ipeclabs.com) · 个人维护
+⭐ 383 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/vahapogut/antigravity-add-model) · [官网](https://ipeclabs.com) · 个人维护
 
 **为 Google Antigravity 桌面应用添加自定义模型接入的代理补丁**
 

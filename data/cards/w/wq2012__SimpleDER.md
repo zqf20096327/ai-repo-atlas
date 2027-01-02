@@ -1,6 +1,6 @@
 # wq2012/SimpleDER
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wq2012/SimpleDER) · [官网](https://wq2012.github.io/SimpleDER) · 个人维护
+⭐ 64 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wq2012/SimpleDER) · [官网](https://wq2012.github.io/SimpleDER) · 个人维护
 
 **计算说话人日志错误率（DER/JER/WDER）的轻量 Python 库**
 

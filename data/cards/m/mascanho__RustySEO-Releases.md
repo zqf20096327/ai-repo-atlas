@@ -1,6 +1,6 @@
 # mascanho/RustySEO-Releases
 
-⭐ 18 · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/mascanho/RustySEO-Releases) · [官网](https://rustyseo.com) · 个人维护
+⭐ 19 · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/mascanho/RustySEO-Releases) · [官网](https://rustyseo.com) · 个人维护
 
 **面向 SEO/GEO 分析的跨平台桌面爬虫与日志分析工具，含 AI 功能**
 

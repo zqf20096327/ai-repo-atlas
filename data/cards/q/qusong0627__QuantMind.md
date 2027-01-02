@@ -1,6 +1,6 @@
 # qusong0627/QuantMind
 
-⭐ 2,153 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/qusong0627/QuantMind) · [官网](https://oss.quantmindai.cn/) · 个人维护 · 中文 README
+⭐ 2,155 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/qusong0627/QuantMind) · [官网](https://oss.quantmindai.cn/) · 个人维护 · 中文 README
 
 **AI 原生量化投研与模拟交易平台，打通数据到复盘闭环**
 

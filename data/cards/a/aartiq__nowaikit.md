@@ -1,6 +1,6 @@
 # aartiq/nowaikit
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
 
 **将 Claude、Copilot 等 AI 客户端接入 ServiceNow 的 MCP 服务器**
 

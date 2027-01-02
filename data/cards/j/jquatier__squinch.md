@@ -1,6 +1,6 @@
 # jquatier/squinch
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jquatier/squinch) · [官网](https://squinch.cc) · 个人维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/jquatier/squinch) · [官网](https://squinch.cc) · 个人维护
 
 **给 AI 编码 agent 的架构图技能：从描述生成可缩放图**
 

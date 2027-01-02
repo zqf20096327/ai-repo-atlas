@@ -1,6 +1,6 @@
 # nicknisi/fleet
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nicknisi/fleet) · 个人维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nicknisi/fleet) · 个人维护
 
 **tmux 中多 AI agent 会话的终端仪表盘**
 

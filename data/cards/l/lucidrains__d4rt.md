@@ -1,6 +1,6 @@
 # lucidrains/d4rt
 
-⭐ 77 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lucidrains/d4rt) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lucidrains/d4rt) · 个人维护
 
 **DeepMind D4RT 动态场景重建论文的 PyTorch 实现**
 

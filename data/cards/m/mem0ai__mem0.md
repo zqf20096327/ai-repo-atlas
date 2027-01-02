@@ -1,6 +1,6 @@
 # mem0ai/mem0
 
-⭐ 71,232 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mem0ai/mem0) · [官网](https://mem0.ai) · 组织维护
+⭐ 71,275 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mem0ai/mem0) · [官网](https://mem0.ai) · 组织维护
 
 **给 AI 助手和 Agent 提供持久记忆层的基础设施**
 

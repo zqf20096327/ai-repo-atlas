@@ -1,6 +1,6 @@
 # izumi0uu/better-github-stars-manager
 
-⭐ 283 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/izumi0uu/better-github-stars-manager) · [官网](https://betterstars.app) · 个人维护 · 中文 README
+⭐ 284 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/izumi0uu/better-github-stars-manager) · [官网](https://betterstars.app) · 个人维护 · 中文 README
 
 **把 GitHub Stars 变成可搜索、可分类管理面板的浏览器扩展**
 

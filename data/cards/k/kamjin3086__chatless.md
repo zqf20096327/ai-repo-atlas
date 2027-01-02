@@ -1,6 +1,6 @@
 # kamjin3086/chatless
 
-⭐ 312 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kamjin3086/chatless) · [官网](https://kamjin3086.github.io/chatless) · 个人维护 · 中文 README
+⭐ 312 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kamjin3086/chatless) · [官网](https://kamjin3086.github.io/chatless) · 个人维护 · 中文 README
 
 **本地优先的多模型 AI 桌面聊天客户端，支持 RAG 与 agent**
 

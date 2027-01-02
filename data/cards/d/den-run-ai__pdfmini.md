@@ -1,6 +1,6 @@
 # den-run-ai/pdfmini
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/den-run-ai/pdfmini) · [官网](https://den-run-ai.github.io/pdfmini/) · 组织维护
+⭐ 30 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/den-run-ai/pdfmini) · [官网](https://den-run-ai.github.io/pdfmini/) · 组织维护
 
 **浏览器本地压缩与合并 PDF 的静态网页工具，文件不上传**
 

@@ -1,6 +1,6 @@
 # DrejT/alineo
 
-⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DrejT/alineo) · [官网](https://alineo.tech) · 个人维护
+⭐ 51 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/DrejT/alineo) · [官网](https://alineo.tech) · 个人维护
 
 **沙箱化 agent 集群的控制平面：运行/分叉/暂停/转向/检查点**
 

@@ -1,6 +1,6 @@
 # intel/toolkit-manager
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/intel/toolkit-manager) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/intel/toolkit-manager) · 组织维护
 
 **给企业在 Intel 平台一键部署 Kubernetes 上 OpenAI 兼容 LLM 推理栈**
 

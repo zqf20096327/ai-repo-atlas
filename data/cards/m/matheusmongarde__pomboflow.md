@@ -1,6 +1,6 @@
 # matheusmongarde/pomboflow
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/matheusmongarde/pomboflow) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/matheusmongarde/pomboflow) · 个人维护
 
 **给个人与小型企业的开源邮件 CRM：收件箱、漏斗、群发与自动化**
 

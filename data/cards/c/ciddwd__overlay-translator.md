@@ -1,6 +1,6 @@
 # ciddwd/overlay-translator
 
-⭐ 1,734 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ciddwd/overlay-translator) · 个人维护 · 中文 README
+⭐ 1,763 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ciddwd/overlay-translator) · 个人维护 · 中文 README
 
 **无 ROOT 的 Android 屏幕实时翻译：OCR+翻译叠加显示**
 

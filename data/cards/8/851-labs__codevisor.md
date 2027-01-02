@@ -1,6 +1,6 @@
 # 851-labs/codevisor
 
-⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/851-labs/codevisor) · [官网](https://codevisor.dev) · 组织维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/851-labs/codevisor) · [官网](https://codevisor.dev) · 组织维护
 
 **在原生 macOS 应用中运行多种 ACP 编码 agent 的客户端**
 

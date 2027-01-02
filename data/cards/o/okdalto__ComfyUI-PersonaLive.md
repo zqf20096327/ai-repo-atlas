@@ -1,6 +1,6 @@
 # okdalto/ComfyUI-PersonaLive
 
-⭐ 145 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/ComfyUI-PersonaLive) · [官网](https://registry.comfy.org/publishers/seonghyeon/nodes/ComfyUI-PersonaLive) · 个人维护
+⭐ 146 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/ComfyUI-PersonaLive) · [官网](https://registry.comfy.org/publishers/seonghyeon/nodes/ComfyUI-PersonaLive) · 个人维护
 
 **为 ComfyUI 提供 PersonaLive 人像动画生成节点**
 

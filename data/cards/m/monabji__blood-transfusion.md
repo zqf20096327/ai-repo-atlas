@@ -1,6 +1,6 @@
 # monabji/blood-transfusion
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/monabji/blood-transfusion) · [官网](https://monabji.github.io/blood-transfusion/) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/monabji/blood-transfusion) · [官网](https://monabji.github.io/blood-transfusion/) · 个人维护
 
 **本地代理：为编码 agent 裁剪冗余上下文以降低 token 开销**
 

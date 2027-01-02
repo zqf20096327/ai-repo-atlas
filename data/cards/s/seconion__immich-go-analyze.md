@@ -1,6 +1,6 @@
 # seconion/immich-go-analyze
 
-⭐ 10 · Go · 推送 2026-01-05 · [GitHub](https://github.com/seconion/immich-go-analyze) · [官网](https://github.com/seconion/immich-go-analyze) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地视觉模型为 Immich 照片自动生成描述与标签的 CLI 工具**
 

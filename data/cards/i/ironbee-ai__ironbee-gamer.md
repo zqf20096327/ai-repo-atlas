@@ -1,6 +1,6 @@
 # ironbee-ai/ironbee-gamer
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ironbee-ai/ironbee-gamer) · [官网](https://ironbee.ai) · 组织维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/ironbee-ai/ironbee-gamer) · [官网](https://ironbee.ai) · 组织维护
 
 **让 LLM 训练的决策引擎自动玩浏览器小游戏**
 

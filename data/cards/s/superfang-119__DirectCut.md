@@ -1,6 +1,6 @@
 # superfang-119/DirectCut
 
-⭐ 22 · C++ · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/superfang-119/DirectCut) · [官网](https://github.com/superfang-119/DirectCut/releases/tag/v1.0.0) · 组织维护 · 中文 README
+⭐ 22 · C++ · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/superfang-119/DirectCut) · [官网](https://github.com/superfang-119/DirectCut/releases/tag/v1.0.0) · 组织维护 · 中文 README
 
 **本地优先的 AI 视频制作与 4K60 剪辑统一桌面应用**
 

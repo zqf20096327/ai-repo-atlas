@@ -1,6 +1,6 @@
 # AIPMAndy/FreeToken
 
-⭐ 248 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AIPMAndy/FreeToken) · [官网](https://aipmandy.github.io/FreeToken/) · 个人维护 · 中文 README
+⭐ 250 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AIPMAndy/FreeToken) · [官网](https://aipmandy.github.io/FreeToken/) · 个人维护 · 中文 README
 
 **中文开发者的免费 AI API 额度与申请入口导航清单**
 

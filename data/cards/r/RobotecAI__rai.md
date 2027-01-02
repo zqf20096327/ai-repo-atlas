@@ -1,6 +1,6 @@
 # RobotecAI/rai
 
-⭐ 655 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/RobotecAI/rai) · 组织维护
+⭐ 656 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/RobotecAI/rai) · 组织维护
 
 **给机器人开发者的具身智能 agent 框架**
 

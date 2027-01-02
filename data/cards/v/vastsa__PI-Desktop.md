@@ -1,16 +1,16 @@
 # vastsa/PI-Desktop
 
-⭐ 8,835 · TypeScript · LGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/vastsa/PI-Desktop) · [官网](https://www.aiuo.net) · 组织维护 · 中文 README
+⭐ 8,846 · TypeScript · LGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/vastsa/PI-Desktop) · [官网](https://www.aiuo.net) · 组织维护
 
-**给开发者的本地优先 AI agent 桌面工作区，可插件化扩展**
+**给 AI coding agent 的本地优先桌面工作区，支持插件与多模型**
 
-基于 Electron + Rust 核心的桌面应用，为 AI agent 提供独立于 IDE/终端的持久工作区：项目管理、可跨启动延续的 Session、diff 审查、命令输出检查与权限层。内置 Agent/PTC/Plan/Goal 四种模式，支持 Subagent 委派与多 Worker Session 并行编排。模型可替换（云模型/本地模型/自定义网关），插件以 .piplug 包或市场分发，可注册工具、面板、MCP 服务等。项目/会话/日志默认本地存储，提供 macOS/Windows/Linux 安装包。
+基于 Electron + Rust 核心的跨平台桌面应用，为 AI 编码 agent 提供持久化、独立于 IDE/终端的工作区。内置 Agent、PTC（批量工具调用）、Plan、Goal 四种模式，支持 Subagents 委派与 Worker Session 并行编排；工作流通过插件系统扩展（命令、面板、悬浮组件、MCP 服务器、后台服务等），插件以 .piplug 分发或经市场安装。数据默认本地存储，无强制账号，凭据存 OS Keychain；提供移动 App 与局域网/HTTPS 反代 WebUI 访问。macOS/Windows/Linux 可用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | LGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四种内置模式：Agent、PTC 批量工具调用、Plan 先审后行、Goal 目标驱动
-- Subagent 与 Session Orchestrator 两级委派，Worker Session 独立上下文可检视
-- 插件系统：命令/面板/悬浮部件/Agent 工具/MCP 服务/消息总线
-- LAN WebUI 与 HTTPS 反代公网访问，支持从手机继续会话
+- Agent/PTC/Plan/Goal 四种内置运行模式
+- Subagents 与 Session Orchestrator 两级任务委派
+- 插件系统可扩展 agent 工具与桌面 UI，含市场分发
+- 本地优先：数据本地存储、无强制账号与中继
 
 ## 适用场景
 
-- 把编码 agent 从终端/IDE 迁到独立桌面环境统一管理项目与会话
-- 并行编排多个 agent 分工完成实现、测试分析、代码审查
-- 通过本地模型在私有代码任务中使用 agent
-- 在手机浏览器上查看和继续桌面上的 agent 会话
+- 把编码 agent 放进独立的桌面工作区管理项目与会话
+- 通过多个 Worker Session 并行拆分复杂开发任务
+- 在同一工作流内切换云端/本地模型
+- 从手机或浏览器接续桌面上的 agent 会话
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: ### A modular desktop workspace for AI agents
-> L36: > **Give AI agents a persistent, independent, and extensible desktop workspace of their own.**
-> L153: Read code, edit files, run commands, test, and iterate.
+> L320: **OpenAI · Anthropic · OpenAI-Compatible APIs · Custom Gateways · Ollama · LM Studio · Local Models**
+> L349: PI-Desktop does not require you to move your development environment into our cloud.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `613b85c9640e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9e2eca5cec63` · [字段定义](../../DATASET.md)*

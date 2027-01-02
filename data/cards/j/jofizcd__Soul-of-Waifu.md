@@ -1,6 +1,6 @@
 # jofizcd/Soul-of-Waifu
 
-⭐ 1,551 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jofizcd/Soul-of-Waifu) · [官网](https://jofizcd.github.io/soul-of-waifu-site/) · 个人维护
+⭐ 1,572 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jofizcd/Soul-of-Waifu) · [官网](https://jofizcd.github.io/soul-of-waifu-site/) · 个人维护
 
 **桌面 AI 伙伴/角色扮演应用：创建角色并聊天、通话、跑团与桌面陪伴**
 

@@ -1,6 +1,6 @@
 # RINOHeinrich1/onir-cms
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/RINOHeinrich1/onir-cms) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/RINOHeinrich1/onir-cms) · 个人维护
 
 **自托管 AI 潜客挖掘与会话 CMS，多组织管理**
 

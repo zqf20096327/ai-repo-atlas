@@ -1,6 +1,6 @@
 # MadPonyInteractive/Cubric-Studio
 
-⭐ 16 · JavaScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/MadPonyInteractive/Cubric-Studio) · [官网](https://cubric.studio) · 组织维护
+⭐ 16 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/MadPonyInteractive/Cubric-Studio) · [官网](https://cubric.studio) · 组织维护
 
 **本地运行 ComfyUI 的桌面 AI 图像/视频/音频生成工作台**
 

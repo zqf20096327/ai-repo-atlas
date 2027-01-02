@@ -1,6 +1,6 @@
 # shankarpandala/lazypredict
 
-⭐ 3,359 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shankarpandala/lazypredict) · 个人维护
+⭐ 3,361 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shankarpandala/lazypredict) · 个人维护
 
 **为数据科学者批量跑数十个模型并汇总指标的 AutoML 库**
 

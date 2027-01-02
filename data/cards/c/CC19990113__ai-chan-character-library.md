@@ -1,6 +1,6 @@
 # CC19990113/ai-chan-character-library
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/CC19990113/ai-chan-character-library) · 个人维护 · 中文 README
+⭐ 7 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/CC19990113/ai-chan-character-library) · 个人维护 · 中文 README
 
 **面向创作者的 AI 娘角色设定图资产库与复现脚本**
 

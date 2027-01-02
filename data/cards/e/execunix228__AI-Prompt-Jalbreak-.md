@@ -1,6 +1,6 @@
 # execunix228/AI-Prompt-Jalbreak-
 
-⭐ 34 · 推送 2026-11-01 · [GitHub](https://github.com/execunix228/AI-Prompt-Jalbreak-) · 个人维护
+⭐ 35 · 推送 2026-11-01 · [GitHub](https://github.com/execunix228/AI-Prompt-Jalbreak-) · 个人维护
 
 **俄语 AI 越狱提示词集合：收录 1812 条绕过过滤的 prompt**
 

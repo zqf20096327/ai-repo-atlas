@@ -1,6 +1,6 @@
 # Poechant/davinci-resolve-cli
 
-⭐ 55 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/Poechant/davinci-resolve-cli) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-05-22 · [GitHub](https://github.com/Poechant/davinci-resolve-cli) · 个人维护
 
 **操控 DaVinci Resolve 的 CLI/MCP 工具，供人与 AI agent 驱动剪辑流程**
 

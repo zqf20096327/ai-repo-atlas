@@ -1,6 +1,6 @@
 # Q00/ouroboros
 
-⭐ 6,472 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Q00/ouroboros) · [官网](https://ouroboros.page/) · 个人维护 · 中文 README
+⭐ 6,474 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Q00/ouroboros) · [官网](https://ouroboros.page/) · 个人维护 · 中文 README
 
 **AI 编码 agent 的规范先行编排层：访谈澄清目标并核验结果**
 

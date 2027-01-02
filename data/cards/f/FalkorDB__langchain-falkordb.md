@@ -1,6 +1,6 @@
 # FalkorDB/langchain-falkordb
 
-⭐ 10 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/FalkorDB/langchain-falkordb) · [官网](https://www.falkordb.com/) · 组织维护
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/FalkorDB/langchain-falkordb) · [官网](https://www.falkordb.com/) · 组织维护
 
 **FalkorDB 图数据库的 LangChain 集成包**
 

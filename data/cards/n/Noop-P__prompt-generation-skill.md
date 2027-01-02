@@ -1,6 +1,6 @@
 # Noop-P/prompt-generation-skill
 
-⭐ 7 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Noop-P/prompt-generation-skill) · 个人维护
+⭐ 9 · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Noop-P/prompt-generation-skill) · 个人维护
 
 **给 agent 用户生成结构化 XML 提示词的技能包**
 

@@ -1,6 +1,6 @@
 # brandlll-lee/SolersEngine
 
-⭐ 41 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/brandlll-lee/SolersEngine) · 个人维护 · 中文 README
+⭐ 42 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/brandlll-lee/SolersEngine) · 个人维护 · 中文 README
 
 **内嵌 AI agent 的 Godot 4.7.1 引擎分支，支持人机同库协作开发**
 

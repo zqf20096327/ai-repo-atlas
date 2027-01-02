@@ -1,6 +1,6 @@
 # carbongotfound/hench
 
-⭐ 4 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/carbongotfound/hench) · 个人维护
+⭐ 4 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/carbongotfound/hench) · 个人维护
 
 **在本地电脑上执行实际任务的 AI bot 团队桌面应用**
 

@@ -1,6 +1,6 @@
 # Spuddy10345/whisper-raycast-extension
 
-⭐ 11 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/Spuddy10345/whisper-raycast-extension) · 个人维护
+⭐ 11 · TypeScript · 推送 2027-01-01 · [GitHub](https://github.com/Spuddy10345/whisper-raycast-extension) · 个人维护
 
 **Raycast 本地语音转文字扩展：录音→whisper.cpp 转录→AI 润色**
 

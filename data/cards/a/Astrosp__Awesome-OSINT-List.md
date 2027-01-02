@@ -1,6 +1,6 @@
 # Astrosp/Awesome-OSINT-List
 
-⭐ 4,849 · Shell · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Astrosp/Awesome-OSINT-List) · [官网](https://astrosp.github.io/osint-web/) · 个人维护
+⭐ 4,855 · Shell · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Astrosp/Awesome-OSINT-List) · [官网](https://astrosp.github.io/osint-web/) · 个人维护
 
 **面向安全从业者的 OSINT 工具与资源策展清单**
 

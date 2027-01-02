@@ -1,10 +1,10 @@
 # ClickHouse/ClickHouse
 
-⭐ 51,853 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ClickHouse/ClickHouse) · [官网](https://clickhouse.com) · 组织维护
+⭐ 51,870 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ClickHouse/ClickHouse) · [官网](https://clickhouse.com) · 组织维护
 
-**实时列式分析型数据库管理系统**
+**实时列式分析数据库管理系统**
 
-ClickHouse 是一个开源的列式数据库管理系统，用于实时生成分析数据报告。提供 Linux、macOS、FreeBSD 下的脚本安装方式，另有托管的 ClickHouse Cloud 服务。README 主要介绍安装入口、官方文档/教程/社区渠道（Slack、Telegram、YouTube、博客），并包含月度发布电话会议、全球线下 meetup 活动列表、招聘信息等内容，属于项目主页型 README，具体功能特性需查阅其文档。
+开源列式数据库管理系统，用于实时生成分析数据报表。README 提供安装脚本（curl 一键安装于 Linux/macOS/FreeBSD），并引导至官方文档、教程、代码浏览器等资源。运营方面提供月度发布与社区电话会议、全球线下 meetup 与培训活动列表、近期视频录像合集，以及公司招聘信息；同时宣传 ClickHouse Cloud 托管服务。
 
 ## 筛选速览
 
@@ -28,15 +28,15 @@ ClickHouse 是一个开源的列式数据库管理系统，用于实时生成分
 ## 能力要点
 
 - 列式存储的实时分析数据库管理系统
-- 提供 Linux/macOS/FreeBSD 脚本安装方式
+- curl 一键安装脚本（Linux/macOS/FreeBSD）
 - 提供 ClickHouse Cloud 托管服务
 - 月度发布电话会议与全球社区活动
 
 ## 适用场景
 
 - 实时生成分析数据报表
-- 需要自建分析型数据库的团队部署
-- 通过 Cloud 服务快速开始查询数据
+- 搭建查询集群处理大数据分析
+- 使用云服务直接开始查询而无需安装
 
 ## 场景标签
 
@@ -45,7 +45,8 @@ ClickHouse 是一个开源的列式数据库管理系统，用于实时生成分
 ## 证据(README 行号)
 
 > L6:  ClickHouse® is an open-source column-oriented database management system that allows generating analytical data rep
-> L8: ## How To Install (Linux, macOS, FreeBSD)
+> L13: Or skip the install: try ClickHouse Cloud for free and start querying in minutes.
+> L47: * AI Agents in Production: Observability, Evals & Real-Time Analytics – January 9th, 2027
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `d24eb11e32a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `e9b1693892b5` · [字段定义](../../DATASET.md)*

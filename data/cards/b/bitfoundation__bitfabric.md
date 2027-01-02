@@ -1,6 +1,6 @@
 # bitfoundation/bitfabric
 
-⭐ 9 · C# · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/bitfoundation/bitfabric) · [官网](https://bitfabric.co) · 组织维护
+⭐ 9 · C# · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/bitfoundation/bitfabric) · [官网](https://bitfabric.co) · 组织维护
 
 **为 .NET 开发者提供的 bit Fabric 平台、CLI 与项目模板**
 

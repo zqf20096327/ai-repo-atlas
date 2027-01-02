@@ -1,10 +1,10 @@
 # fancydirty/mediary-scout
 
-⭐ 2,180 · TypeScript · 0BSD · 推送 2026-12-31 · [GitHub](https://github.com/fancydirty/mediary-scout) · [官网](https://mediaryscout.app) · 个人维护 · 中文 README
+⭐ 2,186 · TypeScript · 0BSD · 推送 2027-01-01 · [GitHub](https://github.com/fancydirty/mediary-scout) · [官网](https://mediaryscout.app) · 个人维护 · 中文 README
 
-**AI Agent 自动收片追更的私人网盘影院（四端原画直连）**
+**AI Agent 自动收片追更的私人网盘影院，四端原画直连播放**
 
-把 115、夸克、UC、光鸭、123、天翼六大网盘组织为私人影院：影伴 Cue 代理执行找片、按画质与字幕偏好选版本、转存并读盘验收，连载按季定时巡检补缺集，支持精确到单集的换源。播放侧桌面端内置原生 mpv 窗口，Android 手机/TV 从网盘 CDN 直连拉流，Docker 版内置零扫库虚拟 Emby 可接 Infuse 等播放器。桌面版与 NAS Docker 单机免费，多端同步为可选付费功能；数据分别存于本地 SQLite 或 PostgreSQL。
+把 115、夸克、UC、光鸭、123、天翼六个网盘聚合为可直连播放的私人影院：用户说出想看的片名或剧情，后台 Agent 联合已连接网盘检索、按画质字幕偏好选版、转存并读盘核实验收，连载新集定时巡检补齐并支持单集定向换源。播放侧不经转码服务器：桌面端内置原生 mpv 窗口，Android 手机/TV 从网盘 CDN 直拉流，Docker 实例内置零扫库虚拟 Emby 可接 Infuse 等第三方播放器。桌面端与 NAS Docker 单机永久免费，多端同步为可选付费功能；主仓 0BSD 许可，不含公共影视搜索源。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- AI Agent 自动收片、追更与单集定向换源，转存后读盘验真
-- Mac/Win 原生 mpv（4K HDR/杜比视界/ASS 字幕）与 Android 手机/TV CDN 直连
-- 内置虚拟 Emby：零 STRM、零挂载、零扫库的网页与第三方播放器直连
+- AI Agent 联合多网盘检索选片、转存验收、按季定时追更与单集换源
+- 内置搜源 Skill（mediary-sources），可交由 Claude Code/Codex 自动构建资源连接器
+- 四端原生直连：桌面 mpv（4K HDR/杜比视界）、Android CDN 直拉、虚拟 Emby 接第三方播放器
 - 多服务商模型中心走 OpenAI Chat Completions 协议，内置 14 家平台预设
 
 ## 适用场景
 
-- 用自然语言让 Agent 自动检索转存电影剧集并定时追更
-- 在 Mac/Windows/安卓手机/电视上直接原画播放网盘内容
-- 家庭 NAS 上 Docker 自部署，远程访问并多端同步片库进度
+- 让 AI 自动把想看的电影剧集转存进自己的网盘并追更补集
+- 在 Mac/Windows/安卓/电视上直接播放网盘原画内容
+- NAS 自部署一套免扫库、免挂载的私人影院
+- 多块网盘副本容灾，单盘文件失效自动切换续播
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:媒体管理/家庭影院
 
 ## 证据(README 行号)
 
 > L15: 传统找片工具只管往网盘塞文件不管播放，纯网盘播放器又得靠你手动到处找链接转存。巡影 2.0 把「AI 自动化管盘」和「跨设备原生观影」真正打通成完整闭环：说出想看的电影、剧集或番剧（哪怕只记得一段剧情），确认后由后台 **Agen
 > L18: - **四端原生原画直连播放**：Mac / Windows 桌面端内置独立原生 `mpv` 播放窗口（4K HDR / 杜比视界 / ASS 特效双语字幕）；Android 手机与 Android TV 客户端直接从网盘官方 C
-> L61: - **多服务商模型中心与联网 Cue**：仅走标准 OpenAI Chat Completions 协议，内置 DeepSeek、Kimi、通义千问、火山方舟、智谱、硅基流动、OpenRouter、OpenAI 等 14 家常用
+> L89: - **确定性门禁下的 Agent 管盘与多盘容灾**：支持 **115、夸克、UC、光鸭、123、天翼** 全部扫码登录（光鸭、123、天翼同时提供网页令牌手动填写教程，见 部署指南）。Agent 负责语义选片与版本判断，工作流
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `23331b1446e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a315b4127e5a` · [字段定义](../../DATASET.md)*

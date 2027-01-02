@@ -1,6 +1,6 @@
 # AMD-AGI/GEAK
 
-⭐ 242 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AMD-AGI/GEAK) · 组织维护
+⭐ 243 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AMD-AGI/GEAK) · 组织维护
 
 **AMD GPU 上 LLM 服务的 kernel 与调度优化 agent 工具**
 

@@ -1,6 +1,6 @@
 # IanuaIDP/ianua
 
-⭐ 28 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/IanuaIDP/ianua) · [官网](https://ianuaidp.github.io/ianua/) · 个人维护
+⭐ 29 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/IanuaIDP/ianua) · [官网](https://ianuaidp.github.io/ianua/) · 个人维护
 
 **自托管身份提供者与零信任网关，统一治理人员与 AI 代理访问**
 

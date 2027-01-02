@@ -1,6 +1,6 @@
 # akremenetsky/kanban-starlane
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/akremenetsky/kanban-starlane) · [官网](https://akremenetsky.github.io/kanban-starlane/) · 个人维护
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/akremenetsky/kanban-starlane) · [官网](https://akremenetsky.github.io/kanban-starlane/) · 个人维护
 
 **Obsidian 的 Markdown 看板插件，支持联动、WIP 限制与 AI 助手**
 

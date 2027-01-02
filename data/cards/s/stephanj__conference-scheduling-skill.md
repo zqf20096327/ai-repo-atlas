@@ -1,6 +1,6 @@
 # stephanj/conference-scheduling-skill
 
-⭐ 17 · Python · 推送 2026-03-07 · [GitHub](https://github.com/stephanj/conference-scheduling-skill) · 个人维护
+⭐ 16 · Python · 推送 2026-03-07 · [GitHub](https://github.com/stephanj/conference-scheduling-skill) · 个人维护
 
 **Claude Code 会议排期技能包：约束求解生成会议日程**
 

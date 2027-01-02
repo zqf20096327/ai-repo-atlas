@@ -1,6 +1,6 @@
 # Jittor/jittor
 
-⭐ 3,243 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Jittor/jittor) · [官网](https://cg.cs.tsinghua.edu.cn/jittor/) · 组织维护 · 中文 README
+⭐ 3,243 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Jittor/jittor) · [官网](https://cg.cs.tsinghua.edu.cn/jittor/) · 组织维护 · 中文 README
 
 **基于即时编译与元算子的深度学习框架**
 

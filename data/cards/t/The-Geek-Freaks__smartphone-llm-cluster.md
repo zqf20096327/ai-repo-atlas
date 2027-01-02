@@ -1,6 +1,6 @@
 # The-Geek-Freaks/smartphone-llm-cluster
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/The-Geek-Freaks/smartphone-llm-cluster) · [官网](https://thegeekfreaks.de) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/The-Geek-Freaks/smartphone-llm-cluster) · [官网](https://thegeekfreaks.de) · 个人维护
 
 **把九台旧安卓手机组成 Wi-Fi LLM 集群的推理装置方案**
 

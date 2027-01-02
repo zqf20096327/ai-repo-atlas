@@ -1,6 +1,6 @@
 # Awesome-llms-labs/awesome-ai-agents
 
-⭐ 13 · Python · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/Awesome-llms-labs/awesome-ai-agents) · 组织维护
+⭐ 13 · Python · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/Awesome-llms-labs/awesome-ai-agents) · 组织维护
 
 **面向开发者的 AI Agent 生态目录清单**
 

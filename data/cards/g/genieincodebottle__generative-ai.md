@@ -1,6 +1,6 @@
 # genieincodebottle/generative-ai
 
-⭐ 2,700 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/genieincodebottle/generative-ai) · [官网](https://aimlcompanion.ai/) · 个人维护
+⭐ 2,702 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/genieincodebottle/generative-ai) · [官网](https://aimlcompanion.ai/) · 个人维护
 
 **生成式 AI 学习资源合集：路线图、用例项目与面试准备**
 

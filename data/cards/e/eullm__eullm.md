@@ -1,6 +1,6 @@
 # eullm/eullm
 
-⭐ 64 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/eullm/eullm) · [官网](https://www.eullm.eu) · 组织维护
+⭐ 64 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/eullm/eullm) · [官网](https://www.eullm.eu) · 组织维护
 
 **给欧盟合规需求者：本地运行 GGUF 模型的单二进制推理运行时**
 

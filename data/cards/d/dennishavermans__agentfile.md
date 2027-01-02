@@ -1,6 +1,6 @@
 # dennishavermans/agentfile
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dennishavermans/agentfile) · [官网](https://www.npmjs.com/package/@agentfile/cli) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dennishavermans/agentfile) · [官网](https://www.npmjs.com/package/@agentfile/cli) · 个人维护
 
 **审计仓库已有的 AI agent 配置文件，找出其中问题**
 

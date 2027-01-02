@@ -1,6 +1,6 @@
 # LivingFramework/LivingFramework.github.io
 
-⭐ 45 · JavaScript · 推送 2026-10-03 · [GitHub](https://github.com/LivingFramework/LivingFramework.github.io) · [官网](https://livingframework.github.io/) · 个人维护
+⭐ 45 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/LivingFramework/LivingFramework.github.io) · [官网](https://livingframework.github.io/) · 个人维护
 
 **面向 Claude/Cowork 长程协作的人机治理模板集**
 

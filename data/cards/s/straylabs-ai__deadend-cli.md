@@ -1,6 +1,6 @@
 # straylabs-ai/deadend-cli
 
-⭐ 350 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/straylabs-ai/deadend-cli) · 组织维护
+⭐ 352 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/straylabs-ai/deadend-cli) · 组织维护
 
 **自托管的自主 Web 渗透测试 Agent CLI**
 

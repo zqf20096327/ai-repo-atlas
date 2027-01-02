@@ -1,6 +1,6 @@
 # PierpaoloPernici/pi-basalt
 
-⭐ 9 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/PierpaoloPernici/pi-basalt) · [官网](https://basaltllm.com/) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/PierpaoloPernici/pi-basalt) · [官网](https://basaltllm.com/) · 个人维护
 
 **让 Pi 编码代理接入并管理 Basalt 服务器模型目录的扩展**
 

@@ -1,6 +1,6 @@
 # databrickslabs/ontobricks
 
-⭐ 699 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/databrickslabs/ontobricks) · 组织维护
+⭐ 699 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/databrickslabs/ontobricks) · 组织维护
 
 **给 Databricks 用户把数据表构建成知识图谱并经 MCP 暴露给 AI agent**
 

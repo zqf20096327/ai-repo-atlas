@@ -1,6 +1,6 @@
 # dannykkg/SSHPanel
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/dannykkg/SSHPanel) · [官网](https://sshpanel.cc/en/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/dannykkg/SSHPanel) · [官网](https://sshpanel.cc/en/) · 个人维护 · 中文 README
 
 **面向开发者/运维的本地加密 SSH 服务器管理面板，带 AI Agent 零泄露网关**
 

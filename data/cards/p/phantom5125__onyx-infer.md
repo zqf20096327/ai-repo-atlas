@@ -1,6 +1,6 @@
 # phantom5125/onyx-infer
 
-⭐ 5 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/phantom5125/onyx-infer) · [官网](https://phantom5125.github.io/onyx-infer/) · 个人维护 · 中文 README
+⭐ 5 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/phantom5125/onyx-infer) · [官网](https://phantom5125.github.io/onyx-infer/) · 个人维护 · 中文 README
 
 **在 Apple Silicon 上本地运行 MiniMax H3 生成 4096×4096 图像的推理引擎**
 

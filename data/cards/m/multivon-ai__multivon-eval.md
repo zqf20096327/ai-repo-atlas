@@ -1,6 +1,6 @@
 # multivon-ai/multivon-eval
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/multivon-ai/multivon-eval) · [官网](https://multivon.ai) · 组织维护
+⭐ 26 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/multivon-ai/multivon-eval) · [官网](https://multivon.ai) · 组织维护
 
 **Python 库：为 LLM 应用/RAG/agent 评测提供带置信区间的评分**
 

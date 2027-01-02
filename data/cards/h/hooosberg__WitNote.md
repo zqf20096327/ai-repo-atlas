@@ -1,6 +1,6 @@
 # hooosberg/WitNote
 
-⭐ 572 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
+⭐ 572 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
 
 **本地优先 Markdown 笔记编辑器，支持本地 Ollama 与 BYOK API**
 

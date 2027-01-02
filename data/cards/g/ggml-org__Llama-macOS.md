@@ -1,6 +1,6 @@
 # ggml-org/Llama-macOS
 
-⭐ 2,029 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ggml-org/Llama-macOS) · [官网](https://llama.app) · 组织维护
+⭐ 2,031 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ggml-org/Llama-macOS) · [官网](https://llama.app) · 组织维护
 
 **macOS 菜单栏应用：本地运行与管理 LLM**
 

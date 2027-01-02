@@ -1,6 +1,6 @@
 # alvinreal/awesome-openclaw
 
-⭐ 769 · Python · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/alvinreal/awesome-openclaw) · [官网](https://clawisthelaw.com) · 个人维护
+⭐ 771 · Python · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/alvinreal/awesome-openclaw) · [官网](https://clawisthelaw.com) · 个人维护
 
 **OpenClaw 生态资源策展清单：官方项目、技能、面板与部署工具**
 

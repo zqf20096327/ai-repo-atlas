@@ -1,6 +1,6 @@
 # truffle-ai/dexto
 
-⭐ 662 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/truffle-ai/dexto) · [官网](https://dexto.ai) · 组织维护
+⭐ 662 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/truffle-ai/dexto) · [官网](https://dexto.ai) · 组织维护
 
 **为开发者构建 AI Agent 提供编排层与 SDK/CLI 工具包**
 

@@ -1,6 +1,6 @@
 # monbooru/monbooru
 
-⭐ 206 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/monbooru/monbooru) · [官网](https://demo.monbooru.com) · 组织维护
+⭐ 208 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/monbooru/monbooru) · [官网](https://demo.monbooru.com) · 组织维护
 
 **本地自托管的 Danbooru 风格图库，支持手动与 AI 自动打标**
 

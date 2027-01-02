@@ -1,6 +1,6 @@
 # liulingfei-1/deepseek-harness-ios
 
-⭐ 18 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/liulingfei-1/deepseek-harness-ios) · 个人维护 · 中文 README
+⭐ 17 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/liulingfei-1/deepseek-harness-ios) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness Agent 工作流带到 iPhone 的原生客户端**
 

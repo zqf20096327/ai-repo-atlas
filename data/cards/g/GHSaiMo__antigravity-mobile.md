@@ -1,6 +1,6 @@
 # GHSaiMo/antigravity-mobile
 
-⭐ 336 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护
+⭐ 337 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护
 
 **Google Antigravity 的原生 iOS/Watch/Android 移动伴侣客户端**
 

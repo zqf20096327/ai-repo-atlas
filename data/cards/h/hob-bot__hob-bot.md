@@ -1,6 +1,6 @@
 # hob-bot/hob-bot
 
-⭐ 255 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hob-bot/hob-bot) · [官网](https://hob-bot.com) · 组织维护 · 中文 README
+⭐ 283 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hob-bot/hob-bot) · [官网](https://hob-bot.com) · 组织维护 · 中文 README
 
 **自托管的个人 AI agent 团队，托管日常任务执行**
 

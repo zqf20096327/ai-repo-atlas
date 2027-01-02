@@ -1,6 +1,6 @@
 # YourTraceApps/trace-engine
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/YourTraceApps/trace-engine) · [官网](https://www.yourtraceapp.com/engine/) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/YourTraceApps/trace-engine) · [官网](https://www.yourtraceapp.com/engine/) · 个人维护
 
 **把多台自有电脑连成一体，跨机运行应用与本地 AI 模型**
 

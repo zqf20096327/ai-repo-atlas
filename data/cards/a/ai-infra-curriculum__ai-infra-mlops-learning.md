@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-mlops-learning
 
-⭐ 16 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-mlops-learning) · 组织维护
+⭐ 16 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-mlops-learning) · 组织维护
 
 **MLOps 工程师职业路径的开源学习课程与实战项目集**
 

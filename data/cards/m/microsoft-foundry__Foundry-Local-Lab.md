@@ -1,6 +1,6 @@
 # microsoft-foundry/Foundry-Local-Lab
 
-⭐ 137 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft-foundry/Foundry-Local-Lab) · 组织维护
+⭐ 136 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft-foundry/Foundry-Local-Lab) · 组织维护
 
 **本地运行 LLM 构建 AI 应用的 Foundry Local 实操教程**
 

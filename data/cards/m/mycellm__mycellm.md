@@ -1,6 +1,6 @@
 # mycellm/mycellm
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/mycellm/mycellm) · [官网](https://mycellm.ai) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/mycellm/mycellm) · [官网](https://mycellm.ai) · 组织维护
 
 **把分布各处的 GPU 组成 P2P 网络做分布式 LLM 推理**
 

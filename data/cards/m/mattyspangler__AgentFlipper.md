@@ -1,6 +1,6 @@
 # mattyspangler/AgentFlipper
 
-⭐ 59 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/mattyspangler/AgentFlipper) · 个人维护
+⭐ 60 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/mattyspangler/AgentFlipper) · 个人维护
 
 **让 AI agent 通过 MCP 控制本机 USB 连接的 Flipper Zero**
 

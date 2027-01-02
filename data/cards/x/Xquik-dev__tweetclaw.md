@@ -1,6 +1,6 @@
 # Xquik-dev/tweetclaw
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
+⭐ 99 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
 **给 OpenClaw 接入 X (Twitter) 数据 API 的插件与机器人**
 

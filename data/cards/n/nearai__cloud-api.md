@@ -1,6 +1,6 @@
 # nearai/cloud-api
 
-⭐ 21 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/nearai/cloud-api) · [官网](https://cloud.near.ai) · 组织维护
+⭐ 21 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/nearai/cloud-api) · [官网](https://cloud.near.ai) · 组织维护
 
 **TEE 可验证私有 AI 推理的 OpenAI 兼容云 API**
 

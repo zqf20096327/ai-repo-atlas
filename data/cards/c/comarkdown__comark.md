@@ -1,6 +1,6 @@
 # comarkdown/comark
 
-⭐ 1,126 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/comarkdown/comark) · [官网](https://comark.dev) · 组织维护
+⭐ 1,126 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/comarkdown/comark) · [官网](https://comark.dev) · 组织维护
 
 **流式渲染 AI 输出的 Markdown 解析渲染库，支持多框架**
 

@@ -1,6 +1,6 @@
 # 1picassoai/orochi
 
-⭐ 46 · C++ · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 组织维护 · 中文 README
+⭐ 53 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/1picassoai/orochi) · 组织维护 · 中文 README
 
 **纯 C++17/Vulkan+Metal 本地推理引擎，跑前沿大模型**
 

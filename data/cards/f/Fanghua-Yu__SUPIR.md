@@ -1,6 +1,6 @@
 # Fanghua-Yu/SUPIR
 
-⭐ 5,716 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Fanghua-Yu/SUPIR) · [官网](http://supir.xpixel.group/) · 组织维护 · 中文 README
+⭐ 5,719 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Fanghua-Yu/SUPIR) · [官网](http://supir.xpixel.group/) · 组织维护 · 中文 README
 
 **基于扩散模型的照片级真实感图像修复工具，面向研究者与开发者**
 

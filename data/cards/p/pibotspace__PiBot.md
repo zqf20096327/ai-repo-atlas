@@ -1,6 +1,6 @@
 # pibotspace/PiBot
 
-⭐ 1,083 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/pibotspace/PiBot) · [官网](https://pibot.space) · 组织维护 · 中文 README
+⭐ 1,085 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/pibotspace/PiBot) · [官网](https://pibot.space) · 组织维护 · 中文 README
 
 **本地优先的桌面端 AI Bot 团队编排客户端**
 

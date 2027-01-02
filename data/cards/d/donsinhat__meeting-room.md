@@ -1,6 +1,6 @@
 # donsinhat/meeting-room
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/donsinhat/meeting-room) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/donsinhat/meeting-room) · 个人维护
 
 **把 Claude Code、Codex、Gemini 聚在一室同答、讨论并投票的 Windows 应用**
 

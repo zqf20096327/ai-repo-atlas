@@ -1,6 +1,6 @@
 # 78/xiaozhi-esp32
 
-⭐ 35,513 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/78/xiaozhi-esp32) · [官网](https://xiaozhi.me) · 组织维护 · 中文 README
+⭐ 35,572 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/78/xiaozhi-esp32) · [官网](https://xiaozhi.me) · 组织维护 · 中文 README
 
 **面向智能硬件的 ESP32 实时语音与多模态 AI 交互固件与协议实现**
 

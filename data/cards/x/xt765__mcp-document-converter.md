@@ -1,6 +1,6 @@
 # xt765/mcp-document-converter
 
-⭐ 12 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/xt765/mcp-document-converter) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-03-02 · [GitHub](https://github.com/xt765/mcp-document-converter) · 个人维护 · 中文 README
 
 **给 AI agent 的 MCP 文档格式转换服务器：5 格式互转**
 

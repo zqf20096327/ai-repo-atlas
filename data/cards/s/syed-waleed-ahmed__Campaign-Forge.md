@@ -1,6 +1,6 @@
 # syed-waleed-ahmed/Campaign-Forge
 
-⭐ 11 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/syed-waleed-ahmed/Campaign-Forge) · [官网](https://syed-waleed-ahmed.github.io/Campaign-Forge/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/syed-waleed-ahmed/Campaign-Forge) · [官网](https://syed-waleed-ahmed.github.io/Campaign-Forge/) · 个人维护
 
 **多 agent 营销平台：从产品简报生成有证据引用的完整营销活动**
 

@@ -1,6 +1,6 @@
 # sagox/devpad
 
-⭐ 6 · Go · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sagox/devpad) · [官网](https://sagox.github.io/devpad/) · 个人维护
+⭐ 5 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sagox/devpad) · [官网](https://sagox.github.io/devpad/) · 个人维护
 
 **离线单二进制开发者工具箱：检测/解析 MCP、SSE、LLM token 等**
 

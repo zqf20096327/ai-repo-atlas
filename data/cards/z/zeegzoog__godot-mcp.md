@@ -1,6 +1,6 @@
 # zeegzoog/godot-mcp
 
-⭐ 10 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zeegzoog/godot-mcp) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zeegzoog/godot-mcp) · 个人维护
 
 **连接 AI 助手与 Godot 4 编辑器的 MCP 服务器**
 

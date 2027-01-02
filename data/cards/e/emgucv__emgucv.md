@@ -1,6 +1,6 @@
 # emgucv/emgucv
 
-⭐ 2,298 · C# · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/emgucv/emgucv) · [官网](https://www.emgu.com/) · 组织维护
+⭐ 2,297 · C# · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/emgucv/emgucv) · [官网](https://www.emgu.com/) · 组织维护
 
 **OpenCV 的跨平台 .NET 绑定封装库**
 

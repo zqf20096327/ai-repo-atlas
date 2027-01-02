@@ -1,6 +1,6 @@
 # nanafy/memhole
 
-⭐ 201 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/nanafy/memhole) · [官网](https://memhole.dev) · 个人维护
+⭐ 203 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/nanafy/memhole) · [官网](https://memhole.dev) · 个人维护
 
 **给编码 agent 提供本地聊天记录搜索的插件：免手写交接笔记**
 

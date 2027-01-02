@@ -1,6 +1,6 @@
 # kraiskil/onnx2c
 
-⭐ 434 · C · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/kraiskil/onnx2c) · 个人维护
+⭐ 435 · C · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/kraiskil/onnx2c) · 个人维护
 
 **把 ONNX 模型编译为 C 代码的工具，面向微控制器推理**
 

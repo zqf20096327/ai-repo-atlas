@@ -1,6 +1,6 @@
 # tahiryildiz/insanca
 
-⭐ 91 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tahiryildiz/insanca) · 个人维护
+⭐ 92 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tahiryildiz/insanca) · 个人维护
 
 **清除土耳其语文本中 AI 写作痕迹的 agent skill**
 

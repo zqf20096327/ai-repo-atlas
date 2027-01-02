@@ -1,6 +1,6 @@
 # AI-SQL-Tuner/aisqltuner-index-tuner
 
-⭐ 13 · TSQL · MIT · 推送 2026-12-26 · [GitHub](https://github.com/AI-SQL-Tuner/aisqltuner-index-tuner) · [官网](https://aisqltuner.com) · 组织维护
+⭐ 13 · TSQL · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AI-SQL-Tuner/aisqltuner-index-tuner) · [官网](https://aisqltuner.com) · 组织维护
 
 **在 SQL Server 内运行的 AI 索引调优存储过程**
 

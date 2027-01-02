@@ -1,6 +1,6 @@
 # kaptenamv/PRiTE
 
-⭐ 4 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kaptenamv/PRiTE) · 个人维护
+⭐ 5 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kaptenamv/PRiTE) · 个人维护
 
 **1.8MB 轻量编程语言，供开发者写游戏/网页/AI 应用**
 

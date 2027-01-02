@@ -1,6 +1,6 @@
 # markhuangai/dense-mem
 
-⭐ 42 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/markhuangai/dense-mem) · [官网](https://markhuang.ai/blog/ai-memory-beyond-rag) · 个人维护
+⭐ 42 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/markhuangai/dense-mem) · [官网](https://markhuang.ai/blog/ai-memory-beyond-rag) · 个人维护
 
 **自托管 MCP 记忆服务器：为 AI 客户端存储与召回带证据的记忆**
 

@@ -1,6 +1,6 @@
 # PepeKaptan4/zehirr
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/PepeKaptan4/zehirr) · [官网](https://pepekaptan4.github.io/zehirr/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/PepeKaptan4/zehirr) · [官网](https://pepekaptan4.github.io/zehirr/) · 个人维护
 
 **22 关本地 LLM 攻防训练场：学提示注入与护栏防御**
 

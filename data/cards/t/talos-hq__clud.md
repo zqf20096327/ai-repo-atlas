@@ -1,6 +1,6 @@
 # talos-hq/clud
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/talos-hq/clud) · [官网](https://talos-hq.github.io/clud/) · 组织维护
+⭐ 17 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/talos-hq/clud) · [官网](https://talos-hq.github.io/clud/) · 组织维护
 
 **在 Claude Code 之上统一运行 Claude、Codex、DeepSeek 的开发者 CLI**
 

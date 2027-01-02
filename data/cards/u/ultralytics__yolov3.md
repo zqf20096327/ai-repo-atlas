@@ -1,6 +1,6 @@
 # ultralytics/yolov3
 
-⭐ 10,657 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ultralytics/yolov3) · [官网](https://docs.ultralytics.com/models/yolov3/) · 组织维护 · 中文 README
+⭐ 10,657 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ultralytics/yolov3) · [官网](https://docs.ultralytics.com/models/yolov3/) · 组织维护 · 中文 README
 
 **YOLOv3 系列的 PyTorch 实现：训练、验证、推理与多格式导出**
 

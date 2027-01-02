@@ -1,6 +1,6 @@
 # tezra-io/fermix
 
-⭐ 25 · Elixir · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tezra-io/fermix) · [官网](https://fermix.ai) · 组织维护
+⭐ 25 · Elixir · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tezra-io/fermix) · [官网](https://fermix.ai) · 组织维护
 
 **自托管的个人 AI agent 守护进程，通过聊天渠道触达用户**
 

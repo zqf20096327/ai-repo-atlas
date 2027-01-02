@@ -1,6 +1,6 @@
 # syuchua/zpi
 
-⭐ 71 · Zig · MIT · 推送 2026-12-31 · [GitHub](https://github.com/syuchua/zpi) · [官网](https://zpiagent.com) · 个人维护 · 中文 README
+⭐ 71 · Zig · MIT · 推送 2027-01-01 · [GitHub](https://github.com/syuchua/zpi) · [官网](https://zpiagent.com) · 个人维护 · 中文 README
 
 **Zig 原生终端 coding agent：轻量沙箱执行代码任务**
 

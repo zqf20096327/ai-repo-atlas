@@ -1,10 +1,10 @@
 # agent-sh/agent-workspace-linux
 
-⭐ 261 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/agent-sh/agent-workspace-linux) · 个人维护
+⭐ 262 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/agent-sh/agent-workspace-linux) · 个人维护
 
-**为 AI agent 提供独立隐藏 Linux 桌面与浏览器的 MCP 服务器**
+**为 AI agent 提供隔离 Linux 桌面工作区的 MCP 服务器**
 
-通过 MCP stdio 向 agent 提供私有 X11 或原生 Wayland 显示环境，含独立窗口管理器、应用、剪贴板与浏览器，agent 可在其中启动应用、输入、点击、截图与浏览，不占用用户真实桌面。支持 X11、i3、KWin、GNOME、Hyprland、COSMIC 六种后端，提供浮动查看器监视、暂停或停止。提供 doctor 检查依赖、`--id` 命名工作区、GNOME 46 独立运行时准备（需 Docker 与 bubblewrap）。限制：不用于驱动真实桌面（由兄弟项目 computer-use-linux 承担）。
+在 Linux 上为 agent 创建隐藏的私有桌面（X11/Wayland）与浏览器：agent 通过 MCP stdio 在其中启动应用、输入、点击、截图和浏览网页，不占用用户真实的桌面、键鼠与浏览器会话。支持六种桌面后端（X11/i3/KWin/GNOME/Hyprland/COSMIC），提供浮动查看器供用户观察、暂停或停止，附带权限上限、一次性配置文件与陈旧层清理机制。通过 npm 包、预编译二进制或源码安装，需 apt 安装 X11 相关系统包。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- MCP stdio 协议，可与 Claude Code、Codex 等 MCP host 配合
-- 六种桌面后端可选，各自私有显示 socket 与 session bus
-- GNOME 46 prepared runtime 与宿主版本解耦，用 Docker 准备、bubblewrap 启动
-- 浮动查看器可监视、暂停或停止 agent 操作
+- 六种隔离桌面后端（Xvfb+Openbox、i3、KWin、GNOME 46 准备运行时、Hyprland、COSMIC）
+- 通过 MCP stdio 与 Claude Code、Codex 等 MCP host 协作
+- 私有显示 socket、会话总线与剪贴板，锁定 Shell 扩展权限
+- 提供 doctor 命令检测依赖与后端可用性，浮动查看器可观察/暂停/停止
 
 ## 适用场景
 
-- 让 agent 做 GUI 与网页 QA 而不劫持本地桌面和 Chrome 会话
-- 后台浏览任务运行在可观看、可停止的一次性浏览器 profile 中
-- 为无人值守的长时 agent 提供专属桌面
-- 需要随时创建、检查并销毁的干净 Linux 桌面
+- 让 agent 做 GUI 和网页 QA 测试而不劫持我的桌面和 Chrome 会话
+- 后台浏览/购物任务在可观察可停止的浏览器中运行
+- 需要一台干净的 Linux 桌面来运行、截图并检查应用后销毁
+- 长时间无人值守的 agent 需要独立桌面
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a236611dedbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1a99a48e8669` · [字段定义](../../DATASET.md)*

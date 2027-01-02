@@ -1,6 +1,6 @@
 # microsoft/Learn-Microsoft-Agent-Framework-with-Foundry-ZavaShop-Supply-Chain-Workshop
 
-⭐ 48 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/microsoft/Learn-Microsoft-Agent-Framework-with-Foundry-ZavaShop-Supply-Chain-Workshop) · 组织维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-05-27 · [GitHub](https://github.com/microsoft/Learn-Microsoft-Agent-Framework-with-Foundry-ZavaShop-Supply-Chain-Workshop) · 组织维护 · 中文 README
 
 **微软 Agent Framework + Foundry 供应链实战工作坊（5 个 LAB）**
 

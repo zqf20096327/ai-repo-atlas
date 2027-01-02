@@ -1,6 +1,6 @@
 # com-vitthalmirji/toon4s
 
-⭐ 34 · Scala · MIT · 推送 2026-12-27 · [GitHub](https://github.com/com-vitthalmirji/toon4s) · [官网](https://toonformat.dev) · 个人维护
+⭐ 34 · Scala · MIT · 推送 2027-01-01 · [GitHub](https://github.com/com-vitthalmirji/toon4s) · [官网](https://toonformat.dev) · 个人维护
 
 **JVM/Scala 开发者的 TOON 数据格式库：降低 LLM token 消耗**
 

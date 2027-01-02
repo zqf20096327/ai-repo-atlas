@@ -1,6 +1,6 @@
 # cresohq/cresoedit
 
-⭐ 69 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护 · 中文 README
+⭐ 70 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护 · 中文 README
 
 **Rust 原生跨平台代码编辑器，内置多 AI agent 集成**
 

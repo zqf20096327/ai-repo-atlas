@@ -1,6 +1,6 @@
 # huggingface/open-defense
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/open-defense) · 组织维护
+⭐ 99 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/huggingface/open-defense) · 组织维护
 
 **开发环境安全自查手册与 CLI，可由编码 agent 执行**
 

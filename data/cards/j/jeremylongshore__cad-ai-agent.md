@@ -1,6 +1,6 @@
 # jeremylongshore/cad-ai-agent
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/jeremylongshore/cad-ai-agent) · 个人维护
+⭐ 70 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/jeremylongshore/cad-ai-agent) · 个人维护
 
 **AEC 从业者用自然语言分析与编辑 DXF/PDF 图纸**
 

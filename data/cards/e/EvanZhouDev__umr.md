@@ -1,6 +1,6 @@
 # EvanZhouDev/umr
 
-⭐ 66 · TypeScript · AGPL-3.0 · 推送 2026-04-09 · [GitHub](https://github.com/EvanZhouDev/umr) · [官网](https://www.npmjs.com/package/umr-cli) · 个人维护
+⭐ 67 · TypeScript · AGPL-3.0 · 推送 2026-04-09 · [GitHub](https://github.com/EvanZhouDev/umr) · [官网](https://www.npmjs.com/package/umr-cli) · 个人维护
 
 **本地 AI 应用的统一模型注册表：一份模型多处共用**
 

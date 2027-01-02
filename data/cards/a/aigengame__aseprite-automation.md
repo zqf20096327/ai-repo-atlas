@@ -1,6 +1,6 @@
 # aigengame/aseprite-automation
 
-⭐ 36 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aigengame/aseprite-automation) · [官网](https://aigengame.xyz/aseprite-automation/) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aigengame/aseprite-automation) · [官网](https://aigengame.xyz/aseprite-automation/) · 组织维护
 
 **让 AI agent 通过 CLI/Skill/MCP 操作 Aseprite 制作像素画**
 

@@ -1,10 +1,10 @@
 # nazmijavier/uistacks
 
-⭐ 168 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 组织维护
+⭐ 172 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nazmijavier/uistacks) · [官网](https://uistacks.dev) · 组织维护
 
-**面向 AI agent 界面的动效 React 组件库（73 个免费组件）**
+**面向 AI agent 界面的 700+ 动画 React 组件库（73 个免费）**
 
-UI Stacks 是一个 MIT 许可的 React 组件库，面向 AI 聊天/agent 流程、仪表盘和结账页面，基于 TypeScript、Tailwind CSS 4 与 Motion 编写，含明暗两套主题与无障碍支持。仓库提供 73 个免费组件（每组件一个 .tsx 文件），支持复制文件、shadcn CLI 安装或由编码 agent 安装；通过 shadcn registry、MCP 服务器和 agent skill 供 agent 按名查找并添加组件。Pro 版含更多组件与模板，需许可证，代码不在本仓库。
+UI Stacks 提供面向 AI 构建界面的动画 React 组件：覆盖聊天/agent 步骤、审批、仪表盘、表单与结账场景，共 73 个免费 MIT 组件与 10 个 blocks，TypeScript 编写，依赖 React 19.2+、Tailwind CSS 4 与 Motion。分发方式包括 shadcn CLI registry、MCP server 与 coding agent skill（支持 Claude Code、Cursor、Codex、Copilot），组件文件复制进用户仓库，颜色与圆角由 tokens.css 变量控制。组件 MIT 许可，blocks 与 Pro 版（678 组件、352 blocks、59 模板）采用 UI Stacks license。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ UI Stacks 是一个 MIT 许可的 React 组件库，面向 AI 聊天/agent 流�
 
 ## 能力要点
 
-- 73 个免费组件，MIT 许可，每个组件一个 .tsx 文件
-- 提供 shadcn registry、MCP 服务器与 agent skill 三种 agent 集成方式
-- 组件动效在系统请求 reduced motion 时回退到静态版本
-- 颜色、圆角、阴影集中在 tokens.css 一组 CSS 变量中
+- 73 个免费 MIT 组件 + 10 个 blocks，单文件 .tsx 形式
+- 提供 MCP server 与 agent skill，coding agent 可自行搜索并安装组件
+- 每个组件页附带 Claude Code/Cursor/Codex/Copilot 的 prompt
+- 含浅色/深色主题、键盘可达性与 reduced motion 支持
 
 ## 适用场景
 
-- 为 AI 聊天和 agent 流程界面搭建动效组件
-- 用 shadcn CLI 或编码 agent 按名安装组件到 React 项目
-- 构建仪表盘、图表与结账表单界面
+- 为 AI agent 或聊天应用界面添加审批、生成进度等组件
+- 用 shadcn CLI 往 Next.js/React 项目里装动画 UI 组件
+- 让 coding agent 通过 MCP/skill 按规范搭建界面
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ UI Stacks 是一个 MIT 许可的 React 组件库，面向 AI 聊天/agent 流�
 
 ## 证据(README 行号)
 
-> L30: **The UI Library for AI Agents.** Animated React components for the screens people build most: AI chat and agent fl
-> L32: This repository holds the free set: **73 components under the MIT license**, one `.tsx` file each. Copy a file, add
-> L36: - **Built to be used by agents.** Each component page has a prompt you can paste into Claude Code, Cursor, Codex or
+> L21: Animated React components for the screens people build with AI: chat and agent steps, approvals, dashboards, forms 
+> L101: - **Made for coding agents.** Every component page has a prompt for Claude Code, Cursor, Codex or Copilot. The reg
+> L187: This repository stays free. When you need more, UI Stacks Pro adds 678 components, 352 blocks and 59 full template
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `498f4f08e0f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4abc18f9b4b9` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ek15072809/Tema_Q-Abliterated
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ek15072809/Tema_Q-Abliterated) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ek15072809/Tema_Q-Abliterated) · 个人维护
 
 **LLM 拒绝行为移除的自动化研究工具，CPU 可运行**
 

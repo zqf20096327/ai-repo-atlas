@@ -1,6 +1,6 @@
 # NX-AI/xlstm
 
-⭐ 2,225 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NX-AI/xlstm) · [官网](https://www.nx-ai.com/) · 组织维护
+⭐ 2,224 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/NX-AI/xlstm) · [官网](https://www.nx-ai.com/) · 组织维护
 
 **xLSTM 循环神经网络架构的官方 PyTorch 实现**
 

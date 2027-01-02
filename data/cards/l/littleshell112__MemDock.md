@@ -1,6 +1,6 @@
 # littleshell112/MemDock
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
+⭐ 92 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
 
 **为 AI 编码客户端提供本地 Markdown 共享记忆的 MCP 服务器**
 

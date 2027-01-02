@@ -1,6 +1,6 @@
 # ishida-lab/capbencher
 
-⭐ 12 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/ishida-lab/capbencher) · [官网](https://arxiv.org/abs/2505.18102) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-05-29 · [GitHub](https://github.com/ishida-lab/capbencher) · [官网](https://arxiv.org/abs/2505.18102) · 组织维护
 
 **为 LLM 基准添加泄漏与刷榜警报的评测工具包**
 

@@ -1,6 +1,6 @@
 # IvanBBaev/servicenow-mcp-ai
 
-⭐ 14 · JavaScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/) · 个人维护
+⭐ 14 · JavaScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/IvanBBaev/servicenow-mcp-ai) · [官网](https://ivanbbaev.github.io/servicenow-mcp-ai/) · 个人维护
 
 **面向 MCP 客户端的 ServiceNow 服务器：安全写入、溯源与漂移检查**
 

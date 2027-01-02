@@ -1,6 +1,6 @@
 # costantinoai/spyder-ai-assistant
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/costantinoai/spyder-ai-assistant) · [官网](https://pypi.org/project/spyder-ai-assistant/) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/costantinoai/spyder-ai-assistant) · [官网](https://pypi.org/project/spyder-ai-assistant/) · 个人维护
 
 **Spyder IDE 的本地 AI 助手插件：聊天、内联补全与内核变量检查**
 

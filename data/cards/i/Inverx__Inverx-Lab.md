@@ -1,6 +1,6 @@
 # Inverx/Inverx-Lab
 
-⭐ 454 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Inverx/Inverx-Lab) · 个人维护 · 中文 README
+⭐ 454 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Inverx/Inverx-Lab) · 个人维护 · 中文 README
 
 **AI 安全研究者分享的自用 Agent Skill 与拒答机制思路笔记**
 

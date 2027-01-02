@@ -1,10 +1,10 @@
 # Jpisnice/shadcn-ui-mcp-server
 
-⭐ 3,139 · TypeScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/Jpisnice/shadcn-ui-mcp-server) · 个人维护
+⭐ 3,140 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Jpisnice/shadcn-ui-mcp-server) · 个人维护
 
-**向 AI 助手提供 shadcn/ui 组件源码与元数据的 MCP 服务器**
+**给 AI 助手提供 shadcn/ui 组件信息与代码的 MCP 服务器**
 
-基于 Model Context Protocol（2026-07-28 规范）的服务器，通过 GitHub API 向 AI 助手提供 shadcn/ui v4 组件的 TypeScript 源码、示例、blocks 及依赖元数据，覆盖 React、Svelte、Vue、React Native 四种实现。支持 stdio 与无状态 Streamable HTTP 传输，可用 Docker 部署；带 GitHub API 速率限制处理与缓存。通过 npx 或 npm 全局安装运行，需 Node.js ≥ 20，GitHub token 为可选配置。
+一个 Model Context Protocol 服务器，向 AI 助手开放 shadcn/ui v4 的组件源码、演示、区块与元数据，支持 React、Svelte、Vue、React Native 四种实现，可切换 Radix/Base UI 原语库。传输上提供 stdio、Streamable HTTP 与 dual 三种模式，HTTP 模式为无状态端点适配多客户端部署，支持 Docker Compose 与 MCPB 一键安装。通过 GitHub API 拉取数据并内置缓存与限流处理，GitHub token 可选用于提高速率限制。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 提供 React/Svelte/Vue/React Native 四种框架的组件源码与元数据访问
-- stdio/HTTP/dual 三种传输模式，无状态 /mcp 端点支持多客户端部署
-- Docker 与 Docker Compose 部署支持
-- Claude Desktop 一键安装（.mcpb 文件）与 Claude Code/VS Code/Cursor 等编辑器集成文档
+- 提供 React/Svelte/Vue/React Native 四种 shadcn 实现的组件源码与区块
+- 支持 stdio、Streamable HTTP、dual 三种传输模式（MCP spec 2026-07-28）
+- npx 一行启动，提供 Claude Desktop .mcpb 一键安装包与 Docker Compose 部署
+- GitHub API 智能缓存与限流处理，参数自动补全
 
 ## 适用场景
 
-- 让 AI 编程助手在写界面时获取准确的 shadcn/ui 组件用法与依赖
-- 在编辑器（Claude Code/Cursor/VS Code）中接入组件目录浏览与代码生成
-- 生产环境用 HTTP 模式为多个客户端并发提供组件上下文
+- 让 AI 编辑器/Agent 在写 UI 时直接获取 shadcn 组件的用法与源码
+- 多客户端生产环境通过无状态 HTTP 端点横向扩展部署
+- 对比同一组件在四种框架下的实现方式
+- 快速获取仪表盘、表单等完整区块做原型
 
 ## 场景标签
 
- · 领域:开发工具/前端组件
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: A Model Context Protocol (MCP) server that provides AI assistants with comprehensive access to shadcn/ui v4 compone
-> L191: - **AI-Powered Development** - Let AI assistants build UIs with shadcn/ui
+> L52: The server implements the **2026-07-28 MCP specification** (via MCP TypeScript SDK v2) and stays compatible with 20
+> L199: - **AI-Powered Development** - Let AI assistants build UIs with shadcn/ui
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `20bde24caf6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0d2cd7aa88b0` · [字段定义](../../DATASET.md)*

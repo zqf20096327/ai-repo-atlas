@@ -1,6 +1,6 @@
 # Comfy-Org/comfy-skills
 
-⭐ 294 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Comfy-Org/comfy-skills) · 组织维护
+⭐ 297 · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Comfy-Org/comfy-skills) · 组织维护
 
 **为 AI 编码 agent 提供 Comfy Cloud 图像/视频/音频/3D 生成技能与 MCP 连接**
 

@@ -1,6 +1,6 @@
 # databricks/mlops-stacks
 
-⭐ 729 · Go Template · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/databricks/mlops-stacks) · [官网](https://docs.databricks.com/en/dev-tools/bundles/mlops-stacks.html) · 组织维护
+⭐ 730 · Go Template · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/databricks/mlops-stacks) · [官网](https://docs.databricks.com/en/dev-tools/bundles/mlops-stacks.html) · 组织维护
 
 **Databricks 上的 MLOps 项目模板栈：快速生成带 CI/CD 的 ML 工程**
 

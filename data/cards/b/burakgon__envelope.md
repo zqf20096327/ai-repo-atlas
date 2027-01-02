@@ -1,6 +1,6 @@
 # burakgon/envelope
 
-⭐ 10 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/burakgon/envelope) · [官网](https://burakgon.github.io/envelope/) · 个人维护 · 中文 README
+⭐ 10 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/burakgon/envelope) · [官网](https://burakgon.github.io/envelope/) · 个人维护 · 中文 README
 
 **Linux 邮件与日历桌面客户端，带可选 AI 功能**
 

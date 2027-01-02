@@ -1,6 +1,6 @@
 # microsoft/MegaDetector
 
-⭐ 66 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/MegaDetector) · [官网](https://microsoft.github.io/MegaDetector/) · 组织维护
+⭐ 67 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/microsoft/MegaDetector) · [官网](https://microsoft.github.io/MegaDetector/) · 组织维护
 
 **检测红外相机图像中动物/人/车辆的开源模型**
 

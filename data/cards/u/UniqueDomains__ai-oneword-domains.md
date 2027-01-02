@@ -1,6 +1,6 @@
 # UniqueDomains/ai-oneword-domains
 
-⭐ 17 · CC-BY-4.0 · 推送 2026-12-31 · [GitHub](https://github.com/UniqueDomains/ai-oneword-domains) · [官网](https://unique.domains/tld/ai) · 组织维护
+⭐ 17 · CC-BY-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/UniqueDomains/ai-oneword-domains) · [官网](https://unique.domains/tld/ai) · 组织维护
 
 **.ai 单词域名每日可用性数据集：含状态与价格**
 

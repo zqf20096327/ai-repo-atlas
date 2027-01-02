@@ -1,6 +1,6 @@
 # okdalto/VisualizeMNIST
 
-⭐ 600 · Processing · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/VisualizeMNIST) · [官网](https://okdalto.github.io/VisualizeMNIST_web/) · 个人维护
+⭐ 601 · Processing · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/VisualizeMNIST) · [官网](https://okdalto.github.io/VisualizeMNIST_web/) · 个人维护
 
 **手写数字实时识别的 3D 神经网络可视化教学程序**
 

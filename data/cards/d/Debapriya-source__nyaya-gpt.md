@@ -1,6 +1,6 @@
 # Debapriya-source/nyaya-gpt
 
-⭐ 83 · Python · 推送 2026-12-31 · [GitHub](https://github.com/Debapriya-source/nyaya-gpt) · [官网](https://nyaya-gpt.streamlit.app/) · 个人维护
+⭐ 83 · Python · 推送 2027-01-01 · [GitHub](https://github.com/Debapriya-source/nyaya-gpt) · [官网](https://nyaya-gpt.streamlit.app/) · 个人维护
 
 **面向印度宪法与 BNS 的 ReAct+RAG 法律问答聊天机器人**
 

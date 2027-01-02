@@ -1,6 +1,6 @@
 # tenson-dev/tenson
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tenson-dev/tenson) · [官网](https://tenson.dev) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tenson-dev/tenson) · [官网](https://tenson.dev) · 组织维护 · 中文 README
 
 **企业级 RBAC 后台与 AI Agent 共享权限的通用开发底座**
 

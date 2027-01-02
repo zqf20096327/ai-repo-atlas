@@ -1,6 +1,6 @@
 # GianlucaBave/murmury
 
-⭐ 47 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
+⭐ 48 · Python · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
 
 **开源通话 AI 助手：实时从你的文档生成带出处的答案，且屏幕共享不可见**
 

@@ -1,6 +1,6 @@
 # haxitag/durn
 
-⭐ 7 · Swift · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/haxitag/durn) · [官网](https://haxitag.com/community/durn) · 组织维护 · 中文 README
+⭐ 7 · Swift · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/haxitag/durn) · [官网](https://haxitag.com/community/durn) · 组织维护 · 中文 README
 
 **面向 macOS 用户的本地优先中文拼音输入法**
 

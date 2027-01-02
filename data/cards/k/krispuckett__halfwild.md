@@ -1,6 +1,6 @@
 # krispuckett/halfwild
 
-⭐ 34 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/krispuckett/halfwild) · [官网](https://www.krispuckett.com/halfwild) · 个人维护
+⭐ 36 · Swift · MIT · 推送 2026-12-30 · [GitHub](https://github.com/krispuckett/halfwild) · [官网](https://www.krispuckett.com/halfwild) · 个人维护
 
 **把自选 coding agent 接入 iOS 应用的自托管客户端**
 

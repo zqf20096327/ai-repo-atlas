@@ -1,6 +1,6 @@
 # OpenRouterTeam/ai-sdk-provider
 
-⭐ 708 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/OpenRouterTeam/ai-sdk-provider) · [官网](https://www.npmjs.com/package/@openrouter/ai-sdk-provider) · 组织维护
+⭐ 707 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/OpenRouterTeam/ai-sdk-provider) · [官网](https://www.npmjs.com/package/@openrouter/ai-sdk-provider) · 组织维护
 
 **给 Vercel AI SDK 接入 OpenRouter 数百个模型的提供者包**
 

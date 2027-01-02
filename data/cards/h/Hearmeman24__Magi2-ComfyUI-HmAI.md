@@ -1,6 +1,6 @@
 # Hearmeman24/Magi2-ComfyUI-HmAI
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Hearmeman24/Magi2-ComfyUI-HmAI) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/Hearmeman24/Magi2-ComfyUI-HmAI) · 个人维护
 
 **单卡运行 482B 音视频模型 MAGI-2 的 ComfyUI 节点包**
 

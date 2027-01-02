@@ -1,6 +1,6 @@
 # glincker/awesome-selfhosted-ai
 
-⭐ 361 · JavaScript · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/glincker/awesome-selfhosted-ai) · [官网](https://github.com/glincker/awesome-selfhosted-ai/blob/main/LIVE.md) · 组织维护
+⭐ 364 · JavaScript · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/glincker/awesome-selfhosted-ai) · [官网](https://github.com/glincker/awesome-selfhosted-ai/blob/main/LIVE.md) · 组织维护
 
 **自托管开源 AI 项目清单：331 个可自部署的本地 AI 工具**
 

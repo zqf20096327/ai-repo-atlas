@@ -1,6 +1,6 @@
 # lufox-digital/github-project-skill
 
-⭐ 13 · Shell · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lufox-digital/github-project-skill) · 组织维护
+⭐ 13 · Shell · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/lufox-digital/github-project-skill) · 组织维护
 
 **给 AI agent 提供 GitHub 仓库配置与管理流程知识的技能包**
 

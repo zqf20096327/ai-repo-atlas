@@ -1,6 +1,6 @@
 # ooples/AiDotNet
 
-⭐ 77 · C# · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ooples/AiDotNet) · [官网](https://www.aidotnet.dev) · 个人维护
+⭐ 78 · C# · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/ooples/AiDotNet) · [官网](https://www.aidotnet.dev) · 个人维护
 
 **面向 .NET 开发者的 C# AI/ML 库，覆盖训练与推理**
 

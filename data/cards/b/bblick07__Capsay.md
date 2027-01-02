@@ -1,6 +1,6 @@
 # bblick07/Capsay
 
-⭐ 3 · C# · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/bblick07/Capsay) · 个人维护
+⭐ 3 · C# · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/bblick07/Capsay) · 个人维护
 
 **按住 Caps Lock 说话即输入的本地语音打字与语音助手**
 

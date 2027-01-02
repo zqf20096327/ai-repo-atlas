@@ -1,6 +1,6 @@
 # cheaper-inference/reduce-ai-costs
 
-⭐ 102 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cheaper-inference/reduce-ai-costs) · [官网](https://www.cheaperinference.com) · 组织维护
+⭐ 107 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cheaper-inference/reduce-ai-costs) · [官网](https://www.cheaperinference.com) · 组织维护
 
 **扫描代码中 OpenAI/Anthropic 调用并估算切换推理商后的省钱幅度**
 

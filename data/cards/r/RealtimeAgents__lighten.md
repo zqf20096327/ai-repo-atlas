@@ -1,6 +1,6 @@
 # RealtimeAgents/lighten
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/RealtimeAgents/lighten) · 组织维护 · 中文 README
+⭐ 3 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/RealtimeAgents/lighten) · 组织维护 · 中文 README
 
 **开源桌面 AI 代理 Skydive 替代品：自动化操作与常驻任务**
 

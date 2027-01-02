@@ -1,6 +1,6 @@
 # altindalorcun/tokengraph
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/altindalorcun/tokengraph) · [官网](https://tokengraph.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/altindalorcun/tokengraph) · [官网](https://tokengraph.app) · 个人维护
 
 **把 AI 编码 agent 的 token 用量生成 GitHub 风格贡献图**
 

@@ -1,6 +1,6 @@
 # youpi0214/local-llm-lab
 
-⭐ 112 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/youpi0214/local-llm-lab) · 个人维护
+⭐ 115 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/youpi0214/local-llm-lab) · 个人维护
 
 **本地 LLM 基础设施工具包：检查硬件、选型部署与基准**
 

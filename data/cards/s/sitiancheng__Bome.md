@@ -1,6 +1,6 @@
 # sitiancheng/Bome
 
-⭐ 73 · HTML · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/sitiancheng/Bome) · 个人维护 · 中文 README
+⭐ 74 · HTML · NOASSERTION · 推送 2026-07-09 · [GitHub](https://github.com/sitiancheng/Bome) · 个人维护 · 中文 README
 
 **纯前端 AI 角色语音聊天网页，单 HTML 文件即开即用**
 

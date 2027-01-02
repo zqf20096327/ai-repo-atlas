@@ -1,6 +1,6 @@
 # lanlan0811/FlowTask
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lanlan0811/FlowTask) · [官网](https://lanlan0811.github.io/FlowTask-Web) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lanlan0811/FlowTask) · [官网](https://lanlan0811.github.io/FlowTask-Web) · 个人维护 · 中文 README
 
 **给 AI 编程开发者：本地优先的多 Agent 任务调度与验收交付中心**
 

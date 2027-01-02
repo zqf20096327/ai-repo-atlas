@@ -1,6 +1,6 @@
 # ryanpmcintire/nfl_py3
 
-⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ryanpmcintire/nfl_py3) · 个人维护
+⭐ 17 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ryanpmcintire/nfl_py3) · 个人维护
 
 **NFL 让分盘覆盖预测的机器学习研究流水线**
 

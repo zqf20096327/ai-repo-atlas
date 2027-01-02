@@ -1,6 +1,6 @@
 # zazencodes/aicmd
 
-⭐ 13 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/zazencodes/aicmd) · [官网](https://zazencodes.com/) · 个人维护
+⭐ 16 · Go · MIT · 推送 2026-11-22 · [GitHub](https://github.com/zazencodes/aicmd) · [官网](https://zazencodes.com/) · 个人维护
 
 **开发者在终端里把自然语言转成 shell 命令的 CLI 工具**
 

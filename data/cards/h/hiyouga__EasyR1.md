@@ -1,6 +1,6 @@
 # hiyouga/EasyR1
 
-⭐ 5,237 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hiyouga/EasyR1) · [官网](https://verl.readthedocs.io) · 个人维护
+⭐ 5,236 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hiyouga/EasyR1) · [官网](https://verl.readthedocs.io) · 个人维护
 
 **面向研究者的多模态 RL 训练框架（veRL 分支）**
 

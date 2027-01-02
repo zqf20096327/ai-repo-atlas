@@ -1,6 +1,6 @@
 # princekjha-dev/Clipify
 
-⭐ 28 · Python · MIT · 推送 2026-09-24 · [GitHub](https://github.com/princekjha-dev/Clipify) · [官网](https://clipify-in.vercel.app/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/princekjha-dev/Clipify) · [官网](https://clipify-in.vercel.app/) · 个人维护
 
 **面向内容团队的 AI 长视频切短视频生成工具**
 

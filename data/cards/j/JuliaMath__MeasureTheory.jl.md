@@ -1,16 +1,16 @@
 # JuliaMath/MeasureTheory.jl
 
-⭐ 406 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JuliaMath/MeasureTheory.jl) · 组织维护
+⭐ 406 · Julia · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JuliaMath/MeasureTheory.jl) · 组织维护
 
-**Julia 测度论建模库：组合概率组件并求密度/模拟/微分**
+**Julia 概率测度库：组合构建统计模型并求密度、模拟与微分**
 
-以测度（measure）为基本单元的 Julia 统计建模库：将 zero_inflate、censor、missing_at_random 等小组件组合成模型，支持计算 logdensity、随机模拟、似然构造，并配合 ForwardDiff 求导；共轭先验下用 `|` 求精确后验、`▷` 求预测分布。覆盖多种参数化的分布、乘积/混合/截断等组合方式、马尔可夫链等随机过程，以及 Dirichlet 与 Pitman-Yor 等贝叶斯非参数过程。需要 Julia 1.10+，梯度示例依赖可选包 ForwardDiff。
+以「测度」为统一抽象的 Julia 库：支持用零膨胀、截断、混合、卷积、幂等组合子把小测度拼成统计模型，计算密度与对数密度（含 0/10 等点质量情形）、随机模拟、似然函数构建，并配合 ForwardDiff 做自动微分；还提供共轭先验的 `|` 更新与精确后验预测分布（如 Student's t）。要求 Julia 1.10+，当前 0.20 需从 GitHub main 分支安装，注册版可用 `add MeasureTheory@0.20`。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 以测度为统一抽象，覆盖非正规密度、非正常先验与混合连续/点质量情形
-- 组件化组合分布：零膨胀、截断、随机缺失、乘积、混合、卷积
-- 共轭先验下 `|` 给出精确后验、`▷` 给出预测分布
-- 支持 logdensity 计算、模拟与基于 ForwardDiff 的自动微分
+- 组合子构建模型：zero_inflate、censor、missing_at_random、幂运算等
+- 密度与对数密度计算同时覆盖连续密度与点质量
+- 共轭先验更新与精确后验预测分布（mbind / ▷ 运算符）
+- 覆盖 Dirichlet、Pitman-Yor 等贝叶斯非参数过程与马尔可夫链
 
 ## 适用场景
 
-- 在 Julia 中组合小组件构建统计模型并计算似然
-- 表达单一边正规化密度无法描述的模型（非正常先验、点质量混合）
-- 用共轭结构求精确后验与预测分布
-- 配合自动微分库做基于梯度的参数拟合
+- 在 Julia 中构建含截断/零膨胀的概率统计模型
+- 为贝叶斯推断计算似然并配合自动微分求梯度
+- 使用狄利克雷过程等贝叶斯非参数方法建模
 
 ## 场景标签
 
- · 领域:概率统计/科学计算
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: Build statistical models in Julia by combining small pieces, then evaluate, simulate, and differentiate them.
-> L83: - Bayesian nonparametrics, such as Dirichlet and Pitman-Yor processes
-> L88: Real models are full of things that a single normalized density can't describe: improper priors, unnormalized poste
+> L56: To fit the model, make it a function of its parameters. Together with the data, that gives a likelihood. Install Fo
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5e14646085b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f885699dee4d` · [字段定义](../../DATASET.md)*

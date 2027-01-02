@@ -1,6 +1,6 @@
 # depthsky2016/filewise
 
-⭐ 26 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/depthsky2016/filewise) · [官网](https://filewise.gatheon.com) · 个人维护 · 中文 README
+⭐ 27 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/depthsky2016/filewise) · [官网](https://filewise.gatheon.com) · 个人维护 · 中文 README
 
 **开源 Mac 文件整理器：读取文件内容自动提议重命名**
 

@@ -1,6 +1,6 @@
 # CarlosUlisesOchoa/Bookmarks-to-Notion
 
-⭐ 13 · Python · 推送 2026-12-31 · [GitHub](https://github.com/CarlosUlisesOchoa/Bookmarks-to-Notion) · [官网](https://carlos8a.com?ref=gh) · 个人维护
+⭐ 13 · Python · 推送 2027-01-01 · [GitHub](https://github.com/CarlosUlisesOchoa/Bookmarks-to-Notion) · [官网](https://carlos8a.com?ref=gh) · 个人维护
 
 **把浏览器书签批量导入 Notion 并用 GPT 生成页面内容的 Python 脚本**
 

@@ -1,6 +1,6 @@
 # alheekmahlib/alquranalkareem
 
-⭐ 163 · Dart · 推送 2026-12-30 · [GitHub](https://github.com/alheekmahlib/alquranalkareem) · [官网](https://alhikmah.vexaltech.dev/download/quran) · 组织维护
+⭐ 163 · Dart · 推送 2027-01-01 · [GitHub](https://github.com/alheekmahlib/alquranalkareem) · [官网](https://alhikmah.vexaltech.dev/download/quran) · 组织维护
 
 **开源多平台古兰经应用：背诵检测与 AI 检索**
 

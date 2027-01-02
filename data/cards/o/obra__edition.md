@@ -1,6 +1,6 @@
 # obra/edition
 
-⭐ 78 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/obra/edition) · 个人维护
+⭐ 79 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/obra/edition) · 个人维护
 
 **自托管 RSS 阅读器：同事件聚合为中性简报**
 

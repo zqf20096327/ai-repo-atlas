@@ -1,6 +1,6 @@
 # DogInfantry/claude-skill-management-consultant-B1
 
-⭐ 197 · HTML · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/DogInfantry/claude-skill-management-consultant-B1) · 个人维护
+⭐ 198 · HTML · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/DogInfantry/claude-skill-management-consultant-B1) · 个人维护
 
 **把 AI 助手变成管理咨询伙伴与案例面试教练的 Claude 技能**
 

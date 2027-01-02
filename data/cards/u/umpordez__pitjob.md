@@ -1,6 +1,6 @@
 # umpordez/pitjob
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/umpordez/pitjob) · [官网](https://www.npmjs.com/package/pitjob) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/umpordez/pitjob) · [官网](https://www.npmjs.com/package/pitjob) · 个人维护
 
 **本机运行的求职助手：抓取约140个招聘站并按简历打分**
 

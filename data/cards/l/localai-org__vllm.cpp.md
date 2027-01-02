@@ -1,6 +1,6 @@
 # localai-org/vllm.cpp
 
-⭐ 510 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/localai-org/vllm.cpp) · 组织维护
+⭐ 511 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/localai-org/vllm.cpp) · 组织维护
 
 **C++ 版 vLLM 风格 LLM 推理引擎，无 Python 依赖**
 

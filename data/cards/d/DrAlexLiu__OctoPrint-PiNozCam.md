@@ -1,6 +1,6 @@
 # DrAlexLiu/OctoPrint-PiNozCam
 
-⭐ 67 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/DrAlexLiu/OctoPrint-PiNozCam) · [官网](https://pinozcam.readthedocs.io/en/latest/) · 个人维护
+⭐ 67 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/DrAlexLiu/OctoPrint-PiNozCam) · [官网](https://pinozcam.readthedocs.io/en/latest/) · 个人维护
 
 **树莓派上本地运行 AI 检测 3D 打印失败的 OctoPrint 插件**
 

@@ -1,10 +1,10 @@
 # rociiu/talorys
 
-⭐ 1,512 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护 · 中文 README
+⭐ 1,515 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护
 
-**部署在你自己 Cloudflare 账户里的单用户个人 AI 助手**
+**部署在自己 Cloudflare 账户里的个人 AI 助手**
 
-开源个人 AI 助手，完全运行在用户自己的 Cloudflare 账户内：提供流式聊天、可查看/编辑/删除的持久记忆、任务/笔记/项目管理、基于 Durable Object 闹钟的定时提醒与自动化，以及可选的 R2 私人文件库、远程 MCP 服务器接入和网络搜索。通过 npx create-talorys 一条命令完成引导式部署到 Workers 免费套餐，默认使用 Workers AI 的 glm-4.7-flash 模型，单用户设计、无遥测，且在 AI 配额用尽时核心功能仍可运行。
+运行于用户自有 Cloudflare 账户的开源个人 AI 助手：提供流式聊天、可检视/编辑的持久记忆、任务/笔记/项目管理、基于 Durable Object 定时器的提醒与例行任务；模型使用 Workers AI 上的 @cf/zai-org/glm-4.7-flash，Free 计划即可运行，无需自建服务器与数据库。单用户设计，安装器一条 npx 命令完成部署；Workers AI 不可用或额度耗尽时，任务、笔记、提醒等非 AI 功能仍可使用。可选功能包括 R2 文件库、语义记忆检索、MCP 服务器与网页搜索。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一条命令部署到自己的 Cloudflare 账户（Workers 免费套餐可运行）
-- 可检查、搜索、编辑、删除的持久记忆，仅发送最相关记忆给模型
-- 对话中交互式任务规划：先出可编辑计划卡，确认后一次性创建
-- 聊天与提醒之外支持 webhooks、MCP 工具、Web Push 加密通知
+- 一条命令部署到用户自有 Cloudflare 账户，单用户、无遥测
+- 持久记忆可检视、搜索、编辑、删除，每轮仅发送最相关记忆
+- 聊天中破坏性/外部操作前显示审批卡片
+- 可接入远程 MCP 服务器与网页搜索（Tavily/Exa/You.com），默认关闭
 
 ## 适用场景
 
-- 在自有云账户里搭建不留数据给第三方的私人 AI 聊天与记事助手
-- 用自然语言让 AI 帮我规划任务并把计划一次性建成
-- 接收 GitHub / Home Assistant / iOS 快捷指令的 webhook 自动创建任务和提醒
-- 在免费套餐额度内运行个人 AI agent，不依赖厂商托管账号
+- 在个人 Cloudflare 账户中自托管一个私人 AI 助手
+- 用自然语言管理任务、笔记与项目并接收定时提醒
+- 通过 GitHub、Home Assistant、iOS 快捷指令的 webhook 触发自动化
 
 ## 场景标签
 
@@ -39,7 +38,6 @@
 ## 证据(README 行号)
 
 > L22:  Talorys is a free, open-source personal AI assistant that runs entirely inside
-> L44: - **Today** — a calm daily overview with your focus tasks, overdue and upcoming work, project activity, reminders, 
 > L106: |**Workers AI**|Chat model (`@cf/zai-org/glm-4.7-flash`)|Yes, daily allocation|
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3264d62d6ede` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f891a2c3e21d` · [字段定义](../../DATASET.md)*

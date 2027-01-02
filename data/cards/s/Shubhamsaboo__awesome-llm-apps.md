@@ -1,6 +1,6 @@
 # Shubhamsaboo/awesome-llm-apps
 
-⭐ 150,168 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://x.com/Saboo_Shubham_) · 个人维护
+⭐ 150,257 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://x.com/Saboo_Shubham_) · 个人维护
 
 **面向开发者的 AI Agent/RAG 应用模板与技能合集清单**
 

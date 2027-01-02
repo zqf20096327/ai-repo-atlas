@@ -1,6 +1,6 @@
 # iTGower/MacInfo
 
-⭐ 10 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iTGower/MacInfo) · 个人维护
+⭐ 11 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iTGower/MacInfo) · 个人维护
 
 **macOS 系统监控工具，内置离线本地 AI 助手**
 

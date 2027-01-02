@@ -1,6 +1,6 @@
 # ARPAHLS/rooms
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-09-04 · [GitHub](https://github.com/ARPAHLS/rooms) · [官网](https://arpacorp.net) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-09-04 · [GitHub](https://github.com/ARPAHLS/rooms) · [官网](https://arpacorp.net) · 个人维护
 
 **本地优先的多智能体编排框架：结构化会话空间中运行 AI 智能体**
 

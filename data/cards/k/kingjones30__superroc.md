@@ -1,6 +1,6 @@
 # kingjones30/superroc
 
-⭐ 38 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kingjones30/superroc) · [官网](https://kingjones30.github.io/superroc/) · 个人维护
+⭐ 39 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kingjones30/superroc) · [官网](https://kingjones30.github.io/superroc/) · 个人维护
 
 **面向 AMD Strix Halo 的 LLM 推理引擎与兼容 API 服务器**
 

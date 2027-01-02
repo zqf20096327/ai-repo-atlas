@@ -1,6 +1,6 @@
 # shrec/AIWorkHub
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shrec/AIWorkHub) · [官网](https://shrec.github.io/AIWorkHub/) · 组织维护
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shrec/AIWorkHub) · [官网](https://shrec.github.io/AIWorkHub/) · 组织维护
 
 **VS Code/MCP 控制平面：以任务卡与评审闭环管理多模型编程 agent**
 

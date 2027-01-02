@@ -1,6 +1,6 @@
 # zenstory-ai/oh-story
 
-⭐ 10,104 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zenstory-ai/oh-story) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
+⭐ 10,127 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zenstory-ai/oh-story) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
 
 **装进编程 Agent 的网文写作 skill 包，覆盖扫榜到成稿**
 

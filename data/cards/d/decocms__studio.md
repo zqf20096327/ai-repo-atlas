@@ -1,6 +1,6 @@
 # decocms/studio
 
-⭐ 424 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/decocms/studio) · [官网](https://decocms.com/studio) · 组织维护
+⭐ 424 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/decocms/studio) · [官网](https://decocms.com/studio) · 组织维护
 
 **给 AI agent 与组织提供统一 MCP 接入层的开源平台**
 

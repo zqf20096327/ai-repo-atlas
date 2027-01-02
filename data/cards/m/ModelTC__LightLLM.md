@@ -1,6 +1,6 @@
 # ModelTC/LightLLM
 
-⭐ 4,398 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ModelTC/LightLLM) · 组织维护 · 中文 README
+⭐ 4,397 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ModelTC/LightLLM) · 组织维护 · 中文 README
 
 **面向开发者的 Python LLM 推理与 serving 框架**
 

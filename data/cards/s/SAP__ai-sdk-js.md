@@ -1,6 +1,6 @@
 # SAP/ai-sdk-js
 
-⭐ 134 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/SAP/ai-sdk-js) · 组织维护
+⭐ 134 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/SAP/ai-sdk-js) · 组织维护
 
 **面向 SAP AI Core 与生成式 AI Hub 的官方 JavaScript/TypeScript SDK**
 

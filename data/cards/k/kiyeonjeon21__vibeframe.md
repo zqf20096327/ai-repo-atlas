@@ -1,6 +1,6 @@
 # kiyeonjeon21/vibeframe
 
-⭐ 188 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kiyeonjeon21/vibeframe) · [官网](https://vibeframe.ai) · 个人维护
+⭐ 188 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kiyeonjeon21/vibeframe) · [官网](https://vibeframe.ai) · 个人维护
 
 **面向个人与 agent 的媒体生成执行层：自带 key、先报价、硬性费用上限**
 

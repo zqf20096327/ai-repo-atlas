@@ -1,6 +1,6 @@
 # levimackay/lydia-cli
 
-⭐ 39 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/levimackay/lydia-cli) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/levimackay/lydia-cli) · 个人维护
 
 **终端本地 AI 编程代理：用本地 Ollama 读写代码、跑命令、驱动 git**
 

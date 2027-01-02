@@ -1,6 +1,6 @@
 # 23skdu/longbow
 
-⭐ 13 · Go · Unlicense · 推送 2026-12-31 · [GitHub](https://github.com/23skdu/longbow) · [官网](https://github.com/23skdu/longbow) · 个人维护
+⭐ 13 · Go · Unlicense · 推送 2027-01-01 · [GitHub](https://github.com/23skdu/longbow) · [官网](https://github.com/23skdu/longbow) · 个人维护
 
 **面向 Agent 记忆共享的分布式向量引擎**
 

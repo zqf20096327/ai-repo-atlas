@@ -1,6 +1,6 @@
 # vfaraji89/tokalator
 
-⭐ 19 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/vfaraji89/tokalator) · [官网](https://tokalator.ai) · 个人维护
+⭐ 19 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/vfaraji89/tokalator) · [官网](https://tokalator.ai) · 个人维护
 
 **为 Claude Code 用户提供上下文与用量监控的 VS Code 工具集**
 

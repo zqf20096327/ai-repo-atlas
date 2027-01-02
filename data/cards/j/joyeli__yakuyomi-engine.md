@@ -1,6 +1,6 @@
 # joyeli/yakuyomi-engine
 
-⭐ 10 · Kotlin · GPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/joyeli/yakuyomi-engine) · 个人维护 · 中文 README
+⭐ 11 · Kotlin · GPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/joyeli/yakuyomi-engine) · 个人维护 · 中文 README
 
 **Android 端漫画翻译引擎：本地检测/OCR/去字，云端 LLM 翻译**
 

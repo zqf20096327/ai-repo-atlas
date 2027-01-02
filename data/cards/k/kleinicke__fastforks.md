@@ -1,6 +1,6 @@
 # kleinicke/fastforks
 
-⭐ 97 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kleinicke/fastforks) · [官网](https://fastforks.dev) · 个人维护
+⭐ 97 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kleinicke/fastforks) · [官网](https://fastforks.dev) · 个人维护
 
 **统一 API 的加速视觉模型库：按 id 加载即得原网络输出**
 

@@ -1,6 +1,6 @@
 # dolev31/ProactiveInquirer
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/dolev31/ProactiveInquirer) · [官网](https://dolev31.github.io/ProactiveInquirer/) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/dolev31/ProactiveInquirer) · [官网](https://dolev31.github.io/ProactiveInquirer/) · 组织维护
 
 **研究代码库：用需求图评测 agent 主动性并以 Q&D 训练提问器**
 

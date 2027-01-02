@@ -1,10 +1,10 @@
 # sgl-project/sglang-omni
 
-⭐ 2,552 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护 · 中文 README
+⭐ 2,565 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sgl-project/sglang-omni) · [官网](https://sgl-project.github.io/sglang-omni/) · 组织维护
 
-**面向语音/多模态模型的高性能多阶段推理服务运行时**
+**面向 omni/语音/TTS 模型的多阶段服务运行时**
 
-SGLang-Omni 是一个服务 omni、语音与 TTS 模型的多阶段推理运行时，负责流水线拓扑、阶段生命周期、阶段间传输（共享内存、NCCL、NIXL、Mooncake）与 OpenAI 兼容 API，并在适用场景与 SGLang 组合完成自回归调度与模型执行。服务范围覆盖全双工对话、级联语音助手、语音生成与转录、说话人分离、语音翻译及音乐/图像/视频生成。面向部署与推理系统的开发者。硬件方面 CUDA 为默认后端，Intel XPU 受支持，Apple Silicon 为实验性。
+SGLang-Omni 是一个多阶段服务运行时，用于部署 omni、语音与 TTS 模型。它将生成过程建模为预处理、编码器、自回归引擎、talker、解码器、声码器等协调阶段，负责流水线拓扑、阶段生命周期、阶段间传输（共享内存/NCCL/NIXL/Mooncake）与 OpenAI 兼容 API，并在适用场景组合 SGLang 进行自回归调度。支持全双工对话、级联语音助手、语音生成、转写、说话人分离、音乐与图像生成等端点，硬件覆盖 CUDA（默认）、Intel XPU 与实验性 Apple Silicon。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ SGLang-Omni 是一个服务 omni、语音与 TTS 模型的多阶段推理运行�
 
 ## 能力要点
 
-- 多阶段运行时：预处理、编码器、自回归引擎、talker、解码器、vocoder 等阶段协调编排
-- Stage–Process–GPU（SPG）拓扑可在不改模型的情况下分组放置到 GPU
-- OpenAI 兼容端点：多模态聊天、语音生成、流式语音、转录、realtime 全双工
-- Day-0 支持多款 TTS/ASR/Omni 模型（Fish Audio、Higgs Audio、MiniMax Music 3、Qwen3-ASR 等）
+- 多阶段运行时：建模为预处理/编码器/自回归引擎/talker/解码器/声码器等协调阶段
+- OpenAI 兼容 API：多模态聊天、语音生成、流式语音、转写、实时全双工等端点
+- 阶段间数据面支持 shared-memory、NCCL、NIXL、Mooncake 传输后端
+- 硬件后端：NVIDIA CUDA（默认）、Intel XPU、实验性 Apple Silicon MPS
 
 ## 适用场景
 
-- 为全双工语音对话模型搭建低延迟服务
-- 级联组合 ASR→LLM→TTS 构建语音助手
-- 批量与流式 TTS 语音生成服务部署
-- 部署语音转录与说话人分离服务
+- 部署 omni 与全双工语音模型，提供实时对话服务
+- 将 ASR → LLM → TTS 组合为带打断与轮次控制的流式语音助手
+- 通过 OpenAI 兼容端点批量提供 TTS、ASR 与说话人分离服务
+- 在 Intel Arc GPU 上端到端服务多种语音/omni 模型
 
 ## 场景标签
 
-`语音 Agent` `语音合成` `语音识别` `视频生成` · 领域:对话与助手
+`语音 Agent` `语音合成` `语音识别` `多模态` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L41: SGLang-Omni is a multi-stage serving runtime for omni, speech, and TTS models. Its design target is multi-stage dec
-> L43: - **Multi-stage runtime**: SGLang-Omni models generation as coordinated stages: preprocessing, encoders, autoregres
-> L46: - **API surface**: OpenAI-compatible endpoints expose multimodal chat, speech generation, batch speech, streaming s
+> L42: SGLang-Omni is a multi-stage serving runtime for omni, speech, and TTS models. Its design target is multi-stage dec
+> L47: - **API surface**: OpenAI-compatible endpoints expose multimodal chat, speech generation, batch speech, streaming s
+> L66: |**NVIDIA CUDA**|Supported|Default backend with full model coverage.|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c6e2d466dd06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d1a6d68643c4` · [字段定义](../../DATASET.md)*

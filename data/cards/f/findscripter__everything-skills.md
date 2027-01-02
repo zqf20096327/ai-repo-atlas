@@ -1,6 +1,6 @@
 # findscripter/everything-skills
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/findscripter/everything-skills) · [官网](https://findscripter.github.io/everything-skills/) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/findscripter/everything-skills) · [官网](https://findscripter.github.io/everything-skills/) · 个人维护 · 中文 README
 
 **为 agent 检索/组合/安装技能的目录与工具库**
 

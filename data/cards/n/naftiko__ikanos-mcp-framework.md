@@ -1,6 +1,6 @@
 # naftiko/ikanos-mcp-framework
 
-⭐ 39 · Java · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/naftiko/ikanos-mcp-framework) · [官网](https://ikanos.io) · 个人维护
+⭐ 39 · Java · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/naftiko/ikanos-mcp-framework) · [官网](https://ikanos.io) · 个人维护
 
 **用 YAML 声明式把已有 API 封装成 MCP 工具供 agent 使用**
 

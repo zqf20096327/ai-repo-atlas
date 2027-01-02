@@ -1,6 +1,6 @@
 # Heman10x-NGU/llama.blood
 
-⭐ 308 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Heman10x-NGU/llama.blood) · [官网](https://heman10x-ngu.github.io/llama.blood/) · 个人维护
+⭐ 342 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Heman10x-NGU/llama.blood) · [官网](https://heman10x-ngu.github.io/llama.blood/) · 个人维护
 
 **本地 LLM 推理引擎：Metal/CUDA 内核与多 Agent 共享前缀解码**
 

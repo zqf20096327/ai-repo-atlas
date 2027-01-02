@@ -1,6 +1,6 @@
 # stanGSA/ZhiMing
 
-⭐ 300 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
+⭐ 303 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
 
 **多 Agent 命理咨询应用与 MCP 服务器，排盘事实逐项可核验**
 

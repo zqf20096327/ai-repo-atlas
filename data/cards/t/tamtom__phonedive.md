@@ -1,6 +1,6 @@
 # tamtom/phonedive
 
-⭐ 76 · Swift · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/tamtom/phonedive) · [官网](https://omartamimi.com/tools/phonedive/?lang=en) · 个人维护
+⭐ 84 · Swift · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/tamtom/phonedive) · [官网](https://omartamimi.com/tools/phonedive/?lang=en) · 个人维护
 
 **Android/iOS 语音与视觉实时手机操控助手**
 

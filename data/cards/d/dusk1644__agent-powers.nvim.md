@@ -1,6 +1,6 @@
 # dusk1644/agent-powers.nvim
 
-⭐ 12 · Lua · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dusk1644/agent-powers.nvim) · 个人维护
+⭐ 12 · Lua · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dusk1644/agent-powers.nvim) · 个人维护
 
 **为 Neovim 用户提供 AI CLI Agent 工作流封装（SDD/审计/Wiki）**
 

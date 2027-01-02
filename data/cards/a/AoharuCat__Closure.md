@@ -1,6 +1,6 @@
 # AoharuCat/Closure
 
-⭐ 236 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/AoharuCat/Closure) · [官网](https://aoharucat.github.io/Closure/) · 个人维护 · 中文 README
+⭐ 241 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/AoharuCat/Closure) · [官网](https://aoharucat.github.io/Closure/) · 个人维护 · 中文 README
 
 **本地优先的 AI 长篇小说创作 IDE，人当导演 AI 写稿审校**
 

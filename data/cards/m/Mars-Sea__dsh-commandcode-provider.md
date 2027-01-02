@@ -1,6 +1,6 @@
 # Mars-Sea/dsh-commandcode-provider
 
-⭐ 530 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护
+⭐ 529 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护
 
 **为 DeepSeek Harness (dsh) 接入 Command Code 模型的插件**
 

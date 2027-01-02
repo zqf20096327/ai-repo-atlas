@@ -1,6 +1,6 @@
 # uhysejitareco/glm-5-3-uncensored-api
 
-⭐ 53 · 推送 2026-12-24 · [GitHub](https://github.com/uhysejitareco/glm-5-3-uncensored-api) · [官网](https://nano-gpt.com/r/jJTHbNpp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GLM 5.3 Uncensored 模型经 NanoGPT 调用的 API 使用文档与多语言示例**
 

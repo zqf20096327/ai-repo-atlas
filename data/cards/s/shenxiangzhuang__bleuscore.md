@@ -1,6 +1,6 @@
 # shenxiangzhuang/bleuscore
 
-⭐ 13 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/shenxiangzhuang/bleuscore) · [官网](http://mathewshen.me/bleuscore/) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shenxiangzhuang/bleuscore) · [官网](http://mathewshen.me/bleuscore/) · 个人维护
 
 **给 NLP 开发者的 Rust 高速 BLEU 评分计算库**
 

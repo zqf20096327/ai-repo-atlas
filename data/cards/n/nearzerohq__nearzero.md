@@ -1,6 +1,6 @@
 # nearzerohq/nearzero
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/nearzerohq/nearzero) · [官网](https://nearzero.dev) · 组织维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/nearzerohq/nearzero) · [官网](https://nearzero.dev) · 组织维护
 
 **自托管 PaaS：Git 部署应用并以自然语言 Agent 完成服务器操作**
 

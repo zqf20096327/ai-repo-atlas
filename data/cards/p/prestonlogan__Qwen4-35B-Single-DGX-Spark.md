@@ -1,6 +1,6 @@
 # prestonlogan/Qwen4-35B-Single-DGX-Spark
 
-⭐ 40 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/prestonlogan/Qwen4-35B-Single-DGX-Spark) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/prestonlogan/Qwen4-35B-Single-DGX-Spark) · 个人维护
 
 **在单台 NVIDIA DGX Spark 上部署 Qwen4-35B-A3B 推理服务的配置配方**
 

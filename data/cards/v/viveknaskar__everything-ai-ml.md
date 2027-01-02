@@ -1,10 +1,10 @@
 # viveknaskar/everything-ai-ml
 
-⭐ 531 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
+⭐ 531 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
 
-**面向 AI/ML 学习者的生成式 AI 学习资源目录（360 条）**
+**面向 AI/ML 学习者的资源聚合清单：360 条资源分 33 类**
 
-策展的学习资源集合，覆盖生成式 AI、机器学习、Agentic AI、RAG、微调、MLOps 等 33 个主题区块、27 个子区块，共 360 条资源（含 90 个 GitHub 仓库、125 条标记为 NEW 的条目），按主题表格组织；资源正文托管在网站上，仓库由 resources.ts 生成 README，并通过 Next.js 静态构建部署到 GitHub Pages 与 Cloudflare Workers，附访问计数与每日流量任务。MIT 许可，声明仅用于教育目的，链接内容归各自所有者。
+策展式学习资源清单：收录 360 条生成式 AI、机器学习、Agentic AI、RAG、微调、MLOps 等方向的资源，按 33 个主题（含课程、论文、书籍、实践题、面试准备）组织，其中 127 条标记为新增。内容主要托管在配套网站，README 提供主题索引表跳转；仓库以 resources.ts 生成 README 并经 Next.js 静态构建，由 GitHub Actions 部署到 GitHub Pages 与 Cloudflare Workers。MIT 许可，声明用于教育目的，链接内容归各自所有者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 33 个主题区块、360 条学习资源的策展清单
-- resources.ts 自动生成 README，Next.js 静态站点部署至 GitHub Pages 与 Cloudflare Workers
-- 附课程、认证、书籍、论文、实践题、面试准备等专题分区
+- 360 条资源覆盖 33 个主题、27 个子章节
+- 含 Agentic AI（62 条）、课程、论文、书籍、面试准备等分类
+- resources.ts 生成 README，Next.js 静态构建部署至 GitHub Pages 与 Cloudflare Workers
 
 ## 适用场景
 
-- 按主题查找生成式 AI、RAG、MLOps 的学习资料
-- 准备 AI/ML 岗位面试或认证考试时筛选资源
-- 浏览交互式 cheatsheet 追踪新增资源
+- 系统学习生成式 AI、RAG、微调等方向时查找资料
+- 准备 AI/ML 岗位面试时检索练习题与准备材料
+- 按主题浏览 AI/ML 论文、书籍与博客推荐
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps
 > L35: |Resources|360|
-> L81: Architecture diagram: resources.ts generates the README and feeds a Next.js static build that GitHub Actions deploy
+> L41: Every resource lives on the website. Pick a topic to jump to it.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `571ea2cb1e88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `36391c52b3b9` · [字段定义](../../DATASET.md)*

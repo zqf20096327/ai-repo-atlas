@@ -1,6 +1,6 @@
 # nikolausm/imap-mcp-server
 
-⭐ 165 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/nikolausm/imap-mcp-server) · 个人维护
+⭐ 165 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nikolausm/imap-mcp-server) · 个人维护
 
 **让 AI 助手通过 MCP 搜索、读取、发送和整理多个 IMAP 邮箱**
 

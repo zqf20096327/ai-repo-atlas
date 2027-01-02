@@ -1,6 +1,6 @@
 # radlab-dev-group/llm-router
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/radlab-dev-group/llm-router) · [官网](https://llm-router.cloud/) · 组织维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/radlab-dev-group/llm-router) · [官网](https://llm-router.cloud/) · 组织维护 · 中文 README
 
 **给应用与 LLM 服务商之间加一层网关的服务**
 

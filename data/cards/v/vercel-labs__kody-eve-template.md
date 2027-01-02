@@ -1,6 +1,6 @@
 # vercel-labs/kody-eve-template
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/vercel-labs/kody-eve-template) · [官网](https://vercel.com/templates/eve/eve-github-maintainer) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vercel-labs/kody-eve-template) · [官网](https://vercel.com/templates/eve/eve-github-maintainer) · 组织维护
 
 **基于 eve 框架的个人 GitHub 维护 agent 模板，邮件驱动处理 issue**
 

@@ -1,6 +1,6 @@
 # diegopetrucci/the-last-harness
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/diegopetrucci/the-last-harness) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/diegopetrucci/the-last-harness) · 个人维护
 
 **面向软件工程师的终端 Agent 编排 harness：规划、委派与自动评审**
 

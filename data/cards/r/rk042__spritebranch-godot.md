@@ -1,6 +1,6 @@
 # rk042/spritebranch-godot
 
-⭐ 8 · GDScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rk042/spritebranch-godot) · 个人维护
+⭐ 8 · GDScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rk042/spritebranch-godot) · 个人维护
 
 **Godot 内用 OpenAI 生成并管理 2D 游戏素材的插件**
 

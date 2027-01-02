@@ -1,6 +1,6 @@
 # mvplab-ai/boxfork
 
-⭐ 20 · Go · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/mvplab-ai/boxfork) · [官网](https://boxfork.dev) · 组织维护
+⭐ 20 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mvplab-ai/boxfork) · [官网](https://boxfork.dev) · 组织维护
 
 **自托管的 AI agent 代码沙箱：可快照、可 fork 的 CPU/GPU 隔离执行环境**
 

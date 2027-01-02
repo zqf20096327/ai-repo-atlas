@@ -1,10 +1,10 @@
 # Michael-A-Kuykendall/shimmy
 
-⭐ 6,063 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/Michael-A-Kuykendall/shimmy) · 个人维护
+⭐ 6,062 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Michael-A-Kuykendall/shimmy) · 个人维护 · 中文 README
 
-**Rust 编写的本地 GGUF 推理服务器，OpenAI API 兼容**
+**本地 GGUF 推理服务器，提供 OpenAI 兼容 API**
 
-Shimmy 是本地 GGUF 推理服务器与 CLI，用 Rust 实现、单一二进制分发，提供 OpenAI 兼容端点（模型列表、JSON chat/text 补全、chat-only SSE 流式）。回环访问无需密钥，非回环绑定需 SHIMMY_API_KEY 与来源白名单。支持模型懒加载与可选预热。正确性以固定 fixture 矩阵认证：已通过 Apple M1 虚拟 Metal 198/198 全 logits 比较；物理 M4、Qwen3.5 等平台/模型标记 NOT_RUN 或不支持；Gemma2、MoE、MLA、多模态执行器未启用。
+以 Rust 编写的本地 GGUF 推理服务器与 CLI，单二进制分发，通过 WebGPU/WGSL 在 GPU 上运行，无需 Python。提供 OpenAI 兼容端点（模型列表、JSON chat/text 补全、chat-only SSE），支持模型懒加载与可选预热。支持范围受认证矩阵约束：仅 Qwen3 与 Llama 3.2 3B 的部分量化用例经全 logits 比对验证，Gemma2、MoE、MLA、多模态等执行器未启用，tool calling 未实现。非回环绑定需 SHIMMY_API_KEY。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Shimmy 是本地 GGUF 推理服务器与 CLI，用 Rust 实现、单一二进制
 
 ## 能力要点
 
-- OpenAI 兼容 API：模型列表、JSON chat/text 补全、chat-only SSE
-- 本地 GGUF 推理，Rust 单二进制，无 Python 依赖
-- 认证矩阵：FP32 全 logits 比较，覆盖指定 Qwen3/Llama 3.2 Q4_K_M fixture
-- 回环免密钥，远程绑定需 API key 与来源白名单
+- OpenAI 兼容端点：模型列表、JSON chat/text 补全、chat-only SSE
+- 纯 Rust/WGSL 实现，单二进制，cargo 安装
+- GGUF 原生，带逐 token 对齐的模板认证测试（15 用例/3 模型）
+- 回环免 key，非回环绑定强制 SHIMMY_API_KEY 与来源检查
 
 ## 适用场景
 
-- 在本地 GPU 上运行 GGUF 模型并通过 OpenAI 兼容 API 调用
-- 替代需要 Python 环境的本地推理部署方式
-- 受限网络环境下以 API key 与来源控制暴露推理服务
+- 在本地 GPU 上以 OpenAI 兼容 API 运行 GGUF 模型
+- 为需要固定认证模型的推理场景提供确定性覆盖范围
+- 无需 Python 环境部署本地 LLM 服务
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Shimmy 是本地 GGUF 推理服务器与 CLI，用 Rust 实现、单一二进制
 
 ## 证据(README 行号)
 
-> L24: Shimmy is a local GGUF inference server and CLI. The previous **Shimmy 2.6.6 / Airframe 0.4.5** release remains ava
-> L64: Selected OpenAI-compatible endpoints provide model listing, JSON chat/text
+> L5:  # Shimmy — Local Inference, OpenAI-Compatible
+> L70: Selected OpenAI-compatible endpoints provide model listing, JSON chat/text
+> L22: Shimmy is a local GGUF inference server and CLI. This version uses **Airframe 0.4.7** and **shimmyjinja 0.6.0**. It
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `bed897571479` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5da12da1470f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # openai/evals
 
-⭐ 20,046 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/openai/evals) · 组织维护
+⭐ 20,054 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/openai/evals) · 组织维护
 
 **给 LLM 开发者提供评测框架与公开基准注册表**
 

@@ -1,6 +1,6 @@
 # TobiasMue91/tobiasmue91.github.io
 
-⭐ 58 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TobiasMue91/tobiasmue91.github.io) · [官网](https://www.gptgames.dev/) · 个人维护
+⭐ 58 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/TobiasMue91/tobiasmue91.github.io) · [官网](https://www.gptgames.dev/) · 个人维护
 
 **由语言模型编写的 135 款浏览器小游戏与 230 个工具合集**
 

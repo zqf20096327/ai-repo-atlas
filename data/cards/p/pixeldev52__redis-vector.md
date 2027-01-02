@@ -1,6 +1,6 @@
 # pixeldev52/redis-vector
 
-⭐ 583 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/pixeldev52/redis-vector) · [官网](https://pixeldev52.github.io/redis-vector/) · 个人维护
+⭐ 674 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/pixeldev52/redis-vector) · [官网](https://pixeldev52.github.io/redis-vector/) · 个人维护
 
 **面向后端工程师的 Redis 向量搜索参考页：索引与查询一站式说明**
 

@@ -1,6 +1,6 @@
 # xiaciyiding24/viral-content-radar
 
-⭐ 3 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xiaciyiding24/viral-content-radar) · [官网](https://github.com/xiaciyiding24/xiaciyiding24) · 个人维护 · 中文 README
+⭐ 3 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xiaciyiding24/viral-content-radar) · [官网](https://github.com/xiaciyiding24/xiaciyiding24) · 个人维护 · 中文 README
 
 **给 Agent 用的爆款热点扫描与选题拆解技能包**
 

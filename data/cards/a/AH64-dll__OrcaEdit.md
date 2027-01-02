@@ -1,6 +1,6 @@
 # AH64-dll/OrcaEdit
 
-⭐ 64 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AH64-dll/OrcaEdit) · [官网](https://ah64-dll.github.io/OrcaEdit/) · 个人维护
+⭐ 64 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AH64-dll/OrcaEdit) · [官网](https://ah64-dll.github.io/OrcaEdit/) · 个人维护
 
 **本地 MCP 服务器驱动的 AI 视频编辑器，Linux/Windows 可用**
 

@@ -1,6 +1,6 @@
 # microsoft/azure-devops-mcp
 
-⭐ 2,131 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/azure-devops-mcp) · 组织维护
+⭐ 2,131 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/azure-devops-mcp) · 组织维护
 
 **让 AI agent 通过 MCP 访问 Azure DevOps 的服务器**
 

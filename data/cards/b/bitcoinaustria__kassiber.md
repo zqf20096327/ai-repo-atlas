@@ -1,6 +1,6 @@
 # bitcoinaustria/kassiber
 
-⭐ 17 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bitcoinaustria/kassiber) · [官网](https://kassiber.app) · 组织维护
+⭐ 17 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bitcoinaustria/kassiber) · [官网](https://kassiber.app) · 组织维护
 
 **本地优先的比特币记账与税务报告桌面/CLI 工具**
 

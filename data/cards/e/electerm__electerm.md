@@ -1,6 +1,6 @@
 # electerm/electerm
 
-⭐ 16,021 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
+⭐ 16,027 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
 
 **给开发者用的开源终端，集成 SSH/SFTP 与 AI 助手**
 

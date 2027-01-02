@@ -1,6 +1,6 @@
 # stdlogits/neuron-lens
 
-⭐ 134 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/stdlogits/neuron-lens) · [官网](https://neuron-lens.com) · 组织维护 · 中文 README
+⭐ 135 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/stdlogits/neuron-lens) · [官网](https://neuron-lens.com) · 组织维护 · 中文 README
 
 **面向可解释性研究者读取 Qwen3/Gemma 等模型神经元与注意力头的目录**
 

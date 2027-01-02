@@ -1,6 +1,6 @@
 # HMetcalfeW/drydock
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/HMetcalfeW/drydock) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/HMetcalfeW/drydock) · 个人维护
 
 **本地 Kubernetes 沙箱一键搭建安全云原生 AI agent 栈**
 

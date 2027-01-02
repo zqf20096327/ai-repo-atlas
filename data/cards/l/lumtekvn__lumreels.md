@@ -1,10 +1,10 @@
 # lumtekvn/lumreels
 
-⭐ 1,063 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护
+⭐ 1,073 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护
 
-**文本转竖屏视频工具：AI 编写场景并渲染带配音的 9:16 MP4**
+**文字转 9:16 竖版视频工具：AI 编写场景并渲染 MP4**
 
-Node.js 桌面/本地应用：输入文字后由 AI（默认 Claude）按 160+ 种风格文本模板编写全新的 HTML/SVG/WebGL 动画场景，自检预览帧后渲染为 MP4，附带本地合成的音乐、音效与英文/越南语配音（Kokoro/VieNeu，edge-tts 兜底）。支持剪辑自拍素材（Whisper 转录）、长视频切条、B-roll 推荐、越南语商品视频。提供 MCP server、CLI 与 REST API 供 agent 调用；本地模型（Ollama/LM Studio）可替代付费 API。
+LumReels 把一段文字转成 160+ 种风格之一的视频：AI 为内容编写全新的 HTML/SVG/WebGL 动画场景，自查预览帧后渲染为带音乐与英语/越南语配音的 MP4。支持自备素材剪辑（Whisper 转写、AI 剪口播）、最长 4 小时长视频切条、B-roll 推荐、越南语带货视频模板。提供 MCP server、CLI 和 REST 接口供 AI agent 调用。依赖 Node 22+、ffmpeg、Chrome/Chromium 与 git；AI 场景生成可用 Anthropic 密钥、Claude Code 或本地模型（Ollama/LM Studio）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Node.js 桌面/本地应用：输入文字后由 AI（默认 Claude）按 160+ �
 
 ## 能力要点
 
-- AI 为每条内容编写全新 HTML/SVG/WebGL 场景并自检预览帧
-- 音乐/音效本地合成、英文与越南语配音本地生成（edge-tts 兜底）
-- MCP server、CLI 与 REST API 三种接入方式
-- 支持自拍素材剪辑、最长 4 小时长视频切条与 B-roll 推荐
+- AI 为每条内容编写全新 HTML/SVG/WebGL 场景并自查预览帧后渲染
+- 音乐与音效本地合成，英语/越南语配音本地生成（Kokoro/VieNeu）
+- 提供 MCP、CLI、REST 三种接口供 agent 创建、预览、渲染、排期视频
+- 支持自备素材剪辑、长视频切条（0–100 打分）与 B-roll 建议
 
 ## 适用场景
 
-- 把文章/口播稿一键做成竖屏短视频发布到 TikTok/YouTube
-- 把播客或直播录像切成独立成片的 reels
-- 越南语卖家生成带配音的商品介绍视频
-- 让 Claude Code/Codex 等 agent 通过 MCP 批量生产视频
+- 把一段文字快速做成竖版短视频发布到 TikTok/YouTube
+- 把播客或直播录像切成可独立观看的短条
+- 越南语卖家用商品图生成带配音的带货视频
+- 让 Claude Code/Codex 等 agent 通过 MCP 批量产出视频
 
 ## 场景标签
 
-`视频生成` `语音合成` · 领域:内容生成
+`视频生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L12:  LumReels turns a piece of text into a video in one of 160+ styles: the AI codes a brand-new animated scene for you
-> L53: |🤖 **Built for AI agents**|MCP server, CLI and REST. Claude, Codex or any agent can create a video, submit a scene,
-> L22: - **Local AI models if you want them.** Ollama or LM Studio can write the scenes instead of a paid API, alongside C
+> L13:  LumReels turns a piece of text into a video in one of 160+ styles: the AI codes a brand-new animated scene for you
+> L46: No stock footage and no drag-and-drop templates. The AI reads a written description of the style and **codes a bran
+> L54: |🤖 **Built for AI agents**|MCP server, CLI and REST. Claude, Codex or any agent can create a video, submit a scene,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `898371a8303a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `893dca2d9d6d` · [字段定义](../../DATASET.md)*

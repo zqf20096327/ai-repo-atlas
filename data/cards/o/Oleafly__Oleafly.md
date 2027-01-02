@@ -1,6 +1,6 @@
 # Oleafly/Oleafly
 
-⭐ 1,522 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Oleafly/Oleafly) · [官网](https://oleafly.com) · 组织维护
+⭐ 1,523 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Oleafly/Oleafly) · [官网](https://oleafly.com) · 组织维护
 
 **科研写作 IDE：LaTeX/Typst/Markdown 协作编辑与 AI agent**
 

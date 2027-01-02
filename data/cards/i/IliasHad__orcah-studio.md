@@ -1,6 +1,6 @@
 # IliasHad/orcah-studio
 
-⭐ 1,896 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/IliasHad/orcah-studio) · [官网](https://orcah.app) · 个人维护
+⭐ 1,897 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/IliasHad/orcah-studio) · [官网](https://orcah.app) · 个人维护
 
 **自托管视频知识库：多模态索引与自然语言搜索视频库**
 

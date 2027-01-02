@@ -1,6 +1,6 @@
 # sacktock/MASA-Safe-RL
 
-⭐ 17 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sacktock/MASA-Safe-RL) · [官网](https://sacktock.github.io/MASA-Safe-RL/) · 个人维护
+⭐ 17 · Jupyter Notebook · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sacktock/MASA-Safe-RL) · [官网](https://sacktock.github.io/MASA-Safe-RL/) · 个人维护
 
 **单/多智能体安全强化学习模块化库，统一约束接口**
 

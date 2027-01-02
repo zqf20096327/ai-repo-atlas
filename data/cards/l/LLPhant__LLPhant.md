@@ -1,6 +1,6 @@
 # LLPhant/LLPhant
 
-⭐ 1,722 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LLPhant/LLPhant) · 组织维护
+⭐ 1,722 · PHP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LLPhant/LLPhant) · 组织维护
 
 **PHP 生成式 AI 框架：为 PHP 开发者提供 LLM 应用与向量库工具**
 

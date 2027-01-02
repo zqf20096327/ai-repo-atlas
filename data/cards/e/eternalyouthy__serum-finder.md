@@ -1,6 +1,6 @@
 # eternalyouthy/serum-finder
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/eternalyouthy/serum-finder) · [官网](https://t.me/serumfinder) · 个人维护
+⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/eternalyouthy/serum-finder) · [官网](https://t.me/serumfinder) · 个人维护
 
 **音频样本找 Xfer Serum 相似预置的离线 VST3 插件**
 

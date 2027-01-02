@@ -1,6 +1,6 @@
 # Supervertaler/Supervertaler-Workbench
 
-⭐ 66 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Supervertaler/Supervertaler-Workbench) · [官网](https://supervertaler.com/) · 个人维护
+⭐ 66 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Supervertaler/Supervertaler-Workbench) · [官网](https://supervertaler.com/) · 个人维护
 
 **面向译员的免费开源 CAT 工具，含多 LLM 翻译**
 

@@ -1,6 +1,6 @@
 # rpgeeganage/useless_os
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/rpgeeganage/useless_os) · [官网](https://useless-os.github.io/) · 个人维护
+⭐ 4 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/rpgeeganage/useless_os) · [官网](https://useless-os.github.io/) · 个人维护
 
 **把 Debian 计算机作为 A2A/A2C 代理交给 AI agent 使用**
 

@@ -1,10 +1,10 @@
 # Sma1lboy/rove
 
-⭐ 205 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
+⭐ 206 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Sma1lboy/rove) · [官网](https://rove.run) · 个人维护
 
-**在终端统一管理多个编码 agent 的工作区**
+**在终端中统一管理多个编码 agent 的工作区**
 
-Rove 是一个面向终端的 agentic 开发环境（ADE），将 Claude Code、Codex、Copilot 等多个编码 agent CLI 汇聚在同一窗口：每个任务运行在独立 git worktree 与分支上，断开后 agent 继续运行。核心机制包括用量耗尽时把任务切换到另一 agent 并在同分支续做、agent 间通过 `rove api` 直接交接任务、TUI/桌面应用/浏览器/手机访问同一会话、Kanban 任务板、定时与 CI 触发的 Routines，以及通过 Mods 扩展面板与引擎。运行依赖 git 与至少一个 agent CLI，支持 macOS/Linux/Windows（Bun ≥ 1.3.11）。
+Rove 是一个面向终端的 agentic 开发环境：将 Claude Code、Codex、Copilot 等编码 agent CLI 并排运行在同一窗口，每个 session 使用独立 git worktree 与分支，断开连接后 session 持续运行。支持通过 `rove api` 让脚本或其他 agent 调用同一套 session，提供桌面应用、浏览器（`rove --web`）与手机端访问同一实例，mods 系统可扩展面板与引擎。需要 git 和至少一个 agent CLI 在 PATH 上。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Rove 是一个面向终端的 agentic 开发环境（ADE），将 Claude Code、
 
 ## 能力要点
 
-- 每个任务独立 git worktree 与分支，多任务并行互不覆盖
-- 一个 agent 用量耗尽可切换到另一引擎并在同分支继续
-- TUI、桌面应用、浏览器、手机访问同一套会话
-- Mods 系统以 rove-mod.toml 清单扩展面板、命令与引擎
+- 每个 session 独立 git worktree 与分支，多任务并行不互相覆盖
+- session 跨终端存活，退出 TUI 或断开 SSH 后可重新接入
+- Agent API 提供脚本化与 agent 间任务交接能力
+- 同一实例可通过终端、桌面应用、浏览器与手机访问
 
 ## 适用场景
 
-- 同时运行多个编码 agent 处理重构、修 bug、评审等不同任务
-- Claude Code 配额用尽时把任务无缝交给 Codex 继续
-- 通过 SSH 在远程机器或沙箱中运行 agent 并随时重连查看
-- 定时提示或 CI 失败时自动触发无人值守任务
+- 在多个编码 agent CLI 之间切换以绕开单个工具的用量限制
+- 同时运行重构、修 bug、代码评审等多个 agent session
+- 通过手机或浏览器远程查看和回复正在运行的 agent
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ Rove 是一个面向终端的 agentic 开发环境（ADE），将 Claude Code、
 
 ## 证据(README 行号)
 
-> L3:  Rove: one workspace for every coding agent. One agent splits a job and hands the parts to Claude Code, Codex, Antig
 > L5: Rove is an agentic development environment (ADE) for your terminal. Claude Code, Codex, Copilot and a dozen more wor
-> L43: - **The real CLIs.** Each task picks its engine; Rove runs that CLI with its own auth, permissions and models (Engi
+> L40:  Any agent CLI. Pick one per task. Built in: Claude Code, Codex, GitHub Copilot, Kimi Code, Pi, OMP, IBM Bob. From 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `94ea3ff10e34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d44c0f8c481e` · [字段定义](../../DATASET.md)*

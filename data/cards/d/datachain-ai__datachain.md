@@ -1,6 +1,6 @@
 # datachain-ai/datachain
 
-⭐ 2,834 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/datachain-ai/datachain) · [官网](https://docs.datachain.ai) · 组织维护
+⭐ 2,834 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/datachain-ai/datachain) · [官网](https://docs.datachain.ai) · 组织维护
 
 **给 AI 团队处理 S3/GCS/Azure 非结构化数据并生成版本化数据集**
 

@@ -1,10 +1,10 @@
 # gianlucamazza/xllama
 
-⭐ 172 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 个人维护
+⭐ 172 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gianlucamazza/xllama) · [官网](https://huggingface.co/collections/gianlucamazza/xllama-gguf-models-run-on-xbox-series-s-6aca0b32275cbe99dbf02d89) · 个人维护
 
-**在 Xbox Series X|S 开发者模式上本地运行语言模型**
+**在 Xbox Series X|S 上本地运行语言模型的开发者模式应用**
 
-MIT 许可的独立开源项目，将 llama.cpp（GGUF）推理带到 Xbox Series X|S 主机，提供 UWP 开发者模式应用与 Linux CLI 两个前端。应用含多轮手柄聊天界面、局域网 OpenAI 兼容 API 与原生 Ollama 端点（默认关闭、无认证）、SD-Turbo 图像生成及实验性设备端微调。模型不含在包内，首次使用需联网下载；多数模型上下文上限 2048 token，单次处理一个请求。
+MIT 许可的开源项目，将 llama.cpp（GGUF）移植到 Xbox Series X|S 主机：开发者模式旁加载应用提供多轮聊天、可选的 OpenAI/Ollama 兼容局域网 API（默认关闭、无认证）、SD-Turbo 图像生成与设备端基准测试。共享 C++17 核心带 Linux CLI 与 UWP 两个前端，支持 CPU 与 d3d12 GPU 推理，内置模型目录可按需下载（约 219 MB 至 3.5 GB），并含实验性设备端微调流程。不隶属于 Microsoft 或 Ollama Inc。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ MIT 许可的独立开源项目，将 llama.cpp（GGUF）推理带到 Xbox Serie
 
 ## 能力要点
 
-- CPU（llama.cpp）与 D3D12 GPU 双推理后端，附带可复现基准数据
-- 局域网 OpenAI 兼容 API 与 Ollama 原生端点（/api/chat、/api/pull 等）
-- 支持工具调用（客户端执行）与 embeddings、图像生成
-- SD-Turbo 图像生成，源自 Stability AI
+- llama.cpp（GGUF）在 Xbox 主机 CPU 与 d3d12 GPU 上推理
+- 局域网 OpenAI 兼容 API 与 Ollama 原生聊天端点，含 tool calling 与 embeddings
+- SD-Turbo 在主机上生成图像
+- 基准数据全部来自已提交的运行记录，CI 校验 README 时效
 
 ## 适用场景
 
-- 在 Xbox 开发者模式主机上离线聊天与文本生成
-- 把主机作为局域网内的本地推理端点接入 OpenAI/Ollama 客户端
-- 在主机上测量不同 GGUF 模型的吞吐与内存
+- 在 Xbox 开发者模式主机上跑本地 LLM 聊天
+- 把主机作为局域网内的 OpenAI/Ollama 兼容推理端点
+- 在游戏主机平台上做 token/s 与内存基准测试
 
 ## 场景标签
 
-`推理引擎` `图像生成` `微调` · 领域:内容生成
+`推理引擎` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f1fb7d23059b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `54aaf7d9b044` · [字段定义](../../DATASET.md)*

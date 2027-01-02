@@ -1,6 +1,6 @@
 # ansh1325/OutboundOS
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ansh1325/OutboundOS) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ansh1325/OutboundOS) · 个人维护
 
 **自托管冷邮件外联系统：多收件箱轮询、送达率防护与 AI 回复**
 

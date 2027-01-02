@@ -1,6 +1,6 @@
 # off-grid-ai/qwen4-phone
 
-⭐ 151 · C · 推送 2026-12-28 · [GitHub](https://github.com/off-grid-ai/qwen4-phone) · [官网](https://huggingface.co/off-grid-ai/qwen4-35b-a3b-phone) · 组织维护
+⭐ 152 · C · 推送 2026-12-28 · [GitHub](https://github.com/off-grid-ai/qwen4-phone) · [官网](https://huggingface.co/off-grid-ai/qwen4-35b-a3b-phone) · 组织维护
 
 **把旧 Android 手机变成可远程访问的私人 Qwen4 本地 AI 服务器**
 

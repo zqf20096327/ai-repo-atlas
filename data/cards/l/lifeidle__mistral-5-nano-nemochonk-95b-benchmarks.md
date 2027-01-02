@@ -1,6 +1,6 @@
 # lifeidle/mistral-5-nano-nemochonk-95b-benchmarks
 
-⭐ 16 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/lifeidle/mistral-5-nano-nemochonk-95b-benchmarks) · [官网](https://lifeidle.github.io/mistral-5-nano-nemochonk-95b-benchmarks/) · 个人维护 · 中文 README
+⭐ 16 · HTML · 推送 2027-01-01 · [GitHub](https://github.com/lifeidle/mistral-5-nano-nemochonk-95b-benchmarks) · [官网](https://lifeidle.github.io/mistral-5-nano-nemochonk-95b-benchmarks/) · 个人维护 · 中文 README
 
 **Mistral 5 Nano 95B 模型的本地推理基准数据集**
 

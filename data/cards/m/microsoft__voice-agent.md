@@ -1,6 +1,6 @@
 # microsoft/voice-agent
 
-⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/voice-agent) · [官网](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent?pivots=portal) · 组织维护
+⭐ 25 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/voice-agent) · [官网](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent?pivots=portal) · 组织维护
 
 **给企业开发者的语音 Agent 构建服务社区中心**
 

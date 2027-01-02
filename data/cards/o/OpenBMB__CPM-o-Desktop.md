@@ -1,6 +1,6 @@
 # OpenBMB/CPM-o-Desktop
 
-⭐ 332 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OpenBMB/CPM-o-Desktop) · [官网](https://openbmb.cn/en/application/cpm-o-desktop) · 组织维护 · 中文 README
+⭐ 367 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OpenBMB/CPM-o-Desktop) · [官网](https://openbmb.cn/en/application/cpm-o-desktop) · 组织维护 · 中文 README
 
 **为 MiniCPM-o 5.5 提供全双工多模态 agent 的桌面运行时与客户端**
 

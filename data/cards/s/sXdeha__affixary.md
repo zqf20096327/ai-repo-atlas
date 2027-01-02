@@ -1,6 +1,6 @@
 # sXdeha/affixary
 
-⭐ 4 · C# · 推送 2026-12-31 · [GitHub](https://github.com/sXdeha/affixary) · [官网](https://github.com/sXdeha/affixary/releases/latest) · 个人维护
+⭐ 4 · C# · 推送 2027-01-01 · [GitHub](https://github.com/sXdeha/affixary) · [官网](https://github.com/sXdeha/affixary/releases/latest) · 个人维护
 
 **Path of Exile 2 玩家的物品判定悬浮窗：粘贴即知穿/分解/卖**
 

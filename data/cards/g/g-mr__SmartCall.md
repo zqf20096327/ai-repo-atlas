@@ -1,6 +1,6 @@
 # g-mr/SmartCall
 
-⭐ 40 · Java · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/g-mr/SmartCall) · [官网](https://qidiangk.com) · 组织维护 · 中文 README
+⭐ 41 · Java · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/g-mr/SmartCall) · [官网](https://qidiangk.com) · 组织维护 · 中文 README
 
 **开源 AI 呼叫中心系统，供企业搭建 AI 客服热线与外呼**
 

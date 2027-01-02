@@ -1,6 +1,6 @@
 # NoblerWorks-HQ/WarGames
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NoblerWorks-HQ/WarGames) · [官网](https://wargames.noblerworks.com/) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NoblerWorks-HQ/WarGames) · [官网](https://wargames.noblerworks.com/) · 组织维护
 
 **三个 LLM 各指挥一方的核战推演游戏，可自选模型**
 

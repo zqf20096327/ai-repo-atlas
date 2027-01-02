@@ -1,6 +1,6 @@
 # nocobase/NocoSupport
 
-⭐ 44 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/nocobase/NocoSupport) · [官网](https://www.nocobase.com/solution-support) · 组织维护 · 中文 README
+⭐ 47 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/nocobase/NocoSupport) · [官网](https://www.nocobase.com/solution-support) · 组织维护 · 中文 README
 
 **开源 B2B 客服工单系统，AI agent 分诊、调查并起草回复**
 

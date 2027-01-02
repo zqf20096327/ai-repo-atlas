@@ -1,6 +1,6 @@
 # cyqlelabs/factor
 
-⭐ 14 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cyqlelabs/factor) · [官网](https://fctr.app) · 组织维护
+⭐ 14 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cyqlelabs/factor) · [官网](https://fctr.app) · 组织维护
 
 **驻留本机、可接电话的持久记忆 AI agent（Go 单二进制）**
 

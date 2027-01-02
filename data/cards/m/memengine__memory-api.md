@@ -1,6 +1,6 @@
 # memengine/memory-api
 
-⭐ 16 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/memengine/memory-api) · [官网](https://memoryo.dev/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/memengine/memory-api) · [官网](https://memoryo.dev/) · 个人维护
 
 **面向 AI agent 的带来源追踪与更正历史的记忆 API**
 

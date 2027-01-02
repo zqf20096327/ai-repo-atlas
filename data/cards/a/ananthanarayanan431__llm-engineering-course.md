@@ -1,6 +1,6 @@
 # ananthanarayanan431/llm-engineering-course
 
-⭐ 129 · Python · Unlicense · 推送 2026-12-21 · [GitHub](https://github.com/ananthanarayanan431/llm-engineering-course) · 个人维护
+⭐ 129 · Python · Unlicense · 推送 2027-01-01 · [GitHub](https://github.com/ananthanarayanan431/llm-engineering-course) · 个人维护
 
 **面向学习者的 LLM 应用开发分阶段实战课程**
 

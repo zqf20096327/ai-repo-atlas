@@ -1,6 +1,6 @@
 # mmartinez/postern
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mmartinez/postern) · 个人维护
+⭐ 13 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mmartinez/postern) · 个人维护
 
 **为 AI agent 代管 1Password/Bitwarden 凭据的 HTTPS 代理**
 

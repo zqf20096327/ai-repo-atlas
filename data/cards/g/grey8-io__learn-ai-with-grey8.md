@@ -1,6 +1,6 @@
 # grey8-io/learn-ai-with-grey8
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/grey8-io/learn-ai-with-grey8) · [官网](https://grey8-io.github.io/learn-ai-with-grey8) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/grey8-io/learn-ai-with-grey8) · [官网](https://grey8-io.github.io/learn-ai-with-grey8) · 组织维护
 
 **本地 LLM 导师驱动的自学 AI 训练营（15 个项目、12 阶段）**
 

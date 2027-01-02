@@ -1,6 +1,6 @@
 # 10up/classifai
 
-⭐ 716 · PHP · GPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/10up/classifai) · [官网](https://classifaiplugin.com) · 组织维护
+⭐ 716 · PHP · GPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/10up/classifai) · [官网](https://classifaiplugin.com) · 组织维护
 
 **为 WordPress 站点接入云 AI 服务的插件**
 

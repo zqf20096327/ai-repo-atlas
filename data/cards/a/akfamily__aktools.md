@@ -1,6 +1,6 @@
 # akfamily/aktools
 
-⭐ 1,622 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/akfamily/aktools) · [官网](https://aktools.akfamily.xyz/) · 组织维护 · 中文 README
+⭐ 1,624 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/akfamily/aktools) · [官网](https://aktools.akfamily.xyz/) · 组织维护 · 中文 README
 
 **把 AKShare 财经数据封装为 HTTP API 与 MCP 服务供 AI 助手调用**
 

@@ -1,6 +1,6 @@
 # Das-rebel/a3m-router
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Das-rebel/a3m-router) · [官网](https://das-rebel.github.io/a3m-router/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Das-rebel/a3m-router) · [官网](https://das-rebel.github.io/a3m-router/) · 个人维护
 
 **自托管 LLM 网关：为开发者在多个模型提供方间路由请求**
 

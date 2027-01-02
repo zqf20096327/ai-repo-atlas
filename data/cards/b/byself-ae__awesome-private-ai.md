@@ -1,6 +1,6 @@
 # byself-ae/awesome-private-ai
 
-⭐ 50 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/byself-ae/awesome-private-ai) · [官网](byself.ae) · 组织维护
+⭐ 61 · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/byself-ae/awesome-private-ai) · [官网](byself.ae) · 组织维护
 
 **面向注重隐私用户与开发者的本地/零留存私有 AI 资源清单**
 

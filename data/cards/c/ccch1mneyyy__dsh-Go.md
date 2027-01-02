@@ -1,6 +1,6 @@
 # ccch1mneyyy/dsh-Go
 
-⭐ 87,266 · Dart · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · [官网](go.chimneys.ai) · 个人维护 · 中文 README
+⭐ 88,716 · Dart · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ccch1mneyyy/dsh-Go) · [官网](go.chimneys.ai) · 个人维护 · 中文 README
 
 **在手机/桌面端运行 DeepSeek Harness 等编码 Agent 的社区客户端**
 

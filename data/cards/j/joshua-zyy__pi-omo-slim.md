@@ -1,6 +1,6 @@
 # joshua-zyy/pi-omo-slim
 
-⭐ 27 · JavaScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/joshua-zyy/pi-omo-slim) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-09-14 · [GitHub](https://github.com/joshua-zyy/pi-omo-slim) · 个人维护 · 中文 README
 
 **为 Pi 编码智能体提供编排器与六个专家子智能体的配置包**
 

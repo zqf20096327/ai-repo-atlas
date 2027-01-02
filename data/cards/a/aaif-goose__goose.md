@@ -1,6 +1,6 @@
 # aaif-goose/goose
 
-⭐ 58,432 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/aaif-goose/goose) · [官网](https://goose-docs.ai/) · 组织维护
+⭐ 58,446 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/aaif-goose/goose) · [官网](https://goose-docs.ai/) · 组织维护
 
 **可扩展的通用 AI agent：桌面/CLI 安装、执行、编辑与测试**
 

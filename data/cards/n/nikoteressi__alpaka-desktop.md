@@ -1,6 +1,6 @@
 # nikoteressi/alpaka-desktop
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/nikoteressi/alpaka-desktop) · [官网](https://nikoteressi.github.io/alpaka-desktop/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nikoteressi/alpaka-desktop) · [官网](https://nikoteressi.github.io/alpaka-desktop/) · 个人维护
 
 **Linux 原生 Ollama 桌面客户端（Tauri 构建）**
 

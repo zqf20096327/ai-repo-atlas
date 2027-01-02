@@ -1,6 +1,6 @@
 # b-data/jupyterlab-julia-docker-stack
 
-⭐ 16 · Dockerfile · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/b-data/jupyterlab-julia-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/julia/docker-stack) · 组织维护
+⭐ 16 · Dockerfile · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/b-data/jupyterlab-julia-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/julia/docker-stack) · 组织维护
 
 **多架构 JupyterLab Julia Docker 镜像栈，供数据/技术计算环境部署**
 

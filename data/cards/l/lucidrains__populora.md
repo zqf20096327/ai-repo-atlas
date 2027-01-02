@@ -1,6 +1,6 @@
 # lucidrains/populora
 
-⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lucidrains/populora) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lucidrains/populora) · 个人维护
 
 **在共享基模型上演化 LoRA 种群的进化训练库**
 

@@ -1,6 +1,6 @@
 # dsAI-Q/locmodel-downloader
 
-⭐ 45 · C# · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/dsAI-Q/locmodel-downloader) · 个人维护 · 中文 README
+⭐ 46 · C# · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/dsAI-Q/locmodel-downloader) · 个人维护 · 中文 README
 
 **给本地模型运行器 LocModel 配的三源模型下载工具**
 

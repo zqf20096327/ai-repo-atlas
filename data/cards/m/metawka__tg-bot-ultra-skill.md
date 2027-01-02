@@ -1,6 +1,6 @@
 # metawka/tg-bot-ultra-skill
 
-⭐ 5 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/metawka/tg-bot-ultra-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Claude Code 构建 Telegram 富消息机器人的技能与 BotFather MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

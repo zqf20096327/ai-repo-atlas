@@ -1,10 +1,10 @@
 # spkane/freecad-addon-robust-mcp-server
 
-⭐ 315 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/spkane/freecad-addon-robust-mcp-server) · [官网](https://spkane.github.io/freecad-addon-robust-mcp-server/) · 个人维护
+⭐ 317 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/spkane/freecad-addon-robust-mcp-server) · [官网](https://spkane.github.io/freecad-addon-robust-mcp-server/) · 个人维护
 
-**把 MCP 助手接入 FreeCAD，实现参数化建模与导出**
+**将 MCP 助手接入 FreeCAD 构建参数化模型的服务器与桥接插件**
 
-由两部分组成：运行在 FreeCAD 内的 Robust MCP Bridge 工作台插件，以及由助手启动的独立 Robust MCP Server，二者配对后使 MCP 助手可构建参数化零件、检查现有文档并准备导出。默认提供 176 个工具和 5 个可选工具，支持 GUI、headless、socket、XML-RPC、embedded 五种连接模式，可导入 STEP/STL，导出 STEP、STL、3MF、OBJ、IGES，并可创建 CAM 作业与模拟材料去除。桥接仅监听 loopback 并要求配对；配套镜像仅含服务器端。
+由两个组件构成：运行在 FreeCAD 内的 Robust MCP Bridge 工作台插件，以及独立的 Robust MCP Server（经 PyPI 分发）。两者配对后，MCP 客户端可在用户权限下执行 Python，实现参数化建模、文档检查、STEP/STL/3MF/OBJ/IGES 导入导出与 CAM 作业仿真，默认提供 176 个工具及 5 个可选工具。支持 GUI、headless、socket、XML-RPC、embedded 五种连接模式；桥接仅监听回环地址并需配对认证，Docker 镜像仅含服务器端。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 默认 176 个工具加 5 个可选工具，覆盖建模、检查与导出
-- 支持 GUI、headless、socket、XML-RPC、embedded 五种连接模式
-- 桥接监听 loopback 并要求配对后才能执行 Python
-- 提供 Docker 镜像（仅含 server 部分）
+- 默认 176 个工具加 5 个可选工具，覆盖建模、检查、导入导出与 CAM
+- 五种连接模式：GUI、headless、socket、XML-RPC、embedded
+- 桥接监听 loopback 并要求配对认证，FreeCAD 侧可审查文件操作
+- 提供 PyPI 包与仅含服务器端的 Docker 镜像
 
 ## 适用场景
 
-- 让 MCP 助手在 FreeCAD 中构建参数化零件与草图
-- 检查现有 FreeCAD 文档并诊断建模错误
-- 将模型导入 STEP/STL 并导出多种 CAD 格式
-- 创建 CAM 作业并模拟材料去除
+- 让 MCP 助手在 FreeCAD 中构建参数化零件与约束草图
+- 检查现有 FreeCAD 文档、验证模型并准备多格式导出
+- 创建 CAM 作业并做材料去除的近似仿真
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:CAD/工程设计与 AI 工具集成
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ae1d7d361291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `96b2848dc9df` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # suhuicongzhi123/LocalMaxxer-zh-CN
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/suhuicongzhi123/LocalMaxxer-zh-CN) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/suhuicongzhi123/LocalMaxxer-zh-CN) · 个人维护 · 中文 README
 
 **为 LocalMaxxer 0.3.0 桌面应用提供简体中文界面汉化补丁**
 

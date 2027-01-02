@@ -1,6 +1,6 @@
 # tisfeng/Easydict
 
-⭐ 15,862 · Swift · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/tisfeng/Easydict) · [官网](https://easydict.app) · 个人维护 · 中文 README
+⭐ 15,868 · Swift · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/tisfeng/Easydict) · [官网](https://easydict.app) · 个人维护 · 中文 README
 
 **macOS 划词翻译词典应用，支持 OCR 与 20+ 翻译服务**
 

@@ -1,6 +1,6 @@
 # PersianBearStudio/arc-beta-0.11
 
-⭐ 3 · Python · 推送 2026-12-31 · [GitHub](https://github.com/PersianBearStudio/arc-beta-0.11) · 组织维护
+⭐ 3 · Python · 推送 2027-01-01 · [GitHub](https://github.com/PersianBearStudio/arc-beta-0.11) · 组织维护
 
 **本地优先的桌面 AI agent，操作电脑并展示思考过程**
 

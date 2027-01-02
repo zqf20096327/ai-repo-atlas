@@ -1,6 +1,6 @@
 # imagine-art/OpenKrea
 
-⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/imagine-art/OpenKrea) · [官网](https://imagine-art.github.io/OpenKrea/) · 组织维护
+⭐ 19 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/imagine-art/OpenKrea) · [官网](https://imagine-art.github.io/OpenKrea/) · 组织维护
 
 **开源浏览器端图像创作工作室：实时绘画、生成、放大与关键帧动画**
 

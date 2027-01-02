@@ -1,10 +1,10 @@
 # BrightRaider/universal-gpu-unlock
 
-⭐ 261 · Rust · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/BrightRaider/universal-gpu-unlock) · [官网](https://www.igorslab.de/community/threads/community-projekt-universal-1-klick-uefi-booter-ada-4090-rate-limiter-unlock-40-tensor-compute-212-tflops-%E2%80%93-ram-only-kein-vbios-flash.15158/) · 个人维护 · 中文 README
+⭐ 287 · Rust · GPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/BrightRaider/universal-gpu-unlock) · [官网](https://www.igorslab.de/community/threads/community-projekt-universal-1-klick-uefi-booter-ada-4090-rate-limiter-unlock-40-tensor-compute-212-tflops-%E2%80%93-ram-only-kein-vbios-flash.15158/) · 个人维护 · 中文 README
 
-**UEFI 预启动解锁 NVIDIA RTX 20/30/40 的 FP16/BF16 算力限制**
+**UEFI 开机前解锁 RTX 20/30/40 的 AI 算力限制**
 
-在操作系统启动前运行的 UEFI 解锁工具，面向 NVIDIA GeForce RTX 40 (Ada)、RTX 30 (Ampere) 与 RTX 20 (Turing) 显卡。通过 Windows 程序下载文件并配置 ESP 引导或 USB 启动盘完成解锁，RAM-only 方式运行、不做 VBIOS 刷写、不修改显卡。支持 Windows 睡眠（S3，RTX 30/40）、免 U 盘自动启动、Secure Boot、多 GPU，附带 Rust CLI 与速度测试/Dashboard；Windows 侧 Dashboard 需要 64-bit Python 3.10–3.13（可选）。
+在操作系统启动前运行的 UEFI 工具，针对 NVIDIA GeForce RTX 40（Ada）、RTX 30（Ampere）与 RTX 20（Turing）显卡，恢复被限制的 FP16/BF16 张量运算速率。提供 Windows 程序完成设置与测速，支持免 U 盘的 ESP 自动启动、U 盘引导解锁、ACPI S3 睡眠后保持解锁（RTX 30/40）、Secure Boot 与多 GPU 场景，附 Rust 编写的 CLI。不刷写 VBIOS，不做对卡的永久更改。Dashboard 需 64 位 Python 3.10–3.13。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 预启动 UEFI 解锁，不刷 VBIOS、无永久改动
-- ACPI S3 睡眠后保持解锁（RTX 30/40，单卡与多卡）
-- stickless ESP 自动启动，支持 Secure Boot
-- 提供 Windows 设置程序、USB 引导菜单（解锁/安装/卸载）与 Rust CLI
+- 开机前解锁，不刷写 VBIOS、无需 USB、无永久更改
+- ACPI S3 睡眠后自动保持解锁（Ada/Ampere）
+- 免 U 盘 ESP 自动启动，Secure Boot 可配置
+- Rust CLI，仅内存运行
 
 ## 适用场景
 
-- 在同一台游戏 PC 上运行本地 AI 工作负载（PyTorch/CUDA/WSL2）前解锁显卡
-- 多 GPU 或无头（iGPU 显示）配置下部署
-- 需在 Windows 睡眠唤醒后仍保持解锁状态的工作站
+- 同一台电脑既玩游戏又跑本地 AI，想恢复 FP16/BF16 速率
+- RTX 4090/3060 等卡上加速 ComfyUI 出图
+- 解锁后提升 LLM 本地推理吞吐
+- 多 GPU 与无头（iGPU 显示）工作站配置
 
 ## 场景标签
 
- · 领域:系统工具/GPU 基础设施
+ · 领域:系统工具/GPU 算力解锁
 
 ## 证据(README 行号)
 
 > L17: I built Universal GPU Unlock as a PC gamer who runs local AI on the same machine. NVIDIA slows down AI matrix math 
+> L5: Pre-boot UEFI Tensor Core unlocker for NVIDIA RTX 40 (Ada), RTX 30 (Ampere) & RTX 20 (Turing) GPUs.
 > L20: - **Real AI Gains:** **FLUX.1-dev +64%** (`25.0s -> 15.2s`) and **MiniMax-H3 Video +36%** (`304s -> 223s`) on RTX 4
-> L43: 3. **Verify & Tune in Windows:** Open the program again. It says if your card is unlocked, tests the speed and open
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `85adba2a1e3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `57f5b8d01347` · [字段定义](../../DATASET.md)*

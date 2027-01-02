@@ -1,6 +1,6 @@
 # AYproject/XIAO-Robot-Lab
 
-⭐ 172 · Kotlin · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AYproject/XIAO-Robot-Lab) · [官网](https://github.com/AYproject/XIAO-Robot-Lab#start) · 组织维护 · 中文 README
+⭐ 174 · Kotlin · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/AYproject/XIAO-Robot-Lab) · [官网](https://github.com/AYproject/XIAO-Robot-Lab#start) · 组织维护 · 中文 README
 
 **把闲置 Android 手机变成会看会说的桌面机器人**
 

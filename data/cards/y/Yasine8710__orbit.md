@@ -1,10 +1,10 @@
 # Yasine8710/orbit
 
-⭐ 295 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Yasine8710/orbit) · [官网](https://orbit-sandy-two-36.vercel.app) · 个人维护
+⭐ 313 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Yasine8710/orbit) · [官网](https://orbit-sandy-two-36.vercel.app) · 个人维护
 
-**Windows/Mac/Linux 划词调用 AI 的桌面效率工具**
+**划词即调 AI 的桌面助手：翻译/改写/OCR/语音一键完成**
 
-用 Rust 编写的桌面工具，常驻光标旁：在任意应用中选中文本后按快捷键呼出环形菜单，直接获得修正、翻译、简化、总结、解释等 LLM 结果，并可一键替换原文。支持 111 种语言翻译、屏幕取词 OCR、朗读与全局聊天。AI 侧自带密钥加密存储、支持 Ollama 离线运行与任意 OpenAI 兼容服务器；截图文本与 OCR 在本地处理。提供安装包与便携版，MIT 许可。
+Windows/macOS/Linux 桌面应用，Rust 编写，选中任意应用中的文本后按 Ctrl Alt Space 弹出环形菜单，提供翻译、改写、简化、解释、纠错、举例、同义词、摘要八种动作，答案替换或复制回原位。还提供截图、屏幕取词（OCR）、朗读与语音输入（默认关闭，需 Gemini key）、实验性计算机控制（默认关闭）。AI 后端自带：Gemini/OpenAI/Anthropic 用 API key，Ollama 本地离线，或任意 OpenAI 兼容服务器地址。安装包约 2-6 MB，MIT 许可，无账号无追踪。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 选中文本即呼出环形菜单，固定 8 种动作加 4 个自定义动作
-- 支持 Gemini/OpenAI/Anthropic API、本地 Ollama 及任意 OpenAI 兼容服务器
-- 屏幕取词 OCR 在本地完成，图片不上传
-- 提供 Windows 安装包、便携版、macOS DMG 与 Linux deb/rpm/AppImage
+- 选中文字按 Ctrl Alt Space 弹出 8 种文本动作，数字键 1-9 快捷执行
+- 屏幕取词 OCR 在本地读取，图片不外发
+- 支持 Ollama 本地离线运行，也支持任意 OpenAI 兼容服务器
+- 语音朗读、语音输入、实验性计算机控制等扩展功能
 
 ## 适用场景
 
-- 在任意应用里划词修正拼写和语法
-- 阅读外文时划词翻译并朗读
-- 长邮件/长段落一键总结
-- 用本地 Ollama 离线处理文本、数据不出机
+- 在任何应用里选中文本即时翻译或改写
+- 从图片或视频画面中提取文字
+- 离线环境下用 Ollama 处理文本任务
+- 自定义动作发送提示词、打开网站或启动程序
 
 ## 场景标签
 
-`AI 助手` `语音合成` `OCR` · 领域:对话与助手
+`AI 助手` `OCR` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L19: With Orbit it stays where it is. Select text in almost any app, press Ctrl Alt Space and pick what you want. The an
-> L89: 3. Double-click the Orbit icon next to the clock, open **AI provider** and connect an AI.
-> L91:  Bring your own AI. The cursor pulls the lever of a slot machine and gets Claude, Gemini, OpenAI and Ollama, which 
+> L27: With Orbit your cursor stays where it is. Select text in almost any app, press Ctrl Alt Space and pick what you wan
+> L116: Gemini, OpenAI, Claude, Ollama and a custom server circle around Orbit.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fb236deaa9d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9541393026ca` · [字段定义](../../DATASET.md)*

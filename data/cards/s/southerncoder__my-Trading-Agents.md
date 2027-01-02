@@ -1,6 +1,6 @@
 # southerncoder/my-Trading-Agents
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/southerncoder/my-Trading-Agents) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/southerncoder/my-Trading-Agents) · 个人维护
 
 **多智能体 LLM 股票分析工具，输出纸面交易建议**
 

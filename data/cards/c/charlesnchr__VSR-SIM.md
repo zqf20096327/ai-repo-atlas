@@ -1,6 +1,6 @@
 # charlesnchr/VSR-SIM
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/charlesnchr/VSR-SIM) · [官网](https://arxiv.org/abs/2203.00030) · 个人维护
+⭐ 12 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/charlesnchr/VSR-SIM) · [官网](https://arxiv.org/abs/2203.00030) · 个人维护
 
 **面向活细胞SIM显微成像者的运动鲁棒超分辨重建网络**
 

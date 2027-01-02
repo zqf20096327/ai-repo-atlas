@@ -1,6 +1,6 @@
 # weam-ai/weam
 
-⭐ 226 · TypeScript · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/weam-ai/weam) · [官网](https://opensource.weam.ai/) · 组织维护
+⭐ 227 · TypeScript · NOASSERTION · 推送 2026-10-13 · [GitHub](https://github.com/weam-ai/weam) · [官网](https://opensource.weam.ai/) · 组织维护
 
 **面向 20+ 人团队的自托管 AI 平台：团队聊天、提示词与 agent 集中协作**
 

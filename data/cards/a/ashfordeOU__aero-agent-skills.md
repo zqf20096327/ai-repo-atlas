@@ -1,6 +1,6 @@
 # ashfordeOU/aero-agent-skills
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/ashfordeOU/aero-agent-skills) · [官网](https://ashforde.org/aeroagentskills/) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/ashfordeOU/aero-agent-skills) · [官网](https://ashforde.org/aeroagentskills/) · 组织维护
 
 **为 AI agent 提供航空航天工程认证流程技能库**
 

@@ -1,6 +1,6 @@
 # MeteoraAg/docs
 
-⭐ 10 · MDX · 推送 2026-12-31 · [GitHub](https://github.com/MeteoraAg/docs) · [官网](https://docs.meteora.ag) · 组织维护
+⭐ 10 · MDX · 推送 2027-01-01 · [GitHub](https://github.com/MeteoraAg/docs) · [官网](https://docs.meteora.ag) · 组织维护
 
 **Meteora（Solana DeFi 协议）的官方文档站点**
 

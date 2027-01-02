@@ -1,6 +1,6 @@
 # gemkids275/AIShortcuts
 
-⭐ 15 · Swift · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/gemkids275/AIShortcuts) · [官网](https://aishortcuts.github.io/) · 个人维护
+⭐ 15 · Swift · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/gemkids275/AIShortcuts) · [官网](https://aishortcuts.github.io/) · 个人维护
 
 **全系统 AI 写作助手：任意应用选中文本，按热键就地校对/改写/摘要**
 

@@ -1,6 +1,6 @@
 # openbq-org/OpenBB
 
-⭐ 77,280 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/openbq-org/OpenBB) · [官网](https://openbb.co) · 组织维护
+⭐ 77,338 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/openbq-org/OpenBB) · [官网](https://openbb.co) · 组织维护
 
 **为分析师、量化与 AI agent 整合多源金融数据的开放数据平台**
 

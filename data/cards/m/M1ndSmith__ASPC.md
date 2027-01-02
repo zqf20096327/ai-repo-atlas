@@ -1,6 +1,6 @@
 # M1ndSmith/ASPC
 
-⭐ 15 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/M1ndSmith/ASPC) · [官网](https://aspc-web.vercel.app/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/M1ndSmith/ASPC) · [官网](https://aspc-web.vercel.app/) · 个人维护
 
 **AI 驱动的制造业 SPC/MSA/过程能力分析平台**
 

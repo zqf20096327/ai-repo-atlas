@@ -1,6 +1,6 @@
 # winlin926/dsh-carry
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的手机远程控制插件，扫码跨网访问官方 Web 界面**
 

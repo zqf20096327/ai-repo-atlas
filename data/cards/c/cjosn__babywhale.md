@@ -1,6 +1,6 @@
 # cjosn/babywhale
 
-⭐ 22 · Dart · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/cjosn/babywhale) · [官网](https://github.com/cjosn/babywhale/releases/latest) · 个人维护 · 中文 README
+⭐ 23 · Dart · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/cjosn/babywhale) · [官网](https://github.com/cjosn/babywhale/releases/latest) · 个人维护 · 中文 README
 
 **Android 上的 DeepSeek Harness 客户端：手机本地运行 AI 引擎与工具链**
 

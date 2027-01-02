@@ -1,10 +1,10 @@
 # mahirgul/AiPBX
 
-⭐ 189 · PHP · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
+⭐ 190 · PHP · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
 
-**自托管企业 IP 电话系统：含 AI 语音坐席与呼叫中心**
+**自托管企业 IP PBX：内置 AI 语音代理的电话与统一通信系统**
 
-基于原生 Asterisk 22 的自托管企业电话系统，MIT 许可、无按席位收费，提供 Web 管理门户（PHP 8）、浏览器内 WebRTC 软电话、团队聊天、传真、呼叫中心队列监控与报表，以及 Android/iOS 客户端。AI 部分包括 Deepgram 流式 STT→LLM→TTS 语音坐席、知识库 RAG、本地 CPU TTS、语音信箱摘要与自然语言拨号助手。面向需要在自有服务器上运行完整通信系统的企业或个人管理员，通过 Ubuntu 安装脚本部署。
+基于 Asterisk 22 与 PHP 8 的自托管企业电话系统，覆盖分机/中继/IVR、呼叫中心队列与报表、浏览器 WebRTC 软电话、团队聊天、传真、视频会议，并提供 Android/iOS 应用及统一收件箱（WhatsApp/Telegram/Messenger/SMS）。AI 部分包括级联式语音代理（流式 STT→LLM→TTS）、Realtime 语音代理、知识库 RAG、本地 CPU TTS/STT、语音留言摘要、通话评分与自然语言 Dialplan 助手。MIT 许可，提供 Ubuntu 一键安装脚本，要求 Ubuntu 26.04 LTS+、2GB 内存、10GB 磁盘。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 原生 Asterisk 22 + PJSIP：分机、中继、IVR、会议、T.38 传真与编解码模块自动安装
-- 内置 AI 语音坐席：Deepgram 流式 STT→LLM→TTS 与 Realtime 模式，支持知识库 RAG
-- 呼叫中心：实时队列、监听/耳语/插入、通话旅程时间线与 PDF/XLSX 导出
-- 门户支持 24 种语言，13 个官方插件，REST API v1（OpenAPI 3.1）
+- 内置 Cascade 流式 STT→LLM→TTS 与 Realtime 语音代理（支持 pt-PT）
+- 本地 AI 路径：CPU TTS（Piper/Kokoro）+ 隔离 GPL 的 75 语言本地 STT（TinyASR）+ Silero VAD
+- PJSIP 多端点分机、206 款话机自动配置、单端口 443 多路复用与 Active/Standby 高可用
+- 13 个官方捆绑插件与 31 个社区签名插件（含 7 个零代码 Cloud AI 插件）
 
 ## 适用场景
 
-- 在公司自有服务器上搭建带 IVR 与队列的电话系统
-- 用 AI 语音坐席自动接听并预约（含冲突检查）
-- 浏览器与手机端统一接打电话、聊天与管理联系人
-- 按 GDPR/HIPAA 等合规预设管理通话录音与隐私
+- 为企业搭建带 AI 语音代理的自托管电话系统
+- 管理呼叫中心队列、坐席监控与 KPI 报表
+- 统一收件箱整合 WhatsApp/Telegram/Messenger/SMS 客户沟通
+- 在本地/离线环境运行 CPU 级语音识别与合成
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`语音 Agent` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L31: **AiPBX** is a self-hosted enterprise phone system built on **native Asterisk 22** with built-in AI voice agents, c
-> L34: - **Built-in AI** — Cascade (Deepgram streaming STT → LLM → TTS) and Realtime voice agents (ARI/AudioSocket, includ
+> L32: **AiPBX** is a self-hosted enterprise phone system built on **native Asterisk 22** with built-in AI voice agents, c
+> L35: - **Built-in AI** — Cascade (streaming STT → LLM → TTS) and Realtime voice agents (ARI/AudioSocket, including Europ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `859fba683bdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `16137da736fd` · [字段定义](../../DATASET.md)*

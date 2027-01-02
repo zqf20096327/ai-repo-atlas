@@ -1,6 +1,6 @@
 # pizurny/Comfyui-FeedbackSampler
 
-⭐ 36 · Python · MIT · 推送 2026-02-08 · [GitHub](https://github.com/pizurny/Comfyui-FeedbackSampler) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-02-08 · [GitHub](https://github.com/pizurny/Comfyui-FeedbackSampler) · 个人维护
 
 **ComfyUI 自定义采样器：迭代反馈循环生成 Deforum 风格缩放动画**
 

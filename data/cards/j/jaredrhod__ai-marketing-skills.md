@@ -1,6 +1,6 @@
 # jaredrhod/ai-marketing-skills
 
-⭐ 323 · CC-BY-SA-4.0 · 推送 2026-12-31 · [GitHub](https://github.com/jaredrhod/ai-marketing-skills) · [官网](https://jaredrhod.com) · 个人维护
+⭐ 324 · CC-BY-SA-4.0 · 推送 2026-12-31 · [GitHub](https://github.com/jaredrhod/ai-marketing-skills) · [官网](https://jaredrhod.com) · 个人维护
 
 **给营销场景准备的 Claude 技能笔记包：让 AI 先读营销打法再产出**
 

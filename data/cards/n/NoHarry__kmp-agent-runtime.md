@@ -1,6 +1,6 @@
 # NoHarry/kmp-agent-runtime
 
-⭐ 17 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NoHarry/kmp-agent-runtime) · 个人维护 · 中文 README
+⭐ 17 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NoHarry/kmp-agent-runtime) · 个人维护 · 中文 README
 
 **嵌入 Android/JVM/iOS 应用的 Kotlin agent 运行时**
 

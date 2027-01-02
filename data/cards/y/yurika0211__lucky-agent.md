@@ -1,6 +1,6 @@
 # yurika0211/lucky-agent
 
-⭐ 18 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yurika0211/lucky-agent) · [官网](https://yurika0211.github.io/lucky-agent/) · 个人维护 · 中文 README
+⭐ 18 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yurika0211/lucky-agent) · [官网](https://yurika0211.github.io/lucky-agent/) · 个人维护 · 中文 README
 
 **Go 语言的 Agent 框架：长任务规划与记忆基础设施**
 

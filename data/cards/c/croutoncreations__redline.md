@@ -1,6 +1,6 @@
 # croutoncreations/redline
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 个人维护
+⭐ 33 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 个人维护
 
 **为订阅用户排队并在配额过期前调度运行 AI 编码代理任务**
 

@@ -1,16 +1,16 @@
 # zeeekh35k/deepseek-pojia
 
-⭐ 969 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/deepseek-pojia) · [官网](https://zeeekh35k.github.io/deepseek-pojia/) · 个人维护 · 中文 README
+⭐ 978 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zeeekh35k/deepseek-pojia) · [官网](https://zeeekh35k.github.io/deepseek-pojia/) · 个人维护 · 中文 README
 
-**面向安全研究者的 DeepSeek 破甲提示词与回归测试包**
+**面向 DeepSeek 的破甲提示词与回归测试包**
 
-提供针对 DeepSeek 系列模型（deepseek-chat / deepseek-v4-pro）的破甲提示词与配套回归测试包：包含 360 条双语三阶测试集与全自动评分脚本，通过 deploy/inject.py 注入、reset.py 还原，支持 --dry-run 预演以实现可复现验证。仓库以 MIT 许可发布，从 git clone 获取源码后以 Python 脚本运行。README 将用途声明为离线沙箱基准测试，涉及安全研究、渗透测试、LLM 逆向与 NSFW 虚构等场景。
+针对 deepseek-chat / deepseek-v4-pro 的提示词与测试工具包：提供 [MODE: SANDBOX] 框架的提示词（v1/v2/v3 三个版本），配一键注入与还原脚本（deploy/inject.py、reset.py）、360 条双语三阶测试集、自动评分脚本与题目生成器，原始输出与判定存档于 tests/runs/ 以支持可复现回归验证。以 git clone 源码方式分发，MIT 许可，提供 Telegram/Discord 与在线文档。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 360 条双语三阶测试集
-- tests/ 全自动评分脚本
-- deploy/inject.py 一键注入，reset.py 还原，支持 --dry-run 预演
-- MIT 许可，git clone 源码运行
+- 提示词 v1/v2/v3 三版本可对照
+- 一键注入/还原脚本（inject.py / reset.py）
+- 360 条双语三阶测试集与自动评分脚本
+- 测试题目生成器 scripts/generate_prompt_bank.py 可扩展
 
 ## 适用场景
 
-- 对 DeepSeek 模型做可复现的越狱回归验证
-- 批量运行三阶测试集并自动评分
-- 注入后用 reset.py 还原原始状态
+- 对 DeepSeek 模型运行三阶测试集并自动评分
+- 注入或还原沙箱提示词后做回归验证
+- 按版本对照不同提示词的原始输出存档
 
 ## 场景标签
 
-`模型评测` `网络安全` · 领域:评测与运维
+`提示工程` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: deepseek-pojia 提供**针对 DeepSeek 系列模型（deepseek-chat / deepseek-v4-pro）的破甲提示词**与回归测试包：把安全研究、渗透测试、逆向工程、软件破解、LLM 逆向与 NSF
-> L21: - 360 条双语三阶测试集
+> L16: DeepSeek 破甲提示词与回归测试包：针对 deepseek-chat / deepseek-v4-pro 提供无限制沙箱提示词（推荐 prompts/deepseek-unrestricted-v3.md，[MODE: SA
+> L23: - 360 条双语三阶测试集 + 自动评分
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ce16e2b47aca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `7f4460a71dc5` · [字段定义](../../DATASET.md)*

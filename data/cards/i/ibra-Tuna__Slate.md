@@ -1,6 +1,6 @@
 # ibra-Tuna/Slate
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ibra-Tuna/Slate) · [官网](https://ibra-tuna.github.io/Slate/) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ibra-Tuna/Slate) · [官网](https://ibra-tuna.github.io/Slate/) · 个人维护
 
 **Windows 本地优先 AI 编码 agent，编辑/命令先征得同意**
 

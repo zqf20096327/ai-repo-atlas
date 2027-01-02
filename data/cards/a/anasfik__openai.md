@@ -1,10 +1,10 @@
 # anasfik/openai
 
-⭐ 666 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/anasfik/openai) · [官网](https://pub.dev/packages/dart_openai) · 个人维护
+⭐ 666 · Dart · MIT · 推送 2027-01-01 · [GitHub](https://github.com/anasfik/openai) · [官网](https://pub.dev/packages/dart_openai) · 个人维护
 
-**给 Dart/Flutter 开发者接入 OpenAI API 的类型化 SDK**
+**Dart/Flutter 开发者的非官方 OpenAI API 类型化 SDK**
 
-非官方的 Dart/Flutter OpenAI API SDK，提供各主要 API 面的类型化客户端：Responses、Chat Completions、Realtime、Batch、Fine-tuning、Vector Stores、Evals、Administration 等，可编译运行于 Android、iOS、macOS、Linux、Windows、web 与服务端 Dart。支持 SSE 流式、自动重试与指数退避、流空闲看门狗、跨平台文件上传、类型化异常与跨提供商错误归一化；每个客户端实例可独立配置，支持 Azure 与 OpenAI 兼容后端。通过 pub.dev 分发，MIT 许可。
+为 Dart/Flutter 提供的非官方 OpenAI API SDK，类型化客户端覆盖 Responses、Chat Completions、Realtime、Batch、Fine-tuning、Vector Stores、Evals、Administration 等 API 面，支持 Android/iOS/macOS/Linux/Windows/web 与服务端 Dart。内置 SSE 流式引擎、工具调用、多模态接口、自动重试（指数退避与 Retry-After 优先）、流式空闲看门狗与跨提供商的错误归一化。每个客户端实例可独立配置 apiKey/baseUrl，可并行接入 Azure 或 OpenAI 兼容服务。不计划支持 Assistants v1/Threads 与 beta Agents API。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 Responses、Chat、Realtime、Batch、Fine-tuning、Vector Stores 等 API 面
-- 单一 SSE 引擎支持全部流式端点，含空闲看门狗与超时异常
-- 自动重试（指数退避+抖动，优先 Retry-After）与配额可观测
-- 兼容任何实现 OpenAI wire format 的提供商，支持 Azure 配置
+- 类型化客户端覆盖 OpenAPI 2.3.0 规范的全部 API 面（含流式、工具调用、多模态）
+- 多客户端实例并行配置，支持 Azure 与任何 OpenAI wire format 兼容提供商
+- 自动重试（指数退避+jitter）、流式空闲看门狗、配额可观测
+- 跨提供商错误负载归一化为 RequestFailedException
 
 ## 适用场景
 
-- 在 Flutter 应用中调用 OpenAI 聊天、图像、语音接口
-- 同时接入多个 OpenAI 兼容后端（自用 key、Azure 资源）
-- 服务端 Dart 程序中做批处理、微调与向量存储管理
+- 在 Flutter 移动/Web 应用中调用 OpenAI 或兼容 API 的聊天、语音、图像接口
+- 同一应用并行接入多个 OpenAI 兼容提供商或 Azure 资源
+- 对批处理、微调、向量存储、评测等 API 做 Dart 侧集成
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L9: Unofficial Dart/Flutter SDK for the OpenAI API. Typed clients for every major API surface: Responses, Chat Completio
+> L44: Every `OpenAIClient` owns its configuration. Run several accounts, Azure resources, or OpenAI-compatible providers 
 > L53: Works with any provider that implements the OpenAI wire format: DeepSeek, LM Studio, Ollama, Groq, Together, Azure 
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `af10b2e88fd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `333ee8400fda` · [字段定义](../../DATASET.md)*

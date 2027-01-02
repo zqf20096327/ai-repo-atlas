@@ -1,6 +1,6 @@
 # EndoTheDev/omega
 
-⭐ 14 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/EndoTheDev/omega) · 个人维护
+⭐ 14 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/EndoTheDev/omega) · 个人维护
 
 **自托管 AI 助手：读文件、执行命令、编辑代码，多形态交付**
 

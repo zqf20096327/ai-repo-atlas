@@ -1,6 +1,6 @@
 # Mark-Life/telegram-claude-codex
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mark-Life/telegram-claude-codex) · [官网](https://andrey-markin.com/projects/telegram-claude) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Mark-Life/telegram-claude-codex) · [官网](https://andrey-markin.com/projects/telegram-claude) · 个人维护
 
 **在 VPS 上通过 Telegram bot 运行 Claude Code/Codex 的接入层**
 

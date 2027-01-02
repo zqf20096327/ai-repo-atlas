@@ -1,6 +1,6 @@
 # mohdaffan01/knault
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mohdaffan01/knault) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mohdaffan01/knault) · 个人维护
 
 **把 PDF/讲义转为交互式知识图谱与笔记的本地优先学习工具**
 

@@ -1,6 +1,6 @@
 # gxxHuang/OpenMinis-pojia
 
-⭐ 3 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/gxxHuang/OpenMinis-pojia) · 个人维护 · 中文 README
+⭐ 4 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/gxxHuang/OpenMinis-pojia) · 个人维护 · 中文 README
 
 **给 Minis 移动端 Agent 安装提示层/技能文件的脚本**
 

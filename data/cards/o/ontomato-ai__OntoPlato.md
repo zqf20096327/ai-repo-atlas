@@ -1,6 +1,6 @@
 # ontomato-ai/OntoPlato
 
-⭐ 59 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/develop/README.md#branches-and-releases) · 组织维护 · 中文 README
+⭐ 59 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/develop/README.md#branches-and-releases) · 组织维护 · 中文 README
 
 **企业本体与 Agent 平台：统一业务语义与权限治理**
 

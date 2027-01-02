@@ -1,6 +1,6 @@
 # SandeshYaar/zack-style-ai-video
 
-⭐ 40 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SandeshYaar/zack-style-ai-video) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SandeshYaar/zack-style-ai-video) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护 · 中文 README
 
 **把一个问题变成 3D 科普短视频的 agent 制作流水线**
 

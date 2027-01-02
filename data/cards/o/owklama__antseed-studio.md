@@ -1,6 +1,6 @@
 # owklama/antseed-studio
 
-⭐ 6 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/owklama/antseed-studio) · 个人维护
+⭐ 7 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/owklama/antseed-studio) · 个人维护
 
 **浏览器内 AI 图像视频生成与剪辑工作室，按秒向卖家付费**
 

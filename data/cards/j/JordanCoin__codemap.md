@@ -1,6 +1,6 @@
 # JordanCoin/codemap
 
-⭐ 729 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JordanCoin/codemap) · 个人维护
+⭐ 729 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JordanCoin/codemap) · 个人维护
 
 **给编程 agent 提供代码架构上下文的 CLI/MCP 工具**
 

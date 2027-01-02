@@ -1,6 +1,6 @@
 # yincongcyincong/VA
 
-⭐ 114 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/yincongcyincong/VA) · 个人维护 · 中文 README
+⭐ 114 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/yincongcyincong/VA) · 个人维护 · 中文 README
 
 **连接 LLM Agent 会话的本地 3D 桌面虚拟形象，支持语音交互**
 

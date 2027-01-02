@@ -1,6 +1,6 @@
 # Chess-analysis-mcp/tintins-chess-analysis
 
-⭐ 73 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Chess-analysis-mcp/tintins-chess-analysis) · [官网](https://tintinchess.com) · 个人维护
+⭐ 73 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Chess-analysis-mcp/tintins-chess-analysis) · [官网](https://tintinchess.com) · 个人维护
 
 **本地国际象棋复盘工具：引擎逐手讲解+可选 AI 教练**
 

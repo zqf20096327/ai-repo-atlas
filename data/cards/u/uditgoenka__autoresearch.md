@@ -1,6 +1,6 @@
 # uditgoenka/autoresearch
 
-⭐ 7,026 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/uditgoenka/autoresearch) · [官网](https://udit.co/projects/autoresearch) · 个人维护
+⭐ 7,030 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/uditgoenka/autoresearch) · [官网](https://udit.co/projects/autoresearch) · 个人维护
 
 **为 Claude Code 等编程 Agent 提供目标驱动的自主迭代循环技能**
 

@@ -1,6 +1,6 @@
 # sentencizer/sentencizer
 
-⭐ 49 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sentencizer/sentencizer) · [官网](https://gosbd.pages.dev/) · 组织维护
+⭐ 50 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sentencizer/sentencizer) · [官网](https://gosbd.pages.dev/) · 组织维护
 
 **Go 语言的规则式句子切分库，面向 RAG 构建者**
 

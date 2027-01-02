@@ -1,6 +1,6 @@
 # zaber-dev/free-ai-gateway
 
-⭐ 17 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/zaber-dev/free-ai-gateway) · [官网](https://www.npmjs.com/org/free-ai-gateway) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/zaber-dev/free-ai-gateway) · [官网](https://www.npmjs.com/org/free-ai-gateway) · 个人维护
 
 **聚合 19+ 免费层 AI 供应商的能力路由网关与 MCP 服务器**
 

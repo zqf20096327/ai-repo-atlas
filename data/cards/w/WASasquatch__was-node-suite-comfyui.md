@@ -1,6 +1,6 @@
 # WASasquatch/was-node-suite-comfyui
 
-⭐ 1,950 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
+⭐ 1,954 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
 
 **面向 ComfyUI 用户的 954 节点套件，覆盖图像视频生成编辑与 LLM 工作流**
 

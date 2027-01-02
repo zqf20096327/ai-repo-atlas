@@ -1,6 +1,6 @@
 # ZWQMQ/VPS-Sale-Keywords-Rss
 
-⭐ 3 · Python · 推送 2026-12-31 · [GitHub](https://github.com/ZWQMQ/VPS-Sale-Keywords-Rss) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2027-01-01 · [GitHub](https://github.com/ZWQMQ/VPS-Sale-Keywords-Rss) · 个人维护 · 中文 README
 
 **监控 VPS 交易帖 RSS，命中关键词推送 Telegram 并附 AI 行情分析**
 

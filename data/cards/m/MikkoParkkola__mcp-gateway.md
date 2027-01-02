@@ -1,6 +1,6 @@
 # MikkoParkkola/mcp-gateway
 
-⭐ 102 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/MikkoParkkola/mcp-gateway) · [官网](https://mikkoparkkola.github.io/mcp-gateway/) · 个人维护
+⭐ 102 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/MikkoParkkola/mcp-gateway) · [官网](https://mikkoparkkola.github.io/mcp-gateway/) · 个人维护
 
 **MCP 网关：聚合多后端工具为固定小工具集，控制上下文开销**
 

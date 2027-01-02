@@ -1,6 +1,6 @@
 # designcomputer/mysql_mcp_server
 
-⭐ 1,431 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/designcomputer/mysql_mcp_server) · [官网](https://designcomputer.com) · 个人维护
+⭐ 1,430 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/designcomputer/mysql_mcp_server) · [官网](https://designcomputer.com) · 个人维护
 
 **让 AI 应用安全访问 MySQL 数据库的 MCP 服务器**
 

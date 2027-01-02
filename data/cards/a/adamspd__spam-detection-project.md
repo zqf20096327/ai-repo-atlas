@@ -1,6 +1,6 @@
 # adamspd/spam-detection-project
 
-⭐ 41 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/adamspd/spam-detection-project) · [官网](https://spam-detection-api.adamspierredavid.com) · 个人维护
+⭐ 41 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/adamspd/spam-detection-project) · [官网](https://spam-detection-api.adamspierredavid.com) · 个人维护
 
 **Python 垃圾消息检测库：五种分类器加权投票判定 spam**
 

@@ -1,6 +1,6 @@
 # wudahua/MCP_CREO_MechDog
 
-⭐ 110 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 个人维护 · 中文 README
+⭐ 111 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 个人维护 · 中文 README
 
 **机械工程师用自然语言驱动 Creo 建模的本地 MCP 服务**
 

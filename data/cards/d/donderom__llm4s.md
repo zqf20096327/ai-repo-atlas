@@ -1,6 +1,6 @@
 # donderom/llm4s
 
-⭐ 68 · Scala · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/donderom/llm4s) · 个人维护
+⭐ 68 · Scala · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/donderom/llm4s) · 个人维护
 
 **Scala 3 开发者调用 llama.cpp 本地模型的绑定库**
 

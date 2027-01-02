@@ -1,6 +1,6 @@
 # vladmandic/sdnext
 
-⭐ 7,423 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/vladmandic/sdnext) · [官网](https://vladmandic.github.io/sdnext/) · 个人维护
+⭐ 7,425 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/vladmandic/sdnext) · [官网](https://vladmandic.github.io/sdnext/) · 个人维护
 
 **面向创作者的开源文生图/视频 WebUI**
 

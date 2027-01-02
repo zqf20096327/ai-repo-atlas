@@ -1,10 +1,10 @@
 # marcusquinn/aidevops
 
-⭐ 493 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
+⭐ 493 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
 
-**给 AI 编码用户的多 harness DevOps 运行层：自动化从意图到交付**
+**给 AI 编码助手提供 DevOps 运行层的框架**
 
-aidevops.sh 是开源（MIT）的 AI DevOps 框架与多 harness 操作层，含 17 个主 agent、2,350+ 子 agent、3,150+ 助手脚本和 110+ 斜杠命令。它为 OpenCode 提供原生插件，并适配 Claude Code、Codex CLI、Gemini CLI 等多种编码工具。机制上按任务加载领域指南与 MCP 服务、分 simple/standard/thinking 三档路由模型、在隔离 Git worktree 中运行交互会话与后台 worker，任务与记忆存于仓库本地。安装支持 Homebrew 与源码运行。
+aidevops.sh 是一个开源 AI DevOps 框架与多运行时操作层，提供 OpenCode 原生插件，并为 Claude Code、Codex CLI、Gemini CLI、Grok Build 等 10+ AI 编码 harness 提供集成。它包含 17 个主 agent、2,350+ 子 agent、3,150+ 脚本与 110+ 斜杠命令，通过按需加载 MCP 服务、provider 中立的模型分层路由、Git worktree 隔离、仓库内任务与记忆持久化等机制组织 AI 辅助工作。MIT 许可，通过 Homebrew 或源码安装。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ aidevops.sh 是开源（MIT）的 AI DevOps 框架与多 harness 操作层，含
 
 ## 能力要点
 
-- 跨 OpenCode、Claude Code、Codex CLI 等 10+ AI 编码 harness 的共享操作层
-- simple/standard/thinking 分层路由以控制 token 消耗
-- 每个任务与 worker 使用隔离 Git worktree，保护主分支
-- 任务、计划、决策与跨会话记忆保存在仓库内
+- 跨 10+ AI 编码 harness 的共享操作层与 OpenCode 原生插件
+- 按需加载领域指南与 MCP 服务以控制 token 消耗
+- Git worktree 隔离并行会话，主分支保持只读
+- Pulse 定时监督、无人值守 worker 与定时例程
 
 ## 适用场景
 
-- 把 AI 编码助手的输出推进到经过验证的交付结果
-- 在多个 AI 编码工具之间保持统一的工作流与记忆
-- 让多个 agent 并行工作而不互相覆盖主分支代码
+- 在多个 AI 编码工具间共享任务、记忆与工作流配置
+- 让 agent 在隔离 worktree 中并行执行任务并接入 CI 验证
+- 为开发/运维/SEO/营销等工作配置统一 agent 体系
 
 ## 场景标签
 
-`工作流自动化` `代码审查` `编码 Agent` · 领域:效率与自动化
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6: framework and multi-harness operating layer — shipping a native
-> L56: - Route work across provider-neutral `simple`, `standard`, and `thinking` tiers
-> L84: |**Harness lock-in**|Rules, prompts, and hooks belong to one client and break when you switch tools|Shared operatin
+> L5: **aidevops.sh** is a free, open-source AI DevOps
+> L7: OpenCode plugin alongside first-class integrations for
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `a4db7d196446` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `c6bbffb928a9` · [字段定义](../../DATASET.md)*

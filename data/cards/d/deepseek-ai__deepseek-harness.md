@@ -1,6 +1,6 @@
 # deepseek-ai/deepseek-harness
 
-⭐ 303,370 · TypeScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/deepseek-ai/deepseek-harness) · [官网](https://deepseek.com/harness) · 组织维护 · 中文 README
+⭐ 303,721 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/deepseek-ai/deepseek-harness) · [官网](https://deepseek.com/harness) · 组织维护 · 中文 README
 
 **DeepSeek 开源的 agent 运行时框架，一切皆插件**
 

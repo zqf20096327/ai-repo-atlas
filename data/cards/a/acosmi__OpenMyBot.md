@@ -1,6 +1,6 @@
 # acosmi/OpenMyBot
 
-⭐ 20 · Rust · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/acosmi/OpenMyBot) · [官网](https://wrokbot.com) · 组织维护 · 中文 README
+⭐ 20 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/acosmi/OpenMyBot) · [官网](https://wrokbot.com) · 组织维护 · 中文 README
 
 **本地优先的 AI agent 平台：调度任务并审核代理请求**
 

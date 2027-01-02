@@ -1,10 +1,10 @@
 # bigfish1913/pi-rust
 
-⭐ 477 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
+⭐ 478 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
 
-**Rust 编写的编码 Agent 运行时与终端 CLI，供开发者嵌入或直接运行**
+**Rust 编写的 coding-agent 运行时与终端 CLI，支持多模型接入**
 
-library-first 的 Rust 编码 Agent 运行时，由 11 个可组合 crate 构成，覆盖 provider 适配器、崩溃可恢复的持久化 Agent 循环、可复用运行时、终端 UI 与稳定插件 ABI，同一实现可作为嵌入式 SDK 或 `rpi` 命令使用。提供三种使用方式：直接运行终端编码 Agent、在自有进程中嵌入 Agent、通过 rpi-plugin-sdk 编写可被全局加载的扩展插件。会话以 JSONL 持久化并在崩溃后从最后提交帧恢复；支持 TUI、console、Web（rpi-web）与 GPUI 桌面预览。项目起始于 Pi TypeScript SDK 的 Rust 重实现。
+由 11 个可组合 crate 构成的 Rust 库优先 agent 运行时，附终端 agent：覆盖 provider 适配器、崩溃后可恢复的持久 agent loop、可复用运行时、终端 UI 与稳定插件 ABI，同一实现可用作嵌入式 SDK 或直接运行的 rpi 命令。起始于 Pi TypeScript SDK 的 Rust 重实现。会话以 JSONL 持久化，支持 OpenAI/Anthropic 兼容网关自定义模型、超时与重试控制、stderr 诊断。提供二进制安装脚本、npm、cargo、Homebrew/Scoop 等安装途径。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ library-first 的 Rust 编码 Agent 运行时，由 11 个可组合 crate 构成
 
 ## 能力要点
 
-- 11 个可组合 crate：provider 适配器、可恢复 Agent 循环、插件 ABI
-- 会话以 JSONL 持久化，崩溃后从最后提交帧恢复
-- 三种使用方式：终端 Agent、进程内嵌入 SDK、cdylib 插件
-- 离线 faux provider 支持 demo 与测试，无需 API key
+- 11 个可组合 crate：provider 适配器、持久 agent loop、插件 ABI
+- 同一实现可作嵌入式 SDK、终端 CLI 或 cdylib 插件
+- 会话 JSONL 持久化，崩溃后从最后提交帧恢复
+- 支持 openai-completions/openai-responses/anthropic-messages 三种协议及兼容性 flag
 
 ## 适用场景
 
-- 在项目目录中运行终端编码 Agent 读取与修改代码
-- 在自己的 Rust 进程中嵌入 Agent 循环与工具调用
-- 编写工具/provider 插件扩展每个 rpi 会话
-- 配置 OpenAI 兼容网关接入自有模型
+- 在终端中运行 coding agent 读写代码与执行工具
+- 在自己的 Rust 进程内嵌入一个 agent loop
+- 开发扩展所有会话的工具或 provider 插件
+- 通过 OpenAI 兼容网关接入自定义模型
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
+> L19: agent built on top of it. Eleven composable crates span provider adapters, a
 > L21: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
-> L24: rpi began as a Rust reimplementation of the Pi TypeScript SDK
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `72f03d753e9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `c77af0456564` · [字段定义](../../DATASET.md)*

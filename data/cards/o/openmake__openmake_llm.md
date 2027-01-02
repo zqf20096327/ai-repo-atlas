@@ -1,6 +1,6 @@
 # openmake/openmake_llm
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
+⭐ 47 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
 
 **自托管 AI 工作区：编排本地模型、Agent 与 MCP 工具**
 

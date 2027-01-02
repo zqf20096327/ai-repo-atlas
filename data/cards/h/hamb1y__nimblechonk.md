@@ -1,6 +1,6 @@
 # hamb1y/nimblechonk
 
-⭐ 88 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hamb1y/nimblechonk) · 个人维护
+⭐ 122 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/hamb1y/nimblechonk) · 个人维护
 
 **在单张16GB显卡上原生运行Mistral 5 Nano的推理引擎与OpenAI服务器**
 

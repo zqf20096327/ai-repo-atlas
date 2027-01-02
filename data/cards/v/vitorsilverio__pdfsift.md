@@ -1,6 +1,6 @@
 # vitorsilverio/pdfsift
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/vitorsilverio/pdfsift) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/vitorsilverio/pdfsift) · 个人维护
 
 **给 LLM agent 用的 PDF 转结构化 Markdown 命令行工具**
 

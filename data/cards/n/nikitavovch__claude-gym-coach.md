@@ -1,6 +1,6 @@
 # nikitavovch/claude-gym-coach
 
-⭐ 14 · JavaScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/nikitavovch/claude-gym-coach) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/nikitavovch/claude-gym-coach) · 个人维护
 
 **Claude Code 力量训练教练插件：排计划、记录与复盘**
 

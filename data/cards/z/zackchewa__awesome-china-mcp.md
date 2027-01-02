@@ -1,6 +1,6 @@
 # zackchewa/awesome-china-mcp
 
-⭐ 221 · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/zackchewa/awesome-china-mcp) · 个人维护 · 中文 README
+⭐ 222 · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/zackchewa/awesome-china-mcp) · 个人维护 · 中文 README
 
 **连接中国应用 MCP Server 的策展索引清单**
 

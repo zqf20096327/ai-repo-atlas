@@ -1,6 +1,6 @@
 # yosbelak/comfy-studio
 
-⭐ 4 · TypeScript · 推送 2026-12-31 · [GitHub](https://github.com/yosbelak/comfy-studio) · 个人维护
+⭐ 4 · TypeScript · 推送 2027-01-01 · [GitHub](https://github.com/yosbelak/comfy-studio) · 个人维护
 
 **面向 ComfyUI 用户的提示词优先图像生成工作台**
 

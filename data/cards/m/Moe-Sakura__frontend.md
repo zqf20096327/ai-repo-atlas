@@ -1,6 +1,6 @@
 # Moe-Sakura/frontend
 
-⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Moe-Sakura/frontend) · [官网](https://www.searchgal.top) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Moe-Sakura/frontend) · [官网](https://www.searchgal.top) · 个人维护 · 中文 README
 
 **面向 Galgame 玩家的多站资源聚合搜索前端**
 

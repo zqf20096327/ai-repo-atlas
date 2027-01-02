@@ -1,6 +1,6 @@
 # nodecode-ai/nodecode
 
-⭐ 346 · Common Lisp · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nodecode-ai/nodecode) · [官网](https://nodecode.ai) · 组织维护
+⭐ 346 · Common Lisp · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nodecode-ai/nodecode) · [官网](https://nodecode.ai) · 组织维护
 
 **用 Common Lisp 编写、可自我改写的终端编程 agent**
 

@@ -1,6 +1,6 @@
 # Taiizor/Locale
 
-⭐ 14 · C# · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Taiizor/Locale) · [官网](https://www.vegalya.com) · 个人维护
+⭐ 14 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Taiizor/Locale) · [官网](https://www.vegalya.com) · 个人维护
 
 **面向 .NET 的多格式本地化库与 CLI：扫描、校验、转换并自动翻译**
 

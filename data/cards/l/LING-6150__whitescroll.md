@@ -1,6 +1,6 @@
 # LING-6150/whitescroll
 
-⭐ 35 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/LING-6150/whitescroll) · [官网](https://ling-6150.github.io/whitescroll/) · 组织维护 · 中文 README
+⭐ 43 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/LING-6150/whitescroll) · [官网](https://ling-6150.github.io/whitescroll/) · 组织维护 · 中文 README
 
 **面向数学物理教学的交互式 AI 白板，用 Lean 4 校验计算**
 

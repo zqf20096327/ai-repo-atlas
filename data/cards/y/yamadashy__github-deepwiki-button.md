@@ -1,6 +1,6 @@
 # yamadashy/github-deepwiki-button
 
-⭐ 100 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/yamadashy/github-deepwiki-button) · [官网](https://chromewebstore.google.com/detail/github-deepwiki-unofficia/agchcjkheangfiopepndmenabbaopnpp) · 个人维护
+⭐ 99 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/yamadashy/github-deepwiki-button) · [官网](https://chromewebstore.google.com/detail/github-deepwiki-unofficia/agchcjkheangfiopepndmenabbaopnpp) · 个人维护
 
 **在 GitHub 仓库页添加一键跳转 DeepWiki 的浏览器扩展**
 

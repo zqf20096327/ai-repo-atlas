@@ -1,6 +1,6 @@
 # onzag/dreamengine
 
-⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/onzag/dreamengine) · [官网](https://WildReality.org) · 个人维护
+⭐ 13 · JavaScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/onzag/dreamengine) · [官网](https://WildReality.org) · 个人维护
 
 **面向创作者的 LLM 驱动角色扮演/世界模拟引擎**
 

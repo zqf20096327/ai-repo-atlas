@@ -1,6 +1,6 @@
 # chengcczzjj/LavaTranslate
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chengcczzjj/LavaTranslate) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/chengcczzjj/LavaTranslate) · 个人维护 · 中文 README
 
 **截图原位翻译工具：保留排版翻译屏幕文字并帮写外语回复**
 

@@ -1,10 +1,10 @@
 # winstonkoh87/Athena-Public
 
-⭐ 665 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/winstonkoh87/Athena-Public) · [官网](https://winstonkoh87.com/athena/) · 个人维护
+⭐ 664 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/winstonkoh87/Athena-Public) · [官网](https://winstonkoh87.com/athena/) · 个人维护
 
-**给 AI 编码代理提供本地持久记忆与治理机制的 Python 工具**
+**给 AI 编码代理加本地持久记忆与治理层，跨 IDE 使用**
 
-Athena 将 LLM 的记忆、问题框架与决策层移到用户本机，以 Markdown 与 JSONL 文件存储并可用 git 管理，通过 /start、/end 等命令在 IDE 的 AI 聊天面板中恢复与保存会话状态。提供 Python SDK 与两个 MCP 服务器：混合检索（BM25 FTS5 + pgvector + ONNX 重排）、记忆生命周期与污点隔离、MCDA 决策筛查（Kelly、Monte Carlo、Brier 校准）、对抗兵棋推演、DuckDB 本地 SQL 分析，以及 hook 形式的运行时治理（阻断破坏性命令与密钥泄露）。面向在 Claude Code、Antigravity、Cursor、Gemini CLI、VS Code 中使用 AI 编码助手的开发者。另提供无代码的 3 文件 starter 供纯网页聊天使用。
+Athena 以 Python 包形式提供持久化记忆、检索与治理层：将记忆与决策账本存为本地的 Markdown/JSONL/SQLite 文件并可用 git 管理，通过 /start、/end 等命令在不同 IDE 的 AI 聊天面板中恢复与保存会话状态。内置混合检索（BM25 FTS5 + 向量路由 + ONNX 重排）、定量决策筛查（MCDA/Kelly/Ruin）、对抗推演引擎与 PreToolUse 拦截钩子。支持 Claude Code、Antigravity、Cursor、Gemini CLI、VS Code 等宿主，另提供 0 代码的三文件启动模板用于网页版聊天。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@ Athena 将 LLM 的记忆、问题框架与决策层移到用户本机，以 Mark
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地 Markdown/JSONL 持久记忆，可在多个 IDE/模型间迁移
-- 两个 MCP 服务器：smart_search/context_gate 与 DuckDB 查询
-- 三种运行模式（Sniper/MinMax/MaxMax）对应不同 token 预算与检索策略
-- README 以 Epistemic Status 表区分 code-enforced/code-available/partial/aspirational
+- 本地 Markdown/JSONL 持久记忆，可跨 IDE 与模型迁移
+- 5 通道混合检索：BM25 FTS5 + 向量路由 + ONNX 重排
+- 定量决策筛查与对抗推演引擎，输出 SHA-256 回执
+- PreToolUse 钩子拦截破坏性命令、密钥与污染记忆写入
 
 ## 适用场景
 
-- 让新会话自动恢复上次的任务、架构决策与代码不变量
-- 对高风险决策跑 MCDA 筛查与 Blue vs Red 兵棋推演
-- 用 hook 阻断 rm -rf、force-push 等破坏性命令与密钥外泄
+- 让编码代理在新会话中恢复上次的任务与架构约束
+- 把个人项目知识沉淀为可版本管理的本地记忆库
+- 对高风险决策跑定量筛查与红蓝对抗推演
+- 在多个 IDE/模型之间切换而不丢失代理状态
 
 ## 场景标签
 
-`编码 Agent` `知识库管理` `RAG` · 领域:编码与开发
+`知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5c904122fa0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `71480dc7363c` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # huangwb8/ChineseResearchLaTeX
 
-⭐ 3,194 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/huangwb8/ChineseResearchLaTeX) · 个人维护 · 中文 README
+⭐ 3,195 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/huangwb8/ChineseResearchLaTeX) · 个人维护 · 中文 README
 
-**面向中国科研者的 LaTeX 模板集与 AI 技能体系**
+**面向中国科研工作者的 LaTeX 模板集与科研写作 AI Skills 体系**
 
-提供国自然（NSFC 青年/面上/地区）、省区自然科学基金、SCI 论文、多所高校学位论文/博士后及学术简历等 LaTeX 模板，以 zip 下载包和 Overleaf 包形式分发。项目基于 Vibe Coding 理念构建 Agent Skills 体系，内置约 30 个技能覆盖文献调研、标书写作、模板开发，兼容 Claude Code、OpenAI Codex CLI、Cursor 等工具，通过 Prompt 驱动 AI 自动安装 LaTeX 包、编译 PDF/DOCX。编译需 XeLaTeX，依赖 Python 3 环境，提供 Gitee 镜像与视频教程。
+提供国自然（青年/面上/地区）、多省自然科学基金、SCI 论文、多所高校学位论文/博士后及学术简历等 LaTeX 模板，提供标准包与 Overleaf 包下载；同时内置约 30 个可在 Claude Code / OpenAI Codex 等环境中运行的 Agent Skills，覆盖文献调研、标书写作、SCI 论文写作与模板开发。要求 XeLaTeX 编译链（xelatex→bibtex→xelatex→xelatex）与 Python 3，模板通过 zip 包下载或经 AI Prompt 安装 packages/ 下的公共 LaTeX 包，部分 Skills 处于开发中状态。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖 NSFC、省区基金、SCI 论文、十余所高校学位论文与学术简历的 LaTeX 模板
-- 约 30 个 Agent Skills，覆盖文献调研、标书写作、SCI 论文与模板开发
-- 支持 PDF/DOCX 双输出、像素级验收与字数统计构建脚本
-- 提供标准包与 Overleaf 包双分发渠道，Gitee 镜像便于中国大陆访问
+- 国自然、省级基金、SCI、学位论文、简历多类 LaTeX 模板，提供标准包与 Overleaf 包
+- 约 30 个 Agent Skills：文献检索/综述、NSFC 标书写作与 QC、SCI 论文写作等
+- 兼容 Claude Code、OpenAI Codex、Cursor、GitHub Actions、VS Code
+- packages/ 维护 bensz-fonts/bensz-nsfc/bensz-paper 等可安装公共 LaTeX 包
 
 ## 适用场景
 
-- 撰写国自然标书并做篇幅、引用、文风一致性检查
-- 按高校规范排版硕士/博士学位论文或博士后报告
-- 撰写与修订 SCI 论文并筛选投稿期刊
-- 制作中英文学术简历
+- 撰写国自然标书并用 AI 生成摘要、立项依据与预算说明
+- 用学校对应模板写毕业论文并做像素级验收
+- AI 辅助文献检索、综述与引用一致性检查
+- 在 Overleaf 或本地 XeLaTeX 环境编译科研文档
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: # 中国科研常用 LaTeX 模板集
-> L41: AI 负责格式对齐、参考文献管理、章节重构、中英双语内容同步等机械性工作，人类则专注研究设计、学术观点、创新提炼等创造性思维。为适应这一变革，本项目基于 Vibe Coding 理念重构：AI 智能分析模板结构并自动识别需要优化的
+> L219: 项目内置多个符合 我预定义规范 的强大 Skills，辅助 LaTeX 写作和模板优化。**兼容 Claude Code、OpenAI Codex、Cursor、GitHub Actions、VS Code！** 通过灵活运用 
+> L229: 本项目提供多个 AI 技能，覆盖文献调研、模板迁移、标书写作与模板开发等协作场景。
 > L48: - 🔬 **科研导向**：专为国自然标书、SCI 论文、毕业论文、学术简历等科研文档场景深度优化
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1b6cd20930d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `44c6c414db3a` · [字段定义](../../DATASET.md)*

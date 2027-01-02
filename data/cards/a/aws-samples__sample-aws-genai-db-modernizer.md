@@ -1,6 +1,6 @@
 # aws-samples/sample-aws-genai-db-modernizer
 
-⭐ 15 · Python · MIT-0 · 推送 2026-12-22 · [GitHub](https://github.com/aws-samples/sample-aws-genai-db-modernizer) · [官网](https://aws-samples.github.io/sample-aws-genai-db-modernizer/) · 组织维护
+⭐ 15 · Python · MIT-0 · 推送 2027-01-01 · [GitHub](https://github.com/aws-samples/sample-aws-genai-db-modernizer) · [官网](https://aws-samples.github.io/sample-aws-genai-db-modernizer/) · 组织维护
 
 **帮数据库团队评估查询如何迁移到 AWS 专用引擎**
 

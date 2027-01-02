@@ -1,6 +1,6 @@
 # sbryngelson/ANEForge
 
-⭐ 91 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sbryngelson/ANEForge) · [官网](https://aneforge.com) · 个人维护
+⭐ 91 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sbryngelson/ANEForge) · [官网](https://aneforge.com) · 个人维护
 
 **让开发者在 Apple Neural Engine 上直接训练和运行神经网络的 Python 运行时**
 

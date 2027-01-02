@@ -1,10 +1,10 @@
 # wvlet/wvlet
 
-⭐ 166 · Scala · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wvlet/wvlet) · [官网](https://wvlet.org/wvlet/) · 组织维护
+⭐ 166 · Scala · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wvlet/wvlet) · [官网](https://wvlet.org/wvlet/) · 组织维护
 
-**编译为 SQL 的流式查询语言，供人类与 AI agent 编写**
+**面向 DuckDB/Trino/Snowflake/Hive 的流式查询语言**
 
-Wvlet 是一种流式查询语言，内置列式查询引擎：查询从表开始，按数据流顺序经过 where、group by 等操作符。引擎可在 JVM 进程内、原生二进制、Node.js 或浏览器中运行，同一查询也可编译为 DuckDB、Trino、Snowflake 和 Hive 的 SQL。提供交互式 REPL、编译期类型检查、查询模块化复用；通过 llms.txt 与 Agent Skill 向 AI 编码代理提供语法速查、SQL 映射等文档，CI 对每个示例做编译验证。
+Wvlet 是一种 flow 风格的查询语言，查询从表出发按数据流顺序依次通过 where、group by、select 等操作符，弥补 SQL 语法顺序与数据处理语义顺序不一致的问题。同一查询可由 Wvlet 引擎在 JVM、原生二进制、Node.js 或浏览器内进程运行，也可编译为 DuckDB、Trino、Snowflake、Hive 的 SQL。提供交互式 REPL、编译期 schema 校验和模块化查询；附带教 coding agents 语法的 Agent Skill，并通过 llms.txt 提供纯文本文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Wvlet 是一种流式查询语言，内置列式查询引擎：查询从表开�
 
 ## 能力要点
 
-- 流式语法：按数据处理顺序编写查询，可在中途插入测试/调试操作符
-- 同一查询编译为 DuckDB、Trino、Snowflake、Hive 的 SQL
-- 内置引擎运行全部 22 条 TPC-H 与 99 条 TPC-DS 查询
-- 提供 Agent Skill 与 llms.txt 文档，供 AI 编码代理学习其语法与 CLI
+- 流式语法按数据处理自然顺序书写查询
+- 同一查询编译为 DuckDB/Trino/Snowflake/Hive 的 SQL
+- 内置列式查询引擎，运行 TPC-H/TPC-DS 查询
+- 附带 Agent Skill 与 llms.txt 文档供 AI coding agents 使用
 
 ## 适用场景
 
-- 以管道式语法描述数据处理管道
-- 一套查询跨多个 SQL 引擎运行
-- 让 AI 编码代理通过 Agent Skill 学会编写 Wvlet 查询
+- 用流式语法编写跨 DuckDB/Trino/Snowflake/Hive 的查询
+- 以编译期类型检查在运行前捕获查询错误
+- 让 AI coding agents 学习并生成 Wvlet 查询
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Wvlet 是一种流式查询语言，内置列式查询引擎：查询从表开�
 ## 证据(README 行号)
 
 > L5: Wvlet, pronounced as weave-let, is a flow-style query language with a columnar query engine built in. Queries start 
-> L53: Wvlet ships an Agent Skill that teaches coding agents its syntax, SQL mapping, tests, and CLI. CI compiles every ex
+> L8: - Wvlet for AI Agents: syntax cheat sheet, SQL-to-Wvlet mapping, and common mistakes
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fd180a280b3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `10e3439ce61e` · [字段定义](../../DATASET.md)*

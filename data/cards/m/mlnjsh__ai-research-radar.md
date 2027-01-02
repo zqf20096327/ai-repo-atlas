@@ -1,6 +1,6 @@
 # mlnjsh/ai-research-radar
 
-⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mlnjsh/ai-research-radar) · 个人维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mlnjsh/ai-research-radar) · 个人维护
 
 **自更新的 AI 论文追踪雷达：自动抓取并摘要 arXiv 新论文**
 

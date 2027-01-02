@@ -1,6 +1,6 @@
 # iiinno/YARIMASUNE
 
-⭐ 4 · Zig · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/iiinno/YARIMASUNE) · [官网](https://iiinno.github.io/YARIMASUNE/) · 个人维护
+⭐ 6 · Zig · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/iiinno/YARIMASUNE) · [官网](https://iiinno.github.io/YARIMASUNE/) · 个人维护
 
 **在消费级 GPU 上运行 ZONOS3-Small 语音合成模型的推理引擎**
 

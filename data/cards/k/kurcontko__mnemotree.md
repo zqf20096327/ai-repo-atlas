@@ -1,6 +1,6 @@
 # kurcontko/mnemotree
 
-⭐ 17 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/kurcontko/mnemotree) · [官网](https://pypi.org/project/mnemotree/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kurcontko/mnemotree) · [官网](https://pypi.org/project/mnemotree/) · 个人维护
 
 **为 LLM agent 提供本地持久化、溯源优先的记忆库**
 

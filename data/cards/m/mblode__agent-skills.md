@@ -1,18 +1,18 @@
 # mblode/agent-skills
 
-⭐ 281 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mblode/agent-skills) · [官网](https://blode.co/agent-skills) · 个人维护
+⭐ 282 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mblode/agent-skills) · [官网](https://blode.co/agent-skills) · 个人维护
 
-**面向编码 agent 的按需技能集：审计 UI/文档/PR 与发布**
+**为编程 agent 提供代码审查、设计审计、发布流程等按需技能集**
 
-一组供编码 agent（如 Claude Code、Codex）按需调用的 skills，覆盖架构、设计、写作、质量、发布与技能创作六个类目：包括代码库架构加固、UI 设计与验证、排版/SEO/测试审计、PR 审查与发布自动化等。通过 npx skills add 命令安装到指定 agent；另附面向人类的 Taste Training 课程（首个单元免费）。MIT 许可，含用于创建和审计技能的元技能。
+面向 Codex、Claude Code 等编码 agent 的技能（skills）集合，覆盖架构设计、UI/排版审计、文档写作、质量审计（AX/DX/SEO/测试）、PR 审查与发布等约 25 个技能，通过 bunx/npx 的 skills 安装器全局安装，可同时对接多个 agent。还提供面向人类的 Taste Training 课程用于识别与修复 AI 生成质量问题。MIT 许可，部分技能依赖 Cloudflare/Vercel/Next.js 等生态工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 六类 20+ 技能：架构、设计、写作、质量、发布、authoring
-- npx skills add 一条命令安装到 codex/claude-code 等 agent
-- 配套 Taste Training 课程供人类识别与修复 AI slop
-- agent-skills-creator 元技能可创建并审计新技能
+- 25+ 技能覆盖架构、设计、写作、质量、发布全流程
+- 一条 bunx/npx 命令为 Codex 与 Claude Code 等多个 agent 安装
+- UI 审计含 9 项浏览器探针与 78 条排版规则
+- PR 审查按 confirmed/plausible 分级输出 file:line 结论
 
 ## 适用场景
 
-- 让 Claude Code/Codex 按 78 条规则审计排版与 UI
-- 用 tidy 对 PR 做分级审查并自动落地修复
-- 自动化 npm 发布流程与 CI 关键路径提速
+- 给编码 agent 加装 UI/排版/可访问性审计技能
+- 自动化 PR 审查与发布流程（changesets、CI 监控）
+- 让 Claude Code、Codex、Cursor 读取同一份仓库指令
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码审查` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: UI audits, typography, docs, PR review, and releases. On-demand skills for coding agents.
-> L12: npx skills add mblode/agent-skills -g --agent codex claude-code -y
+> L12: bunx skills add mblode/agent-skills -g --agent codex claude-code -y
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f645a87039b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `154958695478` · [字段定义](../../DATASET.md)*

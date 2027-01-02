@@ -1,6 +1,6 @@
 # zebbern/knowledge-assistant
 
-⭐ 13 · TypeScript · 推送 2026-01-20 · [GitHub](https://github.com/zebbern/knowledge-assistant) · [官网](https://tryassistant.vercel.app/) · 个人维护
+⭐ 14 · TypeScript · 推送 2026-01-20 · [GitHub](https://github.com/zebbern/knowledge-assistant) · [官网](https://tryassistant.vercel.app/) · 个人维护
 
 **基于本地 Markdown 文件问答的轻量聊天 agent，无需向量库**
 

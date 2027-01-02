@@ -1,6 +1,6 @@
 # LocalMode-AI/LocalMode
 
-⭐ 80 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/LocalMode-AI/LocalMode) · [官网](https://localmode.ai) · 组织维护
+⭐ 81 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LocalMode-AI/LocalMode) · [官网](https://localmode.ai) · 组织维护
 
 **面向前端的浏览器本地 AI 工具包：离线运行模型构建隐私优先应用**
 

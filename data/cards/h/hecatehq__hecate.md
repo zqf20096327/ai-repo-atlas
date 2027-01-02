@@ -1,6 +1,6 @@
 # hecatehq/hecate
 
-⭐ 25 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
+⭐ 25 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
 
 **个人 agent 工作的本地控制台：网关路由、审批与监督**
 

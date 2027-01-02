@@ -1,10 +1,10 @@
 # jjiantong/Awesome-KV-Cache-Optimization
 
-⭐ 434 · Python · 推送 2026-12-28 · [GitHub](https://github.com/jjiantong/Awesome-KV-Cache-Optimization) · [官网](https://jjiantong.github.io/Awesome-KV-Cache-Optimization/) · 组织维护 · 中文 README
+⭐ 434 · Python · 推送 2026-12-31 · [GitHub](https://github.com/jjiantong/Awesome-KV-Cache-Optimization) · [官网](https://jjiantong.github.io/Awesome-KV-Cache-Optimization/) · 组织维护 · 中文 README
 
-**LLM 服务中 KV Cache 优化方法的论文策展清单**
+**面向研究者维护 KV Cache 优化论文的分类清单**
 
-配套 ACL 2026 Findings 综述论文的论文聚合仓库，持续收录无需重训练或架构修改、面向服务时系统指标的 KV Cache 优化方法。按自建的系统行为分类法组织文献：Temporal（何时访问/计算 KV）、Spatial（KV 放置与迁移）、Structural（KV 表示与管理）三大维度，并分析跨行为协同设计与行为-目标效应。含 Tools/Simulators/Benchmarking 资源区、交互式论文浏览器网站，README 内为论文表格（标题/类型/代码链接）。
+配套 ACL 2026 Findings 综述论文的仓库，持续收录无需重训练或改架构的服务期 KV Cache 优化方法。按自提出的系统行为分类法组织文献：Temporal（何时访问/计算）、Spatial（放置与迁移）、Structural（表示与管理）三类，并分析跨行为协同设计与行为-目标效应。条目含论文、类型说明与代码链接，另设工具、模拟器与基准资源章节，并提供带交互式论文浏览器的网站。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 Temporal/Spatial/Structural 系统行为分类法组织论文
-- 持续更新：收录条目附论文链接与开源代码链接
-- 提供交互式论文浏览网站与基准/仿真工具资源区
-- 含跨行为协同设计与行为-目标效应分析章节
+- 按 Temporal/Spatial/Structural 系统行为分类法组织文献
+- 持续更新，收录带代码链接的论文条目（含 star 标记）
+- 设有 Tools, Simulators & Benchmarking 资源章节
+- 配套网站提供交互式论文浏览器
 
 ## 适用场景
 
-- 查找 KV Cache 调度/压缩/放置方向的论文与开源实现
-- 综述 LLM 推理服务优化的研究分类与开放问题
-- 为服务系统设计寻找可参考的调度或缓存管理方法
+- 查找 KV Cache 调度、压缩、放置相关的最新论文
+- 做 LLM 推理服务方向研究时按分类梳理相关工作
+- 了解该领域的开放挑战与未覆盖区域
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3843a1073725` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `88d840e8930a` · [字段定义](../../DATASET.md)*

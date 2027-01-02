@@ -1,6 +1,6 @@
 # bankerneel/wamt
 
-⭐ 3 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bankerneel/wamt) · [官网](https://whoatemytokens.neelbanker.com) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bankerneel/wamt) · [官网](https://whoatemytokens.neelbanker.com) · 个人维护
 
 **本地只读的 agent token 观测面板：用量、限额与成本**
 

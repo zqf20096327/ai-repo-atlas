@@ -1,6 +1,6 @@
 # morphik-org/morphik-core
 
-⭐ 3,727 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/morphik-org/morphik-core) · [官网](https://morphik.ai/docs) · 组织维护
+⭐ 3,727 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/morphik-org/morphik-core) · [官网](https://morphik.ai/docs) · 组织维护
 
 **面向开发者的多模态文档检索引擎平台**
 

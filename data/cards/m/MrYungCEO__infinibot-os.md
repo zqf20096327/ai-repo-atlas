@@ -1,6 +1,6 @@
 # MrYungCEO/infinibot-os
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MrYungCEO/infinibot-os) · [官网](https://infinibotos.com) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MrYungCEO/infinibot-os) · [官网](https://infinibotos.com) · 组织维护
 
 **个人 AI 操作系统：一组 agent 在本地或云端跨应用执行任务**
 

@@ -1,6 +1,6 @@
 # wufufu770/d2d
 
-⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wufufu770/d2d) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wufufu770/d2d) · 个人维护 · 中文 README
 
 **给授权渗透测试者的多 Agent 三环并行测试框架**
 

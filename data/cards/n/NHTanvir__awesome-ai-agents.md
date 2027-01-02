@@ -1,6 +1,6 @@
 # NHTanvir/awesome-ai-agents
 
-⭐ 7 · Python · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/NHTanvir/awesome-ai-agents) · 个人维护
+⭐ 7 · Python · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/NHTanvir/awesome-ai-agents) · 个人维护
 
 **自治 AI agent 与框架的策展清单：每周健康检查**
 

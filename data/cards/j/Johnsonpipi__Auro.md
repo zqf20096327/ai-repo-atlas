@@ -1,6 +1,6 @@
 # Johnsonpipi/Auro
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Johnsonpipi/Auro) · [官网](https://johnsonpipi.github.io/Auro/) · 个人维护 · 中文 README
+⭐ 56 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Johnsonpipi/Auro) · [官网](https://johnsonpipi.github.io/Auro/) · 个人维护 · 中文 README
 
 **会议记录转可编辑 PPTX 并带防录屏提词器的本地桌面应用**
 

@@ -1,6 +1,6 @@
 # Chatway-app/chatway-mcp-server
 
-⭐ 35 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Chatway-app/chatway-mcp-server) · [官网](https://chatway.app/) · 组织维护
+⭐ 35 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Chatway-app/chatway-mcp-server) · [官网](https://chatway.app/) · 组织维护
 
 **将 AI agent 接入 Chatway 客服收件箱的官方 MCP 服务器**
 

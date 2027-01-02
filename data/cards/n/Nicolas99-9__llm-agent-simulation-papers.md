@@ -1,6 +1,6 @@
 # Nicolas99-9/llm-agent-simulation-papers
 
-⭐ 26 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Nicolas99-9/llm-agent-simulation-papers) · 个人维护
+⭐ 26 · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Nicolas99-9/llm-agent-simulation-papers) · 个人维护
 
 **每日更新的 LLM 智能体模拟方向 arXiv 论文清单**
 

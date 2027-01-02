@@ -1,6 +1,6 @@
 # KyokoTanaami/strata-relic
 
-⭐ 108 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KyokoTanaami/strata-relic) · 个人维护
+⭐ 117 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KyokoTanaami/strata-relic) · 个人维护
 
 **让 12GB RTX 3060 在 Windows 上运行大 MoE 模型的 CUDA 补丁**
 

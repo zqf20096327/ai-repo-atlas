@@ -1,10 +1,10 @@
 # pykeio/ort
 
-⭐ 2,679 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/pykeio/ort) · [官网](https://ort.pyke.io/) · 组织维护
+⭐ 2,679 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/pykeio/ort) · [官网](https://ort.pyke.io/) · 组织维护
 
-**在 Rust 中对 ONNX 模型执行硬件加速推理/训练的接口库**
+**在 Rust 中对 ONNX 模型执行硬件加速 ML 推理**
 
-`ort` 是 ONNX 格式机器学习模型在 Rust 中的接口，基于已停止维护的 `onnxruntime-rs` crate 构建，主要封装 Microsoft 的 ONNX Runtime 库，并支持其他纯 Rust 运行时。支持多种硬件加速器，可在用户设备端运行；README 声明可用于部署 PyTorch/TensorFlow/Keras/scikit-learn/PaddlePaddle 模型至设备端或数据中心。提供指南、API 参考、示例与 v1.x→v2.0 迁移文档，通过 Discord 与 GitHub Discussions 提供支持。
+基于已停止维护的 onnxruntime-rs crate 开发，主要作为 Microsoft ONNX Runtime 库的 Rust 封装，并支持其他纯 Rust 运行时。提供对 ONNX 格式机器学习模型的硬件加速推理接口，支持部署 PyTorch/TensorFlow/Keras/scikit-learn/PaddlePaddle 训练的模型到设备端或数据中心。通过文档指南、API 参考、示例和 Discord/GitHub Discussions 提供支持，采用 OpenCollective 接受赞助。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 封装 Microsoft ONNX Runtime，另支持纯 Rust 运行时
-- 支持多种硬件加速器，可在用户设备端运行
-- 覆盖从 PyTorch/TensorFlow/Keras/scikit-learn/PaddlePaddle 导出模型的部署
-- 提供 API 参考、示例与 v2.0 迁移指南
+- ONNX 模型的硬件加速推理 Rust 接口
+- 作为 Microsoft ONNX Runtime 的封装，另支持纯 Rust 运行时
+- 支持部署 PyTorch/TensorFlow/Keras/scikit-learn/PaddlePaddle 模型
+- 多个 FOSS 项目（TEI、Magika、FastEmbed-rs 等）在其上构建推理功能
 
 ## 适用场景
 
-- 在 Rust 应用中加载并运行 ONNX 格式的深度学习模型
-- 在桌面/移动等设备端部署本地推理
-- 在数据中心环境部署训练好的模型
+- 在 Rust 应用中运行 ONNX 格式的模型推理
+- 在设备端或数据中心部署多框架训练的模型
+- 为 OCR、嵌入、语音识别等任务构建本地推理能力
 
 ## 场景标签
 
-`推理引擎` `模型训练` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5: `ort` is a Rust interface for performing hardware-accelerated inference & training on machine learning models in the
+> L5: `ort` is a Rust interface for performing hardware-accelerated inference on machine learning models in the Open Neura
 > L7: Based on the now-inactive `onnxruntime-rs` crate, `ort` is primarily a wrapper for Microsoft's ONNX Runtime library,
-> L9: `ort` with ONNX Runtime is super quick - and it supports almost any hardware accelerator you can think of. Even stil
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `eae730812b89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `cb47d3fd400d` · [字段定义](../../DATASET.md)*

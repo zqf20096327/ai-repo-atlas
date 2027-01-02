@@ -1,6 +1,6 @@
 # langchain-ai/deepagentsjs
 
-⭐ 1,673 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/langchain-ai/deepagentsjs) · [官网](https://docs.langchain.com/oss/javascript/deepagents/overview) · 组织维护
+⭐ 1,675 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/langchain-ai/deepagentsjs) · [官网](https://docs.langchain.com/oss/javascript/deepagents/overview) · 组织维护
 
 **面向 JavaScript 开发者的开箱即用 AI agent 框架**
 

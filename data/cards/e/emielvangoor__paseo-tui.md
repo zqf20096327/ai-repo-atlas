@@ -1,6 +1,6 @@
 # emielvangoor/paseo-tui
 
-⭐ 19 · Go · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/emielvangoor/paseo-tui) · 个人维护
+⭐ 19 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/emielvangoor/paseo-tui) · 个人维护
 
 **Paseo 的键盘优先终端客户端：在终端运行与操控编码 agent**
 

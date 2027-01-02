@@ -1,6 +1,6 @@
 # runkids/agents-context-router
 
-⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/runkids/agents-context-router) · 个人维护
+⭐ 11 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/runkids/agents-context-router) · 个人维护
 
 **给编码 agent 瘦身 AGENTS.md：按任务路由专属文档**
 

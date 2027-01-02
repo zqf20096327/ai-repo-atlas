@@ -1,6 +1,6 @@
 # amitshekhariitbhu/llm-internals
 
-⭐ 1,792 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,793 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **面向 AI/ML 学习者的 LLM 内部原理系列教程（博客+视频）**
 

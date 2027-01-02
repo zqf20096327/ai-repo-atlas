@@ -1,6 +1,6 @@
 # PerryLink/dsh-industry-research
 
-⭐ 233 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-industry-research) · [官网](https://www.npmjs.com/package/dsh-industry-research) · 组织维护 · 中文 README
+⭐ 232 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PerryLink/dsh-industry-research) · [官网](https://www.npmjs.com/package/dsh-industry-research) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的行业研究插件：可核查证据链式报告**
 

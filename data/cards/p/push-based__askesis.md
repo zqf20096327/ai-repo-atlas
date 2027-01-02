@@ -1,6 +1,6 @@
 # push-based/askesis
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/push-based/askesis) · [官网](https://push-based.github.io/askesis/) · 组织维护
+⭐ 59 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/push-based/askesis) · [官网](https://push-based.github.io/askesis/) · 组织维护
 
 **给学习者与写作者：在 Obsidian 库中闭环目标、习惯与知识掌握**
 

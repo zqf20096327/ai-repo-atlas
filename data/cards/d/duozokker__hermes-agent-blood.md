@@ -1,6 +1,6 @@
 # duozokker/hermes-agent-blood
 
-⭐ 20 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/duozokker/hermes-agent-blood) · 个人维护
+⭐ 62 · HTML · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/duozokker/hermes-agent-blood) · 个人维护
 
 **用 Blood 语言重写的 Hermes Agent，单二进制 CLI agent**
 

@@ -1,6 +1,6 @@
 # farhanshn/tcga-lung-survival
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/farhanshn/tcga-lung-survival) · 个人维护
+⭐ 4 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/farhanshn/tcga-lung-survival) · 个人维护
 
 **基于 TCGA 临床数据的肺癌生存预测研究项目**
 

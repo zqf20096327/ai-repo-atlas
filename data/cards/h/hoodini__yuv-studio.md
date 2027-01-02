@@ -1,6 +1,6 @@
 # hoodini/yuv-studio
 
-⭐ 91 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hoodini/yuv-studio) · [官网](https://yuv.ai) · 个人维护
+⭐ 106 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/hoodini/yuv-studio) · [官网](https://yuv.ai) · 个人维护
 
 **浏览器视频编辑器，AI agent 可经 128 个 MCP 工具实时驱动剪辑**
 

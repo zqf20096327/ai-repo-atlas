@@ -1,10 +1,10 @@
 # myccarl/ai-shortVideo-pipeline
 
-⭐ 854 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · [官网](https://myccarl.github.io/ai-shortVideo-pipeline/) · 个人维护 · 中文 README
+⭐ 855 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · [官网](https://myccarl.github.io/ai-shortVideo-pipeline/) · 个人维护 · 中文 README
 
-**自托管 AI 短视频工作台：从创意/照片生成成片**
+**自托管 AI 短视频工作台：一个想法生成成片**
 
-自托管的 AI 短视频制作流水线：从一个想法、一张照片或商品图出发，在画布上编排主角、场景与道具并关联到每个分镜，逐镜头生成、审阅与局部重拍，最终合成含配音、字幕、音乐的成片；另提供商品带货视频（价格卡、logo、卖点）与多客户工作区、预算与用量记录。机制上采用 Drafts 480p 先审后转 1080p、视频模型可配置与故障回退、逐项计费预估。架构为 Python API + Java Gateway + Vue 前端，通过 Docker Compose 一键启动。
+自托管的 AI 短视频生产流水线：从主题、参考视频或产品照片出发，规划分镜并在画布上关联主角、场景与道具，逐镜头生成、审阅与重拍。提供 24 个效果模板（镜头运动、转场、产品镜头）、产品带货视频（口播、字幕、logo、价目卡）、逐条审阅与部分重拍、每条成本估算与月度限额、多客户工作区隔离，以及订单到交付的商用流程（默认关闭）。架构为 Python API + Java Gateway + 前端，Docker Compose 一键启动；另有打包 Python 与 FFmpeg 的 Windows/macOS 桌面测试版；支持 Feishu 或纯浏览器工作台，可用本地假流水线零成本运行。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 画布统一编排主角/场景/道具，改动只标记受影响镜头重拍
-- 24 个效果模板（运镜、转场、商品镜头），4–10 秒、9:16/1:1/16:9
-- 视频模型可配置 Kling/Seedance 等，普通成片支持有序 fallback
-- 多客户工作区、逐项计费、每月限额与订单-审阅-交付流程
+- 24 个效果模板与 9:16/1:1/16:9 时长比选项
+- 画布关联主角/场景/道具，仅标记受影响镜头重拍
+- 视频模型可配置并按序回退，每次生成前给出成本估算
+- 多客户工作区、预算/月度限额与客户端移动端审阅
 
 ## 适用场景
 
-- 把商品照片和卖点做成 9:16 带货短视频
-- 用固定角色批量产出有口播和字幕的短剧/解说片
-- 给多个客户分别管理工作区、预算和改稿交付
+- 把产品照片和卖点生成带口播字幕的带货短视频
+- 用统一角色形象分镜制作故事短片并逐镜头审阅修改
+- 工作室按客户隔离工作区、跟踪订单与收支交付成片
 
 ## 场景标签
 
-`视频生成` `语音合成` · 领域:内容生成
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L100: The whole film sits on one canvas. The lead, places and props are linked to each shot. Change one and the canvas f
-> L114: |🏢 **Multi-customer** Username/password sign-in, one workspace per customer, isolated data and separate limits.|🔌 
-> L174: > **Warning**: `WEB_FAKE_PIPELINE=1` replaces external LLM / Kling / TTS / BGM calls with deterministic local fake
+> L3:  Animate a photo or turn a single idea into a finished film.
+> L116: |🏢 **Multi-customer** Username/password sign-in, one workspace per customer, isolated data and separate limits.|🔌 
+> L158: - Docker Desktop ≥ 24
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `547abf98ef8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `b4c35e03da35` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Mahbub0001/antigravity-latex-studio
 
-⭐ 7 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/Mahbub0001/antigravity-latex-studio) · [官网](https://github.com/Mahbub0001/antigravity-latex-studio) · 个人维护
+⭐ 8 · HTML · 推送 2026-12-30 · [GitHub](https://github.com/Mahbub0001/antigravity-latex-studio) · [官网](https://github.com/Mahbub0001/antigravity-latex-studio) · 个人维护
 
 **为 Google Antigravity 提供本地 LaTeX 编辑与实时 PDF 编译预览**
 

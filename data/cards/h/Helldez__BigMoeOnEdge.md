@@ -1,6 +1,6 @@
 # Helldez/BigMoeOnEdge
 
-⭐ 1,759 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Helldez/BigMoeOnEdge) · 个人维护 · 中文 README
+⭐ 1,767 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Helldez/BigMoeOnEdge) · 个人维护 · 中文 README
 
 **在内存不足的设备上流式运行超大 MoE 模型的引擎**
 

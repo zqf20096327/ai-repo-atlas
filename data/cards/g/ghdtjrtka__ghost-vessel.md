@@ -1,6 +1,6 @@
 # ghdtjrtka/ghost-vessel
 
-⭐ 26 · JavaScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ghdtjrtka/ghost-vessel) · 个人维护
+⭐ 27 · JavaScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ghdtjrtka/ghost-vessel) · 个人维护
 
 **为本地 LLM agent 提供视频通话式虚拟形象前端**
 

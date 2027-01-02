@@ -1,6 +1,6 @@
 # Nahuel990/Baldanders
 
-⭐ 27 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/Nahuel990/Baldanders) · [官网](https://nahuel990.github.io/Baldanders/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Nahuel990/Baldanders) · [官网](https://nahuel990.github.io/Baldanders/) · 个人维护
 
 **云端 LLM 的本地隐私防火墙：发出前抹除个人数据**
 

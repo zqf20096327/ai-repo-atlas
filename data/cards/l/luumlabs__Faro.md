@@ -1,6 +1,6 @@
 # luumlabs/Faro
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/luumlabs/Faro) · [官网](https://luumlabs.github.io/Faro/support.html) · 组织维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/luumlabs/Faro) · [官网](https://luumlabs.github.io/Faro/support.html) · 组织维护
 
 **自托管的常驻个人 AI agent，Mac/Linux 基座配合手机使用**
 

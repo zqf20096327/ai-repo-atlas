@@ -1,6 +1,6 @@
 # GetStream/Agents
 
-⭐ 8,296 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/GetStream/Agents) · [官网](https://getstream.io/agents/) · 组织维护
+⭐ 8,320 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/GetStream/Agents) · [官网](https://getstream.io/agents/) · 组织维护
 
 **Go 后端框架：构建文本、语音、视频 AI Agent**
 

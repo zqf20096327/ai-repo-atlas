@@ -1,6 +1,6 @@
 # Hunterdii/AI-Nexus
 
-⭐ 20 · Jupyter Notebook · MIT · 推送 2026-04-12 · [GitHub](https://github.com/Hunterdii/AI-Nexus) · 个人维护
+⭐ 19 · Jupyter Notebook · MIT · 推送 2026-04-12 · [GitHub](https://github.com/Hunterdii/AI-Nexus) · 个人维护
 
 **6 个 Streamlit AI/ML 小应用的合集仓库**
 

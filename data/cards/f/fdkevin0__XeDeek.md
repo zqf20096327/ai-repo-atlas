@@ -1,6 +1,6 @@
 # fdkevin0/XeDeek
 
-⭐ 9 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/fdkevin0/XeDeek) · 个人维护
+⭐ 9 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/fdkevin0/XeDeek) · 个人维护
 
 **面向 Intel Arc A770 与 CPU MoE 的 Rust LLM 推理引擎**
 

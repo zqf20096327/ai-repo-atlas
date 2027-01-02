@@ -1,6 +1,6 @@
 # PNMnasa/ForFuture
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/PNMnasa/ForFuture) · [官网](https://pnmnasa.github.io/ForFuture/) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/PNMnasa/ForFuture) · [官网](https://pnmnasa.github.io/ForFuture/) · 个人维护
 
 **本地 LLM 驱动的 AI Vtuber 编程 ASMR 模拟器**
 

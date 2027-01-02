@@ -1,6 +1,6 @@
 # lightseekorg/TorchSpec
 
-⭐ 291 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lightseekorg/TorchSpec) · [官网](https://pytorch.org/blog/torchspec-speculative-decoding-training-at-scale/) · 组织维护
+⭐ 292 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lightseekorg/TorchSpec) · [官网](https://pytorch.org/blog/torchspec-speculative-decoding-training-at-scale/) · 组织维护
 
 **训练推测解码草稿模型的 PyTorch 原生训练框架**
 

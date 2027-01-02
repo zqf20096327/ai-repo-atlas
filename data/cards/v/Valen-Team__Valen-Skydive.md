@@ -1,10 +1,10 @@
 # Valen-Team/Valen-Skydive
 
-⭐ 906 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Valen-Team/Valen-Skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
+⭐ 941 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Valen-Team/Valen-Skydive) · [官网](https://valen-team.github.io/valen-skydive/) · 组织维护 · 中文 README
 
-**开源跨平台桌面 AI 助手：语音/文字操控并注释桌面**
+**跨平台开源 AI 桌面助手：语音/文字操控桌面并逐步审批**
 
-Valen Skydive 是一个开源桌面 AI 助手应用，覆盖 macOS、Windows 与 Linux。用户通过悬浮栏语音或文字下达任务，助手操控桌面执行操作（如对比窗口内容、填写表格、草拟邮件）；每一步可批准或用 Esc 打断接管，也可请求视觉提示。首次运行需要视觉模型：可使用已登录 CLI、API 或通过 Ollama/LM Studio 本地运行；内置普通话与英语语音识别在本地执行，麦克风可用键盘输入替代。默认 Auto-run 模式下云服务商可能接收截图。提供安装包下载与从源码运行路径，许可证为 Apache 2.0。
+受 OpenAI Skydive 启发的开源桌面助手，以悬浮栏接收语音或文字任务，通过 OCR 与虚拟指针操作桌面应用，支持 Guide Only 高亮提示、逐步点击审批与 Esc 随时接管。需配置视觉模型：可复用已登录 CLI、接入云 API 或用 Ollama/LM Studio 本地运行；语音识别本地执行，支持中英文。提供 macOS（公证）、Windows x64、Linux（X11/Wayland）安装包，Apache 2.0 许可，另含独立 MCP server。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Valen Skydive 是一个开源桌面 AI 助手应用，覆盖 macOS、Windows 与
 
 ## 能力要点
 
-- 语音或文字驱动桌面任务，可逐步批准或 Esc 接管
-- 内置普通话/英语语音识别本地运行，可纯键盘输入
-- 视觉模型支持 API、CLI 登录或 Ollama/LM Studio 本地运行
-- 独立 MCP 可捕获整个屏幕并以 image_path 共享区域
+- 悬浮栏语音/文字输入任务，本地中英文语音识别
+- 三种控制模式：Guide Only 高亮、逐步审批、Esc 随时接管
+- 视觉模型可本地运行（Ollama/LM Studio）或接入云 API
+- 附 Standalone MCP server 供编码 agent 调用屏幕捕获
 
 ## 适用场景
 
-- 用自然语言在 Chrome 中对比多份报价并填写表格
-- 让助手代为操作邮件应用起草内容，发送前手动拦截
-- 无需云端、本地运行模型操控桌面任务
+- 在 Chrome 中让助手对比供应商报价并填表
+- 让助手圈出按钮并指导自己完成操作
+- 用 Esc 中断助手改写任务方向（如改为保存草稿）
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` `语音识别` `OCR` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  The interruptible open-source AI desktop assistant · macOS, Windows &amp; Linux
-> L24: The desktop app needs a vision model. Use a signed-in CLI, connect an API or run a model locally with Ollama or LM 
+> L29: |**Bring your own vision model**|Run fully locally with Ollama or LM Studio, reuse a signed-in CLI, or connect your
+> L30: |**Local voice + text**|Built-in local Mandarin and English speech recognition, or skip microphone access and type.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b22ab4095a7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e7820a3f4fb7` · [字段定义](../../DATASET.md)*

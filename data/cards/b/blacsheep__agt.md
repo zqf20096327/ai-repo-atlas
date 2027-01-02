@@ -1,6 +1,6 @@
 # blacsheep/agt
 
-⭐ 20 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/blacsheep/agt) · [官网](https://blacsheep.github.io/agt/) · 个人维护 · 中文 README
+⭐ 20 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/blacsheep/agt) · [官网](https://blacsheep.github.io/agt/) · 个人维护 · 中文 README
 
 **本地多智能体编排框架：由主导 agent 自建团队协作**
 

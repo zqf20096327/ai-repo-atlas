@@ -1,6 +1,6 @@
 # thousandbrainsproject/tbp.monty
 
-⭐ 621 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/thousandbrainsproject/tbp.monty) · [官网](https://thousandbrainsproject.readme.io) · 组织维护
+⭐ 624 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/thousandbrainsproject/tbp.monty) · [官网](https://thousandbrainsproject.readme.io) · 组织维护
 
 **面向研究者的感觉运动学习框架 Monty（千脑理论实现）**
 

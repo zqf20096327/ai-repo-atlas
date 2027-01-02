@@ -1,6 +1,6 @@
 # udaykdk/litsurvey
 
-⭐ 10 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/udaykdk/litsurvey) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/udaykdk/litsurvey) · 个人维护
 
 **面向科研人员的 LLM 文献综述工具：生成带引文的 SOTA 报告**
 

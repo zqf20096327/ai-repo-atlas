@@ -1,6 +1,6 @@
 # gameworkerkim/vibe-investing
 
-⭐ 376 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/gameworkerkim/vibe-investing) · [官网](https://vibequant.cc/) · 个人维护
+⭐ 376 · HTML · 推送 2027-01-01 · [GitHub](https://github.com/gameworkerkim/vibe-investing) · [官网](https://vibequant.cc/) · 个人维护
 
 **韩国个人量化投资者的 AI 投资研究与实验集合仓库**
 

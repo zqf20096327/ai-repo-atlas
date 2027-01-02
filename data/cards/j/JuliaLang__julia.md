@@ -1,6 +1,6 @@
 # JuliaLang/julia
 
-⭐ 49,358 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JuliaLang/julia) · [官网](https://julialang.org/) · 组织维护
+⭐ 49,359 · Julia · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JuliaLang/julia) · [官网](https://julialang.org/) · 组织维护
 
 **面向技术计算的高性能动态编程语言**
 

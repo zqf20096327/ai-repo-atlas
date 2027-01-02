@@ -1,6 +1,6 @@
 # HolobiomicsLab/asb-skill-collections
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/HolobiomicsLab/asb-skill-collections) · [官网](https://holobiomicslab.github.io/asb-skill-collections/) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/HolobiomicsLab/asb-skill-collections) · [官网](https://holobiomicslab.github.io/asb-skill-collections/) · 组织维护
 
 **面向科研 AI agent 的证据锚定技能与软件工具记录库**
 

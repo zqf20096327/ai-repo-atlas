@@ -1,6 +1,6 @@
 # gynchiii/stharness
 
-⭐ 3 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gynchiii/stharness) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gynchiii/stharness) · 个人维护
 
 **本地终端优先的 Rust 编码 agent，连接自托管模型服务器**
 

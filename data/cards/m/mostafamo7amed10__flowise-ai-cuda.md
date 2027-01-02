@@ -1,6 +1,6 @@
 # mostafamo7amed10/flowise-ai-cuda
 
-⭐ 80 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/mostafamo7amed10/flowise-ai-cuda) · 个人维护
+⭐ 80 · HTML · 推送 2027-01-01 · [GitHub](https://github.com/mostafamo7amed10/flowise-ai-cuda) · 个人维护
 
 **面向 Windows 用户的 CUDA 加速版 Flowise 本地发行包**
 

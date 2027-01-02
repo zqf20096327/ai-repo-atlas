@@ -1,6 +1,6 @@
 # sunreview/google-antigravity-guide
 
-⭐ 13 · 推送 2026-12-29 · [GitHub](https://github.com/sunreview/google-antigravity-guide) · [官网](https://oksub.net/gemini) · 组织维护 · 中文 README
+⭐ 20 · 推送 2026-12-29 · [GitHub](https://github.com/sunreview/google-antigravity-guide) · [官网](https://oksub.net/gemini) · 组织维护 · 中文 README
 
 **国内用户使用与充值 Gemini / Antigravity 的图文教程**
 

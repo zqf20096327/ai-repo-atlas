@@ -1,10 +1,10 @@
 # bifrost-proxy/bifrost
 
-⭐ 192 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
+⭐ 192 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
 
-**给开发者的 AI 友好代理服务器：拦截改写流量并支持 Agent 管理**
+**给开发者的 AI 友好代理服务器：拦截改写流量并可由 Agent 管理**
 
-用 Rust 编写的 HTTP/HTTPS/SOCKS5 代理服务器，灵感来自 Whistle，提供请求拦截、规则改写、TLS 拦截、脚本扩展（QuickJS 沙箱）、流量查看、模糊搜索、请求重放与 Web UI 管理。AI 集成部分：可安装内置 Agent Skills（bifrost、bifrost-browser-use、bifrost-computer-use）供 Coding Agent 自主管理，并提供浏览器后台悬停、文本局部编辑等自动化操作。提供 macOS/Windows 桌面 App 与 CLI 两种形态，支持飞书与微信机器人。
+用 Rust 编写的 HTTP/HTTPS/SOCKS5 代理服务器，灵感来自 Whistle，提供请求拦截、规则改写、TLS 拦截、QuickJS 脚本沙箱、流量查看、请求重放与 Web UI 管理。AI 集成部分：可一键安装内置 Agent Skills（bifrost、bifrost-browser-use、bifrost-computer-use）到标准 Agent 目录，供 Coding Agent 自主管理代理、操作浏览器与桌面；另提供类 Postman 的请求管理与验证能力，以及飞书/微信机器人接入。桌面 App 覆盖 macOS/Windows。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多协议代理内核：Tokio + Hyper，支持 HTTP/3、SOCKS5、Shadowsocks、Trojan、Hysteria 2、TUIC v5、WireGuard 入口等
-- 规则引擎支持路由、请求/响应改写、注入、延迟、限速、Mock 与 QuickJS 脚本处理
-- 内置 Agent Skills（browser-use / computer-use）安装命令，供 Coding Agent 调用管理
-- 提供类似 Postman 的请求管理与验证能力，支持重放与导入导出
+- 多协议代理：HTTP/1.1/2/3、SOCKS5、Shadowsocks、Trojan、Hysteria 2、TUIC v5、WireGuard 入口
+- 规则引擎支持路由、改写、注入、延迟、限速、Mock 与脚本处理，内置 Web UI 管理
+- 一键安装 Agent Skills，支持 Coding Agent 自主管理与 browser/computer-use
+- Breakpoint 断点编辑、流量模糊搜索与一键请求重放
 
 ## 适用场景
 
-- 开发调试时抓包、改写请求响应、Mock 接口
-- 让 Coding Agent 通过 skills 自主操作代理与浏览器任务
-- 手机/平板设备配置代理并信任 CA 证书进行流量查看
-- 用脚本和规则对上游请求做延迟、限速与断点编辑
+- 开发调试时抓包、改写请求响应并重放验证
+- 让 Coding Agent 通过 Skills 自主管理代理规则和流量
+- 给手机/平板设备配置代理并管理证书信任
+- 用类 Postman 的界面管理验证网络请求
 
 ## 场景标签
 
- · 领域:网络工具/开发调试代理
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L16: Bifrost 是一个用 Rust 编写的高性能，AI 友好的代理服务器，灵感来源于 Whistle。它提供请求拦截、规则修改、TLS 拦截、脚本扩展、流量查看、请求重放以及 Web UI 管理能力。
-> L105: - 高性能代理内核：基于 Tokio + Hyper，支持高并发与连接复用
+> L99: # 安装内置全部 Agent Skills（bifrost、bifrost-browser-use、bifrost-computer-use）到标准 Agent 目录
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `ee3fabef5ba2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `15c8f524d8e9` · [字段定义](../../DATASET.md)*

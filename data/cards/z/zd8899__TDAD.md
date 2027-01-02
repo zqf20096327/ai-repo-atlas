@@ -1,6 +1,6 @@
 # zd8899/TDAD
 
-⭐ 80 · TypeScript · MIT · 推送 2026-05-22 · [GitHub](https://github.com/zd8899/TDAD) · [官网](https://tdad.ai/) · 个人维护
+⭐ 82 · TypeScript · MIT · 推送 2026-05-22 · [GitHub](https://github.com/zd8899/TDAD) · [官网](https://tdad.ai/) · 个人维护
 
 **给 AI 编程用户的可视化测试驱动开发工作流引擎**
 

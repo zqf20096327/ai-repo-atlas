@@ -1,6 +1,6 @@
 # BrokkAi/mjolnir
 
-⭐ 147 · Go · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/BrokkAi/mjolnir) · [官网](https://mjolnir.slopcop.com/) · 组织维护
+⭐ 147 · Go · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/BrokkAi/mjolnir) · [官网](https://mjolnir.slopcop.com/) · 组织维护
 
 **多编码 Agent 的终端/Web 控制平面：持久会话与配额管理**
 

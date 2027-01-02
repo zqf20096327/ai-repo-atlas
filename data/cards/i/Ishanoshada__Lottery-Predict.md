@@ -1,6 +1,6 @@
 # Ishanoshada/Lottery-Predict
 
-⭐ 14 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Ishanoshada/Lottery-Predict) · [官网](https://lottery-predict.vercel.app) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Ishanoshada/Lottery-Predict) · [官网](https://lottery-predict.vercel.app) · 个人维护
 
 **上传历史彩票数据、用机器学习预测下一期号码的 Flask 网页应用**
 

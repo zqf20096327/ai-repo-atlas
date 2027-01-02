@@ -1,6 +1,6 @@
 # gladstoneluda96-apiu/PaperVault
 
-⭐ 3 · Rust · 推送 2026-11-16 · [GitHub](https://github.com/gladstoneluda96-apiu/PaperVault) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先学术论文管理台：PDF 解析、AI 摘要与翻译**
 

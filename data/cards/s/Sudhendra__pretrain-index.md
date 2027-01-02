@@ -1,6 +1,6 @@
 # Sudhendra/pretrain-index
 
-⭐ 1,844 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Sudhendra/pretrain-index) · [官网](https://pretrainindex.org) · 个人维护
+⭐ 1,846 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Sudhendra/pretrain-index) · [官网](https://pretrainindex.org) · 个人维护
 
 **给研究者/工程师的基础模型预训练技术知识库与图谱**
 

@@ -1,10 +1,10 @@
 # gptme/gptme
 
-⭐ 4,605 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gptme/gptme) · [官网](https://gptme.org/) · 组织维护
+⭐ 4,605 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gptme/gptme) · [官网](https://gptme.org/) · 组织维护
 
-**在终端运行的本地 AI agent，写代码、执行命令、浏览网页**
+**在终端运行的本地优先个人 AI agent，内置工具直接干活**
 
-gptme 是运行于终端的个人 AI agent，可在笔记本、ssh、tmux、无头服务器和 CI 中运行。内置 shell、Python、文件读写、Playwright 浏览器、视觉、截图、tmux、subagent、MCP 等工具，输出反馈给模型实现自我修正。支持 Anthropic、OpenAI、DeepSeek 等多家服务商，可通过现有 ChatGPT 订阅或本地 Ollama 等服务器使用。扩展体系包括插件、技能、课程与钩子；提供 TUI、Web UI、REST API 服务器，以及 Linux/macOS/Windows 桌面应用。以 pip/pipx 安装，开源免费。
+运行于终端的个人 AI agent，可在笔记本、ssh、tmux、无头服务器与 CI 中运行；自带 shell、Python、文件读写补丁、Playwright 浏览器、视觉、桌面控制（computer use）等内置工具，输出回喂以自我纠错。提供 CLI、Textual TUI、Web UI 与 REST API 服务器、Linux/macOS/Windows 桌面应用，并有插件、Skills（Anthropic 格式）、Lessons、Hooks 与 MCP/ACP 集成的分层扩展体系。以 pip 安装，免费开源，模型来源可接云厂商订阅或本地推理服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ gptme 是运行于终端的个人 AI agent，可在笔记本、ssh、tmux、无�
 
 ## 能力要点
 
-- 内置 20+ 工具：shell、Python、文件 patch、Playwright 浏览器、桌面控制、subagent 等
-- 多服务商接入：Anthropic/OpenAI/DeepSeek 等，可复用 ChatGPT 订阅或经 Ollama/llama.cpp 本地运行
-- 分层扩展：插件、技能（Anthropic 格式）、课程系统、生命周期钩子、MCP 双向集成
-- 多形态交付：CLI、Textual TUI、可自托管的 Web UI 与 REST API、桌面应用
+- 内置 shell/ipython/patch/browser/vision/computer 等 20 余个工具
+- 分层扩展：插件（Python 包）、Skills、Lessons、Hooks
+- 跨 harness 的本地 Markdown 记忆库，含 Claude Code/Codex 集成
+- MCP 双向支持：可作客户端加载外部服务器，也可作服务器暴露工具
 
 ## 适用场景
 
-- 在终端里让 agent 写代码、跑命令并自我修正
-- 通过 ssh/tmux/CI 在无头服务器上运行自治 agent
-- 用本地模型搭建数据不出本机的 agent 工作流
-- 基于 gptme-agent-template 构建自己的持久化 agent
+- 在终端里让 agent 写代码、改文件并自行执行验证
+- 在 ssh/无头服务器/CI 流水线中运行自动化 agent 任务
+- 通过插件与 Skills 定制团队工作流与领域知识
+- 用本地模型（如 Ollama）搭建数据不出本机的 agent
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `浏览器自动化` · 领域:效率与自动化
+`编码 Agent` `AI 助手` `浏览器自动化` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L49: 📜 A personal AI agent that runs anywhere a terminal runs — your laptop,
-> L55: Free and open-source. Works with Anthropic, OpenAI, Google, SpaceXAI, DeepSeek, OpenRouter, Requesty,
-> L197: |Tool|Description|
+> L52: vision, and everything else an agent needs.
+> L58: A capable alternative to Claude Code,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `417fb171cae0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `fbdb7cebbb01` · [字段定义](../../DATASET.md)*

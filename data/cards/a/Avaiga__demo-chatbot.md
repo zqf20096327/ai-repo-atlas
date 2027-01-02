@@ -1,6 +1,6 @@
 # Avaiga/demo-chatbot
 
-⭐ 200 · Python · 推送 2026-07-02 · [GitHub](https://github.com/Avaiga/demo-chatbot) · 组织维护
+⭐ 199 · Python · 推送 2026-07-02 · [GitHub](https://github.com/Avaiga/demo-chatbot) · 组织维护
 
 **基于 Taipy 的 LLM 对话 Web 应用模板，仅需 Python**
 

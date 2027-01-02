@@ -1,6 +1,6 @@
 # adirh3/Lumi
 
-⭐ 43 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/adirh3/Lumi) · [官网](https://letlumi.com) · 个人维护
+⭐ 43 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/adirh3/Lumi) · [官网](https://letlumi.com) · 个人维护
 
 **开源桌面 AI agent：让用户用已有 AI 账户/本地模型操作电脑任务**
 

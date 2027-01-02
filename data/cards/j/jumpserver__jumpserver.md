@@ -1,10 +1,10 @@
 # jumpserver/jumpserver
 
-⭐ 32,224 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jumpserver/jumpserver) · [官网](https://jumpserver.com) · 组织维护 · 中文 README
+⭐ 32,226 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/jumpserver/jumpserver) · [官网](https://jumpserver.com) · 组织维护 · 中文 README
 
-**给 DevOps/IT 团队提供 AI 能力加持的开源堡垒机 PAM 平台**
+**给 DevOps/IT 团队的开源堡垒机 PAM 平台，带 AI 能力**
 
-JumpServer 是一个开源特权访问管理（PAM）平台，即堡垒机，为 DevOps 与 IT 团队提供统一工作区，安全接入 SSH、RDP、Kubernetes、数据库、网站、RemoteApp、VirtualApp 等资源。平台自托管、可离线运行、无运行时遥测。组件按角色划分：核心项目（Lina Web 界面、Luna Web 终端、KoKo 协议连接代理、Chen 数据库连接器、Kael AI 组件）提供平台基础与 AI 能力，另有企业版组件扩展应用与协议接入，部署通过一键脚本完成。
+JumpServer 是一个开源特权访问管理（PAM）平台（堡垒机），为 DevOps 和 IT 团队提供统一工作区，安全访问 SSH、RDP、Kubernetes、数据库、网站、RemoteApp、VirtualApp 等资源。完全自托管、可离线运行、无运行时遥测。架构由多组件组成：Core（平台、Web 界面 Lina、Web 终端 Luna、协议连接器 KoKo/Chen、AI 组件 Kael）、企业版组件（Windows 应用连接器 Tinker、数据库代理 Magnus 等）、支撑服务（会话录像转码、主机运维）与部署工具。版本维护分 5.x、4.10.x LTS、3.10.x，V3 CE 于 2026 年底终止维护。安装为 Linux 服务器上一键脚本部署。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@ JumpServer 是一个开源特权访问管理（PAM）平台，即堡垒机，为
 
 ## 能力要点
 
-- 统一接入 SSH/RDP/Kubernetes/数据库/网站/RemoteApp/VirtualApp
-- Kael AI 组件与终端 AI 提示、AI 助手界面
+- 统一入口安全访问 SSH、RDP、Kubernetes、数据库、网站、RemoteApp、VirtualApp
 - 完全自托管、可离线运行、无运行时遥测
-- 一键脚本快速部署，默认 admin 账号 Web 访问
+- AI 组件 Kael 提供 AI 能力（含 AI 助手与终端 AI 提示，见截图）
+- 多语言支持（10 种语言）与企业版组件生态
 
 ## 适用场景
 
-- 为团队搭建统一的服务器与数据库安全接入入口
-- 对 SSH/RDP/Kubernetes 等资产做集中访问管理与审计
-- 离线内网环境中自托管堡垒机
+- 为运维团队统一管理服务器、数据库等资产的特权访问
+- 通过堡垒机会话审计与录像满足安全合规要求
+- 企业内网/离线环境自托管部署 PAM 平台
 
 ## 场景标签
 
- · 领域:信息安全/运维工具
+ · 领域:IT 运维/安全（PAM）
 
 ## 证据(README 行号)
 
 > L19: JumpServer is an open-source Privileged Access Management (PAM) platform with AI-powered capabilities. It gives Dev
 > L91:  Kael
-> L93:  JumpServer AI component
+> L31: Prepare a clean 64-bit Linux server with at least 4 CPU cores and 8 GB of RAM.
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5f7ddc756ef3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d343897611f7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # darshan260802/spaceleap
 
-⭐ 6 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/darshan260802/spaceleap) · [官网](https://spaceleap.darshanpatel.app) · 个人维护
+⭐ 7 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/darshan260802/spaceleap) · [官网](https://spaceleap.darshanpatel.app) · 个人维护
 
 **语音驱动的 macOS 桌面操作 agent：动口让 Mac 应用替你干活**
 

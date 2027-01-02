@@ -1,6 +1,6 @@
 # masteryee-labs/Open-Godot-MCP
 
-⭐ 17 · GDScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/masteryee-labs/Open-Godot-MCP) · 组织维护 · 中文 README
+⭐ 19 · GDScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/masteryee-labs/Open-Godot-MCP) · 组织维护 · 中文 README
 
 **連接 AI 助手與 Godot 引擎的 MCP server，支援自主開發測試除錯**
 

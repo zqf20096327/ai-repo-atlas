@@ -1,10 +1,10 @@
 # RustingStudio/RustingStrata
 
-⭐ 1,368 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/RustingStudio/RustingStrata) · 组织维护
+⭐ 1,381 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/RustingStudio/RustingStrata) · 组织维护
 
-**纯 Rust 编写的 GGUF 本地推理引擎，支持超出显存的 MoE 模型**
+**本地运行 GGUF MoE 模型的纯 Rust 推理引擎**
 
-RustingStrata 是面向 GGUF 模型的纯 Rust 推理引擎，针对放不进显存的 MoE 模型：放不下的专家在 CPU 上与 GPU 计算并行执行。支持 CUDA、Vulkan 与实验性 HIP 后端，无 C++ 编译步骤、语言推理不依赖 ggml。提供聊天页面和 OpenAI 兼容服务器，任何接受 OpenAI 地址的应用均可接入。README 给出与 llama.cpp 在 RTX 3060 12 GB 上的对比数据，附 RAM watchdog、KV cache 分页、视觉输入与 LoRA 等机制说明。
+面向超出显存容量的 MoE 模型的 GGUF 推理引擎：装不进 VRAM 的专家在 CPU 上与 GPU 工作同时运行，支持 CUDA/Vulkan/HIP 后端，无 C++ 构建步骤。提供浏览器聊天页、终端对话与 OpenAI/Anthropic 兼容服务器，可从 Hugging Face 下载模型，支持 KV codec 缓存压缩、LoRA 适配器与 MCP 工具调用。Windows/Linux 提供脚本安装与二进制发布，另有 AUR 包。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ RustingStrata 是面向 GGUF 模型的纯 Rust 推理引擎，针对放不进显
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
-| 硬件要求 | `cpu-ok` | |
+| 模型依赖 | — | README 未给出锁定关系 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MoE 专家超出 VRAM 部分在 CPU 与 GPU 并行执行
-- CUDA/Vulkan/HIP 三后端，无 C++ 构建步骤
-- OpenAI 兼容服务器与内置聊天页面，支持 --parallel 批量并发解码
-- 可选 RAM watchdog 防止脏页溢出到页面文件
+- 超出 VRAM 的专家在 CPU 上与 GPU 并行运行
+- OpenAI 与 Anthropic 兼容 API 服务器与聊天页
+- 支持 KV codec（历史 KV 缓存缩小 10 倍）与 MTP
+- CUDA/Vulkan/HIP 三后端，纯 Rust 无 C++ 构建步骤
 
 ## 适用场景
 
-- 在 12 GB 显卡上本地运行 27 GB 级 MoE 模型文件
-- 给 Open WebUI/Jan/SillyTavern 等应用提供本地 OpenAI 兼容接口
-- 多用户并发场景下的本地模型服务
+- 在 12 GB 显卡上运行超出显存的 35B 级 MoE 模型
+- 给 Open WebUI、SillyTavern 等应用提供本地 OpenAI 兼容接口
+- 在 NVIDIA/AMD/Intel GPU 或 Apple Silicon 上跑本地推理
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: RustingStrata is a pure-Rust inference engine for GGUF models, built for MoE models that do not fit in VRAM. Experts
-> L7: step and no ggml for language inference. It has a chat page and an OpenAI-compatible server.
-> L87: `--gpu` picks CUDA when it loads, else Vulkan. `--backend cuda`, `--backend vulkan` or `--backend hip` chooses one.
+> L7: RustingStrata is a pure-Rust inference engine for GGUF models, built for MoE models that do not fit in VRAM. Experts
+> L9: step and no ggml for language inference. It has a chat page and an OpenAI-compatible server.
+> L101: - Chat in the terminal or in the browser, or point another app at it over the OpenAI or Anthropic API.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `deac4507a196` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8e18b9ec8305` · [字段定义](../../DATASET.md)*

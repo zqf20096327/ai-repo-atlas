@@ -1,6 +1,6 @@
 # asallay/godot-llm
 
-⭐ 45 · GDScript · 推送 2026-07-12 · [GitHub](https://github.com/asallay/godot-llm) · 个人维护
+⭐ 46 · GDScript · 推送 2026-07-12 · [GitHub](https://github.com/asallay/godot-llm) · 个人维护
 
 **在 Godot 引擎内直接跑 Gemma 推理的实验项目**
 

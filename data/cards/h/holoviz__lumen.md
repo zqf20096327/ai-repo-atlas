@@ -1,6 +1,6 @@
 # holoviz/lumen
 
-⭐ 384 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/holoviz/lumen) · [官网](https://lumen.holoviz.org/) · 组织维护
+⭐ 384 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/holoviz/lumen) · [官网](https://lumen.holoviz.org/) · 组织维护
 
 **用自然语言对话探索数据、生成 SQL 与仪表盘的 agent 框架**
 

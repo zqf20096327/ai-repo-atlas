@@ -1,6 +1,6 @@
 # joshsegatt/FramesUI
 
-⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/joshsegatt/FramesUI) · [官网](https://framesui.org/) · 个人维护
+⭐ 3 · JavaScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/joshsegatt/FramesUI) · [官网](https://framesui.org/) · 个人维护
 
 **本地生成 AI 图像与视频的桌面应用，用户无需云端**
 

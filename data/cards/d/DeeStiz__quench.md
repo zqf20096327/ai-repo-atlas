@@ -1,6 +1,6 @@
 # DeeStiz/quench
 
-⭐ 8 · C · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DeeStiz/quench) · 个人维护
+⭐ 8 · C · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/DeeStiz/quench) · 个人维护
 
 **Mac 上运行开源语言模型的本地推理引擎，提供 OpenAI/Anthropic 兼容 API**
 

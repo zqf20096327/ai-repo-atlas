@@ -1,10 +1,10 @@
 # microsoft/TypeChat
 
-⭐ 8,777 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/TypeChat) · [官网](https://microsoft.github.io/TypeChat/) · 组织维护 · 中文 README
+⭐ 8,777 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/TypeChat) · [官网](https://microsoft.github.io/TypeChat/) · 组织维护 · 中文 README
 
 **用类型定义构建自然语言界面的库**
 
-TypeChat 是一个以类型定义驱动自然语言界面的开发库：开发者定义表达应用意图的类型（schema），库负责构造发给 LLM 的提示、校验模型输出符合 schema，校验失败时通过再次语言模型交互修复，并以非 LLM 方式生成结果摘要确认符合用户意图。以 npm 包发布，另有 Python、TypeScript、C#/.NET 的源码形态，并提供示例项目与文档。面向需要在应用中接入自然语言意图识别的开发者。
+TypeChat 是一个库，供开发者用类型（types）构建自然语言界面：开发者定义表示应用意图的类型后，库负责构造发给 LLM 的 prompt、校验模型响应是否符合 schema，校验失败时通过与语言模型的进一步交互修复输出，并以非 LLM 方式生成实例摘要以确认与用户意图一致。提供 TypeScript/JavaScript npm 包，另可从源码使用 Python、TypeScript、C#/.NET 版本。仓库另记录了一项保持人工在环的半自动化仓库维护实验状态。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ TypeChat 是一个以类型定义驱动自然语言界面的开发库：开发�
 
 ## 能力要点
 
-- 以 schema engineering 替代 prompt engineering，用类型定义应用意图
-- 自动校验 LLM 输出是否符合 schema，失败时通过模型交互修复
-- 提供 Python/TypeScript/C#/.NET 多语言形态与示例项目
-- 支持判别联合扩展意图、meta-schema 组织分层 schema
+- 用 schema 工程替代 prompt 工程：定义类型即定义意图
+- LLM 响应按 schema 校验，失败时通过进一步模型交互修复
+- 以非 LLM 方式生成实例摘要并与用户意图对齐
+- 支持 TypeScript/JavaScript、Python、C#/.NET
 
 ## 适用场景
 
-- 为应用添加自然语言意图识别入口
-- 需要约束 LLM 输出结构以便后续处理的场景
-- 构建购物车、音乐应用等带多意图的对话界面
-- 替代手写复杂决策树的意图分支逻辑
+- 为应用添加自然语言意图识别接口
+- 构建需要结构化 LLM 输出的功能（如购物车、情感分类）
+- 约束并校验模型响应的合法性
 
 ## 场景标签
 
- · 领域:LLM 基础设施/应用开发库
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `69d52f5ec767` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `57654318d5e4` · [字段定义](../../DATASET.md)*

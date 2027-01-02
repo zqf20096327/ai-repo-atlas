@@ -1,6 +1,6 @@
 # martinopedal/linkedin-auto-poster
 
-⭐ 16 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/martinopedal/linkedin-auto-poster) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/martinopedal/linkedin-auto-poster) · 个人维护
 
 **从行业 RSS 自动生成并经 PR 审批发布 LinkedIn 帖子的工具**
 

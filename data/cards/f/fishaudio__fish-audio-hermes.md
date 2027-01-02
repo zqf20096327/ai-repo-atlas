@@ -1,10 +1,10 @@
 # fishaudio/fish-audio-hermes
 
-⭐ 366 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
+⭐ 366 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
 
-**让 Hermes agent 说话与听写的 Fish Audio 官方插件**
+**让 Hermes agent 接入 Fish Audio 语音的官方插件**
 
-Fish Audio 官方维护的 Hermes Agent 插件，为 agent 接入 Fish Audio 语音服务：覆盖 80+ 语言的表情化语音合成、文字描述或短样本的声音设计与克隆、实时听写与带说话人/时间戳/SRT 字幕的转录。通过 /fish 系列聊天命令与 fish_audio 工具集操作，含语音库搜索、别名、发音词典、余额查询等功能；语音克隆与删除经 Hermes 审批门。合成与转录为计费调用，需 Fish Audio API key，STT 不支持自定义词表。
+Fish Audio 官方维护的 Hermes Agent 插件，为 Hermes 的 CLI、消息应用与桌面端提供语音能力：情感化 TTS（80+ 语言、情绪/口吻标签、多说话人）、语音克隆与语音设计、实时听写与带说话人/时间戳/SRT 的转录。通过 hermes plugins install 安装，需 Fish Audio API key；可设为 Hermes 的语音与转录提供方，支持 /fish 系列命令、fish_speak 等模型工具、发音词典与定时语音简报。合成与转录按 Fish 请求计费。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Fish Audio 官方维护的 Hermes Agent 插件，为 agent 接入 Fish Audio 语
 
 ## 能力要点
 
-- 表情化语音合成：支持 [excited]、[whispering] 等情绪标记与多说话人对话
-- 声音克隆与文字描述式声音设计，克隆/删除经 Hermes 审批门
-- 实时听写（transcribe-stream-2）与带说话人、时间戳、SRT 字幕的转录
-- 发音词典：版本化规则列表，支持别名与可复用发音配置
+- Fish Audio S3/S2/Drama 3 模型支持情绪与逐词标签的多说话人语音
+- 语音克隆与文字描述设计声音，克隆/删除经 Hermes 审批门
+- 实时听写与 fish_transcribe 富转录（说话人、时间戳、SRT）
+- fish_pronunciations 可复用发音词典，支持版本发布与冲突处理
 
 ## 适用场景
 
-- 让 Hermes agent 用语音回复消息或朗读内容
-- 给聊天中的语音笔记生成带字幕的转录
-- 为客服 agent 设计专属声音并克隆自定义音色
-- 定时生成语音晨报简报
+- 让 Hermes agent 用指定音色朗读回复或定时播报简报
+- 把会议录音转录成带说话人与字幕的文本
+- 为客服 agent 设计专属音色并克隆自有声音
 
 ## 场景标签
 
@@ -39,8 +38,7 @@ Fish Audio 官方维护的 Hermes Agent 插件，为 agent 接入 Fish Audio 语
 ## 证据(README 行号)
 
 > L7: The official Fish Audio plugin for Hermes Agent,
-> L63: |**Expressive speech**|Fish Audio S3 and S2 models follow emotion and delivery cues such as `[excited]`, `[whisperi
-> L68: |**Speech-to-text**|Voice notes use `transcribe-2-pro`. Live dictation uses native realtime (`transcribe-stream-2`)
+> L8: maintained by Fish Audio. It works in the Hermes CLI, every messaging app Hermes supports and the Desktop app.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9c45360fa3d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8b57e6e015c8` · [字段定义](../../DATASET.md)*

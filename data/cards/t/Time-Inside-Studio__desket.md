@@ -1,6 +1,6 @@
 # Time-Inside-Studio/desket
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Time-Inside-Studio/desket) · [官网](https://desket.app) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Time-Inside-Studio/desket) · [官网](https://desket.app) · 组织维护 · 中文 README
 
 **面向同人创作者的桌宠×角色扮演桌面陪伴平台**
 

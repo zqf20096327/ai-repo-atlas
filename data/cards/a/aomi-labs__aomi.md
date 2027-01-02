@@ -1,6 +1,6 @@
 # aomi-labs/aomi
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aomi-labs/aomi) · [官网](https://aomi.dev/) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/aomi-labs/aomi) · [官网](https://aomi.dev/) · 组织维护
 
 **给开发者提供 AI 链上操作的前端组件与 SDK**
 

@@ -1,6 +1,6 @@
 # hottweelz/writing-template-for-ai
 
-⭐ 15 · Shell · MIT · 推送 2026-06-29 · [GitHub](https://github.com/hottweelz/writing-template-for-ai) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-06-29 · [GitHub](https://github.com/hottweelz/writing-template-for-ai) · 个人维护
 
 **用 AI 编码工具写书的全流程模板，产出 EPUB/PDF 书稿**
 

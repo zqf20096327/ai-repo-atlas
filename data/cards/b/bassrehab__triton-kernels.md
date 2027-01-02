@@ -1,6 +1,6 @@
 # bassrehab/triton-kernels
 
-⭐ 44 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bassrehab/triton-kernels) · 个人维护
+⭐ 44 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bassrehab/triton-kernels) · 个人维护
 
 **为 LLM 推理提供 OpenAI Triton 实现的 GPU 算子库**
 

@@ -1,6 +1,6 @@
 # arielshakaramiro/hf-model-watcher
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/arielshakaramiro/hf-model-watcher) · 个人维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/arielshakaramiro/hf-model-watcher) · 个人维护
 
 **为追踪 HF 新模型的人提供每日自动更新的分类模型目录**
 

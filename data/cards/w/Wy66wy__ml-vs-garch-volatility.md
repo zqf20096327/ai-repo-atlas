@@ -1,6 +1,6 @@
 # Wy66wy/ml-vs-garch-volatility
 
-⭐ 6 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Wy66wy/ml-vs-garch-volatility) · 个人维护
+⭐ 9 · Python · 推送 2026-12-15 · [GitHub](https://github.com/Wy66wy/ml-vs-garch-volatility) · 个人维护
 
 **ML 与 GARCH 波动率预测的样本外对比研究（10 只 ETF）**
 

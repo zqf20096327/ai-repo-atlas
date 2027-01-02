@@ -1,6 +1,6 @@
 # xmpuspus/airgap
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xmpuspus/airgap) · [官网](https://xmpuspus.github.io/airgap/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xmpuspus/airgap) · [官网](https://xmpuspus.github.io/airgap/) · 个人维护
 
 **React Native 离线优先客服套件：本地文档作答、显示来源、断网排队**
 

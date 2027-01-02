@@ -1,6 +1,6 @@
 # arshiaxbt/wireseal
 
-⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/arshiaxbt/wireseal) · [官网](https://wireseal.dev) · 个人维护
+⭐ 39 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/arshiaxbt/wireseal) · [官网](https://wireseal.dev) · 个人维护
 
 **开发者聚合免费 AI 额度与 BYOK 的 API 网关**
 

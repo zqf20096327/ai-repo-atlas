@@ -1,6 +1,6 @@
 # Tibab222/cvMaker
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Tibab222/cvMaker) · [官网](https://github.com/Tibab222/cvMaker/releases/latest) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Tibab222/cvMaker) · [官网](https://github.com/Tibab222/cvMaker/releases/latest) · 个人维护
 
 **本地优先求职应用：按职位定制简历并追踪申请**
 

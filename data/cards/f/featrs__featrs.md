@@ -1,6 +1,6 @@
 # featrs/featrs
 
-⭐ 77 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/featrs/featrs) · [官网](https://crates.io/crates/featrs) · 个人维护
+⭐ 78 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/featrs/featrs) · [官网](https://crates.io/crates/featrs) · 个人维护
 
 **Rust/Python 特征工程库，兼容 scikit-learn API 并基于 Polars**
 

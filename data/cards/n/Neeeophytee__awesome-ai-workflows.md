@@ -1,6 +1,6 @@
 # Neeeophytee/awesome-ai-workflows
 
-⭐ 59 · Shell · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/Neeeophytee/awesome-ai-workflows) · [官网](https://flowstacks.xyz) · 组织维护
+⭐ 60 · Shell · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Neeeophytee/awesome-ai-workflows) · [官网](https://flowstacks.xyz) · 组织维护
 
 **为开发者提供 100+ 条经 CI 验证的 AI 工作流配方索引**
 

@@ -1,6 +1,6 @@
 # Projectmonetspace/Jester
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Projectmonetspace/Jester) · [官网](https://projectmonet.org/jester/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Projectmonetspace/Jester) · [官网](https://projectmonet.org/jester/) · 个人维护
 
 **看屏幕替你操作电脑与 Android 手机的开源 AI 助手**
 

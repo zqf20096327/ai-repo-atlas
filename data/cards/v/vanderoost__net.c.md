@@ -1,6 +1,6 @@
 # vanderoost/net.c
 
-⭐ 5 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vanderoost/net.c) · [官网](https://vanderoost.com/articles/2026/11/30/coding-a-neural-network-in-c/) · 个人维护
+⭐ 6 · C · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vanderoost/net.c) · [官网](https://vanderoost.com/articles/2026/11/30/coding-a-neural-network-in-c/) · 个人维护
 
 **纯 C 语言手写的神经网络实现库，含 MNIST 示例**
 

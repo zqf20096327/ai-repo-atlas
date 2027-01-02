@@ -1,6 +1,6 @@
 # pegainfer-project/pegainfer
 
-⭐ 779 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/pegainfer-project/pegainfer) · [官网](https://pegainfer.org/) · 组织维护
+⭐ 778 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/pegainfer-project/pegainfer) · [官网](https://pegainfer.org/) · 组织维护
 
 **面向 GPU 部署者的 Rust+CUDA LLM 推理服务引擎**
 

@@ -1,10 +1,10 @@
 # Yamz-Labs/kyojin
 
-⭐ 254 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Yamz-Labs/kyojin) · [官网](https://yamzlabs.com) · 组织维护
+⭐ 254 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Yamz-Labs/kyojin) · [官网](https://yamzlabs.com) · 组织维护 · 中文 README
 
-**让单台桌面机运行百 GB 级开源大模型的推理引擎**
+**本地运行大模型推理服务器，提供 OpenAI/Anthropic 兼容 API**
 
-基于 ExLlamaV3 的开源推理引擎，为百 GB 级开源模型（GLM-5.3、Qwen3.8、DeepSeek V4.1 等）提供本地推理服务，覆盖 AMD Strix Halo、NVIDIA RTX 与 Apple Mac 三类硬件路径，每个服务器对外提供 OpenAI 兼容 API 与 tool calling。README 给出各硬件的克隆安装、权重下载与启动命令，附带按上下文长度的实测速度数据与已知限制（如 Strix Halo 需 Linux + ROCm 7.0+、128 GB 内存；NVIDIA 需 sm_80+）。面向想在本地桌面硬件上运行超大开源模型的开发者。
+面向 Apple Silicon、NVIDIA 与 AMD Strix Halo 硬件的本地 LLM 推理引擎与服务器，MIT 许可。安装脚本自动检测硬件并下载匹配模型，启动后提供 OpenAI（chat/completions、responses）与 Anthropic（messages）格式的 HTTP API，可一键接入 Claude Code、Codex 等编码代理。支持 Vision、流式工具调用、结构化 JSON、连续批处理与投机解码，以及跨重启的持久前缀缓存。模型以 EXL3、GGUF、NVFP4、MXFP4、FP8 权重加载，通过 Metal/CUDA/ROCm 内核运行；无原生 Windows 支持，V2 单卡单模型。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于 ExLlamaV3，服务器提供 OpenAI 兼容 API 与 OpenAI tool-calling API
-- 支持 AMD Strix Halo / NVIDIA RTX / Apple Mac 三条硬件路径
-- 默认开启推测解码；支持最长 983K tokens 上下文（Mac Studio）
-- Qwen3.8-27B 支持图像输入；可选的 uncensored 预设（默认关闭）
+- OpenAI 与 Anthropic API 端点，一键接入 Claude Code/Codex/OpenCode/Hermes
+- 跨 Apple Silicon、NVIDIA CUDA、AMD ROCm 三类硬件的统一引擎
+- 支持 EXL3/GGUF/NVFP4/MXFP4/FP8 权重直接加载
+- 连续批处理+投机解码、持久前缀缓存、Prometheus 指标
 
 ## 适用场景
 
-- 在 Strix Halo 128 GB 桌面机上本地运行 100 GB 级模型
-- 通过 OpenAI 兼容 API 把本地大模型接入既有应用与 agent 客户端
-- 用 tools/bench.sh 自测各上下文长度的推理速度并分享结果
+- 在自己的 Mac 或 GPU 机器上跑大模型供本地应用调用
+- 为 Claude Code 等编码代理配置本地模型后端
+- 单机多用户并发推理并监控吞吐指标
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Run 100 GB-class AI models on one desktop machine. Open source. OpenAI API. Built on ExLlamaV3.
-> L78: Every server speaks the OpenAI API. More commands: doc/models.md.
-> L166: - Strix Halo needs Linux (Ubuntu/Debian tested), a gfx1151 machine with 128 GB and ROCm 7.0 or newer; ROCm 6.4 has
+> L10:  Native local inference for Apple Silicon, NVIDIA and AMD Strix Halo — OpenAI and Anthropic APIs for chat, tools an
+> L136: - **One-command agent setup.** Claude Code, Codex, OpenCode and Hermes connect directly through `/v1/messages`, `/
+> L145: Kyojin (巨人, *giant*) represents every model as a graph of blocks over one shared server, scheduler, cache and draf
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `7c69d9aa9f39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `09aee83d152f` · [字段定义](../../DATASET.md)*

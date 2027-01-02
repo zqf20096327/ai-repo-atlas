@@ -1,6 +1,6 @@
 # bilibili/Index-Translate
 
-⭐ 2,389 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bilibili/Index-Translate) · [官网](https://index-translate.bilibili.com) · 组织维护 · 中文 README
+⭐ 2,396 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/bilibili/Index-Translate) · [官网](https://index-translate.bilibili.com) · 组织维护 · 中文 README
 
 **bilibili 的多语言多模态翻译模型家族，覆盖文本/图像/语音翻译**
 

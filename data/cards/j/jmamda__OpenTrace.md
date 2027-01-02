@@ -1,6 +1,6 @@
 # jmamda/OpenTrace
 
-⭐ 15 · Rust · MIT · 推送 2026-03-01 · [GitHub](https://github.com/jmamda/OpenTrace) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-03-01 · [GitHub](https://github.com/jmamda/OpenTrace) · 个人维护
 
 **本地反向代理记录全部 LLM 调用到 SQLite 的 Rust 单二进制工具**
 

@@ -1,6 +1,6 @@
 # ProjectDMX/BigRabbit
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护 · 中文 README
+⭐ 41 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护 · 中文 README
 
 **单张消费级 GPU 并行运行多个 AI agent 的本地推理引擎**
 

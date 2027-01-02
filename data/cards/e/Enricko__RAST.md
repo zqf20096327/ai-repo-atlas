@@ -1,6 +1,6 @@
 # Enricko/RAST
 
-⭐ 116 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
+⭐ 116 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
 
 **自托管 Linux 服务器 Web 桌面，含内置 AI 助手**
 

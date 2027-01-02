@@ -1,6 +1,6 @@
 # Nekodificador/ComfyUI-NKD-Reroutes
 
-⭐ 18 · JavaScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Nekodificador/ComfyUI-NKD-Reroutes) · 个人维护
+⭐ 18 · JavaScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Nekodificador/ComfyUI-NKD-Reroutes) · 个人维护
 
 **ComfyUI 连线美化与画布整理扩展**
 

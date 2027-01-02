@@ -1,6 +1,6 @@
 # mohsinkaleem/agent-mini
 
-⭐ 30 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mohsinkaleem/agent-mini) · [官网](https://mohsinkaleem.github.io/agent-mini/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mohsinkaleem/agent-mini) · [官网](https://mohsinkaleem.github.io/agent-mini/) · 个人维护
 
 **本地小模型驱动的极简 CLI AI agent：执行 shell、文件、网页与记忆**
 

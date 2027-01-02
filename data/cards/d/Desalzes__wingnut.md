@@ -1,6 +1,6 @@
 # Desalzes/wingnut
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Desalzes/wingnut) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/Desalzes/wingnut) · 个人维护
 
 **开源硬件基准：用 AI agent 探索低成本计算架构**
 

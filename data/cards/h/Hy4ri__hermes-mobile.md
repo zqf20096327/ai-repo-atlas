@@ -1,10 +1,10 @@
 # Hy4ri/hermes-mobile
 
-⭐ 624 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Hy4ri/hermes-mobile) · [官网](https://hy4ri.github.io/hermes-mobile/) · 个人维护
+⭐ 626 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Hy4ri/hermes-mobile) · [官网](https://hy4ri.github.io/hermes-mobile/) · 个人维护
 
-**管理 Hermes Agent 的原生 Android 客户端：聊天与远程运维**
+**Hermes Agent 的原生 Android 客户端应用**
 
-Hermes Agent 的原生 Android 伴侣应用：通过 REST API 与 WebSocket 网关连接 Hermes 仪表盘，提供与 agent 聊天、管理 cron 任务、skills、插件、工具集、模型与 provider 选择，并支持实时日志流、看板任务管理、会话历史、用量分析及订阅/计费管理。聊天历史本地存于 Room，支持后台保持连接与内联回复通知。要求仪表盘运行在手机可达的主机上；对外访问建议 HTTPS。分发渠道包括 Google Play、F-Droid、Obtainium 与 GitHub Release APK，也可从源码构建。
+Hermes Mobile 是 Hermes Agent 的原生 Android 伴侣应用：通过 REST API 与 WebSocket 网关连接 Hermes 仪表盘，前提是仪表盘运行在手机可达的主机上。功能包括与 agent 聊天、管理 cron 任务、技能、插件、模型/提供商选择、实时日志流、看板任务、会话历史、Live 语音面板（可设为 Android 数字助理）以及用量分析与订阅管理。聊天历史本地存储于 Room。通过 Google Play、F-Droid、Obtainium 或 GitHub Release APK 安装。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@ Hermes Agent 的原生 Android 伴侣应用：通过 REST API 与 WebSocket 网�
 
 ## 能力要点
 
-- 通过 REST API 与 WebSocket 网关远程管理 Hermes Agent 仪表盘
-- 聊天、cron 任务、skills、插件、模型/provider 选择一站式管理
-- 聊天历史本地存储（Room），通知支持内联回复
-- 七种主题预设与 Material You 动态配色
+- 通过 REST API 与 WebSocket 网关连接 Hermes 仪表盘
+- 聊天、cron 任务、技能、插件与模型选择的移动端管理
+- Live 语音面板可注册为 Android 数字助理并支持语音控制
+- 提供 Google Play、F-Droid、Obtainium 与 GitHub APK 多种安装途径
 
 ## 适用场景
 
-- 在手机上随时与自己的 Hermes Agent 对话
-- 远程管理 agent 的定时任务、技能与模型配置
-- 通过实时日志流与进程监控排查 agent 运行状态
+- 在手机上与 Hermes Agent 聊天并接收 cron 结果通知
+- 远程管理 agent 的模型、技能与插件配置
+- 在任意应用上通过语音面板与 agent 交互
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L2:  Native Android companion app for your Hermes AI agent.
 > L27: Hermes Mobile is a native Android app for your Hermes Agent. Chat with your agent and manage cron jobs, skills, mod
 > L29: The app connects to the Hermes dashboard over its REST API and WebSocket gateway, so the dashboard must run on a ho
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `85236c13ba9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `00d4a6b1d9f0` · [字段定义](../../DATASET.md)*

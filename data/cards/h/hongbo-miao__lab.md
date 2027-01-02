@@ -1,10 +1,10 @@
 # hongbo-miao/lab
 
-⭐ 304 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hongbo-miao/lab) · 个人维护
+⭐ 304 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hongbo-miao/lab) · 个人维护
 
-**AI agents 与物理 AI 方向的研发实验与知识整理仓库**
+**个人研发实验记录：AI agent 与物理 AI 技术清单**
 
-作者标注为 research & development 的实验性仓库，主题聚焦 AI agents 与 physical AI。README 以分类清单形式组织内容：agent 沙箱、机器人使用代理、agent 框架与记忆、预训练/后训练/推理/评测技术、AI 基础设施与云平台等条目，每条附一句话说明；仓库附带架构图、CI/Codecov 等工程化徽章。内容定位为探索与知识分享，作者声明部分实验超出生产实用范围。
+个人研究与实验仓库，当前聚焦 AI agents 与 physical AI。README 以技术清单形式组织：AI agents（沙箱运行时、机器人使用 agent、记忆层、框架、评估、红队、通信协议）、LLM 的预训练/后训练/推理/评估条目、AI 基础设施（分布式计算、MLOps、IaC、云平台）。附 Mermaid 架构图，并声明部分实验超出生产实用范围。无安装与使用说明。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 agent 沙箱、框架、记忆、评测、红队、通信协议分类的 AI agents 技术清单
-- 覆盖 LLM 预训练、后训练（SFT/DPO/GRPO/LoRA）、推理与量化技术条目
-- 包含 AI 基础设施（Ray/Kubeflow/MLflow/Triton）与 IaC、云平台条目
-- 附带架构图与 GitHub Actions/Codecov 等工程化配置
+- 按 AI agents / AI models / AI infrastructure 三大板块组织技术条目
+- 覆盖 agent 沙箱、通信协议（MCP/ACP/A2A）与红队测试工具
+- 列出微调、量化、推理加速等 LLM 训练与推理技术条目
+- 含 Mermaid 架构图与 CI/代码质量徽章
 
 ## 适用场景
 
-- 了解 AI agents 与机器人使用代理相关的工具与框架选项
-- 查阅 LLM 训练、微调与推理的优化技术条目
-- 为 AI 工作负载整理云平台与基础设施选型参考
+- 了解 AI agent 相关工具链的组成与分类
+- 为 LLM 训练、推理、评估环节查找候选技术
+- 参考云平台与 MLOps 组件的选型清单
 
 ## 场景标签
 
-`Agent 框架` `模型评测` `微调` `模型训练` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L4:  research &amp; development
+> L21: # 🌊 introduction
 > L23: Exploring ideas, experimenting, and sharing knowledge. The current focus is AI agents and physical AI.
+> L34: # 🐚 tech stack
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `14a5fb7e5156` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `b6d4e38aff0e` · [字段定义](../../DATASET.md)*

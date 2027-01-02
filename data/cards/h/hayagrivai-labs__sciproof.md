@@ -1,6 +1,6 @@
 # hayagrivai-labs/sciproof
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hayagrivai-labs/sciproof) · [官网](https://hayagrivai-labs.github.io/sciproof/) · 组织维护
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hayagrivai-labs/sciproof) · [官网](https://hayagrivai-labs.github.io/sciproof/) · 组织维护
 
 **为科研计算实验生成可机器验证的证据清单的工具**
 

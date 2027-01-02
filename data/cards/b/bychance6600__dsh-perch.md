@@ -1,6 +1,6 @@
 # bychance6600/dsh-perch
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bychance6600/dsh-perch) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bychance6600/dsh-perch) · 个人维护 · 中文 README
 
 **基于事件流长成人格的 DSH 插件，接 QQ 陪伴**
 

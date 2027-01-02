@@ -1,6 +1,6 @@
 # OpenByteInc/QuantDinger
 
-⭐ 14,773 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/OpenByteInc/QuantDinger) · [官网](https://ai.quantdinger.com) · 组织维护 · 中文 README
+⭐ 14,792 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/OpenByteInc/QuantDinger) · [官网](https://ai.quantdinger.com) · 组织维护 · 中文 README
 
 **自托管 AI 量化交易 OS：研究、回测到实盘的一体化平台**
 

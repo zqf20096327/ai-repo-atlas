@@ -1,6 +1,6 @@
 # devteapot/slop
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/devteapot/slop) · [官网](https://slopai.dev) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/devteapot/slop) · [官网](https://slopai.dev) · 组织维护
 
 **让 AI 直接观察并操作应用状态的协议及多语言 SDK**
 

@@ -1,6 +1,6 @@
 # mattabate/life-distributable
 
-⭐ 521 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mattabate/life-distributable) · [官网](https://lifedistributable.com/) · 个人维护
+⭐ 521 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mattabate/life-distributable) · [官网](https://lifedistributable.com/) · 个人维护
 
 **自托管的 AI agent 团队，帮你规划与执行个人目标**
 

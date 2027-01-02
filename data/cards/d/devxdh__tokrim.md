@@ -1,6 +1,6 @@
 # devxdh/tokrim
 
-⭐ 141 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://devxdh.github.io/cli-token-savers/) · 个人维护
+⭐ 140 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://devxdh.github.io/cli-token-savers/) · 个人维护
 
 **修剪 AI 编码代理读取的终端输出，节省 token 与成本**
 

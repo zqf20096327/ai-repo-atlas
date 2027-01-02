@@ -1,6 +1,6 @@
 # zernio-dev/madison
 
-⭐ 222 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zernio-dev/madison) · [官网](https://www.madison.sh) · 组织维护
+⭐ 225 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zernio-dev/madison) · [官网](https://www.madison.sh) · 组织维护
 
 **面向广告投放者的 Google/Meta 广告 AI 监控代理**
 

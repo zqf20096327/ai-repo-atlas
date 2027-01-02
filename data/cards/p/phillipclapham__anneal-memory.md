@@ -1,6 +1,6 @@
 # phillipclapham/anneal-memory
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/phillipclapham/anneal-memory) · 个人维护
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/phillipclapham/anneal-memory) · 个人维护
 
 **给 AI agent 开发者的本地长期记忆库：情景压缩为身份，带引用校验**
 

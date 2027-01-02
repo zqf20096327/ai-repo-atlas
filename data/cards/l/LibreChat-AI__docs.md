@@ -1,6 +1,6 @@
 # LibreChat-AI/docs
 
-⭐ 712 · MDX · MIT · 推送 2026-12-31 · [GitHub](https://github.com/LibreChat-AI/docs) · [官网](https://www.librechat.ai) · 组织维护
+⭐ 712 · MDX · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LibreChat-AI/docs) · [官网](https://www.librechat.ai) · 组织维护
 
 **LibreChat 官方文档、博客与变更日志站点**
 

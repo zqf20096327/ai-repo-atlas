@@ -1,6 +1,6 @@
 # vallomar/AI-Summerizer-A-Q-App
 
-⭐ 15 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/vallomar/AI-Summerizer-A-Q-App) · [官网](https://ai-summerizer-a-q-app.vercel.app) · 个人维护
+⭐ 15 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vallomar/AI-Summerizer-A-Q-App) · [官网](https://ai-summerizer-a-q-app.vercel.app) · 个人维护
 
 **本地运行的文本摘要与抽取式问答应用，生成复习笔记**
 

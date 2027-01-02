@@ -1,6 +1,6 @@
 # sonirico/mcp-shell
 
-⭐ 116 · Go · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/sonirico/mcp-shell) · [官网](https://sonirico.dev/posts/the-allowlist-that-runs-anything/) · 个人维护
+⭐ 116 · Go · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/sonirico/mcp-shell) · [官网](https://sonirico.dev/posts/the-allowlist-that-runs-anything/) · 个人维护
 
 **给 LLM 提供受控 shell 执行能力的 MCP 服务器**
 

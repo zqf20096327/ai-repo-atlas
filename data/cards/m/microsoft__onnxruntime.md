@@ -1,6 +1,6 @@
 # microsoft/onnxruntime
 
-⭐ 387 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/onnxruntime) · [官网](https://onnxruntime.ai) · 组织维护
+⭐ 398 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/onnxruntime) · [官网](https://onnxruntime.ai) · 组织维护
 
 **给开发者提供跨平台高性能的 ML 推理与训练加速运行时**
 

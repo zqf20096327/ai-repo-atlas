@@ -1,6 +1,6 @@
 # Caistro-Labs/poros
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Caistro-Labs/poros) · [官网](https://caistrolabs.com) · 组织维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Caistro-Labs/poros) · [官网](https://caistrolabs.com) · 组织维护
 
 **单卡 LoRA 微调工具：训练超出显存的大模型并支持多模态**
 

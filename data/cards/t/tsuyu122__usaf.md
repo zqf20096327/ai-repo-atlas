@@ -1,6 +1,6 @@
 # tsuyu122/usaf
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/tsuyu122/usaf) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/tsuyu122/usaf) · 个人维护
 
 **消费级 GPU 上的 MoE 模型稀疏微调训练工具**
 

@@ -1,6 +1,6 @@
 # AtlasCloudAI/atlas-cloud-skills
 
-⭐ 52 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
+⭐ 52 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
 
 **为 Claude Code 等 coding agent 接入 Atlas Cloud 300+ 图像/视频/LLM 模型的技能包**
 

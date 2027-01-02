@@ -1,6 +1,6 @@
 # yapyak/yapyak
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yapyak/yapyak) · [官网](https://yapyak.dev) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yapyak/yapyak) · [官网](https://yapyak.dev) · 个人维护
 
 **面向开发工作流的 i18n 编译器，保存即由 AI 补全翻译**
 

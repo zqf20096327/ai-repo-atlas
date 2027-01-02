@@ -1,6 +1,6 @@
 # Anil-matcha/open-skydive
 
-⭐ 5,082 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Anil-matcha/open-skydive) · 个人维护
+⭐ 5,096 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Anil-matcha/open-skydive) · 个人维护
 
 **语音+屏幕操控的桌面 AI agent：你说话，Mac 执行**
 

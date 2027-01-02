@@ -1,6 +1,6 @@
 # theguysudo/ENZO
 
-⭐ 129 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/theguysudo/ENZO) · [官网](https://enzo-hub.duckdns.org) · 个人维护
+⭐ 129 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/theguysudo/ENZO) · [官网](https://enzo-hub.duckdns.org) · 个人维护
 
 **自托管 AI 工作台：用自己的 API key 聊天、建 Agent、做调查**
 

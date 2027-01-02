@@ -1,6 +1,6 @@
 # codecoradev/uteke
 
-⭐ 351 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/codecoradev/uteke) · [官网](https://uteke.app) · 组织维护
+⭐ 351 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/codecoradev/uteke) · [官网](https://uteke.app) · 组织维护
 
 **给 AI agent 提供本地运行的长期记忆（MCP）**
 

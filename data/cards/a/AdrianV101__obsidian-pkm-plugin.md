@@ -1,6 +1,6 @@
 # AdrianV101/obsidian-pkm-plugin
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AdrianV101/obsidian-pkm-plugin) · [官网](https://www.npmjs.com/package/obsidian-pkm) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AdrianV101/obsidian-pkm-plugin) · [官网](https://www.npmjs.com/package/obsidian-pkm) · 个人维护
 
 **让 Claude Code 读写 Obsidian 仓库的 MCP 插件**
 

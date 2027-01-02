@@ -1,10 +1,10 @@
 # sandbaseai/cli
 
-⭐ 185 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sandbaseai/cli) · [官网](https://sandbaseai.github.io/cli/) · 组织维护 · 中文 README
+⭐ 185 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sandbaseai/cli) · [官网](https://sandbaseai.github.io/cli/) · 组织维护 · 中文 README
 
-**把 27 个 AI 客户端接入 8500+ 模型与 API 的 CLI/MCP 服务**
+**连接 27 种 AI 客户端的 CLI/MCP 网关：搜模型、查价格、跑工具**
 
-SandBase CLI 是本地 CLI 与 MCP 服务器：通过 MCP 桥接将 Claude Code、Codex、Cursor、Gemini CLI 等 27 类客户端连接到 8,500+ 模型与数据 API（搜索、社交、爬取、电商、金融、图像/视频/音频生成），支持按任务发现模型（discover）、读取输入模式与定价（inspect）、确认后运行（run）并追踪运行状态与花费。数据 API 提供每组织每日 100 次免费调用，发现与检查不产生费用。需要 Node.js 20+，通过浏览器登录授权。
+SandBase 提供一个 CLI 与 MCP server，把 Codex、Claude Code、Cursor 等 27 类客户端接入 8,500+ 模型与数据 API 目录，提供发现、inspect 定价、run/异步查询、余额与免费配额跟踪。数据 API 每组织每天 100 次免费调用，模型按调用计费；发现与检查操作免费。安装需 Node.js 20+，支持 npm、Homebrew、归档校验等方式；另提供 SandBase Harness 自托管 agent 运行时与可安装 Skills。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ SandBase CLI 是本地 CLI 与 MCP 服务器：通过 MCP 桥接将 Claude Code�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@ SandBase CLI 是本地 CLI 与 MCP 服务器：通过 MCP 桥接将 Claude Code�
 
 ## 能力要点
 
-- 支持 27 个客户端目标，含 19 个 CLI 适配器与 Claude Desktop、ChatGPT 等
-- discover→inspect→run 的可审计 agent 工作流，发现与检查免费
-- 本地 MCP 桥按需启动，doctor 命令校验凭据与配置
-- 提供 npm、Homebrew 与带 SHA-256 校验的发布包三种安装方式
+- 一条 MCP 连接接入 8,500+ 模型与数据 API，无需逐个注册提供商账号
+- 27 个客户端目标，19 个 CLI 适配器支持自动检测
+- discover→inspect→run 的可审计工作流，定价/延迟/可用性实时返回
+- doctor 命令验证凭据、MCP 桥与 Skill 配置，unregister 可回滚
 
 ## 适用场景
 
-- 在多个 AI 编码客户端间共用一套 SandBase 模型与数据 API 连接
-- 让 agent 先查定价再决定调用哪个模型或数据 API
-- 从终端搜索模型并追踪运行状态与账户余额
+- 为本地 AI 编码客户端统一配置模型与数据 API 访问
+- 调用模型前用 inspect 核对实时价格与输入 schema
+- 让 agent 先做免费发现与检查，再确认执行付费调用
+- 从终端搜索、检查并运行数据 API（搜索、社交、爬取、电商、金融）
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ SandBase CLI 是本地 CLI 与 MCP 服务器：通过 MCP 桥接将 Claude Code�
 
 ## 证据(README 行号)
 
-> L3:  Connect 27 AI clients with @sandbaseai/cli. Search 8,500+ models and APIs, inspect prices, and track runs from your
-> L41: Connect your AI assistant to SandBase models and data APIs through the Model Context Protocol. Search, work with so
-> L288: │   Your Agent    │  MCP    │  Local Bridge │  HTTPS  │    SandBase API     │
+> L18:  SandBase CLI connects AI clients to 8,500+ AI models and APIs
+> L43: Connect your AI assistant to SandBase models and data APIs through the Model Context Protocol. Search, work with so
+> L224: - **CLI adapters (19)** Codex · Claude Code · Cursor · Windsurf · Gemini CLI · OpenCode · Hermes · OpenClaw · Curs
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `b7535a4808e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `116defd1cdaa` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jinxojin/essencia
 
-⭐ 6 · Kotlin · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jinxojin/essencia) · 个人维护
+⭐ 7 · Kotlin · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/jinxojin/essencia) · 个人维护
 
 **本地优先 Android 捕获应用：离线 AI 提取摘要与任务**
 

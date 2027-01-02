@@ -1,6 +1,6 @@
 # sqliteai/sqlite-rag
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/sqliteai/sqlite-rag) · [官网](https://sqlite.ai) · 组织维护
+⭐ 91 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/sqliteai/sqlite-rag) · [官网](https://sqlite.ai) · 组织维护
 
 **基于 SQLite 的混合检索引擎：向量搜索+全文检索做文档 RAG**
 

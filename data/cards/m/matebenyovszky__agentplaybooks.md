@@ -1,6 +1,6 @@
 # matebenyovszky/agentplaybooks
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/matebenyovszky/agentplaybooks) · [官网](https://agentplaybooks.ai/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/matebenyovszky/agentplaybooks) · [官网](https://agentplaybooks.ai/) · 个人维护
 
 **AI agent 的便携化配置管理平台：跨平台同步技能与凭据**
 

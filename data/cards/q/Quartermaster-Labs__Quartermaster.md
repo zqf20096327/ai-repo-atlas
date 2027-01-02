@@ -1,6 +1,6 @@
 # Quartermaster-Labs/Quartermaster
 
-⭐ 96 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermasterlabs.dev) · 个人维护
+⭐ 104 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermasterlabs.dev) · 个人维护
 
 **家用 GPU 本地模型管理器：自动算参数并按需换载模型**
 

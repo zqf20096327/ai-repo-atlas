@@ -1,6 +1,6 @@
 # bykof/conversationaly
 
-⭐ 14 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/bykof/conversationaly) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bykof/conversationaly) · 个人维护
 
 **本地优先的 AI 会议助手：录制、实时转写并生成会议纪要**
 

@@ -1,6 +1,6 @@
 # Nexvorin/forge-ai-studio
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/Nexvorin/forge-ai-studio) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Nexvorin/forge-ai-studio) · 个人维护
 
 **面向初学者的 Windows 本地训练模型桌面应用**
 

@@ -1,6 +1,6 @@
 # jpe-nix/nix-ai
 
-⭐ 14 · Nix · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jpe-nix/nix-ai) · [官网](https://docs.jacobpevans.com/nix/nix-ai) · 个人维护
+⭐ 14 · Nix · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jpe-nix/nix-ai) · [官网](https://docs.jacobpevans.com/nix/nix-ai) · 个人维护
 
 **用 Nix 声明式管理 AI 编码工具链的 home-manager 模块**
 

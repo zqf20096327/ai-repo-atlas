@@ -1,6 +1,6 @@
 # tensology/decisionsai
 
-⭐ 17 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tensology/decisionsai) · [官网](https://decisions.tensology.com) · 组织维护
+⭐ 17 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tensology/decisionsai) · [官网](https://decisions.tensology.com) · 组织维护
 
 **本地优先桌面 AI 指挥中心：统一调度编码代理与模型**
 

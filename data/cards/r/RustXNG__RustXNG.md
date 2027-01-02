@@ -1,10 +1,10 @@
 # RustXNG/RustXNG
 
-⭐ 1,790 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 组织维护
+⭐ 1,797 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 个人维护
 
-**为 AI Agent 提供自托管元搜索与网页抓取的 Rust 服务**
+**给 AI agent 的自托管元搜索与网页抓取服务**
 
-基于 SearXNG 设计的 Rust 单二进制自托管元搜索与网页抽取服务器，提供 HTTP API、Web UI 与 MCP。合并多来源搜索结果，支持 /search、/scrape、/crawl、/research 等端点，输出 JSON/CSV/RSS/Markdown。默认无需 API key 与外部索引，可加载本地 Tantivy 索引；Exa、Tavily 等 BYOK 搜索 API 在配置 key 后启用。MCP 暴露 search、read_page、scrape_page、research 四个只读工具，含 token 预算与 robots.txt 遵循等安全限制。
+用 Rust 实现的单二进制元搜索与网页提取服务器，同时提供 HTTP API、Web UI 和 MCP。默认无需 API key 与外部索引，可选 BYOK 接入 Exa、Perplexity、Tavily 等搜索 API，并支持本地 Tantivy 索引与 --profile clean 本地索引模式。暴露 search/scrape/crawl/map/research 等端点，MCP 提供 4 个只读工具，带令牌预算、redirect 与内网 IP 校验、robots.txt 遵循；提供 Python/TypeScript/Rust SDK。AGPL-3.0-or-later。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制提供 HTTP API、Web UI 与 MCP（stdio 及 Streamable HTTP）
-- 默认无需 API key，可选 BYOK 搜索 API（Exa/Perplexity/Tavily 等）
-- 支持本地 Tantivy 索引与 --profile clean 纯本地模式
-- 提供 Python、TypeScript、Rust SDK 与 Agent 安装配置提示词
+- 单二进制同时提供 HTTP API、Web UI 与 MCP，本地运行无需 API key 与外部索引
+- BYOK 可选接入 Exa/Perplexity/Tavily/Serper 等，未设置 key 自动跳过
+- MCP 暴露 search/read_page/scrape_page/research 四个只读工具，含令牌预算与内网 IP 防护
+- 提供 Python、TypeScript SDK 与 SearXNG 兼容参数
 
 ## 适用场景
 
-- 给本地的 AI coding assistant 或 MCP 客户端接入自托管搜索工具
-- 为 RAG 流程抓取网页并转成 Markdown 页面文本
-- 在无外部搜索请求的本地索引模式下运行搜索服务
+- 给 AI agent 提供网页检索与页面读取，做 RAG grounding
+- 搭建不依赖外部索引的本地元搜索服务
+- 通过 MCP 让编码助手调用搜索与抓页工具
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3:  Self-hosted metasearch and web extraction server in Rust. HTTP API, web UI, and MCP in one binary.
-> L19: Paste this prompt into an AI coding assistant to install and configure RustXNG automatically:
+> L111: ## MCP
 > L131: The MCP `initialize` instructions start with the active profile and the search sources that can actually answer, f
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `37d6e15fb5d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `97aea17b508d` · [字段定义](../../DATASET.md)*

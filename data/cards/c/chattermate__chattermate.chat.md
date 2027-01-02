@@ -1,6 +1,6 @@
 # chattermate/chattermate.chat
 
-⭐ 214 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/chattermate/chattermate.chat) · [官网](https://chattermate.chat) · 组织维护
+⭐ 214 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/chattermate/chattermate.chat) · [官网](https://chattermate.chat) · 组织维护
 
 **面向企业的开源 AI 客服机器人平台，支持人工接管**
 

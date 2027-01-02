@@ -1,6 +1,6 @@
 # ashbuilds/payload-ai
 
-⭐ 572 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ashbuilds/payload-ai) · 个人维护
+⭐ 573 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ashbuilds/payload-ai) · 个人维护
 
 **为 Payload CMS 提供 AI 文本/图像/语音生成工作流的插件**
 

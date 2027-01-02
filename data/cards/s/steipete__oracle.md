@@ -1,6 +1,6 @@
 # steipete/oracle
 
-⭐ 4,092 · TypeScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/steipete/oracle) · [官网](https://askoracle.sh) · 个人维护
+⭐ 4,094 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/steipete/oracle) · [官网](https://askoracle.sh) · 个人维护
 
 **把提示与文件打包发给 LLM 的 CLI 与 MCP 服务器**
 

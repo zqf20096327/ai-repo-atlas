@@ -1,6 +1,6 @@
 # lxb12123/oneclick-harness
 
-⭐ 5 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/lxb12123/oneclick-harness) · [官网](https://pypi.org/project/oneclick-harness/) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lxb12123/oneclick-harness) · [官网](https://pypi.org/project/oneclick-harness/) · 个人维护 · 中文 README
 
 **Python AI Agent Harness：一行代码运行生产级 agent**
 

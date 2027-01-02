@@ -1,10 +1,10 @@
 # raullenchai/Rapid-MLX
 
-⭐ 4,311 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/raullenchai/Rapid-MLX) · [官网](https://rapidmlx.com) · 个人维护
+⭐ 4,315 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/raullenchai/Rapid-MLX) · [官网](https://rapidmlx.com) · 个人维护
 
-**面向 Apple Silicon 编码 agent 的本地 LLM 推理服务器**
+**Apple Silicon 上的本地 LLM 推理服务器，面向编码 agent**
 
-基于 MLX 的本地推理服务器，提供 OpenAI（/v1/chat/completions、/v1/responses）与 Anthropic Messages（/v1/messages）兼容端点，支持连续批处理、radix 前缀缓存与 27 个工具调用解析模块，定位为编码 agent 的本地后端。通过一条 launch 命令为 Claude Code、Codex、OpenCode 等 agent 建立私有配置并启动服务；另提供 macOS Desktop 应用用于聊天、模型管理与多模态。安装走 curl 引导脚本、Homebrew 或 pip，需 Python 3.12+ 与 M 系列 Mac。
+基于 MLX 构建的 OpenAI/Anthropic 兼容推理服务器，提供 CLI 与桌面应用两种形态。`rapid-mlx launch` 一条命令为 Codex、Claude Code、OpenCode 等 agent 创建私有配置并启动本地服务；API 端点含 /v1/chat/completions、/v1/responses 与 /v1/messages。内置 27 个工具调用解析模块、continuous batching、radix 前缀缓存与 KV 量化缓存。仅支持 Apple Silicon（M 系列 Mac），Windows/Linux 桌面版尚不可用。Apache 2.0 许可，可通过安装脚本、Homebrew、pip 安装。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同时提供 OpenAI 与 Anthropic Messages 兼容的本地 API 端点
-- 27 个工具调用解析模块（含自动检测回退）
-- 连续批处理与 radix 前缀缓存（磁盘保存/启动恢复）
-- 一条命令为多个编码 agent 建立私有配置并启动
+- OpenAI 与 Anthropic Messages 双协议本地端点，兼容客户端无需适配器
+- 27 个工具调用解析模块，含自动检测回退
+- continuous batching 与 radix 前缀缓存（关机落盘、启动恢复）
+- 一条命令为七个编码 agent 创建隔离配置并启动服务
 
 ## 适用场景
 
 - 在 Mac 上用本地模型运行 Claude Code/Codex 等编码 agent
-- 为接受 OpenAI/Anthropic 端点的客户端提供本地后端
-- 通过 SDK 示例接入自己的应用代码
-- 在桌面应用中本地聊天并管理模型
+- 为本地端点客户端（Aider/LangChain/自写脚本）提供 OpenAI 兼容后端
+- 不想用终端时通过桌面应用在 Mac 上聊天与管理模型
+- 在多模型间跑标准化基准并分享社区榜单
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a311c3a972d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b02dfd35cccd` · [字段定义](../../DATASET.md)*

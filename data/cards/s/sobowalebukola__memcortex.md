@@ -1,6 +1,6 @@
 # sobowalebukola/memcortex
 
-⭐ 22 · Go · MIT · 推送 2026-09-10 · [GitHub](https://github.com/sobowalebukola/memcortex) · [官网](https://www.memcortex.ai) · 个人维护
+⭐ 22 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sobowalebukola/memcortex) · [官网](https://www.memcortex.ai) · 个人维护
 
 **为 LLM 应用提供持久长期记忆的 Memory-RAG 中间层**
 

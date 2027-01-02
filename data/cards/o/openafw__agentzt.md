@@ -1,6 +1,6 @@
 # openafw/agentzt
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/openafw/agentzt) · [官网](https://openguardrails.com) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/openafw/agentzt) · [官网](https://openguardrails.com) · 组织维护
 
 **AI Agent 零信任参考实现：网关管控 agent 到模型/工具的调用**
 

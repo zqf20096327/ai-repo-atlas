@@ -1,6 +1,6 @@
 # metiutek/Vortelio
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/metiutek/Vortelio) · [官网](https://metiu.xyz/projects/vortelio/) · 个人维护
+⭐ 26 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/metiutek/Vortelio) · [官网](https://metiu.xyz/projects/vortelio/) · 个人维护
 
 **本地离线运行 LLM/图像/语音/视频/3D 模型的单二进制 AI 平台**
 

@@ -1,6 +1,6 @@
 # zjunlp/HarnessGrad
 
-⭐ 32 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zjunlp/HarnessGrad) · [官网](https://zjunlp.github.io/HarnessGrad/) · 组织维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zjunlp/HarnessGrad) · [官网](https://zjunlp.github.io/HarnessGrad/) · 组织维护 · 中文 README
 
 **运行并对比 harness 自我改进方法的实验平台**
 

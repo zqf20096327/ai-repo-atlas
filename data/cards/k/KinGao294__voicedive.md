@@ -1,6 +1,6 @@
 # KinGao294/voicedive
 
-⭐ 247 · Swift · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/KinGao294/voicedive) · 个人维护 · 中文 README
+⭐ 442 · Swift · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/KinGao294/voicedive) · 个人维护 · 中文 README
 
 **语音操控 Mac 与 AI Agent 的开源 macOS 应用**
 

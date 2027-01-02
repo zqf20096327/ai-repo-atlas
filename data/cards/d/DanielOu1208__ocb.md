@@ -1,6 +1,6 @@
 # DanielOu1208/ocb
 
-⭐ 35 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DanielOu1208/ocb) · 个人维护
+⭐ 44 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/DanielOu1208/ocb) · 个人维护
 
 **OpenCode 终端编码代理的非官方 Blood 语言重写版**
 

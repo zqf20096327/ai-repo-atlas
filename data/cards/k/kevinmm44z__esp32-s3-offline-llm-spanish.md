@@ -1,6 +1,6 @@
 # kevinmm44z/esp32-s3-offline-llm-spanish
 
-⭐ 6 · C++ · 推送 2026-12-24 · [GitHub](https://github.com/kevinmm44z/esp32-s3-offline-llm-spanish) · 个人维护
+⭐ 7 · C++ · 推送 2026-12-24 · [GitHub](https://github.com/kevinmm44z/esp32-s3-offline-llm-spanish) · 个人维护
 
 **在 ESP32-S3 上 100% 离线运行西班牙语微型 LLM**
 

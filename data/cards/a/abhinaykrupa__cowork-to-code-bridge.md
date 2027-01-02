@@ -1,6 +1,6 @@
 # abhinaykrupa/cowork-to-code-bridge
 
-⭐ 16 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/abhinaykrupa/cowork-to-code-bridge) · [官网](https://github.com/abhinaykrupa/cowork-to-code-bridge#install--two-pastes-total) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/abhinaykrupa/cowork-to-code-bridge) · [官网](https://github.com/abhinaykrupa/cowork-to-code-bridge#install--two-pastes-total) · 个人维护
 
 **让云端 Claude Cowork 通过 Claude Code 在本机执行任务的桥接工具**
 

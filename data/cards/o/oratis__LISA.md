@@ -1,10 +1,10 @@
 # oratis/LISA
 
-⭐ 219 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/oratis/LISA) · [官网](https://meetlisa.ai) · 组织维护 · 中文 README
+⭐ 219 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/oratis/LISA) · [官网](https://meetlisa.ai) · 组织维护 · 中文 README
 
-**面向个人用户的开源 AI 助手：日程规划、写作与个人知识库**
+**个人 AI 助手：日程规划、写作与个人知识库，本地或云运行**
 
-运行于 Mac 的开源个人 AI 助手，提供四种入口：签名 DMG 的 Mac 应用、Homebrew/npm 安装的 CLI 与自托管 Web 工作区、托管的 LISA Cloud、以及 iOS 端 Lisa Pocket。功能覆盖日程规划与草稿写作、跨会话的文件化记忆与身份（SOUL/DESIRES/HEARTBEAT 机制）、链接收藏与文章/视频转录入库的个人知识库、并行管理 Claude Code/Codex 等编程 agent 的 Fleet 模块，以及 22 个只读本地连接器。支持 Anthropic/OpenAI/Gemini 及本地模型；本地 Web 聊天默认启用 Warden 审批机制，托管任务默认关闭。
+面向个人的开源 AI 助手，提供四种运行入口：签名 Mac 应用、CLI/自托管 Web、LISA Cloud 托管服务与 iOS 客户端。功能覆盖计划与写作草稿、跨会话的记忆与身份持久化（SOUL/DESIRES/HEARTBEAT 机制）、个人知识库（文章与视频转录摄取、链接 wiki 检索）、并行编码 agent 管理（Fleet 多任务 worktree 隔离）、22 个只读本地数据连接器。本地数据存于 ~/.lisa；Warden 审批机制默认开启，托管任务默认关闭。限制：Cloud 与 Mac 是独立实例，数据不自动同步；本地存储不等于本地推理。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- Mac 应用/CLI/自托管 Web/Cloud/iOS 五种入口，模型密钥可自选
-- 文件化持久记忆与身份机制（SOUL、Rêve 反思可回溯）
-- Fleet 在 OS 沙箱内并行运行多个编程 agent 任务
+- 四种入口：Mac 应用（DMG）、CLI/自托管 Web、LISA Cloud、iOS
+- SOUL/DESIRES/HEARTBEAT 持久化身份、记忆与定时自主任务
+- Fleet 并行运行 Claude Code/Codex 任务，每任务独立 worktree 与 OS 沙箱
 - 22 个只读连接器覆盖文档、任务、日历、邮件与设计工具
 
 ## 适用场景
 
-- 在 Mac 上规划日程、起草消息与整理想法
-- 积累跨会话的个人知识库与记忆
-- 并行协调多个编程 agent 完成仓库任务
-- 连接 Box、Obsidian、飞书文档等本地数据源
+- 让助手规划日程并起草消息、生成可编辑草稿
+- 建立个人知识库：保存链接、摄取文章与视频转录、检索 wiki
+- 在 Mac 上并行管理多个编码 agent 任务并审批每一步修改
+- 通过 Discord/飞书等消息渠道接入自己的工作流
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `知识库管理` `编码 Agent` · 领域:编码与开发
+`AI 助手` `编码 Agent` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `18489f952a91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5c1f493fbfa4` · [字段定义](../../DATASET.md)*

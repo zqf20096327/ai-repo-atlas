@@ -1,6 +1,6 @@
 # Hipst3rMusic/obsidian-third-mind-reader
 
-⭐ 156 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Hipst3rMusic/obsidian-third-mind-reader) · 个人维护
+⭐ 166 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Hipst3rMusic/obsidian-third-mind-reader) · 个人维护
 
 **Obsidian 的 EPUB/PDF 阅读器插件：标注入 vault，AI 可选**
 

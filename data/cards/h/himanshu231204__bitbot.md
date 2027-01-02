@@ -1,6 +1,6 @@
 # himanshu231204/bitbot
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/himanshu231204/bitbot) · [官网](https://bityodha.in/bitbot) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/himanshu231204/bitbot) · [官网](https://bityodha.in/bitbot) · 个人维护
 
 **Windows 语音优先桌面助手：语音提问并在屏幕上标注、画图、点击**
 

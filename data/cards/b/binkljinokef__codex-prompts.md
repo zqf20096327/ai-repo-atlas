@@ -1,6 +1,6 @@
 # binkljinokef/codex-prompts
 
-⭐ 219 · JavaScript · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/codex-prompts) · [官网](https://binkljinokef.github.io/codex-prompts/) · 个人维护 · 中文 README
+⭐ 218 · JavaScript · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/binkljinokef/codex-prompts) · [官网](https://binkljinokef.github.io/codex-prompts/) · 个人维护 · 中文 README
 
 **各家 AI 系统提示词的归档库，供对照研究**
 

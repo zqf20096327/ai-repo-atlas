@@ -1,6 +1,6 @@
 # words-with-agents/vite-doctor
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.wordswithagents.com) · 组织维护
+⭐ 41 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.wordswithagents.com) · 组织维护
 
 **给 Nuxt/Vue/Vite 项目排查框架级 bug 并生成 agent 可执行的修复报告**
 

@@ -1,6 +1,6 @@
 # go-delve/mcp-dap-server
 
-⭐ 110 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/go-delve/mcp-dap-server) · 组织维护
+⭐ 109 · Go · MIT · 推送 2026-11-03 · [GitHub](https://github.com/go-delve/mcp-dap-server) · 组织维护
 
 **让 AI Agent 通过 MCP 调试运行中程序的 DAP 服务器**
 

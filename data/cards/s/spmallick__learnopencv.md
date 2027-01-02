@@ -1,6 +1,6 @@
 # spmallick/learnopencv
 
-⭐ 23,297 · Jupyter Notebook · 推送 2026-12-30 · [GitHub](https://github.com/spmallick/learnopencv) · [官网](https://www.learnopencv.com/) · 组织维护
+⭐ 23,298 · Jupyter Notebook · 推送 2026-12-30 · [GitHub](https://github.com/spmallick/learnopencv) · [官网](https://www.learnopencv.com/) · 组织维护
 
 **计算机视觉/深度学习教程代码集合，配套博客文章**
 

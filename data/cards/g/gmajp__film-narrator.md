@@ -1,6 +1,6 @@
 # gmajp/film-narrator
 
-⭐ 6 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gmajp/film-narrator) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gmajp/film-narrator) · 个人维护 · 中文 README
 
 **面向创作者的电影解说生产线：视频转剧本/解说稿/合成视频**
 

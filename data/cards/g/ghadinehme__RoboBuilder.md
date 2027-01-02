@@ -1,6 +1,6 @@
 # ghadinehme/RoboBuilder
 
-⭐ 19 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/RoboBuilder) · [官网](https://ghadinehme.com/robobuilder.github.io/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/RoboBuilder) · [官网](https://ghadinehme.com/robobuilder.github.io/) · 组织维护
 
 **科研机器人软硬件协同设计基准：编码 agent 设计机器人并经真机验证**
 

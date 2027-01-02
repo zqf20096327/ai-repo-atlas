@@ -1,6 +1,6 @@
 # off-grid-ai/OGAD
 
-⭐ 231 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/off-grid-ai/OGAD) · [官网](getoffgridai.co/pro) · 个人维护
+⭐ 232 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/off-grid-ai/OGAD) · [官网](getoffgridai.co/pro) · 个人维护
 
 **本地优先的桌面 AI 运行时与工作室：在自有设备运行多模态开源模型**
 

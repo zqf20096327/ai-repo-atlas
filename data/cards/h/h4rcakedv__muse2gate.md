@@ -1,6 +1,6 @@
 # h4rcakedv/muse2gate
 
-⭐ 37 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/h4rcakedv/muse2gate) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/h4rcakedv/muse2gate) · 个人维护
 
 **自托管网关：将 Muse 接入 WhatsApp/Telegram/Web/API**
 

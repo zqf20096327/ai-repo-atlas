@@ -1,6 +1,6 @@
 # Whosekey-Labs/kr-career-skill
 
-⭐ 22 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Whosekey-Labs/kr-career-skill) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Whosekey-Labs/kr-career-skill) · 个人维护
 
 **韩国求职者用的 AI 代理技能：找岗位、分析公司、写自荐书**
 

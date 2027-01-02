@@ -1,10 +1,10 @@
 # he-yufeng/RepoWiki
 
-⭐ 331 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
+⭐ 332 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
 
-**为任意代码库生成 wiki 文档的开源 CLI/Web 工具**
+**为任意代码库生成 wiki 文档的开源 DeepWiki 替代 CLI**
 
-通过 pip 安装的命令行工具，扫描本地或远程代码库后生成结构化 wiki：项目总览、模块文档、Mermaid 架构图、基于 PageRank 的阅读路径、符号索引，并支持带行号引用的问答与 Markdown/JSON/HTML/GitHub Pages 导出。分析管线分扫描、依赖图、LLM 四遍分析、SQLite 缓存、导出五步；大量静态分析功能（热点、死代码、密钥审计等）不依赖 LLM。扫描默认跳过 .env 等常见秘密文件，支持 .gitignore。
+以 Python CLI 与 Web UI 两种形式提供的代码库文档生成工具：扫描仓库后构建导入图并用 PageRank 排序文件重要性，将文件树与关键文件分 4 个结构化 pass 发送给 LLM 生成项目总览、模块文档、架构图与阅读路径，结果缓存于 SQLite 并可导出 Markdown/JSON/HTML/GitHub Pages。另含不依赖 LLM 的静态分析套件（代码审计、类型覆盖、秘密扫描等）与带行号引用的问答 chat。通过 litellm 支持 100+ 模型提供商，本地仓库可用，依赖 Python + SQLite。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地代码库扫描生成含 PageRank 阅读路径的结构化 wiki
-- CLI 问答 chat 命令，带行号引用
-- 大量不依赖 LLM 的静态分析（死代码、循环依赖、密钥/TODO/异常审计等）
-- 内容哈希缓存的 SQLite 增量重扫描
+- 扫描→导入图→PageRank 排序→LLM 四遍生成→缓存→导出的文档流水线
+- 本地静态分析无需 LLM：导入环、死代码、耦合度、秘密与危险调用审计等
+- 带行号引用的 grounded Q&A（repowiki chat）与多格式导出
+- 经 litellm 接入 100+ 模型，支持任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 快速为陌生开源仓库生成阅读导览文档
-- 团队为新入职者准备项目架构说明页
-- 审计 Python 代码中的硬编码密钥与异常处理
+- 快速为新接手或陌生的代码库生成结构化 wiki 与阅读路径
+- 在 CI 中跑类型覆盖、TODO、异常处理、硬编码秘密等代码审计
+- 对代码库进行带出处引用的问答式理解
+- 将生成的文档站点部署到 GitHub Pages 供团队查阅
 
 ## 场景标签
 
-`文档问答` `AI 写作` `代码审查` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L10: **Open-source DeepWiki alternative** — generate comprehensive wiki documentation for any codebase from your termina
-> L40: - **Structured wiki**: project overview, per-module docs, architecture diagrams, a PageRank reading path, cross-lin
-> L91: 3. **Analyze** — Send file tree + key files to LLM in 4 structured passes (overview, modules, architecture, reading
+> L1: RepoWiki — generate wiki docs for any codebase
+> L92: 3. **Analyze** — Send file tree + key files to LLM in 4 structured passes (overview, modules, architecture, reading
+> L57: Detects Python, JavaScript, TypeScript, Go, Rust, Java, Kotlin, C/C++, C#, Ruby, PHP, Swift, and 30+ more. Any of l
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d7c5607cee1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `6830be0afc43` · [字段定义](../../DATASET.md)*

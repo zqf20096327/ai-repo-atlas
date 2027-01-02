@@ -1,6 +1,6 @@
 # jpzk/opensidian
 
-⭐ 536 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jpzk/opensidian) · [官网](https://www.opensidian.org) · 个人维护
+⭐ 539 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/jpzk/opensidian) · [官网](https://www.opensidian.org) · 个人维护
 
 **开源隐私优先的 markdown 笔记应用，兼容 Obsidian 仓库**
 

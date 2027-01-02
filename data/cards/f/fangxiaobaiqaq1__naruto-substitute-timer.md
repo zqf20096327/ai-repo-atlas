@@ -1,6 +1,6 @@
 # fangxiaobaiqaq1/naruto-substitute-timer
 
-⭐ 48 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/fangxiaobaiqaq1/naruto-substitute-timer) · [官网](https://hy.312166.xyz) · 个人维护 · 中文 README
+⭐ 49 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/fangxiaobaiqaq1/naruto-substitute-timer) · [官网](https://hy.312166.xyz) · 个人维护 · 中文 README
 
 **火影忍者手游玩家的端侧 AI 替身技能 CD 悬浮计时器**
 

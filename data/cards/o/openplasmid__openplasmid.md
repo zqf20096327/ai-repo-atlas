@@ -1,6 +1,6 @@
 # openplasmid/openplasmid
 
-⭐ 5 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/openplasmid/openplasmid) · [官网](https://openplasmid.org) · 个人维护
+⭐ 6 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/openplasmid/openplasmid) · [官网](https://openplasmid.org) · 个人维护
 
 **本地运行的质粒设计与分子克隆桌面软件及 Python 引擎**
 

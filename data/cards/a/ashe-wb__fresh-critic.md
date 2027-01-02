@@ -1,6 +1,6 @@
 # ashe-wb/fresh-critic
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ashe-wb/fresh-critic) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ashe-wb/fresh-critic) · 个人维护
 
 **给 Pi/OMP 编码 agent 加装跨模型新鲜上下文对抗式代码审查扩展**
 

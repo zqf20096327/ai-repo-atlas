@@ -1,6 +1,6 @@
 # badirj/lithium
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/badirj/lithium) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/badirj/lithium) · 个人维护
 
 **在手机与小型设备固定内存预算内运行语言模型的推理引擎**
 

@@ -1,6 +1,6 @@
 # ribbiteer/irisecho
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ribbiteer/irisecho) · 个人维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ribbiteer/irisecho) · 个人维护
 
 **消费级 GPU 上的本地多媒体生成桌面应用：图/视频/语音/音乐/音效**
 

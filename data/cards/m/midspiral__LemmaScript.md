@@ -1,6 +1,6 @@
 # midspiral/LemmaScript
 
-⭐ 291 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/midspiral/LemmaScript) · [官网](https://lemmascript.org) · 个人维护
+⭐ 294 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/midspiral/LemmaScript) · [官网](https://lemmascript.org) · 个人维护
 
 **为 TypeScript 提供形式化验证的工具链（技术预览）**
 

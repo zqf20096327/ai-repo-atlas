@@ -1,6 +1,6 @@
 # dide0x0/pamyat
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dide0x0/pamyat) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dide0x0/pamyat) · 个人维护
 
 **本地离线的聊天记录自然语言搜索与摘要 CLI 工具**
 

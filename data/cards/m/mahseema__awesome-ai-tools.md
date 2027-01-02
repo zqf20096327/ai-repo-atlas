@@ -1,6 +1,6 @@
 # mahseema/awesome-ai-tools
 
-⭐ 6,782 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mahseema/awesome-ai-tools) · 个人维护
+⭐ 6,786 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mahseema/awesome-ai-tools) · 个人维护
 
 **生成式 AI 工具与 LLM 的精选清单，帮用户发现 AI 产品**
 

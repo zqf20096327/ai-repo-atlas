@@ -1,6 +1,6 @@
 # shap/shap
 
-⭐ 25,968 · Jupyter Notebook · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shap/shap) · [官网](https://shap.readthedocs.io) · 组织维护
+⭐ 25,975 · Jupyter Notebook · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shap/shap) · [官网](https://shap.readthedocs.io) · 组织维护
 
 **为 ML 研究者解释任意模型输出的 Shapley 值库**
 

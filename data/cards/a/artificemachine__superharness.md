@@ -1,6 +1,6 @@
 # artificemachine/superharness
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/artificemachine/superharness) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/artificemachine/superharness) · 个人维护
 
 **协调多个 AI 编码 agent 的任务编排工具**
 

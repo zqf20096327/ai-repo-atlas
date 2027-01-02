@@ -1,6 +1,6 @@
 # zb-ss/servonaut
 
-⭐ 33 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zb-ss/servonaut) · [官网](https://servonaut.dev) · 组织维护
+⭐ 33 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zb-ss/servonaut) · [官网](https://servonaut.dev) · 组织维护
 
 **在单一 TUI 中管理多云与 SSH 服务器的运维工具，内置 AI 助手**
 

@@ -1,6 +1,6 @@
 # dgesteves/ondocs
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dgesteves/ondocs) · [官网](https://ondocs.vercel.app) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dgesteves/ondocs) · [官网](https://ondocs.vercel.app) · 个人维护
 
 **为自托管文档站点生成带引用的 Ask AI 与 MCP 服务**
 

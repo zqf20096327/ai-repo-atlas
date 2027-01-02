@@ -1,6 +1,6 @@
 # KarthikeyanRanasthala/air-piano
 
-⭐ 9 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KarthikeyanRanasthala/air-piano) · [官网](https://x.com/_iamkarthikeyan/status/2138570770901061777) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/KarthikeyanRanasthala/air-piano) · [官网](https://x.com/_iamkarthikeyan/status/2138570770901061777) · 个人维护
 
 **Apple Watch 桌面五指弹琴应用：IMU 识别手指并本地合成琴音**
 

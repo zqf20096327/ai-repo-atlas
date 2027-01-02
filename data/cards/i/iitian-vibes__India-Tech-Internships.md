@@ -1,6 +1,6 @@
 # iitian-vibes/India-Tech-Internships
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/iitian-vibes/India-Tech-Internships) · [官网](https://iitianvibes.com/blog/deadline-desk/) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/iitian-vibes/India-Tech-Internships) · [官网](https://iitianvibes.com/blog/deadline-desk/) · 个人维护
 
 **面向印度学生的实习/校招/黑客松信息清单，每日更新**
 

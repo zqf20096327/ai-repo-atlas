@@ -1,6 +1,6 @@
 # uhysejitareco/claude-opus-5-6-api
 
-⭐ 52 · 推送 2026-12-26 · [GitHub](https://github.com/uhysejitareco/claude-opus-5-6-api) · [官网](https://nano-gpt.com/r/jJTHbNpp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 Claude Opus 5.6 API 接入示例集（经 NanoGPT）**
 

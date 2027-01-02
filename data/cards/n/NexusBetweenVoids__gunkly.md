@@ -1,6 +1,6 @@
 # NexusBetweenVoids/gunkly
 
-⭐ 7 · Go · AGPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/NexusBetweenVoids/gunkly) · [官网](https://gunkly.app) · 个人维护
+⭐ 8 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/NexusBetweenVoids/gunkly) · [官网](https://gunkly.app) · 个人维护
 
 **自托管家务与房屋维护追踪器，支持轮值提醒和 AI 助手接入**
 

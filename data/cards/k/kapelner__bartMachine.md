@@ -1,6 +1,6 @@
 # kapelner/bartMachine
 
-⭐ 69 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 个人维护
+⭐ 69 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 个人维护
 
 **R 及 15 语言包的 BART 贝叶斯加性回归树机器学习库**
 

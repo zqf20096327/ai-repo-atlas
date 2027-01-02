@@ -1,6 +1,6 @@
 # tattn/LocalLLMClient
 
-⭐ 222 · Swift · MIT · 推送 2026-08-26 · [GitHub](https://github.com/tattn/LocalLLMClient) · 个人维护
+⭐ 223 · Swift · MIT · 推送 2026-08-26 · [GitHub](https://github.com/tattn/LocalLLMClient) · 个人维护
 
 **Swift 包：在 iOS/macOS/Linux 上运行本地 LLM**
 

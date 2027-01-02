@@ -1,6 +1,6 @@
 # seanyourhighness/L0xRE-Runtime
 
-⭐ 86 · Cuda · 推送 2026-12-30 · [GitHub](https://github.com/seanyourhighness/L0xRE-Runtime) · [官网](https://github.com/seanyourhighness/L0xRE-Runtime/releases/latest) · 个人维护
+⭐ 87 · Cuda · 推送 2027-01-01 · [GitHub](https://github.com/seanyourhighness/L0xRE-Runtime) · [官网](https://github.com/seanyourhighness/L0xRE-Runtime/releases/latest) · 个人维护
 
 **在 NVIDIA RTX GPU 上本地运行多个 LLM 的推理运行时**
 

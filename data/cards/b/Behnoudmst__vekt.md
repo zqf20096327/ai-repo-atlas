@@ -1,6 +1,6 @@
 # Behnoudmst/vekt
 
-⭐ 12 · TypeScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Behnoudmst/vekt) · [官网](https://vekt.eu) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Behnoudmst/vekt) · [官网](https://vekt.eu) · 个人维护
 
 **自托管招聘平台：AI 简历筛选与候选人排名**
 

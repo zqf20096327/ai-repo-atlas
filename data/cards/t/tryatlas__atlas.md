@@ -1,10 +1,10 @@
 # tryatlas/atlas
 
-⭐ 9,036 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/tryatlas/atlas) · [官网](https://www.tryatlas.cc/) · 组织维护
+⭐ 9,037 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/tryatlas/atlas) · [官网](https://www.tryatlas.cc/) · 组织维护
 
-**为工程团队记录、追踪并统一查询多个编码 agent 会话的工具**
+**给工程团队记录与协作管理 coding agent 会话的控制台**
 
-Atlas 提供 agent 可见性与控制层：将团队运行的多个编码 agent（Claude Code、Codex 等）的每次会话记录到本地 .atlas/sessions.db，并把 commit 以 checkpoint 形式回链到产生它的会话，支持 rebase/amend 后链接重建。提供桌面应用（macOS/Windows/Linux）与 atlas-cli 两种形态，含共享 agent 记忆（本地嵌入+HNSW 索引）、@ 提及上下文注入、团队时间线协作、成本/token 用量统计；本地模式无需账号与网络。要求 macOS 11+ / Windows 10+ (x64) / x86-64 Linux（WebKitGTK 4.1）。
+Atlas 提供桌面应用与 CLI 两种形态，接入 Claude Code、Codex 等 coding agent：把每个 agent 会话记录为 checkpoint 并与产出的 commit 关联，团队在共享时间线上查看、评论彼此的会话；提供跨 agent 共享记忆（本地嵌入与 HNSW 检索）、@ 提及注入上下文、远程接管会话、用量与成本统计。会话默认写入本地 `.atlas/sessions.db`，持久化前清洗密钥，本地模式无需账户可离线运行；云同步需显式开启，且只同步会话记录、不上传源码。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Atlas 提供 agent 可见性与控制层：将团队运行的多个编码 agent�
 
 ## 能力要点
 
-- 会话记录与 commit checkpoint 回链，链接可在 rebase/amend 后通过 patch-id 对账重建
-- 设备端共享 agent 记忆：本地嵌入与 HNSW 语义检索，跨 agent 共享 CLAUDE.md/AGENTS.md 上下文
-- 通过 ACP 运行外部 agent，并可从 ACP 注册表拉起 Cursor、OpenCode、Kilo Code 等
-- 本地优先：会话写盘前脱敏密钥，本地模式完全离线且无需账号
+- 会话→commit 的 checkpoint 关联，链接可在 rebase/amend 后重定向
+- 多 agent 并行会话，跨 agent 共享记忆与 CLAUDE.md/AGENTS.md 注入
+- 组织时间线、会话评论与按项目/人/模型的成本仪表盘
+- 本地优先：无账户离线可用，密钥在写入磁盘前清洗
 
 ## 适用场景
 
-- 追踪生产事故由哪位成员的哪次 agent 会话引入
-- 团队在同一时间线上查看、评论彼此的 agent 会话
-- 按项目、成员、模型统计 agent 的 token 消耗与提交成本
+- 追溯生产事故由哪个 agent 的哪次 prompt 引起
+- 团队在同一仓库下共享并评论彼此的 agent 会话
+- 统计团队使用 coding agent 的 token 花费与产出
+- 在桌面 IDE 中并排运行多个 agent 并延续上下文
 
 ## 场景标签
 
-`Agent 记忆` `LLM 可观测性` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: The agentic visibility & control layer your SDLC was missing.
+> L31: That's why we built Atlas: every coding agent your team runs, recorded and linked to the commits it produced, on a 
 > L43: **Atlas CLI.** Happy in your terminal? `atlas-cli` hooks into the agents you already run (Claude Code, Codex, Curso
-> L89: With session capture on (it's off until you turn it on per project), Atlas records every agent session locally in `
+> L99: Atlas can also spawn any agent in the ACP registry (Cursor, OpenCode, Kilo Code, and more), pulling in each one's o
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `7ce980d7088e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `2db88939648f` · [字段定义](../../DATASET.md)*

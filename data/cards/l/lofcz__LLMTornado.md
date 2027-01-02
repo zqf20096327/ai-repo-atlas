@@ -1,6 +1,6 @@
 # lofcz/LLMTornado
 
-⭐ 654 · C# · MIT · 推送 2026-12-30 · [GitHub](https://github.com/lofcz/LLMTornado) · [官网](https://llmtornado.ai) · 组织维护
+⭐ 655 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lofcz/LLMTornado) · [官网](https://llmtornado.ai) · 组织维护
 
 **.NET 的 AI agent/工作流构建 SDK，内置 30+ 提供商连接器**
 

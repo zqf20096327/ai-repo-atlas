@@ -1,6 +1,6 @@
 # turing-draw/turing
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/turing-draw/turing) · [官网](https://turing.cztcode.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 AI agent 的代码解释转为分步手绘 Excalidraw 图的 CLI**
 
@@ -11,7 +11,7 @@ Turing 接收 AI agent（OpenClaw、Codex、Claude Code 等）对代码库、协
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # evanlong-me/halo
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/evanlong-me/halo) · [官网](https://halo.evanlong.me) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/evanlong-me/halo) · [官网](https://halo.evanlong.me) · 个人维护 · 中文 README
 
 **macOS 本地优先 AI 助手：看屏、离线对话并操作你的 Mac**
 

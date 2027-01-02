@@ -1,6 +1,6 @@
 # DomWane/workers-personal-agent
 
-⭐ 17 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/DomWane/workers-personal-agent) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/DomWane/workers-personal-agent) · 个人维护
 
 **运行在 Cloudflare Workers 免费层的个人 AI 对话代理，带记忆与深度研究**
 

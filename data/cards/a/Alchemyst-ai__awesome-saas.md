@@ -1,10 +1,10 @@
 # Alchemyst-ai/awesome-saas
 
-⭐ 425 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Alchemyst-ai/awesome-saas) · [官网](https://alchemyst-ai.github.io/awesome-saas/) · 组织维护
+⭐ 425 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Alchemyst-ai/awesome-saas) · [官网](https://alchemyst-ai.github.io/awesome-saas/) · 组织维护
 
-**Alchemyst AI 平台的模板与社区 agent 合集清单**
+**为开发者提供基于 Alchemyst AI 平台的 AI 应用模板与 agent 合集**
 
-由 Alchemyst AI 团队维护的 cookbook 仓库，收录基于 Alchemyst AI Platform 构建的模板与项目：5 个社区 AI agent、官方模板（如 agent0-email）及 17 个社区模板（招聘平台、邮件 agent、PDF 问答、CRM 等）。提供平台 API 文档链接（OpenAPI、交互式 Explorer）与 Quick Start curl 命令，通过添加 topic 并提交 PR 的流程收录贡献，含贡献者排行榜。
+Alchemyst AI 官方维护的模板与 agent 合集（Cookbook 形式）：收录社区构建的 5 个 AI agent（如 GitAlchemy、discord-bot、prompt-evaluator）与官方模板、社区模板约 20 余个项目，涵盖邮件自动化、招聘、深研机器人、PDF 问答、播客生成等场景。提供 API 文档、OpenAPI 交互式文档入口与 curl 快速启动命令；贡献者通过添加指定 topic 并提交 PR 方式加入列表，列表按每日 UTC 12:00 刷新并附贡献者排行榜。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录 5 个社区 AI agent 与 1 个官方模板、17 个社区模板
-- 提供 Alchemyst Platform 的 OpenAPI 文档与交互式 API Explorer 链接
-- 通过 repo 加 topic + PR 的流程自动收录（每日 12:00 AM UTC 刷新）
+- 收录 5 个社区 AI agent 与官方/社区模板列表
+- 提供 OpenAPI 交互式 API 文档与 curl 快速启动命令
+- 通过 GitHub topic 与 PR 流程收录项目，每日定时刷新
+- 附贡献者排行榜（Leaderboard）
 
 ## 适用场景
 
-- 查找基于 Alchemyst 平台构建的 AI 应用模板作为起点
-- 将自己的 Alchemyst 平台项目提交收录到合集
-- 查看 Alchemyst Platform 的 API 文档入口
+- 为下一个 AI 应用寻找基于 Alchemyst 平台的起步模板
+- 把自己的 Alchemyst 相关项目提交到合集获得曝光
+- 查阅 Alchemyst 平台的 API 文档入口
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L1: # 🧪 Alchemyst Platform Cookbook
-> L47:  🧠 Community AI Agents
+> L48:  These agents are part of the awesome-saas collection.
 > L83:  ## 📦 Templates
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `9bfc5344840c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `835bc7cfc2ee` · [字段定义](../../DATASET.md)*

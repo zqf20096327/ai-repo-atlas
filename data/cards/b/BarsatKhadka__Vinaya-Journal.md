@@ -1,6 +1,6 @@
 # BarsatKhadka/Vinaya-Journal
 
-⭐ 173 · TypeScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/BarsatKhadka/Vinaya-Journal) · [官网](https://vinaya-journal.vercel.app) · 个人维护
+⭐ 174 · TypeScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/BarsatKhadka/Vinaya-Journal) · [官网](https://vinaya-journal.vercel.app) · 个人维护
 
 **本地离线优先的 AI 日记桌面应用，带 RAG 语义搜索**
 

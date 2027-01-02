@@ -1,6 +1,6 @@
 # panaversity/learn-ai-vs-ai-cybersecurity
 
-⭐ 21 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) · 组织维护
 
 **37 步实战训练营：构建 AI 防守与 AI 攻击系统学习网络安全**
 

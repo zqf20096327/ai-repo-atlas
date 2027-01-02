@@ -1,6 +1,6 @@
 # hermes-labs-ai/little-canary
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hermes-labs-ai/little-canary) · [官网](https://littlecanary.ai) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hermes-labs-ai/little-canary) · [官网](https://littlecanary.ai) · 组织维护
 
 **为 AI agent 筛查不可信文本中的提示注入风险**
 

@@ -1,6 +1,6 @@
 # vivkersatin/ai-team-os
 
-⭐ 8 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vivkersatin/ai-team-os) · 个人维护 · 中文 README
+⭐ 8 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vivkersatin/ai-team-os) · 个人维护 · 中文 README
 
 **给多 AI agent 团队的治理方法集：决策标准、派工与记忆治理**
 

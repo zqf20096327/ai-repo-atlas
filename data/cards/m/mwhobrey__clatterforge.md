@@ -1,6 +1,6 @@
 # mwhobrey/clatterforge
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/mwhobrey/clatterforge) · [官网](https://mwhobrey.github.io/clatterforge/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mwhobrey/clatterforge) · [官网](https://mwhobrey.github.io/clatterforge/) · 个人维护
 
 **本地优先的编码代理管控台：审批范围、隔离执行、人工审查后才落地**
 

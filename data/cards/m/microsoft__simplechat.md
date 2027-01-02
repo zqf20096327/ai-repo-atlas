@@ -1,6 +1,6 @@
 # microsoft/simplechat
 
-⭐ 167 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/simplechat) · [官网](https://microsoft.github.io/simplechat/) · 组织维护
+⭐ 167 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/simplechat) · [官网](https://microsoft.github.io/simplechat/) · 组织维护
 
 **部署在自有 Azure 上的文档 RAG 对话与工作流应用**
 

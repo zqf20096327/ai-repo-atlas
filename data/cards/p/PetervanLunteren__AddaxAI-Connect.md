@@ -1,6 +1,6 @@
 # PetervanLunteren/AddaxAI-Connect
 
-⭐ 19 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/PetervanLunteren/AddaxAI-Connect) · [官网](https://connect.addaxai.com/) · 组织维护
+⭐ 19 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/PetervanLunteren/AddaxAI-Connect) · [官网](https://connect.addaxai.com/) · 组织维护
 
 **野生动物监测系统：相机陷阱照片自动识别物种并通知**
 

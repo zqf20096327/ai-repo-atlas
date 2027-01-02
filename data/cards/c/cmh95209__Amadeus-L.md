@@ -1,6 +1,6 @@
 # cmh95209/Amadeus-L
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/cmh95209/Amadeus-L) · [官网](https://cmh95209.github.io/Amadeus-L/) · 个人维护
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/cmh95209/Amadeus-L) · [官网](https://cmh95209.github.io/Amadeus-L/) · 个人维护
 
 **开源桌面 AI 陪伴助手：本地记忆+Live2D+语音**
 

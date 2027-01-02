@@ -1,10 +1,10 @@
 # nikships/muse-cli
 
-⭐ 294 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nikships/muse-cli) · [官网](https://muse-cli-web.web.app) · 个人维护
+⭐ 298 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nikships/muse-cli) · [官网](https://muse-cli-web.web.app) · 个人维护 · 中文 README
 
-**在终端访问 muse.ai 个人 AI agent 的命令行客户端**
+**在终端访问个人 muse.ai AI agent 的 CLI 客户端**
 
-muse-cli 是个人 muse.ai AI agent 的命令行客户端：支持终端聊天、脚本自动化，管理 side chats、feed、goals、ideas 与 sessions，无需浏览器。它直接对接 muse.ai 的 gateway 协议（HTTPS 认证 + Noise-XX 加密 WebSocket 到个人 VM）。每条命令输出 JSON，可管道给 jq、cron 与其他 AI agent；附带全屏 TUI 应用（基于 OpenTUI，需 Bun 1.3.14+，可选）和供 coding agent 调用的 agent skill。浏览器 cookie 导入在 macOS Chromium、Firefox 与 Linux/Windows Chrome（经 agent-browser）间路径不同。
+muse-cli 是 muse.ai 个人 AI agent 的命令行客户端：支持全屏聊天界面（基于 OpenTUI，需 Bun）、逐行聊天、以 JSON 输出所有命令结果以便接入 jq 与脚本，覆盖 side chats、feed、goals、ideas、sessions 等功能，并提供 raw 命令访问全部 457 个网关方法。登录通过读取浏览器中 muse.ai 的 cookies（支持 Firefox、Chrome 系及手工导入），随后经 HTTPS 认证与 Noise-XX 加密 WebSocket 连接个人 VM，无需打开浏览器。附带 agent skill 供编码 agent 驱动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ muse-cli 是个人 muse.ai AI agent 的命令行客户端：支持终端聊天�
 
 ## 能力要点
 
-- 每条命令输出 JSON，可脚本化并接入其他 AI agent
-- 附 agent skill，coding agent 可代为驱动 muse.ai agent
-- 全屏 TUI：聊天、feed、goals、ideas、tasks、mail、files 快捷键导航
-- raw 命令覆盖全部 457 个 gateway 方法
+- 所有命令输出 JSON，可管道进 jq、cron 与其他 AI agent
+- 通过加密 Noise-XX WebSocket 直连个人 VM 的网关协议
+- 从 Firefox/Chrome/Arc/Edge 等浏览器读取 muse.ai 登录 cookies 完成认证
+- 内置 agent skill，编码 agent 可代为执行只读命令
 
 ## 适用场景
 
-- 在终端直接与个人 muse.ai agent 聊天
-- 用脚本和 cron 自动化调用 agent
-- 让 coding agent 帮忙查询 agent 状态和 goals
+- 在终端直接与个人 muse.ai agent 聊天而无需浏览器
+- 用脚本和 cron 定时自动化操作 agent 的 goals/feed/sessions
+- 让编码 agent 通过 skill 驱动 muse.ai agent 执行任务
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ muse-cli 是个人 muse.ai AI agent 的命令行客户端：支持终端聊天�
 ## 证据(README 行号)
 
 > L75: A command-line client for your personal muse.ai AI agent: chat from the terminal, automate it with scripts, and man
-> L77: - **A full-screen app:** `muse-cli` opens a chat app built on OpenTUI, with your chats, feed, goals, ideas, tasks, 
+> L79: - **Script it:** every command prints JSON, so it pipes into `jq`, cron jobs, and other AI agents.
+> L81: - **Agent-ready:** ships an agent skill so coding agents can drive your muse.ai agent for you.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1f6fbe1aa772` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `bc0dac9caa29` · [字段定义](../../DATASET.md)*

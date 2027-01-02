@@ -1,6 +1,6 @@
 # Manimaran-tech/bridge
 
-⭐ 137 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护 · 中文 README
+⭐ 138 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护 · 中文 README
 
 **把本地代码目录经 MCP 安全暴露给云端 AI 的 CLI 工具**
 

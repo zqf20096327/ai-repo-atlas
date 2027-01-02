@@ -1,6 +1,6 @@
 # Apinex-AI/APInex-CLI
 
-⭐ 50 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Apinex-AI/APInex-CLI) · [官网](https://apinex.bond/cli) · 组织维护
+⭐ 51 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Apinex-AI/APInex-CLI) · [官网](https://apinex.bond/cli) · 组织维护
 
 **终端里的 AI 编程 agent：检查代码、编辑文件、运行测试**
 

@@ -1,6 +1,6 @@
 # genspark-ai/genoffice
 
-⭐ 16,369 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/genspark-ai/genoffice) · [官网](https://genoffice.ai/) · 组织维护 · 中文 README
+⭐ 16,444 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/genspark-ai/genoffice) · [官网](https://genoffice.ai/) · 组织维护 · 中文 README
 
 **开源 AI Office 套件：文档/表格/幻灯片/PDF 编辑器 + AI agent**
 

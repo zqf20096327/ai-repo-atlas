@@ -1,10 +1,10 @@
 # straff2002/OpenGlasses
 
-⭐ 165 · Swift · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护 · 中文 README
+⭐ 166 · Swift · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护 · 中文 README
 
-**面向 iPhone/耳机/手表/智能眼镜用户的私人语音 AI 助手**
+**面向 iPhone/AirPods/手表/智能眼镜的私人 AI 助手**
 
-iOS 端私人 AI 助手应用：将摄像头画面、语音对话、翻译、记忆笔记与设备控制接入同一会话，用户可分别选择云端模型、自建服务器或完全在设备上运行（Apple MLX / llama.cpp 本地推理，GGUF 导入，SenseVoice 语音识别）。支持 Meta/HeyCyan/Rokid 等多款智能眼镜及任意蓝牙眼镜；面向视障用户的 Reading/Blind Assistant 预设；Field Assist 为技术团队提供操作手册与远程专家协作（独立访问层级）。当前为 beta，经 TestFlight 分发，源码可自行构建。BSL 1.1 许可，商业使用需单独授权。
+Avenkin 是一款 iOS 个人 AI 助手，可通过耳机、Apple Watch 或智能眼镜语音交互，提供视觉场景描述、文字识别、语音翻译、记忆笔记、日历提醒与智能家居控制等功能。关键机制是模型可自选：云端模型、自建服务器或 iPhone 端本地推理（Apple MLX、llama.cpp、GGUF 模型，配 SenseVoice 语音识别与 NeuTTS/Kokoro 语音），语音环可完全离线。支持 Meta、HeyCyan、Rokid 等多品牌眼镜及任意蓝牙音频设备；Field Assist/团队手册等企业功能为独立付费层级。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ iOS 端私人 AI 助手应用：将摄像头画面、语音对话、翻译、记
 
 ## 能力要点
 
-- 多硬件形态：iPhone、AirPods、Apple Watch、五类智能眼镜与任意蓝牙眼镜
-- 完全离线语音链路：MLX/llama.cpp 本地模型 + SenseVoice + NeuTTS/Kokoro
-- 模型/语音识别/发声可分别配置，不同请求可路由到不同模型
-- Field Assist 团队功能：自建手册知识库、来源引用、临床录音合规选项
+- 本地推理：Apple MLX/llama.cpp 加 GGUF 模型，配 SenseVoice 与 NeuTTS/Kokoro 语音离线运行
+- 支持 Meta（Ray-Ban/Oakley）、HeyCyan、EYEVUE、Rokid、Even G2 及任意蓝牙眼镜
+- Reading Assistant 与 Blind Assistant 语音阅读/视觉辅助预设，支持 VoiceOver 与 Siri 快捷指令
+- Avenkin Desk 连接 Mac/Windows/Linux 上的 Claude Code 或 Codex 会话
 
 ## 适用场景
 
-- 通过眼镜或耳机免手操作，问所见、翻译对话、记录信息
-- 视障场景下的语音阅读与实时环境描述辅助
-- 现场技术人员按语音步骤执行手册并呼叫远程专家
-- 在无网络环境用本地模型保持语音助手可用
+- 视障场景下语音询问周围环境与寻找物品
+- 跨语言对话实时翻译
+- 维修/外勤人员按语音查阅操作手册与故障排查
+- 记忆车位、人物笔记并稍后语音提问
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` · 领域:对话与助手
+`AI 助手` `语音 Agent` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: Avenkin is a private AI assistant that works for you, not for a platform: your choice of AI, your memory on your dev
 > L94: Take your assistant beyond Wi-Fi and mobile coverage. Run compatible local models with **Apple MLX** or **llama.cpp
+> L125: **Field Assist, powered by Avenkin,** puts procedures and reference knowledge within speaking distance. Follow gui
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `2bb9e5d8ed87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9a208ce43eef` · [字段定义](../../DATASET.md)*

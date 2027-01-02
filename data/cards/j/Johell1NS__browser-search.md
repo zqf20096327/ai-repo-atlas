@@ -1,10 +1,10 @@
 # Johell1NS/browser-search
 
-⭐ 563 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护
+⭐ 563 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Johell1NS/browser-search) · [官网](https://github.com/Johell1NS/browser-search#readme) · 个人维护
 
-**给 AI agent 用的自托管网络搜索与网页阅读技能**
+**让 AI agent 搜索并读取网页的自托管技能，无需 API key**
 
-以 skill 形式为支持 skills 的 AI agent 提供联网检索能力：SearXNG 并行查询多个搜索引擎返回结果，Camofox（Firefox 基座）读取多数页面，被拦截的页面由 CloakBrowser（隐身 Chromium）重试，同一调用内自动切换。另支持 PDF、RSS/Atom、站点地图、JSON/CSV 的读取与图片保存。完全本地运行、无需 API key，依赖 Docker 与 Node.js（约 5 GB 磁盘）。不支持社交媒体、付费墙与登录页面。
+一个供 AI agent 使用的网页搜索与读取技能，由三个组件组成：SearXNG 聚合多个搜索引擎的查询、Camofox 常驻浏览器读取需渲染的页面、CloakBrowser 以隐身 Chromium 重试被拦截的页面。除 HTML 外还支持 PDF、RSS/Atom、站点地图、JSON/CSV 读取，并支持按关键词提取行、保存图片。以 SKILL.md 形式分发，兼容支持 skills 机制的 agent（OpenCode、Claude Code、Cursor 等）。限制：不绕过付费墙与登录、不支持社交平台、部分严格反爬仍会失败；需要 Docker、Node.js 与约 5GB 磁盘。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- SearXNG 聚合多搜索引擎结果，多引擎共同命中的结果被标记
-- Camofox 读取失败时同调用内自动改用 CloakBrowser 重试
-- 支持 PDF、RSS/Atom、sitemap、JSON、CSV 与图片保存
-- 页面读取失败以 ok:false 与原因返回，避免误当正文
+- SearXNG+Camofox+CloakBrowser 三级页面读取流水线，被拦截页面自动升级重试
+- 支持 PDF、RSS/Atom、站点地图、JSON/CSV 等非 HTML 内容读取
+- 多引擎聚合搜索并标注多引擎共现结果
+- 本地网络保护与下载校验（scripts/audit.sh）
 
 ## 适用场景
 
-- 让 agent 搜索网络并引用来源回答问题
-- 读取反爬虫拦截的网页内容
-- 作为 deep research 流程中的检索与抓取工具
+- 让编码 agent 检索技术文档并给出带引用的回答
+- 读取采用 JavaScript 渲染或拦截普通抓取的网页
+- 在本地自托管环境下替代付费搜索抓取 API
 
 ## 场景标签
 
-`网页抓取` `科研工具` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Let your AI agent search the web and read the pages it finds, including many that block bots.
 > L13:  Works with OpenCode, Claude Code, Cursor, GitHub Copilot, OpenClaw and other agents that support skills.
+> L85: |SearXNG|Finds pages by querying many search engines|Docker, port 8080|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `28081f20894f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3a4e5de2f683` · [字段定义](../../DATASET.md)*

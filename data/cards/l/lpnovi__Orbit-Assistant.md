@@ -1,6 +1,6 @@
 # lpnovi/Orbit-Assistant
 
-⭐ 18 · Java · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lpnovi/Orbit-Assistant) · 个人维护
+⭐ 18 · Java · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lpnovi/Orbit-Assistant) · 个人维护
 
 **开源 Android AI 助手：侧键悬浮调用、屏幕上下文与设备操作**
 

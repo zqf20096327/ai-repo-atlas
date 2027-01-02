@@ -1,10 +1,10 @@
 # AbrahamPaulJ/nightmare-mobile
 
-⭐ 622 · Kotlin · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://abrahampaulj.github.io/nightmare-mobile/) · 个人维护
+⭐ 640 · Kotlin · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://abrahampaulj.github.io/nightmare-mobile/) · 个人维护
 
-**Android 端本地离线 AI 图像/视频/音乐生成应用**
+**安卓本地离线 AI 图像/视频/音乐生成应用**
 
-一款免费 Android 应用，在手机端离线运行 Stable Diffusion 1.5、SDXL、FLUX.2、Qwen Image 等图像模型，以及 Wan 2.2、MiniMax H3 视频模型和 ACE-Step 音乐模型，应用内提供 110+ 可下载模型并支持从 CivitAI 导入 .safetensors/GGUF 微调模型。功能覆盖文生图、图生图、inpainting、ControlNet、IP-Adapter、LoRA、放大、指令编辑和 ComfyUI 风格节点图。主要依赖骁龙 Hexagon NPU，无骁龙芯片的手机仅 SD 1.5 可在 CPU/GPU 上实验性运行；部分模型需 12GB 内存。模型需逐一下载，APK 内不含模型。
+免费的 Android 应用，在 Snapdragon NPU 上离线运行 Stable Diffusion 1.5、SDXL、FLUX.2、Qwen Image、Wan 2.2 视频等 110+ 个模型，支持文本生图、图生图、inpaint、LoRA、ControlNet、ComfyUI 风格节点图、图生 3D（TRELLIS.2）与歌曲生成。模型需单独下载，无服务器、无账号。基于 Local Dream 的 C++ 推理服务器 fork，通过对 stable-diffusion.cpp 与 ggml Hexagon 后端的 180+ 补丁实现 NPU 支持；非 Snapdragon 芯片仅 SD 1.5 可在 CPU/GPU 上运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 110+ 内置模型，支持 CivitAI 检查点免转换导入
-- ComfyUI 风格触控节点图，含单步 Default 视图
-- 骁龙 NPU 运行，含 INT8 加速与存储流式加载 14B 视频模型
-- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img
+- 110+ 内置模型覆盖图像、视频（Wan 2.2/MiniMax H3）、音乐（ACE-Step）与 3D 生成
+- ComfyUI 风格节点图针对触屏设计，结果可重开为生成流程
+- INT8 NPU 加速、180+ 补丁适配 stable-diffusion.cpp 与 ggml Hexagon 后端
+- 完整离线运行，无上传、无账号，可选本地 API 与内容过滤
 
 ## 适用场景
 
-- 在手机上离线生成图片、短视频和歌曲，无需云端服务
-- 导入自己的 CivitAI 微调模型和 LoRA 在手机上出图
-- 用触控节点图搭建多模型工作流
-- 把手机作为其他应用的本地图像生成后端
+- 在没有网络的手机上生成和编辑图片
+- 用手机上的节点流程串联多个模型生成视频和音乐
+- 把 CivitAI 下载的 safetensors/GGUF 模型直接导入手机运行
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **A free Android app for on-device AI image generation, video and music, fully offline.** Run Stable Diffusion 1.5, 
-> L5: over 110 ready models, plus your own from CivitAI, with ComfyUI-style nodes made for touch. Download a model once: a
-> L107: Android 12 or newer and, for most models, a Snapdragon with a Hexagon NPU (without one). Models are not in the APK
+> L122: - **How**: more than 180 patches to stable-diffusion.cpp and ggml's Hexagon backend.
+> L141: Android 12 or newer and, for most models, a Snapdragon with a Hexagon NPU (without one). Models are not in the APK
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `cd8049ddfdc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `af5c2f2f5bd2` · [字段定义](../../DATASET.md)*

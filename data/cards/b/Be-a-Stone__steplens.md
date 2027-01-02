@@ -1,6 +1,6 @@
 # Be-a-Stone/steplens
 
-⭐ 5 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Be-a-Stone/steplens) · [官网](https://lyq.homes/) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Be-a-Stone/steplens) · [官网](https://lyq.homes/) · 个人维护 · 中文 README
 
 **录制真实操作自动生成分步图文教程的本地优先工具**
 

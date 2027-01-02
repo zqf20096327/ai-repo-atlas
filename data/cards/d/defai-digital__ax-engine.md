@@ -1,6 +1,6 @@
 # defai-digital/ax-engine
 
-⭐ 40 · Rust · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/defai-digital/ax-engine) · [官网](https://ax-engine.app) · 组织维护
+⭐ 40 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/defai-digital/ax-engine) · [官网](https://ax-engine.app) · 组织维护
 
 **在 Apple Silicon 上本地运行语言/视觉/语音模型的引擎，含桌面应用与 OpenAI 兼容服务器**
 

@@ -1,6 +1,6 @@
 # Culmjs/core
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Culmjs/core) · [官网](https://culm.dev) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Culmjs/core) · [官网](https://culm.dev) · 个人维护
 
 **供 AI agent 构建网站的 JavaScript 框架：站点即 JSON**
 

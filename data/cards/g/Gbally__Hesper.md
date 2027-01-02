@@ -1,6 +1,6 @@
 # Gbally/Hesper
 
-⭐ 18 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Gbally/Hesper) · [官网](https://gbally.github.io/Hesper/) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Gbally/Hesper) · [官网](https://gbally.github.io/Hesper/) · 组织维护
 
 **给 Mac/Win 用户的开源离线会议纪要工具**
 

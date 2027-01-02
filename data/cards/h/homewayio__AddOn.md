@@ -1,6 +1,6 @@
 # homewayio/AddOn
 
-⭐ 49 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/homewayio/AddOn) · [官网](https://homeway.io) · 组织维护
+⭐ 48 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/homewayio/AddOn) · [官网](https://homeway.io) · 组织维护
 
 **面向 Home Assistant 的免费远程访问云服务，附 AI 语音助手与 MCP**
 

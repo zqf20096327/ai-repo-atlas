@@ -1,6 +1,6 @@
 # yanstd888/awesome-blood-agents
 
-⭐ 30 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/yanstd888/awesome-blood-agents) · [官网](http://yanstd.dev/awesome-blood-agents/) · 个人维护
+⭐ 32 · CC0-1.0 · 推送 2026-12-29 · [GitHub](https://github.com/yanstd888/awesome-blood-agents) · [官网](http://yanstd.dev/awesome-blood-agents/) · 个人维护
 
 **Blood 语言编写的 agent 与 AI 基础设施项目清单（66 条）**
 

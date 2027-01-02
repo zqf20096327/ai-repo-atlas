@@ -1,6 +1,6 @@
 # tingaicompass/AI-Compass
 
-⭐ 1,026 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/tingaicompass/AI-Compass) · [官网](https://tingaicompass.github.io/) · 个人维护 · 中文 README
+⭐ 1,026 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/tingaicompass/AI-Compass) · [官网](https://tingaicompass.github.io/) · 个人维护 · 中文 README
 
 **面向 AI 实践者的中文全栈技术导航与每周前沿知识库**
 

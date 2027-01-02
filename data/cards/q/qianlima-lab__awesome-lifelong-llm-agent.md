@@ -1,6 +1,6 @@
 # qianlima-lab/awesome-lifelong-llm-agent
 
-⭐ 340 · Python · 推送 2026-12-31 · [GitHub](https://github.com/qianlima-lab/awesome-lifelong-llm-agent) · [官网](https://arxiv.org/abs/2501.07278) · 组织维护 · 中文 README
+⭐ 341 · Python · 推送 2026-12-31 · [GitHub](https://github.com/qianlima-lab/awesome-lifelong-llm-agent) · [官网](https://arxiv.org/abs/2501.07278) · 组织维护 · 中文 README
 
 **面向 LLM agent 终身学习研究者的论文与资源清单**
 

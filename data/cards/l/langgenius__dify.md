@@ -1,6 +1,6 @@
 # langgenius/dify
 
-⭐ 164,041 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/langgenius/dify) · [官网](https://dify.ai) · 组织维护 · 中文 README
+⭐ 164,084 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/langgenius/dify) · [官网](https://dify.ai) · 组织维护 · 中文 README
 
 **低代码工作台：团队构建 Agent、工作流与 RAG 应用**
 

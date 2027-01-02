@@ -1,6 +1,6 @@
 # YawLabs/caddy-mcp
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/YawLabs/caddy-mcp) · [官网](https://yaw.sh/mcp-servers/caddy-mcp/) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/YawLabs/caddy-mcp) · [官网](https://yaw.sh/mcp-servers/caddy-mcp/) · 组织维护
 
 **供 AI 客户端调用、完整覆盖 Caddy admin API 的 MCP 服务器**
 

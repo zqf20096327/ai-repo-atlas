@@ -1,6 +1,6 @@
 # adroit-app/Adroit
 
-⭐ 22 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/adroit-app/Adroit) · [官网](https://adroit-app.github.io/Adroit/) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/adroit-app/Adroit) · [官网](https://adroit-app.github.io/Adroit/) · 个人维护
 
 **把多个编码 agent 会话统一接入与管理的 ACP 客户端**
 

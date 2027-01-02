@@ -1,6 +1,6 @@
 # genex-games/genex-desktop
 
-⭐ 1,042 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/genex-games/genex-desktop) · [官网](https://genex.games/desktop) · 组织维护
+⭐ 1,044 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/genex-games/genex-desktop) · [官网](https://genex.games/desktop) · 组织维护
 
 **用 AI agent 从一句话生成并可玩游戏的桌面应用**
 

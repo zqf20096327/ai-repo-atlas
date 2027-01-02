@@ -1,6 +1,6 @@
 # thinkwee/AgentsMeetRL
 
-⭐ 1,927 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/thinkwee/AgentsMeetRL) · [官网](https://thinkwee.top/amr/) · 个人维护
+⭐ 1,928 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/thinkwee/AgentsMeetRL) · [官网](https://thinkwee.top/amr/) · 个人维护
 
 **LLM 智能体强化学习开源项目策展清单（400+条）**
 

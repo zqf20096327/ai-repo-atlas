@@ -1,6 +1,6 @@
 # pathetic777/irodori-character-asmr-sop
 
-⭐ 29 · 推送 2026-12-26 · [GitHub](https://github.com/pathetic777/irodori-character-asmr-sop) · 个人维护 · 中文 README
+⭐ 30 · 推送 2027-01-01 · [GitHub](https://github.com/pathetic777/irodori-character-asmr-sop) · 个人维护 · 中文 README
 
 **喂给 AI 编程 Agent 的 Irodori-TTS 角色 ASMR 生产 SOP**
 

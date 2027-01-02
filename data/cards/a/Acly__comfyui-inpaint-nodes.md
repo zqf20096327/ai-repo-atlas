@@ -1,6 +1,6 @@
 # Acly/comfyui-inpaint-nodes
 
-⭐ 1,269 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Acly/comfyui-inpaint-nodes) · 个人维护
+⭐ 1,270 · Python · GPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/Acly/comfyui-inpaint-nodes) · 个人维护
 
 **为 ComfyUI 提供图像修复/外扩节点的扩展包**
 

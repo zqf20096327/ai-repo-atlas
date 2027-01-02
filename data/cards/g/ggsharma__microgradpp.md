@@ -1,6 +1,6 @@
 # ggsharma/microgradpp
 
-⭐ 16 · C++ · GPL-3.0 · 推送 2026-01-14 · [GitHub](https://github.com/ggsharma/microgradpp) · 个人维护
+⭐ 17 · C++ · GPL-3.0 · 推送 2026-01-14 · [GitHub](https://github.com/ggsharma/microgradpp) · 个人维护
 
 **C++17 自动微分引擎与神经网络库，学习反向传播**
 

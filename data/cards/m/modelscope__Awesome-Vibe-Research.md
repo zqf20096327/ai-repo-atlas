@@ -1,10 +1,10 @@
 # modelscope/Awesome-Vibe-Research
 
-⭐ 491 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/modelscope/Awesome-Vibe-Research) · 组织维护 · 中文 README
+⭐ 492 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/modelscope/Awesome-Vibe-Research) · 组织维护 · 中文 README
 
-**AI 辅助科研的开放共建资源清单，覆盖科研全流程**
+**面向 AI 辅助科研的开放共建工具与实践清单**
 
-由 ModelScope 发起的社区共建知识库，按科研生命周期 10 阶段（方向扫描、文献研究、数据制备、方法设计、实验执行、可视化、写作、复现发布、传播）组织条目表，收录 agents、skills、workflows、tools 与平台资源，每条附描述、类型、Stars、GitHub/Paper/Demo 链接；Stars 由 GitHub Action 每日自动更新，收录标准要求项目面向科研场景、有可运行代码且近 6 个月有维护。
+由 ModelScope 维护的 awesome 类清单，将科研生命周期拆为方向扫描、文献研究、数据制备、方法设计、实验执行、可视化、写作、复现发布、传播等 10 个阶段，各阶段以表格收录开源 agent、skill、workflow、tool 及最佳实践条目，并给出收录原则（面向科研场景、有可运行代码、近期维护等）与贡献方式。Stars 列由 GitHub Action 每日自动更新，部分条目附论文与 Demo 链接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按科研生命周期 10 阶段组织条目表，覆盖端到端到传播全流程
-- 收录 agent、skill、workflow、tool、platform 多类型资源并附 Stars/Demo/Paper 链接
-- Stars 列由 GitHub Action 每日自动维护
-- 明文收录原则：面向科研场景、有可运行代码、近 6 个月有更新
+- 按科研生命周期 10 阶段组织条目表
+- 收录 agent、skill、workflow、tool 与最佳实践
+- Stars 数量由 GitHub Action 自动维护
+- 定义明确收录原则与社区贡献流程
 
 ## 适用场景
 
-- 为科研各阶段查找可复用的 AI agent 与 skill
-- 按阶段对照表定位文献综述、实验执行等环节的工具
-- 以表格加行的方式向社区推荐用过的科研 AI 流程
+- 为科研课题查找端到端自动科研系统
+- 按研究阶段挑选文献检索或论文写作工具
+- 把自己跑通的 AI 科研流程贡献给社区
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `d9a8562f1443` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `551686c8afee` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # prism-php/prism
 
-⭐ 2,431 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/prism-php/prism) · [官网](https://prismphp.com) · 个人维护
+⭐ 2,431 · PHP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/prism-php/prism) · [官网](https://prismphp.com) · 个人维护
 
 **Laravel 应用接入 LLM 的统一接口包**
 

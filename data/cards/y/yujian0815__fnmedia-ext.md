@@ -1,6 +1,6 @@
 # yujian0815/fnmedia-ext
 
-⭐ 781 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yujian0815/fnmedia-ext) · 个人维护 · 中文 README
+⭐ 786 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yujian0815/fnmedia-ext) · 个人维护 · 中文 README
 
 **为飞牛影视 NAS 应用扩展在线片源、AI 找片与多引擎解析**
 

@@ -1,6 +1,6 @@
 # ZanePoe/awesome_ai_video_creation
 
-⭐ 16 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ZanePoe/awesome_ai_video_creation) · 个人维护 · 中文 README
 
 **面向视频创作者的开源 AI 视频生成与制作工具策展清单（127 项）**
 

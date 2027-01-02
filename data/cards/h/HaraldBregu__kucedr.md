@@ -1,6 +1,6 @@
 # HaraldBregu/kucedr
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HaraldBregu/kucedr) · [官网](https://kucedr.com) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HaraldBregu/kucedr) · [官网](https://kucedr.com) · 个人维护
 
 **开源跨平台个人 AI agent，本地模型或自带 API key 运行**
 

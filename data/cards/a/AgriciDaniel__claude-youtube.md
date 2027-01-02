@@ -1,46 +1,45 @@
 # AgriciDaniel/claude-youtube
 
-⭐ 1,258 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AgriciDaniel/claude-youtube) · [官网](https://agricidaniel.com/blog/best-claude-code-skills-2026) · 个人维护
+⭐ 1,276 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AgriciDaniel/claude-youtube) · [官网](https://agricidaniel.com/blog/best-claude-code-skills-2026) · 个人维护
 
-**Claude Code 技能包：把 Claude Code 变成 YouTube 频道增长顾问**
+**面向 YouTube 创作者的 Claude Code 技能：审计、SEO、脚本与策略**
 
-面向 YouTube 创作者的 Claude Code skill：由 SKILL.md 编排器按触发短语路由到 14 个子技能，覆盖频道审计、视频 SEO、留存导向脚本、缩略图简报、内容策略、Shorts 优化、数据分析与变现规划等。安装方式为克隆仓库并复制到 ~/.claude/skills；依赖 Claude Code CLI，Python 3.8+ 仅在运行执行脚本时需要。YouTube API、DataForSEO MCP、NanoBanana MCP 均为可选，缺失时回退手动输入或 WebSearch。当前为 Beta 状态，v1.0 前可能出现破坏性变更。
+以 Claude Code 技能形式分发的 YouTube 运营工具集，含 14 个子技能命令，覆盖频道审计、视频 SEO、留存式脚本、缩略图简报、内容日历、Shorts 优化、数据分析解读、变现规划、竞品研究与选题生成。基于 Agent Skills 开放标准的三层架构：编排器路由请求，上下文收集频道定位并加载对应模板，质量门校验输出。无需 API 凭据即可手动输入数据运行；可选接入 YouTube Data API、DataForSEO MCP 与 NanoBanana MCP。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 14 个子技能命令（audit/seo/script/shorts 等），支持链式多命令工作流
-- 三层架构：编排器路由 + 频道类型模板 + 质量门控
-- 基准数据带来源标注（CTR/留存/算法机制等 2024-2025 数据）
-- 可选接入 YouTube API、DataForSEO MCP 与 NanoBanana MCP（Gemini 生成缩略图）
+- 14 个命令覆盖审计、SEO、脚本、日历、变现、竞品等环节
+- 三层层级：编排器路由、频道类型模板加载、质量门校验
+- 无凭据时可手动输入数据运行；可选 MCP 提供实时关键词与缩略图生成
+- 39 个文件、9 份参考指南与 9 类频道模板
 
 ## 适用场景
 
-- 让 Claude Code 为我的频道做 SEO、留存率健康度审计
-- 生成带钩子与节奏设计的视频脚本和上传元数据包
-- 规划 30/60/90 天内容日历与多平台分发内容
-- 做竞品分析与选题挖掘
+- 给现有频道做健康审计并获取优先改进项
+- 为一条视频生成标题、描述、标签与章节的上传元数据包
+- 规划月度内容日历与 Shorts 补充计划
+- 做多平台内容分发（博客、LinkedIn、X、播客大纲）
 
 ## 场景标签
 
-`数据分析` `AI 写作` · 领域:效率与自动化
+ · 领域:内容创作/营销工具
 
 ## 证据(README 行号)
 
-> L5: A comprehensive Claude Code skill for YouTube creators. Covers channel audits, video SEO, retention-engineered scrip
-> L55: - Claude Code CLI installed and configured
-> L152: |Claude Code|Yes|Core dependency|
+> L11: A comprehensive Claude Code skill for YouTube creators. Covers channel audits, video SEO, retention-engineered scri
+> L17: claude-youtube turns Claude Code into a YouTube growth consultant. Instead of generic advice, every recommendation 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a53fb95008fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d432f868f305` · [字段定义](../../DATASET.md)*

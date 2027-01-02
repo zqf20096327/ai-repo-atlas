@@ -1,6 +1,6 @@
 # uhub/awesome-llm
 
-⭐ 883 · 推送 2026-12-29 · [GitHub](https://github.com/uhub/awesome-llm) · 组织维护 · 中文 README
+⭐ 884 · 推送 2026-12-29 · [GitHub](https://github.com/uhub/awesome-llm) · 组织维护 · 中文 README
 
 **LLM 框架、库与软件的资源策展清单**
 

@@ -1,6 +1,6 @@
 # ackness/covel
 
-⭐ 97 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护 · 中文 README
+⭐ 98 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ackness/covel) · [官网](https://covel.cc/) · 个人维护 · 中文 README
 
 **自托管的 AI 角色扮演/RAG 游戏工作室：插件化叙事引擎**
 

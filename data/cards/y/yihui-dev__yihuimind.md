@@ -1,6 +1,6 @@
 # yihui-dev/yihuimind
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yihui-dev/yihuimind) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yihui-dev/yihuimind) · 个人维护 · 中文 README
 
 **Agent 原生的个人项目工作台：知识库+看板+22个MCP工具**
 

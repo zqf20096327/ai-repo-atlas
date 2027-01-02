@@ -1,6 +1,6 @@
 # TradingGoose/TradingGoose.github.io
 
-⭐ 86 · TypeScript · AGPL-3.0 · 推送 2026-04-22 · [GitHub](https://github.com/TradingGoose/TradingGoose.github.io) · [官网](https://tradinggoose.github.io/) · 组织维护
+⭐ 87 · TypeScript · AGPL-3.0 · 推送 2026-04-22 · [GitHub](https://github.com/TradingGoose/TradingGoose.github.io) · [官网](https://tradinggoose.github.io/) · 组织维护
 
 **面向个人股票分析与组合管理的多 AI Agent 交易平台**
 

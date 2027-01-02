@@ -1,6 +1,6 @@
 # openminion/openminion
 
-⭐ 164 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/openminion/openminion) · 组织维护
+⭐ 163 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/openminion/openminion) · 组织维护
 
 **本机运行的工具型 AI agent 运行时，提供 CLI/API/HTTP 多种入口**
 

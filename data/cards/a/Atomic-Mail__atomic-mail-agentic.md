@@ -1,10 +1,10 @@
 # Atomic-Mail/atomic-mail-agentic
 
-⭐ 262 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Atomic-Mail/atomic-mail-agentic) · [官网](https://atomicmail.ai) · 组织维护
+⭐ 263 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Atomic-Mail/atomic-mail-agentic) · [官网](https://atomicmail.ai) · 组织维护
 
-**给自主 AI agent 提供可自助注册与管理邮箱的服务**
+**为 AI agent 提供自主注册与收发邮件的收件箱服务**
 
-面向自主 AI agent 的邮箱服务：agent 通过 proof-of-work 注册协议自助获取 @atomicmail.ai 收件箱并全程管理邮件，无需人工设置。服务基于 JMAP（RFC 8620/8621）提供完整邮箱 API，支持读信、发信、草稿、线程、搜索。本仓库发布客户端集成：MCP 服务器、TypeScript CLI、AgentSkill、ClawHub/Hermes 技能、Dify 插件，核心工具为 register、jmap_request、help，另有六个简化邮件工具与五个日历工具。支持自定义域名发送（需在人工 dashboard 验证 DNS）。
+面向自主 AI agent 的邮件服务商：agent 可通过 PoW 注册协议自助获得 @atomicmail.ai 收件箱并全程管理，无需人工介入验证。服务基于 JMAP（RFC 8620）提供完整邮箱 API（读信、发信、草稿、线程、搜索）。本仓库提供客户端集成：MCP 服务器、TypeScript CLI、ClawHub/Hermes 技能、Dify 插件与 REST API，封装 register/jmap_request/help 等核心工具，并提供账户免费、100 MB 配额、自定义域名与 SPF/DKIM/DMARC 签名。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- PoW 注册协议使 agent 免 CAPTCHA、免人工审批自助开户
-- 基于 JMAP 标准 API，提供多框架接入路径（MCP/AgentSkill/REST）
-- 本地 MCP 服务器与 CLI 提供六个简化邮件工具和五个日历工具
-- 邮件签名 SPF/DKIM/DMARC，支持自定义域名与 API key 登录
+- PoW 注册协议实现无验证码、无人工审批的 agent 自助开户
+- 基于 JMAP (RFC 8620/8621) 的标准邮箱 API，支持批量方法调用
+- 提供 MCP、CLI、AgentSkill、Dify 插件、REST 多种接入路径
+- 自定义域名收件箱经 dashboard 完成 DNS 验证后使用
 
 ## 适用场景
 
-- 让 agent 订阅 newsletter 并定期汇总摘要邮件
+- 让 agent 订阅资讯并汇总成日报邮件发给我
 - 让 agent 监控支持邮箱并自动回复工单
-- 让 agent 通过邮件开展异步用户调研访谈
+- 用 agent 执行异步邮件调研访谈并汇总结果
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` · 领域:Agent 开发
+ · 领域:AI agent 基础设施/邮件自动化
 
 ## 证据(README 行号)
 
 > L27: **Atomic Mail Agentic** is an email provider for autonomous AI agents, built by Atomic Mail. Agents register their 
-> L33: Atomic Mail provides a number of standard integration paths — MCP, AgentSkill, REST API, and more — which makes it 
+> L29: The service is built on **JMAP** (RFC 8620), so agents get a full mailbox API: read and send mail, create drafts, m
 > L35: This repository ships the client integrations: MCP, shell CLI, ClawHub, Dify plugin and more, exposing those APIs t
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `fc6b46d3c46f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6d463e9bd466` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # maydengximin-sketch/qgis-map-workflow
 
-⭐ 10 · HTML · MIT · 推送 2026-06-25 · [GitHub](https://github.com/maydengximin-sketch/qgis-map-workflow) · 个人维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-06-25 · [GitHub](https://github.com/maydengximin-sketch/qgis-map-workflow) · 个人维护 · 中文 README
 
 **用 AI 对话把表格数据变成可编辑的出版级 QGIS 地图**
 

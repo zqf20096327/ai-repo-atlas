@@ -1,6 +1,6 @@
 # FusionBitSoft/latch
 
-⭐ 3 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FusionBitSoft/latch) · [官网](https://github.com/FusionBitSoft/latch/releases/latest) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地 AI 代理与可编辑记忆层：给 Ollama 等后端注入事实记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

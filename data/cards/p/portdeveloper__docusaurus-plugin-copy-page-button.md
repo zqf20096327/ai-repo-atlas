@@ -1,6 +1,6 @@
 # portdeveloper/docusaurus-plugin-copy-page-button
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/portdeveloper/docusaurus-plugin-copy-page-button) · [官网](https://www.npmjs.com/package/docusaurus-plugin-copy-page-button) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/portdeveloper/docusaurus-plugin-copy-page-button) · [官网](https://www.npmjs.com/package/docusaurus-plugin-copy-page-button) · 个人维护
 
 **给 Docusaurus 文档站加“复制页面”按钮，一键提取 Markdown 供 AI 工具使用**
 

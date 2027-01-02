@@ -1,6 +1,6 @@
 # WikiTeq/mAItion
 
-⭐ 21 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/WikiTeq/mAItion) · [官网](https://maition.com) · 组织维护
+⭐ 21 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/WikiTeq/mAItion) · [官网](https://maition.com) · 组织维护
 
 **企业知识聚合 RAG 问答工具：多源连接器+聊天界面**
 

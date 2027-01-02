@@ -1,6 +1,6 @@
 # farhanshn/lung-cancer
 
-⭐ 4 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/farhanshn/lung-cancer) · 个人维护
+⭐ 5 · Jupyter Notebook · MIT · 推送 2026-12-29 · [GitHub](https://github.com/farhanshn/lung-cancer) · 个人维护
 
 **基于问卷数据用 scikit-learn 预测肺癌的学习项目**
 

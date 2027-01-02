@@ -1,6 +1,6 @@
 # vulgar-sir/superbot
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/vulgar-sir/superbot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管多 Agent 协作平台：机器人共享房间、团队、工具与记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

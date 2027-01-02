@@ -1,6 +1,6 @@
 # esploro-group/regulus
 
-⭐ 15 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/esploro-group/regulus) · [官网](https://regulus.esploro.group) · 组织维护
+⭐ 15 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/esploro-group/regulus) · [官网](https://regulus.esploro.group) · 组织维护
 
 **给 Google ADK 金融监管场景补齐合规层：审计、留存、急停等**
 

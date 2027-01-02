@@ -1,6 +1,6 @@
 # jacob7choi-xyz/harmonyrestorer-v1
 
-⭐ 18 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jacob7choi-xyz/harmonyrestorer-v1) · [官网](https://harmonyrestorer.online/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jacob7choi-xyz/harmonyrestorer-v1) · [官网](https://harmonyrestorer.online/) · 个人维护
 
 **修复模拟时代古典录音噪声的去噪 Web 应用**
 

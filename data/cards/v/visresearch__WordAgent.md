@@ -1,6 +1,6 @@
 # visresearch/WordAgent
 
-⭐ 169 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/visresearch/WordAgent) · [官网](https://visresearch.github.io/WordAgent/) · 组织维护 · 中文 README
+⭐ 169 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/visresearch/WordAgent) · [官网](https://visresearch.github.io/WordAgent/) · 组织维护 · 中文 README
 
 **通过 WPS/Word 加载项提供 AI 智能体写作辅助的系统**
 

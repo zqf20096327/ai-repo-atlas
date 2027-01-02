@@ -1,6 +1,6 @@
 # h4lo-void/bageo-call
 
-⭐ 72 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/h4lo-void/bageo-call) · 个人维护 · 中文 README
+⭐ 72 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/h4lo-void/bageo-call) · 个人维护 · 中文 README
 
 **用自己的手机号接听/代打电话的 AI 电话助手**
 

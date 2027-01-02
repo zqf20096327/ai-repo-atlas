@@ -1,6 +1,6 @@
 # flutterclaw/flutterclaw
 
-⭐ 61 · Dart · MIT · 推送 2026-12-31 · [GitHub](https://github.com/flutterclaw/flutterclaw) · [官网](https://flutterclaw.ai) · 组织维护
+⭐ 61 · Dart · MIT · 推送 2027-01-01 · [GitHub](https://github.com/flutterclaw/flutterclaw) · [官网](https://flutterclaw.ai) · 组织维护
 
 **在手机上运行的独立 AI 代理，兼容 Hermes/OpenClaw 客户端**
 

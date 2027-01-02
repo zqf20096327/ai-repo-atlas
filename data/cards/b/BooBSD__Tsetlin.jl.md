@@ -1,6 +1,6 @@
 # BooBSD/Tsetlin.jl
 
-⭐ 90 · Julia · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BooBSD/Tsetlin.jl) · [官网](https://arxiv.org/pdf/2508.08350) · 个人维护
+⭐ 90 · Julia · MIT · 推送 2027-01-01 · [GitHub](https://github.com/BooBSD/Tsetlin.jl) · [官网](https://arxiv.org/pdf/2508.08350) · 个人维护
 
 **Julia 实现的 Fuzzy-Pattern Tsetlin Machine 机器学习库**
 

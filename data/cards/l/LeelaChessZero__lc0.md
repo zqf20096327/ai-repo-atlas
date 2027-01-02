@@ -1,6 +1,6 @@
 # LeelaChessZero/lc0
 
-⭐ 3,358 · C++ · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/LeelaChessZero/lc0) · [官网](https://lczero.org/) · 组织维护
+⭐ 3,362 · C++ · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/LeelaChessZero/lc0) · [官网](https://lczero.org/) · 组织维护
 
 **为国际象棋对弈者提供神经网络引擎，GPU 加速运行 LeelaChessZero 网络**
 

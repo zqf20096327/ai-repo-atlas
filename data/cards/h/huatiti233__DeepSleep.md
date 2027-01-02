@@ -1,6 +1,6 @@
 # huatiti233/DeepSleep
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huatiti233/DeepSleep) · 个人维护 · 中文 README
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huatiti233/DeepSleep) · 个人维护 · 中文 README
 
 **给开发者的 Windows 本地 AI Agent 工作台，托管长耗时任务**
 

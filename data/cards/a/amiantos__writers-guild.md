@@ -1,6 +1,6 @@
 # amiantos/writers-guild
 
-⭐ 15 · JavaScript · MPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/amiantos/writers-guild) · 个人维护
+⭐ 15 · JavaScript · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/amiantos/writers-guild) · 个人维护
 
 **面向短篇小说写作的自托管 AI 应用，兼容 Tavern 角色卡**
 

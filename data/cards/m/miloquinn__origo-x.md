@@ -1,6 +1,6 @@
 # miloquinn/origo-x
 
-⭐ 20 · 推送 2026-12-27 · [GitHub](https://github.com/miloquinn/origo-x) · [官网](https://origox.site) · 组织维护 · 中文 README
+⭐ 19 · 推送 2026-12-27 · [GitHub](https://github.com/miloquinn/origo-x) · [官网](https://origox.site) · 组织维护 · 中文 README
 
 **跨平台电子书阅读器与 AI 知识空间的官方发行版仓库**
 

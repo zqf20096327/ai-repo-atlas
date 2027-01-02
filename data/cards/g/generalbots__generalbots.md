@@ -1,6 +1,6 @@
 # generalbots/generalbots
 
-⭐ 109 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护 · 中文 README
+⭐ 109 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/generalbots/generalbots) · [官网](https://generalbots.org) · 组织维护 · 中文 README
 
 **自托管办公套件与多智能体平台：替代 Microsoft 365/Google Workspace**
 

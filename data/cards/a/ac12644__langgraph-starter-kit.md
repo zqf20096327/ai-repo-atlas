@@ -1,6 +1,6 @@
 # ac12644/langgraph-starter-kit
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ac12644/langgraph-starter-kit) · [官网](https://www.npmjs.com/package/create-langgraph-app   ) · 个人维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ac12644/langgraph-starter-kit) · [官网](https://www.npmjs.com/package/create-langgraph-app   ) · 个人维护
 
 **面向开发者的 LangGraph 多智能体应用脚手架，7 种模式开箱即用**
 

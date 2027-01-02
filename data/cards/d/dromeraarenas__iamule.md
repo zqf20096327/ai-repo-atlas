@@ -1,6 +1,6 @@
 # dromeraarenas/iamule
 
-⭐ 15 · Rust · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/dromeraarenas/iamule) · 个人维护
+⭐ 15 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/dromeraarenas/iamule) · 个人维护
 
 **P2P 分片协同运行超大规模开源 LLM 的桌面节点应用**
 

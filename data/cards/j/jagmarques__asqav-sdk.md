@@ -1,6 +1,6 @@
 # jagmarques/asqav-sdk
 
-⭐ 615 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jagmarques/asqav-sdk) · [官网](https://asqav.com) · 组织维护
+⭐ 618 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/jagmarques/asqav-sdk) · [官网](https://asqav.com) · 组织维护
 
 **为 AI agent 动作生成可验证签收回执的 Python/TS SDK**
 

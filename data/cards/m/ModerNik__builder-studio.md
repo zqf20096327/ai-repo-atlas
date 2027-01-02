@@ -1,6 +1,6 @@
 # ModerNik/builder-studio
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ModerNik/builder-studio) · [官网](https://builder-studio.modernik.dev) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ModerNik/builder-studio) · [官网](https://builder-studio.modernik.dev) · 个人维护
 
 **用代码与 AI 设计 Minecraft 建筑的 Windows 桌面工作站**
 

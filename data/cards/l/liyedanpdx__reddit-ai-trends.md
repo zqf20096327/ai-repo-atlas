@@ -1,10 +1,10 @@
 # liyedanpdx/reddit-ai-trends
 
-⭐ 883 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护
+⭐ 883 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护
 
-**扫描 Reddit AI 社区并用 LLM 生成每日双语趋势报告**
+**自动抓取 Reddit AI 社区并用 LLM 生成每日趋势报告的工具**
 
-自动化趋势报告系统：通过 Reddit 官方 API 抓取中英文 AI 相关 subreddits 的帖子，调用 Groq 或 OpenRouter 的 LLM 分析讨论内容，生成包含当日要点、周趋势对比、月度技术演进的报告，按年/月/日目录存储并自动更新 README 链接。支持可选的内容增强（Qwen-VL/Gemini 图像分析、YouTube 字幕提取、Firecrawl 网页抓取、评论整合），所有增强数据有数据库缓存以减少 API 调用。需自行配置 Reddit API 凭证与 LLM API key，MongoDB 用于持久化。
+通过 Reddit 官方 API 抓取 AI 相关社区的中英文帖子，使用 Groq 或 OpenRouter 的 LLM（如 DeepSeek、Gemini、Qwen）分析帖子、总结关键讨论，按日/月目录生成中英双语趋势报告，含今日要点、周趋势对比、月度技术演化。支持视觉模型分析帖子图片（Qwen-VL、Gemini）、YouTube 字幕提取、Firecrawl 网页摘要与社区评论集成（带机器人过滤）。所有增强内容有数据库缓存以降低 API 成本；增强功能均可通过 .env 配置为可选；提供 Docker Compose 部署与手动 pip 运行两种方式，数据存入 MongoDB。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 中英文双语趋势报告，支持定时（如每 24 小时）生成
-- 多 LLM 接入：Groq 与 OpenRouter（含 DeepSeek、Gemini、Qwen 等模型）
-- 可选增强：图像分析、YouTube 字幕总结、网页内容抓取、评论整合与机器人过滤
-- Docker Compose 部署与 MongoDB 持久化，数据库缓存降低 API 成本
+- 中英双语 AI 社区趋势报告，按年/月/日目录组织并自动更新 README 链接
+- 多 LLM 供应商支持（Groq、OpenRouter，含 DeepSeek/Gemini/Qwen 等模型）
+- 多模态内容分析：视觉模型识图、YouTube 字幕提取、Firecrawl 网页摘要、评论集成
+- Docker 部署 + MongoDB 持久化 + 数据库缓存降低 API 成本
 
 ## 适用场景
 
-- 每天自动追踪 AI 社区的热点讨论与新兴技术
-- 生成中英文双语的 AI 趋势日报供团队阅读
-- 对比历史数据发现跨社区的上升趋势
+- 每天自动跟踪 AI 领域在 Reddit 上的新兴技术讨论
+- 生成中英双语报告了解不同 AI 社区的热门话题
+- 对比历史数据发现正在兴起的趋势方向
 
 ## 场景标签
 
-`网页抓取` `工作流自动化` `数据分析` · 领域:效率与自动化
+`网页抓取` `数据分析` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Automatically generate trend reports from AI-related Reddit communities, supporting both English and Chinese languag
 > L23: - **Multiple LLM Providers**: Supports both Groq and OpenRouter APIs
+> L21: - **Detailed Trend Analysis**: Generate in-depth reports including today's highlights, weekly trend comparisons, mo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `10cc8eec6c44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8023f70ccb47` · [字段定义](../../DATASET.md)*

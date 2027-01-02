@@ -1,6 +1,6 @@
 # asreview/asreview
 
-⭐ 1,117 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/asreview/asreview) · [官网](https://asreview.ai) · 组织维护
+⭐ 1,119 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/asreview/asreview) · [官网](https://asreview.ai) · 组织维护
 
 **主动学习工具：加速系统综述的文献筛选**
 

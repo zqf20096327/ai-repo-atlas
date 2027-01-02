@@ -1,6 +1,6 @@
 # fswolf/luna-local-agent
 
-⭐ 39 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/fswolf/luna-local-agent) · [官网](https://github.com/fswolf/luna-local-agent/wiki) · 个人维护
+⭐ 41 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/fswolf/luna-local-agent) · [官网](https://github.com/fswolf/luna-local-agent/wiki) · 个人维护
 
 **全本地多模型 AI agent：语音、视觉、记忆与工具执行**
 

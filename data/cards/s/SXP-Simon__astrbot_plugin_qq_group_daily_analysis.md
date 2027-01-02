@@ -1,10 +1,10 @@
 # SXP-Simon/astrbot_plugin_qq_group_daily_analysis
 
-⭐ 573 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SXP-Simon/astrbot_plugin_qq_group_daily_analysis) · [官网](http://heliannuits.me/astrbot_plugin_qq_group_daily_analysis/) · 个人维护 · 中文 README
+⭐ 573 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SXP-Simon/astrbot_plugin_qq_group_daily_analysis) · [官网](http://heliannuits.me/astrbot_plugin_qq_group_daily_analysis/) · 个人维护 · 中文 README
 
-**AstrBot 群聊分析插件：每日自动总结聊天并生成报告海报与漫画**
+**AstrBot 群聊分析插件：每日自动总结群聊并生成报告与漫画**
 
-运行于 AstrBot 平台的插件，接入 QQ 官方机器人、Telegram、Discord、OneBot v11、Satori、飞书等消息平台，定时或增量拉取群聊消息后用 LLM 生成活跃度统计、话题提取、用户画像与金句报告，输出图片、文本或 HTML，并可将分析结果改编为 14 种内置风格的连环漫画。自带集成于 AstrBot 管理页面的 WebUI，提供任务监控、断点续跑、字体/素材管理与多组分层名单配置。报告渲染依赖 Typst 引擎，漫画生成依赖配置的绘图服务商 API Key。
+运行于 AstrBot 的插件，读取 QQ、Telegram、Discord、OneBot v11 等平台群消息，用 LLM 提取话题、金句、用户画像并生成统计报告，输出支持图片、文本、HTML 格式，可将分析结果改编为连环漫画，内置 WebUI 管理面板用于配置、任务监控与报告管理。支持定时与增量分析、黑白名单、多配置组覆盖机制；报告图片渲染可用 Typst 引擎，漫画生图支持多家服务商预设。需要宿主 AstrBot 与已配置的 LLM/绘图服务商。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- LLM 话题提取、用户画像称号与金句识别，支持图片/HTML 报告与主题重绘
-- 每日群漫画：14 种内置风格、图生图参考图、多绘图供应商预设与优先级回退
-- 原生集成 AstrBot 的 WebUI 管理后台，含任务监控、断点续跑与消耗看板
-- 基础/定时/增量三层名单与配置组、单群设置覆盖机制
+- 基于 LLM 的群聊话题提取、金句识别与用户画像称号
+- 分析结果改编为 14 种内置风格的连环漫画，支持图生图参考图
+- 内嵌 WebUI 管理面板：任务监控、断点续跑、报告重绘与字体/素材管理
+- 定时、增量与手动分析三种触发方式，配合黑白名单与配置组覆盖机制
 
 ## 适用场景
 
-- 群主想让机器人每天定时推送群聊总结日报
-- 把群聊趣事自动改编成连环漫画发到群里
-- 多群场景下按群配置不同的报告时间、模板与语言
+- 给 QQ/Telegram 群自动生成每日聊天总结与活跃度报告
+- 把群聊趣事改编成每日连环漫画发到群里
+- 通过 WebUI 管理多个群的定时分析计划与白名单
+- 按群选择不同的报告模板、语言与投递方式
 
 ## 场景标签
 
-`聊天机器人` `图像生成` · 领域:对话与助手
+`AI 写作` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L16: _✨ 一个基于 AstrBot 的智能群聊分析插件，支持 **QQ 官方机器人**、**Telegram**、**Discord**、**OneBot v11**、**Satori**、**飞书**。 ✨_
 > L72: - **话题分析**: 使用LLM智能提取群聊中的热门话题和讨论要点
-> L80: - **内嵌管理面板**: 原生集成在 AstrBot 插件管理页面，无需额外部署，集中提供总览、分析记录、统计、报告、日志、配置与数据七个页面
+> L75: - **每日群漫画**: 将本次分析结果改编为趣味连环漫画，支持图生图参考图和独立绘图服务
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8b77e6ea9d4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `91b53e76ee30` · [字段定义](../../DATASET.md)*

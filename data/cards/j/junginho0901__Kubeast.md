@@ -1,6 +1,6 @@
 # junginho0901/Kubeast
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/junginho0901/Kubeast) · [官网](https://junginho0901.github.io/Kubeast/) · 个人维护
 
 **多集群 Kubernetes 管理控制台，内置权限受限的 AI 助手**
 

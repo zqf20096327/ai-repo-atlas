@@ -1,6 +1,6 @@
 # dreamrec/UniVidX_ComfyUI
 
-⭐ 80 · Python · GPL-3.0 · 推送 2026-05-11 · [GitHub](https://github.com/dreamrec/UniVidX_ComfyUI) · [官网](https://houyuanchen111.github.io/UniVidX.github.io/) · 个人维护
+⭐ 81 · Python · GPL-3.0 · 推送 2026-05-11 · [GitHub](https://github.com/dreamrec/UniVidX_ComfyUI) · [官网](https://houyuanchen111.github.io/UniVidX.github.io/) · 个人维护
 
 **ComfyUI 自定义节点包：本地运行 UniVidX 视频本征/Alpha 分解**
 

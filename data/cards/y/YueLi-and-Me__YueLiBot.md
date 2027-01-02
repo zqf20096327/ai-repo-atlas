@@ -1,6 +1,6 @@
 # YueLi-and-Me/YueLiBot
 
-⭐ 48 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/YueLi-and-Me/YueLiBot) · [官网](https://docs.yuelibot.org/) · 个人维护 · 中文 README
+⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/YueLi-and-Me/YueLiBot) · [官网](https://docs.yuelibot.org/) · 个人维护 · 中文 README
 
 **住在 QQ 群里、有记忆和性格的 LLM 聊天机器人**
 

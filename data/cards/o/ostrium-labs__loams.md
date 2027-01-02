@@ -1,6 +1,6 @@
 # ostrium-labs/loams
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/ostrium-labs/loams) · [官网](https://loams.dev) · 组织维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ostrium-labs/loams) · [官网](https://loams.dev) · 组织维护
 
 **自托管混合检索引擎：对象存储上的关键词+向量+图检索**
 

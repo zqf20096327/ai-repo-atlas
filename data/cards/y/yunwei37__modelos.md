@@ -1,6 +1,6 @@
 # yunwei37/modelos
 
-⭐ 117 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护 · 中文 README
+⭐ 118 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yunwei37/modelos) · [官网](https://arxiv.org/abs/2612.35986) · 个人维护 · 中文 README
 
 **让 GPU 机器直接启动即提供 LLM HTTP 服务的裸机操作系统**
 

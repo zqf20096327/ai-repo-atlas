@@ -1,6 +1,6 @@
 # langchain-ai/langchain-nextjs-template
 
-⭐ 2,552 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/langchain-ai/langchain-nextjs-template) · [官网](https://langchain-nextjs-template.vercel.app) · 组织维护
+⭐ 2,552 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/langchain-ai/langchain-nextjs-template) · [官网](https://langchain-nextjs-template.vercel.app) · 组织维护
 
 **LangChain.js + Next.js 起步模板：演示聊天/RAG/Agent 等用例**
 

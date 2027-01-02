@@ -1,6 +1,6 @@
 # microsoft/github-copilot-for-data-science
 
-⭐ 277 · Jupyter Notebook · MIT · 推送 2026-04-26 · [GitHub](https://github.com/microsoft/github-copilot-for-data-science) · 组织维护
+⭐ 276 · Jupyter Notebook · MIT · 推送 2026-04-26 · [GitHub](https://github.com/microsoft/github-copilot-for-data-science) · 组织维护
 
 **面向数据科学者的 GitHub Copilot 高级功能教学工作坊**
 

@@ -1,6 +1,6 @@
 # azazo1/balatro
 
-⭐ 10 · Lua · 推送 2026-10-14 · [GitHub](https://github.com/azazo1/balatro) · 个人维护 · 中文 README
+⭐ 11 · Lua · 推送 2026-10-14 · [GitHub](https://github.com/azazo1/balatro) · 个人维护 · 中文 README
 
 **Balatro 多平台重打包工具，附 Rust 规则引擎与 AI 自动游玩**
 

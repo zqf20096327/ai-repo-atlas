@@ -1,6 +1,6 @@
 # mwwlean/resourxe
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mwwlean/resourxe) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mwwlean/resourxe) · 个人维护
 
 **为开发者与创作者整理的 1573 个开发工具目录清单**
 

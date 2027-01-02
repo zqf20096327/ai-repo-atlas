@@ -1,6 +1,6 @@
 # XDSK-Phase/cubase-mcp
 
-⭐ 3 · Python · 推送 2026-12-31 · [GitHub](https://github.com/XDSK-Phase/cubase-mcp) · 个人维护 · 中文 README
+⭐ 3 · Python · 推送 2027-01-01 · [GitHub](https://github.com/XDSK-Phase/cubase-mcp) · 个人维护 · 中文 README
 
 **用 MCP 客户端控制 Windows 版 Cubase Pro 的服务器**
 

@@ -1,6 +1,6 @@
 # TokenRhythm/opensquilla
 
-⭐ 7,108 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/TokenRhythm/opensquilla) · [官网](https://opensquilla.ai) · 组织维护 · 中文 README
+⭐ 7,109 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/TokenRhythm/opensquilla) · [官网](https://opensquilla.ai) · 组织维护 · 中文 README
 
 **面向 CLI/Web/聊天渠道的微内核 AI agent，带本地模型路由**
 

@@ -1,6 +1,6 @@
 # 2389-research/tracker
 
-⭐ 24 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/2389-research/tracker) · [官网](https://2389.ai/research/products/tracker/) · 组织维护
+⭐ 24 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/2389-research/tracker) · [官网](https://2389.ai/research/products/tracker/) · 组织维护
 
 **多智能体 LLM 工作流的管道编排引擎，含 TUI 仪表盘**
 

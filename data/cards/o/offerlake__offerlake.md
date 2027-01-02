@@ -1,6 +1,6 @@
 # offerlake/offerlake
 
-⭐ 57 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/offerlake/offerlake) · 个人维护
+⭐ 67 · HTML · 推送 2027-01-01 · [GitHub](https://github.com/offerlake/offerlake) · [官网](https://offerlake.github.io/offerlake/) · 个人维护
 
 **面向求职者与学生的实习/毕设/入门岗位聚合看板**
 

@@ -1,6 +1,6 @@
 # Jueze-2019/dsh-redteam-mode
 
-⭐ 335 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jueze-2019/dsh-redteam-mode) · 个人维护 · 中文 README
+⭐ 336 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Jueze-2019/dsh-redteam-mode) · 个人维护 · 中文 README
 
 **给授权红队测试的 DSH 智能体编排插件：六角色分工渗透流程**
 

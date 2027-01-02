@@ -1,6 +1,6 @@
 # Leo-Corporation/ColorPicker
 
-⭐ 106 · C# · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Leo-Corporation/ColorPicker) · [官网](https://leocorporation.dev/store/colorpickermax) · 个人维护
+⭐ 106 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Leo-Corporation/ColorPicker) · [官网](https://leocorporation.dev/store/colorpickermax) · 个人维护
 
 **Windows 桌面取色与配色工具，含 AI 自然语言配色建议**
 

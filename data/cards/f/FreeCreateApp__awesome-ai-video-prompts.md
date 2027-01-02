@@ -1,6 +1,6 @@
 # FreeCreateApp/awesome-ai-video-prompts
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/FreeCreateApp/awesome-ai-video-prompts) · [官网](https://freecreateapp.github.io/awesome-ai-video-prompts/) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/FreeCreateApp/awesome-ai-video-prompts) · [官网](https://freecreateapp.github.io/awesome-ai-video-prompts/) · 个人维护 · 中文 README
 
 **为 AI 视频生成者整理多模型提示词库与格式转换 CLI**
 

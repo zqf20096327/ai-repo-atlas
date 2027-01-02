@@ -1,6 +1,6 @@
 # kagura-ai/memory-cloud
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kagura-ai/memory-cloud) · [官网](https://www.kagura-ai.com) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kagura-ai/memory-cloud) · [官网](https://www.kagura-ai.com) · 组织维护
 
 **为 AI 助手与团队提供共享持久记忆的自托管 MCP 服务器**
 

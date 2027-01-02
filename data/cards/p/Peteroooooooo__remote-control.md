@@ -1,10 +1,10 @@
 # Peteroooooooo/remote-control
 
-⭐ 1,084 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Peteroooooooo/remote-control) · [官网](https://peteroooooooo.github.io/remote-control/) · 个人维护 · 中文 README
+⭐ 1,110 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Peteroooooooo/remote-control) · [官网](https://peteroooooooo.github.io/remote-control/) · 个人维护 · 中文 README
 
-**免账号跨平台远程桌面、终端与 AI Agent 控制工具**
+**免账号跨平台远程桌面，支持终端与 AI Agent 操控**
 
-基于 Rust 与 iroh 的免账号远程控制工具，覆盖 Windows/macOS/Linux/Android/iOS/HarmonyOS 六端，提供桌面互控、远程终端、双向文件传输、虚拟屏与隐私屏、Xbox 手柄支持。连接采用直连优先，支持 EasyTier 组网与自建 rc-relay 中转，使用 QUIC + BBRv3 + 动态 FEC。AI 部分为主控端一键安装 Skill 接入 Claude Code / Codex，使 AI Agent 可截屏、列窗口、操控桌面与执行命令；桌面端提供安装包，中转通过 Docker 部署，AGPL-3.0 许可。
+基于 Rust 与 iroh 的开源远程桌面工具，覆盖 Windows/macOS/Linux/Android/iOS/HarmonyOS 六端，免账号使用。提供 4K 144 fps 桌面互控、双向文件传输、虚拟屏/隐私屏、Xbox 手柄与虚拟键鼠；连接方式含局域网直连、EasyTier 组网与自建 rc-relay 中转（QUIC + BBRv3 + 动态 FEC）。AI 部分为主控端一键安装 Skill 后让 Claude Code / Codex 通过 CLI 截屏、操控窗口与远程执行命令。桌面端以二进制安装包分发，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 六端互控：4K 144 fps、4:4:4、HiFi 音频，多标签与多屏副窗
-- AI Agent 集成：一键安装 Skill 接入 Claude Code / Codex，提供截屏/UI 操控/远程执行 CLI
-- 直连优先，支持 EasyTier 组网与自建 rc-relay 中转，QUIC + BBRv3 + 动态 FEC
-- Xbox 手柄直通与虚拟手柄、Android 导播台、虚拟键鼠
+- 六端互控：Win/macOS/Linux 互控，移动三端可主控
+- AI Agent 集成：一键装 Skill 接 Claude Code / Codex，远程截屏、找窗口、跑命令
+- 三种连接路径：直连、EasyTier 组网、自建 rc-relay 中转
+- CLI 覆盖远程终端、文件传输、UI 操控与批量部署
 
 ## 适用场景
 
-- 跨平台远程管理家里或公司的电脑
-- 手机/平板当触控板和手柄控制电脑玩游戏
-- 让 Claude Code / Codex 远程操作桌面软件或跑命令
-- 复杂网络环境下自建中转保证连接
+- 手机/平板远程控制家里的电脑
+- 让 Claude Code 或 Codex 通过远程桌面操控另一台机器
+- 复杂网络环境下自建中转实现跨网连接
+- 批量初始化与运维多台 Windows/macOS/Linux 机器
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5f32ad4cc512` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `230504181318` · [字段定义](../../DATASET.md)*

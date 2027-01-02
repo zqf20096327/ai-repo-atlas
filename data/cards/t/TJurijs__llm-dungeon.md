@@ -1,6 +1,6 @@
 # TJurijs/llm-dungeon
 
-⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/TJurijs/llm-dungeon) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/TJurijs/llm-dungeon) · 个人维护
 
 **本地单人文字冒险 RPG：LLM 担任 DM，真实 d100 掷骰**
 

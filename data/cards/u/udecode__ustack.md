@@ -1,6 +1,6 @@
 # udecode/ustack
 
-⭐ 1,170 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/udecode/ustack) · 组织维护
+⭐ 1,170 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/udecode/ustack) · 组织维护
 
 **面向 agent 的共享技能库：审计、视频转写与 pstack 同步**
 

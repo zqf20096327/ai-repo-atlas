@@ -1,6 +1,6 @@
 # brain4j-org/brain4j
 
-⭐ 126 · Java · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/brain4j-org/brain4j) · [官网](https://brain4j.org) · 组织维护
+⭐ 127 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/brain4j-org/brain4j) · [官网](https://brain4j.org) · 组织维护
 
 **Java 开发者的轻量深度学习框架**
 

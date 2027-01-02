@@ -1,6 +1,6 @@
 # sedulustech/jint
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sedulustech/jint) · [官网](https://jint.sh) · 组织维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sedulustech/jint) · [官网](https://jint.sh) · 组织维护
 
 **面向 agent 开发流程的可扩展语义 linter**
 

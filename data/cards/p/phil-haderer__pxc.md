@@ -1,10 +1,10 @@
 # phil-haderer/pxc
 
-⭐ 375 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
+⭐ 392 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
 
-**给 PhotoCraft 加本地生成式 AI 的配套应用：文生图与编辑**
+**给 PhotoCraft 用户的本地生成式 AI 图像插件**
 
-运行在用户自己电脑上的 PhotoCraft 配套窗口应用，通过 ComfyUI 调用本地模型，提供 11 种生成模式：文生图、布局生图、扩展、选区填充、移除、换背景、协调、编辑、精修、变体与放大，结果以新图层形式回到文档。支持 Ideogram、Qwen Image、Flux、MiniMax 等多个模型，内置 LLM 提示词增强与抠图模型，仅在本地 GPU 上运行。安装分 Windows/Linux/macOS 三条路径，需先具备 ComfyUI。
+一个伴随 PhotoCraft（GIMP 分支）运行的本地图像生成应用：通过 ComfyUI 在本机 GPU 上调用文本生成图像、扩图、填充、移除、替换背景、协调光影、放大等功能，结果以新图层形式返回文档。支持 Ideogram 4.6、Qwen Image 2.1、Flux 系列等多个本地模型，内置 LLM 提示词增强与 SAM 3 抠图选择。仅支持本地模型，部分模型许可限制非商业使用。提供 Windows、Linux 安装包与 macOS 测试版。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 11 种生成模式，结果以新图层返回 PhotoCraft 文档
-- 仅本地模型，经 ComfyUI 在用户 GPU 上运行
-- 内置提示词增强 LLM 与 4 个抠图模型（BiRefNet/RMBG/SAM 3）
-- 支持 extra_model_paths.yaml 中的模型目录与自定义 checkpoint
+- 11 种生成模式：文生图、扩图、填充、移除、换背景、协调、放大等
+- 结果以新图层返回 PhotoCraft 文档，含可编辑蒙版
+- 仅本地模型，经 ComfyUI 运行于用户 GPU
+- 内置 LLM 提示词增强与 SAM 3 点击选择
 
 ## 适用场景
 
-- 在 PhotoCraft 里用文字提示生成或扩展图像
-- 选区局部填充、移除对象或替换背景
-- 为老照片做放大与精修
+- 在 PhotoCraft 中以文字提示生成或扩展图像
+- 对照片做局部填充、移除物体与背景替换
+- 将贴入对象的光影协调到原图
+- 用本地模型放大与细化低分辨率图片
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: **A companion app that brings Photoshop-style generative AI to PhotoCraft, running on your own PC.**
-> L123: - **Supported models:** local only, they run in ComfyUI on your GPU.
-> L140: - **Eleven generation modes** (what each does, with tips: Functions at a glance):
+> L126: - **Supported models:** local only, they run in ComfyUI on your GPU.
+> L143: - **Eleven generation modes** (what each does, with tips: Functions at a glance):
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7313241c3798` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `aa53b34f36af` · [字段定义](../../DATASET.md)*

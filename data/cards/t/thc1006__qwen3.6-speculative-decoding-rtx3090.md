@@ -1,6 +1,6 @@
 # thc1006/qwen3.6-speculative-decoding-rtx3090
 
-⭐ 34 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thc1006/qwen3.6-speculative-decoding-rtx3090) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thc1006/qwen3.6-speculative-decoding-rtx3090) · 个人维护
 
 **RTX 3090 上 Qwen3.6 投机解码的 llama.cpp 实测数据集**
 

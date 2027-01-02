@@ -1,6 +1,6 @@
 # theaibuilders/ai_builders_tutorial
 
-⭐ 12 · Jupyter Notebook · 推送 2026-12-31 · [GitHub](https://github.com/theaibuilders/ai_builders_tutorial) · [官网](https://tutorial.theaibuilders.dev) · 组织维护
+⭐ 12 · Jupyter Notebook · 推送 2027-01-01 · [GitHub](https://github.com/theaibuilders/ai_builders_tutorial) · [官网](https://tutorial.theaibuilders.dev) · 组织维护
 
 **面向 AI 应用开发的教程平台：教程站点与认证后端**
 

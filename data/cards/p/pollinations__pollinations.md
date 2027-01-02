@@ -1,6 +1,6 @@
 # pollinations/pollinations
 
-⭐ 5,423 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
+⭐ 5,424 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
 
 **开源生成式 AI 平台：一个 API 接入图像/文本/音频等多模态模型**
 

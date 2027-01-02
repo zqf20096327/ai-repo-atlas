@@ -1,6 +1,6 @@
 # jrvrc/program2prompt
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/jrvrc/program2prompt) · 个人维护
+⭐ 9 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/jrvrc/program2prompt) · 个人维护
 
 **把二进制编译成 token 预算内 LLM 提示词的逆向分析工具**
 

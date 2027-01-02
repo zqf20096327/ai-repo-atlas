@@ -1,10 +1,10 @@
 # synapseorch-ai/synapse-ai
 
-⭐ 345 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/synapseorch-ai/synapse-ai) · [官网](https://synapseorch.com) · 组织维护
+⭐ 345 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/synapseorch-ai/synapse-ai) · [官网](https://synapseorch.com) · 组织维护
 
-**自托管 AI 工作流平台：描述任务、审批计划、任意模型运行**
+**面向企业的 AI 工作流编排应用：描述任务、审批计划、任意模型运行**
 
-面向企业的开源 AI 工作流引擎，AGPL-3.0，可自托管且无遥测。用户用自然语言描述任务，Synapse AI 助手生成包含步骤、模型选择、成本估算与签批点的计划，经人工批准后按计划执行；每次运行按批准路径进行，可设每轮花费上限。支持 23+ provider 密钥、OpenAI 兼容端点与本地 Ollama 模型，工具接入含 MCP server、REST/OpenAPI、SQL 等；签批可经 Slack/Telegram 等渠道回答。提供 CLI、REST API、MCP server 与 OpenAI 兼容端点供外部调用。
+自托管的开源 AI 工作流应用：用户用自然语言描述任务，内置助手 Synapse AI 生成带步骤、模型选择与成本预估的计划，用户批准后按计划执行，人工签核点可在应用内或 Slack/Telegram 等渠道应答。工作流以画布呈现，支持分支、循环、并行与多 agent 团队；提供 REST API、CLI、MCP server 与 OpenAI 兼容端点；运行前估算成本并可设每 run 支出上限。支持自托管、自备模型密钥，可选 Knowledge 索引组件，scale 模式引入 Redis/Postgres/S3。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自然语言生成工作流计划，批准后按路径执行（human-in-the-loop 签批）
-- 23+ provider 密钥、OpenAI 兼容端点、Ollama 本地模型，每步可用不同模型
-- 工具接入支持 MCP server（本地/远程、OAuth）、REST/OpenAPI、Python 函数、SQL
-- 成本估算、逐步骤成本展示与每轮花费上限；Scale 模式用 Redis/Postgres/S3 扩展
+- Synapse AI 从一句话描述生成可审批的工作流计划（步骤、模型、成本、签核点）
+- 人工签核步骤支持应用内及 Slack/Discord/Telegram/Teams 等渠道应答
+- 支持 23+ 提供商密钥、OpenAI 兼容端点与本地 Ollama 模型，每步可用不同模型
+- 提供 REST API、CLI、MCP server 与 OpenAI 兼容端点多种接入方式
 
 ## 适用场景
 
-- 把销售跟进、营销内容、客服回复等业务流程交由审批过的 AI 工作流定时执行
-- 在本地模型上运行工作流，提示词不出本机
-- 从 Claude、ChatGPT 或 Cursor 通过 MCP server 构建和运行工作流
-- 用 CLI 脚本化运行工作流并对人工签批点作答
+- 用自然语言搭建定时运行的自动化工作流并控制成本
+- 为客服、营销等业务流程加入带人工审批的 AI agent
+- 接入 Slack/Telegram 等渠道让 agent 与客户或团队交互
+- 通过本地模型让工作流运行数据不出本机
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L15: **This repository is the open-source engine.** Self-host it with any model, AGPL-3.0: no account, no licence check,
-> L101: |**Any model**|Your own keys for 23+ providers, any OpenAI-compatible endpoint, local models through Ollama, or th
-> L103: |**Use it from anywhere**|A command line, a versioned REST API, an MCP server for Claude, ChatGPT and Cursor, and 
+> L95: |**Workflows**|Steps you can read on a canvas: agents, models, tools, code, branches, loops, parallel paths, sign-o
+> L102: |**Any model**|Your own keys for 23+ providers, any OpenAI-compatible endpoint, local models through Ollama, or th
+> L104: |**Use it from anywhere**|A command line, a versioned REST API, an MCP server for Claude, ChatGPT and Cursor, and 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 high · 依据 README sha `635a272f6f17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e074d7be2423` · [字段定义](../../DATASET.md)*

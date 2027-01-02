@@ -1,6 +1,6 @@
 # TencentCloudBase/awesome-miniprogram-skills
 
-⭐ 49 · JavaScript · MIT · 推送 2026-06-18 · [GitHub](https://github.com/TencentCloudBase/awesome-miniprogram-skills) · 组织维护 · 中文 README
+⭐ 50 · JavaScript · MIT · 推送 2026-06-18 · [GitHub](https://github.com/TencentCloudBase/awesome-miniprogram-skills) · 组织维护 · 中文 README
 
 **微信小程序 AI Skill 示例集合，覆盖 14 个开箱即用场景**
 

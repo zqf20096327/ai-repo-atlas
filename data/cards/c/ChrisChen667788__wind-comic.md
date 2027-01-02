@@ -1,10 +1,10 @@
 # ChrisChen667788/wind-comic
 
-⭐ 787 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic/blob/main/docs/creator-guide.md) · 个人维护 · 中文 README
+⭐ 789 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic/blob/main/docs/creator-guide.md) · 个人维护 · 中文 README
 
-**自托管 AI 短剧/漫剧工作台：从剧本到成片与单镜头重拍**
+**自托管 AI 短剧/漫剧工作台：从剧本到带字幕成片**
 
-以 Next.js 构建的自托管视频生产工作台，覆盖剧本拆分镜头、3D 场景排布、角色/道具复用、多轨时间线剪辑、对白配音与 CJK 字幕烧录，并支持单镜头重拍而保留其余内容。内部由 8 角色 agent 流水线、OpenAI 兼容 LLM 网关（DeepSeek→MiniMax 降级）与 12+ 媒体引擎路由组成，视觉一致性靠 Style Bible 关键帧与 cref+sref+8 维 DNA。文本生成走可替换的 chat/completions 端点，改 3 行 .env 即可切换供应商。MIT 许可，需 Node 20+，支持 docker 镜像部署。
+基于 Next.js 的自托管视频制作应用，将剧本拆分为镜头，在 3D 场景中排布角色与道具，逐镜头审看后导出含对白与字幕的 MP4。核心机制包括 8 角色 agent 流水线、LLM 网关（OpenAI 兼容端点，可 3 行环境变量切换 DeepSeek/MiniMax 等）、多视频引擎竞速、Style Bible 关键帧保持角色一致性、ffmpeg 烧录真实 CJK 字幕、多轨时间线与多人协作。提供演示项目可在无 API key 下试用；实跑生成会产生供应商费用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 8 角色 agent 流水线：Director/Writer/Storyboard/Video producer/Editor 等分工
-- Vision-Audit 重试环（评分<70 自动重生成）与多引擎竞速（Seedance/Kling/Veo/Vidu）
-- Style Bible 关键帧 + cref/sref + 8 维角色 DNA 保持跨镜头一致性
-- 多轨时间线剪辑、真人声波形编辑与 Yjs 实时协作
+- 8-agent 流水线：剧本→对白→风格帧→角色 DNA→分镜→视频→剪辑
+- LLM 网关经 OpenAI 兼容端点，3 个环境变量切换 DeepSeek/OpenAI/Claude/Qwen/本地 Ollama
+- Vision-Audit 自动重生成低于阈值镜头；多引擎竞速（Seedance/Kling/Veo/Vidu）
+- cref+sref+8 维角色 DNA 与冲突/反转/悬念节奏审计
 
 ## 适用场景
 
-- 竖屏短剧（霸总/重生等题材）从一句话生成带字幕成片
-- 漫画/漫改工作室保持角色一致性的分镜与单镜头重拍
-- 内容营销团队批量产出 30 秒带品牌负向提示的广告短片
-- 独立电影人用多轨时间线配音、配 BGM 并烧录字幕
+- 制作竖屏短剧并批量产出整季剧集
+- 漫画/漫改工作室生成分镜并保持角色一致
+- 内容营销团队生成 30 秒带中文硬字幕广告
+- 教育者制作讲解视频并获取节奏诊断
 
 ## 场景标签
 
-`视频生成` `AI 写作` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L6:  Block the scene in 3D, reuse cast and props, review each shot, then export an MP4 with dialogue and subtitles.
-> L63:  **System architecture** — five layers, top to bottom. The **Director** threads control across the seven pipeline a
 > L111: ### 1. **Multi-agent production**
+> L149: ### 9. **Bring Your Own LLM**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b19e4e2e8dc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a58147f7a158` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Hyacehila/humanizer-zh-next
 
-⭐ 297 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Hyacehila/humanizer-zh-next) · 个人维护 · 中文 README
+⭐ 299 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Hyacehila/humanizer-zh-next) · 个人维护 · 中文 README
 
 **供 Agent 去除中文文本 AI 写作痕迹的编辑技能**
 

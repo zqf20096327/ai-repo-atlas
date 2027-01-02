@@ -1,6 +1,6 @@
 # its-ahoh/codey
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/its-ahoh/codey) · [官网](https://its-ahoh.github.io/codey/) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/its-ahoh/codey) · [官网](https://its-ahoh.github.io/codey/) · 个人维护 · 中文 README
 
 **多 agent 编排工作台：集中调度多种编码 agent CLI**
 

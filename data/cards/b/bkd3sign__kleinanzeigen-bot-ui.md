@@ -1,6 +1,6 @@
 # bkd3sign/kleinanzeigen-bot-ui
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/bkd3sign/kleinanzeigen-bot-ui) · 个人维护
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/bkd3sign/kleinanzeigen-bot-ui) · 个人维护
 
 **kleinanzeigen-bot 的自托管 Web 界面，管理广告与 AI 消息**
 

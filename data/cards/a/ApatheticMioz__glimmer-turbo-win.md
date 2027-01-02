@@ -1,6 +1,6 @@
 # ApatheticMioz/glimmer-turbo-win
 
-⭐ 39 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ApatheticMioz/glimmer-turbo-win) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ApatheticMioz/glimmer-turbo-win) · 个人维护
 
 **面向 RTX 3090 的 Windows llama.cpp 发行版：跑 Muse Glimmer 1.5 30B**
 

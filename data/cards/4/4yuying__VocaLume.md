@@ -1,6 +1,6 @@
 # 4yuying/VocaLume
 
-⭐ 152 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/4yuying/VocaLume) · [官网](https://vocalume.4yuying.tech) · 个人维护 · 中文 README
+⭐ 160 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/4yuying/VocaLume) · [官网](https://vocalume.4yuying.tech) · 个人维护 · 中文 README
 
 **端侧实时双语字幕与翻译：给直播/视频观众和主播**
 

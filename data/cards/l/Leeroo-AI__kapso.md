@@ -1,6 +1,6 @@
 # Leeroo-AI/kapso
 
-⭐ 232 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Leeroo-AI/kapso) · [官网](https://docs.leeroo.com/docs) · 组织维护
+⭐ 232 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Leeroo-AI/kapso) · [官网](https://docs.leeroo.com/docs) · 组织维护
 
 **面向开发者的自动实验引擎：跑实验、部署最优解、沉淀经验库**
 

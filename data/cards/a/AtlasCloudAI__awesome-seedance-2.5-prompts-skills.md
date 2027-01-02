@@ -1,10 +1,10 @@
 # AtlasCloudAI/awesome-seedance-2.5-prompts-skills
 
-⭐ 309 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护 · 中文 README
+⭐ 309 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护
 
-**Seedance 视频提示词库+可安装的提示词/分镜/生成 Agent Skill**
+**视频生成提示词库+Agent技能：优化提示词、生成视频**
 
-由 Atlas Cloud 维护的仓库，包含两部分：150 条经策展的 Seedance 视频生成提示词（33 类、50 条预览视频，记录来源、作者与出处），以及可安装的 Agent Skill——将创意简报或既有提示词改写为生产级 Seedance 提示词、按需用 Seedream 5.0 Pro 生成并审查分镜、经 Atlas Cloud 通道提交视频生成并轮询结果。另含独立的 Universal Video Prompt Skill，将模型无关的提示词规范编译到实际可调用的视频模型。视频生成依赖 Atlas Cloud API key。
+包含两部分：150 条按 33 个类别组织的 Seedance 2.5 视频提示词库（50 条附真实预览视频，每条保留类别、来源、作者与出处链接），以及可安装的 Seedance 2.5 Agent Skill——将创意简报或现有提示词转写为生产级提示词，需要时用 Seedream 5.0 Pro 生成并审查分镜，再经 Atlas Cloud 通道提交生成视频并轮询结果。另提供跨模型通用的 Universal Video Prompt Skill，可对同一规格在不同视频模型间编译并报告降级。面向视频创作者与 Agent 用户；需要 Atlas Cloud API key，Seedance 2.5 模型截至 README 撰写时尚未上线。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 150 条提示词按 33 类组织，保留来源平台、作者与预览视频
-- Skill 完成 prompt 改写、分镜规划与自动质量审查、生成任务轮询
-- Universal Video Prompt Skill 支持跨模型提示词规范与降级报告
-- 同一 prediction ID 每 2 秒轮询，避免重复付费提交
+- 150 条提示词、33 个类别、50 条真实预览视频，保留出处与作者信息
+- 可安装的 Agent Skill：提示词优化、分镜规划与审查、视频生成与结果检查的完整工作流
+- Universal Video Prompt Skill 写一份模型无关规格并编译到实际可调用的视频模型
+- 异步任务每 2 秒轮询同一 prediction ID，防止重复付费提交
 
 ## 适用场景
 
-- 浏览带预览的提示词并直接复制到自己的视频生成流程
-- 让 Skill 把创意简报改写成结构化的 Seedance 生产级提示词
-- 需要多镜头规划时自动生成分镜并审查后再生成视频
-- 同一简报需要在不同视频模型间迁移时使用跨模型 Skill
+- 查找可复用的 Seedance 视频提示词并参考真实预览
+- 让 Agent Skill 把我的创意简报改写成生产级视频提示词
+- 在多个视频模型间复用同一份提示词规格做对比生成
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improve
-> L51: npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill seedance-2-5-skill
-> L58: - **Improve prompts:** turn an idea, an existing prompt, or reference assets into a clearer production-ready Seedan
+> L44: **Seedance 2.5 Skill** is the name of the installable Agent Skill in this repository. It turns a creative brief, ex
+> L138: |Total Prompts|**150**|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `fb8b15d714e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d81366f1eee4` · [字段定义](../../DATASET.md)*

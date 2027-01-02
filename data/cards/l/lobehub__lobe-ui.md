@@ -1,10 +1,10 @@
 # lobehub/lobe-ui
 
-⭐ 2,336 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lobehub/lobe-ui) · [官网](https://ui.lobehub.com) · 组织维护
+⭐ 2,336 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lobehub/lobe-ui) · [官网](https://ui.lobehub.com) · 组织维护 · 中文 README
 
-**为开发者提供构建 AI 聊天与 AIGC Web 应用的 React 组件库**
+**面向开发者的 AI 聊天与 AIGC 应用 React 组件库**
 
-LobeHub 的开源 React 组件库，用于构建 AI 聊天与 AIGC Web 应用。提供渲染 LLM 输出（Markdown、代码、Mermaid 图、diff、HTML 预览）的组件与聊天界面，覆盖从落地页到管理后台的统一设计语言；支持单属性切换明暗主题与主色，类名稳定可用 CSS/Tailwind 覆写，内置英文与简体中文文案。ESM-only，依赖 React 19 及若干 peer 依赖；v6 起移除 Ant Design。文档面向编码代理提供 skills.md 与 llms.txt，并附 v6 迁移 skill 与 Codemod。
+LobeHub 开源的 React 组件库，用于构建 AI 聊天与 AIGC Web 应用，提供 LLM 输出渲染（Markdown、代码、Mermaid 图、diff、HTML 预览）与聊天界面组件，覆盖仪表盘、数据表、表单等页面。采用 ESM 发布，需 React 19 及 @lobehub/icons 等依赖，v6 起移除 Ant Design 并提供迁移指南与 Codemod。文档面向编码 Agent 生成 skills.md 与 llms.txt，通过 pnpm 安装，支持亮暗主题切换与中英文文案。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ LobeHub 的开源 React 组件库，用于构建 AI 聊天与 AIGC Web 应用。
 
 ## 能力要点
 
-- 渲染 LLM 输出的组件：Markdown、代码、Mermaid、diff、HTML 预览
-- 单属性切换明暗模式与主色，无首载闪烁
-- 面向编码代理的 skills.md / llms.txt 文档与 v6 迁移 Codemod
-- 多个入口包：chat、mobile、dashboard、pro-table、form 等
+- 渲染 LLM 输出（Markdown、代码、Mermaid、diff、HTML 预览）的聊天组件
+- 亮暗模式与主色/中性色单属性切换，中英文文案内置
+- 提供 skills.md 与 llms.txt 供编码 Agent 读取组件用法与 props
+- v6 迁移 Codemod 可重写 v5 代码并输出 JSON 报告
 
 ## 适用场景
 
-- 用 React 搭建 AI 聊天界面而无需从零实现
-- 构建 AIGC Web 应用的落地页与后台管理界面
-- 让编码代理依据组件文档生成页面代码
+- 为 AI 聊天机器人搭建前端界面
+- 构建包含仪表盘与数据表的 AI 应用管理后台
+- 使用编码 Agent 快速生成基于该组件库的聊天页面
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ LobeHub 的开源 React 组件库，用于构建 AI 聊天与 AIGC Web 应用。
 
 ## 证据(README 行号)
 
-> L5: LobeHub's open-source React component library for building AI chat and AIGC web apps.
 > L32: Lobe UI is the React component library behind LobeHub, made for building AI chat and AIGC web apps.
+> L34: - **Built for AI apps**: render LLM output (Markdown, code, Mermaid diagrams, diffs, HTML previews) and ship chat i
 > L39: - **AI-native docs**: coding agents read every component's usage and props through skills.md and llms.txt.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `81d9c3855720` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3218d8b7b32f` · [字段定义](../../DATASET.md)*

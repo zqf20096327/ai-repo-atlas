@@ -1,6 +1,6 @@
 # kent-tokyo/harumi
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kent-tokyo/harumi) · [官网](https://kent-tokyo.github.io/harumi/) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kent-tokyo/harumi) · [官网](https://kent-tokyo.github.io/harumi/) · 个人维护
 
 **给需要读写 PDF 的开发者提供纯 Rust 的 CJK 文本回写与 Markdown 提取**
 

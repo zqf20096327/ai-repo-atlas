@@ -1,6 +1,6 @@
 # EricRhysTaylor/radial-timeline
 
-⭐ 58 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护 · 中文 README
+⭐ 58 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护 · 中文 README
 
 **Obsidian 写作插件：把书稿场景铺成放射状时间线**
 

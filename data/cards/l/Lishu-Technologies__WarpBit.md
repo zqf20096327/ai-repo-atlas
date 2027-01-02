@@ -1,6 +1,6 @@
 # Lishu-Technologies/WarpBit
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Lishu-Technologies/WarpBit) · [官网](https://github.lishudijun.com) · 组织维护
+⭐ 3 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Lishu-Technologies/WarpBit) · [官网](https://lishudijun.com) · 组织维护
 
 **面向消费级 GPU 的超低比特量化推理内核与 vLLM 插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

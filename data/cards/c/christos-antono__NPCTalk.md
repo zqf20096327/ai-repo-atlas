@@ -1,6 +1,6 @@
 # christos-antono/NPCTalk
 
-⭐ 236 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/christos-antono/NPCTalk) · [官网](https://patch.gg) · 个人维护
+⭐ 237 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/christos-antono/NPCTalk) · [官网](https://patch.gg) · 个人维护
 
 **让游戏 NPC 用克隆语音实时对话的 agent 工具包**
 

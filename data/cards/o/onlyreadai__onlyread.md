@@ -1,6 +1,6 @@
 # onlyreadai/onlyread
 
-⭐ 115 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/onlyreadai/onlyread) · [官网](https://onlyread.ai) · 组织维护
+⭐ 115 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/onlyreadai/onlyread) · [官网](https://onlyread.ai) · 组织维护
 
 **让浏览器 AI 代理只读不写的 Chrome 安全扩展**
 

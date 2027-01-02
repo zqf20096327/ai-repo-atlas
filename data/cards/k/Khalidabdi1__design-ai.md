@@ -1,10 +1,10 @@
 # Khalidabdi1/design-ai
 
-⭐ 257 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Khalidabdi1/design-ai) · 个人维护
+⭐ 257 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Khalidabdi1/design-ai) · 个人维护
 
-**供 AI agent 生成 UI 用的 DESIGN.md 设计系统文件库**
+**供 AI 编码代理生成 UI 用的 DESIGN.md 设计系统文档集合**
 
-从公开网站提取的 DESIGN.md 文件集合，按社交、电商、开发者工具、金融、AI 等类别收录 Apple、Stripe、Figma 等品牌条目。每个文件遵循 9 段固定格式（视觉主题、色板语义角色、排版、组件样式、布局、阴影层级、风格约束、响应式、Agent 提示指南），供 AI coding/design agent 读取后生成与目标设计系统一致的界面。使用方式为选取文件复制到项目根目录并在提示中引用，附 llms.txt 机器可读摘要，MIT 许可。
+从真实公开网站提取 DESIGN.md 文件的策展库，供 AI 编码代理与设计工具读取后生成与目标视觉风格一致的 UI。每份文件按 9 节固定格式编写，覆盖视觉主题、颜色语义角色、排版、组件样式、布局、阴影层级、设计约束、响应式行为与可直接使用的 agent 提示片段。使用方式为从 design-md/ 目录挑选公司文件复制进项目根目录，再让 agent 按该文件生成 UI。覆盖社交、电商、开发者工具、金融、AI 等类别的数百家品牌，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- DESIGN.md 文件遵循统一 9 段格式（色板/排版/组件/布局/响应式等）
-- 按社交、电商、开发者工具、金融、AI 等类别组织多品牌条目
-- 每份文件含 Agent Prompt Guide 与风格摘要提示片段
-- 附 llms.txt 供 AI 系统解析项目摘要
+- 每份 DESIGN.md 遵循固定 9 节格式，含可直接使用的 Agent Prompt Guide 节
+- 覆盖 Apple、Stripe、Figma 等多个类别的品牌设计系统文档
+- 包含 llms.txt 供 AI 系统解析机器可读摘要
+- 通过 GitHub issue 请求新增公司的 DESIGN.md
 
 ## 适用场景
 
-- 给 AI coding agent 提供设计系统参照以生成前端界面
-- 为快速原型选定一个可识别的设计语言
-- 以结构化 markdown 形式研究公开网站的设计系统
+- 用 AI 编码代理生成前端时提供具体设计系统参照
+- 原型阶段快速套用可识别的设计语言
+- 以结构化 markdown 格式研究公开设计系统
+- 测试 DESIGN.md 作为可移植 AI 设计约定的效果
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: This repository is a curated library of `DESIGN.md` files extracted from real public websites so AI agents can gener
-> L59: Every file follows a consistent 9-section format:
-> L470: - developers using AI coding agents to generate frontends
+> L71: |9|Agent Prompt Guide|Ready-to-use prompt snippets and condensed style summary|
+> L476: - developers using AI coding agents to generate frontends
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b695237f8a06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b437aff5ac5a` · [字段定义](../../DATASET.md)*

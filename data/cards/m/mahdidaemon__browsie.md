@@ -1,6 +1,6 @@
 # mahdidaemon/browsie
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mahdidaemon/browsie) · 个人维护
+⭐ 5 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mahdidaemon/browsie) · [官网](https://browsie.dev) · 个人维护
 
 **给 AI agent 提供登录态浏览器的自托管工具：登录验证时转手机确认**
 

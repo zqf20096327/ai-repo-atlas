@@ -1,6 +1,6 @@
 # zwolf25/tokenminning
 
-⭐ 38 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zwolf25/tokenminning) · [官网](https://medium.com/@zwolf25) · 个人维护
+⭐ 38 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zwolf25/tokenminning) · [官网](https://medium.com/@zwolf25) · 个人维护
 
 **降低 Claude Code token 消耗的方法论与配套工具集**
 

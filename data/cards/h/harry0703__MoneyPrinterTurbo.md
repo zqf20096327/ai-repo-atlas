@@ -1,10 +1,10 @@
 # harry0703/MoneyPrinterTurbo
 
-⭐ 151,627 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · 个人维护 · 中文 README
+⭐ 151,723 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · 个人维护 · 中文 README
 
-**输入主题关键词一键生成高清短视频的创作者工具**
+**给内容创作者：从主题关键词一键自动生成带配音字幕的短视频**
 
-从主题或关键词出发，自动完成视频脚本生成、素材匹配、配音、字幕与背景音乐合成，输出高清短视频。提供 WebUI、API、CLI 和桌面版多种使用入口，支持批量生成与任务历史。脚本生成接入多家 LLM 服务，配音集成 Edge TTS、Azure Speech 等多种 TTS，字幕可由本地 Whisper 生成，并可一键上传至 TikTok、Instagram 和 YouTube Shorts。GPU 非必需，但本地转录与批量处理建议使用独立显卡。
+面向短视频创作场景的自动化生成工具：输入主题或关键词后，自动生成脚本、匹配素材、生成配音与字幕、配乐并合成高清成片。提供 AI Agent、WebUI、API 和 CLI 四种使用方式，支持批量生成与任务进度展示。脚本可由十余家模型服务生成，素材支持本地上传、免费库存库及多家文生视频/文生图 API；配音集成 Edge TTS（免费无需 Key）等十余项服务，字幕可由本地 Whisper 或 TTS 时间戳生成。发布环节支持自动上传至 TikTok、Instagram 和 YouTube Shorts。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 四种使用方式：AI Agent、WebUI、API 和 CLI
-- 集成 Edge TTS（免费无需 API Key）等十余种配音服务，并支持声音克隆
-- 脚本、配音、素材、字幕、配乐全流程自动化，每环节可替换自定义内容
-- 生成后可自动发布至 TikTok、Instagram、YouTube Shorts
+- 从主题一键完成脚本、配音、素材、字幕、配乐与剪辑的全流程自动化
+- 集成 Edge TTS 等十余种配音服务，支持 ModelBest VoxCPM 参考音频声音克隆
+- 支持本地 Whisper 或 TTS 时间戳生成字幕及多种字幕样式
+- 生成后可自动上传至 TikTok、Instagram 和 YouTube Shorts
 
 ## 适用场景
 
-- 给一个主题批量产出多条短视频成片
-- 用本地图片视频或库存素材自动剪辑带配音字幕的视频
-- 生成后自动发布到短视频平台
+- 输入主题批量生成短视频用于 TikTok/抖音等平台发布
+- 用脚本或 API 把视频生成接入自动化内容流水线
+- 用本地素材配 AI 配音和字幕快速出片
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `语音合成` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: 只需提供视频 主题 或 关键词 ，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。
-> L181: - [x] 支持 Kimi / Moonshot AI、OpenAI、Anthropic Claude、Google Gemini、DeepSeek、阿里云通义千问、Microsoft Azure OpenAI、火山引擎方舟、x
 > L173: - [x] 提供 **AI Agent、WebUI、API 和 CLI** 四种使用方式，既能快速上手，也能接入自动化流程
+> L224: - [x] 支持一键 **跨平台发布**，生成完成后可自动上传至 **TikTok、Instagram 和 YouTube Shorts**
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c61835ad4250` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `804a8e03ae17` · [字段定义](../../DATASET.md)*

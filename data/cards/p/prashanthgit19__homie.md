@@ -1,6 +1,6 @@
 # prashanthgit19/homie
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/prashanthgit19/homie) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/prashanthgit19/homie) · 个人维护
 
 **给编码 agent 换聊天语气的插件：yo/dawg/mafa/off 四级**
 

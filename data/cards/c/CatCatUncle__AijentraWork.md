@@ -1,10 +1,10 @@
 # CatCatUncle/AijentraWork
 
-⭐ 478 · JavaScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://aijentra.com/ai-office/) · 个人维护 · 中文 README
+⭐ 478 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://aijentra.com/ai-office/) · 个人维护 · 中文 README
 
-**本地 AI 办公智能体：一句话生成可编辑的 PPT/Word/Excel**
+**本地 AI 办公智能体，一句话生成可编辑 PPT/Word/Excel**
 
-以桌面应用、CLI 和服务端三种形态运行的 AI 办公工作台：输入自然语言任务后由 Agent 规划、执行、验收，交付 PPTX/DOCX/XLSX/HTML 等可编辑文件。支持多服务商模型接入与本机 Claude Code/Codex CLI 沿用，技能以 Markdown 文件形式热加载，带命令审批、沙箱、四档权限等安全机制。个人非商用免费，企业实际业务使用需商业授权。
+一个可在 Mac/Windows 桌面或团队服务器运行的 AI 办公工作台：用户输入一句任务，Agent 规划、执行、验收，交付可继续编辑的 PPTX/DOCX/XLSX/HTML 文件。模型可切换（DeepSeek/通义/智谱/Kimi/OpenRouter/Ollama 预设，或复用本机 Claude Code/Codex 登录），技能以 Markdown 文件放入 skills 目录即生效。带命令审批、文件黑名单、四档权限与沙箱；个人非商用免费，企业正式使用需商业授权。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自然语言任务直接产出可编辑的 PPTX/DOCX/XLSX/HTML 文件
-- 模型可切换：DeepSeek/通义/智谱/Kimi/OpenRouter/Ollama 预设，本机 Claude Code/Codex 可作引擎
-- 技能以 skills/<名字>/skill.md 一个 Markdown 文件热加载生效
-- 命令审批、文件黑名单、URL 白名单、审计日志、系统沙箱与多租户部署
+- 一句话任务自主规划执行，交付可编辑的 PPTX/DOCX/XLSX/HTML 成果文件
+- 模型可在 DeepSeek/通义/智谱/Kimi/OpenRouter/Ollama 间切换，支持本机 Claude Code/Codex
+- 技能扩展：Markdown 存入 skills/<名字>/skill.md 即生效，不改代码不重启
+- 多租户/席位/额度管理与 Docker 私有化部署脚本
 
 ## 适用场景
 
-- 把项目资料做成可继续编辑的汇报 PPT、对账 Excel 和报告
-- 定时抓取信息生成晨报并推送到飞书群
-- 团队服务器私有化部署，多人协作并管控成员模型权限
+- 从项目资料生成可继续编辑的汇报 PPT 和对账 Excel
+- 每天定时抓取新闻或天气并推送到飞书群
+- 团队服务器私有化部署，成员共享模型渠道而看不到企业 Key
+- 命令行 aijentra 单发任务或接入脚本与 cron
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  把项目资料变成能继续编辑的 PPT、Word 和 Excel。 在 Mac 或 Windows 上处理文件，也可以把工作台部署到团队服务器。用已有的模型、Codex 或 Claude Code 开始。
 > L101:  一句话进去，艾景特工作 自己规划、动手、验收，出来的是 PPTX / DOCX / XLSX / HTML 文件
-> L114: DeepSeek / 通义 / 智谱 / Kimi / OpenRouter / Ollama 界面点一下就切；本机装了 Claude Code / Codex 的，可以沿用已有登录，额度和计费按所选服务执行。配置与成果文件留在
+> L127: 艾景特工作：源码可查看的 AI 办公工作台，跑在自己的电脑上（PolyForm Noncommercial 1.0.0）。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-28 · 置信度 mid · 依据 README sha `8f4bb2efbd1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `990ffbde28d8` · [字段定义](../../DATASET.md)*

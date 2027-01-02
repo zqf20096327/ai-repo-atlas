@@ -1,6 +1,6 @@
 # opencrust-org/opencrust
 
-⭐ 150 · Rust · MIT · 推送 2026-11-08 · [GitHub](https://github.com/opencrust-org/opencrust) · 组织维护 · 中文 README
+⭐ 151 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/opencrust-org/opencrust) · 组织维护 · 中文 README
 
 **单二进制的个人多 agent 助手平台，接入 9 个聊天渠道**
 

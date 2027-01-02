@@ -1,6 +1,6 @@
 # null-void-Q/IOS-ObjectDetection
 
-⭐ 15 · Swift · 推送 2026-01-05 · [GitHub](https://github.com/null-void-Q/IOS-ObjectDetection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 iOS 设备上实时运行 YOLOv7 目标检测的示例应用**
 

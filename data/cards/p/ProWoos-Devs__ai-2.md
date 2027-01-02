@@ -1,6 +1,6 @@
 # ProWoos-Devs/ai-2
 
-⭐ 11 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/ProWoos-Devs/ai-2) · [官网](https://prowoos.com/software-development/linux/ai-2/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ProWoos-Devs/ai-2) · [官网](https://prowoos.com/software-development/linux/ai-2/) · 组织维护
 
 **给老旧 PC 装本地 AI 助手的 Artix Linux 发行版**
 

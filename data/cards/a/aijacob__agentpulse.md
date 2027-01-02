@@ -1,6 +1,6 @@
 # aijacob/agentpulse
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/aijacob/agentpulse) · [官网](https://www.athuliyjujacob.com) · 个人维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/aijacob/agentpulse) · [官网](https://www.athuliyjujacob.com) · 个人维护
 
 **自托管的 AI agent 与 LLM 应用可观测性平台：追踪调用、令牌与成本**
 

@@ -1,6 +1,6 @@
 # Mechres/ocak
 
-⭐ 149 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Mechres/ocak) · [官网](https://ocak.mechres.dev/) · 个人维护
+⭐ 150 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Mechres/ocak) · [官网](https://ocak.mechres.dev/) · 个人维护
 
 **给本地 GPU 用户运行 GGUF 模型的 Rust 推理引擎与 API 服务器**
 

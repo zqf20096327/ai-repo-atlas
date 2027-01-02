@@ -1,6 +1,6 @@
 # nicia-ai/typegraph
 
-⭐ 110 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nicia-ai/typegraph) · [官网](https://typegraph.dev) · 组织维护
+⭐ 111 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nicia-ai/typegraph) · [官网](https://typegraph.dev) · 组织维护
 
 **嵌入 SQLite/PostgreSQL 的 TypeScript 知识图谱库**
 

@@ -1,6 +1,6 @@
 # Anon4You/Laudacode
 
-⭐ 13 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Anon4You/Laudacode) · [官网](https://termuxvoid.github.io/tool.html?name=laudacode) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Anon4You/Laudacode) · [官网](https://termuxvoid.github.io/tool.html?name=laudacode) · 个人维护
 
 **为 Android Termux 打造的轻量终端 AI 编码代理**
 

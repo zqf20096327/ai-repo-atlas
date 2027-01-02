@@ -1,6 +1,6 @@
 # Huskyauto/VisionClaw-Agent-Public-Release
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Huskyauto/VisionClaw-Agent-Public-Release) · [官网](https://agenticcorporation.net) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Huskyauto/VisionClaw-Agent-Public-Release) · [官网](https://agenticcorporation.net) · 个人维护
 
 **自托管多租户 AI agent 工作区平台，自带密钥接入多家模型**
 

@@ -1,6 +1,6 @@
 # sunholo-data/ailang
 
-⭐ 40 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sunholo-data/ailang) · [官网](http://ailang.sunholo.com/) · 组织维护
+⭐ 40 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sunholo-data/ailang) · [官网](http://ailang.sunholo.com/) · 组织维护
 
 **面向 AI 编码 agent 的确定性函数式编程语言与运行时**
 

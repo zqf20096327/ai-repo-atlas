@@ -1,6 +1,6 @@
 # sgl-project/sglang-torchtpu
 
-⭐ 104 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sgl-project/sglang-torchtpu) · 组织维护
+⭐ 104 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sgl-project/sglang-torchtpu) · 组织维护
 
 **在 Google TPU 上运行 SGLang 推理服务的后端插件**
 

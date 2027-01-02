@@ -1,6 +1,6 @@
 # artemnovitckii/person-to-skill
 
-⭐ 12 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/artemnovitckii/person-to-skill) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-07-31 · [GitHub](https://github.com/artemnovitckii/person-to-skill) · 个人维护
 
 **把书籍、文档与 YouTube 视频编译为带引用的跨 agent 技能**
 

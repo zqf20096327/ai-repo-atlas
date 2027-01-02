@@ -1,6 +1,6 @@
 # MeiXu6693/dsh-deck
 
-⭐ 7 · Kotlin · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/MeiXu6693/dsh-deck) · 个人维护 · 中文 README
+⭐ 7 · Kotlin · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/MeiXu6693/dsh-deck) · 个人维护 · 中文 README
 
 **在 Android 手机沙箱中运行 DeepSeek agent 并操控应用的宿主**
 

@@ -1,6 +1,6 @@
 # kfastov/tgcli
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kfastov/tgcli) · 个人维护
+⭐ 47 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kfastov/tgcli) · 个人维护
 
 **个人 Telegram 账号的 CLI 客户端与消息归档工具，可选 MCP 服务**
 

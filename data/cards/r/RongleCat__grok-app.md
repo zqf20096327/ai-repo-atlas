@@ -1,6 +1,6 @@
 # RongleCat/grok-app
 
-⭐ 1,583 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/RongleCat/grok-app) · [官网](https://grok-app.com) · 个人维护 · 中文 README
+⭐ 1,583 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/RongleCat/grok-app) · [官网](https://grok-app.com) · 个人维护 · 中文 README
 
 **为本地 Grok Build CLI 提供桌面 GUI 工作台的开源客户端**
 

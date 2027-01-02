@@ -1,6 +1,6 @@
 # sekilab/VehicleOrientationDataset
 
-⭐ 91 · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sekilab/VehicleOrientationDataset) · 组织维护
+⭐ 92 · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sekilab/VehicleOrientationDataset) · 组织维护
 
 **车辆朝向检测数据集：20万图像百万级标注**
 

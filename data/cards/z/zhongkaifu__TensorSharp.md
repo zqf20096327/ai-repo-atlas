@@ -1,10 +1,10 @@
 # zhongkaifu/TensorSharp
 
-⭐ 742 · C# · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护 · 中文 README
+⭐ 745 · C# · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护
 
-**.NET 本地 GGUF 大模型推理引擎，含 CLI、网页聊天与 API 服务**
+**面向 .NET 开发者的本地 GGUF 模型推理引擎与 Agent 运行时**
 
-面向 .NET 开发者的本地 GGUF 模型推理引擎与 Agent 运行时：通过 CLI、浏览器聊天界面、Ollama/OpenAI/Anthropic 兼容 HTTP API 或嵌入自有 .NET 应用运行文本、多模态、嵌入、图像/视频生成与语音模型。支持托管 C# CPU 内核及 CUDA/Metal/Vulkan 后端；内置连续批处理、Radix 前缀共享 KV cache、投机解码。附 TensorAgent 桌面/移动应用与 17 个内置 Agent 技能。服务器无内置认证，需自行置于防火墙或反代之后。
+TensorSharp 是一个 .NET 11 推理引擎，支持本地 GGUF 模型及部分 Safetensors 权重，通过 CLI、浏览器聊天、Ollama/OpenAI/Anthropic 兼容 API 或嵌入 .NET 应用使用。覆盖文本与推理、多模态输入、嵌入、图像/视频生成、个人知识库（本地 BM25 默认检索）与带代码工具的 Agent Skills。后端支持 C# CPU 内核与 CUDA、Metal、Vulkan。提供自包含 CLI/服务端发行包与 TensorAgent 桌面/移动应用安装包；从源码构建需 .NET 11 SDK、CMake 3.20+ 及对应 GPU 工具链。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 提供 Ollama/OpenAI/Anthropic 兼容的 HTTP API 与浏览器聊天界面
-- 支持 CUDA、Metal、Vulkan 原生后端与纯 C# CPU 后端
-- 默认启用连续批处理与 Radix 前缀共享 KV cache，支持投机解码与多 GPU
-- 内置 17 个 Agent 技能，含文件、shell、文档工作流与子代理委托
+- 一个引擎提供 CLI、浏览器聊天与 Ollama/OpenAI/Anthropic 兼容 API 多种接口
+- 支持 CUDA/Metal/Vulkan 原生加速后端与纯 C# CPU 后端
+- 持续批处理、Radix 前缀共享 KV 缓存默认开启，支持投机解码与多 GPU
+- 内置 17 个 Agent Skills，知识库默认 BM25 检索、可选 GGUF 嵌入语义搜索
 
 ## 适用场景
 
-- 在本地或自建服务器上部署 GGUF 模型并提供 API 服务
+- 在 Windows/macOS/Linux 本地运行 GGUF 模型并通过 API 供程序调用
 - 在 .NET 应用中嵌入 LLM 推理能力
-- 搭建本地个人知识库检索与聊天（BM25 默认，可选嵌入语义检索）
-- 用本地 Agent 技能执行文档、代码等任务流程
+- 本地搭建带文件上传与引用溯源的个人知识库问答
+- 用内置技能运行带文件、shell 与文档工作流的代码 Agent
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` · 领域:对话与助手
+`推理引擎` `文档问答` `编码 Agent` `视频生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: **TensorSharp is a .NET 11 inference engine for local GGUF models and supported Safetensors checkpoints.** Run it o
 > L19: - **Local models, several interfaces.** One engine for CLI use, browser chat and Ollama/OpenAI/Anthropic-compatible
-> L26: - **Efficient serving.** Continuous batching and a paged, Radix prefix-shared KV cache are on by default. Speculati
+> L28: - **Agent Skills and code tools.** `TensorSharp.AgentHost` adds file, shell and document workflows. The 17 bundled 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `817af8cf6cc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3b8a0860f5d4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # nexscope-ai/eCommerce-Skills
 
-⭐ 2,012 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nexscope-ai/eCommerce-Skills) · 组织维护
+⭐ 2,018 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nexscope-ai/eCommerce-Skills) · 组织维护
 
 **面向电商卖家的 AI agent 技能合集（跨平台运营指令文件）**
 

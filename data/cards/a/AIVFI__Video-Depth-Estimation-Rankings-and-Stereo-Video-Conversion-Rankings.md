@@ -1,10 +1,10 @@
 # AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings
 
-⭐ 265 · 推送 2026-12-29 · [GitHub](https://github.com/AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings) · 个人维护
+⭐ 265 · 推送 2027-01-01 · [GitHub](https://github.com/AIVFI/Video-Depth-Estimation-Rankings-and-Stereo-Video-Conversion-Rankings) · 个人维护
 
-**视频深度估计模型与立体视频转换方法的排名和数据集清单**
+**视频深度估计与立体视频转换的模型排名和数据集清单**
 
-面向深度估计研究者的策展型仓库：整理 2025 年 4 月至 2026 年 10 月间的 Stereo Video Conversion 方法列表（含 backbone、arXiv 时间、venue、官方仓库链接），并汇总可用于训练视频深度估计模型的合成 RGB-D 图像与视频数据集（39 个视频数据集，标注分辨率、venue 及各模型是否将其用于训练/评测）。作者声明将维护包含 H3Depth 的后续排名，并为未与其比较的 2027 年新仓库提 issue。多个附录章节标记为待完成。
+面向深度估计研究者的策展仓库：收录 2025-2026 年约 19 个月内的立体视频转换方法列表（含骨干、arXiv 时间、发表场所、代码仓库链接），以及用于训练/测试高清视频深度估计模型的合成 RGB-D 图像与视频数据集清单（39 个视频数据集、3 个图像数据集），标注各模型的训练/评测使用情况，并规划模型排名表与论文附录。README 含作者对 2027 年排名计划的声明与向相关仓库发起对比请求的说明。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Stereo Video Conversion 方法清单：含 backbone、arXiv 日期、venue 与官方仓库链接
-- 39 个合成 RGB-D 视频数据集汇总，标注分辨率与是否被各模型用于训练/评测
-- 对部分数据集标注质量检查提示（Check before use / Do not use）
-- 包含 Synth4K、ScanNet、Bonn RGB-D 等基准上的排名章节
+- 立体视频转换方法列表：含骨干模型、arXiv 提交时间、发表场所与代码链接
+- 39 个合成 RGB-D 视频数据集清单，标注各模型训练/评测使用情况与最大分辨率
+- 标注 2 个建议慎用与 2 个标记不宜训练的数据集及理由（附录 4）
+- 计划收录单图像深度估计排名（ScanNet/Bonn RGB-D 等基准）
 
 ## 适用场景
 
-- 为训练视频深度估计模型挑选合适的合成 RGB-D 数据集
-- 了解近期立体视频转换方法及其 backbone 与官方仓库
-- 查找各模型的测试基准与对比结果出处
+- 为训练视频深度估计模型挑选合成 RGB-D 数据集
+- 了解近一年立体视频转换方法及其代码入口
+- 检索深度估计相关论文列表与发表信息
 
 ## 场景标签
 
-`模型评测` `精选清单` · 领域:评测与运维
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L19: ### Video Depth Estimation Rankings
 > L41: The following list includes **all Stereo Video Conversion methods from the last 19 months, from 1 April 2025 to 12 
 > L70: ## Awesome Synthetic RGB-D Video Datasets for Training and Testing HD Video Depth Estimation Models
+> L78: ||Dataset|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Maximum resolut
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `3b282940e7f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `512c6256a61d` · [字段定义](../../DATASET.md)*

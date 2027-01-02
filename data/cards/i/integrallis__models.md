@@ -1,6 +1,6 @@
 # integrallis/models
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/integrallis/models) · [官网](https://integrallis.github.io/models/) · 组织维护
+⭐ 14 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/integrallis/models) · [官网](https://integrallis.github.io/models/) · 组织维护
 
 **面向 Java 应用的进程内小型语言模型推理库**
 

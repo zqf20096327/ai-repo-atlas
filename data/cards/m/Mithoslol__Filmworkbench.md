@@ -1,6 +1,6 @@
 # Mithoslol/Filmworkbench
 
-⭐ 46 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护 · 中文 README
+⭐ 47 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护 · 中文 README
 
 **在自己电脑上用 agent 与 ComfyUI 生成带对白的 AI 短片**
 

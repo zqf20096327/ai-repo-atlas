@@ -1,6 +1,6 @@
 # smukh/founder-decisions
 
-⭐ 33 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/smukh/founder-decisions) · [官网](https://oss.flowstacks.xyz/) · 个人维护
+⭐ 46 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/smukh/founder-decisions) · [官网](https://oss.flowstacks.xyz/) · 个人维护
 
 **给创业者的 19 个 AI 决策技能包，配合本地或托管模型使用**
 

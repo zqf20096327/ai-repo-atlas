@@ -1,6 +1,6 @@
 # eduardoabreu81/sd-character-finder
 
-⭐ 19 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/eduardoabreu81/sd-character-finder) · 个人维护
+⭐ 19 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/eduardoabreu81/sd-character-finder) · 个人维护
 
 **Stable Diffusion WebUI 离线角色/画风浏览扩展：标签一键进提示词**
 

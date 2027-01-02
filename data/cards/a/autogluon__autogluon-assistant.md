@@ -1,6 +1,6 @@
 # autogluon/autogluon-assistant
 
-⭐ 319 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/autogluon/autogluon-assistant) · 组织维护
+⭐ 320 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/autogluon/autogluon-assistant) · 组织维护
 
 **多智能体自动完成端到端多模态机器学习工作流的系统**
 

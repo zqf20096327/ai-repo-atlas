@@ -1,6 +1,6 @@
 # eladlaor/hallucinations-math-lab
 
-⭐ 181 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/eladlaor/hallucinations-math-lab) · [官网](https://huggingface.co/eladlaor/SEP-gemma-4-E2B-it) · 个人维护 · 中文 README
+⭐ 180 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/eladlaor/hallucinations-math-lab) · [官网](https://huggingface.co/eladlaor/SEP-gemma-4-E2B-it) · 个人维护 · 中文 README
 
 **面向研究者的开源模型幻觉检测方法评测实验场**
 

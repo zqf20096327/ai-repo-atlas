@@ -1,6 +1,6 @@
 # X-GenGroup/Flow-Factory
 
-⭐ 782 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/X-GenGroup/Flow-Factory) · 组织维护 · 中文 README
+⭐ 781 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/X-GenGroup/Flow-Factory) · 组织维护 · 中文 README
 
 **扩散与流匹配模型统一微调框架，整合在线 RL 与离线微调**
 

@@ -1,6 +1,6 @@
 # MCERQUA/OpenVoiceUI
 
-⭐ 90 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MCERQUA/OpenVoiceUI) · [官网](https://openvoiceui.com) · 个人维护
+⭐ 90 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MCERQUA/OpenVoiceUI) · [官网](https://openvoiceui.com) · 个人维护
 
 **自托管语音优先 AI 助手前端：浏览器对话+实时画布**
 

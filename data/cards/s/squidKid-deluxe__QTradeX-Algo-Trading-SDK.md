@@ -1,6 +1,6 @@
 # squidKid-deluxe/QTradeX-Algo-Trading-SDK
 
-⭐ 92 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/squidKid-deluxe/QTradeX-Algo-Trading-SDK) · [官网](https://qtradex.litepresence.com) · 个人维护
+⭐ 92 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/squidKid-deluxe/QTradeX-Algo-Trading-SDK) · [官网](https://qtradex.litepresence.com) · 个人维护
 
 **为加密交易者提供算法机器人设计、回测与参数优化 SDK**
 

@@ -1,6 +1,6 @@
 # BESSER-PEARL/BESSER
 
-⭐ 224 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BESSER-PEARL/BESSER) · [官网](https://besser.readthedocs.io/en/latest/) · 组织维护
+⭐ 224 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/BESSER-PEARL/BESSER) · [官网](https://besser.readthedocs.io/en/latest/) · 组织维护
 
 **低代码平台：画 UML 模型生成全栈应用代码**
 

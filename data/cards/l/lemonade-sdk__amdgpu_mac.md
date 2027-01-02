@@ -1,6 +1,6 @@
 # lemonade-sdk/amdgpu_mac
 
-⭐ 11 · C · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lemonade-sdk/amdgpu_mac) · 组织维护
+⭐ 10 · C · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/lemonade-sdk/amdgpu_mac) · 组织维护
 
 **在 Apple Silicon Mac 上运行 Linux amdgpu 驱动，通过雷电外接 AMD GPU**
 

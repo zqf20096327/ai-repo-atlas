@@ -1,6 +1,6 @@
 # airiclenz/apogee
 
-⭐ 15 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/airiclenz/apogee) · [官网](https://airiclenz.com) · 个人维护
+⭐ 15 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/airiclenz/apogee) · [官网](https://airiclenz.com) · 个人维护
 
 **终端里的本地 LLM 编码 agent，支持沙箱自治与 MCP**
 

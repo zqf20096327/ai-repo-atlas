@@ -1,6 +1,6 @@
 # gorgonia/tensor
 
-⭐ 378 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/gorgonia/tensor) · 组织维护
+⭐ 378 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/gorgonia/tensor) · 组织维护
 
 **为 Go 提供面向机器学习的通用 n 维张量运算库**
 

@@ -1,6 +1,6 @@
 # adrijshikhar/cxstatusline
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/adrijshikhar/cxstatusline) · [官网](https://cxstatusline.adrijshikhar.dev/) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/adrijshikhar/cxstatusline) · [官网](https://cxstatusline.adrijshikhar.dev/) · 个人维护
 
 **为 OpenAI Codex CLI 提供可定制的状态栏与状态行**
 

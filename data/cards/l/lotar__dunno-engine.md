@@ -1,6 +1,6 @@
 # lotar/dunno-engine
 
-⭐ 96 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
+⭐ 96 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
 
 **单卡/Apple Silicon 本地 LLM 推理引擎与部署栈**
 

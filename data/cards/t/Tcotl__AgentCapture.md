@@ -1,6 +1,6 @@
 # Tcotl/AgentCapture
 
-⭐ 226 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Tcotl/AgentCapture) · [官网](https://agentcapture-demo.vercel.app/) · 组织维护 · 中文 README
+⭐ 253 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Tcotl/AgentCapture) · [官网](https://agentcapture-demo.vercel.app/) · 组织维护 · 中文 README
 
 **面向安全运营的欺骗式蜜罐平台，捕获并反向控制 AI 渗透 agent**
 

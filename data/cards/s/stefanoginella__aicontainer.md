@@ -1,6 +1,6 @@
 # stefanoginella/aicontainer
 
-⭐ 26 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/stefanoginella/aicontainer) · [官网](https://www.npmjs.com/package/aicontainer) · 个人维护
+⭐ 26 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/stefanoginella/aicontainer) · [官网](https://www.npmjs.com/package/aicontainer) · 个人维护
 
 **让 Claude Code/Codex/OpenCode 在沙箱容器内安全跑 bypass 模式**
 

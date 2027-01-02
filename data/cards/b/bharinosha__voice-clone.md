@@ -1,6 +1,6 @@
 # bharinosha/voice-clone
 
-⭐ 331 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/bharinosha/voice-clone) · [官网](https://bharinosha.github.io/voice-clone/) · 个人维护
+⭐ 333 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/bharinosha/voice-clone) · [官网](https://bharinosha.github.io/voice-clone/) · 个人维护
 
 **本地开源语音工作室：克隆/设计音色并合成语音**
 

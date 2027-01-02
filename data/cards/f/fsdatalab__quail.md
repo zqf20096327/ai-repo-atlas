@@ -1,6 +1,6 @@
 # fsdatalab/quail
 
-⭐ 312 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/fsdatalab/quail) · [官网](https://fsdatalab.github.io/quail) · 组织维护
+⭐ 316 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fsdatalab/quail) · [官网](https://fsdatalab.github.io/quail) · 组织维护
 
 **让开发者在 SQL 中运行 AI 函数的推理引擎**
 

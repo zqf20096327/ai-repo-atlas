@@ -1,6 +1,6 @@
 # ShenSeanChen/waku-agent
 
-⭐ 2,564 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ShenSeanChen/waku-agent) · [官网](https://waku.one/gh) · 个人维护 · 中文 README
+⭐ 2,565 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ShenSeanChen/waku-agent) · [官网](https://waku.one/gh) · 个人维护 · 中文 README
 
 **可自有代码的本地优先个人 AI 助手框架：循环/记忆/评测/常驻**
 

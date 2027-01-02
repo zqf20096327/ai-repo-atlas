@@ -1,6 +1,6 @@
 # healsdata/ai-training-opt-out
 
-⭐ 159 · HTML · Unlicense · 推送 2026-12-27 · [GitHub](https://github.com/healsdata/ai-training-opt-out) · 个人维护
+⭐ 160 · HTML · Unlicense · 推送 2027-01-01 · [GitHub](https://github.com/healsdata/ai-training-opt-out) · 个人维护
 
 **汇总各平台退出 AI 训练数据使用的设置与标签清单**
 

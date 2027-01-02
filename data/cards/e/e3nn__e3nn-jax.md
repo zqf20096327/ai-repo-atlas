@@ -1,6 +1,6 @@
 # e3nn/e3nn-jax
 
-⭐ 239 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/e3nn/e3nn-jax) · 组织维护
+⭐ 239 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/e3nn/e3nn-jax) · 组织维护
 
 **基于 JAX 的 E3 等变神经网络库**
 

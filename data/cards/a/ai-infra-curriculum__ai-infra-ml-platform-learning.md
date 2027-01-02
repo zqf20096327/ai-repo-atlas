@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-ml-platform-learning
 
-⭐ 16 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-ml-platform-learning) · 组织维护
+⭐ 16 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-ml-platform-learning) · 组织维护
 
 **面向工程师的 ML 平台工程师职业学习课程与实战项目集**
 

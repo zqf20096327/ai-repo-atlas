@@ -1,6 +1,6 @@
 # Agora-Lab-AI/SRT
 
-⭐ 14 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Agora-Lab-AI/SRT) · [官网](https://agoralab.xyz) · 组织维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Agora-Lab-AI/SRT) · [官网](https://agoralab.xyz) · 组织维护
 
 **SRT 手术机器人模仿学习模型的社区开源实现**
 

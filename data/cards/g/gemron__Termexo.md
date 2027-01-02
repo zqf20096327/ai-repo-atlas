@@ -1,6 +1,6 @@
 # gemron/Termexo
 
-⭐ 132 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
+⭐ 132 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
 **给开发者集中管理多个编码 agent CLI 的本地工作台**
 

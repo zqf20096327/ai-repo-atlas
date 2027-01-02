@@ -1,6 +1,6 @@
 # hexaship/hexaship
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hexaship/hexaship) · [官网](https://hexaship.dev) · 组织维护
+⭐ 3 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/hexaship/hexaship) · [官网](https://hexaship.dev) · 组织维护
 
 **给编码 Agent 配的交付流水线：容器内构建测试并开 PR**
 

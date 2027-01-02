@@ -1,6 +1,6 @@
 # majkinetor/musicbrainz-userscripts
 
-⭐ 42 · JavaScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/majkinetor/musicbrainz-userscripts) · [官网](https://milic.info/musicbrainz-userscripts) · 个人维护
+⭐ 42 · JavaScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/majkinetor/musicbrainz-userscripts) · [官网](https://milic.info/musicbrainz-userscripts) · 个人维护
 
 **面向 MusicBrainz 编辑者的用户脚本合集，自动化导入与批量编辑**
 

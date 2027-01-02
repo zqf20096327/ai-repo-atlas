@@ -1,6 +1,6 @@
 # arshad-muhammad/thezero
 
-⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/arshad-muhammad/thezero) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/arshad-muhammad/thezero) · 个人维护
 
 **Windows/macOS 的语音+屏幕桌面 Agent，可接入多种模型**
 

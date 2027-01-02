@@ -1,6 +1,6 @@
 # mbzuai-oryx/LoopedWSP
 
-⭐ 261 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mbzuai-oryx/LoopedWSP) · [官网](https://mbzuai-oryx.github.io/LoopedWSP/) · 组织维护
+⭐ 262 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mbzuai-oryx/LoopedWSP) · [官网](https://mbzuai-oryx.github.io/LoopedWSP/) · 组织维护
 
 **发布 LLM 手写权重的循环 transformer 及算法推理实验结果**
 

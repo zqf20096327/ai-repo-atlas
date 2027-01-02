@@ -1,10 +1,10 @@
 # weavon/weavon
 
-⭐ 1,450 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
+⭐ 1,454 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**以 Rust 实现的 Pandoc 替代品，提供 67 入/86 出格式转换与内置 PDF 引擎**
+**Pandoc 3.15 的单文件 Rust 替代品，内置 PDF 引擎**
 
-单一 Rust 二进制的文档格式转换工具，兼容 Pandoc 3.15 命令行（存储一致性测试 100% 通过），原生模式读取 67 种格式、写出 86 种；内置无需 TeX 的 PDF 引擎，支持 PDF 签名/合并/水印/表单、DOCX/XLSX/PPTX 编辑、邮件合并、Git 下 Word 合并、引文检查、文档内隐藏 AI 指令检测、diff/lint、文档搜索与 token 限制读取，并提供 Lua 5.4/WebAssembly 过滤器、MCP、LSP、RAG 分块与 WebAssembly 绑定。安装覆盖一键脚本、包管理器、GitHub Actions 与容器镜像。
+以单个 11.33 MB Rust 二进制提供文档格式转换：原生模式读取 67 种格式、写出 86 种，兼容模式实现 Pandoc 3.15 命令行（52 输入/77 输出格式），通过全部 67,395 条存储的 Pandoc 一致性测试。内置 PDF 引擎无需安装 TeX，支持 Lua 5.4 过滤器、citeproc、WebAssembly 过滤器、文档检索/去密/邮件合并、Git 合并 Word、MCP/LSP 接口与 RAG 分块。提供 macOS/Linux/Windows 预构建程序、Homebrew/Scoop/crates.io/.deb/.rpm 包及容器镜像。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单二进制兼容 Pandoc 3.15 命令行，67 输入/86 输出格式
-- 内置 PDF 引擎无需安装 TeX
-- PDF 编辑（旋转/签名/水印/表单/涂黑）与 Office 文件编辑、邮件合并
-- MCP、LSP、RAG chunker、文档搜索与注入检测
+- 原生模式支持 67 种输入、86 种输出格式，兼容模式运行 Pandoc 3.15 命令行
+- 内置 PDF 引擎，无需安装 TeX 即可生成 PDF
+- 支持 PDF 签名、PDF/A-2u 与 PDF/UA-1 检查、提示注入检测
+- 提供 MCP、LSP、RAG 分块与 Python/Node.js 绑定
 
 ## 适用场景
 
-- 替代现有 Pandoc 工作流做 Markdown/Word/LaTeX/PDF 转换
-- 不装 TeX 直接从 Markdown 生成 PDF
-- 在 Git 流程中合并 Word 文件、批量构建与预览文档
-- 为 RAG 管线对文档分块并检测文档中的隐藏注入指令
+- 在 CI 或本地批量转换 Markdown/Word/HTML/LaTeX 文档
+- 无需安装 TeX 的环境中生成 PDF
+- 替换现有 Pandoc 命令（--as-pandoc 链接）
+- 为文档语料生成 RAG 分块或检索索引
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:文档处理/开发工具
 
 ## 证据(README 行号)
 
 > L7:  Drop-in Pandoc 3.15 in one 11.33 MB Rust binary, with a built-in PDF engine that needs no TeX.
 > L20: Weavon converts documents between formats such as Markdown, Word, HTML,
-> L50: |Publishing and workflows|Batch build, watch, diff, chunk, MCP, LSP, HTML books|Persistent `.weavon-cache`, `weavon
+> L52: |Checks and search|`weavon lint`, `weavon diff`, and `weavon extract`|`weavon check --checks injection` finds hidde
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `c0a39a2f97b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `1eb9a9d02b86` · [字段定义](../../DATASET.md)*

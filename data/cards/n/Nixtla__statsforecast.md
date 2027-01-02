@@ -1,6 +1,6 @@
 # Nixtla/statsforecast
 
-⭐ 5,066 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Nixtla/statsforecast) · [官网](https://nixtlaverse.nixtla.io/statsforecast) · 组织维护
+⭐ 5,068 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Nixtla/statsforecast) · [官网](https://nixtlaverse.nixtla.io/statsforecast) · 组织维护
 
 **数据科学者的统计时序预测库：自动 ARIMA/ETS 等高效预测**
 

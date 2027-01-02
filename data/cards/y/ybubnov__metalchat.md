@@ -1,6 +1,6 @@
 # ybubnov/metalchat
 
-⭐ 23 · C++ · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/ybubnov/metalchat) · [官网](https://metalchat.readthedocs.io) · 个人维护
+⭐ 23 · C++ · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ybubnov/metalchat) · [官网](https://metalchat.readthedocs.io) · 个人维护
 
 **Apple Silicon 上 Metal 加速的 C++ LLM 推理框架与命令行解释器**
 

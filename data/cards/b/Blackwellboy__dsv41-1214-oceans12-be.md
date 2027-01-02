@@ -1,6 +1,6 @@
 # Blackwellboy/dsv41-1214-oceans12-be
 
-⭐ 18 · Shell · 推送 2026-12-31 · [GitHub](https://github.com/Blackwellboy/dsv41-1214-oceans12-be) · 组织维护
+⭐ 18 · Shell · 推送 2027-01-01 · [GitHub](https://github.com/Blackwellboy/dsv41-1214-oceans12-be) · 组织维护
 
 **在两台 DGX Spark 上本地运行无审查 DeepSeek-V4.1-Flash 的推理服务**
 

@@ -1,6 +1,6 @@
 # google/skills
 
-⭐ 28,036 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google/skills) · 组织维护
+⭐ 28,073 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/google/skills) · 组织维护
 
 **面向 AI agent 的 Google 产品技能集合仓库**
 

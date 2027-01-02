@@ -1,6 +1,6 @@
 # inclusionAI/Uni-merge
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/inclusionAI/Uni-merge) · [官网](https://www.inclusion-ai.org/Uni-merge/) · 组织维护 · 中文 README
+⭐ 74 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/inclusionAI/Uni-merge) · [官网](https://www.inclusion-ai.org/Uni-merge/) · 组织维护 · 中文 README
 
 **面向 LLM/MLLM 开发者的免训练模型合并工具包**
 

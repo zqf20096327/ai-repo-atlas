@@ -1,10 +1,10 @@
 # koala73/worldmonitor
 
-⭐ 96,653 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/koala73/worldmonitor) · [官网](https://www.worldmonitor.app) · 个人维护
+⭐ 96,743 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/koala73/worldmonitor) · [官网](https://www.worldmonitor.app) · 个人维护
 
-**实时全球情报仪表盘：地图聚合地缘/冲突/市场情报，可选本地 AI 分析**
+**面向情报分析者的实时全球地缘/冲突/市场监控仪表盘**
 
-以 TypeScript 构建的开源（AGPL-3.0）实时全球情报平台，提供 Web 仪表盘、桌面应用（Tauri）、终端界面、REST API、MCP 服务器与多语言 SDK。聚合新闻与 OSINT 源，展示冲突、海运、航空、金融、网络、气候等图层，并计算 31 个国家的国家不稳定指数（CII）。AI 为其中一层功能：AI 合成新闻简报、Analyst 聊天、定时摘要，可通过 Ollama 本地运行或接入 OpenAI 兼容端点；核心地图与数据面板在无 API key、无 AI 时亦可运行。
+开源实时全球情报仪表盘：聚合带署名的新闻与 OSINT 信息流，提供冲突、海运、航空、市场、网络、气候等地图图层，并给出 31 个国家的国家不稳定指数（CII）。可通过 Web 应用、Tauri 桌面端、终端仪表盘、CLI、REST API、多语言 SDK 与 MCP server 使用。核心仪表盘免费且可自托管（AGPL-3.0）；Pro 订阅提供 AI 分析师、定时摘要与更高 MCP 限额；本地 AI 可走 Ollama，无需 API key。
 
 ## 筛选速览
 
@@ -27,21 +27,21 @@
 
 ## 能力要点
 
-- 双地图引擎：globe.gl 3D 地球与 deck.gl WebGL 平面图共享图层目录
-- 本地 AI：通过 Ollama 运行，无需 API key
-- MCP 服务器与 Agent Skills 扩展，面向 agent 与脚本编程访问
-- 提供 Python/Ruby/Go/npm 等 SDK 与多平台桌面安装包
+- Web/桌面/终端/CLI/REST API/SDK/MCP 七种使用入口
+- 3D 地球（globe.gl）与 WebGL 平面地图（deck.gl）双地图引擎
+- 本地 AI 支持 Ollama，无需 API key
+- MCP server 与 Agent Skills 发布，面向 agent 与脚本访问
 
 ## 适用场景
 
-- 持续跟踪全球冲突、海运咽喉与军事航班的态势感知
-- 通过 MCP 在 agent 工作流中调用国家风险与情报数据
-- 自托管一套私人 OSINT 情报监控面板
-- 用本地 Ollama 生成每日地缘/市场 AI 简报
+- 自托管一张实时全球事件监控大地图
+- 用终端仪表盘在 shell 里看新闻、市场与冲突图层
+- 通过 MCP 把全球情报数据接入自己的 agent
+- 跟踪重点国家的不稳定指数与 24 小时变化
 
 ## 场景标签
 
- · 领域:情报/数据可视化平台
+ · 领域:情报/数据监控仪表盘
 
 ## 证据(README 行号)
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `7dc98cf5f2dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6f0b22a2b3a2` · [字段定义](../../DATASET.md)*

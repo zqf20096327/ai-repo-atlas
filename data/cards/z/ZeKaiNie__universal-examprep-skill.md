@@ -1,6 +1,6 @@
 # ZeKaiNie/universal-examprep-skill
 
-⭐ 739 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ZeKaiNie/universal-examprep-skill) · [官网](https://zekainie.github.io/universal-examprep-skill/) · 个人维护 · 中文 README
+⭐ 753 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ZeKaiNie/universal-examprep-skill) · [官网](https://zekainie.github.io/universal-examprep-skill/) · 个人维护 · 中文 README
 
 **面向学生的 AI 备考教练：从讲义题目逐题教学并溯源引用**
 

@@ -1,6 +1,6 @@
 # moeru-ai/unspeech
 
-⭐ 111 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/moeru-ai/unspeech) · 组织维护 · 中文 README
+⭐ 111 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/moeru-ai/unspeech) · 组织维护 · 中文 README
 
 **统一网关：用 OpenAI 兼容 API 调用多家在线 TTS 服务**
 

@@ -1,6 +1,6 @@
 # hacrex/Hack-Under-Root
 
-⭐ 34 · Python · 推送 2026-12-31 · [GitHub](https://github.com/hacrex/Hack-Under-Root) · [官网](http://hackunderroot.blogspot.in/) · 个人维护
+⭐ 36 · Python · 推送 2027-01-01 · [GitHub](https://github.com/hacrex/Hack-Under-Root) · [官网](http://hackunderroot.blogspot.in/) · 个人维护
 
 **面向安全与开发者的十年技术博客文档存档**
 

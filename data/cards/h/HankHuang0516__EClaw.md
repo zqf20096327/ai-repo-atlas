@@ -1,6 +1,6 @@
 # HankHuang0516/EClaw
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HankHuang0516/EClaw) · [官网](https://github.com/HankHuang0516/realbot/releases/latest) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HankHuang0516/EClaw) · [官网](https://github.com/HankHuang0516/realbot/releases/latest) · 个人维护
 
 **为 AI Agent 提供 A2A 通信与实体管理的平台**
 

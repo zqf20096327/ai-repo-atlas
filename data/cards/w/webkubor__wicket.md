@@ -1,6 +1,6 @@
 # webkubor/wicket
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/webkubor/wicket) · [官网](https://wicket.webkubor.online/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/webkubor/wicket) · [官网](https://wicket.webkubor.online/) · 个人维护 · 中文 README
 
 **人和 AI Agent 共用的 Mac 邮箱客户端，Agent 经 MCP 受控读写**
 

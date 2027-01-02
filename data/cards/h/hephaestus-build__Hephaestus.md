@@ -1,6 +1,6 @@
 # hephaestus-build/Hephaestus
 
-⭐ 24 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hephaestus-build/Hephaestus) · [官网](https://hephaestus.build) · 组织维护
+⭐ 24 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hephaestus-build/Hephaestus) · [官网](https://hephaestus.build) · 组织维护
 
 **面向开发者的自托管 AI 导师，基于工程实践给带证据的反馈**
 

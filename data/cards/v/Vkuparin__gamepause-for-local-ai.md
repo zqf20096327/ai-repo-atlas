@@ -1,6 +1,6 @@
 # Vkuparin/gamepause-for-local-ai
 
-⭐ 31 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Vkuparin/gamepause-for-local-ai) · 个人维护
+⭐ 31 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Vkuparin/gamepause-for-local-ai) · 个人维护
 
 **游戏时自动卸载本地 AI 模型、释放显存的 Windows 托盘工具**
 

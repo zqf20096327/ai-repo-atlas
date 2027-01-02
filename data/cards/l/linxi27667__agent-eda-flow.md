@@ -1,6 +1,6 @@
 # linxi27667/agent-eda-flow
 
-⭐ 18 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/linxi27667/agent-eda-flow) · [官网](https://linxi27667.github.io/agent-eda-flow/) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/linxi27667/agent-eda-flow) · [官网](https://linxi27667.github.io/agent-eda-flow/) · 个人维护 · 中文 README
 
 **让 AI Agent 操作嘉立创EDA的MCP硬件设计与验证平台**
 

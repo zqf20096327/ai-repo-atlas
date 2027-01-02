@@ -1,6 +1,6 @@
 # KyaniteLabs/tastecheck
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KyaniteLabs/tastecheck) · [官网](https://kyanitelabs.github.io/tastecheck/) · 组织维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/KyaniteLabs/tastecheck) · [官网](https://kyanitelabs.github.io/tastecheck/) · 组织维护
 
 **给 AI 编码代理用的前端设计审查与发布门禁工具包**
 

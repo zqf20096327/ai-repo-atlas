@@ -1,6 +1,6 @@
 # leaderiop/SpecForge
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/leaderiop/SpecForge) · 个人维护
+⭐ 53 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/leaderiop/SpecForge) · 个人维护
 
 **把组织规则编译成确定性校验图的 MCP 工具，供 AI agent 遵守**
 

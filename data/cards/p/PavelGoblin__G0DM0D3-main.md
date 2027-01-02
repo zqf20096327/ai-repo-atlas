@@ -1,6 +1,6 @@
 # PavelGoblin/G0DM0D3-main
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-07-03 · [GitHub](https://github.com/PavelGoblin/G0DM0D3-main) · [官网](https://pavelgoblin.github.io/G0DM0D3-main/) · 个人维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-07-03 · [GitHub](https://github.com/PavelGoblin/G0DM0D3-main) · [官网](https://pavelgoblin.github.io/G0DM0D3-main/) · 个人维护
 
 **面向红队与认知研究的多模型聊天界面**
 

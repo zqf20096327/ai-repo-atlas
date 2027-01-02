@@ -1,6 +1,6 @@
 # JoakimCarlsson/ai
 
-⭐ 52 · Go · MIT · 推送 2026-11-25 · [GitHub](https://github.com/JoakimCarlsson/ai) · 个人维护
+⭐ 52 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JoakimCarlsson/ai) · 个人维护
 
 **多供应商 Go AI 库：统一 LLM 客户端与 Agent 框架**
 

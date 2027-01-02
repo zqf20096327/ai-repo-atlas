@@ -1,6 +1,6 @@
 # hud-evals/hud-python
 
-⭐ 348 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/hud-evals/hud-python) · [官网](https://www.hud.ai) · 组织维护
+⭐ 348 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hud-evals/hud-python) · [官网](https://www.hud.ai) · 组织维护
 
 **给 agent 开发者提供的评测与强化学习环境框架**
 

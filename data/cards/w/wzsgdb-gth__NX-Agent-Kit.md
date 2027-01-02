@@ -1,6 +1,6 @@
 # wzsgdb-gth/NX-Agent-Kit
 
-⭐ 13 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wzsgdb-gth/NX-Agent-Kit) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wzsgdb-gth/NX-Agent-Kit) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 接入 Siemens NX 进行机械建模的框架**
 

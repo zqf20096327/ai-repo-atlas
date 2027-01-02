@@ -1,10 +1,10 @@
 # best-of-ai/best-of-ai
 
-⭐ 861 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/best-of-ai/best-of-ai) · [官网](https://bestofai.io) · 组织维护
+⭐ 867 · HTML · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/best-of-ai/best-of-ai) · [官网](https://bestofai.io) · 组织维护
 
-**面向工具选型者的 AI 工具策展目录：143 类、2254+ 工具**
+**面向工具寻找者的 AI 工具策展目录（2299+ 工具、143 类别）**
 
-社区驱动的 AI 工具目录仓库：追踪 2254+ 工具并人工筛选收录，按 143 个类别组织（生产力、聊天机器人、学术、音频、自动化、客服、数据、美食、游戏、平面设计等），提供 107 条工具的排行榜及各分类摘要列表，收录条目附定价类型（Free/Freemium/Paid）。完整交互式目录（搜索、筛选、详情评论）托管在 bestofai.io 网站，仓库提供多语言界面说明与工具提交/贡献入口。本身不安装运行，属信息聚合清单。
+社区驱动的 AI 工具策展清单：跟踪 2299+ 个工具，按 143 个类别组织，附排行榜、定价格式标注与简短说明，覆盖生产力、聊天机器人、学术、音频、自动化、客服、数据、游戏等领域；README 内按类别展示入选工具并提供 bestofai.io 的交互式目录入口，支持用户提交工具。以 Markdown 清单与网站形式提供，无安装与运行要求。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 143 个类别收录 2254+ 工具，人工评审与排名
-- 107 条工具排行榜，附定价类型标签
-- 按职业（设计师/开发者/营销）策展工具组合
-- 提供工具提交与贡献通道
+- 收录并跟踪 2299+ 个 AI 工具，按 143 个类别组织
+- 条目经人工审阅与排名，附排行榜与定价档位标注
+- 按职业（设计师/开发者/营销等）提供精选工具组合
+- 配合 bestofai.io 提供搜索、筛选与详细评测
 
 ## 适用场景
 
-- 按类别浏览查找某领域的 AI 工具
-- 了解某类工具的主流选项与定价模式
-- 为团队/职业挑选成套 AI 工具组合
+- 为设计、开发、营销等职业查找合适的 AI 工具
+- 浏览某类别下可选的 AI 工具及其定价模式
+- 将自己的 AI 工具提交到目录收录
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L16: **Best of AI** is a curated, community-driven directory of the best AI tools across 143 categories. We track 2254+ 
+> L16: **Best of AI** is a curated, community-driven directory of the best AI tools across 143 categories. We track 2299+ 
 > L22: - **Broad coverage** — 143 categories from Code Assistants to Video to Healthcare
+> L32: > The top-ranked AI tools by quality, innovation, and real-world impact.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `d5f0ce97f458` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5a40a86d29ba` · [字段定义](../../DATASET.md)*

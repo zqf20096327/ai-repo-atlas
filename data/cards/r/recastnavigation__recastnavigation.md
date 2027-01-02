@@ -1,6 +1,6 @@
 # recastnavigation/recastnavigation
 
-⭐ 9,104 · C++ · Zlib · 推送 2026-12-28 · [GitHub](https://github.com/recastnavigation/recastnavigation) · [官网](http://recastnav.com/) · 组织维护
+⭐ 9,126 · C++ · Zlib · 推送 2026-12-28 · [GitHub](https://github.com/recastnavigation/recastnavigation) · [官网](http://recastnav.com/) · 组织维护
 
 **游戏用导航网格生成与寻路工具集**
 

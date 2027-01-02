@@ -1,6 +1,6 @@
 # Claire1217/benchmark-radar
 
-⭐ 19 · HTML · 推送 2026-12-31 · [GitHub](https://github.com/Claire1217/benchmark-radar) · [官网](https://benchmark-radar.com) · 个人维护
+⭐ 19 · HTML · 推送 2027-01-01 · [GitHub](https://github.com/Claire1217/benchmark-radar) · [官网](https://benchmark-radar.com) · 个人维护
 
 **给研究者的 AI 基准测试追踪索引与检索库**
 

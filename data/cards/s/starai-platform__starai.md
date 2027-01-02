@@ -1,6 +1,6 @@
 # starai-platform/starai
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/starai-platform/starai) · [官网](https://star-ai.life) · 组织维护 · 中文 README
+⭐ 79 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/starai-platform/starai) · [官网](https://star-ai.life) · 组织维护 · 中文 README
 
 **自建 AI 聚合平台的工具站/创作站源码，含计费与后台**
 

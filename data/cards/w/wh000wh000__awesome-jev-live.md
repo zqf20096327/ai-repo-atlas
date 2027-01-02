@@ -1,10 +1,10 @@
 # wh000wh000/awesome-jev-live
 
-⭐ 348 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护 · 中文 README
+⭐ 348 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 组织维护
 
-**TypeSafe System One/Jev 生态的证据分级项目索引清单**
+**TypeSafe System One 生态的证据分级索引清单，每 2 小时自动重建**
 
-每 2 小时由本仓库流水线自动重建的 Jev 生态索引，收录 798 个条目、覆盖 26 种实现语言、20 种界面语言。条目按四级证据等级（official/observed/inferred/unverified）分级，便于按验证程度过滤；含官方 SDK、社区客户端、评测基准、开源复现等分类，每类按证据等级与 star 数给出精选位。MIT 许可，数字与时间戳来自数据源而非手写快照。
+自动化流水线维护的 awesome 类清单：收录围绕 TypeSafe 的 Jev（System One 模型）的 SDK、MCP 工具、agent、应用与开源模型，共 791 条、27 种实现语言，支持 20 种界面语言，每 2 小时从数据源重新同步。每条目按 official/observed/inferred/unverified 四级标注证据强度，供读者按验证程度过滤；按类别给出 Picks 排名并声明排名非背书。MIT 许可，以站点与仓库形式发布。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每 2 小时自动重建，798 条目、26 种实现语言
-- 四级证据分级：official/observed/inferred/unverified
-- 20 种界面语言本地化
-- 每类目按证据等级与 star 重算精选位
+- 每 2 小时自动重建的实时索引，791 条条目
+- official/observed/inferred/unverified 四级证据分级
+- 支持 20 种语言界面（含简繁中文）
+- 按类别给出 Picks 排名并声明为排名而非背书
 
 ## 适用场景
 
-- 查找接入 TypeSafe System One/Jev 的 SDK 与工具
-- 按证据等级过滤、评估 Jev 生态项目的可信收录
-- 跟踪 Jev 生态新增项目与每日热门收录
+- 查找 Jev / System One 相关的官方 SDK 与社区客户端
+- 按证据分级筛选已验证的生态项目
+- 用中英文等 20 种语言浏览 Jev 生态资源
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  The evidence-graded Jev index that rebuilds itself every two hours.
-> L20:  Every entry below was collected, filtered and re-checked by the pipeline in this repository. Numbers and timestamp
-> L79: ## How entries are graded
+> L69: Jev is TypeSafe AI's first **System One model**. It does not write prose. It takes a state plus questions whose ans
+> L85: |`official`|Published by TypeSafe AI itself.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `7a14c5f55bdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `eb9e2536e966` · [字段定义](../../DATASET.md)*

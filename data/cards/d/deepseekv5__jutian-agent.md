@@ -1,6 +1,6 @@
 # deepseekv5/jutian-agent
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/deepseekv5/jutian-agent) · [官网](https://deepseekv5.github.io/jutian-agent/) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/deepseekv5/jutian-agent) · [官网](https://deepseekv5.github.io/jutian-agent/) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI 工作台，整合对话、代码与集群代理**
 

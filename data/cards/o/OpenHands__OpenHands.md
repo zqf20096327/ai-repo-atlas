@@ -1,10 +1,10 @@
 # OpenHands/OpenHands
 
-⭐ 96,785 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
+⭐ 96,837 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
 
-**自托管的编码 agent 控制中心：管理运行多种 agent 与自动化**
+**自托管 coding agent 控制中心：统一运行多个智能体与自动化**
 
-Agent Canvas 是面向开发者的自托管控制中心，用于启动对话和自动化日常任务（如生成报告推送 Slack、自动将 GitHub issue 拆解为任务）。默认本地运行，可连接多种 agent 后端：本地、Docker、VM、企业基础设施或 OpenHands Cloud。内置 OpenHands agent 开箱即用，也支持 Claude Code、Codex、Gemini CLI、Pi、OpenCode 等任何 ACP 兼容 agent。通过 Agent Server REST API 运行多个 agent，配合 Automation Server 实现定时与 webhook 触发。提供 npm 全局包、Docker 镜像、源码运行三种安装路径。
+Agent Canvas 是一个自托管的开发者控制中心，用于启动和管理编码智能体对话与自动化任务。默认运行开源 OpenHands agent，也可接入 Claude Code、Codex、Gemini CLI、Pi、OpenCode 等任何 ACP 兼容 agent，并在本地、Docker、VM、云等多类后端间切换。提供自动化编排（定时/webhook 触发），可与 Slack、GitHub、Linear、Notion 等第三方服务集成；LLM 可自选任意模型。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ Agent Canvas 是面向开发者的自托管控制中心，用于启动对话和�
 
 ## 能力要点
 
-- 统一前端切换本地/远程/云多后端运行 agent
-- 支持 OpenHands、Claude Code、Codex、Gemini、Pi、OpenCode 等 ACP 兼容 agent
-- 自动化工作流集成 Slack、GitHub、Linear、Notion，支持定时与 webhook 触发
-- 可选用 Docker 沙箱隔离每个对话的执行环境
+- 支持 OpenHands、Claude Code、Codex、Gemini、Pi、OpenCode 及任意 ACP 兼容 agent
+- 后端可切换：本地、Docker 容器、VM、企业基础设施或 OpenHands Cloud
+- 自动化工作流：定时或 webhook 触发，集成 Slack/GitHub/Linear/Notion
+- 四种安装方式：npm 全局包、Docker 沙箱、多容器隔离、源码运行
 
 ## 适用场景
 
-- 自托管管理团队共享的代码审查与依赖更新 agent
-- 搭建定时/事件触发的开发自动化流程
-- 在同一界面切换使用多种第三方编码 agent
+- 把 GitHub issue 自动分解为任务并生成报告推送到 Slack
+- 团队共享一个 Agent Server 做代码审查和依赖更新
+- 在多台后端机器间统一管理和切换编码 agent 会话
 
 ## 场景标签
 
@@ -44,8 +44,8 @@ Agent Canvas 是面向开发者的自托管控制中心，用于启动对话和�
 ## 证据(README 行号)
 
 > L4:  The self-hosted developer control center for coding agents and automations.
-> L6:  Run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any ACP-compatible agent across local, remote, and clou
-> L37: |**Use with any agent**|Use with OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any agent with Agent-Clien
+> L24: OpenHands Agent Canvas turns your coding agents into a self-hosted, always-on engineering team. It's a developer co
+> L197: Agent Canvas is powered by the OpenHands Agent Server, a REST API for running multiple agents on a single machine.
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1defea827973` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3136bbbdd345` · [字段定义](../../DATASET.md)*

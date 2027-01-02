@@ -1,6 +1,6 @@
 # ali-faraz-py/deepfake-detector
 
-⭐ 34 · JavaScript · 推送 2026-08-17 · [GitHub](https://github.com/ali-faraz-py/deepfake-detector) · [官网](https://deepfake-detector-olive.vercel.app) · 个人维护
+⭐ 35 · JavaScript · 推送 2026-08-17 · [GitHub](https://github.com/ali-faraz-py/deepfake-detector) · [官网](https://deepfake-detector-olive.vercel.app) · 个人维护
 
 **全栈 Web 应用：上传人脸图像/视频，判定 Real 或 Fake 并给出置信度**
 

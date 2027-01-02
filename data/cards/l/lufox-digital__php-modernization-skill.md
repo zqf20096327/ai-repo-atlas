@@ -1,6 +1,6 @@
 # lufox-digital/php-modernization-skill
 
-⭐ 73 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/lufox-digital/php-modernization-skill) · 组织维护
+⭐ 73 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/lufox-digital/php-modernization-skill) · 组织维护
 
 **PHP 8.x 现代化 Agent Skill：为 AI 代理提供类型安全改造模式与验证工具**
 

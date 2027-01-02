@@ -1,6 +1,6 @@
 # linhuanwen/dsh-plugin-agent-browser
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/linhuanwen/dsh-plugin-agent-browser) · [官网](https://github.com/linhuanwen/dsh-plugin-agent-browser/releases/latest) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/linhuanwen/dsh-plugin-agent-browser) · [官网](https://github.com/linhuanwen/dsh-plugin-agent-browser/releases/latest) · 个人维护 · 中文 README
 
 **给 DSH Agent 用的侧栏真浏览器插件：看得见、点得动、可接管**
 

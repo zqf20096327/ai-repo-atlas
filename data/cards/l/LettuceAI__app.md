@@ -1,6 +1,6 @@
 # LettuceAI/app
 
-⭐ 176 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/LettuceAI/app) · [官网](https://lettuceai.app) · 组织维护
+⭐ 178 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/LettuceAI/app) · [官网](https://lettuceai.app) · 组织维护
 
 **隐私优先的 AI 角色扮演应用，BYOK 自带密钥**
 

@@ -1,6 +1,6 @@
 # 1shiharat/awesome-agent-clients
 
-⭐ 28 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/1shiharat/awesome-agent-clients) · [官网](https://github.com/1shiharat/awesome-agent-clients#readme) · 个人维护 · 中文 README
+⭐ 30 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/1shiharat/awesome-agent-clients) · [官网](https://github.com/1shiharat/awesome-agent-clients#readme) · 个人维护 · 中文 README
 
 **面向开发者的 AI 编码 agent 客户端与编排器策展清单**
 

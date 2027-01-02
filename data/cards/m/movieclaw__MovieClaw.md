@@ -1,6 +1,6 @@
 # movieclaw/MovieClaw
 
-⭐ 322 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/movieclaw/MovieClaw) · [官网](https://movieclaw.io) · 组织维护 · 中文 README
+⭐ 323 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/movieclaw/MovieClaw) · [官网](https://movieclaw.io) · 组织维护 · 中文 README
 
 **AI 媒体服务器：一个容器替代整套家庭影音自动化栈**
 

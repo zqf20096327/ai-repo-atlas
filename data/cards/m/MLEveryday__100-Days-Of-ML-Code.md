@@ -1,6 +1,6 @@
 # MLEveryday/100-Days-Of-ML-Code
 
-⭐ 22,253 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/MLEveryday/100-Days-Of-ML-Code) · 个人维护 · 中文 README
+⭐ 22,250 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/MLEveryday/100-Days-Of-ML-Code) · 个人维护 · 中文 README
 
 **机器学习中文学习路线：Day1~54 讲解、代码与练习**
 

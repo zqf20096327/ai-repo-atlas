@@ -1,6 +1,6 @@
 # mohameodo/vouy
 
-⭐ 13 · Zig · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/mohameodo/vouy) · [官网](https://vo.uy) · 个人维护
+⭐ 13 · Zig · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/mohameodo/vouy) · [官网](https://vo.uy) · 个人维护
 
 **桌面端 AI 编程 agent：修 bug、写测试、提交前审查**
 

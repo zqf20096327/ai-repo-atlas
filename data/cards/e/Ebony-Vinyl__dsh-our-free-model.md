@@ -1,10 +1,10 @@
 # Ebony-Vinyl/dsh-our-free-model
 
-⭐ 103,791 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
+⭐ 104,147 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 组织维护 · 中文 README
 
-**本地 LLM 网关与 DSH 插件：多账号免费模型接入与统一管理**
+**本地 AI 网关，让多工具免费共用各家模型额度**
 
-以 DSH 插件和独立本地服务两种形态提供模型接入网关：复用已有账号或免费车道接入多模型额度，统一 OpenAI Chat Completions、Responses 与 Anthropic Messages 三种接口，供本地 agent 等工具共用一套配置。支持多账号路由去重、签到、用量/速度/首字延迟看板、自动降级等配置。桌面版提供 Windows 安装包与 macOS 社区构建；独立服务经 npm 命令启动，默认端口 18900。README 明确提示免费车道可能限流、记录提示词，不建议传输敏感信息。
+OFM 提供本地网关与客户端，复用已有账号登录态或免费车道接入多家模型服务，统一提供 OpenAI Chat Completions、Responses 与 Anthropic Messages 接口供多个工具共用配置；支持签到、余额、用量报表管理，多账号路由与自动降级，数据存于本机 ~/.our-free-model。README 提示上游可能限流或收费，免费车道不保证隐私，不托管或过滤上游输出。提供 Windows 安装包、macOS 社区构建、DSH 插件与独立 npm 服务四种安装形态。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 动量与使用信号
 
@@ -27,20 +27,20 @@
 
 ## 能力要点
 
-- 本地网关统一 OpenAI / Anthropic 接口，供多个工具共用配置
+- 本地网关统一提供 OpenAI / Anthropic 兼容接口
 - 免费车道与 Kilo 免费池无需账号或 Key
-- 多账号路由、签到、余额与用量/首字延迟看板
-- 桌面安装包（Windows x64 / macOS aarch64）与独立 npm 服务两种运行方式
+- 多账号路由、签到、余额与用量看板管理
+- Windows/macOS 桌面安装包与 DSH 插件双形态
 
 ## 适用场景
 
-- 让本地 agent 工具统一走一套网关配置接入多家模型
-- 管理多个账号的签到、余额与用量报表
-- 无 API Key 时通过免费车道试用模型
+- 让 Codex、Claude Code 等开发工具共用一套模型配置
+- 集中管理多个账号的签到、额度与请求报表
+- 在敏感场景用自有 API Key 走本地网关调用
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `c18debd346c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `04e2afe05e7b` · [字段定义](../../DATASET.md)*

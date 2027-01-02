@@ -1,6 +1,6 @@
 # agentty-xyz/agentty
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
 **Rust 编写的 agentic 开发工具集：harness、路由、任务跟踪与 PR 审查**
 

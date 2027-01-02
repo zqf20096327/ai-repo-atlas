@@ -1,6 +1,6 @@
 # dPeluChe/trs
 
-⭐ 18 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 个人维护
 
 **压缩终端命令输出以降低 AI coding agent token 消耗的 CLI**
 

@@ -1,6 +1,6 @@
 # mateaix/mateone
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/mateaix/mateone) · [官网](https://one.mate.vip) · 组织维护 · 中文 README
+⭐ 18 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/mateaix/mateone) · [官网](https://one.mate.vip) · 组织维护 · 中文 README
 
 **本地优先的 AI 编码工作台：统一驱动多个编码 CLI 并比较模型**
 

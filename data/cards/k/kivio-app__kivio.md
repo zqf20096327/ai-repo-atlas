@@ -1,6 +1,6 @@
 # kivio-app/kivio
 
-⭐ 704 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
+⭐ 704 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
 
 **本地编码 CLI 的多代理编排桌面工作台**
 

@@ -1,10 +1,10 @@
 # datadrivenconstruction/OpenConstructionDesign
 
-⭐ 325 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
+⭐ 326 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
 
-**人机共用 241 个工具的开源 CAD-BIM 建模编辑器**
+**人机共用 241 工具的开源 CAD-BIM 编辑器**
 
-一个免费开源的 CAD-BIM 编辑器，支持桌面端、浏览器与 CLI 使用，提供 IFC 读写、DXF、ERP 导出（xlsx）。AI 相关机制分三条路径：编辑器内置助手（Ctrl+J，生成可 Apply/Reject 的模型草稿）、任意 MCP 客户端经 HTTP 接入同一 221 工具目录（89 读 + 132 改）、无 MCP 时 agent 写 Lua 脚本经 ddc run/ddc check 迭代构建与修复。许可证为 AGPL-3.0。
+开源 CAD-BIM 编辑器，提供桌面（Windows/macOS/Linux）、浏览器与 CLI 三种形态，人手绘图与 AI 代理使用同一套 241 个工具编辑同一模型。接入方式有三种：编辑器内置助手（Ctrl+J 提交请求后生成可 Apply/Reject 的草稿）、任意支持 MCP over HTTP 的客户端（带令牌鉴权、127.0.0.1 监听）、以及无 MCP 的纯脚本路径——代理写 Lua 脚本经 ddc run 构建模型并用 ddc check 校验修复。支持 IFC/XLSX 导出，许可为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 内置 AI 助手与外部 agent 共用同一工具目录（221 个工具）
-- MCP over HTTP / stdio 服务器，支持无窗口 CLI 服务模式
-- 无 MCP 路径：agent 编写 Lua 脚本，ddc run 构建并 ddc check 校验修复
-- 提供 Windows/macOS/Linux 安装包与浏览器版本，IFC/xlsx 导出
+- 内置助手与外部 MCP 客户端共用同一 241 工具目录操作同一模型
+- 无 MCP 路径：代理写 Lua 脚本，经 ddc run 构建、ddc check 校验并修复
+- ddc tool serve 无窗口模式将项目供给代理并保存为新文件，仅监听 127.0.0.1
+- 支持 IFC4/XLSX 导出与 JSON 单工具命令行调用
 
 ## 适用场景
 
-- 通过自然语言在模型中生成家具布置、构件标注等草稿
-- 让自有 MCP agent 自动生成门表、防火等级等图纸内容
-- 用脚本批量建模并自动校验构件冲突与悬空
+- 用自然语言让 AI 生成或修改建筑构件，再手动微调
+- 让自有 MCP 客户端代理批量执行门表、防火等级等任务
+- 以 Lua 脚本+CLI 流水线自动化生成与校验模型
+- 从旧图纸出发重建结构、立面与图纸清单
 
 ## 场景标签
 
- · 领域:工程/AEC CAD-BIM
+ · 领域:建筑工程/AEC 软件
 
 ## 证据(README 行号)
 
 > L5:  A free, open-source CAD-BIM editor that you and your AI use with the same tools.
-> L42:  Three ways to work with an AI agent. In the editor: you type a request, it shows a draft, you press Apply. Your ow
-> L107: Nothing to connect. An agent that can write a file and run a command writes a Lua script, builds
+> L44: ### 1. The assistant in the editor
+> L62: Any client that speaks MCP over HTTP can connect. It gets the same catalog as the built-in
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `dfcbe104f92a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `705de67b6296` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # birdayz/bruh
 
-⭐ 5 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/birdayz/bruh) · [官网](https://nerden.de/bruh) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/birdayz/bruh) · [官网](https://nerden.de/bruh) · 个人维护
 
 **Rust 编写的编码与个人自动化 agent harness，含终端/Web UI**
 

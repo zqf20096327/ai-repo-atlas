@@ -1,6 +1,6 @@
 # zeeekh35k/voice-cloning
 
-⭐ 277 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/voice-cloning) · [官网](https://zeeekh35k.github.io/voice-cloning/) · 个人维护 · 中文 README
+⭐ 276 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/voice-cloning) · [官网](https://zeeekh35k.github.io/voice-cloning/) · 个人维护 · 中文 README
 
 **本地 AI 语音工作室：克隆声音、生成语音与听写**
 

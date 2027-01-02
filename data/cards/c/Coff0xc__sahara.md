@@ -1,6 +1,6 @@
 # Coff0xc/sahara
 
-⭐ 9 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Coff0xc/sahara) · [官网](https://github.com/Coff0xc/sahara#poc) · 个人维护 · 中文 README
+⭐ 9 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Coff0xc/sahara) · [官网](https://github.com/Coff0xc/sahara#poc) · 个人维护 · 中文 README
 
 **安全团队的 AI-aware 蜜罐：观测自主 AI 代理与攻击者**
 

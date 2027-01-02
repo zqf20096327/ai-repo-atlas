@@ -1,6 +1,6 @@
 # stevenn/ctxlayer
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/stevenn/ctxlayer) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/stevenn/ctxlayer) · 个人维护
 
 **组织级 MCP 网关：为所有 agent 提供统一文档、技能与工具上下文**
 

@@ -1,6 +1,6 @@
 # TNT-Likely/BeeCount
 
-⭐ 3,213 · Dart · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/TNT-Likely/BeeCount) · [官网](https://count.beejz.com) · 个人维护 · 中文 README
+⭐ 3,234 · Dart · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/TNT-Likely/BeeCount) · [官网](https://count.beejz.com) · 个人维护 · 中文 README
 
 **本地优先跨端记账应用，带离线 AI 记账与自建云同步**
 

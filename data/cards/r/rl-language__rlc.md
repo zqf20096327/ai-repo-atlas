@@ -1,6 +1,6 @@
 # rl-language/rlc
 
-⭐ 63 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/rl-language/rlc) · 个人维护
+⭐ 63 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/rl-language/rlc) · 个人维护
 
 **为交互系统与 RL 环境设计的编译型语言**
 

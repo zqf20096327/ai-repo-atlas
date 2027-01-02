@@ -1,6 +1,6 @@
 # hotic/acpira
 
-⭐ 33 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护
+⭐ 33 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护
 
 **给 coding agent 的原生工作台：统一运行与管理多个 agent CLI**
 

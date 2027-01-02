@@ -1,6 +1,6 @@
 # thom-heinrich/piratecontextprotocol
 
-⭐ 2,162 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
+⭐ 2,252 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
 
 **用 HTTPS 链接把聊天机器人连接到你可控数据与操作的开源协议**
 

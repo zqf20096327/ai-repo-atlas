@@ -1,6 +1,6 @@
 # structured-world/coordinode
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/structured-world/coordinode) · [官网](https://docs.coordinode.com) · 个人维护
+⭐ 10 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/structured-world/coordinode) · [官网](https://docs.coordinode.com) · 个人维护
 
 **面向 AI 与 GraphRAG 的图+向量+全文混合检索数据库**
 

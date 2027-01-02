@@ -1,6 +1,6 @@
 # zaber-dev/phpllm
 
-⭐ 28 · PHP · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zaber-dev/phpllm) · [官网](https://phpllm.zaber.dev) · 组织维护
+⭐ 30 · PHP · MIT · 推送 2026-12-27 · [GitHub](https://github.com/zaber-dev/phpllm) · [官网](https://phpllm.zaber.dev) · 组织维护
 
 **在 PHP 应用内运行开源 LLM 的推理库，支持共享主机**
 

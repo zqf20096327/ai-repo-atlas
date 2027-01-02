@@ -1,6 +1,6 @@
 # clusterzx/paperless-ai
 
-⭐ 6,356 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/clusterzx/paperless-ai) · [官网](https://clusterzx.github.io/paperless-ai/) · 个人维护
+⭐ 6,358 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/clusterzx/paperless-ai) · [官网](https://clusterzx.github.io/paperless-ai/) · 个人维护
 
 **为 Paperless-ngx 或独立档案库自动补全文档元数据并支持全库问答**
 

@@ -1,6 +1,6 @@
 # Danipulok/pydantic-jsonschema
 
-⭐ 14 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Danipulok/pydantic-jsonschema) · [官网](https://danipulok.github.io/pydantic-jsonschema/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Danipulok/pydantic-jsonschema) · [官网](https://danipulok.github.io/pydantic-jsonschema/) · 个人维护
 
 **把 JSON Schema 转成 Pydantic 模型并做运行时校验的库**
 

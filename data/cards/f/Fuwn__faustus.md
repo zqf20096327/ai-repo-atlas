@@ -1,6 +1,6 @@
 # Fuwn/faustus
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-02-27 · [GitHub](https://github.com/Fuwn/faustus) · 个人维护
+⭐ 11 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Fuwn/faustus) · 个人维护
 
 **管理 Claude Code 会话的终端 TUI 工具**
 

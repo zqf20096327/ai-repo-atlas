@@ -1,6 +1,6 @@
 # 0xNslabs/Awesome-AI-Deception
 
-⭐ 13 · 推送 2026-12-26 · [GitHub](https://github.com/0xNslabs/Awesome-AI-Deception) · 个人维护
+⭐ 14 · 推送 2026-12-26 · [GitHub](https://github.com/0xNslabs/Awesome-AI-Deception) · 个人维护
 
 **AI 网络欺骗资源清单：蜜罐/蜜token/数据集/论文集**
 

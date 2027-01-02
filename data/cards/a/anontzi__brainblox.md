@@ -1,6 +1,6 @@
 # anontzi/brainblox
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/anontzi/brainblox) · [官网](https://brainblox.world) · 个人维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/anontzi/brainblox) · [官网](https://brainblox.world) · 个人维护
 
 **把 AI 模型逐字节存上 Solana 并可在浏览器/终端离线对话的游戏**
 

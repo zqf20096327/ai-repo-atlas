@@ -1,6 +1,6 @@
 # meilisearch/meilisearch
 
-⭐ 60,386 · Rust · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/meilisearch/meilisearch) · [官网](https://www.meilisearch.com) · 组织维护
+⭐ 60,398 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/meilisearch/meilisearch) · [官网](https://www.meilisearch.com) · 组织维护
 
 **给应用与网站提供快速全文、语义与混合搜索的开源引擎**
 

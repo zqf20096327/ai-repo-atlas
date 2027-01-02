@@ -1,6 +1,6 @@
 # Hiroki-org/jules-extension
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Hiroki-org/jules-extension) · [官网](https://marketplace.visualstudio.com/items?itemName=HirokiMukai.jules-extension) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Hiroki-org/jules-extension) · [官网](https://marketplace.visualstudio.com/items?itemName=HirokiMukai.jules-extension) · 组织维护
 
 **VSCode 中操作 Google Jules AI 编程代理的扩展**
 

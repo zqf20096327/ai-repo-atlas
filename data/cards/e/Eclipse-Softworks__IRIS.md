@@ -1,6 +1,6 @@
 # Eclipse-Softworks/IRIS
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Eclipse-Softworks/IRIS) · [官网](https://github.com/Eclipse-Softworks/IRIS/blob/master/docs/BOOK.md) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Eclipse-Softworks/IRIS) · [官网](https://github.com/Eclipse-Softworks/IRIS/blob/master/docs/BOOK.md) · 组织维护
 
 **面向智能/并发/信息物理软件的静态类型双后端编程语言**
 

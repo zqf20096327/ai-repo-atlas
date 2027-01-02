@@ -1,10 +1,10 @@
 # hwdsl2/self-hosted-ai-stack
 
-⭐ 187 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/self-hosted-ai-stack) · [官网](https://selfhostedaistack.com) · 个人维护
+⭐ 187 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/self-hosted-ai-stack) · [官网](https://selfhostedaistack.com) · 个人维护 · 中文 README
 
-**Docker Compose 一键部署本地 AI 服务栈（LLM/语音/文档/MCP）**
+**Docker Compose 一键部署的自托管本地 AI 服务栈**
 
-以 Docker Compose 编排的自托管 AI 服务栈，包含本地 LLM 运行（Ollama）、聊天界面（AnythingLLM）、AI 网关（LiteLLM）、向量嵌入、Whisper 语音转录、Kokoro TTS、MCP 工具与 Docling 文档解析共九个服务。首次启动自动配置，AnythingLLM 默认密码保护，API 服务自动生成密钥；提供八种轻量子栈（最低约 4.5 GB 内存）、可选 Caddy HTTPS 覆盖层、NVIDIA CUDA GPU 加速与 Podman 运行说明。需 Linux 服务器与 Docker。
+以 Docker Compose 编排的多容器 AI 基础设施：Ollama 运行本地 LLM，AnythingLLM 提供带密码保护的网页聊天，LiteLLM 网关（GatewayCrate）路由请求至本地模型和 100+ 外部提供商，另含嵌入（Hugging Face TEI）、语音转录（Whisper）、TTS（Kokoro）、文档解析（Docling）与 MCP 工具服务（MCPHub）。服务首次启动自动配置、自动生成 API key，支持 Caddy HTTPS 覆盖层、NVIDIA CUDA GPU 加速、8 种轻量子栈组合及 Podman 运行方式。要求 Linux 服务器与至少 8 GB 内存。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 九个服务一键编排：本地 LLM、聊天 UI、AI 网关、嵌入、STT/TTS、MCP 工具、文档解析
-- 八种预配置轻量子栈（chat-ui、rag-pipeline、voice-pipeline 等）按需组合
-- 默认安全：自动密码保护与 API 密钥自动生成，可选 Caddy HTTPS 覆盖层
-- 支持 NVIDIA CUDA GPU 加速、linux/amd64 与 arm64 双架构及 Podman 运行
+- docker compose up 一条命令部署含 LLM/聊天/RAG/语音/MCP 的完整栈
+- LiteLLM 网关路由本地模型与 100+ 外部提供商，带 Admin UI 与密钥管理
+- 8 种预配置轻量子栈（chat-ui、voice-pipeline、rag-pipeline 等，最低约 4.5 GB 内存）
+- NVIDIA CUDA 加速（linux/amd64）与 Podman 兼容运行
 
 ## 适用场景
 
-- 在内网服务器上自托管一套本地大模型问答系统
-- 搭建语音输入输出或文档问答（RAG）流水线
-- 给 AI 编码代理提供本地模型端点与 MCP 工具接入
+- 在自己服务器上搭建本地化的 ChatGPT 式聊天与文档问答
+- 用 Whisper 转录会议音频并用本地 LLM 处理
+- 为 goose 等 AI agent 提供 MCP 工具与模型网关
+- 按需组合轻量栈实现 RAG 或语音对话管线
 
 ## 场景标签
 
-`模型网关` `聊天机器人` `语音合成` `文档问答` · 领域:Agent 开发
+`聊天机器人` `文档问答` `RAG` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: Run local AI models, chat with your documents, transcribe audio, and connect MCP tools with Docker Compose. Optiona
 > L33: |**GatewayCrate (LiteLLM)**|AI gateway with Admin UI — routes requests to InferCrate and 100+ providers|`4000`|
-> L55: docker compose up -d
+> L54: # Clone the repository to get the compose files
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `265f270453e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4c1accfe9a99` · [字段定义](../../DATASET.md)*

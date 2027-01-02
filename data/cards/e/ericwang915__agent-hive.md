@@ -1,6 +1,6 @@
 # ericwang915/agent-hive
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ericwang915/agent-hive) · [官网](https://ericwang915.github.io/agent-hive/) · 个人维护 · 中文 README
+⭐ 34 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ericwang915/agent-hive) · [官网](https://ericwang915.github.io/agent-hive/) · 个人维护 · 中文 README
 
 **统一调度多个编码 CLI agent 的开源 Mac 应用**
 

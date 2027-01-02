@@ -1,6 +1,6 @@
 # haryjo/radar
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/haryjo/radar) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/haryjo/radar) · 个人维护
 
 **AI 求职监控 agent：用 Markdown 描述需求，定时搜索并评分职位**
 

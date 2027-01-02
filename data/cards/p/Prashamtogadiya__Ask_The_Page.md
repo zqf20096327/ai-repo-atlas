@@ -1,6 +1,6 @@
 # Prashamtogadiya/Ask_The_Page
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Prashamtogadiya/Ask_The_Page) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Prashamtogadiya/Ask_The_Page) · 个人维护
 
 **Chrome 侧边栏：就当前页面提问并给出带引用出处的答案**
 

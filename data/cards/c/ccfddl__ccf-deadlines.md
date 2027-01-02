@@ -1,6 +1,6 @@
 # ccfddl/ccf-deadlines
 
-⭐ 9,695 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ccfddl/ccf-deadlines) · [官网](https://ccfddl.com) · 组织维护 · 中文 README
+⭐ 9,695 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ccfddl/ccf-deadlines) · [官网](https://ccfddl.com) · 组织维护 · 中文 README
 
 **帮助科研人员追踪 CCF 及全球会议截稿日期**
 

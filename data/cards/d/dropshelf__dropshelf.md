@@ -1,6 +1,6 @@
 # dropshelf/dropshelf
 
-⭐ 220 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dropshelf/dropshelf) · [官网](https://dropshelf.ai) · 组织维护
+⭐ 221 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/dropshelf/dropshelf) · [官网](https://dropshelf.ai) · 组织维护
 
 **自托管的 agent 产物发布与共享平台：托管 AI 生成页面**
 

@@ -1,6 +1,6 @@
 # rokrokss/shizue-extension
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rokrokss/shizue-extension) · [官网](https://shizue.net) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rokrokss/shizue-extension) · [官网](https://shizue.net) · 个人维护
 
 **Chrome 侧边栏 AI 助手：网页摘要、双语翻译与浏览器控制**
 

@@ -1,6 +1,6 @@
 # foundry-org/foundry
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
+⭐ 80 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
 
 **为 LLM 推理引擎提供 CUDA 图快照持久化与秒级冷启动**
 

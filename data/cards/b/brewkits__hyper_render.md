@@ -1,6 +1,6 @@
 # brewkits/hyper_render
 
-⭐ 29 · Dart · MIT · 推送 2026-12-27 · [GitHub](https://github.com/brewkits/hyper_render) · [官网](https://pub.dev/packages/hyper_render) · 个人维护
+⭐ 30 · Dart · MIT · 推送 2026-12-27 · [GitHub](https://github.com/brewkits/hyper_render) · [官网](https://pub.dev/packages/hyper_render) · 个人维护
 
 **Flutter 的单 RenderObject HTML/Markdown/Quill 渲染引擎**
 

@@ -1,6 +1,6 @@
 # nambok/mentedb
 
-⭐ 129 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/nambok/mentedb) · [官网](https://mentedb.com) · 个人维护
+⭐ 129 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/nambok/mentedb) · [官网](https://mentedb.com) · 个人维护
 
 **为 AI agent 提供持久记忆的 Rust 数据库引擎**
 

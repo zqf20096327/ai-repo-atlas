@@ -1,6 +1,6 @@
 # furqan4545/yummyseo
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/furqan4545/yummyseo) · [官网](https://yummyseo.com) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/furqan4545/yummyseo) · [官网](https://yummyseo.com) · 个人维护
 
 **给站长做 SEO 全站审计并用自有 AI 修复问题**
 

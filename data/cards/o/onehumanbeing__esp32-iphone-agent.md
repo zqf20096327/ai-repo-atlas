@@ -1,6 +1,6 @@
 # onehumanbeing/esp32-iphone-agent
 
-⭐ 6,677 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai/llm?ref=github) · 个人维护 · 中文 README
+⭐ 6,725 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/onehumanbeing/esp32-iphone-agent) · [官网](https://manina.ai/llm?ref=github) · 个人维护 · 中文 README
 
 **让 AI Agent 控制真实 iPhone/Android 的硬件与软件方案**
 

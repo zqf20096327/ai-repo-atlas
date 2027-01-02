@@ -1,6 +1,6 @@
 # DjibrilM/MagicVoiceAI
 
-⭐ 39 · TypeScript · 推送 2026-11-17 · [GitHub](https://github.com/DjibrilM/MagicVoiceAI) · 个人维护
+⭐ 40 · TypeScript · 推送 2026-11-17 · [GitHub](https://github.com/DjibrilM/MagicVoiceAI) · 个人维护
 
 **离线本地多说话人 TTS 桌面工作室（CosyVoice 3）**
 

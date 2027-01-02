@@ -1,6 +1,6 @@
 # seehiong/ats-buddy
 
-⭐ 143 · TypeScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/seehiong/ats-buddy) · [官网](https://seehiong.github.io/ats-buddy/) · 个人维护
+⭐ 144 · TypeScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/seehiong/ats-buddy) · [官网](https://seehiong.github.io/ats-buddy/) · 个人维护
 
 **本地运行的 ATS 简历匹配分析器：打分、关键词差距与改写**
 

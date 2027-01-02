@@ -1,6 +1,6 @@
 # prabanta-dev/janas
 
-⭐ 840 · C · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/prabanta-dev/janas) · 个人维护
+⭐ 841 · C · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/prabanta-dev/janas) · 个人维护
 
 **纯 C 本地 LLM 推理引擎：RAM 装不下的 MoE 模型也能跑**
 

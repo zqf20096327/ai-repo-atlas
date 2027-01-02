@@ -1,6 +1,6 @@
 # cfscewed/p100-llm-server
 
-⭐ 7 · Shell · 推送 2026-12-27 · [GitHub](https://github.com/cfscewed/p100-llm-server) · 个人维护
+⭐ 6 · Shell · 推送 2026-12-27 · [GitHub](https://github.com/cfscewed/p100-llm-server) · 个人维护
 
 **在两张二手 Tesla P100 上跑两个本地大模型的装机脚本**
 

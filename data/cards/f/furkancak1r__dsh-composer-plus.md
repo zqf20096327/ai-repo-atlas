@@ -1,6 +1,6 @@
 # furkancak1r/dsh-composer-plus
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/furkancak1r/dsh-composer-plus) · [官网](https://www.npmjs.com/package/dsh-composer-plus) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/furkancak1r/dsh-composer-plus) · [官网](https://www.npmjs.com/package/dsh-composer-plus) · 个人维护
 
 **为 DeepSeek Harness 增加 100+ 实用功能的插件包**
 

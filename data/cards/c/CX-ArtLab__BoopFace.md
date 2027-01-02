@@ -1,6 +1,6 @@
 # CX-ArtLab/BoopFace
 
-⭐ 292 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 个人维护 · 中文 README
+⭐ 293 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CX-ArtLab/BoopFace) · [官网](https://boopface.com) · 个人维护 · 中文 README
 
 **为 AI 机器人/Agent 提供表情化的机器人头像 Web 组件**
 

@@ -1,6 +1,6 @@
 # invoke-ai/InvokeAI
 
-⭐ 29,543 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/invoke-ai/InvokeAI) · [官网](https://invoke.ai) · 组织维护
+⭐ 29,550 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/invoke-ai/InvokeAI) · [官网](https://invoke.ai) · 组织维护
 
 **开源本地图像/视频生成工作台：画布、节点工作流与模型管理**
 

@@ -1,6 +1,6 @@
 # FlexMeasures/flexmeasures
 
-⭐ 226 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/FlexMeasures/flexmeasures) · [官网](https://flexmeasures.io) · 组织维护
+⭐ 226 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/FlexMeasures/flexmeasures) · [官网](https://flexmeasures.io) · 组织维护
 
 **给 EMS 开发者提供能源资产调度与预测优化的引擎**
 

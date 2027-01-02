@@ -1,6 +1,6 @@
 # psterman/lookon
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/psterman/lookon) · [官网](https://chromewebstore.google.com/detail/%E8%BF%87%E7%9B%AE/pinbbhdoegcoacbkhghjnfdfjipkhbfh) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/psterman/lookon) · [官网](https://chromewebstore.google.com/detail/%E8%BF%87%E7%9B%AE/pinbbhdoegcoacbkhghjnfdfjipkhbfh) · 个人维护 · 中文 README
 
 **Chrome/Edge 侧栏扩展：记忆并检索你与 AI 的会话**
 

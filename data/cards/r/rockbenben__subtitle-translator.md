@@ -1,6 +1,6 @@
 # rockbenben/subtitle-translator
 
-⭐ 1,238 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rockbenben/subtitle-translator) · [官网](https://tools.newzone.top/en/subtitle-translator) · 个人维护 · 中文 README
+⭐ 1,237 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rockbenben/subtitle-translator) · [官网](https://tools.newzone.top/en/subtitle-translator) · 个人维护 · 中文 README
 
 **字幕批量翻译工具：整季字幕一次译成 130+ 语言，保持时轴不变**
 

@@ -1,6 +1,6 @@
 # bpwhelan/GameSentenceMiner
 
-⭐ 1,021 · Rust · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/bpwhelan/GameSentenceMiner) · [官网](https://docs.gamesentenceminer.com) · 个人维护
+⭐ 1,024 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/bpwhelan/GameSentenceMiner) · [官网](https://docs.gamesentenceminer.com) · 个人维护
 
 **游戏玩家语言学习者的句子挖掘自动化工具**
 

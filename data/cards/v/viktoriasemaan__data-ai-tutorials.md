@@ -1,6 +1,6 @@
 # viktoriasemaan/data-ai-tutorials
 
-⭐ 129 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/viktoriasemaan/data-ai-tutorials) · 个人维护
+⭐ 128 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/viktoriasemaan/data-ai-tutorials) · 个人维护
 
 **面向数据与 AI 工程者的 lakehouse 与 AI agent 教程集**
 

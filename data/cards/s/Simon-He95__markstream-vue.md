@@ -1,6 +1,6 @@
 # Simon-He95/markstream-vue
 
-⭐ 3,076 · Vue · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Simon-He95/markstream-vue) · [官网](https://markstream.simonhe.me) · 个人维护 · 中文 README
+⭐ 3,077 · Vue · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Simon-He95/markstream-vue) · [官网](https://markstream.simonhe.me) · 个人维护 · 中文 README
 
 **面向 AI 聊天的多框架流式 Markdown 渲染库**
 

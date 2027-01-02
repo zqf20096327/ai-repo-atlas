@@ -1,6 +1,6 @@
 # gaecoli/pulsebar
 
-⭐ 5 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gaecoli/pulsebar) · 个人维护 · 中文 README
+⭐ 5 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gaecoli/pulsebar) · [官网](https://github.com/gaecoli/pulsebar/releases/latest) · 个人维护 · 中文 README
 
 **macOS 菜单栏系统监控工具，含 AI 用量统计与配额追踪**
 

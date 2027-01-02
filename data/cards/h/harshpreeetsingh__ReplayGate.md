@@ -1,6 +1,6 @@
 # harshpreeetsingh/ReplayGate
 
-⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/harshpreeetsingh/ReplayGate) · [官网](https://replaygate-ai.kindly-snowboard.workers.dev/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/harshpreeetsingh/ReplayGate) · [官网](https://replaygate-ai.kindly-snowboard.workers.dev/) · 个人维护
 
 **在标注工单上对比 LLM 提示词、拦截发布前回归的评测工具**
 

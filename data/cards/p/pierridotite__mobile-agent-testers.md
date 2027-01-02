@@ -1,6 +1,6 @@
 # pierridotite/mobile-agent-testers
 
-⭐ 5,970 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/pierridotite/mobile-agent-testers) · [官网](https://pierridotite.github.io/explore-compile-replay/) · 个人维护
+⭐ 6,007 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/pierridotite/mobile-agent-testers) · [官网](https://pierridotite.github.io/explore-compile-replay/) · 个人维护
 
 **20 个 Claude Code agent 在 20 台模拟手机上并行探索测试移动 App**
 

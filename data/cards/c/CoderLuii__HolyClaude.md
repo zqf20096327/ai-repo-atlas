@@ -1,6 +1,6 @@
 # CoderLuii/HolyClaude
 
-⭐ 2,705 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CoderLuii/HolyClaude) · [官网](https://holyclaude.coderluii.dev) · 个人维护
+⭐ 2,706 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/CoderLuii/HolyClaude) · [官网](https://holyclaude.coderluii.dev) · 个人维护
 
 **为开发者打包 Claude Code 等 AI 编码工具的 Docker 工作站镜像**
 

@@ -1,6 +1,6 @@
 # Zenon-Chen/Quma
 
-⭐ 10 · C · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Zenon-Chen/Quma) · 个人维护 · 中文 README
+⭐ 12 · C · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Zenon-Chen/Quma) · 个人维护 · 中文 README
 
 **面向桌面核显（UMA）平台的本地 LLM 推理服务引擎**
 

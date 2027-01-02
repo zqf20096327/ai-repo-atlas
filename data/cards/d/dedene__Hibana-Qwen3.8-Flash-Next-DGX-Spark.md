@@ -1,6 +1,6 @@
 # dedene/Hibana-Qwen3.8-Flash-Next-DGX-Spark
 
-⭐ 9 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/dedene/Hibana-Qwen3.8-Flash-Next-DGX-Spark) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在单台 DGX Spark 上用 Docker Compose 部署 Qwen3.8-Flash-Next 推理服务的方案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

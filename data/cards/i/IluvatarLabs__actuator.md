@@ -1,6 +1,6 @@
 # IluvatarLabs/actuator
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/IluvatarLabs/actuator) · [官网](https://iluvatarlabs.com/actuator/docs/quickstart/) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/IluvatarLabs/actuator) · [官网](https://iluvatarlabs.com/actuator/docs/quickstart/) · 组织维护
 
 **在自有硬件上后训练、评估并导出开源权重大模型的工具链**
 

@@ -1,6 +1,6 @@
 # Nyx-Amanises/AI-Intelligent-Learning-Assistant-System
 
-⭐ 13 · Java · 推送 2026-12-31 · [GitHub](https://github.com/Nyx-Amanises/AI-Intelligent-Learning-Assistant-System) · [官网](https://ai-intelligent-learning-assistant-s.vercel.app) · 个人维护 · 中文 README
+⭐ 13 · Java · 推送 2027-01-01 · [GitHub](https://github.com/Nyx-Amanises/AI-Intelligent-Learning-Assistant-System) · [官网](https://ai-intelligent-learning-assistant-s.vercel.app) · 个人维护 · 中文 README
 
 **面向学习者的全栈 AI 学习助手：RAG 检索、出题练习与学习分析**
 

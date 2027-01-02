@@ -1,6 +1,6 @@
 # FennelFetish/qapyq
 
-⭐ 167 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/FennelFetish/qapyq) · 个人维护
+⭐ 167 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/FennelFetish/qapyq) · 个人维护
 
 **AI 辅助的图像/视频数据集标注桌面工具：打标、裁剪、遮罩**
 

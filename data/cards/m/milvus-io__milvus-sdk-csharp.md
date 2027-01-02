@@ -1,6 +1,6 @@
 # milvus-io/milvus-sdk-csharp
 
-⭐ 141 · C# · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/milvus-io/milvus-sdk-csharp) · 组织维护
+⭐ 141 · C# · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/milvus-io/milvus-sdk-csharp) · 组织维护
 
 **Milvus 向量数据库的官方 C#/.NET 客户端 SDK**
 

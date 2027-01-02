@@ -1,6 +1,6 @@
 # OEvortex/llm4free
 
-⭐ 397 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/OEvortex/llm4free) · [官网](https://pypi.org/project/llm4free/) · 个人维护
+⭐ 397 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/OEvortex/llm4free) · [官网](https://pypi.org/project/llm4free/) · 个人维护
 
 **接入 40+ 免费逆向后端的 Python 统一 LLM 工具包**
 

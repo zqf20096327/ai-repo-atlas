@@ -1,6 +1,6 @@
 # nikolaylosev/ai-chat-exporter
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/nikolaylosev/ai-chat-exporter) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nikolaylosev/ai-chat-exporter) · 个人维护
 
 **把九个 AI 聊天平台的对话与附件导出为 Markdown 的 Chrome 扩展**
 

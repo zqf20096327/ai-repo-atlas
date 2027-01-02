@@ -1,6 +1,6 @@
 # guoqingbao/attention.rs
 
-⭐ 32 · Cuda · MIT · 推送 2026-12-31 · [GitHub](https://github.com/guoqingbao/attention.rs) · 个人维护 · 中文 README
+⭐ 32 · Cuda · MIT · 推送 2027-01-01 · [GitHub](https://github.com/guoqingbao/attention.rs) · 个人维护 · 中文 README
 
 **为 Rust LLM 推理引擎提供 CUDA/Metal attention 算子库**
 

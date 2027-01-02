@@ -1,6 +1,6 @@
 # TseringYuu/pi-desktop
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/TseringYuu/pi-desktop) · [官网](https://pi-desktop.aiware.store) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/TseringYuu/pi-desktop) · [官网](https://pi-desktop.aiware.store) · 个人维护 · 中文 README
 
 **Pi CLI 的原生桌面客户端，带开放桌面扩展 SDK**
 

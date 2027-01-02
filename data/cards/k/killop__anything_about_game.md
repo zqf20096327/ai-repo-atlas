@@ -1,6 +1,6 @@
 # killop/anything_about_game
 
-⭐ 4,321 · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/killop/anything_about_game) · 个人维护 · 中文 README
+⭐ 4,323 · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/killop/anything_about_game) · 个人维护 · 中文 README
 
 **面向游戏开发者的资源清单：聚合链接、周刊、论文与博客**
 

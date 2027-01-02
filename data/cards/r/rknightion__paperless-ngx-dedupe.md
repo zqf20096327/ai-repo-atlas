@@ -1,6 +1,6 @@
 # rknightion/paperless-ngx-dedupe
 
-⭐ 33 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/rknightion/paperless-ngx-dedupe) · [官网](https://m7kni.io/paperless-ngx-dedupe/) · 个人维护
+⭐ 33 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/rknightion/paperless-ngx-dedupe) · [官网](https://m7kni.io/paperless-ngx-dedupe/) · 个人维护
 
 **为 Paperless-NGX 用户查找近重复文档并辅助元数据整理**
 

@@ -1,6 +1,6 @@
 # hhyqhh/inno-agent
 
-⭐ 1,875 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hhyqhh/inno-agent) · [官网](https://hhyqhh.github.io/inno-agent-website) · 个人维护 · 中文 README
+⭐ 1,886 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hhyqhh/inno-agent) · [官网](https://hhyqhh.github.io/inno-agent-website) · 个人维护 · 中文 README
 
 **面向个人学习者的 AI 学习代理：分层记忆+主动调度**
 

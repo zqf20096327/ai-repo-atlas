@@ -1,6 +1,6 @@
 # FortellFi/opentradingagents
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/FortellFi/opentradingagents) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/FortellFi/opentradingagents) · 个人维护
 
 **让 AI agent 构建、回测并执行交易策略的本地指标库与仪表盘**
 

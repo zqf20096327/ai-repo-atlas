@@ -1,6 +1,6 @@
 # Ron-warrior/glint
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Ron-warrior/glint) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Ron-warrior/glint) · 个人维护
 
 **在 Poco F6 手机上本地运行 Muse Glimmer 1.5 30B 的 Rust 推理引擎与 Android 应用**
 

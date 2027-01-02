@@ -1,6 +1,6 @@
 # scrutifai/scrutifai
 
-⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/scrutifai/scrutifai) · [官网](https://scrutifai.com) · 组织维护
+⭐ 7 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/scrutifai/scrutifai) · [官网](https://scrutifai.com) · 组织维护
 
 **给 AI agent 各配 Linux 桌面的多 agent 编排与观察平台**
 

@@ -1,6 +1,6 @@
 # alexno10/mitchy
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alexno10/mitchy) · [官网](https://mitchy.qoderman.workers.dev) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alexno10/mitchy) · [官网](https://mitchy.qoderman.workers.dev) · 个人维护
 
 **本地 AI 模型兼容性检查站：按你的硬件匹配可运行的模型**
 

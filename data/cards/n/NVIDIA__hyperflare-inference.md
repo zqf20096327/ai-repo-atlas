@@ -1,10 +1,10 @@
 # NVIDIA/hyperflare-inference
 
-⭐ 1,153 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NVIDIA/hyperflare-inference) · 组织维护
+⭐ 1,161 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/NVIDIA/hyperflare-inference) · 组织维护
 
-**面向 NVIDIA 消费级 GPU 的本地推理服务器**
+**面向 NVIDIA SM103/SM120/SM121 GPU 的本地推理服务器**
 
-NVIDIA Hyperflare 是针对 SM103/SM120/SM121 GPU 的本地推理服务器，面向长对话、编码代理与反复工具调用场景。构建期使用 PyTorch、Transformers、FlashInfer/b12x 加载模型、调优内核、编译前向并捕获 CUDA 图，生成无 Python 依赖的 Rust 运行时（Helios）内核用于服务。限制：仅覆盖选定模型与本地工作负载，README 明确说明不是 vLLM 等生产推理引擎的替代品。代码以 Apache 2.0 许可发布。
+NVIDIA 出品的本地推理服务器，面向长对话、coding agent 与反复工具调用场景。模型以签名的 core 分发，core 内含权重、编译后的 GPU 代码、CUDA graphs 与内存布局；在具备兼容 GPU 与 NVIDIA 驱动的机器上，`flare run <core>` 无需 Python 或 CUDA toolkit 即可启动服务。架构上由 Helios 推理引擎承担加载、内存映射、调度与 I/O，提供前缀缓存与前缀 offload、`flare plan` 预览 KV cache 分配，并承诺 core 格式的向后兼容。core 构建需用 Ignition 工具链在 Linux 完成。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ NVIDIA Hyperflare 是针对 SM103/SM120/SM121 GPU 的本地推理服务器，面
 
 ## 能力要点
 
-- 构建期基于 PyTorch 生态，服务期由 Rust 运行时 Helios 承载、无需 Python
-- 显式管理会话状态（含循环状态与 KV 缓存），支持重用、分支与恢复
-- 模型配方（recipes）与可复用组件放在 local-inference-lab/hyperflare-recipes 仓库
+- 签名 core 分发格式，含权重、编译 GPU 代码与 CUDA graphs
+- 运行时无需 Python 或 CUDA toolkit
+- 前缀缓存与 host RAM/磁盘前缀 offload 支持长对话
+- core 格式向后兼容，升级服务器无需重建 core
 
 ## 适用场景
 
-- 在工作站或 DGX Spark 等紧凑系统上运行本地模型服务
-- 为编码代理和工具调用提供长对话推理服务
-- 通过 Orbit 管理的单机或集群部署已准备好的模型内核
+- 在本地 NVIDIA GPU 上为 coding agent 提供推理服务
+- 长对话场景下的 KV cache 复用与 offload
+- 集群环境（经 Orbit 管理）部署模型服务
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ NVIDIA Hyperflare 是针对 SM103/SM120/SM121 GPU 的本地推理服务器，面
 ## 证据(README 行号)
 
 > L5: NVIDIA Hyperflare is a local inference server for NVIDIA SM103/SM120/SM121 GPUs,
-> L16: - **Embrace the standard PyTorch ecosystem at build time; serve from Rust.**
-> L19:  Helios, the Rust runtime, serves that core without Python. Compilation and
+> L10: On a machine with compatible GPUs and an NVIDIA driver, `flare run <core>`
+> L20: In this analogy, the model core is the application and the inference engine
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `26a6d29f4125` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `737d09a86405` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ibra-kdbra/Math-Problems
 
-⭐ 54 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ibra-kdbra/Math-Problems) · [官网](https://docs-math.vercel.app) · 个人维护
+⭐ 54 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ibra-kdbra/Math-Problems) · [官网](https://docs-math.vercel.app) · 个人维护
 
 **计算数学可视化项目集合：混沌、分形、密码学等**
 

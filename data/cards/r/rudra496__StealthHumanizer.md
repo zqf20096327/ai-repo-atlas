@@ -1,6 +1,6 @@
 # rudra496/StealthHumanizer
 
-⭐ 282 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rudra496/StealthHumanizer) · [官网](https://stealthhumanizer.vercel.app/) · 个人维护
+⭐ 282 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rudra496/StealthHumanizer) · [官网](https://stealthhumanizer.vercel.app/) · 个人维护
 
 **面向学生和写作者的 AI 文本人性化改写工具**
 

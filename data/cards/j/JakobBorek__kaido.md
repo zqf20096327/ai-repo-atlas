@@ -1,6 +1,6 @@
 # JakobBorek/kaido
 
-⭐ 4 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JakobBorek/kaido) · [官网](https://kaido-assistant.vercel.app) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JakobBorek/kaido) · [官网](https://kaido-assistant.vercel.app) · 个人维护
 
 **语音驱动的 macOS 助手：在你的真实应用中代为操作**
 

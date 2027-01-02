@@ -1,6 +1,6 @@
 # fatihkc/awesome-agentic-engineering
 
-⭐ 39 · JavaScript · CC0-1.0 · 推送 2026-12-27 · [GitHub](https://github.com/fatihkc/awesome-agentic-engineering) · [官网](https://awesomeagenticengineering.com) · 个人维护
+⭐ 39 · JavaScript · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/fatihkc/awesome-agentic-engineering) · [官网](https://awesomeagenticengineering.com) · 个人维护
 
 **面向工程师的 AI 编码代理实践资源清单**
 

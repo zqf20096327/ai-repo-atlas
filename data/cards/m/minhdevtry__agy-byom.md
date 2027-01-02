@@ -1,6 +1,6 @@
 # minhdevtry/agy-byom
 
-⭐ 487 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/minhdevtry/agy-byom) · [官网](https://minhdevtry.github.io/agy-byom/) · 个人维护
+⭐ 503 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/minhdevtry/agy-byom) · [官网](https://minhdevtry.github.io/agy-byom/) · 个人维护
 
 **为 Google Antigravity 接入自有模型账号与本地运行时的插件**
 

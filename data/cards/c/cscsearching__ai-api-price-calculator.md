@@ -1,6 +1,6 @@
 # cscsearching/ai-api-price-calculator
 
-⭐ 615 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/cscsearching/ai-api-price-calculator) · [官网](https://getcheapai.dev/) · 个人维护 · 中文 README
+⭐ 694 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/cscsearching/ai-api-price-calculator) · [官网](https://getcheapai.dev/) · 个人维护 · 中文 README
 
 **AI API 中转站比价与离线费用计算器，帮开发者选站**
 

@@ -1,6 +1,6 @@
 # REZGUI-FOUNDATION/ZenArch
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/REZGUI-FOUNDATION/ZenArch) · [官网](https://rezgui-foundation.github.io/ZenArch/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/REZGUI-FOUNDATION/ZenArch) · [官网](https://rezgui-foundation.github.io/ZenArch/) · 个人维护
 
 **AI agent 的本地统一指挥台：一屏汇总所有 agent 状态与待决策项**
 

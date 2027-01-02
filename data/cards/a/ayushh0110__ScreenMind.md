@@ -1,6 +1,6 @@
 # ayushh0110/ScreenMind
 
-⭐ 254 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ayushh0110/ScreenMind) · [官网](https://screenmind.space/) · 个人维护
+⭐ 253 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ayushh0110/ScreenMind) · [官网](https://screenmind.space/) · 个人维护
 
 **本地屏幕录制记忆应用：截图分析、语音转录，可搜索可对话**
 

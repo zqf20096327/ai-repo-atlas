@@ -1,10 +1,10 @@
 # QuesmaOrg/awesome-ai-tokenomics
 
-⭐ 236 · Python · CC0-1.0 · 推送 2026-12-28 · [GitHub](https://github.com/QuesmaOrg/awesome-ai-tokenomics) · 组织维护
+⭐ 236 · Python · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/QuesmaOrg/awesome-ai-tokenomics) · 组织维护
 
-**AI token 成本经济学策展清单：计量、优化与治理工具**
+**AI token 成本治理资料清单：计量、优化与省钱工具文集**
 
-围绕 LLM 与编码 agent 的 token 经济整理的 awesome 清单，按 Monitor（用量仪表盘、eBPF 采集、可观测性、追踪）、Optimize（缓存、本地模型、压缩、上下文工程、成本控制、网关代理）分类组织条目，覆盖工具、论文、基准与厂商页面。每条目带许可证类型与工具/论文/基准等种类标记，GitHub 工具附最近提交徽章。定位为索引型资源，本身不提供运行功能。
+围绕 LLM 与编码 agent 的 token 经济 curated list，按 Monitor（仪表盘、eBPF 内核捕获、可观测性、OTel、追踪）、Optimize（缓存、本地模型、压缩、上下文工程）等类别组织条目，每条附许可徽章、类型标记与最近提交徽章。收录对象包括开源工具、专有产品、论文、基准与公司文档，面向需要跟踪与压缩 AI token 开销的开发者与 FinOps 从业者。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 Monitor/Optimize 两大类组织 token 成本相关条目
-- 条目带种类徽章（tool/paper/bench/data/co/report）与许可证信息
-- 覆盖用量监控、缓存、prompt 压缩、上下文工程、网关预算控制等主题
+- 按 Monitor/Optimize 等维度组织的工具、论文、基准与配置条目集合
+- Monitor 类覆盖本地日志读取的成本仪表盘与 eBPF 内核捕获方案
+- Optimize 类覆盖 KV 缓存、语义缓存、提示压缩与上下文工程方法
+- 条目统一标注许可证（MIT/Apache-2.0 等）与类型徽章
 
 ## 适用场景
 
-- 查找监控编码 agent token 用量与费用的工具
-- 研究 prompt 缓存与上下文压缩的优化方案
-- 为 LLM 网关选型预算与限流方案做调研
+- 为编码 agent 的 token 用量与费用选择监控工具
+- 查找提示压缩与上下文压缩的论文与实现
+- 给本地推理与 KV 缓存方案选型
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 
 > L1: # Awesome AI Tokenomics Awesome
 > L3: > Pricing, measurement, optimization, and governance of tokens used by AI models.
-> L11: Each entry ends with a kind badge: tool: MIT (blue, with the license when known), or a gray badge for paper, bench,
+> L9: Each entry ends with a kind badge: tool: MIT (blue, with the license when known), or a gray badge for paper, bench, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7dda2f5c8eb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `a5822eb3fdc8` · [字段定义](../../DATASET.md)*

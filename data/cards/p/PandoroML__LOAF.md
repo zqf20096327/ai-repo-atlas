@@ -1,6 +1,6 @@
 # PandoroML/LOAF
 
-⭐ 14 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/PandoroML/LOAF) · [官网](https://pandoroml.github.io/LOAF/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/PandoroML/LOAF) · [官网](https://pandoroml.github.io/LOAF/) · 组织维护
 
 **给 DIY 硬件爱好者与科研用户：开源超本地天气预测工具**
 

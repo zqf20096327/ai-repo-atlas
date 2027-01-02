@@ -1,6 +1,6 @@
 # rajudandigam/agent-inspect
 
-⭐ 229 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rajudandigam/agent-inspect) · [官网](https://agentinspect.vercel.app) · 个人维护
+⭐ 229 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rajudandigam/agent-inspect) · [官网](https://agentinspect.vercel.app) · 个人维护
 
 **TypeScript AI agent 的本地证据调试与轨迹测试工具包**
 

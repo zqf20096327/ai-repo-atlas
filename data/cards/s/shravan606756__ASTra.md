@@ -1,6 +1,6 @@
 # shravan606756/ASTra
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/shravan606756/ASTra) · 个人维护
+⭐ 14 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/shravan606756/ASTra) · 个人维护
 
 **为大规模 Java 代码库提供内存受限 AST 索引与混合图检索**
 

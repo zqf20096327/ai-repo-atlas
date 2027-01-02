@@ -1,6 +1,6 @@
 # cyang2020/brk
 
-⭐ 26 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cyang2020/brk) · [官网](https://cyang2020.github.io/brk/) · 个人维护
+⭐ 26 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cyang2020/brk) · [官网](https://cyang2020.github.io/brk/) · 个人维护
 
 **用 Swift 重建的 macOS 原生 Arc 浏览器，带本地 AI 功能**
 

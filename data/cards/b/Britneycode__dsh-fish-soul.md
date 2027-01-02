@@ -1,6 +1,6 @@
 # Britneycode/dsh-fish-soul
 
-⭐ 83 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/Britneycode/dsh-fish-soul) · 个人维护 · 中文 README
+⭐ 83 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/Britneycode/dsh-fish-soul) · 个人维护 · 中文 README
 
 **给 QQ 小号装上固定人格与按人记忆的 DSH 聊天插件**
 

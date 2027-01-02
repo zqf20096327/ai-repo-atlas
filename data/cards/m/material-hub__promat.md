@@ -1,6 +1,6 @@
 # material-hub/promat
 
-⭐ 6 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/material-hub/promat) · [官网](https://huggingface.co/spaces/Habibur1003266/PROMAT) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为材料研究者生成晶体结构的微调 Gemma 语言模型**
 
@@ -11,7 +11,7 @@ PROMAT 是在 110,728 条 Materials Project 晶体上用 LoRA 微调的 Gemma 4 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

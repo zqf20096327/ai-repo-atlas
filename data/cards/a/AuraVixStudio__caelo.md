@@ -1,6 +1,6 @@
 # AuraVixStudio/caelo
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/AuraVixStudio/caelo) · [官网](https://auravixstudio.github.io/caelo/) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/AuraVixStudio/caelo) · [官网](https://auravixstudio.github.io/caelo/) · 组织维护
 
 **面向消费者的多模型桌面客户端：Grok/Gemini/GPT 聊天、图像视频、语音与编程代理**
 

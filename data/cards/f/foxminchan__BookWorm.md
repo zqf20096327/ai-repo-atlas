@@ -1,10 +1,10 @@
 # foxminchan/BookWorm
 
-⭐ 509 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
+⭐ 509 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
 
-**面向架构师与 .NET 工程师的云原生书店参考应用，演示多 Agent 集成**
+**.NET/Aspire 微服务书店参考架构，演示多智能体集成**
 
-以书店业务为载体的开源参考应用，用 .NET、Aspire、DDD、Vertical Slice 与 Next.js 微前端构建，演示事件驱动微服务、多 Agent AI 工作流、API 网关后的前端组合。能力表覆盖 CQRS、Saga、事件溯源、WolverineFx+Kafka、Microsoft Foundry LLM 与嵌入、MCP/A2A/AG-UI/A2UI 协议、Entra ID 认证与 OpenTelemetry 可观测性。README 声明仅供演示与参考、未按生产加固；本地运行需 mise 与 Docker，云部署需 Azure 订阅。
+基于 .NET、Aspire、领域驱动设计与垂直切片架构的开源云原生书店参考应用，前端采用 Next.js 微前端（Bun + Turborepo monorepo）。后端为事件驱动微服务：CQRS、gRPC、WolverineFx + Kafka outbox/inbox、saga、事件溯源、API 网关等。AI 部分集成 Microsoft Foundry 的 LLM 与嵌入、Agent Framework 编排，以及 MCP、A2A、AG-UI/A2UI 协议。面向架构师与前后端、AI 平台工程师作演示参考，README 明确声明未为生产环境加固。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Aspire 编排的微服务参考架构（DDD/VSA/CQRS/Saga/事件溯源）
-- 集成 Microsoft Foundry LLM 与嵌入、Agent Framework 编排及 MCP/A2A/AG-UI/A2UI 协议
-- Bun + Turborepo 的 Next.js 多 zone 微前端，目标 WCAG 2.1 AA
-- TUnit/ArchUnit/Pact/Playwright BDD 测试矩阵与 EventCatalog 架构治理
+- Aspire 编排的 DDD/垂直切片微服务参考实现（CQRS、saga、事件溯源）
+- 集成 MCP、A2A、AG-UI/A2UI 协议与 Agent Framework 多智能体工作流
+- Next.js 多 zone 微前端（Storefront/Commerce/Backoffice），WCAG 2.1 AA 目标
+- 提供 mise 任务、本地 Docker 运行与 Azure 部署流程
 
 ## 适用场景
 
-- 作为架构师参考有界上下文、Saga 与事件溯源的落地方式
-- 作为 .NET 工程师搭建 Vertical Slice 微服务与 Aspire 编排的样板
-- 学习在微服务中集成 MCP、A2A 等 Agent 协议
-- 通过 GitHub Codespaces 快速打开并浏览整套架构
+- 学习 .NET 微服务与事件驱动架构的组织方式
+- 参考如何在应用中集成多智能体与 MCP/A2A 协议
+- 作为微前端 monorepo 与可观测性实践的示例工程
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: > This project is for demonstration and reference purposes only and is not hardened for production use.
 > L23: BookWorm is an open-source, cloud-native bookstore reference application built with **.NET**, **Aspire**, **Domain-
+> L44: |**AI & Agent Protocols**|Microsoft Foundry LLMs and embeddings, Agent Framework orchestration, MCP tooling, A2A pr
+> L19: > This project is for demonstration and reference purposes only and is not hardened for production use.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `7cb39d44fd70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `4c4d116c59fa` · [字段定义](../../DATASET.md)*

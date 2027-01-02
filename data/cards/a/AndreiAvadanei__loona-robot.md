@@ -1,6 +1,6 @@
 # AndreiAvadanei/loona-robot
 
-⭐ 5 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AndreiAvadanei/loona-robot) · 组织维护
+⭐ 7 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/AndreiAvadanei/loona-robot) · 组织维护
 
 **为 KEYi Loona 机器人宠物提供可定制、可离线的非官方软件**
 

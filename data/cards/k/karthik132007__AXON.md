@@ -1,6 +1,6 @@
 # karthik132007/AXON
 
-⭐ 16 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/karthik132007/AXON) · [官网](https://www.roviumlabs.me/axon) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/karthik132007/AXON) · [官网](https://www.roviumlabs.me/axon) · 个人维护
 
 **基于 Rust 的 Python notebook 原生 IDE**
 

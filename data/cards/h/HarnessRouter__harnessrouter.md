@@ -1,10 +1,10 @@
 # HarnessRouter/harnessrouter
 
-⭐ 4,871 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
+⭐ 4,932 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
 
-**把多个 agent harness 统一为一个自托管 API 的基础设施层**
+**为开发者提供统一 API 接入多种 agent harness 的自托管基础设施**
 
-面向在产品中集成编码 agent 的团队：将 Codex、Claude Code、Hermes 等 37 种 harness 作为可插拔后端，通过实现 Unified Harness Protocol（UHP）与 OpenAI Responses 兼容 API 提供任务执行、会话持久化、流式进度、文件收发、取消与结构化失败处理。Community Edition 采用 Apache-2.0 许可，自托管时需自带 provider API key，不捆绑模型；要求 Docker 与约 12 GB 磁盘，通过 Console 配置或直接调用 API 集成，支持 W3C Trace Context 追踪、Idempotency-Key 幂等重试与密钥脱敏。
+自托管的 agent harness 统一接口层，实现 Unified Harness Protocol (UHP) 并提供 OpenAI Responses 兼容 API，将 Codex、Claude Code 等 38 种 harness 作为可插拔后端，支持持久会话、流式进度、文件传输、任务取消、幂等重试与结构化错误处理。通过 Docker 部署，自带 Console 控制台与 Bring-your-own-key 模型接入；定位为 Community Edition，另有托管 Cloud 版本。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 实现 Unified Harness Protocol（UHP），提供 OpenAI Responses 兼容 API
-- 37 种 harness 作为可插拔后端，通过 metadata.harness_id 切换
-- 持久会话、流式进度、文件、取消与结构化失败处理
-- 支持 W3C Trace Context 追踪、Idempotency-Key 幂等与密钥 vault 引用脱敏
+- 实现 Unified Harness Protocol，提供 OpenAI Responses 兼容 API
+- 列出 38 种 harness 后端（Codex/Claude Code/Hermes 等），支持矩阵标注 provider 覆盖
+- 会话持久化、SSE 流式、文件上传/输出、Idempotency-Key 幂等重试、W3C Trace 透传
+- 通过 HR_BACKENDS 按需安装 harness CLI，内置 OpenAPI 文档
 
 ## 适用场景
 
-- 让产品通过一个 API 调用多种编码 agent harness
-- 在同一任务上对比不同 harness 与模型配置的成本和延迟
-- 自托管运行 agent 任务并保持会话、文件与执行记录
-- 用 starter kit 生成幻灯片、表格处理、仪表盘 SQL 等输出
+- 在产品后端通过单一 API 调用多种 coding agent
+- 统一管理多 harness 的会话、文件与任务状态
+- 为幻灯片/表格/仪表盘类知识型任务接入 agent 后端
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `模型网关` · 领域:Agent 开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L8: The unified interface for agent harnesses.
 > L16: **Build agent products without handling harness engineering.** HarnessRouter is the infrastructure layer that turns
 > L26: HarnessRouter implements the Unified Harness Protocol (UHP) and provides an OpenAI Responses-compatible API, handli
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `365920245a60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7b9b6d5d9186` · [字段定义](../../DATASET.md)*

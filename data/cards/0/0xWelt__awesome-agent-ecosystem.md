@@ -1,6 +1,6 @@
 # 0xWelt/awesome-agent-ecosystem
 
-⭐ 130 · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/0xWelt/awesome-agent-ecosystem) · [官网](https://0xwelt.github.io/awesome-agent-ecosystem/) · 组织维护
+⭐ 130 · CC0-1.0 · 推送 2027-01-01 · [GitHub](https://github.com/0xWelt/awesome-agent-ecosystem) · [官网](https://0xwelt.github.io/awesome-agent-ecosystem/) · 组织维护
 
 **Agent 生态条目策展清单：终端产品、Agent 服务、LLM 与开放标准**
 

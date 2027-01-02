@@ -1,6 +1,6 @@
 # nanaism/yomiyasu-pocket
 
-⭐ 28 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/nanaism/yomiyasu-pocket) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/nanaism/yomiyasu-pocket) · 个人维护
 
 **贴进 AI 指示栏的日语润色提示文：不改含义地整理 AI 文风**
 

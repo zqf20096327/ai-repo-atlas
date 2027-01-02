@@ -1,6 +1,6 @@
 # krabblab/krabb
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/krabblab/krabb) · [官网](https://krabb.sh) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/krabblab/krabb) · [官网](https://krabb.sh) · 个人维护
 
 **可自托管的 agent 运行时/OS：插件化组合智能体并接入已有应用**
 

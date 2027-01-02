@@ -1,6 +1,6 @@
 # srose69/v0id
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/srose69/v0id) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/srose69/v0id) · 个人维护
 
 **用 YAML 设计、训练并导出可在任意语言嵌入的小型语言模型**
 

@@ -1,6 +1,6 @@
 # velloo-design/velloo
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/velloo-design/velloo) · [官网](https://velloo.design) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/velloo-design/velloo) · [官网](https://velloo.design) · 组织维护
 
 **开源设计画布，让编码 Agent 在其中做设计探索与落地**
 

@@ -1,6 +1,6 @@
 # zjmdong/studypal
 
-⭐ 212 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zjmdong/studypal) · 个人维护 · 中文 README
+⭐ 220 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zjmdong/studypal) · 个人维护 · 中文 README
 
 **面向学生：指尖指纸面提问，即时给出步骤提示的多模态 AI 家教**
 

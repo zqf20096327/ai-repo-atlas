@@ -1,6 +1,6 @@
 # praxeic/sulla-desktop
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/praxeic/sulla-desktop) · [官网](https://sulladesktop.com) · 组织维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/praxeic/sulla-desktop) · [官网](https://sulladesktop.com) · 组织维护
 
 **给企业和个人用户的本地 AI 执行助理，用自然语言构建自动化工作流**
 

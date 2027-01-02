@@ -1,6 +1,6 @@
 # jeremy341/MIRA-AI
 
-⭐ 16 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jeremy341/MIRA-AI) · [官网](mira-vision.vercel.app) · 个人维护
+⭐ 16 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jeremy341/MIRA-AI) · [官网](mira-vision.vercel.app) · 个人维护
 
 **垃圾检测可复现流水线：YOLO11n 识别五类废弃物**
 

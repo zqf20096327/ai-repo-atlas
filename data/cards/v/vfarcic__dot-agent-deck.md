@@ -1,6 +1,6 @@
 # vfarcic/dot-agent-deck
 
-⭐ 146 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vfarcic/dot-agent-deck) · [官网](https://deck.devopstoolkit.ai) · 个人维护
+⭐ 146 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vfarcic/dot-agent-deck) · [官网](https://deck.devopstoolkit.ai) · 个人维护
 
 **并行运行与编排多个 AI 编码代理的桌面/终端工具**
 

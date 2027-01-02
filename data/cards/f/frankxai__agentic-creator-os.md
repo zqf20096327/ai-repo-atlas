@@ -1,6 +1,6 @@
 # frankxai/agentic-creator-os
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/frankxai/agentic-creator-os) · [官网](https://frankx.ai/products/agentic-creator-os) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/frankxai/agentic-creator-os) · [官网](https://frankx.ai/products/agentic-creator-os) · 个人维护
 
 **为创作者工作流提供可本地安装的 AI agent 编排技能与安全工具集**
 

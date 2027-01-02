@@ -1,6 +1,6 @@
 # BattlesnakeOfficial/docs
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/BattlesnakeOfficial/docs) · [官网](https://docs.battlesnake.com) · 组织维护
+⭐ 15 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/BattlesnakeOfficial/docs) · [官网](https://docs.battlesnake.com) · 组织维护
 
 **Battlesnake 编程游戏的官方文档仓库（社区共建重写版）**
 

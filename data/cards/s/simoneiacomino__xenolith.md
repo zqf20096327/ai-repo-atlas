@@ -1,6 +1,6 @@
 # simoneiacomino/xenolith
 
-⭐ 44 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/simoneiacomino/xenolith) · 个人维护
+⭐ 45 · C · MIT · 推送 2026-12-04 · [GitHub](https://github.com/simoneiacomino/xenolith) · 个人维护
 
 **面向 Intel 核显的本地 LLM 推理引擎，专注 Gemma 4 QAT**
 

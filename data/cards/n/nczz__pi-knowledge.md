@@ -1,6 +1,6 @@
 # nczz/pi-knowledge
 
-⭐ 38 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nczz/pi-knowledge) · [官网](https://www.npmjs.com/package/pi-knowledge) · 个人维护
+⭐ 39 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nczz/pi-knowledge) · [官网](https://www.npmjs.com/package/pi-knowledge) · 个人维护
 
 **为 Pi 等编码 agent 提供本地 RAG 项目知识库服务**
 

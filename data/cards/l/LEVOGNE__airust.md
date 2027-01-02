@@ -1,6 +1,6 @@
 # LEVOGNE/airust
 
-⭐ 13 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/LEVOGNE/airust) · [官网](https://docs.rs/airust) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LEVOGNE/airust) · [官网](https://docs.rs/airust) · 个人维护
 
 **Rust 知识/记忆引擎：为 AI 代理做本地检索与证据返回**
 

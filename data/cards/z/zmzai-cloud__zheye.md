@@ -1,6 +1,6 @@
 # zmzai-cloud/zheye
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zmzai-cloud/zheye) · [官网](https://zheye.zmzai.cloud) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zmzai-cloud/zheye) · [官网](https://zheye.zmzai.cloud) · 组织维护 · 中文 README
 
 **本地优先 Markdown 知识库：AI 回答可点击引用回到原文段落**
 

@@ -1,10 +1,10 @@
 # cocofhu/grasp
 
-⭐ 359 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cocofhu/grasp) · 个人维护 · 中文 README
+⭐ 358 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cocofhu/grasp) · 个人维护
 
-**自托管可视化工作区：统一管理多个项目与并行编码 Agent**
+**自托管工作区：管理多个项目与并行 coding agents**
 
-自托管的工作区平台，将编码 Agent、终端、预览与代码集成在同一项目中，任务描述可推进到待评审的 Pull Request。支持两种工作方式：在当前工作区让另一个 Agent 检查未提交改动，或为对比实现创建带独立 Git worktree 的新工作区。任务内可开启 side chats 共享文件与制品、各自持有独立历史与模型配置。架构为 Web 前端 + Go 服务 + Gateway + 沙箱，支持 Docker 单节点、Kubernetes 集群与 E2B 部署。要求 Linux 主机，需要 Git、Docker 与 Docker Compose，MIT 许可。
+Grasp 将 coding Agent、终端、预览和代码整合在同一项目中：从任务描述出发，最终产出可供评审的 pull request。项目共享一个沙箱，任务内可创建多个工作区（Git worktree），支持主聊天与侧聊并行协作，Agent 可通过工具协调侧聊。运行需 Linux 主机及 Git、Docker、Docker Compose，通过 start.sh 启动包含 PostgreSQL、MinIO/外部 S3、Redis、Gateway 的服务栈，支持单节点与集群、Kubernetes 与 E2B 部署。Agent 与模型需自行配置工具凭据和模型 API 账户。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一个项目内集成终端、IDE、预览与聊天，仓库可选
-- 任务内多工作区：Git worktree 隔离、可复制含未提交改动的沙箱
-- Side chats：Agent 可通过 create_session/send_message 等工具协调并行会话
-- 提供 Docker、Kubernetes、E2B 三种部署指南与生产清单
+- 任务从描述到 pull request 的完整工作流
+- 主聊天与侧聊并行，共享文件与 artifacts，各具独立历史与模型
+- 每个任务可复制独立 workspace（含未提交改动）
+- 支持 Docker、Kubernetes 与 E2B 沙箱部署
 
 ## 适用场景
 
-- 并行运行多个编码 Agent 处理不同任务或对比实现
-- 团队自托管管理多项目与 Agent 的模型用量
-- 让 Agent 在隔离沙箱中协作产出可评审的 PR
+- 同时运行多个 coding agent 并行处理不同任务
+- 在可视化界面中比较不同实现方案
+- 自托管管理团队 coding agent 的沙箱与凭据
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L31: **Grasp** brings coding Agents, terminals, previews and code together in a project. Create a project on the home pa
 > L5:  A self-hosted workspace for coding Agents. Work on files together in side chats or try separate branches.
-> L87: The web app connects to the Go server over HTTP and WebSocket. The project service manages directories and Git work
+> L31: **Grasp** brings coding Agents, terminals, previews and code together in a project. Create a project on the home pa
+> L46: Requirements: a **Linux** host with Git, Docker and Docker Compose (services use host networking).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `fc0c6e755bc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `60ea7e67bace` · [字段定义](../../DATASET.md)*

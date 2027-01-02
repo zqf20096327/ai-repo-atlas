@@ -1,6 +1,6 @@
 # gygy-open/question-bank
 
-⭐ 168 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/gygy-open/question-bank) · [官网](https://qb.gygy.me) · 个人维护 · 中文 README
+⭐ 168 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/gygy-open/question-bank) · [官网](https://qb.gygy.me) · 个人维护 · 中文 README
 
 **面向老师和教研组的 AI 原生开源教学软件**
 

@@ -1,6 +1,6 @@
 # branespaceai/branespace
 
-⭐ 73 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/branespaceai/branespace) · [官网](https://branespace.ai) · 组织维护
+⭐ 73 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/branespaceai/branespace) · [官网](https://branespace.ai) · 组织维护
 
 **本地运行的模块化 AI 工作空间：应用与 agent 插件协同**
 

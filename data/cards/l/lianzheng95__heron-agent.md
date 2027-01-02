@@ -1,6 +1,6 @@
 # lianzheng95/heron-agent
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lianzheng95/heron-agent) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lianzheng95/heron-agent) · 个人维护 · 中文 README
 
 **本地常驻个人 AI Agent 框架：盯信息源、出日报、记住你**
 

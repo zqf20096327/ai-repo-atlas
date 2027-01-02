@@ -1,6 +1,6 @@
 # Panchovix/stable-diffusion-webui-reForge
 
-⭐ 1,051 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Panchovix/stable-diffusion-webui-reForge) · 个人维护
+⭐ 1,051 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Panchovix/stable-diffusion-webui-reForge) · 个人维护
 
 **基于 ComfyUI 后端的扩散模型 WebUI：生成图像、视频、音频与 3D 资产**
 

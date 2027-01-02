@@ -1,6 +1,6 @@
 # clyote/clyote
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/clyote/clyote) · [官网](https://clyote.com) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/clyote/clyote) · [官网](https://clyote.com) · 个人维护
 
 **给开发者用 YAML 声明式 ETL：加载 API/数据库/文件并进行 CDC 与 LLM 富化**
 

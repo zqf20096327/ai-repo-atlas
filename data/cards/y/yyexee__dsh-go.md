@@ -1,6 +1,6 @@
 # yyexee/dsh-go
 
-⭐ 559 · Dart · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护 · 中文 README
+⭐ 560 · Dart · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护 · 中文 README
 
 **在手机上运行与遥控 DeepSeek Harness 等 coding agent 的客户端**
 

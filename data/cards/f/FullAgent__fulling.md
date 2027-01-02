@@ -1,10 +1,10 @@
 # FullAgent/fulling
 
-⭐ 2,451 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FullAgent/fulling) · [官网](https://fulling.ai) · 组织维护 · 中文 README
+⭐ 2,451 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/FullAgent/fulling) · [官网](https://fulling.ai) · 个人维护 · 中文 README
 
-**面向文档与关系型数据的 AI 数据服务：问数、溯源、生成看板**
+**面向文档与关系型数据的 AI 数据代理：问答、溯源、建看板**
 
-Fulling 定位为 API 优先的 AI 数据服务，覆盖合同等文档与 PostgreSQL 关系表：自然语言提问后追溯每条答案到原始页面/单元格，支持在授权全集上计算总量、保存为看板与定时工作流。核心机制包括版本化原件与证据分离、语义目录统一指标定义、Rust 权限引擎按交集约束 agent 行为。注意：当前处于设计阶段，HTTP 服务器尚未实现，仅提供 Rust 合成示例。
+API-first 的数据服务：用户用自然语言跨 PDF、表格与 PostgreSQL 表提问，系统返回带来源引用的证据，可将分析保存为可定时刷新的数据看板与工作流。关键机制包括模型网关集中管理推理调用、语义目录统一指标定义、类型化计划校验后编译参数化 SQL、权限引擎按字段与区域限制数据访问。注意：文档检索与看板的 MVP 需 mvp 配置启用，V1 未发布，README 提供的是本地合成数据的 Rust 示例，持久化与 UI 为计划中。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Fulling 定位为 API 优先的 AI 数据服务，覆盖合同等文档与 Postg
 
 ## 能力要点
 
-- 答案可溯源到原始页面、单元格或行，证据与解释分离
-- 检索采用关键词与语义并行搜索及倒数排名融合，可加 reranker
-- 总量计算覆盖完整授权人群并报告未解决行
-- 数据、流程、视图三部分独立版本化的可复用工作流
+- 自然语言跨合同、表格与数据库提问，答案可溯源到原始页面/单元格
+- 模型网关集中管理视觉、抽取、嵌入与重排推理，可限制供应商与数据区域
+- 权限引擎默认拒绝，字段级限制作用于 join、过滤与分组
+- 分析保存为数据/过程/视图三份独立版本化对象
 
 ## 适用场景
 
-- 从合同文档与客户表中问答并生成区域看板
-- 定时刷新指标并保留每次运行的输入版本
-- 在字段级权限约束下与 agent 共享数据分析
+- 用自然语言分析合同与客户数据并生成每周刷新的看板
+- 要求每条分析结果都能追溯到原始文档证据
+- 在租户权限边界内让 agent 执行受控的数据查询与写入
 
 ## 场景标签
 
-`数据分析` `工作流自动化` `文档问答` · 领域:效率与自动化
+`数据分析` `文档问答` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **An API-first, AI-native data service for documents and relational data.**
-> L7: Bring your own agent client. Use the HTTP API to retrieve evidence for your
-> L15: > **Design stage.** The API is a draft. The HTTP server is not implemented yet.
+> L8: Bring your own agent client. Use the HTTP API to retrieve evidence for your
+> L18: > **Unreleased V1.** Run P0–P2 locally. The Rust server provides HTTPS discovery, PostgreSQL authentication, policy
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `339779f60a68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `8e46a2cb8494` · [字段定义](../../DATASET.md)*

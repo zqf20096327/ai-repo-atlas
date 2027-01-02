@@ -1,6 +1,6 @@
 # Ptero-ai/Ptero
 
-⭐ 1,561 · PHP · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Ptero-ai/Ptero) · [官网](https://ptero.pro/) · 组织维护 · 中文 README
+⭐ 1,559 · PHP · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Ptero-ai/Ptero) · [官网](https://ptero.pro/) · 组织维护 · 中文 README
 
 **免注册的多模型 AI 聊天平台，支持自托管与嵌入 WordPress**
 

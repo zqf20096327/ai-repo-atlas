@@ -1,6 +1,6 @@
 # ooropuloo/AIPhoneCall
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ooropuloo/AIPhoneCall) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/ooropuloo/AIPhoneCall) · 个人维护 · 中文 README
 
 **给手机用户：让 AI 经蓝牙免持代打电话与代接来电**
 

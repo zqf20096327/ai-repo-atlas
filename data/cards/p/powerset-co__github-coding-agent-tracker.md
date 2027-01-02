@@ -1,6 +1,6 @@
 # powerset-co/github-coding-agent-tracker
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/powerset-co/github-coding-agent-tracker) · [官网](https://research.powerset.co/) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/powerset-co/github-coding-agent-tracker) · [官网](https://research.powerset.co/) · 组织维护
 
 **追踪公开 GitHub 提交中 AI 编码代理占比的可审计数据集**
 

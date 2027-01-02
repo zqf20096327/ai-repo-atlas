@@ -1,6 +1,6 @@
 # jasonzliang/caesar-agent
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/jasonzliang/caesar-agent) · [官网](https://jasonzliang.github.io/caesar-agent/) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/jasonzliang/caesar-agent) · [官网](https://jasonzliang.github.io/caesar-agent/) · 个人维护
 
 **开源自主研究 agent：图式网络探索与对抗式答案合成**
 

@@ -1,6 +1,6 @@
 # kayba-ai/Kyoko
 
-⭐ 99 · Python · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/kayba-ai/Kyoko) · [官网](https://kayba-ai.com) · 组织维护
+⭐ 100 · Python · Apache-2.0 · 推送 2026-06-12 · [GitHub](https://github.com/kayba-ai/Kyoko) · [官网](https://kayba-ai.com) · 组织维护
 
 **本地化 AI agent 遥测调试与修复系统：测量、定位并改进 agent**
 

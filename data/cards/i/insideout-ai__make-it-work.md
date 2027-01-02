@@ -1,6 +1,6 @@
 # insideout-ai/make-it-work
 
-⭐ 29 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/insideout-ai/make-it-work) · [官网](https://insideoutai.io/make-it-work) · 组织维护
+⭐ 29 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/insideout-ai/make-it-work) · [官网](https://insideoutai.io/make-it-work) · 组织维护
 
 **面向工程团队的 Claude Code SDLC 工作流技能包**
 

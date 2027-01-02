@@ -1,6 +1,6 @@
 # BajKasum/PromptPrinter
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BajKasum/PromptPrinter) · [官网](https://promptprinter.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/BajKasum/PromptPrinter) · [官网](https://promptprinter.app) · 个人维护
 
 **给开发者把粗想法加工成一条完整提示词的工具**
 

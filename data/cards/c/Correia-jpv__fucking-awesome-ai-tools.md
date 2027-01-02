@@ -1,6 +1,6 @@
 # Correia-jpv/fucking-awesome-ai-tools
 
-⭐ 30 · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-ai-tools) · 个人维护
+⭐ 30 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-ai-tools) · 个人维护
 
 **AI 工具精选清单：按类别收录模型、聊天、写作等工具及星标**
 

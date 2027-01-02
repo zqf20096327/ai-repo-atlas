@@ -1,6 +1,6 @@
 # Rowe1104/Octact
 
-⭐ 41 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Rowe1104/Octact) · 个人维护 · 中文 README
+⭐ 41 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Rowe1104/Octact) · 个人维护 · 中文 README
 
 **把 Windows/Linux 主机接入 AI agent 的多机远程控制与 MCP 服务器**
 

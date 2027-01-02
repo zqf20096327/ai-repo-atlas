@@ -1,6 +1,6 @@
 # mago-assistant/mago
 
-⭐ 33 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mago-assistant/mago) · [官网](https://askmago.com) · 组织维护
+⭐ 33 · PHP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mago-assistant/mago) · [官网](https://askmago.com) · 组织维护
 
 **给 Magento 商家的免费 AI 后台助手：问答与执行管理操作**
 

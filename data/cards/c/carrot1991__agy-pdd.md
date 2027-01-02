@@ -1,6 +1,6 @@
 # carrot1991/agy-pdd
 
-⭐ 13 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/carrot1991/agy-pdd) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/carrot1991/agy-pdd) · 个人维护 · 中文 README
 
 **为 Google Antigravity 打造的省 Token 全自动 AI 研发闭环插件**
 

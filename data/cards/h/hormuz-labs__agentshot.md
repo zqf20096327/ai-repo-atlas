@@ -1,6 +1,6 @@
 # hormuz-labs/agentshot
 
-⭐ 82 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/hormuz-labs/agentshot) · [官网](https://agentshot.si) · 组织维护
+⭐ 84 · TypeScript · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/hormuz-labs/agentshot) · [官网](https://agentshot.si) · 组织维护
 
 **本地运行的对话式 AI 视频剪辑器，说出改动即可出前后对比**
 

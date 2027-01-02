@@ -1,6 +1,6 @@
 # salem-m87/mpv-live-subtrans
 
-⭐ 3 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/salem-m87/mpv-live-subtrans) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/salem-m87/mpv-live-subtrans) · 个人维护
 
 **为 mpv 用户提供实时 AI 字幕翻译（默认 Gemini）**
 

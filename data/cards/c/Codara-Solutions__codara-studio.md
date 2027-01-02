@@ -1,6 +1,6 @@
 # Codara-Solutions/codara-studio
 
-⭐ 98 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Codara-Solutions/codara-studio) · [官网](https://studio.codarasolutions.com) · 组织维护
+⭐ 98 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Codara-Solutions/codara-studio) · [官网](https://studio.codarasolutions.com) · 组织维护
 
 **开发者的 AI 编码 agent 桌面控制台：统一管理多个 agent 会话**
 

@@ -1,6 +1,6 @@
 # dkedar7/fast_dash
 
-⭐ 130 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dkedar7/fast_dash) · [官网](https://docs.fastdash.app) · 个人维护
+⭐ 130 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dkedar7/fast_dash) · [官网](https://docs.fastdash.app) · 个人维护
 
 **一个装饰器把 Python 函数变成 Web 应用，支持聊天与 MCP**
 

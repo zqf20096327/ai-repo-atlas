@@ -1,6 +1,6 @@
 # matthewyjiang/rho
 
-⭐ 19 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/matthewyjiang/rho) · [官网](https://matthewyjiang.github.io/rho/) · 个人维护
 
 **在自有机器上用任意模型运行编码 agent 的 Rust 工具**
 

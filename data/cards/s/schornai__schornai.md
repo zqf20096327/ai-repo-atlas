@@ -1,6 +1,6 @@
 # schornai/schornai
 
-⭐ 13 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/schornai/schornai) · [官网](https://schorn.ai) · 组织维护
+⭐ 13 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/schornai/schornai) · [官网](https://schorn.ai) · 组织维护
 
 **团队自托管 AI 工作区：构建 agent、文档搜索与音频转录**
 

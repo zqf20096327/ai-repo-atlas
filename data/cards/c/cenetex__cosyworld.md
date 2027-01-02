@@ -1,6 +1,6 @@
 # cenetex/cosyworld
 
-⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/cenetex/cosyworld) · 个人维护
+⭐ 12 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/cenetex/cosyworld) · 个人维护
 
 **给多人/单人玩家的持久化 AI 卡牌 MUD 世界引擎**
 

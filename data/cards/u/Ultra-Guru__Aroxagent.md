@@ -1,6 +1,6 @@
 # Ultra-Guru/Aroxagent
 
-⭐ 28 · Kotlin · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Ultra-Guru/Aroxagent) · [官网](https://ultra-guru.github.io/Aroxagent/) · 个人维护 · 中文 README
+⭐ 28 · Kotlin · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Ultra-Guru/Aroxagent) · [官网](https://ultra-guru.github.io/Aroxagent/) · 个人维护 · 中文 README
 
 **把 AI 编码工作台装进 Android 手机的自主 Agent 应用**
 

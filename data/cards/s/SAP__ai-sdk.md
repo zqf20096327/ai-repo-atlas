@@ -1,6 +1,6 @@
 # SAP/ai-sdk
 
-⭐ 16 · HTML · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/SAP/ai-sdk) · 组织维护
+⭐ 16 · HTML · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/SAP/ai-sdk) · 组织维护
 
 **SAP Cloud SDK for AI 的文档门户仓库**
 

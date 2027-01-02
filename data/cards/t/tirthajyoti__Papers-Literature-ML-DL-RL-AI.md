@@ -1,6 +1,6 @@
 # tirthajyoti/Papers-Literature-ML-DL-RL-AI
 
-⭐ 2,971 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tirthajyoti/Papers-Literature-ML-DL-RL-AI) · 个人维护
+⭐ 2,972 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tirthajyoti/Papers-Literature-ML-DL-RL-AI) · 个人维护
 
 **面向 AI 学习者的机器学习/深度学习/强化学习高引论文集**
 

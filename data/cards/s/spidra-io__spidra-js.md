@@ -1,6 +1,6 @@
 # spidra-io/spidra-js
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/spidra-io/spidra-js) · [官网](https://spidra.io/) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/spidra-io/spidra-js) · [官网](https://spidra.io/) · 组织维护
 
 **Spidra 官方 Node.js SDK：搜索、抓取与爬取网页为 LLM 就绪数据**
 

@@ -1,6 +1,6 @@
 # Vbj1808/Dokis
 
-⭐ 38 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Vbj1808/Dokis) · [官网](https://vbj1808.github.io/Dokis/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Vbj1808/Dokis) · [官网](https://vbj1808.github.io/Dokis/) · 个人维护
 
 **RAG 回答的运行时来源审计库：核验每条回答是否有出处**
 

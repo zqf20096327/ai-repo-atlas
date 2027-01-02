@@ -1,10 +1,10 @@
 # affaan-m/ECC
 
-⭐ 332,660 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/affaan-m/ECC) · [官网](https://ecc.tools) · 个人维护
+⭐ 333,097 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/affaan-m/ECC) · [官网](https://ecc.tools) · 个人维护
 
-**为 Claude Code 等 coding agent 提供技能/记忆/安全扫描的开发工具**
+**为编程 agent harness 提供技能、记忆与安全的工程系统**
 
-ECC 是一个以 MIT 许可发布的 agent harness 扩展系统：为 Claude Code 等编码智能体提供 72 个专职 agent、329 个技能、99 个命令入口，以及 hooks、规则包、记忆与持续学习机制和 AgentShield 安全扫描（覆盖 prompt、hooks、MCP 配置、secrets 等）。工作流为 plan→test→implement→review→verify→remember→improve。安装走 npm 包 ecc-universal 引导向导或 Claude 原生 /plugin 命令，需 Node.js 18+、Git 与 Claude Code 2.1+。开源版免费；ECC Pro 为私有仓库的托管 GitHub App（每席位每月 $19 起），同一维护者随七个 harness 周更。
+ECC 是面向 AI 编程 agent harness（Claude Code、Codex、Kimi Code 等）的插件化工程系统：提供 72 个专职 agent、330 个技能、99 条命令，以及 hooks、规则包、记忆与持续学习机制，并通过 AgentShield 扫描提示词、hooks、MCP 配置、权限与密钥。核心思路是将计划→测试→实现→审查→验证→记忆的流程一次性安装为 agent 的默认工作方式。通过 npm 包 ecc-universal 引导安装，或以 Claude Code 原生插件方式安装。MIT 许可，另有面向私有仓库的托管付费 GitHub App（ECC Pro）。
 
 ## 筛选速览
 
@@ -27,25 +27,27 @@ ECC 是一个以 MIT 许可发布的 agent harness 扩展系统：为 Claude Cod
 
 ## 能力要点
 
-- 72 agents、329 skills、99 commands 及 hooks/rules/memory 运行时
-- AgentShield 扫描 prompt、hooks、MCP 配置、权限与 secrets
-- 支持 Claude Code、Codex、Kimi Code 引导安装及十余个 harness 的适配器
-- npm 包 ecc-universal 提供 guided setup、dry-run 与 doctor 命令
+- 72 个 agent、330 个技能与 99 条命令
+- AgentShield 扫描提示词、hooks、MCP 配置、权限与密钥
+- 通过 npx ecc-universal 对 Claude Code/Codex/Kimi Code 多 harness 引导安装
+- 流程模板：plan→test→implement→review→verify→remember→improve
 
 ## 适用场景
 
-- 给 Claude Code 安装一套计划-测试-评审-记忆的工程化工作流
-- 扫描 agent 的 hooks 与 MCP 配置中的安全隐患
-- 在 Claude Code、Codex、Kimi Code 多个编码智能体间统一配置 ECC
+- 为 Claude Code 安装一套工程化技能与审查流程
+- 在多个编程 agent harness 间统一安装技能与规则
+- 扫描 agent 配置文件中的安全隐患
+- 给团队沉淀可复用规则包与技能
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L100: Your agent can write code, but ECC gives it a coordinated engineering system and toolbox: it plans before it build
 > L110: ECC is MIT-licensed open source. It works best with Claude Code today, has native Codex and Qoder plugin paths, an
-> L112: Access to 72 agents, 329 skills, and 99 legacy command shims, plus hooks, rules, memory, continuous learning, and 
+> L112: Access to 72 agents, 330 skills, and 99 legacy command shims, plus hooks, rules, memory, continuous learning, and 
 
 ## 星数曲线
 
@@ -61,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `bfe403f82383` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e3ddb1ffc4d1` · [字段定义](../../DATASET.md)*

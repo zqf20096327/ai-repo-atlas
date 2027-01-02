@@ -1,6 +1,6 @@
 # 1nn0k3sh4/Kimi-Case-Battle-For-Pricing
 
-⭐ 16 · MIT · 推送 2026-01-23 · [GitHub](https://github.com/1nn0k3sh4/Kimi-Case-Battle-For-Pricing) · 个人维护
+⭐ 17 · MIT · 推送 2026-01-23 · [GitHub](https://github.com/1nn0k3sh4/Kimi-Case-Battle-For-Pricing) · 个人维护
 
 **人机交互案例研究文档：记录通过对话影响模型定价参数的实验**
 

@@ -1,6 +1,6 @@
 # Pythondeveloper6/dbcloak
 
-⭐ 5 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Pythondeveloper6/dbcloak) · [官网](https://pythondeveloper6.github.io/dbcloak/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Pythondeveloper6/dbcloak) · [官网](https://pythondeveloper6.github.io/dbcloak/) · 个人维护
 
 **给开发者提供数据库与 LLM 间的可逆数据脱敏中间件**
 

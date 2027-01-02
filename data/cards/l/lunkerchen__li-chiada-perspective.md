@@ -1,6 +1,6 @@
 # lunkerchen/li-chiada-perspective
 
-⭐ 11 · MIT · 推送 2026-06-20 · [GitHub](https://github.com/lunkerchen/li-chiada-perspective) · 个人维护 · 中文 README
+⭐ 12 · MIT · 推送 2026-06-20 · [GitHub](https://github.com/lunkerchen/li-chiada-perspective) · 个人维护 · 中文 README
 
 **为 Hermes Agent 提供李佳達决策框架与 78 个思考习惯的技能包**
 

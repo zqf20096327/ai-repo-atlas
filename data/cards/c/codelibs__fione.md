@@ -1,6 +1,6 @@
 # codelibs/fione
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/codelibs/fione) · [官网](https://fione.codelibs.org/) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/codelibs/fione) · [官网](https://fione.codelibs.org/) · 组织维护
 
 **自托管 AutoML 服务器：从表格/文档/图像训练模型供 AI 工具预测**
 

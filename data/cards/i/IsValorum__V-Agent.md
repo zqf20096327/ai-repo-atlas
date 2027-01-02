@@ -1,6 +1,6 @@
 # IsValorum/V-Agent
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/IsValorum/V-Agent) · [官网](https://isvalorum.github.io/V-Agent/) · 个人维护
+⭐ 45 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/IsValorum/V-Agent) · [官网](https://isvalorum.github.io/V-Agent/) · 个人维护
 
 **Windows 本地优先 AI 代理客户端：跑本地 GGUF 模型并给其真实工具**
 

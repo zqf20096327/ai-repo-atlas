@@ -1,6 +1,6 @@
 # iOfficeAI/OfficeCLI
 
-⭐ 34,417 · C# · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/iOfficeAI/OfficeCLI) · [官网](https://officecli.ai) · 组织维护 · 中文 README
+⭐ 34,436 · C# · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/iOfficeAI/OfficeCLI) · [官网](https://officecli.ai) · 组织维护 · 中文 README
 
 **面向 AI agent 的 Office 文件读写与自动化命令行工具**
 

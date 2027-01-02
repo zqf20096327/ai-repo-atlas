@@ -1,6 +1,6 @@
 # hanzoai/python-sdk
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/hanzoai/python-sdk) · [官网](https://hanzo.ai) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/hanzoai/python-sdk) · [官网](https://hanzo.ai) · 组织维护
 
 **面向开发者的 Hanzo API Python 客户端与配套工具包**
 

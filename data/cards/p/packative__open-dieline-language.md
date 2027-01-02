@@ -1,6 +1,6 @@
 # packative/open-dieline-language
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/packative/open-dieline-language) · [官网](https://opendieline.com) · 个人维护
+⭐ 9 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/packative/open-dieline-language) · [官网](https://opendieline.com) · 个人维护
 
 **用文本描述包装刀线的 DSL，供人/程序/AI 写刀线并导出 DXF**
 

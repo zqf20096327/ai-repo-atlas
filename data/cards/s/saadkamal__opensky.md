@@ -1,6 +1,6 @@
 # saadkamal/opensky
 
-⭐ 10,125 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
+⭐ 10,296 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
 
 **语音/文本控制桌面操作的跨平台开源 AI 代理**
 

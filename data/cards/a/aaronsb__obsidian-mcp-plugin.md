@@ -1,6 +1,6 @@
 # aaronsb/obsidian-mcp-plugin
 
-⭐ 474 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aaronsb/obsidian-mcp-plugin) · 个人维护
+⭐ 474 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aaronsb/obsidian-mcp-plugin) · 个人维护
 
 **让 AI 助手经 MCP 直接读写检索 Obsidian 仓库**
 

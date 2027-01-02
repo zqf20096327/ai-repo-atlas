@@ -1,6 +1,6 @@
 # Swival/calibra
 
-⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Swival/calibra) · [官网](https://calibra.swival.dev) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Swival/calibra) · [官网](https://calibra.swival.dev) · 组织维护
 
 **面向编码 agent 的评测基准工具：矩阵化测模型与配置**
 

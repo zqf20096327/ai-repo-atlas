@@ -1,10 +1,10 @@
 # FeatherHunter/dsh-mattpocock-skills-deck
 
-⭐ 496 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
+⭐ 498 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
 
-**DSH 插件：将 mattpocock/skills 技能套件化作 issue 任务面板管理**
+**DSH 插件：把 mattpocock/skills 27 个技能变成 issue 任务板**
 
-一个 DSH 侧边栏插件，安装即内置 mattpocock/skills v1.3.2 的 27 个技能原文，无需手动安装。功能包括任务板（探索地图/实施地图/ISSUE 列表）、胶囊状态栏、需求引导流程、技能面板、多后端（GitHub/GitLab/本地 Markdown，本地版为预览版）、环境自检、版本管理与标签调色板。GitHub 后端依赖本机 gh 登录账号的 push/triage 权限，只读账号仅可浏览。
+面向 DSH CLI 的插件，安装即内置 mattpocock/skills v1.3.2 的 27 个工程与效率技能，无需手动逐个安装。将 issue 工作流呈现在侧边栏任务板：探索/实施地图、单票详情、多工作区多会话并发、胶囊状态栏、六步初始化流程，并附带版本管理页面与标签配色设置。后端支持 GitHub 与 GitLab，本地 Markdown 为预览版；使用 GitHub 后端要求本机 gh 账号具备 push/triage 权限。安装依赖先装 DSH CLI，GitLab 后端尚缺开发人力。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 安装即内置 mattpocock/skills v1.3.2 全部 27 个技能及原文
-- 支持 GitHub、GitLab、本地 Markdown 三种 issue 后端切换
-- 内置任务板支持任务拆分与多工作区多会话并发
-- 提供六步工作区初始化流程与环境逐项自检
+- 安装即内置 27 个技能（v1.3.2），同时提供技能原文供学习
+- 支持 GitHub、GitLab、本地 Markdown 三种后端与环境自检
+- 任务拆分后可多工作区多会话并发执行
+- 六步初始化流程与一键 prompt 注入
 
 ## 适用场景
 
-- 在 DSH 中用任务面板管理 GitHub/GitLab issue 驱动开发
-- 查看并注入 mattpocock 技能原文辅助上手
-- 多工作区并发处理拆分后的任务
+- 在 DSH 里用任务板批量并发处理仓库 issue
+- 新手快速上手 mattpocock/skills 技能套件
+- 团队按标签与状态流转管理需求落地
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/AI 辅助开发
 
 ## 证据(README 行号)
 
 > L6: 让 mattpocock/skills 在 DSH 里化作游戏系统的任务面板。
-> L30: DSH侧边栏-总览任务面板全貌。通过插件内置SKILLS的任务拆分，可以做到session并发处理。效率加倍省心。
+> L54: 内置 27 个技能（v1.3.2）：同时提供技能原文，在使用过程中提供便利的学习原文途径。
+> L61: 根据办公环境不同提供多样后端：GitHub、本地 Markdown、GitLab。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `56203b94e5bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e388f74af4d3` · [字段定义](../../DATASET.md)*

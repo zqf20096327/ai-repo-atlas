@@ -1,6 +1,6 @@
 # flufy3d/MemKernel
 
-⭐ 360 · C++ · MIT · 推送 2026-12-28 · [GitHub](https://github.com/flufy3d/MemKernel) · [官网](https://youtu.be/o7AsRiQhuhg) · 个人维护 · 中文 README
+⭐ 362 · C++ · MIT · 推送 2026-12-28 · [GitHub](https://github.com/flufy3d/MemKernel) · [官网](https://youtu.be/o7AsRiQhuhg) · 个人维护 · 中文 README
 
 **给 AI Agent 的 128 KB 固定大小记忆库，大幅降低输入 Token**
 

@@ -1,6 +1,6 @@
 # avikds/Kaggle-Notebooks-Avik
 
-⭐ 14 · Jupyter Notebook · 推送 2026-12-30 · [GitHub](https://github.com/avikds/Kaggle-Notebooks-Avik) · [官网](https://www.kaggle.com/avikdas567/code) · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2027-01-01 · [GitHub](https://github.com/avikds/Kaggle-Notebooks-Avik) · [官网](https://www.kaggle.com/avikdas567/code) · 个人维护
 
 **个人 Kaggle 笔记本合集：物理与机器学习的竞赛与数据集分析**
 

@@ -1,6 +1,6 @@
 # polka-codes/polka-codes
 
-⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/polka-codes/polka-codes) · [官网](https://polka.codes) · 组织维护
+⭐ 16 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/polka-codes/polka-codes) · [官网](https://polka.codes) · 组织维护
 
 **给开发者的命令行 AI 编码助手框架：规划、生成、审查、修复代码**
 

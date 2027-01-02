@@ -1,6 +1,6 @@
 # Heoster/CodeEx-AI-
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Heoster/CodeEx-AI-) · [官网](https://codeex-ai.vercel.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Heoster/CodeEx-AI-) · [官网](https://codeex-ai.vercel.app) · 个人维护
 
 **面向终端用户的免费 AI 聊天平台，聚合 35+ 模型**
 

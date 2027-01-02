@@ -1,10 +1,10 @@
 # waw666waw666/RegisterHub
 
-⭐ 1,031 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
+⭐ 1,034 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
 
-**账号注册自动化框架：站点探测、适配生成与凭据核验工作流**
+**账号注册自动化框架模板，AI Agent 自动写站点适配器**
 
-面向账号注册生命周期的 Python/Playwright 自动化框架：提供 Studio Web 工作台（零 Docker）、内置邮箱池与代理池（Outlook/iCloud/IMAP，住宅代理预设）、离线靶场与 CLI 体检。AI Agent 提供 31 个工具，可探测目标站点 URL、写/改适配器代码、实跑核验并输出运行报告，也支持在 Cursor、Claude Code 等外部 AI IDE 中按 AGENTS.md 协同写适配器。主仓库不含商业站点硬编码，高频平台方案拆分到 6 个独立仓库；另有 AutoRegister Pro 商业版提供并发调度、定时补货等能力。协议声明限定授权环境使用。
+面向账号生命周期工作流的可复用自动化底座：覆盖站点探测、协议/表单适配、邮箱提码、代理管理到凭据回读。内置 31 工具的 AI Agent 可自动完成预研、探测、写适配器、实跑与自愈闭环；主仓库零商业站点硬编码，自带离线靶场与标准模板。提供 Web 工作台与 CLI 两种入口，社区版仅单线程串行执行，并发调度、定时补货与商业打码 API 桥接归入 Pro 商业版。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- AI Agent 含 31 个工具：探测 URL、分析 HAR、写/改适配器、实跑与凭据核验
-- 内置邮箱池与代理池：Outlook/iCloud/IMAP 收码、住宅代理网关预设、本地加密保存
-- 协议优先执行：能走 HTTP 不开浏览器，支持 AdsPower/BitBrowser/MoreLogin CDP 桥接
-- 适配器写码带 AST 语法检查、删除护栏与步级检查点回滚
+- 31 工具 AI Agent：探测→写适配器→实跑→核验的闭环，带 AST 删除护栏与权限分级
+- 内置加密邮箱池（Outlook/iCloud/IMAP）与代理池（ELEproxy/zhizhuip 预设）
+- 协议优先选型：能走 HTTP 就不强依赖浏览器，支持外接指纹浏览器 CDP
+- 零 Docker、零商业站点硬编码，自带离线靶场与 6 个独立开源实战派生仓
 
 ## 适用场景
 
-- 为多个站点把一次性注册脚本沉淀为可复用的适配器工作流
-- 在授权测试环境中批量验证注册表单与验证码流程
-- 通过 AI 对话自动完成探测、写适配器、试跑与失败归因
+- 为多个站点把一次性注册脚本整理成可复用的适配器工作流
+- 在授权环境下自动化测试注册表单与验证码流程
+- 批量管理注册用邮箱、代理与产物凭据的落盘核验
 
 ## 场景标签
 
-`浏览器自动化` `编码 Agent` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `fd592e9719bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0cbda1cd506a` · [字段定义](../../DATASET.md)*

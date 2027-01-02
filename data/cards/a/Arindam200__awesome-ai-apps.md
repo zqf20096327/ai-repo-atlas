@@ -1,6 +1,6 @@
 # Arindam200/awesome-ai-apps
 
-⭐ 17,357 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Arindam200/awesome-ai-apps) · [官网](https://studio1hq.com) · 个人维护
+⭐ 17,360 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Arindam200/awesome-ai-apps) · [官网](https://studio1hq.com) · 个人维护
 
 **155 个可运行的 LLM 应用与 agent 示例合集，面向学习者与开发者**
 

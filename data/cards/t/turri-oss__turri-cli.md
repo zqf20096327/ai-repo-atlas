@@ -1,6 +1,6 @@
 # turri-oss/turri-cli
 
-⭐ 60 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 组织维护
+⭐ 60 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 组织维护
 
 **用系统定义再生成代码的编码 agent CLI**
 

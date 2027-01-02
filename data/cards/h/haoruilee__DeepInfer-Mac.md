@@ -1,6 +1,6 @@
 # haoruilee/DeepInfer-Mac
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/haoruilee/DeepInfer-Mac) · 个人维护 · 中文 README
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/haoruilee/DeepInfer-Mac) · 个人维护 · 中文 README
 
 **在 Apple Silicon Mac 上用 SSD 专家流式运行 DeepSeek 大模型推理**
 

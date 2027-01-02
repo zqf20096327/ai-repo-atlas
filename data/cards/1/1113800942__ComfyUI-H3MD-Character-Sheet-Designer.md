@@ -1,6 +1,6 @@
 # 1113800942/ComfyUI-H3MD-Character-Sheet-Designer
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
 
 **ComfyUI 一键面板：用 Qwen Image 2.1 生成角色三视图/表情/特写参考表**
 

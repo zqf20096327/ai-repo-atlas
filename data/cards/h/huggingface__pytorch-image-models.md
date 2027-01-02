@@ -1,10 +1,10 @@
 # huggingface/pytorch-image-models
 
-⭐ 37,377 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/pytorch-image-models) · [官网](https://huggingface.co/docs/timm) · 组织维护
+⭐ 37,382 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/huggingface/pytorch-image-models) · [官网](https://huggingface.co/docs/timm) · 组织维护
 
-**为开发者提供 PyTorch 图像编码器集合，覆盖训练、评估与推理导出**
+**PyTorch 图像分类模型库：提供大量图像编码器与预训练权重**
 
-PyTorch 图像模型库（timm）：汇集多种图像编码器/骨干网络（ResNet、EfficientNet、ViT、Swin Transformer、ConvNeXt、MobileNet 等），提供训练、评估、推理与导出脚本及预训练权重。README 以更新日志为主，记录多标签分类支持、优化器与调度器（如 WSD）、超参数扫参工具 sweep.py、中间层特征输出全模型覆盖、安全修复等内容。面向需要图像模型训练与部署的开发者和科研人员。
+timm（PyTorch Image Models）是图像编码器/骨干网络集合，收录 ResNet、EfficientNet、ViT、Swin、ConvNeXt、MobileNet 等多族模型，附带训练、验证、推理与导出脚本（ONNX 导出）及 ImageNet 预训练权重。README 更新日志显示其支持多标签分类训练、多种损失函数与 LR 调度器、超参搜索脚本 sweep.py、分布式训练与 checkpoint 恢复，并按版本持续修复模型层与数据加载问题。面向需要在 PyTorch 中训练或推理图像模型的开发者。
 
 ## 筛选速览
 
@@ -25,17 +25,16 @@ PyTorch 图像模型库（timm）：汇集多种图像编码器/骨干网络（R
 
 ## 能力要点
 
-- 汇集多种 PyTorch 图像编码器/骨干网络与预训练权重
-- 提供训练、评估、推理、导出脚本，含分布式训练与超参扫参工具 sweep.py
-- 所有模型支持 forward_intermediates() 与 prune_intermediate_layers()
-- 支持多标签分类任务（--task multilabel，BCE 训练，mAP/F1 评估）
+- 覆盖 ResNet/EfficientNet/ViT/Swin/ConvNeXt/MobileNet 等多族图像骨干网络与预训练权重
+- 提供 train/validate/inference/export 脚本，支持 ONNX 导出与 Hugging Face 权重保存
+- 支持多标签分类训练（BCE/ASL 损失、mAP/F1 评估）
+- sweep.py 提供网格/随机超参搜索并可在多 GPU 池上运行
 
 ## 适用场景
 
-- 训练自定义图像分类模型
-- 加载预训练骨干网络做特征提取或微调
-- 将模型导出为 ONNX 部署
-- 在多 GPU 上进行大规模超参数搜索
+- 在 PyTorch 项目中加载预训练图像骨干做特征提取或微调
+- 训练 ImageNet 图像分类模型并做分布式训练
+- 导出 ONNX 模型用于部署推理
 
 ## 场景标签
 
@@ -44,8 +43,8 @@ PyTorch 图像模型库（timm）：汇集多种图像编码器/骨干网络（R
 ## 证据(README 行号)
 
 > L1: # PyTorch Image Models
-> L49: * `forward_intermediates()` and `prune_intermediate_layers()` are now supported by every model. Newly added for CSP
-> L90:  * Add `--task multilabel` to `train.py` / `validate.py`, trained with BCE (`MultiLabelClassificationTask`). See th
+> L67: * `forward_intermediates()` and `prune_intermediate_layers()` are now supported by every model. Newly added for CSP
+> L107: * Multi-label classification support
 
 ## 星数曲线
 
@@ -61,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e55ffeb11d21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1aebedb7a55f` · [字段定义](../../DATASET.md)*

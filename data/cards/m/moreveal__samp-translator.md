@@ -1,6 +1,6 @@
 # moreveal/samp-translator
 
-⭐ 10 · Rust · 推送 2026-12-31 · [GitHub](https://github.com/moreveal/samp-translator) · [官网](https://moreveal.github.io/samp-translator/) · 个人维护
+⭐ 10 · Rust · 推送 2027-01-01 · [GitHub](https://github.com/moreveal/samp-translator) · [官网](https://moreveal.github.io/samp-translator/) · 个人维护
 
 **SA-MP 游戏聊天与对话框的实时翻译插件，支持离线与在线模型**
 

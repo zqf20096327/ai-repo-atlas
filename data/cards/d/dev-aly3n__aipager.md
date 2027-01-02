@@ -1,6 +1,6 @@
 # dev-aly3n/aipager
 
-⭐ 27 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护 · 中文 README
 
 **在手机 Telegram 上远程控制本机 Claude Code 会话的工具**
 

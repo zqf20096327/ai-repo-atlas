@@ -1,6 +1,6 @@
 # sunmughan/Conzyx
 
-⭐ 10 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/sunmughan/Conzyx) · [官网](https://codeair.tech) · 个人维护
+⭐ 10 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sunmughan/Conzyx) · [官网](https://codeair.tech) · 个人维护
 
 **Android 上的 AI 移动 IDE：手机端 Linux 终端+多智能体编码团队**
 

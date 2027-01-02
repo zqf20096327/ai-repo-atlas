@@ -1,6 +1,6 @@
 # LetsFG/LetsFG
 
-⭐ 2,359 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/LetsFG/LetsFG) · [官网](https://letsfg.co) · 组织维护
+⭐ 2,364 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/LetsFG/LetsFG) · [官网](https://letsfg.co) · 组织维护
 
 **让 ChatGPT/Claude 等 AI agent 搜索并预订机票与酒店的工具**
 

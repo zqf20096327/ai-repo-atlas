@@ -1,6 +1,6 @@
 # devotuoma/Mall-Customers-Segmentation
 
-⭐ 14 · Jupyter Notebook · 推送 2026-12-20 · [GitHub](https://github.com/devotuoma/Mall-Customers-Segmentation) · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2027-01-01 · [GitHub](https://github.com/devotuoma/Mall-Customers-Segmentation) · 个人维护
 
 **K-means 客户分群教学项目：对商场客户数据聚类**
 

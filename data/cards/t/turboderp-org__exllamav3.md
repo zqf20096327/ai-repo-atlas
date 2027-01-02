@@ -1,6 +1,6 @@
 # turboderp-org/exllamav3
 
-⭐ 2,076 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/turboderp-org/exllamav3) · 个人维护
+⭐ 2,088 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/turboderp-org/exllamav3) · 个人维护
 
 **本地 GPU 运行 LLM 的量化与推理库**
 

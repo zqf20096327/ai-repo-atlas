@@ -1,6 +1,6 @@
 # yunjingyu/TruthBenchmark
 
-⭐ 71 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yunjingyu/TruthBenchmark) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yunjingyu/TruthBenchmark) · 个人维护
 
 **跨平台 LLM 基准测试桌面工具：对比模型答案、准确率、token 与延迟**
 

@@ -1,6 +1,6 @@
 # ganon3264/focus
 
-⭐ 12 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ganon3264/focus) · 个人维护
+⭐ 12 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ganon3264/focus) · 个人维护
 
 **面向 LLM 角色扮演的自托管聊天前端**
 

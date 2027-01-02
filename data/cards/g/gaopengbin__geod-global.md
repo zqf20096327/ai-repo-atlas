@@ -1,6 +1,6 @@
 # gaopengbin/geod-global
 
-⭐ 67 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/gaopengbin/geod-global) · [官网](https://geod-global.laogao.xyz) · 个人维护 · 中文 README
+⭐ 67 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/gaopengbin/geod-global) · [官网](https://geod-global.laogao.xyz) · 个人维护 · 中文 README
 
 **面向 GIS 用户的遥感与地理空间数据聚合下载桌面工具**
 

@@ -1,6 +1,6 @@
 # noahclark556/paged-moe
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/noahclark556/paged-moe) · [官网](https://pagedmoe.com) · 个人维护
+⭐ 26 · Python · AGPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/noahclark556/paged-moe) · [官网](https://pagedmoe.com) · 个人维护
 
 **在 Mac 上运行和微调超出内存的 MoE 大模型**
 

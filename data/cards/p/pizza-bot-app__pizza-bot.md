@@ -1,16 +1,16 @@
 # pizza-bot-app/pizza-bot
 
-⭐ 594 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/pizza-bot-app/pizza-bot) · [官网](https://github.com/pizza-bot-app/pizza-bot/releases) · 组织维护
+⭐ 594 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/pizza-bot-app/pizza-bot) · [官网](https://github.com/pizza-bot-app/pizza-bot/releases) · 组织维护
 
-**给需要异步委托 AI 任务的用户的本地收件箱**
+**AI 长时任务本地收件箱：委托后台运行，回来取结果**
 
-本地优先的 AI 工作收件箱：发起或定时任务后可离开，回到 Inbox 查看完成结果与待决策项。提供会话管理（Waiting/All 视图、文件夹、暂停）、Todo 委托给后台 agent、cron/webhook 例程、可审查编辑的工作流图、共享记忆与 human-in-the-loop 审批。架构为 api-server 加 Electron 桌面、浏览器、CLI 三种客户端，经 HTTP/SSE 通信。支持 macOS/Windows/Linux，需 Node.js 24 以上从源码运行，各平台提供安装包。由 Amazon 开发，Apache 2.0 许可。
+本地优先的 AI 工作收件箱应用，在 Amazon 开发并以 Apache 2.0 开源。核心机制围绕异步：任务、图表、例行调度在 api-server 进程中持续运行，客户端断开不影响进度；结果进入 All 视图，需人工决策的事项进入 Waiting 视图。支持 Todo 指派给专家 agent、AI 生成可编辑工作流图表、cron/webhook 例程、跨会话共享记忆、human-in-the-loop 审批。提供 Electron 桌面端、浏览器 Web 端与终端 CLI 三种客户端，均通过 HTTP/SSE 连接 api-server；运行需至少配置一个模型 provider。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 桌面、Web、CLI 三种客户端共享同一 api-server，断开连接后任务继续运行
-- 接入 Bedrock、Anthropic、Gemini、OpenAI、Ollama 及多个 OpenAI 兼容网关
-- 描述工作流即可起草含工具、模型、决策、人工步骤的图，可并行与按项重复
-- 默认无主目录访问，需在设置中显式授权文件夹
+- 客户端断开后 agent 任务持续运行，仅 api-server 需保持运行
+- 自定义专家 agent（各自模型、工具、技能），可作为子 agent 委派
+- AI 起草工作流图表：工具/模型/决策/人工步骤，可并行与列表循环
+- 支持 Amazon Bedrock、Anthropic、Gemini、OpenAI、Ollama 及 OpenAI 兼容网关
 
 ## 适用场景
 
-- 把待办事项委托给后台 agent，回来后查看结果与提问
-- 用 cron 或 webhook 定时启动会话或工作流
-- 需要人工审批关键操作的长时 agent 任务
-- 本地接入自有模型 provider 运行 agent
+- 启动耗时任务后离开，回来查看已完成结果与待决策事项
+- 把待办事项指派给带定期检查点的后台 agent
+- 用例行调度和 webhook 无窗口自动运行会话或工作流
+- 审批 agent 的敏感操作后再让其继续执行
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  A local-first inbox for long-running AI work.
-> L27: Agents keep working when you navigate away or disconnect; only the api-server
-> L54: - **Bring your model provider.** Amazon Bedrock, Anthropic, Google Gemini,
+> L25: Pizza Bot web app: the All inbox with an expense approval graph waiting for a decision, an open Lisbon team offsite
+> L32: Pizza Bot was developed at Amazon and is released under the Apache 2.0 license.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `5a76fca80041` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `d0dd8082a62c` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # NameetP/pdfmux
 
-⭐ 88 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NameetP/pdfmux) · [官网](https://pdfmux.com) · 个人维护
+⭐ 88 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NameetP/pdfmux) · [官网](https://pdfmux.com) · 个人维护
 
 **PDF 提取与自审计工具：为 RAG 管线提供带页级校验的文档解析**
 

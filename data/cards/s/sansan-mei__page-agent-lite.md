@@ -1,6 +1,6 @@
 # sansan-mei/page-agent-lite
 
-⭐ 8 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/sansan-mei/page-agent-lite) · [官网](https://sansan-mei.github.io/page-agent-lite/) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sansan-mei/page-agent-lite) · [官网](https://sansan-mei.github.io/page-agent-lite/) · 个人维护 · 中文 README
 
 **让浏览器网页任务自动执行的轻量 Chrome/Edge 扩展**
 

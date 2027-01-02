@@ -1,6 +1,6 @@
 # Afnan-0206/clarify-by-examples
 
-⭐ 8 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/Afnan-0206/clarify-by-examples) · [官网](https://afnan-0206.github.io/clarify-by-examples/) · 个人维护
+⭐ 8 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/Afnan-0206/clarify-by-examples) · [官网](https://afnan-0206.github.io/clarify-by-examples/) · 个人维护
 
 **AI 编码助手的技能：用具体示例澄清模糊需求并生成回归测试**
 

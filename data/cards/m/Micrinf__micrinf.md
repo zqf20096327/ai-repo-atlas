@@ -1,6 +1,6 @@
 # Micrinf/micrinf
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Micrinf/micrinf) · [官网](https://micrinf.github.io) · 组织维护 · 中文 README
+⭐ 5 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Micrinf/micrinf) · [官网](https://micrinf.github.io) · 组织维护 · 中文 README
 
 **在 Apple M5 Mac 上本地运行 Qwen 模型的 Rust+Metal 轻量推理运行时**
 

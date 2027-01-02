@@ -1,6 +1,6 @@
 # solxire88/da-ml-workshop
 
-⭐ 3 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/solxire88/da-ml-workshop) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **教学工作坊：练习数据清洗如何提升退货预测模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

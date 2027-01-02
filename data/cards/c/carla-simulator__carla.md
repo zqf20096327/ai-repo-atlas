@@ -1,6 +1,6 @@
 # carla-simulator/carla
 
-⭐ 14,932 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/carla-simulator/carla) · [官网](http://carla.org) · 组织维护
+⭐ 14,934 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/carla-simulator/carla) · [官网](http://carla.org) · 组织维护
 
 **自动驾驶研究开源仿真器：训练、验证驾驶系统**
 

@@ -1,6 +1,6 @@
 # anak1n-twelf/rune-bots
 
-⭐ 73 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
+⭐ 75 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
 
 **把 OpenCode agent 变成侧边栏数字队友的插件**
 

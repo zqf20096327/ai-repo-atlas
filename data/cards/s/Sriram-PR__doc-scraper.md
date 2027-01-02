@@ -1,6 +1,6 @@
 # Sriram-PR/doc-scraper
 
-⭐ 112 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/Sriram-PR/doc-scraper) · [官网](https://sriram-pr.github.io/doc-scraper/) · 个人维护
+⭐ 112 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Sriram-PR/doc-scraper) · [官网](https://sriram-pr.github.io/doc-scraper/) · 个人维护
 
 **给 coding agent 提供离线文档搜索的 Go 爬虫/MCP 服务器**
 

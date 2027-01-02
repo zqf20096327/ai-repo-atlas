@@ -1,6 +1,6 @@
 # mamad8c/ComfyUI-MAGI2-Mamad
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/mamad8c/ComfyUI-MAGI2-Mamad) · [官网](https://mamad8c.github.io/ComfyUI-MAGI2-Mamad/) · 个人维护
+⭐ 38 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/mamad8c/ComfyUI-MAGI2-Mamad) · [官网](https://mamad8c.github.io/ComfyUI-MAGI2-Mamad/) · 个人维护
 
 **在 ComfyUI 中本地运行 MAGI-2 生成带声音视频的节点包**
 

@@ -1,10 +1,10 @@
 # Megla123/Scream-P100
 
-⭐ 240 · Cuda · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
+⭐ 248 · Cuda · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
 
-**在两块退役 Tesla P100 上运行大型 MoE 模型的本地推理引擎集**
+**在两块退役 Tesla P100 上运行九个大模型的本地推理引擎合集**
 
-面向拥有旧款数据中心 GPU 的本地推理爱好者，提供七个自研或移植的推理引擎，在 2× Tesla P100 16GB（及 M40/P40/P5000/K6000/MI25）上运行 Qwen、Mistral、DeepSeek、Hy4.1 flash 等 9 个大模型。机制包括专家权重分层驻留 RAM/SSD、多 token 草稿推测、可选读长 prompt 时提功率、与 llama.cpp 或 NumPy 参考实现对比的 KL 散度精度验证。提供 OpenAI 兼容 API、工具调用与图片输入（DeepSeek 两款除外），测试版引擎标注为 test build。
+针对 Tesla P100 16 GB 等老款 GPU 的本地 LLM 推理项目：包含七个引擎（strata-split-2 为 Strata 的 P100 移植，另有 q4e、m5n、ds4、mg、ink2、hy41 六个自研引擎），分别运行 Qwen、Mistral、DeepSeek、Meta 等多款 MoE 与稠密模型，部分模型权重分置于 RAM 与 SSD。提供 OpenAI 兼容 API、工具调用与图片输入（DeepSeek 两款除外）、最长 1M 上下文、多会话并发，附 build.sh/setup.sh/run.sh 脚本及调优、基准测试工具。硬件限定于 sm_52/sm_60/sm_61 等 CUDA 架构的特定旧卡。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 七个引擎（strata-split-2 移植 + 六个自研）适配 9 个模型
-- Qwen4-35B-A3B 写 250 tok/s、读 2,067 tok/s，支持四路并发
-- OpenAI 兼容 API，支持工具调用与图片，上下文最高 1M token
-- tune/check.py、tune/tune.py、bench/bench.py 提供调参与基准工具
+- 七个引擎支持 P100/M40/P40/V100/K6000 等多款旧 GPU
+- OpenAI 兼容 API，支持工具调用、图片与最长 1M 上下文
+- q4e 引擎支持四会话并发，Qwen4-35B-A3B 写 244 tok/s
+- 附 tune/check.py、tune/tune.py、bench/bench.py 调优与基准工具
 
 ## 适用场景
 
-- 用两块退役 Tesla P100 组建本地 LLM 推理服务器
-- 在家用旧卡上跑 200B+ 级别 MoE 模型写代码
-- 为特定 GPU 型号寻找带调优开关的推理引擎
+- 用闲置的旧 Tesla 卡在本地跑大模型推理
+- 通过 OpenAI 兼容 API 接入本地模型服务
+- 按自己的显卡型号选择对应引擎并调优功耗与速度
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Big MoE and dense models on two retired Tesla P100s. Loud fans, fast tokens.**
 > L14: API: OpenAI-compatible
-> L23: - 🧠 **Nine big models on two retired Tesla P100 16 GB (2016), on seven engines built for them.**
+> L50: - 👥 **Ready to serve:**
+> L54:  - `build.sh` / `setup.sh` / `run.sh` that set it all up. No NVLink: plain PCIe.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `5d5d755872d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7590f86aad4a` · [字段定义](../../DATASET.md)*

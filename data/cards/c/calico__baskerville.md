@@ -1,6 +1,6 @@
 # calico/baskerville
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/calico/baskerville) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/calico/baskerville) · 组织维护
 
 **从 DNA 序列预测调控活性的 PyTorch 模型库**
 

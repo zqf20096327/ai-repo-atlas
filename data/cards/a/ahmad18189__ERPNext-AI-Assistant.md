@@ -1,6 +1,6 @@
 # ahmad18189/ERPNext-AI-Assistant
 
-⭐ 11 · Python · 推送 2026-12-06 · [GitHub](https://github.com/ahmad18189/ERPNext-AI-Assistant) · [官网](https://ahmad18189.github.io/) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-12-06 · [GitHub](https://github.com/ahmad18189/ERPNext-AI-Assistant) · [官网](https://ahmad18189.github.io/) · 个人维护 · 中文 README
 
 **面向 ERPNext/Frappe 用户的本地桌面 AI 问答助手**
 

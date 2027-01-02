@@ -1,6 +1,6 @@
 # legionfoxcode/sillytavern-free-download-2026
 
-⭐ 8 · C · MPL-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/legionfoxcode/sillytavern-free-download-2026) · [官网](https://legionfoxcode.github.io/sillytavern-free-download-2026/) · 个人维护
+⭐ 13 · C · MPL-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/legionfoxcode/sillytavern-free-download-2026) · [官网](https://legionfoxcode.github.io/sillytavern-free-download-2026/) · 个人维护
 
 **本地 LLM 角色扮演聊天前端：角色卡、世界书与多后端接入**
 

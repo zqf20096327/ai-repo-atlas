@@ -1,6 +1,6 @@
 # rohitrppatil9188/ferrous-llm
 
-⭐ 104 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
+⭐ 146 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
 
 **纯 Rust 零依赖的本地 LLM 推理引擎，面向低显存笔记本**
 

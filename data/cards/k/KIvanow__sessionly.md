@@ -1,6 +1,6 @@
 # KIvanow/sessionly
 
-⭐ 274 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/KIvanow/sessionly) · [官网](https://sessionly.dev) · 组织维护
+⭐ 274 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/KIvanow/sessionly) · [官网](https://sessionly.dev) · 组织维护
 
 **本地记账 Claude Code/Codex/Cursor/Grok 会话的成本与留存率**
 

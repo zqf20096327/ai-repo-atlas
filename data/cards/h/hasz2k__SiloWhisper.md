@@ -1,6 +1,6 @@
 # hasz2k/SiloWhisper
 
-⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/hasz2k/SiloWhisper) · [官网](https://silowhisper.com) · 个人维护
+⭐ 6 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/hasz2k/SiloWhisper) · [官网](https://silowhisper.com) · 个人维护
 
 **本地离线转录与会议纪要桌面应用：录音/系统音频转文字并用本地 LLM 总结**
 

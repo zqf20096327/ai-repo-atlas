@@ -1,6 +1,6 @@
 # use-agent-os/agent-os
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
+⭐ 89 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
 **给加密货币交易者的本地优先链上交易 AI agent**
 

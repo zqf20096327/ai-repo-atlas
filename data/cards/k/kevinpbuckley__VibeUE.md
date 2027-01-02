@@ -1,6 +1,6 @@
 # kevinpbuckley/VibeUE
 
-⭐ 877 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kevinpbuckley/VibeUE) · [官网](https://www.vibeue.com) · 个人维护
+⭐ 879 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kevinpbuckley/VibeUE) · [官网](https://www.vibeue.com) · 个人维护
 
 **给 UE5.9 开发者的 MCP 扩展编辑器工具集**
 

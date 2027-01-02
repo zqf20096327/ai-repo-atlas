@@ -1,10 +1,10 @@
 # kyegomez/swarms
 
-⭐ 7,510 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/kyegomez/swarms) · [官网](https://docs.swarms.world) · 个人维护
+⭐ 7,516 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kyegomez/swarms) · [官网](https://docs.swarms.world) · 个人维护
 
-**企业级多 Agent 编排 Python 框架，用于构建部署多智能体系统**
+**面向开发者的 Python 多智能体编排框架**
 
-一个 Python 多智能体编排框架，以 Agent（LLM+工具+内存）为基础单元，提供 SequentialWorkflow、ConcurrentWorkflow、GraphWorkflow、MixtureOfAgents、HierarchicalSwarm、GroupChat、SwarmRouter 等预置架构（自称 60+ 种）。支持 MCP 集成与 MCPDeployer 将 agent/swarm 暴露为 MCP 服务器，AutoSwarmBuilder 可从任务描述自动生成 agent 与工作流。面向生产环境构建与扩展多智能体系统的开发者。限制：依赖外部 LLM API key（OpenAI/Anthropic/Groq 等）。安装支持 pip、源码与官方 Docker 镜像（Python 3.13）。
+以 Python 库与 CLI 形式提供的多智能体编排框架：Agent 由 LLM、工具与记忆构成，通过 SequentialWorkflow、ConcurrentWorkflow、GraphWorkflow、HierarchicalSwarm、SwarmRouter 等预置架构串联或并行运行多个 Agent；支持 max_loops="auto" 的自主循环、MCP 工具接入与把 Agent 部署为 MCP 服务器，并提供交互式编码代理 swarms code。安装途径为 pip、源码与官方 Docker 镜像，运行需配置 OpenAI/Anthropic 等模型 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 预置多种多智能体编排架构（顺序/并发/图 DAG/层级/群聊等，自称 60+）
-- MCP 集成：agent 可接入 MCP 服务器工具，也可通过 MCPDeployer 被部署为 MCP 服务器
-- AutoSwarmBuilder 从任务描述自动生成 agent、提示词与工作流
-- 支持 pip / 源码 / Docker Hub 官方镜像（linux/amd64 与 arm64）安装
+- 提供 SequentialWorkflow、GraphWorkflow、MixtureOfAgents、HierarchicalSwarm 等 60+ 多智能体架构
+- 支持接入 MCP 服务器获取工具，并可通过 MCPDeployer 将 Agent 部署为带鉴权的 MCP 服务器
+- swarms code 提供可读写文件并执行 shell 命令的交互式编码代理
+- 提供官方 Docker 镜像（linux/amd64 与 linux/arm64）与 swarms[fast] 加速选项
 
 ## 适用场景
 
-- 构建多 agent 协作的顺序或并行任务流水线
-- 把已有 agent 封装成 MCP 服务器供其他 agent 调用
-- 快速原型化一个 agent 团队而不手动逐个配置
-- 需要层级规划与任务分发的复杂项目管理流程
+- 构建研究员+写作者式的多 Agent 顺序流水线
+- 用 GraphWorkflow 编排带依赖关系的复杂 Agent 任务
+- 把已有 Agent 封装成 MCP 服务器供其他系统调用
+- 在项目目录中启动编码代理执行改代码任务
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L19: > Swarms, The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework
 > L21: Build, deploy, and scale high-performance multi-agent systems with Swarms Python, a fast, flexible, and optimized a
-> L143: ## Available Multi-Agent Architectures
+> L79: An **Agent** is the fundamental building block of a swarm: an autonomous entity powered by an LLM + Tools + Memory.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `235fe8cd29fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `e4ea6c9dbf0e` · [字段定义](../../DATASET.md)*

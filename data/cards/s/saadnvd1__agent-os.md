@@ -1,6 +1,6 @@
 # saadnvd1/agent-os
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saadnvd1/agent-os) · [官网](https://runagentos.com) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/saadnvd1/agent-os) · [官网](https://runagentos.com) · 个人维护
 
 **自托管的 AI 编码会话管理面板，手机上编排多个编码 agent**
 

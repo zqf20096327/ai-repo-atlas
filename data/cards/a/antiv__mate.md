@@ -1,6 +1,6 @@
 # antiv/mate
 
-⭐ 113 · Python · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/antiv/mate) · [官网](https://antonijevic.rs/mate) · 个人维护
+⭐ 113 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/antiv/mate) · [官网](https://antonijevic.rs/mate) · 个人维护
 
 **面向开发者的自托管多智能体编排引擎，带控制台治理**
 

@@ -1,6 +1,6 @@
 # youbai1995/ai-agent-mirrors
 
-⭐ 3 · 推送 2026-12-31 · [GitHub](https://github.com/youbai1995/ai-agent-mirrors) · [官网](https://github.com/youbai1995/wireloom) · 个人维护 · 中文 README
+⭐ 3 · 推送 2027-01-01 · [GitHub](https://github.com/youbai1995/ai-agent-mirrors) · [官网](https://github.com/youbai1995/wireloom) · 个人维护 · 中文 README
 
 **面向国内用户的 AI 编码工具官方安装包镜像与校验源**
 

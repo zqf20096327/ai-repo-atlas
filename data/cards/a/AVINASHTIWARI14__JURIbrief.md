@@ -1,6 +1,6 @@
 # AVINASHTIWARI14/JURIbrief
 
-⭐ 17 · JavaScript · 推送 2026-12-31 · [GitHub](https://github.com/AVINASHTIWARI14/JURIbrief) · [官网](https://legal-ease-ai-sand.vercel.app) · 个人维护
+⭐ 17 · JavaScript · 推送 2027-01-01 · [GitHub](https://github.com/AVINASHTIWARI14/JURIbrief) · [官网](https://legal-ease-ai-sand.vercel.app) · 个人维护
 
 **面向需要读法律文件的人，用 AI 生成摘要、风险提示与问答**
 

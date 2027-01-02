@@ -1,6 +1,6 @@
 # crisandrews/ClawCode
 
-⭐ 65 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/crisandrews/ClawCode) · [官网](https://github.com/crisandrews/ClawCode#quick-setup) · 个人维护
+⭐ 65 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/crisandrews/ClawCode) · [官网](https://github.com/crisandrews/ClawCode#quick-setup) · 个人维护
 
 **把 Claude Code 变成持久化 agent 的插件：记忆、人格、多渠道消息**
 

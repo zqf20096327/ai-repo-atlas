@@ -1,6 +1,6 @@
 # RaccedAI/splitnet-core
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/RaccedAI/splitnet-core) · [官网](https://splitnet.org/) · 个人维护
+⭐ 4 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/RaccedAI/splitnet-core) · [官网](https://splitnet.org/) · 个人维护
 
 **让普通电脑分担切片，共同运行单机放不下的大模型**
 

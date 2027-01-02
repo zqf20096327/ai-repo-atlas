@@ -1,10 +1,10 @@
 # Comfy-Org/comfy-cli
 
-⭐ 1,101 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Comfy-Org/comfy-cli) · [官网](https://docs.comfy.org/comfy-cli/getting-started) · 组织维护
+⭐ 1,100 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Comfy-Org/comfy-cli) · [官网](https://docs.comfy.org/comfy-cli/getting-started) · 组织维护
 
 **安装、运行和扩展 ComfyUI 的命令行工具**
 
-comfy-cli 提供 ComfyUI 生命周期的终端操作：一条命令完成安装与启动，管理自定义节点（安装、更新、快照、二分定位），从 CivitAI、Hugging Face 及直链下载模型，对本地服务器运行工作流（UI 格式 JSON 自动转换），并可将工作流路由到 Comfy Cloud。每个命令支持结构化 JSON 输出，附带可教 Claude/Cursor 驱动 comfy 的技能包。云端生成消耗 Comfy Cloud 订阅额度；本地运行支持 Windows/macOS/Linux。
+comfy-cli 是面向 ComfyUI 的命令行工具，提供一条命令安装并启动 ComfyUI、管理自定义节点（安装/更新/快照/二分排查）、从 CivitAI 与 Hugging Face 下载模型、对本地服务器运行工作流并自动转换 UI 格式 JSON。通过 `comfy generate` 直接调用托管图像/视频模型，支持 `--where cloud` 将工作流路由到 Comfy Cloud（消耗订阅额度）。Python 3.10+ 环境，支持 Windows/macOS/Linux。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ comfy-cli 提供 ComfyUI 生命周期的终端操作：一条命令完成安装�
 
 ## 能力要点
 
-- 一条命令安装并启动 ComfyUI，含自定义节点管理与快照/二分
-- comfy generate 直接调用合作图像/视频节点，无需工作流 JSON
-- --where cloud 将工作流路由到 Comfy Cloud（无需本地 GPU）
-- 每个命令输出结构化 --json，附 Claude/Cursor 技能包
+- 一条命令安装、启动、更新 ComfyUI 与 ComfyUI-Manager
+- 通过 uv 实现快速依赖解析，自动处理 GPU 相关的 PyTorch wheel 选择
+- 支持将工作流路由到 Comfy Cloud（无需本地 GPU）
+- 每个命令输出结构化 --json，附捆绑的 agent 技能
 
 ## 适用场景
 
-- 从终端一键安装、更新和管理 ComfyUI 及其自定义节点
-- 在 CI/脚本中以非交互方式部署 ComfyUI
-- 无本地 GPU 时把工作流提交到 Comfy Cloud 运行
-- 为 agent 环境提供结构化 JSON 输出的 ComfyUI 操作接口
+- 在终端一站式安装和管理 ComfyUI 及其自定义节点
+- 编写脚本或 CI 自动化工作流执行与版本回滚
+- 无 GPU 机器上通过云端运行生成任务
 
 ## 场景标签
 
- · 领域:生成式媒体/开发工具
+ · 领域:AI 图像生成/开发工具
 
 ## 证据(README 行号)
 
 > L10: comfy-cli is a command-line tool for installing, running, and extending
 > L12: generative-media engine. Set up ComfyUI, install custom nodes and models, run
-> L30: - 🤖 Agent-friendly: every command emits structured `--json` envelopes
+> L21: - 🚀 One-command ComfyUI install and launch
+> L29: - ☁️ Route any workflow to **Comfy Cloud** with `--where cloud` (no GPU required)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3a5fb6b0aae0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `ac9e488ecafc` · [字段定义](../../DATASET.md)*

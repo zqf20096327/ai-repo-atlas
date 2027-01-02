@@ -1,6 +1,6 @@
 # yaoyue123/vernier
 
-⭐ 4 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yaoyue123/vernier) · [官网](https://yaoyue123.github.io/vernier/) · 个人维护 · 中文 README
+⭐ 15 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yaoyue123/vernier) · [官网](https://yaoyue123.github.io/vernier/) · 个人维护 · 中文 README
 
 **给 A 股研究者的本地行情终端，集成选股、回测与 AI 研究**
 

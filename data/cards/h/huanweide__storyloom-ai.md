@@ -1,6 +1,6 @@
 # huanweide/storyloom-ai
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/huanweide/storyloom-ai) · [官网](https://huanweide.github.io/storyloom-ai/) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/huanweide/storyloom-ai) · [官网](https://huanweide.github.io/storyloom-ai/) · 个人维护 · 中文 README
 
 **给长篇写作者：本地优先的 AI 写作工坊与互动小说游戏本**
 

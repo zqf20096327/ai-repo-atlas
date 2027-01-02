@@ -1,6 +1,6 @@
 # alexhawat/mergeCraft
 
-⭐ 15 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/alexhawat/mergeCraft) · [官网](https://github.com/alexhawat/mergeCraft#-get-started-in-3-steps) · 个人维护
+⭐ 15 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/alexhawat/mergeCraft) · [官网](https://github.com/alexhawat/mergeCraft#-get-started-in-3-steps) · 个人维护
 
 **自托管 BYOK 的 AI 代码审查 GitHub Action 与 CLI**
 

@@ -1,6 +1,6 @@
 # aipoch/open-science
 
-⭐ 4,504 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/aipoch/open-science) · [官网](https://aipoch.com/open-science) · 组织维护 · 中文 README
+⭐ 4,629 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/aipoch/open-science) · [官网](https://aipoch.com/open-science) · 组织维护 · 中文 README
 
 **本地优先的科研 AI 工作台：可追溯、可分享的研究记录**
 

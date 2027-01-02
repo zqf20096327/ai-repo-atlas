@@ -1,6 +1,6 @@
 # huggingface/course
 
-⭐ 4,488 · MDX · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/huggingface/course) · [官网](https://huggingface.co/course) · 组织维护
+⭐ 4,490 · MDX · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/huggingface/course) · [官网](https://huggingface.co/course) · 组织维护
 
 **Hugging Face 官方 Transformers 免费课程的内容仓库**
 

@@ -1,6 +1,6 @@
 # HKUDS/DeepCode
 
-⭐ 16,963 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HKUDS/DeepCode) · [官网](http://arxiv.org/abs/2512.07921) · 组织维护 · 中文 README
+⭐ 16,968 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HKUDS/DeepCode) · [官网](http://arxiv.org/abs/2512.07921) · 组织维护 · 中文 README
 
 **开源编码代理：编辑代码、运行测试并恢复中断任务**
 

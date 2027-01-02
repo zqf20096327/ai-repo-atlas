@@ -1,6 +1,6 @@
 # sjvrensburg/railreader2
 
-⭐ 12 · C# · MIT · 推送 2026-12-29 · [GitHub](https://github.com/sjvrensburg/railreader2) · [官网](https://sjvrensburg.github.io/railreader2/) · 个人维护
+⭐ 12 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sjvrensburg/railreader2) · [官网](https://sjvrensburg.github.io/railreader2/) · 个人维护
 
 **为高倍放大阅读优化的桌面 PDF 阅读器**
 

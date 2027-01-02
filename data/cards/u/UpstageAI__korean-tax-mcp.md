@@ -1,6 +1,6 @@
 # UpstageAI/korean-tax-mcp
 
-⭐ 16 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/UpstageAI/korean-tax-mcp) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/UpstageAI/korean-tax-mcp) · [官网](https://upstageai.github.io/korean-tax-mcp/) · 组织维护 · 中文 README
 
 **给 AI 代理提供韩国税法依据检索的 MCP 服务器**
 

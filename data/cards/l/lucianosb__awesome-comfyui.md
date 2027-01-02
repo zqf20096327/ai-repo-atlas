@@ -1,6 +1,6 @@
 # lucianosb/awesome-comfyui
 
-⭐ 221 · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/lucianosb/awesome-comfyui) · 个人维护
+⭐ 222 · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/lucianosb/awesome-comfyui) · 个人维护
 
 **ComfyUI 工具、节点与工作流的策展清单**
 

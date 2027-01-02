@@ -1,10 +1,10 @@
 # SAILResearch/awesome-ai-leaderboard
 
-⭐ 389 · 推送 2026-12-30 · [GitHub](https://github.com/SAILResearch/awesome-ai-leaderboard) · [官网](https://sailresearch.github.io/awesome-ai-leaderboard/) · 组织维护
+⭐ 389 · 推送 2027-01-01 · [GitHub](https://github.com/SAILResearch/awesome-ai-leaderboard) · [官网](https://sailresearch.github.io/awesome-ai-leaderboard/) · 组织维护
 
-**AI 领域排行榜与评测资源策展清单**
+**AI 领域排行榜资源清单：收录榜单、评测工具与竞赛平台**
 
-由 SAILResearch（软件分析与智能实验室）维护的 AI 排行榜资源清单，按工具、挑战赛、模型排名等分类组织收录条目，每个条目附一句功能描述。收录标准为活跃维护且与 AI 相关。清单源自团队关于基础模型排行榜运营工作流（LBOps）的研究综述，并提供论文引用信息，欢迎通过 pull request 与 issue 参与贡献。
+由 SAIL（Software Analysis and Intelligence Lab）维护的精选清单，配套其关于基础模型排行榜运维流程的研究综述（LBOps）。收录条目按 Tools、Challenges、Rankings（模型排名）等类别组织，覆盖排行榜运维工具、ML 竞赛平台与模型评估排名网站，收录标准为活跃维护且与 AI 相关，接受社区 pull request 与 issue 贡献。附论文引用信息。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 按 Tools/Challenges/Rankings 等分类组织排行榜资源
-- 收录条目要求活跃维护且与 AI 相关
-- 配套 LBOps 研究综述论文并可引用
+- 按 Tools / Challenges / Rankings 等类别组织排行榜相关资源
+- 配套 LBOps 研究综述并提供论文引用条目
+- 收录标准：活跃维护且与 AI 相关，接受社区贡献
 
 ## 适用场景
 
-- 查找某个 AI 任务方向的公开排行榜
-- 调研 AI 基准评测平台与竞赛资源
-- 了解模型排行榜运营研究（LBOps）
+- 查找可用的 AI 基准测试与排行榜平台
+- 为模型评估寻找竞赛托管或榜单运维工具
+- 调研基础模型排行榜的研究文献与生态
 
 ## 场景标签
 
-`模型评测` `精选清单` · 领域:评测与运维
+`精选清单` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L2:  Awesome AI Leaderboard
 > L13: **Awesome AI Leaderboard** is a curated list of awesome AI leaderboards, along with various development tools and e
-> L39: ## Table of Contents
+> L19:  Software Analysis and Intelligence Lab (SAIL)
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d1abd5065ebe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `bea4314bb0f8` · [字段定义](../../DATASET.md)*

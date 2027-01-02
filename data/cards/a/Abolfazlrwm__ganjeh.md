@@ -1,6 +1,6 @@
 # Abolfazlrwm/ganjeh
 
-⭐ 7 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Abolfazlrwm/ganjeh) · [官网](https://abolfazlrwm.github.io/ganjeh) · 个人维护
+⭐ 7 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Abolfazlrwm/ganjeh) · [官网](https://abolfazlrwm.github.io/ganjeh) · 个人维护
 
 **面向波斯语用户的 Telegram/Bale 第二大脑，可检索并引用作答**
 

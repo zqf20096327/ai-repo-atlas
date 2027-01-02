@@ -1,6 +1,6 @@
 # Solarity-AI/mimir-offline-ai-android
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Solarity-AI/mimir-offline-ai-android) · [官网](https://solarity-ai.github.io/mimir-offline-ai-android/) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Solarity-AI/mimir-offline-ai-android) · [官网](https://solarity-ai.github.io/mimir-offline-ai-android/) · 组织维护
 
 **在 Android 手机上离线运行本地大模型的聊天应用**
 

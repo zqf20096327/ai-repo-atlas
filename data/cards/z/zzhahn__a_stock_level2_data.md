@@ -1,6 +1,6 @@
 # zzhahn/a_stock_level2_data
 
-⭐ 554 · 推送 2026-12-30 · [GitHub](https://github.com/zzhahn/a_stock_level2_data) · [官网](https://datas.lovestoblog.com/) · 组织维护 · 中文 README
+⭐ 566 · 推送 2026-12-30 · [GitHub](https://github.com/zzhahn/a_stock_level2_data) · [官网](https://datas.lovestoblog.com/) · 组织维护 · 中文 README
 
 **给量化研究者与 AI Agent 提供 A股 Level-2 实时行情数据客户端**
 

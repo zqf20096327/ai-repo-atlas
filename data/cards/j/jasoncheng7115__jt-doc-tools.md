@@ -1,10 +1,10 @@
 # jasoncheng7115/jt-doc-tools
 
-⭐ 260 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jasoncheng7115/jt-doc-tools) · [官网](https://jasoncheng7115.github.io/jt-doc-tools/) · 个人维护 · 中文 README
+⭐ 260 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/jasoncheng7115/jt-doc-tools) · [官网](https://jasoncheng7115.github.io/jt-doc-tools/) · 个人维护 · 中文 README
 
-**自架开源的 PDF/Office 文档处理平台，55 个工具整合**
+**自架开源的 PDF/Office 文件处理平台，55 个工具**
 
-单机或内网自架的文档处理平台，整合 55 个工具：合并/拆分/旋转、转档、OCR、去识别化、差异比对、水印、电子发票、名片识别等。企业功能含本机/LDAP/AD 认证、SSO、RBAC、审计记录、REST API 与 MCP 接口。部分工具以 LLM 为可选增强（会议摘要、公文撰拟、OCR 校正），多数工具不依赖模型；部分工具需 OxOffice/LibreOffice 引擎。提供 Linux/macOS 一行脚本安装与 Windows 安装包。
+整合式 PDF/Office 文件处理平台，整合表单填写用印、水印、合并拆分、转档、OCR、去识别化、差异比对、逐句翻译、电子发票处理等 55 个工具，数据不上云。企业功能包含本机/LDAP/AD 认证、SSO、RBAC、审计记录、SIEM 转送与 REST API。AI 功能为部分工具的选项：OCR 的 LLM 段落重排与 typo 校正、会议摘要、公文撰拟由 LLM 生成内容（要求人工核对）。提供 MCP 接口供 Claude Code 等调用非 LLM 工具。Linux/macOS/Windows 可单机或内网架站。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 55 个工具覆盖 PDF/Office 填单用印、转档、OCR、去识别化等场景
-- 企业功能：LDAP/AD 认证、SSO（OIDC+SAML）、RBAC、审计记录、SIEM 转送
-- OCR 双引擎（EasyOCR/Tesseract），支持外部 GPU 识别服务器部署
-- 提供 MCP 接口供 Claude Code/Codex/OpenCode 调用工具
+- 55 个工具覆盖 PDF/Office 填单用印、水印、合并拆分、转档、去识别化等
+- OCR 双引擎（EasyOCR 默认/Tesseract 备援），支持外部 GPU 识别服务器一键部署
+- MCP 接口供 Claude Code/Codex/OpenCode 调用工具，AI 用印逐颗章核准
+- 企业认证（LDAP/AD/SSO）、RBAC、审计记录、SIEM 转送
 
 ## 适用场景
 
-- 内网自架文档处理服务给多人使用
-- 公文拟稿、收发文登记与电子公文交换打包
-- 扫描件 OCR 与可搜尋化、证件扫描拼合
-- 批量去除文档中的身份证/电话/账号等敏感信息
+- 自架内网文件平台给多人处理 PDF 与办公文档
+- 公文签核、用印申请与收发文登记流程数字化
+- 扫描件 OCR 成可搜索文本并去识别化
+- 台灣電子發票與交通票證整理報帳
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `8a2d9e9363f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `7282694195bd` · [字段定义](../../DATASET.md)*

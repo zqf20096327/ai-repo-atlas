@@ -1,6 +1,6 @@
 # kkirchheim/pytorch-ood
 
-⭐ 355 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kkirchheim/pytorch-ood) · [官网](https://pytorch-ood.readthedocs.io/) · 个人维护
+⭐ 355 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/kkirchheim/pytorch-ood) · [官网](https://pytorch-ood.readthedocs.io/) · 个人维护
 
 **为深度学习研究者提供 PyTorch 实现的分布外检测方法库**
 

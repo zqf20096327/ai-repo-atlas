@@ -1,6 +1,6 @@
 # sickboydroid/mlp-study
 
-⭐ 7 · Python · 推送 2026-12-25 · [GitHub](https://github.com/sickboydroid/mlp-study) · 个人维护
+⭐ 8 · Python · 推送 2026-12-25 · [GitHub](https://github.com/sickboydroid/mlp-study) · 个人维护
 
 **本地离线学习应用：跟进机器学习课程进度与实验**
 

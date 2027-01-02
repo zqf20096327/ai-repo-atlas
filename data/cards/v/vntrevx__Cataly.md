@@ -1,6 +1,6 @@
 # vntrevx/Cataly
 
-⭐ 45 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护
+⭐ 45 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护
 
 **在 Discord/Telegram/Slack 中远程驱动本机 OMP 编码代理的桥接程序**
 

@@ -1,6 +1,6 @@
 # vsymbol/onebis
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/vsymbol/onebis) · 组织维护 · 中文 README
+⭐ 9 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/vsymbol/onebis) · 组织维护 · 中文 README
 
 **给创作者/运营团队的多平台稿件管理与营销工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

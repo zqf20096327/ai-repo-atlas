@@ -1,10 +1,10 @@
 # HyunSeob/droidpod
 
-⭐ 1,215 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
+⭐ 1,260 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
 
-**把闲置 Android 变成远程 MCP 服务器供 AI agent 控制**
+**把闲置安卓手机变成远程 MCP 服务器，供 AI agent 控制手机**
 
-将一台闲置 Android 手机转为远程 MCP 服务器：内嵌 HTTPS 服务器运行在手机上，无需 PC 与 root，通过 Streamable HTTP + OAuth 2.0 接入支持远程 MCP 的客户端。Agent 可打开原生应用、以文本或截图读取屏幕、回复通知、操作受管浏览器；提供通知 webhook 转发、敏感应用保护、配对码与暂停/撤销等安全机制。以单个 APK 分发（约 200 MB），需 Tailscale 账号与 Android 9+ 设备。
+一个安卓应用（APK），将备用手机变为远程 MCP 服务器：手机内嵌 HTTPS 服务器，通过无障碍服务读取屏幕文本与截图、打开原生应用、回复通知、操作托管浏览器。传输采用 MCP Streamable HTTP 与 OAuth 2.0，依赖 Tailscale 提供公网（Public Funnel）或私有（Tailnet Only）端点。安装需 Android 9+ 设备、授予无障碍与通知权限，通过六位配对码在同意页完成客户端配对；提供通知 webhook、Take Control 人工接管、Pause 停止与客户端撤销机制。无法输入 PIN/图案/密码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单个 APK 在手机上运行 MCP 服务器，无需 PC 常开与 root
-- Streamable HTTP + OAuth 2.0 远程接入，六位配对码与敏感应用保护
-- 支持通知读取与内联回复、受管浏览器后台执行、截图/文本读屏
-- 通知 webhook 可将所选应用的新通知转发到自有端点
+- 单个 APK 内嵌 HTTPS 服务器，无需 PC 或 root
+- agent 可读取屏幕文本/截图、点击、回复通知内联操作
+- MCP Streamable HTTP + OAuth 2.0 远程接入，支持多 Browser Space 并行
+- 通知 webhook 转发与 Take Control/Pause 等安全控制
 
 ## 适用场景
 
-- 让 AI agent 帮我汇总漏掉的通知并代为回复
-- 让 agent 在手机上查询订单、比价并发消息给家人
-- 通过自建 webhook 把特定应用的通知推送到自己的服务
+- 让远程 agent 帮我在手机上查通知、回消息、订餐厅
+- 用备用手机安全地隔离 agent 的操作环境
+- 把手机通知通过 webhook 接入自己的自动化流程
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L14: Turn a spare Android phone into a remote MCP server. Your agent can open native apps,
-> L71:  **Pair your agent.** Add the phone’s **MCP URL** to your client as a remote connector.
-> L107: The embedded server terminates HTTPS on the phone
+> L72:  **Pair your agent.** Add the phone’s **MCP URL** to your client as a remote connector.
+> L108: The embedded server terminates HTTPS on the phone
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `f06c799704d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f0a90286e166` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # jzjzzzzzzz/agent-me
 
-⭐ 615 · HTML · MIT · 推送 2026-12-30 · [GitHub](https://github.com/jzjzzzzzzz/agent-me) · [官网](https://jz-ai-chat.com) · 个人维护 · 中文 README
+⭐ 616 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jzjzzzzzzz/agent-me) · [官网](https://jz-ai-chat.com) · 个人维护
 
-**把你的知识与记忆蒸馏成可审查的开源 AI Agent 孪生**
+**从个人经历与决策中学习记忆的本地 AI 分身**
 
-基于 FastAPI + React 的个人 AI 孪生实现：以版本受控的 Markdown 作为可审查记忆基底，经确定性本地检索、Planner/Researcher/Critic/Writer（可选 Verifier）多阶段流水线生成带引用的回答，证据不足时拒绝合成。执行轨迹、指标与验证结果公开可查，配套版本化测试样本与确定性评估。默认本地模式无需 API key，可选接入 OpenAI 兼容 provider；真实身份数据保存在独立私有工作区。
+Agent-Me 是一个可本地运行的个人 AI 分身工具：用户接入笔记、经历与决策记录，系统以版本化 SQLite 存储分层记忆（经历、核心记忆、检索、时间、决策、反馈六层），检索用本地词汇与子词混合信号而非外部向量服务。用户可审查每条候选记忆，选择保留、更正或遗忘；决策层在稳定分组对选择预测有改进时才提出问题。默认无需 API key；外部推理为可选路径，通过 OpenAI 兼容接口接入。前后端为 Python/FastAPI 与 React/TypeScript，个人模式默认关闭。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 版本受控 Markdown 记忆基底 + 确定性本地检索
-- Planner/Researcher/Critic/Writer/Verifier 多阶段角色与类型化契约
-- 证据不足时拒绝合成并返回固定回复，验证引用路径
-- 版本化 fixtures 的确定性评估与公开执行轨迹
+- 六层记忆结构：经历、核心记忆、混合检索、时间、决策、反馈
+- 所有记忆可审查、更正、撤销来源或删除，本地 SQLite 存储无独立图/向量服务
+- 决策层按条件提问并用习惯基线回放检验问题是否有效
+- 提供 HTTP API、CLI 供其他本地 agent 调用
 
 ## 适用场景
 
-- 构建一个基于自己知识库、可审查其回答依据的个人 AI 孪生
-- 学习检索、证据、多智能体编排与验证的工程实现
-- 为个人知识问答配置确定性的评估与回归测试
+- 把个人笔记与决策历史导入私有工作区，让分身回答关于自己的问题
+- 记录设计评审等重复性决策，让分身在新条件下给出估算
+- 通过本地 API 把个人记忆接入自己开发的其他 agent
 
 ## 场景标签
 
-`多智能体` `RAG` `知识图谱` · 领域:Agent 开发
+`知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Feed it your knowledge, memories, projects, preferences, experiences, and decisions. Agent-Me turns them into an AI 
-> L56: Today, the repository provides a runnable FastAPI + React implementation over reviewable Markdown knowledge, with d
-> L106: |RAG|Finds relevant personal evidence before answering|Bounded deterministic local retriever|
+> L3: ### A personal AI twin that learns from your decisions.
+> L5: Connect your notes, experiences and choices. See what your twin remembers, why it asks a question, and how its view 
+> L82: |Decisions|Compares like-for-like choices. It asks about a condition only when stable groups predict different choi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9045b783baa7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4a36fe4fe042` · [字段定义](../../DATASET.md)*

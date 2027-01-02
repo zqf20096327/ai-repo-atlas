@@ -1,6 +1,6 @@
 # jupyter-naas/abi
 
-⭐ 182 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jupyter-naas/abi) · [官网](https://naas.ai) · 组织维护
+⭐ 182 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jupyter-naas/abi) · [官网](https://naas.ai) · 组织维护
 
 **开源 AI 操作系统：把 LLM 锚定到组织本体上构建 agent 平台**
 

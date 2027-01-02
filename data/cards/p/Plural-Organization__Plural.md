@@ -1,6 +1,6 @@
 # Plural-Organization/Plural
 
-⭐ 16 · TypeScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Plural-Organization/Plural) · [官网](https://plrl.host/) · 组织维护
+⭐ 16 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Plural-Organization/Plural) · [官网](https://plrl.host/) · 组织维护
 
 **让团队与其编程 Agent 共享上下文协作的工作区**
 

@@ -1,6 +1,6 @@
 # flipcyde101/kvdiff
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/flipcyde101/kvdiff) · [官网](https://flipcyde101.github.io/kvdiff/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/flipcyde101/kvdiff) · [官网](https://flipcyde101.github.io/kvdiff/) · 个人维护
 
 **定位破坏 LLM 提示缓存的 UTF-8 字节的本地零代码代理**
 

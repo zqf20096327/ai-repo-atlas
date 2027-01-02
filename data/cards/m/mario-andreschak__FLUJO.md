@@ -1,10 +1,10 @@
 # mario-andreschak/FLUJO
 
-⭐ 678 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
+⭐ 678 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
 
-**多 Agent 编排桌面应用：图式工作流、MCP 集成与自动化**
+**给开发者和用户的本地多 Agent 编排桌面应用**
 
-FLUJO 是一个集中管理与 AI 协作的应用：创建可复用的 Agent（含记忆、绑定模型与应用）、通过 MCP 连接外部程序工具、按时间或文件变化触发自动化，并支持跨机器链接分工。以桌面应用或 npx 包运行，数据留在本地，多模型接入（ChatGPT 登录、Claude、Google、provider key、Ollama），提供 OpenAI 兼容 API 与 MCP 代理，支持团队多用户工作区与版本管理。
+FLUJO 提供一个统一入口：发送消息给 AI、查看执行过程、在需要人工时回来处理。核心机制包括图式化的 Agent Builder（可从自然语言或流程图构建 agent）、基于 MCP 的 Apps 连接外部程序、支持定时/文件变更/HTTP 触发的 Automations、跨机器链接的 Machines，以及可视化调试器逐步暂停检查 AI 输入。数据保留在本机，支持多用户工作区与协作编辑。提供桌面应用与 npx 运行方式。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ FLUJO 是一个集中管理与 AI 协作的应用：创建可复用的 Agent（�
 
 ## 能力要点
 
-- 基于 MCP 接入外部程序的工具、资源与提示
-- Agent Builder 支持自然语言描述并以图/流程图呈现步骤
-- 自动化触发：定时、文件/站点变化、地址调用
-- 提供 OpenAI 兼容 API、MCP 代理与可视化调试器
+- 基于 MCP 协议连接外部程序（Apps）作为 agent 工具
+- 可视化调试器可在每个步骤暂停检查 AI 输入
+- 支持定时、文件变更、地址调用等自动化触发
+- 多机协作：跨机器发送任务并同步部分配置
 
 ## 适用场景
 
-- 把常用任务固化为可复用的 Agent 并定时自动执行
-- 通过 MCP 让 AI 操作其他程序的工具
-- 多台电脑间分发 AI 工作并同步配置
+- 把常用工作流程封装为可复用的 agent
+- 让 agent 在文件或网站变化时自动启动任务
+- 通过 MCP 让 agent 调用其他程序的工具
+- 团队共享 agent 与工作区并追踪变更版本
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L18: If no AI is connected yet, the same page helps you sign in with ChatGPT, connect Claude or Google, enter a provider
 > L38: An app lets an agent work with another program. Open **Apps**, choose **Add an app**, and say what you need or past
-> L99: ## For people building on FLUJO
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `b6001f7380a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `3a834f635324` · [字段定义](../../DATASET.md)*

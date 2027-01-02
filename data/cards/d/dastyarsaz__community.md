@@ -1,6 +1,6 @@
 # dastyarsaz/community
 
-⭐ 3 · 推送 2026-12-31 · [GitHub](https://github.com/dastyarsaz/community) · [官网](https://dastyarsaz.ir)
+⭐ 3 · 推送 2027-01-01 · [GitHub](https://github.com/dastyarsaz/community) · [官网](https://dastyarsaz.ir)
 
 **波斯语 AI 助手资源社区仓库：汇集技能、知识、MCP 工具**
 

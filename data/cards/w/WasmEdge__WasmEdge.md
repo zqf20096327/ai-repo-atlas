@@ -1,6 +1,6 @@
 # WasmEdge/WasmEdge
 
-⭐ 10,901 · C++ · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/WasmEdge/WasmEdge) · [官网](https://WasmEdge.org) · 组织维护 · 中文 README
+⭐ 10,902 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/WasmEdge/WasmEdge) · [官网](https://WasmEdge.org) · 组织维护 · 中文 README
 
 **云原生与边缘场景的轻量 WebAssembly 运行时**
 

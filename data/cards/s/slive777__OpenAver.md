@@ -1,6 +1,6 @@
 # slive777/OpenAver
 
-⭐ 419 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/slive777/OpenAver) · [官网](https://openaver.slive.uk/about) · 个人维护 · 中文 README
+⭐ 421 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/slive777/OpenAver) · [官网](https://openaver.slive.uk/about) · 个人维护 · 中文 README
 
 **本地 JAV 收藏封面墙管理器，桌面/手机/VR 浏览**
 

@@ -1,6 +1,6 @@
 # wavect/semaprax
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wavect/semaprax) · [官网](https://wavect.io/semaprax/) · 组织维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wavect/semaprax) · [官网](https://wavect.io/semaprax/) · 组织维护
 
 **面向 LLM 与编码代理的 AI 原生编程语言**
 

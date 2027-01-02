@@ -1,6 +1,6 @@
 # nidacademy/digidraw
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/nidacademy/digidraw) · [官网](https://digidraw.si) · 组织维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/nidacademy/digidraw) · [官网](https://digidraw.si) · 组织维护
 
 **面向创作者/团队的 AI 白板：提示词生成图表与思维导图**
 

@@ -1,6 +1,6 @@
 # Xposed-Modules-Repo/com.niki914.zafiro
 
-⭐ 177 · 推送 2026-12-24 · [GitHub](https://github.com/Xposed-Modules-Repo/com.niki914.zafiro) · 个人维护 · 中文 README
+⭐ 177 · 推送 2027-01-01 · [GitHub](https://github.com/Xposed-Modules-Repo/com.niki914.zafiro) · 个人维护 · 中文 README
 
 **Android 上的 BYOK 智能体，接管语音助手并跨应用完成任务**
 

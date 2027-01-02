@@ -1,6 +1,6 @@
 # Mesutcydev/ios-local-llm
 
-⭐ 35 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Mesutcydev/ios-local-llm) · [官网](https://ondevice.fun/local-ai-studio/) · 个人维护
+⭐ 36 · Swift · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Mesutcydev/ios-local-llm) · [官网](https://ondevice.fun/local-ai-studio/) · 个人维护
 
 **在 iPhone 上离线运行 LLM 的本地 AI 工作台与本地 API 服务器**
 

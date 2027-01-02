@@ -1,6 +1,6 @@
 # NeoLabHQ/context-engineering-kit
 
-⭐ 1,917 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/NeoLabHQ/context-engineering-kit) · [官网](https://neolab.gitbook.io/cek) · 组织维护
+⭐ 1,918 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/NeoLabHQ/context-engineering-kit) · [官网](https://neolab.gitbook.io/cek) · 组织维护
 
 **提升编码 agent 输出质量的 Claude Code 技能/插件集**
 

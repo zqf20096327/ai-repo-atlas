@@ -1,6 +1,6 @@
 # grinev/opencode-telegram-bot
 
-⭐ 1,416 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · [官网](https://opencode-telegram.github.io/) · 个人维护
+⭐ 1,419 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · [官网](https://opencode-telegram.github.io/) · 个人维护
 
 **通过 Telegram 手机端远程运行和监控本地 OpenCode 编码任务**
 

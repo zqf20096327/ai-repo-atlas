@@ -1,6 +1,6 @@
 # Mandeep2807/NIFTY50-ML-Prediction-EDA
 
-⭐ 22 · Jupyter Notebook · NOASSERTION · 推送 2026-04-06 · [GitHub](https://github.com/Mandeep2807/NIFTY50-ML-Prediction-EDA) · 个人维护
+⭐ 21 · Jupyter Notebook · NOASSERTION · 推送 2026-04-06 · [GitHub](https://github.com/Mandeep2807/NIFTY50-ML-Prediction-EDA) · 个人维护
 
 **基于 EDA 与机器学习的 NIFTY50 股票趋势预测分析项目**
 

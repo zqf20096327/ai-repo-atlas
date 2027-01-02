@@ -1,6 +1,6 @@
 # ygyang11/Arktor
 
-⭐ 168 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ygyang11/Arktor) · [官网](https://ygyang11.github.io/Arktor/) · 个人维护 · 中文 README
+⭐ 179 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ygyang11/Arktor) · [官网](https://ygyang11.github.io/Arktor/) · 个人维护 · 中文 README
 
 **可扩展的终端 Agent Harness，提供 CLI 与 Python SDK**
 

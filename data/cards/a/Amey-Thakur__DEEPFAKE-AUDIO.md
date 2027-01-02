@@ -1,6 +1,6 @@
 # Amey-Thakur/DEEPFAKE-AUDIO
 
-⭐ 80 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Amey-Thakur/DEEPFAKE-AUDIO) · [官网](https://huggingface.co/spaces/ameythakur/Deepfake-Audio) · 个人维护
+⭐ 81 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Amey-Thakur/DEEPFAKE-AUDIO) · [官网](https://huggingface.co/spaces/ameythakur/Deepfake-Audio) · 个人维护
 
 **基于 SV2TTS 的零样本人声克隆语音合成工作室**
 

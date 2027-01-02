@@ -1,6 +1,6 @@
 # ctxinf/mitmproxy-llm-better-view
 
-⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ctxinf/mitmproxy-llm-better-view) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ctxinf/mitmproxy-llm-better-view) · 个人维护 · 中文 README
 
 **在 mitmweb 中可视化 LLM API 请求/响应的油猴脚本**
 

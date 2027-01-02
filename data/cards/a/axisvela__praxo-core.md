@@ -1,6 +1,6 @@
 # axisvela/praxo-core
 
-⭐ 16 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/axisvela/praxo-core) · [官网](https://axisvela.github.io/praxo-core/) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/axisvela/praxo-core) · [官网](https://axisvela.github.io/praxo-core/) · 组织维护 · 中文 README
 
 **为在自己产品中嵌入治理型 agent 的开发者提供框架**
 

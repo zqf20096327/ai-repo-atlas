@@ -1,6 +1,6 @@
 # M-3LAB/awesome-industrial-anomaly-detection
 
-⭐ 3,913 · 推送 2026-12-31 · [GitHub](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) · [官网](https://link.springer.com/content/pdf/10.1007/s11633-023-1459-z.pdf) · 组织维护 · 中文 README
+⭐ 3,913 · 推送 2027-01-01 · [GitHub](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) · [官网](https://link.springer.com/content/pdf/10.1007/s11633-023-1459-z.pdf) · 组织维护 · 中文 README
 
 **工业图像异常检测研究者：论文与数据集持续更新清单**
 

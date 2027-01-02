@@ -1,6 +1,6 @@
 # AltimateAI/vscode-dbt-power-user
 
-⭐ 586 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/AltimateAI/vscode-dbt-power-user) · [官网](https://www.altimate.ai) · 组织维护
+⭐ 586 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AltimateAI/vscode-dbt-power-user) · [官网](https://www.altimate.ai) · 组织维护
 
 **让 VSCode 无缝使用 dbt 的开发扩展，含 AI 文档生成**
 

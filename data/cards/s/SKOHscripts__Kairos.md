@@ -1,6 +1,6 @@
 # SKOHscripts/Kairos
 
-⭐ 37 · Kotlin · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/SKOHscripts/Kairos) · [官网](https://skohscripts.github.io/Kairos/) · 个人维护
+⭐ 37 · Kotlin · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/SKOHscripts/Kairos) · [官网](https://skohscripts.github.io/Kairos/) · 个人维护
 
 **离线优先的任务管理器：本机机器学习排序并预估任务耗时**
 

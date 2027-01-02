@@ -1,6 +1,6 @@
 # microsoft/apm
 
-⭐ 4,692 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
+⭐ 4,696 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
 
 **面向 agent 供应链的依赖管理器：一个清单锁定技能/插件/MCP**
 

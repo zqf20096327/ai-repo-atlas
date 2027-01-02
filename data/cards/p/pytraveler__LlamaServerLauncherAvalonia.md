@@ -1,6 +1,6 @@
 # pytraveler/LlamaServerLauncherAvalonia
 
-⭐ 90 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pytraveler/LlamaServerLauncherAvalonia) · 个人维护
+⭐ 91 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/pytraveler/LlamaServerLauncherAvalonia) · 个人维护
 
 **跨平台桌面工具：图形化管理 llama.cpp llama-server 实例**
 

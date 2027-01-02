@@ -1,6 +1,6 @@
 # fitchmultz/pi-posthorse
 
-⭐ 328 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
+⭐ 327 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
 
 **为 Pi 编码 agent 跨上下文窗口延续长任务**
 

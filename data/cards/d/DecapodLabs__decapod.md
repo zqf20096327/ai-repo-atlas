@@ -1,6 +1,6 @@
 # DecapodLabs/decapod
 
-⭐ 255 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/DecapodLabs/decapod) · [官网](https://decapodlabs.ai/decapod.html) · 组织维护
+⭐ 256 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/DecapodLabs/decapod) · [官网](https://decapodlabs.ai/decapod.html) · 组织维护
 
 **为 AI 编码 agent 提供仓库内治理内核与验证凭证**
 

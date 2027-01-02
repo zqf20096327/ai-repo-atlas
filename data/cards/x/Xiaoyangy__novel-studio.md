@@ -1,10 +1,10 @@
 # Xiaoyangy/novel-studio
 
-⭐ 179 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Xiaoyangy/novel-studio) · 个人维护 · 中文 README
+⭐ 179 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Xiaoyangy/novel-studio) · 个人维护 · 中文 README
 
-**本地优先的 AI 长篇小说创作引擎：多智能体推演与逐章审核**
+**给长篇小说作者的本地多智能体 AI 章节生成流水线**
 
-面向长篇小说、网文连载与短篇整书创作的 CLI 工具：先由 Architect 冻结全书章纲与世界设定，当前弧内让重要角色作为独立 Agent 决策，World Arbiter 裁决后果，随后逐章渲染并经 Editor/Reviewer 多重审核，通过后进入正史。支持按角色路由模型（覆盖 OpenAI/Anthropic/DeepSeek/Ollama 等 14 类适配器）、RAG 长程记忆（BM25/embedding/Qdrant 可选）、checkpoint 断点恢复、成本预算与只读 Dashboard。项目数据全部保存在本机，正文是否发送远程取决于所选 provider。
+用 Go 编写的命令行 AI 小说生成引擎：先冻结全书章纲并做整弧条件预演，再由角色 Agent 在至多 3 章窗口内独立决策，World Arbiter 裁决冲突后逐章渲染、逐章审核，通过审核的正文才进入正史。内置 RAG（BM25/embedding/Qdrant）、SHA-256 绑定、checkpoint 与幂等恢复、Dashboard 看板与单书成本预算。Release 安装无需 Go；文本模型 provider 需自行配置，本地优先不等于默认完全离线。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多角色 Agent 决策 + World Arbiter 裁决的按弧推演机制
-- 逐章渲染、多重审核、SHA-256 绑定的原子发布
-- checkpoint、租约与幂等恢复的断点续写
-- 14 类模型 provider 适配与按角色路由/预算控制
+- 多 Agent 流水线：Coordinator/Architect/Character Agent/World Arbiter/Writer/Drafter/Editor 分角色协作
+- RAG 命中须绑定来源与摘要，快照冻结后供 Drafter 使用
+- checkpoint、租约与幂等恢复，中断后重复同一命令可继续
+- 按角色路由 provider/model/fallback，预算告警与硬停止
 
 ## 适用场景
 
-- 长期连载中维护人物、关系、伏笔与知识边界的一致性
-- 从 prompt 或创作合同文件启动并逐章推进整本书
-- 开发者自选模型、RAG 与成本预算控制生产过程
+- 连载几十到几百章时维护人物、伏笔与知识边界
+- 用本地项目文件管理模型、RAG 与成本进行小说生产
+- 研究多 Agent 写作与可恢复 pipeline 的工程实践
 
 ## 场景标签
 
-`AI 写作` `多智能体` `RAG` · 领域:Agent 开发
+`多智能体` `AI 写作` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **开源、本地优先、可恢复的 AI 长篇小说创作引擎。**
 > L20: novel-studio 面向长篇小说、网文连载、短篇整书和故事工作室。它把大纲、人物、世界状态、RAG、正文审核与返工从易丢失的聊天上下文，转换成保存在本机、可验证、可恢复的生产流水线。
-> L271: novel-studio 支持按角色选择 provider、model、reasoning effort 和 fallback。当前适配器覆盖 OpenAI、Anthropic、Gemini、OpenRouter、DeepSee
+> L22: 它不是“续写上一段”的聊天壳，也不是所见即所得的桌面编辑器。新规划先冻结全书导航并完成整弧条件预演，再让重要角色在接下来至多 3 章的窗口内独立决策并裁决后果；窗口封存后，才逐章渲染、逐章审核。只有通过审核的正文和实际结果会进入正
+> L271: novel-studio 支持按角色选择 provider、model、reasoning effort 和 fallback。当前适配器覆盖 OpenAI、Anthropic、Gemini、OpenRouter、Trusted
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `9aa6f34993f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5be880251997` · [字段定义](../../DATASET.md)*

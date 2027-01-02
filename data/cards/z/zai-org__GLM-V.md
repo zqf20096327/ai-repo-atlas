@@ -1,10 +1,10 @@
 # zai-org/GLM-V
 
-⭐ 2,414 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/zai-org/GLM-V) · 组织维护 · 中文 README
+⭐ 2,414 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/zai-org/GLM-V) · 组织维护 · 中文 README
 
-**智谱开源的 GLM-V 系列视觉语言模型（图像/视频理解与推理）**
+**GLM 系列开源视觉语言模型：图像视频理解与多模态推理**
 
-zai-org（智谱）开源的视觉语言模型仓库，收录 GLM-4.6V（106B/Flash 9B）、GLM-4.5V、GLM-4.1V-9B-Thinking/Base 等模型权重（Hugging Face/ModelScope/GGUF）。能力覆盖图像与视频理解、长文档解析、GUI Agent 操作、视觉定位（grounding）、前端页面复刻，GLM-4.6V 支持原生多模态 Function Calling 与 128K 上下文。本地部署支持 SGLang/vLLM/Transformers 及昇腾 NPU；微调经 LLaMA-Factory，另有桌面助手示例与 Midscene.js 集成。仓库公告自 2026/09/02 起不再维护，相关问题转往 GLM-5 仓库。
+开源 GLM-4.6V、GLM-4.5V、GLM-4.1V 系列视觉语言模型的官方仓库，提供 Hugging Face 与 ModelScope 权重下载（含 FP8、GGUF 与 Flash 轻量版）。README 介绍 Grounding 输出格式、GUI Agent 提示模板、桌面助手示例（vlm-helper），并给出 SGLang、vLLM、Transformers 本地部署指引，以及 LLaMA-Factory 微调的数据组织方式。4.6V 支持 128k 上下文与原生 Function Calling。README 声明 2026/09 起仓库停止维护，后续讨论迁移至 GLM-5 仓库。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ zai-org（智谱）开源的视觉语言模型仓库，收录 GLM-4.6V（106B/Fl
 
 ## 能力要点
 
-- 多规格模型权重开源：106B、9B Flash、FP8 量化与 GGUF 格式
-- 图像/视频/长文档理解、GUI Agent、视觉定位（bounding box 输出）
-- GLM-4.6V 原生多模态 Function Calling 与 128K 上下文
-- 支持 SGLang/vLLM/Transformers 本地部署与昇腾 NPU 推理
+- GLM-4.6V/4.5V/4.1V 系列权重在 Hugging Face 与 ModelScope 提供，含 FP8 与 9B Flash 版
+- 支持 Grounding：按描述定位目标并输出归一化边界框坐标
+- 本地部署支持 SGLang、vLLM、Transformers 与 Ascend NPU 平台
+- 提供 GUI Agent 提示模板示例与桌面助手应用（vlm-helper）
 
 ## 适用场景
 
-- 本地部署多模态模型做图像视频理解与文档解析
-- 构建 GUI 自动化 agent 或桌面视觉助手
-- 基于 Base 模型做视觉语言模型研究微调
+- 对图像、视频、长文档进行理解与多模态推理
+- 基于截图定位 UI 元素并构建 GUI 自动化流程
+- 用 LLaMA-Factory 对 GLM-V 模型做微调
 
 ## 场景标签
 
-`多模态` `GUI 自动化` `文档解析` · 领域:效率与自动化
+`多模态` `GUI 自动化` `微调` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L23: **This open-source repository contains our `GLM-4.6V`, `GLM-4.5V` and `GLM-4.1V` series models.** For performance a
-> L78: GLM-4.5V / GLM-4.6V / GLM-4.1V equips precise grounding capabilities. Given a prompt that requests the location of 
-> L110: - vLLM (v0.25.0+) — see recipes
+> L107: The GLM-V series supports deployment with the following frameworks. Feel free to try them out:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `95fa1f692981` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6339f86d0e34` · [字段定义](../../DATASET.md)*

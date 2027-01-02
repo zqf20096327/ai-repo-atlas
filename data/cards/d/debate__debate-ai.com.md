@@ -1,6 +1,6 @@
 # debate/debate-ai.com
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/debate/debate-ai.com) · [官网](https://d.ebate.app) · 组织维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/debate/debate-ai.com) · [官网](https://d.ebate.app) · 组织维护
 
 **给竞技辩论者的平台：AI 研究、对战、视频与排名**
 

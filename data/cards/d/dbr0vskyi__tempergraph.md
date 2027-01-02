@@ -1,6 +1,6 @@
 # dbr0vskyi/tempergraph
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dbr0vskyi/tempergraph) · [官网](https://tempergraph.dev/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/dbr0vskyi/tempergraph) · [官网](https://tempergraph.dev/) · 个人维护
 
 **给 AI agent 工作流加规则校验与人工门控的流程引擎**
 

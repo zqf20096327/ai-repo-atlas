@@ -1,6 +1,6 @@
 # einfachllm/einfachllm
 
-⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/einfachllm/einfachllm) · [官网](https://einfachllm.github.io/einfachllm/) · 组织维护
+⭐ 4 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/einfachllm/einfachllm) · [官网](https://einfachllm.github.io/einfachllm/) · 组织维护
 
 **给企业团队提供 AI 流量统一入口的自托管网关**
 

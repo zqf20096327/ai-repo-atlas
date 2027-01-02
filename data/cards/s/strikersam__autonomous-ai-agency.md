@@ -1,6 +1,6 @@
 # strikersam/autonomous-ai-agency
 
-⭐ 17 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/strikersam/autonomous-ai-agency) · [官网](https://autonomous-ai-agency.strikersam.workers.dev/home/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/strikersam/autonomous-ai-agency) · [官网](https://autonomous-ai-agency.strikersam.workers.dev/home/) · 个人维护
 
 **自托管多 Agent 自治公司平台：本地模型优先、带审批护栏**
 

@@ -1,6 +1,6 @@
 # 851-labs/tokenmaxxing
 
-⭐ 107 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/851-labs/tokenmaxxing) · [官网](https://tokenmaxxing.sh) · 组织维护
+⭐ 107 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/851-labs/tokenmaxxing) · [官网](https://tokenmaxxing.sh) · 组织维护
 
 **同步并公示 coding agent token 用量的本地 CLI 与排行榜**
 

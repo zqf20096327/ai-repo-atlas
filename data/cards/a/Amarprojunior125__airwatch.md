@@ -1,6 +1,6 @@
 # Amarprojunior125/airwatch
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Amarprojunior125/airwatch) · 个人维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Amarprojunior125/airwatch) · [官网](https://amarprojunior125.github.io/airwatch/) · 个人维护
 
 **树莓派被动 Wi-Fi+BLE 攻击监测器，带离线 AI 控制器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

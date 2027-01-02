@@ -1,6 +1,6 @@
 # Pairlens/trading-terminal
 
-⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Pairlens/trading-terminal) · [官网](https://pairlens.finance) · 组织维护
+⭐ 32 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Pairlens/trading-terminal) · [官网](https://pairlens.finance) · 组织维护
 
 **面向个人交易者的本地优先多市场交易终端，内置可驱动界面的 AI 助手**
 

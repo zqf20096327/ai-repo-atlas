@@ -1,6 +1,6 @@
 # Febrianggi/CNN-Implementer
 
-⭐ 4 · HTML · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Febrianggi/CNN-Implementer) · [官网](https://febrianggi.github.io/CNN-Implementer/) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Febrianggi/CNN-Implementer) · [官网](https://febrianggi.github.io/CNN-Implementer/) · 个人维护
 
 **浏览器内逐层可视化小型 CNN 的交互式教学面板**
 

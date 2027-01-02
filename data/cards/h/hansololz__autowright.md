@@ -1,6 +1,6 @@
 # hansololz/autowright
 
-⭐ 29 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/hansololz/autowright) · [官网](https://autowright.ai) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/hansololz/autowright) · [官网](https://autowright.ai) · 个人维护
 
 **用自然语言描述任务、AI 生成脚本并定时执行的桌面自动化应用**
 

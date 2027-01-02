@@ -1,6 +1,6 @@
 # wxkingstar/CoreMan
 
-⭐ 20 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wxkingstar/CoreMan) · [官网](https://www.bilibili.com/video/BV1VcSYzxE7a/) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wxkingstar/CoreMan) · [官网](https://www.bilibili.com/video/BV1VcSYzxE7a/) · 个人维护 · 中文 README
 
 **把 AI 编码助手接入飞书/企微的自托管团队多 Agent 协作平台**
 

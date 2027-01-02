@@ -1,6 +1,6 @@
 # yzhao062/agent-style
 
-⭐ 771 · Python · 推送 2026-11-14 · [GitHub](https://github.com/yzhao062/agent-style) · [官网](https://viterbi-web.usc.edu/~yzhao010/agent-style.html) · 个人维护
+⭐ 772 · Python · 推送 2026-11-14 · [GitHub](https://github.com/yzhao062/agent-style) · [官网](https://viterbi-web.usc.edu/~yzhao010/agent-style.html) · 个人维护
 
 **给 AI 编码/写作 agent 用的 21 条英文技术写作规则集**
 

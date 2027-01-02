@@ -1,6 +1,6 @@
 # mrveiss/AutoBot-AI
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/mrveiss/AutoBot-AI) · [官网](https://mrveiss.github.io/AutoBot-AI/) · 个人维护
+⭐ 52 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mrveiss/AutoBot-AI) · [官网](https://mrveiss.github.io/AutoBot-AI/) · 个人维护
 
 **自托管的私有 AI 平台：数据与模型留在自己的基础设施上**
 

@@ -1,6 +1,6 @@
 # modelstudioai/skills
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/modelstudioai/skills) · [官网](https://modelstudioai.github.io/skills/) · 组织维护 · 中文 README
+⭐ 66 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/modelstudioai/skills) · [官网](https://modelstudioai.github.io/skills/) · 组织维护 · 中文 README
 
 **面向 Model Studio 用户的 Agent Skills 官方集合与社区索引**
 

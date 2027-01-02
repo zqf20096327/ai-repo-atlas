@@ -1,6 +1,6 @@
 # naet001/vale
 
-⭐ 6 · V · 推送 2026-12-10 · [GitHub](https://github.com/naet001/vale) · 个人维护
+⭐ 7 · V · 推送 2026-12-10 · [GitHub](https://github.com/naet001/vale) · 个人维护
 
 **V 语言编写、连接任意 OpenAI 兼容 API 的终端 AI 编码助手**
 

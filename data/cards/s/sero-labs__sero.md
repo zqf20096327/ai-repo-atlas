@@ -1,6 +1,6 @@
 # sero-labs/sero
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/sero-labs/sero) · [官网](https://sero-ai.dev/) · 组织维护
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sero-labs/sero) · [官网](https://sero-ai.dev/) · 组织维护
 
 **给开发者的本地优先 AI agent 桌面工作台**
 

@@ -1,6 +1,6 @@
 # OraLLMCompress/ora-vllm
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OraLLMCompress/ora-vllm) · 组织维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/OraLLMCompress/ora-vllm) · 组织维护
 
 **vLLM 的第三方 GGUF/EXL3 CUDA 内核插件**
 

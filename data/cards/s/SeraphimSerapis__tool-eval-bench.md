@@ -1,10 +1,10 @@
 # SeraphimSerapis/tool-eval-bench
 
-⭐ 460 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SeraphimSerapis/tool-eval-bench) · [官网](https://pypi.org/project/tool-eval-bench/) · 个人维护
+⭐ 460 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SeraphimSerapis/tool-eval-bench) · [官网](https://pypi.org/project/tool-eval-bench/) · 个人维护
 
-**面向开发者的 LLM 推理栈工具调用基准测试 CLI**
+**LLM 服务栈与工具调用能力的确定性评测 CLI**
 
-一个针对 LLM serving 栈的确定性基准测试工具：对 OpenAI 兼容端点及原生 Gemini/Anthropic Messages API 运行 117 个工具调用场景（16 类），并提供 doctor 健康检查、KV 前缀缓存探针、SSE 缓冲检测、量化 KL 漂移测量、吞吐量与投机解码基准。评分采用确定性 mock 工具，含安全门控与可复现性指纹；结果以 Markdown 报告、SQLite、排行榜与 SVG/卡片形式输出。适合需要验证推理后端工具调用保真度的部署与评测工程师。
+面向 LLM serving 栈的确定性基准工具：117 个场景覆盖 16 类，测试 OpenAI 兼容端点及 Gemini、Anthropic 原生 API 的工具调用质量、参数精度、多步链与拒绝恢复；附带 doctor 健康检查、KV 前缀缓存探测、SSE 缓冲检测、token 分布 KL 漂移测量、吞吐与投机解码基准、长上下文检索与 GSM8K/MMLU-Pro 等插件评测。评分含安全封顶机制，结果写入 Markdown 与 SQLite，支持 A/B 对比、断点续跑与本地 Web UI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 117 个确定性工具调用场景，覆盖多步链、参数精度、安全与注入等 16 类
-- doctor/serving 探针：线协议解析、chat 模板回放、KV 前缀缓存与 12 场景 canary
-- top-K 前向 KL 与 JSD 下界的 token 分布漂移测量及离线 pack diff
-- 自动检测 16 种 serving 引擎，含 A/B 对比卡与配对统计检验
+- 117 个确定性场景覆盖工具选择、参数精度、多步链与提示注入等 16 类
+- doctor/probe 探测线协议解析、聊天模板、KV 前缀缓存与 SSE 缓冲
+- drift 命令测量 top-K 前向 KL/JSD 下界并支持离线 .kl.json.gz 包对比
+- 支持 16 个引擎后端与参数矩阵扫描、配对 95% CI 的运行对比
 
 ## 适用场景
 
-- 上线前验证自托管 vLLM/SGLang/llama.cpp 端点的工具调用质量
-- 对比量化前后的 KL 漂移与吞吐表现
-- 对多个模型运行做参数矩阵扫描与排行榜汇总
-- 长上下文 needle-in-a-haystack 有效上下文测量
+- 上线前验证自托管推理服务是否正确处理工具调用
+- 量化模型微调前后 token 分布漂移与吞吐变化
+- 多引擎 vLLM/SGLang/llama.cpp 之间的 A/B 对比与排行榜沉淀
+- 多语言场景下检查模型在中/日/德/西语工具调用的语言漂移
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L9: throughput from the same CLI. `tool-eval-bench` runs 117 scenarios in total across 16 categories:
+> L122: Supported serving stacks (16 engines):
 > L53: |**Serving probes and `doctor`**|Endpoint reachability, tool-call wire parsing (`--check-tools`), chat-template rep
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `0e6eb56c18ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `cc974d6ace79` · [字段定义](../../DATASET.md)*

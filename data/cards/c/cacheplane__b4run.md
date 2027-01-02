@@ -1,10 +1,10 @@
 # cacheplane/b4run
 
-⭐ 246 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/cacheplane/b4run) · [官网](https://b4.run) · 组织维护
+⭐ 246 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cacheplane/b4run) · [官网](https://b4.run) · 组织维护
 
-**面向 TypeScript 团队的 LangGraph.js 生产级 Agent 框架**
+**TypeScript agent 框架：基于 LangGraph.js 组织生产级 agent**
 
-基于 LangGraph.js 的 TypeScript 框架，为 agent 开发添加文件系统路由、生成的类型、工作区、沙箱执行与审批机制。开发者在一个路由 index.ts 中写 agent 入口，工具放 src/tools/，框架在 typegen 与构建时生成路由/状态/工具声明；默认构建产出可运行的 Node 服务器、Dockerfile 与 LangSmith 图工件。测试默认用 fixture 离线回放，不调用模型。需 Node.js 24+ 与 npm 11；API 为 pre-1.0，仍在变动。
+B4.run 是围绕 LangGraph.js 的 TypeScript 元框架，将 agent/workflow 组织为文件系统路由，自动发现入口并生成路由、参数、状态与工具的 TypeScript 类型声明。提供 fixture 回放的确定性测试循环、SQLite 默认持久化、工具策略（tools.deny/tools.approve 人工审批）、权限与可选沙箱隔离。默认构建输出可运行的 Node 服务器、Dockerfile 与 LangSmith 图工件；要求 Node.js 24+ 与 npm 11，处于 pre-1.0 阶段，API 仍在变动。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 文件系统路由承载 agent/workflow/graph/chain 入口
-- fixture 回放的确定性离线测试，失败于未匹配交互
-- tools.deny 与 tools.approve 工具策略，审批走一次性授权
+- 文件系统路由 + typegen 生成 TypeScript 类型声明
+- fixture 回放的确定性测试，live/recording 需显式开启
+- tools.approve 单次使用审批授权与可选沙箱隔离
 - 默认构建产出 Node 服务器、Dockerfile 与 LangSmith 工件
 
 ## 适用场景
 
-- 用 TypeScript + LangGraph.js 搭建带文件路由规范的 agent 项目
-- 在关键工具调用（如提交工单）处加入人工审批门槛
-- 以 fixture 测试保证 agent 开发循环离线可复现
-- 将已有 LangGraph.js 图以 graph 路由增量迁移
+- 用 TypeScript 和 LangGraph.js 搭建带审批门的 agent 应用
+- 从既有 LangGraph.js 图增量迁移到文件系统路由结构
+- 需要确定性离线测试的 agent 工程化开发流程
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `bb686db7a378` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `3f792b388f56` · [字段定义](../../DATASET.md)*

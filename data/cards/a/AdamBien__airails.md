@@ -1,6 +1,6 @@
 # AdamBien/airails
 
-⭐ 82 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
+⭐ 82 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
 
 **为 Java/Web 开发安装 AI Agent 技能与规范包的工具**
 

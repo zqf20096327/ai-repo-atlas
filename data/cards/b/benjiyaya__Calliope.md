@@ -1,6 +1,6 @@
 # benjiyaya/Calliope
 
-⭐ 337 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/benjiyaya/Calliope) · 个人维护 · 中文 README
+⭐ 340 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/benjiyaya/Calliope) · 个人维护 · 中文 README
 
 **本地优先的故事转视频工作室：编排 ComfyUI 生成并剪辑成片**
 

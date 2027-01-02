@@ -1,6 +1,6 @@
 # matrixorigin/matrixone
 
-⭐ 2,078 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/matrixorigin/matrixone) · [官网](https://docs.matrixorigin.cn/mo/en/) · 组织维护 · 中文 README
+⭐ 2,079 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/matrixorigin/matrixone) · [官网](https://docs.matrixorigin.cn/mo/en/) · 组织维护 · 中文 README
 
 **内置向量检索与数据版本控制的分布式 HTAP 数据库**
 

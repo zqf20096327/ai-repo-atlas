@@ -1,6 +1,6 @@
 # surveyjs/surveyjs-wordpress
 
-⭐ 47 · PHP · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/surveyjs/surveyjs-wordpress) · [官网](https://wordpress.org/plugins/surveyjs/) · 组织维护
+⭐ 47 · PHP · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/surveyjs/surveyjs-wordpress) · [官网](https://wordpress.org/plugins/surveyjs/) · 组织维护
 
 **WordPress 插件：AI/模板创建联系表单、问卷与测验**
 

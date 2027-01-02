@@ -1,6 +1,6 @@
 # bardisty/comfyui-minimax-h3-pro
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/bardisty/comfyui-minimax-h3-pro) · [官网](https://registry.comfy.org/nodes/minimax-h3-pro) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/bardisty/comfyui-minimax-h3-pro) · [官网](https://registry.comfy.org/nodes/minimax-h3-pro) · 个人维护
 
 **为 ComfyUI 加速 MiniMax H3 视频生成并提供角色参考、口型同步等节点的插件包**
 

@@ -1,6 +1,6 @@
 # onnx/onnxmltools
 
-⭐ 1,174 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/onnx/onnxmltools) · [官网](https://onnx.ai) · 组织维护
+⭐ 1,174 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/onnx/onnxmltools) · [官网](https://onnx.ai) · 组织维护
 
 **将多框架训练好的模型转换为 ONNX 格式的 Python 转换库**
 

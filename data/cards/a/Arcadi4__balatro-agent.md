@@ -1,6 +1,6 @@
 # Arcadi4/balatro-agent
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Arcadi4/balatro-agent) · [官网](https://www.nexusmods.com/balatro/mods/927) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Arcadi4/balatro-agent) · [官网](https://www.nexusmods.com/balatro/mods/927) · 个人维护 · 中文 README
 
 **让 AI agent 通过 MCP 玩 Balatro 的 mod 与服务器**
 

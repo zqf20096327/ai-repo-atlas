@@ -1,6 +1,6 @@
 # Mr-Bingoo/seeu-computeruse
 
-⭐ 52 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mr-Bingoo/seeu-computeruse) · 个人维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Mr-Bingoo/seeu-computeruse) · 个人维护 · 中文 README
 
 **让 AI 客户端在 Mac/Win/Linux 后台操作电脑的 MCP 工具**
 

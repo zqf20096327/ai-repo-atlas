@@ -1,6 +1,6 @@
 # poisonxa16/pxa
 
-⭐ 151 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/poisonxa16/pxa) · [官网](https://pxanetwork.com) · 个人维护
+⭐ 153 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/poisonxa16/pxa) · [官网](https://pxanetwork.com) · 个人维护
 
 **在旧款 NVIDIA 显卡上本地运行大模型的推理引擎**
 

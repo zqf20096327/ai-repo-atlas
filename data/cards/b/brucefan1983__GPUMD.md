@@ -1,6 +1,6 @@
 # brucefan1983/GPUMD
 
-⭐ 884 · Cuda · 推送 2026-12-31 · [GitHub](https://github.com/brucefan1983/GPUMD) · [官网](https://gpumd.org/dev) · 组织维护
+⭐ 884 · Cuda · 推送 2027-01-01 · [GitHub](https://github.com/brucefan1983/GPUMD) · [官网](https://gpumd.org/dev) · 组织维护
 
 **面向科研人员的 GPU 分子动力学模拟与机器学习势训练工具**
 

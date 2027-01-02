@@ -1,6 +1,6 @@
 # alib8b8/aflare
 
-⭐ 16 · Go · NOASSERTION · 推送 2026-11-03 · [GitHub](https://github.com/alib8b8/aflare) · [官网](https://github.com/alib8b8/aflare) · 个人维护 · 中文 README
+⭐ 16 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/alib8b8/aflare) · [官网](https://github.com/alib8b8/aflare) · 个人维护 · 中文 README
 
 **本地优先的自动化 Agent 与确定性工作流引擎**
 

@@ -1,6 +1,6 @@
 # shpitdev/sketchi
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shpitdev/sketchi) · [官网](https://sketchi.app) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/shpitdev/sketchi) · [官网](https://sketchi.app) · 个人维护
 
 **从一句话描述生成可编辑 Excalidraw 图表并带 PNG 导出的工具**
 

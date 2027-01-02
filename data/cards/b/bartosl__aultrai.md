@@ -1,6 +1,6 @@
 # bartosl/aultrai
 
-⭐ 4 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/bartosl/aultrai) · [官网](https://forcecode.sk) · 组织维护
+⭐ 4 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/bartosl/aultrai) · [官网](https://forcecode.sk) · 组织维护
 
 **单文件 Vulkan LLM 运行时：让 35B 级模型在集成显卡上运行**
 

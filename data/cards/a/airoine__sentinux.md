@@ -1,6 +1,6 @@
 # airoine/sentinux
 
-⭐ 5 · Python · GPL-3.0 · 推送 2026-12-27 · [GitHub](https://github.com/airoine/sentinux) · 个人维护
+⭐ 5 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/airoine/sentinux) · 个人维护
 
 **面向 Ubuntu/Debian/Fedora 的只读安全审计 CLI 与 GTK4 桌面工具**
 

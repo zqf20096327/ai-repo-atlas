@@ -1,6 +1,6 @@
 # Perry2004/project-alice
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Perry2004/project-alice) · [官网](https://alice.perryz.net) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Perry2004/project-alice) · [官网](https://alice.perryz.net) · 个人维护 · 中文 README
 
 **把 AI agent 放入可编排仿真世界进行评测的沙箱平台**
 

@@ -1,6 +1,6 @@
 # Metaculus/forecasting-tools
 
-⭐ 96 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Metaculus/forecasting-tools) · 组织维护
+⭐ 98 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Metaculus/forecasting-tools) · 组织维护
 
 **面向 Metaculus 用户的 AI 预测机器人构建框架与预测工具库**
 

@@ -1,6 +1,6 @@
 # nixrajput/age-gender-detector-python
 
-⭐ 11 · Python · BSD-3-Clause · 推送 2026-12-27 · [GitHub](https://github.com/nixrajput/age-gender-detector-python) · 个人维护
+⭐ 11 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/nixrajput/age-gender-detector-python) · 个人维护
 
 **摄像头人脸年龄与性别检测的 Python 项目**
 

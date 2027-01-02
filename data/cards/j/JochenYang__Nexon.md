@@ -1,6 +1,6 @@
 # JochenYang/Nexon
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/JochenYang/Nexon) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/JochenYang/Nexon) · 个人维护 · 中文 README
 
 **给开发者的本地优先 agent 工作台：小内核+模型自管上下文**
 

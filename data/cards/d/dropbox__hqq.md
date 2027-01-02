@@ -1,6 +1,6 @@
 # dropbox/hqq
 
-⭐ 970 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dropbox/hqq) · [官网](https://dropbox.github.io/hqq_blog/) · 组织维护
+⭐ 970 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/dropbox/hqq) · [官网](https://dropbox.github.io/hqq_blog/) · 组织维护
 
 **大模型免校准量化库：分钟级完成 1-8bit 量化**
 

@@ -1,6 +1,6 @@
 # jkdodin2003/inovance-autoshop-mcp
 
-⭐ 82 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/inovance-autoshop-mcp) · 个人维护 · 中文 README
+⭐ 84 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/inovance-autoshop-mcp) · 个人维护 · 中文 README
 
 **给汇川 AutoShop PLC 工程提供无头 MCP 服务与 AI 编程技能**
 

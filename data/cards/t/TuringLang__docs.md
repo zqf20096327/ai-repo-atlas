@@ -1,6 +1,6 @@
 # TuringLang/docs
 
-⭐ 238 · Markdown · MIT · 推送 2026-11-24 · [GitHub](https://github.com/TuringLang/docs) · [官网](https://turinglang.org/docs/) · 组织维护
+⭐ 238 · Markdown · MIT · 推送 2027-01-01 · [GitHub](https://github.com/TuringLang/docs) · [官网](https://turinglang.org/docs/) · 组织维护
 
 **Turing.jl 概率编程语言的官方文档与教程仓库**
 

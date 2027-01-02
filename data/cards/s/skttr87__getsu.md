@@ -1,6 +1,6 @@
 # skttr87/getsu
 
-⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/skttr87/getsu) · [官网](https://skttr87.github.io/getsu/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/skttr87/getsu) · [官网](https://skttr87.github.io/getsu/) · 个人维护
 
 **Windows 实时 AI 麦克风降噪工具，本地离线运行**
 

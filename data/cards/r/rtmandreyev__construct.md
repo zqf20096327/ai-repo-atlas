@@ -1,6 +1,6 @@
 # rtmandreyev/construct
 
-⭐ 231 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/rtmandreyev/construct) · [官网](https://constrvct.dev) · 个人维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/rtmandreyev/construct) · [官网](https://constrvct.dev) · 个人维护
 
 **给 AI agent 用的持久可编辑 3D 物体构造与世界观搭建工具**
 

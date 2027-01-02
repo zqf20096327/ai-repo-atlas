@@ -1,6 +1,6 @@
 # alesha-pro/llm.asm
 
-⭐ 10,004 · Assembly · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 10,023 · Assembly · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
 **绕过 Linux/CUDA 的裸机 UEFI Ring-0 AI 操作系统，直接运行 MoE 大模型**
 

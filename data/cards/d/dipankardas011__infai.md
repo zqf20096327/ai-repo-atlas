@@ -1,6 +1,6 @@
 # dipankardas011/infai
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/dipankardas011/infai) · [官网](https://infai.dipankar-das.com/) · 个人维护
+⭐ 16 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/dipankardas011/infai) · [官网](https://infai.dipankar-das.com/) · 个人维护
 
 **终端里的本地推理控制台与守护进程式 Agent 运行环境**
 

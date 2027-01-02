@@ -1,6 +1,6 @@
 # m3dev/gokart
 
-⭐ 345 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/m3dev/gokart) · [官网](https://gokart.readthedocs.io/en/latest/) · 组织维护
+⭐ 345 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/m3dev/gokart) · [官网](https://gokart.readthedocs.io/en/latest/) · 组织维护
 
 **为 ML 流水线开发提供可复现性与任务依赖管理的 Luigi 封装库**
 

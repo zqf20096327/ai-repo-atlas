@@ -1,6 +1,6 @@
 # gufo-org/gufo
 
-⭐ 1,918 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
+⭐ 1,931 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
 
 **AMD Ryzen AI 统一内存机器的本地推理引擎**
 

@@ -1,6 +1,6 @@
 # FareedKhan-dev/ai-long-task
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/FareedKhan-dev/ai-long-task) · [官网](https://medium.com/@fareedkhandev/e48b8b39cc9e) · 个人维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/FareedKhan-dev/ai-long-task) · [官网](https://medium.com/@fareedkhandev/e48b8b39cc9e) · 个人维护
 
 **AlphaEvolve 启发的长周期任务代码进化框架（多 agent 进化引擎）**
 

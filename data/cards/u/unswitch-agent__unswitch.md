@@ -1,6 +1,6 @@
 # unswitch-agent/unswitch
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
+⭐ 60 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
 
 **本地优先的个人 AI 助手：整理笔记邮件日历生成会议简报**
 

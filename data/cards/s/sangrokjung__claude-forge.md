@@ -1,10 +1,10 @@
 # sangrokjung/claude-forge
 
-⭐ 912 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/sangrokjung/claude-forge) · [官网](https://sangrokjung.github.io/claude-forge) · 个人维护
+⭐ 913 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sangrokjung/claude-forge) · [官网](https://sangrokjung.github.io/claude-forge) · 个人维护
 
-**为 Claude Code 终端助手加装 agents/commands/skills/hooks 配置包**
+**为 Claude Code 终端 AI 编码助手提供 agents/commands/skills/hooks 配置包**
 
-面向终端中运行 Claude Code 的开发者的配置扩展包，一次安装提供 16 个专业 agent、35 个斜杠命令、33 个 skills、22 个 hooks（覆盖 21 个生命周期事件）、14 个规则文件与 4 个 MCP 连接。机制上通过 hooks 在 Claude 每次操作前后执行安全检查（拦截危险命令/泄密），v4.0 引入 maker≠checker 的对抗验证循环：由未见过编写者推理的独立 agent 审查变更并返回 APPROVE/REQUEST_CHANGES/UNVERIFIED。安装时可能覆盖同名已有配置文件，README 要求先备份 ~/.claude。
+面向 Claude Code 的一体化配置扩展包：安装后为该终端 AI 编码助手添加 16 个专职子代理（规划、安全审查、TDD、对抗审查等）、35 个斜杠命令、33 个技能流程、22 个后台安全钩子（拦截泄露密码、危险命令、API 错误自动恢复等）、14 条规则文件和 4 个 MCP 外部工具连接（Playwright、context7、jina-reader、Chrome DevTools）。v4.0 引入 maker≠checker 的对抗验证循环。提供插件安装与完整脚本安装两种方式，支持 Windows PowerShell 安装脚本。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 16 个专业 agent（planner、security-reviewer、adversarial-reviewer 等）
-- 22 个 hooks 提供后台安全检查，覆盖 21 个生命周期事件
-- v4.0 对抗验证循环：独立 agent 在未见推理的前提下审查变更
-- 提供插件安装（部分功能）与 install.sh 完整安装两种方式
+- 16 个专职子代理可并行委派（planner/security-reviewer/adversarial-reviewer 等）
+- 22 个后台安全钩子覆盖 21 个生命周期事件，拦截危险操作
+- v4.0 对抗验证循环：独立第二代理复核行为变更，不接触第一代理的推理
+- 4 个 MCP 连接：浏览器自动化、实时文档检索、网页读取、性能审计
 
 ## 适用场景
 
-- 给 Claude Code 一键配置测试/安全/审查工作流
-- 在后台自动拦截危险命令与密钥泄露
-- 让独立 agent 对代码变更做对抗式复核
+- 为 Claude Code 一次性配置完整的开发工作流与安全检查
+- 需要代码审查、安全扫描、TDD 流程的团队开发场景
+- 将重复任务固化为可复用的斜杠命令
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10:  oh-my-zsh for Claude Code — one install, full professional kit
 > L44: Claude Forge is the **equipment pack** for that assistant. One install gives it:
-> L49: - 22 safety checks (hooks) that run silently in the background every time it touches your code — including an unatt
+> L87: git clone --recurse-submodules https://github.com/sangrokjung/claude-forge.git ~/claude-forge && ~/claude-forge/ins
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `6bce04c06bac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `832a60ce399b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # CodeAlta/CodeAlta
 
-⭐ 432 · C# · BSD-2-Clause · 推送 2026-12-30 · [GitHub](https://github.com/CodeAlta/CodeAlta) · [官网](https://codealta.io) · 组织维护
+⭐ 436 · C# · BSD-2-Clause · 推送 2026-12-30 · [GitHub](https://github.com/CodeAlta/CodeAlta) · [官网](https://codealta.io) · 组织维护
 
 **本地与分布式的 AI 编码 agent 工作区（桌面/TUI/CLI）**
 

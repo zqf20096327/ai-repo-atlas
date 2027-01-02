@@ -1,6 +1,6 @@
 # vearch/vearch
 
-⭐ 2,333 · Python · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/vearch/vearch) · [官网](https://vearch.github.io) · 组织维护 · 中文 README
+⭐ 2,334 · Python · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/vearch/vearch) · [官网](https://vearch.github.io) · 组织维护 · 中文 README
 
 **面向 AI 应用的云原生分布式向量数据库，支持混合检索**
 

@@ -1,6 +1,6 @@
 # seven0x16/chalklee
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/seven0x16/chalklee) · [官网](https://www.chalklee.com) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/seven0x16/chalklee) · [官网](https://www.chalklee.com) · 个人维护 · 中文 README
 
 **给老师用的本地题库与备课工具，AI 直接改题出题**
 

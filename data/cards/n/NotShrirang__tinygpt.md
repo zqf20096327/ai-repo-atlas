@@ -1,6 +1,6 @@
 # NotShrirang/tinygpt
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/NotShrirang/tinygpt) · [官网](https://tinygpt.streamlit.app/) · 个人维护
+⭐ 19 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/NotShrirang/tinygpt) · [官网](https://tinygpt.streamlit.app/) · 个人维护
 
 **教育向轻量 GPT 模型系列，供学习者训练与文本生成**
 

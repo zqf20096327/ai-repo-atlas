@@ -1,6 +1,6 @@
 # tanrikuluozlem/burn
 
-⭐ 122 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/tanrikuluozlem/burn) · 个人维护
+⭐ 122 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/tanrikuluozlem/burn) · 个人维护
 
 **Kubernetes 成本分析与账单核对的 CLI 工具**
 

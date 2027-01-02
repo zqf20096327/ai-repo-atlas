@@ -1,6 +1,6 @@
 # Parad0x-Labs/vool
 
-⭐ 33 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Parad0x-Labs/vool) · [官网](https://vool.dev) · 组织维护
+⭐ 35 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Parad0x-Labs/vool) · [官网](https://vool.dev) · 组织维护
 
 **本地优先的 AI 工作站：桌面+CLI 运行本地/云端模型**
 

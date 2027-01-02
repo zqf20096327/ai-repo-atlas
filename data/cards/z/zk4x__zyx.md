@@ -1,6 +1,6 @@
 # zk4x/zyx
 
-⭐ 81 · Rust · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/zk4x/zyx) · 个人维护
+⭐ 81 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/zk4x/zyx) · 个人维护
 
 **面向多后端硬件的 Rust/Python 机器学习张量库**
 

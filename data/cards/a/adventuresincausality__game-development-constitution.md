@@ -1,6 +1,6 @@
 # adventuresincausality/game-development-constitution
 
-⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/adventuresincausality/game-development-constitution) · [官网](https://adventuresincausality.com/) · 个人维护
+⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/adventuresincausality/game-development-constitution) · [官网](https://adventuresincausality.com/) · 个人维护
 
 **给做游戏的人与 AI 的 146 条开源游戏开发原则指南**
 

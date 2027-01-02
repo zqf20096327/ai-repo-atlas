@@ -1,6 +1,6 @@
 # wildminder/awesome-ltx2
 
-⭐ 609 · 推送 2026-12-20 · [GitHub](https://github.com/wildminder/awesome-ltx2) · 个人维护
+⭐ 610 · 推送 2026-12-20 · [GitHub](https://github.com/wildminder/awesome-ltx2) · 个人维护
 
 **面向 ComfyUI 用户的 LTX-2 模型、编码器与 LoRA 资源清单**
 

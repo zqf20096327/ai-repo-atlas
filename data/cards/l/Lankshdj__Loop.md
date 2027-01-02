@@ -1,6 +1,6 @@
 # Lankshdj/Loop
 
-⭐ 5 · Python · 推送 2026-12-31 · [GitHub](https://github.com/Lankshdj/Loop) · [官网](https://lankshdj.github.io/Loop/) · 组织维护 · 中文 README
+⭐ 7 · Python · 推送 2026-12-31 · [GitHub](https://github.com/Lankshdj/Loop) · [官网](https://lankshdj.github.io/Loop/) · 组织维护 · 中文 README
 
 **研究论文配套代码：研究循环是否缩短推理 LLM 的思维链长度**
 

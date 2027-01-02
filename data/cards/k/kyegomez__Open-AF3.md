@@ -1,6 +1,6 @@
 # kyegomez/Open-AF3
 
-⭐ 807 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kyegomez/Open-AF3) · [官网](https://discord.gg/7VckQVxvKk) · 个人维护
+⭐ 807 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kyegomez/Open-AF3) · [官网](https://discord.gg/7VckQVxvKk) · 个人维护
 
 **AlphaFold 3 论文的 PyTorch 开源复现，预测生物分子结构**
 

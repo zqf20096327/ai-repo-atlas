@@ -1,6 +1,6 @@
 # srpadmanabhuni/agentest
 
-⭐ 138 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/srpadmanabhuni/agentest) · [官网](https://srpadmanabhuni.github.io/agentest/) · 个人维护
+⭐ 141 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/srpadmanabhuni/agentest) · [官网](https://srpadmanabhuni.github.io/agentest/) · 个人维护
 
 **AI Agent 行为的离线确定性测试插件：从录制 trace 核验真实行为**
 

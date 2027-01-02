@@ -1,10 +1,10 @@
 # gomlx/gomlx
 
-⭐ 1,725 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/gomlx/gomlx) · 组织维护
+⭐ 1,726 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/gomlx/gomlx) · 个人维护
 
-**Go 语言的加速机器学习与数学框架**
+**Go 语言的加速机器学习框架：训练、微调、运行模型**
 
-面向 Go 开发者的机器学习与通用数学库，用于训练、微调、修改与组合模型，可读取 HuggingFace 上的模型。提供可微分算子、训练时指标绘图工具，通过统一 backend API 在多种后端上执行计算：纯 Go 后端（可编译到 WASM）、基于 OpenXLA 的 xla 后端（JIT 编译到 CPU/GPU/TPU，支持 Shardy 分布式执行）、基于 ONNX Runtime 的 onnx 后端，以及实验性的纯 Go CUDA 后端与 Apple mps/mlx 后端。含 LoRA/PEFT 微调支持与性能分析工具，提供多个训练与推理示例（Gemma、GPT-2、BERT-NER、SAM2 等）。
+GoMLX 提供一组机器学习与通用数学库和工具，可在 Go 中训练、微调、修改与组合模型，并读取 HuggingFace 模型。它定义统一的后端 API，包含纯 Go 后端（可在浏览器 WASM 中运行）以及基于 OpenXLA 的 xla 后端（JIT 编译到 CPU/GPU/TPU，支持 Shardy 分布式执行），另有 onnx、cuda、mps、mlx 等后端，通过 GOMLX_BACKEND 环境变量选择。提供可微分算子、训练指标绘图 UI、PEFT/LoRA 微调与性能剖析工具。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一 backend API，含纯 Go（可编译 WASM）、xla、onnx、cuda、mps/mlx 多种执行后端
-- 支持读取 HuggingFace 模型并训练/微调，内置 PEFT/LoRA 适配器注入
-- 支持多 TPU/GPU 分布式执行（XLA Shardy）
-- 内置性能分析，可导出 pprof 与 Perfetto 时间线
+- 统一后端 API：xla、纯 Go、onnx、cuda、mps、mlx 共 6 种实现，运行时自动选择或环境变量指定
+- 纯 Go CUDA 后端零 CGo、零构建期 CUDA Toolkit，动态加载驱动 API 与 cuBLAS
+- 内置 PEFT/LoRA 微调：import 即注入适配器，支持多命名适配器切换
+- 内置 Profiling：导出 pprof 与 Perfetto 时间线，支持多后端逐算子计时
 
 ## 适用场景
 
-- 在 Go 项目中训练或微调机器学习模型
-- 在浏览器 WASM 环境中运行模型推理
-- 在 Apple Silicon 或 NVIDIA GPU 上加速 Go 程序中的模型执行
+- 在 Go 项目中训练和微调机器学习模型
+- 在浏览器中通过 WASM 运行模型推理
+- 读取 HuggingFace 上的 LLM 与视觉模型并在本地 GPU 运行
+- 实验新的优化器、正则化器等非传统想法
 
 ## 场景标签
 
-`模型训练` `微调` · 领域:训练与推理
+`微调` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L20: **GoMLX** is an easy-to-use set of Machine Learning and generic math libraries and tools.
 > L28: It defines a common "backend" API to run models. It includes a pure Go backend that is portable and also runs in WA
-> L130: GoMLX is a friendly "intermediary ML API", that hosts a common API and a library
+> L131: GoMLX is a friendly "intermediary ML API", that hosts a common API and a library
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `095112aa7ba9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `8b6a4bcfd9f1` · [字段定义](../../DATASET.md)*

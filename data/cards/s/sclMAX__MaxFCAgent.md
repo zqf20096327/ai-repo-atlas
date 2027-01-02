@@ -1,6 +1,6 @@
 # sclMAX/MaxFCAgent
 
-⭐ 4 · Python · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/sclMAX/MaxFCAgent) · 个人维护 · 中文 README
+⭐ 5 · Python · LGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/sclMAX/MaxFCAgent) · 个人维护 · 中文 README
 
 **FreeCAD 内的 AI Agent 插件：对话生成可编辑参数化模型**
 

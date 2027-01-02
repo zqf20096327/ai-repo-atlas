@@ -1,6 +1,6 @@
 # microsoft/onnxruntime-genai
 
-⭐ 19 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/microsoft/onnxruntime-genai) · 组织维护
+⭐ 19 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/microsoft/onnxruntime-genai) · 组织维护
 
 **开发者在设备端用 ONNX Runtime 运行生成式 AI 模型的 API 库**
 

@@ -1,6 +1,6 @@
 # career-ops-hq/career-ops
 
-⭐ 91,989 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 个人维护
+⭐ 92,236 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 个人维护
 
 **开源 AI 求职 agent：匹配打分、定制简历、面试准备**
 

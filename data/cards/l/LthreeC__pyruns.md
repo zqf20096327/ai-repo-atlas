@@ -1,6 +1,6 @@
 # LthreeC/pyruns
 
-⭐ 41 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LthreeC/pyruns) · [官网](https://lthreec.github.io/pyruns/) · 个人维护 · 中文 README
 
 **给训练实验做批量提交、GPU 排队与结果跟踪的 CLI**
 

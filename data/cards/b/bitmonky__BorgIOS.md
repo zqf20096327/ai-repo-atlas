@@ -1,6 +1,6 @@
 # bitmonky/BorgIOS
 
-⭐ 67 · JavaScript · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/bitmonky/BorgIOS) · 个人维护
+⭐ 67 · JavaScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/bitmonky/BorgIOS) · 个人维护
 
 **给开发者的 P2P 自组织分布式网络操作系统，内置 AI agent 群落**
 

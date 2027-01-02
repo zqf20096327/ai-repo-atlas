@@ -1,6 +1,6 @@
 # FerrumVir/arc-chain
 
-⭐ 29 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/FerrumVir/arc-chain) · [官网](https://arc.ai) · 个人维护
+⭐ 29 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/FerrumVir/arc-chain) · [官网](https://arc.ai) · 个人维护
 
 **让 AI 推理结果可复现验证的 Rust Layer 1 测试网**
 

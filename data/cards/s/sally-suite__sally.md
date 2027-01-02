@@ -1,6 +1,6 @@
 # sally-suite/sally
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/sally-suite/sally) · [官网](https://www.sally.bot) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **企业自托管 AI 办公工作台：Agent 直接读写 Office/WPS/OnlyOffice 文档**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

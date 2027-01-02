@@ -1,6 +1,6 @@
 # br3ndonland/dotfiles
 
-⭐ 87 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/br3ndonland/dotfiles) · 个人维护
+⭐ 87 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/br3ndonland/dotfiles) · 个人维护
 
 **个人 macOS/Linux 开发环境配置文件集与一键初始化脚本**
 

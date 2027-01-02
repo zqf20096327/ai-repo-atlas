@@ -1,6 +1,6 @@
 # Chisiki1/muse-agent-operations-kit
 
-⭐ 503 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Chisiki1/muse-agent-operations-kit) · [官网](https://muse.ai/s/personal-ai-agent-operations-design-xqc6hixvuxi9xbxi/X9Yz-ImxkQGoYhnuc6ZGBe_Y5sm5qOfKzEvOJtmCw4U) · 个人维护
+⭐ 504 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Chisiki1/muse-agent-operations-kit) · [官网](https://muse.ai/s/personal-ai-agent-operations-design-xqc6hixvuxi9xbxi/X9Yz-ImxkQGoYhnuc6ZGBe_Y5sm5qOfKzEvOJtmCw4U) · 个人维护
 
 **个人 AI Agent 长期运营机制套件：自改进闭环与机械门禁**
 

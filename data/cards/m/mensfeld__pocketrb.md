@@ -1,6 +1,6 @@
 # mensfeld/pocketrb
 
-⭐ 38 · Ruby · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mensfeld/pocketrb) · 个人维护
+⭐ 38 · Ruby · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mensfeld/pocketrb) · 个人维护
 
 **Ruby 轻量 AI agent 框架：多 LLM 接入，CLI/Telegram/WhatsApp 运行**
 

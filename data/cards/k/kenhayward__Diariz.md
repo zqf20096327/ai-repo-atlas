@@ -1,6 +1,6 @@
 # kenhayward/Diariz
 
-⭐ 12 · C# · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/kenhayward/Diariz) · 个人维护
+⭐ 12 · C# · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/kenhayward/Diariz) · 个人维护
 
 **自托管多人会议转写平台：说话人标注、摘要与对话**
 

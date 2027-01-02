@@ -1,6 +1,6 @@
 # Gythiro/yt-dual-subs
 
-⭐ 110 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Gythiro/yt-dual-subs) · [官网](https://gythiro.github.io/yt-dual-subs/) · 个人维护 · 中文 README
+⭐ 111 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Gythiro/yt-dual-subs) · [官网](https://gythiro.github.io/yt-dual-subs/) · 个人维护 · 中文 README
 
 **给 YouTube 观看者提供原声+译文的双语字幕浏览器扩展**
 

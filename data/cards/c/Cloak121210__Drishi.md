@@ -1,6 +1,6 @@
 # Cloak121210/Drishi
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Cloak121210/Drishi) · [官网](https://huggingface.co/Cloak121210/Drishi_v0.9_50M) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 ARM64 边缘设备的稀疏 SimHash 路由 LLM 架构与运行时**
 
@@ -11,7 +11,7 @@ Drishi 是从零构建的端侧推理架构：用冻结正交化 Rademacher SimH
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

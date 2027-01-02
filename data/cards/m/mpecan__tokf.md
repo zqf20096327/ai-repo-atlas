@@ -1,6 +1,6 @@
 # mpecan/tokf
 
-⭐ 206 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mpecan/tokf) · [官网](https://tokf.net) · 个人维护
+⭐ 206 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mpecan/tokf) · [官网](https://tokf.net) · 个人维护
 
 **压缩 CLI 命令输出的工具，降低 LLM 上下文消耗**
 

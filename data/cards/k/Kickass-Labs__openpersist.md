@@ -1,6 +1,6 @@
 # Kickass-Labs/openpersist
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Kickass-Labs/openpersist) · [官网](https://openpersist.dev) · 组织维护
+⭐ 9 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Kickass-Labs/openpersist) · [官网](https://openpersist.dev) · 组织维护
 
 **面向 agent 开发者的实时视频/语音/文本流基础设施**
 

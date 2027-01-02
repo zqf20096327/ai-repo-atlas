@@ -1,6 +1,6 @@
 # forjd/better-writing
 
-⭐ 69 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/forjd/better-writing) · [官网](https://skills.sh/forjd/better-writing) · 个人维护
+⭐ 69 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/forjd/better-writing) · [官网](https://skills.sh/forjd/better-writing) · 个人维护
 
 **给 coding agent 用的英文文风改写技能：去 AI 腔、保留事实**
 

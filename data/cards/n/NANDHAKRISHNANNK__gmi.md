@@ -1,6 +1,6 @@
 # NANDHAKRISHNANNK/gmi
 
-⭐ 20 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NANDHAKRISHNANNK/gmi) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NANDHAKRISHNANNK/gmi) · 个人维护
 
 **为 AI agent 提供可审计、可回滚的记忆治理层**
 

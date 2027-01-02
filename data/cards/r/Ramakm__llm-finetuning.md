@@ -1,6 +1,6 @@
 # Ramakm/llm-finetuning
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Ramakm/llm-finetuning) · 个人维护
+⭐ 4 · Jupyter Notebook · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Ramakm/llm-finetuning) · 个人维护
 
 **学习者的 LLM 微调教程：14 个可在笔记本 CPU 上运行的项目**
 

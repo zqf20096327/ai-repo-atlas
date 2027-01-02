@@ -1,6 +1,6 @@
 # QuocHuannn/some-uiux
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/QuocHuannn/some-uiux) · [官网](https://someuiux.ventrarocket.vn) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/QuocHuannn/some-uiux) · [官网](https://someuiux.ventrarocket.vn) · 个人维护
 
 **面向 AI 产品的开源 React UI 组件套件，经 shadcn CLI 复制到项目**
 

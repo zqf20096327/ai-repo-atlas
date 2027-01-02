@@ -1,6 +1,6 @@
 # sentinel-intelligence-labs/sentinel-studio
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/sentinel-intelligence-labs/sentinel-studio) · [官网](https://sentinel-intelligence.ai/en/studio/) · 组织维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sentinel-intelligence-labs/sentinel-studio) · [官网](https://sentinel-intelligence.ai/en/studio/) · 组织维护 · 中文 README
 
 **本地可视化构建 AI agent 并发布聊天页的桌面工具**
 

@@ -1,6 +1,6 @@
 # delphisecurity/xaidr
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/delphisecurity/xaidr) · [官网](delphisecurity.ai/xaidr) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/delphisecurity/xaidr) · [官网](delphisecurity.ai/xaidr) · 组织维护
 
 **给 AI agent 提供进程内运行时安全检测库**
 

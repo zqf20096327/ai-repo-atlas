@@ -1,6 +1,6 @@
 # linhaowei1/SLD
 
-⭐ 37 · Python · 推送 2026-01-30 · [GitHub](https://github.com/linhaowei1/SLD) · [官网](https://linhaowei1.github.io/scaling_law_discovery) · 组织维护
+⭐ 38 · Python · 推送 2026-01-30 · [GitHub](https://github.com/linhaowei1/SLD) · [官网](https://linhaowei1.github.io/scaling_law_discovery) · 组织维护
 
 **用 LLM 进化式 agent 自主发现 LLM 缩放定律的基准与工具**
 

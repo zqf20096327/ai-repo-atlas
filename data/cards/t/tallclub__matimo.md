@@ -1,6 +1,6 @@
 # tallclub/matimo
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tallclub/matimo) · [官网](http://matimo.dev/) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tallclub/matimo) · [官网](http://matimo.dev/) · 组织维护
 
 **给 AI Agent 工具调用加策略门控与人工审批的治理层**
 

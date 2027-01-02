@@ -1,6 +1,6 @@
 # sahilprasad-sudo/SproutUp-Indian-Pantry-App
 
-⭐ 15 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/sahilprasad-sudo/SproutUp-Indian-Pantry-App) · [官网](https://apps.apple.com/us/app/sproutup/id6834938763) · 个人维护
+⭐ 17 · Swift · 推送 2026-12-29 · [GitHub](https://github.com/sahilprasad-sudo/SproutUp-Indian-Pantry-App) · [官网](https://apps.apple.com/us/app/sproutup/id6834938763) · 个人维护
 
 **面向印度家庭的 AI iOS 厨房与储物清单应用**
 

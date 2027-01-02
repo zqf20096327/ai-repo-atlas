@@ -1,6 +1,6 @@
 # yazgx97/MLSecOps-DevSecOps-Awesome
 
-⭐ 22 · Groovy · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome) · 个人维护
+⭐ 22 · Groovy · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome) · 个人维护
 
 **MLSecOps 与 DevSecOps 资源、论文与工具清单**
 

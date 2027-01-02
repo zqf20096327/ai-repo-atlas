@@ -1,10 +1,10 @@
 # KnockOutEZ/wigolo
 
-⭐ 5,758 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/KnockOutEZ/wigolo) · [官网](https://wigolo.app) · 个人维护
+⭐ 5,760 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/KnockOutEZ/wigolo) · [官网](https://wigolo.app) · 个人维护
 
-**为 AI agent 提供本地无密钥的网页搜索/抓取/爬取工具层**
+**给 AI agent 的本地优先网页工具集：搜索/抓取/爬取/研究**
 
-wigolo 是面向 AI agent 的本地优先网页工具层，以 MCP 服务器、REST API、CLI、交互式 shell 与 TypeScript/Python SDK 多种形态提供 search、fetch、crawl、extract、cache、find_similar、research、agent、diff、watch 十个工具。核心工具无需 API key，缓存、嵌入与配置留在本地 ~/.wigolo/。安装需 Node ≥22 与约 1.5GB 磁盘，init 下载浏览器引擎与端侧模型并做分组件健康检查。research/agent 工具依赖 LLM 合成引用答案，可选接 Gemini/Anthropic/OpenAI/Groq 或 ollama 保持全本地。
+以 MCP 服务器、REST API 和 TypeScript/Python SDK 形式提供的本地网页工具层，向 AI agent 暴露 search、fetch、crawl、extract、cache、find_similar、research、agent、diff/watch 等工具。核心工具无需 API key，缓存、嵌入与模型存于 ~/.wigolo/，默认搜索走公共引擎直连适配器（18 个），可本地重排。需要 Node ≥ 22 与约 1.5 GB 磁盘；research/agent 的综合回答功能可选接入 LLM（Gemini/OpenAI/Anthropic/Groq/Ollama）。通过 npx init 安装并可一键接入多种编码 agent。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ wigolo 是面向 AI agent 的本地优先网页工具层，以 MCP 服务器、R
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 十个工具经 MCP/REST/SDK/CLI 多入口提供
-- 核心工具无 API key，数据留在 ~/.wigolo/，每次查询 $0
-- search 支持 18 个直接适配器、rank fusion 与可解释评分
-- init 提供分组件健康报告与逐 agent 的 MCP 配置写入
+- MCP/REST/SDK 三种接入面，覆盖编码 agent 与自托管 agent
+- search/fetch/crawl/extract 等核心工具完全免 key，查询 $0
+- fetch 分层路由自动升级到无头浏览器，返回 verbatim 摘录与字节偏移引用
+- 本地持久缓存支持重查询与语义混合检索
 
 ## 适用场景
 
-- 为编码 agent 接入本地网页搜索与抓取能力
-- 自托管 agent 通过 REST API 或 OpenAPI 契约调用网页工具
-- 监控页面变更并通过 webhook 推送差异
+- 让 Claude Code/Cursor 等编码 agent 直接联网搜索与抓取网页
+- 自托管 agent 通过 REST 端点做网页研究
+- 整站爬取与结构化数据提取
+- 监控页面变化并经 webhook 推送差异
 
 ## 场景标签
 
@@ -38,8 +39,7 @@ wigolo 是面向 AI agent 的本地优先网页工具层，以 MCP 服务器、R
 ## 证据(README 行号)
 
 > L34: wigolo gives an AI agent one surface for everything web-related: **search, fetch, crawl, extract, cache, find-simil
-> L45: Requires **Node ≥ 22** and ~1.5 GB of free disk on macOS, Linux, or Windows. Bare `init` sets up the local engine: 
-> L70: Any provider works (`anthropic` · `openai` · `groq`), or stay fully local and keyless with `WIGOLO_LLM_PROVIDER=oll
+> L48: - **Any other setup** — any MCP client, agent framework, or self-hosted agent registers `npx -y wigolo` in its own 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `55036d75d69a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `d252bffd09c3` · [字段定义](../../DATASET.md)*

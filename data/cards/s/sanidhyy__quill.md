@@ -1,6 +1,6 @@
 # sanidhyy/quill
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/sanidhyy/quill) · [官网](https://ai-quill.vercel.app/) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/sanidhyy/quill) · [官网](https://ai-quill.vercel.app/) · 个人维护
 
 **面向学生的与 PDF 文件对话的 SaaS 应用**
 

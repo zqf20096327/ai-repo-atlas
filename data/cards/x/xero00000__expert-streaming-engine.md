@@ -1,6 +1,6 @@
 # xero00000/expert-streaming-engine
 
-⭐ 48 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
+⭐ 51 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
 
 **让消费级 PC 跨 GPU/RAM/NVMe 流式运行大型本地 MoE 模型**
 

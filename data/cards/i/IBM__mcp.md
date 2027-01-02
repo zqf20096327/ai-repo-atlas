@@ -1,6 +1,6 @@
 # IBM/mcp
 
-⭐ 422 · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/IBM/mcp) · [官网](https://www.ibm.com/think/topics/model-context-protocol) · 组织维护
+⭐ 423 · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/IBM/mcp) · [官网](https://www.ibm.com/think/topics/model-context-protocol) · 组织维护
 
 **IBM 维护的 MCP 服务器与开发者工具集合，连接 IBM 产品与 AI Agent**
 

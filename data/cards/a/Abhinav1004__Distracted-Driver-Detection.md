@@ -1,6 +1,6 @@
 # Abhinav1004/Distracted-Driver-Detection
 
-⭐ 64 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-20 · [GitHub](https://github.com/Abhinav1004/Distracted-Driver-Detection) · 个人维护
+⭐ 63 · Jupyter Notebook · Apache-2.0 · 推送 2026-02-20 · [GitHub](https://github.com/Abhinav1004/Distracted-Driver-Detection) · 个人维护
 
 **CNN 分类驾驶员行为图像，检测分心驾驶（Kaggle 竞赛项目）**
 

@@ -1,6 +1,6 @@
 # tenitsky/tenitsky-prompt-cycler-simple
 
-⭐ 11 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/tenitsky/tenitsky-prompt-cycler-simple) · [官网](https://tenitsky.com/guides/prompt-cycler-comfyui-node/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/tenitsky/tenitsky-prompt-cycler-simple) · [官网](https://tenitsky.com/guides/prompt-cycler-comfyui-node/) · 个人维护
 
 **ComfyUI 自定义节点：批量生成时循环切换提示词**
 

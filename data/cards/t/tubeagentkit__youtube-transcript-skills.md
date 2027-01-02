@@ -1,6 +1,6 @@
 # tubeagentkit/youtube-transcript-skills
 
-⭐ 44 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tubeagentkit/youtube-transcript-skills) · [官网](https://getyoutubetranscript.com/skills) · 组织维护
+⭐ 44 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tubeagentkit/youtube-transcript-skills) · [官网](https://getyoutubetranscript.com/skills) · 组织维护
 
 **让 AI agent 读取 YouTube 的技能：取字幕、搜索、看频道和播放列表**
 

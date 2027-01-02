@@ -1,6 +1,6 @@
 # ai4s-research/awesome-diffusion-llm
 
-⭐ 19 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ai4s-research/awesome-diffusion-llm) · 个人维护
+⭐ 19 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ai4s-research/awesome-diffusion-llm) · 个人维护
 
 **扩散语言模型（dLLM）论文与模型清单，聚焦2025-2026**
 

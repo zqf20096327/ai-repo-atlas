@@ -1,6 +1,6 @@
 # boromat/polanon
 
-⭐ 46 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/boromat/polanon) · [官网](https://boromat.pl/polanon/) · 个人维护
+⭐ 46 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/boromat/polanon) · [官网](https://boromat.pl/polanon/) · 个人维护
 
 **波兰语优先的可逆 PII 脱敏库：让 LLM 调用只见到令牌**
 

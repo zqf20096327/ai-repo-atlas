@@ -1,6 +1,6 @@
 # PatrickWiloak/ai-zero-to-hero
 
-⭐ 38 · Python · CC-BY-4.0 · 推送 2026-12-31 · [GitHub](https://github.com/PatrickWiloak/ai-zero-to-hero) · [官网](https://ai.noblerworks.com/) · 组织维护
+⭐ 38 · Python · CC-BY-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/PatrickWiloak/ai-zero-to-hero) · [官网](https://ai.noblerworks.com/) · 组织维护
 
 **免费 AI 学习知识库：156 篇论文白话解读与六支柱学习指南**
 

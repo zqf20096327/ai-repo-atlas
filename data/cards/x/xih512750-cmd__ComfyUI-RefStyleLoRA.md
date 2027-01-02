@@ -1,6 +1,6 @@
 # xih512750-cmd/ComfyUI-RefStyleLoRA
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/xih512750-cmd/ComfyUI-RefStyleLoRA) · 个人维护 · 中文 README
+⭐ 28 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/xih512750-cmd/ComfyUI-RefStyleLoRA) · 个人维护 · 中文 README
 
 **ComfyUI 多底模参考图画风识别与 LoRA 管理插件**
 

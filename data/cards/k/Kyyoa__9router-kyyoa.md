@@ -1,6 +1,6 @@
 # Kyyoa/9router-kyyoa
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Kyyoa/9router-kyyoa) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Kyyoa/9router-kyyoa) · 个人维护
 
 **统一 API 网关：一个端点接入多家模型提供商**
 

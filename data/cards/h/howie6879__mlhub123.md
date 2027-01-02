@@ -1,6 +1,6 @@
 # howie6879/mlhub123
 
-⭐ 1,149 · MIT · 推送 2026-10-30 · [GitHub](https://github.com/howie6879/mlhub123) · [官网](https://www.mlhub123.com/) · 个人维护 · 中文 README
+⭐ 1,150 · MIT · 推送 2026-10-30 · [GitHub](https://github.com/howie6879/mlhub123) · [官网](https://www.mlhub123.com/) · 个人维护 · 中文 README
 
 **机器学习与深度学习网站资源汇总导航清单**
 

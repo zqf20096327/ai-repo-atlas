@@ -1,6 +1,6 @@
 # mytechnotalent/TinyGPT
 
-⭐ 12 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/mytechnotalent/TinyGPT) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/mytechnotalent/TinyGPT) · 个人维护
 
 **开发者：用纯 Rust 从零实现 GPT 的教学项目**
 

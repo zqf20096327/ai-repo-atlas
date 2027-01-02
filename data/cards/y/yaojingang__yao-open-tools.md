@@ -1,6 +1,6 @@
 # yaojingang/yao-open-tools
 
-⭐ 90 · PHP · MIT · 推送 2026-09-21 · [GitHub](https://github.com/yaojingang/yao-open-tools) · 个人维护 · 中文 README
+⭐ 90 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yaojingang/yao-open-tools) · 个人维护 · 中文 README
 
 **开发者小工具集合：本地优先的 AI 用量统计、截图、翻译、转写与诊断**
 

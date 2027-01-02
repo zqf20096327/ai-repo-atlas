@@ -1,6 +1,6 @@
 # master5d/claude-design-skills
 
-⭐ 47 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/master5d/claude-design-skills) · 个人维护
+⭐ 48 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/master5d/claude-design-skills) · 个人维护
 
 **为 Claude Code 装载 UI/UX 设计专长的技能插件包**
 

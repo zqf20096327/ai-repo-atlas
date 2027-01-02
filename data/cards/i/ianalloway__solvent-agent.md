@@ -1,6 +1,6 @@
 # ianalloway/solvent-agent
 
-⭐ 117 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://huggingface.co/spaces/ianalloway/solvent-agent-demo) · 个人维护
+⭐ 117 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ianalloway/solvent-agent) · [官网](https://huggingface.co/spaces/ianalloway/solvent-agent-demo) · 个人维护
 
 **离线优先的 Python agent：模拟经营一个有盈亏约束的研究业务**
 

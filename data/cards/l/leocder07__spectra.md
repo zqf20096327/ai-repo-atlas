@@ -1,6 +1,6 @@
 # leocder07/spectra
 
-⭐ 19 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leocder07/spectra) · [官网](https://pypi.org/project/spectra-ai/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/leocder07/spectra) · [官网](https://pypi.org/project/spectra-ai/) · 个人维护
 
 **8 个 AI agent 给代码仓库六维评分并把关 PR**
 

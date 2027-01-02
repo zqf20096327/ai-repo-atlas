@@ -1,6 +1,6 @@
 # Changan-Su/Forsion
 
-⭐ 243 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Changan-Su/Forsion) · [官网](https://forsion.net) · 个人维护 · 中文 README
+⭐ 243 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Changan-Su/Forsion) · [官网](https://forsion.net) · 个人维护 · 中文 README
 
 **本地优先的第二大脑工作台：文件在一个桌面，AI 与你协作**
 

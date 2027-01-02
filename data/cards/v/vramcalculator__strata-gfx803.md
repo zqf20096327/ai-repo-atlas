@@ -1,6 +1,6 @@
 # vramcalculator/strata-gfx803
 
-⭐ 52 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vramcalculator/strata-gfx803) · [官网](https://vramcalculator.com/strata-on-rx-580/) · 个人维护
+⭐ 55 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/vramcalculator/strata-gfx803) · [官网](https://vramcalculator.com/strata-on-rx-580/) · 个人维护
 
 **让 AMD RX 580 等 Polaris 卡跑 Strata MoE 推理引擎与官方 Web UI**
 

@@ -1,6 +1,6 @@
 # decrypthub/AndroidDecryptHub
 
-⭐ 309 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/decrypthub/AndroidDecryptHub) · [官网](https://decrypthub.com/) · 组织维护 · 中文 README
+⭐ 313 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/decrypthub/AndroidDecryptHub) · [官网](https://decrypthub.com/) · 组织维护 · 中文 README
 
 **面向 AI Agent 的 Android 运行时分析与逆向平台**
 

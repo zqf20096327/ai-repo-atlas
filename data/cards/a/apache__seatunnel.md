@@ -1,6 +1,6 @@
 # apache/seatunnel
 
-⭐ 9,934 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/apache/seatunnel) · [官网](https://seatunnel.apache.org/) · 组织维护
+⭐ 9,938 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/apache/seatunnel) · [官网](https://seatunnel.apache.org/) · 组织维护
 
 **分布式多模态数据集成工具：同步海量异构数据**
 

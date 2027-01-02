@@ -1,6 +1,6 @@
 # Kohulan/DECIMER-Image_Transformer
 
-⭐ 426 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Kohulan/DECIMER-Image_Transformer) · 组织维护
+⭐ 426 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Kohulan/DECIMER-Image_Transformer) · 组织维护
 
 **给化学研究者：从化学结构图片识别生成 SMILES 字符串**
 

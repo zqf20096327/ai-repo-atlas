@@ -1,6 +1,6 @@
 # agent-next/polymarket-paper-trader
 
-⭐ 511 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/agent-next/polymarket-paper-trader) · [官网](https://polymarket-leaderboard.com) · 组织维护
+⭐ 512 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/agent-next/polymarket-paper-trader) · [官网](https://polymarket-leaderboard.com) · 组织维护
 
 **面向 AI agent 的 Polymarket 模拟盘交易环境与评测工具**
 

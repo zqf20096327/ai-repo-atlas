@@ -1,6 +1,6 @@
 # UnplugAI/Unplug
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/UnplugAI/Unplug) · [官网](https://unplug-ai.org) · 组织维护
+⭐ 45 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/UnplugAI/Unplug) · [官网](https://unplug-ai.org) · 组织维护
 
 **LLM 应用安全 SDK：注入检测、来源追踪与工具调用管控**
 

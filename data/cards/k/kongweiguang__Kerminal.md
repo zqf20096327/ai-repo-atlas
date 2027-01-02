@@ -1,6 +1,6 @@
 # kongweiguang/Kerminal
 
-⭐ 70 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/kongweiguang/Kerminal) · 个人维护 · 中文 README
+⭐ 73 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/kongweiguang/Kerminal) · 个人维护 · 中文 README
 
 **远程开发者的原生桌面终端：多协议会话+容器运维+AI Agent/MCP**
 

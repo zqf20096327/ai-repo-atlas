@@ -1,6 +1,6 @@
 # zouyee/dmlx
 
-⭐ 68 · Zig · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护 · 中文 README
+⭐ 69 · Zig · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护 · 中文 README
 
 **Apple Silicon 上的单二进制本地 LLM 推理运行时与本地服务**
 

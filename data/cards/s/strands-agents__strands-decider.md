@@ -1,6 +1,6 @@
 # strands-agents/strands-decider
 
-⭐ 1,408 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/strands-agents/strands-decider) · [官网](https://strandsagents.com/decider/) · 组织维护
+⭐ 1,409 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/strands-agents/strands-decider) · [官网](https://strandsagents.com/decider/) · 组织维护
 
 **为 agentic 工作流提供快速决策的小型模型（选项选择与量表评分）**
 

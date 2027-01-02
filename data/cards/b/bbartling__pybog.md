@@ -1,6 +1,6 @@
 # bbartling/pybog
 
-⭐ 23 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/bbartling/pybog) · 个人维护
+⭐ 23 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bbartling/pybog) · 个人维护
 
 **把 CDL 控制序列编译为 Niagara .bog 母线的 Python 工具**
 

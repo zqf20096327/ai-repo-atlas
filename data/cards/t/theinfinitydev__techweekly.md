@@ -1,6 +1,6 @@
 # theinfinitydev/techweekly
 
-⭐ 44 · 推送 2026-01-05 · [GitHub](https://github.com/theinfinitydev/techweekly) · [官网](https://www.theinfinity.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **技术资源周更清单：软件开发、DevOps 与 AI 工具/文章策展**
 

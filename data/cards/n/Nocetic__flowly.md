@@ -1,6 +1,6 @@
 # Nocetic/flowly
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Nocetic/flowly) · [官网](https://www.useflowlyapp.com) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/Nocetic/flowly) · [官网](https://www.useflowlyapp.com) · 组织维护
 
 **自托管的个人 AI 代理：本地运行、自持记忆与技能**
 

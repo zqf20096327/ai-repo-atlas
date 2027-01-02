@@ -1,6 +1,6 @@
 # william-h-oliver/astrolink
 
-⭐ 15 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/william-h-oliver/astrolink) · [官网](https://astrolink.readthedocs.io/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/william-h-oliver/astrolink) · [官网](https://astrolink.readthedocs.io/) · 个人维护
 
 **面向天体物理点云数据的层次聚类算法库**
 

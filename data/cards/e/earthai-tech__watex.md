@@ -1,6 +1,6 @@
 # earthai-tech/watex
 
-⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/earthai-tech/watex) · [官网](https://watex.readthedocs.io) · 组织维护
+⭐ 17 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/earthai-tech/watex) · [官网](https://watex.readthedocs.io) · 组织维护
 
 **面向地下水勘探的 Python 机器学习工具包**
 

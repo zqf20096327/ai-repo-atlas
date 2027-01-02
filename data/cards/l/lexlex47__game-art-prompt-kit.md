@@ -1,6 +1,6 @@
 # lexlex47/game-art-prompt-kit
 
-⭐ 69 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/lexlex47/game-art-prompt-kit) · 个人维护 · 中文 README
+⭐ 70 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/lexlex47/game-art-prompt-kit) · 个人维护 · 中文 README
 
 **游戏美术提示词模板库：像素精灵图/角色概念/2D 环境生成**
 

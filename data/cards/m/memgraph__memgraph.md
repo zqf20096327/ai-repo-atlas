@@ -1,6 +1,6 @@
 # memgraph/memgraph
 
-⭐ 4,719 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/memgraph/memgraph) · [官网](https://memgraph.com) · 组织维护
+⭐ 4,720 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/memgraph/memgraph) · [官网](https://memgraph.com) · 组织维护
 
 **面向 GraphRAG 与 AI 记忆场景的开源内存图数据库**
 

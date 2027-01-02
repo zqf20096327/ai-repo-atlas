@@ -1,6 +1,6 @@
 # Litreily/codex-skill-eastern-beauty-director
 
-⭐ 37 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/Litreily/codex-skill-eastern-beauty-director) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/Litreily/codex-skill-eastern-beauty-director) · 个人维护 · 中文 README
 
 **Codex 东方美人系列 AI 绘画提示词 Skill 包**
 

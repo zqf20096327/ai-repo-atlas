@@ -1,6 +1,6 @@
 # open-winmale/wmshare
 
-⭐ 54 · Python · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/open-winmale/wmshare) · [官网](https://open.winmale.com) · 组织维护 · 中文 README
+⭐ 54 · Python · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/open-winmale/wmshare) · [官网](https://open.winmale.com) · 组织维护 · 中文 README
 
 **面向个人投资者的 A股/港股/美股财经数据 Python SDK**
 

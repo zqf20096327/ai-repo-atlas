@@ -1,6 +1,6 @@
 # nas200-timmy/HDSL-WEB
 
-⭐ 18 · Java · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/nas200-timmy/HDSL-WEB) · 个人维护 · 中文 README
+⭐ 25 · Java · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/nas200-timmy/HDSL-WEB) · 个人维护 · 中文 README
 
 **自托管者的多 Agent 网页面板：单容器统一管理十余种 AI agent**
 

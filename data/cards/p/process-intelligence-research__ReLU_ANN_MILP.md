@@ -1,6 +1,6 @@
 # process-intelligence-research/ReLU_ANN_MILP
 
-⭐ 67 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/process-intelligence-research/ReLU_ANN_MILP) · 组织维护
+⭐ 67 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/process-intelligence-research/ReLU_ANN_MILP) · [官网](https://doi.org/10.5281/zenodo.5601907) · 组织维护
 
 **将训练好的 ReLU 神经网络编码为混合整数线性规划模型**
 

@@ -1,6 +1,6 @@
 # Yhoanes/openclaw-android
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Yhoanes/openclaw-android) · [官网](https://yhoanes.github.io/openclaw-android/) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Yhoanes/openclaw-android) · [官网](https://yhoanes.github.io/openclaw-android/) · 个人维护
 
 **在 Android ARM64 上本地运行 OpenClaw AI 网关与 Agent**
 

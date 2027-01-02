@@ -1,6 +1,6 @@
 # mlfoundations/open_clip
 
-⭐ 14,348 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
+⭐ 14,350 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/mlfoundations/open_clip) · 组织维护
 
 **CLIP 对比语言-图像预训练的开源实现与预训练模型库**
 

@@ -1,6 +1,6 @@
 # naqashafzal/AI-Content-Studio
 
-⭐ 1,106 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/naqashafzal/AI-Content-Studio) · [官网](https://nullpk.com/c/ai-content-studio) · 个人维护
+⭐ 1,111 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/naqashafzal/AI-Content-Studio) · [官网](https://nullpk.com/c/ai-content-studio) · 个人维护
 
 **自托管 AI 视频内容自动化工具：脚本、配音、视频生成与自动上传**
 

@@ -1,6 +1,6 @@
 # Hy4ri/antigravity-flake
 
-⭐ 14 · Nix · 推送 2026-12-30 · [GitHub](https://github.com/Hy4ri/antigravity-flake) · [官网](https://antigravity.google/) · 个人维护
+⭐ 14 · Nix · 推送 2026-12-31 · [GitHub](https://github.com/Hy4ri/antigravity-flake) · [官网](https://antigravity.google/) · 个人维护
 
 **在 Nix 系统上安装 Google Antigravity CLI/Hub/IDE/SDK 的 flake**
 

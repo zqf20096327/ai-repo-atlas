@@ -1,6 +1,6 @@
 # GoSlowPoke168/hermes-openrouter-free-rotator
 
-⭐ 19 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/GoSlowPoke168/hermes-openrouter-free-rotator) · 个人维护
+⭐ 19 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/GoSlowPoke168/hermes-openrouter-free-rotator) · 个人维护
 
 **Hermes Agent 插件：自动轮换 OpenRouter 免费模型**
 

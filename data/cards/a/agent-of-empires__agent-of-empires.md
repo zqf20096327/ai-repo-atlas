@@ -1,6 +1,6 @@
 # agent-of-empires/agent-of-empires
 
-⭐ 5,517 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/agent-of-empires/agent-of-empires) · [官网](http://www.agent-of-empires.com/) · 组织维护
+⭐ 5,520 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/agent-of-empires/agent-of-empires) · [官网](http://www.agent-of-empires.com/) · 组织维护
 
 **多 AI coding agent 编排器：TUI/Web 管理会话**
 

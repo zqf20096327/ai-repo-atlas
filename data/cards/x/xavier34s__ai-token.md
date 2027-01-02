@@ -1,6 +1,6 @@
 # xavier34s/ai-token
 
-⭐ 560 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/xavier34s/ai-token) · [官网](https://xavier34s.github.io/ai-token/) · 个人维护
+⭐ 560 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/xavier34s/ai-token) · [官网](https://xavier34s.github.io/ai-token/) · 个人维护
 
 **为 AI 模型消费提供统一计价单位 AIT 与本地预算网关**
 

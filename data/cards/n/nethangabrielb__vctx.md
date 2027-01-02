@@ -1,6 +1,6 @@
 # nethangabrielb/vctx
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nethangabrielb/vctx) · [官网](https://vctx.nethangabrielb.dev/) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nethangabrielb/vctx) · [官网](https://vctx.nethangabrielb.dev/) · 个人维护
 
 **给 Pi/OpenCode/OMP 编码 agent 提供本地上下文归档与按需取回**
 

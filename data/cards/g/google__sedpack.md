@@ -1,6 +1,6 @@
 # google/sedpack
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/google/sedpack) · [官网](https://google.github.io/sedpack/) · 组织维护
+⭐ 40 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/google/sedpack) · [官网](https://google.github.io/sedpack/) · 组织维护
 
 **面向深度学习的可扩展数据打包库**
 

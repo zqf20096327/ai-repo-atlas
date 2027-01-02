@@ -1,10 +1,10 @@
 # NPC-Worldwide/npcpy
 
-⭐ 1,540 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
+⭐ 1,540 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
 
-**多模态 LLM、Agent 与知识图谱研发的 Python 库**
+**面向开发者的多模态 LLM、Agent 与知识图谱开发库**
 
-npcpy 为多模态语言模型、代理式 AI 与知识图谱的研发提供基础原语：NPC/Agent/ToolAgent/CodingAgent 类、NPCArray 多代理辩论与并行执行、基于 .npc/.jinx/team.ctx 文件的团队编排、MCP 服务器接入、知识图谱休眠/演化生命周期函数，以及返回类型化决策结果的 decision 模块。支持本地推理后端与云提供商，可经 Flask 提供服务。通过 pip 安装，面向构建 AI 应用与多代理系统的研究与开发人员。
+npcpy 是一个 Python 库，为多模态语言模型、Agent 与知识图谱的研发提供基础原语。核心机制包括：NPC/Agent/ToolAgent/CodingAgent 类、NPCArray 多智能体辩论与并行执行、NPC Context-Agent-Tool 数据层、带 sleep/dream 生命周期的知识图谱、.npc/.jinx/team.ctx 文件格式定义团队、MCP server 集成、Flask 服务与流式输出。通过 pip 安装，支持本地（llama.cpp/LM Studio/ollama/omlx）与云端多种 provider，另提供 get_decision_response 返回带概率的类型化决策结果。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ npcpy 为多模态语言模型、代理式 AI 与知识图谱的研发提供基�
 
 ## 能力要点
 
-- NPC/Agent/ToolAgent/CodingAgent 与多代理 Team/NPCArray 编排
-- get_decision_response 返回 choice/noul/score 类型化答案与置信度
-- 知识图谱 kg_initial/kg_evolve/kg_sleep/kg_dream 生命周期函数
-- .npc/.jinx/team.ctx 文件格式与 MCP 服务器集成
+- 支持本地（llama.cpp/LM Studio/ollama/omlx）与云端 provider 调用 LLM
+- NPC/Agent/ToolAgent/CodingAgent 与 NPCArray 多智能体辩论及并行执行
+- 知识图谱支持 sleep/dream 生命周期处理
+- get_decision_response 返回带置信度与概率的类型化决策
 
 ## 适用场景
 
-- 搭建多代理团队并用文件定义角色与工作流
-- 在本地后端上快速试验类型化决策调用
-- 接入 MCP 服务器为代理扩展外部工具
-- 构建并演化知识图谱用于研究项目
+- 构建多 Agent 团队并编排任务分工
+- 用本地 Ollama 模型快速试验 LLM 调用与工具 Agent
+- 为研究或应用搭建知识图谱并做增量演化
+- 通过 MCP server 为 Agent 接入外部工具与网络服务
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `知识图谱` `多模态` · 领域:Agent 开发
+`Agent 框架` `多智能体` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: `npcpy` is a library that provides key primitives for research and development with multimodal language models, age
-> L131: ### Agent with tools
+> L132: The `Agent` class in `npcpy` comes with a set of default tools (sh, python, edit_file, web_search, etc.)
+> L194: ### Knowledge Graph with Sleep/Dream Lifecycle
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `615d825fce32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `1a3e86e842fd` · [字段定义](../../DATASET.md)*

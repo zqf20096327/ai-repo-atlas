@@ -1,6 +1,6 @@
 # VideoBeeYT/BeeFast
 
-⭐ 4 · Cuda · MIT · 推送 2026-12-31 · [GitHub](https://github.com/VideoBeeYT/BeeFast) · [官网](https://github.com/VideoBeeYT/UnderVolta) · 个人维护
+⭐ 4 · Cuda · MIT · 推送 2027-01-01 · [GitHub](https://github.com/VideoBeeYT/BeeFast) · [官网](https://github.com/VideoBeeYT/UnderVolta) · 个人维护
 
 **面向 Tesla V100 的 Qwen4-35B-A3B 推理引擎**
 

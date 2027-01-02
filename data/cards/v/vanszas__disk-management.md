@@ -1,6 +1,6 @@
 # vanszas/disk-management
 
-⭐ 9 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/vanszas/disk-management) · [官网](https://vanszas.github.io/disk-management/) · 个人维护
+⭐ 9 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/vanszas/disk-management) · [官网](https://vanszas.github.io/disk-management/) · 个人维护
 
 **Windows 磁盘分析与缓存清理工具，含 GPU/Ollama 监控**
 

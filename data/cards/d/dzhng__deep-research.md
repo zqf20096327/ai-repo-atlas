@@ -1,6 +1,6 @@
 # dzhng/deep-research
 
-⭐ 20,029 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dzhng/deep-research) · 个人维护
+⭐ 20,031 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dzhng/deep-research) · 个人维护
 
 **AI 深度研究助手：迭代搜索并生成研究报告**
 

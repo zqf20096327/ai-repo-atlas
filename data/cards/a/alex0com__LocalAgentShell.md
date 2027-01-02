@@ -1,6 +1,6 @@
 # alex0com/LocalAgentShell
 
-⭐ 4 · Swift · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/alex0com/LocalAgentShell) · 个人维护
+⭐ 5 · Swift · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/alex0com/LocalAgentShell) · 个人维护
 
 **在 iPhone 上本地运行 LLM 并让 agent 在内置 Linux 中执行任务**
 

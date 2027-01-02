@@ -1,6 +1,6 @@
 # thisis-Blake/gguf-cassette
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/thisis-Blake/gguf-cassette) · [官网](https://doi.org/10.5281/zenodo.25690885) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/thisis-Blake/gguf-cassette) · [官网](https://doi.org/10.5281/zenodo.25690885) · 个人维护
 
 **为量化 MoE GGUF 模型提供 34MB 可逆专家槽位补丁与实时路由调节**
 

@@ -1,6 +1,6 @@
 # blogminhquy/javis-os
 
-⭐ 1,219 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/blogminhquy/javis-os) · [官网](https://javisos.com) · 个人维护
+⭐ 1,229 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/blogminhquy/javis-os) · [官网](https://javisos.com) · 个人维护
 
 **自托管的多模型 AI 工作队运行时，共享记忆与工具**
 

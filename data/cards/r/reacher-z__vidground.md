@@ -1,6 +1,6 @@
 # reacher-z/vidground
 
-⭐ 51 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 个人维护 · 中文 README
 
 **视频问答训练数据的视觉必要性过滤器：剔除无需看视频即可作答的样本**
 

@@ -1,6 +1,6 @@
 # prodlint/prodlint
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-28 · [GitHub](https://github.com/prodlint/prodlint) · [官网](https://prodlint.com) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/prodlint/prodlint) · [官网](https://prodlint.com) · 个人维护
 
 **为 AI 生成的前端应用做上线前检查的零配置 CLI**
 

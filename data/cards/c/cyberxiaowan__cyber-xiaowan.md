@@ -1,6 +1,6 @@
 # cyberxiaowan/cyber-xiaowan
 
-⭐ 430 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/cyberxiaowan/cyber-xiaowan) · [官网](https://xiaowanbuzai.com/?utm_source=github&utm_medium=repo_sidebar) · 个人维护 · 中文 README
+⭐ 433 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/cyberxiaowan/cyber-xiaowan) · [官网](https://xiaowanbuzai.com/?utm_source=github&utm_medium=repo_sidebar) · 个人维护 · 中文 README
 
 **Personal Agent 的思考方法 Skill：帮你理顺决策、写作与商业判断**
 

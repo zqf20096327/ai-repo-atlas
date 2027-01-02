@@ -1,16 +1,16 @@
 # ausboss/ComfyUI-AusBoss
 
-⭐ 206 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ausboss/ComfyUI-AusBoss) · [官网](https://registry.comfy.org/nodes/ausboss-nodes) · 个人维护
+⭐ 223 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ausboss/ComfyUI-AusBoss) · [官网](https://registry.comfy.org/nodes/ausboss-nodes) · 个人维护
 
-**面向 ComfyUI 的图像/视频工作流自定义节点包**
+**为 ComfyUI 用户提供图像/视频工作流的自定义节点包**
 
-作者为自己 ComfyUI 工作流制作的节点集合，覆盖图像与视频处理：点击或按名称生成蒙版、拖拽手柄完成裁剪/旋转/填充、局部重绘与外绘并保留原始像素、分块放大、视频时间线裁剪、文件夹批量处理、布局框、LoRA 堆叠加载器及工作流书签与开关等。通过 ComfyUI-Manager、comfy 命令行或 git clone 安装，依赖 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV，模型权重不自动下载。另提供 SKILL.md 供 AI agent 学习其视频工作流。
+作者为自己 ComfyUI 工作流编写的节点集合，随版本持续新增：点击或文字生成物体遮罩、拖拽手柄裁剪/旋转/补边、修补与外绘后把未改动区域还原为原始像素（Stitch Inpaint）、平铺放大至目标百万像素、视频时间线裁剪、文件夹批量处理、版面框、LoRA 堆叠加载器，以及工作流书签与开关。通过 ComfyUI-Manager、comfy CLI 或 git clone 安装；依赖 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV，权重不自动下载。2.0 版移除了 LM Studio Chat 等节点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Mask by Touch 点击取蒙版、Mask by Name 按文本描述取蒙版与抠图
-- Stitch Inpaint 将未被要求修改的区域还原为原始像素
-- 支持 SeedVR2、Kandinsky SR 及放大模型的图像/视频 Upscale 与分块放大
-- 提供 npx skills add 安装的 agent 技能文件，供 Claude Code/Codex/Cursor 学习视频工作流
+- Mask by Touch 点击取遮罩，Mask by Name 按文字描述取遮罩与抠图
+- Stitch Inpaint 在修补/外绘后保留未请求改动区域的原始像素
+- 支持 SeedVR2、Kandinsky SR 或放大模型的一次运行内对比与平铺放大
+- 提供 npx skills add 的技能文件，供 Claude Code/Codex/Cursor 等 agent 学习视频工作流
 
 ## 适用场景
 
-- 为 ComfyUI 工作流添加蒙版、裁剪、局部重绘等图像编辑节点
-- 对图片和视频做放大与分块超分辨率处理
-- 批量对文件夹中勾选的图片运行同一工作流
-- 让本地 AI agent 学习并代为配置视频工作流
+- 在 ComfyUI 中做 inpaint/outpaint 并保留原图未改区域
+- 对文件夹中的多张图批量运行同一工作流
+- 为满足模型尺寸要求做 8/16/32 整除的裁剪与补边
+- 让本地 AI agent 帮助编写和运行视频工作流
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L2:  ComfyUI nodes for image and video work.
-> L17: - **Mask by Touch:** click a thing on the picture and get its mask. Hover shows what a click would take, and **Fine
-> L53: The pack uses the Pillow, NumPy, Torch and PyAV that come with ComfyUI. Each example lists the models it needs on i
+> L15: Most of them are for image and video work. ComfyUI's core nodes already cover the basics, like seeds, sizes and pro
+> L40: In **ComfyUI-Manager**, open the Custom Nodes Manager, search for **AusBoss** and install it. From the command line
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `95a21eee5dd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `b581fb5aceda` · [字段定义](../../DATASET.md)*

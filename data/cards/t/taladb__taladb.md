@@ -1,6 +1,6 @@
 # taladb/taladb
 
-⭐ 102 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/taladb/taladb) · [官网](https://taladb.dev) · 组织维护
+⭐ 101 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/taladb/taladb) · [官网](https://taladb.dev) · 组织维护
 
 **内嵌式文档与向量数据库：支撑本地优先 AI 应用**
 

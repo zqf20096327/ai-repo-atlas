@@ -1,6 +1,6 @@
 # AlibabaResearch/SparkDiffusion
 
-⭐ 605 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/AlibabaResearch/SparkDiffusion) · [官网](https://sparkdiffusion.github.io/) · 组织维护 · 中文 README
+⭐ 616 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/AlibabaResearch/SparkDiffusion) · [官网](https://sparkdiffusion.github.io/) · 组织维护 · 中文 README
 
 **视频与流式音视频生成加速框架，含训练蒸馏与推理算子**
 

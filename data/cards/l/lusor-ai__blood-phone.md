@@ -1,6 +1,6 @@
 # lusor-ai/blood-phone
 
-⭐ 381 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lusor-ai/blood-phone) · [官网](https://github.com/lusor-ai/blood-phone) · 组织维护
+⭐ 533 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lusor-ai/blood-phone) · [官网](https://github.com/lusor-ai/blood-phone) · 组织维护
 
 **终端与 MCP 主机控制 Android/iPhone 手机的单二进制 CLI**
 

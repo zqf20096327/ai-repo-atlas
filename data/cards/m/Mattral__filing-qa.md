@@ -1,6 +1,6 @@
 # Mattral/filing-qa
 
-⭐ 127 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Mattral/filing-qa) · 个人维护
+⭐ 131 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Mattral/filing-qa) · 个人维护
 
 **财报文档多模态问答系统：带数字溯源与引用的回答**
 

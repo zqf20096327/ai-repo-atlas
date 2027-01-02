@@ -1,6 +1,6 @@
 # the-kaitchup/kaiLLM
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/the-kaitchup/kaiLLM) · [官网](https://kaitchup.substack.com) · 组织维护 · 中文 README
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-27 · [GitHub](https://github.com/the-kaitchup/kaiLLM) · [官网](https://kaitchup.substack.com) · 组织维护 · 中文 README
 
 **面向 NVIDIA GPU 的低位量化 GGUF/kaiPTQ 模型推理引擎**
 

@@ -1,6 +1,6 @@
 # iosaka-co/hipocampo
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/iosaka-co/hipocampo) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/iosaka-co/hipocampo) · 个人维护
 
 **AI agent 共享长期记忆：自托管 MCP 记忆服务**
 

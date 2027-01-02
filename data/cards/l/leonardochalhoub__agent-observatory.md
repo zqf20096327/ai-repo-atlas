@@ -1,6 +1,6 @@
 # leonardochalhoub/agent-observatory
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/leonardochalhoub/agent-observatory) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/leonardochalhoub/agent-observatory) · 个人维护 · 中文 README
 
 **本地仪表盘：查看 Claude Code/Codex agent 的运行、任务、耗时与成本**
 

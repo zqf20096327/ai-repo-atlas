@@ -1,6 +1,6 @@
 # john-rocky/CoreML-LLM
 
-⭐ 213 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/john-rocky/CoreML-LLM) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 213 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/john-rocky/CoreML-LLM) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **Swift 包：在 iPhone/Mac 上经 CoreML 于 ANE 运行 LLM**
 

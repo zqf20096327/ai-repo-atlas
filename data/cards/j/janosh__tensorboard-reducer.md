@@ -1,6 +1,6 @@
 # janosh/tensorboard-reducer
 
-⭐ 78 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/janosh/tensorboard-reducer) · [官网](https://pypi.org/project/tensorboard-reducer) · 个人维护
+⭐ 77 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/janosh/tensorboard-reducer) · [官网](https://pypi.org/project/tensorboard-reducer) · 个人维护
 
 **为研究者合并多条 TensorBoard 训练曲线并计算统计量**
 

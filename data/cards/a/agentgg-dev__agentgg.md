@@ -1,10 +1,10 @@
 # agentgg-dev/agentgg
 
-⭐ 495 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/agentgg-dev/agentgg) · [官网](https://agentgg.dev/) · 组织维护
+⭐ 497 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/agentgg-dev/agentgg) · [官网](https://agentgg.dev/) · 组织维护
 
-**面向开发者的 agentic SAST 代码安全扫描器**
+**面向开发者的 agentic SAST 扫描器：AI agent 审计代码与 PR diff**
 
-命令行形式的 agentic SAST 扫描器：agent 读取代码、追踪 import、检查调用图并在报告前确认发现，而非传统模式匹配。可扫描整个仓库或 git diff（PR 审查），扫描前先做 recon 摸底，中断后可断点续扫，输出 markdown 报告与本地 Web 查看器。通过 npm 安装，需 Node.js 20+，须接入一个模型提供商；live validation 需要 Docker。README 声明处于 beta 阶段。
+agentgg 是一个 agentic SAST（静态应用安全测试）扫描器：agent 读取代码并推理，跟踪 import 与调用图，在报告前确认发现，而非传统的模式匹配。可扫描整个仓库或 git diff（用于 PR 审查），每次扫描先做快速 recon 阶段，中断的扫描可在重跑时恢复。扫描结果输出为 summary.md 与逐条发现的 markdown 文件，并带本地 web UI 查看器。需 Node.js 20+ 与一个模型提供商账号，live validation 需 Docker。当前处于 beta 阶段。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 100+ AI 安全 agent，agent 定义为单个 markdown 文件，可自行编写
-- 支持整仓扫描与 git diff 的 PR 式增量扫描，中断可续扫
-- 支持多种模型提供商（含本地 Ollama 与 Codex workspace 登录）
-- agentgg create 可将事故报告转化为可复用 agent
+- 100+ 个 AI 安全 agent，以 markdown 文件定义 agent（YAML frontmatter + prompt 正文）
+- 支持整仓扫描与 git diff 的 PR 式增量扫描，扫描可断点恢复
+- agent 目录首次扫描时自动从 agentgg-agents 仓库下载，支持从事件报告生成可复用 agent
+- 支持多种模型后端：Anthropic、OpenAI、Codex（ChatGPT 工作区登录）、AWS Bedrock、Google Vertex AI、OpenRouter、本地 Ollama
 
 ## 适用场景
 
-- 对整个代码仓库运行安全扫描
-- 在 CI 中审查 PR 的代码变更
-- 把历史漏洞事故报告沉淀为可复用的检测 agent
+- 对整个代码仓库做白盒安全扫描
+- 在 CI/PR 流程中只扫描变更的 diff
+- 用本地 Ollama 作为模型后端运行安全审计
+- 把过去的安全事件报告转成可复用的检测 agent
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L7: `agentgg` is an agentic SAST scanner. Its agents read your code and reason about it — they follow imports, check the
-> L25: Requires Node.js 20+. You also need an account with one model provider — Anthropic, OpenAI API, Codex with a ChatGP
+> L23: Requires Node.js 20+. You also need an account with one model provider — Anthropic, OpenAI API, Codex with a ChatGP
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `e6b887004cd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0407d7f33f62` · [字段定义](../../DATASET.md)*

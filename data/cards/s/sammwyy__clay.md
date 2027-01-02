@@ -1,6 +1,6 @@
 # sammwyy/clay
 
-⭐ 23 · C · 推送 2026-08-25 · [GitHub](https://github.com/sammwyy/clay) · 个人维护
+⭐ 24 · C · 推送 2026-08-25 · [GitHub](https://github.com/sammwyy/clay) · 个人维护
 
 **终端里的紧凑 AI 编码代理外壳，自带多模型接入**
 

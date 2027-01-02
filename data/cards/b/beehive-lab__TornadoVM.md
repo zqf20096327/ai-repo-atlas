@@ -1,6 +1,6 @@
 # beehive-lab/TornadoVM
 
-⭐ 1,607 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/beehive-lab/TornadoVM) · [官网](https://www.tornadovm.org) · 组织维护
+⭐ 1,607 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/beehive-lab/TornadoVM) · [官网](https://www.tornadovm.org) · 组织维护
 
 **让 Java 代码 JIT 编译运行在 GPU 上的编程框架**
 

@@ -1,10 +1,10 @@
 # QwenAudio/Fun-ASR
 
-⭐ 1,656 · C · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
+⭐ 1,656 · C · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/QwenAudio/Fun-ASR) · [官网](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · 组织维护 · 中文 README
 
-**通义实验室语音识别模型库：本地CPU转写与多路径部署**
+**面向开发者与终端用户的语音识别模型家族与部署路径集合**
 
-来自 Tongyi Lab 的 Fun-ASR 语音识别模型仓库，包含 Fun-ASR-Nano（中英日、7种方言、26种口音、800M 参数）与 31 语言的 MLT-Nano 两个检查点。提供多条使用路径：Transformers 原生加载、FunASR 工具包、llama.cpp/GGUF 纯 CPU 推理（无 Python）、vLLM 高吞吐批处理与流式服务，另有 Windows 离线字幕应用与 Colab 微调（LoRA）。支持 token 级时间戳、VAD 分段、说话人分离（组合 fsmn-vad 与 cam++）、歌词识别；说话人标签非检查点原生能力，长音频在 vLLM 单遍解码下可能截断需预分段。
+Tongyi Lab 的 Fun-ASR 语音识别模型仓库，包含 Fun-ASR-Nano（中/英/日及 7 种方言、26 种地方口音）与 31 语言的 MLT-Nano 两个 800M 参数检查点。提供多条使用路径：FunASR Python 包本地 CPU 推理、原生 Hugging Face Transformers 快速上手、llama.cpp/GGUF 无 GPU 无 Python 二进制部署、vLLM 高吞吐批量与实时流式服务（离线批量/流式 SDK/WebSocket 三种模式），并附 Windows 免 Python 字幕工具、说话人分离示例、token 时间戳与 LoRA 微调 Colab。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Fun-ASR-Nano 支持中英日，含 7 大方言与 26 种地区口音
-- MLT-Nano 检查点覆盖 31 种语言，侧重东亚与东南亚语言
-- llama.cpp/GGUF 纯 CPU 本地推理，无需 GPU 与 Python
-- vLLM 原生集成：离线批处理、流式 SDK 与 WebSocket 服务三种模式
+- Fun-ASR-Nano 支持中文 7 大方言与 26 种地方口音，MLT-Nano 覆盖 31 种语言
+- vLLM 原生集成，提供离线批量、流式 SDK 与 WebSocket 服务三种模式
+- llama.cpp/GGUF 验证包支持 Linux/macOS/Windows 无 GPU 无 Python 运行
+- 原生 token 时间戳输出，可写 SRT/WebVTT/JSON 字幕文件
 
 ## 适用场景
 
-- 会议或车载等远场高噪声环境下的语音转写
-- 视频/录音批量生成 SRT、WebVTT 字幕文件
-- 边缘设备或纯 CPU 环境离线运行语音识别
-- 31 种多语言语音的批量转写与实时字幕服务
+- 把会议或视频录音离线转成字幕（SRT/WebVTT）
+- 在 CPU 或边缘设备上本地转写音频而不上传数据
+- 用 vLLM 部署大规模批量转写或实时字幕服务
+- 识别含音乐背景的歌曲歌词或方言口音语音
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: Fun-ASR is a family of speech recognition models from Tongyi Lab. Use **Nano** for Chinese (including Cantonese), En
-> L66: # Native Transformers quickstart
-> L217: Fun-ASR natively integrates the vLLM engine for high-throughput batch inference and production-grade real-time str
+> L87: - **Far-field High-noise Recognition:** Deeply optimized for far-distance sound pickup and high-noise scenarios (su
+> L219: Fun-ASR natively integrates the vLLM engine for high-throughput batch inference and production-grade real-time str
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8b0adcca7e1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `501be00d5789` · [字段定义](../../DATASET.md)*

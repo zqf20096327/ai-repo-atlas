@@ -1,6 +1,6 @@
 # yuseferi/opencode-litellm
 
-⭐ 121 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yuseferi/opencode-litellm) · [官网](https://www.npmjs.com/package/opencode-plugin-litellm) · 个人维护
+⭐ 123 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yuseferi/opencode-litellm) · [官网](https://www.npmjs.com/package/opencode-plugin-litellm) · 个人维护
 
 **为 OpenCode CLI/Desktop 接入 LiteLLM 代理并自动发现模型的插件**
 

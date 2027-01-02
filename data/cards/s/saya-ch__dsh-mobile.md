@@ -1,10 +1,10 @@
 # saya-ch/dsh-mobile
 
-⭐ 1,194 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/saya-ch/dsh-mobile) · [官网](https://dsh-mobile.saya.work/) · 个人维护 · 中文 README
+⭐ 1,198 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/saya-ch/dsh-mobile) · [官网](https://dsh-mobile.saya.work/) · 个人维护 · 中文 README
 
-**在手机上远程使用电脑端 DeepSeek Harness 的插件与 App**
+**用手机远程使用电脑上 DeepSeek Harness 的插件与客户端**
 
-DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android App 通过局域网或多种远程通道访问电脑上的 DSH，沿用同一份会话、工作区、消息与工具。通道包括 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理与 iroh 加密直连；支持扫码/链接配对、独立 HTTPS、设备信任管理与网页推送。插件不修改 DSH 源码，通过插件管理器或 npm 安装；iOS 无原生 App，以 Safari 主屏幕 PWA 方式使用。
+DeepSeek Harness 的社区插件，让手机浏览器、Android App 或 Windows 客户端通过局域网或多种远程通道连接电脑，继续使用电脑上的会话、工作区、消息和工具。支持局域网私钥 CA、Tailscale Funnel、cpolar、cloudflared、自建 FRP、iroh 加密直连等通道，提供扫码/链接配对、设备管理与撤销、诊断报告，以及 iPhone/iPad PWA 网页推送。插件不修改 DeepSeek Harness 源码。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持局域网及 Tailscale、cpolar、cloudflared、FRP、反向代理、iroh 等多通道连接
-- 扫码/链接/密钥配对与电脑端设备授权撤销管理
-- iPhone/iPad 以 PWA 方式使用并支持网页推送（iOS 18.4+）
-- 在 DSH 对话中以 /mobile 指令定制手机端界面
+- 7 种远程通道：Tailscale、cpolar、cloudflared、FRP、反向代理、托管 Caddy、iroh
+- 扫码/链接/密钥配对与多设备管理，设备可从电脑端撤销
+- iPhone/iPad 主屏幕 PWA 网页推送，锁屏后可接收六类提醒
+- 可在 DSH 对话中用 /mobile 命令定制手机端界面
 
 ## 适用场景
 
-- 在手机上继续操作电脑端的 DeepSeek Harness 会话与工具
-- 离开电脑所在网络时经远程通道继续访问
-- 为 iPhone/iPad 添加主屏幕 Web App 并接收推送提醒
-- 多台电脑统一在 App 设备列表中管理与切换
+- 在同一 Wi-Fi 下用手机继续电脑上的 DSH 会话
+- 外出时通过远程隧道访问家里电脑的编码 agent
+- iPhone 上免安装添加主屏幕 Web App 并接收任务通知
 
 ## 场景标签
 
@@ -38,8 +37,8 @@ DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android 
 
 ## 证据(README 行号)
 
-> L1: 用手机使用电脑中的 DeepSeek Harness
 > L47: DSH Mobile 是一个 DeepSeek Harness 插件，让手机浏览器或 Android App 通过局域网，或可选的 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理
+> L91: - **多种远程通道**：Tailscale、cpolar、cloudflared 快速/命名隧道、自建 FRP、自有反向代理，以及无需域名和公网端口的 iroh；Windows/Linux x64 还可由插件托管 Caddy H
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `f3bc515c08af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `860a4fc8f442` · [字段定义](../../DATASET.md)*

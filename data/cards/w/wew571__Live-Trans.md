@@ -1,6 +1,6 @@
 # wew571/Live-Trans
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wew571/Live-Trans) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wew571/Live-Trans) · 个人维护
 
 **Windows 本地屏幕/漫画/游戏日英翻译越南语工具**
 

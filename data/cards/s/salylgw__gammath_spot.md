@@ -1,6 +1,6 @@
 # salylgw/gammath_spot
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/salylgw/gammath_spot) · [官网](https://www.gammathworks.com/stockanalysissoftware) · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/salylgw/gammath_spot) · [官网](https://www.gammathworks.com/stockanalysissoftware) · 个人维护
 
 **面向个人投资者的股票技术分析工具包，提供 gScore 评分与回测**
 

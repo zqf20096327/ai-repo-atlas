@@ -1,6 +1,6 @@
 # tonydzi/sqlite-graph-memory
 
-⭐ 21 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tonydzi/sqlite-graph-memory) · [官网](https://pypi.org/project/sqlite-graph-memory/) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tonydzi/sqlite-graph-memory) · [官网](https://pypi.org/project/sqlite-graph-memory/) · 个人维护 · 中文 README
 
 **为 Claude Code/Cursor/Codex 提供 markdown 笔记图谱记忆的 MCP 服务器**
 

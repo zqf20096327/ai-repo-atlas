@@ -1,6 +1,6 @@
 # xiaoan17/seu-cli
 
-⭐ 3 · Go · 推送 2026-12-31 · [GitHub](https://github.com/xiaoan17/seu-cli) · [官网](https://www.npmjs.com/package/@anbc_17/seu-cli) · 组织维护 · 中文 README
+⭐ 3 · Go · 推送 2027-01-01 · [GitHub](https://github.com/xiaoan17/seu-cli) · [官网](https://www.npmjs.com/package/@anbc_17/seu-cli) · 组织维护 · 中文 README
 
 **东南大学校园服务 CLI，为师生与 AI Agent 提供只读 JSON 接口**
 

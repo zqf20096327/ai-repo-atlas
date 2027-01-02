@@ -1,6 +1,6 @@
 # Ashcarnage/Skyline
 
-⭐ 3 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Ashcarnage/Skyline) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Ashcarnage/Skyline) · 个人维护
 
 **macOS 开源语音桌面代理：说话即代你点击与输入**
 

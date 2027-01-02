@@ -1,6 +1,6 @@
 # messaoud-pgr/ai-voice-changer-latest
 
-⭐ 54 · MIT · 推送 2026-12-31 · [GitHub](https://github.com/messaoud-pgr/ai-voice-changer-latest) · 个人维护
+⭐ 54 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/messaoud-pgr/ai-voice-changer-latest) · 个人维护
 
 **Windows 便携版 AI 变声工具包，本地配置与实时语音管线**
 

@@ -1,10 +1,10 @@
 # igrbible/Ruach_Studio
 
-⭐ 193 · C++ · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 个人维护 · 中文 README
+⭐ 195 · C++ · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 个人维护
 
-**本地运行的 AI 音乐生成工作站：写词与风格即整曲合成**
+**本地开源 AI 音乐生成工作室：输入词与风格整曲成歌**
 
-围绕开源歌曲模型 YuE2-RS-FTW-4.6B 构建的本地音乐工作站，在自有 GPU 上完成作曲、演唱与渲染，数据不离开本机。包含八个房间：写词、作曲（先出可编辑的 ABC 乐谱与钢琴卷帘）、Refiner 后期（30+ 节点与 DAW）、封面与 MV 生成、旁白朗读、作品管理与 LoRA 训练。提供 Windows/Linux/macOS 安装包，首次启动拉取 13 GB 模型，需要 6 GB 起步的 NVIDIA 显卡，安装占用 30 GB 以上磁盘，不支持免费云 GPU。
+围绕开源歌曲模型 YuE2 构建的本地音乐工作站：写风格与歌词后由模型作曲、演唱并渲染整曲，所有文件留在本地 GPU 上。包含八个房间：作曲（先出 ABC 乐谱可钢琴卷帘编辑）、写词、Refiner 30+ 节点与 DAW、封面画师（Qwen-Image）、MV 摄影（MiniMax H3）、十二语言旁白（Drama 3）、作品管理库与 LoRA 训练器。提供 OpenAPI 与 MCP 接口。需自备 NVIDIA 显卡（6 GB 起短曲），不支持免费云 GPU，安装占 30 GB 以上磁盘。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 八个房间覆盖写词、作曲、后期、封面、MV、旁白、管理与 LoRA 训练
-- 先生成可编辑 ABC 乐谱与钢琴卷帘，可导入自有乐谱或 MIDI
-- Refiner 提供 stem 分离、响度目标母带、音转 MIDI 与带 EQ/压缩的 DAW
-- 提供 OpenAPI 接口与 MCP server，可接入 Claude Code 等客户端
+- 本地整曲生成：作曲、演唱、渲染，最长八分钟，乐谱先行可编辑
+- 八个房间覆盖写词、精修、封面、MV、旁白、素材库与 LoRA 训练
+- 提供 OpenAPI 3.1 与 MCP 服务器接入 Claude Code 等客户端
+- Windows/Linux 提供安装包，数据不出本机
 
 ## 适用场景
 
-- 在本地显卡上从歌词与风格生成整首歌曲
-- 先编辑乐谱再让模型续写或伴奏演唱
-- 用自己的歌曲 LoRA 训练专属模型
-- 生成封面与节拍剪辑的音乐视频
+- 用自己的显卡整曲生成歌曲并保留全部工程文件
+- 用 LoRA 训练器教模型唱自己的歌
+- 为歌曲生成封面与 MV 关键帧
+- 通过 REAPER 工程或 DAWproject 导入自己的 DAW 精修
 
 ## 场景标签
 
-`图像生成` `微调` · 领域:内容生成
+`图像生成` `视频生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: **A free, open-source, local AI music generator (an open alternative to SUNO): write the words and a style, and the 
-> L42: **Songs from words, on your own machine.** A full studio around **YuE2**, the open song model: write the style and 
 > L47: > - **Eight rooms on one page**: the Musician makes the song, the Writer writes it, the Refiner finishes it, the Ar
+> L64: > - **Scripts and agents**: an API (OpenAPI 3.1) and an MCP server for Claude Code, Claude Desktop or any MCP clien
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `0af569ca8519` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `9851a3c7f0a3` · [字段定义](../../DATASET.md)*

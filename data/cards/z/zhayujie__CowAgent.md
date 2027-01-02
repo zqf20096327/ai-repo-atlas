@@ -1,6 +1,6 @@
 # zhayujie/CowAgent
 
-⭐ 48,639 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/zhayujie/CowAgent) · [官网](https://cowagent.ai) · 个人维护 · 中文 README
+⭐ 48,670 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zhayujie/CowAgent) · [官网](https://cowagent.ai) · 个人维护 · 中文 README
 
 **个人开源 AI 助手与 Agent Harness：规划任务、调用工具、自进化**
 

@@ -1,6 +1,6 @@
 # ThomasGJack/SimpleEngine
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ThomasGJack/SimpleEngine) · [官网](https://se.simplegames.fr) · 个人维护
+⭐ 3 · Rust · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ThomasGJack/SimpleEngine) · [官网](https://se.simplegames.fr) · 个人维护
 
 **面向游戏开发者的免费开源 2D/3D Rust 游戏引擎，带 AI 助手**
 

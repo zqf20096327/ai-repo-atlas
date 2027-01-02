@@ -1,10 +1,10 @@
 # bostrot/wslmanager
 
-⭐ 4,117 · Dart · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/bostrot/wslmanager) · [官网](https://wslmanager.com) · 个人维护
+⭐ 4,117 · Dart · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/bostrot/wslmanager) · [官网](https://wslmanager.com) · 个人维护
 
-**管理 WSL 发行版的 GUI，另含 AI 助手与 MCP 服务器**
+**无需记 wsl 命令即可安装/备份/迁移 WSL 发行版的 GUI**
 
-免费开源的 Windows Subsystem for Linux 图形管理工具：内置目录安装发行版、备份/复制/移动/还原实例、编辑 .wslconfig、挂载磁盘、SSH 远程管理 WSL；在 macOS 上通过 Apple Virtualization 框架管理原生 Linux/macOS 虚拟机。Pro 付费层提供带工具调用的 AI 助手、MCP 服务器（供 Claude Desktop/Claude Code 等 MCP 客户端驱动 WSL）、沙箱 AI 与 Web 仪表盘；AI 功能使用用户自备的 OpenAI 兼容 API key，不托管任何 AI 服务。自 2021 年起为个人业余项目。
+基于 Flutter 的开源 GUI，用于管理 Windows 上的 WSL 发行版及 macOS 上的原生虚拟机（Apple Virtualization framework，beta）。支持从内置目录或 rootfs 安装、复制/重命名/迁移/备份/还原实例、压缩虚拟磁盘、将 Docker 镜像转为发行版、编辑 .wslconfig、SSH 远程管理、磁盘挂载、多语言界面。Windows 提供 Arm64 安装包与便携包；AI 助手、MCP 服务器、Web 面板等属一次性付费的 Pro 层，AI 凭用户自带的 OpenAI 兼容 API key 运行，不托管任何 AI 服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 免 CLI 完成 WSL 发行版的安装、备份、迁移与配置
-- MCP 服务器将 WSL 全生命周期工具暴露给外部 AI 客户端
-- 把任意 Docker 镜像转为发行版实例，无需安装 Docker
-- macOS 上通过 Virtualization 框架管理 Linux 与 macOS 虚拟机
+- 安装/复制/迁移/备份/删除发行版与压缩虚拟磁盘
+- 可用任意 Docker 镜像创建发行版，无需安装 Docker
+- 内置 AI 助手与 MCP 服务器（Pro），工具调用可操作 WSL
+- macOS 上通过 Apple Virtualization framework 管理 Linux/macOS 虚拟机
 
 ## 适用场景
 
-- 用图形界面备份、迁移或还原多个 WSL 发行版
-- 让 Claude Desktop 等外部 AI 客户端通过 MCP 操作 WSL 环境
-- 在 Mac 上创建和管理 Linux/macOS 虚拟机
-- 把配置好的发行版打包为可移植 .wsl 文件分发
+- 不用命令行安装、备份和迁移 WSL 发行版
+- 让 AI agent 通过 MCP 调用工具操作 WSL 环境
+- 在 Mac 上以 GUI 创建和管理 Linux/macOS 虚拟机
+- 用沙箱发行版隔离运行 AI 工具
 
 ## 场景标签
 
- · 领域:开发者工具/系统管理
+ · 领域:开发工具/系统管理
 
 ## 证据(README 行号)
 
-> L26: > **WSL Distro Manager** is a free, open source GUI for the Windows Subsystem
-> L91: - [x] **AI assistant with tools** — the built-in chat can actually *operate* your WSL: it lists and inspects distro
-> L106: > is free and stays free, and the whole app stays open source. Pro is the AI
+> L27: > **WSL Distro Manager** is a free, open source GUI for the Windows Subsystem
+> L92: - [x] **AI assistant with tools** — the built-in chat can actually *operate* your WSL: it lists and inspects distro
+> L112: ## 🤖 AI assistant & MCP *(Pro)*
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `e53c9c6417db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `21898a425731` · [字段定义](../../DATASET.md)*

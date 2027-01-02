@@ -1,6 +1,6 @@
 # krouter-memory/KRouter
 
-⭐ 84 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/krouter-memory/KRouter) · [官网](https://krouter-memory.github.io/KRouter/) · 个人维护 · 中文 README
+⭐ 85 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/krouter-memory/KRouter) · [官网](https://krouter-memory.github.io/KRouter/) · 个人维护 · 中文 README
 
 **面向编码 agent 的100%离线 Markdown 记忆与 MCP 服务器**
 

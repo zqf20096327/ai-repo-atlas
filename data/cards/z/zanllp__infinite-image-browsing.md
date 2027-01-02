@@ -1,6 +1,6 @@
 # zanllp/infinite-image-browsing
 
-⭐ 1,401 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/zanllp/infinite-image-browsing) · 个人维护 · 中文 README
+⭐ 1,401 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/zanllp/infinite-image-browsing) · 个人维护 · 中文 README
 
 **给 AI 绘图用户管理图片/视频的浏览器与整理工具**
 

@@ -1,6 +1,6 @@
 # manycore-research/PopAct
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/manycore-research/PopAct) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/manycore-research/PopAct) · 组织维护 · 中文 README
 
 **面向 AI agent 的开源 3D 产品视频工作室：AI 打初剪，人工精调**
 

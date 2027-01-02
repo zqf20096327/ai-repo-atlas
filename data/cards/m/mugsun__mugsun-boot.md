@@ -1,6 +1,6 @@
 # mugsun/mugsun-boot
 
-⭐ 31 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mugsun/mugsun-boot) · [官网](https://docs.mugsun.com/boot/) · 组织维护 · 中文 README
+⭐ 32 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mugsun/mugsun-boot) · [官网](https://docs.mugsun.com/boot/) · 组织维护 · 中文 README
 
 **企业开发者用 JDK21+Spring Boot 4 模块化后端脚手架**
 

@@ -1,6 +1,6 @@
 # memvid/canvas
 
-⭐ 25 · TypeScript · 推送 2026-01-05 · [GitHub](https://github.com/memvid/canvas) · [官网](https://memvid.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 Memvid 构建知识库搜索/聊天/仪表盘界面的 React UI 套件**
 

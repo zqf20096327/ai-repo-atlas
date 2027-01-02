@@ -1,6 +1,6 @@
 # calimsha/magi
 
-⭐ 7 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/calimsha/magi) · 个人维护
+⭐ 8 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/calimsha/magi) · 个人维护
 
 **用 AI 模型执行安全评估的编排框架（harness）**
 

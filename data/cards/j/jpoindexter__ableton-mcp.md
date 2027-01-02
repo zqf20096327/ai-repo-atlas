@@ -1,6 +1,6 @@
 # jpoindexter/ableton-mcp
 
-⭐ 68 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jpoindexter/ableton-mcp) · [官网](https://github.com/jpoindexter/ableton-mcp) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jpoindexter/ableton-mcp) · [官网](https://github.com/jpoindexter/ableton-mcp) · 个人维护
 
 **让 AI 客户端通过 MCP 控制 Ableton Live 的集成服务器**
 

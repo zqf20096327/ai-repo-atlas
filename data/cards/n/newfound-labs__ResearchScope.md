@@ -1,6 +1,6 @@
 # newfound-labs/ResearchScope
 
-⭐ 116 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/newfound-labs/ResearchScope) · [官网](https://newfound-labs.github.io/ResearchScope/) · 组织维护
+⭐ 116 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/newfound-labs/ResearchScope) · [官网](https://newfound-labs.github.io/ResearchScope/) · 组织维护
 
 **面向CS研究者的论文情报平台：评分排序、缺口发现、投稿推荐**
 

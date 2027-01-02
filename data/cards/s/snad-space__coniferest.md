@@ -1,6 +1,6 @@
 # snad-space/coniferest
 
-⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/snad-space/coniferest) · [官网](https://coniferest.snad.space) · 组织维护
+⭐ 18 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/snad-space/coniferest) · [官网](https://coniferest.snad.space) · 组织维护
 
 **天文学家做主动异常检测的隔离森林 Python 包**
 

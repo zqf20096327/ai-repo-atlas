@@ -1,16 +1,16 @@
 # panxunying/ai-coding-welfare
 
-⭐ 1,739 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
+⭐ 1,743 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
 
-**为开发者汇总可白嫖 Claude Code/Codex 的免费 API 中转站与公益站**
+**面向 AI 编程用户的免费 Claude Code/Codex API 中转站与公益站导航清单**
 
-以导航清单形式收录 12 个付费中转站与 10 个公益站，逐站标注首日可得额度、每日签到额度、兼容协议、可调用模型、注册方式与邀请码，并按费用、隐私、稳定性、响应速度给出中转站与公益站的对比维度说明。模型价格、在线状态由脚本抓取站点公开接口每 6 小时自动更新，附论坛用户评分、可用性历史与变动日志。提供 macOS/Linux/Windows 一键脚本写好 Claude Code 环境变量，站点详情页给出 Codex CLI 配置与连通性自测命令。
+以榜单形式收录 12 个付费中转站与 10 个公益站，逐站标注额度构成、注册方式、邀请码、兼容协议与可用模型，站点价格与在线状态由脚本抓取公开接口自动更新，并附 Tokenhub 论坛用户评分与 Atom 订阅。提供 macOS/Linux/Windows 一键脚本写入 Claude Code 环境变量，部分站点附 Codex CLI config 与 OpenAI SDK 接入配置示例。README 提示公益站存在数据收集与停服风险，敏感项目建议使用官方 API。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 22 个站点的额度构成、签到规则与邀请码信息逐站列出
-- 模型价格与在线状态由脚本抓取公开接口自动更新
-- 按费用/隐私/稳定性/速度对比中转站与公益站两类榜单
-- 提供 bash/PowerShell 一键配置脚本与 Codex CLI 接入示例
+- 收录 12 个中转站与 10 个公益站，标注额度、协议与模型清单
+- 模型价格与在线状态由脚本抓取站点接口每 6 小时自动更新
+- 提供跨平台一键配置脚本生成 Claude Code 环境变量
+- 配套多站自动签到浏览器扩展（覆盖 9 站）
 
 ## 适用场景
 
-- 零成本试用 Claude Code/Codex 前快速挑选可注册的福利站
-- 对比各站点隐私政策后决定是否用于非敏感项目
-- 按一键脚本配置环境变量接入中转站 API
+- 零成本领取各站注册/签到额度来体验 Claude Code 或 Codex
+- 为日常开发挑选稳定的中转 API 接入点
+- 对比各站点的隐私政策与计费倍率后选择接入
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: AI Coding 福利站导航
-> L5:  免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集
-> L41: ## 🚀 一分钟上车
+> L45: 本清单按运营与计费模式拆分为 **💼 中转站榜单** 与 **🎁 公益站榜单**，各榜内均按原有推荐顺序排列。请按需求与隐私敏感度选择：
+> L235: git clone --depth 1 https://github.com/panxunying/ai-coding-welfare.git && cd ai-coding-welfare
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `1b64111b420b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `3ef446f6e89f` · [字段定义](../../DATASET.md)*

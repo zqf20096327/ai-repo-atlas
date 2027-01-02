@@ -1,10 +1,10 @@
 # oryx-labs/oryxos
 
-⭐ 227 · Java · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/oryx-labs/oryxos) · [官网](https://oryx-labs.github.io/oryxos/) · 组织维护 · 中文 README
+⭐ 226 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/oryx-labs/oryxos) · [官网](https://oryx-labs.github.io/oryxos/) · 组织维护 · 中文 README
 
-**企业级自托管 Agent OS：统一构建、运行并治理 AI Agent 应用**
+**面向企业的自托管分布式 AI Agent 运行与治理平台**
 
-面向企业的开源自托管 Agent Harness OS：为 AI 应用提供共享运行时，覆盖 Agent 与任务生命周期（会话、记忆、状态、制品、证据）、模型路由与成本优化、知识库与上下文组装、Tools/MCP/企业系统集成。核心机制是治理嵌入执行路径：身份、授权、策略、审批、沙箱、审计、成本归属随任务执行。Java 构建（mvn），默认内置 mock Provider，无需 LLM API key 即可启动，管理界面位于 localhost:8080。
+OryxOS 定位为企业 AI 应用的共享运行基础（Agent Harness OS）：将 Agent、模型、知识库、Tools、MCP 服务器与 Flows 组合到统一运行时上，并强制每个 Task 走统一的身份、授权、策略、审批、模型路由、工具执行、审计、追踪与成本归集路径。核心能力包括 Agent/Task 生命周期运行时、按质量/延迟/成本/数据边界的模型路由、知识与上下文管理、MCP 与企业集成、治理运行时与可观测运维。默认以内置 mock Provider 启动，无需 LLM API key。
 
 ## 筛选速览
 
@@ -15,32 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Agent 与任务运行时：一致的生命周期、受控环境、持久化工作
-- 治理嵌入执行路径：授权、策略、审批、沙箱、审计、成本归属
-- 模型按质量/延迟/成本/数据边界路由
-- MCP 原生，Tools、Skills、渠道与自定义扩展
+- Agent/Task 统一生命周期运行时（上下文、环境、会话、记忆、工件、证据）
+- 按质量、延迟、成本与数据边界做模型路由与成本优化
+- 治理内嵌于执行路径：身份、授权、策略、审批、沙箱边界与审计
+- MCP native，支持内置 Tools、MCP 服务器、Skills 与自定义扩展
 
 ## 适用场景
 
-- 构建研发自动化、知识支持、工单协作、运维诊断等领域 AI 应用
-- 企业统一治理与审计所有 Agent 动作
-- 按任务需求路由模型并做成本归因
-- 自托管部署企业内部 AI 应用平台
+- 在企业内部受控环境中构建和运行研发自动化、知识支持、工单协作等 AI 应用
+- 为团队提供共享的 Agent 运行时与治理策略统一管理
+- 对 AI 执行做审计、追踪与成本归集
 
 ## 场景标签
 
-`Agent 框架` `模型网关` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: **OryxOS is an open-source, self-hosted Agent Harness OS for enterprise AI applications.** It lets enterprises run 
+> L4:  An open-source, self-hosted Agent Harness OS for the enterprise.
 > L20: Its core principle is simple: applications can freely compose capabilities, but they cannot bypass governance. Ever
-> L41: |**Governance Runtime**|Identity, authorization, policy, approval, sandbox boundaries, and audit are part of the ac
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `56171c9e528c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `57040dadf12e` · [字段定义](../../DATASET.md)*

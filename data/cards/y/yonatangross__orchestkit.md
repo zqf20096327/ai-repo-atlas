@@ -1,6 +1,6 @@
 # yonatangross/orchestkit
 
-⭐ 331 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/yonatangross/orchestkit) · [官网](https://orchestkit.dev) · 个人维护
+⭐ 331 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yonatangross/orchestkit) · [官网](https://orchestkit.dev) · 个人维护
 
 **为 Claude Code 等 AI 编码代理提供技能、代理与钩子的插件集**
 

@@ -1,6 +1,6 @@
 # phil65/acptui
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-28 · [GitHub](https://github.com/phil65/acptui) · [官网](https://phil65.github.io/acptui/) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/phil65/acptui) · [官网](https://phil65.github.io/acptui/) · 个人维护
 
 **面向 ACP v2 编码 agent 的终端 UI 客户端**
 

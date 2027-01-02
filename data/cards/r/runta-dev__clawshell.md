@@ -1,10 +1,10 @@
 # runta-dev/clawshell
 
-⭐ 355 · Rust · Apache-2.0 · 推送 2026-07-13 · [GitHub](https://github.com/runta-dev/clawshell) · [官网](https://clawshell.org) · 组织维护
+⭐ 355 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/runta-dev/clawshell) · [官网](https://clawshell.org) · 组织维护
 
-**为 OpenClaw/Hermes Agent 代理 LLM API 的安全网关，保护密钥与拦截 PII**
+**为 OpenClaw/Hermes Agent 提供密钥隔离与 PII 防护的本地代理**
 
-Rust 编写的安全特权代理进程，部署在 OpenClaw/Hermes Agent 与上游 LLM API（OpenAI、Anthropic、OpenRouter）之间：将虚拟 API 密钥映射为真实密钥，使 Agent 永不持有真实凭据（真密钥存于 /etc/clawshell，仅 clawshell 系统用户可读）；对请求/响应体做 DLP 正则扫描，按配置 block 或 redact PII；提供发件人白/黑名单的邮件隔离端点、Codex/ChatGPT OAuth 认证与设备码流程、运行统计端点。通过 cargo/npm 安装，sudo clawshell onboard 向导完成接入，内存占用低于 10MB。限制：流式 SSE 响应不做扫描与计数，每次 onboard 只配置一个下游 Agent。
+运行于 OpenClaw/Hermes Agent 与上游 LLM API 之间的安全代理进程（Rust/Tokio 实现）：持有并替换真实 API 密钥，Agent 侧仅使用虚拟密钥；对请求与响应体做基于可配置正则的 DLP 扫描，支持 block/redact 动作；提供按发件人过滤的邮件读取端点、Codex/ChatGPT OAuth 设备码登录与令牌自动刷新、/admin/stats 运行统计。依赖 Unix 文件权限保护 /etc/clawshell 中的秘密，无 IdP/Vault 等外部依赖；内存占用低于 10MB。onboard 向导每次仅接入一个下游 agent。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Rust 编写的安全特权代理进程，部署在 OpenClaw/Hermes Agent 与上�
 
 ## 能力要点
 
-- 虚拟密钥到真实密钥的映射，Agent 不接触真实凭据
-- 基于可配置正则的 PII DLP 扫描，支持 block 或 redact
-- Gmail/Outlook 预设的发件人过滤邮件隔离端点
-- Codex/ChatGPT OAuth 设备码流程与自动 token 刷新
+- 虚拟→真实 API 密钥映射，真实密钥存储于仅 clawshell 系统用户可读的 /etc/clawshell
+- 请求/响应体 DLP 扫描，自定义正则模式支持 block/redact 动作（SSE 流不扫描）
+- Codex/ChatGPT OAuth 设备码流与自动令牌刷新，并做请求格式转换
+- loopback 限定的 /admin/stats 运行统计，计数器每 30 秒落盘
 
 ## 适用场景
 
-- 让本地 Agent 在不暴露真实 API 密钥的情况下调用 LLM 服务
-- 在请求出站前拦截或脱敏 SSN、信用卡号等敏感数据
-- 按发件人规则向 Agent 受控暴露邮箱内容
-- 通过 /admin/stats 审计代理请求与 token 用量
+- 让本地 OpenClaw/Hermes Agent 不接触真实上游 API 密钥
+- 阻止或脱敏出站请求中的 PII（SSN、信用卡号、邮箱等）
+- 通过发件人白/黑名单限制 agent 可见的邮箱内容
+- 用 ChatGPT/Codex 账号 OAuth 认证替代静态 API key
 
 ## 场景标签
 
-`模型网关` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L14: **ClawShell** is a security-privileged process for the **OpenClaw/Hermes Agent** ecosystem. It sits between OpenCla
-> L16: OpenClaw/Hermes Agent never holds real API keys, only virtual keys that ClawShell swaps for real ones before forwar
+> L62: - **Drop-in Sidecar**: The `clawshell onboard` wizard configures exactly one downstream LLM client per run — either
+> L25: - **Multi-Provider Support**: Maps keys to OpenAI or Anthropic, injecting the correct authentication header format 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `385bae76079e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `45a0f23d8fdc` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # NamaiBest/space-dive
 
-⭐ 4 · Java · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/NamaiBest/space-dive) · 个人维护
+⭐ 5 · Java · GPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/NamaiBest/space-dive) · 个人维护
 
 **用语音在手机上代为操作 App 的开源 Android AI agent**
 

@@ -1,6 +1,6 @@
 # Ultra1985/NeuralPeriod
 
-⭐ 6 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Ultra1985/NeuralPeriod) · [官网](https://neural-period.vercel.app) · 个人维护
+⭐ 6 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Ultra1985/NeuralPeriod) · [官网](https://neural-period.vercel.app) · 个人维护
 
 **研究神经网络学习并外推周期模式的开放实验项目**
 

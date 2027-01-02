@@ -1,6 +1,6 @@
 # fedibenameur11/ai-manus
 
-⭐ 92 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/fedibenameur11/ai-manus) · 个人维护
+⭐ 92 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/fedibenameur11/ai-manus) · 个人维护
 
 **通用自主 AI Agent：代用户执行代码与浏览器操作完成任务**
 

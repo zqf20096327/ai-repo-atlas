@@ -1,6 +1,6 @@
 # iLearn-Lab/NovelClaw
 
-⭐ 383 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iLearn-Lab/NovelClaw) · [官网](https://hitsz-ds.github.io/CoLong-Idea-Studio/) · 个人维护 · 中文 README
+⭐ 385 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iLearn-Lab/NovelClaw) · [官网](https://hitsz-ds.github.io/CoLong-Idea-Studio/) · 个人维护 · 中文 README
 
 **面向长篇小说作者的章节化 AI 写作工作台**
 

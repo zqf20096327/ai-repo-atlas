@@ -1,6 +1,6 @@
 # kaipanjian/a-share-intraday-t0-m2
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kaipanjian/a-share-intraday-t0-m2) · [官网](https://kaipanjian.github.io/a-share-intraday-t0-m2/) · 组织维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kaipanjian/a-share-intraday-t0-m2) · [官网](https://kaipanjian.github.io/a-share-intraday-t0-m2/) · 组织维护 · 中文 README
 
 **量化开发者的 A 股日内做 T 因果信号模型框架**
 

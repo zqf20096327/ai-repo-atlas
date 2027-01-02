@@ -1,6 +1,6 @@
 # unixwin/WinuxCmd
 
-⭐ 279 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/unixwin/WinuxCmd) · [官网](https://unixwin.dev/products/winuxcmd/) · 组织维护 · 中文 README
+⭐ 279 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/unixwin/WinuxCmd) · [官网](https://unixwin.dev/products/winuxcmd/) · 组织维护 · 中文 README
 
 **给 Windows 开发者和 AI agent 原生运行 Unix 命令的单一可执行文件**
 

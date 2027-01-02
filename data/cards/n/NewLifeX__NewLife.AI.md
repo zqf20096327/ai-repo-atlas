@@ -1,6 +1,6 @@
 # NewLifeX/NewLife.AI
 
-⭐ 25 · C# · MIT · 推送 2026-12-28 · [GitHub](https://github.com/NewLifeX/NewLife.AI) · 组织维护 · 中文 README
+⭐ 25 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NewLifeX/NewLife.AI) · 组织维护 · 中文 README
 
 **.NET 统一接入 46 家大模型的基础库与 AI 网关**
 

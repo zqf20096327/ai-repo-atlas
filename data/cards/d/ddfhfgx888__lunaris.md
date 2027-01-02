@@ -1,6 +1,6 @@
 # ddfhfgx888/lunaris
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/ddfhfgx888/lunaris) · [官网](https://www.lunariscloud.com) · 个人维护 · 中文 README
+⭐ 3 · Go · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ddfhfgx888/lunaris) · [官网](https://www.lunariscloud.com) · 个人维护 · 中文 README
 
 **开源自托管 AI 工作台与商用 SaaS 平台，含计费与多端客户端**
 

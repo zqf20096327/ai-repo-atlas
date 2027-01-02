@@ -1,6 +1,6 @@
 # rawatriya7514-lab/freellmapi-android
 
-⭐ 6 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rawatriya7514-lab/freellmapi-android) · [官网](https://rawatriya7514-lab.github.io/freellmapi-android/) · 个人维护
+⭐ 7 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rawatriya7514-lab/freellmapi-android) · [官网](https://rawatriya7514-lab.github.io/freellmapi-android/) · 个人维护
 
 **把 FreeLLMAPI 网关打包成 Android APK，手机本地跑 OpenAI 兼容 API**
 

@@ -1,10 +1,10 @@
 # seekr-osint/seekr
 
-⭐ 935 · Go · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/seekr-osint/seekr) · 组织维护
+⭐ 937 · Go · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/seekr-osint/seekr) · 组织维护
 
-**自托管 OSINT 工作区：人员/账号/案件/证据一体化管理**
+**自托管 OSINT 工作台：集中管理人员、账号、案件与证据**
 
-以单一二进制（内嵌 Web 界面与 SQLite 数据库）提供的自托管开源情报工作区，集中保存人物标识、在线账号、关系、组织、图片与笔记；自带 40 个内置服务的用户名扫描及 email/phone/IP/domain 查询，并提供图视图、地图视图、案件与证据管理（HTML/截图存证加 SHA-256 哈希）、HTML 报告与 JSON/CSV/STIX 导出。AI 部分：内置 MCP 服务器供 Claude 等客户端接入，或以任意 OpenAI 兼容模型 API 运行内置 AI agent；AI 添加的内容一律标记为待审建议。核心功能无需 API key。
+以单一二进制、内嵌 Web 界面与 SQLite 运行的自托管 OSINT 工作台，用于收集、核查并组织调查数据：用户名/邮箱/电话/IP/域名查询、40+ 内置服务扫描、关系与组织图谱、地图、媒体库、案件证据留存（HTML/截图/SHA-256）、报告与多格式导出。AI 使用方式有两种：通过内置 MCP 服务器让 Claude 等 AI 客户端直接操作，或由内置 AI agent 调用任意 OpenAI 兼容模型 API 自行执行调查；AI 添加的内容一律标记为待人工审核的建议。核心功能无需 API key，部分可选集成需要。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 用户名扫描覆盖 40 个内置服务，可启用 Sherlock/Maigret/WhatsMyName 站点列表
-- 内置 MCP 服务器与 OpenAI 兼容模型的内置 AI agent，AI 输出标记为待审建议
-- 证据存证：HTML、截图与 SHA-256 哈希，报告可打印/PDF（需 Chromium）
-- 本地人脸比对仅针对案件内已确认照片，无需外部服务
+- 内置 MCP 服务器，Claude 等 AI 客户端可直接操作
+- 内置 AI agent 可用任意 OpenAI 兼容模型 API 运行调查
+- 40+ 内置服务用户名扫描，可启用 Sherlock/Maigret/WhatsMyName 站点列表
+- 证据捕获含截图与 SHA-256 哈希，导出 JSON/CSV/STIX 2.1/Maltego 链接列表
 
 ## 适用场景
 
-- 为调查对象集中管理标识符、账号与关系并生成案件报告
-- 对用户名、邮箱、手机号、IP、域名做批量查询与自动扩展
-- 按计划监视账号与域名变更并通过 webhook/邮件接收警报
-- 通过 MCP 让 Claude 等 AI 客户端直接操作案件数据
+- 为调查对象集中管理标识符、在线账号、关系与证据
+- 批量扫描用户名在各平台的开销账号并逐条审核确认
+- 通过 MCP 让 AI 客户端代为执行查询与结果整理
+- 按案件组织调查流程并生成可打印的 HTML/PDF 报告
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `56f9d86b8896` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `9b9dfbb8a704` · [字段定义](../../DATASET.md)*

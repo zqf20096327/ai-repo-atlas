@@ -1,6 +1,6 @@
 # pymupdf/langchain-pymupdf4llm
 
-⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/pymupdf/langchain-pymupdf4llm) · 组织维护
+⭐ 24 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/pymupdf/langchain-pymupdf4llm) · 组织维护
 
 **将 PyMuPDF4LLM 接入 LangChain 的 PDF 文档加载器集成包**
 

@@ -1,6 +1,6 @@
 # hamza-gouda1/espial
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/hamza-gouda1/espial) · [官网](https://hamza-gouda1.github.io/#espial) · 个人维护
+⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/hamza-gouda1/espial) · [官网](https://hamza-gouda1.github.io/#espial) · 个人维护
 
 **Linux 桌面上统一监控多个 AI 订阅账户配额的工具**
 

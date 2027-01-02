@@ -1,6 +1,6 @@
 # wangkant/personagent
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wangkant/personagent) · 个人维护 · 中文 README
+⭐ 27 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wangkant/personagent) · 个人维护 · 中文 README
 
 **多平台聊天平台上扮演人格化角色的 AI 聊天代理**
 

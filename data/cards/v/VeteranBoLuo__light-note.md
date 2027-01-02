@@ -1,6 +1,6 @@
 # VeteranBoLuo/light-note
 
-⭐ 120 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/VeteranBoLuo/light-note) · [官网](https://boluo66.top) · 个人维护 · 中文 README
+⭐ 120 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/VeteranBoLuo/light-note) · [官网](https://boluo66.top) · 个人维护 · 中文 README
 
 **面向个人用户的书签/笔记/云文件管理平台，内置 AI 助手**
 

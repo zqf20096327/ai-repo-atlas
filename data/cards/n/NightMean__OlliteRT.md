@@ -1,6 +1,6 @@
 # NightMean/OlliteRT
 
-⭐ 698 · Kotlin · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NightMean/OlliteRT) · 个人维护
+⭐ 701 · Kotlin · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/NightMean/OlliteRT) · 个人维护
 
 **把 Android 手机变成 OpenAI 兼容的本地 LLM 推理服务器**
 

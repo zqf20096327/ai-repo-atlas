@@ -1,6 +1,6 @@
 # aigengame/BYOMocap
 
-⭐ 37 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aigengame/BYOMocap) · [官网](https://aigengame.xyz/byomocap/) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/aigengame/BYOMocap) · [官网](https://aigengame.xyz/byomocap/) · 个人维护 · 中文 README
 
 **8GB 消费级 GPU 本地运行的 AI 视频转游戏 3D 动捕流水线**
 

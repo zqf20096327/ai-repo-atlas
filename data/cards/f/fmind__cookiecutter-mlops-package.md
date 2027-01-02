@@ -1,6 +1,6 @@
 # fmind/cookiecutter-mlops-package
 
-⭐ 445 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/fmind/cookiecutter-mlops-package) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
+⭐ 445 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fmind/cookiecutter-mlops-package) · [官网](https://mlops-coding-course.fmind.dev/) · 个人维护
 
 **MLOps 开发者的 Python 包与 Docker 项目脚手架模板**
 

@@ -1,6 +1,6 @@
 # casoukmilert/codex-pojia
 
-⭐ 425 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
+⭐ 433 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
 
 **为 Codex/Claude Code/Cursor 用户管理提示词模板的工具**
 

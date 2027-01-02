@@ -1,6 +1,6 @@
 # STARMEXXX/noleash
 
-⭐ 72 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/STARMEXXX/noleash) · 个人维护
+⭐ 73 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/STARMEXXX/noleash) · 个人维护
 
 **本地无审查 LLM 一键选型安装工具，接入 Telegram**
 

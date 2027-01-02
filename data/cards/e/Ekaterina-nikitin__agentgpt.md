@@ -1,6 +1,6 @@
 # Ekaterina-nikitin/agentgpt
 
-⭐ 575 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Ekaterina-nikitin/agentgpt) · [官网](https://ekaterina-nikitin.github.io/agentgpt/) · 个人维护
+⭐ 665 · Rust · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Ekaterina-nikitin/agentgpt) · [官网](https://ekaterina-nikitin.github.io/agentgpt/) · 个人维护
 
 **面向 Windows 开发者的自然语言浏览器自动化 agent 框架**
 

@@ -1,6 +1,6 @@
 # agent-axiom/agent-arch
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/agent-axiom/agent-arch) · [官网](https://agent-axiom.github.io/agent-arch/) · 组织维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/agent-axiom/agent-arch) · [官网](https://agent-axiom.github.io/agent-arch/) · 组织维护 · 中文 README
 
 **面向生产环境的 AI agent 架构知识库：书籍+文档站+可运行参考实现**
 

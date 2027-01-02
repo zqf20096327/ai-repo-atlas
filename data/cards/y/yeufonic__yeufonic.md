@@ -1,6 +1,6 @@
 # yeufonic/yeufonic
 
-⭐ 92 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/yeufonic/yeufonic) · [官网](https://yeufonic.com) · 个人维护
+⭐ 93 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/yeufonic/yeufonic) · [官网](https://yeufonic.com) · 个人维护
 
 **在本地 PC 用 YuE2 生成歌曲、翻唱与音乐视频的 Web 应用**
 

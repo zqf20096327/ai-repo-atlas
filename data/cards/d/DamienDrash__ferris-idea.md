@@ -1,6 +1,6 @@
 # DamienDrash/ferris-idea
 
-⭐ 150 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/DamienDrash/ferris-idea) · [官网](https://damiendrash.github.io/ferris-idea/) · 个人维护
+⭐ 153 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/DamienDrash/ferris-idea) · [官网](https://damiendrash.github.io/ferris-idea/) · 个人维护
 
 **Rust 开源桌面 IDE：内置 SQL 客户端与面向 AI 编码代理的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # hatayama/unity-cli-loop
 
-⭐ 630 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hatayama/unity-cli-loop) · 个人维护
+⭐ 630 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hatayama/unity-cli-loop) · 个人维护
 
 **让 AI Agent 通过 CLI 编译、测试并操作 Unity 项目**
 

@@ -1,6 +1,6 @@
 # bodaay/HuggingFaceModelDownloader
 
-⭐ 1,266 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/bodaay/HuggingFaceModelDownloader) · 个人维护
+⭐ 1,267 · Go · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/bodaay/HuggingFaceModelDownloader) · 个人维护
 
 **下载 HuggingFace 模型与数据集的 Go 命令行工具**
 

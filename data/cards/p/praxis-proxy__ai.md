@@ -1,6 +1,6 @@
 # praxis-proxy/ai
 
-⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/praxis-proxy/ai) · 组织维护
+⭐ 61 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/praxis-proxy/ai) · 组织维护
 
 **面向 AI 代理流量的策略网关：协议转换、路由与治理**
 

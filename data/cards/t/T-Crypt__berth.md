@@ -1,6 +1,6 @@
 # T-Crypt/berth
 
-⭐ 323 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/T-Crypt/berth) · [官网](https://t-crypt.github.io/berth/) · 个人维护
+⭐ 324 · Go · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/T-Crypt/berth) · [官网](https://t-crypt.github.io/berth/) · 个人维护
 
 **给单机 GPU 程序排队的租约管理器，避免显存冲突**
 

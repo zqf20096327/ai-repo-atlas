@@ -1,6 +1,6 @@
 # WildPino/SiliconLLM
 
-⭐ 18 · C · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/WildPino/SiliconLLM) · 个人维护
+⭐ 18 · C · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/WildPino/SiliconLLM) · 个人维护
 
 **面向 CPU 的实验性 LLM 架构研究：缓存驻留 SSM 核+稀疏专家库**
 

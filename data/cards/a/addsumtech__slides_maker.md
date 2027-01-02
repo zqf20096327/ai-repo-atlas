@@ -1,6 +1,6 @@
 # addsumtech/slides_maker
 
-⭐ 781 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/addsumtech/slides_maker) · [官网](https://slides.addsumtech.com/) · 个人维护 · 中文 README
+⭐ 782 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/addsumtech/slides_maker) · [官网](https://slides.addsumtech.com/) · 个人维护 · 中文 README
 
 **面向 AI 助手用户的技能：把论文/代码/文档生成可编辑 PPTX**
 

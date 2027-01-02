@@ -1,6 +1,6 @@
 # Helsinki-NLP/Opus-MT
 
-⭐ 888 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Helsinki-NLP/Opus-MT) · 组织维护
+⭐ 890 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/Helsinki-NLP/Opus-MT) · 组织维护
 
 **开源神经机器翻译模型库与翻译 Web 服务**
 

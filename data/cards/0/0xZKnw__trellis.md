@@ -1,6 +1,6 @@
 # 0xZKnw/trellis
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/0xZKnw/trellis) · [官网](https://trellis.0xzknw.tech/) · 个人维护
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/0xZKnw/trellis) · [官网](https://trellis.0xzknw.tech/) · 个人维护
 
 **给 Mac/Windows 用户在本地 GPU 上运行 AI 的桌面应用**
 

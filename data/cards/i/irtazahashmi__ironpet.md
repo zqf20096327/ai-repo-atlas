@@ -1,6 +1,6 @@
 # irtazahashmi/ironpet
 
-⭐ 17 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/irtazahashmi/ironpet) · [官网](https://ironpet.ai) · 个人维护
+⭐ 17 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/irtazahashmi/ironpet) · [官网](https://ironpet.ai) · 个人维护
 
 **Mac/iPhone/Watch 上监控与审批编码 agent 的桌面伴侣应用**
 

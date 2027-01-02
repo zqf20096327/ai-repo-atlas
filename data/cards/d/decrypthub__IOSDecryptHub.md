@@ -1,6 +1,6 @@
 # decrypthub/IOSDecryptHub
 
-⭐ 172 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/decrypthub/IOSDecryptHub) · [官网](https://ios.decrypthub.com/) · 组织维护 · 中文 README
+⭐ 175 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/decrypthub/IOSDecryptHub) · [官网](https://ios.decrypthub.com/) · 组织维护 · 中文 README
 
 **面向 AI Agent 的 iOS 越狱运行时分析平台**
 

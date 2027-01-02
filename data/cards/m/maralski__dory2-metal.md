@@ -1,6 +1,6 @@
 # maralski/dory2-metal
 
-⭐ 9 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/maralski/dory2-metal) · 个人维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/maralski/dory2-metal) · 个人维护
 
 **在 Apple silicon Mac 的 GPU 上运行 Nemotron Dory2.0-4B 的本地推理工具**
 

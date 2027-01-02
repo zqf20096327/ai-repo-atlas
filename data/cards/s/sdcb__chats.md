@@ -1,6 +1,6 @@
 # sdcb/chats
 
-⭐ 626 · C# · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/sdcb/chats) · [官网](https://sdcb.ai/chats) · 个人维护 · 中文 README
+⭐ 626 · C# · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/sdcb/chats) · [官网](https://sdcb.ai/chats) · 个人维护 · 中文 README
 
 **统一接入 22+ 模型服务商的 LLM 前端与 API 网关**
 

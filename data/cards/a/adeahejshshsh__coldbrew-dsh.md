@@ -1,6 +1,6 @@
 # adeahejshshsh/coldbrew-dsh
 
-⭐ 18 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/adeahejshshsh/coldbrew-dsh) · [官网](https://github.com/adeahejshshsh/coldbrew-dsh#readme) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/adeahejshshsh/coldbrew-dsh) · [官网](https://github.com/adeahejshshsh/coldbrew-dsh#readme) · 个人维护 · 中文 README
 
 **DeepSeekHarness 插件：三档强度提示词执行核与 86 条技能路由**
 

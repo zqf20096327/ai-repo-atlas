@@ -1,6 +1,6 @@
 # moellere/WireStudio
 
-⭐ 30 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/moellere/WireStudio) · [官网](https://wirestudio.io) · 个人维护
+⭐ 30 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/moellere/WireStudio) · [官网](https://wirestudio.io) · 个人维护
 
 **给嵌入式开发者的 ESP32/ESP8266 硬件设计工具，从单一设计文件生成固件与 PCB**
 

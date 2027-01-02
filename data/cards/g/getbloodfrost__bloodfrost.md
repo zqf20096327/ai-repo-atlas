@@ -1,6 +1,6 @@
 # getbloodfrost/bloodfrost
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/getbloodfrost/bloodfrost) · [官网](https://www.bloodfrost.ai) · 组织维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/getbloodfrost/bloodfrost) · [官网](https://www.bloodfrost.ai) · 组织维护
 
 **单二进制 OpenAI 兼容 LLM 网关：代理、鉴权与用量治理**
 

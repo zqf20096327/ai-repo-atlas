@@ -1,6 +1,6 @@
 # lee259/oh-my-claudian
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lee259/oh-my-claudian) · [官网](https://community.obsidian.md/plugins/oh-my-claudian) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lee259/oh-my-claudian) · [官网](https://community.obsidian.md/plugins/oh-my-claudian) · 个人维护 · 中文 README
 
 **Obsidian 插件：逐行审阅 AI 编辑并跨 10 个 CLI agent 交接上下文**
 

@@ -1,6 +1,6 @@
 # earayu/Mingle
 
-⭐ 260 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/earayu/Mingle) · [官网](https://mingle.build/) · 个人维护 · 中文 README
+⭐ 262 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/earayu/Mingle) · [官网](https://mingle.build/) · 个人维护 · 中文 README
 
 **把已有的编程 agent 接入聊天应用，本地运行的桥接器**
 

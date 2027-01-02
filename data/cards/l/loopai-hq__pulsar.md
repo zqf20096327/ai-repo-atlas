@@ -1,6 +1,6 @@
 # loopai-hq/pulsar
 
-⭐ 23 · C++ · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/loopai-hq/pulsar) · 组织维护
+⭐ 23 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/loopai-hq/pulsar) · 组织维护
 
 **在 Mac 上本地运行 Qwen 等 LLM 的推理引擎，供编码 agent 调用**
 

@@ -1,6 +1,6 @@
 # neurosymbolic-ai/open-medical-reasoning
 
-⭐ 19 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/neurosymbolic-ai/open-medical-reasoning) · [官网](https://ypipe.com/reasoning/open-medical-reasoning/) · 组织维护
+⭐ 19 · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/neurosymbolic-ai/open-medical-reasoning) · [官网](https://ypipe.com/reasoning/open-medical-reasoning/) · 组织维护
 
 **面向临床研究者的确定性神经符号医学知识模块库**
 

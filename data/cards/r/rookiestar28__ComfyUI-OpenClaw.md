@@ -1,6 +1,6 @@
 # rookiestar28/ComfyUI-OpenClaw
 
-⭐ 562 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rookiestar28/ComfyUI-OpenClaw) · 个人维护 · 中文 README
+⭐ 561 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rookiestar28/ComfyUI-OpenClaw) · 个人维护 · 中文 README
 
 **ComfyUI 的安全加固自动化编排层，接入 8 大聊天平台**
 

@@ -1,6 +1,6 @@
 # bottradingnet/tradingview-mcp
 
-⭐ 12 · JavaScript · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/bottradingnet/tradingview-mcp) · 组织维护
+⭐ 14 · JavaScript · NOASSERTION · 推送 2026-08-23 · [GitHub](https://github.com/bottradingnet/tradingview-mcp) · 组织维护
 
 **通过 MCP 让 Claude 操控 TradingView 桌面图表的 84 工具服务器**
 

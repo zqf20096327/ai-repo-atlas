@@ -1,6 +1,6 @@
 # khangbuiquoc203/vicecut
 
-⭐ 17 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/khangbuiquoc203/vicecut) · [官网](https://github.com/khangbuiquoc203/vicecut#readme) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/khangbuiquoc203/vicecut) · [官网](https://github.com/khangbuiquoc203/vicecut#readme) · 个人维护 · 中文 README
 
 **自托管工具：把越南语 GTA VI 直播切片成带越南语字幕的 9:16 短视频**
 

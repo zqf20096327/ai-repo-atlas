@@ -1,6 +1,6 @@
 # Rodgervvv/OpenMail
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Rodgervvv/OpenMail) · [官网](https://openmail.rodger.top/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Rodgervvv/OpenMail) · [官网](https://openmail.rodger.top/) · 个人维护 · 中文 README
 
 **开源桌面邮件客户端，本地缓存，可选自带 AI 模型自动分类邮件**
 

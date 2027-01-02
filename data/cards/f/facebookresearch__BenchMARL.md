@@ -1,45 +1,45 @@
 # facebookresearch/BenchMARL
 
-⭐ 702 · Python · MIT · 推送 2026-02-07 · [GitHub](https://github.com/facebookresearch/BenchMARL) · [官网](https://benchmarl.readthedocs.io) · 组织维护
+⭐ 703 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/facebookresearch/BenchMARL) · [官网](https://benchmarl.readthedocs.io) · 组织维护
 
-**多智能体强化学习（MARL）训练与基准测试库**
+**MARL 多智能体强化学习基准测试与训练库**
 
-基于 TorchRL 后端的 MARL 训练库，用于在不同 MARL 算法、环境与模型之间做可复现、标准化的公平比较。通过 hydra 做模块化配置，实验与算法/任务/模型选择解耦，可用一行命令或多运行（multi-run）批量启动对比实验，支持顺序、并行与 slurm 启动器。内置 9 种算法（MAPPO/QMIX/MASAC 等）、6 类环境（VMAS/SMACv2/MPE 等）与 MLP/GNN/LSTM 等模型，报告兼容 marl-eval。面向 MARL 研究者与算法开发者，通过抽象接口可扩展自定义算法、任务和模型。
+基于 TorchRL 后端的多智能体强化学习训练与基准测试库，通过统一接口接入 9 种算法（MAPPO、QMIX、MASAC 等）、6 种环境（VMAS、SMACv2、MPE 等）与 6 类模型（MLP、GRU、GNN 等），以 hydra 管理配置并绑定版本默认配置保证可复现，报告兼容 marl-eval。面向研究者比较新方法与现有方案，也可作为训练库直接运行实验。环境依赖均为可选，评估视频渲染需要系统安装 FFmpeg。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 9 种 MARL 算法（MAPPO/IPPO/MADDPG/QMIX/MASAC 等）统一实现
-- 6 类环境（VMAS 27 任务、MeltingPot 49 任务等）可选安装
-- hydra 模块化配置，支持命令行/脚本/多运行/slurm 启动
-- 报告与绘图兼容 marl-eval，提供调优超参数脚本与公开基准
+- 9 种 MARL 算法与 6 种环境的标准化接口
+- hydra 配置版本化绑定，支持 multi-run 与 slurm 并行
+- 报告与绘图兼容 marl-eval 统计格式
+- 通过抽象基类扩展自定义算法/任务/模型
 
 ## 适用场景
 
-- 我想把自己的 MARL 新算法与现有算法做公平对比
-- 一行代码跨算法、任务、模型批量跑基准实验
-- 用标准接口快速接入自定义环境或模型并复现实验
+- 将新提出的 MARL 算法与现有算法做可复现对比
+- 在 VMAS/SMACv2 等环境中快速跑通多智能体训练实验
+- 生成统计强度达标的基准评估图表
 
 ## 场景标签
 
-`模型评测` `强化学习` · 领域:评测与运维
+`强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L24: BenchMARL is a Multi-Agent Reinforcement Learning (MARL) training library created to enable reproducibility
-> L162: BenchMARL is a full-pipline unified training library with the goal of enabling users to run
-> L174: **Experiment**. An experiment is a training run in which an algorithm, a task, and a model are fixed.
+> L26: Its mission is to present a standardized interface that allows easy integration of new algorithms and environments 
+> L166: BenchMARL is a full-pipline unified training library with the goal of enabling users to run
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `6a78746ebfa3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `39598a78fb7b` · [字段定义](../../DATASET.md)*

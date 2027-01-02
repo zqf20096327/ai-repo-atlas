@@ -1,6 +1,6 @@
 # wiltodelta/ai-text-humanizer
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/wiltodelta/ai-text-humanizer) · [官网](https://huggingface.co/wiltodelta/ai-text-humanizer) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wiltodelta/ai-text-humanizer) · [官网](https://huggingface.co/wiltodelta/ai-text-humanizer) · 个人维护
 
 **面向作者本地运行的开源 AI 文本人性化重写模型**
 

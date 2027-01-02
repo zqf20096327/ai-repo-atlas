@@ -1,6 +1,6 @@
 # ErEbusE/dsh-termux
 
-⭐ 12 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ErEbusE/dsh-termux) · 个人维护 · 中文 README
+⭐ 12 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ErEbusE/dsh-termux) · 个人维护 · 中文 README
 
 **在 Android Termux 免 root 运行 DeepSeek Harness 的安装器**
 

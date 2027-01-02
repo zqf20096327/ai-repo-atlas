@@ -1,6 +1,6 @@
 # rockbenben/free-llm-intel
 
-⭐ 85 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/rockbenben/free-llm-intel) · [官网](https://free-llm-intel.aishort.top/) · 个人维护 · 中文 README
+⭐ 85 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rockbenben/free-llm-intel) · [官网](https://free-llm-intel.aishort.top/) · 个人维护 · 中文 README
 
 **为开发者追踪 LLM 免费额度与厂商动态的情报站**
 

@@ -1,6 +1,6 @@
 # manuelpaulo/awesome-skydive-alternatives
 
-⭐ 89 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/manuelpaulo/awesome-skydive-alternatives) · 个人维护
+⭐ 93 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/manuelpaulo/awesome-skydive-alternatives) · 个人维护
 
 **开源 Skydive 替代品对比索引：692 个项目、37 个入选详比**
 

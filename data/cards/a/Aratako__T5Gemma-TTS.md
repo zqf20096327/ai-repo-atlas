@@ -1,6 +1,6 @@
 # Aratako/T5Gemma-TTS
 
-⭐ 313 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Aratako/T5Gemma-TTS) · [官网](https://huggingface.co/Aratako/T5Gemma-TTS-2b-2b) · 个人维护 · 中文 README
+⭐ 314 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/Aratako/T5Gemma-TTS) · [官网](https://huggingface.co/Aratako/T5Gemma-TTS-2b-2b) · 个人维护 · 中文 README
 
 **基于编码器-解码器 LLM 的多语言 TTS 模型，支持音色克隆与时长控制**
 

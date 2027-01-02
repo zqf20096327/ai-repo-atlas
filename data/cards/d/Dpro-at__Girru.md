@@ -1,10 +1,10 @@
 # Dpro-at/Girru
 
-⭐ 3,083 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
+⭐ 3,159 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
 
-**面向团队的开源本地优先 AI Agent 工作台与多智能体操作系统**
+**给个人和企业的本地优先 AI Agent 工作区与团队编排桌面应用**
 
-Girru 是一个开源、本地优先的桌面工作区，将多个 AI agent、项目、工具与连接的计算机集中到一处；每个 agent 有独立角色、人格、语音与记忆，通过 Store 安装面向诊所、营销机构、技术支持等场景的成套 Setup。模型接入支持三种方式：通过 Claude Code/Codex/Google Antigravity 订阅登录、用 Ollama/LM Studio 等本地模型、或填入自有 API key。带记忆检索基准数据、MCP 工具接入、权限审批流程；iPhone 有伴侣应用，Android 与手表端在路线图上。
+开源的桌面工作区，把多个 AI agent、项目、工具和互联电脑集中在一处管理：每个 agent 有独立角色、性格、记忆与模型配置，支持从 Store 安装预设团队（诊所前台、营销代理、技术支持），提供记忆系统（本地检索基准 100 万条记忆 36ms）与 MCP 接入。连接方式包括订阅登录（Claude Code/Codex/Antigravity）、本地模型（Ollama/LM Studio）和自有 API key。macOS/Windows/Linux 可用，iPhone 伴侣应用已上架，Android 在路线图。部分功能（Call Center、CRM、发票）标注为规划或预览。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Girru 是一个开源、本地优先的桌面工作区，将多个 AI agent、�
 
 ## 能力要点
 
-- 每个 agent 具备独立角色、人格、语音与记忆，可组成团队协作
-- 三种模型接入：订阅登录、Ollama/LM Studio 本地模型、自有 API key
-- Store 提供 Clinic/Marketing/Tech Support 等成套 Setup 一键安装
-- 记忆检索基准：百万级记忆搜索 36–90 ms，10 百万级 0.27 s
+- 多 agent 团队编排：每个 agent 有独立角色、性格、语音与记忆
+- 三种模型接入：订阅登录、本地模型（Ollama/LM Studio）、自有 API key
+- 智能记忆系统：本地检索 100 万条记忆 36ms，Claude Code/Codex/Antigravity 可共用项目记忆
+- 通过 MCP 和 Store 应用为 agent 提供工具，含诊所/营销/客服等预设 Setup
 
 ## 适用场景
 
-- 为诊所或客服团队一键部署多 agent 接待/支持小组
-- 让多个 agent 分工完成内容规划、回复起草与周报汇总
-- 在本地硬件上运行本地模型的私密 agent 工作区
-- 为多个客户搭建并定制 agent 工作区以收取实施费用
+- 为诊所等业务一键部署带定时任务的 agent 前台团队
+- 在本地硬件上运行本地模型的私有 agent 工作区
+- 把多个 agent 组队协作完成内容规划、客服回复等工作
+- 以 FDE 模式为客户搭建和维护 AI 工作区业务
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Girru 是一个开源、本地优先的桌面工作区，将多个 AI agent、�
 
 ## 证据(README 行号)
 
-> L21: **An open-source, local-first Agent Operating System** — Girru works with the AI you already use (Claude, ChatGPT, 
-> L164: |🏠 **Local models**|Use Ollama, LM Studio or a compatible local server on your hardware. Supported local workflows
-> L184: |🤖 **Agents and departments**|Give each agent a role, personality, specialty, model and tools. Use Girru Bot to ta
+> L19: Girru is an open-source workspace that brings your AI agents, projects, tools, and connected computers into one pla
+> L162: |🔑 **Subscriptions**|Sign in through supported versions of Claude Code, Codex or Google Antigravity. Eligible plan
+> L163: |🏠 **Local models**|Use Ollama, LM Studio or a compatible local server on your hardware. Supported local workflows
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `8fd91acebe82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `469126a0f578` · [字段定义](../../DATASET.md)*

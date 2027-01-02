@@ -1,6 +1,6 @@
 # M4SPIDER/spider-game-engine-open-source-
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/M4SPIDER/spider-game-engine-open-source-) · [官网](https://game.m4spider.com) · 个人维护
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/M4SPIDER/spider-game-engine-open-source-) · [官网](https://game.m4spider.com) · 个人维护
 
 **AI 原生 3D 游戏引擎：Agent 实时生成、构建并测试游戏**
 

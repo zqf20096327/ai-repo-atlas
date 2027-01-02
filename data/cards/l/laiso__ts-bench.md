@@ -1,6 +1,6 @@
 # laiso/ts-bench
 
-⭐ 243 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/laiso/ts-bench) · [官网](https://laiso.github.io/ts-bench/) · 个人维护
+⭐ 244 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/laiso/ts-bench) · [官网](https://laiso.github.io/ts-bench/) · 个人维护
 
 **在 TypeScript 工作负载上对比 AI 编码 agent 的基准 CLI**
 

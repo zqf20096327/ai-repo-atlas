@@ -1,6 +1,6 @@
 # taiga-family/taiga-ui-mcp
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/taiga-family/taiga-ui-mcp) · [官网](https://www.npmjs.com/package/@taiga-ui/mcp) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/taiga-family/taiga-ui-mcp) · [官网](https://www.npmjs.com/package/@taiga-ui/mcp) · 组织维护
 
 **为 AI 助手提供 Taiga UI 文档检索与代码示例的 MCP 服务器**
 

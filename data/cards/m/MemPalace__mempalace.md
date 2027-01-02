@@ -1,6 +1,6 @@
 # MemPalace/mempalace
 
-⭐ 61,227 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
+⭐ 61,247 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
 
 **给 AI 编码代理提供本地记忆存储与检索的 MCP 记忆系统**
 

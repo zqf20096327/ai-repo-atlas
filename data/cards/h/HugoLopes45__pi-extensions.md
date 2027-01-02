@@ -1,6 +1,6 @@
 # HugoLopes45/pi-extensions
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/HugoLopes45/pi-extensions) · [官网](https://pi.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Pi 编码 agent 的个人扩展集，各扩展可独立安装**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

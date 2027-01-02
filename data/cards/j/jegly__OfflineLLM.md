@@ -1,6 +1,6 @@
 # jegly/OfflineLLM
 
-⭐ 317 · Kotlin · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jegly/OfflineLLM) · [官网](https://jegly.xyz) · 个人维护
+⭐ 319 · Kotlin · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/jegly/OfflineLLM) · [官网](https://jegly.xyz) · 个人维护
 
 **Android 离线本地 LLM 聊天应用，经 llama.cpp 在设备端运行 GGUF 模型**
 

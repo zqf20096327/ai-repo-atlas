@@ -1,6 +1,6 @@
 # Lianues/Lim-Code
 
-⭐ 144 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/Lianues/Lim-Code) · [官网](https://github.com/Lianues/Lim-Code) · 组织维护 · 中文 README
+⭐ 143 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/Lianues/Lim-Code) · [官网](https://github.com/Lianues/Lim-Code) · 组织维护 · 中文 README
 
 **VS Code AI 编程助手扩展：多模型对话、工具调用与代码操作**
 

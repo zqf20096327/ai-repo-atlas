@@ -1,6 +1,6 @@
 # nanguoyu/minirun-app
 
-⭐ 78 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护 · 中文 README
+⭐ 78 · Swift · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护 · 中文 README
 
 **在 Mac/iPhone 上流式运行超显存大模型的本地聊天应用**
 

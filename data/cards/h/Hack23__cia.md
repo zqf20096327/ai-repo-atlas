@@ -1,6 +1,6 @@
 # Hack23/cia
 
-⭐ 248 · Java · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Hack23/cia) · [官网](https://hack23.com/cia-docs.html) · 组织维护
+⭐ 248 · Java · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Hack23/cia) · [官网](https://hack23.com/cia-docs.html) · 组织维护
 
 **面向公民/记者/研究者：分析瑞典政治活动的 OSINT 情报平台**
 

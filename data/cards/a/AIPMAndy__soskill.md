@@ -1,6 +1,6 @@
 # AIPMAndy/soskill
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/AIPMAndy/soskill) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/AIPMAndy/soskill) · 个人维护 · 中文 README
 
 **面向 AI Agent 用户的 OpenClaw Skill 搜索聚合工具**
 

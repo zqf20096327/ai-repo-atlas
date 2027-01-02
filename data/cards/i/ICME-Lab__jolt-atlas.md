@@ -1,6 +1,6 @@
 # ICME-Lab/jolt-atlas
 
-⭐ 86 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ICME-Lab/jolt-atlas) · [官网](https://blog.icme.io/sumcheck-good-lookups-good-jolt-good-particularly-for-zero-knowledge-machine-learning/) · 组织维护
+⭐ 86 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/ICME-Lab/jolt-atlas) · [官网](https://blog.icme.io/sumcheck-good-lookups-good-jolt-good-particularly-for-zero-knowledge-machine-learning/) · 组织维护
 
 **为 ONNX 模型推理生成可验证证明的研究型 zkVM**
 

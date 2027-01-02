@@ -1,6 +1,6 @@
 # myYangyunfan/dsh_desktop
 
-⭐ 790 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/myYangyunfan/dsh_desktop) · [官网](https://github.com/myYangyunfan/dsh_desktop/releases) · 个人维护 · 中文 README
+⭐ 790 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/myYangyunfan/dsh_desktop) · [官网](https://github.com/myYangyunfan/dsh_desktop/releases) · 个人维护 · 中文 README
 
 **把 DeepSeek DSH 插件整合成开箱即用的桌面客户端**
 

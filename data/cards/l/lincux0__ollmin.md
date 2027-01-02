@@ -1,6 +1,6 @@
 # lincux0/ollmin
 
-⭐ 12 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lincux0/ollmin) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lincux0/ollmin) · 个人维护 · 中文 README
 
 **面向低端 PC 的轻量 Ollama 桌面客户端**
 

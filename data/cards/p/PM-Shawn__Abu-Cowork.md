@@ -1,6 +1,6 @@
 # PM-Shawn/Abu-Cowork
 
-⭐ 431 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/PM-Shawn/Abu-Cowork) · [官网](https://abuwork.com) · 个人维护 · 中文 README
+⭐ 431 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/PM-Shawn/Abu-Cowork) · [官网](https://abuwork.com) · 个人维护 · 中文 README
 
 **桌面 AI 办公助手：一句话描述任务，规划并执行**
 

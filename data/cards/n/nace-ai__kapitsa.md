@@ -1,6 +1,6 @@
 # nace-ai/kapitsa
 
-⭐ 1,098 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/nace-ai/kapitsa) · [官网](https://kapitsa.vercel.app) · 组织维护
+⭐ 1,104 · C++ · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/nace-ai/kapitsa) · [官网](https://kapitsa.vercel.app) · 组织维护
 
 **面向编码 agent 的 Apple Silicon 本地 LLM 推理引擎**
 

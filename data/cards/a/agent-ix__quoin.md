@@ -1,6 +1,6 @@
 # agent-ix/quoin
 
-⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/agent-ix/quoin) · 组织维护
+⭐ 21 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/agent-ix/quoin) · 组织维护
 
 **为 Claude Code 等编码代理生成并核验规格说明的 CLI 工具**
 

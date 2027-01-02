@@ -1,6 +1,6 @@
 # EnesKaraosman/SwiftyChat
 
-⭐ 355 · Swift · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/EnesKaraosman/SwiftyChat) · [官网](https://swiftpackageindex.com/EnesKaraosman/SwiftyChat) · 个人维护
+⭐ 355 · Swift · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/EnesKaraosman/SwiftyChat) · [官网](https://swiftpackageindex.com/EnesKaraosman/SwiftyChat) · 个人维护
 
 **给 iOS/macOS 开发者的 SwiftUI 聊天界面组件库**
 

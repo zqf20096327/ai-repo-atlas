@@ -1,6 +1,6 @@
 # nicuk/docsflow
 
-⭐ 21 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/nicuk/docsflow) · [官网](https://docsflow.app/?utm_source=github&utm_medium=social&utm_campaign=readme_link) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nicuk/docsflow) · [官网](https://docsflow.app/?utm_source=github&utm_medium=social&utm_campaign=readme_link) · 个人维护
 
 **多租户 RAG 文档问答平台：每团队独立工作区与带引用的回答**
 

@@ -1,6 +1,6 @@
 # Quitch/Queller-AI
 
-⭐ 18 · JavaScript · CC-BY-4.0 · 推送 2026-12-31 · [GitHub](https://github.com/Quitch/Queller-AI) · [官网](https://forums.planetaryannihilation.com/threads/rel-server-queller-ai.65795/) · 个人维护
+⭐ 18 · JavaScript · CC-BY-4.0 · 推送 2027-01-01 · [GitHub](https://github.com/Quitch/Queller-AI) · [官网](https://forums.planetaryannihilation.com/threads/rel-server-queller-ai.65795/) · 个人维护
 
 **《行星的毁灭：泰坦》的改进型游戏 AI 模组**
 

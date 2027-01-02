@@ -1,6 +1,6 @@
 # blazux/prism
 
-⭐ 13 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/blazux/prism) · 个人维护
+⭐ 13 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/blazux/prism) · 个人维护
 
 **自托管 AI 助手：用本地或云端模型操作应用、写码并自建界面**
 

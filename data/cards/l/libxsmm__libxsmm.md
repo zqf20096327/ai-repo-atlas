@@ -1,10 +1,10 @@
 # libxsmm/libxsmm
 
-⭐ 986 · C · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/libxsmm/libxsmm) · [官网](https://libxsmm.readthedocs.io/) · 组织维护
+⭐ 986 · C · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/libxsmm/libxsmm) · [官网](https://libxsmm.readthedocs.io/) · 组织维护
 
-**面向小尺寸矩阵运算与深度学习原语的 JIT 线性代数库**
+**面向深度学习与HPC的小型稠密/稀疏矩阵运算库**
 
-提供小尺寸稠密与稀疏线性代数运算库，包含 GEMM、逐元素运算与深度学习常用原语，是 Tensor Processing Primitives（TPP）的参考实现。基于 JIT 代码特化生成内核，支持 Intel SSE/AVX/AVX-512/AMX、AArch64、RISC-V、POWER10 等架构，支持 FP64 到 int1 等多种数据类型。2.0 版将深度学习算子、PyTorch 集成移至配套仓库，核心保留 JIT 后端与 TPP 前端。提供 C/Fortran 接口，可通过 GNU Make/CMake 构建或以 header-only 方式使用，适用于 (MNK)^(1/3)≈64 以内的问题规模。
+LIBXSMM 是一个以 JIT 代码特化为核心的 C/Fortran 库，提供小型稠密与稀疏线性代数运算（GEMM、逐元素原语）及深度学习原语，是 Tensor Processing Primitives（TPP）的参考实现。面向需要高效矩阵运算的开发者与 HPC/深度学习应用。支持 Intel SSE/AVX/AVX-512/AMX、AArch64、RISC-V、POWER10 等架构；GEMM 支持 FP64 至 int1 等多种数据类型。2.0 版将深度学习算子（LIBXSMM-DNN）、PyTorch 集成等移至配套仓库，核心保留库本体、JIT 后端与 TPP 前端。内核适用范围以 (MNK)^(1/3)≤64 的小尺寸为主。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- JIT 代码特化生成内核，无需特殊编译目标标志
-- 支持多种架构：Intel SSE/AVX/AVX-512/AMX、AArch64（NEON/SVE/SME）、RISC-V、POWER10
-- 支持 FP64 至 int1 等多种数据类型及非标准低精度组合
-- 提供经典库 ABI 与 header-only 两种使用方式，C/C++/Fortran 接口
+- JIT 代码特化生成，一次构建多架构部署，无需特殊目标编译标志
+- 支持 Intel AVX-512/AMX、AArch64 NEON/SVE/SME、RISC-V RVV、POWER10 等架构
+- GEMM 支持 FP64/FP32/FP16/bfloat16 到 int1 的多种数据类型
+- 提供 GNU Make 与 CMake 构建，另有 header-only 用法
 
 ## 适用场景
 
-- 在 HPC 应用中加速小尺寸矩阵乘法
-- 为深度学习算子（卷积、归一化、池化等）组合底层原语
-- 在 Intel AMX 等新硬件上运行可移植的张量处理原语
+- 深度学习中卷积、全连接层等算子的高效底层实现
+- HPC 程序中调用小型矩阵乘法与稀疏运算
+- 基于 TPP 编程抽象开发可移植的计算内核
 
 ## 场景标签
 
- · 领域:数值计算/高性能计算
+ · 领域:数值计算/深度学习基础设施
 
 ## 证据(README 行号)
 
 > L9: LIBXSMM is high performance library for small dense and sparse linear algebra opertions incl. GEMM and elementwise p
-> L40: * DL: Deep Learning
+> L38: * TPP: Tensor Processing Primitives
 > L65: Common operators in deep learning applications (GEMM with activation function fusion, Convolutions with activation 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `d6f865f982e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `09f954f257a5` · [字段定义](../../DATASET.md)*

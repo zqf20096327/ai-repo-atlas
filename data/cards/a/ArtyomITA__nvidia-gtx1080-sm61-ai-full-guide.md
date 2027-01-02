@@ -1,6 +1,6 @@
 # ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide) · [官网](https://artyomita.github.io) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide) · [官网](https://artyomita.github.io) · 个人维护
 
 **GTX 1080 (sm_61, 8GB) 上运行与训练 AI 模型的实测优化指南**
 

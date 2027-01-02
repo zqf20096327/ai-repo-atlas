@@ -1,6 +1,6 @@
 # MurilloY/Neuroplex
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-28 · [GitHub](https://github.com/MurilloY/Neuroplex) · [官网](https://neuroplex.dev) · 个人维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/MurilloY/Neuroplex) · [官网](https://neuroplex.dev) · 个人维护
 
 **把代码库变成知识图谱并经 MCP 提供给 AI 编码助手查询的工具**
 

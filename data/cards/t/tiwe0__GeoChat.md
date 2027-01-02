@@ -1,6 +1,6 @@
 # tiwe0/GeoChat
 
-⭐ 140 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/tiwe0/GeoChat) · [官网](https://chat-with-geogebra.com) · 个人维护 · 中文 README
+⭐ 140 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/tiwe0/GeoChat) · [官网](https://chat-with-geogebra.com) · 个人维护 · 中文 README
 
 **面向数学学习者的 AI GeoGebra 画板助手：自然语言作图与讲解**
 

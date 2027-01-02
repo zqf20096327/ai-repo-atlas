@@ -1,6 +1,6 @@
 # wsauret/flywheel
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/wsauret/flywheel) · [官网](https://flywl.sh) · 个人维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/wsauret/flywheel) · [官网](https://flywl.sh) · 个人维护
 
 **在已有订阅上运行多智能体编码团队的终端/浏览器/手机客户端**
 

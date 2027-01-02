@@ -1,6 +1,6 @@
 # TechImmigrants/cv-builder
 
-⭐ 20 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/TechImmigrants/cv-builder) · [官网](https://ci-cloudflare-pages-preview.cv-builder-cf-web.pages.dev/) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/TechImmigrants/cv-builder) · [官网](https://ci-cloudflare-pages-preview.cv-builder-cf-web.pages.dev/) · 组织维护
 
 **给科技从业者与移民求职者的开源简历评估工具：打分并给出修改清单**
 

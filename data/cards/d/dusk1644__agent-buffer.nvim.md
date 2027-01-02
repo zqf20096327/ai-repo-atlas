@@ -1,6 +1,6 @@
 # dusk1644/agent-buffer.nvim
 
-⭐ 160 · Lua · MIT · 推送 2026-12-29 · [GitHub](https://github.com/dusk1644/agent-buffer.nvim) · 个人维护 · 中文 README
+⭐ 160 · Lua · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dusk1644/agent-buffer.nvim) · 个人维护 · 中文 README
 
 **把任意 CLI agent 作为 Neovim 终端 buffer 运行的插件**
 

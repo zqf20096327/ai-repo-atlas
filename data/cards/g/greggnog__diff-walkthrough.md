@@ -1,6 +1,6 @@
 # greggnog/diff-walkthrough
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/greggnog/diff-walkthrough) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/greggnog/diff-walkthrough) · 个人维护
 
 **VS Code 扩展：用你的 AI agent 分步讲解 diff 与 PR，供审查前理解**
 

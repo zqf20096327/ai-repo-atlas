@@ -1,6 +1,6 @@
 # johnib/kusto-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/johnib/kusto-mcp) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/johnib/kusto-mcp) · 个人维护
 
 **连接 AI 助手与 Azure Data Explorer 的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # gokayfem/awesome-vlm-architectures
 
-⭐ 1,397 · Markdown · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/gokayfem/awesome-vlm-architectures) · [官网](https://gokayfem.github.io/awesome-vlm-architectures/) · 个人维护
+⭐ 1,398 · Markdown · CC0-1.0 · 推送 2026-12-31 · [GitHub](https://github.com/gokayfem/awesome-vlm-architectures) · [官网](https://gokayfem.github.io/awesome-vlm-architectures/) · 个人维护
 
 **200+ 视觉语言模型架构的可视化策展目录**
 

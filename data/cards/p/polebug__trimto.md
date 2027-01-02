@@ -1,6 +1,6 @@
 # polebug/trimto
 
-⭐ 39 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/polebug/trimto) · [官网](https://trimto.polebug.com) · 组织维护 · 中文 README
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/polebug/trimto) · [官网](https://trimto.polebug.com) · 组织维护 · 中文 README
 
 **面向 AI 开发者的 LLM 成本审计与节省验证 CLI 工具**
 

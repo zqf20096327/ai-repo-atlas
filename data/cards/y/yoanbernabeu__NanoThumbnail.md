@@ -1,6 +1,6 @@
 # yoanbernabeu/NanoThumbnail
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yoanbernabeu/NanoThumbnail) · [官网](https://nanothumbnail.com) · 个人维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yoanbernabeu/NanoThumbnail) · [官网](https://nanothumbnail.com) · 个人维护
 
 **用 Nano Banana 模型生成、编辑和测试 YouTube 封面的浏览器工具**
 

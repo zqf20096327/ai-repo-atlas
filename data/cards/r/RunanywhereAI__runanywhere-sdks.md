@@ -1,6 +1,6 @@
 # RunanywhereAI/runanywhere-sdks
 
-⭐ 10,363 · C++ · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/RunanywhereAI/runanywhere-sdks) · [官网](https://www.runanywhere.ai) · 组织维护
+⭐ 10,363 · C++ · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/RunanywhereAI/runanywhere-sdks) · [官网](https://www.runanywhere.ai) · 组织维护
 
 **在手机/桌面/浏览器本地运行 LLM、语音、视觉的多平台 SDK**
 

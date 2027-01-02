@@ -1,6 +1,6 @@
 # 777genius/social-monitor
 
-⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/777genius/social-monitor) · [官网](https://social-monitor.app) · 个人维护
+⭐ 65 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/777genius/social-monitor) · [官网](https://social-monitor.app) · 个人维护
 
 **聚合多社交平台内容并生成 AI 摘要的信息监控工具**
 

@@ -1,6 +1,6 @@
 # megamen32/bezhands
 
-⭐ 16 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/megamen32/bezhands) · [官网](https://became.bezrabotnyi.com) · 个人维护
+⭐ 16 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/megamen32/bezhands) · [官网](https://became.bezrabotnyi.com) · 个人维护
 
 **自托管 MCP 枢纽：让 AI 客户端控制已授权机器**
 

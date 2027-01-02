@@ -1,6 +1,6 @@
 # imprsnst/Comfy-Spaces
 
-⭐ 45 · TypeScript · MIT · 推送 2026-04-30 · [GitHub](https://github.com/imprsnst/Comfy-Spaces) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-04-30 · [GitHub](https://github.com/imprsnst/Comfy-Spaces) · 个人维护
 
 **隔离运行多个 ComfyUI 工作区的管理工具，含自定义节点依赖检查**
 

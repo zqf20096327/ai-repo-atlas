@@ -1,6 +1,6 @@
 # saidkaban/expo-ai-kit
 
-⭐ 100 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/saidkaban/expo-ai-kit) · [官网](https://expo-ai-kit.dev) · 个人维护
+⭐ 100 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/saidkaban/expo-ai-kit) · [官网](https://expo-ai-kit.dev) · 个人维护
 
 **给 Expo/React Native 开发者的设备端 AI 能力库**
 

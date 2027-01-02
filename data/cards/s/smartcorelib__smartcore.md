@@ -1,6 +1,6 @@
 # smartcorelib/smartcore
 
-⭐ 989 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/smartcorelib/smartcore) · [官网](https://smartcorelib.github.io) · 组织维护
+⭐ 989 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/smartcorelib/smartcore) · [官网](https://smartcorelib.github.io) · 组织维护
 
 **Rust 机器学习与数值计算库：监督/无监督算法与线性代数**
 

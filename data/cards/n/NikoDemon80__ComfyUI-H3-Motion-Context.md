@@ -1,10 +1,10 @@
 # NikoDemon80/ComfyUI-H3-Motion-Context
 
-⭐ 1,658 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context) · 个人维护
+⭐ 1,661 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context) · 个人维护
 
-**ComfyUI 节点包：将 MiniMax H3 片段无缝串联为长视频**
+**ComfyUI 节点包：把 MiniMax H3 视频片段衔接成动作与声音连续的长视频**
 
-面向 ComfyUI 用户的 MiniMax H3 视频生成节点包，解决片段拼接问题：前一片段的 latent 直接传入下一片段，运动、速度、方向与音频跨接续点延续。提供两种用法：一体式 Nexus 节点（模型选择、提示词、播放器、放大、成片）与独立节点组。不修改磁盘与 ComfyUI 代码，启动时校验内部布局假设，不符则拒绝运行。需 ComfyUI 0.34.0+，旧版本可用 0.3.1。放大、GGUF、RefMods 等功能需另装配套包。
+面向 ComfyUI 用户的 MiniMax H3 节点扩展，核心机制是直接从上一段 clip 的 latent 中截取尾部帧传入下一段，避免解码-缩放-再编码导致的偏色与模糊，并让音频在接缝处向后回溯接续而非重新开始。提供全流程的 Nexus 单节点（模型选择、提示词、链式生成、放大、成片、播放器）与可嵌入自有工作流的独立节点（Trim、Save/Load Latent、Seam Probe 等）。要求 ComfyUI 0.34.0+，启动时校验 ComfyUI 代码布局，不匹配即拒绝运行；放大、GGUF 等功能需另装配套节点包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- latent 直传拼接：接续帧不经解码-重编码，减少长链偏色与模糊
-- 音频窗口反向回接，使声音真正延续而非相似重写
-- Nexus 一体节点：模型选择、生成、放大、成片、歌词对时全流程
-- 启动时对 ComfyUI 代码做布局校验，假设失效则拒绝运行
+- latent 直传衔接：不经过解码/再编码，减少长链偏色与模糊
+- 音频向后回溯接续，而非仅音色相似的重启
+- Nexus 全流程单节点：生成、放大、成片、波形播放、歌词对时
+- 启动时对照 ComfyUI 实际代码做布局校验，异常即拒跑
 
 ## 适用场景
 
-- 逐段生成并拼接 MiniMax H3 长视频
-- 制作音乐视频时按歌词时间分配各片段
-- 保持接缝处音频连续的续拍式创作
+- 把多段 H3 生成视频连成一条动作连贯的长片
+- 制作配乐音乐视频并让每段歌词与画面逐句对齐
+- 在 ComfyUI 中搭建自定义的 H3 链式生成工作流
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Chain MiniMax H3 clips so motion and sound keep going across the cut.
 > L12: - **H3 Motion Context Nexus** is the whole job in one node: models, prompt,
-> L143: Drop the folder in `ComfyUI/custom_nodes/` and restart. At startup you'll
+> L23: Requires ComfyUI 0.34.0 or newer, which is where H3 gained arbitrary
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9c85fade5f62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `246a78a94b1a` · [字段定义](../../DATASET.md)*

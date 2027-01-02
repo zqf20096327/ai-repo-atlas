@@ -1,6 +1,6 @@
 # mthines/reaper-mcp
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mthines/reaper-mcp) · [官网](https://reaper-mcp.vercel.app) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mthines/reaper-mcp) · [官网](https://reaper-mcp.vercel.app) · 个人维护
 
 **让 AI 在 REAPER 内测量并实时混音的 MCP 服务器**
 

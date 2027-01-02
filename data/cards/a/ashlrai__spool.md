@@ -1,6 +1,6 @@
 # ashlrai/spool
 
-⭐ 118 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ashlrai/spool) · [官网](https://spoolsf.com) · 个人维护
+⭐ 140 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ashlrai/spool) · [官网](https://spoolsf.com) · 个人维护
 
 **编排多个编码 agent 与算力的本地工厂调度工具**
 

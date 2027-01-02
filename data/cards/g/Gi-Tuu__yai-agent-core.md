@@ -1,6 +1,6 @@
 # Gi-Tuu/yai-agent-core
 
-⭐ 13 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Gi-Tuu/yai-agent-core) · [官网](https://pypi.org/project/yai-agent-core/) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Gi-Tuu/yai-agent-core) · [官网](https://pypi.org/project/yai-agent-core/) · 个人维护 · 中文 README
 
 **给已有 Python 软件嵌入自适应 Agent 内核**
 

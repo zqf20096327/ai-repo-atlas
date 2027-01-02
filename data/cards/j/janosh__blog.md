@@ -1,6 +1,6 @@
 # janosh/blog
 
-⭐ 125 · Typst · MIT · 推送 2026-12-31 · [GitHub](https://github.com/janosh/blog) · [官网](https://janosh.dev) · 个人维护
+⭐ 124 · Typst · MIT · 推送 2027-01-01 · [GitHub](https://github.com/janosh/blog) · [官网](https://janosh.dev) · 个人维护
 
 **个人博客：材料科学与机器学习等主题文章**
 

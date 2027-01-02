@@ -1,6 +1,6 @@
 # medhiclb/HelixAI
 
-⭐ 47 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/medhiclb/HelixAI) · [官网](https://helix-agence.fr) · 个人维护
+⭐ 48 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/medhiclb/HelixAI) · [官网](https://helix-agence.fr) · 个人维护
 
 **面向团队的自托管开源 AI 工作台：本地模型聊天、知识库与微调**
 

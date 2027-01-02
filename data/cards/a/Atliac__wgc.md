@@ -1,6 +1,6 @@
 # Atliac/wgc
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/Atliac/wgc) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Atliac/wgc) · 个人维护
 
 **面向 ML/CV 流程的 Windows 屏幕捕获 Rust 封装库**
 

@@ -1,6 +1,6 @@
 # polylint/uncomment
 
-⭐ 162 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/polylint/uncomment) · [官网](https://github.com/polylint/uncomment#readme) · 组织维护
+⭐ 161 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/polylint/uncomment) · [官网](https://github.com/polylint/uncomment#readme) · 组织维护
 
 **基于 AST 的 300+ 语言注释删除与标签注释检查工具**
 

@@ -1,6 +1,6 @@
 # getarcaneapp/mcp
 
-⭐ 3 · Go · BSD-3-Clause · 推送 2026-12-31 · [GitHub](https://github.com/getarcaneapp/mcp) · [官网](http://getarcaneapp.github.io/mcp/) · 个人维护
+⭐ 3 · Go · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/getarcaneapp/mcp) · [官网](http://getarcaneapp.github.io/mcp/) · 个人维护
 
 **把 Arcane Docker 管理平台 API 暴露给 AI 助手的 MCP 服务器**
 

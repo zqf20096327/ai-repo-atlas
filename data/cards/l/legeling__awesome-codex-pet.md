@@ -1,16 +1,16 @@
 # legeling/awesome-codex-pet
 
-⭐ 1,389 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
+⭐ 1,390 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
 
-**Codex 桌宠像素宠物社区画廊：浏览预览、一键安装**
+**Codex 桌宠社区画廊：428 个像素宠物一键安装**
 
-面向 Codex 用户的社区宠物画廊仓库，收录 425 个像素桌宠，分游戏角色、动漫角色、原创角色等 11 个类别，由 codexpet.top 网站作为前端。每个宠物是含 submission.json、pet.json 与 spritesheet.webp 的可分享包，附带创作者署名与系列/合集元数据；安装走 npm CLI 单命令，校验清单与 SHA-256 哈希。宠物资产遵循 CC BY-NC 4.0 许可（非商业用途），代码为 MIT。贡献者可用 Codex 辅助创建、修复与提交宠物。
+面向 Codex 用户的社区宠物画廊与源目录，收录 428 个像素桌宠、11 个分类，配套网站 codexpet.top 提供动画预览、创作者署名、周排行与角色征集。每个宠物是一个包含 submission.json、pet.json 与 spritesheet.webp 的包；通过 npx 的 CLI 一键安装到 ~/.codex/pets/，无需克隆仓库，安装时校验清单与 SHA-256 哈希。支持 v1/v2 两版精灵图规格、中英双语命名、系列/合集元数据，可用 CODEX_HOME 覆盖安装路径或关闭匿名统计。代码 MIT、素材 CC BY-NC 4.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 425 个社区桌宠、11 个类别，完整动画预览
-- npx 单命令安装，无需 clone 仓库，跨 macOS/Linux/Windows
-- 安装器校验仓库清单与 SHA-256 哈希，替换需 --force
-- v1/v2 两种图集规格，v2 支持 16 方向视线
+- 428 个宠物、11 个分类，支持 v1/v2 精灵图规格与 16 方向朝向
+- npx 一键安装，无需克隆仓库，含 SHA-256 校验与原子替换
+- 提供 list/search/download/contribute CLI 与角色征集流程
+- 中英双语命名，支持系列/合集元数据组织
 
 ## 适用场景
 
-- 给 Codex 换一个喜欢的像素桌宠
-- 浏览社区作品集合并按安装/点赞排行发现宠物
-- 提交角色需求，等待社区贡献者制作精灵图
+- 给 Codex 终端换上喜欢的动漫/游戏角色像素桌宠
+- 一键安装社区宠物并按下载量/点赞排行挑选
+- 提交角色需求由社区贡献者制作精灵图
+- 以标准包格式贡献自己的宠物并保留署名
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7:  Awesome Codex Pet is a free community pet gallery. Browse complete animations like a pet store, install a favorite 
-> L13: pets: 425 categories: 11 languages: en | zh--CN | ko | ja | es code: MIT assets: CC BY--NC 4.0 install: one command
 > L15: This repository is the source catalog behind codexpet.top: it keeps installable pet packages, creator attribution, 
+> L22: - **AI-first contributions** — contributors can create, repair, and submit pets with Codex; advanced contributors c
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 low · 依据 README sha `c4aafaf3fa77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 low · 依据 README sha `79e3e1b79c01` · [字段定义](../../DATASET.md)*

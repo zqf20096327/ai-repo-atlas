@@ -1,6 +1,6 @@
 # Hoyant-Su/Looped-Transformers
 
-⭐ 4 · TeX · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Hoyant-Su/Looped-Transformers) · [官网](https://hoyant-su.github.io/Looped-Transformers/) · 组织维护
+⭐ 4 · TeX · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Hoyant-Su/Looped-Transformers) · [官网](https://hoyant-su.github.io/Looped-Transformers/) · 组织维护
 
 **循环 Transformer 领域的论文/代码/模型策展综述清单**
 

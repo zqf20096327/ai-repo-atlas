@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,979 · HTML · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
+⭐ 1,985 · HTML · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
 
-**面向浏览器用户的开源 AI agent 扩展，支持页面问答与多步自动化**
+**开源浏览器 AI 代理扩展：读页、对话、自动化多步任务**
 
-WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏提供 AI agent：可读取当前页面并回答问题，也可代用户点击、输入、导航以执行多步任务。核心机制包括 Ask/Act/Dev 三种权限模式、基于无障碍树而非选择器的页面读取、结构化计划审批、可复用的工作流保存与定时/轮询任务。模型可自选：托管默认端点、OpenAI 兼容的本地服务器（llama.cpp/Ollama/vLLM 等）或云 API。以 GPL-3.0-or-later 许可发布，支持商店安装或从源码加载。
+以浏览器扩展形式运行的 AI 代理，侧边栏内与当前页面交互：可读取文本、表单、表格、PDF（经无障碍树），并可点击、输入、导航、上传下载完成多步任务（默认 130 步、可配置至 195 步）。提供 Ask/Act/Dev 三种权限模式与按站点的操作确认。模型由用户选择：托管默认端点、本地 llama.cpp/Ollama/vLLM 等 OpenAI 兼容服务器，或多家云 API（Chromium 内置 174 个 provider 卡片）。支持视觉模式、任务前计划生成、可复用工作流保存、定时任务与页面轮询监视。许可证 GPL-3.0-or-later。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏提供 AI agent�
 
 ## 能力要点
 
-- Ask/Act/Dev 三模式控制 agent 权限，支持 /ask /act /dev 前缀切换
-- 多步 agent 工具循环，最多可配置 195 步（默认 130）
-- 兼容 OpenAI 协议的本地推理服务器与 172 张内置云 provider 卡片
-- Vision 模式基于截图坐标操作，逐次仅发送屏幕变化部分
+- Ask/Act/Dev 三模式控制代理权限，按站点弹窗确认关键操作
+- 支持本地 OpenAI 兼容服务器（llama.cpp/Ollama/vLLM 等）与多家云 API
+- Vision 模式以截图坐标执行点击/输入/滚动
+- 已保存工作流可重运行、导出与分享；/schedule 与 /watch 定时与轮询
 
 ## 适用场景
 
-- 总结当前页面并定位引用原文
-- 让 agent 代为填写表单、搜索和导航
-- 在 arXiv/PubMed 上总结论文并核验引用
-- 将成功的自动化步骤保存为可复用工作流
+- 让 AI 代理读页面、填表单并完成多步网页操作
+- 本地模型驱动的浏览器自动化，无需 API key
+- 论文页面摘要与引用核验（arXiv/PubMed）
+- 把成功运行保存为可复用工作流重复执行
 
 ## 场景标签
 
-`浏览器自动化` `AI 助手` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
 > L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
-> L122: **WebBrain Compass 1.0** is the default and needs no API key or local setup.
+> L26: type, and navigate its way through. It runs on the model you choose — a local
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4947ee11ae77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `ed353aee8de4` · [字段定义](../../DATASET.md)*

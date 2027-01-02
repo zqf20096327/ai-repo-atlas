@@ -1,6 +1,6 @@
 # umarpazir11/pocketsage
 
-⭐ 14 · Kotlin · 推送 2026-05-08 · [GitHub](https://github.com/umarpazir11/pocketsage) · 个人维护
+⭐ 15 · Kotlin · 推送 2026-05-08 · [GitHub](https://github.com/umarpazir11/pocketsage) · 个人维护
 
 **Android 端全离线 PDF 问答应用：本地 RAG，数据不出手机**
 

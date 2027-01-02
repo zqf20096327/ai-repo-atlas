@@ -1,10 +1,10 @@
 # StaysUp/agentbus
 
-⭐ 806 · Go · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
+⭐ 806 · Go · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
 
-**编码 agent 的跨厂商网关：统一记录每次模型调用、成本与完整会话**
+**给开发者统一管理多厂商编码 agent 的中间件网关**
 
-AgentBus 是运行在现有编码 agent（Claude Code、Codex、Antigravity、OpenCode 等）与模型厂商之间的网关，记录每次模型调用的完整内容与成本，并支持 agent 之间互相提问、委派任务与审查工作，结果回到同一会话；消息可在 agent 运行中途送达。提供定时自动化、可视化 cockpit、REST API 与 MCP 工具服务器；会话与密钥记录保存在本地。安装需 macOS/Linux 及一个已装好的 harness，支持安装脚本、Homebrew 与 go install 源码构建（源码构建无 cockpit）。
+以 Go 编写的跨厂商中间件，运行在用户已有的编码 agent（harness）与模型供应商之间：转发每次模型调用，记录发送内容、回复与成本，绘制 agent 间调用关系图。支持 agent 跨厂商互问任务与互相校验、向工作中的 agent 发消息、按计划或事件触发的自动化步骤，以及 API/MCP 工具接入。记录、密钥保存于本机数据目录；提供 control 与 runner 分离部署，支持 HTTPS 代理。源码构建不含 cockpit。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ AgentBus 是运行在现有编码 agent（Claude Code、Codex、Antigravity、Op
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 跨厂商 agent 互调：一个 agent 可请另一厂商 agent 回答、接任务或做审查
-- 每次模型调用的请求、回复与成本均有记录
-- 自动化按计划、turn 结束或手动触发，可调用 agent、命令或 GitHub 等服务
-- 对外提供 API 与 MCP 工具服务器，外部助手可接入
+- 记录每次模型调用的完整请求、回复与成本
+- 跨厂商 agent 互问：Claude 可向 Codex 等提问并回收答案
+- 按计划/事件触发的自动化步骤与预置 GitHub 包
+- 通过 API/MCP 工具服务器让外部助手调用 AgentBus
 
 ## 适用场景
 
-- 统一查看并管理多个编码 agent 的会话与模型开销
-- 让不同厂商的 agent 互相审查彼此的代码改动
-- 用定时自动化每日扫描仓库缺口、处理 PR 与 issue
+- 在同一界面集中查看多个编码 agent 的会话与调用成本
+- 让不同厂商的 agent 协作完成并互相审查代码改动
+- 定时自动化处理仓库 PR 与 issue
 
 ## 场景标签
 
-`LLM 可观测性` `模型网关` · 领域:Agent 开发
+`编码 Agent` `LLM 可观测性` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: AgentBus runs the coding agents you already have: Claude Code, Codex, Antigravity, OpenCode or any
 > L18: OpenRouter model. It sits between them and the model vendors, and it records every step.
-> L30:  service such as GitHub.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `407dacf42b8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `8f20fd7b8141` · [字段定义](../../DATASET.md)*

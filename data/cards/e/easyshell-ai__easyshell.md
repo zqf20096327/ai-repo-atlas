@@ -1,6 +1,6 @@
 # easyshell-ai/easyshell
 
-⭐ 128 · Java · MIT · 推送 2026-12-31 · [GitHub](https://github.com/easyshell-ai/easyshell) · [官网](https://easyshell.ai) · 组织维护 · 中文 README
+⭐ 127 · Java · MIT · 推送 2027-01-01 · [GitHub](https://github.com/easyshell-ai/easyshell) · [官网](https://easyshell.ai) · 组织维护 · 中文 README
 
 **自托管 AI 工作区：Linux 服务器运维的调查、审批与修复**
 

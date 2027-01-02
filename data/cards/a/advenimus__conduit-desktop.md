@@ -1,6 +1,6 @@
 # advenimus/conduit-desktop
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
 
 **给运维/开发者的跨平台远程连接管理器，内置 MCP 供 agent 操作基础设施**
 

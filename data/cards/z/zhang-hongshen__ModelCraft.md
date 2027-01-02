@@ -1,6 +1,6 @@
 # zhang-hongshen/ModelCraft
 
-⭐ 50 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/zhang-hongshen/ModelCraft) · [官网](https://zhanghongshen.com/products/modelcraft) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 本地优先 AI 助手：离线聊天、生成与代理工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

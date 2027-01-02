@@ -1,6 +1,6 @@
 # microsoft/sql-apps
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/sql-apps) · 组织维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/microsoft/sql-apps) · 组织维护
 
 **引导 AI 编程助手搭建 SQL 后端 Web 应用的插件与指南**
 

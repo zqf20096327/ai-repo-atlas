@@ -1,6 +1,6 @@
 # mjqezdf/Risuai-Android
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/mjqezdf/Risuai-Android) · 个人维护
+⭐ 3 · TypeScript · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/mjqezdf/Risuai-Android) · 个人维护
 
 **RisuAI 聊天客户端的 Android 移植版：多 API 角色聊天**
 

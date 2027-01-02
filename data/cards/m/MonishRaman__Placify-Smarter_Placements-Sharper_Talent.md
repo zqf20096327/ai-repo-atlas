@@ -1,6 +1,6 @@
 # MonishRaman/Placify-Smarter_Placements-Sharper_Talent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 32 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/MonishRaman/Placify-Smarter_Placements-Sharper_Talent) · [官网](https://placify-smarter-placements-sharper-gamma.vercel.app) · 组织维护
 
 **面向校园招聘的 AI 面试与技能评估全栈平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

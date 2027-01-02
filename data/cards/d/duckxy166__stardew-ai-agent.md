@@ -1,6 +1,6 @@
 # duckxy166/stardew-ai-agent
 
-⭐ 37 · C# · MIT · 推送 2026-12-31 · [GitHub](https://github.com/duckxy166/stardew-ai-agent) · 个人维护
+⭐ 38 · C# · MIT · 推送 2027-01-01 · [GitHub](https://github.com/duckxy166/stardew-ai-agent) · 个人维护
 
 **让 AI 在星露谷物语里种田生活的 SMAPI 模组**
 

@@ -1,6 +1,6 @@
 # tokencanopy/price
 
-⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tokencanopy/price) · 个人维护
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tokencanopy/price) · 个人维护
 
 **100+ 平台 LLM 推理价格历史数据集，git 存档**
 

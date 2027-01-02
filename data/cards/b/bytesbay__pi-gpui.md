@@ -1,10 +1,10 @@
 # bytesbay/pi-gpui
 
-⭐ 322 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护 · 中文 README
+⭐ 321 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护 · 中文 README
 
-**pi 编码 agent 的原生 Rust 桌面 GUI（跨三平台）**
+**pi 编程 agent 的原生 GUI 客户端，Rust+GPUI 构建**
 
-用 Rust 与 GPUI（Zed 的 UI 框架）编写的 pi 编码 agent 图形界面，非 Electron、无 webview，通过 RPC 运行用户已装的 pi，沿用其模型、扩展、技能与会话。提供项目/会话侧栏、斜杠命令、技能调用、文件与 git 面板、会话树与分支、终端标签、ssh 远程 pi、插件系统与用量显示。macOS 提供 brew 安装包，Linux/Windows 为 beta；需 pi 1.4+，Linux 需 glibc 2.35+ 与 Vulkan 驱动。
+用 Rust 与 Zed 的 UI 框架 GPUI 编写的 pi coding agent 图形界面，不依赖 Electron 或 webview，通过 RPC 运行用户已安装的 pi，复用其模型、扩展、技能与会话。支持 macOS/Linux/Windows，提供会话侧栏、分屏标签、内置终端、文件浏览与 git 变更面板、子 agent 任务管理、ssh 远程 pi、插件系统与自更新。安装包约 25 MB，启动约 0.4 s。需要本机已装 pi 1.4+；Windows 与 Intel mac 版为 beta。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 原生 Rust/GPUI 实现，通过 RPC 驱动已有 pi，占用约 25 MB 磁盘/75 MB 空闲内存
-- 会话树、任意消息分叉、跨项目会话搜索与 @file/@session 引用
-- 任意语言插件系统，可在工具调用中绘制实时视图（示例运行 DOOM）
-- 经 ssh 连接服务器上的 pi 作为项目使用，支持 `/gpui` 将终端会话迁入 GUI
+- 原生 GPUI 界面，通过 RPC 运行已有的 pi 及其模型/扩展/技能/会话
+- 多项目多会话侧栏、分屏标签、内置终端与文件/变更面板
+- 支持 ssh 远程运行 pi、任意语言插件、会话树与跨会话搜索
+- 应用内登录模型 provider、上下文用量与 token 速率展示
 
 ## 适用场景
 
-- 为终端里的 pi agent 提供桌面图形会话管理
-- 在一个窗口里同时查看代码变更、运行测试并与 agent 对话
-- 通过 ssh 在本机 GUI 中操作远程服务器上的 pi 会话
+- 在桌面 GUI 中管理多个 pi 编程会话而不中断后台工作
+- 把终端里开始的 pi 会话迁移到图形界面继续
+- 通过 ssh 在服务器上运行 pi 并在本地查看与交互
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: A native GUI for the pi coding agent, written in Rust with GPUI, the UI framework behind Zed. No Electron, no webvie
 > L46: Needs pi 1.4 or newer within pi 1.x. The app finds pi in `PI_EXECUTABLE`, `PATH` or your login shell (so nvm instal
-> L90: - Log pi in to model providers from the app: Settings → Model providers, or `/login` in a chat. pi's own `pi auth l
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ada6d12798a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `f7ad568bb623` · [字段定义](../../DATASET.md)*

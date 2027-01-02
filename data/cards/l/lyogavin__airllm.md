@@ -1,6 +1,6 @@
 # lyogavin/airllm
 
-⭐ 44,743 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/lyogavin/airllm) · 个人维护
+⭐ 44,767 · Jupyter Notebook · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/lyogavin/airllm) · 个人维护
 
 **低显存 GPU 上分层加载运行超大 LLM 的推理库**
 

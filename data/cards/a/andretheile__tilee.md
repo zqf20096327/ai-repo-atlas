@@ -1,6 +1,6 @@
 # andretheile/tilee
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/andretheile/tilee) · [官网](https://tilee.app) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/andretheile/tilee) · [官网](https://tilee.app) · 个人维护
 
 **AI 编码代理为家庭搭建与维护可共享的个人小应用**
 

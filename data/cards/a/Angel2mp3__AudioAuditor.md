@@ -1,6 +1,6 @@
 # Angel2mp3/AudioAuditor
 
-⭐ 200 · C# · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Angel2mp3/AudioAuditor) · [官网](https://audioauditor.org/) · 个人维护
+⭐ 199 · C# · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Angel2mp3/AudioAuditor) · [官网](https://audioauditor.org/) · 个人维护
 
 **面向音乐收藏者的音频质量审计工具，含 AI 生成检测**
 

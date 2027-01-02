@@ -1,6 +1,6 @@
 # web-casa/divemakeup
 
-⭐ 1,616 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护
+⭐ 1,624 · Go · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护
 
 **桌面 AI 伴侣：看屏幕、指路或代操作，BYOK 多模型**
 

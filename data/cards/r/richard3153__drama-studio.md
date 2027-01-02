@@ -1,6 +1,6 @@
 # richard3153/drama-studio
 
-⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/richard3153/drama-studio) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/richard3153/drama-studio) · 个人维护 · 中文 README
 
 **短剧创作者的单机 AI 短剧全流程生产工具**
 

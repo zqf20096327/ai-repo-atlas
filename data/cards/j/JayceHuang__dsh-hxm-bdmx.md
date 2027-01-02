@@ -1,6 +1,6 @@
 # JayceHuang/dsh-hxm-bdmx
 
-⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/JayceHuang/dsh-hxm-bdmx) · [官网](https://bdmx.ai) · 个人维护 · 中文 README
+⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/JayceHuang/dsh-hxm-bdmx) · [官网](https://bdmx.ai) · 个人维护 · 中文 README
 
 **DeepSeek Harness 本地模型插件：按配置推荐并一键运行本地模型**
 

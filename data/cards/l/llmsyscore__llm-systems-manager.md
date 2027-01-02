@@ -1,6 +1,6 @@
 # llmsyscore/llm-systems-manager
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/llmsyscore/llm-systems-manager) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/llmsyscore/llm-systems-manager) · 个人维护
 
 **自托管仪表盘：监控与控制多台本地 LLM 服务器**
 

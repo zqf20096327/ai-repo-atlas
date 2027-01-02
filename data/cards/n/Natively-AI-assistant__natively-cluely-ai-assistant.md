@@ -1,10 +1,10 @@
 # Natively-AI-assistant/natively-cluely-ai-assistant
 
-⭐ 3,635 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
+⭐ 3,639 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
 
-**面试/会议场景的桌面实时 AI 助手与笔记工具**
+**求职者与会议用户的开源实时 AI 面试助手与会议笔记工具**
 
-面向求职者与会议参与者的桌面应用（macOS 12+ 与 Windows 10/11）：在行为面、编码与系统设计面试中听取问题并在对屏幕共享隐藏的覆盖层中给出回答；通话结束后生成本地会议纪要、行动项、跟进邮件草稿，无 bot 加入 Zoom/Google Meet/Teams。支持自带 API key 或本地 Ollama 模型免费个人使用，另有 Pro 许可与托管 API 付费计划。许可为 source-available 个人使用许可，商用需书面授权。
+面向求职者与会议用户的桌面应用：面试时通过隐藏于屏幕共享的悬浮层实时回答面试问题（行为面、编码、系统设计），通话后生成会议纪要、行动项与跟进邮件，无会议机器人加入 Zoom/Google Meet/Teams。支持自带 API 密钥或本地 Ollama 模型实现个人免费使用，数据存储在本机。提供 30 分钟免费试用、Pro 许可与托管 API 付费方案。源码可得但限制个人/非商业使用，商业用途需书面许可。
 
 ## 筛选速览
 
@@ -12,33 +12,32 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 面试中截图提问并在隐藏覆盖层输出思路、代码与复杂度
-- 无 bot 加入会议，本机录音并生成纪要、行动项与跟进邮件
-- 支持自带 API key 或本地 Ollama 与设备端语音识别运行
-- 29 种会议笔记模板与日历命名会议（Pro）
+- 隐藏于屏幕共享的悬浮层实时回答面试问题，支持截图提取编码题并给出代码与复杂度
+- 通话后自动生成会议纪要、行动项与跟进邮件，无需机器人加入会议
+- 支持本地 Ollama 模型与设备端语音识别，可完全离线运行
+- 自带 API 密钥（BYOK）个人使用免费，数据存储在本地设备
 
 ## 适用场景
 
-- 编码/系统设计面试中获得实时回答提示
-- 会后自动生成会议纪要、行动项与跟进邮件
-- 希望会议数据留在本地设备的隐私场景
+- 面试中实时获取行为面、编码题、系统设计题的回答
+- 会后生成会议纪要与跟进邮件
+- 使用本地模型在无云环境下运行以保护隐私
 
 ## 场景标签
 
-`AI 助手` `AI 写作` · 领域:对话与助手
+`AI 助手` `语音识别` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **Natively is a desktop AI interview assistant that helps job seekers answer live interview questions, and a bot-fre
-> L13: |Your own API keys, or local models with Ollama|**$0** for personal use|The full free app. Your AI provider bills y
 > L105: Natively is for people in live conversations where a good answer matters: job seekers in behavioral, coding and sy
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `a66a61a1457a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `83d5bc15e7b3` · [字段定义](../../DATASET.md)*

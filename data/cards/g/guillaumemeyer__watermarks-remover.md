@@ -1,6 +1,6 @@
 # guillaumemeyer/watermarks-remover
 
-⭐ 31,571 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/guillaumemeyer/watermarks-remover) · 个人维护
+⭐ 31,613 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/guillaumemeyer/watermarks-remover) · 个人维护
 
 **为 agent 主机提供清除自有内容中 AI 水印/溯源标记的技能与服务**
 

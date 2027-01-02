@@ -1,6 +1,6 @@
 # arcuru/chaz
 
-⭐ 69 · Rust · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/arcuru/chaz) · [官网](https://chaz.is) · 个人维护
+⭐ 69 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/arcuru/chaz) · [官网](https://chaz.is) · 个人维护
 
 **实验性 AI Agent 编排器：终端/脚本/Matrix/Discord 中运行代理**
 

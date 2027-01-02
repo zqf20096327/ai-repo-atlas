@@ -1,6 +1,6 @@
 # wellkilo/pcbsmith
 
-⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wellkilo/pcbsmith) · [官网](https://wellkilo.github.io/pcbsmith/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wellkilo/pcbsmith) · [官网](https://wellkilo.github.io/pcbsmith/) · 个人维护 · 中文 README
 
 **给 AI agent 用的文本转 PCB 引擎：YAML 描述即得可下单电路板**
 

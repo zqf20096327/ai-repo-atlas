@@ -1,6 +1,6 @@
 # tangeai/xiaotai
 
-⭐ 36 · C · MIT · 推送 2026-12-31 · [GitHub](https://github.com/tangeai/xiaotai) · [官网](https://xiaotai.chat) · 组织维护 · 中文 README
+⭐ 36 · C · MIT · 推送 2027-01-01 · [GitHub](https://github.com/tangeai/xiaotai) · [官网](https://xiaotai.chat) · 组织维护 · 中文 README
 
 **给开发板刷入固件，实现 AI 对话、微信通话与网页对讲**
 

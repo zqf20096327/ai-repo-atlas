@@ -1,10 +1,10 @@
 # niki914/zafiro
 
-⭐ 455 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/niki914/zafiro) · 个人维护 · 中文 README
+⭐ 457 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/niki914/zafiro) · 个人维护 · 中文 README
 
-**开源跨平台 BYOK 手机 AI Agent（Android/iOS）**
+**跨平台 BYOK 手机 Agent：跨应用执行任务并支持 MCP**
 
-基于 Kotlin Multiplatform 共享核心的开源 Agent 应用，用户自带 API key（BYOK），通过 Phone-Use（无障碍树/截图自动化）跨应用执行任务，支持 Skills、MCP 双向（客户端与服务端）、本地记忆与工作区；可原生运行 Python 3 与 Shell、SSH 连接远程机器，并可在设备上编写并即时生效的 Xposed hooks（需 Root）。敏感数据请求前本地脱敏，Shell 命令逐条审批。Android 提供 APK，iOS 提供 IPA，也可从源码构建。
+Zafiro 是基于 Kotlin Multiplatform 共享核心的开源 BYOK Agent 应用，支持 Android 与 iOS。除对话外，可通过 Phone-Use（无障碍树与截图自动化）跨应用执行任务，内置 Skills、MCP 客户端/服务器、本地记忆，支持设备端 Python 3、Shell、Termux 与 SSH，可即时编写并生效 Xposed Hook。敏感数据请求前本地脱敏，Shell 命令有审批策略；部分能力（LSPosed 接管系统语音助手、动态 Hook）需 Root。提供 Android APK/iOS IPA 下载与源码构建。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- Phone-Use 跨应用自动化：无障碍树+截图，Shizuku 后台虚拟屏运行
-- 双向 MCP：连接外部 MCP 服务，或将手机暴露为 MCP server 供编码 agent 调用
-- CodeMode：QuickJS 沙箱 + BM25 渐进式工具发现以降低 token 消耗
-- 本地敏感数据脱敏与 Shell 四模式审批策略
+- Phone-Use：无障碍树+截图自动化，Shizuku 后台虚拟屏运行
+- 双向 MCP：可连接外部 MCP 服务，也可将手机暴露为 MCP 服务器
+- CodeMode：QuickJS 沙箱与 BM25 渐进式工具发现以降低 token 消耗
+- LSPosed 接管 Breeno/XiaoAi 系统语音助手（需 Root）
 
 ## 适用场景
 
-- 用自己的 API key 在手机上运行能跨应用执行任务的 Agent
-- 把手机作为 MCP 工具暴露给外部编码 agent
-- Root 设备上接管 Breeno/小爱等系统语音助手
-- 设备端编写并应用 Xposed hooks 定制应用行为
+- 用自己的 API key 在手机上运行 Agent 并跨应用执行任务
+- 把手机作为 MCP 服务器接入外部编码 Agent
+- 通过语音助手接管让系统语音指令交给 Agent 处理
+- 设备端运行 Python/Shell 并 SSH 连接远程开发机
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `4a090592d364` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `0fe391173cd9` · [字段定义](../../DATASET.md)*

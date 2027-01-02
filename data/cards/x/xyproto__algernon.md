@@ -1,6 +1,6 @@
 # xyproto/algernon
 
-⭐ 3,035 · JavaScript · BSD-3-Clause · 推送 2026-12-30 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
+⭐ 3,035 · JavaScript · BSD-3-Clause · 推送 2027-01-01 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
 
 **给开发者的自包含纯 Go 网页服务器：一个可执行文件覆盖脚本、模板与数据库**
 

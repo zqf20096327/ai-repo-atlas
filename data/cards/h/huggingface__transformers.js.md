@@ -1,6 +1,6 @@
 # huggingface/transformers.js
 
-⭐ 16,543 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/transformers.js) · [官网](https://huggingface.co/docs/transformers.js) · 组织维护
+⭐ 16,546 · JavaScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/huggingface/transformers.js) · [官网](https://huggingface.co/docs/transformers.js) · 组织维护
 
 **让 Web 开发者在浏览器本地运行 Transformers 预训练模型**
 

@@ -1,6 +1,6 @@
 # alphastorm/omp-ninfer
 
-⭐ 53 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alphastorm/omp-ninfer) · [官网](https://alphastorm.github.io/omp-ninfer/) · 个人维护
+⭐ 53 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/alphastorm/omp-ninfer) · [官网](https://alphastorm.github.io/omp-ninfer/) · 个人维护
 
 **在单张 RTX GPU 上为 Oh My Pi 编码代理提供可断点续跑的本地推理**
 

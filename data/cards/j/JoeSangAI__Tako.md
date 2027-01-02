@@ -1,6 +1,6 @@
 # JoeSangAI/Tako
 
-⭐ 21 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JoeSangAI/Tako) · 组织维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/JoeSangAI/Tako) · 组织维护 · 中文 README
 
 **Mac 上的窗口随行智能体：看得见窗口并替你操作**
 

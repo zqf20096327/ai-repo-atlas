@@ -1,6 +1,6 @@
 # voyage-ai/ilogs
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://voyage-ai.github.io/ilogs/research) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://voyage-ai.github.io/ilogs/research) · 组织维护
 
 **面向 AI/agent 日志的压缩、分类与搜索工具包**
 

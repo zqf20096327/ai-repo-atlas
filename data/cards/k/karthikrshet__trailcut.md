@@ -1,6 +1,6 @@
 # karthikrshet/trailcut
 
-⭐ 3 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/karthikrshet/trailcut) · 个人维护
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/karthikrshet/trailcut) · 个人维护
 
 **帮印度基金投资者从 CAS 报表规划省税的 Regular→Direct 计划转换**
 

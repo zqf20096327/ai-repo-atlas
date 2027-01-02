@@ -1,6 +1,6 @@
 # frcooper/ollama-exporter
 
-⭐ 50 · Python · Unlicense · 推送 2026-12-02 · [GitHub](https://github.com/frcooper/ollama-exporter) · 个人维护
+⭐ 50 · Python · Unlicense · 推送 2027-01-01 · [GitHub](https://github.com/frcooper/ollama-exporter) · 个人维护
 
 **为 Ollama 提供指标采集与 HTTP 代理的 Prometheus 导出器**
 

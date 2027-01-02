@@ -1,6 +1,6 @@
 # flecomet/neurips-explorer
 
-⭐ 14 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/flecomet/neurips-explorer) · [官网](https://flecomet.github.io/neurips-explorer/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/flecomet/neurips-explorer) · [官网](https://flecomet.github.io/neurips-explorer/) · 个人维护
 
 **NeurIPS 2026 论文交互式语义地图：聚类浏览与检索 9,110 篇论文**
 

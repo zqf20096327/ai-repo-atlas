@@ -1,6 +1,6 @@
 # Code-Amadeus/Amadeus
 
-⭐ 639 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Code-Amadeus/Amadeus) · 组织维护 · 中文 README
+⭐ 639 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Code-Amadeus/Amadeus) · 组织维护 · 中文 README
 
 **实时多模态桌面 AI Agent，向常驻 AI OS 界面演进**
 

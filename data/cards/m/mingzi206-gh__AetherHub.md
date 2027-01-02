@@ -1,6 +1,6 @@
 # mingzi206-gh/AetherHub
 
-⭐ 193 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
+⭐ 194 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
 
 **把免费云 GPU 与本地硬件统一编排部署开源模型，提供统一 API 网关**
 

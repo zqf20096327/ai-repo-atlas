@@ -1,6 +1,6 @@
 # QIUZHI27/AI-Short-Drama-Studio
 
-⭐ 12 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/QIUZHI27/AI-Short-Drama-Studio) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/QIUZHI27/AI-Short-Drama-Studio) · 个人维护 · 中文 README
 
 **面向 AI Agent 的短剧/短视频创作技能包**
 

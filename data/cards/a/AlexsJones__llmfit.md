@@ -1,6 +1,6 @@
 # AlexsJones/llmfit
 
-⭐ 42,239 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AlexsJones/llmfit) · 个人维护
+⭐ 42,424 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AlexsJones/llmfit) · 个人维护
 
 **检测本地硬件并推荐可运行开源 LLM 的终端工具**
 

@@ -1,6 +1,6 @@
 # qbit-ai/qbit
 
-⭐ 127 · Rust · 推送 2026-03-26 · [GitHub](https://github.com/qbit-ai/qbit) · 组织维护
+⭐ 128 · Rust · 推送 2026-03-26 · [GitHub](https://github.com/qbit-ai/qbit) · 组织维护
 
 **开源 agentic 终端应用：在终端中对话、调用工具与 Git 集成**
 

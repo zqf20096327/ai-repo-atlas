@@ -1,6 +1,6 @@
 # whitecircle/halo
 
-⭐ 2,767 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/whitecircle/halo) · [官网](https://whitecircle.com/halo) · 组织维护
+⭐ 2,770 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/whitecircle/halo) · [官网](https://whitecircle.com/halo) · 组织维护
 
 **训练大语言与多模态模型的开源框架**
 

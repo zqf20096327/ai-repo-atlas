@@ -1,10 +1,10 @@
 # Gentleman-Programming/gentle-shell
 
-⭐ 3,606 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护
+⭐ 3,615 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护 · 中文 README
 
-**Pi 终端编码 agent 的工作台：编排、评审、内存与权限一体化**
+**为 Pi 提供的 AI 编码代理工作区终端，统一管理并行代理与审查**
 
-面向 Pi 终端环境的编码 agent 工作台，把 agent 编排、并行子 agent（只读探索者、并行写入者、独立验证者）、未提交变更的 diff 视图、持久化记忆（Engram）与权限控制整合到一个终端界面。核心机制包括 ODD（Organic Driven Development）七步流程、按任务风险与可恢复性做比例化路由、针对高风险项的独立评审器，以及本地浏览器视图 Gentle Tower 可视化各会话。通过 npm 分发，MIT 许可，需运行在 Pi 之上。
+面向 Pi 终端的 AI 辅助开发工作区：将编码代理、并行子代理、实时任务、Git diff 视图、持久记忆（Engram）与权限控制整合进一个终端界面。核心机制包括 el Gentleman 六步意图到证据的流程、ODD（有机驱动开发）七步工作流、按理解/风险/可恢复性比例路由子代理（只读探索者、并行写者、独立验证者），以及风险分级的原生审查。附带本地浏览器视图 Gentle Tower 与多工作树变更查看器。npm 安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 父子会话的子 agent 编排：只读探索、并行写入、独立验证，各返回结果给父会话
-- Gentle Changes：汇总会话与各 worktree 的未提交变更，双栏 diff 查看
-- Gentle Tower：本地 127.0.0.1 网页视图，按楼层展示各会话的 agent 状态
-- Engram 持久记忆与特性文档，使进度可跨会话恢复
+- 父会话委派只读探索者、并行写者与独立验证者，结构化交接结果
+- ODD 七步工作流：授权/探索/分类/跟踪/实现/关闭，带可恢复的特性文档
+- Gentle Changes 查看会话及子代理留下的未提交变更
+- Gentle Tower 本地 Web 视图按楼层展示会话状态，仅监听 127.0.0.1
 
 ## 适用场景
 
-- 在终端里同时运行多个编码 agent 并跟踪各自的改动与状态
-- 对高风险改动强制走独立验证者的评审流程
-- 在浏览器里查看各 agent 会话进度、任务列表与产物
-- 中断后依据特性文档与记忆恢复跨会话的工作进度
+- 在一个终端里同时管理多个并行编码代理的任务与交接
+- 审查代理改动时查看冻结候选与风险分级的证据
+- 用浏览器面板跟踪每个代理会话的进度与产物
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L21:  Your terminal can run an agent. Your workspace should help you lead it. gentle-shell is your coding agent, bringin
-> L78: Bring in help without losing the thread. Focused package-owned Pi agents can map a codebase, implement a bounded ch
+> L121: A bare terminal answers "what is the agent doing?" only with scrollback. gentle-shell turns your Pi session into a
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 mid · 依据 README sha `5fff7974efe5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `afe3083e7df4` · [字段定义](../../DATASET.md)*

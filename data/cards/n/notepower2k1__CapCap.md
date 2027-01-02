@@ -1,6 +1,6 @@
 # notepower2k1/CapCap
 
-⭐ 457 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/notepower2k1/CapCap) · [官网](https://capcap-3al.pages.dev/vi/) · 个人维护
+⭐ 457 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/notepower2k1/CapCap) · [官网](https://capcap-3al.pages.dev/vi/) · 个人维护
 
 **面向短视频创作者的 Windows 一体化本地化配音工具**
 

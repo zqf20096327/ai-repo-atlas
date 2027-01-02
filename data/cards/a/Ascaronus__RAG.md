@@ -1,6 +1,6 @@
 # Ascaronus/RAG
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/Ascaronus/RAG) · [官网](https://ragengine.dev/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Ascaronus/RAG) · [官网](https://ragengine.dev/) · 组织维护
 
 **自托管检索服务：为 AI 助手与开发者统一检索项目知识**
 

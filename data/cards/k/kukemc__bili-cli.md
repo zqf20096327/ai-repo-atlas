@@ -1,10 +1,10 @@
 # kukemc/bili-cli
 
-⭐ 465 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/kukemc/bili-cli) · 个人维护 · 中文 README
+⭐ 466 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kukemc/bili-cli) · 个人维护 · 中文 README
 
-**让 AI Agent 操作 B 站账号的命令行工具：登录、看视频、评论、投稿**
+**给 AI Agent 用的 B 站 CLI：登录、互动、投稿、数据全 JSON 输出**
 
-为 AI Agent 设计的哔哩哔哩命令行工具，提供 80+ 条命令覆盖扫码登录、视频观看与信息获取、评论/私信/动态互动、投稿与改稿、数据中心查询。输出统一为 JSON（含错误码与下一步提示），写入操作内置本地限流、审计日志、投币上限、私信白名单与 AI 内容声明等护栏。可通过 skills install 自动装进 18 个 Agent，或以 17 个 MCP 工具接入 Claude Desktop 等客户端。需 Python 3.10+；语音转写依赖 Qwen3-ASR，可本地 GPU/CPU 部署或接云端接口。
+面向命令行执行类 Agent 的哔哩哔哩工具，提供 80+ 条命令覆盖刷视频、评论、私信、发动态、投稿、数据复盘等操作，并默认带限流、审计日志、私信白名单、AI 内容声明与风控即停等护栏。所有命令输出统一 JSON 与错误码及下一步提示，便于 Agent 解析。可通过 bili skills install 装进多个 Agent，或以 MCP 服务器形式接入不能执行命令的客户端。需要 Python 3.10+，PyPI 包名为 bili-agent（bili-cli 被占用）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 80+ 条命令，统一 JSON 输出、错误码与 hint 下一步提示
-- 自动装进 18 个 Agent，并提供 17 个 MCP 工具
-- 默认限流、审计日志、投币每日上限、--dry-run 预览等安全护栏
-- 无字幕视频可本地部署 Qwen3-ASR 转写（GPU/CPU）或接云端服务
+- 80+ 条命令覆盖观看、互动、创作、数据查询，统一 JSON 输出与错误码
+- 自动装进 18 个 Agent，另提供 17 个 MCP 工具
+- 写操作内置本地限流、审计日志、--dry-run 预览、投币每日上限等护栏
+- 无字幕视频可部署本地 Qwen3-ASR 语音转写（GPU/CPU）或接云端
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 Agent 帮我管理 B 站消息并回复粉丝
-- 用 Agent 自动投稿视频并跟踪审核与播放数据
-- 让 Agent 看完视频后把有意思的发现私信告诉我
+- 让 Agent 代替自己查看并回复 B 站评论与私信
+- 由 Agent 自动制作并投稿视频、发布图文动态
+- 定期拉取账号播放、完播率、涨粉等数据做复盘
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L37: 把 bili-cli 交给 Claude Code、Codex、Cursor、Gemini CLI、OpenClaw、DeepSeek Harness 或任何能执行命令的 Agent，它就变成一个**真正会玩 B 站的 Agent
+> L105: ### 🧩 装进你所有的 Agent
 > L150: - **一条命令，一个 JSON**：成功 `{"ok": true, "data": …}`，失败 `{"ok": false, "error": {"code", "message", "hint"}}`，`hint` 直接
-> L39: > 🧩 **80+ 条命令** · 🤖 **自动装进 18 个 Agent** · 🔌 **17 个 MCP 工具** · 🛡️ **默认带安全护栏** · 💻 **Windows / macOS / Linux**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `20c0069c513c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `86f87402d4d6` · [字段定义](../../DATASET.md)*

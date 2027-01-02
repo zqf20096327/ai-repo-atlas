@@ -1,6 +1,6 @@
 # knows-cloud/paperless-iq
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/knows-cloud/paperless-iq) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/knows-cloud/paperless-iq) · 个人维护
 
 **为 Paperless-NGX 加装 LLM 元数据标注与 RAG 文档问答**
 

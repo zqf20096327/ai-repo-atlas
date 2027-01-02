@@ -1,6 +1,6 @@
 # BerriAI/litellm-blood
 
-⭐ 12 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BerriAI/litellm-blood) · 组织维护
+⭐ 13 · Rust · MIT · 推送 2026-12-27 · [GitHub](https://github.com/BerriAI/litellm-blood) · 组织维护
 
 **面向网关开发者的双实现基准：Blood 与 Rust 版网关核心对比**
 

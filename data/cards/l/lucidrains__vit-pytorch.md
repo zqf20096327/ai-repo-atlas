@@ -1,6 +1,6 @@
 # lucidrains/vit-pytorch
 
-⭐ 25,610 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lucidrains/vit-pytorch) · 个人维护
+⭐ 25,611 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lucidrains/vit-pytorch) · 个人维护
 
 **研究者的 Vision Transformer 及其变体的 PyTorch 实现库**
 

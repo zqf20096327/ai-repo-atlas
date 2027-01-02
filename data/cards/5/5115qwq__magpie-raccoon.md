@@ -1,6 +1,6 @@
 # 5115qwq/magpie-raccoon
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/5115qwq/magpie-raccoon) · [官网](https://5115qwq.github.io/) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/5115qwq/magpie-raccoon) · [官网](https://5115qwq.github.io/) · 个人维护 · 中文 README
 
 **把商汤小浣熊接入 Magpie/OpenCode 的插件：登录、聊天转发与积分管理**
 

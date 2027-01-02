@@ -1,6 +1,6 @@
 # jonathanpeppers/inclusive-code-reviews-browser
 
-⭐ 35 · JavaScript · LGPL-2.1 · 推送 2026-12-04 · [GitHub](https://github.com/jonathanpeppers/inclusive-code-reviews-browser) · 个人维护
+⭐ 35 · JavaScript · LGPL-2.1 · 推送 2027-01-01 · [GitHub](https://github.com/jonathanpeppers/inclusive-code-reviews-browser) · 个人维护
 
 **浏览器扩展：发评论前提示改写不包容措辞**
 

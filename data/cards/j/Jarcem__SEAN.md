@@ -1,6 +1,6 @@
 # Jarcem/SEAN
 
-⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Jarcem/SEAN) · [官网](https://jarcem.github.io/SEAN/) · 个人维护 · 中文 README
+⭐ 4 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Jarcem/SEAN) · [官网](https://jarcem.github.io/SEAN/) · 个人维护 · 中文 README
 
 **给 AI 编码 agent 提供共享记忆的 MCP 服务**
 

@@ -1,6 +1,6 @@
 # lxh999/-qwen4-35ba3b-Skydive-
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lxh999/-qwen4-35ba3b-Skydive-) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 Qwen4-35B 的全本地桌面助手：看屏、对话、操作电脑**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

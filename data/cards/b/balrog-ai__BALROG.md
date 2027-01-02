@@ -1,6 +1,6 @@
 # balrog-ai/BALROG
 
-⭐ 280 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/balrog-ai/BALROG) · [官网](https://balrogai.com) · 组织维护
+⭐ 282 · Python · MIT · 推送 2026-04-09 · [GitHub](https://github.com/balrog-ai/BALROG) · [官网](https://balrogai.com) · 组织维护
 
 **评测 LLM/VLM 在游戏环境中 agent 推理能力的基准**
 

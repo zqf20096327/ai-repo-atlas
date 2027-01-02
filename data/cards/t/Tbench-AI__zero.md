@@ -1,6 +1,6 @@
 # Tbench-AI/zero
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/Tbench-AI/zero) · [官网](https://tbench.in/zero) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/Tbench-AI/zero) · [官网](https://tbench.in/zero) · 组织维护
 
 **多后端 GPU kernel 编译器：一次编写，Z3 验证后编译到 CUDA/HIP/Metal 等**
 

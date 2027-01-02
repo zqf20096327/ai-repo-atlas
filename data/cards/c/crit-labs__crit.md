@@ -1,6 +1,6 @@
 # crit-labs/crit
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/crit-labs/crit) · [官网](https://crit-hub.dev) · 组织维护
+⭐ 60 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/crit-labs/crit) · [官网](https://crit-hub.dev) · 组织维护
 
 **面向开发者的推理引擎构建工具包：让 agent 为你的 GPU 与模型定制高性能推理引擎**
 

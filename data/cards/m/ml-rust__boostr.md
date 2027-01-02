@@ -1,6 +1,6 @@
 # ml-rust/boostr
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/ml-rust/boostr) · 组织维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ml-rust/boostr) · 组织维护
 
 **Rust 生态的 ML 框架：构建 LLM 应用、推理与训练**
 

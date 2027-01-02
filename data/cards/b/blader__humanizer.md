@@ -1,6 +1,6 @@
 # blader/humanizer
 
-⭐ 86,294 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/blader/humanizer) · [官网](https://skills.sh/blader/humanizer) · 个人维护
+⭐ 86,522 · MIT · 推送 2026-12-30 · [GitHub](https://github.com/blader/humanizer) · [官网](https://skills.sh/blader/humanizer) · 个人维护
 
 **给 AI agent 用的技能：去除文本中的 AI 痕迹，改写得更像人写的**
 

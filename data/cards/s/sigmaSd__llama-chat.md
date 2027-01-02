@@ -1,6 +1,6 @@
 # sigmaSd/llama-chat
 
-⭐ 4 · Kotlin · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/sigmaSd/llama-chat) · [官网](https://sigmasd.github.io/llama-chat/) · 个人维护
+⭐ 5 · Kotlin · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/sigmaSd/llama-chat) · [官网](https://sigmasd.github.io/llama-chat/) · 个人维护
 
 **Android 客户端：连接自建 AI 模型与 300+ 供应商的聊天与工具应用**
 

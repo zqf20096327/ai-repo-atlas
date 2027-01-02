@@ -1,6 +1,6 @@
 # wa91h/local-ai-toolkit
 
-⭐ 16 · Go Template · MIT · 推送 2026-05-17 · [GitHub](https://github.com/wa91h/local-ai-toolkit) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wa91h/local-ai-toolkit) · 个人维护
 
 **自托管本地 AI 技术栈：LiteLLM 网关 + n8n 工作流 + Open WebUI**
 

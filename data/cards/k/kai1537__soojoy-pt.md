@@ -1,6 +1,6 @@
 # kai1537/soojoy-pt
 
-⭐ 4 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kai1537/soojoy-pt) · [官网](https://www.soojoy.net/pt/) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kai1537/soojoy-pt) · [官网](https://www.soojoy.net/pt/) · 个人维护 · 中文 README
 
 **给安全从业者的 AI Agent 自动渗透测试自托管平台**
 

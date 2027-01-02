@@ -1,6 +1,6 @@
 # StarkChristian/StarkLLM
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/StarkChristian/StarkLLM) · [官网](https://www.starkllm.com) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/StarkChristian/StarkLLM) · [官网](https://www.starkllm.com) · 个人维护
 
 **本地运行的文档问答助手：读写PDF/信件并保护隐私**
 

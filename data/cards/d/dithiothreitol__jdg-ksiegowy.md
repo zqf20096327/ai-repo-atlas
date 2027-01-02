@@ -1,6 +1,6 @@
 # dithiothreitol/jdg-ksiegowy
 
-⭐ 17 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/dithiothreitol/jdg-ksiegowy) · 个人维护
+⭐ 17 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/dithiothreitol/jdg-ksiegowy) · 个人维护
 
 **波兰个体经营者的自托管 AI 会计助手：开票、KSeF、JPK、ZUS**
 

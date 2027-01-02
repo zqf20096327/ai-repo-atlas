@@ -1,6 +1,6 @@
 # ashanpicture-hue/narrowband
 
-⭐ 65 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ashanpicture-hue/narrowband) · [官网](https://narrowband.us.ci) · 组织维护
+⭐ 67 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ashanpicture-hue/narrowband) · [官网](https://narrowband.us.ci) · 组织维护
 
 **面向 MCP 客户端的 stdio 代理：精简工具 schema、裁剪超长响应**
 

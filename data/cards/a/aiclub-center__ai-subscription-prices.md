@@ -1,6 +1,6 @@
 # aiclub-center/ai-subscription-prices
 
-⭐ 4 · Python · 推送 2026-12-31 · [GitHub](https://github.com/aiclub-center/ai-subscription-prices) · [官网](https://aiclub-center.github.io/ai-subscription-prices/) · 组织维护 · 中文 README
+⭐ 6 · Python · 推送 2027-01-01 · [GitHub](https://github.com/aiclub-center/ai-subscription-prices) · [官网](https://aiclub-center.github.io/ai-subscription-prices/) · 组织维护 · 中文 README
 
 **AI 会员订阅与 API 价格每日比价数据集（163 国官方价+代充+中转倍率）**
 

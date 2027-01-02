@@ -1,6 +1,6 @@
 # JehanneDussert/govllm
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/JehanneDussert/govllm) · [官网](https://arxiv.org/abs/2605.24737) · 个人维护
+⭐ 33 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/JehanneDussert/govllm) · [官网](https://arxiv.org/abs/2605.24737) · 个人维护
 
 **部署 LLM judge 前，用人类真值检验其可靠性**
 

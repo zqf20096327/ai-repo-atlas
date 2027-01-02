@@ -1,6 +1,6 @@
 # samuelfaj/distill
 
-⭐ 796 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/samuelfaj/distill) · [官网](https://www.samuelfaj.com/en/distill/) · 个人维护
+⭐ 797 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/samuelfaj/distill) · [官网](https://www.samuelfaj.com/en/distill/) · 个人维护
 
 **面向订阅用户的省 token 编码 agent 终端工具**
 

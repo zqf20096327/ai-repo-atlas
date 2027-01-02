@@ -1,6 +1,6 @@
 # NEGIAO/NEGIAO.github.io
 
-⭐ 15 · HTML · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/NEGIAO/NEGIAO.github.io) · [官网](http://www.negiao.cn/) · 个人维护 · 中文 README
+⭐ 15 · HTML · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/NEGIAO/NEGIAO.github.io) · [官网](http://www.negiao.cn/) · 个人维护 · 中文 README
 
 **个人主页与作品集：WebGIS 可视化、笔记系统与边缘 API**
 

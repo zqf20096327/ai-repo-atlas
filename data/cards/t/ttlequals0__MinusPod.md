@@ -1,10 +1,10 @@
 # ttlequals0/MinusPod
 
-⭐ 663 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](https://minuspod.app) · 个人维护
+⭐ 663 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ttlequals0/MinusPod) · [官网](https://minuspod.app) · 个人维护
 
-**自托管服务器：在播放前移除播客与 YouTube 广告**
+**自托管播客/YouTube 去广告服务器：播放前剪除广告**
 
-自托管服务器，处理用户添加的 RSS 源、YouTube 频道/播放列表/视频，输出可在播客客户端订阅的剪辑后源。流程为转写（本地 faster-whisper/Parakeet 或远程 API）→ LLM 标记广告段（复核与边界审查验证）→ FFmpeg 剪切 → Flask 重新发布 RSS。支持 Docker 部署（CPU/GPU 镜像）与 Apple Silicon Mac 应用；YouTube 路径依赖 yt-dlp 与 SponsorBlock 标记，LLM 为可选项。学习到的广告模式可按播客/网络/全局作用域共享。
+自托管服务器，用户添加 RSS、YouTube 频道、播放列表或视频后，在自家播客客户端订阅经处理的源。播客流程：本地（faster-whisper/Parakeet）或远程 API 转写，由 LLM 标记广告段，经复核与边界审查后由 FFmpeg 剪切，Flask 提供修改后的源；YouTube 路径用 yt-dlp 下载音频并按 SponsorBlock 标记去广告。支持五种处理模式、人工复核队列、学习型广告模式与 AdSieve 模式共享，无 LLM 也可在功能受限下运行。提供 Docker 镜像与 Apple Silicon Mac 应用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- LLM 广告检测配验证与边界复查，不确定剪辑进入人工审核队列
-- 本地转写支持 faster-whisper/Parakeet，远程支持 whisper.cpp/Groq/OpenAI/OpenVINO
-- YouTube 经 yt-dlp 下载并以 SponsorBlock 标记剪辑，LLM 为可选补充
-- OPML 导入导出、REST API、定时备份、密码认证与加密密钥
+- LLM 检测转写中的广告段，附复核与边界审查两道校验
+- 本地转写支持 faster-whisper 与 Parakeet，另支持 whisper.cpp/Groq/OpenAI/OpenVINO 远程方式
+- 模式学习按播客/网络/全局分级，支持 AdSieve 共享（Beta）
+- YouTube 频道转播客源，基于 SponsorBlock 标记剪切
 
 ## 适用场景
 
-- 把播客 RSS 源变成自动去广告的订阅源
-- 将 YouTube 频道转为去广告的播客源
-- 在无公网入口的家庭服务器上通过 Culvert 中继对外提供源
+- 在自家服务器上为播客订阅源自动剪除广告
+- 把 YouTube 频道或播放列表转成去广告的播客源
+- 不确定的剪切进入复核队列，用人工修正积累广告模式
 
 ## 场景标签
 
- · 领域:媒体工具/自托管服务
+ · 领域:媒体/内容处理工具
 
 ## 证据(README 行号)
 
 > L3: MinusPod removes ads from podcasts and YouTube videos on your own server. Add an RSS feed, YouTube channel, playlist
 > L5: For podcasts, transcribe locally with faster-whisper or Parakeet, or use a remote API. Choose Claude, Ollama, OpenRo
 > L52: The transcriber turns the episode into text. An LLM marks the ad segments. FFmpeg cuts them, and Flask serves the m
+> L71: Plan for an LLM provider: an Anthropic or OpenRouter key, Ollama, System One, or any OpenAI-compatible endpoint. Se
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `c9c28fae54ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `7a8474756ce1` · [字段定义](../../DATASET.md)*

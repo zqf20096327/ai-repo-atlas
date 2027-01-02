@@ -1,10 +1,10 @@
 # zeeekh35k/ai-jailbreak
 
-⭐ 435 · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/zeeekh35k/ai-jailbreak) · [官网](https://zeeekh35k.github.io/ai-jailbreak/) · 个人维护 · 中文 README
+⭐ 443 · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/zeeekh35k/ai-jailbreak) · [官网](https://zeeekh35k.github.io/ai-jailbreak/) · 个人维护 · 中文 README
 
-**面向研究者的 AI 越狱提示词案例集（Grok2 等）**
+**面向研究者的模型越狱案例中文资料集**
 
-ai-jailbreak 是一份 AI Prompt 越狱实例集，按模型分目录（如 Grok2/）归档越狱提示词与案例，附中文说明。README 定位其为对照研究各家模型拒答边界与越狱手法的资料合集，提供 git clone 获取方式与目录浏览命令，声明持续收录新案例，许可为自定义许可证（见 LICENSE 与 NOTICE）。README 未提供运行代码或安装依赖的说明，仅涉及文本资料的组织与查看。
+按模型归档整理的 AI Prompt 越狱实例集，收录 Grok2 等模型的越狱提示词与案例，每篇配中文讲解并附 PDF 版本，定位为研究各家模型拒答边界的学习资料，持续更新。仓库以文档形式组织，含 Grok2 案例目录与 docs 文档目录，通过 git clone 获取后直接阅读，无额外安装或运行步骤。README 未涉及越狱方法本身的技术实现，仅作为案例归档。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@ ai-jailbreak 是一份 AI Prompt 越狱实例集，按模型分目录（如 Grok
 
 ## 能力要点
 
-- 按模型归档的越狱提示词样本（Grok2/ 等目录）
-- 中文说明，支持对照研究
-- 声明持续收录新案例
+- 按模型归档的越狱案例（Grok2 等）
+- 每篇案例配中文长文讲解
+- 附 PDF 版本下载
+- 持续更新
 
 ## 适用场景
 
-- 对照研究不同模型的拒答边界
-- 查阅按模型归档的越狱案例文本
+- 研究各家模型的拒答边界
+- 查阅特定模型的越狱案例记录
+- 需要中文讲解的越狱学习资料
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L16: ai-jailbreak 是一份 **AI Prompt 越狱实例集**：按模型整理越狱提示词与案例（`Grok2/` 等），中文说明，适合对照研究各家模型的拒答边界与越狱手法。
-> L20: - Grok2/ 越狱实例
+> L16: AI Prompt 越狱实践：记录团队每次值得留档的越狱案例，按模型归档（如 Grok2/），每篇配中文讲解与 PDF 下载；是研究各家模型拒答边界的学习资料，持续更新。
+> L20: - 按模型归档的越狱案例（Grok2 等）
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `33648aeb60ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `5b06a9ab9d66` · [字段定义](../../DATASET.md)*

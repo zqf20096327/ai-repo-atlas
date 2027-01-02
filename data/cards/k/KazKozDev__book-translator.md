@@ -1,6 +1,6 @@
 # KazKozDev/book-translator
 
-⭐ 148 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/KazKozDev/book-translator) · 个人维护
+⭐ 149 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/KazKozDev/book-translator) · 个人维护
 
 **用本地 LLM 翻译整本书的开源桌面应用**
 

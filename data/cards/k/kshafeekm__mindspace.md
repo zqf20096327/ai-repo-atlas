@@ -1,6 +1,6 @@
 # kshafeekm/mindspace
 
-⭐ 4 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kshafeekm/mindspace) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/kshafeekm/mindspace) · 个人维护
 
 **Mac/Windows 本地运行的语音 AI 助手，多 agent 操作电脑**
 

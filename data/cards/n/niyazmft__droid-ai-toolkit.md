@@ -1,6 +1,6 @@
 # niyazmft/droid-ai-toolkit
 
-⭐ 27 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/niyazmft/droid-ai-toolkit) · [官网](https://github.com/niyazmft/droid-ai-toolkit) · 个人维护
+⭐ 27 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/niyazmft/droid-ai-toolkit) · [官网](https://github.com/niyazmft/droid-ai-toolkit) · 个人维护
 
 **让非 root Android 手机经 Termux 原生运行多个 AI 工具的工具包**
 

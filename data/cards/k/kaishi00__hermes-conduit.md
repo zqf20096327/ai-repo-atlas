@@ -1,6 +1,6 @@
 # kaishi00/hermes-conduit
 
-⭐ 962 · Swift · MIT · 推送 2026-12-31 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
+⭐ 964 · Swift · MIT · 推送 2027-01-01 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
 
 **自托管 Hermes Agent 的原生 iOS/Watch 客户端**
 

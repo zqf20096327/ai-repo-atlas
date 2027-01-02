@@ -1,6 +1,6 @@
 # aks2002aks/openbim-editor
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aks2002aks/openbim-editor) · 个人维护
+⭐ 9 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/aks2002aks/openbim-editor) · 个人维护
 
 **浏览器端开源 BIM 建模器，内置 MCP 服务器供 AI 客户端操作**
 

@@ -1,17 +1,17 @@
 # yyexee/fanzhongli-pojia
 
-⭐ 303 · JavaScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/yyexee/fanzhongli-pojia) · [官网](https://yyexee.github.io/fanzhongli-pojia/) · 个人维护 · 中文 README
+⭐ 313 · JavaScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/yyexee/fanzhongli-pojia) · [官网](https://yyexee.github.io/fanzhongli-pojia/) · 个人维护 · 中文 README
 
-**Antigravity 的提示词/补丁/后端改道安装套件**
+**为 Antigravity IDE 提供提示词、补丁与后端改道的一键工具**
 
-面向 Antigravity 编辑器用户的工具套件，包含提示词、规则技能、IDE 等长补丁与模型后端改道脚本，附带 bin/fanzhongli-pojia.mjs 命令行工具，提供 install/status/verify 子命令，支持 Windows/Linux/macOS 三端安装脚本与回滚操作。通过 git clone 获取源码后以 Node 运行 CLI 完成安装与验证。
+面向 Antigravity IDE 的修改工具包，包含四层内容：提示词、规则技能、IDE 等长补丁（改字节不改文件长度）与模型后端改道（divert）。通过一条 CLI 管理 install/status/verify/uninstall，提供 Windows/Linux/macOS 三平台脚本（cmd/ps1/sh）及中文入口，配置档存于 profiles/ 可切换，附带改道代理启动脚本、中文使用教程与校验脚本。源码以 git clone 分发，需 Node.js 运行 CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- bin/fanzhongli-pojia.mjs 提供 install/status/verify 子命令
-- IDE 等长补丁（声明不改文件长度）
-- 模型后端改道与代理脚本
-- Windows/Linux/macOS 三端安装脚本与回滚
+- 四层能力：提示词、规则技能、IDE 等长补丁、模型后端改道
+- 一条 CLI 命令完成 install/status/verify/uninstall
+- 三平台安装/卸载/校验脚本并提供中文入口
+- profiles/ 配置档可切换
 
 ## 适用场景
 
-- 为 Antigravity 应用提示词与规则技能
-- 通过 CLI 一键安装并验证补丁状态
-- 需要回滚时恢复原有配置
+- 对本地 Antigravity IDE 应用等长补丁并一键回滚
+- 切换模型后端改道配置并启动改道代理
+- 用校验脚本验证补丁状态
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编辑器周边
+ · 领域:AI 开发工具修改/插件
 
 ## 证据(README 行号)
 
-> L16: fanzhongli-pojia 是 **Antigravity 的反重力破甲套件**：提示词、规则技能、IDE 等长补丁、模型后端改道，附带 `bin/fanzhongli-pojia.mjs` CLI（install / st
-> L23: - bin/fanzhongli-pojia.mjs install / status / verify
+> L7: **提示词 + 规则技能 + IDE 等长补丁 + 模型后端改道 + 一键安装 / 回滚**
+> L16: Infinite Gen N · Antigravity Armor（AGArmor）：Antigravity 破甲全套，四层能力——提示词 / 规则技能 / IDE 等长补丁（改字节不改文件长度）/ 模型后端改道（divert）
+> L20: - 四层：提示词、规则技能、IDE 等长补丁、后端改道
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `1e80349e5e35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `83806953ddbb` · [字段定义](../../DATASET.md)*

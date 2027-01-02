@@ -1,6 +1,6 @@
 # Raytorin/triton-openai-gateway
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Raytorin/triton-openai-gateway) · [官网](https://triton-gateway.space/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/Raytorin/triton-openai-gateway) · [官网](https://triton-gateway.space/) · 个人维护
 
 **为 Triton/vLLM 提供兼容 OpenAI API 的网关**
 

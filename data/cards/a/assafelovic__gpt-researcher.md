@@ -1,6 +1,6 @@
 # assafelovic/gpt-researcher
 
-⭐ 31,427 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/assafelovic/gpt-researcher) · [官网](https://gptr.dev) · 个人维护
+⭐ 31,434 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/assafelovic/gpt-researcher) · [官网](https://gptr.dev) · 个人维护
 
 **自主深度研究代理：任意任务生成带引用的研究报告**
 

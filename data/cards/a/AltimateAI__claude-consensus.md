@@ -1,6 +1,6 @@
 # AltimateAI/claude-consensus
 
-⭐ 36 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AltimateAI/claude-consensus) · [官网](https://altimate.ai/) · 组织维护
+⭐ 37 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AltimateAI/claude-consensus) · [官网](https://altimate.ai/) · 组织维护
 
 **为 Claude Code/Codex 用户提供多模型共识代码评审插件**
 

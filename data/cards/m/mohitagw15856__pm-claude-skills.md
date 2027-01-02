@@ -1,10 +1,10 @@
 # mohitagw15856/pm-claude-skills
 
-⭐ 1,771 · HTML · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
+⭐ 1,776 · HTML · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
 
-**面向职场任务的开源 Agent 技能库（1,882 个 markdown 技能）**
+**面向职场与求职者的 1,882 条 AI Agent 技能 markdown 清单库**
 
-免费开源的 Agent Skills 库，每个技能是一个纯 markdown SKILL.md 文件，教 AI 助手按资深标准完成一项职业任务：写 PRD、复盘、解读租约、医疗账单、发薪核对、晨报等。技能内含框架、输出模板、质量检查与反模式，按 237 个包、35 个职业组织。通过 npm 安装器分发，兼容 Claude、ChatGPT、Gemini、Cursor、Codex 等 35+ 工具，CI 中运行结构检查、安全审计、注入测试与翻译一致性检查。1,525 个技能带 eval 用例，183 个高风险技能目前 0 个有专家复核。
+开源技能库：每条技能是一个 SKILL.md 纯 markdown 文件，内含任务框架、输出模板、质量检查与反模式，用于让 AI 助手按资深标准完成 PRD 撰写、租约解读、事故复盘等专业任务。通过 npx 安装到本地，或经 Claude Code 插件目录加载，兼容多个主流 AI 工具。带 CI 质量门（SkillCheck 结构校验、安全审计、注入测试）、eval 用例与基准评分；自述高危险技能中 0 条有专业人工评审。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 1,882 个纯 markdown 技能，按 237 包/35 职业组织
-- npx 一行安装，另有中国大陆 npm 镜像
-- CI 门禁：SkillCheck 结构检查、安全审计、15 个注入测试文档
-- 1,525 个技能带 eval 用例，399 个有模型评分
+- 1,882 条 SKILL.md 技能，237 个技能包、35 个职业方向
+- npx 一行安装，另支持 Claude Code 官方插件目录与中国大陆 npm 镜像
+- CI 门禁：SkillCheck 结构校验、安全审计、15 篇提示注入测试文档、翻译一致性（12 种语言）
+- 1,525 条技能带 eval 用例，399 条有模型评分
 
 ## 适用场景
 
-- 让 AI 助手把用户访谈笔记整理成 PRD 和风险登记表
-- 求职、考试、周报等日常职场任务的提示技能包
-- 中文用户模拟公务员面试、写周报
-- 签署前让 AI 核查双语合同中的常见错误
+- 让 AI 助手按资深标准写 PRD、周报、会议纪要
+- 求职者准备面试与申请材料
+- 中文用户让 AI 帮写周报、模拟公务员面试
+- 签署前用 AI 检查双语合同文本错误
 
 ## 场景标签
 
-`提示工程` `AI 助手` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: **PM Skills is a free, open-source library of 1882 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
-> L74:  Product manager: PRDs, updates, meeting notes. 3 starter skills. Engineer: PRs, errors, code review. 3 starter ski
+> L5: **PM Skills is a free, open-source library of 1882 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file 
+> L56: - **Checked on every change, in CI:** structure (SkillCheck, all 1,882 skills at the L3 gate), a security audit, a 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-31 · 置信度 high · 依据 README sha `9ff7e2fca432` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `61c13bf591a0` · [字段定义](../../DATASET.md)*

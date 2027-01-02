@@ -1,6 +1,6 @@
 # priaansh-gupta/beast-search
 
-⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/priaansh-gupta/beast-search) · 个人维护
+⭐ 14 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/priaansh-gupta/beast-search) · 个人维护
 
 **零密钥 Rust 搜索 CLI/MCP 服务器：为人和 AI agent 提供网页搜索与抓取**
 

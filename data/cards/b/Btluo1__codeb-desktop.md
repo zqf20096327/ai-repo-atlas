@@ -1,6 +1,6 @@
 # Btluo1/codeb-desktop
 
-⭐ 55 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/Btluo1/codeb-desktop) · 个人维护 · 中文 README
+⭐ 55 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Btluo1/codeb-desktop) · 个人维护 · 中文 README
 
 **AI 编程 CLI 的 API 中转站桌面客户端：一键配置密钥接入多模型**
 

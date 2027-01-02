@@ -1,6 +1,6 @@
 # plingjs/pling
 
-⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
+⭐ 122 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
 
 **给既有 Web 应用声明式接入 AI 助手的框架**
 

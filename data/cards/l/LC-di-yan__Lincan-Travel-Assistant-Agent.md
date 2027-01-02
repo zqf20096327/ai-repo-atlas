@@ -1,6 +1,6 @@
 # LC-di-yan/Lincan-Travel-Assistant-Agent
 
-⭐ 17 · Python · 推送 2026-12-31 · [GitHub](https://github.com/LC-di-yan/Lincan-Travel-Assistant-Agent) · [官网](https://lc-di-yan.github.io/Lincan-Travel-Assistant-Agent/) · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2027-01-01 · [GitHub](https://github.com/LC-di-yan/Lincan-Travel-Assistant-Agent) · [官网](https://lc-di-yan.github.io/Lincan-Travel-Assistant-Agent/) · 个人维护 · 中文 README
 
 **面向差旅用户的对话式行程生成与对比的多智能体系统**
 

@@ -1,6 +1,6 @@
 # pasquale95/oh-my-pi-code
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/pasquale95/oh-my-pi-code) · [官网](https://pasquale95.github.io/oh-my-pi-code/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/pasquale95/oh-my-pi-code) · [官网](https://pasquale95.github.io/oh-my-pi-code/) · 个人维护
 
 **在 VS Code 中承载 oh-my-pi 编码代理的聊天扩展**
 

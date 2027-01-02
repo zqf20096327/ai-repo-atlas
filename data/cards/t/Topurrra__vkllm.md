@@ -1,6 +1,6 @@
 # Topurrra/vkllm
 
-⭐ 4 · C · 推送 2026-12-31 · [GitHub](https://github.com/Topurrra/vkllm) · [官网](https://topurrra.github.io/vkllm/) · 个人维护
+⭐ 4 · C · 推送 2027-01-01 · [GitHub](https://github.com/Topurrra/vkllm) · [官网](https://topurrra.github.io/vkllm/) · 个人维护
 
 **零依赖 C11 Vulkan 本地 LLM 推理引擎，面向普通 PC**
 

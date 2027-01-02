@@ -1,6 +1,6 @@
 # jbradberry/mcts
 
-⭐ 184 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/jbradberry/mcts) · 个人维护
+⭐ 185 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/jbradberry/mcts) · 个人维护
 
 **基于 UCT 蒙特卡洛树搜索的棋类 AI 玩家库**
 

@@ -1,6 +1,6 @@
 # Edwardxlai/easyread
 
-⭐ 1,603 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Edwardxlai/easyread) · [官网](https://edwardxlai.github.io/easyread/) · 个人维护 · 中文 README
+⭐ 1,604 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Edwardxlai/easyread) · [官网](https://edwardxlai.github.io/easyread/) · 个人维护 · 中文 README
 
 **给论文读者的本地 PDF 中英对照翻译与 AI 问答工具**
 

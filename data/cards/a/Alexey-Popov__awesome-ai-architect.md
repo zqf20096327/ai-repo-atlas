@@ -1,6 +1,6 @@
 # Alexey-Popov/awesome-ai-architect
 
-⭐ 267 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/Alexey-Popov/awesome-ai-architect) · 个人维护
+⭐ 268 · CC0-1.0 · 推送 2026-12-30 · [GitHub](https://github.com/Alexey-Popov/awesome-ai-architect) · 个人维护
 
 **面向解决方案架构师的 AI 系统设计与运维知识清单**
 

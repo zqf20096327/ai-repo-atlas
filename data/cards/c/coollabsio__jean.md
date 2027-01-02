@@ -1,6 +1,6 @@
 # coollabsio/jean
 
-⭐ 1,498 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/coollabsio/jean) · [官网](https://jean.build) · 个人维护
+⭐ 1,498 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/coollabsio/jean) · [官网](https://jean.build) · 个人维护
 
 **给 AI agent 提供并行开发环境：git worktree 隔离多任务**
 

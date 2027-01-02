@@ -1,6 +1,6 @@
 # nhdzTVlxb/ai-contest-hub
 
-⭐ 10 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/nhdzTVlxb/ai-contest-hub) · [官网](https://nhdzTVlxb.github.io/ai-contest-hub/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/nhdzTVlxb/ai-contest-hub) · [官网](https://nhdzTVlxb.github.io/ai-contest-hub/) · 个人维护 · 中文 README
 
 **面向参赛者的 AI 赛事聚合观测台：聚合奖金与算力信息**
 

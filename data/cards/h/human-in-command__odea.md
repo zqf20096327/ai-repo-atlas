@@ -1,6 +1,6 @@
 # human-in-command/odea
 
-⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/human-in-command/odea) · [官网](https://human-in-command.github.io/odea/) · 组织维护 · 中文 README
+⭐ 6 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/human-in-command/odea) · [官网](https://human-in-command.github.io/odea/) · 组织维护 · 中文 README
 
 **自托管的协作工作区：让人类与 AI agent 共享线程协作**
 

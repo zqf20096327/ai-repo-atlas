@@ -1,6 +1,6 @@
 # gcerretani/antenati
 
-⭐ 75 · Python · GPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/gcerretani/antenati) · [官网](https://gcerretani.github.io/antenati/) · 个人维护
+⭐ 75 · Python · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/gcerretani/antenati) · [官网](https://gcerretani.github.io/antenati/) · 个人维护
 
 **给家谱研究者从意大利民事登记档案下载册页并用 AI 查姓氏**
 

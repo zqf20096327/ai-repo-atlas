@@ -1,6 +1,6 @@
 # znjhahaha/Codex-Pocket
 
-⭐ 17 · Kotlin · MIT · 推送 2026-12-31 · [GitHub](https://github.com/znjhahaha/Codex-Pocket) · [官网](https://codex-pocket.pages.dev) · 个人维护 · 中文 README
+⭐ 17 · Kotlin · MIT · 推送 2027-01-01 · [GitHub](https://github.com/znjhahaha/Codex-Pocket) · [官网](https://codex-pocket.pages.dev) · 个人维护 · 中文 README
 
 **用 Android 手机远程查看进度、审 Diff 并审批 Codex 任务**
 

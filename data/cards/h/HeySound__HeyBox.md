@@ -1,6 +1,6 @@
 # HeySound/HeyBox
 
-⭐ 24 · Python · 推送 2026-12-30 · [GitHub](https://github.com/HeySound/HeyBox) · 组织维护 · 中文 README
+⭐ 33 · Python · 推送 2026-12-30 · [GitHub](https://github.com/HeySound/HeyBox) · 组织维护 · 中文 README
 
 **把飞牛 fnOS NAS 变成支持全双工中文语音对话的智能音箱**
 

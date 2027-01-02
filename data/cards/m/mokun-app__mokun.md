@@ -1,6 +1,6 @@
 # mokun-app/mokun
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/mokun-app/mokun) · [官网](https://mokun.app) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/mokun-app/mokun) · [官网](https://mokun.app) · 组织维护
 
 **面向本地模型的桌面 AI agent：聊天、写码与设计产出可用文件**
 

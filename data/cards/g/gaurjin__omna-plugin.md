@@ -1,6 +1,6 @@
 # gaurjin/omna-plugin
 
-⭐ 14 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gaurjin/omna-plugin) · [官网](https://omna.dev) · 个人维护
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/gaurjin/omna-plugin) · [官网](https://omna.dev) · 个人维护
 
 **本地隐私代理：提示词发给 AI 前遮蔽密钥与个人数据**
 

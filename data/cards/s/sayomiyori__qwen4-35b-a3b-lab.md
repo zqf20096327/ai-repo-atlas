@@ -1,6 +1,6 @@
 # sayomiyori/qwen4-35b-a3b-lab
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sayomiyori/qwen4-35b-a3b-lab) · [官网](https://sayomiyori.github.io/rtx3090-llm-benchmarks/) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/sayomiyori/qwen4-35b-a3b-lab) · [官网](https://sayomiyori.github.io/rtx3090-llm-benchmarks/) · 个人维护
 
 **面向本地 LLM 用户：Qwen4-35B-A3B 在 1-3 张 RTX 3090 上的基准实测数据**
 

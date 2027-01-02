@@ -1,6 +1,6 @@
 # cfscewed/kicad-agent
 
-⭐ 11 · Python · 推送 2026-12-29 · [GitHub](https://github.com/cfscewed/kicad-agent) · 个人维护
+⭐ 12 · Python · 推送 2026-12-29 · [GitHub](https://github.com/cfscewed/kicad-agent) · 个人维护
 
 **用本地 LLM 将电路板描述转为 KiCad 原理图与布线 PCB**
 

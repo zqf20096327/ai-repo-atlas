@@ -1,6 +1,6 @@
 # magiksoft/aider-desk
 
-⭐ 1,504 · TypeScript · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/magiksoft/aider-desk) · [官网](https://aiderdesk.dev) · 组织维护
+⭐ 1,505 · TypeScript · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/magiksoft/aider-desk) · [官网](https://aiderdesk.dev) · 组织维护
 
 **面向专业工程师的 AI 编码编排桌面平台**
 

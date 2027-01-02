@@ -1,6 +1,6 @@
 # yushu-ing/MacOverseas
 
-⭐ 2,047 · Swift · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) · 个人维护 · 中文 README
+⭐ 2,055 · Swift · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) · 个人维护 · 中文 README
 
 **给国行 Mac 解锁 Apple 智能、Siri 大模型、News 等外区功能**
 

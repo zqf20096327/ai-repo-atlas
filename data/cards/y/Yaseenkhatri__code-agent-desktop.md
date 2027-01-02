@@ -1,6 +1,6 @@
 # Yaseenkhatri/code-agent-desktop
 
-⭐ 4 · Rust · MIT · 推送 2026-12-28 · [GitHub](https://github.com/Yaseenkhatri/code-agent-desktop) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Yaseenkhatri/code-agent-desktop) · 个人维护
 
 **面向免费模型的本地桌面 AI 编码 Agent，自动切换提供商**
 

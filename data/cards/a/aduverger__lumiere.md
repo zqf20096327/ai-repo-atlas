@@ -1,6 +1,6 @@
 # aduverger/lumiere
 
-⭐ 54 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
+⭐ 57 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
 
 **面向 coding agent 用户的终端 diff 审查工具，支持双向评论线程**
 

@@ -1,6 +1,6 @@
 # subev/libratory
 
-⭐ 157 · TypeScript · NOASSERTION · 推送 2026-12-27 · [GitHub](https://github.com/subev/libratory) · [官网](https://libratory.dev) · 个人维护
+⭐ 158 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/subev/libratory) · [官网](https://libratory.dev) · 个人维护
 
 **在电脑或 iPhone 上把 PDF/EPUB 转成有声书并跟读**
 

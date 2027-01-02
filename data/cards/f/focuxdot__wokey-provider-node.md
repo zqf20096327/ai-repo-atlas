@@ -1,6 +1,6 @@
 # focuxdot/wokey-provider-node
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/focuxdot/wokey-provider-node) · [官网](https://wokey.ai/r/NODE) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/focuxdot/wokey-provider-node) · [官网](https://wokey.ai/r/NODE) · 组织维护 · 中文 README
 
 **供 Wokey 平台的共享闲置 AI 订阅流量出口节点**
 

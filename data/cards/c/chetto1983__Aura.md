@@ -1,6 +1,6 @@
 # chetto1983/Aura
 
-⭐ 37 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chetto1983/Aura) · [官网](https://piermarsync.it/) · 个人维护
+⭐ 37 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/chetto1983/Aura) · [官网](https://piermarsync.it/) · 个人维护
 
 **自托管办公 AI 助手：管邮件、文档、CRM 并可溯源记忆**
 

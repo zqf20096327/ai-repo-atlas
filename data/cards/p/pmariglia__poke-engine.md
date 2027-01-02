@@ -1,6 +1,6 @@
 # pmariglia/poke-engine
 
-⭐ 64 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/pmariglia/poke-engine) · 个人维护
+⭐ 65 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/pmariglia/poke-engine) · 个人维护
 
 **宝可梦单打对战引擎：状态推演与搜索求最优招式**
 

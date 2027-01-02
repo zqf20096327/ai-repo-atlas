@@ -1,6 +1,6 @@
 # booklib-ai/booklib
 
-⭐ 40 · JavaScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/booklib-ai/booklib) · [官网](https://booklib-ai.github.io/booklib/) · 组织维护
+⭐ 41 · JavaScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/booklib-ai/booklib) · [官网](https://booklib-ai.github.io/booklib/) · 组织维护
 
 **面向 AI 编码助手的知识缺口检测与运行时上下文注入工具**
 

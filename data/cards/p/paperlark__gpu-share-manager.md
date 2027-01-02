@@ -1,6 +1,6 @@
 # paperlark/gpu-share-manager
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/paperlark/gpu-share-manager) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/paperlark/gpu-share-manager) · 个人维护 · 中文 README
 
 **零 root 的 Windows/Linux GPU 临时共享与沙箱隔离工具**
 

@@ -1,6 +1,6 @@
 # ateymoori/pomelu
 
-⭐ 32 · Dart · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ateymoori/pomelu) · [官网](https://royan.se/pomelu/) · 组织维护
+⭐ 32 · Dart · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/ateymoori/pomelu) · [官网](https://royan.se/pomelu/) · 组织维护
 
 **为 Nous Research Hermes Agent 提供的开源 Android/iOS 移动客户端**
 

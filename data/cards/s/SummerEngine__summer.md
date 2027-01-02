@@ -1,6 +1,6 @@
 # SummerEngine/summer
 
-⭐ 138 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/SummerEngine/summer) · [官网](https://summerengine.com/) · 组织维护
+⭐ 138 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/SummerEngine/summer) · [官网](https://summerengine.com/) · 组织维护
 
 **让 AI agent 构建、测试、发布完整游戏的 MCP 服务与 CLI**
 

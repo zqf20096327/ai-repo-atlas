@@ -1,6 +1,6 @@
 # packstub/filament-agents
 
-⭐ 15 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/packstub/filament-agents) · [官网](https://packstub.dev/plugins/filament-agents) · 个人维护
+⭐ 15 · PHP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/packstub/filament-agents) · [官网](https://packstub.dev/plugins/filament-agents) · 个人维护
 
 **为 Filament v5 面板提供内嵌 AI 助手与 MCP 服务器**
 

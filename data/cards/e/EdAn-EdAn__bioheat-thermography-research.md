@@ -1,6 +1,6 @@
 # EdAn-EdAn/bioheat-thermography-research
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/EdAn-EdAn/bioheat-thermography-research) · 个人维护
+⭐ 51 · Python · NOASSERTION · 推送 2026-12-28 · [GitHub](https://github.com/EdAn-EdAn/bioheat-thermography-research) · 个人维护
 
 **物理信息混合模型的乳腺癌热成像分诊研究展示仓库**
 

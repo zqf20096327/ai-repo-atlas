@@ -1,6 +1,6 @@
 # ProgramerLiang/piD-super-agent
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ProgramerLiang/piD-super-agent) · [官网](https://plugins.aiuo.net/plugins/corripo.superagent-orchestrator) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **PI-Desktop 插件：主 agent 派子会话异步干活并自动回报**
 
@@ -11,7 +11,7 @@ PI-Desktop 的编排插件（id corripo.superagent-orchestrator），注册 Sess
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

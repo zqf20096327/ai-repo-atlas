@@ -1,6 +1,6 @@
 # msu-denver/bili-core
 
-⭐ 15 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/msu-denver/bili-core) · [官网](https://c3-lab.org/) · 组织维护
+⭐ 15 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/msu-denver/bili-core) · [官网](https://c3-lab.org/) · 组织维护
 
 **面向开发者的 LLM 应用构建与测试框架（单/多智能体+对抗安全测试）**
 

@@ -1,6 +1,6 @@
 # linxi27667/agent-motion-video
 
-⭐ 3 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/linxi27667/agent-motion-video) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/linxi27667/agent-motion-video) · [官网](https://linxi27667.github.io/agent-motion-video/) · 个人维护 · 中文 README
 
 **AI 编写的旁白与镜头脚本编译成 MP4 的视频引擎**
 

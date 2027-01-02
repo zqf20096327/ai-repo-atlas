@@ -1,6 +1,6 @@
 # caidaoli/ccLoad
 
-⭐ 453 · Go · MIT · 推送 2026-12-31 · [GitHub](https://github.com/caidaoli/ccLoad) · [官网](https://ccload.xyz) · 个人维护
+⭐ 454 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/caidaoli/ccLoad) · [官网](https://ccload.xyz) · 个人维护
 
 **自托管 AI API 网关：聚合多上游密钥/订阅，带故障转移与成本追踪**
 

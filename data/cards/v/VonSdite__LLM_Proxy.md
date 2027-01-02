@@ -1,6 +1,6 @@
 # VonSdite/LLM_Proxy
 
-⭐ 77 · Python · 推送 2026-12-30 · [GitHub](https://github.com/VonSdite/LLM_Proxy) · 个人维护 · 中文 README
+⭐ 77 · Python · 推送 2027-01-01 · [GitHub](https://github.com/VonSdite/LLM_Proxy) · 个人维护 · 中文 README
 
 **面向个人与团队的自托管 LLM API 网关**
 

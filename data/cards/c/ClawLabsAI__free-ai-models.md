@@ -1,10 +1,10 @@
 # ClawLabsAI/free-ai-models
 
-⭐ 348 · JavaScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
+⭐ 348 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
 
-**面向开发者：每日更新的免费 LLM API 排名清单与开放评分**
+**每日更新的免费 LLM API 排名清单，附质量评分与数据政策**
 
-每日更新的免费 AI 模型（免费 LLM API）清单，按仓库内公开的评分算法对模型排名，并标注每个免费端点的服务方、数据使用政策（是否用提示词训练）与保留时长。数据以 data/models.json 形式发布并保留每日快照；评分方法在 scoring/score.js 中可读可重跑，通过 GitHub Action 每日重建排名。维护方另提供一个 OpenAI 兼容的托管路由 ZeroLimitAI。MIT 许可，克隆后用 npm 即可运行评分与测试。
+以仓库形式维护的免费 AI 模型（免费 LLM API）清单：每日由 GitHub Action 重新生成 data/models.json，按公开可复算的评分（Artificial Analysis 基准与 LM Arena 偏好按 55/45 混合，缺失时打折或继承家族估计）排序；每行标注托管方是否会用提示词训练、保留时长、上下文、工具支持与实时可用状态。数据以 JSON 提供稳定 URL，评分方法为纯函数可本地重跑，并附各家免费额度的接入表。MIT 许可，无需 key 即可读取。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每日重建的排名数据 models.json，含每日历史快照
-- 开放评分算法（benchmarks 与 Arena 混合 55/45），可修改权重重跑
-- 每行标注服务方是否用提示词训练及保留时长
-- 支持通过 jq/curl、JavaScript、Python（OpenAI SDK）读取数据
+- 每日自动重算的开放评分，方法文件可读可重跑
+- 每条记录标注托管方训练政策与提示词保留时长
+- data/models.json 为结构化数据，保留每日历史快照
+- id 与 OpenRouter 兼容，可直接用于 OpenAI SDK、LiteLLM 等工具
 
 ## 适用场景
 
-- 为项目挑选支持工具调用且不用数据训练的免费模型
-- 查看某个免费端点背后的服务方与数据政策
-- 复现或修改评分权重后重新生成排名
+- 为项目挑选当前可用且不训练用户提示词的免费模型
+- 程序化读取 JSON 获取最新免费模型排名与配置字段
+- 查看各服务商免费额度和 base_url 以直连接入
+- 修改评分权重后重跑并提交排名结果
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `02625b0a721f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f15f5769c80b` · [字段定义](../../DATASET.md)*

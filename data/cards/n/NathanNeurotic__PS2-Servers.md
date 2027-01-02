@@ -1,6 +1,6 @@
 # NathanNeurotic/PS2-Servers
 
-⭐ 53 · Python · AFL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/NathanNeurotic/PS2-Servers) · [官网](https://nathanneurotic.github.io/PS2-Servers/) · 个人维护
+⭐ 53 · Python · AFL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/NathanNeurotic/PS2-Servers) · [官网](https://nathanneurotic.github.io/PS2-Servers/) · 个人维护
 
 **为 PS2 网络自制软件提供 SMB/UDPFS/UDPBD/NFS 等游戏与文件服务器**
 

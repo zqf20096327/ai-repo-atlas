@@ -1,6 +1,6 @@
 # Iweisc/splee
 
-⭐ 35 · Rust · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Iweisc/splee) · 个人维护
+⭐ 36 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Iweisc/splee) · [官网](https://iweisc.github.io/splee/) · 个人维护
 
 **自托管开源 AI SDR：找线索、写冷邮件、回复意向**
 

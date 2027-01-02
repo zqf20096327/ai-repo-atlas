@@ -1,6 +1,6 @@
 # achetronic/parakeet
 
-⭐ 427 · Go · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/achetronic/parakeet) · 个人维护
+⭐ 431 · Go · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/achetronic/parakeet) · 个人维护
 
 **自托管 ASR 服务器：Whisper 兼容 API 提供 Parakeet 转录**
 

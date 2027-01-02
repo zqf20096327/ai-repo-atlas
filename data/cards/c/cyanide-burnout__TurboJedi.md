@@ -1,6 +1,6 @@
 # cyanide-burnout/TurboJedi
 
-⭐ 50 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cyanide-burnout/TurboJedi) · 个人维护
+⭐ 50 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cyanide-burnout/TurboJedi) · 个人维护
 
 **给 Linux 运维/开发者的 journald TUI 日志查看器，内置 LLM 分析**
 

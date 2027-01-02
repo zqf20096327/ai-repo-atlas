@@ -1,6 +1,6 @@
 # VoltAgent/official-design-md
 
-⭐ 559 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/VoltAgent/official-design-md) · [官网](https://getdesign.md/) · 组织维护
+⭐ 560 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/VoltAgent/official-design-md) · [官网](https://getdesign.md/) · 组织维护
 
 **企业官方 DESIGN.md 文件的收录清单，供 AI agent 读取生成 UI**
 

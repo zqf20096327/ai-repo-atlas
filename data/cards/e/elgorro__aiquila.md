@@ -1,6 +1,6 @@
 # elgorro/aiquila
 
-⭐ 45 · PHP · MIT · 推送 2026-12-30 · [GitHub](https://github.com/elgorro/aiquila) · 个人维护
+⭐ 45 · PHP · MIT · 推送 2027-01-01 · [GitHub](https://github.com/elgorro/aiquila) · 个人维护
 
 **为自托管 Nextcloud 提供 MCP 接入与内置 AI 应用的工具**
 

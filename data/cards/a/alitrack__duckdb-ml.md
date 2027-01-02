@@ -1,6 +1,6 @@
 # alitrack/duckdb-ml
 
-⭐ 14 · Rust · 推送 2026-12-31 · [GitHub](https://github.com/alitrack/duckdb-ml) · 个人维护
+⭐ 14 · Rust · 推送 2027-01-01 · [GitHub](https://github.com/alitrack/duckdb-ml) · 个人维护
 
 **DuckDB 扩展：用 SQL/Rust 做机器学习与生存分析**
 

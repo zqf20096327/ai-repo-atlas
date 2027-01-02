@@ -1,6 +1,6 @@
 # ksjhk/kashijie-xianyu-tool
 
-⭐ 23 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ksjhk/kashijie-xianyu-tool) · [官网](https://xianyu.kashijie.com) · 个人维护 · 中文 README
+⭐ 500 · Shell · MIT · 推送 2026-12-30 · [GitHub](https://github.com/ksjhk/kashijie-xianyu-tool) · [官网](https://xianyu.kashijie.com) · 个人维护 · 中文 README
 
 **闲鱼虚拟会员卖家的 AI 自动化运营工具**
 

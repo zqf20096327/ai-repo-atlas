@@ -1,6 +1,6 @@
 # hacrex/the-vibe-coding-handbook
 
-⭐ 91 · HTML · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hacrex/the-vibe-coding-handbook) · [官网](https://vibingcode.vercel.app/) · 组织维护
+⭐ 93 · HTML · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hacrex/the-vibe-coding-handbook) · [官网](https://vibingcode.vercel.app/) · 组织维护
 
 **面向开发者的 AI 辅助软件开发开源教学手册**
 

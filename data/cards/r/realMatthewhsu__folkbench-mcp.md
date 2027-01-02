@@ -1,6 +1,6 @@
 # realMatthewhsu/folkbench-mcp
 
-⭐ 1,058 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/realMatthewhsu/folkbench-mcp) · [官网](https://folkbench.com) · 个人维护 · 中文 README
+⭐ 1,250 · TypeScript · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/realMatthewhsu/folkbench-mcp) · [官网](https://folkbench.com) · 个人维护 · 中文 README
 
 **让编程助手实时查询 API 中转站实测榜单的 MCP 服务器**
 

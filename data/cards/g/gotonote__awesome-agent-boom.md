@@ -1,6 +1,6 @@
 # gotonote/awesome-agent-boom
 
-⭐ 37 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/gotonote/awesome-agent-boom) · [官网](https://gotonote.github.io/awesome-agent-boom/) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/gotonote/awesome-agent-boom) · [官网](https://gotonote.github.io/awesome-agent-boom/) · 个人维护 · 中文 README
 
 **给 AI Agent 学习者精选开源书单、课程与资源清单**
 

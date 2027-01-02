@@ -1,6 +1,6 @@
 # SwanHubX/SwanLab
 
-⭐ 4,497 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/SwanHubX/SwanLab) · [官网](https://swanlab.cn) · 组织维护 · 中文 README
+⭐ 4,497 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/SwanHubX/SwanLab) · [官网](https://swanlab.cn) · 组织维护 · 中文 README
 
 **面向模型训练团队的实验跟踪与训练可视化平台**
 

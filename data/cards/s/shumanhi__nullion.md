@@ -1,6 +1,6 @@
 # shumanhi/nullion
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/shumanhi/nullion) · [官网](https://www.nullion.ai) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/shumanhi/nullion) · [官网](https://www.nullion.ai) · 个人维护
 
 **在本地电脑运行的个人 AI 助手，代办网上研究、表单与定时任务**
 

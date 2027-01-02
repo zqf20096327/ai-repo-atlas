@@ -1,6 +1,6 @@
 # hangzhou-hz/ApplyBuddy
 
-⭐ 30 · MIT · 推送 2026-08-16 · [GitHub](https://github.com/hangzhou-hz/ApplyBuddy) · 个人维护 · 中文 README
+⭐ 31 · MIT · 推送 2026-08-16 · [GitHub](https://github.com/hangzhou-hz/ApplyBuddy) · 个人维护 · 中文 README
 
 **给求职者：在 Codex 中按规则执行找岗、筛选与投递的工作区**
 

@@ -1,6 +1,6 @@
 # SonarSource/sonarqube-cli
 
-⭐ 314 · TypeScript · LGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/SonarSource/sonarqube-cli) · [官网](https://cli.sonarqube.com/) · 组织维护
+⭐ 314 · TypeScript · LGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/SonarSource/sonarqube-cli) · [官网](https://cli.sonarqube.com/) · 组织维护
 
 **把 SonarQube 静态分析接入终端与 AI 编码代理的 CLI**
 

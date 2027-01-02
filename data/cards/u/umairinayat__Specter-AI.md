@@ -1,6 +1,6 @@
 # umairinayat/Specter-AI
 
-⭐ 23 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/umairinayat/Specter-AI) · [官网](https://umairinayat.github.io/Specter-AI/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/umairinayat/Specter-AI) · [官网](https://umairinayat.github.io/Specter-AI/) · 个人维护
 
 **屏幕/会议 AI 副驾：不可见于共享的悬浮助手**
 

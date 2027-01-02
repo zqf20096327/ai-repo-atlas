@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-architect-learning
 
-⭐ 15 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-architect-learning) · 组织维护
+⭐ 15 · MIT · 推送 2027-01-01 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-architect-learning) · 组织维护
 
 **面向资深工程师的企业级 AI 基础设施架构师课程（600 学时）**
 

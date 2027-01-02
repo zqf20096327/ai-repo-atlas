@@ -1,10 +1,10 @@
 # heymrun/heym
 
-⭐ 1,548 · Python · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 组织维护
+⭐ 1,557 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/heymrun/heym) · [官网](https://heym.run) · 组织维护
 
-**自托管 agent 系统运行时：编排、运行、观测并控制 AI 工作流**
+**自托管 agentic 系统运行时：构建、编排、观测与人工管控**
 
-Heym 是一个自托管的 agentic 系统运行时与平台，覆盖 Build→Orchestrate→Run→Observe→Evaluate→Control→Expose 全生命周期：可视化画布编排 agent 与确定性工作流，支持多 agent 并行调度、RAG 知识检索、MCP 工具接入、人工审批检查点、执行追踪与模型成本计算、跨模型 prompt 评测，并通过 REST/SSE/MCP/聊天门户对外暴露工作流。通过 git clone 源码脚本本地运行，需 Bun、Python 3.11+、UV、Docker 与 PostgreSQL，也可按容器方式部署到自有 k8s/Docker 基础设施。
+自托管的 agent 系统运行时与平台，覆盖构建→编排→运行→观测→评估→管控→暴露的生命周期：可视化画布或 AI 生成工作流，组合 LLM/Agent 节点与确定性步骤，支持子 agent 并发、RAG 知识（Qdrant/pgvector）、MCP 工具接入、cron/webhook 触发、人工审批检查点、traces 与模型成本核算、OpenTelemetry 导出及 prompt 评测。技术栈为 FastAPI/Vue/Bun，通过 git clone 后运行 run.sh 本地启动，容器化部署面向 k8s/Docker。许可为 MIT 加 Commons Clause。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Heym 是一个自托管的 agentic 系统运行时与平台，覆盖 Build→Orc
 
 ## 能力要点
 
-- 可视化画布与 AI 生成方式编排多 agent 工作流
-- 人工审批检查点：暂停执行、人工决策后从快照恢复
-- 执行追踪、token/USD 成本计算与 OpenTelemetry 导出
-- REST/SSE/MCP/聊天门户多途径暴露工作流
+- 可视化画布与 AI Assistant 生成/修订工作流，支持多 agent 并发编排
+- 人工审批检查点：暂停执行、保存快照、人工决策后恢复
+- 执行历史、traces、token/USD 成本核算与 OpenTelemetry 导出
+- 工作流可经 REST/SSE/MCP/Portal 聊天暴露，RAG 支持 Qdrant 或 pgvector
 
 ## 适用场景
 
-- 在自有服务器上编排和运行多 agent 业务流程
-- 关键节点需要人工审批后继续执行的自动化
-- 对比多模型 prompt 评测并追踪模型调用成本
+- 在自己基础设施上编排多 agent 业务流程并保留人工审批
+- 跟踪 agent 执行的 token、延迟与模型花费并设置告警
+- 跨模型做可复现的 prompt 评测并对比结果
 - 把工作流发布为 MCP 工具或聊天界面给团队使用
 
 ## 场景标签
@@ -39,6 +39,7 @@ Heym 是一个自托管的 agentic 系统运行时与平台，覆盖 Build→Orc
 ## 证据(README 行号)
 
 > L7:  Heym is a self-hosted runtime and platform for building, orchestrating, running, observing, evaluating, and control
+> L9:  Visually compose agents and deterministic workflows, or generate them with AI. Connect models, tools, MCP, company 
 > L45: **Build → Orchestrate → Run → Observe → Evaluate → Control → Expose**
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6e69587d1b3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `98d18cf2a6fe` · [字段定义](../../DATASET.md)*

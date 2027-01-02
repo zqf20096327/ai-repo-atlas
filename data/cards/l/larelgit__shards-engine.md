@@ -1,6 +1,6 @@
 # larelgit/shards-engine
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/larelgit/shards-engine) · [官网](https://github.com/larelgit/shards-engine/blob/main/docs/manual.md) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/larelgit/shards-engine) · [官网](https://github.com/larelgit/shards-engine/blob/main/docs/manual.md) · 个人维护
 
 **可被编码 Agent 从终端游玩与测试的确定性 Rust 游戏引擎**
 

@@ -1,6 +1,6 @@
 # boris-kz/CogAlg
 
-⭐ 101 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/boris-kz/CogAlg) · [官网](https://boris-kz.github.io/CogAlg/) · 个人维护
+⭐ 101 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/boris-kz/CogAlg) · [官网](https://boris-kz.github.io/CogAlg/) · 个人维护
 
 **自下而上层次模式发现算法的实验性 CV 实现**
 

@@ -1,6 +1,6 @@
 # jtalk22/slack-mcp-server
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jtalk22/slack-mcp-server) · [官网](https://mcp.revasserlabs.com) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/jtalk22/slack-mcp-server) · [官网](https://mcp.revasserlabs.com) · 个人维护
 
 **给 AI 编码客户端接入 Slack 的本地 MCP 服务器：25 个工具读未读/线程/搜索**
 

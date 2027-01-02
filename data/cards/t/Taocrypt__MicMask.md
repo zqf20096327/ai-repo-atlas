@@ -1,6 +1,6 @@
 # Taocrypt/MicMask
 
-⭐ 1,184 · Kotlin · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/Taocrypt/MicMask) · [官网](https://micmask.taocrypt.com) · 个人维护 · 中文 README
+⭐ 1,210 · Kotlin · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Taocrypt/MicMask) · [官网](https://micmask.taocrypt.com) · 个人维护 · 中文 README
 
 **安卓端本地实时 AI 变声应用：无需 Root 直接送麦**
 

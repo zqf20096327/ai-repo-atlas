@@ -1,6 +1,6 @@
 # john-rocky/hf-to-litertlm
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 33 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **把开源 Hugging Face 大模型转换成端侧 LiteRT-LM 文件的转换器**
 

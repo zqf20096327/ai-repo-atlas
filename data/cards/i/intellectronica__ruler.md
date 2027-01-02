@@ -1,6 +1,6 @@
 # intellectronica/ruler
 
-⭐ 3,034 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/intellectronica/ruler) · 个人维护
+⭐ 3,034 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/intellectronica/ruler) · 个人维护
 
 **给团队统一分发 AI 编码助手指令的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # tangosdev/sm64ds-decomp
 
-⭐ 297 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tangosdev/sm64ds-decomp) · [官网](https://tangos.dev) · 组织维护
+⭐ 298 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tangosdev/sm64ds-decomp) · [官网](https://tangos.dev) · 组织维护
 
 **将《超级马里奥64 DS》逆向反编译为 C/C++ 并按字节匹配的社区项目**
 

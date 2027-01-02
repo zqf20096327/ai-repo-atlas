@@ -1,6 +1,6 @@
 # thrashr888/agentkernel
 
-⭐ 68 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/thrashr888/agentkernel) · [官网](https://thrashr888.github.io/agentkernel/) · 个人维护
+⭐ 68 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/thrashr888/agentkernel) · [官网](https://thrashr888.github.io/agentkernel/) · 个人维护
 
 **在隔离 microVM 沙箱中运行 AI 编码代理的 CLI/桌面工具**
 

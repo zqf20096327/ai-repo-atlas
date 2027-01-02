@@ -1,6 +1,6 @@
 # NJohansen/handle-mcp
 
-⭐ 217 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/NJohansen/handle-mcp) · [官网](https://handlemcp.dk) · 个人维护
+⭐ 218 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/NJohansen/handle-mcp) · [官网](https://handlemcp.dk) · 个人维护
 
 **让 AI agent 在丹麦三家超市比价并填充购物车的 MCP 服务器**
 

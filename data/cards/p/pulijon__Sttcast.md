@@ -1,6 +1,6 @@
 # pulijon/Sttcast
 
-⭐ 29 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/pulijon/Sttcast) · 个人维护
+⭐ 29 · Jupyter Notebook · GPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/pulijon/Sttcast) · 个人维护
 
 **播客 mp3 转写、说话人识别与 RAG 语义检索系统**
 

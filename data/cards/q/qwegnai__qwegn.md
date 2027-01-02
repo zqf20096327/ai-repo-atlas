@@ -1,6 +1,6 @@
 # qwegnai/qwegn
 
-⭐ 18 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/qwegnai/qwegn) · [官网](https://qwegn.app) · 个人维护
+⭐ 19 · Swift · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/qwegnai/qwegn) · [官网](https://qwegn.app) · 个人维护
 
 **Apple Silicon 原生本地 LLM/VLM 推理引擎与量化工具包**
 

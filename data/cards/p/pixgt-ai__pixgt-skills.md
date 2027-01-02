@@ -1,6 +1,6 @@
 # pixgt-ai/pixgt-skills
 
-⭐ 7 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/pixgt-ai/pixgt-skills) · [官网](https://www.pixgt.cn) · 组织维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/pixgt-ai/pixgt-skills) · [官网](https://www.pixgt.cn) · 组织维护 · 中文 README
 
 **给电商卖家的 AI 商品图/视频生成 Agent Skill 与 CLI**
 

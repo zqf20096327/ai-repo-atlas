@@ -1,6 +1,6 @@
 # symfony/ai
 
-⭐ 1,263 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/symfony/ai) · [官网](https://ai.symfony.com/) · 组织维护
+⭐ 1,264 · PHP · MIT · 推送 2026-12-31 · [GitHub](https://github.com/symfony/ai) · [官网](https://ai.symfony.com/) · 组织维护
 
 **为 PHP/Symfony 应用集成 AI 能力的组件集**
 

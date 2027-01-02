@@ -1,6 +1,6 @@
 # lucidrains/rectified-flow-pytorch
 
-⭐ 491 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lucidrains/rectified-flow-pytorch) · 个人维护
+⭐ 491 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lucidrains/rectified-flow-pytorch) · 个人维护
 
 **Rectified Flow 及后续研究的 PyTorch 实现库**
 

@@ -1,6 +1,6 @@
 # cheapestinference/silos
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/cheapestinference/silos) · [官网](https://silosplatform.com) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cheapestinference/silos) · [官网](https://silosplatform.com) · 组织维护
 
 **OpenClaw AI agent 的自托管 Web 管理面板**
 

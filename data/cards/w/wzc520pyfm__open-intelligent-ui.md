@@ -1,6 +1,6 @@
 # wzc520pyfm/open-intelligent-ui
 
-⭐ 2,327 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护 · 中文 README
+⭐ 2,405 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护 · 中文 README
 
 **无组件目录的生成式 UI 框架：模型按 UI SDK 与 DESIGN.md 写页面**
 

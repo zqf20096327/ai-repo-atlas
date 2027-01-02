@@ -1,6 +1,6 @@
 # 3304711297/workbuddy2api
 
-⭐ 51 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/3304711297/workbuddy2api) · 个人维护 · 中文 README
+⭐ 52 · Rust · MIT · 推送 2026-12-29 · [GitHub](https://github.com/3304711297/workbuddy2api) · 个人维护 · 中文 README
 
 **腾讯 WorkBuddy 订阅转本地三协议 API 网关，供 Coding Agent 接入**
 

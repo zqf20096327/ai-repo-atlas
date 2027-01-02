@@ -1,6 +1,6 @@
 # dixi-labs/dixi
 
-⭐ 47 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/dixi-labs/dixi) · [官网](https://usedixi.com) · 个人维护
+⭐ 48 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/dixi-labs/dixi) · [官网](https://usedixi.com) · 个人维护
 
 **给企业团队用的自托管 BI：AI 生成 HTML 报表并按行控权分享**
 

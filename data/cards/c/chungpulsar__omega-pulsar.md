@@ -1,6 +1,6 @@
 # chungpulsar/omega-pulsar
 
-⭐ 4 · Shell · MIT · 推送 2026-12-31 · [GitHub](https://github.com/chungpulsar/omega-pulsar) · [官网](https://chungpulsar.com/omega-pulsar/) · 个人维护
+⭐ 4 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/chungpulsar/omega-pulsar) · [官网](https://chungpulsar.com/omega-pulsar/) · 个人维护
 
 **给 Linux 单卡用户的本地 AI 图像与视频/音频生成工作室**
 

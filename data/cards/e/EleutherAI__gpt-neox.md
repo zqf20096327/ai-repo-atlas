@@ -1,6 +1,6 @@
 # EleutherAI/gpt-neox
 
-⭐ 7,487 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/EleutherAI/gpt-neox) · [官网](https://www.eleuther.ai/) · 组织维护
+⭐ 7,488 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/EleutherAI/gpt-neox) · [官网](https://www.eleuther.ai/) · 组织维护
 
 **在 GPU 上训练大规模自回归语言模型的框架**
 

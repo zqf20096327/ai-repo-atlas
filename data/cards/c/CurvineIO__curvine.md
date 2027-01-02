@@ -1,6 +1,6 @@
 # CurvineIO/curvine
 
-⭐ 1,144 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/CurvineIO/curvine) · [官网](https://curvineio.github.io) · 组织维护 · 中文 README
+⭐ 1,144 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/CurvineIO/curvine) · [官网](https://curvineio.github.io) · 组织维护 · 中文 README
 
 **面向 AI 训练/推理/Agent 的云原生分布式缓存文件系统**
 

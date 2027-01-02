@@ -1,6 +1,6 @@
 # aliarabbasi5155/multimuse
 
-⭐ 7 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aliarabbasi5155/multimuse) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/aliarabbasi5155/multimuse) · 个人维护
 
 **多账号并排使用 Meta Muse AI 代理的桌面/移动客户端**
 

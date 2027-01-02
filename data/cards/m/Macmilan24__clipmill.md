@@ -1,6 +1,6 @@
 # Macmilan24/clipmill
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/Macmilan24/clipmill) · [官网](https://clipmill.tech) · 个人维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Macmilan24/clipmill) · [官网](https://clipmill.tech) · 个人维护
 
 **本地运行的视频切片工作室：长视频转短片段**
 

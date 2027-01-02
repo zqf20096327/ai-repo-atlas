@@ -1,6 +1,6 @@
 # AienTech/dossier
 
-⭐ 6,408 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/AienTech/dossier) · [官网](https://dossier.aien.me) · 组织维护
+⭐ 6,422 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/AienTech/dossier) · [官网](https://dossier.aien.me) · 组织维护
 
 **自托管求职应用：一个档案生成定制简历与求职信并全程追踪**
 

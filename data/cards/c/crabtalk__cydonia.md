@@ -1,6 +1,6 @@
 # crabtalk/cydonia
 
-⭐ 338 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/crabtalk/cydonia) · [官网](https://cydonia.sh) · 个人维护
+⭐ 337 · Rust · MIT · 推送 2026-12-30 · [GitHub](https://github.com/crabtalk/cydonia) · [官网](https://cydonia.sh) · 个人维护
 
 **编码 agent 的本地知识库：文章/看板/表格由 agent 经 MCP 读写**
 

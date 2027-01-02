@@ -1,6 +1,6 @@
 # jgwy/herald
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/jgwy/herald) · [官网](https://herald.astrollect.com) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/jgwy/herald) · [官网](https://herald.astrollect.com) · 个人维护 · 中文 README
 
 **自托管 AI 智能体平台：接入团队聊天渠道运行容器化任务**
 

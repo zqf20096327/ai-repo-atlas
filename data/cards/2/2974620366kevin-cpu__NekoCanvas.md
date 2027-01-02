@@ -1,6 +1,6 @@
 # 2974620366kevin-cpu/NekoCanvas
 
-⭐ 5 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/2974620366kevin-cpu/NekoCanvas) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/2974620366kevin-cpu/NekoCanvas) · 个人维护 · 中文 README
 
 **Windows 本地二次元插画对话画室：中文描述生图与局部修改**
 

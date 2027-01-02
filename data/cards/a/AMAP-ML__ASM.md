@@ -1,6 +1,6 @@
 # AMAP-ML/ASM
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AMAP-ML/ASM) · [官网](https://huggingface.co/papers/2612.34357) · 组织维护 · 中文 README
+⭐ 67 · Python · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/AMAP-ML/ASM) · [官网](https://huggingface.co/papers/2612.34357) · 组织维护 · 中文 README
 
 **面向大模型训练的 Muon 优化器步长调度实现**
 

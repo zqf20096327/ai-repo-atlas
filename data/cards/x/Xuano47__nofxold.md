@@ -1,6 +1,6 @@
 # Xuano47/nofxold
 
-⭐ 18 · Go · AGPL-3.0 · 推送 2026-12-30 · [GitHub](https://github.com/Xuano47/nofxold) · 个人维护 · 中文 README
+⭐ 18 · Go · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/Xuano47/nofxold) · 个人维护 · 中文 README
 
 **自托管 AI 加密货币合约交易系统，本地运行自带风控**
 

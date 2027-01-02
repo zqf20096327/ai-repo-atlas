@@ -1,6 +1,6 @@
 # akadal/eleman
 
-⭐ 16 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/akadal/eleman) · [官网](https://eleman.akadal.tr) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-27 · [GitHub](https://github.com/akadal/eleman) · [官网](https://eleman.akadal.tr) · 个人维护
 
 **为 AI 助手提供的个人记忆库：纯 markdown+git，无需运行服务**
 

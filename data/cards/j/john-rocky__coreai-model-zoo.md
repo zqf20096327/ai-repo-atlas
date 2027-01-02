@@ -1,10 +1,10 @@
 # john-rocky/coreai-model-zoo
 
-⭐ 472 · Python · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/john-rocky/coreai-model-zoo) · [官网](https://john-rocky.github.io/coreai-model-zoo/) · 个人维护
+⭐ 472 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/john-rocky/coreai-model-zoo) · [官网](https://john-rocky.github.io/coreai-model-zoo/) · 个人维护
 
-**苹果 Core AI 端侧模型目录：90+ 可下载模型与转换配方**
+**面向 iOS/macOS 开发者的 Apple Core AI 模型转换目录**
 
-面向 iOS/macOS 开发者的社区维护模型目录（非 Apple 官方）：将 90 余个开源模型转换为 Apple Core AI 运行时的 .aimodel 格式，托管于 Hugging Face，覆盖聊天、视觉、语音、图像生成、时序等任务，每个模型附转换配方与与原模型输出的比对验证。提供三种使用途径：CoreAI Zoo 应用内下载运行、通过 CoreAIKit Swift 包按 catalog id 加载、按 PORTING.md 自行移植新模型；另为 Claude Code/Codex CLI/Gemini CLI 提供移植技能插件。运行需 iOS 27/macOS 27 与 Apple silicon。
+社区维护的 Core AI 模型目录：将 90 多个开源模型转换为 iOS 27 / macOS 27 上 Core AI 运行时可用的 .aimodel 包，从 Hugging Face 下载，附每模型的验证记录与转换配方（PORTING.md、zoo_convert.py / zoo_verify.py）。使用方式包括 CoreAI Zoo 应用直接试用，或在 Swift 应用中通过 CoreAIKit 包按目录 id 加载模型。维护者为个人（MLBoy/Daisuke Majima），声明与 Apple 无隶属关系。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 90+ 已转换并验证的开源模型，按 14 类任务组织（chat/VL/ASR/TTS/检测/图像生成等）
-- 每模型附转换配方（recipe）与输出比对验证记录
-- CoreAIKit Swift 包按 catalog id 加载模型，含 ChatDemo 示例
-- 内置 AGENTS.md 与两个 coding agent 技能：复现已有模型/移植新模型
+- 90+ 个已转换并逐项验证的开源模型，附转换配方
+- CoreAIKit Swift 包按目录 id 加载模型，含 ChatDemo、TTS 示例
+- 提供面向编码 agent 的两个技能插件与 AGENTS.md
+- 社区基准数据收录在 BENCHMARKS.md，可经 app Bench 标签页提交
 
 ## 适用场景
 
-- 在 iPhone/Mac 上找可端侧运行的模型并直接下载试用
-- 在 Swift 应用中通过 CoreAIKit 集成聊天/语音/视觉模型
-- 把新的 Hugging Face 模型移植为 Core AI 格式并验证发布
-- 查阅社区设备实测吞吐数据（BENCHMARKS.md）
+- 在 iPhone/Mac 上试用端侧聊天、语音转文字、图像生成等模型
+- 在自己的 Swift 应用中集成已验证的 .aimodel 模型
+- 按 PORTING.md 将新模型移植到 Core AI 并发布
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L6: Core AI is Apple's on-device ML runtime in iOS 27 / macOS 27 and the successor to Core ML. This repo is a community 
-> L31: ## Models
-> L53: See MODELS.md for downloads, licenses and measured speeds.
+> L18: To use one in your own Swift app, add the package `https://github.com/john-rocky/coreai-kit` in Xcode. CoreAIKit is
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 high · 依据 README sha `79f02e547baa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `b7a47b7f5286` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # saeedkolivand/ai-job-hunter-app
 
-⭐ 71 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/saeedkolivand/ai-job-hunter-app) · [官网](https://aijobhunter.app) · 个人维护
+⭐ 71 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/saeedkolivand/ai-job-hunter-app) · [官网](https://aijobhunter.app) · 个人维护
 
 **本地优先 AI 桌面求职助手：抓职位、匹配简历、生成文书**
 

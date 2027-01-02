@@ -1,10 +1,10 @@
 # agentvivekkumar/dontbemichael
 
-⭐ 1,610 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
+⭐ 1,612 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
-**给小企业主的多 agent 桌面应用：AI 办公室替你跑部门事务**
+**给小企业的本地多 agent 办公室桌面应用，基于已有 Claude 订阅运行**
 
-桌面应用（Electron），在本地运行为小企业设置的 AI 团队：按业务类型生成部门 pod，每个成员是一个有独立文件夹、记忆与邮箱权限的 Claude Code agent，由办公室经理 Michael 路由任务、主持 standup、仅上抛需要用户决策的事项。支持多邮箱接入（IMAP/Gmail 等）、发送审批/草稿三种发信模式、定时任务、记忆整理与可视化办公视图。运行依赖用户已有的 Claude 订阅或 Anthropic API key；不支持 Outlook/Microsoft 365。
+Don't Be Michael 是一款本地运行的桌面应用（macOS/Windows/Linux），在用户已有的 Claude 订阅上运行多个 Claude Code agent 组成小型办公室。每个成员有具体职位（财务、客服、销售等）、独立文件夹与记忆；管理者 Michael 负责路由任务。支持按业务类型生成团队、为每个成员分配邮箱（IMAP/Gmail 等）并设置发送审批策略、定时任务、后台整理的持久记忆，以及可视化办公室界面与 Needs you 决策看板。状态标注为 early release，MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 每个团队成员为带独立文件夹、记忆与权限的 Claude Code agent
-- 多邮箱接入与 Can send/Send on approval/Draft only 分级发信控制
-- Michael 集中路由任务、每小时 standup、卡壳任务自动重启
-- 可视化办公室界面：pod 亮灯、实时 Work tab、Needs you 决策看板
+- 每个团队成员为独立 Claude Code agent，含角色描述、工作风格与独立文件夹
+- 每个成员可绑定专属邮箱，支持直接发送、审批后发送、仅草稿三种出信策略
+- 后台自动整理的持久记忆：合并更新偏好、事实与任务步骤
+- 同类的定时任务（如每小时检查客服邮箱）与每小时团队 standup
 
 ## 适用场景
 
-- 让财务、客服、销售等角色的 agent 分管不同业务邮箱
-- 定时检查支持邮箱并自动回复、需要决策时上抛
-- 通过审批流控制 agent 对外发信的内容
+- 让 AI 团队分职管理小企业的客服、销售、财务邮箱
+- 需审批机制的邮件自动回复与外联发送
+- 多成员协作分担业务任务且保留人工决策点
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `99bb56567909` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `cf5726c52ead` · [字段定义](../../DATASET.md)*

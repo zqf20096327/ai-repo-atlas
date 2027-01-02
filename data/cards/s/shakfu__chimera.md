@@ -1,6 +1,6 @@
 # shakfu/chimera
 
-⭐ 15 · C++ · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shakfu/chimera) · 个人维护
+⭐ 15 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/shakfu/chimera) · 个人维护
 
 **本地多模态推理多合一工具：文本/语音/图像/嵌入/RAG 单进程运行**
 

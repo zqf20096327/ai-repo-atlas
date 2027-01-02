@@ -1,6 +1,6 @@
 # openathleteorg/openathlete
 
-⭐ 215 · TypeScript · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/openathleteorg/openathlete) · [官网](https://openathlete.org) · 个人维护
+⭐ 220 · TypeScript · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/openathleteorg/openathlete) · [官网](https://openathlete.org) · 个人维护
 
 **可自托管的开源耐力训练平台：计划、同步手表、分析训练数据**
 

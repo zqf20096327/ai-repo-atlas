@@ -1,6 +1,6 @@
 # Intai/story-flow
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Intai/story-flow) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Intai/story-flow) · 组织维护
 
 **基于 Claude Code 的敏捷故事开发工作流插件**
 

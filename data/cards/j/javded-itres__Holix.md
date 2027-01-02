@@ -1,6 +1,6 @@
 # javded-itres/Holix
 
-⭐ 20 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/javded-itres/Holix) · [官网](https://holix-agent.ru) · 组织维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/javded-itres/Holix) · [官网](https://holix-agent.ru) · 组织维护 · 中文 README
 
 **自学习 AI 代理运行时：持久记忆、技能复用、MCP、CLI/TUI 与消息渠道**
 

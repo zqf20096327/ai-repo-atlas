@@ -1,6 +1,6 @@
 # oeyoews/tiddlywiki-starter-kit
 
-⭐ 69 · JavaScript · MIT · 推送 2026-12-27 · [GitHub](https://github.com/oeyoews/tiddlywiki-starter-kit) · [官网](https://tiddlywiki-starter-kit.vercel.app/docs) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/oeyoews/tiddlywiki-starter-kit) · [官网](https://tiddlywiki-starter-kit.vercel.app/docs) · 个人维护 · 中文 README
 
 **基于 TiddlyWiki5 的开箱即用本地优先笔记启动套件**
 

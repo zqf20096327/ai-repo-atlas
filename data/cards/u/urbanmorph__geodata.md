@@ -1,6 +1,6 @@
 # urbanmorph/geodata
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/urbanmorph/geodata) · [官网](https://bharatlas.com) · 组织维护
+⭐ 49 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/urbanmorph/geodata) · [官网](https://bharatlas.com) · 组织维护
 
 **印度开放地理数据平台：浏览、下载图层并提供 MCP 服务器供 AI 助手查询**
 

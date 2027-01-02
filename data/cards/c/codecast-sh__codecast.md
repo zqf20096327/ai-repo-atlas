@@ -1,6 +1,6 @@
 # codecast-sh/codecast
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/codecast-sh/codecast) · [官网](https://codecast.sh) · 组织维护
+⭐ 60 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/codecast-sh/codecast) · [官网](https://codecast.sh) · 组织维护
 
 **团队与编码 agent 共用的协作工作区：会话、任务、PR 一处管理**
 

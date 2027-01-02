@@ -1,6 +1,6 @@
 # lixiaoxiao9888-create/manju-laoli-skill
 
-⭐ 4,295 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 组织维护 · 中文 README
+⭐ 4,308 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 组织维护 · 中文 README
 
 **给 AI 助手执行的 AIGC 短剧全流程工业化技能包**
 

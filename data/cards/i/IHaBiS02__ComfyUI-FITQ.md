@@ -1,6 +1,6 @@
 # IHaBiS02/ComfyUI-FITQ
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/IHaBiS02/ComfyUI-FITQ) · 个人维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/IHaBiS02/ComfyUI-FITQ) · 个人维护 · 中文 README
 
 **ComfyUI 自定义节点：为 DiT/文本编码器提供 FITQ 低比特量化**
 

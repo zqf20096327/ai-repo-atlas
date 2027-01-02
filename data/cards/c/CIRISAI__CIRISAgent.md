@@ -1,6 +1,6 @@
 # CIRISAI/CIRISAgent
 
-⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 组织维护
+⭐ 59 · Python · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 组织维护
 
 **可审计推理的开源 AI 助手，支持人工暂停与29种语言**
 

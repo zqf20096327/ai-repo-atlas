@@ -1,6 +1,6 @@
 # Surething-io/cockpit
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护
 
 **自托管 AI 编码驾驶舱：多模型多标签并行的编程 Agent 工作台**
 

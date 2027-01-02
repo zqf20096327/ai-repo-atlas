@@ -1,6 +1,6 @@
 # r14dd/patent
 
-⭐ 570 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/r14dd/patent) · [官网](https://crates.io/crates/patent) · 个人维护
+⭐ 571 · Rust · Apache-2.0 · 推送 2026-12-29 · [GitHub](https://github.com/r14dd/patent) · [官网](https://crates.io/crates/patent) · 个人维护
 
 **给开发者查重代码工具创意的 CLI：判断是否已有同类实现**
 

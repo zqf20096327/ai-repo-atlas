@@ -1,6 +1,6 @@
 # SilentFleetKK/riskguard
 
-⭐ 67 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/SilentFleetKK/riskguard) · 个人维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/SilentFleetKK/riskguard) · 个人维护 · 中文 README
 
 **量化交易的开源风控中间件：仓位上限、回撤熔断与审计**
 

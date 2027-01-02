@@ -1,6 +1,6 @@
 # azratul/llm-subs
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-10-14 · [GitHub](https://github.com/azratul/llm-subs) · 个人维护
+⭐ 11 · Python · GPL-3.0 · 推送 2026-10-14 · [GitHub](https://github.com/azratul/llm-subs) · 个人维护
 
 **用 LLM 做上下文感知字幕翻译的 CLI 工具**
 

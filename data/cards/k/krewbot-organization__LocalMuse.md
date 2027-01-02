@@ -1,6 +1,6 @@
 # krewbot-organization/LocalMuse
 
-⭐ 38 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
+⭐ 38 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
 
 **Mac/iPhone 本地个人 AI 助理，Meta Muse 的开源替代**
 

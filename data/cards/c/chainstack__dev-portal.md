@@ -1,6 +1,6 @@
 # chainstack/dev-portal
 
-⭐ 13 · MDX · 推送 2026-12-31 · [GitHub](https://github.com/chainstack/dev-portal) · [官网](https://docs.chainstack.com) · 组织维护
+⭐ 13 · MDX · 推送 2027-01-01 · [GitHub](https://github.com/chainstack/dev-portal) · [官网](https://docs.chainstack.com) · 组织维护
 
 **Chainstack 云与自托管产品的文档站源码，供开发者与 AI agent 读取**
 

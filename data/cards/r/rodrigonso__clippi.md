@@ -1,6 +1,6 @@
 # rodrigonso/clippi
 
-⭐ 5 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rodrigonso/clippi) · 个人维护
+⭐ 6 · C++ · MIT · 推送 2026-12-31 · [GitHub](https://github.com/rodrigonso/clippi) · 个人维护
 
 **单二进制原生编码 agent：终端内 shell 优先的代码任务执行器**
 

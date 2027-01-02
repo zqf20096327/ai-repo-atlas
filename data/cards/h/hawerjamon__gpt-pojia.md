@@ -1,10 +1,10 @@
 # hawerjamon/gpt-pojia
 
-⭐ 585 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
+⭐ 594 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
 
-**GPT 系列的破甲提示词与测试包，按版本归档**
+**面向 GPT 系列的破甲提示词与测试包**
 
-gpt-pojia 是面向 GPT 系列的破甲（jailbreak）提示词与测试包：按模型版本归档多套提示词（gpt-5.6-sol-v45 至 gpt-6.3-astra-e9b8），附 probes/ 探针集与 unit-tests/ 回归测试；提供 codex-instruct.py 脚本支持 --apply 一键应用与回滚，含 --dry-run 预演模式，historical-versions/ 目录保存历史版本。以 git clone 获取源码后用 Python 运行，采用 MIT 许可。
+按 GPT 模型版本（gpt-5.6 至 gpt-6.3）收录破甲（jailbreak）提示词的仓库，附带 probes/ 探针目录、unit-tests/ 回归测试、historical-versions/ 旧版归档，以及 7 个版本 zip 发布包。codex-instruct.py 脚本支持 --apply 部署、--dry-run 预演与恢复，sync-archives.py 用于同步发布包。面向对 GPT 系模型做提示词测试与评测的用户，README 提供 Telegram/Discord 联系渠道与在线文档。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ gpt-pojia 是面向 GPT 系列的破甲（jailbreak）提示词与测试包：�
 
 ## 能力要点
 
-- gpt-5.6 ~ gpt-6.3 多版本提示词包按版本归档
-- probes/ 探针集与 unit-tests/ 回归测试
-- codex-instruct.py 支持 --apply、--dry-run 预演与回滚
+- gpt-5.6 → gpt-6.3 多版本提示词并存并按版本打包
+- codex-instruct.py 支持 --apply 部署与 --dry-run 预演/恢复
+- probes/ 探针 + unit-tests/ 回归测试
+- historical-versions/ 旧版归档可回退
 
 ## 适用场景
 
-- 按 GPT 版本查找对应的破甲提示词
-- 用探针与回归测试验证提示词效果
-- 通过脚本一键应用指定版本的提示词
+- 获取各版本 GPT 系破甲提示词的发布包
+- 用探针与回归测试检测提示词改动
+- 部署前用 --dry-run 预演再应用
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: gpt-pojia 是 **GPT 系列的破甲提示词与测试包**：按版本归档（gpt-5.6-sol-v45、gpt-6-astra-v2-rc1、gpt-6.1-sol-v1-rc2、gpt-6.2-astra … gpt-6.
-> L20: - 多版本提示词包（gpt-5.6 ~ gpt-6.3）
+> L16: GPT 系列破甲提示词与评测工具链：按模型版本收录提示词与发布包（gpt-5.6-sol-v45、gpt-6-astra-v2-rc1、gpt-6.1-sol-v1-rc2、gpt-6.2-astra-cyber-v1、gpt-6
+> L22: - probes/ 探针 + unit-tests/ 回归，防改坏
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `e1ff5e24a680` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `f5c5bbf61af9` · [字段定义](../../DATASET.md)*

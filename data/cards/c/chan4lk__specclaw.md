@@ -1,6 +1,6 @@
 # chan4lk/specclaw
 
-⭐ 15 · Shell · MIT · 推送 2026-12-29 · [GitHub](https://github.com/chan4lk/specclaw) · [官网](https://chan4lk.github.io/specclaw/) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/chan4lk/specclaw) · [官网](https://chan4lk.github.io/specclaw/) · 个人维护
 
 **Claude Code/Codex 的规格驱动开发插件：从想法到合并 PR**
 

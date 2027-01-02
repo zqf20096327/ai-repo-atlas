@@ -1,6 +1,6 @@
 # langbot-app/LangBot
 
-⭐ 28,279 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
+⭐ 28,437 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
 
 **把 AI 助手接入聊天平台的机器人与 Agent 运行框架**
 

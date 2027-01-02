@@ -1,6 +1,6 @@
 # jillesvangurp/local-rag
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jillesvangurp/local-rag) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/jillesvangurp/local-rag) · 个人维护
 
 **本地 RAG 新闻/RSS 阅读器：自控算法的信息流过滤**
 

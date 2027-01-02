@@ -1,6 +1,6 @@
 # BloedeBleidd/muse-glimmer-cuda
 
-⭐ 5 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BloedeBleidd/muse-glimmer-cuda) · 个人维护
+⭐ 6 · C++ · NOASSERTION · 推送 2026-12-29 · [GitHub](https://github.com/BloedeBleidd/muse-glimmer-cuda) · 个人维护
 
 **面向 16GB Blackwell GPU 的 30B 多模态模型裸机 CUDA 推理服务器**
 

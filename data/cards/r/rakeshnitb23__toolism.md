@@ -1,6 +1,6 @@
 # rakeshnitb23/toolism
 
-⭐ 63 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/rakeshnitb23/toolism) · [官网](https://pypi.org/project/toolism/) · 个人维护
+⭐ 63 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/rakeshnitb23/toolism) · [官网](https://pypi.org/project/toolism/) · 个人维护
 
 **面向 agent 开发者：测量并安全削减 LLM 工具/MCP schema 的 token 成本**
 

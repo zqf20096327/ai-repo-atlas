@@ -1,6 +1,6 @@
 # yuseferi/token-defrag
 
-⭐ 31 · Go · MIT · 推送 2026-12-30 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
+⭐ 32 · Go · MIT · 推送 2027-01-01 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
 
 **为 Claude Code/OpenCode 会话压缩重复上下文的 CLI 代理，降低 token 成本**
 

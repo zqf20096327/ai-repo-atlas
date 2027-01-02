@@ -1,6 +1,6 @@
 # mpaepper/llm_agents
 
-⭐ 1,063 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mpaepper/llm_agents) · [官网](https://www.paepper.com/blog/posts/intelligent-agents-guided-by-llms/) · 个人维护
+⭐ 1,064 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/mpaepper/llm_agents) · [官网](https://www.paepper.com/blog/posts/intelligent-agents-guided-by-llms/) · 个人维护
 
 **从零实现的极简 LLM agent 库，用于理解 agent 原理**
 

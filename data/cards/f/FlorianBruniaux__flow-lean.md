@@ -1,6 +1,6 @@
 # FlorianBruniaux/flow-lean
 
-⭐ 29 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/FlorianBruniaux/flow-lean) · 个人维护
+⭐ 29 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/FlorianBruniaux/flow-lean) · 个人维护
 
 **给 LLM agent 装的输出控制技能：精简、行动优先、保留证据与风险**
 

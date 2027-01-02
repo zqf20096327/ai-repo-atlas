@@ -1,6 +1,6 @@
 # lebek/modmixer
 
-⭐ 34 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/lebek/modmixer) · [官网](https://modmixer.com) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/lebek/modmixer) · [官网](https://modmixer.com) · 个人维护
 
 **桌面应用：用对话让 AI agent 构建 RimWorld 模组**
 

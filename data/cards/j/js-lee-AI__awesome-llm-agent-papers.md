@@ -1,6 +1,6 @@
 # js-lee-AI/awesome-llm-agent-papers
 
-⭐ 129 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护
+⭐ 130 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · [官网](https://js-lee-ai.github.io/awesome-llm-agent-papers/) · 个人维护
 
 **面向 LLM agents 研究者的精选论文阅读清单（228+ 篇）**
 

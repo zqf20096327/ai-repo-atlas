@@ -1,6 +1,6 @@
 # mugsun/mugsun-pc
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/mugsun/mugsun-pc) · [官网](https://docs.mugsun.com/pc/) · 组织维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/mugsun/mugsun-pc) · [官网](https://docs.mugsun.com/pc/) · 组织维护 · 中文 README
 
 **Vue 3 企业级管理后台前端：RBAC、工作流、低代码、AI 与 GIS 模块**
 

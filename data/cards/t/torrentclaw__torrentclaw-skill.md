@@ -1,6 +1,6 @@
 # torrentclaw/torrentclaw-skill
 
-⭐ 15 · Shell · MIT · 推送 2026-12-07 · [GitHub](https://github.com/torrentclaw/torrentclaw-skill) · [官网](https://torrentclaw.com/skill) · 组织维护
+⭐ 15 · Shell · MIT · 推送 2027-01-01 · [GitHub](https://github.com/torrentclaw/torrentclaw-skill) · [官网](https://torrentclaw.com/skill) · 组织维护
 
 **给 AI 编码 agent 用的种子搜索技能：自然语言找片并确认后下载**
 

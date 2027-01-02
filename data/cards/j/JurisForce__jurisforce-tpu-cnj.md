@@ -1,6 +1,6 @@
 # JurisForce/jurisforce-tpu-cnj
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JurisForce/jurisforce-tpu-cnj) · [官网](https://jurisforce.com.br) · 组织维护
+⭐ 3 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/JurisForce/jurisforce-tpu-cnj) · [官网](https://jurisforce.com.br) · 组织维护
 
 **巴西 CNJ 官方统一诉讼表数据集（4 表 8,844 项，层级化）**
 

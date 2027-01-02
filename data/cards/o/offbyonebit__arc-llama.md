@@ -1,6 +1,6 @@
 # offbyonebit/arc-llama
 
-⭐ 22 · Python · MIT · 推送 2026-12-30 · [GitHub](https://github.com/offbyonebit/arc-llama) · 个人维护
+⭐ 24 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/offbyonebit/arc-llama) · 个人维护
 
 **给 Intel Arc GPU 用户提供一条命令运行本地 LLM**
 

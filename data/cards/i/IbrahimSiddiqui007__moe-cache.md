@@ -1,6 +1,6 @@
 # IbrahimSiddiqui007/moe-cache
 
-⭐ 30 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
+⭐ 30 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
 
 **让内存装不下的 MoE 大模型在本地 llama.cpp 上运行**
 

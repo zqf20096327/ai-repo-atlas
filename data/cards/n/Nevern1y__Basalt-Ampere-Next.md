@@ -1,6 +1,6 @@
 # Nevern1y/Basalt-Ampere-Next
 
-⭐ 40 · C++ · MIT · 推送 2026-12-30 · [GitHub](https://github.com/Nevern1y/Basalt-Ampere-Next) · 个人维护
+⭐ 44 · C++ · MIT · 推送 2027-01-01 · [GitHub](https://github.com/Nevern1y/Basalt-Ampere-Next) · 个人维护
 
 **在消费级 GPU 上本地运行大语言模型的推理引擎（Basalt 独立分支）**
 

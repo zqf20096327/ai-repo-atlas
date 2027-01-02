@@ -1,6 +1,6 @@
 # BasedHardware/omi
 
-⭐ 14,299 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/BasedHardware/omi) · [官网](https://omi.me) · 组织维护
+⭐ 14,303 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/BasedHardware/omi) · [官网](https://omi.me) · 组织维护
 
 **开源 AI 可穿戴平台：记录对话与屏幕并转为可查询记忆**
 

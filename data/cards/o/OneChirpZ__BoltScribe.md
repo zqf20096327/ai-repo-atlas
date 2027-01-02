@@ -1,6 +1,6 @@
 # OneChirpZ/BoltScribe
 
-⭐ 13 · Rust · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/OneChirpZ/BoltScribe) · 个人维护 · 中文 README
+⭐ 13 · Rust · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/OneChirpZ/BoltScribe) · 个人维护 · 中文 README
 
 **macOS/Windows 全局热键语音输入工具：录音转写+AI 润色+粘贴**
 

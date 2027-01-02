@@ -1,6 +1,6 @@
 # surajaswal29/dispatch-t
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-31 · [GitHub](https://github.com/surajaswal29/dispatch-t) · [官网](https://surajaswal29.github.io/dispatch-t/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/surajaswal29/dispatch-t) · [官网](https://surajaswal29.github.io/dispatch-t/) · 个人维护
 
 **让开发者并行管理多个 Claude Code 会话的 macOS 终端**
 

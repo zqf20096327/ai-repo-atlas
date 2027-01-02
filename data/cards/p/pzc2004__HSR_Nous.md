@@ -1,6 +1,6 @@
 # pzc2004/HSR_Nous
 
-⭐ 14 · Python · MIT · 推送 2026-12-28 · [GitHub](https://github.com/pzc2004/HSR_Nous) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/pzc2004/HSR_Nous) · 个人维护 · 中文 README
 
 **为星穹铁道玩家提供可复现的配装配队模拟求解环境**
 

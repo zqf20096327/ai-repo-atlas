@@ -1,6 +1,6 @@
 # hashintel/hash
 
-⭐ 1,707 · TypeScript · NOASSERTION · 推送 2026-12-31 · [GitHub](https://github.com/hashintel/hash) · [官网](https://hash.dev) · 组织维护
+⭐ 1,707 · TypeScript · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/hashintel/hash) · [官网](https://hash.dev) · 组织维护
 
 **自建知识图谱与流程模拟的多租户数据库平台**
 

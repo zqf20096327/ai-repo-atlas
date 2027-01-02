@@ -1,6 +1,6 @@
 # wjsghk7664/AdaXceed-Dense
 
-⭐ 4 · Cuda · MIT · 推送 2026-12-31 · [GitHub](https://github.com/wjsghk7664/AdaXceed-Dense) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护 · 中文 README
+⭐ 4 · Cuda · MIT · 推送 2027-01-01 · [GitHub](https://github.com/wjsghk7664/AdaXceed-Dense) · [官网](https://wjsghk7664.github.io/CUDAXceed/) · 个人维护 · 中文 README
 
 **面向 RTX 40 系（sm_89）GPU 的本地 LLM 推理引擎**
 

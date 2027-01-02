@@ -1,6 +1,6 @@
 # raxe-ai/raxe-ce
 
-⭐ 121 · Python · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/raxe-ai/raxe-ce) · [官网](https://raxe.ai) · 组织维护
+⭐ 121 · Python · NOASSERTION · 推送 2027-01-01 · [GitHub](https://github.com/raxe-ai/raxe-ce) · [官网](https://raxe.ai) · 组织维护
 
 **本地运行的 LLM 提示与 AI Agent 威胁扫描器**
 

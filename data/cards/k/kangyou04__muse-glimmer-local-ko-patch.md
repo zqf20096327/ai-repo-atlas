@@ -1,6 +1,6 @@
 # kangyou04/muse-glimmer-local-ko-patch
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kangyou04/muse-glimmer-local-ko-patch) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kangyou04/muse-glimmer-local-ko-patch) · 个人维护 · 中文 README
 
 **Windows 一键安装 Muse-Glimmer-1.5-30B 本地模型并韩文化 UI 的启动器**
 

@@ -1,6 +1,6 @@
 # brycewang-stanford/Awesome-Journal-Skills
 
-⭐ 1,673 · Stata · MIT · 推送 2026-12-29 · [GitHub](https://github.com/brycewang-stanford/Awesome-Journal-Skills) · [官网](https://brycewang-stanford.github.io/Awesome-Journal-Skills/) · 组织维护 · 中文 README
+⭐ 1,678 · Stata · MIT · 推送 2026-12-29 · [GitHub](https://github.com/brycewang-stanford/Awesome-Journal-Skills) · [官网](https://brycewang-stanford.github.io/Awesome-Journal-Skills/) · 组织维护 · 中文 README
 
 **740 本期刊与会议的投稿 Skill 清单，供 AI Agent 调用**
 

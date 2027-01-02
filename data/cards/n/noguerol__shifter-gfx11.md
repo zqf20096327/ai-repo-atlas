@@ -1,6 +1,6 @@
 # noguerol/shifter-gfx11
 
-⭐ 3 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/noguerol/shifter-gfx11) · [官网](https://off.engineering) · 个人维护
+⭐ 4 · C++ · NOASSERTION · 推送 2026-12-30 · [GitHub](https://github.com/noguerol/shifter-gfx11) · [官网](https://off.engineering) · 个人维护
 
 **在 AMD RDNA3/3.5 APU 上本地运行 Qwen4-35B-A3B 的 Vulkan 推理运行时**
 

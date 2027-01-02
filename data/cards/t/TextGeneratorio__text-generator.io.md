@@ -1,6 +1,6 @@
 # TextGeneratorio/text-generator.io
 
-⭐ 38 · Python · 推送 2026-12-30 · [GitHub](https://github.com/TextGeneratorio/text-generator.io) · [官网](https://text-generator.io) · 组织维护
+⭐ 38 · Python · 推送 2027-01-01 · [GitHub](https://github.com/TextGeneratorio/text-generator.io) · [官网](https://text-generator.io) · 组织维护
 
 **自托管或 API 方式的文本/语音/视觉 LLM 服务**
 

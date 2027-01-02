@@ -1,6 +1,6 @@
 # blendbunjaku/optimaizr
 
-⭐ 273 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/blendbunjaku/optimaizr) · [官网](https://optimaizr.com) · 个人维护
+⭐ 271 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/blendbunjaku/optimaizr) · [官网](https://optimaizr.com) · 个人维护
 
 **本地 CLI：为 Claude Code 等 agent 会话找出并节省浪费的 token 开销**
 

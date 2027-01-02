@@ -1,6 +1,6 @@
 # sdevil7th/OpenStudio
 
-⭐ 55 · C++ · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/sdevil7th/OpenStudio) · [官网](https://openstudio.org.in) · 个人维护
+⭐ 55 · C++ · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/sdevil7th/OpenStudio) · [官网](https://openstudio.org.in) · 个人维护
 
 **开源本地优先 DAW，录混编与本地 AI 音乐生成一体**
 

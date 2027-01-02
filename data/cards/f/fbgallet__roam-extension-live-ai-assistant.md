@@ -1,6 +1,6 @@
 # fbgallet/roam-extension-live-ai-assistant
 
-⭐ 63 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/fbgallet/roam-extension-live-ai-assistant) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/fbgallet/roam-extension-live-ai-assistant) · 个人维护
 
 **Roam Research 内嵌的多模型 AI 助手扩展**
 

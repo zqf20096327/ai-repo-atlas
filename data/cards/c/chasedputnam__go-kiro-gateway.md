@@ -1,6 +1,6 @@
 # chasedputnam/go-kiro-gateway
 
-⭐ 14 · HTML · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/chasedputnam/go-kiro-gateway) · 个人维护
+⭐ 15 · HTML · AGPL-3.0 · 推送 2026-12-29 · [GitHub](https://github.com/chasedputnam/go-kiro-gateway) · 个人维护
 
 **把 Kiro（Amazon Q）模型转成 OpenAI/Anthropic 兼容 API 的网关**
 

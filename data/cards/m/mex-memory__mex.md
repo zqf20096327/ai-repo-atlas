@@ -1,6 +1,6 @@
 # mex-memory/mex
 
-⭐ 1,822 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mex-memory/mex) · [官网](https://mexmemory.com) · 组织维护 · 中文 README
+⭐ 1,825 · TypeScript · MIT · 推送 2026-12-30 · [GitHub](https://github.com/mex-memory/mex) · [官网](https://mexmemory.com) · 组织维护 · 中文 README
 
 **给工程师及其编码 agent 提供共享项目记忆的 CLI 工具**
 

@@ -1,10 +1,10 @@
 # AliSharjeell/BUADive
 
-⭐ 1,435 · Rust · MIT · 推送 2026-12-31 · [GitHub](https://github.com/AliSharjeell/BUADive) · 个人维护
+⭐ 1,652 · Rust · MIT · 推送 2027-01-01 · [GitHub](https://github.com/AliSharjeell/BUADive) · 个人维护
 
-**Rust 编写的桌面操作 Agent：语音操控电脑执行任务**
+**Rust 编写的桌面电脑操作 Agent：语音边说边改任务**
 
-面向 Windows/macOS/Linux 的计算机使用 Agent，用 Rust 实现。用户按快捷键或说唤醒词下达指令，Agent 通过本地命令路由、Windows UI Automation 控件列表、本地视觉循环（96×54 像素采样、Sobel 边缘、48 块瓦片比较）执行桌面任务，模型仅负责规划与校验。模型接入方式为复用已有订阅的 CLI（Codex/Claude Code 等）或 API key，语音识别在本地运行，任务可被语音中途打断并恢复。
+运行于 Windows/macOS/Linux 的电脑使用 Agent，用 Rust 编写。它读取屏幕控件的紧凑列表，单次模型回复内执行多个动作，并在本地观察屏幕变化；简单命令由本地路由直接执行，不经模型。语音识别在本地运行，支持任务中途改口与打断。模型接入方式包括已有订阅账号（Codex/Claude Code 等）、API key、OpenAI 兼容端点及本地模型；密钥存入系统密钥链，发送、购买、删除前会请求确认。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地命令路由 + UI Automation + 本地 CV 变化检测，减少模型调用
-- 本地语音识别的边说边改（约每三个词推送一次句中转录）
-- 复用现有订阅：接入 Codex、Claude Code、Antigravity、Cursor 等 CLI 账号
-- 任务可中断、嵌套恢复，支持'撤销上一条任务'语义
+- 本地命令路由：清晰指令在 PC 上直接执行，不调用模型
+- 本地语音识别支持多语言，语音识别不出本机
+- 每约三个词把部分转写送入运行中的任务，支持中途改向
+- 发送/购买/删除前确认，避开密码管理器，密钥存系统密钥链
 
 ## 适用场景
 
-- 用语音让电脑代为打开应用、点击按钮等桌面操作
-- 让 Agent 按描述逐步绘制或操作界面并自动校验
-- 在已有 ChatGPT/Claude 订阅下驱动桌面自动化而无需另付费用
+- 说一句话让 Agent 打开应用并完成桌面任务
+- 任务运行中说新指令改变方向或追加排队任务
+- 用已有的 ChatGPT/Claude 订阅驱动电脑操作，不另付费用
+- 需要本地语音识别与可见操作时间线的桌面自动化
 
 ## 场景标签
 
-`GUI 自动化` `语音识别` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: **A Ultra Fast Computer Use Agent for Windows, macOS and Linux, built in Rust.**
-> L7: Speak while it works. Change your mind mid-task. See every move.
-> L77: BUA Dive saves time by deciding which work Windows can do locally and which decisions need a model. Before the firs
+> L11:  An ultra-fast computer-use agent for Windows, macOS and Linux, built in Rust.
+> L25: - **Use the AI you already pay for.** Sign in with ChatGPT (Codex), Claude Code, Antigravity, Cursor, OpenCode, Gro
+> L26: - **Fast where it counts.** Simple commands run on your PC without asking a model. For everything else it reads the
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 mid · 依据 README sha `91a84bdd98b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 mid · 依据 README sha `50777229043d` · [字段定义](../../DATASET.md)*

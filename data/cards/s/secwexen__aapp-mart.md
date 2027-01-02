@@ -1,6 +1,6 @@
 # secwexen/aapp-mart
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/secwexen/aapp-mart) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/secwexen/aapp-mart) · 组织维护
 
 **授权安全评估用的攻击路径预测与多智能体红队模拟引擎**
 

@@ -1,6 +1,6 @@
 # vllm-project/agentic-api
 
-⭐ 398 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/vllm-project/agentic-api) · [官网](https://vllm-project.github.io/agentic-api/) · 组织维护
+⭐ 401 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/vllm-project/agentic-api) · [官网](https://vllm-project.github.io/agentic-api/) · 组织维护
 
 **为 vLLM 提供有状态 Agentic API 层的 Rust 网关**
 

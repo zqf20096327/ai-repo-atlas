@@ -1,10 +1,10 @@
 # lsdefine/GenericAgent
 
-⭐ 14,632 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/lsdefine/GenericAgent) · [官网](https://github.com/lsdefine/GenericAgent) · 个人维护 · 中文 README
+⭐ 14,634 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/lsdefine/GenericAgent) · [官网](https://github.com/lsdefine/GenericAgent) · 个人维护 · 中文 README
 
-**自进化自主 agent 框架：LLM 接管电脑操作并沉淀技能**
+**自进化本地自治 agent 框架：任务沉淀为技能，控制系统执行**
 
-以约 3K 行种子代码、9 个原子工具和约 100 行 Agent Loop 构成的自主 agent 框架，让接入的 LLM 控制本地系统的浏览器、终端、文件、键鼠、屏幕视觉与 ADB 移动设备。每次完成新任务会把执行路径固化为可复用 Skill，形成个人技能树；采用 L0-L4 分层记忆系统存储规则、事实、SOP 与会话归档。核心依赖仅 requests 等少量包，提供 TUI、Streamlit UI 及 Telegram/Discord/飞书等 IM 前端，需自行填写 LLM API key。预置 SOP 为中文。
+以约 3K 行种子代码、9 个原子工具和约 100 行 Agent Loop 构成的自主 agent 框架，通过 TMWebdriver 注入真实浏览器（保留登录态），控制本地计算机的浏览器、终端、文件系统、键鼠输入、屏幕视觉与 ADB 移动设备。每次完成新任务会将执行路径固化为可复用 Skill，形成个人技能树；配合 L0-L4 分层记忆系统，上下文窗口控制在 30K 以内。支持 Claude/Gemini/Kimi/MiniMax 等模型，需填入 API key；预置 SOP 为中文，SOP 在 Windows 上打磨，macOS/Linux 由 agent 自行适配。安装需 Python 3.11 或 3.12。
 
 ## 筛选速览
 
@@ -13,10 +13,10 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 9 个原子工具（code_run/file_read/web_scan 等）+ 约 100 行 Agent Loop
-- 任务执行路径自动结晶为 Skill，形成自进化技能树
-- L0-L4 分层记忆系统与 <30K 上下文窗口设计
-- 支持 TUI、Streamlit、Telegram/Discord/飞书等前端
+- 任务执行路径自动固化为 Skill，形成个人技能树
+- 9 个原子工具 + 约 100 行 Agent Loop 的极简架构
+- TMWebdriver 注入真实浏览器并保留登录会话
+- L0-L4 分层记忆系统，上下文窗口小于 30K
 
 ## 适用场景
 
-- 让 agent 自动操作浏览器和桌面完成下单、报账等任务
-- 通过对话逐步解锁网页自动化、OCR、视觉、computer use 能力
-- 让 agent 安装依赖、写脚本并定时执行监控/摘要任务
-- 在 IM（Telegram/Discord/飞书）中远程驱动本地 agent
+- 让 agent 操作真实浏览器完成网页自动化任务（含验证码场景）
+- 通过 ADB 驱动手机应用完成查账、批量发消息等操作
+- 日常重复任务（新闻摘要、选股、发邮件）首次教会后一行调用
+- 作为 IM 机器人接入 Telegram/Discord/飞书等平台
 
 ## 场景标签
 
@@ -45,9 +45,9 @@
 
 ## 证据(README 行号)
 
-> L23: **GenericAgent** is a minimal, self-evolving autonomous agent framework. Its core is just **~3K lines of code**. Th
-> L42: |🔌 **High Compatibility**|Supports Claude / Gemini / Kimi / MiniMax and other major models. Cross-platform.|
-> L98: Dependencies are deliberately tiered: the agent core needs only `requests`, plus four lightweight packages (`beauti
+> L25: **GenericAgent** is a minimal, self-evolving autonomous agent framework. Its core is just **~3K lines of code**. Th
+> L44: |🔌 **High Compatibility**|Supports Claude / Gemini / Kimi / MiniMax and other major models. Cross-platform.|
+> L210: The entire core loop is just **~100 lines of code** (`agent_loop.py`).
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `3688c52e79b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `6dee40b11912` · [字段定义](../../DATASET.md)*

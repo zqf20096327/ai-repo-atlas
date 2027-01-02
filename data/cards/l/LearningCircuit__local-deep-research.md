@@ -1,10 +1,10 @@
 # LearningCircuit/local-deep-research
 
-⭐ 9,928 · Python · MIT · 推送 2026-12-31 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
+⭐ 9,931 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
 
-**本地运行的 AI 深度研究助手：多引擎检索并生成带引用报告**
+**本地运行的 AI 研究助手：多引擎检索生成带引用的研究报告**
 
-面向希望掌控数据的用户的 AI 研究助手：接收复杂问题后自动跨网络、学术论文（arXiv/PubMed/Semantic Scholar）与本地文档检索，综合生成带引用的研究报告；提供 LangGraph Agent 策略与快速 pipeline 模式，并将检索到的来源下载进加密知识库（SQLCipher AES-256、按用户隔离）供后续检索。支持 Docker（Linux/Compose）与 pip 安装，可配置 Ollama 或任意 OpenAI 兼容端点作为 LLM，并带出口范围（Public/Private/Strict）控制与 SSRF 防护。
+面向需要本地化研究流程的用户（隐私敏感、自托管场景），基于多个 LLM 与搜索引擎执行代理式深度研究，将网页、学术论文与私有文档综合为带引用的报告。支持 llama.cpp、Ollama 及 OpenAI 兼容端点，接入 10+ 搜索引擎（arXiv、PubMed 等），并提供本地知识库：下载的文献被索引、嵌入并可检索。数据存于 SQLCipher AES-256 加密数据库，按用户隔离；提供 egress 范围控制（Adaptive/Public/Private/Strict/Unprotected 模式）限制流量去向。Docker 或 pip 安装，CPU 需支持 AVX。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 LLM 与 10+ 搜索引擎的自动研究流程，生成带引用报告
-- 本地加密知识库：来源下载、索引嵌入、可检索
-- LangGraph Agent 策略自主决定搜索与综合时机
-- 出口范围控制与 SSRF 防护、SQLCipher 加密存储
+- LangGraph 代理策略自主选择搜索引擎并综合来源
+- 加密本地知识库：文献下载、索引、嵌入与检索
+- 五档 egress 范围控制与 socket 级防护
+- 单卡 RTX 3090 本地模型报告 SimpleQA ~95%（n=500）
 
 ## 适用场景
 
-- 在本地隐私环境下做学术与网络的深度调研
-- 把 arXiv/PubMed/网页来源沉淀为可检索的个人知识库
-- 家庭服务器/离线环境运行研究助手
+- 本地隐私环境下做带引用的深度研究报告
+- 自建可检索的个人文献知识库
+- 家庭服务器/局域网部署多用户研究服务
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`RAG` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L24: **AI-powered research assistant for deep, agentic research**
-> L36: AI research assistant you control. Run locally for privacy, use any LLM and build your own searchable knowledge bas
-> L91: **LangGraph Agent Strategy** — An autonomous agentic research mode where the LLM decides what to search, which spec
+> L26: *Performs deep, agentic research using multiple LLMs and search engines with proper citations*
+> L34: AI research assistant you control. Run locally for privacy, use any LLM and build your own searchable knowledge bas
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `c5b6f78088ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `32c39adfcc9b` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ThinkOffApp/tensorfold-android
 
-⭐ 176 · Java · AGPL-3.0 · 推送 2026-12-31 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
+⭐ 176 · Java · AGPL-3.0 · 推送 2027-01-01 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
 
-**安卓离线语音/文本聊天：Qwen4-35B 在手机 GPU 上本地运行**
+**安卓离线语音与文字聊天应用：Qwen 等模型在手机 GPU 上本地运行**
 
-面向 Android 用户的应用 LocalFrontier，提供完全离线的语音与文本聊天，内置四款模型（LFM3-1.7B 至 Qwen4-35B-A3B），通过 Vulkan 在手机 GPU 上推理，Fast 模式可在 Snapdragon NPU 上读取提示词。附 Dreamworld 绘本生成（故事/图像/声音/朗读模型均在手机上运行）、Remote 语音控制手机、OpenAI 兼容 API（Connect/Server 模式）供其他应用与设备调用。要求 12 GB 以上内存与 Vulkan 1.2；APK 约 47 GB（Qwen4）。应用 AGPL-3.0，引擎 Apache 2.0。
+Android 端离线聊天应用 LocalFrontier，内置四个模型（LFM3-1.7B 至 Qwen4-35B-A3B），通过 TensorFold 引擎在手机 GPU（Vulkan）上运行，快充模式下 Snapdragon 的 Hexagon NPU 可读取提示。功能包括语音聊天、Canvas 代码页、本机图片/声音模型生成、Dreamworld 绘本、Rooms 聊天室，以及经 OpenAI 兼容 API 将本机模型共享给其他应用与设备。需 12 GB 以上 RAM、Vulkan 1.2，模型下载最大约 47 GB。应用为 AGPL-3.0，引擎为 Apache 2.0。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四款模型可切换，Qwen4-35B-A3B 全程在手机 GPU 上运行
-- Dreamworld 在手机端生成六页绘本（故事+图像+声音+朗读）
-- OpenAI 兼容 API：Connect（127.0.0.1:8765/v1）与 Server 模式
-- Remote 控制版可通过语音操作手机其他应用
+- 四个模型全部在手机端离线运行，最大 Qwen4-35B-A3B 约 47 GB
+- 通过 Vulkan 在手机 GPU 运行，Snapdragon NPU（v81）可加速提示读取
+- 提供 OpenAI 兼容 API（Connect/Server 模式）供其他应用与设备调用本机模型
+- 首次回复前做 GPU 校验，若手机 GPU 答错会提示并支持诊断上报
 
 ## 适用场景
 
-- 无网络环境下在手机上与本地大模型聊天
-- 把手机作为局域网内其他设备的私有模型服务器
-- 在手机上生成图文声音绘本
-- 语音指令控制手机应用操作
+- 在无网络环境下用手机进行语音或文字 AI 对话
+- 把手机作为局域网内的私有模型服务器供笔记本调用
+- 在手机上本地生成绘本、图片与音效内容
+- 通过语音指令控制手机完成打开应用、拍照等操作
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` `图像生成` `推理引擎` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  Offline voice and text chat on Android. Choose from four AI models, up to Qwen4-35B, all running on the phone
-> L190: The language models, speech recognition and spoken replies all run on the phone, without a server. Web search, con
+> L26: > The app runs the models on the phone's GPU through Vulkan. Before the first reply it asks the model one question 
+> L183: LocalFrontier shares its on-device model through an OpenAI-compatible API, so other software can use a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2027-01-01 · 置信度 high · 依据 README sha `ff0b6cef84e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `4345eedc9a0a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # tahadeab-ai/mcp-eval-harness
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tahadeab-ai/mcp-eval-harness) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/tahadeab-ai/mcp-eval-harness) · [官网](https://huggingface.co/spaces/tahadhiab/mcp-eval-leaderboard) · 个人维护
 
 **MCP 工具调用与 agent 可靠性的双语本地评测框架**
 

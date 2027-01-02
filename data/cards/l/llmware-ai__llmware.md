@@ -1,6 +1,6 @@
 # llmware-ai/llmware
 
-⭐ 14,825 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/llmware-ai/llmware) · [官网](https://llmware-ai.github.io/llmware/) · 组织维护
+⭐ 14,822 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/llmware-ai/llmware) · [官网](https://llmware-ai.github.io/llmware/) · 组织维护
 
 **面向企业的本地 RAG 应用开发框架与模型目录**
 

@@ -1,6 +1,6 @@
 # svviitzerland/nginr
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/svviitzerland/nginr) · [官网](https://svviitzerland.github.io/nginr/) · 个人维护
+⭐ 53 · Rust · Apache-2.0 · 推送 2027-01-01 · [GitHub](https://github.com/svviitzerland/nginr) · [官网](https://svviitzerland.github.io/nginr/) · 个人维护
 
 **给开发者的一体化 Web 服务器/反向代理/AI 网关**
 

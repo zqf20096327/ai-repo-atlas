@@ -1,10 +1,10 @@
 # diandiancha/LittleAIBox
 
-⭐ 196 · JavaScript · MIT · 推送 2026-12-29 · [GitHub](https://github.com/diandiancha/LittleAIBox) · [官网](https://littleaibox.com) · 个人维护 · 中文 README
+⭐ 196 · JavaScript · MIT · 推送 2027-01-01 · [GitHub](https://github.com/diandiancha/LittleAIBox) · [官网](https://littleaibox.com) · 个人维护 · 中文 README
 
-**无需注册的跨平台 AI 聊天应用：本地解析文档+流式富内容渲染**
+**面向个人用户的跨平台 AI 聊天应用，浏览器本地解析文档**
 
-以 Vite、Capacitor 与 Cloudflare 构建的跨平台 AI 对话应用：浏览器端解析 PDF/DOCX/PPTX/XLSX 等文档，渲染 Markdown、KaTeX、Mermaid、Vega-Lite 与思维导图，支持联网搜索、学术检索（Semantic Scholar 接口）、图像生成、双 API Key 负载均衡与多语言界面（7 种语言）。仓库仅发布前端快照与部分核心机制；登录、云同步、搜索与模型回复依赖作者另行维护的服务端，其源码、支付与生产凭证不在仓库内。项目声明用于教学与研究目的。
+以 Vite + Capacitor + Cloudflare 构建的跨平台 AI 对话应用，前端在浏览器内解析 PDF/DOCX/PPTX/XLSX 等文档、渲染 Markdown/KaTeX/Mermaid/Vega-Lite 流式内容；服务层负责模型接入、检索、会话与密钥轮换。支持 Gemini、实时联网搜索、学术检索、图像生成、双 API 密钥负载均衡与 BYOK。本仓库仅发布前端快照（MIT），后端源码、支付与生产凭据未包含，登录、云同步与模型回复需搭配另行维护的服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 浏览器端解析 PDF/DOCX/PPTX/XLSX/XLS/CSV，本地解析与网络发送分离
-- 双 API Key 管理：混合模式（负载均衡）与单模式（备份回退）
-- Mermaid/Vega-Lite 图表渲染与 PNG/SVG 导出，Canvas 工作台支持 HTML/React/Vue 等卡片预览
-- Web/PWA 与 Capacitor 原生适配器，7 种语言界面
+- 浏览器端本地解析 PDF/DOCX/PPTX/XLSX/CSV，解析与发送分离
+- 双 API 密钥管理：负载均衡混合模式或备份回退模式
+- Mermaid/KaTeX/Vega-Lite/Markmap 渲染与 PNG/SVG 导出
+- 实时网页搜索、Semantic Scholar 学术检索与图像生成模式
 
 ## 适用场景
 
-- 在浏览器中直接分析论文、演示文稿与文档
-- 通过联网搜索或学术模式获取带引用的最新信息
-- 向 Gemini 提问并获得公式、图表与代码高亮的流式回答
-- 导出聊天内容为 DOCX/PDF/PPTX/XLSX
+- 在浏览器中分析论文与文档并让 AI 解答内容
+- 受限网络环境下通过服务中转访问 Gemini
+- 为聊天与图表内容导出 DOCX/PDF/PPTX/XLSX 文件
+- 以访客模式免注册使用 AI 对话
 
 ## 场景标签
 
-`聊天机器人` `文档解析` `图像生成` · 领域:对话与助手
+`聊天机器人` `图像生成` `文档解析` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L5: **A Modern, Cross-Platform AI Conversation Assistant**
 > L14: LittleAIBox combines browser-side document processing, AI request orchestration and streamed rich-content rendering
-> L58: > **Private, Global AI Chat & Integration Platform**
-> L153: - **Service-Backed Features**: Login, cloud sync, search and model replies require compatible services; a frontend
+> L60: > LittleAIBox is a full-stack, cross-platform AI chat application built with Vite, Capacitor and Cloudflare. Its fr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-30 · 置信度 mid · 依据 README sha `188ac033554c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2027-01-02 · 置信度 high · 依据 README sha `dce96f994f75` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # cizekmilan/czech-asr-llm-pipeline
 
-⭐ 4 · Python · MIT · 推送 2026-12-29 · [GitHub](https://github.com/cizekmilan/czech-asr-llm-pipeline) · 个人维护
+⭐ 4 · Python · MIT · 推送 2027-01-01 · [GitHub](https://github.com/cizekmilan/czech-asr-llm-pipeline) · 个人维护
 
 **捷克语语音转文字：双 ASR 集成 + LLM 裁决的自托管服务**
 

@@ -1,6 +1,6 @@
 # shiquda/SpotAsk
 
-⭐ 26 · Swift · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/shiquda/SpotAsk) · [官网](https://shiquda.github.io/SpotAsk/) · 个人维护 · 中文 README
+⭐ 27 · Swift · AGPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/shiquda/SpotAsk) · [官网](https://shiquda.github.io/SpotAsk/) · 个人维护 · 中文 README
 
 **Mac 菜单栏快捷键 AI 问答助手，自带 API Key 即用**
 

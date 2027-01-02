@@ -1,6 +1,6 @@
 # HodeTech/ForgeLM
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-30 · [GitHub](https://github.com/HodeTech/ForgeLM) · [官网](https://hodetech.github.io/ForgeLM/) · 组织维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-31 · [GitHub](https://github.com/HodeTech/ForgeLM) · [官网](https://hodetech.github.io/ForgeLM/) · 组织维护 · 中文 README
 
 **配置驱动的 LLM 微调工具，附审计证据与合规导出**
 
